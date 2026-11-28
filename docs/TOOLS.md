@@ -3177,6 +3177,10 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**OPS-S15-W8-LGH9-NUMERIC-REPAIR.** The reported-moment check now converts each feature vector to numeric form before testing completeness. A constructed incomplete vector supplied no example. A complete vector reproduced the anonymous field schema and distinct joiner counts. Selection still takes examples from different meetings. [Return](../results/phase_2_4_stage_15/WEEK8/LGH9_NUMERIC_ROSTER_REPAIR.md).
+
+**OPS-S15-W8-LGH8-NUMERIC-REPAIR.** The repaired reader converts undefined measurements to floating-point NaN before the earlier finite-row check. A constructed array containing both missing-value representations reproduced the exact held-out indices from the frozen split. The tie, follow-up and planted-slope checks also passed. [Return](../results/phase_2_4_stage_15/WEEK8/LGH8_NUMERIC_ROSTER_REPAIR.md).
+
 **S15-W8-DRV2-DN.** Within each person, centered anxiety and sadness ratings were fitted on whether the most recent fall in standing was larger than the preceding fall, holding the final level of standing and the size of the fall fixed. Each diary has one reading with all eligible consecutive same-day triples and one limited to gaps no greater than twice the diary median. Intervals use 2,000 whole-person draws. Each outcome comparison has 200 matched within-person day shuffles. [Return](../results/phase_2_4_stage_15/WEEK8/DRV2_RATING_DESCRIPTION.md).
 
 **S15-W8-NKY1-DN.** The within-person regressions standardize each feeling and jointly fitted shortfall. Paired indicators use the specified reliability correction and rescaling. Inverse-variance pooling uses the first registered item per feeling per diary and 2,000 whole-person draws. A leading need requires a positive interval for its gap over the runner-up, with the sign oriented toward falling interest. Controls shuffle outcomes within person 200 times. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_DIARY_POOL.md).

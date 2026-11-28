@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+- [x] OPS-S15-W8-LGH9-NUMERIC-REPAIR. The constructed check excluded the incomplete example and preserved the registered anonymous description. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 29,000 CPU-second reservation cap and AMI has 30,000 under the shared 60,000-second LGH9 limit. The native dispatcher admits them as shared capacity becomes available.
+
+- [x] OPS-S15-W8-LGH8-NUMERIC-REPAIR. A numeric conversion reproduced the registered roster on the constructed check. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 10,000 CPU-second reservation cap and AMI has 15,000 under the shared 30,000-second LGH8 limit. The native dispatcher admits them as shared capacity becomes available.
+
 - [x] S15-W8-DRV2-DN. The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero.
 
 - [x] S15-W8-NKY1-DN. For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking.

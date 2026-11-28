@@ -1,5 +1,9 @@
 # Week 8 results
 
+OPS-S15-W8-LGH9-NUMERIC-REPAIR. [Handling undefined measurements in the descriptive laughter study](LGH9_NUMERIC_ROSTER_REPAIR.md).
+
+OPS-S15-W8-LGH8-NUMERIC-REPAIR. [Restoring the original held-out laughter roster after an undefined feature](LGH8_NUMERIC_ROSTER_REPAIR.md).
+
 S15-W8-DRV2-DN. [Do accelerating falls in standing accompany a larger change in anxiety than sadness?](DRV2_RATING_DESCRIPTION.md).
 
 S15-W8-NKY1-DN. [Which reported need has the largest association with each feeling?](NKY1_DIARY_POOL.md).

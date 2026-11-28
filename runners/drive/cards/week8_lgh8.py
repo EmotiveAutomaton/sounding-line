@@ -1,6 +1,7 @@
 """Equal-window joins on the reproduced held-out LGH6 roster. Only aggregates leave the worker."""
 from bisect import bisect_left, bisect_right
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import numpy as np
 from scipy import sparse
 from scipy.sparse.linalg import spsolve
@@ -8,12 +9,15 @@ from . import week8_lgh6 as prior
 from runners.stage14.common import read, freeze, filehash, atomic, now
 
 CORPORA = {'LGH8-ICSI-equal-windows':'ICSI', 'LGH8-AMI-equal-windows':'AMI'}
+REVIEWED_REPAIRS = {'LGH8-ICSI-equal-windows-numeric1': ('ICSI', 10000),
+                    'LGH8-AMI-equal-windows-numeric1': ('AMI', 15000)}
+CORPORA.update({unit: corpus for unit, (corpus, _) in REVIEWED_REPAIRS.items()})
 
 
 def design(unit):
     original=prior.design('LGH6-'+CORPORA[unit]+'-prejoin-DN')
     original['inputs'] += [Path(prior.__file__), prior.gear.ADDENDUM]
-    original['cap']=15000
+    original['cap']=REVIEWED_REPAIRS[unit][1] if unit in REVIEWED_REPAIRS else 15000
     return original
 
 
@@ -99,6 +103,13 @@ def fit(labels, rooms, data, draws=2000, shuffles=200):
     return rows
 
 
+def membership(full, meta, old, expected):
+    # Channel extraction uses None for undefined features. LGH6 casts these
+    # to NaN before applying its complete-case mask and seeded roster split.
+    features = np.asarray(full, dtype=float)
+    return prior.prior_membership(features, meta, old, expected)
+
+
 def fixture():
     mk=lambda a,b,p: dict(start=a,end=b,speaker=p)
     assert list(windows([mk(0,.6,'a'),mk(.5,.6,'b')],.5,5))[0] is None
@@ -109,7 +120,19 @@ def fixture():
     x=rng.normal(size=(len(p),4)); y=.5*x[:,0]+.3*x[:,1]+p*.1
     rows=fit(p,m,np.column_stack((x,y)),30,12)
     assert len(rows)==3 and all(abs(r['estimate']-.5)<1e-5 for r in rows)
-    return dict(tie_excluded=True,truncated_followup_excluded=True,known_slope=.5)
+    features = [[1.] * len(prior.prev.FEATURES) for _ in range(9)]
+    features[1][0] = None
+    features[5][1] = np.nan
+    metadata = [dict(speaker=i) for i in range(9)]
+    complete = np.array([0, 2, 3, 4, 6, 7, 8])
+    expected = dict(counts={'complete_six_measures': len(complete)}, aggregate_files={},
+                    disposition='held-out roster disclosure')
+    with TemporaryDirectory() as tmp:
+        tested, _, _ = membership(features, metadata, Path(tmp), expected)
+    _, heldout = np.array_split(np.random.default_rng(2026112205).permutation(complete), 2)
+    assert np.array_equal(tested, heldout)
+    return dict(tie_excluded=True,truncated_followup_excluded=True,known_slope=.5,
+                missing_features_reproduce_prior_roster=True)
 
 
 def run(unit,d,mode):
@@ -155,7 +178,7 @@ def run(unit,d,mode):
             rows[w].extend((seq[i],*r) for i,*r in items if marks[i]['start']+w+1.5<=min(lengths))
         atomic(d/(mode+'_COVERAGE.json'),dict(meetings=k,expected=total,at=now()))
     if k!=total:raise ValueError('Meeting roster differs')
-    test,_,_=prior.prior_membership(np.asarray(full),meta,old,expected)
+    test,_,_=membership(full,meta,old,expected)
     held=set(test);result={}
     for width,items in rows.items():
         keep=[r for r in items if r[0] in held]

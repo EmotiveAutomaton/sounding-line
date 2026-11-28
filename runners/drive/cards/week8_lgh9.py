@@ -15,6 +15,8 @@ from . import week8_lgh6 as prior
 from runners.stage14.common import read, freeze, filehash, atomic, now
 
 CORPORA={'LGH9-ICSI-profile-moments':'ICSI','LGH9-AMI-profile-moments':'AMI'}
+CORPORA.update({'LGH9-ICSI-profile-moments-numeric1':'ICSI',
+                'LGH9-AMI-profile-moments-numeric1':'AMI'})
 FIELDS={'minute','previous_floor','laugher_held_floor','annotated_seconds','bursts','voiced_share',
         'joiners','join_delays_ms','speech_overlap','full_followup'}
 
@@ -22,12 +24,14 @@ FIELDS={'minute','previous_floor','laugher_held_floor','annotated_seconds','burs
 def design(unit):
     corpus=CORPORA[unit]
     spec=prior.design('LGH6-'+corpus+'-prejoin-DN')
-    spec.update(cap=30000)
+    spec.update(cap=29000 if unit=='LGH9-ICSI-profile-moments-numeric1' else 30000)
     spec['inputs']=[*spec['inputs'],Path(prior.__file__),prior.gear.ADDENDUM]
     return spec
 
 
 def description(event,features,speech,marks,end):
+    if not np.isfinite(np.asarray(features, dtype=float)).all():
+        return None
     a,b=event['start'],event['end']
     floor=defaultdict(list)
     overlaps=False
@@ -71,8 +75,10 @@ def fixture():
     d=description(marks[0],np.array([.4,2,.5,0,0,0]),speech,marks,21.)
     assert set(d)==FIELDS and d['previous_floor']=='B' and d['speech_overlap']
     assert d['join_delays_ms']==[130,2000] and d['joiners']==2
+    assert description(marks[0],[.4,2,.5,None,0,0],speech,marks,21.) is None
     assert select([0,1,2],[.8,.99,.9],['same','same','other'])==[1,2]
-    return dict(top_distinct_meetings=True,anonymous_schema=True,joiners_counted_once=True)
+    return dict(top_distinct_meetings=True,anonymous_schema=True,joiners_counted_once=True,
+                undefined_feature_no_example=True)
 
 
 def run(unit,d,mode):
@@ -100,7 +106,7 @@ def run(unit,d,mode):
             v=features[i]
             all_features.append(v);facts.append(metadata[i])
             # Features that cannot enter the mixture have no candidate description.
-            moments.append(description(marks[i],v,speech,marks,min(ends)) if np.isfinite(v).all() else None)
+            moments.append(description(marks[i],v,speech,marks,min(ends)))
         atomic(d/(mode+'_COVERAGE.json'),dict(meetings=k,expected=total,at=now()))
     if k!=total:raise ValueError('Meeting roster differs')
     x=np.asarray(all_features,float)

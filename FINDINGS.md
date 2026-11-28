@@ -1,5 +1,25 @@
 # FINDINGS — the method archive
 
+### OPS-S15-W8-LGH9-NUMERIC-REPAIR
+
+Did the repaired reader exclude incomplete acoustic vectors before selecting examples?
+
+Constructed feature matrix and the original ICSI failure receipt. The reported-moment check now converts each feature vector to numeric form before testing completeness. A constructed incomplete vector supplied no example. A complete vector reproduced the anonymous field schema and distinct joiner counts. Selection still takes examples from different meetings.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH9_NUMERIC_ROSTER_REPAIR.md).
+
+**Curator roll-up.** LGH9. The constructed check excluded the incomplete example and preserved the registered anonymous description. A corpus estimate requires successful execution and independent replay. The technical failure has no scientific verdict. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 29,000 CPU-second reservation cap and AMI has 30,000 under the shared 60,000-second LGH9 limit. The native dispatcher admits them as shared capacity becomes available.
+
+### OPS-S15-W8-LGH8-NUMERIC-REPAIR
+
+Did the reader reproduce the held-out roster with missing acoustic features present?
+
+Constructed feature matrix and the original ICSI failure receipt. The repaired reader converts undefined measurements to floating-point NaN before the earlier finite-row check. A constructed array containing both missing-value representations reproduced the exact held-out indices from the frozen split. The tie, follow-up and planted-slope checks also passed.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH8_NUMERIC_ROSTER_REPAIR.md).
+
+**Curator roll-up.** LGH8. A numeric conversion reproduced the registered roster on the constructed check. A corpus estimate requires successful execution and independent replay. The technical failure has no scientific verdict. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 10,000 CPU-second reservation cap and AMI has 15,000 under the shared 30,000-second LGH8 limit. The native dispatcher admits them as shared capacity becomes available.
+
 ### S15-W8-DRV2-DN
 
 Do accelerating falls in standing accompany a larger change in anxiety than sadness?

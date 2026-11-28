@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+The constructed check excluded the incomplete example and preserved the registered anonymous description. [Week 8 LGH9 result](../results/phase_2_4_stage_15/WEEK8/LGH9_NUMERIC_ROSTER_REPAIR.md).
+
+A numeric conversion reproduced the registered roster on the constructed check. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_NUMERIC_ROSTER_REPAIR.md).
+
 The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero. [Week 8 DRV2 result](../results/phase_2_4_stage_15/WEEK8/DRV2_RATING_DESCRIPTION.md).
 
 For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_DIARY_POOL.md).
