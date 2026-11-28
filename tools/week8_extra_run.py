@@ -14,14 +14,16 @@ sys.path.insert(0,str(ROOT))
 from tools import week8_run as base
 from runners.stage14.common import atomic, filehash, freeze, now, read
 from runners.drive.cards import week8_catalogue as catalogue
+from runners.drive.cards import week8_floor_recovery as recovery
 
 ENTRY=Path(__file__).resolve()
 UNITS={'NKY1-bwr2a-daily-needs':'NKY1','SAD1-bwr2a-scheduled-occasions':'SAD1',
        **{c+'-verified-diary-pool':c for c in ('SAD1','PBK2','NKY1')},
-       **{u:v[0] for u,v in catalogue.UNITS.items()}}
+       **{u:v[0] for u,v in catalogue.UNITS.items()}, **recovery.CARDS}
 
 
 def module(unit):
+    if unit in recovery.CARDS:return recovery
     if unit in catalogue.UNITS:return catalogue
     if unit.endswith('-verified-diary-pool'):
         from runners.drive.cards import week8_diary_pool as study
@@ -81,7 +83,9 @@ def dispatch(unit):
             if total>q['cap']:raise RuntimeError('Final metered work past allowance')
             study=module(unit)
             sums=study.check(unit,d)
-            base.gear.settle(d,total,'Measured original and independent replay including all descendants')
+            basis = ('Measured recovery operations, including descendants. Prior work charged separately.'
+                     if unit in recovery.CARDS else 'Measured original and independent replay including all descendants')
+            base.gear.settle(d,total,basis)
             freeze(d/'COMPLETE.json',dict(at=now(),unit=unit,card=q['card'],verified=True,results=sums,review_sha256=filehash(ref)))
         except BaseException as exc:
             used=sum(read(p)['cpu_seconds'] for p in d.glob('*_JOB_USAGE.json'))

@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+The original calculation covered all 171 AMI meetings. The independent replay stopped after 141 meetings when the shared resource floor was reached. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_RESOURCE_FLOOR_RECOVERY_1.md).
+
+The atlas preserved 265 of 554 cells in the registered order. Each had passed both fits before the shared resource floor stopped the worker. [Week 8 ATL3 result](../results/phase_2_4_stage_15/WEEK8/ATL3_RESOURCE_FLOOR_RECOVERY_1.md).
+
 Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero. [Week 8 TMP6 result](../results/phase_2_4_stage_15/WEEK8/TMP6_PART_ZERO_RETURN.md).
 
 The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. [Week 8 TMP5 result](../results/phase_2_4_stage_15/WEEK8/TMP5_PART_ZERO_RETURN.md).

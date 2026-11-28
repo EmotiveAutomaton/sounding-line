@@ -1,5 +1,25 @@
 # FINDINGS — the method archive
 
+### OPS-S15-W8-LGH8-RESOURCE-FLOOR-1
+
+Did the interrupted AMI study retain a complete original calculation for independent replay?
+
+Native process, cost, source and checkpoint records. The original calculation covered all 171 AMI meetings. The independent replay stopped after 141 meetings when the shared resource floor was reached.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH8_RESOURCE_FLOOR_RECOVERY_1.md).
+
+**Curator roll-up.** LGH8. The original calculation covered all 171 AMI meetings. The independent replay stopped after 141 meetings when the shared resource floor was reached. This interruption carries no scientific verdict. The registered study remains open. The qualified continuation imports the pinned original and restarts independent verification from the source audio under a 9,840 CPU-second limit.
+
+### OPS-S15-W8-ATL3-RESOURCE-FLOOR-1
+
+Which atlas cells can resume without repeating their two independent fits?
+
+Native process, cost, source and checkpoint records. The atlas preserved 265 of 554 cells in the registered order. Each had passed both fits before the shared resource floor stopped the worker.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/ATL3_RESOURCE_FLOOR_RECOVERY_1.md).
+
+**Curator roll-up.** ATL3. The atlas preserved 265 of 554 cells in the registered order. Each had passed both fits before the shared resource floor stopped the worker. This interruption carries no scientific verdict. The registered study remains open. The qualified continuation copies the verified prefix and starts new fits at cell 266 with the original seeds and both batch sizes, under a 49,086 CPU-second limit.
+
 ### S15-W8-TMP6-DQ
 
 Do a writing-trained reader’s outputs on spoken turns track speakers’ ratings beyond matched random readers?

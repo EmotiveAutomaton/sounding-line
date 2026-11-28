@@ -1,5 +1,9 @@
 # Week 8 results
 
+OPS-S15-W8-LGH8-RESOURCE-FLOOR-1. [AMI equal-window replay interrupted by the shared resource floor](LGH8_RESOURCE_FLOOR_RECOVERY_1.md).
+
+OPS-S15-W8-ATL3-RESOURCE-FLOOR-1. [Preserved atlas cells after a shared-resource interruption](ATL3_RESOURCE_FLOOR_RECOVERY_1.md).
+
 S15-W8-TMP6-DQ. [Do a writing-trained reader’s outputs on spoken turns track speakers’ ratings beyond matched random readers?](TMP6_PART_ZERO_RETURN.md).
 
 S15-W8-TMP5-DQ. [Can a reader trained on writing recover differences in self-reported traits from a complete group of authors?](TMP5_PART_ZERO_RETURN.md).

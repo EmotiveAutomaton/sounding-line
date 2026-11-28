@@ -1,5 +1,9 @@
 # Week 8 operating record
 
+2026-11-28T23:16:04.479169+00:00 OPS-S15-W8-LGH8-RESOURCE-FLOOR-1. The original calculation covered all 171 AMI meetings. The independent replay stopped after 141 meetings when the shared resource floor was reached. The interrupted attempt was charged 5,159.40625 CPU-seconds. The successor retains the original row allowance, source and resource limits. The qualified continuation imports the pinned original and restarts independent verification from the source audio under a 9,840 CPU-second limit.
+
+2026-11-28T23:16:04.484821+00:00 OPS-S15-W8-ATL3-RESOURCE-FLOOR-1. The atlas preserved 265 of 554 cells in the registered order. Each had passed both fits before the shared resource floor stopped the worker. The interrupted attempt was charged 10,913.59375 CPU-seconds. The successor retains the original row allowance, source and resource limits. The qualified continuation copies the verified prefix and starts new fits at cell 266 with the original seeds and both batch sizes, under a 49,086 CPU-second limit.
+
 2026-11-28T21:05:19.666364+00:00 S15-W8-TMP6-DQ. Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero. The launcher charged the full 20,000 CPU-second reservation for this research invocation. The earlier shared rehearsal was accounted for separately.
 
 2026-11-28T20:28:47.733898+00:00 S15-W8-TMP5-DQ. The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. The research invocation was charged its full 20,000 CPU-second reservation. Actual consumption was not metered by the launcher. The earlier, shared invented-data rehearsal was charged separately.

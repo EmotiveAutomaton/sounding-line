@@ -3192,6 +3192,10 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**OPS-S15-W8-LGH8-RESOURCE-FLOOR-1.** Verified the successful original process exit, complete meeting census and saved aggregate hash against the interruption and successor reviews. The constructed check rejected a changed original and an unequal replay. [Return](../results/phase_2_4_stage_15/WEEK8/LGH8_RESOURCE_FLOOR_RECOVERY_1.md).
+
+**OPS-S15-W8-ATL3-RESOURCE-FLOOR-1.** Checked the contiguous sequence, every checkpoint hash, its event and feeling labels, its saved progress and the prior source summaries. The constructed recovery check preserved the exact bytes and rejected a changed checkpoint. [Return](../results/phase_2_4_stage_15/WEEK8/ATL3_RESOURCE_FLOOR_RECOVERY_1.md).
+
 **S15-W8-TMP6-DQ.** The registered comparison joins each speaker’s transcribed turns to their own enjoyment and mood ratings, own trait ratings and partner-rated traits. It compares the trained reader to two matched random-head controls. The receiver rehearsed distinct-speaker counts and fine, coarse and pooled returns on invented conversations. The first invocation requested only part zero. The registered controls use 200 matched rotations. [Return](../results/phase_2_4_stage_15/WEEK8/TMP6_PART_ZERO_RETURN.md).
 
 **S15-W8-TMP5-DQ.** The registered job applies the duplicate, date, score and exclusion rules inside the seal, checks the source-wide roster, then reads the complete histories in part zero. It compares the trained reader with matched random heads. The additional split-half calculation measures reliability descriptively. Fine, coarse and pooled output forms were rehearsed on invented data. [Return](../results/phase_2_4_stage_15/WEEK8/TMP5_PART_ZERO_RETURN.md).
