@@ -1,4 +1,4 @@
-The ready list contains 3 qualified units with 6 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137.
+The ready list contains 3 qualified units with 6 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12.
 
 # Week 8 return
 
@@ -10,7 +10,7 @@ The ready list contains 3 qualified units with 6 free shared CPU slots. Every qu
 
 ## Study roster
 
-Read at 2026-11-28T20:15:15.348904+00:00 (UTC).
+Read at 2026-11-28T20:36:22.974033+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -38,8 +38,8 @@ Read at 2026-11-28T20:15:15.348904+00:00 (UTC).
 | ADM3 | Diary admission and run counts | local | landed | Which diaries have ordered study days and eligible shortfall runs? filed with its replay. | Sounding Line |
 | REC1 | Corrections to the Week 8 record | local | landed | Editorial changes replayed. | Sounding Line |
 | TMP4 | Repaired source counts by author | Spark | landed | How many authors remained after repairing the trait and comment archives? filed with its replay. | Sounding Line |
-| TMP5 | Written-history reader by author part | Spark | running | TMP5-DQ-original-part-0 | Sounding Line |
-| TMP6 | Conversation reader by speaker part | Spark | blocked | The original conversation pilot is prepared. Its first part follows the target rehearsal and the disposition of TMP5 part zero. | Sounding Line |
+| TMP5 | Written-history reader by author part | Spark | awaiting report | The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. | Sounding Line |
+| TMP6 | Conversation reader by speaker part | Spark | running | TMP6-DQ-original-part-0 | Sounding Line |
 | LGH8 | Voicing and joining in equal windows | local | ready | LGH8-AMI-equal-windows-numeric1 | Sounding Line |
 | GAT3 | Consensus ratings and partner choice | local | landed | Did other raters’ judgments of ambition and intelligence predict a yes? filed with its replay. | Sounding Line |
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
@@ -76,6 +76,7 @@ Read at 2026-11-28T20:15:15.348904+00:00 (UTC).
 - [ADM3 report](r48/ADM3.md). Inventory complete. Inventoried diaries, 35 (35 diaries). Observed prompts can be selectively missing. A source without a bound pair supplies no estimate of a sadness effect.
 - [REC1 report](r48/REC1.md). Corrected. Episode labels corrected, 8 (8 labels). This audit checks released tables, tags and wording. It makes no new estimate from participant data.
 - [TMP4 report](r48/TMP4.md). Source check completed. Authors meeting the retained-history requirements, 868 (868 people). The scores combine several self-report instruments and reporting scales. These counts establish source support. They measure no reader accuracy.
+- TMP5. The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. [Report](r48/TMP5.md). Writers chose to post their scores from different tests and scales. The exclusion rule can miss a test-related community.
 - [GAT3 report](r48/GAT3.md). Registered ambition prediction met. B amb, partner draws, 0.0260426 [0.00207787, 0.0502167] (551 partners). Ambition as shown on a four-minute date is a proxy for rank. Consensus omits pair-specific chemistry. Liking can lie on the path to the decision.
 - [GAT4 report](r48/GAT4.md). Neither consensus edge met the registered bar. consensus_amb edge, partner draws, -0.0439978 [-0.0861177, 0.0018103] (551 partners). Partners’ consensus ratings and raters’ self-ratings can use the scale differently. An undetected edge does not establish equivalence.
 - [SAD1 report](r48/SAD1.md). Undecided. All families day 3, 0.0491859 [-0.024254, 0.122464] (4 diaries). An apparently steady self-reported shortfall can contain measurement noise. People choose when to respond. The 0.10 margin was calibrated on constructed diaries.
@@ -85,7 +86,7 @@ Read at 2026-11-28T20:15:15.348904+00:00 (UTC).
 
 ## Sealed invocations
 
-20 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 306,460.4 seconds.
+21 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 326,460.4 seconds.
 
 - LKG1, LKG1-liking-gap. Exit 4. Native study exit 12.
 - LKG2, LKG2-speaker-traits-standing-DN. Exit 0.
@@ -106,7 +107,8 @@ Read at 2026-11-28T20:15:15.348904+00:00 (UTC).
 - TMP3, TMP3-TP72-original-conversations. Exit 4. Native study exit 137.
 - TMP4, TMP4-DP-counts-originals. Exit 0.
 - TMP5, TMP5-DQ-both-readers-invented. Exit 0.
-- TMP5, TMP5-DQ-original-part-0. Reserved or in progress.
+- TMP5, TMP5-DQ-original-part-0. Exit 4. Native study exit 12.
+- TMP6, TMP6-DQ-original-part-0. Reserved or in progress.
 
 ## Unused sources
 

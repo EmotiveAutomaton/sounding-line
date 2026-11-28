@@ -3192,6 +3192,8 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**S15-W8-TMP5-DQ.** The registered job applies the duplicate, date, score and exclusion rules inside the seal, checks the source-wide roster, then reads the complete histories in part zero. It compares the trained reader with matched random heads. The additional split-half calculation measures reliability descriptively. Fine, coarse and pooled output forms were rehearsed on invented data. [Return](../results/phase_2_4_stage_15/WEEK8/TMP5_PART_ZERO_RETURN.md).
+
 **OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS.** Matched the admitted review and cost reservation to both measured native process exits. Checked complete coverage, replay hashes, the two registered windows and the 200 shuffle controls for each returned model. [Return](../results/phase_2_4_stage_15/WEEK8/LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md).
 
 **OPS-S15-W8-LGH9-NUMERIC-REPAIR.** The reported-moment check now converts each feature vector to numeric form before testing completeness. A constructed incomplete vector supplied no example. A complete vector reproduced the anonymous field schema and distinct joiner counts. Selection still takes examples from different meetings. [Return](../results/phase_2_4_stage_15/WEEK8/LGH9_NUMERIC_ROSTER_REPAIR.md).

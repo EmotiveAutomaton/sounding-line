@@ -2233,3 +2233,4 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | OPS-S15-W8-LGH8-NUMERIC-REPAIR | LGH8 | engineering recovery / passes | A numeric conversion reproduced the registered roster on the constructed check. |
 | OPS-S15-W8-LGH9-NUMERIC-REPAIR | LGH9 | engineering recovery / passes | The constructed check excluded the incomplete example and preserved the registered anonymous description. |
 | OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS | LGH8 | verified corpus component / passes | The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. |
+| S15-W8-TMP5-DQ | R38-S1 | void / no releasable result | The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. |

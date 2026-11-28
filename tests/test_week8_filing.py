@@ -31,6 +31,13 @@ def test_failed_view_check_keeps_return_pending(tmp_path, monkeypatch):
                 rival='Repeated metadata.', scope={'analysis': 'Operational'}, next_step='Use the bound source.',
                 return_line='Source admitted.')
 
+    # A previously filed rehearsal has the new study's ID as a substring.
+    other = 'PRE-' + result['id'] + '-REHEARSAL'
+    filing.write(tmp_path/'TODO.md', '# TODO\n\n- [x] '+other+'. Done.\n')
+    filing.write(public/'INDEX.md', '# Index\n\n'+other+'. [Rehearsal](SOURCES_REHEARSAL.md).\n')
+    filing.write(public/'OPS_LOG.md', '# Operations\n\n2026-11-26 '+other+'. Done.\n')
+    tools = tmp_path/'docs/TOOLS.md'
+    filing.write(tools, tools.read_text()+'\n**'+other+'.** Rehearsed.\n')
     # Both generation and the independent freshness check must succeed.
     monkeypatch.setattr(filing.views, 'run', lambda root, action: {'records': 1 if action == 'build' else 0})
     with pytest.raises(ValueError, match='Generated view validation differs'):
@@ -52,3 +59,9 @@ def test_failed_view_check_keeps_return_pending(tmp_path, monkeypatch):
     assert filing.datetime.fromisoformat(entry['review_by']) > filing.datetime.fromisoformat(entry['last_inspection'])
     assert len(read(stage/'CLAIM_LEDGER.json')['rows']) == 1
     assert len((tmp_path/'results/EVIDENCE_LEDGER.jsonl').read_text().splitlines()) == 1
+    for path, marker in [(tmp_path/'TODO.md', '- [x] '+result['id']+'. '),
+                         (tools, '**'+result['id']+'.**'),
+                         (public/'INDEX.md', '\n'+result['id']+'. ['),
+                         (public/'OPS_LOG.md', ' '+result['id']+'. ')]:
+        assert path.read_text().count(marker) == 1
+        assert path.read_text().count(other) == 1

@@ -109,13 +109,13 @@ def land(*, card, stem, title, body, receipt, evidence, theory_anchor, theory_no
     reference = 'The exit code and disclosure decision are filed in the ' if withheld else 'The full comparison, original-source replay and limits are filed in the '
     if progress is not None or source_admission:
         reference = 'The source check, original-source replay and scope are filed in the '
-    add(findings,'### '+ident,'### '+ident+'\n\n'+evidence['question']+'\n\n'+evidence['data']+' '+afterword+'\n\n'+
+    add(findings,'### '+ident+'\n','### '+ident+'\n\n'+evidence['question']+'\n\n'+evidence['data']+' '+afterword+'\n\n'+
         reference+'[study return](results/phase_2_4_stage_15/WEEK8/'+stem+'.md).\n\n'+
         '**Curator roll-up.** '+topic+'. '+evidence['verdict']+' '+evidence['limit']+' '+next_step,front=True)
-    add(ROOT/'TODO.md',ident,'- [x] '+ident+'. '+evidence['verdict']+(' '+progress if progress else ''),front=True)
+    add(ROOT/'TODO.md','- [x] '+ident+'. ','- [x] '+ident+'. '+evidence['verdict']+(' '+progress if progress else ''),front=True)
     tools=ROOT/'docs/TOOLS.md'
     old=tools.read_text('utf8')
-    if ident not in old:
+    if '**'+ident+'.**' not in old:
         marker,=[l for l in old.splitlines() if l.startswith('## The instrument ledger')]
         write(tools,old.replace(marker+'\n',marker+'\n\n**'+ident+'.** '+receipt['instrument']+' [Return](../results/phase_2_4_stage_15/WEEK8/'+stem+'.md).\n',1))
     detail='WEEK8/'+stem+'.md'
@@ -139,11 +139,11 @@ def land(*, card, stem, title, body, receipt, evidence, theory_anchor, theory_no
     if not match:
         with evfile.open('a',encoding='utf8',newline='\n') as stream:
             stream.write(json.dumps(evidence,ensure_ascii=False)+'\n')
-    for file,heading,line in [('README.md','# Week 8 evidence','['+title+']('+stem+'.md). '+evidence['verdict']),
-        ('INDEX.md','# Week 8 results',ident+'. ['+title+']('+stem+'.md).'),
-        ('OPS_LOG.md','# Week 8 operating record',stamp+' '+ident+'. '+receipt['operations'])]:
-        add(PUBLIC/file,stem if file=='README.md' else ident,line,front=True,heading=heading)
-    add(ROOT/'docs/STATE.md',stem,evidence['verdict']+' [Week 8 '+card+' result](../results/phase_2_4_stage_15/'+detail+').',front=True)
+    for file,heading,marker,line in [('README.md','# Week 8 evidence',']('+stem+'.md)','['+title+']('+stem+'.md). '+evidence['verdict']),
+        ('INDEX.md','# Week 8 results','\n'+ident+'. [',ident+'. ['+title+']('+stem+'.md).'),
+        ('OPS_LOG.md','# Week 8 operating record',' '+ident+'. ',stamp+' '+ident+'. '+receipt['operations'])]:
+        add(PUBLIC/file,marker,line,front=True,heading=heading)
+    add(ROOT/'docs/STATE.md','/'+detail+')',evidence['verdict']+' [Week 8 '+card+' result](../results/phase_2_4_stage_15/'+detail+').',front=True)
     add(STAGE/'README.md','WEEK8/README.md','[Week 8 evidence](WEEK8/README.md) · [Current return](../../docs/exchange/WEEK8_RETURN.md).',front=True)
     built=views.run(ROOT,'build')
     if views.run(ROOT,'check')!=built:

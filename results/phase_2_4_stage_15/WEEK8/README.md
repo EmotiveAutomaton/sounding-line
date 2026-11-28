@@ -1,5 +1,7 @@
 # Week 8 evidence
 
+[Can a reader trained on writing recover differences in self-reported traits from a complete group of authors?](TMP5_PART_ZERO_RETURN.md). The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part.
+
 [ICSI equal-window laughter replay](LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md). The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte.
 
 [Handling undefined measurements in the descriptive laughter study](LGH9_NUMERIC_ROSTER_REPAIR.md). The constructed check excluded the incomplete example and preserved the registered anonymous description.

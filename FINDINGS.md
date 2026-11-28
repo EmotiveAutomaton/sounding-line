@@ -1,5 +1,15 @@
 # FINDINGS — the method archive
 
+### S15-W8-TMP5-DQ
+
+Can a reader trained on writing recover differences in self-reported traits from a complete group of authors?
+
+PANDORA, Gjurković et al. (2021). The author terms permit aggregate reporting. [Source paper](https://aclanthology.org/2021.socialnlp-1.12/). The registered comparison remains unanswered.
+
+The exit code and disclosure decision are filed in the [study return](results/phase_2_4_stage_15/WEEK8/TMP5_PART_ZERO_RETURN.md).
+
+**Curator roll-up.** R38-S1. The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. Writers chose to post their scores from different tests and scales. The exclusion rule can miss a test-related community. The conversation pilot proceeds independently under DQ.
+
 ### OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS
 
 Did the repaired reader reproduce the ICSI equal-window calculation?

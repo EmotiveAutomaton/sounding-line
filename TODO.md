@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+- [x] S15-W8-TMP5-DQ. The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part.
+
 - [x] OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS. The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. Use both corpus receipts for the registered LGH8 comparison. The qualified AMI run is tracked separately.
 
 - [x] OPS-S15-W8-LGH9-NUMERIC-REPAIR. The constructed check excluded the incomplete example and preserved the registered anonymous description. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 29,000 CPU-second reservation cap and AMI has 30,000 under the shared 60,000-second LGH9 limit. The native dispatcher admits them as shared capacity becomes available.
