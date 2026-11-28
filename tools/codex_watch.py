@@ -7,6 +7,7 @@ ambiguous send remains visible; a cancel file is checked just before every send.
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timezone
 import errno
 import hashlib
 import json
@@ -21,6 +22,7 @@ import uuid
 
 from codex_common import REPO, STATE, atomic_json, audit, database, digest, get, put, singleton
 import codex_queue_api
+from grind_coverage import actionable
 
 sys.path.insert(0, str(REPO))
 from runners.stage9.process_identity import native_identity
@@ -39,7 +41,8 @@ def owner_active(db, now):
 
 def urgent(event, config):
     name = Path(event["path"]).name.upper()
-    return ((config.get("transition_only") and event["path"] not in {DEADLINE_PATH, HEALTH_PATH})
+    prompt_events = config.get("transition_only") or config.get("owner_idle_requires_work")
+    return ((prompt_events and event["path"] not in {DEADLINE_PATH, HEALTH_PATH})
             or name in {"FAILED.JSON", "PAUSED.JSON", "INTERRUPT.JSON", "INTERRUPTS.JSON"}
             or name.endswith("_FAILED.JSON")
             or event["path"] in config.get("urgent_paths", []))
@@ -309,16 +312,25 @@ def scan(config, *, repo=REPO, state=STATE, baseline=False, now=None, baseline_s
             put(db, "last_fallback", now)
         elif not config.get("transition_only"):
             plan = get(db, "wake_plan")
-            if plan and plan["owner"] == get(db, "owner"):
-                if now >= plan["due"] and not plan.get("event_id") and not owner_active(db, now):
+            planned = plan and plan["owner"] == get(db, "owner")
+            if planned and now >= plan["due"]:
+                if not plan.get("event_id") and not owner_active(db, now):
                     event = add_event(db, DEADLINE_PATH, "planned:" + plan["id"], now)
                     changes.append(event)
                     put(db, "wake_plan", plan | {"event_id": event})
-            elif not owner_active(db, now):
+            elif (not planned or config.get("owner_idle_requires_work")) and not owner_active(db, now):
                 attended = max(get(db, "last_fallback", now), get(db, "owner_seen", 0),
                                get(db, "last_acknowledged", 0))
-                if now - attended >= idle_seconds:
-                    changes.append(add_event(db, DEADLINE_PATH, str(int(now)), now))
+                if now - attended >= idle_seconds and (
+                    not config.get("owner_idle_requires_work") or actionable(
+                        state, get(db, "owner"), now=datetime.fromtimestamp(now, timezone.utc),
+                        include_in_progress=True)
+                ):
+                    pending = db.execute(
+                        "SELECT 1 FROM events WHERE path=? AND acknowledged IS NULL LIMIT 1",
+                        (DEADLINE_PATH,)).fetchone()
+                    if not pending:
+                        changes.append(add_event(db, DEADLINE_PATH, str(int(now)), now))
                     put(db, "last_fallback", now)
         if not baseline:
             changes.extend(process_transitions(config, db, repo, now))
@@ -388,7 +400,9 @@ def _deliver(config, *, state=STATE, repo=REPO, runner=subprocess.run, now=None,
             if owner_active(db, now):
                 return "owner-active"
             plan = get(db, "wake_plan")
-            if any(e["path"] == HEALTH_PATH for e in events):
+            if any(e["path"] == HEALTH_PATH or (
+                    config.get("owner_idle_requires_work") and e["path"] == DEADLINE_PATH
+            ) for e in events):
                 pass  # A due health inspection cannot wait for unrelated coalescing or an ETA.
             elif plan and plan["owner"] == owner:
                 if now < plan["due"]:

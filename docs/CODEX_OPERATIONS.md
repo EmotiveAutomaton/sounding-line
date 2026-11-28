@@ -22,7 +22,7 @@ Before reporting a wait, identify the dependency and the event that can clear
 it for every remaining lane. A disk, source or control hold applies to its own
 dependents. A push, an acknowledged receipt, a healthy watcher and unused CPU
 capacity do not establish that research is complete. Use the existing
-single-pending event delivery for measured state changes and the six-hour
+single-pending event delivery for measured state changes and the conditional three-hour
 inactivity fallback.
 
 The owner keeps the current campaign roster in
@@ -83,13 +83,13 @@ The collector retains its own data and handoff originals.
 The [filed recovery](../results/phase_2_4_stage_15/WEEK5/REBOOT_RECOVERY_20261115.md) preserves the failed chess attempt and authenticates its sealed prefix before a fresh bounded successor. Current calendar pointers identify the two restored services; the exited empty dispatcher is retired. The watcher uses the verified installed executable after its historical path disappeared. No wake cadence or scientific gate changed. Legacy AT/BK admission refuses the later-changed historical policy pin; use an explicit reviewed migration, never rewrite old evidence or bypass the byte check.
 
 
-## Completion wakes and six hours of owner inactivity
+## Completion wakes and the three-hour fallback
 
 While a study runs, prepare the authorized work that can reasonably follow it overnight. Build the runner, source mapping, restart path, cost and known-answer checks, admission command, expected terminal files and filing steps. Record which successors are qualified and which still depend on a result or source. Start each qualified independent successor as capacity opens. Recheck the actual admission limits at launch.
 
-Wake the idle owner promptly on an actionable terminal, failure, disappearance or campaign milestone. The durable watcher collects every event arriving during an active turn or outstanding delivery. One owner wake handles the batch. Start eligible work and record every terminal against its own ID. Recheck pending events before yielding and ACK each only after its complete write-through. The fallback is six hours of owner inactivity, measured from owner activity, a completed ACK or the last idle check. Routine progress and ETA estimates stay local.
+Wake the idle owner promptly on an actionable terminal, failure, disappearance or campaign milestone. The durable watcher collects every event arriving during an active turn or outstanding delivery. One owner wake handles the batch. Start eligible work and record every terminal against its own ID. Recheck pending events before yielding and ACK each only after its complete write-through. After three hours of owner inactivity, request one queue inspection if the current roster has work to build, admit, run, recover or file, or a dependency due for review. An empty or fully filed queue stays quiet. Keep routine queue reads in the local watcher. Register an earlier wake for a completion that frees a slot, a dependency arrival, an expected intervention or a required filing. Use that visit to prepare and start successors. Routine progress and ETA estimates stay local.
 
-The watcher reads `owner_idle_seconds` for the inactivity deadline. Its current value is 21,600. The running Week 6 milestone calendar pins the legacy `fallback_seconds` field at 14,400 and reads it on every tick. Keep that field on this installation until the calendar drains. The calendar only emits milestone files. The watcher records the interval it actually used at each scan in `watch_idle_seconds`. The native queue and durable pending-event ledger span service restarts.
+The watcher reads `owner_idle_seconds` for the inactivity deadline. The current setting is 10,800 with `owner_idle_requires_work` enabled. The running Week 6 milestone calendar pins the legacy `fallback_seconds` field at 14,400 and reads it on every tick. Keep that field on this installation until the calendar drains. The calendar only emits milestone files. The watcher records the interval it actually used at each scan in `watch_idle_seconds`. The native queue and durable pending-event ledger span service restarts.
 
 ## One outstanding wake, November 9
 

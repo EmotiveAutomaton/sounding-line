@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-def actionable(state, owner, *, now=None):
+def actionable(state, owner, *, now=None, include_in_progress=False):
     path = Path(state) / "work-coverage.json"
     if not path.is_file():
         return []
@@ -30,6 +30,8 @@ def actionable(state, owner, *, now=None):
             elif status in ("running", "building", "waiting", "closed"):
                 if not row.get("evidence"):
                     actions.append(f"{host} {card}: reconcile missing evidence")
+                elif include_in_progress and status in ("running", "building"):
+                    actions.append(f"{host} {card}: {status}")
                 elif status != "closed" and instant >= datetime.fromisoformat(row["review_by"]):
                     actions.append(f"{host} {card}: verify the expired {status} disposition")
             else:

@@ -141,7 +141,7 @@ def render(s):
                 ret=read(d/'EXIT.json') if (d/'EXIT.json').exists() else {}
                 lines.append(f"- {c}, {name}. "+(f"Exit {ret['code']}." if 'code'in ret else 'Reserved or in progress.'))
     lines+=['','## Unused sources','',*(census or ['ADM2 source and terms review is pending.']),'',
-            'The campaign opened November 27 at 06:50 Pacific. New starts freeze November 29 at 08:00, the drain is at 10:00 and the final addendum is due at 11:00. The standing queue has a 15-minute local reader and a 25-minute owner check. The result ledger is separate from Week 7.','']
+            'The campaign opened November 27 at 06:50 Pacific. New starts freeze November 29 at 08:00, the drain is at 10:00 and the final addendum is due at 11:00. The local reader checks the standing queue every 15 minutes. The owner returns for actionable events, filing deadlines or three hours of inactivity with work outstanding. The result ledger is separate from Week 7.','']
     RETURN.write_text('\n'.join(lines),encoding='utf8',newline='\n')
 
 

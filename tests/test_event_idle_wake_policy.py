@@ -37,6 +37,39 @@ def test_six_hours_not_four_and_rearms_from_attention(tmp_path):
     assert len(watch.scan(cfg, repo=repo, state=state, now=43600)) == 1
 
 
+def test_conditional_fallback_uses_current_roster_and_preserves_earlier_events(tmp_path):
+    repo, state, cfg = setup(tmp_path)
+    cfg.update(owner_idle_seconds=10800, owner_idle_requires_work=True)
+    scan = lambda at: watch.scan(cfg, repo=repo, state=state, now=at)
+    path = state / 'work-coverage.json'
+    row = dict(host='local', card='next', evidence='receipt', review_by='2030-01-01T00:00:00Z')
+    roster = dict(owner=OWNER, active=True, until='2030-01-01T00:00:00Z', work=[])
+
+    def cover(status):
+        path.write_text(json.dumps(dict(roster, work=[dict(row, state=status)])), encoding='utf8')
+
+    assert scan(10900) == []
+    for status in ('closed', 'waiting'):
+        cover(status)
+        assert scan(10900) == []
+    cover('running')
+    watch.schedule(20000, 'check expected handoff', state=state, now=100)
+    assert scan(10899) == []
+    assert len(scan(10900)) == 1
+    cover('closed')
+    assert len(scan(20100)) == 1  # the explicit handoff is due even with a closed roster
+    assert watch.urgent({'path': 'run/COMPLETE.json'}, cfg)
+
+
+def test_three_hour_fallback_coalesces_until_handled(tmp_path):
+    repo, state, cfg = setup(tmp_path)
+    cfg.update(owner_idle_seconds=10800, owner_idle_requires_work=True)
+    (state/'work-coverage.json').write_text(json.dumps(dict(owner=OWNER, active=True,
+        until='2030-01-01T00:00:00Z', work=[dict(card='next', host='local', state='build')])))
+    assert len(watch.scan(cfg, repo=repo, state=state, now=10900)) == 1
+    assert watch.scan(cfg, repo=repo, state=state, now=21700) == []
+
+
 def test_owner_activity_resets_idle_and_fixed_health_is_disabled(tmp_path):
     repo, state, cfg = setup(tmp_path)
     with database(state) as db:

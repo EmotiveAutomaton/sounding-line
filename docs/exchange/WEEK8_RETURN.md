@@ -10,7 +10,7 @@ The ready list is empty with 8 free shared CPU slots. All 21 commissioned rows h
 
 ## Study roster
 
-Read at 2026-11-28T07:18:10.280001+00:00 (UTC).
+Read at 2026-11-28T11:33:51.235881+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@ Read at 2026-11-28T07:18:10.280001+00:00 (UTC).
 
 The [prospective atlas register](../../results/phase_2_4_stage_15/WEEK8/ADM2_ATLAS_ROUTES.json) adds 17 diaries with verified event and feeling fields. The split-half study retains its frozen roster.
 
-The campaign opened November 27 at 06:50 Pacific. New starts freeze November 29 at 08:00, the drain is at 10:00 and the final addendum is due at 11:00. The standing queue has a 15-minute local reader and a 25-minute owner check. The result ledger is separate from Week 7.
+The campaign opened November 27 at 06:50 Pacific. New starts freeze November 29 at 08:00, the drain is at 10:00 and the final addendum is due at 11:00. The local reader checks the standing queue every 15 minutes. The owner returns for actionable events, filing deadlines or three hours of inactivity with work outstanding. The result ledger is separate from Week 7.
 
 ## Retrospective sealed invocations
 
