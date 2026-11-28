@@ -3177,6 +3177,14 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**OPS-S15-W8-SAD1-0039-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0039_COMPONENT.md).
+
+**S15-W8-GAT4-DN.** Separate within-rater linear probability models for ambition and intelligence use a four-degree-of-freedom natural spline and the positive gap above the self-rating. Both cluster intervals must exclude zero. The own-rating and logistic fits are descriptive. The latter coefficients use log odds. The table records valid draws out of 2,000, and the control file records 200 decision shuffles per model. [Return](../results/phase_2_4_stage_15/WEEK8/GAT4_ADDENDUM_RETURN.md).
+
+**S15-W8-GAT3-DN.** The linear probability model compares choices within rater, holding the other consensus ratings fixed. Each predictor uses the original rating points. The registered model B holds ambition, intelligence and attractiveness together. Model L also holds the rater’s own liking. Both the whole-rater and whole-partner 95% intervals must exclude zero. Each uses 2,000 draws. The linked control table gives every within-rater decision shuffle. [Return](../results/phase_2_4_stage_15/WEEK8/GAT3_ADDENDUM_RETURN.md).
+
+**S15-W8-ADM3-DN.** Respondents were counted within diary. The clock table gives the bound order and the medians describe observed days per person and prompts per person-day. The field register preserves provider codes and identifies unclassified fields. Counts distinguish shortfall runs from runs with complete sadness measurements. [Return](../results/phase_2_4_stage_15/WEEK8/ADM3_ADDENDUM_RETURN.md).
+
 **S15-W8-ATL2-R48.** Split people within each source into two groups ten times using the registered seeds. Within each half, fit the original event–feeling model and form intervals from 2,000 whole-person bootstrap draws. Take the median across estimable items within each source and then across sources. An undefined half earns no agreement. Replay every saved cell from the source with an independent decoder and a different calculation batch size. In the all-source atlas, 141 of 416 replayed cells met the eight-of-ten rule (970 planned). Among the previously unexamined comparisons, 2 of 4 met it (6 planned). Member 0049 contributed a separate 1 of 16 (16 planned). [Return](../results/phase_2_4_stage_15/WEEK8/ATL2_R48_RETURN.md).
 
 **S15-W8-TMP3-R48.** The registered comparison joins each speaker’s transcribed turns to their own enjoyment and mood ratings, own trait ratings and partner-rated traits. It compares the trained reader to two matched random-head controls. The receiver rehearsed distinct-speaker counts and fine, coarse and pooled returns on invented conversations. [Return](../results/phase_2_4_stage_15/WEEK8/TMP3_R48_RETURN.md).

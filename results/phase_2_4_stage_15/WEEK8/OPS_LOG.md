@@ -1,5 +1,13 @@
 # Week 8 operating record
 
+2026-11-28T17:33:04.381100+00:00 OPS-S15-W8-SAD1-0039-COMPONENT. The counted original pass and separate replay consumed 4.2812 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
+2026-11-28T17:34:50.551201+00:00 S15-W8-GAT4-DN. Verified the immutable native review, output hashes, two measured child exits and 113.7812 CPU-seconds.
+
+2026-11-28T17:32:57.188747+00:00 S15-W8-GAT3-DN. Verified the immutable native review, output hashes, two measured child exits and 10.7656 CPU-seconds.
+
+2026-11-28T17:33:07.930513+00:00 S15-W8-ADM3-DN. Verified the immutable native review, output hashes, two measured child exits and 24.0781 CPU-seconds.
+
 S15-W8-REC1-RECORD. [Correction of the Week 8 record](REC1_RECORD_CORRECTIONS.md). All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched.
 
 2026-11-28T01:41:37.061296+00:00 S15-W8-ATL2-R48. The supervisor closed the row at its registered stopping margin, charging 19,991.234375 CPU-seconds against 20,000. The campaign drain was still ahead. The job finished 436 of 992 registered cells. Sizes in the summary count replayed cells. Each cell had ten planned splits. The checkpoints do not store participant totals for individual half-sample fits.

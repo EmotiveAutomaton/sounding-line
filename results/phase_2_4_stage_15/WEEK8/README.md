@@ -1,5 +1,13 @@
 # Week 8 evidence
 
+[Diary 0039 completion for SAD1](SAD1_0039_COMPONENT.md). Diary 0039 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool.
+
+[Did choices bend when a partner’s consensus rating exceeded the rater’s own level?](GAT4_ADDENDUM_RETURN.md). The ambition edge was -0.0440. Its rater interval excluded zero and its partner interval included zero. Both intervals for the intelligence edge included zero. Neither consensus edge met the registered rule.
+
+[Did other raters’ judgments of ambition and intelligence predict a yes?](GAT3_ADDENDUM_RETURN.md). Each additional point of consensus ambition corresponded to 2.60 percentage points more yes decisions, and intelligence to 3.47. Both cleared zero under both resampling schemes. With own liking held, both intervals for each included zero.
+
+[Which diaries have ordered study days and eligible shortfall runs?](ADM3_ADDENDUM_RETURN.md). 32 of 35 diaries had a usable day order. Nine supplied registered sadness and shortfall pairs. Three had no usable documented clock.
+
 S15-W8-REC1-RECORD. [Correction of the Week 8 record](REC1_RECORD_CORRECTIONS.md). All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched.
 
 [Which diary event–feeling relationships recur in independent halves of the same sources?](ATL2_R48_RETURN.md). In the all-source atlas, 141 of 416 replayed cells met the eight-of-ten rule (970 planned). Among the previously unexamined comparisons, 2 of 4 met it (6 planned). Member 0049 contributed a separate 1 of 16 (16 planned).

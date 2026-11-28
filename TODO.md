@@ -1,5 +1,13 @@
 # TODO: the study queue
 
+- [x] OPS-S15-W8-SAD1-0039-COMPONENT. Diary 0039 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] S15-W8-GAT4-DN. The ambition edge was -0.0440. Its rater interval excluded zero and its partner interval included zero. Both intervals for the intelligence edge included zero. Neither consensus edge met the registered rule.
+
+- [x] S15-W8-GAT3-DN. Each additional point of consensus ambition corresponded to 2.60 percentage points more yes decisions, and intelligence to 3.47. Both cleared zero under both resampling schemes. With own liking held, both intervals for each included zero.
+
+- [x] S15-W8-ADM3-DN. 32 of 35 diaries had a usable day order. Nine supplied registered sadness and shortfall pairs. Three had no usable documented clock.
+
 - [x] S15-W8-REC1-RECORD. Week 8 editorial corrections replayed against the opening revision.
 
 - [x] S15-W8-ATL2-R48. In the all-source atlas, 141 of 416 replayed cells met the eight-of-ten rule (970 planned). Among the previously unexamined comparisons, 2 of 4 met it (6 planned). Member 0049 contributed a separate 1 of 16 (16 planned).

@@ -1,5 +1,13 @@
 # Week 8 results
 
+OPS-S15-W8-SAD1-0039-COMPONENT. [Diary 0039 completion for SAD1](SAD1_0039_COMPONENT.md).
+
+S15-W8-GAT4-DN. [Did choices bend when a partner’s consensus rating exceeded the rater’s own level?](GAT4_ADDENDUM_RETURN.md).
+
+S15-W8-GAT3-DN. [Did other raters’ judgments of ambition and intelligence predict a yes?](GAT3_ADDENDUM_RETURN.md).
+
+S15-W8-ADM3-DN. [Which diaries have ordered study days and eligible shortfall runs?](ADM3_ADDENDUM_RETURN.md).
+
 S15-W8-REC1-RECORD. [Correction of the Week 8 record](REC1_RECORD_CORRECTIONS.md). All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched.
 
 S15-W8-ATL2-R48. [Which diary event–feeling relationships recur in independent halves of the same sources?](ATL2_R48_RETURN.md).

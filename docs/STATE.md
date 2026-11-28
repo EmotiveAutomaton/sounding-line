@@ -1,5 +1,13 @@
 # STATE: the agent's operational file
 
+Diary 0039 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_0039_COMPONENT.md).
+
+The ambition edge was -0.0440. Its rater interval excluded zero and its partner interval included zero. Both intervals for the intelligence edge included zero. Neither consensus edge met the registered rule. [Week 8 GAT4 result](../results/phase_2_4_stage_15/WEEK8/GAT4_ADDENDUM_RETURN.md).
+
+Each additional point of consensus ambition corresponded to 2.60 percentage points more yes decisions, and intelligence to 3.47. Both cleared zero under both resampling schemes. With own liking held, both intervals for each included zero. [Week 8 GAT3 result](../results/phase_2_4_stage_15/WEEK8/GAT3_ADDENDUM_RETURN.md).
+
+32 of 35 diaries had a usable day order. Nine supplied registered sadness and shortfall pairs. Three had no usable documented clock. [Week 8 ADM3 result](../results/phase_2_4_stage_15/WEEK8/ADM3_ADDENDUM_RETURN.md).
+
 S15-W8-REC1-RECORD. All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched. [Audit](../results/phase_2_4_stage_15/WEEK8/REC1_RECORD_CORRECTIONS.md).
 
 In the all-source atlas, 141 of 416 replayed cells met the eight-of-ten rule (970 planned). Among the previously unexamined comparisons, 2 of 4 met it (6 planned). Member 0049 contributed a separate 1 of 16 (16 planned). [Week 8 ATL2 result](../results/phase_2_4_stage_15/WEEK8/ATL2_R48_RETURN.md).

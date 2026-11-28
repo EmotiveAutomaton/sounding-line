@@ -1,5 +1,45 @@
 # FINDINGS — the method archive
 
+### OPS-S15-W8-SAD1-0039-COMPONENT
+
+Did the sadness during a sustained shortfall calculation for diary 0039 reproduce?
+
+Original openESM diary 0039, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/SAD1_0039_COMPONENT.md).
+
+**Curator roll-up.** SAD1. Diary 0039 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. SAD1 stays open for the remaining verified components and the registered pool.
+
+### S15-W8-GAT4-DN
+
+Did choices bend when a partner’s consensus rating exceeded the rater’s own level?
+
+The keyed Columbia Speed Dating Experiment. A choice was the rater’s decision to meet the partner again. Each partner’s consensus rating excluded the deciding rater. Ambition used 8,263 dates, 542 raters and 551 partners. Intelligence used 8,263 dates, 542 raters and 551 partners. The ambition edge was -0.0440. Its rater interval excluded zero and its partner interval included zero. Both intervals for the intelligence edge included zero. Neither consensus edge met the registered rule. Partners’ consensus ratings and raters’ self-ratings can use the scale differently. An undetected edge does not establish equivalence.
+
+The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/GAT4_ADDENDUM_RETURN.md).
+
+**Curator roll-up.** R38-S3, G316. The ambition edge was -0.0440. Its rater interval excluded zero and its partner interval included zero. Both intervals for the intelligence edge included zero. Neither consensus edge met the registered rule. Partners’ consensus ratings and raters’ self-ratings can use the scale differently. An undetected edge does not establish equivalence. Keep the observed choice association separate from the proposed mechanism.
+
+### S15-W8-GAT3-DN
+
+Did other raters’ judgments of ambition and intelligence predict a yes?
+
+The keyed Columbia Speed Dating Experiment. A choice was the rater’s decision to meet the partner again. Each partner’s consensus rating excluded the deciding rater. 8,368 dates, 551 raters and 551 partners in the registered fit. The liking-adjusted description covered 8,120 dates. Each additional point of consensus ambition corresponded to 2.60 percentage points more yes decisions, and intelligence to 3.47. Both cleared zero under both resampling schemes. With own liking held, both intervals for each included zero. Ambition as shown on a four-minute date is a proxy for rank. Consensus omits pair-specific chemistry. Liking can lie on the path to the decision.
+
+The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/GAT3_ADDENDUM_RETURN.md).
+
+**Curator roll-up.** R38-S3, G316. Each additional point of consensus ambition corresponded to 2.60 percentage points more yes decisions, and intelligence to 3.47. Both cleared zero under both resampling schemes. With own liking held, both intervals for each included zero. Ambition as shown on a four-minute date is a proxy for rank. Consensus omits pair-specific chemistry. Liking can lie on the path to the decision. Keep the observed choice association separate from the proposed mechanism.
+
+### S15-W8-ADM3-DN
+
+Which diaries have ordered study days and eligible shortfall runs?
+
+Original openESM tables and their field dictionaries, including the previously bound diaries and the prospective atlas roster. 35 diaries and 1,403 occasion-level fields. 30 registered field pairs were eligible for run counting. 32 of 35 diaries had a usable day order. Nine supplied registered sadness and shortfall pairs. Three had no usable documented clock. Observed prompts can be selectively missing. A source without a bound pair supplies no estimate of a sadness effect.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/ADM3_ADDENDUM_RETURN.md).
+
+**Curator roll-up.** ADM3. 32 of 35 diaries had a usable day order. Nine supplied registered sadness and shortfall pairs. Three had no usable documented clock. Observed prompts can be selectively missing. A source without a bound pair supplies no estimate of a sadness effect. Use only diaries meeting each dependent study’s own requirements.
+
 ### S15-W8-REC1-RECORD
 
 All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched. This audit checks released tables, tags and wording. It makes no new estimate from participant data. [Editorial audit](results/phase_2_4_stage_15/WEEK8/REC1_RECORD_CORRECTIONS.md).
