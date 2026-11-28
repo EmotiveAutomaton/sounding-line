@@ -1,6 +1,6 @@
 # Stage 15 · Week 8
 
-The ready list contains 5 qualified units with 7 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137.
+The ready list contains 4 qualified units with 6 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137.
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ The ready list contains 5 qualified units with 7 free shared CPU slots. Every qu
 | TMP4 | Repaired source counts by author | Spark | landed | How many authors remained after repairing the trait and comment archives? filed with its replay. | Sounding Line |
 | TMP5 | Written-history reader by author part | Spark | running | TMP5-DQ-original-part-0 | Sounding Line |
 | TMP6 | Conversation reader by speaker part | Spark | blocked | The original conversation pilot is prepared. Its first part follows the target rehearsal and the disposition of TMP5 part zero. | Sounding Line |
-| LGH8 | Voicing and joining in equal windows | local | ready | LGH8-AMI-equal-windows-numeric1, LGH8-ICSI-equal-windows-numeric1 | Sounding Line |
+| LGH8 | Voicing and joining in equal windows | local | running | LGH8-ICSI-equal-windows-numeric1. Queued: LGH8-AMI-equal-windows-numeric1 | Sounding Line |
 | GAT3 | Consensus ratings and partner choice | local | landed | Did other raters’ judgments of ambition and intelligence predict a yes? filed with its replay. | Sounding Line |
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
 | SAD1 | Sadness during a steady shortfall | local | landed | Does sadness rise by the third day of a sustained shortfall? filed with its replay. | Sounding Line |
