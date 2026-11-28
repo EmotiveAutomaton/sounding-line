@@ -1,5 +1,19 @@
 # TODO: the study queue
 
+- [x] OPS-S15-W8-TMP5-DQ-REHEARSAL. Both readers passed the target-image rehearsal. The original-history pilot now has its immutable admission review. Original history part zero is qualified. It starts when the native dispatcher can claim a slot and the required memory.
+
+- [x] OPS-S15-W8-SAD1-0070-COMPONENT. Diary 0070 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-SAD1-0064-COMPONENT. Diary 0064 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-SAD1-0062-COMPONENT. Diary 0062 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-PBK2-0072-COMPONENT. Diary 0072 completed and its independent replay agreed byte for byte. PBK2 stays open for the remaining verified components and the registered pool. PBK2 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-PBK2-0070-COMPONENT. Diary 0070 completed and its independent replay agreed byte for byte. PBK2 stays open for the remaining verified components and the registered pool. PBK2 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-PBK2-0057-COMPONENT. Diary 0057 completed and its independent replay agreed byte for byte. PBK2 stays open for the remaining verified components and the registered pool. PBK2 stays open for the remaining verified components and the registered pool.
+
 - [x] S15-W8-TMP4-DN. The gate released three author counts. It returned 1,568 with complete trait scores and 868 meeting the history requirements.
 
 - [x] OPS-S15-W8-SAD1-0072-COMPONENT. Diary 0072 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.

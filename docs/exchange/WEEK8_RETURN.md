@@ -1,4 +1,4 @@
-The ready list contains 21 qualified units with 7 free shared CPU slots. 3 launches wait for shared memory floor including companion headroom. A qualified unit can start at the next dispatcher check. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. Queue fault: qualified work is waiting beside a free slot.
+The ready list contains 12 qualified units with 4 free shared CPU slots. 5 launches wait for shared memory floor including companion headroom. A qualified unit can start at the next dispatcher check. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. Queue fault: qualified work is waiting beside a free slot.
 
 # Week 8 return
 
@@ -10,7 +10,7 @@ The ready list contains 21 qualified units with 7 free shared CPU slots. 3 launc
 
 ## Study roster
 
-Read at 2026-11-28T17:51:39.024993+00:00 (UTC).
+Read at 2026-11-28T18:02:40.118591+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -37,15 +37,15 @@ Read at 2026-11-28T17:51:39.024993+00:00 (UTC).
 | TMP3 | Trait reader on conversation turns | Spark | landed | The Spark research job ended with native exit 137 after 9,009 seconds elapsed. The launcher returned code 4 and the disclosure gate was skipped. The receipts do not identify the cause of termination. | Sounding Line |
 | ADM3 | Diary admission and run counts | local | landed | Which diaries have ordered study days and eligible shortfall runs? filed with its replay. | Sounding Line |
 | REC1 | Corrections to the Week 8 record | local | landed | Editorial changes replayed. | Sounding Line |
-| TMP4 | Repaired source counts by author | Spark | awaiting report | How many authors remained after repairing the trait and comment archives? filed with its replay. | Sounding Line |
-| TMP5 | Written-history reader by author part | Spark | ready | TMP5-DQ-both-readers-invented | Sounding Line |
+| TMP4 | Repaired source counts by author | Spark | landed | How many authors remained after repairing the trait and comment archives? filed with its replay. | Sounding Line |
+| TMP5 | Written-history reader by author part | Spark | running | TMP5-DQ-original-part-0 | Sounding Line |
 | TMP6 | Conversation reader by speaker part | Spark | blocked | The original conversation pilot is prepared. Its first part follows the target rehearsal and the disposition of TMP5 part zero. | Sounding Line |
 | LGH8 | Voicing and joining in equal windows | local | running | LGH8-ICSI-equal-windows. Queued: LGH8-AMI-equal-windows | Sounding Line |
 | GAT3 | Consensus ratings and partner choice | local | landed | Did other raters’ judgments of ambition and intelligence predict a yes? filed with its replay. | Sounding Line |
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
-| SAD1 | Sadness during a steady shortfall | local | ready | SAD1-steady-days-0062-catalogue-v2, SAD1-steady-days-0064-catalogue-v2, SAD1-steady-days-0070-catalogue-v2 | Sounding Line |
-| PBK2 | Interest and play relative to anxiety | local | ready | PBK2-relative-play-0057-catalogue-v2, PBK2-relative-play-0070-catalogue-v2, PBK2-relative-play-0072-catalogue-v2 | Sounding Line |
-| NKY1 | Feelings associated with each need | local | ready | NKY1-diary-weights-0039-catalogue-v2, NKY1-diary-weights-0056-catalogue-v2, NKY1-diary-weights-0057-catalogue-v2, NKY1-diary-weights-0060-catalogue-v2, NKY1-diary-weights-0062-catalogue-v2, NKY1-diary-weights-0063-catalogue-v2, NKY1-diary-weights-0064-catalogue-v2, NKY1-diary-weights-0070-catalogue-v2, NKY1-diary-weights-0072-catalogue-v2 | Sounding Line |
+| SAD1 | Sadness during a steady shortfall | local | blocked | SAD1 stays open for the remaining verified components and the registered pool. | Sounding Line |
+| PBK2 | Interest and play relative to anxiety | local | blocked | PBK2 stays open for the remaining verified components and the registered pool. | Sounding Line |
+| NKY1 | Feelings associated with each need | local | running | NKY1-diary-weights-0039-catalogue-v2, NKY1-diary-weights-0056-catalogue-v2. Queued: NKY1-diary-weights-0057-catalogue-v2, NKY1-diary-weights-0060-catalogue-v2, NKY1-diary-weights-0062-catalogue-v2, NKY1-diary-weights-0063-catalogue-v2, NKY1-diary-weights-0064-catalogue-v2, NKY1-diary-weights-0070-catalogue-v2, NKY1-diary-weights-0072-catalogue-v2 | Sounding Line |
 | DRV2 | Rated anxiety and falling standing | local | ready | DRV2-centred-status-ratings | Sounding Line |
 | LGH9 | Sound groups and described moments | local | ready | LGH9-AMI-profile-moments, LGH9-ICSI-profile-moments | Sounding Line |
 | ATL3 | Remaining atlas cells | local | ready | ATL3-remaining-all-source-cells | Sounding Line |
@@ -75,13 +75,13 @@ Read at 2026-11-28T17:51:39.024993+00:00 (UTC).
 - [TMP3 report](r48/TMP3.md). Void. The Spark research job ended with native exit 137 after 9,009 seconds elapsed. The launcher returned code 4 and the disclosure gate was skipped. The receipts do not identify the cause of termination. The reader was trained on writing. These spoken turns were transcribed by a machine.
 - [ADM3 report](r48/ADM3.md). Inventory complete. Inventoried diaries, 35 (35 diaries). Observed prompts can be selectively missing. A source without a bound pair supplies no estimate of a sadness effect.
 - [REC1 report](r48/REC1.md). Corrected. Episode labels corrected, 8 (8 labels). This audit checks released tables, tags and wording. It makes no new estimate from participant data.
-- TMP4. The gate released three author counts. It returned 1,568 with complete trait scores and 868 meeting the history requirements. The scores combine several self-report instruments and reporting scales. These counts establish source support. They measure no reader accuracy.
+- [TMP4 report](r48/TMP4.md). Source check completed. Authors meeting the retained-history requirements, 868 (868 people). The scores combine several self-report instruments and reporting scales. These counts establish source support. They measure no reader accuracy.
 - [GAT3 report](r48/GAT3.md). Registered ambition prediction met. B amb, partner draws, 0.0260426 [0.00207787, 0.0502167] (551 partners). Ambition as shown on a four-minute date is a proxy for rank. Consensus omits pair-specific chemistry. Liking can lie on the path to the decision.
 - [GAT4 report](r48/GAT4.md). Neither consensus edge met the registered bar. consensus_amb edge, partner draws, -0.0439978 [-0.0861177, 0.0018103] (551 partners). Partners’ consensus ratings and raters’ self-ratings can use the scale differently. An undetected edge does not establish equivalence.
 
 ## Sealed invocations
 
-18 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 230,622.4 seconds.
+20 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 261,243.9 seconds.
 
 - LKG1, LKG1-liking-gap. Exit 4. Native study exit 12.
 - LKG2, LKG2-speaker-traits-standing-DN. Exit 0.
@@ -101,6 +101,8 @@ Read at 2026-11-28T17:51:39.024993+00:00 (UTC).
 - TMP3, TMP3-TP72-dual-fixture-Spark. Exit 0.
 - TMP3, TMP3-TP72-original-conversations. Exit 4. Native study exit 137.
 - TMP4, TMP4-DP-counts-originals. Exit 0.
+- TMP5, TMP5-DQ-both-readers-invented. Exit 0.
+- TMP5, TMP5-DQ-original-part-0. Reserved or in progress.
 
 ## Unused sources
 

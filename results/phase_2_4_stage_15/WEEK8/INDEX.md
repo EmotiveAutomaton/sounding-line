@@ -1,5 +1,19 @@
 # Week 8 results
 
+OPS-S15-W8-TMP5-DQ-REHEARSAL. [Spark qualification of the written and spoken readers](TMP5_BOTH_READERS_QUALIFICATION.md).
+
+OPS-S15-W8-SAD1-0070-COMPONENT. [Diary 0070 completion for SAD1](SAD1_0070_COMPONENT.md).
+
+OPS-S15-W8-SAD1-0064-COMPONENT. [Diary 0064 completion for SAD1](SAD1_0064_COMPONENT.md).
+
+OPS-S15-W8-SAD1-0062-COMPONENT. [Diary 0062 completion for SAD1](SAD1_0062_COMPONENT.md).
+
+OPS-S15-W8-PBK2-0072-COMPONENT. [Diary 0072 completion for PBK2](PBK2_0072_COMPONENT.md).
+
+OPS-S15-W8-PBK2-0070-COMPONENT. [Diary 0070 completion for PBK2](PBK2_0070_COMPONENT.md).
+
+OPS-S15-W8-PBK2-0057-COMPONENT. [Diary 0057 completion for PBK2](PBK2_0057_COMPONENT.md).
+
 S15-W8-TMP4-DN. [How many authors remained after repairing the trait and comment archives?](TMP4_REPAIRED_COUNTS.md).
 
 OPS-S15-W8-SAD1-0072-COMPONENT. [Diary 0072 completion for SAD1](SAD1_0072_COMPONENT.md).

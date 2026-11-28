@@ -3177,6 +3177,20 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**OPS-S15-W8-TMP5-DQ-REHEARSAL.** Both frozen readers completed an invented-data calculation and its independent replay on the target image. [Return](../results/phase_2_4_stage_15/WEEK8/TMP5_BOTH_READERS_QUALIFICATION.md).
+
+**OPS-S15-W8-SAD1-0070-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0070_COMPONENT.md).
+
+**OPS-S15-W8-SAD1-0064-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0064_COMPONENT.md).
+
+**OPS-S15-W8-SAD1-0062-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0062_COMPONENT.md).
+
+**OPS-S15-W8-PBK2-0072-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/PBK2_0072_COMPONENT.md).
+
+**OPS-S15-W8-PBK2-0070-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/PBK2_0070_COMPONENT.md).
+
+**OPS-S15-W8-PBK2-0057-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/PBK2_0057_COMPONENT.md).
+
 **S15-W8-TMP4-DN.** The sealed job used the pinned original PANDORA archives, applied DP’s documented duplicate, timestamp and trait-value rules, and counted distinct authors in each category. It checked the selected release again from copies of the contributor sets. Counts are exact. The frozen reader will independently apply its eligibility test inside the seal. [Return](../results/phase_2_4_stage_15/WEEK8/TMP4_REPAIRED_COUNTS.md).
 
 **OPS-S15-W8-SAD1-0072-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0072_COMPONENT.md).

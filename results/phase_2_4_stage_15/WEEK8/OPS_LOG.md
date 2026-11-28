@@ -1,5 +1,19 @@
 # Week 8 operating record
 
+2026-11-28T17:52:16.031251+00:00 OPS-S15-W8-TMP5-DQ-REHEARSAL. Verified the launcher identity, target image, native exit, aggregate hashes, conservative reservation and downstream review.
+
+2026-11-28T17:52:12.686521+00:00 OPS-S15-W8-SAD1-0070-COMPONENT. The counted original pass and separate replay consumed 2.2344 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
+2026-11-28T17:52:02.709076+00:00 OPS-S15-W8-SAD1-0064-COMPONENT. The counted original pass and separate replay consumed 2.1250 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
+2026-11-28T17:51:55.834728+00:00 OPS-S15-W8-SAD1-0062-COMPONENT. The counted original pass and separate replay consumed 4.2812 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
+2026-11-28T17:52:21.855859+00:00 OPS-S15-W8-PBK2-0072-COMPONENT. The counted original pass and separate replay consumed 3.9062 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
+2026-11-28T17:52:08.014230+00:00 OPS-S15-W8-PBK2-0070-COMPONENT. The counted original pass and separate replay consumed 2.1094 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
+2026-11-28T17:51:57.820119+00:00 OPS-S15-W8-PBK2-0057-COMPONENT. The counted original pass and separate replay consumed 2.1875 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
 2026-11-28T17:45:37.535563+00:00 S15-W8-TMP4-DN. One sealed invocation completed in 273.8 seconds elapsed. The full reservation of 20,000 CPU-seconds was charged.
 
 2026-11-28T17:41:43.882274+00:00 OPS-S15-W8-SAD1-0072-COMPONENT. The counted original pass and separate replay consumed 12.0156 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
