@@ -15,4 +15,10 @@ The collector’s two foundational need-support study families each have their o
 
 The Columbia keyed release verifies rater, partner and liking. The November 28 archive review located neither an authenticated signed-map plane crosswalk nor an ICSI meeting-leader key. Their previous dispositions stand pending new provider evidence.
 
+The 35-source ADM3 inventory authenticates the original tables, dictionaries and reporting cards, keeps unclassified fields visible and counts all shortfall runs alongside those with complete sadness reports. Each native diary review binds its own catalogue and terms entries. The earlier reviews and the changed whole-catalogue pin are preserved in the operating record.
+
+The BWR2A workbook confirms daily sadness, down mood, fear, anxiety, anger and the three need-satisfaction items. Its two sheets give item wording. The matching release documentation supplies no stored response bounds, numeric direction or missing codes. The BWR2A additions to SAD1 and NKY1 are void on this edition. Their constructed adapters passed. The 22 other diary components proceed. The archive response-key note has SHA-256 `31b2a9d50dedc9a1d15ef5b993d1681536f43f211093c08e2f12f7f68d25c455`. Neubauer Study 2's documented instrument lacks the sadness item required by the addendum's admission condition. [BWR2A release](https://osf.io/bwr2a/) · [Neubauer Study 2 release](https://osf.io/ewhvs/).
+
+The SAD1 family pools retain the index of each whole-person draw across items from the same diary. The overall interval uses those same draws. A binary shortfall remains descriptive. PBK2 files the pool over its primary diaries and the pool whose two anxious reference slopes both clear zero in the negative direction. NKY1 keeps every fitted symptom in the source tables. Where several items name one feeling, its pooled ranking uses the first item fixed in that diary's field list. Complete-case rosters can differ across synonyms. The pooled outputs carry the 200 indexed shuffle estimates with the original inverse-variance weights.
+
 [Approved addendum](ADDENDUM_2026-11-28.md) · [Sealed part-zero method](DQ_PART_ZERO.md)

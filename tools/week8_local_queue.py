@@ -65,8 +65,15 @@ def run():
                 for tag in ('FAILED','COMPLETE'):
                     marker=(gear.ROOT/unit/(tag+'.json')).relative_to(ROOT).as_posix()
                     subprocess.run([sys.executable,'-B','tools/codex_watch.py','register',marker],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+                if q.get('entry')=='week8_extra_run':
+                    from tools.week8_extra_run import UNITS
+                    if UNITS.get(unit)!=q['card']:
+                        raise ValueError('Unregistered supplemental unit')
+                    args=['tools/week8_extra_run.py',unit,'dispatch']
+                else:
+                    args=['tools/week8_run.py',q['card'],unit,'dispatch']
                 with (BASE/(unit+'.log')).open('ab') as file:
-                    children[unit]=subprocess.Popen([sys.executable,'-B','tools/week8_run.py',q['card'],unit,'dispatch'],cwd=ROOT,stdout=file,
+                    children[unit]=subprocess.Popen([sys.executable,'-B',*args],cwd=ROOT,stdout=file,
                                              stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW)
                 atomic(BASE/(unit+'.start.json'),dict(at=now(),pid=children[unit].pid,review='reviews/'+unit+'.json'))
                 started=True

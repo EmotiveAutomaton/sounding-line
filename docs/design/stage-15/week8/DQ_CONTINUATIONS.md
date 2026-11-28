@@ -1,0 +1,11 @@
+# Sealed reader continuations
+
+Each reader starts with part zero. Both pilots need a native disposition before the next invocation is named. A successful pilot must have an authenticated entry digest, source alias, launcher elapsed time, gated table hashes and a single released form covering part zero. A failed pilot supplies its native exit and stops that reader. A separately filed source void can release the other reader's place.
+
+For each eligible reader, the next number of parts is the integer number that fits in two thirds of 20,000 CPU-seconds, bounding a part by twice its pilot's elapsed time. The wall projection reserves one and a half pilot durations per part through the drain. The dispatcher checks the resulting latest start before each launch. TMP5 and TMP6 alternate, with at most three original invocations each. The first eligible continuation also needs one counted constructed rehearsal on Spark. It uses the approved fixture mount, the original provider reader and invented records in both source formats. If a pilot cannot support another part, that reader spends no continuation call.
+
+Inside the seal, the entry reproduces each earlier gated table and reconstructs its contributing roster. The disclosure check includes those rosters and the original source census. Each completed prefix is fitted twice over the union of its parts. All figures and rosters must match. After each prefix, the job reads elapsed CPU and wall time. It retains the last completed prefix if time expires during the next. If that last prefix was withheld, it returns the withholding code. Insufficient time to complete the first new part has a separate exit.
+
+For each released correlation, the report matches all 200 rotated heads by index, source, statistic and disclosure form. Fisher's transformation weights each invocation by its distinct-person count minus three. Noncorrelations travel separately with each invocation. Exact boundary correlations and missing controls are flagged for individual reporting. Trait ceilings use an assumed trait reliability of 0.80 and the released split-half reliability for the same reader output and invocation. The upper confidence bound divided by that ceiling is descriptive.
+
+[Approved addendum](ADDENDUM_2026-11-28.md) · [Pilot method](DQ_PART_ZERO.md)

@@ -72,6 +72,7 @@ def next_job():
         d=gear.ROOT/unit
         if d.exists() or (SHARED/(unit+'.hold.json')).exists():continue
         if q.get('not_before') and when()<datetime.fromisoformat(q['not_before']):continue
+        if q.get('latest_start') and when()>=datetime.fromisoformat(q['latest_start']):continue
         if q['card']=='SLD6' and unit.startswith('SLD6-wave2-') and unit!='SLD6-wave2-structure':
             stopped=False
             for t in TRAITS:
@@ -108,6 +109,8 @@ def run():
                 time.sleep(min(30,max(0,(gear.FREEZE-when()).total_seconds())))
                 continue
             logfile=SHARED/(unit+'.log')
+            q=read(STATE/'reviews'/(unit+'.json'))
+            if q.get('latest_start') and when()>=datetime.fromisoformat(q['latest_start']):continue
             with logfile.open('ab') as out:
                 rc=subprocess.run([shell,'-NoProfile','-File',str(ROOT/'tools/week8_spark.ps1'),'-Unit',unit],
                                   cwd=ROOT,stdout=out,stderr=subprocess.STDOUT).returncode

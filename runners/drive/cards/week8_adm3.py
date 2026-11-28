@@ -53,6 +53,9 @@ def bindings():
 
 
 def design(unit):
+    from . import week8_adm3_inventory as supplement
+    if unit==supplement.UNIT:
+        return supplement.design()
     if unit != UNIT:
         raise ValueError('Unknown inventory unit')
     _, inputs, expected = bindings()
@@ -95,12 +98,17 @@ def fixture():
     assert count_clock(frame)['clock'] is None
     frame['date'] = '2026-01-02'
     assert count_clock(frame)['clock']=='date'
-    return dict(constructed=True, day_gaps_preserved=True, missing_clock_checked=True, date_fallback_checked=True)
+    from . import week8_adm3_inventory as supplement
+    return dict(constructed=True, day_gaps_preserved=True, missing_clock_checked=True, date_fallback_checked=True,
+                **supplement.fixture())
 
 
 def run(unit, directory, mode):
-    if unit != UNIT:
+    from . import week8_adm3_inventory as supplement
+    if unit not in (UNIT,supplement.UNIT):
         raise ValueError('Unknown inventory unit')
+    if unit==supplement.UNIT and supplement.scope()!=read(supplement.CAPSULE):
+        raise ValueError('A reviewed diary source or terms entry changed')
     sources, _, _ = bindings()
     result = {}
     for member, record in sources.items():
@@ -123,6 +131,8 @@ def run(unit, directory, mode):
                   and f['assessment_type'] in ('ESM', 'Daily') and f['name'] not in cols]
         result[member] = dict(**count_clock(frame), fields=fields,
                               table_sha256=filehash(record['table']), dictionary_sha256=filehash(record['dictionary']))
+    if unit==supplement.UNIT:
+        result=supplement.expand(result)
     freeze(directory/(mode+'_INVENTORY.json'),result)
 
 
