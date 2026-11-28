@@ -1,5 +1,19 @@
 # STATE: the agent's operational file
 
+The gate released three author counts. It returned 1,568 with complete trait scores and 868 meeting the history requirements. [Week 8 TMP4 result](../results/phase_2_4_stage_15/WEEK8/TMP4_REPAIRED_COUNTS.md).
+
+Diary 0072 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_0072_COMPONENT.md).
+
+Diary 0063 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_0063_COMPONENT.md).
+
+Diary 0060 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_0060_COMPONENT.md).
+
+Diary 0057 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_0057_COMPONENT.md).
+
+Diary 0056 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_0056_COMPONENT.md).
+
+Diary 0056 completed and its independent replay agreed byte for byte. PBK2 stays open for the remaining verified components and the registered pool. [Week 8 PBK2 result](../results/phase_2_4_stage_15/WEEK8/PBK2_0056_COMPONENT.md).
+
 Diary 0039 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_0039_COMPONENT.md).
 
 The ambition edge was -0.0440. Its rater interval excluded zero and its partner interval included zero. Both intervals for the intelligence edge included zero. Neither consensus edge met the registered rule. [Week 8 GAT4 result](../results/phase_2_4_stage_15/WEEK8/GAT4_ADDENDUM_RETURN.md).

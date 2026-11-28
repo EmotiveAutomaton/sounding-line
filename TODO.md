@@ -1,5 +1,19 @@
 # TODO: the study queue
 
+- [x] S15-W8-TMP4-DN. The gate released three author counts. It returned 1,568 with complete trait scores and 868 meeting the history requirements.
+
+- [x] OPS-S15-W8-SAD1-0072-COMPONENT. Diary 0072 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-SAD1-0063-COMPONENT. Diary 0063 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-SAD1-0060-COMPONENT. Diary 0060 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-SAD1-0057-COMPONENT. Diary 0057 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-SAD1-0056-COMPONENT. Diary 0056 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-PBK2-0056-COMPONENT. Diary 0056 completed and its independent replay agreed byte for byte. PBK2 stays open for the remaining verified components and the registered pool. PBK2 stays open for the remaining verified components and the registered pool.
+
 - [x] OPS-S15-W8-SAD1-0039-COMPONENT. Diary 0039 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.
 
 - [x] S15-W8-GAT4-DN. The ambition edge was -0.0440. Its rater interval excluded zero and its partner interval included zero. Both intervals for the intelligence edge included zero. Neither consensus edge met the registered rule.

@@ -614,5 +614,22 @@
     "withheld": "The combined logistic description had 1,999 valid draws under each clustering scheme. Its intervals are unavailable. The point estimate and valid counts are retained.",
     "headline": "consensus_amb edge, partner draws",
     "status": "available quantities"
+  },
+  "TMP4": {
+    "week": 8,
+    "class": "S",
+    "record": "results/phase_2_4_stage_15/WEEK8/TMP4_REPAIRED_COUNTS.md",
+    "short": "How many authors remained after repairing the trait and comment archives?",
+    "question": "How many authors remained after repairing the trait and comment archives?",
+    "prediction": "The source check registers counts and no directional effect.",
+    "source": "PANDORA, Gjurković et al. (2021). The retained author terms allow aggregate reporting. [Source paper](https://aclanthology.org/2021.socialnlp-1.12/).",
+    "sample": "Authors in the original profile and comment releases. The total profile roster was withheld.",
+    "method": "The sealed job used the pinned original PANDORA archives, applied DP’s documented duplicate, timestamp and trait-value rules, and counted distinct authors in each category. It checked the selected release again from copies of the contributor sets. Counts are exact. The frozen reader will independently apply its eligibility test inside the seal.",
+    "verdict": "source check completed",
+    "basis": "The gate released three author counts. It returned 1,568 with complete trait scores and 868 meeting the history requirements.",
+    "limit": "The scores combine several self-report instruments and reporting scales. These counts establish source support. They measure no reader accuracy.",
+    "withheld": "The gate withheld counts for authors with a profile, authors with duplicate profiles, authors with a seconds timestamp, authors with a milliseconds timestamp, authors with an ISO timestamp, authors with an unreadable timestamp, authors with a nonnumeric trait value, authors with an out-of-range trait value. Disclosure requires both the distinct-person floor and safe differences under DJ and R48. Each withheld count is unknown.",
+    "headline": "Authors meeting the retained-history requirements",
+    "status": "three counts released"
   }
 }

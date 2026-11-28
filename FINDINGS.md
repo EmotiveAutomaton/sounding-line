@@ -1,5 +1,75 @@
 # FINDINGS — the method archive
 
+### S15-W8-TMP4-DN
+
+How many authors remained after repairing the trait and comment archives?
+
+PANDORA, Gjurković et al. (2021). The retained author terms allow aggregate reporting. [Source paper](https://aclanthology.org/2021.socialnlp-1.12/). Authors in the original profile and comment releases. The total profile roster was withheld. The gate released three author counts. It returned 1,568 with complete trait scores and 868 meeting the history requirements.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/TMP4_REPAIRED_COUNTS.md).
+
+**Curator roll-up.** R38-S1. The gate released three author counts. It returned 1,568 with complete trait scores and 868 meeting the history requirements. The scores combine several self-report instruments and reporting scales. These counts establish source support. They measure no reader accuracy. The written-reader pilot follows the target rehearsal.
+
+### OPS-S15-W8-SAD1-0072-COMPONENT
+
+Did the sadness during a sustained shortfall calculation for diary 0072 reproduce?
+
+Original openESM diary 0072, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/SAD1_0072_COMPONENT.md).
+
+**Curator roll-up.** SAD1. Diary 0072 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. SAD1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-SAD1-0063-COMPONENT
+
+Did the sadness during a sustained shortfall calculation for diary 0063 reproduce?
+
+Original openESM diary 0063, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/SAD1_0063_COMPONENT.md).
+
+**Curator roll-up.** SAD1. Diary 0063 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. SAD1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-SAD1-0060-COMPONENT
+
+Did the sadness during a sustained shortfall calculation for diary 0060 reproduce?
+
+Original openESM diary 0060, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/SAD1_0060_COMPONENT.md).
+
+**Curator roll-up.** SAD1. Diary 0060 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. SAD1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-SAD1-0057-COMPONENT
+
+Did the sadness during a sustained shortfall calculation for diary 0057 reproduce?
+
+Original openESM diary 0057, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/SAD1_0057_COMPONENT.md).
+
+**Curator roll-up.** SAD1. Diary 0057 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. SAD1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-SAD1-0056-COMPONENT
+
+Did the sadness during a sustained shortfall calculation for diary 0056 reproduce?
+
+Original openESM diary 0056, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/SAD1_0056_COMPONENT.md).
+
+**Curator roll-up.** SAD1. Diary 0056 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. SAD1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-PBK2-0056-COMPONENT
+
+Did the the reference comparison for playfulness calculation for diary 0056 reproduce?
+
+Original openESM diary 0056, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/PBK2_0056_COMPONENT.md).
+
+**Curator roll-up.** PBK2. Diary 0056 completed and its independent replay agreed byte for byte. PBK2 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. PBK2 stays open for the remaining verified components and the registered pool.
+
 ### OPS-S15-W8-SAD1-0039-COMPONENT
 
 Did the sadness during a sustained shortfall calculation for diary 0039 reproduce?

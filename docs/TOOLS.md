@@ -3177,6 +3177,20 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**S15-W8-TMP4-DN.** The sealed job used the pinned original PANDORA archives, applied DP’s documented duplicate, timestamp and trait-value rules, and counted distinct authors in each category. It checked the selected release again from copies of the contributor sets. Counts are exact. The frozen reader will independently apply its eligibility test inside the seal. [Return](../results/phase_2_4_stage_15/WEEK8/TMP4_REPAIRED_COUNTS.md).
+
+**OPS-S15-W8-SAD1-0072-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0072_COMPONENT.md).
+
+**OPS-S15-W8-SAD1-0063-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0063_COMPONENT.md).
+
+**OPS-S15-W8-SAD1-0060-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0060_COMPONENT.md).
+
+**OPS-S15-W8-SAD1-0057-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0057_COMPONENT.md).
+
+**OPS-S15-W8-SAD1-0056-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0056_COMPONENT.md).
+
+**OPS-S15-W8-PBK2-0056-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/PBK2_0056_COMPONENT.md).
+
 **OPS-S15-W8-SAD1-0039-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0039_COMPONENT.md).
 
 **S15-W8-GAT4-DN.** Separate within-rater linear probability models for ambition and intelligence use a four-degree-of-freedom natural spline and the positive gap above the self-rating. Both cluster intervals must exclude zero. The own-rating and logistic fits are descriptive. The latter coefficients use log odds. The table records valid draws out of 2,000, and the control file records 200 decision shuffles per model. [Return](../results/phase_2_4_stage_15/WEEK8/GAT4_ADDENDUM_RETURN.md).

@@ -1,5 +1,19 @@
 # Week 8 results
 
+S15-W8-TMP4-DN. [How many authors remained after repairing the trait and comment archives?](TMP4_REPAIRED_COUNTS.md).
+
+OPS-S15-W8-SAD1-0072-COMPONENT. [Diary 0072 completion for SAD1](SAD1_0072_COMPONENT.md).
+
+OPS-S15-W8-SAD1-0063-COMPONENT. [Diary 0063 completion for SAD1](SAD1_0063_COMPONENT.md).
+
+OPS-S15-W8-SAD1-0060-COMPONENT. [Diary 0060 completion for SAD1](SAD1_0060_COMPONENT.md).
+
+OPS-S15-W8-SAD1-0057-COMPONENT. [Diary 0057 completion for SAD1](SAD1_0057_COMPONENT.md).
+
+OPS-S15-W8-SAD1-0056-COMPONENT. [Diary 0056 completion for SAD1](SAD1_0056_COMPONENT.md).
+
+OPS-S15-W8-PBK2-0056-COMPONENT. [Diary 0056 completion for PBK2](PBK2_0056_COMPONENT.md).
+
 OPS-S15-W8-SAD1-0039-COMPONENT. [Diary 0039 completion for SAD1](SAD1_0039_COMPONENT.md).
 
 S15-W8-GAT4-DN. [Did choices bend when a partner’s consensus rating exceeded the rater’s own level?](GAT4_ADDENDUM_RETURN.md).
