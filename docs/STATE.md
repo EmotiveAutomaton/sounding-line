@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md).
+
 The constructed check excluded the incomplete example and preserved the registered anonymous description. [Week 8 LGH9 result](../results/phase_2_4_stage_15/WEEK8/LGH9_NUMERIC_ROSTER_REPAIR.md).
 
 A numeric conversion reproduced the registered roster on the constructed check. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_NUMERIC_ROSTER_REPAIR.md).

@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+- [x] OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS. The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. Use both corpus receipts for the registered LGH8 comparison. The qualified AMI run is tracked separately.
+
 - [x] OPS-S15-W8-LGH9-NUMERIC-REPAIR. The constructed check excluded the incomplete example and preserved the registered anonymous description. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 29,000 CPU-second reservation cap and AMI has 30,000 under the shared 60,000-second LGH9 limit. The native dispatcher admits them as shared capacity becomes available.
 
 - [x] OPS-S15-W8-LGH8-NUMERIC-REPAIR. A numeric conversion reproduced the registered roster on the constructed check. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 10,000 CPU-second reservation cap and AMI has 15,000 under the shared 30,000-second LGH8 limit. The native dispatcher admits them as shared capacity becomes available.

@@ -1,5 +1,7 @@
 # Week 8 operating record
 
+2026-11-28T20:06:29.484298+00:00 OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS. The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. The original pass used 3,003.4531 CPU-seconds and the replay used 2,890.5781, for 5,894.0312 CPU-seconds charged to this attempt.
+
 2026-11-28T18:27:38.516324+00:00 OPS-S15-W8-LGH9-NUMERIC-REPAIR. ICSI recorded completion of two meetings before an undefined feature stopped the example check. The attempt used 114.96875 CPU-seconds and produced no group table or described moments. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 29,000 CPU-second reservation cap and AMI has 30,000 under the shared 60,000-second LGH9 limit. The native dispatcher admits them as shared capacity becomes available.
 
 2026-11-28T18:22:26.413729+00:00 OPS-S15-W8-LGH8-NUMERIC-REPAIR. ICSI processed all 75 meetings and stopped at the original held-out roster check. An undefined feature made the array nonnumeric. The first attempt used 3,107.921875 CPU-seconds and returned no estimated models. Both corpus-specific readers qualified with the original input and model pins. ICSI has a 10,000 CPU-second reservation cap and AMI has 15,000 under the shared 30,000-second LGH8 limit. The native dispatcher admits them as shared capacity becomes available.

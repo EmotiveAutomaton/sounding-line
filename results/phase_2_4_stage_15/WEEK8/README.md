@@ -1,5 +1,7 @@
 # Week 8 evidence
 
+[ICSI equal-window laughter replay](LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md). The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte.
+
 [Handling undefined measurements in the descriptive laughter study](LGH9_NUMERIC_ROSTER_REPAIR.md). The constructed check excluded the incomplete example and preserved the registered anonymous description.
 
 [Restoring the original held-out laughter roster after an undefined feature](LGH8_NUMERIC_ROSTER_REPAIR.md). A numeric conversion reproduced the registered roster on the constructed check.

@@ -1,5 +1,20 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## November 28 repeated writing and published item tables
+
+The collector return under `_handoffs/repo-requests/DC-20261128-EVENTS` records the versions, checksums, release rights and unbound fields. The paths below resolve through the external registry.
+
+| Source or scope | Available material |
+|---|---|
+| UXNEU · `foundational-need-support` | All 43 files are pinned to their studies and formats in `STUDY_FILE_MAP.json`. Studies 1 and 2 provide participant-authored `write` beside scores for the same recalled episode. The overlap card identifies pooled and constituent views. Study 3 uses a shape-finding task. |
+| BWR2A · `emotion-need-diary-bwr2a` | Five authored striving fields and six need-strength item families at baseline. `ID` is present across baseline and seven diary tables. Daily files contain ratings and no new participant-written field. The numeric range, direction and missing/skip conventions still await same-release documentation. |
+| CoSoWELL v2 · `cosowell-release-2` | Six verified originals, 106,062,221 bytes, CC BY-NC-SA 4.0. The full and matched narratives are wordwise. Join separate loneliness, contact and social-network survey fields by `id` and `test_session`. Four writing prompts were assigned. [Provider](https://osf.io/jguw3/) |
+| Real World Worry Waves · `real-world-worry-waves` | Three verified originals, 3,732,178 bytes, CC BY 4.0. A release-local coverage check confirms 1,152 people with short and long writing in all three waves. Worry and emotion ratings accompany each wave. [Provider](https://osf.io/9b85r/) |
+| Sznycer pride and shame · `sznycer-pride-shame-si` | Four unchanged author-lab PDFs and a checked, 989-row CSV of published item statistics. Pride 2017 contributes 400 rows, 25 per country. See the CSV receipt for the layout fix and preserved source dashes. [2017 paper](https://doi.org/10.1073/pnas.1614389114) |
+| RAVDESS · `ravdess-audio-validation` | Two audio ZIPs and the published clip validation workbook, 435,517,323 bytes. Each of 24 actors has at least 60 productions. External ratings bind to stimulus conditions; the speech and song are acted. CC BY-NC-SA audio and CC BY ratings. [Provider](https://zenodo.org/records/1188976) |
+| Held-corpus repeat-count audit | Metadata-only table and sealed implementation request at `_registry/evidence/DC-20261128-EVENTS/TEXT_PER_PERSON.md`. All 63 openESM member records screened; 0076 has explicit open connectivity-description fields. |
+| PANDORA · original author delivery | The separate three-check report records the provider’s 10,295 profile rows and the paper’s 10,288 users. Uniqueness, exact CSV time serialization and missing tokens remain unspecified in the checked delivery documentation. |
+
 ## November 28 verified archive additions
 
 These releases resolve through `SOUNDING_LINE_DATA_ROOT` and the external registry. Manifest pins, source terms and field dictionaries are filed under `_handoffs/repo-requests/DC-20261128-CURATOR-0645`.
@@ -3176,6 +3191,8 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 ---
 
 ## The instrument ledger — built-here tools and their validation state
+
+**OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS.** Matched the admitted review and cost reservation to both measured native process exits. Checked complete coverage, replay hashes, the two registered windows and the 200 shuffle controls for each returned model. [Return](../results/phase_2_4_stage_15/WEEK8/LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md).
 
 **OPS-S15-W8-LGH9-NUMERIC-REPAIR.** The reported-moment check now converts each feature vector to numeric form before testing completeness. A constructed incomplete vector supplied no example. A complete vector reproduced the anonymous field schema and distinct joiner counts. Selection still takes examples from different meetings. [Return](../results/phase_2_4_stage_15/WEEK8/LGH9_NUMERIC_ROSTER_REPAIR.md).
 

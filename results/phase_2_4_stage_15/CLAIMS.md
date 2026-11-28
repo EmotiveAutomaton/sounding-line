@@ -2232,3 +2232,4 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W8-DRV2-DN | DRV1, G271 | descriptive / passes | The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero. |
 | OPS-S15-W8-LGH8-NUMERIC-REPAIR | LGH8 | engineering recovery / passes | A numeric conversion reproduced the registered roster on the constructed check. |
 | OPS-S15-W8-LGH9-NUMERIC-REPAIR | LGH9 | engineering recovery / passes | The constructed check excluded the incomplete example and preserved the registered anonymous description. |
+| OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS | LGH8 | verified corpus component / passes | The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. |

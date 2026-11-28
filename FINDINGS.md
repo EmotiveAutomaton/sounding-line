@@ -1,5 +1,15 @@
 # FINDINGS — the method archive
 
+### OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS
+
+Did the repaired reader reproduce the ICSI equal-window calculation?
+
+Original ICSI meeting recordings and their previously verified held-out roster. ICSI completed the registered equal-window calculation and its independent replay.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md).
+
+**Curator roll-up.** LGH8. The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. The two-corpus comparison remains open. Use both corpus receipts for the registered LGH8 comparison. The qualified AMI run is tracked separately.
+
 ### OPS-S15-W8-LGH9-NUMERIC-REPAIR
 
 Did the repaired reader exclude incomplete acoustic vectors before selecting examples?
