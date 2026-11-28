@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+- [x] S15-W8-TMP6-DQ. Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero.
+
 - [x] S15-W8-TMP5-DQ. The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part.
 
 - [x] OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS. The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. Use both corpus receipts for the registered LGH8 comparison. The qualified AMI run is tracked separately.

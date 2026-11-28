@@ -1,5 +1,7 @@
 # Week 8 operating record
 
+2026-11-28T21:05:19.666364+00:00 S15-W8-TMP6-DQ. Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero. The launcher charged the full 20,000 CPU-second reservation for this research invocation. The earlier shared rehearsal was accounted for separately.
+
 2026-11-28T20:28:47.733898+00:00 S15-W8-TMP5-DQ. The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. The research invocation was charged its full 20,000 CPU-second reservation. Actual consumption was not metered by the launcher. The earlier, shared invented-data rehearsal was charged separately.
 
 2026-11-28T20:06:29.484298+00:00 OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS. The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. The original pass used 3,003.4531 CPU-seconds and the replay used 2,890.5781, for 5,894.0312 CPU-seconds charged to this attempt.

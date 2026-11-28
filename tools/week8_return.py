@@ -79,7 +79,8 @@ def render():
     tmp2_exit=dispatch.SHARED/'TMP2-TP72-original-histories.native.json'
     if tmp2_exit.is_file() and read(tmp2_exit).get('native')==22:
         new += ' Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells.'
-    for card, name in [('TMP3', 'TMP3_R48_RETURN'), ('TMP5', 'TMP5_PART_ZERO_RETURN')]:
+    for card, name in [('TMP3', 'TMP3_R48_RETURN'), ('TMP5', 'TMP5_PART_ZERO_RETURN'),
+                       ('TMP6', 'TMP6_PART_ZERO_RETURN')]:
         path = roster.PUBLIC/(name + '.json')
         if path.is_file():
             receipt = read(path)

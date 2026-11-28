@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero. [Week 8 TMP6 result](../results/phase_2_4_stage_15/WEEK8/TMP6_PART_ZERO_RETURN.md).
+
 The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. [Week 8 TMP5 result](../results/phase_2_4_stage_15/WEEK8/TMP5_PART_ZERO_RETURN.md).
 
 The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md).

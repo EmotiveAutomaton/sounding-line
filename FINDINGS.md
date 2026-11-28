@@ -1,5 +1,15 @@
 # FINDINGS — the method archive
 
+### S15-W8-TMP6-DQ
+
+Do a writing-trained reader’s outputs on spoken turns track speakers’ ratings beyond matched random readers?
+
+BetterUp permits non-identifying aggregate findings. CANDOR Tabular from BetterUp Labs, BetterUp, Inc. Reece et al. (2023), The CANDOR corpus, Science Advances 9, eadf3197. [Tabular release](https://huggingface.co/datasets/betterup/candor-tabular). The registered comparison remains unanswered.
+
+The exit code and disclosure decision are filed in the [study return](results/phase_2_4_stage_15/WEEK8/TMP6_PART_ZERO_RETURN.md).
+
+**Curator roll-up.** R38-S1. Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero. The reader was trained on writing. These spoken turns were transcribed by a machine. Neither original-source pilot qualified for another part under DQ.
+
 ### S15-W8-TMP5-DQ
 
 Can a reader trained on writing recover differences in self-reported traits from a complete group of authors?

@@ -1,5 +1,7 @@
 # Week 8 evidence
 
+[Do a writing-trained reader’s outputs on spoken turns track speakers’ ratings beyond matched random readers?](TMP6_PART_ZERO_RETURN.md). Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero.
+
 [Can a reader trained on writing recover differences in self-reported traits from a complete group of authors?](TMP5_PART_ZERO_RETURN.md). The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part.
 
 [ICSI equal-window laughter replay](LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md). The original and replay passes each covered all 75 ICSI meetings. The resulting aggregate files matched byte for byte.

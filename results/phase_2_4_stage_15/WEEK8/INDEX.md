@@ -1,5 +1,7 @@
 # Week 8 results
 
+S15-W8-TMP6-DQ. [Do a writing-trained reader’s outputs on spoken turns track speakers’ ratings beyond matched random readers?](TMP6_PART_ZERO_RETURN.md).
+
 S15-W8-TMP5-DQ. [Can a reader trained on writing recover differences in self-reported traits from a complete group of authors?](TMP5_PART_ZERO_RETURN.md).
 
 OPS-S15-W8-LGH8-ICSI-EQUAL-WINDOWS. [ICSI equal-window laughter replay](LGH8_ICSI_EQUAL_WINDOWS_COMPONENT.md).
