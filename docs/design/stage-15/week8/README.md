@@ -1,6 +1,6 @@
 # Stage 15 · Week 8
 
-The ready list contains 3 qualified units with 7 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12.
+The ready list contains 2 qualified units with 6 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12.
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ The ready list contains 3 qualified units with 7 free shared CPU slots. Every qu
 | TMP4 | Repaired source counts by author | Spark | landed | How many authors remained after repairing the trait and comment archives? filed with its replay. | Sounding Line |
 | TMP5 | Written-history reader by author part | Spark | landed | The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. | Sounding Line |
 | TMP6 | Conversation reader by speaker part | Spark | landed | Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero. | Sounding Line |
-| LGH8 | Voicing and joining in equal windows | local | ready | LGH8-AMI-equal-windows-numeric1 | Sounding Line |
+| LGH8 | Voicing and joining in equal windows | local | running | LGH8-AMI-equal-windows-numeric1 | Sounding Line |
 | GAT3 | Consensus ratings and partner choice | local | landed | Did other raters’ judgments of ambition and intelligence predict a yes? filed with its replay. | Sounding Line |
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
 | SAD1 | Sadness during a steady shortfall | local | landed | Does sadness rise by the third day of a sustained shortfall? filed with its replay. | Sounding Line |
