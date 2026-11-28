@@ -28,7 +28,7 @@ The ready list contains 3 qualified units with 6 free shared CPU slots. Every qu
 | ADM3 | Diary admission and run counts | local | landed | Which diaries have ordered study days and eligible shortfall runs? filed with its replay. | Sounding Line |
 | REC1 | Corrections to the Week 8 record | local | landed | Editorial changes replayed. | Sounding Line |
 | TMP4 | Repaired source counts by author | Spark | landed | How many authors remained after repairing the trait and comment archives? filed with its replay. | Sounding Line |
-| TMP5 | Written-history reader by author part | Spark | awaiting report | The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. | Sounding Line |
+| TMP5 | Written-history reader by author part | Spark | landed | The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. | Sounding Line |
 | TMP6 | Conversation reader by speaker part | Spark | running | TMP6-DQ-original-part-0 | Sounding Line |
 | LGH8 | Voicing and joining in equal windows | local | ready | LGH8-AMI-equal-windows-numeric1 | Sounding Line |
 | GAT3 | Consensus ratings and partner choice | local | landed | Did other raters’ judgments of ambition and intelligence predict a yes? filed with its replay. | Sounding Line |
