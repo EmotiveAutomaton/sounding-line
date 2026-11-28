@@ -10,7 +10,7 @@ The ready list contains 4 qualified units with 6 free shared CPU slots. Every qu
 
 ## Study roster
 
-Read at 2026-11-28T18:19:21.229434+00:00 (UTC).
+Read at 2026-11-28T18:21:45.048344+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -45,8 +45,8 @@ Read at 2026-11-28T18:19:21.229434+00:00 (UTC).
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
 | SAD1 | Sadness during a steady shortfall | local | landed | Does sadness rise by the third day of a sustained shortfall? filed with its replay. | Sounding Line |
 | PBK2 | Interest and play relative to anxiety | local | landed | Does play fall more than interest with sadness, relative to anxiety? filed with its replay. | Sounding Line |
-| NKY1 | Feelings associated with each need | local | awaiting report | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
-| DRV2 | Rated anxiety and falling standing | local | awaiting report | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
+| NKY1 | Feelings associated with each need | local | landed | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
+| DRV2 | Rated anxiety and falling standing | local | landed | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
 | LGH9 | Sound groups and described moments | local | ready | LGH9-AMI-profile-moments, LGH9-ICSI-profile-moments | Sounding Line |
 | ATL3 | Remaining atlas cells | local | ready | ATL3-remaining-all-source-cells | Sounding Line |
 
@@ -80,8 +80,8 @@ Read at 2026-11-28T18:19:21.229434+00:00 (UTC).
 - [GAT4 report](r48/GAT4.md). Neither consensus edge met the registered bar. consensus_amb edge, partner draws, -0.0439978 [-0.0861177, 0.0018103] (551 partners). Partners’ consensus ratings and raters’ self-ratings can use the scale differently. An undetected edge does not establish equivalence.
 - [SAD1 report](r48/SAD1.md). Undecided. All families day 3, 0.0491859 [-0.024254, 0.122464] (4 diaries). An apparently steady self-reported shortfall can contain measurement noise. People choose when to respond. The 0.10 margin was calibrated on constructed diaries.
 - [PBK2 report](r48/PBK2.md). Unsupported. Registered diaries meeting both anxiety references, 0 (3 registered diaries). Single items stand for interest and play. Diary 0070 uses nervousness for anxiety. The comparison depends on how strongly each outcome responds to anxiety. Liveliness in diary 0072 is a descriptive proxy.
-- NKY1. For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking. Need ratings and feelings were reported together. Shared bad days and item noise affect their weights. A clear lead does not establish an exclusive mechanism, and an uncertain ranking does not establish equal weights.
-- DRV2. The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero. Most anxiety ratings sit at the floor. Two successive changes in noisy standing ratings amplify error. Missed prompts can widen gaps and may be selective.
+- [NKY1 report](r48/NKY1.md). No clear pooled lead for the three estimable feelings. Pooled sadness gap, 0.0333353 [-0.0583665, 0.110345] (1 diaries). Need ratings and feelings were reported together. Shared bad days and item noise affect their weights. A clear lead does not establish an exclusive mechanism, and an uncertain ranking does not establish equal weights.
+- [DRV2 report](r48/DRV2.md). Descriptive. 0056 all anxiety minus sadness, -0.0709153 [-0.212505, 0.067446] (258 people). Most anxiety ratings sit at the floor. Two successive changes in noisy standing ratings amplify error. Missed prompts can widen gaps and may be selective.
 
 ## Sealed invocations
 

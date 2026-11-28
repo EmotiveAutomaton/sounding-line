@@ -35,8 +35,8 @@ The ready list contains 4 qualified units with 6 free shared CPU slots. Every qu
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
 | SAD1 | Sadness during a steady shortfall | local | landed | Does sadness rise by the third day of a sustained shortfall? filed with its replay. | Sounding Line |
 | PBK2 | Interest and play relative to anxiety | local | landed | Does play fall more than interest with sadness, relative to anxiety? filed with its replay. | Sounding Line |
-| NKY1 | Feelings associated with each need | local | awaiting report | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
-| DRV2 | Rated anxiety and falling standing | local | awaiting report | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
+| NKY1 | Feelings associated with each need | local | landed | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
+| DRV2 | Rated anxiety and falling standing | local | landed | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
 | LGH9 | Sound groups and described moments | local | ready | LGH9-AMI-profile-moments, LGH9-ICSI-profile-moments | Sounding Line |
 | ATL3 | Remaining atlas cells | local | ready | ATL3-remaining-all-source-cells | Sounding Line |
 
