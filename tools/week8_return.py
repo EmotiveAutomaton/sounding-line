@@ -58,8 +58,14 @@ def render():
         label = 'unit' if len(reasons) == 1 else 'units'
         new = f"The ready list contains {len(reasons)} qualified {label} with {free} free shared CPU slots."
         for reason in sorted({r for r in reasons.values() if r}):
-            units = ', '.join(k for k,v in reasons.items() if v == reason)
-            new += f' {units} waits for {reason.lower()}.'
+            group = [k for k,v in reasons.items() if v == reason]
+            if len(group)==len(reasons):
+                subject = 'Every qualified launch waits'
+            elif len(group)==1:
+                subject = group[0]+' waits'
+            else:
+                subject = str(len(group))+' launches wait'
+            new += f' {subject} for {reason.lower()}.'
         if any(r is None for r in reasons.values()):
             new += ' A qualified unit can start at the next dispatcher check.'
     pushed=subprocess.check_output(['git','ls-tree','-r','--name-only','origin/main','--','docs/exchange/r48'],
