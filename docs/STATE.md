@@ -1,5 +1,15 @@
 # STATE: the agent's operational file
 
+Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch. [Week 8 PBK2 result](../results/phase_2_4_stage_15/WEEK8/PBK2_DIARY_POOL.md).
+
+The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_DIARY_POOL.md).
+
+Diary 0062 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0062_COMPONENT.md).
+
+Diary 0056 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0056_COMPONENT.md).
+
+Diary 0039 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0039_COMPONENT.md).
+
 Both readers passed the target-image rehearsal. The original-history pilot now has its immutable admission review. [Week 8 TMP5 result](../results/phase_2_4_stage_15/WEEK8/TMP5_BOTH_READERS_QUALIFICATION.md).
 
 Diary 0070 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_0070_COMPONENT.md).

@@ -1,6 +1,6 @@
 # Stage 15 · Week 8
 
-The ready list contains 12 qualified units with 4 free shared CPU slots. 5 launches wait for shared memory floor including companion headroom. A qualified unit can start at the next dispatcher check. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. Queue fault: qualified work is waiting beside a free slot.
+The ready list contains 7 qualified units with 5 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137.
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -33,9 +33,9 @@ The ready list contains 12 qualified units with 4 free shared CPU slots. 5 launc
 | LGH8 | Voicing and joining in equal windows | local | running | LGH8-ICSI-equal-windows. Queued: LGH8-AMI-equal-windows | Sounding Line |
 | GAT3 | Consensus ratings and partner choice | local | landed | Did other raters’ judgments of ambition and intelligence predict a yes? filed with its replay. | Sounding Line |
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
-| SAD1 | Sadness during a steady shortfall | local | blocked | SAD1 stays open for the remaining verified components and the registered pool. | Sounding Line |
-| PBK2 | Interest and play relative to anxiety | local | blocked | PBK2 stays open for the remaining verified components and the registered pool. | Sounding Line |
-| NKY1 | Feelings associated with each need | local | running | NKY1-diary-weights-0039-catalogue-v2, NKY1-diary-weights-0056-catalogue-v2. Queued: NKY1-diary-weights-0057-catalogue-v2, NKY1-diary-weights-0060-catalogue-v2, NKY1-diary-weights-0062-catalogue-v2, NKY1-diary-weights-0063-catalogue-v2, NKY1-diary-weights-0064-catalogue-v2, NKY1-diary-weights-0070-catalogue-v2, NKY1-diary-weights-0072-catalogue-v2 | Sounding Line |
+| SAD1 | Sadness during a steady shortfall | local | awaiting report | Does sadness rise by the third day of a sustained shortfall? filed with its replay. | Sounding Line |
+| PBK2 | Interest and play relative to anxiety | local | awaiting report | Does play fall more than interest with sadness, relative to anxiety? filed with its replay. | Sounding Line |
+| NKY1 | Feelings associated with each need | local | running | NKY1-diary-weights-0064-catalogue-v2. Queued: NKY1-diary-weights-0070-catalogue-v2, NKY1-diary-weights-0072-catalogue-v2 | Sounding Line |
 | DRV2 | Rated anxiety and falling standing | local | ready | DRV2-centred-status-ratings | Sounding Line |
 | LGH9 | Sound groups and described moments | local | ready | LGH9-AMI-profile-moments, LGH9-ICSI-profile-moments | Sounding Line |
 | ATL3 | Remaining atlas cells | local | ready | ATL3-remaining-all-source-cells | Sounding Line |

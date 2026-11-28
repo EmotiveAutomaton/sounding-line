@@ -1,5 +1,15 @@
 # Week 8 evidence
 
+[Does play fall more than interest with sadness, relative to anxiety?](PBK2_DIARY_POOL.md). Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch.
+
+[Does sadness rise by the third day of a sustained shortfall?](SAD1_DIARY_POOL.md). The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes.
+
+[Diary 0062 completion for NKY1](NKY1_0062_COMPONENT.md). Diary 0062 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool.
+
+[Diary 0056 completion for NKY1](NKY1_0056_COMPONENT.md). Diary 0056 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool.
+
+[Diary 0039 completion for NKY1](NKY1_0039_COMPONENT.md). Diary 0039 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool.
+
 [Spark qualification of the written and spoken readers](TMP5_BOTH_READERS_QUALIFICATION.md). Both readers passed the target-image rehearsal. The original-history pilot now has its immutable admission review.
 
 [Diary 0070 completion for SAD1](SAD1_0070_COMPONENT.md). Diary 0070 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool.

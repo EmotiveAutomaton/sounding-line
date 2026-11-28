@@ -1,5 +1,15 @@
 # Week 8 results
 
+S15-W8-PBK2-DN. [Does play fall more than interest with sadness, relative to anxiety?](PBK2_DIARY_POOL.md).
+
+S15-W8-SAD1-DN. [Does sadness rise by the third day of a sustained shortfall?](SAD1_DIARY_POOL.md).
+
+OPS-S15-W8-NKY1-0062-COMPONENT. [Diary 0062 completion for NKY1](NKY1_0062_COMPONENT.md).
+
+OPS-S15-W8-NKY1-0056-COMPONENT. [Diary 0056 completion for NKY1](NKY1_0056_COMPONENT.md).
+
+OPS-S15-W8-NKY1-0039-COMPONENT. [Diary 0039 completion for NKY1](NKY1_0039_COMPONENT.md).
+
 OPS-S15-W8-TMP5-DQ-REHEARSAL. [Spark qualification of the written and spoken readers](TMP5_BOTH_READERS_QUALIFICATION.md).
 
 OPS-S15-W8-SAD1-0070-COMPONENT. [Diary 0070 completion for SAD1](SAD1_0070_COMPONENT.md).

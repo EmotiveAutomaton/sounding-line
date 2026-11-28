@@ -3177,6 +3177,16 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**S15-W8-PBK2-DN.** Within each person, the model centered all four ratings and regressed play and interest on sadness and anxiety together. The registered comparison is the difference between the two cross-products of the sadness and anxiety slopes. Both anxiety slopes must have negative upper 95% limits before a diary can answer. Whole-person draws supplied intervals. The 200 controls permute paired outcomes across exchangeable days within person. [Return](../results/phase_2_4_stage_15/WEEK8/PBK2_DIARY_POOL.md).
+
+**S15-W8-SAD1-DN.** For runs of at least three consecutive days of sustained above-usual shortfall, the model compares each later day with the first day of the same run. It adjusts for the current shortfall and the study-day mean of sadness. Each rated item pair needed 100 complete runs. Inverse-variance pooling first combined pairs within need family, then combined families. Uncertainty uses 2,000 whole-person draws. The controls shuffle sadness across days within person 200 times. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_DIARY_POOL.md).
+
+**OPS-S15-W8-NKY1-0062-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0062_COMPONENT.md).
+
+**OPS-S15-W8-NKY1-0056-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0056_COMPONENT.md).
+
+**OPS-S15-W8-NKY1-0039-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0039_COMPONENT.md).
+
 **OPS-S15-W8-TMP5-DQ-REHEARSAL.** Both frozen readers completed an invented-data calculation and its independent replay on the target image. [Return](../results/phase_2_4_stage_15/WEEK8/TMP5_BOTH_READERS_QUALIFICATION.md).
 
 **OPS-S15-W8-SAD1-0070-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_0070_COMPONENT.md).

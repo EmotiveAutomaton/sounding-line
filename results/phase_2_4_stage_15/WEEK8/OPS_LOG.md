@@ -1,5 +1,15 @@
 # Week 8 operating record
 
+2026-11-28T18:02:32.500216+00:00 S15-W8-PBK2-DN. Verified the pooled replay, 4 source results, both measured processes and the 2.2812 CPU-second charge.
+
+2026-11-28T18:02:28.573505+00:00 S15-W8-SAD1-DN. Verified the pooled replay, 9 source results, both measured processes and the 2.3750 CPU-second charge.
+
+2026-11-28T18:02:52.277928+00:00 OPS-S15-W8-NKY1-0062-COMPONENT. The counted original pass and separate replay consumed 3.1094 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
+2026-11-28T18:02:54.151928+00:00 OPS-S15-W8-NKY1-0056-COMPONENT. The counted original pass and separate replay consumed 11.4844 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
+2026-11-28T18:02:41.241560+00:00 OPS-S15-W8-NKY1-0039-COMPONENT. The counted original pass and separate replay consumed 4.7344 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.
+
 2026-11-28T17:52:16.031251+00:00 OPS-S15-W8-TMP5-DQ-REHEARSAL. Verified the launcher identity, target image, native exit, aggregate hashes, conservative reservation and downstream review.
 
 2026-11-28T17:52:12.686521+00:00 OPS-S15-W8-SAD1-0070-COMPONENT. The counted original pass and separate replay consumed 2.2344 CPU-seconds. The authenticated result and its control draws remain bound to the member receipt.

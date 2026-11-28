@@ -1,5 +1,15 @@
 # TODO: the study queue
 
+- [x] S15-W8-PBK2-DN. Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch.
+
+- [x] S15-W8-SAD1-DN. The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes.
+
+- [x] OPS-S15-W8-NKY1-0062-COMPONENT. Diary 0062 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-NKY1-0056-COMPONENT. Diary 0056 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-NKY1-0039-COMPONENT. Diary 0039 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
 - [x] OPS-S15-W8-TMP5-DQ-REHEARSAL. Both readers passed the target-image rehearsal. The original-history pilot now has its immutable admission review. Original history part zero is qualified. It starts when the native dispatcher can claim a slot and the required memory.
 
 - [x] OPS-S15-W8-SAD1-0070-COMPONENT. Diary 0070 completed and its independent replay agreed byte for byte. SAD1 stays open for the remaining verified components and the registered pool. SAD1 stays open for the remaining verified components and the registered pool.

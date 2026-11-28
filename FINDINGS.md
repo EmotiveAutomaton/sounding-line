@@ -1,5 +1,55 @@
 # FINDINGS — the method archive
 
+### S15-W8-PBK2-DN
+
+Does play fall more than interest with sadness, relative to anxiety?
+
+Original public openESM diary releases as bound in the Week 8 inventory. Three diaries were registered for the primary comparison. Diaries 0056 and 0057 supplied no jointly complete clocked reports. Diary 0070 supplied 3,432 reports from 82 people. The separately labelled proxy in diary 0072 supplied 7,588 reports from 552 people. Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch.
+
+The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/PBK2_DIARY_POOL.md).
+
+**Curator roll-up.** R38-S2, G277. Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch. Single items stand for interest and play. Diary 0070 uses nervousness for anxiety. The comparison depends on how strongly each outcome responds to anxiety. Liveliness in diary 0072 is a descriptive proxy. Keep the corresponding mechanism open.
+
+### S15-W8-SAD1-DN
+
+Does sadness rise by the third day of a sustained shortfall?
+
+Original public openESM diary releases as bound in the Week 8 inventory. Nine openESM diaries supplied 30 candidate item pairs. Six rated pairs in four diaries contributed to the pooled third-day estimate. The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes.
+
+The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/SAD1_DIARY_POOL.md).
+
+**Curator roll-up.** R38-S2, G276. The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes. An apparently steady self-reported shortfall can contain measurement noise. People choose when to respond. The 0.10 margin was calibrated on constructed diaries. Keep the corresponding mechanism open.
+
+### OPS-S15-W8-NKY1-0062-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0062 reproduce?
+
+Original openESM diary 0062, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0062_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0062 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-NKY1-0056-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0056 reproduce?
+
+Original openESM diary 0056, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0056_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0056 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-NKY1-0039-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0039 reproduce?
+
+Original openESM diary 0039, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0039_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0039 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
 ### OPS-S15-W8-TMP5-DQ-REHEARSAL
 
 Did both readers replay through the installed Spark gate?

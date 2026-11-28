@@ -631,5 +631,39 @@
     "withheld": "The gate withheld counts for authors with a profile, authors with duplicate profiles, authors with a seconds timestamp, authors with a milliseconds timestamp, authors with an ISO timestamp, authors with an unreadable timestamp, authors with a nonnumeric trait value, authors with an out-of-range trait value. Disclosure requires both the distinct-person floor and safe differences under DJ and R48. Each withheld count is unknown.",
     "headline": "Authors meeting the retained-history requirements",
     "status": "three counts released"
+  },
+  "SAD1": {
+    "week": 8,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK8/SAD1_DIARY_POOL.md",
+    "question": "Does sadness rise by the third day of a sustained shortfall?",
+    "short": "Does sadness rise by the third day of a sustained shortfall?",
+    "prediction": "A running total predicts a third-day rise above 0.10 within-person standard deviations. A fade must clear −0.10 in the other direction.",
+    "source": "Original public openESM diary releases as bound in the Week 8 inventory.",
+    "sample": "Nine openESM diaries supplied 30 candidate item pairs. Six rated pairs in four diaries contributed to the pooled third-day estimate.",
+    "method": "For runs of at least three consecutive days of sustained above-usual shortfall, the model compares each later day with the first day of the same run. It adjusts for the current shortfall and the study-day mean of sadness. Each rated item pair needed 100 complete runs. Inverse-variance pooling first combined pairs within need family, then combined families. Uncertainty uses 2,000 whole-person draws. The controls shuffle sadness across days within person 200 times.",
+    "verdict": "undecided",
+    "basis": "The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes.",
+    "limit": "An apparently steady self-reported shortfall can contain measurement noise. People choose when to respond. The 0.10 margin was calibrated on constructed diaries.",
+    "withheld": "The support register gives the disposition for every item pair. The separate bwr2a diary lacked documented numeric coding. Fourth-day estimates cover day four or later. Five-day subsets are descriptive. Their sample size counts runs. An interval is omitted if the full set of 2,000 draws is unavailable.",
+    "headline": "All families day 3",
+    "status": "available quantities"
+  },
+  "PBK2": {
+    "week": 8,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK8/PBK2_DIARY_POOL.md",
+    "question": "Does play fall more than interest with sadness, relative to anxiety?",
+    "short": "Does play fall more than interest with sadness, relative to anxiety?",
+    "prediction": "The switch predicts a positive comparison in diaries where anxiety has a clearly negative association with both play and interest.",
+    "source": "Original public openESM diary releases as bound in the Week 8 inventory.",
+    "sample": "Three diaries were registered for the primary comparison. Diaries 0056 and 0057 supplied no jointly complete clocked reports. Diary 0070 supplied 3,432 reports from 82 people. The separately labelled proxy in diary 0072 supplied 7,588 reports from 552 people.",
+    "method": "Within each person, the model centered all four ratings and regressed play and interest on sadness and anxiety together. The registered comparison is the difference between the two cross-products of the sadness and anxiety slopes. Both anxiety slopes must have negative upper 95% limits before a diary can answer. Whole-person draws supplied intervals. The 200 controls permute paired outcomes across exchangeable days within person.",
+    "verdict": "unsupported",
+    "basis": "Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch.",
+    "limit": "Single items stand for interest and play. Diary 0070 uses nervousness for anxiety. The comparison depends on how strongly each outcome responds to anxiety. Liveliness in diary 0072 is a descriptive proxy.",
+    "withheld": "The registered eligible-pool effect has no estimate or interval. The all-estimable pool and proxy diary are reported descriptively. The support table records the missing-data and reference-check exclusions.",
+    "headline": "Registered diaries meeting both anxiety references",
+    "status": "available quantities"
   }
 }
