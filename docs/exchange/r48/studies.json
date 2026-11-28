@@ -665,5 +665,39 @@
     "withheld": "The registered eligible-pool effect has no estimate or interval. The all-estimable pool and proxy diary are reported descriptively. The support table records the missing-data and reference-check exclusions.",
     "headline": "Registered diaries meeting both anxiety references",
     "status": "available quantities"
+  },
+  "NKY1": {
+    "week": 8,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK8/NKY1_DIARY_POOL.md",
+    "question": "Which reported need has the largest association with each feeling?",
+    "short": "Which reported need has the largest association with each feeling?",
+    "prediction": "The registered claims concern whether sadness follows all needs alike and whether interest follows competence. The comparison from prior work predicts that belonging leads for sadness and autonomy for anger.",
+    "source": "Original public openESM releases.",
+    "sample": "9 public openESM diary components. The support table lists the complete people and reports for each feeling, and the fields included in each pool.",
+    "method": "The within-person regressions standardize each feeling and jointly fitted shortfall. Paired indicators use the specified reliability correction and rescaling. Inverse-variance pooling uses the first registered item per feeling per diary and 2,000 whole-person draws. A leading need requires a positive interval for its gap over the runner-up, with the sign oriented toward falling interest. Controls shuffle outcomes within person 200 times.",
+    "verdict": "no clear pooled lead for the three estimable feelings",
+    "basis": "For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking.",
+    "limit": "Need ratings and feelings were reported together. Shared bad days and item noise affect their weights. A clear lead does not establish an exclusive mechanism, and an uncertain ranking does not establish equal weights.",
+    "withheld": "Single-family diaries supply descriptive weights. The bwr2a coding did not bind. The support register identifies excluded or unsupported fields. Missing intervals indicate unavailable registered draws.",
+    "headline": "Pooled sadness gap",
+    "status": "available quantities"
+  },
+  "DRV2": {
+    "week": 8,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK8/DRV2_RATING_DESCRIPTION.md",
+    "question": "Do accelerating falls in standing accompany a larger change in anxiety than sadness?",
+    "short": "Do accelerating falls in standing accompany a larger change in anxiety than sadness?",
+    "prediction": "This rating-based repair was registered as a description. It scores no directional prediction.",
+    "source": "Public Ryvkina status diaries, openESM members 0056 and 0057.",
+    "sample": "The all-gap comparison used 2,466 falling triples from 258 people in 0056, and 4,309 falling triples from 998 people in 0057.",
+    "method": "Within each person, centered anxiety and sadness ratings were fitted on whether the most recent fall in standing was larger than the preceding fall, holding the final level of standing and the size of the fall fixed. Each diary has one reading with all eligible consecutive same-day triples and one limited to gaps no greater than twice the diary median. Intervals use 2,000 whole-person draws. Each outcome comparison has 200 matched within-person day shuffles.",
+    "verdict": "descriptive",
+    "basis": "The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero.",
+    "limit": "Most anxiety ratings sit at the floor. Two successive changes in noisy standing ratings amplify error. Missed prompts can widen gaps and may be selective.",
+    "withheld": "All twelve fitted comparisons are reported. No confirmatory verdict was registered for this form.",
+    "headline": "0056 all anxiety minus sadness",
+    "status": "in full"
   }
 }

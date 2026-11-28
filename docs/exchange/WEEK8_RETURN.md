@@ -1,4 +1,4 @@
-The ready list contains 7 qualified units with 5 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137.
+The ready list contains 4 qualified units with 6 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137.
 
 # Week 8 return
 
@@ -10,7 +10,7 @@ The ready list contains 7 qualified units with 5 free shared CPU slots. Every qu
 
 ## Study roster
 
-Read at 2026-11-28T18:10:07.480365+00:00 (UTC).
+Read at 2026-11-28T18:19:21.229434+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -43,10 +43,10 @@ Read at 2026-11-28T18:10:07.480365+00:00 (UTC).
 | LGH8 | Voicing and joining in equal windows | local | running | LGH8-ICSI-equal-windows. Queued: LGH8-AMI-equal-windows | Sounding Line |
 | GAT3 | Consensus ratings and partner choice | local | landed | Did other raters’ judgments of ambition and intelligence predict a yes? filed with its replay. | Sounding Line |
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
-| SAD1 | Sadness during a steady shortfall | local | awaiting report | Does sadness rise by the third day of a sustained shortfall? filed with its replay. | Sounding Line |
-| PBK2 | Interest and play relative to anxiety | local | awaiting report | Does play fall more than interest with sadness, relative to anxiety? filed with its replay. | Sounding Line |
-| NKY1 | Feelings associated with each need | local | running | NKY1-diary-weights-0064-catalogue-v2. Queued: NKY1-diary-weights-0070-catalogue-v2, NKY1-diary-weights-0072-catalogue-v2 | Sounding Line |
-| DRV2 | Rated anxiety and falling standing | local | ready | DRV2-centred-status-ratings | Sounding Line |
+| SAD1 | Sadness during a steady shortfall | local | landed | Does sadness rise by the third day of a sustained shortfall? filed with its replay. | Sounding Line |
+| PBK2 | Interest and play relative to anxiety | local | landed | Does play fall more than interest with sadness, relative to anxiety? filed with its replay. | Sounding Line |
+| NKY1 | Feelings associated with each need | local | awaiting report | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
+| DRV2 | Rated anxiety and falling standing | local | awaiting report | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
 | LGH9 | Sound groups and described moments | local | ready | LGH9-AMI-profile-moments, LGH9-ICSI-profile-moments | Sounding Line |
 | ATL3 | Remaining atlas cells | local | ready | ATL3-remaining-all-source-cells | Sounding Line |
 
@@ -78,12 +78,14 @@ Read at 2026-11-28T18:10:07.480365+00:00 (UTC).
 - [TMP4 report](r48/TMP4.md). Source check completed. Authors meeting the retained-history requirements, 868 (868 people). The scores combine several self-report instruments and reporting scales. These counts establish source support. They measure no reader accuracy.
 - [GAT3 report](r48/GAT3.md). Registered ambition prediction met. B amb, partner draws, 0.0260426 [0.00207787, 0.0502167] (551 partners). Ambition as shown on a four-minute date is a proxy for rank. Consensus omits pair-specific chemistry. Liking can lie on the path to the decision.
 - [GAT4 report](r48/GAT4.md). Neither consensus edge met the registered bar. consensus_amb edge, partner draws, -0.0439978 [-0.0861177, 0.0018103] (551 partners). Partners’ consensus ratings and raters’ self-ratings can use the scale differently. An undetected edge does not establish equivalence.
-- SAD1. The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes. An apparently steady self-reported shortfall can contain measurement noise. People choose when to respond. The 0.10 margin was calibrated on constructed diaries.
-- PBK2. Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch. Single items stand for interest and play. Diary 0070 uses nervousness for anxiety. The comparison depends on how strongly each outcome responds to anxiety. Liveliness in diary 0072 is a descriptive proxy.
+- [SAD1 report](r48/SAD1.md). Undecided. All families day 3, 0.0491859 [-0.024254, 0.122464] (4 diaries). An apparently steady self-reported shortfall can contain measurement noise. People choose when to respond. The 0.10 margin was calibrated on constructed diaries.
+- [PBK2 report](r48/PBK2.md). Unsupported. Registered diaries meeting both anxiety references, 0 (3 registered diaries). Single items stand for interest and play. Diary 0070 uses nervousness for anxiety. The comparison depends on how strongly each outcome responds to anxiety. Liveliness in diary 0072 is a descriptive proxy.
+- NKY1. For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking. Need ratings and feelings were reported together. Shared bad days and item noise affect their weights. A clear lead does not establish an exclusive mechanism, and an uncertain ranking does not establish equal weights.
+- DRV2. The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero. Most anxiety ratings sit at the floor. Two successive changes in noisy standing ratings amplify error. Missed prompts can widen gaps and may be selective.
 
 ## Sealed invocations
 
-20 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 256,806.8 seconds.
+20 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 252,343.5 seconds.
 
 - LKG1, LKG1-liking-gap. Exit 4. Native study exit 12.
 - LKG2, LKG2-speaker-traits-standing-DN. Exit 0.

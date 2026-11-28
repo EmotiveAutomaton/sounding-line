@@ -3177,6 +3177,22 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**S15-W8-DRV2-DN.** Within each person, centered anxiety and sadness ratings were fitted on whether the most recent fall in standing was larger than the preceding fall, holding the final level of standing and the size of the fall fixed. Each diary has one reading with all eligible consecutive same-day triples and one limited to gaps no greater than twice the diary median. Intervals use 2,000 whole-person draws. Each outcome comparison has 200 matched within-person day shuffles. [Return](../results/phase_2_4_stage_15/WEEK8/DRV2_RATING_DESCRIPTION.md).
+
+**S15-W8-NKY1-DN.** The within-person regressions standardize each feeling and jointly fitted shortfall. Paired indicators use the specified reliability correction and rescaling. Inverse-variance pooling uses the first registered item per feeling per diary and 2,000 whole-person draws. A leading need requires a positive interval for its gap over the runner-up, with the sign oriented toward falling interest. Controls shuffle outcomes within person 200 times. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_DIARY_POOL.md).
+
+**OPS-S15-W8-NKY1-0072-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0072_COMPONENT.md).
+
+**OPS-S15-W8-NKY1-0070-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0070_COMPONENT.md).
+
+**OPS-S15-W8-NKY1-0064-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0064_COMPONENT.md).
+
+**OPS-S15-W8-NKY1-0063-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0063_COMPONENT.md).
+
+**OPS-S15-W8-NKY1-0060-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0060_COMPONENT.md).
+
+**OPS-S15-W8-NKY1-0057-COMPONENT.** Original and replay files, native child exits and the cost settlement were matched to the immutable review. [Return](../results/phase_2_4_stage_15/WEEK8/NKY1_0057_COMPONENT.md).
+
 **S15-W8-PBK2-DN.** Within each person, the model centered all four ratings and regressed play and interest on sadness and anxiety together. The registered comparison is the difference between the two cross-products of the sadness and anxiety slopes. Both anxiety slopes must have negative upper 95% limits before a diary can answer. Whole-person draws supplied intervals. The 200 controls permute paired outcomes across exchangeable days within person. [Return](../results/phase_2_4_stage_15/WEEK8/PBK2_DIARY_POOL.md).
 
 **S15-W8-SAD1-DN.** For runs of at least three consecutive days of sustained above-usual shortfall, the model compares each later day with the first day of the same run. It adjusts for the current shortfall and the study-day mean of sadness. Each rated item pair needed 100 complete runs. Inverse-variance pooling first combined pairs within need family, then combined families. Uncertainty uses 2,000 whole-person draws. The controls shuffle sadness across days within person 200 times. [Return](../results/phase_2_4_stage_15/WEEK8/SAD1_DIARY_POOL.md).

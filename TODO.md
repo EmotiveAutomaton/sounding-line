@@ -1,5 +1,21 @@
 # TODO: the study queue
 
+- [x] S15-W8-DRV2-DN. The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero.
+
+- [x] S15-W8-NKY1-DN. For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking.
+
+- [x] OPS-S15-W8-NKY1-0072-COMPONENT. Diary 0072 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-NKY1-0070-COMPONENT. Diary 0070 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-NKY1-0064-COMPONENT. Diary 0064 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-NKY1-0063-COMPONENT. Diary 0063 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-NKY1-0060-COMPONENT. Diary 0060 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
+- [x] OPS-S15-W8-NKY1-0057-COMPONENT. Diary 0057 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. NKY1 stays open for the remaining verified components and the registered pool.
+
 - [x] S15-W8-PBK2-DN. Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch.
 
 - [x] S15-W8-SAD1-DN. The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes.

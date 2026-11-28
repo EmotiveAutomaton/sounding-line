@@ -1,5 +1,21 @@
 # Week 8 results
 
+S15-W8-DRV2-DN. [Do accelerating falls in standing accompany a larger change in anxiety than sadness?](DRV2_RATING_DESCRIPTION.md).
+
+S15-W8-NKY1-DN. [Which reported need has the largest association with each feeling?](NKY1_DIARY_POOL.md).
+
+OPS-S15-W8-NKY1-0072-COMPONENT. [Diary 0072 completion for NKY1](NKY1_0072_COMPONENT.md).
+
+OPS-S15-W8-NKY1-0070-COMPONENT. [Diary 0070 completion for NKY1](NKY1_0070_COMPONENT.md).
+
+OPS-S15-W8-NKY1-0064-COMPONENT. [Diary 0064 completion for NKY1](NKY1_0064_COMPONENT.md).
+
+OPS-S15-W8-NKY1-0063-COMPONENT. [Diary 0063 completion for NKY1](NKY1_0063_COMPONENT.md).
+
+OPS-S15-W8-NKY1-0060-COMPONENT. [Diary 0060 completion for NKY1](NKY1_0060_COMPONENT.md).
+
+OPS-S15-W8-NKY1-0057-COMPONENT. [Diary 0057 completion for NKY1](NKY1_0057_COMPONENT.md).
+
 S15-W8-PBK2-DN. [Does play fall more than interest with sadness, relative to anxiety?](PBK2_DIARY_POOL.md).
 
 S15-W8-SAD1-DN. [Does sadness rise by the third day of a sustained shortfall?](SAD1_DIARY_POOL.md).

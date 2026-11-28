@@ -1,5 +1,21 @@
 # STATE: the agent's operational file
 
+The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero. [Week 8 DRV2 result](../results/phase_2_4_stage_15/WEEK8/DRV2_RATING_DESCRIPTION.md).
+
+For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_DIARY_POOL.md).
+
+Diary 0072 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0072_COMPONENT.md).
+
+Diary 0070 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0070_COMPONENT.md).
+
+Diary 0064 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0064_COMPONENT.md).
+
+Diary 0063 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0063_COMPONENT.md).
+
+Diary 0060 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0060_COMPONENT.md).
+
+Diary 0057 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. [Week 8 NKY1 result](../results/phase_2_4_stage_15/WEEK8/NKY1_0057_COMPONENT.md).
+
 Zero of three registered diaries met both anxiety checks. In the one estimable registered diary, anxiety predicted lower interest and higher play. The study therefore supplies no eligible contrast for the switch. [Week 8 PBK2 result](../results/phase_2_4_stage_15/WEEK8/PBK2_DIARY_POOL.md).
 
 The pooled third-day change was +0.049 within-person standard deviations (95% interval -0.024 to +0.122). It met neither the rise nor the fade criterion. The study cannot distinguish a steady level from smaller changes. [Week 8 SAD1 result](../results/phase_2_4_stage_15/WEEK8/SAD1_DIARY_POOL.md).

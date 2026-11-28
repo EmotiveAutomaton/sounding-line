@@ -1,5 +1,85 @@
 # FINDINGS — the method archive
 
+### S15-W8-DRV2-DN
+
+Do accelerating falls in standing accompany a larger change in anxiety than sadness?
+
+Public Ryvkina status diaries, openESM members 0056 and 0057. The all-gap comparison used 2,466 falling triples from 258 people in 0056, and 4,309 falling triples from 998 people in 0057. The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero.
+
+The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/DRV2_RATING_DESCRIPTION.md).
+
+**Curator roll-up.** DRV1, G271. The anxiety-minus-sadness contrast was -0.071 [-0.213, +0.067] in diary 0056 and +0.039 [-0.088, +0.162] in diary 0057. Both all-gap intervals and both short-gap intervals included zero. Most anxiety ratings sit at the floor. Two successive changes in noisy standing ratings amplify error. Missed prompts can widen gaps and may be selective. Retain the rating-based comparison as descriptive.
+
+### S15-W8-NKY1-DN
+
+Which reported need has the largest association with each feeling?
+
+9 public openESM diary components. The support table lists the complete people and reports for each feeling, and the fields included in each pool. For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking.
+
+The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_DIARY_POOL.md).
+
+**Curator roll-up.** R38, G271. For sadness, fear and interest, the interval for the gap between the leading need and the next included zero. No need met the ranking criterion for these feelings. Anger had no estimable pooled ranking. Need ratings and feelings were reported together. Shared bad days and item noise affect their weights. A clear lead does not establish an exclusive mechanism, and an uncertain ranking does not establish equal weights. Use only the feeling-specific comparison and retain the shared-report explanation.
+
+### OPS-S15-W8-NKY1-0072-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0072 reproduce?
+
+Original openESM diary 0072, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0072_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0072 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-NKY1-0070-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0070 reproduce?
+
+Original openESM diary 0070, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0070_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0070 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-NKY1-0064-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0064 reproduce?
+
+Original openESM diary 0064, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0064_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0064 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-NKY1-0063-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0063 reproduce?
+
+Original openESM diary 0063, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0063_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0063 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-NKY1-0060-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0060 reproduce?
+
+Original openESM diary 0060, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0060_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0060 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
+### OPS-S15-W8-NKY1-0057-COMPONENT
+
+Did the the relative weights of need ratings calculation for diary 0057 reproduce?
+
+Original openESM diary 0057, with native admission and a separately measured replay. The original and replay result files matched.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/NKY1_0057_COMPONENT.md).
+
+**Curator roll-up.** NKY1. Diary 0057 completed and its independent replay agreed byte for byte. NKY1 stays open for the remaining verified components and the registered pool. This source alone cannot decide the pooled comparison. NKY1 stays open for the remaining verified components and the registered pool.
+
 ### S15-W8-PBK2-DN
 
 Does play fall more than interest with sadness, relative to anxiety?
