@@ -1,10 +1,12 @@
 """Read the Week 8 standing queue, keep its clock and render the curator return."""
 import argparse
+import json
 import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 import sys
 import time
+from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
@@ -37,7 +39,21 @@ ROWS={
     'TWO3':('local','Lagged feelings within couples','Pair/occasion alignment and same-partner lag fixture'),
     'BMP1':('local','Body maps by feeling','ADM2 body-map admission and documented spatial regions'),
     'DRV1':('local','Falling standing, anxiety and sadness','Momentary item and same-day triple binding for each diary'),
-    'TMP3':('Spark','Trait reader on conversation turns','Engine TP72 conversation adapter and source-mount rehearsal')
+    'TMP3':('Spark','Trait reader on conversation turns','Engine TP72 conversation adapter and source-mount rehearsal'),
+    'ADM3':('local','Diary admission and run counts','Bind original item dictionaries and day order'),
+    'REC1':('local','Corrections to the Week 8 record','Reconcile ruling citations, source class and episode labels against filed evidence'),
+    'TMP4':('Spark','Repaired source counts by author','Qualify DP repairs and registered count forms on invented authors'),
+    'TMP5':('Spark','Written-history reader by author part','TMP4 success and tested part-zero receiver'),
+    'TMP6':('Spark','Conversation reader by speaker part','Part-zero qualification and sealed lane in DQ order'),
+    'LGH8':('local','Voicing and joining in equal windows','Qualify the acoustic windows and shuffle within laugher'),
+    'GAT3':('local','Consensus ratings and partner choice','Bind partner keys and qualify leave-rater-out consensus'),
+    'GAT4':('local','Consensus rating bend','Qualify the flexible comparison against the bend'),
+    'SAD1':('local','Sadness during a steady shortfall','ADM3 day ordering and rated shortfall bindings'),
+    'PBK2':('local','Interest and play relative to anxiety','ADM3 same-scale item bindings'),
+    'NKY1':('local','Feelings associated with each need','ADM3 matched feelings and need items'),
+    'DRV2':('local','Rated anxiety and falling standing','Validate variation in the anxiety rating'),
+    'LGH9':('local','Sound groups and described moments','Qualify acoustic groups and restricted description fields'),
+    'ATL3':('local','Remaining atlas cells','Reconcile ATL2 checkpoints and qualify remaining cells in frozen order')
 }
 assert set(ROWS)==gear.CARDS
 
@@ -123,7 +139,7 @@ def render(s):
     table=header+''.join(f"| {c} | {v['name']} | {v['host']} | {v['status']} | {v['evidence']} | {v['owner']} |\n" for c,v in s['rows'].items())
     dr=DESIGN/'README.md'
     dr.write_text('# Stage 15 · Week 8\n\n'+line+'\n\n'+table+
-       '\n[Packet](PACKET.md) · [Originals and hashes](INTAKE.json) · [Round 37 handoff](../week6/THEORY_HANDOFF_R37.md) · [Live return](../../../exchange/WEEK8_RETURN.md).\n',
+       '\n[Packet](PACKET.md) · [Originals and hashes](INTAKE.json) · [Round 37 handoff](../week6/THEORY_HANDOFF_R37.md) · [November 28 addendum](ADDENDUM_2026-11-28.md) · [Round 38 handoff](../week6/THEORY_HANDOFF_R38.md) · [Live return](../../../exchange/WEEK8_RETURN.md).\n',
        encoding='utf8',newline='\n')
     contrary=read(STATE/'contrary.json') if (STATE/'contrary.json').exists() else []
     census=read(STATE/'census.json') if (STATE/'census.json').exists() else []
@@ -143,6 +159,39 @@ def render(s):
     lines+=['','## Unused sources','',*(census or ['ADM2 source and terms review is pending.']),'',
             'The campaign opened November 27 at 06:50 Pacific. New starts freeze November 29 at 08:00, the drain is at 10:00 and the final addendum is due at 11:00. The local reader checks the standing queue every 15 minutes. The owner returns for actionable events, filing deadlines or three hours of inactivity with work outstanding. The result ledger is separate from Week 7.','']
     RETURN.write_text('\n'.join(lines),encoding='utf8',newline='\n')
+
+
+def empty_hour(snapshot):
+    """Bound the latest empty transition by admissions and the standing reader."""
+    if snapshot['ready']:
+        return ''
+    latest = None
+    for ref in gear.ROOT.glob('*/RESERVATION.json'):
+        when = datetime.fromisoformat(read(ref)['at'])
+        latest = when if latest is None else max(latest, when)
+    first_empty = None
+    history = STATE/'queue_reads.jsonl'
+    if history.exists():
+        with history.open(encoding='utf8') as stream:
+            for line in stream:
+                if not line.endswith('\n'):
+                    continue
+                observation = json.loads(line)
+                when = datetime.fromisoformat(observation['at'])
+                if latest and when < latest:
+                    continue
+                if observation['ready']:
+                    latest, first_empty = when, None
+                elif first_empty is None:
+                    first_empty = when
+    end = first_empty or datetime.fromisoformat(snapshot['at'])
+    pacific = ZoneInfo('America/Los_Angeles')
+    fmt = '%b %d %H:%M'
+    if latest and latest.astimezone(pacific).strftime('%Y%m%d%H') == end.astimezone(pacific).strftime('%Y%m%d%H'):
+        return ' The ready list emptied in the ' + end.astimezone(pacific).strftime('%b %d %H:00') + ' Pacific hour.'
+    if latest:
+        return ' The empty transition is bounded by '+latest.astimezone(pacific).strftime(fmt)+' and '+end.astimezone(pacific).strftime(fmt)+' Pacific.'
+    return ' First observed empty at '+end.astimezone(pacific).strftime(fmt)+' Pacific.'
 
 
 def clock():

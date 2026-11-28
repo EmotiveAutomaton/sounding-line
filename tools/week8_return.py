@@ -108,6 +108,9 @@ def render():
                         'with code 22 before Spark could count the source cells.')
             else:
                 new += f' {card} {label} awaits its producer-bound in-seal cell-count rehearsal.'
+    new += roster.empty_hour(snapshot)
+    if any(r is None for r in reasons.values()) and free:
+        new += ' Queue fault: qualified work is waiting beside a free slot.'
     text = text.replace(first, new, 1)
     text=text.replace('# Week 8 return\n','# Week 8 return\n\n[Public reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Retrospective inventory](HELD_RESULTS_INVENTORY.md).\n',1)
     for key in snapshot['rows']:

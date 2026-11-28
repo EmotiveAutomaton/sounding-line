@@ -1,0 +1,9 @@
+# TMP4 source repair and disclosure review
+
+The curator approved amendment DP on November 28. The original two-archive alias and its hash and header checks apply. This is an inventory of the delivered files. It estimates no trait effect.
+
+Duplicate profiles require five comparable scores throughout the group. Keep the first row only if the range for each trait is at most one point. Drop a conflicting or incomparable group. A missing or sentinel author has no distinct-person count. Count malformed values on identifiable authors before repairs. Apply the scale check after deduplication. Treat absolute numeric timestamps at or above 100,000,000,000 as milliseconds. Fractional seconds are retained. A timezone-free ISO date is interpreted in UTC. Keep the first physical occurrence of each nonempty comment key. An unusable first occurrence is dropped without substitution. Count each identifiable author involved in a repeated key once. Apply the existing community, test-mention, word-count and history exclusions after repair.
+
+The fine table contains independently disclosable counts in the addendum’s order. For each measure the count and its contributing size both count distinct authors. The coarse table uses only profile, complete-score and retained-history counts. The pooled fallback is the exact count of distinct retained authors with both endpoints equal to that finite-file total. It has no sampling interval. Apply the installed membership and complementary disclosure checks and DJ's spacing rule. Report omitted measures as withheld. No raw dates, counts of messages, trait values or subject keys leave Spark.
+
+One real invocation is available. TMP5 requires TMP4 to exit successfully and rechecks its eligibility threshold inside the seal. [Approved addendum](ADDENDUM_2026-11-28.md).

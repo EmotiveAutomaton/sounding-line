@@ -1,4 +1,4 @@
-The ready list is empty with 8 free shared CPU slots. All 21 commissioned rows have finished their runs. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137.
+The ready list contains 2 qualified units with 8 free shared CPU slots. ADM3-original-diary-inventory, TMP4-DP-counts-originals waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137.
 
 # Week 8 return
 
@@ -10,7 +10,7 @@ The ready list is empty with 8 free shared CPU slots. All 21 commissioned rows h
 
 ## Study roster
 
-Read at 2026-11-28T11:33:51.235881+00:00 (UTC).
+Read at 2026-11-28T15:35:34.913276+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -35,6 +35,20 @@ Read at 2026-11-28T11:33:51.235881+00:00 (UTC).
 | BMP1 | Body maps by feeling | local | landed | The independent replay could not identify the named planes and the signed array unambiguously. There is no attributable feeling map to report. | Sounding Line |
 | DRV1 | Falling standing, anxiety and sadness | local | landed | Do accelerating falls in standing favor anxiety over sadness? filed with its replay. | Sounding Line |
 | TMP3 | Trait reader on conversation turns | Spark | landed | The Spark research job ended with native exit 137 after 9,009 seconds elapsed. The launcher returned code 4 and the disclosure gate was skipped. The receipts do not identify the cause of termination. | Sounding Line |
+| ADM3 | Diary admission and run counts | local | ready | ADM3-original-diary-inventory | Sounding Line |
+| REC1 | Corrections to the Week 8 record | local | blocked | Reconcile ruling citations, source class and episode labels against filed evidence | Sounding Line |
+| TMP4 | Repaired source counts by author | Spark | ready | TMP4-DP-counts-originals | Sounding Line |
+| TMP5 | Written-history reader by author part | Spark | blocked | TMP4 success and tested part-zero receiver | Sounding Line |
+| TMP6 | Conversation reader by speaker part | Spark | blocked | Part-zero qualification and sealed lane in DQ order | Sounding Line |
+| LGH8 | Voicing and joining in equal windows | local | blocked | Qualify the acoustic windows and shuffle within laugher | Sounding Line |
+| GAT3 | Consensus ratings and partner choice | local | blocked | Bind partner keys and qualify leave-rater-out consensus | Sounding Line |
+| GAT4 | Consensus rating bend | local | blocked | Qualify the flexible comparison against the bend | Sounding Line |
+| SAD1 | Sadness during a steady shortfall | local | blocked | ADM3 day ordering and rated shortfall bindings | Sounding Line |
+| PBK2 | Interest and play relative to anxiety | local | blocked | ADM3 same-scale item bindings | Sounding Line |
+| NKY1 | Feelings associated with each need | local | blocked | ADM3 matched feelings and need items | Sounding Line |
+| DRV2 | Rated anxiety and falling standing | local | blocked | Validate variation in the anxiety rating | Sounding Line |
+| LGH9 | Sound groups and described moments | local | blocked | Qualify acoustic groups and restricted description fields | Sounding Line |
+| ATL3 | Remaining atlas cells | local | blocked | Reconcile ATL2 checkpoints and qualify remaining cells in frozen order | Sounding Line |
 
 ## Filed results
 

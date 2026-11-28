@@ -55,7 +55,8 @@ def launch(unit):
     pins=q['pins']|{str(review):filehash(review)}
     if pins[str(entry)]!=filehash(entry) or not q['fixture_gate_passed']:
         raise ValueError('Entry lacks a matching rehearsal')
-    with gear.admit(d,card=card,source=alias,requested=cap,peak=.5,sealed=True,pins=pins):
+    with gear.admit(d,card=card,source=alias,requested=cap,peak=.5,sealed=True,pins=pins,
+                    invocation_kind=q.get('invocation_kind')):
         try:
             dest='/home/agent/sealed-jobs/'+job
             remote('mkdir '+dest)
