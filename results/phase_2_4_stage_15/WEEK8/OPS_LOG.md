@@ -1,5 +1,7 @@
 # Week 8 operating record
 
+S15-W8-REC1-RECORD. [Correction of the Week 8 record](REC1_RECORD_CORRECTIONS.md). All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched.
+
 2026-11-28T01:41:37.061296+00:00 S15-W8-ATL2-R48. The supervisor closed the row at its registered stopping margin, charging 19,991.234375 CPU-seconds against 20,000. The campaign drain was still ahead. The job finished 436 of 992 registered cells. Sizes in the summary count replayed cells. Each cell had ten planned splits. The checkpoints do not store participant totals for individual half-sample fits.
 
 2026-11-28T01:12:07.360082+00:00 S15-W8-TMP3-R48. The Spark research job ended with native exit 137 after 9,009 seconds elapsed. The launcher returned code 4 and the disclosure gate was skipped. The receipts do not identify the cause of termination. The research submission was charged its full 18,000 CPU-second reservation. Including the two rehearsals, TMP3 was charged 18,647.40625 of 20,000 CPU-seconds. The charge is the accounting rule and does not measure actual CPU consumption.
@@ -40,7 +42,7 @@
 
 2026-11-27T18:12:16Z. Four Week 8 rows are filed. Fourteen have qualified work and the 0057 diary replay has verified 376 of 649 cells. The local and sealed dispatchers and the standing queue reader matched their Windows process identities. The longest interval between recorded queue reads was 15 minutes. A brief opening admitted LGH7 and its replay. At inspection, seven shared slots were free and the remaining Windows memory commitment was 14.83 GiB. A new Spark launcher required 15.75 GiB including the shared reserve. The dispatchers continued checking capacity. The fixed 192-entry archive census is filed. The body-map code and its constructed checks are ready for ADM2's admission receipt. The invented-conversation receiver passed, and the engine's TP72 conversation adapter is pending.
 
-2026-11-27T18:05:17.780526+00:00 OPS-S15-W8-LGH7-MEETING-ROLES. Both annotation reads and the independent role calculation matched. The AMI figures and scientific disposition are filed in the restricted record.
+2026-11-27T18:05:17.780526+00:00 OPS-S15-W8-LGH7-MEETING-ROLES. Both annotation reads and the independent role calculation matched. The AMI figures and scientific disposition are filed under class P in the LGH7 report.
 
 2026-11-27T17:14:37Z. Ten studies have qualified. LAG2 and a companion worker hold two of eight shared slots. The workstation reported 44.89 GiB of available RAM, 16.92 GiB of remaining memory commitment and 642.41 GiB of free disk. The live leases reserved another 7.10 GiB. With the existing handoff allowance and operating floor, the smallest sealed launch needed 21.60 GiB of headroom. The standing reader and both dispatchers were verified against their native creation identities. Five additional designs passed their constructed checks. [Room-level laughter](../../../docs/design/stage-15/week8/RML1.md) · [Wellbeing scales](../../../docs/design/stage-15/week8/SLD9.md) · [Liking and traits](../../../docs/design/stage-15/week8/LKG2.md) · [Time use](../../../docs/design/stage-15/week8/MNG1.md) · [Marriage and purpose](../../../docs/design/stage-15/week8/SLD7.md).
 

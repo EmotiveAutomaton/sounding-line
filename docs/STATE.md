@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+S15-W8-REC1-RECORD. All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched. [Audit](../results/phase_2_4_stage_15/WEEK8/REC1_RECORD_CORRECTIONS.md).
+
 In the all-source atlas, 141 of 416 replayed cells met the eight-of-ten rule (970 planned). Among the previously unexamined comparisons, 2 of 4 met it (6 planned). Member 0049 contributed a separate 1 of 16 (16 planned). [Week 8 ATL2 result](../results/phase_2_4_stage_15/WEEK8/ATL2_R48_RETURN.md).
 
 The Spark research job ended with native exit 137 after 9,009 seconds elapsed. The launcher returned code 4 and the disclosure gate was skipped. The receipts do not identify the cause of termination. [Week 8 TMP3 result](../results/phase_2_4_stage_15/WEEK8/TMP3_R48_RETURN.md).
@@ -16,7 +18,7 @@ The authenticated job returned native code 22 before any numerical output. This 
 
 The independent replay could not identify the named planes and the signed array unambiguously. There is no attributable feeling map to report. [Week 8 BMP1 result](../results/phase_2_4_stage_15/WEEK8/BMP1_R48_RETURN.md).
 
-The full and short-gap readings establish no positive contrast. Anxiety was flagged in every report in both diaries. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism. [Week 8 DRV1 result](../results/phase_2_4_stage_15/WEEK8/DRV1_R48_RETURN.md).
+The full and short-gap readings establish no positive contrast. The anxiety flag was constant in both diaries. Every report was flagged. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism. [Week 8 DRV1 result](../results/phase_2_4_stage_15/WEEK8/DRV1_R48_RETURN.md).
 
 All four same-minus-other intervals include zero. The data leave the relative strength of matching and nonmatching feelings unresolved. [Week 8 TWO3 result](../results/phase_2_4_stage_15/WEEK8/TWO3_R48_RETURN.md).
 
@@ -36,7 +38,7 @@ The native job returned code 12. No form qualified inside the seal. [Week 8 SLD7
 
 Admitted. The original body maps, CASE recordings and openESM diary 0046 passed their codebook and reuse checks on independent replay. [Week 8 ADM2 result](../results/phase_2_4_stage_15/WEEK8/ADM2_SOURCE_ADMISSIONS.md).
 
-ICSI is void for rank. The AMI comparison is complete and filed internally. [Week 8 LGH7 result](../results/phase_2_4_stage_15/WEEK8/LGH7_MEETING_ROLE_RETURN.md).
+ICSI is void for rank. The AMI comparison is filed as a class P result. [Week 8 LGH7 result](../results/phase_2_4_stage_15/WEEK8/LGH7_MEETING_ROLE_RETURN.md).
 
 All linked diary people matched the original survey key and consistent observed family codes. Six daily feelings and all five released traits bind. [Week 8 SLD8 result](../results/phase_2_4_stage_15/WEEK8/SLD8_WAVE_ONE_STRUCTURE.md).
 

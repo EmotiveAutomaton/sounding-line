@@ -148,7 +148,7 @@ This is the completed metadata census. The separate counted admission checks rea
 
 | Holding | Contents | Retained terms | Week 8 admission or scope | Prior evidence |
 |---|---|---|---|---|
-| ami-close-talk | AMI individual close-talk audio | CC BY 4.0 | LGH6, RML1 and LGH7 within internal-use scope | OPS-S15-W7-LGH5-AMI-171-FULL |
+| ami-close-talk | AMI individual close-talk audio | CC BY 4.0 | LGH6, RML1 and LGH7 with sound handled under CO and aggregate results in class P | OPS-S15-W7-LGH5-AMI-171-FULL |
 | ami-close-talk-slr16 | AMI OpenSLR supplementary microphones | Modified CC BY-NC-SA 2.0 | LGH6 and RML1 under the supplementary source terms | OPS-S15-W7-LGH5-AMI-171-FULL |
 | atus-wellbeing | ATUS Well-Being Module 2010, 2012, 2013 and 2021 | US public domain, cite BLS | MNG1 and the original ATUS atlas | S15-W7-ATL-ADM-EXTENSION |
 | candor | CANDOR — authenticated Tabular, retained Processed subset, authorized Raw acquisition | CANDOR Corpus License v2.1, effective 2026-11-03 | LKG1 and LKG2 within the seal | OPS-S15-W7-CAD2-ORIGINAL-WORD-RETURN |

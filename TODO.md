@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+- [x] S15-W8-REC1-RECORD. Week 8 editorial corrections replayed against the opening revision.
+
 - [x] S15-W8-ATL2-R48. In the all-source atlas, 141 of 416 replayed cells met the eight-of-ten rule (970 planned). Among the previously unexamined comparisons, 2 of 4 met it (6 planned). Member 0049 contributed a separate 1 of 16 (16 planned).
 
 - [x] S15-W8-TMP3-R48. The Spark research job ended with native exit 137 after 9,009 seconds elapsed. The launcher returned code 4 and the disclosure gate was skipped. The receipts do not identify the cause of termination.
@@ -16,7 +18,7 @@
 
 - [x] S15-W8-BMP1-R48. The independent replay could not identify the named planes and the signed array unambiguously. There is no attributable feeling map to report.
 
-- [x] S15-W8-DRV1-R48. The full and short-gap readings establish no positive contrast. Anxiety was flagged in every report in both diaries. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism.
+- [x] S15-W8-DRV1-R48. The full and short-gap readings establish no positive contrast. The anxiety flag was constant in both diaries. Every report was flagged. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism.
 
 - [x] S15-W8-TWO3-R48. All four same-minus-other intervals include zero. The data leave the relative strength of matching and nonmatching feelings unresolved.
 
@@ -36,7 +38,7 @@
 
 - [x] OPS-S15-W8-ADM2-SOURCE-ADMISSIONS. Admitted. The original body maps, CASE recordings and openESM diary 0046 passed their codebook and reuse checks on independent replay.
 
-- [x] OPS-S15-W8-LGH7-MEETING-ROLES. ICSI is void for rank. The AMI comparison is complete and filed internally.
+- [x] OPS-S15-W8-LGH7-MEETING-ROLES. ICSI is void for rank. The AMI comparison is filed as a class P result.
 
 - [x] OPS-S15-W8-SLD8-WAVE-ONE-STRUCTURE. All linked diary people matched the original survey key and consistent observed family codes. Six daily feelings and all five released traits bind. The six comparable feelings and fifteen contrasts are qualified on the registered SLD3 operator.
 

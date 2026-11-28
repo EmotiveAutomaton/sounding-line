@@ -1,5 +1,19 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## November 28 verified archive additions
+
+These releases resolve through `SOUNDING_LINE_DATA_ROOT` and the external registry. Manifest pins, source terms and field dictionaries are filed under `_handoffs/repo-requests/DC-20261128-CURATOR-0645`.
+
+| Holding or source check | Verified capability and limit |
+|---|---|
+| Foundational Tests of the Need-Support Model · `foundational-need-support` | 43 original OSF files, 43,998,107 bytes, CC0. The pooled files for Study 1 and Study 2 separately bind recalled narrative `write` and the scored `autonomy`, `competence` and `relatedness` indices. Choose pooled or corresponding separate files to avoid duplicates. Study 3 has different tasks. [Provider](https://osf.io/uxneu/) |
+| Emotion Need Diary Study · `emotion-need-diary-bwr2a` | Nine originals, 943,570 bytes, CC BY 4.0. Seven follow-ups carry respondent `ID`, sadness `emotions.daily_10`, and affiliation, competence and autonomy satisfaction `str.satis_1/2/3`. The provider workbook binds the fields. The numbered files supply the occasion index. [Provider](https://osf.io/bwr2a/) |
+| Neubauer et al. Study 2 · `neubauer-need-diary-ewhvs` | Three originals, 1,403,541 bytes, CC BY 4.0. The study table, original dictionary and descriptive script bind `id`, `day`, individually recorded `pa1–pa5` and `na1–na5`, and separate daily need satisfaction and dissatisfaction items. I-PANAS-SF has no sadness item. The dictionary references Thompson (2007), Table 2 for field order. [Provider](https://osf.io/ewhvs/) |
+| Spark engine Q30 and Q33 | The engine account verified read access and hashes for the recalled-only Hippocorpus V3 view and the byte-exact ConvoKit Wikipedia talk-page archive. Use the private archive access receipt for the paths and existing source terms. |
+| Keyed Columbia speed-dating v1 | The verified `Speed Dating Data.csv` header in the held ZIP carries rater `iid`, partner `pid` and rating `like`. The provider key describes their semantics. The distribution lists its licence as unknown. The curator’s tests-only handling applies. [Provider key](https://perso.telecom-paristech.fr/eagan/class/igr204/data/SpeedDatingKey.pdf) |
+| PANDORA TMP4 | The author delivery baseline binds the exact-string author lookup and the original terms permit aggregate reporting. Delivered CSV serialization and missing handling remain unspecified. See `PANDORA_AUTHOR_DOCUMENTS.md` and the registered author-count disclosure rule. [Provider](https://psy.takelab.fer.hr/datasets/all/pandora/) |
+| Volynets and ICSI | Volynets v0.1 supplies geometry and an upstream sign convention. The exact v0.1 array and feeling-plane crosswalk remain unbound. ICSI supplies meeting, speaker and channel assignments. A provider key identifying the meeting leader in each relevant recording remains unavailable. [Volynets](https://zenodo.org/records/2645846) · [ICSI](https://groups.inf.ed.ac.uk/ami/icsi/) |
+
 ## November 27 archive reporting and body-map review
 
 [Ruling R48](design/stage-15/RULING_R48.md) governs statistical reporting for
@@ -77,7 +91,7 @@ The acquisition queue now ranks participant writing and speech highest when the 
 | WWBP Empathic Reactions and CANDOR | Buechel et al. `messages.csv` includes empathy and distress without a documented writer key, Big Five, IRI or demographics. The authenticated CANDOR v1.1 survey dictionary includes 15-item self and partner-rated Big Five, loneliness, IRI perspective taking/empathic concern, AQ social skills/communication, brief fear of negative evaluation and RMET. Sealed CANDOR terms apply. CAD1's numeric attention key and skip codes are still open. |
 | MIDUS and Wave B | The held wave-one main codebook supplies baseline marital status and histories, unemployment and retirement fields. Cohort coverage requires sealed verification. No confirmed held release links authored text/speech and the meaning or need scale requested for Needs 3–4. Three public candidates with pinned files follow Wave A review. The three-prompt play plus current-stress gap remains open. |
 
-The archive now records one-word aggregate reporting rights and remote-model restrictions on every new card. Apply sealed handling when terms bar outside transmission. The detailed field checks, rights and outstanding access are available in DATA_ROOT/_registry/evidence/DC-20261127-PRIORITY/HELD_CODEBOOKS.md, PRIORITY_SOURCES.md and WAVE_B_NEEDS.md.
+Each new archive card records its R48 class, any provider restriction on reporting results, item-wording rights and remote-model restrictions. Apply sealed handling when terms bar outside transmission. The detailed field checks, rights and outstanding access are available in DATA_ROOT/_registry/evidence/DC-20261127-PRIORITY/HELD_CODEBOOKS.md, PRIORITY_SOURCES.md and WAVE_B_NEEDS.md.
 
 ### Curator follow-up · 27 November
 

@@ -99,7 +99,7 @@
 
 </details>
 
-**Verdict — undecided.** The full and short-gap readings establish no positive contrast. Anxiety was flagged in every report in both diaries. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism.
+**Verdict — undecided.** The full and short-gap readings establish no positive contrast. The anxiety flag was constant in both diaries. Every report was flagged. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism.
 
 **Limit.** A second difference of noisy standing ratings is noisy. Only two diaries were available and missed prompts may be selective.
 

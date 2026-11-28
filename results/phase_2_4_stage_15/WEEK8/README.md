@@ -1,5 +1,7 @@
 # Week 8 evidence
 
+S15-W8-REC1-RECORD. [Correction of the Week 8 record](REC1_RECORD_CORRECTIONS.md). All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched.
+
 [Which diary event–feeling relationships recur in independent halves of the same sources?](ATL2_R48_RETURN.md). In the all-source atlas, 141 of 416 replayed cells met the eight-of-ten rule (970 planned). Among the previously unexamined comparisons, 2 of 4 met it (6 planned). Member 0049 contributed a separate 1 of 16 (16 planned).
 
 [Do a writing-trained reader’s outputs on spoken turns track speakers’ ratings beyond matched random readers?](TMP3_R48_RETURN.md). The Spark research job ended with native exit 137 after 9,009 seconds elapsed. The launcher returned code 4 and the disclosure gate was skipped. The receipts do not identify the cause of termination.
@@ -16,7 +18,7 @@
 
 [How similar are body maps across named feelings and regions?](BMP1_R48_RETURN.md). The independent replay could not identify the named planes and the signed array unambiguously. There is no attributable feeling map to report.
 
-[Do accelerating falls in standing favor anxiety over sadness?](DRV1_R48_RETURN.md). The full and short-gap readings establish no positive contrast. Anxiety was flagged in every report in both diaries. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism.
+[Do accelerating falls in standing favor anxiety over sadness?](DRV1_R48_RETURN.md). The full and short-gap readings establish no positive contrast. The anxiety flag was constant in both diaries. Every report was flagged. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism.
 
 [Does a partner’s previous matching feeling predict the next report more strongly?](TWO3_R48_RETURN.md). All four same-minus-other intervals include zero. The data leave the relative strength of matching and nonmatching feelings unresolved.
 
@@ -36,7 +38,7 @@
 
 [Three original releases admitted to the source catalogue](ADM2_SOURCE_ADMISSIONS.md). Admitted. The original body maps, CASE recordings and openESM diary 0046 passed their codebook and reuse checks on independent replay.
 
-[Who joins a meeting leader’s laugh?](LGH7_MEETING_ROLE_RETURN.md). ICSI is void for rank. The AMI comparison is complete and filed internally.
+[Who joins a meeting leader’s laugh?](LGH7_MEETING_ROLE_RETURN.md). ICSI is void for rank. The AMI comparison is filed as a class P result.
 
 [First-wave MIDUS source check](SLD8_WAVE_ONE_STRUCTURE.md). All linked diary people matched the original survey key and consistent observed family codes. Six daily feelings and all five released traits bind.
 

@@ -1,5 +1,9 @@
 # FINDINGS — the method archive
 
+### S15-W8-REC1-RECORD
+
+All 33 released MNG1 table rows replayed. Eight labels changed across four years. All numerical fields matched. This audit checks released tables, tags and wording. It makes no new estimate from participant data. [Editorial audit](results/phase_2_4_stage_15/WEEK8/REC1_RECORD_CORRECTIONS.md).
+
 ### S15-W8-ATL2-R48
 
 Which diary event–feeling relationships recur in independent halves of the same sources?
@@ -48,7 +52,7 @@ ICSI Meeting Corpus (Janin et al., 2003) and AMI Meeting Corpus (Carletta et al.
 
 The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/RML1_R48_RETURN.md).
 
-**Curator roll-up.** S7, T7, R49. In the 75 ICSI meetings the intervals for absolute change, mean level and a high followed by a fall all included zero. Every AMI meeting had an untimed laugh annotation, preventing a separate AMI estimate. Sound level and speech pace stand in for stress. Laughs are loud and cluster in time. Excluding a whole meeting for an untimed laugh removed the entire AMI sample. Both corpus counts and every fitted coefficient are reported. No ICSI sound-only fit or AMI model met the registered model requirements. Code 12 records an unavailable fit.
+**Curator roll-up.** S7, T7, the curator’s November 26 question on PLAY’s switch. In the 75 ICSI meetings the intervals for absolute change, mean level and a high followed by a fall all included zero. Every AMI meeting had an untimed laugh annotation, preventing a separate AMI estimate. Sound level and speech pace stand in for stress. Laughs are loud and cluster in time. Excluding a whole meeting for an untimed laugh removed the entire AMI sample. Both corpus counts and every fitted coefficient are reported. No ICSI sound-only fit or AMI model met the registered model requirements. Code 12 records an unavailable fit.
 
 ### S15-W8-LAG2-R48
 
@@ -68,7 +72,7 @@ Original PANDORA release and separate invented-history rehearsal. The authentica
 
 The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/TMP2_DJ_SOURCE_AND_FALLBACK_REHEARSAL.md).
 
-**Curator roll-up.** R37-S6. The authenticated job returned native code 22 before any numerical output. This code covers several source bindings. The returned status does not distinguish them. The nominal score scale combines several kinds of self-report. The range check cannot identify an individual’s original scale. Native 22, launcher 4, external gate skipped. A verified source mapping and a successful in-seal check are required. Counts and effects are unknown.
+**Curator roll-up.** R38-S1. The authenticated job returned native code 22 before any numerical output. This code covers several source bindings. The returned status does not distinguish them. The nominal score scale combines several kinds of self-report. The range check cannot identify an individual’s original scale. Native 22, launcher 4, external gate skipped. A verified source mapping and a successful in-seal check are required. Counts and effects are unknown.
 
 ### S15-W8-BMP1-R48
 
@@ -84,11 +88,11 @@ The exit code and disclosure decision are filed in the [study return](results/ph
 
 Do accelerating falls in standing favor anxiety over sadness?
 
-Ryvkina status diaries, publicly available openESM members 0056 and 0057. R48 permits aggregate comparisons. The full and short-gap readings establish no positive contrast. Anxiety was flagged in every report in both diaries. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism. 0057, all, anxiety minus sadness = 0.0219085 [-0.0168745, 0.0600437] (998 people). A second difference of noisy standing ratings is noisy. Only two diaries were available and missed prompts may be selective.
+Ryvkina status diaries, publicly available openESM members 0056 and 0057. R48 permits aggregate comparisons. The full and short-gap readings establish no positive contrast. The anxiety flag was constant in both diaries. Every report was flagged. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism. 0057, all, anxiety minus sadness = 0.0219085 [-0.0168745, 0.0600437] (998 people). A second difference of noisy standing ratings is noisy. Only two diaries were available and missed prompts may be selective.
 
 The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/DRV1_R48_RETURN.md).
 
-**Curator roll-up.** T2, T3. The full and short-gap readings establish no positive contrast. Anxiety was flagged in every report in both diaries. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism. A second difference of noisy standing ratings is noisy. Only two diaries were available and missed prompts may be selective. All registered fits and clock checks are reported. A varying anxiety indicator is needed to distinguish the channels.
+**Curator roll-up.** T2, T3. The full and short-gap readings establish no positive contrast. The anxiety flag was constant in both diaries. Every report was flagged. In 0056 the sadness indicator was also constant, so its exact zero cannot test the mechanism. A second difference of noisy standing ratings is noisy. Only two diaries were available and missed prompts may be selective. All registered fits and clock checks are reported. A varying anxiety indicator is needed to distinguish the channels.
 
 ### S15-W8-TWO3-R48
 
@@ -186,9 +190,9 @@ Does another speaker join a meeting leader’s laugh more often?
 
 Original ICSI and AMI meeting annotations and documented roles. The ICSI records provide no rank field. AMI role labels allow a within-meeting comparison with a random-label reference.
 
-The completed internal report and replay are authenticated by the public [study return](results/phase_2_4_stage_15/WEEK8/LGH7_MEETING_ROLE_RETURN.md).
+The completed class P report and replay are authenticated by the public [study return](results/phase_2_4_stage_15/WEEK8/LGH7_MEETING_ROLE_RETURN.md).
 
-**Curator roll-up.** T7. ICSI is void for rank. The AMI comparison is complete and filed internally. An assigned meeting role is an imperfect measure of rank. Leaders may speak more often. Carry the internal AMI interpretation and its limits into the restricted theory return.
+**Curator roll-up.** T7. ICSI is void for rank. The AMI comparison is filed as a class P result. An assigned meeting role is an imperfect measure of rank. Leaders may speak more often. The AMI estimate and its limits are in the [seven-part report](docs/exchange/r48/LGH7.md).
 
 ### OPS-S15-W8-SLD8-WAVE-ONE-STRUCTURE
 

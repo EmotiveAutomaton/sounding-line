@@ -1,6 +1,6 @@
 # RML1 · Room level before a laugh
 
-Use the 75 ICSI and 171 AMI meetings and assigned speech channels admitted for LGH1. Fit and report each corpus separately. AMI results retain their internal handling. No voiceprint, video, speaker-keyed table or sequence of measured bins leaves the computation.
+Use the 75 ICSI and 171 AMI meetings and assigned speech channels admitted for LGH1. Fit and report each corpus separately. Amendment CO governs the handling of sound. AMI figures are class P. No voiceprint, video, speaker-keyed table or sequence of measured bins leaves the computation.
 
 Divide each meeting into complete 30-second bins. Keep timed lexical speech. Mask every annotated laugh interval across the meeting for the sound and speech-rate measurements. For a mixed ICSI utterance bearing a laugh, mask the entire timed utterance. An untimed laugh cannot locate a clean interval, so omit that meeting from this measurement and count it. Count laugh starts from the admitted timestamped marks. On ICSI spread lexical words evenly over their utterance. AMI has word timings. Intersect both the observable word mass and the length of speaking time with the same clean intervals. Two speakers talking at once contribute on their own channels.
 

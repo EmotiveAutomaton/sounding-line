@@ -29,20 +29,20 @@ child care: 0.241778 [0.195043, 0.290355] (5098 people).
 | with co-workers | 0.393828 [0.344656, 0.442694] | 4512 people | 5834 | Descriptive |
 | with friends | 0.114752 [0.0490227, 0.181756] | 4530 people | 6712 | Descriptive |
 | with partner | 0.00513642 [-0.0209983, 0.030821] | 14150 people | 25405 | Descriptive |
-| 2010, eligible | 37724 |  source census | — | Support |
-| 2010, matched | 38160 |  source census | — | Support |
+| 2010, episodes with valid rating and weight | 37724 |  source census | — | Support |
+| 2010, episodes joined | 38160 |  source census | — | Support |
 | 2010, single rated people | 94 |  source census | — | Support |
 | 2010, unavailable company | 83 |  source census | — | Support |
-| 2012, eligible | 33298 |  source census | — | Support |
-| 2012, matched | 33822 |  source census | — | Support |
+| 2012, episodes with valid rating and weight | 33298 |  source census | — | Support |
+| 2012, episodes joined | 33822 |  source census | — | Support |
 | 2012, single rated people | 109 |  source census | — | Support |
 | 2012, unavailable company | 74 |  source census | — | Support |
-| 2013, eligible | 30345 |  source census | — | Support |
-| 2013, matched | 30814 |  source census | — | Support |
+| 2013, episodes with valid rating and weight | 30345 |  source census | — | Support |
+| 2013, episodes joined | 30814 |  source census | — | Support |
 | 2013, single rated people | 76 |  source census | — | Support |
 | 2013, unavailable company | 57 |  source census | — | Support |
-| 2021, eligible | 20277 |  source census | — | Support |
-| 2021, matched | 20461 |  source census | — | Support |
+| 2021, episodes with valid rating and weight | 20277 |  source census | — | Support |
+| 2021, episodes joined | 20461 |  source census | — | Support |
 | 2021, single rated people | 42 |  source census | — | Support |
 | 2021, unavailable company | 24 |  source census | — | Support |
 
