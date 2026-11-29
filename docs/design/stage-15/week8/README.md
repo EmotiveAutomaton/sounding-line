@@ -38,7 +38,7 @@ The ready list is empty with 8 free shared CPU slots. All 35 commissioned rows h
 | NKY1 | Feelings associated with each need | local | landed | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
 | DRV2 | Rated anxiety and falling standing | local | landed | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
 | LGH9 | Sound groups and described moments | local | landed | What do the acoustic groups of laughs sound like, and what happened around their clearest examples? filed with its replay. | Sounding Line |
-| ATL3 | Remaining atlas cells | local | awaiting report | Which of the remaining diary event and feeling pairs recur across participant halves? filed with its replay. | Sounding Line |
+| ATL3 | Remaining atlas cells | local | landed | Which of the remaining diary event and feeling pairs recur across participant halves? filed with its replay. | Sounding Line |
 
 [Packet](PACKET.md) · [Originals and hashes](INTAKE.json) · [Round 37 handoff](../week6/THEORY_HANDOFF_R37.md) · [November 28 addendum](ADDENDUM_2026-11-28.md) · [Round 38 handoff](../week6/THEORY_HANDOFF_R38.md) · [Live return](../../../exchange/WEEK8_RETURN.md).
 
