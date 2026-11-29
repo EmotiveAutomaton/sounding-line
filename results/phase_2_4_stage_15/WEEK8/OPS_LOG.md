@@ -1,5 +1,9 @@
 # Week 8 operating record
 
+2026-11-29T00:33:56.367274+00:00 S15-W8-LGH8-DN. Original and independent replay aggregates matched for each corpus. All 2,400 shuffle estimates were checked. Across 4 charged attempts LGH8 used 17,016.7656 CPU-seconds.
+
+2026-11-29T00:33:56.367274+00:00 OPS-S15-W8-LGH8-AMI-EQUAL-WINDOWS. The original and replay passes each covered all 171 AMI meetings. The resulting aggregate files matched byte for byte. The original pass used 2,855.2812 CPU-seconds in the prior attempt. That attempt was charged 5,159.4062, including the interrupted replay. Import and verification in the recovery used 2,855.4062 CPU-seconds.
+
 2026-11-28T23:16:04.479169+00:00 OPS-S15-W8-LGH8-RESOURCE-FLOOR-1. The original calculation covered all 171 AMI meetings. The independent replay stopped after 141 meetings when the shared resource floor was reached. The interrupted attempt was charged 5,159.40625 CPU-seconds. The successor retains the original row allowance, source and resource limits. The qualified continuation imports the pinned original and restarts independent verification from the source audio under a 9,840 CPU-second limit.
 
 2026-11-28T23:16:04.484821+00:00 OPS-S15-W8-ATL3-RESOURCE-FLOOR-1. The atlas preserved 265 of 554 cells in the registered order. Each had passed both fits before the shared resource floor stopped the worker. The interrupted attempt was charged 10,913.59375 CPU-seconds. The successor retains the original row allowance, source and resource limits. The qualified continuation copies the verified prefix and starts new fits at cell 266 with the original seeds and both batch sizes, under a 49,086 CPU-second limit.

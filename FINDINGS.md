@@ -1,5 +1,25 @@
 # FINDINGS — the method archive
 
+### S15-W8-LGH8-DN
+
+Does a more voiced laugh draw fewer joiners when voicing is measured over the same initial half second?
+
+ICSI Meeting Corpus (Janin et al., 2003) and AMI Meeting Corpus (Carletta et al., 2005), including OpenSLR SLR16 under its modified CC BY-NC-SA terms. Each corpus has a separate fit. The half-second analysis included 2,808 laughs from 51 people in 75 ICSI meetings and 2,544 laughs from 179 people in 171 AMI meetings. With the half-second window, the within-laugher coefficient was +0.085 (95% interval +0.020 to +0.152) in ICSI and -0.037 (95% interval -0.127 to +0.047) in AMI. All three ICSI intervals were positive. All three AMI intervals included zero. The earlier negative association did not reproduce across both corpora. With the 0.3-second window, all three ICSI intervals and the first AMI interval included zero. The two AMI models adjusting for relative level and recent laughter had negative intervals. The AMI reading depends on the window and adjustment. A funnier moment can increase both voicing and joining. Only laughs still alone at the end of the window enter the analysis. Laughter that overlaps speech is excluded from ICSI and may be a kind of its own.
+
+The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH8_EQUAL_WINDOW_JOINING.md).
+
+**Curator roll-up.** R38-S4, G277. With the half-second window, the within-laugher coefficient was +0.085 (95% interval +0.020 to +0.152) in ICSI and -0.037 (95% interval -0.127 to +0.047) in AMI. All three ICSI intervals were positive. All three AMI intervals included zero. The earlier negative association did not reproduce across both corpora. A funnier moment can increase both voicing and joining. Only laughs still alone at the end of the window enter the analysis. Laughter that overlaps speech is excluded from ICSI and may be a kind of its own. Carry the equal-window result beside LGH6 when interpreting whether another person joins.
+
+### OPS-S15-W8-LGH8-AMI-EQUAL-WINDOWS
+
+Did the repaired reader reproduce the AMI equal-window calculation?
+
+Original AMI meeting recordings and their previously verified held-out roster. AMI completed the registered equal-window calculation and its independent replay.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH8_AMI_EQUAL_WINDOWS_COMPONENT.md).
+
+**Curator roll-up.** LGH8. The original and replay passes each covered all 171 AMI meetings. The resulting aggregate files matched byte for byte. The two-corpus comparison remains open. Use both corpus receipts for the registered LGH8 comparison. The qualified ICSI run is tracked separately.
+
 ### OPS-S15-W8-LGH8-RESOURCE-FLOOR-1
 
 Did the interrupted AMI study retain a complete original calculation for independent replay?

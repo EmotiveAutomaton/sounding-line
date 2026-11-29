@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+With the half-second window, the within-laugher coefficient was +0.085 (95% interval +0.020 to +0.152) in ICSI and -0.037 (95% interval -0.127 to +0.047) in AMI. All three ICSI intervals were positive. All three AMI intervals included zero. The earlier negative association did not reproduce across both corpora. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_EQUAL_WINDOW_JOINING.md).
+
+The original and replay passes each covered all 171 AMI meetings. The resulting aggregate files matched byte for byte. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_AMI_EQUAL_WINDOWS_COMPONENT.md).
+
 The original calculation covered all 171 AMI meetings. The independent replay stopped after 141 meetings when the shared resource floor was reached. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_RESOURCE_FLOOR_RECOVERY_1.md).
 
 The atlas preserved 265 of 554 cells in the registered order. Each had passed both fits before the shared resource floor stopped the worker. [Week 8 ATL3 result](../results/phase_2_4_stage_15/WEEK8/ATL3_RESOURCE_FLOOR_RECOVERY_1.md).

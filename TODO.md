@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+- [x] S15-W8-LGH8-DN. With the half-second window, the within-laugher coefficient was +0.085 (95% interval +0.020 to +0.152) in ICSI and -0.037 (95% interval -0.127 to +0.047) in AMI. All three ICSI intervals were positive. All three AMI intervals included zero. The earlier negative association did not reproduce across both corpora.
+
+- [x] OPS-S15-W8-LGH8-AMI-EQUAL-WINDOWS. The original and replay passes each covered all 171 AMI meetings. The resulting aggregate files matched byte for byte. Use both corpus receipts for the registered LGH8 comparison. The qualified ICSI run is tracked separately.
+
 - [x] OPS-S15-W8-LGH8-RESOURCE-FLOOR-1. The original calculation covered all 171 AMI meetings. The independent replay stopped after 141 meetings when the shared resource floor was reached. The qualified continuation imports the pinned original and restarts independent verification from the source audio under a 9,840 CPU-second limit.
 
 - [x] OPS-S15-W8-ATL3-RESOURCE-FLOOR-1. The atlas preserved 265 of 554 cells in the registered order. Each had passed both fits before the shared resource floor stopped the worker. The qualified continuation copies the verified prefix and starts new fits at cell 266 with the original seeds and both batch sizes, under a 49,086 CPU-second limit.

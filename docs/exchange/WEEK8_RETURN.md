@@ -1,4 +1,4 @@
-The ready list contains 4 qualified units with 8 free shared CPU slots. Every qualified launch waits for shared memory floor including companion headroom. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12.
+The ready list is empty with 5 free shared CPU slots. LGH9, ATL3 running. Every other commissioned row has finished its run. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour.
 
 # Week 8 return
 
@@ -10,7 +10,7 @@ The ready list contains 4 qualified units with 8 free shared CPU slots. Every qu
 
 ## Study roster
 
-Read at 2026-11-28T23:27:00.589977+00:00 (UTC).
+Read at 2026-11-29T00:39:47.243894+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -40,15 +40,15 @@ Read at 2026-11-28T23:27:00.589977+00:00 (UTC).
 | TMP4 | Repaired source counts by author | Spark | landed | How many authors remained after repairing the trait and comment archives? filed with its replay. | Sounding Line |
 | TMP5 | Written-history reader by author part | Spark | landed | The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. | Sounding Line |
 | TMP6 | Conversation reader by speaker part | Spark | landed | Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero. | Sounding Line |
-| LGH8 | Voicing and joining in equal windows | local | ready | LGH8-AMI-equal-windows-replay-floor1 | Sounding Line |
+| LGH8 | Voicing and joining in equal windows | local | awaiting report | Does a more voiced laugh draw fewer joiners when voicing is measured over the same initial half second? filed with its replay. | Sounding Line |
 | GAT3 | Consensus ratings and partner choice | local | landed | Did other raters’ judgments of ambition and intelligence predict a yes? filed with its replay. | Sounding Line |
 | GAT4 | Consensus rating bend | local | landed | Did choices bend when a partner’s consensus rating exceeded the rater’s own level? filed with its replay. | Sounding Line |
 | SAD1 | Sadness during a steady shortfall | local | landed | Does sadness rise by the third day of a sustained shortfall? filed with its replay. | Sounding Line |
 | PBK2 | Interest and play relative to anxiety | local | landed | Does play fall more than interest with sadness, relative to anxiety? filed with its replay. | Sounding Line |
 | NKY1 | Feelings associated with each need | local | landed | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
 | DRV2 | Rated anxiety and falling standing | local | landed | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
-| LGH9 | Sound groups and described moments | local | ready | LGH9-AMI-profile-moments-numeric1, LGH9-ICSI-profile-moments-numeric1 | Sounding Line |
-| ATL3 | Remaining atlas cells | local | ready | ATL3-remaining-all-source-cells-floor1 | Sounding Line |
+| LGH9 | Sound groups and described moments | local | running | LGH9-AMI-profile-moments-numeric1, LGH9-ICSI-profile-moments-numeric1 | Sounding Line |
+| ATL3 | Remaining atlas cells | local | running | ATL3-remaining-all-source-cells-floor1 | Sounding Line |
 
 ## Filed results
 
@@ -78,6 +78,7 @@ Read at 2026-11-28T23:27:00.589977+00:00 (UTC).
 - [TMP4 report](r48/TMP4.md). Source check completed. Authors meeting the retained-history requirements, 868 (868 people). The scores combine several self-report instruments and reporting scales. These counts establish source support. They measure no reader accuracy.
 - [TMP5 report](r48/TMP5.md). Void. The first part returned native exit 12 after 8,784.8 seconds and released no table. With two threads, CPU use was at most 17,569.5 seconds, below the 20,000-second limit. Amendment DQ stops the study at this part. Writers chose to post their scores from different tests and scales. The exclusion rule can miss a test-related community.
 - [TMP6 report](r48/TMP6.md). Void. Spark returned native exit 12 after 2,157.8 seconds. No table was released. With two threads, CPU use could have been at most 4,315.6 seconds, below the 20,000-second limit. Amendment DQ stops the study at part zero. The reader was trained on writing. These spoken turns were transcribed by a machine.
+- LGH8. With the half-second window, the within-laugher coefficient was +0.085 (95% interval +0.020 to +0.152) in ICSI and -0.037 (95% interval -0.127 to +0.047) in AMI. All three ICSI intervals were positive. All three AMI intervals included zero. The earlier negative association did not reproduce across both corpora. A funnier moment can increase both voicing and joining. Only laughs still alone at the end of the window enter the analysis. Laughter that overlaps speech is excluded from ICSI and may be a kind of its own.
 - [GAT3 report](r48/GAT3.md). Registered ambition prediction met. B amb, partner draws, 0.0260426 [0.00207787, 0.0502167] (551 partners). Ambition as shown on a four-minute date is a proxy for rank. Consensus omits pair-specific chemistry. Liking can lie on the path to the decision.
 - [GAT4 report](r48/GAT4.md). Neither consensus edge met the registered bar. consensus_amb edge, partner draws, -0.0439978 [-0.0861177, 0.0018103] (551 partners). Partners’ consensus ratings and raters’ self-ratings can use the scale differently. An undetected edge does not establish equivalence.
 - [SAD1 report](r48/SAD1.md). Undecided. All families day 3, 0.0491859 [-0.024254, 0.122464] (4 diaries). An apparently steady self-reported shortfall can contain measurement noise. People choose when to respond. The 0.10 margin was calibrated on constructed diaries.
@@ -87,7 +88,7 @@ Read at 2026-11-28T23:27:00.589977+00:00 (UTC).
 
 ## Sealed invocations
 
-21 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 282,533.4 seconds.
+21 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 393,474.8 seconds.
 
 - LKG1, LKG1-liking-gap. Exit 4. Native study exit 12.
 - LKG2, LKG2-speaker-traits-standing-DN. Exit 0.

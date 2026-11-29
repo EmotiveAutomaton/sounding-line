@@ -3192,6 +3192,10 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 
 ## The instrument ledger — built-here tools and their validation state
 
+**S15-W8-LGH8-DN.** On the held-out roster, a laugh had to last through the measurement window with no other speaker starting to laugh. Voicing is the fraction of acoustically active frames that are voiced. Joining means another speaker started laughing in the next 1.5 seconds. Coefficients are differences in joining probability per unit of voiced fraction. Model 1 compares laughs by the same person and holds laugh length fixed. Model 2 also adjusts for relative level and recent laughter. Model 3 also adjusts for the meeting. Each interval uses 2,000 whole-meeting draws. Each model has 200 within-laugher shuffles of joining, with the middle 95% of shuffled estimates in the table. The 0.3-second window is the registered second reading. [Return](../results/phase_2_4_stage_15/WEEK8/LGH8_EQUAL_WINDOW_JOINING.md).
+
+**OPS-S15-W8-LGH8-AMI-EQUAL-WINDOWS.** Matched the admitted review and cost reservation to both measured native process exits. Checked complete coverage, replay hashes, the two registered windows and the 200 shuffle controls for each returned model. [Return](../results/phase_2_4_stage_15/WEEK8/LGH8_AMI_EQUAL_WINDOWS_COMPONENT.md).
+
 **OPS-S15-W8-LGH8-RESOURCE-FLOOR-1.** Verified the successful original process exit, complete meeting census and saved aggregate hash against the interruption and successor reviews. The constructed check rejected a changed original and an unequal replay. [Return](../results/phase_2_4_stage_15/WEEK8/LGH8_RESOURCE_FLOOR_RECOVERY_1.md).
 
 **OPS-S15-W8-ATL3-RESOURCE-FLOOR-1.** Checked the contiguous sequence, every checkpoint hash, its event and feeling labels, its saved progress and the prior source summaries. The constructed recovery check preserved the exact bytes and rejected a changed checkpoint. [Return](../results/phase_2_4_stage_15/WEEK8/ATL3_RESOURCE_FLOOR_RECOVERY_1.md).

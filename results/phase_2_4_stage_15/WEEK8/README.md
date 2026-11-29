@@ -1,5 +1,9 @@
 # Week 8 evidence
 
+[Does a more voiced laugh draw fewer joiners when voicing is measured over the same initial half second?](LGH8_EQUAL_WINDOW_JOINING.md). With the half-second window, the within-laugher coefficient was +0.085 (95% interval +0.020 to +0.152) in ICSI and -0.037 (95% interval -0.127 to +0.047) in AMI. All three ICSI intervals were positive. All three AMI intervals included zero. The earlier negative association did not reproduce across both corpora.
+
+[AMI equal-window laughter replay](LGH8_AMI_EQUAL_WINDOWS_COMPONENT.md). The original and replay passes each covered all 171 AMI meetings. The resulting aggregate files matched byte for byte.
+
 [AMI equal-window replay interrupted by the shared resource floor](LGH8_RESOURCE_FLOOR_RECOVERY_1.md). The original calculation covered all 171 AMI meetings. The independent replay stopped after 141 meetings when the shared resource floor was reached.
 
 [Preserved atlas cells after a shared-resource interruption](ATL3_RESOURCE_FLOOR_RECOVERY_1.md). The atlas preserved 265 of 554 cells in the registered order. Each had passed both fits before the shared resource floor stopped the worker.

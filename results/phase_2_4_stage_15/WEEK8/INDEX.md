@@ -1,5 +1,9 @@
 # Week 8 results
 
+S15-W8-LGH8-DN. [Does a more voiced laugh draw fewer joiners when voicing is measured over the same initial half second?](LGH8_EQUAL_WINDOW_JOINING.md).
+
+OPS-S15-W8-LGH8-AMI-EQUAL-WINDOWS. [AMI equal-window laughter replay](LGH8_AMI_EQUAL_WINDOWS_COMPONENT.md).
+
 OPS-S15-W8-LGH8-RESOURCE-FLOOR-1. [AMI equal-window replay interrupted by the shared resource floor](LGH8_RESOURCE_FLOOR_RECOVERY_1.md).
 
 OPS-S15-W8-ATL3-RESOURCE-FLOOR-1. [Preserved atlas cells after a shared-resource interruption](ATL3_RESOURCE_FLOOR_RECOVERY_1.md).
