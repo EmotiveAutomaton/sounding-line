@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+Block 3 closed at 14:41 Pacific. All three units completed. Block 4 armed at 14:44 with NKY3 on the admitted Neubauer diary. TMP6r requires a conversation-specific sealed pilot.
+
 - [x] Filed Block 2 and armed the 100-round trait and anxiety-diary block.
 - [ ] At Block 3 completion, reconcile the new receipts and take the next bound row.
 

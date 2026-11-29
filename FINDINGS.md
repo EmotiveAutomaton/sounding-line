@@ -91967,3 +91967,15 @@ What does the reader recover from equal rounds per writer? The constructed table
 ### S15-W9-TRT2-cumulative-through-65
 
 What does the reader recover from equal rounds per writer? The fourth point estimate exceeds 0.1. Its interval includes 0.1. It measures order, savings and serenity. Meaning remains unbound. The final 100-round reading is outstanding. 868 writers contributed 65 equally sampled comments each. Hash-ordered comments, five Spearman correlations, 2,000 whole-writer draws and 200 rotations. Each cell includes split-half reliability and its ceiling. Extraversion / respect = 0.06258 [3e-05, 0.12588] Writers chose to post their scores from different tests. A tag group was built to read a need in one text and not a trait across a hundred comments. [Seven-part report and table](docs/exchange/r48/W9-TRT2-cumulative-through-65.md).
+
+### S15-W9-ANX1-mix-replay
+
+Did the registered check pass? The supplied reference table passed the registered comparator. Constructed reference worlds. The supplied simulator and comparator ran in the counted unit. The reference-output hash is filed in the receipt. reference output lines = 17.0  Each feeling is one item, and most answers sit at the scale's lowest step. A source shared by fear and anger alone gives the same pattern, and four ratings cannot tell it from his mix. Diary 0070 asks about nervousness in place of anxiety. [Seven-part report and table](docs/exchange/r48/W9-ANX1-mix-replay.md).
+
+### S15-W9-ANX1-diary-0070
+
+Does nervousness track a mixture of fear and sadness in diary 0070? The mix interval crosses zero and reaches the margin. The fear-only rule missed because the sadness weight lay above its margin. 82 people supplied 3435 complete occasions. 813 occasions lacked a rating. Within-person correlations of four ratings, a registered difference of correlation products and 2,000 whole-person draws. t3 = 0.00884 [-0.00538, 0.0229] Each feeling is one item, and most answers sit at the scale's lowest step. A source shared by fear and anger alone gives the same pattern, and four ratings cannot tell it from his mix. Diary 0070 asks about nervousness in place of anxiety. [Seven-part report and table](docs/exchange/r48/W9-ANX1-diary-0070.md).
+
+### S15-W9-TRT2-cumulative-through-100
+
+What does the reader recover from equal rounds per writer? All five point estimates are below 0.1 at 100 rounds. Four intervals include 0.1. All five upper bounds are below 0.2. The fourth comparison measures order, savings and serenity. Meaning remains unbound. 868 writers contributed 100 equally sampled comments each. Hash-ordered comments, five Spearman correlations, 2,000 whole-writer draws and 200 rotations. Each cell includes split-half reliability and its ceiling. Extraversion / respect = 0.06161 [-0.00174, 0.12443] Writers chose to post their scores from different tests. A tag group was built to read a need in one text and not a trait across a hundred comments. [Seven-part report and table](docs/exchange/r48/W9-TRT2-cumulative-through-100.md).

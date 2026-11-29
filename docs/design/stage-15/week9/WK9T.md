@@ -1,6 +1,6 @@
 # WK9T · Week 9 study table
 
-Updated at the Block 2 handoff. The [state file](BLOCK_STATE.json) identifies pinned work and resource charges.
+Updated at the Block 3 handoff. The [state file](BLOCK_STATE.json) records the pinned work and charges.
 
 | Handoff lane | Scope | Owner or rows | Boundary |
 |---|---|---|---|
@@ -16,7 +16,7 @@ Updated at the Block 2 handoff. The [state file](BLOCK_STATE.json) identifies pi
 | Study | State and next dependency | Verdict | Headline and interval | Limit | Report or design |
 |---|---|---|---|---|---|
 | ADP2 | Filed, repeat plays. | undecided | Bad minus good +0.00044 [−0.00321, +0.00427]. | The time between two plays is not bound, and players who came back after a bad play differ from those who did not. | [ADP2-phone](../../../exchange/r48/W9-ADP2-phone.md) |
-| ANX1 | Block 3 lists the mix replay and member 0070. Other members need distinct documented ratings for anxiety and fear. | — | — | Each feeling is one item, and most answers sit at the scale's lowest step. A source shared by fear and anger alone gives the same pattern, and four ratings cannot tell it from his mix. Diary 0070 asks about nervousness in place of anxiety. | [Design](ANX1.md) |
+| ANX1 | Block 3 complete | Mix undecided | See registered intervals. | Each feeling is one item, and most answers sit at the scale's lowest step. A source shared by fear and anger alone gives the same pattern, and four ratings cannot tell it from his mix. Diary 0070 asks about nervousness in place of anxiety. | [Design](ANX1.md) · [ANX1-mix-replay](../../../exchange/r48/W9-ANX1-mix-replay.md) · [ANX1-diary-0070](../../../exchange/r48/W9-ANX1-diary-0070.md) |
 | ATL4 | Filler after the person-level operator and diary bindings pass. | — | — | an atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. | [Design](ATL4.md) |
 | BND1 | Filed, two clauses. | intelligence met, band undecided | Ambition distance −0.01677 [−0.03473, +0.00271], whole raters. | Ambition as shown on a four-minute date stands in for status. Raters may use their own scale differently from the scale they use for others. | [BND1-dating](../../../exchange/r48/W9-BND1-dating.md) |
 | FAD1 | Filed both diaries and both gap rules. | undecided | 0056 −0.046 [−0.117, +0.174]. 0057 +0.189 [−0.067, +0.462]. | Events are the rater's own report at the same prompt, and prompts are hours apart. Most shame ratings sit at the lowest step. | [FAD1-diary-0057](../../../exchange/r48/W9-FAD1-diary-0057.md) · [FAD1-diary-0056](../../../exchange/r48/W9-FAD1-diary-0056.md) |
@@ -45,6 +45,6 @@ Updated at the Block 2 handoff. The [state file](BLOCK_STATE.json) identifies pi
 | SHP5 | Wait for the HCP behavioural table and an archive source card. | — | — | a second database gives a second sample and the same questionnaires' wording; agreement between them is not agreement between methods. | [Design](SHP5.md) |
 | TMP6r | Follows the last cumulative trait part and requires its own released pilot. | — | — | one roster and one release test; a refusal says nothing about the cells. | [Design](TMP6r.md) |
 | TRT1 | Filed the target rehearsal and original pilot. | pilot released | Five gate-approved comparisons on the same 868 writers. | Writers chose to post their scores from different tests. Five comments an author measure the release path and nothing about a trait. | [TRT1-invented-five-rounds](../../../exchange/r48/W9-TRT1-invented-five-rounds.md) · [TRT1-original-five-rounds](../../../exchange/r48/W9-TRT1-original-five-rounds.md) |
-| TRT2 | 65 rounds filed. The original 100-round part is running after a projected 11,012 CPU-seconds. | 65-round part released | — | As TRT1's first sentence. A tag group was built to read a need in one text and not a trait across a hundred comments. | [TRT2-invented-cumulative](../../../exchange/r48/W9-TRT2-invented-cumulative.md) · [TRT2-cumulative-through-65](../../../exchange/r48/W9-TRT2-cumulative-through-65.md) |
+| TRT2 | Block 3 complete | 100-round table released | See registered intervals. | As TRT1's first sentence. A tag group was built to read a need in one text and not a trait across a hundred comments. | [TRT2-invented-cumulative](../../../exchange/r48/W9-TRT2-invented-cumulative.md) · [TRT2-cumulative-through-65](../../../exchange/r48/W9-TRT2-cumulative-through-65.md) · [TRT2-cumulative-through-100](../../../exchange/r48/W9-TRT2-cumulative-through-100.md) |
 | WK9T | Updated through the first block and the second block roster. | — | — | Operational inventory of the current packet. | [Return](../../../exchange/WEEK9_RETURN.md) |
 | WWR1 | Held. Provider documentation gives no identity rule for the repeated platform keys. | — | — | Three sittings a year apart, all about one situation. | [WWR1-ratings-admission](../../../exchange/r48/W9-WWR1-ratings-admission.md) |

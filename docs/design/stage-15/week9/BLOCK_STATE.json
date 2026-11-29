@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T21:18:16.738981+00:00",
+  "as_of": "2026-11-29T22:44:43.227443+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -1629,7 +1629,7 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-ANX1-mix-replay.md",
           "review": ".agent-state/drive-20261129/week9/reviews/ANX1-mix-replay.json",
           "review_sha256": "ba3dc79b2609dd9098531bad3d5af6c53a01a8ec5b8bc9d5cd3663b0b05cef21",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
@@ -1665,7 +1665,7 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-ANX1-diary-0070.md",
           "review": ".agent-state/drive-20261129/week9/reviews/ANX1-diary-0070.json",
           "review_sha256": "52331282943e11907926eea760d13d3820216f42527c98b2bb2dc350e541b196",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
@@ -1701,12 +1701,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-TRT2-cumulative-through-100.md",
           "review": ".agent-state/drive-20261129/week9/reviews/TRT2-cumulative-through-100.json",
           "review_sha256": "6e9d38edcca6f53ba5ee5a3baff06cd29df9fdde49c327fea209f08a44bd2ac4",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TRT2-cumulative-through-100",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-TRT2-cumulative-through-100.md"
         }
       ],
@@ -1715,13 +1715,61 @@
       "sealed": [
         {
           "unit": "TRT2-cumulative-through-100",
-          "state": "running",
-          "elapsed_seconds": null,
-          "launcher_exit": null,
-          "native_exit": null,
-          "released": []
+          "state": "complete",
+          "elapsed_seconds": 5072.2005188,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
         }
       ]
+    },
+    "4": {
+      "armed": "2026-11-29T22:44:43.062451+00:00",
+      "block": 4,
+      "deadline": "2026-11-30T04:44:43.062451+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 55000,
+          "card": "NKY3",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NKY3",
+            "NKY3-neubauer-six-needs",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NKY3-neubauer-six-needs",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "SET5-ewhvs-ratings-admission"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/NKY3-neubauer-six-needs.json",
+          "review_sha256": "4a6f374b6c6cfb2d1945a205e3eb6aea5dd6f111a11986d342c8032c5968e180",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NKY3-neubauer-six-needs",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W9-NKY3-neubauer-six-needs.md"
+        }
+      ],
+      "plan_sha256": "ed3751cc75ba88765c3183f4dd2fc39c0c2078789567f3a8da821e2c4ccf4d02",
+      "held": {},
+      "sealed": []
     }
   },
   "campaign": "S15-WEEK9",
@@ -1757,7 +1805,7 @@
     "SHP5": 0.0,
     "TMP6r": 0.0,
     "TRT1": 21600.0,
-    "TRT2": 21600.0,
+    "TRT2": 41600.0,
     "WK9T": 0.0,
     "WWR1": 1.421875
   },
@@ -1796,9 +1844,7 @@
     "WK9T": 0.0,
     "WWR1": 1.421875
   },
-  "open_reservations_cpu_seconds": {
-    "TRT2-cumulative-through-100": 20000
-  },
+  "open_reservations_cpu_seconds": {},
   "rates": {
     "prior_week8_rows_per_hour": [
       1.9143117593436645,
@@ -1808,6 +1854,6 @@
   },
   "sealed_calls_available": 29,
   "sealed_calls_used": 7,
-  "nominal_slot_minutes_since_open": 1270.6318641333335,
-  "week9_slot_minutes_since_open": 147.93884810000003
+  "nominal_slot_minutes_since_open": 1962.1636590666667,
+  "week9_slot_minutes_since_open": 230.71486708333333
 }

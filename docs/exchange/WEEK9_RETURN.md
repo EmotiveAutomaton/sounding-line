@@ -1,5 +1,18 @@
 # Week 9 block return
 
+1. **Block 3 closed.** Block 3 closed at 14:41 Pacific. All three units completed. Block 4 armed at 14:44 with NKY3 on the admitted Neubauer diary. TMP6r requires a conversation-specific sealed pilot.
+2. **Landed.**
+   - ANX1-mix-replay — reproduced. The supplied reference table passed the registered comparator. [Report](r48/W9-ANX1-mix-replay.md).
+   - ANX1-diary-0070 — undecided. The mix interval crosses zero and reaches the margin. The fear-only rule missed because the sadness weight lay above its margin. [Report](r48/W9-ANX1-diary-0070.md).
+   - TRT2-cumulative-through-100 — cumulative part released. All five point estimates are below 0.1 at 100 rounds. Four intervals include 0.1. All five upper bounds are below 0.2. The fourth comparison measures order, savings and serenity. Meaning remains unbound. [Report](r48/W9-TRT2-cumulative-through-100.md).
+3. **Stops.** None in this block.
+4. **Against, and clear.** The fear-only reading missed on diary 0070. The mixture reading remains undecided.
+5. **Sealed lane.**
+   - TRT2-cumulative-through-100 — 5072.20 seconds, native exit 0, five common-roster comparisons.
+6. **Compute.** 87,685.84 CPU-seconds charged across the campaign. 7 sealed calls used.
+7. **Next block.** NKY3 is listed. The six-hour deadline is 20:44 Pacific or earlier on block completion.
+8. **Records.** [Inventory](../design/stage-15/week9/BLOCK_STATE.json) · [Table](../design/stage-15/week9/WK9T.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 2 closed.** Armed November 29 at 12:08:44 Pacific. The all-listed-work marker fired at 13:11:32. Block 3 armed at 13:16:15 Pacific. Its deadline is 19:16:15 today.
 2. **Landed.**
    - SET4-model-compare-replay — reproduced. The supplied reference table passed the registered comparator. [Report](r48/W9-SET4-model-compare-replay.md).
