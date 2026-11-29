@@ -10,7 +10,7 @@ The ready list is empty with 8 free shared CPU slots. All 35 commissioned rows h
 
 ## Study roster
 
-Read at 2026-11-29T03:43:37.691336+00:00 (UTC).
+Read at 2026-11-29T04:58:24.611571+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
