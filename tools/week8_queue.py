@@ -85,7 +85,9 @@ def snapshot():
         d=ref.parent
         data=read(ref)
         terminal=next((s for s in ('COMPLETE','FAILED','PAUSED') if (d/(s+'.json')).exists()),None)
-        attempts.setdefault(data['card'],[]).append((d.name,terminal,is_same_live_process(data['native']),data['sealed']))
+        # Only unfinished attempts need a live worker. Windows can reuse an old PID.
+        active = terminal is None and is_same_live_process(data['native'])
+        attempts.setdefault(data['card'],[]).append((d.name,terminal,active,data['sealed']))
     waiting=queued_units()
     rows={}
     for card,(host,name,requirement) in ROWS.items():
