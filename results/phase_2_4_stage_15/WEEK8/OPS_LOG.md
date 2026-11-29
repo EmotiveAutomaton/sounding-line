@@ -1,5 +1,13 @@
 # Week 8 operating record
 
+### November 29 start freeze
+
+New starts closed at 08:00 Pacific. The workstation and Spark dispatchers and the successor service exited on schedule. The calendar reader remained live for the 10:00 drain and 11:00 final addendum.
+
+All 35 commissioned rows had published dispositions (23 workstation, 12 Spark). All 77 reservations predated the freeze, had terminal records and matched their cost receipts. The ledger recorded 311,063.109375 CPU-seconds and 21 of the 30 Week 8 sealed invocations. Eight shared slots were free and the ready list was empty.
+
+The calendar receipt was written at 16:00:00.355089 UTC. Its SHA-256 is `b6e733a6fbb9cfe84f730a438dcc75773cf240a6e87615fa0b9c21be96bd1762`.
+
 2026-11-29T03:32:52.991214+00:00 S15-W8-ATL3-DN. 265 previously verified cells were recovered byte for byte and 289 were completed on continuation. Both attempts charged 24,194.59375 CPU-seconds in total against the 60,000-second allowance.
 
 2026-11-29T01:45:56.356342+00:00 S15-W8-LGH9-DN. Both source censuses and both independent replays were verified. All LGH9 attempts together used 12,508.2969 CPU-seconds.

@@ -119,6 +119,9 @@ def render():
             else:
                 new += f' {card} {label} awaits its producer-bound in-seal cell-count rehearsal.'
     new += roster.empty_hour(snapshot)
+    freeze_receipt = roster.gear.ROOT.parent/'drive-calendar-20261127-week8'/'FINAL_START_FREEZE.json'
+    if freeze_receipt.is_file():
+        new += ' New starts closed at 08:00 Pacific on November 29.'
     if all(r['status'] in ('landed','awaiting report') for r in current.values()):
         stops = [read(roster.gear.ROOT/unit/(terminal+'.json'))['at']
                  for attempts in snapshot['attempts'].values()
