@@ -2,7 +2,7 @@
 
 Generated from the reviewed register, not inferred from runs. Check freshness with `python tools/record_views.py check`.
 
-Coverage: 2248 legacy records retained; 12 reviewed annotations; 2236 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2261 legacy records retained; 12 reviewed annotations; 2249 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Families group individual claims; they do not share one voted standing. Dates distinguish standing changes from annotation review. Unknown dates are explicit. A control/source/dependency failure can invalidate evidence immediately; theory interpretation remains curator-owned.
 

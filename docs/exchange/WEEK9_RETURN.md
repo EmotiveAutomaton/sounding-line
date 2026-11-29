@@ -1,5 +1,40 @@
 # Week 9 block return
 
+1. **Block 2 closed.** Armed November 29 at 12:08:44 Pacific. The all-listed-work marker fired at 13:11:32. Block 3 armed at 13:16:15 Pacific. Its deadline is 19:16:15 today.
+2. **Landed.**
+   - SET4-model-compare-replay — reproduced. The supplied reference table passed the registered comparator. [Report](r48/W9-SET4-model-compare-replay.md).
+   - SET5-ewhvs-ratings-admission — source admitted. The ratings-only source binding, range and count checks reproduced. [Report](r48/W9-SET5-ewhvs-ratings-admission.md).
+   - NKY2-episode-ratings-admission — source admitted. The ratings-only source binding, range and count checks reproduced. [Report](r48/W9-NKY2-episode-ratings-admission.md).
+   - NKY2-own-cross-replay — reproduced. The supplied reference table passed the registered comparator. [Report](r48/W9-NKY2-own-cross-replay.md).
+   - NKY2-cell-contrast-replay — reproduced. The supplied reference table passed the registered comparator. [Report](r48/W9-NKY2-cell-contrast-replay.md).
+   - NKY2-episode-comparisons — undecided. Both registered correlations were positive. Neither pair cleared both specificity margins. All three frustration measures correlated negatively with happiness. [Report](r48/W9-NKY2-episode-comparisons.md).
+   - FLM1-leadlag-replay — reproduced. The supplied reference table passed the registered comparator. [Report](r48/W9-FLM1-leadlag-replay.md).
+   - FLM1-consensus-curves — undecided. Neither proposed lead cleared three seconds. The sadness and Undo interval extended beyond the together margin. Their zero-lag association was positive. [Report](r48/W9-FLM1-consensus-curves.md).
+   - TRT2-invented-cumulative — rehearsal passed. The constructed table passed the installed gate. [Report](r48/W9-TRT2-invented-cumulative.md).
+   - TRT2-cumulative-through-65 — cumulative part released. The fourth point estimate exceeds 0.1. Its interval includes 0.1. It measures order, savings and serenity. Meaning remains unbound. The final 100-round reading is outstanding. [Report](r48/W9-TRT2-cumulative-through-65.md).
+3. **Stopped or held.**
+   - SET1-operator-replay-libraries — stopped. The settings table again exceeded the replay tolerance under the registered NumPy and SciPy versions. The settings gate closes. [Report](r48/W9-SET1-operator-replay-libraries.md).
+   - SET2-phone-recovered — held before start on SET1-operator-replay-libraries.
+   - SET9-dating-recovered — held before start on SET1-operator-replay-libraries.
+   - SET3-game-actual-prefixes — held before start on SET1-operator-replay-libraries.
+   - SET4-game-model-comparison — held before start on SET1-operator-replay-libraries, SET4-model-compare-replay.
+   - WWR1-ratings-admission — stopped. Repeated nonempty platform keys failed uniqueness. Provider documentation supplies no crosswalk or correction rule. The registered profile study is held. [Report](r48/W9-WWR1-ratings-admission.md).
+   - WWR1-three-wave-profiles — held before start on WWR1-ratings-admission.
+   - SHP1-registered-short-list — withheld. The short-list recovery returned native exit 12 and released no roster. The dependent panel studies have no admissible roster. [Report](r48/W9-SHP1-registered-short-list.md).
+   - SET1-extend-slopes — held before start on SET1-operator-replay-libraries.
+   - SET1-extend-settings — held before start on SET1-operator-replay-libraries.
+   - SET1-extend-slopes-ext — held before start on SET1-operator-replay-libraries.
+   - SET1-extend-settings-ext — held before start on SET1-operator-replay-libraries.
+4. **Against, and clear.** Neither the film timing nor the need-specificity study established a clear reversal of a registered prediction. The 65-round trait return is an intermediate part.
+5. **Sealed lane.**
+   - SHP1-registered-short-list — 3.53 seconds, native exit 12, no released table.
+   - TRT2-invented-cumulative — 11.06 seconds, native exit 0, five common-roster comparisons.
+   - TRT2-cumulative-through-65 — 3579.01 seconds, native exit 0, five common-roster comparisons.
+   - 7 of 36 Week 9 calls used, including the submitted 100-round job. 29 remain.
+6. **Compute.** 67,685.84 CPU-seconds charged against 3,700,000 at the Block 3 snapshot. 1,122.7 of 1,270.6 nominal slot-minutes lay outside a Week 9 reservation. Replay prerequisites, source holds and serial sealed work constrained occupancy.
+7. **Next block.** ANX1 runs its mix simulation before the bound nervousness, fear, sadness and anger ratings in diary 0070. Spark runs TRT2 through 100 rounds. The five-cell release at round 65 took 3,579.01 seconds. Its two-thread upper bound projects 11,012.34 CPU-seconds for round 100, below two thirds of 20,000. Other diary settings need the failed gate. The archive found no provider rule for repeated Worry Waves keys. NKY3 qualified after Block 3 was pinned. Its six-need comparison is prepared for the next immutable roster. TMP6r follows TRT2 and needs its own pilot.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Report digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 1 closed. Block 2 armed.** On November 29 the first block was armed at 11:18:52 Pacific. Its all-listed-work completion marker fired at 11:28:45. Block 2 was armed at 12:08:44. Its six-hour deadline is 18:08:44 Pacific today. Both queues can signal an earlier block completion. The registered safety interrupts also remain active.
 2. **Landed.**
    - BND1-band-replay — reproduced. [Report](r48/W9-BND1-band-replay.md).

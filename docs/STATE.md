@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+Block 2 closed. The film leads and the two need-specificity hypotheses remain undecided. Spark released 65 rounds and started the 100-round study. The registered settings recovery and the short survey roster closed without passing.
+
 Block 1 closed after nine local human-data fits reproduced and both sealed five-round pilots released their tables. The three-wave survey check released no roster. The next block lists the registered survey fallback, the cumulative trait study, the settings replay and three ratings-only admissions. [Current row table](design/stage-15/week9/WK9T.md) · [Block return](exchange/WEEK9_RETURN.md).
 
 Stage 15 Week 9 opened on the six-hour block schedule. The first block prepared 17 listed units and four contingent fillers. Native launch, replay, release decisions and slot accounting are recorded separately for both hosts. [Current block return](exchange/WEEK9_RETURN.md).

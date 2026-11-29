@@ -1,0 +1,60 @@
+{
+  "unit": "NKY2-episode-ratings-admission",
+  "card": "NKY2",
+  "terminal": "COMPLETE",
+  "terminal_sha256": "f4fa086b579426160591c7f5cdea765ccaba322e1955eed5c8fd28979fd16f8e",
+  "review_sha256": "ab38a89e039196d8ec1a77335f5bca1335253e88dfab6469d7104cee61003abc",
+  "cost_sha256": "f1a9019cc13327f0d6ab343e66b6e1c0aca2ee441b8c66814bc4696e727e6adb",
+  "charged_cpu_seconds": 3.609375,
+  "terminal_at": "2026-11-29T20:09:12.982356+00:00",
+  "aggregate_summary": {
+    "control": {
+      "autonomy": -0.2778917959252583,
+      "competence": -0.22270388967658947,
+      "relatedness": -0.3414601523683859
+    },
+    "counts": {
+      "missing": {
+        "af1": 3,
+        "af2": 3,
+        "af3": 3,
+        "angry": 2,
+        "as1": 3,
+        "as2": 2,
+        "as3": 3,
+        "cf1": 3,
+        "cf2": 3,
+        "cf3": 2,
+        "cs1": 3,
+        "cs2": 3,
+        "cs3": 3,
+        "depressed": 2,
+        "enjoyment": 3,
+        "frustrated": 3,
+        "happy": 2,
+        "joyful": 2,
+        "pleased": 3,
+        "rf1": 3,
+        "rf2": 2,
+        "rf3": 3,
+        "rs1": 2,
+        "rs2": 2,
+        "rs3": 2,
+        "unhappy": 2,
+        "worried": 2
+      },
+      "occasions": 398,
+      "people": 398,
+      "study_sizes": {
+        "1c": 200,
+        "2b": 198
+      },
+      "unit": "one released episode per participant"
+    },
+    "readings": {
+      "source_binding": "two disjoint study files, one episode per person"
+    }
+  },
+  "execute_sha256": "cf332d6410486758e9999728918c2af5dd518708a1824f77027b5f77dff17838",
+  "replay_sha256": "cf332d6410486758e9999728918c2af5dd518708a1824f77027b5f77dff17838"
+}

@@ -312,3 +312,7 @@ assumptions, and claim boundary when carrying either into the relevant section.
 | G316, attraction on short dates | Other people’s ratings of intelligence predicted a yes decision. The ambition-distance interval included zero under both resamplings, and the two arm estimates had opposite signs. | The intelligence clause met its bar. The two-sided band and equivalence remain undecided. |
 
 The [week table](../design/stage-15/week9/WK9T.md) links every repeat-play, diary and dating report, including controls and failed prerequisites.
+
+## Round 39 film timing and need specificity
+
+The 14 film consensus curves left both predicted leads and the sadness–Undo timing equivalence undecided. In 398 recalled episodes the proposed frustration–mood pairs were positively related, but neither pair was more specific than both cross comparisons. Film-average ratings and same-sitting memories limit both readings. [Film study](../exchange/r48/W9-FLM1-consensus-curves.md) · [Need-support study](../exchange/r48/W9-NKY2-episode-comparisons.md).

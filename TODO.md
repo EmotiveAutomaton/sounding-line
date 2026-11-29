@@ -1,5 +1,8 @@
 # TODO: the study queue
 
+- [x] Filed Block 2 and armed the 100-round trait and anxiety-diary block.
+- [ ] At Block 3 completion, reconcile the new receipts and take the next bound row.
+
 - [ ] S15-W9-BLOCK-3. At the next block handoff file Block 2. Size the cumulative sealed continuation from its measured cost and the remaining trait allowance. Check the released survey roster before admitting any dependent panel.
 
 - [x] OPS-S15-W9-BLOCK-1. File the R39 originals and predictions, set the Week 9 clocks and ledger, and arm the first local and sealed queues.

@@ -1,0 +1,117 @@
+{
+  "unit": "SET4-model-compare-replay",
+  "card": "SET4",
+  "terminal": "COMPLETE",
+  "terminal_sha256": "cd3d6c3ebf94c1003ea3c2af4d4d5ba0b437dcb29c434a2be6d2869bcd59e29f",
+  "review_sha256": "5f33d204171c8474b65681cb3d58958e7e59a2c72d208b86902be1b4b08c441a",
+  "cost_sha256": "7298bc17eb81d978dfc4c72b776b4be2fad622f5c60e603da960e30a0b2ef728",
+  "charged_cpu_seconds": 31.734375,
+  "terminal_at": "2026-11-29T20:11:15.966289+00:00",
+  "replay": {
+    "files": {
+      "model_compare.log": "5d916b782631a467d62c4864febe880f639e33b55a9dbd8184efb04bc876e9e6",
+      "pf_model_compare.txt": "e07ae1adc210d951edf1ad4bfb36368b54ea2f519f4aacd8b531474e9db9e476"
+    },
+    "worlds": [
+      "model_compare"
+    ]
+  },
+  "constructed_reference_table": [
+    {
+      "world": "W_NULL",
+      "pair": "surp>level",
+      "N_REP": "100",
+      "mean_diff": "-0.0004",
+      "share_met": "0.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_NULL",
+      "pair": "e3>level",
+      "N_REP": "100",
+      "mean_diff": "-0.0002",
+      "share_met": "0.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_NULL",
+      "pair": "e3>surp",
+      "N_REP": "100",
+      "mean_diff": "0.0001",
+      "share_met": "0.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_LEVEL",
+      "pair": "surp>level",
+      "N_REP": "100",
+      "mean_diff": "-0.0002",
+      "share_met": "0.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_LEVEL",
+      "pair": "e3>level",
+      "N_REP": "100",
+      "mean_diff": "-0.0001",
+      "share_met": "0.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_LEVEL",
+      "pair": "e3>surp",
+      "N_REP": "100",
+      "mean_diff": "0.0000",
+      "share_met": "0.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_SURP",
+      "pair": "surp>level",
+      "N_REP": "100",
+      "mean_diff": "0.1675",
+      "share_met": "1.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_SURP",
+      "pair": "e3>level",
+      "N_REP": "100",
+      "mean_diff": "-0.0002",
+      "share_met": "0.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_SURP",
+      "pair": "e3>surp",
+      "N_REP": "100",
+      "mean_diff": "-0.1677",
+      "share_met": "0.0000",
+      "share_missed": "1.0000"
+    },
+    {
+      "world": "W_E3",
+      "pair": "surp>level",
+      "N_REP": "100",
+      "mean_diff": "-0.0002",
+      "share_met": "0.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_E3",
+      "pair": "e3>level",
+      "N_REP": "100",
+      "mean_diff": "0.2768",
+      "share_met": "1.0000",
+      "share_missed": "0.0000"
+    },
+    {
+      "world": "W_E3",
+      "pair": "e3>surp",
+      "N_REP": "100",
+      "mean_diff": "0.2769",
+      "share_met": "1.0000",
+      "share_missed": "0.0000"
+    }
+  ]
+}

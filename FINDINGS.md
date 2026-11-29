@@ -91915,3 +91915,55 @@ Does a bad play carry further into the next opening mood? Undecided. The bad-min
 14,544 players supplied 37,613 consecutive play pairs. 6,454 players supplied within-player variation. The next play's opening rating was regressed within player on the previous play's signed positive and negative surprise totals and its opening rating. Intervals use 2,000 whole-player draws.
 
 bad minus good +0.00044 [-0.00321, +0.00427] The time between two plays is not bound, and players who came back after a bad play differ from those who did not. Keep the interval for the control alongside the registered contrast. [Full table and seven-part report](docs/exchange/r48/W9-ADP2-phone.md).
+
+### S15-W9-SET1-operator-replay-libraries
+
+Did the registered check pass? The settings table again exceeded the replay tolerance under the registered NumPy and SciPy versions. The settings gate closes.  The reviewed unit ran under its pinned source and resource limits.   The made people react by the model's own lines. Real people may not, and a setting recovered here can still fail there. [Seven-part report and table](docs/exchange/r48/W9-SET1-operator-replay-libraries.md).
+
+### S15-W9-SET4-model-compare-replay
+
+Did the registered check pass? The supplied reference table passed the registered comparator. Constructed reference worlds. The supplied simulator and comparator ran in the counted unit. The reference-output hash is filed in the receipt. reference output lines = 13.0  Three sets of columns are compared on twelve ratings a play. A term can matter and still not be told apart at that count. [Seven-part report and table](docs/exchange/r48/W9-SET4-model-compare-replay.md).
+
+### S15-W9-SET5-ewhvs-ratings-admission
+
+Did the registered check pass? The ratings-only source binding, range and count checks reproduced. 1102 people, 8600 occasions. The reviewed unit ran under its pinned source and resource limits. people = 1102.0  Needs and feelings are rated at the same prompt. A slope can be a bad day colouring both. Where a diary has several occasions a day its count is in occasions, and the made world counted days: occasions inside a day share the day, so the gate is a best case for those diaries (0064, 0056, 0062, 0057, 0063, 0070). [Seven-part report and table](docs/exchange/r48/W9-SET5-ewhvs-ratings-admission.md).
+
+### S15-W9-WWR1-ratings-admission
+
+Did the registered check pass? Repeated nonempty platform keys failed uniqueness. Provider documentation supplies no crosswalk or correction rule. The registered profile study is held.  The reviewed unit ran under its pinned source and resource limits.   Three sittings a year apart, all about one situation. [Seven-part report and table](docs/exchange/r48/W9-WWR1-ratings-admission.md).
+
+### S15-W9-NKY2-episode-ratings-admission
+
+Did the registered check pass? The ratings-only source binding, range and count checks reproduced. 398 people, 398 occasions. The reviewed unit ran under its pinned source and resource limits. people = 398.0  One episode a person, recalled to order, with needs and mood rated together. A general bad memory moves every score. [Seven-part report and table](docs/exchange/r48/W9-NKY2-episode-ratings-admission.md).
+
+### S15-W9-NKY2-own-cross-replay
+
+Did the registered check pass? The supplied reference table passed the registered comparator. Constructed reference worlds. The supplied simulator and comparator ran in the counted unit. The reference-output hash is filed in the receipt. reference output lines = 101.0  One episode a person, recalled to order, with needs and mood rated together. A general bad memory moves every score. [Seven-part report and table](docs/exchange/r48/W9-NKY2-own-cross-replay.md).
+
+### S15-W9-NKY2-cell-contrast-replay
+
+Did the registered check pass? The supplied reference table passed the registered comparator. Constructed reference worlds. The supplied simulator and comparator ran in the counted unit. The reference-output hash is filed in the receipt. reference output lines = 107.0  One episode a person, recalled to order, with needs and mood rated together. A general bad memory moves every score. [Seven-part report and table](docs/exchange/r48/W9-NKY2-cell-contrast-replay.md).
+
+### S15-W9-NKY2-episode-comparisons
+
+Does each recalled mood preferentially track its proposed need? Both registered correlations were positive. Neither pair cleared both specificity margins. All three frustration measures correlated negatively with happiness. 398 participants from studies 1c and 2b. Partial rank correlations hold study membership. Whole-person resampling compares each registered pair with its cross rows and columns. Study 2b also compares low with high assigned need support. frustration / relatedness / depressed and unhappy / rho = 0.44874 [0.36869, 0.5266] One episode a person, recalled to order, with needs and mood rated together. A general bad memory moves every score. [Seven-part report and table](docs/exchange/r48/W9-NKY2-episode-comparisons.md).
+
+### S15-W9-FLM1-leadlag-replay
+
+Did the registered check pass? The supplied reference table passed the registered comparator. Constructed reference worlds. The supplied simulator and comparator ran in the counted unit. The reference-output hash is filed in the receipt. reference output lines = 6.0  A rater moves a slider seconds after the scene, and different raters rated different items. Fourteen films are the sample. [Seven-part report and table](docs/exchange/r48/W9-FLM1-leadlag-replay.md).
+
+### S15-W9-FLM1-consensus-curves
+
+Do fear and anger precede sadness in the film ratings? Neither proposed lead cleared three seconds. The sadness and Undo interval extended beyond the together margin. Their zero-lag association was positive. Fourteen public consensus curves sampled once per second. The registered peak correlation lag was estimated for each pair, with 2,000 whole-film draws and a three-second margin. Fear / Sad / lag = -0.04189 [-15.57838, 15.31279] A rater moves a slider seconds after the scene, and different raters rated different items. Fourteen films are the sample. [Seven-part report and table](docs/exchange/r48/W9-FLM1-consensus-curves.md).
+
+### S15-W9-SHP1-registered-short-list
+
+Did the registered check pass? The short-list recovery returned native exit 12 and released no roster. The dependent panel studies have no admissible roster.  The reviewed unit ran under its pinned source and resource limits.   A scale stands in for a need by its name and items. The check shows what can be asked of this panel, and measures nothing. [Seven-part report and table](docs/exchange/r48/W9-SHP1-registered-short-list.md).
+
+### S15-W9-TRT2-invented-cumulative
+
+What does the reader recover from equal rounds per writer? The constructed table passed the installed gate. 48 writers contributed 6 equally sampled comments each. Hash-ordered comments, five Spearman correlations, 2,000 whole-writer draws and 200 rotations. Each cell includes split-half reliability and its ceiling. Extraversion / respect = 0.1295 [-0.1385, 0.40266] Writers chose to post their scores from different tests. A tag group was built to read a need in one text and not a trait across a hundred comments. [Seven-part report and table](docs/exchange/r48/W9-TRT2-invented-cumulative.md).
+
+### S15-W9-TRT2-cumulative-through-65
+
+What does the reader recover from equal rounds per writer? The fourth point estimate exceeds 0.1. Its interval includes 0.1. It measures order, savings and serenity. Meaning remains unbound. The final 100-round reading is outstanding. 868 writers contributed 65 equally sampled comments each. Hash-ordered comments, five Spearman correlations, 2,000 whole-writer draws and 200 rotations. Each cell includes split-half reliability and its ceiling. Extraversion / respect = 0.06258 [3e-05, 0.12588] Writers chose to post their scores from different tests. A tag group was built to read a need in one text and not a trait across a hundred comments. [Seven-part report and table](docs/exchange/r48/W9-TRT2-cumulative-through-65.md).

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2248 legacy records retained; 12 reviewed annotations; 2236 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2261 legacy records retained; 12 reviewed annotations; 2249 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2236,6 +2236,19 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-FAD2-diary-0063](../../results/phase_2_4_stage_15/WEEK9/FAD2-diary-0063.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L91887) |
 | [S15-W9-FAD2-diary-0064](../../results/phase_2_4_stage_15/WEEK9/FAD2-diary-0064.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L91903) |
 | [S15-W9-FAD2-diary-0072](../../results/phase_2_4_stage_15/WEEK9/FAD2-diary-0072.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91871) |
+| [S15-W9-FLM1-consensus-curves](../../results/phase_2_4_stage_15/WEEK9/FLM1-consensus-curves.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91955) |
+| [S15-W9-FLM1-leadlag-replay](../../results/phase_2_4_stage_15/WEEK9/FLM1-leadlag-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91951) |
+| [S15-W9-NKY2-cell-contrast-replay](../../results/phase_2_4_stage_15/WEEK9/NKY2-cell-contrast-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91943) |
+| [S15-W9-NKY2-episode-comparisons](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-comparisons.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91947) |
+| [S15-W9-NKY2-episode-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91935) |
+| [S15-W9-NKY2-own-cross-replay](../../results/phase_2_4_stage_15/WEEK9/NKY2-own-cross-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91939) |
+| [S15-W9-SET1-operator-replay-libraries](../../results/phase_2_4_stage_15/WEEK9/SET1-operator-replay-libraries.json) | unknown / unreviewed | unknown | stopped / none recorded | [original](../../FINDINGS.md#L91919) |
+| [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
+| [S15-W9-SET5-ewhvs-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/SET5-ewhvs-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91927) |
+| [S15-W9-SHP1-registered-short-list](../../results/phase_2_4_stage_15/WEEK9/SHP1-registered-short-list.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91959) |
+| [S15-W9-TRT2-cumulative-through-65](../../results/phase_2_4_stage_15/WEEK9/TRT2-cumulative-through-65.json) | unknown / unreviewed | unknown | cumulative part released / none recorded | [original](../../FINDINGS.md#L91967) |
+| [S15-W9-TRT2-invented-cumulative](../../results/phase_2_4_stage_15/WEEK9/TRT2-invented-cumulative.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91963) |
+| [S15-W9-WWR1-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/WWR1-ratings-admission.json) | unknown / unreviewed | unknown | stopped / none recorded | [original](../../FINDINGS.md#L91931) |
 | [S15-WA0-H1-20261025](../../results/phase_2_4_stage_15/DRIVE/WA0_20261025.md) | unknown / unreviewed | unknown | positive scoped identification / control | [original](../../FINDINGS.md#L42778) |
 | [S15-WA0-H1-M-20261025](../../results/phase_2_4_stage_15/DRIVE/WA0_H1_M_20261025.md) | unknown / unreviewed | unknown | positive within scope / none recorded | [original](../../FINDINGS.md#L42343) |
 | [S15-WA0-H1-P-20261025](../../results/phase_2_4_stage_15/DRIVE/WA0_H1_P_20261025.md) | unknown / unreviewed | unknown | positive within scope / none recorded | [original](../../FINDINGS.md#L42394) |

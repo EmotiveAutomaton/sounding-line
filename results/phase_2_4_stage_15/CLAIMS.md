@@ -2258,3 +2258,16 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-FAD2-diary-0039 | G237 | descriptive / same-day weights checked | This diary binds belonging alone. Its current-day and two lagged associations are reported. |
 | S15-W9-FAD2-diary-0064 | G237 | descriptive / same-day weights checked | This diary binds belonging alone. Its current-day and two lagged associations are reported. |
 | S15-W9-ADP2-phone | G237 | undecided / uncertain positive control | The bad-minus-good interval includes zero. The positive-control point estimate passed the sign check, but its interval also includes zero. The data do not establish a stronger carry-over after bad plays. |
+| S15-W9-SET1-operator-replay-libraries | SET1 | stopped | The settings table again exceeded the replay tolerance under the registered NumPy and SciPy versions. The settings gate closes. |
+| S15-W9-SET4-model-compare-replay | SET4 | reproduced | The supplied reference table passed the registered comparator. |
+| S15-W9-SET5-ewhvs-ratings-admission | SET5 | source admitted | The ratings-only source binding, range and count checks reproduced. |
+| S15-W9-WWR1-ratings-admission | WWR1 | stopped | Repeated nonempty platform keys failed uniqueness. Provider documentation supplies no crosswalk or correction rule. The registered profile study is held. |
+| S15-W9-NKY2-episode-ratings-admission | NKY2 | source admitted | The ratings-only source binding, range and count checks reproduced. |
+| S15-W9-NKY2-own-cross-replay | NKY2 | reproduced | The supplied reference table passed the registered comparator. |
+| S15-W9-NKY2-cell-contrast-replay | NKY2 | reproduced | The supplied reference table passed the registered comparator. |
+| S15-W9-NKY2-episode-comparisons | NKY2 | undecided | Both registered correlations were positive. Neither pair cleared both specificity margins. All three frustration measures correlated negatively with happiness. |
+| S15-W9-FLM1-leadlag-replay | FLM1 | reproduced | The supplied reference table passed the registered comparator. |
+| S15-W9-FLM1-consensus-curves | FLM1 | undecided | Neither proposed lead cleared three seconds. The sadness and Undo interval extended beyond the together margin. Their zero-lag association was positive. |
+| S15-W9-SHP1-registered-short-list | SHP1 | withheld | The short-list recovery returned native exit 12 and released no roster. The dependent panel studies have no admissible roster. |
+| S15-W9-TRT2-invented-cumulative | TRT2 | rehearsal passed | The constructed table passed the installed gate. |
+| S15-W9-TRT2-cumulative-through-65 | TRT2 | cumulative part released | The fourth point estimate exceeds 0.1. Its interval includes 0.1. It measures order, savings and serenity. Meaning remains unbound. The final 100-round reading is outstanding. |

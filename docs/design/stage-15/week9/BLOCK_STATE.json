@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T20:12:43.781916+00:00",
+  "as_of": "2026-11-29T21:18:16.738981+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -819,7 +819,7 @@
           "review_sha256": "5e25247ee9407a76ea1c281ba17593bb1702bba844729b7ecff568dc4a329248",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET1-operator-replay-libraries",
-          "state": "running",
+          "state": "failed",
           "expected_report": "docs/exchange/r48/W9-SET1-operator-replay-libraries.md"
         },
         {
@@ -855,7 +855,7 @@
           "review_sha256": "af969d34afaa4dbe72773c7592d99bf695c148d5c29737592cf246b121629522",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET2-phone-recovered",
-          "state": "queued",
+          "state": "held",
           "expected_report": "docs/exchange/r48/W9-SET2-phone-recovered.md"
         },
         {
@@ -891,7 +891,7 @@
           "review_sha256": "1146515bdb8d477fcf9b9c67a2438b8282dbebe89a26173a9f082a1bceb73e8e",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET9-dating-recovered",
-          "state": "queued",
+          "state": "held",
           "expected_report": "docs/exchange/r48/W9-SET9-dating-recovered.md"
         },
         {
@@ -927,7 +927,7 @@
           "review_sha256": "f5e4169c36ffeeb99bcaaec93a613354eab94e3e561edba0e8d09a08c2e419ed",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET3-game-actual-prefixes",
-          "state": "queued",
+          "state": "held",
           "expected_report": "docs/exchange/r48/W9-SET3-game-actual-prefixes.md"
         },
         {
@@ -997,7 +997,7 @@
           "review_sha256": "8f2139a4dc15f9b725d62f271793c1a818a5fd17d87bc11efa9a8d13059c83c7",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET4-game-model-comparison",
-          "state": "queued",
+          "state": "held",
           "expected_report": "docs/exchange/r48/W9-SET4-game-model-comparison.md"
         },
         {
@@ -1132,7 +1132,7 @@
           "review_sha256": "5a5bb0625bcba0e34023bad514865acc20766e0f04fd7cad0d17126966bd0ce5",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "NKY2-own-cross-replay",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-NKY2-own-cross-replay.md"
         },
         {
@@ -1165,7 +1165,7 @@
           "review_sha256": "6e27e5082456f2cb43398fcba8948132351b937a46c3b81e5f92c49f49ddf38f",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "NKY2-cell-contrast-replay",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-NKY2-cell-contrast-replay.md"
         },
         {
@@ -1203,7 +1203,7 @@
           "review_sha256": "25b42bf6d49669525aa7490a8dfa03a8bbcbb3fbf80f01bc8bf08eb51a6412df",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "NKY2-episode-comparisons",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-NKY2-episode-comparisons.md"
         },
         {
@@ -1412,7 +1412,7 @@
           "review_sha256": "fb7f12e88d8cafb10a01f67469901036c23349230c4d90afa6c5f773db1261b8",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TRT2-cumulative-through-65",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-TRT2-cumulative-through-65.md"
         },
         {
@@ -1447,7 +1447,7 @@
           "review_sha256": "d18446303098f3e89760606dff4fc97a36dc40695ce50852563b12834acc9110",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET1-extend-slopes",
-          "state": "queued",
+          "state": "held",
           "expected_report": "docs/exchange/r48/W9-SET1-extend-slopes.md"
         },
         {
@@ -1482,7 +1482,7 @@
           "review_sha256": "5b898db9453709f30b845b2e3e5046bcc0e3ab2f2757d8c83a5672784d46159c",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET1-extend-settings",
-          "state": "queued",
+          "state": "held",
           "expected_report": "docs/exchange/r48/W9-SET1-extend-settings.md"
         },
         {
@@ -1517,7 +1517,7 @@
           "review_sha256": "cc3694c52b4a67bb8a7dfc1ed9b72fd6a0d6be43f289ea44edcf3f435cc418a5",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET1-extend-slopes-ext",
-          "state": "queued",
+          "state": "held",
           "expected_report": "docs/exchange/r48/W9-SET1-extend-slopes-ext.md"
         },
         {
@@ -1552,13 +1552,21 @@
           "review_sha256": "e9b527a5d6c6593d0cd3ac9e9c464e2628902510f223c24b0c901fc0406f0133",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET1-extend-settings-ext",
-          "state": "queued",
+          "state": "held",
           "expected_report": "docs/exchange/r48/W9-SET1-extend-settings-ext.md"
         }
       ],
       "plan_sha256": "b6d25602f14ca00b6faa877b6710fed07a5f88c1a922a0bd3b5523e97d8ced2a",
       "held": {
-        "WWR1-three-wave-profiles": "Required predecessor did not complete"
+        "SET2-phone-recovered": "Required predecessor did not complete",
+        "SET9-dating-recovered": "Required predecessor did not complete",
+        "SET3-game-actual-prefixes": "Required predecessor did not complete",
+        "SET4-game-model-comparison": "Required predecessor did not complete",
+        "WWR1-three-wave-profiles": "Required predecessor did not complete",
+        "SET1-extend-slopes": "Required predecessor did not complete",
+        "SET1-extend-settings": "Required predecessor did not complete",
+        "SET1-extend-slopes-ext": "Required predecessor did not complete",
+        "SET1-extend-settings-ext": "Required predecessor did not complete"
       },
       "sealed": [
         {
@@ -1581,6 +1589,132 @@
         },
         {
           "unit": "TRT2-cumulative-through-65",
+          "state": "complete",
+          "elapsed_seconds": 3579.0096528000004,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "armed": "2026-11-29T21:16:15.232476+00:00",
+      "block": 3,
+      "deadline": "2026-11-30T03:16:15.232476+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 5000,
+          "card": "ANX1",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "ANX1",
+            "ANX1-mix-replay",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/ANX1-mix-replay",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/ANX1-mix-replay.json",
+          "review_sha256": "ba3dc79b2609dd9098531bad3d5af6c53a01a8ec5b8bc9d5cd3663b0b05cef21",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "ANX1-mix-replay",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-ANX1-mix-replay.md"
+        },
+        {
+          "cap_cpu_seconds": 10000,
+          "card": "ANX1",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "ANX1",
+            "ANX1-diary-0070",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/ANX1-diary-0070",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "ANX1-mix-replay"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/ANX1-diary-0070.json",
+          "review_sha256": "52331282943e11907926eea760d13d3820216f42527c98b2bb2dc350e541b196",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "ANX1-diary-0070",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-ANX1-diary-0070.md"
+        },
+        {
+          "cap_cpu_seconds": 20000,
+          "card": "TRT2",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week9_spark.ps1",
+            "-Unit",
+            "TRT2-cumulative-through-100"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/TRT2-cumulative-through-100",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "TRT2-invented-cumulative"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/TRT2-cumulative-through-100.json",
+          "review_sha256": "6e9d38edcca6f53ba5ee5a3baff06cd29df9fdde49c327fea209f08a44bd2ac4",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRT2-cumulative-through-100",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W9-TRT2-cumulative-through-100.md"
+        }
+      ],
+      "plan_sha256": "52958b810e8a9f6e6e1d6a4c1ef7b7acc1a6cda06712881bfcc832d75a937ec7",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "TRT2-cumulative-through-100",
           "state": "running",
           "elapsed_seconds": null,
           "launcher_exit": null,
@@ -1594,7 +1728,7 @@
   "ceiling": 3700000,
   "charged_cpu_seconds_by_row": {
     "ADP2": 75.0,
-    "ANX1": 0.0,
+    "ANX1": 43.125,
     "ATL4": 0.0,
     "BND1": 80.625,
     "FAD1": 147.3125,
@@ -1602,11 +1736,11 @@
     "FAD3": 0.0,
     "FLM1": 147.71875,
     "NKY1b": 0.0,
-    "NKY2": 3.609375,
+    "NKY2": 1020.671875,
     "NKY3": 0.0,
     "NUL9": 0.0,
     "SAD1b": 0.0,
-    "SET1": 1512.875,
+    "SET1": 2926.0625,
     "SET10": 0.0,
     "SET2": 0.0,
     "SET3": 0.0,
@@ -1623,13 +1757,13 @@
     "SHP5": 0.0,
     "TMP6r": 0.0,
     "TRT1": 21600.0,
-    "TRT2": 1600.0,
+    "TRT2": 21600.0,
     "WK9T": 0.0,
     "WWR1": 1.421875
   },
   "measured_local_cpu_seconds_by_row": {
     "ADP2": 75.0,
-    "ANX1": 0.0,
+    "ANX1": 43.125,
     "ATL4": 0.0,
     "BND1": 80.625,
     "FAD1": 147.3125,
@@ -1637,11 +1771,11 @@
     "FAD3": 0.0,
     "FLM1": 147.71875,
     "NKY1b": 0.0,
-    "NKY2": 3.609375,
+    "NKY2": 1020.671875,
     "NKY3": 0.0,
     "NUL9": 0.0,
     "SAD1b": 0.0,
-    "SET1": 1512.875,
+    "SET1": 2926.0625,
     "SET10": 0.0,
     "SET2": 0.0,
     "SET3": 0.0,
@@ -1663,10 +1797,7 @@
     "WWR1": 1.421875
   },
   "open_reservations_cpu_seconds": {
-    "NKY2-cell-contrast-replay": 2200,
-    "NKY2-own-cross-replay": 2200,
-    "SET1-operator-replay-libraries": 24000,
-    "TRT2-cumulative-through-65": 20000
+    "TRT2-cumulative-through-100": 20000
   },
   "rates": {
     "prior_week8_rows_per_hour": [
@@ -1675,8 +1806,8 @@
     ],
     "basis": "Observed row throughput includes operator work. CPU reservations are upper bounds. Filler runtime is unmeasured."
   },
-  "sealed_calls_available": 30,
-  "sealed_calls_used": 6,
-  "nominal_slot_minutes_since_open": 746.2375888,
-  "week9_slot_minutes_since_open": 56.22694773333334
+  "sealed_calls_available": 29,
+  "sealed_calls_used": 7,
+  "nominal_slot_minutes_since_open": 1270.6318641333335,
+  "week9_slot_minutes_since_open": 147.93884810000003
 }
