@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theory pyramid, 8 November</title>
+<style>
+:root{--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#898781;--border:rgba(11,11,11,.1);--border-strong:#b4b2a9;--surface-1:#f5f4ef;--surface-2:#ffffff;--radius:8px;--bg:#fcfcfb}
+.c-teal>rect{fill:#E1F5EE;stroke:#0F6E56} .c-teal>text.th{fill:#085041} .c-teal>text.ts{fill:#0F6E56}
+.c-purple>rect{fill:#EEEDFE;stroke:#534AB7} .c-purple>text.th{fill:#3C3489} .c-purple>text.ts{fill:#534AB7}
+@media (prefers-color-scheme: dark){:root{--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#898781;--border:rgba(255,255,255,.1);--border-strong:#5f5e5a;--surface-1:#262624;--surface-2:#30302e;--bg:#1a1a19}
+.c-teal>rect{fill:#085041;stroke:#5DCAA5} .c-teal>text.th{fill:#E1F5EE} .c-teal>text.ts{fill:#9FE1CB}
+.c-purple>rect{fill:#3C3489;stroke:#AFA9EC} .c-purple>text.th{fill:#EEEDFE} .c-purple>text.ts{fill:#CECBF6}
+}
+body{margin:0 auto;max-width:680px;padding:24px 16px;background:var(--bg);color:var(--text-primary);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.box{fill:var(--surface-1);stroke:var(--border-strong)}
+button{font:inherit;font-size:14px;color:var(--text-primary);background:transparent;border:0.5px solid var(--border-strong);border-radius:8px;padding:6px 12px;cursor:pointer}
+text.t{font-size:14px;fill:var(--text-primary)} text.ts{font-size:12px;fill:var(--text-secondary)} text.th{font-size:14px;font-weight:500;fill:var(--text-primary)}
+</style></head><body>
+<h2 class="sr-only">Your theory as a pyramid read from the bottom: unseen set points, channels as pre-solved moves, a ladder from habits to identity, and a hazy top. Stories trace a case up the levels, and each box opens your claim, what cuts against it, and its open edge.</h2>
+<style>
+.prow{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.prow button{font-size:13px}
+.prow button[aria-pressed="true"]{background:var(--surface-1);border-color:var(--text-primary)}
+.plab{font-size:12px;color:var(--text-muted);margin:0 0 6px}
+#pyr .node{cursor:pointer}
+#pd{border-top:0.5px solid var(--border);padding:10px 0 0;margin:4px 0 0;min-height:132px}
+#pt{font-size:15px;font-weight:500;color:var(--text-primary);margin:0 0 6px}
+.pl{font-size:14px;line-height:1.6;color:var(--text-primary);margin:0 0 6px}
+.pk{color:var(--text-secondary)}
+</style>
+<div class="plab">Trace a case up the pyramid</div>
+<div class="prow" id="pst">
+<button data-s="gun">Gun on the table</button>
+<button data-s="soft">Rich people are soft</button>
+<button data-s="punch">The punch</button>
+<button data-s="offer">A sweetened offer</button>
+<button data-s="con">The long con</button>
+<button data-s="joke">A joke lands</button>
+</div>
+<div class="prow">
+<button id="tobs" aria-pressed="false">Observer's view</button>
+<button id="tedge" aria-pressed="true">Open edges</button>
+</div>
+<svg width="100%" viewBox="0 0 680 512" role="img" id="pyr">
+<title>The theory pyramid</title>
+<desc>Bottom: four set points. Above: eight channels in two rows. Above: a ladder of habits, heuristics, values and identity, with laughter and stress at its sides. Top: persistence of pieces and copies.</desc>
+<g id="edges" fill="none" stroke="#eb6834" stroke-width="1" stroke-dasharray="4 3"></g>
+<rect x="130" y="88" width="420" height="100" rx="12" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="64" y="204" width="552" height="168" rx="12" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<rect x="40" y="388" width="600" height="108" rx="12" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<text class="ts" x="146" y="104" dominant-baseline="central">The ladder: the same pieces, more and more terminal</text>
+<text class="ts" x="80" y="220" dominant-baseline="central">Channels: pre-solved moves, graded, can fire together</text>
+<text class="ts" x="80" y="240" dominant-baseline="central">Mostly my own moves</text>
+<text class="ts" x="80" y="308" dominant-baseline="central">Moves through kith</text>
+<text class="ts" id="t1lab" x="56" y="404" dominant-baseline="central">Set points: never seen, only the efforts that restore them</text>
+<path id="opp" d="M407 250 Q474 226 541 250" fill="none" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="3 3" opacity="0"/>
+<path id="loop" d="M211 360 L211 366 L603 366 L603 360" fill="none" stroke="var(--text-secondary)" stroke-width="1" stroke-dasharray="3 3" opacity="0"/>
+<g class="node" id="b-top"><rect class="box" x="196" y="16" width="288" height="56" rx="8" stroke-width="0.5" stroke-dasharray="4 3"/>
+<text class="th" x="340" y="36" text-anchor="middle" dominant-baseline="central">Persistence of pieces and copies</text>
+<text class="ts" x="340" y="56" text-anchor="middle" dominant-baseline="central">the top, still hazy</text></g>
+<g class="node" id="b-laugh"><rect class="box" x="40" y="118" width="82" height="56" rx="8" stroke-width="0.5" stroke-dasharray="4 3"/>
+<text class="th" x="81" y="138" text-anchor="middle" dominant-baseline="central">Laughter</text>
+<text class="ts" x="81" y="156" text-anchor="middle" dominant-baseline="central">a marker?</text></g>
+<g class="node" id="b-stress"><rect class="box" x="558" y="118" width="82" height="56" rx="8" stroke-width="0.5" stroke-dasharray="4 3"/>
+<text class="th" x="599" y="138" text-anchor="middle" dominant-baseline="central">Stress</text>
+<text class="ts" x="599" y="156" text-anchor="middle" dominant-baseline="central">what to do?</text></g>
+<g class="node c-purple" id="b-habits"><rect x="139" y="122" width="90" height="48" rx="8" stroke-width="0.5"/><text class="th" x="184" y="146" text-anchor="middle" dominant-baseline="central">Habits</text></g>
+<g class="node c-purple" id="b-heur"><rect x="243" y="122" width="90" height="48" rx="8" stroke-width="0.5"/><text class="th" x="288" y="146" text-anchor="middle" dominant-baseline="central">Heuristics</text></g>
+<g class="node c-purple" id="b-values"><rect x="347" y="122" width="90" height="48" rx="8" stroke-width="0.5"/><text class="th" x="392" y="146" text-anchor="middle" dominant-baseline="central">Values</text></g>
+<g class="node c-purple" id="b-identity"><rect x="451" y="122" width="90" height="48" rx="8" stroke-width="0.5"/><text class="th" x="496" y="146" text-anchor="middle" dominant-baseline="central">Identity</text></g>
+<g class="node" id="b-fear"><rect class="box" x="77" y="250" width="124" height="38" rx="8" stroke-width="0.5"/><circle cx="93" cy="269" r="4" fill="#2a78d6"/><text class="th" x="104" y="269" dominant-baseline="central">FEAR</text></g>
+<g class="node" id="b-rage"><rect class="box" x="211" y="250" width="124" height="38" rx="8" stroke-width="0.5"/><circle cx="227" cy="269" r="4" fill="#e34948"/><text class="th" x="238" y="269" dominant-baseline="central">RAGE</text></g>
+<g class="node" id="b-seek"><rect class="box" x="345" y="250" width="124" height="38" rx="8" stroke-width="0.5"/><circle cx="361" cy="269" r="4" fill="#c98500"/><text class="th" x="372" y="269" dominant-baseline="central">SEEKING</text></g>
+<g class="node" id="b-disg"><rect class="box" x="479" y="250" width="124" height="38" rx="8" stroke-width="0.5" stroke-dasharray="4 3"/><circle cx="495" cy="269" r="4" fill="#008300"/><text class="th" x="506" y="269" dominant-baseline="central">DISGUST</text></g>
+<g class="node" id="b-grief"><rect class="box" x="77" y="318" width="124" height="38" rx="8" stroke-width="0.5"/><circle cx="93" cy="337" r="4" fill="#888780"/><text class="th" x="104" y="337" dominant-baseline="central">PANIC/GRIEF</text></g>
+<g class="node" id="b-care"><rect class="box" x="211" y="318" width="124" height="38" rx="8" stroke-width="0.5"/><circle cx="227" cy="337" r="4" fill="#d55181"/><text class="th" x="238" y="337" dominant-baseline="central">CARE</text></g>
+<g class="node" id="b-play"><rect class="box" x="345" y="318" width="124" height="38" rx="8" stroke-width="0.5"/><circle cx="361" cy="337" r="4" fill="#199e70"/><text class="th" x="372" y="337" dominant-baseline="central">PLAY</text></g>
+<g class="node" id="b-lust"><rect class="box" x="479" y="318" width="124" height="38" rx="8" stroke-width="0.5"/><circle cx="495" cy="337" r="4" fill="#7F77DD"/><text class="th" x="506" y="337" dominant-baseline="central">LUST</text></g>
+<g class="node c-teal" id="b-phys"><rect x="58" y="420" width="132" height="60" rx="8" stroke-width="0.5"/><text class="th" x="124" y="442" text-anchor="middle" dominant-baseline="central">Physiological</text><text class="ts" x="124" y="462" text-anchor="middle" dominant-baseline="central">warmth, food, sleep</text></g>
+<g class="node c-teal" id="b-sec"><rect x="202" y="420" width="132" height="60" rx="8" stroke-width="0.5"/><text class="th" x="268" y="442" text-anchor="middle" dominant-baseline="central">Security</text><text class="ts" x="268" y="462" text-anchor="middle" dominant-baseline="central">margin, maximized?</text></g>
+<g class="node c-teal" id="b-bel"><rect x="346" y="420" width="132" height="60" rx="8" stroke-width="0.5"/><text class="th" x="412" y="442" text-anchor="middle" dominant-baseline="central">Belonging</text><text class="ts" x="412" y="462" text-anchor="middle" dominant-baseline="central">in the group</text></g>
+<g class="node c-teal" id="b-cares"><rect x="490" y="420" width="132" height="60" rx="8" stroke-width="0.5"/><text class="th" x="556" y="442" text-anchor="middle" dominant-baseline="central">Those in my care</text><text class="ts" x="556" y="462" text-anchor="middle" dominant-baseline="central">rises with means</text></g>
+<g id="badges"></g>
+</svg>
+<div id="pd"><div id="pt">Start anywhere</div><div class="pl pk" id="pc">Pick a story to trace a case up the levels, or open any box: your claim, what cuts against it, and its open edge.</div><div class="prow" id="pnav" style="margin-top:8px"></div></div>
+<script>
+(function(){
+const NS='http://www.w3.org/2000/svg';
+const D={
+top:{t:'Persistence of pieces and copies',c:'At the end the pieces are "optimizing for something that cannot be seen" (1 November). Either terminal values set in some way, or values circulating, where "the ratio of how often they fire" is what counts; you hold both extractable.',a:'One snapshot can\'t tell hidden common causes from a web of mutually reinforcing values; records over time can (Kruis and Maris 2016; Kievit and colleagues 2019).',e:'Terminal values or firing ratios? And what persists: genes, pieces, or copies of pieces?'},
+habits:{t:'Habits',c:'Flow windows are "expertise being enacted one after the other" (1 November). Training moves the answer down here: it "clearly channels me into the set of actions I need to take" (7 November).',a:'',e:''},
+heur:{t:'Heuristics',c:'"Personally created tools that exist in the neocortex" (3 November).',a:'',e:''},
+values:{t:'Values',c:'"Tools that you\'re beginning to apply as a metric" (3 November), found in costly action (1 November). Revision checks a draft against each goal, one by one (7 November).',a:'Among 301,689 returning Moral Machine users, 51% always spared humans over pets, but refusals alone can\'t tell a protected value from a strong preference (Sounding Line, 6 November).',e:''},
+identity:{t:'Identity',c:'"You cannot trade a willingness to be worse at this thing for anything else, or it\'s not an identity" (4 November). Taking too long means "you\'re nesting this at too large of an inference" (7 November).',a:'Observers read a quick decision as certainty, and certainty as unambiguous motives (Critcher, Inbar and Pizarro 2013), so a slow one reads as mixed motives. And the number of steps a decision strategy needs, the nearest thing to tree size, stopped predicting decision time once the closeness of the options was controlled (Glöckner and Bröder 2011).',e:'Terminal, or a very heavy weight? Is slowness nesting, mixed motives, or a close call?'},
+laugh:{t:'Laughter',c:'"It\'s the inserting of that final piece followed by laughter that kind of highlights that you just did this. And other people will laugh to say they found the same thing" (7 November).',a:'Stimulating one patch of a patient\'s cortex produced laughter and mirth, and the patient made up a funny reason afterward (Fried and colleagues 1998). Resolving a puzzling picture gave insight without mirth (Amir and colleagues 2015), and most of 1,200 laughs followed nothing funny (Provine 1993).',e:'What turns a found structure into a laugh rather than an aha?'},
+stress:{t:'Stress',c:'"Stress is caused by uncertainty" (7 November). With a gun on the table: "Is fighting a good idea? Is running a good idea? Is talking?"',a:'Rats given unpredictable shocks, with nothing they could do, got more stress damage than rats warned by a signal (Weiss 1970). And in people, cortisol rose to uncontrollable tasks and to being evaluated, as in giving a speech, where what to do is clear (Dickerson and Kemeny 2004).',e:'Uncertainty about outcomes, about what to do, or a network that can\'t settle?'},
+fear:{t:'FEAR',c:'"Fear triggers because there are now futures in which I die" (7 November), as loud as the predicted harm is strong, you wondered. Anxiety is "a light form of fear".',a:'In one leading theory, fear is moving away from a threat and anxiety is approaching one, with both at every intensity (McNaughton and Corr 2004). Anxiety-reducing drugs cut risk assessment in mice while panic drugs cut flight (Blanchard and colleagues 2003). And blocking a mouse\'s escape turned its FEAR into attack (Blanchard and colleagues 1998).',e:'A lighter dose, or a different mode?'},
+rage:{t:'RAGE',c:'"Rage wants something to stop" (4 November). It fires "as soon as you start hurting my copies" (6 November), with "a kind of cavalier disregard for your own safety" (7 November).',a:'No single appraisal was necessary or sufficient for anger, though at least one of five always was (Kuppens and colleagues 2003): a family of triggers, not one paragon.',e:'Is there a paragon trigger, with uncertainty layered on top?'},
+seek:{t:'SEEKING',c:'"SEEKING wants something to get" (4 November): yearning and predation are SEEKING.',a:'',e:''},
+disg:{t:'DISGUST, on trial',c:'"DISGUST does follow an inferred desire to harm" (6 November), and then people "never take one step further". "I think disgust might be the opposite of seeking" (7 November).',a:'Rats\' aversive taste reactions were essentially unchanged by dopamine depletion (Berridge, Venier and Robinson 1989), so the two run on separable machinery. And people chose to look at images of violence and death more often than at neutral ones, though they avoided images of bodily harm (Oosterwijk 2017).',e:'Opposite in direction, in learning, or across the loop of PLAY, LUST and CARE?'},
+grief:{t:'PANIC/GRIEF',c:'"Its function is to try to regain lost connections": "kind of a blind request for care" (4 November).',a:'Forewarning of a spouse\'s death didn\'t lower later grief (Carr and colleagues 2001).',e:'A slope or a level?'},
+care:{t:'CARE',c:'The top of its scale is concern, and love "might be long-term mutual appreciation instead" (7 November).',a:'Long-term intense love engaged SEEKING\'s dopamine circuit alongside attachment regions (Acevedo and colleagues 2012): appreciation plus wanting?',e:'Is love CARE plus SEEKING?'},
+play:{t:'PLAY',c:'Play solves the problem of "having error bars that are too wide over unfamiliar situations" (16 October); it lets you "decrease uncertainty of yourself, ideally using your own copies" (3 November), and it\'s collaborative, not trade (4 November).',a:'',e:'Is wide error bars, in safety, its trigger: a level rather than a slope?'},
+lust:{t:'LUST',c:'"LUST allows you to introduce more, to try to copy more things out in the world" (3 November).',a:'',e:''},
+phys:{t:'Physiological',c:'"I don\'t just want to be at 71 degrees, I want to be at 71.1 degrees, provided I\'ve stayed at exactly 71" (7 November). Rich people are soft.',a:'The band in which core temperature triggers no response, about 0.2 to 0.4 degrees, doubles at 3 a.m. (Tayefeh and colleagues 1998): its width tracks state, not only history. And with more window control, occupants responded differently at the same temperatures (Brager, Paliaga and de Dear 2004).',e:'Time near the set point, distance from it, or the recent range?'},
+sec:{t:'Security',c:'"Security is something you try to maximize", but "its value decreases as you get further and other needs get louder". "That\'s the actual control, is that it\'s being balanced" (7 November).',a:'Rats hoard in proportion to how far their weight has fallen, and stop at a defended weight that stayed put when foraging got costlier (Cabanac\'s lab, from 1980): a level, not a maximum. Yet human saving rates keep rising through the top 1% (Dynan, Skinner and Zeldes 2004).',e:'A defended level, a defended edge, or a settling point?'},
+bel:{t:'Belonging',c:'"Belonging is a good set point" (4 November). A long unmet need loses resolution: "it\'d have to be extreme stimuli to cause some kind of an effect" (7 November).',a:'Not every deficit dulls. A year after weight loss, people were still hungrier than before (Sumithran and colleagues 2011), while under two weeks of short sleep, sleepiness levelled off as the deficits kept growing (Van Dongen and colleagues 2003).',e:'Does a deficit sharpen first and dull later?'},
+cares:{t:'Those in my care',c:'The set point for those in your care rises "as you get better standing outcomes, predictions, and resources" (4 November).',a:'',e:''}
+};
+const RING=['top','identity','stress','laugh','disg','sec','bel'];
+const REL={disg:['seek','care','play','lust'],seek:['disg'],care:['play','lust'],play:['care','lust'],lust:['care','play']};
+const OBS={phys:'seen: sweaters',sec:'seen: hoarding',bel:'seen: calls, visits',cares:'seen: checking in'};
+const ST={
+gun:[{l:['sec'],x:'A gun comes out. Futures in which you die are suddenly likely, so security\'s forecast drops.'},{l:['fear'],x:'FEAR fires at once, as loud as the predicted harm is strong, on your reading.'},{l:['stress'],x:'Fight, run or talk? Nothing on the ladder answers, and that uncertainty about what to do is the stress.'},{l:['habits'],x:'Trained, a habit answers at once, as it did in over 80% of fireground commanders\' decisions. On your account the stress goes and a little FEAR keeps your attention on the gun; in Special Forces trainees it was buffered, not gone.'}],
+soft:[{l:['phys'],x:'Years at exactly 71 degrees: on your account the comfort band narrows.'},{l:['phys','habits'],x:'Now 73 degrees is enough to trigger an effort: the thermostat, a sweater.'},{l:['phys'],x:'An observer never sees the set point. It sees small efforts and can zero in on a narrow band, if it disturbs things and watches what stays put; people who only watch tend to invent goals. Switch on the observer\'s view.'},{l:['bel'],x:'The mirror case: a need left unmet for years loses resolution, and only extreme stimuli move it.'}],
+punch:[{l:['habits'],x:'One act: you punch someone in a tournament, someone you also happen to dislike.'},{l:['values','rage'],x:'Two motives could carry it: the role you took on, and RAGE at someone you dislike.'},{l:['values','rage'],x:'If the tournament explains the punch, dislike is explained away. A network that only associates credits both.'},{l:['rage','habits'],x:'And punching can feed dislike: inputs become outputs. The network below plays this out.'}],
+offer:[{l:['values'],x:'Someone offers you money to drop your honor.'},{l:['identity'],x:'If honor is identity, it answers first: no trade, and nothing to deliberate.'},{l:['rage','disg'],x:'A sweetener reads as an insult: anger and disgust, not a better deal.'},{l:['values'],x:'If honor is a strong value, you deliberate, and a big enough price wins. Slowness is nesting on your reading, mixed motives on observers\'.'}],
+con:[{l:['bel'],x:'A source teaches you honestly for a while, and you come to trust it.'},{l:['disg'],x:'It turns. You read harmful intent, DISGUST closes the model, and you never take one step further.'},{l:['heur'],x:'What it taught stays: "a little piece of it is with you forever".'},{l:['rage'],x:'A re-read driven by RAGE reopens what it taught. On your account that only weakens it; in memory research a re-check can weaken it, strengthen it or rewrite it. Other people\'s warnings would have been the early read.'}],
+joke:[{l:['heur'],x:'A speaker builds a hidden structure, piece by piece.'},{l:['play'],x:'In a safe, playful frame, the final piece goes in.'},{l:['laugh'],x:'Laughter marks it, on your reading, and listeners who laugh found the same structure.'},{l:['laugh'],x:'Against it: most laughs follow nothing funny, and resolution alone gives an aha, not a laugh.'}]
+};
+const S={story:null,step:0,obs:false,edges:true,sel:null};
+const box=id=>document.querySelector('#b-'+id+' rect');
+function drawEdges(){
+  const g=document.getElementById('edges');while(g.firstChild)g.removeChild(g.firstChild);
+  if(!S.edges||S.story||S.sel)return;
+  RING.forEach(id=>{const r=box(id);const x=+r.getAttribute('x'),y=+r.getAttribute('y'),w=+r.getAttribute('width'),h=+r.getAttribute('height');
+    const e=document.createElementNS(NS,'rect');e.setAttribute('x',x-4);e.setAttribute('y',y-4);e.setAttribute('width',w+8);e.setAttribute('height',h+8);e.setAttribute('rx',10);g.appendChild(e);});
+}
+function setObs(){
+  Object.keys(OBS).forEach(id=>{const g=document.getElementById('b-'+id);const ts=g.querySelectorAll('text');
+    if(!g.dataset.t0){g.dataset.t0=ts[0].textContent;g.dataset.t1=ts[1].textContent;}
+    ts[0].textContent=S.obs?'?':g.dataset.t0;ts[1].textContent=S.obs?OBS[id]:g.dataset.t1;});
+  document.getElementById('t1lab').textContent=S.obs?'Set points: hidden; an observer has only these efforts':'Set points: never seen, only the efforts that restore them';
+}
+function lit(){
+  const all=Object.keys(D);let on=[],nums={};
+  if(S.story){const steps=ST[S.story];for(let i=0;i<=S.step;i++){steps[i].l.forEach(id=>{if(!nums[id])nums[id]=[];nums[id].push(i+1);});}on=steps[S.step].l;}
+  else if(S.sel)on=[S.sel];
+  all.forEach(id=>{const g=document.getElementById('b-'+id);const r=box(id);
+    const rel=S.sel&&REL[S.sel]&&REL[S.sel].includes(id);
+    const dim=!(S.obs&&OBS[id])&&((S.story&&!nums[id])||(!S.story&&S.sel&&id!==S.sel&&!rel));
+    g.style.opacity=dim?0.35:1;
+    if(on.includes(id)){r.setAttribute('stroke-width','1.8');r.style.stroke='var(--text-primary)';}else{r.setAttribute('stroke-width','0.5');r.style.stroke='';}
+  });
+  const bg=document.getElementById('badges');while(bg.firstChild)bg.removeChild(bg.firstChild);
+  Object.keys(nums).forEach(id=>{const r=box(id);const x=+r.getAttribute('x')+(+r.getAttribute('width'))-3,y=+r.getAttribute('y')+3;
+    const txt=nums[id].join(',');const w=txt.length>1?10+6*txt.length:18;
+    const c=document.createElementNS(NS,'rect');c.setAttribute('x',x-w/2);c.setAttribute('y',y-9);c.setAttribute('width',w);c.setAttribute('height',18);c.setAttribute('rx',9);c.setAttribute('fill','#EF9F27');bg.appendChild(c);
+    const t=document.createElementNS(NS,'text');t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('text-anchor','middle');t.setAttribute('dominant-baseline','central');t.setAttribute('class','ts');t.style.fill='#412402';t.textContent=txt;bg.appendChild(t);});
+  const showOpp=(S.sel==='disg'||S.sel==='seek');
+  document.getElementById('opp').setAttribute('opacity',showOpp?1:0);
+  document.getElementById('loop').setAttribute('opacity',showOpp||S.sel==='play'||S.sel==='care'||S.sel==='lust'?1:0);
+}
+function panel(){
+  const pt=document.getElementById('pt'),pc=document.getElementById('pc'),nav=document.getElementById('pnav');
+  while(nav.firstChild)nav.removeChild(nav.firstChild);pc.innerHTML='';
+  const line=(k,v)=>{if(!v)return;const p=document.createElement('div');p.className='pl';const s=document.createElement('span');s.className='pk';s.textContent=k+' ';p.appendChild(s);p.appendChild(document.createTextNode(v));pc.appendChild(p);};
+  if(S.story){
+    const steps=ST[S.story];pt.textContent=document.querySelector('#pst button[data-s="'+S.story+'"]').textContent+', step '+(S.step+1)+' of '+steps.length;
+    line('',steps[S.step].x);
+    const bk=document.createElement('button');bk.textContent='Back';bk.addEventListener('click',()=>{S.step=Math.max(0,S.step-1);render();});
+    const nx=document.createElement('button');nx.textContent=S.step<steps.length-1?'Next':'Start over';nx.addEventListener('click',()=>{S.step=S.step<steps.length-1?S.step+1:0;render();});
+    nav.appendChild(bk);nav.appendChild(nx);
+  }else if(S.sel){
+    const d=D[S.sel];pt.textContent=d.t;
+    line('Your claim:',d.c);line('Cuts against it:',d.a||'Nothing new against it this round.');if(d.e)line('Open edge:',d.e);
+  }else{pt.textContent='Start anywhere';line('','Pick a story to trace a case up the levels, or open any box: your claim, what cuts against it, and its open edge.');}
+}
+function render(){
+  document.querySelectorAll('#pst button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===S.story?'true':'false'));
+  document.getElementById('tobs').setAttribute('aria-pressed',S.obs?'true':'false');
+  document.getElementById('tedge').setAttribute('aria-pressed',S.edges?'true':'false');
+  drawEdges();setObs();lit();panel();
+}
+document.querySelectorAll('#pst button').forEach(b=>b.addEventListener('click',()=>{S.story=b.dataset.s;S.step=0;S.sel=null;render();}));
+Object.keys(D).forEach(id=>document.getElementById('b-'+id).addEventListener('click',()=>{S.story=null;S.sel=(S.sel===id?null:id);render();}));
+document.getElementById('tobs').addEventListener('click',()=>{S.obs=!S.obs;render();});
+document.getElementById('tedge').addEventListener('click',()=>{S.edges=!S.edges;render();});
+render();
+})();
+</script>
+
+</body></html>

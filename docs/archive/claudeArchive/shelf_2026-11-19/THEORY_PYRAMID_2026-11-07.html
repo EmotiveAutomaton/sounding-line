@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Theory pyramid</title>
+<style>
+  :root {
+    --ink: #0f172a; --muted: #334155; --frame: #94a3b8;
+    --box: #eef2ff; --boxb: #4338ca;
+    --edge: #fff7ed; --edgeb: #b45309; --edget: #7c2d12;
+    --note: #f8fafc;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ffffff; font-family: "DejaVu Sans", sans-serif; color: var(--ink); }
+  .wrap { width: 800px; padding: 20px 18px 22px; }
+  h1 { font-size: 21px; margin: 0 0 4px; text-align: center; letter-spacing: 0.1px; }
+  .legend { text-align: center; font-size: 13.5px; color: var(--muted); margin: 0 0 12px; }
+  .sw { display: inline-block; width: 15px; height: 15px; border: 2px dashed var(--edgeb); background: var(--edge); border-radius: 4px; vertical-align: -3px; margin-right: 5px; }
+  .tier { margin: 0 auto; border: 2px solid var(--frame); border-radius: 12px; padding: 9px 11px 11px; background: #ffffff; }
+  .tier h2 { font-size: 15.5px; margin: 0 0 8px; }
+  .tier h2 .sub { font-weight: normal; color: var(--muted); }
+  .b, .e, .n { border-radius: 8px; padding: 6px 9px; font-size: 14px; line-height: 1.32; }
+  .b { background: var(--box); border: 2px solid var(--boxb); }
+  .b strong { letter-spacing: 0.2px; }
+  .e { background: var(--edge); border: 2px dashed var(--edgeb); color: var(--edget); }
+  .e .tag { font-weight: bold; }
+  .n { background: var(--note); border: 2px solid var(--frame); color: var(--muted); }
+  .row { display: flex; gap: 8px; align-items: stretch; }
+  .col { display: flex; flex-direction: column; gap: 8px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .up { text-align: center; color: var(--muted); font-size: 13px; line-height: 1; margin: 5px 0; }
+  .up .tri { font-size: 18px; display: block; margin-bottom: 1px; }
+  .side { border: 2px solid var(--frame); border-radius: 10px; padding: 7px 8px 8px; background: #fbfdff; }
+  .side h3 { font-size: 14px; margin: 0 0 6px; }
+  .loop { position: relative; height: 196px; }
+  .loop svg { position: absolute; inset: 0; }
+  .loop .b { position: absolute; width: 150px; text-align: center; }
+  .loop .lbl { position: absolute; left: 0; right: 0; top: 98px; text-align: center; font-size: 14px; color: var(--edget); font-weight: bold; }
+  .ladder { display: flex; align-items: center; gap: 6px; }
+  .arrow { color: var(--muted); font-size: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Your theory as of 7 November 2026</h1>
+  <div class="legend">Read from the bottom up. <span class="sw"></span>Orange dashed boxes are its open edges.</div>
+
+  <!-- Top -->
+  <div class="tier" style="width:50%">
+    <h2>4. Top, still hazy</h2>
+    <div class="n">Persistence of your pieces and their copies</div>
+  </div>
+  <div class="up"><span class="tri">&#9650;</span></div>
+
+  <!-- Ladder -->
+  <div class="tier" style="width:76%">
+    <h2>3. Ladder: <span class="sub">the same pieces, read as more and more terminal</span></h2>
+    <div class="ladder">
+      <div class="b">Habits</div><span class="arrow">&#9654;</span>
+      <div class="b">Heuristics</div><span class="arrow">&#9654;</span>
+      <div class="b">Values</div><span class="arrow">&#9654;</span>
+      <div class="b" style="flex:1"><strong>Identity:</strong> a value made terminal. Marks: no trade; how one decides</div>
+    </div>
+    <div class="e" style="margin-top:8px"><span class="tag">Edge:</span> is slowness a value nested in too big a decision tree, or a value in conflict?</div>
+  </div>
+  <div class="up"><span class="tri">&#9650;</span></div>
+
+  <!-- Channels -->
+  <div class="tier" style="width:96%">
+    <h2>2. Channels: <span class="sub">Panksepp's pre-solved functions: a trigger, then a transformation</span></h2>
+    <div class="n" style="margin-bottom:8px">All channels: graded, can fire together; strength = fit to the trigger?</div>
+    <div class="row">
+      <div class="col" style="flex: 1.55">
+        <div class="grid2">
+          <div class="b"><strong>FEAR:</strong> as loud as the predicted harm is strong?</div>
+          <div class="b"><strong>RAGE:</strong> pushes the world back; can drive a targeted re-read</div>
+          <div class="b"><strong>PANIC/GRIEF:</strong> regain a lost connection</div>
+          <div class="b"><strong>SEEKING:</strong> wants something to get</div>
+          <div class="b" style="grid-column: span 2"><strong>DISGUST</strong> (on trial): closes the model, keeps what it learned</div>
+        </div>
+        <div class="loop">
+          <svg width="100%" height="196" viewBox="0 0 440 196" preserveAspectRatio="none" aria-hidden="true">
+            <ellipse cx="220" cy="106" rx="150" ry="70" fill="none" stroke="#b45309" stroke-width="2.4" stroke-dasharray="8 6"/>
+          </svg>
+          <div class="b" style="left: calc(50% - 75px); top: 6px;"><strong>PLAY:</strong> switched on by uncertainty in safety</div>
+          <div class="b" style="left: 4px; top: 128px;"><strong>LUST</strong></div>
+          <div class="b" style="right: 4px; top: 118px;"><strong>CARE:</strong> lowers uncertainty for those in my care</div>
+          <div class="lbl">loop?</div>
+        </div>
+      </div>
+      <div class="col" style="flex: 1">
+        <div class="side">
+          <h3>Beside the channels</h3>
+          <div class="b">Stress: caused by uncertainty, for example about what to do. Anxiety = a light FEAR</div>
+          <div class="e" style="margin-top:7px"><span class="tag">Edge:</span> uncertainty about outcomes, about what to do, or only what's left when nothing reduces?</div>
+        </div>
+        <div class="e"><span class="tag">Edge:</span> is DISGUST SEEKING's opposite, with PLAY, LUST and CARE on a loop?</div>
+        <div class="e"><span class="tag">Edge:</span> does laughter mark a found structure, and shared laughter shared inference?</div>
+      </div>
+    </div>
+  </div>
+  <div class="up"><span class="tri">&#9650;</span></div>
+
+  <!-- Set points -->
+  <div class="tier" style="width:100%">
+    <h2>1. Set points: <span class="sub">never seen, only the efforts that restore them</span></h2>
+    <div class="row">
+      <div class="b" style="flex: 1.35"><strong>Security</strong> (margin from dissolution): maximized, its value falling as other needs grow, balanced against the other set points</div>
+      <div class="b" style="flex: 0.8">Physiological needs</div>
+      <div class="b" style="flex: 0.9">Belonging and the rest: still open</div>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <div class="e" style="flex:1"><span class="tag">Edge:</span> inside the comfort space, a defended middle or only its edges?</div>
+      <div class="e" style="flex:1"><span class="tag">Edge:</span> does precision follow time near the set point, distance from it, or only the recent range of input?</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

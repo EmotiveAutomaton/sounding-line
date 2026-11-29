@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theory pictures, 9 November</title>
+<style>
+:root{--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#898781;--border:rgba(11,11,11,.1);--border-strong:#b4b2a9;--surface-1:#f5f4ef;--surface-2:#ffffff;--radius:8px;--bg:#fcfcfb}
+.c-teal>rect{fill:#E1F5EE;stroke:#0F6E56} .c-teal>text.th{fill:#085041} .c-teal>text.ts{fill:#0F6E56}
+.c-purple>rect{fill:#EEEDFE;stroke:#534AB7} .c-purple>text.th{fill:#3C3489} .c-purple>text.ts{fill:#534AB7}
+@media (prefers-color-scheme: dark){:root{--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#898781;--border:rgba(255,255,255,.1);--border-strong:#5f5e5a;--surface-1:#262624;--surface-2:#30302e;--bg:#1a1a19}
+.c-teal>rect{fill:#085041;stroke:#5DCAA5} .c-teal>text.th{fill:#E1F5EE} .c-teal>text.ts{fill:#9FE1CB}
+.c-purple>rect{fill:#3C3489;stroke:#AFA9EC} .c-purple>text.th{fill:#EEEDFE} .c-purple>text.ts{fill:#CECBF6}
+}
+body{margin:0 auto;max-width:680px;padding:24px 16px;background:var(--bg);color:var(--text-primary);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.box{fill:var(--surface-1);stroke:var(--border-strong)}
+button{font:inherit;font-size:14px;color:var(--text-primary);background:transparent;border:0.5px solid var(--border-strong);border-radius:8px;padding:6px 12px;cursor:pointer}
+text.t{font-size:14px;fill:var(--text-primary)} text.ts{font-size:12px;fill:var(--text-secondary)} text.th{font-size:14px;font-weight:500;fill:var(--text-primary)}
+</style></head><body>
+<h1 style="font-size:20px;font-weight:500;margin:0 0 4px">Theory pictures, 9 November</h1>
+<p style="font-size:14px;color:var(--text-secondary);margin:0 0 24px">From the loose theory thread, round 9.</p>
+<h2 style="font-size:16px;font-weight:500;margin:28px 0 4px">The ladder, on its side</h2><p style="font-size:14px;color:var(--text-secondary);margin:0 0 12px">Hover or tap a brick: what it serves lights up to the right, what it is built from to the left.</p>
+<h2 class="sr-only">Your ladder as a sideways teardrop pyramid: many habits on the broad left end, then heuristics, values and identity, narrowing to an untradeable at the tip. Hover or tap a brick to light what it serves and what it is built from.</h2>
+<style>
+.trow{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.trow button{font-size:13px}
+.trow button[aria-pressed="true"]{background:var(--surface-1);border-color:var(--text-primary)}
+#tear .brick{cursor:pointer;outline:none}
+#tear .brick rect{fill:var(--surface-2);stroke:var(--border-strong);stroke-width:0.5;transition:fill .15s}
+#tear .brick text{font-size:12px;fill:var(--text-primary);pointer-events:none}
+#tear .brick.desc rect{fill:rgba(127,119,221,.24)}
+#tear .brick.anc rect{fill:rgba(127,119,221,.46)}
+#tear .brick.sel rect{fill:#7F77DD;stroke:#534AB7}
+#tear .brick.sel text{fill:#ffffff}
+#tear .brick.dim{opacity:.35}
+#tear .brick.hid rect{fill:none;stroke-dasharray:3 3}
+#tear .brick.hid text{fill:var(--text-muted)}
+#tear .brick:focus-visible rect{stroke:var(--text-primary);stroke-width:1.5}
+#tp{border-top:0.5px solid var(--border);padding:10px 0 0;margin:4px 0 0;min-height:120px}
+#tpt{font-size:15px;font-weight:500;color:var(--text-primary);margin:0 0 6px}
+.tpl{font-size:14px;line-height:1.6;color:var(--text-primary);margin:0 0 6px}
+.tpk{color:var(--text-secondary)}
+</style>
+<div class="trow">
+<button id="tobs" aria-pressed="false">What an observer sees</button>
+<button id="tcase" aria-pressed="false">Two goals at once</button>
+</div>
+<svg width="100%" viewBox="0 0 680 384" role="img" id="tear">
+<title>The ladder as a sideways teardrop</title>
+<desc>A teardrop lying on its side. Its broad rounded left end holds six habits; then come three heuristics, three values, two identities, and one untradeable at the narrow right tip. The tint deepens to the right. Above each tier is what it would take to trade it.</desc>
+<defs><clipPath id="tclip"><path id="tshape" d="M200 40 C410 40 540 140 640 183 Q652 185.5 640 188 C540 231 410 330 200 330 A165 145 0 0 1 200 40 Z"/></clipPath></defs>
+<path d="M200 40 C410 40 540 140 640 183 Q652 185.5 640 188 C540 231 410 330 200 330 A165 145 0 0 1 200 40 Z" fill="var(--surface-1)" stroke="var(--border-strong)" stroke-width="0.5"/>
+<g clip-path="url(#tclip)">
+<rect x="30" y="30" width="182" height="310" fill="#7F77DD" opacity="0.05"/>
+<rect x="212" y="30" width="124" height="310" fill="#7F77DD" opacity="0.10"/>
+<rect x="336" y="30" width="111" height="310" fill="#7F77DD" opacity="0.16"/>
+<rect x="447" y="30" width="102" height="310" fill="#7F77DD" opacity="0.23"/>
+<rect x="549" y="30" width="110" height="310" fill="#7F77DD" opacity="0.32"/>
+<g stroke="var(--border-strong)" stroke-width="0.5" stroke-dasharray="2 4">
+<line x1="212" y1="30" x2="212" y2="340"/><line x1="336" y1="30" x2="336" y2="340"/><line x1="447" y1="30" x2="447" y2="340"/><line x1="549" y1="30" x2="549" y2="340"/>
+</g>
+</g>
+<g id="tlabels">
+<text class="th" x="124" y="16" text-anchor="middle" dominant-baseline="central">Habits</text>
+<text class="th" x="274" y="16" text-anchor="middle" dominant-baseline="central">Heuristics</text>
+<text class="th" x="391" y="16" text-anchor="middle" dominant-baseline="central">Values</text>
+<text class="th" x="498" y="16" text-anchor="middle" dominant-baseline="central">Identity</text>
+<text class="th" x="604" y="16" text-anchor="middle" dominant-baseline="central">Untradeable</text>
+</g>
+<g id="tprice">
+<text class="ts" x="124" y="33" text-anchor="middle" dominant-baseline="central">traded for a better way</text>
+<text class="ts" x="274" y="33" text-anchor="middle" dominant-baseline="central">for a good reason</text>
+<text class="ts" x="391" y="33" text-anchor="middle" dominant-baseline="central">big price, slowly</text>
+<text class="ts" x="498" y="33" text-anchor="middle" dominant-baseline="central">offers insult</text>
+<text class="ts" x="604" y="33" text-anchor="middle" dominant-baseline="central">never</text>
+</g>
+<g id="bricks"></g>
+<path d="M48 340 L48 347 L392 347 L392 340" fill="none" stroke="var(--text-secondary)" stroke-width="1"/>
+<text class="ts" x="220" y="364" text-anchor="middle" dominant-baseline="central">expertise: habits and heuristics, and some values</text>
+<line x1="452" y1="364" x2="628" y2="364" stroke="var(--text-secondary)" stroke-width="1"/>
+<path d="M628 360 L636 364 L628 368 Z" fill="var(--text-secondary)"/>
+<text class="ts" x="636" y="378" text-anchor="end" dominant-baseline="central">more terminal, harder to trade</text>
+</svg>
+<div id="tp"><div id="tpt"></div><div id="tpc"></div></div>
+<script>
+(function(){
+const NS='http://www.w3.org/2000/svg';
+const B={
+ h1:{t:'Check gear',tier:0,up:['u1'],p:[112,66,90,30]},
+ h2:{t:'Count exits',tier:0,up:['u1'],p:[102,108,100,30]},
+ h3:{t:'Drill',tier:0,up:['u2'],p:[102,150,100,30]},
+ h4:{t:'Buddy check',tier:0,up:['u2'],p:[102,192,100,30]},
+ h5:{t:'Call home',tier:0,up:['u3'],p:[102,234,100,30]},
+ h6:{t:'Bedtime story',tier:0,up:['u3'],p:[112,276,90,30]},
+ u1:{t:'Size it up',tier:1,up:['v1'],p:[222,87,104,30]},
+ u2:{t:'Never alone',tier:1,up:['v2'],p:[222,171,104,30]},
+ u3:{t:'Home by bedtime',tier:1,up:['v3'],p:[222,255,104,30]},
+ v1:{t:'Competence',tier:2,up:['i1'],p:[346,101,92,30]},
+ v2:{t:'Loyalty',tier:2,up:['i1','i2'],p:[346,171,92,30]},
+ v3:{t:'Family first',tier:2,up:['i2'],p:[346,241,92,30]},
+ i1:{t:'Firefighter',tier:3,up:['top'],p:[456,146,86,28]},
+ i2:{t:'Parent',tier:3,up:['top'],p:[456,198,86,28]},
+ top:{t:'My people',tier:4,up:[],p:[552,172,68,26]}
+};
+const TIERS=[
+ {n:'Habits',d:'"Habit is all repetition" (October). With heuristics, the clearest kind of expertise, which you called "intended repetition".'},
+ {n:'Heuristics',d:'"Personally created tools that exist in the neocortex" (3 November).'},
+ {n:'Values',d:'"Tools that you\'re beginning to apply as a metric" (3 November).'},
+ {n:'Identity',d:'"You cannot trade a willingness to be worse at this thing for anything else, or it\'s not an identity" (4 November).'},
+ {n:'Untradeable',d:'"What we have are untradeables at the top" (9 November).'}
+];
+Object.keys(B).forEach(k=>{B[k].down=[];});
+Object.keys(B).forEach(k=>{B[k].up.forEach(u=>B[u].down.push(k));});
+function walk(k,dir,out){B[k][dir].forEach(j=>{if(!out.has(j)){out.add(j);walk(j,dir,out);}});return out;}
+const S={sel:null,hover:null,obs:false,cas:false};
+const g=document.getElementById('bricks');
+Object.keys(B).forEach(k=>{
+  const b=B[k],[x,y,w,h]=b.p;
+  const el=document.createElementNS(NS,'g');el.setAttribute('class','brick');el.setAttribute('id','k-'+k);
+  el.setAttribute('tabindex','0');el.setAttribute('role','button');el.setAttribute('aria-label',b.t+', '+TIERS[b.tier].n);
+  const r=document.createElementNS(NS,'rect');r.setAttribute('x',x);r.setAttribute('y',y);r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('rx',k==='top'?13:6);el.appendChild(r);
+  const t=document.createElementNS(NS,'text');t.setAttribute('x',x+w/2);t.setAttribute('y',y+h/2);t.setAttribute('text-anchor','middle');t.setAttribute('dominant-baseline','central');t.textContent=b.t;el.appendChild(t);
+  el.addEventListener('mouseenter',()=>{S.hover=k;render();});
+  el.addEventListener('mouseleave',()=>{S.hover=null;render();});
+  el.addEventListener('focus',()=>{S.hover=k;render();});
+  el.addEventListener('blur',()=>{S.hover=null;render();});
+  el.addEventListener('click',()=>{S.cas=false;S.sel=(S.sel===k?null:k);render();});
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();S.cas=false;S.sel=(S.sel===k?null:k);render();}});
+  g.appendChild(el);
+});
+const names=a=>a.slice().sort((x,y)=>(B[x].tier-B[y].tier)||(B[x].p[1]-B[y].p[1])).map(j=>B[j].t).join(', ');
+function line(k,v){const p=document.createElement('div');p.className='tpl';if(k){const s=document.createElement('span');s.className='tpk';s.textContent=k+' ';p.appendChild(s);}p.appendChild(document.createTextNode(v));document.getElementById('tpc').appendChild(p);}
+function render(){
+  const focus=S.hover||S.sel;
+  const anc=focus?walk(focus,'up',new Set()):new Set(), desc=focus?walk(focus,'down',new Set()):new Set();
+  const caseOn=S.cas&&!focus, CASE={i1:'sel',i2:'sel',v2:'anc',top:'anc'};
+  Object.keys(B).forEach(k=>{
+    const el=document.getElementById('k-'+k);let c='brick';
+    if(S.obs&&B[k].tier>0)c+=' hid';
+    if(focus){if(k===focus)c+=' sel';else if(anc.has(k))c+=' anc';else if(desc.has(k))c+=' desc';else c+=' dim';}
+    else if(caseOn){c+=CASE[k]?' '+CASE[k]:' dim';}
+    el.setAttribute('class',c);
+    el.querySelector('text').textContent=(S.obs&&B[k].tier>0&&k!==focus)?'?':B[k].t;
+  });
+  document.getElementById('tobs').setAttribute('aria-pressed',S.obs?'true':'false');
+  document.getElementById('tcase').setAttribute('aria-pressed',S.cas?'true':'false');
+  const pt=document.getElementById('tpt');document.getElementById('tpc').innerHTML='';
+  if(focus){
+    const b=B[focus];pt.textContent=b.t+' · '+TIERS[b.tier].n;
+    line('Your definition:',TIERS[b.tier].d);
+    line('Serves:',b.up.length?names([...anc]):'nothing above it; everything to its left serves it.');
+    line('Built from:',b.down.length?names([...desc]):'actions anyone can watch.');
+  }else if(caseOn){
+    pt.textContent='Two goals at once';
+    line('','A fire call comes in on your kid\'s birthday, and Firefighter and Parent both pull, the two meeting at Loyalty.');
+    line('','On your 9 November reading, the slow part is the search for one action that serves both, such as calling home from the truck. Failing that, interference stops everything. Either way, both identities serve the same thing at the tip.');
+  }else if(S.obs){
+    pt.textContent='What an observer sees';
+    line('','Only the actions on the left. Every brick to their right has to be inferred from them, which is the job you built ToMpathy for.');
+  }else{
+    pt.textContent='Start anywhere';
+    line('','Hover or tap a brick to light what it serves and what it\'s built from, with no lines drawn. The same kind of piece runs left to right and changes its name as it gets more terminal: a scale, not four boxes (your 9 November).');
+  }
+}
+document.getElementById('tobs').addEventListener('click',()=>{S.obs=!S.obs;render();});
+document.getElementById('tcase').addEventListener('click',()=>{S.cas=!S.cas;S.sel=null;render();});
+render();
+})();
+</script>
+
+<h2 style="font-size:16px;font-weight:500;margin:28px 0 4px">Set points and the pushes that restore them</h2><p style="font-size:14px;color:var(--text-secondary);margin:0 0 12px">Pick a set point and a story. The observer's view leaves only the pushes.</p>
+<h2 class="sr-only">One chart per set point. A heat-mapped band shows where the set point is comfortable, a line shows the regulated value over time, and colored arrows show which channels push it back into the band. Two stories per set point, and an observer's view that leaves only the arrows.</h2>
+<style>
+.brow{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.brow button{font-size:13px;padding:5px 10px}
+.brow button[aria-pressed="true"]{background:var(--surface-1);border-color:var(--text-primary)}
+.blab{font-size:12px;color:var(--text-muted);margin:0 0 4px}
+#bleg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--text-secondary);margin:2px 0 6px;min-height:20px}
+#bleg span{display:inline-flex;align-items:center;gap:6px}
+#bleg i{display:inline-block;width:10px;height:10px;border-radius:5px}
+#bnt{font-size:14px;color:var(--text-primary);line-height:1.6;min-height:72px;margin:2px 0 0}
+</style>
+<div class="blab">Set point</div>
+<div class="brow" id="btabs"></div>
+<div class="blab">Story</div>
+<div class="brow" id="bstories"></div>
+<svg width="100%" viewBox="0 0 680 284" role="img" id="band">
+<title>A set point's band, its regulated value, and the pushes that restore it</title>
+<desc>Time runs left to right. The calm green strip is the acceptable band; the heat warms to amber and coral further from it. The dark line is the regulated value. Arrows are pushes from channels or from the body, pointing back toward the band.</desc>
+<defs><clipPath id="bclip"><rect x="96" y="24" width="564" height="226"/></clipPath>
+</defs>
+<rect x="96" y="24" width="564" height="226" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+<g id="bheat" clip-path="url(#bclip)"></g>
+<g id="bedges" clip-path="url(#bclip)"></g>
+<path id="bline" d="" fill="none" stroke="var(--text-primary)" stroke-width="2" stroke-linejoin="round" clip-path="url(#bclip)"/>
+<line id="bbase" x1="96" y1="137" x2="660" y2="137" stroke="var(--border-strong)" stroke-width="0.5" stroke-dasharray="3 3" opacity="0"/>
+<g id="barrows"></g>
+<text class="ts" id="bvar" x="96" y="12" dominant-baseline="central"></text>
+<text class="ts" id="bup" x="90" y="36" text-anchor="end" dominant-baseline="central"></text>
+<text class="ts" id="bdn" x="90" y="238" text-anchor="end" dominant-baseline="central"></text>
+<text class="ts" x="660" y="266" text-anchor="end" dominant-baseline="central">time →</text>
+<text class="ts" id="bobs" x="378" y="266" text-anchor="middle" dominant-baseline="central" opacity="0">band and value hidden</text>
+</svg>
+<div id="bleg"></div>
+<div class="brow"><button id="bobsb" aria-pressed="false">Observer's view</button></div>
+<div id="bnt"></div>
+<script>
+(function(){
+const NS='http://www.w3.org/2000/svg',T=120,X0=96,X1=660,Y0=24,Y1=250;
+const CH={FEAR:'#2a78d6',RAGE:'#e34948',SEEKING:'#c98500',DISGUST:'#008300','PANIC/GRIEF':'#888780',CARE:'#d55181',PLAY:'#199e70',LUST:'#7F77DD',body:'#8a8883',none:'#8a8883'};
+const ramp=(t,a,b)=>Math.max(0,Math.min(1,(t-a)/(b-a)));
+const SP=[
+ {k:'warm',n:'Warmth',v:'core temperature over time',up:'warmer',dn:'colder',vmin:34.6,vmax:39.6,c:37,lo:0.35,hi:0.35,g:[0.12,0.12],fs:0.2,
+  tl:[[0,'SEEKING','find warmth'],[0.8,'body','shiver']],th:[[0,'SEEKING','find shade'],[0.8,'body','sweat']],
+  st:[{n:'A cold walk',dist:t=>(t>=15&&t<70)?-0.09:0,x:'Behavior goes first, and the body joins in as the cold deepens: more kinds of solution as the push grows, your 9 November point. That order holds for warmth and for FEAR, but for blood sugar the hormones fire before you feel anything.'},
+      {n:'A fever',cen:t=>37+1.6*ramp(t,30,36)-1.6*ramp(t,85,91),x:'A fever moves the set point itself. At a normal temperature you shiver and reach for a blanket, because the band moved up; when it breaks, you sweat. Same temperature, opposite effort.'}]},
+ {k:'food',n:'Food',v:'fuel stores over time',up:'more',dn:'less',vmin:0,vmax:100,c:60,lo:8,hi:16,g:[0.15,0.04],fs:4.2,
+  tl:[[0,'SEEKING','forage, eat']],th:[[0,'none','fullness: eat less']],
+  st:[{n:'A missed day',dist:t=>(t>=20&&t<34)?-1.6:0,x:'A missed day drops fuel below the band and SEEKING pushes it back. Above the band the push is weak, because food is defended mostly from below.'},
+      {n:'After weight loss',dist:t=>(t>=10&&t<40)?-1.2:0,eff:t=>t>=10?0:1,x:'Held below the band by restraint, the push doesn\'t fade: people were still hungrier a year on, and in the biggest losers the metabolic slowdown grew over six years. Your prediction is that it fades over decades. Nobody has measured that far.'}]},
+ {k:'sleep',n:'Sleep',v:'how rested, over time',up:'rested',dn:'sleepy',vmin:0,vmax:100,c:75,lo:10,hi:10,g:[0.12,0],fs:1.6,
+  tl:[[0,'body','sleepiness']],th:[],
+  st:[{n:'A week of short nights',dist:t=>(t>=8&&t<112)?-0.45:0,eff:0.15,cap:0.9,x:'Under two weeks of short sleep, sleepiness rose and then levelled off while the deficit kept growing, and people were largely unaware of it. The felt push dulls; the deficit doesn\'t.'},
+      {n:'Hungry at bedtime',jump:[20,52],eff:0.5,other:t=>(t>=40&&t<85)?-0.55:0,oc:'SEEKING',ol:'stay up to forage',x:'One set point\'s channel can overrule another\'s. A fasting mouse stays awake to forage, and without its orexin neurons it doesn\'t.'}]},
+ {k:'sec',n:'Security',v:'margin over time',up:'more secure',dn:'less secure',vmin:0,vmax:100,c:55,lo:12,hi:12,g:[0.08,0.06],fs:2.4,
+  tl:[[0,'SEEKING','gather'],[0.8,'FEAR','guard what\'s left'],[1.6,'RAGE','take it back']],th:[[0,'none','coast']],
+  st:[{n:'A raid',jump:[30,14],x:'After a raid, RAGE, FEAR and SEEKING all push the margin back up. From outside, a defended level and a balance look alike here; they come apart in the next story.'},
+      {n:'Other needs get loud',settle:true,cen:t=>55-22*ramp(t,30,50)+22*ramp(t,90,105),x:'If Security is a settling point, louder needs move its resting level. The hoarding stops and the margin drifts down with nothing met, then rebuilds when the needs quiet down. A true set point would keep paying to hold its level; the tank picture below shows the difference.'}]},
+ {k:'bel',n:'Belonging',v:'contact with my people over time',up:'more contact',dn:'less contact',vmin:0,vmax:100,c:55,lo:12,hi:14,g:[0.1,0.08],fs:3.2,
+  tl:[[0,'PLAY','make friends'],[0.7,'PANIC/GRIEF','call, visit']],th:[[0,'none','step away']],
+  st:[{n:'A move',jump:[25,12],eff:0.5,x:'A move cuts contact. The loss fires PANIC/GRIEF, and PLAY rebuilds ties more slowly. Too much contact pushes the other way.'},
+      {n:'Years alone',jumps:[[25,12],[95,55]],cen:t=>55-35*ramp(t,30,85),eff:t=>t<95?0:0.6,th:[[0,'FEAR','avoid'],[1,'RAGE','lash out']],x:'Your claim: a long deficit loses resolution, and the reward side does dull. A rival hypothesis from the leading lab says the set point itself moves down instead, as drawn here. Then when an old friend visits at the end, ordinary contact is too much, and it draws avoidance and even aggression.'}]},
+ {k:'care',n:'Those in my care',v:'how my dependents are doing',up:'better',dn:'worse',vmin:0,vmax:100,c:60,lo:10,hi:10,g:[0.12,0.05],fs:3.2,
+  tl:[[0,'CARE','tend, spend'],[0.9,'FEAR','fear for them']],th:[[0,'none','let them be']],
+  st:[{n:'A child gets sick',jump:[30,24],eff:0.6,x:'A child gets sick. CARE spends your security on theirs, and FEAR joins when it\'s serious.'},
+      {n:'Means rise',cen:t=>60+18*ramp(t,30,80),eff:0.4,x:'Your 4 November claim: the bar for those in your care rises with your means. Nothing got worse for them, yet CARE fires.'}]},
+ {k:'kith',n:'Kith success',v:'how my people are doing out in the world',up:'better',dn:'worse',vmin:0,vmax:100,c:55,lo:12,hi:12,g:[0.12,0.012],fs:3.0,
+  tl:[[0,'CARE','help them'],[0.6,'RAGE','make it stop']],th:[[0,'none','bask']],
+  st:[{n:'Your people are wronged',jump:[35,20],eff:0.5,x:'Your RAGE trigger lives here: someone\'s action hurting your people. Group anger rises with how strong the group feels, and CARE takes over as the harm shrinks.'},
+      {n:'Your side wins',jump:[35,88],x:'After a win people show the team\'s colors, most of all after a personal failure, and almost nothing pushes the level back down. That looks like an input to Standing more than a set point of its own.'}]},
+ {k:'stand',n:'Standing',v:'standing over time',up:'higher',dn:'lower',vmin:0,vmax:100,c:50,lo:9,hi:9,g:[0.1,0.05],fs:2.0,
+  tl:[[0,'SEEKING','climb'],[1.2,'RAGE','push back']],th:[[0,'none','coast']],
+  st:[{n:'A promotion',y0:47,jump:[30,72],eff:0.15,adapt:(y,c)=>0.04*(y+12-c),x:'A climb raises the bar: aspiration rose after half of all successes and fell after nearly two-thirds of failures. Later you sit below it again and want to move up, though nothing got worse. But job status didn\'t wear off in four years the way income did, so the level counts too.'},
+      {n:'A demotion',y0:55,jump:[30,26],eff:0.15,adapt:(y,c)=>0.04*(y+12-c),x:'A fall lowers the bar. The push is loud at first, then fades as the band comes down to meet you.'}]}
+];
+const S={sp:0,st:0,obs:false};
+function sim(sp,st){
+  let y=st.y0!==undefined?st.y0:sp.c,c=sp.c;
+  if(st.adapt)c=y+10;
+  const Y=[],C=[],P=[],O=[];
+  for(let t=0;t<T;t++){
+    if(st.cen)c=st.cen(t);else if(st.adapt&&t>0)c=c+st.adapt(y,c);
+    if(st.jump&&st.jump[0]===t)y=st.jump[1];
+    if(st.jumps)st.jumps.forEach(j=>{if(j[0]===t)y=j[1];});
+    const lo=c-sp.lo,hi=c+sp.hi;let push=0,side=0,ex=0;
+    if(st.settle){if(y<c-0.5){ex=Math.max(0,(c-y)/sp.lo-1);push=sp.g[0]*(c-y);side=-1;}else if(y>c+0.5){ex=Math.max(0,(y-c)/sp.hi-1);push=-sp.g[1]*(y-c);side=1;}}
+    else if(y<lo){ex=(lo-y)/sp.lo;push=sp.g[0]*(lo-y);side=-1;}
+    else if(y>hi){ex=(y-hi)/sp.hi;push=-sp.g[1]*(y-hi);side=1;}
+    let felt=push*(st.dull?st.dull(t):1);
+    if(st.cap){felt=Math.sign(felt)*st.cap*Math.tanh(Math.abs(felt)/st.cap);}
+    const eff=st.eff===undefined?1:(typeof st.eff==='function'?st.eff(t):st.eff);
+    const other=st.other?st.other(t):0;
+    Y.push(y);C.push(c);P.push({f:felt,side,ex});O.push(other);
+    y+=(st.dist?st.dist(t):0)+felt*eff+other;
+    y=Math.max(sp.vmin,Math.min(sp.vmax,y));
+  }
+  return {Y,C,P,O};
+}
+const xs=t=>X0+(X1-X0)*t/(T-1);
+function el(tag,a,p){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function arrow(g,x,ya,yb,dir,col){el('line',{x1:x,y1:ya,x2:x,y2:yb-dir*3,stroke:col,'stroke-width':2.2,'stroke-linecap':'round'},g);el('path',{d:'M'+(x-4.5)+' '+(yb-dir*7)+' L'+x+' '+yb+' L'+(x+4.5)+' '+(yb-dir*7)+' Z',fill:col},g);}
+function tool(sp,st,side,ex){const L=side<0?(st.tl||sp.tl):(st.th||sp.th);let r=null;L.forEach(z=>{if(ex>=z[0])r=z;});return r;}
+function draw(){
+  const sp=SP[S.sp],st=sp.st[S.st],r=sim(sp,st);
+  const yv=v=>Y1-(Y1-Y0)*(v-sp.vmin)/(sp.vmax-sp.vmin);
+  const H=document.getElementById('bheat'),E=document.getElementById('bedges'),A=document.getElementById('barrows');
+  [H,E,A].forEach(g=>{while(g.firstChild)g.removeChild(g.firstChild);});
+  const md=Math.max(1.5,(sp.vmax-sp.vmin)/2/Math.min(sp.lo,sp.hi)),LV=[0,1,2,3,4,5,6].map(i=>Math.pow(md,i/6));LV[6]=400;
+  const COL=['rgba(239,159,39,.12)','rgba(239,159,39,.20)','rgba(239,159,39,.28)','rgba(216,90,48,.26)','rgba(216,90,48,.34)','rgba(216,90,48,.42)'];
+  const bound=(s,lev)=>r.C.map((c,t)=>[xs(t),yv(s>0?c+sp.hi*lev:c-sp.lo*lev)]);
+  const poly=(a,b,fill)=>{let d='';a.forEach((p,i)=>{d+=(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1);});b.slice().reverse().forEach(p=>{d+='L'+p[0].toFixed(1)+' '+p[1].toFixed(1);});el('path',{d:d+'Z',fill},H);};
+  if(!S.obs){
+    poly(bound(1,1),bound(-1,1),'rgba(29,158,117,.16)');
+    for(let i=0;i<6;i++){poly(bound(1,LV[i+1]),bound(1,LV[i]),COL[i]);poly(bound(-1,LV[i]),bound(-1,LV[i+1]),COL[i]);}
+    [[1,1],[-1,1]].forEach(([s,l])=>{let d='';bound(s,l).forEach((p,i)=>{d+=(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1);});el('path',{d,fill:'none',stroke:'#1D9E75','stroke-width':1,'stroke-dasharray':'4 3'},E);});
+    let d='';r.C.forEach((c,t)=>{d+=(t?'L':'M')+xs(t).toFixed(1)+' '+yv(c).toFixed(1);});el('path',{d,fill:'none',stroke:'#1D9E75','stroke-width':1,'stroke-dasharray':'1 3',opacity:0.8},E);
+    let dl='';r.Y.forEach((v,t)=>{dl+=(t?'L':'M')+xs(t).toFixed(1)+' '+yv(v).toFixed(1);});document.getElementById('bline').setAttribute('d',dl);
+  }else document.getElementById('bline').setAttribute('d','');
+  document.getElementById('bbase').setAttribute('opacity',S.obs?1:0);
+  document.getElementById('bobs').setAttribute('opacity',S.obs?1:0);
+  const mx=sp.fs;
+  const seen=[];const mark=(c,l)=>{const key=c+'|'+l;if(!seen.includes(key))seen.push(key);};
+  for(let t=2;t<T;t+=5){
+    const p=r.P[t];
+    if(Math.abs(p.f)>0.03*mx&&p.side!==0){
+      const tl=tool(sp,st,p.side,p.ex);if(tl){
+        const len=10+44*Math.min(1,Math.abs(p.f)/mx),y0=S.obs?137:yv(r.Y[t]),dir=p.f>0?-1:1;
+        arrow(A,xs(t),y0,y0+dir*len,dir,CH[tl[1]]);
+        mark(tl[1],tl[2]);
+      }
+    }
+    const o=r.O[t];
+    if(Math.abs(o)>0.03*mx){
+      const len=10+44*Math.min(1,Math.abs(o)/mx),y0=S.obs?137:yv(r.Y[t]),dir=o>0?-1:1;
+      arrow(A,xs(t)+5,y0,y0+dir*len,dir,CH[st.oc]);
+      mark(st.oc,st.ol);
+    }
+  }
+  const lg=document.getElementById('bleg');lg.innerHTML='';
+  seen.forEach(key=>{const [c,l]=key.split('|');const s=document.createElement('span');const i=document.createElement('i');i.style.background=CH[c];s.appendChild(i);s.appendChild(document.createTextNode(c==='body'?'body: '+l:(c==='none'?l:c+': '+l)));lg.appendChild(s);});
+  document.getElementById('bvar').textContent=sp.v;
+  document.getElementById('bup').textContent=sp.up+' ↑';
+  document.getElementById('bdn').textContent=sp.dn+' ↓';
+  document.getElementById('bnt').textContent=S.obs?'From the arrows alone you can see when each push starts and stops and which way it points. That gives you the band\'s edges, not its middle.':st.x;
+}
+function tabs(){
+  const tb=document.getElementById('btabs');tb.innerHTML='';
+  SP.forEach((sp,i)=>{const b=document.createElement('button');b.textContent=sp.n;b.setAttribute('aria-pressed',i===S.sp?'true':'false');b.addEventListener('click',()=>{S.sp=i;S.st=0;tabs();});tb.appendChild(b);});
+  const sb=document.getElementById('bstories');sb.innerHTML='';
+  SP[S.sp].st.forEach((st,j)=>{const b=document.createElement('button');b.textContent=st.n;b.setAttribute('aria-pressed',j===S.st?'true':'false');b.addEventListener('click',()=>{S.st=j;tabs();});sb.appendChild(b);});
+  document.getElementById('bobsb').setAttribute('aria-pressed',S.obs?'true':'false');
+  draw();
+}
+document.getElementById('bobsb').addEventListener('click',()=>{S.obs=!S.obs;tabs();});
+tabs();
+})();
+</script>
+
+<h2 style="font-size:16px;font-weight:500;margin:28px 0 4px">Set point, weak set point, settling point</h2><p style="font-size:14px;color:var(--text-secondary);margin:0 0 12px">Hold a drain or make the world richer, and watch which tank keeps paying.</p>
+<h2 class="sr-only">Three water tanks under the same push. One has a valve that keeps opening until the level is back at its mark, a true set point. One has a valve that opens in proportion to the gap, a weak set point. One has no valve and a leak that grows with the level, a settling point. Sliders add a steady drain from other needs or make the world richer.</h2>
+<style>
+.krow{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 10px}
+.krow label{font-size:13px;color:var(--text-secondary);display:flex;align-items:center;gap:8px}
+.krow input[type=range]{width:150px}
+.krow .kv{font-size:13px;color:var(--text-primary);min-width:44px}
+.krow button{font-size:13px}
+.krow button[aria-pressed="true"]{background:var(--surface-1);border-color:var(--text-primary)}
+#knt{font-size:14px;color:var(--text-primary);line-height:1.6;min-height:72px;margin:4px 0 0}
+</style>
+<div class="krow">
+<label for="kd">Other needs drain the store</label><input type="range" id="kd" min="0" max="0.6" step="0.05" value="0"><span class="kv" id="kdo">none</span>
+</div>
+<div class="krow">
+<label for="kw">How rich the world is</label><input type="range" id="kw" min="0.7" max="1.4" step="0.05" value="1"><span class="kv" id="kwo">usual</span>
+</div>
+<div class="krow"><button id="kobs" aria-pressed="false">Observer's view</button><button id="kreset">Reset</button></div>
+<svg width="100%" viewBox="0 0 680 300" role="img" id="tank">
+<title>Set point, weak set point and settling point as three tanks</title>
+<desc>Each tank shows its water level, its inflow tap, and its outflow. The first two have a dashed mark, the set point. The third has none.</desc>
+<g id="ktanks"></g>
+</svg>
+<div id="knt"></div>
+<script>
+(function(){
+const NS='http://www.w3.org/2000/svg',M=60,TOP=74,BOT=244,H=BOT-TOP,TW=150;
+const K=[{x:40,n:'Set point',s1:'a valve that keeps opening',s2:'until the level is back'},
+         {x:265,n:'Weak set point',s1:'a valve that opens in',s2:'proportion to the gap'},
+         {x:490,n:'Settling point',s1:'no valve; the leak',s2:'grows with the level'}];
+const st={d:0,w:1,obs:false,LA:M,LB:M,LC:M,IA:0,fA:1,fB:1,fC:1,oA:1,oB:1,oC:1};
+const g=document.getElementById('ktanks');
+function el(tag,a,p){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);(p||g).appendChild(e);return e;}
+const R=K.map((k,i)=>{
+  const o={};
+  el('text',{class:'th',x:k.x+TW/2,y:14,'text-anchor':'middle','dominant-baseline':'central'}).textContent=k.n;
+  el('text',{class:'ts',x:k.x+TW/2,y:32,'text-anchor':'middle','dominant-baseline':'central'}).textContent=k.s1;
+  el('text',{class:'ts',x:k.x+TW/2,y:48,'text-anchor':'middle','dominant-baseline':'central'}).textContent=k.s2;
+  el('path',{d:`M${k.x+18} 60 L${k.x+46} 60 L${k.x+46} 68`,fill:'none',stroke:'var(--text-secondary)','stroke-width':3,'stroke-linecap':'round'});
+  o.inS=el('rect',{x:k.x+42,y:68,width:8,height:H,fill:'#378ADD',opacity:0.55});
+  o.water=el('rect',{x:k.x+1,y:BOT-H*0.6,width:TW-2,height:H*0.6,fill:'#378ADD',opacity:0.28});
+  o.surf=el('line',{x1:k.x+1,x2:k.x+TW-1,y1:BOT-H*0.6,y2:BOT-H*0.6,stroke:'#378ADD','stroke-width':1.5});
+  el('path',{d:`M${k.x} ${TOP} L${k.x} ${BOT} L${k.x+TW} ${BOT} L${k.x+TW} ${TOP}`,fill:'none',stroke:'var(--text-secondary)','stroke-width':1.2});
+  if(i<2){o.mark=el('line',{x1:k.x-6,x2:k.x+TW+6,y1:BOT-H*M/100,y2:BOT-H*M/100,stroke:'#1D9E75','stroke-width':1.2,'stroke-dasharray':'5 4'});
+    o.mlab=el('text',{class:'ts',x:k.x+TW-4,y:BOT-H*M/100-9,'text-anchor':'end','dominant-baseline':'central'});o.mlab.textContent='set point';}
+  el('path',{d:`M${k.x+TW} ${BOT-8} L${k.x+TW+14} ${BOT-8} L${k.x+TW+14} ${BOT+4}`,fill:'none',stroke:'var(--text-secondary)','stroke-width':3,'stroke-linecap':'round'});
+  o.outS=el('rect',{x:k.x+TW+10,y:BOT+4,width:8,height:20,fill:'#378ADD',opacity:0.55});
+  o.r1=el('text',{class:'ts',x:k.x+TW/2,y:268,'text-anchor':'middle','dominant-baseline':'central'});
+  o.r2=el('text',{class:'ts',x:k.x+TW/2,y:286,'text-anchor':'middle','dominant-baseline':'central'});
+  return o;
+});
+const kpA=0.1,kiA=0.012,kpB=0.08,LEAK=1/60,MAXT=3;
+function step(dt){
+  const d=st.d,w=st.w;
+  // A: integral valve
+  let eA=M-st.LA;st.IA+=kiA*eA*dt;st.IA=Math.max(-2,Math.min(3,st.IA));
+  st.fA=Math.max(0,Math.min(MAXT,w+kpA*eA+st.IA));st.oA=1+d;st.LA+=(st.fA-st.oA)*dt;
+  // B: proportional valve
+  st.fB=Math.max(0,Math.min(MAXT,w+kpB*(M-st.LB)));st.oB=1+d;st.LB+=(st.fB-st.oB)*dt;
+  // C: no valve, leak grows with level
+  st.fC=w;st.oC=LEAK*st.LC+d;st.LC+=(st.fC-st.oC)*dt;
+  ['LA','LB','LC'].forEach(k=>{st[k]=Math.max(0,Math.min(100,st[k]));});
+}
+function eq(){const d=st.d,w=st.w;return {B:Math.max(0,Math.min(100,M-(1+d-w)/kpB)),C:Math.max(0,Math.min(100,(w-d)/LEAK))};}
+function drawT(){
+  const L=[st.LA,st.LB,st.LC],F=[st.fA,st.fB,st.fC],O=[st.oA,st.oB,st.oC];
+  R.forEach((o,i)=>{
+    const y=BOT-H*L[i]/100;
+    o.water.setAttribute('y',y);o.water.setAttribute('height',BOT-y);o.surf.setAttribute('y1',y);o.surf.setAttribute('y2',y);
+    const vis=st.obs?0:1;o.water.setAttribute('opacity',0.28*vis);o.surf.setAttribute('opacity',vis);
+    if(o.mark){o.mark.setAttribute('opacity',vis);o.mlab.setAttribute('opacity',vis);}
+    const fw=Math.max(1,4*F[i]);o.inS.setAttribute('width',fw);o.inS.setAttribute('x',K[i].x+46-fw/2);
+    o.inS.setAttribute('height',Math.max(0,(st.obs?BOT:y)-68));
+    const ow=Math.max(1,4*O[i]);o.outS.setAttribute('width',ow);o.outS.setAttribute('x',K[i].x+TW+14-ow/2);
+    o.r1.textContent=st.obs?'level hidden':('level '+Math.round(L[i])+(i<2?' · mark '+M:''));
+    o.r2.textContent=i<2?('tap '+F[i].toFixed(2)+(F[i]>=MAXT-0.01?' (wide open)':'')):('tap fixed at '+F[i].toFixed(2)+' by the world');
+  });
+}
+function narrate(){
+  const e=eq(),d=st.d,w=st.w,t=document.getElementById('knt');
+  if(Math.abs(d)<1e-9&&Math.abs(w-1)<1e-9){t.textContent='All three rest at the same level, so from outside they look alike. Push on them with either slider.';return;}
+  if(st.obs){t.textContent='With the water hidden, only the taps are left. Under a lasting push, both set points keep paying, their taps changed for as long as the push lasts. The settling point never pays: its tap never moves, and the level goes wherever the balance puts it.';return;}
+  const gB=Math.round(e.B-M),need=1+d-w;let s='';
+  if(need>0){s='The set point pays for the drain with a wider tap and holds its mark. The weak set point pays too, but only after sagging '+Math.abs(gB)+' below its mark, because its valve opens in proportion to the gap. The settling point has no valve, so it pays nothing extra and rests where inflow meets the leak, at '+Math.round(e.C)+'.';}
+  else{s='The set point closes its tap and holds its mark. The weak set point rises '+Math.abs(gB)+' above its mark before its valve closes enough. The settling point rests where inflow meets the leak, at '+Math.round(e.C)+(w>1?': a richer world, a higher resting level.':'.');}
+  t.textContent=s;
+}
+let last=null;
+function frame(ts){if(last===null)last=ts;let el2=Math.min(0.1,(ts-last)/1000);last=ts;const n=Math.ceil(el2/0.01);for(let i=0;i<n;i++)step(el2*20/n);drawT();requestAnimationFrame(frame);}
+const dl=v=>v<0.01?'none':v<0.25?'some':v<0.45?'a lot':'heavy';
+const wl=v=>v<0.85?'poorer':v<1.15?'usual':'richer';
+document.getElementById('kd').addEventListener('input',e=>{st.d=parseFloat(e.target.value);document.getElementById('kdo').textContent=dl(st.d);narrate();});
+document.getElementById('kw').addEventListener('input',e=>{st.w=parseFloat(e.target.value);document.getElementById('kwo').textContent=wl(st.w);narrate();});
+document.getElementById('kobs').addEventListener('click',()=>{st.obs=!st.obs;document.getElementById('kobs').setAttribute('aria-pressed',st.obs?'true':'false');narrate();drawT();});
+document.getElementById('kreset').addEventListener('click',()=>{st.d=0;st.w=1;st.LA=st.LB=st.LC=M;st.IA=0;document.getElementById('kd').value=0;document.getElementById('kw').value=1;document.getElementById('kdo').textContent='none';document.getElementById('kwo').textContent='usual';narrate();});
+drawT();narrate();requestAnimationFrame(frame);
+})();
+</script>
+
+</body></html>

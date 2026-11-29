@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The whole theory, one picture</title>
+<style>
+:root{--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#898781;--border:rgba(11,11,11,.1);--border-strong:#b4b2a9;--surface-1:#f5f4ef;--surface-2:#ffffff;--radius:8px;--bg:#fcfcfb}
+.c-gray>rect{fill:#F1EFE8;stroke:#5F5E5A} .c-gray>text.th{fill:#444441} .c-gray>text.ts{fill:#5F5E5A}
+.c-purple>rect{fill:#EEEDFE;stroke:#534AB7} .c-purple>text.th{fill:#3C3489} .c-purple>text.ts{fill:#534AB7}
+.c-teal>rect{fill:#E1F5EE;stroke:#0F6E56} .c-teal>text.th{fill:#085041} .c-teal>text.ts{fill:#0F6E56}
+.c-coral>rect{fill:#FAECE7;stroke:#993C1D} .c-coral>text.th{fill:#712B13} .c-coral>text.ts{fill:#993C1D}
+.c-amber>rect{fill:#FAEEDA;stroke:#854F0B} .c-amber>text.th{fill:#633806} .c-amber>text.ts{fill:#854F0B}
+@media (prefers-color-scheme: dark){:root{--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#898781;--border:rgba(255,255,255,.1);--border-strong:#5f5e5a;--surface-1:#262624;--surface-2:#30302e;--bg:#1a1a19}
+.c-gray>rect{fill:#444441;stroke:#B4B2A9} .c-gray>text.th{fill:#F1EFE8} .c-gray>text.ts{fill:#D3D1C7}
+.c-purple>rect{fill:#3C3489;stroke:#AFA9EC} .c-purple>text.th{fill:#EEEDFE} .c-purple>text.ts{fill:#CECBF6}
+.c-teal>rect{fill:#085041;stroke:#5DCAA5} .c-teal>text.th{fill:#E1F5EE} .c-teal>text.ts{fill:#9FE1CB}
+.c-coral>rect{fill:#712B13;stroke:#F0997B} .c-coral>text.th{fill:#FAECE7} .c-coral>text.ts{fill:#F5C4B3}
+.c-amber>rect{fill:#633806;stroke:#EF9F27} .c-amber>text.th{fill:#FAEEDA} .c-amber>text.ts{fill:#FAC775}
+}
+body{margin:0 auto;max-width:680px;padding:24px 16px;background:var(--bg);color:var(--text-primary);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.box{fill:var(--surface-1);stroke:var(--border-strong)}
+button{font:inherit;font-size:14px;color:var(--text-primary);background:transparent;border:0.5px solid var(--border-strong);border-radius:8px;padding:6px 12px;cursor:pointer}
+text.t{font-size:14px;fill:var(--text-primary)} text.ts{font-size:12px;fill:var(--text-secondary)} text.th{font-size:14px;font-weight:500;fill:var(--text-primary)}
+</style></head><body>
+<h2 class="sr-only">One picture of the whole theory. A maker on the left runs the machinery forward: set points at the bottom, then channels, then the learned ladder, then making, which leaves an artifact. A reader on the right runs the same machinery backward: her own autopilot over the artifact, then a read of the maker's channels, ladder and set points, then a gate that decides what she takes in. Buttons switch between the theory, what has been tested, and what happens when the maker is a model.</h2>
+<style>
+.wrow{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.wrow button{font-size:13px;padding:5px 10px}
+.wrow button[aria-pressed="true"]{background:var(--surface-1);border-color:var(--text-primary)}
+#wleg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--text-secondary);margin:6px 0 8px;min-height:20px}
+#wleg span{display:inline-flex;align-items:center;gap:6px}
+#wleg i{display:inline-block;width:12px;height:12px;border-radius:3px;border:0.5px solid var(--border-strong)}
+#wcap{font-size:14px;color:var(--text-primary);line-height:1.6;min-height:112px;margin:0}
+#wcap b{font-weight:500}
+#whole .det{pointer-events:none}
+#whole .fade{transition:opacity .25s}
+</style>
+<div class="wrow">
+<button id="wm0" aria-pressed="true">The theory</button>
+<button id="wm1" aria-pressed="false">What's been tested</button>
+<button id="wm2" aria-pressed="false">When the maker is a model</button>
+</div>
+<svg width="100%" viewBox="0 0 680 584" role="img" id="whole">
+<title>The whole theory in one picture: a maker runs it forward, a reader runs it backward</title>
+<desc>Left column, bottom to top: set points, channels, ladder, making. Middle top: the artifact. Right column, top to bottom: reading, then the maker's channels, ladder and set points as the reader reconstructs them, drawn dashed. Bottom middle: the gate that decides what the reader takes in. A dashed outline around everything stands for kith, the people whose models overlap.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="8" y="8" width="664" height="568" rx="12" fill="none" stroke="var(--border-strong)" stroke-width="0.5" stroke-dasharray="6 5"/>
+<text class="ts" x="24" y="27" dominant-baseline="central">Kith: the people whose models overlap yours</text>
+<text class="th" x="146" y="52" text-anchor="middle" dominant-baseline="central">Maker</text>
+<text class="ts" x="146" y="70" text-anchor="middle" dominant-baseline="central">runs it forward, to act</text>
+<text class="th" x="534" y="52" text-anchor="middle" dominant-baseline="central">Reader</text>
+<text class="ts" x="534" y="70" text-anchor="middle" dominant-baseline="central">runs it backward, to read</text>
+
+<g class="node c-gray fade" id="p4"><rect x="24" y="92" width="244" height="58" rx="6" stroke-width="0.5"/><text class="th" x="146" y="107" text-anchor="middle" dominant-baseline="central">4 Making</text><text class="ts" x="146" y="124" text-anchor="middle" dominant-baseline="central">autopilot, with departures</text></g>
+<g class="node c-gray fade" id="p5"><rect x="288" y="92" width="104" height="58" rx="6" stroke-width="0.5"/><text class="th" x="340" y="107" text-anchor="middle" dominant-baseline="central">5 Artifact</text></g>
+<g class="node c-gray fade" id="p6"><rect x="412" y="92" width="244" height="58" rx="6" stroke-width="0.5"/><text class="th" x="534" y="107" text-anchor="middle" dominant-baseline="central">6 Reading</text><text class="ts" x="534" y="124" text-anchor="middle" dominant-baseline="central">her autopilot, on your page</text></g>
+
+<g class="node c-purple fade" id="p3"><rect x="24" y="178" width="244" height="58" rx="6" stroke-width="0.5"/><text class="th" x="146" y="193" text-anchor="middle" dominant-baseline="central">3 Ladder, the learned tools</text></g>
+<g class="node c-coral fade" id="p7"><rect x="412" y="178" width="244" height="74" rx="6" stroke-width="0.5" stroke-dasharray="4 3"/><text class="th" x="534" y="193" text-anchor="middle" dominant-baseline="central">7 Channels, as read</text></g>
+
+<g class="node c-coral fade" id="p2"><rect x="24" y="264" width="244" height="74" rx="6" stroke-width="0.5"/><text class="th" x="146" y="279" text-anchor="middle" dominant-baseline="central">2 Channels, the inherited tools</text></g>
+<g class="node c-purple fade" id="p8"><rect x="412" y="280" width="244" height="58" rx="6" stroke-width="0.5" stroke-dasharray="4 3"/><text class="th" x="534" y="295" text-anchor="middle" dominant-baseline="central">8 Ladder, as read</text></g>
+
+<g class="node c-teal fade" id="p1"><rect x="24" y="366" width="244" height="74" rx="6" stroke-width="0.5"/><text class="th" x="146" y="381" text-anchor="middle" dominant-baseline="central">1 Set points</text></g>
+<g class="node c-teal fade" id="p9"><rect x="412" y="366" width="244" height="74" rx="6" stroke-width="0.5" stroke-dasharray="4 3"/><text class="th" x="534" y="381" text-anchor="middle" dominant-baseline="central">9 Set points, as read</text></g>
+
+<g class="node c-gray fade" id="p10"><rect x="218" y="478" width="244" height="58" rx="6" stroke-width="0.5"/><text class="th" x="340" y="494" text-anchor="middle" dominant-baseline="central">10 Gate and uptake</text><text class="ts" x="340" y="512" text-anchor="middle" dominant-baseline="central">trust and copy, or close the model</text></g>
+<text class="ts" x="340" y="556" text-anchor="middle" dominant-baseline="central">then she makes, and someone reads her</text>
+
+<g id="warr" stroke="var(--text-secondary)" stroke-width="1.2" fill="none">
+<line x1="146" y1="364" x2="146" y2="342" marker-end="url(#arrow)"/>
+<line x1="146" y1="262" x2="146" y2="240" marker-end="url(#arrow)"/>
+<line x1="146" y1="176" x2="146" y2="154" marker-end="url(#arrow)"/>
+<line x1="270" y1="121" x2="284" y2="121" marker-end="url(#arrow)"/>
+<line x1="394" y1="121" x2="408" y2="121" marker-end="url(#arrow)"/>
+<line x1="534" y1="152" x2="534" y2="174" marker-end="url(#arrow)"/>
+<line x1="534" y1="254" x2="534" y2="276" marker-end="url(#arrow)"/>
+<line x1="534" y1="340" x2="534" y2="362" marker-end="url(#arrow)"/>
+<path d="M534 442 L534 507 L466 507" marker-end="url(#arrow)"/>
+</g>
+
+<g class="det fade" id="d4"></g>
+<g class="det fade" id="d5"></g>
+<g class="det fade" id="d6"></g>
+<g class="det fade" id="d3"></g>
+<g class="det fade" id="d7"></g>
+<g class="det fade" id="d2"></g>
+<g class="det fade" id="d8"></g>
+<g class="det fade" id="d1"></g>
+<g class="det fade" id="d9"></g>
+<text class="ts fade" id="wproj7" x="534" y="222" text-anchor="middle" dominant-baseline="central" opacity="0">her own pushes, projected</text>
+<text class="ts fade" id="wproj8" x="534" y="316" text-anchor="middle" dominant-baseline="central" opacity="0">her own habits, projected</text>
+<text class="ts fade" id="wproj9" x="534" y="412" text-anchor="middle" dominant-baseline="central" opacity="0">her own needs, projected</text>
+<text class="ts fade" id="wq1" x="146" y="412" text-anchor="middle" dominant-baseline="central" opacity="0">nothing you can recover</text>
+</svg>
+<div id="wleg"></div>
+<p id="wcap"></p>
+<script>
+(function(){
+const NS='http://www.w3.org/2000/svg';
+const AMB='#EF9F27',GRN='#1D9E75',PUR='#7F77DD',NEU='var(--text-secondary)';
+function el(tag,a,p,txt){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;p.appendChild(e);return e;}
+const D=n=>document.getElementById('d'+n);
+function ticks(g,x0,marks,hollow){
+  for(let x=x0+16;x<=x0+228;x+=10)el('line',{x1:x,x2:x,y1:137,y2:142,stroke:NEU,'stroke-width':1,opacity:0.55},g);
+  marks.forEach(mx=>{
+    if(hollow)el('circle',{cx:x0+mx,cy:137,r:4.5,fill:'none',stroke:AMB,'stroke-width':1.8,class:'wmark'},g);
+    else el('line',{x1:x0+mx,x2:x0+mx,y1:130,y2:143,stroke:AMB,'stroke-width':2.4,'stroke-linecap':'round',class:'wmark'},g);
+  });
+}
+ticks(D(4),24,[66,136,196],false);
+ticks(D(6),412,[66,136,196],true);
+[[122,0.34],[130,0.62],[138,0.2]].forEach((r,i)=>{
+  el('line',{x1:304,x2:376,y1:r[0],y2:r[0],stroke:NEU,'stroke-width':1.4,opacity:0.5,'stroke-linecap':'round'},D(5));
+  el('line',{x1:304+72*r[1],x2:304+72*r[1]+11,y1:r[0],y2:r[0],stroke:AMB,'stroke-width':2.4,'stroke-linecap':'round',class:'wmark'},D(5));
+});
+const RUNGS=[['habits',50],['heuristics',70],['values',50],['identity',58]];
+function ladder(g,x0,read,y){
+  let x=x0+4;
+  RUNGS.forEach((r,i)=>{
+    const w=r[1],op=read?[0.5,0.34,0.18,0.07][i]:[0.16,0.3,0.44,0.6][i];
+    if(i<3)el('rect',{x:x,y:y,width:w,height:22,rx:4,style:'fill:'+PUR+';fill-opacity:'+op+';stroke:'+PUR,'stroke-width':0.8,'stroke-dasharray':read?'3 2':'none'},g);
+    else el('path',{d:'M'+x+' '+y+' L'+(x+w-12)+' '+y+' L'+(x+w)+' '+(y+11)+' L'+(x+w-12)+' '+(y+22)+' L'+x+' '+(y+22)+' Z',style:'fill:'+PUR+';fill-opacity:'+op+';stroke:'+PUR,'stroke-width':0.8,'stroke-dasharray':read?'3 2':'none'},g);
+    el('text',{class:'ts',x:x+(i<3?w/2:(w-8)/2),y:y+11,'text-anchor':'middle','dominant-baseline':'central'},g,r[0]);
+    x+=w+4;
+  });
+}
+ladder(D(3),24,false,204);ladder(D(8),412,true,306);
+const CHN=[['FEAR','RAGE','SEEKING','DISGUST'],['PANIC','CARE','PLAY','LUST']];
+function chips(g,x0,read,y0){
+  CHN.forEach((row,j)=>row.forEach((c,i)=>{
+    const x=x0+4+i*60,y=y0+j*23;
+    el('rect',{x:x,y:y,width:56,height:19,rx:5,style:'fill:none;stroke:'+NEU,'stroke-width':0.8,'stroke-dasharray':read?'3 2':'none',opacity:read?0.7:1},g);
+    el('text',{class:'ts',style:'font-size:11px',x:x+28,y:y+9.5,'text-anchor':'middle','dominant-baseline':'central',opacity:read?0.75:1},g,c);
+  }));
+}
+chips(D(2),24,false,290);chips(D(7),412,true,204);
+const BARS=[[42,0.5],[58,0.2],[74,0.6],[106,0.85],[122,0.4],[138,0.15],[170,0.45],[186,0.1],[202,0.55]];
+function bars(g,x0,read){
+  BARS.forEach((b,i)=>{
+    const x=x0+b[0];
+    el('rect',{x:x-4,y:390,width:8,height:30,rx:2,style:'fill:none;stroke:'+NEU,'stroke-width':0.7,opacity:read?0.45:0.8,'stroke-dasharray':read?'2 2':'none'},g);
+    if(!read){
+      el('rect',{x:x-4,y:400,width:8,height:10,style:'fill:'+GRN+';stroke:none',opacity:0.75},g);
+      el('circle',{cx:x,cy:392+26*b[1],r:3,style:'fill:var(--text-primary);stroke:none'},g);
+    }else if(b[1]<0.3||b[1]>0.7){
+      const yy=b[1]<0.3?400:410;
+      el('line',{x1:x-7,x2:x+7,y1:yy,y2:yy,stroke:GRN,'stroke-width':2},g);
+    }
+  });
+  [['body',58],['world',122],['people',186]].forEach(l=>el('text',{class:'ts',x:x0+l[1],y:430,'text-anchor':'middle','dominant-baseline':'central'},g,l[0]));
+}
+bars(D(1),24,false);bars(D(9),412,true);
+
+const P={
+ 1:{c:'teal',t:'amber',n:'Set points',a:'The few things kept in range: body (warmth, food, sleep), world (stress, interest, order) and people (belonging, mine, standing). Each is a band, and most rest where several loops balance. Nobody sees one directly, you included.',e:'Published work is strong for the body and mixed above it. In this program: constructed worlds only. A simulated reader that couldn\'t see the levels placed set points barely above chance (0.49 to 0.53 against 0.33), and almost perfectly when it could.'},
+ 2:{c:'coral',t:'amber',n:'Channels',a:'Eight inherited tools, each a pre-solved push. A trigger is the shape of a problem at a set point, and the channel is the move that usually fixes it. Strength changes which move it makes, and several can fire at once.',e:'Published work maps seven of these systems well in animals. In this program, on people: one test of the word scales. PLAY\'s order failed and the rest was inconclusive. Nothing yet shows a channel firing in a record.'},
+ 3:{c:'purple',t:'amber',n:'Ladder',a:'Tools you built yourself: habits, heuristics, values, identities. Same job as the channels, but learned. Each rung trades less easily than the one before, and an identity is a tool that became the goal.',e:'Constructed worlds only: no number of refusals tells an identity from a strongly held value. On people, descriptive: 51% of returning Moral Machine users never switched sides on humans against pets, against 15 to 19% on other dimensions.'},
+ 4:{c:'gray',t:'teal',n:'Making',a:'Most of making is autopilot: compiled expertise. Where you depart from it, something higher up was steering. Those departures are your attention, and they\'re the part of the work that\'s yours.',e:'Shown on people, in one corpus. Typing rhythm picks a writer out of 45 at 98% (82% in a later test with galleries of 30), and pauses lengthen before words her own history makes surprising. A matched stranger\'s history carries a larger coefficient, so whether the signal is hers or shared is open.'},
+ 5:{c:'gray',t:'teal',n:'Artifact',a:'The made thing carries your departures as compressed decisions. A record of the making (pauses, edits, offers taken and refused) carries far more of you than the finished page.',e:'Shown on people: the finished page says who (her page habits pick her out of 30 at 42%) and, so far, nothing about what she was after. Every cheap measure of her state from the page alone died to length, register or vocabulary. What survived was read from records of the making.'},
+ 6:{c:'gray',t:'teal',n:'Reading',a:'A reader runs her own autopilot over your work. What it fails to predict is where she finds you. With a model shaped like yours she reads you well. Without one, she reads herself.',e:'Shown on people, and it cuts against a strong reader today. A 27B model forecast writers\' choices worse than plain base rates and projected its own habits (43% "edit" against the writers\' 22%). The purpose of a revision was read at about twice chance.'},
+ 7:{c:'coral',t:'gray',n:'Channels, as read',a:'These slot in first and on their own, because they\'re already solved: the same eight tools run backward, so she feels a faint copy of the push that would have produced this. Words carry it badly. Triggers and functions carry it better.',e:'Not tested on people in this program.'},
+ 8:{c:'purple',t:'gray',n:'Ladder, as read',a:'From your departures she guesses what you were doing, then what you were after. Goals come first and cheapest. Values and identities need many works, and a price you visibly paid.',e:'Not shown. No real maker\'s goals or values have been recovered here. In constructed worlds, watching can\'t separate a goal from a habit, and a designed probe can.'},
+ 9:{c:'teal',t:'amber',n:'Set points, as read',a:'She only ever sees pushes, so she gets a band\'s edges, never its middle, and only the edges you were pushed past. It\'s the slowest read of all.',e:'Constructed worlds only: dozens to over a hundred records, with the reserve in view. The cards that would tell a moved set point from a dulled one are still unbuilt.'},
+ 10:{c:'gray',t:'amber',n:'Gate and uptake',a:'Before she copies anything, she reads your aims. Technique crosses almost regardless. Goals and values cross only through the maker she infers, and a read of harmful intent closes the model. Then she makes, and someone reads her.',e:'Constructed worlds only, and narrow: closing on a source cut a con\'s capture by 0.083, never fired against a steady over-pusher, and closed about 9% of honest sources too.'}
+};
+const S={mode:0,sel:0};
+const LEG=[
+ [['#5DCAA5','needs'],['#F0997B','inherited tools'],['#AFA9EC','learned tools'],['#B4B2A9','making and reading'],[null,'dashed: her reconstruction of you']],
+ [['#5DCAA5','shown on people, in this program'],['#EF9F27','constructed worlds or published work only'],['#B4B2A9','not shown yet']],
+ [['#B4B2A9','the page is still fluent'],[null,'faded: nothing behind it to recover']]
+];
+const DEF=[
+ 'Start at 1, bottom left, and go up the maker\'s side: a need out of range, a push, a learned tool, an act. Cross the top through the artifact. Then come down the reader\'s side, where the same machinery runs backward. It all runs at once, and the reader\'s rows are stacked by how fast each settles: pushes first, tools next, needs last. Click any box.',
+ 'Same picture, colored by what stands behind each part. The left side rests mostly on published work. The right side is the program\'s own territory, and only its top row has been shown on people. Click any box for the numbers.',
+ 'When the maker is a model, the page is fluent everywhere, so it has no departures to find and no maker behind it to recover. The reader\'s machinery runs anyway and fills the read with her own habits: confident, and different for every reader. That\'s the Generative Crash as you now state it: legible and empty. In constructed worlds no randomly built reader reproduces it, and it matches the complaint people make about generated text. On people it hasn\'t been tested directly.'
+];
+function paint(){
+  for(let i=1;i<=10;i++){
+    const g=document.getElementById('p'+i),p=P[i];
+    g.setAttribute('class','node fade c-'+(S.mode===1?p.t:p.c));
+    g.querySelector('rect').setAttribute('stroke-width',S.sel===i?1.6:0.5);
+    let op=1;
+    if(S.mode===2&&i<=3)op=0.28;
+    g.setAttribute('opacity',op);
+  }
+  const ai=S.mode===2;
+  [1,2,3].forEach(i=>D(i).setAttribute('opacity',ai?0.12:1));
+  [7,8,9].forEach(i=>D(i).setAttribute('opacity',ai?0:1));
+  ['wproj7','wproj8','wproj9','wq1'].forEach(id=>document.getElementById(id).setAttribute('opacity',ai?1:0));
+  document.querySelectorAll('#whole .wmark').forEach(m=>m.setAttribute('opacity',ai?0:1));
+  const lg=document.getElementById('wleg');lg.innerHTML='';
+  LEG[S.mode].forEach(l=>{const s=document.createElement('span');if(l[0]){const i=document.createElement('i');i.style.background=l[0];s.appendChild(i);}s.appendChild(document.createTextNode(l[1]));lg.appendChild(s);});
+  const cap=document.getElementById('wcap');cap.innerHTML='';
+  if(S.mode===2||!S.sel){cap.textContent=DEF[S.mode];}
+  else{const p=P[S.sel];const b=document.createElement('b');b.textContent=S.sel+' '+p.n+'. ';cap.appendChild(b);cap.appendChild(document.createTextNode(S.mode===1?p.e:p.a));}
+  [0,1,2].forEach(m=>document.getElementById('wm'+m).setAttribute('aria-pressed',S.mode===m?'true':'false'));
+}
+for(let i=1;i<=10;i++)document.getElementById('p'+i).addEventListener('click',()=>{if(S.mode===2)S.mode=0;S.sel=(S.sel===i?0:i);paint();});
+[0,1,2].forEach(m=>document.getElementById('wm'+m).addEventListener('click',()=>{S.mode=m;if(m===2)S.sel=0;paint();}));
+paint();
+})();
+</script>
+
+</body></html>
