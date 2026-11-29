@@ -1,5 +1,15 @@
 # Week 9 block return
 
+1. **Block 4 closed.** Block 4 completed at 14:45 Pacific. The six-need diary analysis and its independent replay agreed. All three proposed leads remain undecided.
+2. **Landed.**
+   - NKY3-neubauer-six-needs — undecided. All three lead intervals cross zero. In the secondary bad-minus-good comparison, relatedness was positive, autonomy negative and competence uncertain. [Report](r48/W9-NKY3-neubauer-six-needs.md).
+3. **Stops.** None.
+4. **Against, and clear.** None of the three primary comparisons resolved a lead in either direction.
+5. **Sealed lane.** No sealed invocation in this block.
+6. **Compute.** 87,687.64 CPU-seconds charged across the campaign.
+7. **Next work.** TMP6r requires its own conversation pilot. Its predecessor TRT2 has released its final table.
+8. **Records.** [Week table](../design/stage-15/week9/WK9T.md) · [Report digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 3 closed.** Block 3 closed at 14:41 Pacific. All three units completed. Block 4 armed at 14:44 with NKY3 on the admitted Neubauer diary. TMP6r requires a conversation-specific sealed pilot.
 2. **Landed.**
    - ANX1-mix-replay — reproduced. The supplied reference table passed the registered comparator. [Report](r48/W9-ANX1-mix-replay.md).

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2264 legacy records retained; 12 reviewed annotations; 2252 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2265 legacy records retained; 12 reviewed annotations; 2253 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2244,6 +2244,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NKY2-episode-comparisons](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-comparisons.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91947) |
 | [S15-W9-NKY2-episode-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91935) |
 | [S15-W9-NKY2-own-cross-replay](../../results/phase_2_4_stage_15/WEEK9/NKY2-own-cross-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91939) |
+| [S15-W9-NKY3-neubauer-six-needs](../../results/phase_2_4_stage_15/WEEK9/NKY3-neubauer-six-needs.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91983) |
 | [S15-W9-SET1-operator-replay-libraries](../../results/phase_2_4_stage_15/WEEK9/SET1-operator-replay-libraries.json) | unknown / unreviewed | unknown | stopped / none recorded | [original](../../FINDINGS.md#L91919) |
 | [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
 | [S15-W9-SET5-ewhvs-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/SET5-ewhvs-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91927) |

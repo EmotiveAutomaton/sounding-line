@@ -1,6 +1,6 @@
 # WK9T · Week 9 study table
 
-Updated at the Block 3 handoff. The [state file](BLOCK_STATE.json) records the pinned work and charges.
+Updated at the Block 4 handoff. The [state file](BLOCK_STATE.json) records the pinned work and charges.
 
 | Handoff lane | Scope | Owner or rows | Boundary |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Updated at the Block 3 handoff. The [state file](BLOCK_STATE.json) records the p
 | FLM1 | Filed. Neither predicted lead cleared the three-second margin. The together comparison was undecided. | undecided | See released interval table. | A rater moves a slider seconds after the scene, and different raters rated different items. Fourteen films are the sample. | [FLM1-leadlag-replay](../../../exchange/r48/W9-FLM1-leadlag-replay.md) · [FLM1-consensus-curves](../../../exchange/r48/W9-FLM1-consensus-curves.md) |
 | NKY1b | Archive provider mapping for stored response and missing codes. | — | — | Need items and feeling items are answered in one sitting, and a bad day lifts them all. A noisier need item gets a smaller weight. Two diaries carry the ranking. | [Design](NKY1b.md) |
 | NKY2 | Filed. Both registered associations were positive. Neither cleared both specificity margins. | undecided | See released interval table. | One episode a person, recalled to order, with needs and mood rated together. A general bad memory moves every score. | [NKY2-episode-ratings-admission](../../../exchange/r48/W9-NKY2-episode-ratings-admission.md) · [NKY2-own-cross-replay](../../../exchange/r48/W9-NKY2-own-cross-replay.md) · [NKY2-cell-contrast-replay](../../../exchange/r48/W9-NKY2-cell-contrast-replay.md) · [NKY2-episode-comparisons](../../../exchange/r48/W9-NKY2-episode-comparisons.md) |
-| NKY3 | Qualified after the Block 3 pin. The six-need comparison awaits the next roster. | — | — | As row NKY1's. The feeling words are single items of a short mood scale. | [Design](NKY3.md) |
+| NKY3 | Filed | Undecided | All three lead intervals cross zero. | Complete varying person-days | [NKY3-neubauer-six-needs](../../../exchange/r48/W9-NKY3-neubauer-six-needs.md) |
 | NUL9 | Filler over eligible landed rows with their resampling units. | — | — | a shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. | [Design](NUL9.md) |
 | SAD1b | Archive provider mapping for stored response and missing codes. | — | — | A report that holds steady is not a need held steady: the report has its own noise, and people choose what to report. Bad feeling reads higher on the first days of any diary. The floor of 0.10 was set on made diaries, and a noisier report could give a larger false step. | [Design](SAD1b.md) |
 | SET1 | Closed after a second settings-reference mismatch. | replay failed | One settings reference table exceeded tolerance. | The made people react by the model's own lines. Real people may not, and a setting recovered here can still fail there. | [SET1-operator-replay-libraries](../../../exchange/r48/W9-SET1-operator-replay-libraries.md) |

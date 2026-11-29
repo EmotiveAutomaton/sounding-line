@@ -7,3 +7,5 @@ Block 1 reconciled nine original local fits with independent repeats, two sealed
 The Week 9 table links the 13 Block 2 reports and their verified receipts.
 
 Block 3 closed at 14:41 Pacific. All three units completed. Block 4 armed at 14:44 with NKY3 on the admitted Neubauer diary. TMP6r requires a conversation-specific sealed pilot.
+
+Block 4 completed at 14:45 Pacific. The six-need diary analysis and its independent replay agreed. All three proposed leads remain undecided.
