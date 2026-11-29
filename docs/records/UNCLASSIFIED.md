@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2236 legacy records retained; 12 reviewed annotations; 2224 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2248 legacy records retained; 12 reviewed annotations; 2236 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1493,6 +1493,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [OPS-S15-W9-BND1-band-replay](../../results/phase_2_4_stage_15/WEEK9/OPS_LOG.md) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L17) |
 | [OPS-S15-W9-FAD1-tworates-replay](../../results/phase_2_4_stage_15/WEEK9/OPS_LOG.md) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L21) |
 | [OPS-S15-W9-SET1-operator-replay](../../results/phase_2_4_stage_15/WEEK9/OPS_LOG.md) | unknown / unreviewed | unknown | held / none recorded | [original](../../FINDINGS.md#L25) |
+| [OPS-S15-W9-SHP1-three-survey-field-check-v2](../../results/phase_2_4_stage_15/WEEK9/SHP1-three-survey-field-check-v2.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91823) |
+| [OPS-S15-W9-TRT1-invented-five-rounds](../../results/phase_2_4_stage_15/WEEK9/TRT1-invented-five-rounds.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91831) |
+| [OPS-S15-W9-TRT1-original-five-rounds](../../results/phase_2_4_stage_15/WEEK9/TRT1-original-five-rounds.json) | unknown / unreviewed | unknown | pilot released / none recorded | [original](../../FINDINGS.md#L91839) |
 | [OPS-S9-DATA-7](../../FINDINGS.md) | unknown / unreviewed | unknown | not detected / none recorded | [original](../../FINDINGS.md#L88483) |
 | [S15-CA5](../../results/phase_2_4_stage_15/DRIVE/CA5_20261025.md) | unknown / unreviewed | unknown | positive descriptive / none recorded | [original](../../FINDINGS.md#L42911) |
 | [S15-CA5-M-20261025](../../results/phase_2_4_stage_15/DRIVE/CA5_FOLLOWUPS_20261025.md) | unknown / unreviewed | unknown | positive / scope | [original](../../FINDINGS.md#L42654) |
@@ -2224,6 +2227,15 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W8-TMP5-DQ](../../results/phase_2_4_stage_15/WEEK8/TMP5_PART_ZERO_RETURN.md) | unknown / unreviewed | unknown | void / none recorded | [original](../../FINDINGS.md#L126) |
 | [S15-W8-TMP6-DQ](../../results/phase_2_4_stage_15/WEEK8/TMP6_PART_ZERO_RETURN.md) | unknown / unreviewed | unknown | void / none recorded | [original](../../FINDINGS.md#L116) |
 | [S15-W8-TWO3-R48](../../results/phase_2_4_stage_15/WEEK8/TWO3_R48_RETURN.md) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L570) |
+| [S15-W9-ADP2-phone](../../results/phase_2_4_stage_15/WEEK9/ADP2-phone.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91911) |
+| [S15-W9-BND1-dating](../../results/phase_2_4_stage_15/WEEK9/BND1-dating.json) | unknown / unreviewed | unknown | intelligence met, band undecided / none recorded | [original](../../FINDINGS.md#L91847) |
+| [S15-W9-FAD1-diary-0056](../../results/phase_2_4_stage_15/WEEK9/FAD1-diary-0056.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91863) |
+| [S15-W9-FAD1-diary-0057](../../results/phase_2_4_stage_15/WEEK9/FAD1-diary-0057.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91855) |
+| [S15-W9-FAD2-diary-0039](../../results/phase_2_4_stage_15/WEEK9/FAD2-diary-0039.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L91895) |
+| [S15-W9-FAD2-diary-0062](../../results/phase_2_4_stage_15/WEEK9/FAD2-diary-0062.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91879) |
+| [S15-W9-FAD2-diary-0063](../../results/phase_2_4_stage_15/WEEK9/FAD2-diary-0063.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L91887) |
+| [S15-W9-FAD2-diary-0064](../../results/phase_2_4_stage_15/WEEK9/FAD2-diary-0064.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L91903) |
+| [S15-W9-FAD2-diary-0072](../../results/phase_2_4_stage_15/WEEK9/FAD2-diary-0072.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91871) |
 | [S15-WA0-H1-20261025](../../results/phase_2_4_stage_15/DRIVE/WA0_20261025.md) | unknown / unreviewed | unknown | positive scoped identification / control | [original](../../FINDINGS.md#L42778) |
 | [S15-WA0-H1-M-20261025](../../results/phase_2_4_stage_15/DRIVE/WA0_H1_M_20261025.md) | unknown / unreviewed | unknown | positive within scope / none recorded | [original](../../FINDINGS.md#L42343) |
 | [S15-WA0-H1-P-20261025](../../results/phase_2_4_stage_15/DRIVE/WA0_H1_P_20261025.md) | unknown / unreviewed | unknown | positive within scope / none recorded | [original](../../FINDINGS.md#L42394) |

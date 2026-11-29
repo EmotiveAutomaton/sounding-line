@@ -1,0 +1,55 @@
+{
+  "unit": "FAD2-diary-0039",
+  "card": "FAD2",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-29T19:19:38.886800+00:00",
+  "terminal_sha256": "c1a191f593599eea16110c9509de3f626f01a8a502ea43851dd5b1e9345a781f",
+  "review_sha256": "899009c16dc0cdf6e4a788f341a1528fea4262b79db2dfe554a4e8f50b13b1f1",
+  "cost_sha256": "a17350b4ac76e1e77cd49f26a9b7bf9342e2b8b2925a82843c90b907d25e1e61",
+  "charged_cpu_seconds": 2.046875,
+  "basis": "Measured Windows jobs including all descendants and replay",
+  "execute_sha256": "8160425b00c177d746d71adda53f50961a90c2c7126dd9b7e8b80493f6341044",
+  "replay_sha256": "8160425b00c177d746d71adda53f50961a90c2c7126dd9b7e8b80493f6341044",
+  "counts": {
+    "daily_people": 515,
+    "days": 28020,
+    "missing": {
+      "depressed": 120,
+      "loneliness": 154
+    },
+    "occasions": 28027,
+    "people": 515
+  },
+  "control": {
+    "concurrent_belonging_shortfall_sadness": 1.7064433696537633
+  },
+  "aggregate_readings": {
+    "belonging": {
+      "keep1": 0.2019284820569929,
+      "keep1_hi": 0.23636776590353648,
+      "keep1_lo": 0.16556633566576753,
+      "n_people": 493,
+      "n_rows": 20970,
+      "rho": 0.21531164761483754,
+      "rho_bound_share": 0.0,
+      "rho_hi": 0.2502865761999876,
+      "rho_lo": 0.17821169471353576,
+      "void": false,
+      "w": [
+        1.6212136711242886,
+        0.3273692157001725,
+        0.12429587191289439
+      ],
+      "w_hi": [
+        1.7267977529454708,
+        0.3857696737477171,
+        0.19116641147852648
+      ],
+      "w_lo": [
+        1.525283766107819,
+        0.2689055182698259,
+        0.05640855073950678
+      ]
+    }
+  }
+}

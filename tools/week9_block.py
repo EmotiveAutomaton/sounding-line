@@ -19,12 +19,12 @@ FIRST=['SET1-operator-replay','BND1-band-replay','FAD1-tworates-replay',
 FILLERS=['SET1-extend-'+part for part in ('slopes','settings','slopes-ext','settings-ext')]
 
 
-def item(unit,filler):
+def item(unit,filler,number=1):
     rev=queue.STATE/'reviews'/(unit+'.json')
     q=read(rev)
     needs=list(q.get('requires',[]))
-    if filler:
-        needs=['SET1-operator-replay']
+    if filler and unit in FILLERS:
+        needs=['SET1-operator-replay' if number==1 else 'SET1-operator-replay-libraries']
     lane='Spark' if 'tables' in q else 'local'
     row=dict(unit=unit,card=q['card'],lane=lane,filler=filler,needs=needs,
              review=rev.relative_to(ROOT).as_posix(),review_sha256=filehash(rev),cap_cpu_seconds=q['cap'])
@@ -59,7 +59,7 @@ def pin(number,names,fillers):
             deadline=min(deadline,queue.gear.CLOSING_TABLE)
         deadline=min(deadline,queue.gear.FINAL)
         plan=dict(block=number,armed=armed.isoformat(),deadline=deadline.isoformat(),
-                  units=[item(u,False) for u in names]+[item(u,True) for u in fillers])
+                  units=[item(u,False,number) for u in names]+[item(u,True,number) for u in fillers])
         queue.validate(plan)
         freeze(path,plan)
     active=queue.STATE/'active.json'

@@ -1,0 +1,90 @@
+{
+  "unit": "ADP2-phone",
+  "card": "ADP2",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-29T19:21:01.732681+00:00",
+  "terminal_sha256": "d7eefbb0e7a5dcdb60728cd68e8b171a8d41c1e1c62c94fd63c8929b4e4ae491",
+  "review_sha256": "c80a177551b4fa194d91d28c1166aa949c8221415aaefe048e9395a01f782eaa",
+  "cost_sha256": "e1c2e4108802ea713b4ad0c3fe5c7109f6c60d3ec0516d2bccbc7c066ce4f05d",
+  "charged_cpu_seconds": 75.0,
+  "basis": "Measured Windows jobs including all descendants and replay",
+  "execute_sha256": "231856d527d23c16d6db49759cc808b3e82acd8a6595949c91d50a6f55b54307",
+  "replay_sha256": "231856d527d23c16d6db49759cc808b3e82acd8a6595949c91d50a6f55b54307",
+  "counts": {
+    "ambiguous_people_excluded": 5,
+    "consecutive_pairs": 37613,
+    "missing_first_or_clock": {
+      "conflicting_counter_groups": 5,
+      "conflicting_counter_plays_excluded": 10,
+      "conflicting_first_groups": 0,
+      "duplicate_counter_groups": 7,
+      "duplicate_counter_people": 4,
+      "first_counter_absent": 4687,
+      "first_play_retained": 42380,
+      "identical_copies_collapsed": 2,
+      "identical_counter_groups": 2,
+      "nonfinite_clock_plays": 1,
+      "participants": 47067,
+      "raw_plays": 91058,
+      "repeat_history_ineligible_people": 5,
+      "retained_missing_clock": 2,
+      "retained_plays": 91046
+    },
+    "one_play_people_excluded": 31599,
+    "operator": {
+      "clusters_with_rows": 14544,
+      "clusters_with_variation": 6454,
+      "people": 14544,
+      "rows": 37613
+    },
+    "people": 15463,
+    "people_with_pairs": 14544,
+    "plays": 59291,
+    "plays_with_unexpected_rating_count": 0,
+    "retained_ratings": 711492
+  },
+  "control": {
+    "previous_first": {
+      "estimate": 0.0014624088771034366,
+      "finite_draws": 2000,
+      "interval": [
+        -0.027364441497885538,
+        0.02935775190592812
+      ]
+    }
+  },
+  "aggregate_readings": {
+    "bad": {
+      "estimate": 0.009718989395514879,
+      "finite_draws": 2000,
+      "interval": [
+        0.007465244393480066,
+        0.01191410718875849
+      ]
+    },
+    "bad_minus_good": {
+      "estimate": 0.0004386839166896136,
+      "finite_draws": 2000,
+      "interval": [
+        -0.0032083510280717545,
+        0.0042651197785165745
+      ]
+    },
+    "good": {
+      "estimate": 0.009280305478825265,
+      "finite_draws": 2000,
+      "interval": [
+        0.006936230469090707,
+        0.011602236951187053
+      ]
+    },
+    "previous_first": {
+      "estimate": 0.0014624088771034366,
+      "finite_draws": 2000,
+      "interval": [
+        -0.027364441497885538,
+        0.02935775190592812
+      ]
+    }
+  }
+}

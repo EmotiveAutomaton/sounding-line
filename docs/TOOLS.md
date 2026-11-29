@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+The sealed five-round pilot released five cells over one roster of 868 writers. Its fourth output measures order, savings and serenity. An independent binding to Meaning remains open. The three-wave field check released no roster on its first attempt. Both facts constrain how these instruments may be used. [Pilot](exchange/r48/W9-TRT1-original-five-rounds.md) · [Survey check](exchange/r48/W9-SHP1-three-survey-field-check-v2.md).
+
 ### Week 9 operator checks
 
 The unchanged dating-band and fading-rate operators reproduced all 5 and 30 rows of their supplied reference tables, respectively. The complete settings replay remains held after a tolerance mismatch under the workstation libraries. Its one matching-library recovery has a separate pinned review. These calibration results govern their respective real studies. [Checks and measured costs](../results/phase_2_4_stage_15/WEEK9/OPS_LOG.md).

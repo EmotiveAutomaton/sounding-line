@@ -91819,3 +91819,99 @@ Infrastructure. Result: the scheduled watcher passes 79 runtime checks. Project 
 background polling no longer requires an agent turn for each success. Next engineering
 obligation: refresh the next estimate after each inspection and retain full result landings. Public claim: unchanged. Curator decision required: No. Detail: CODEX_OPERATIONS
 and private wake-pacing installation/validation records.
+
+### OPS-S15-W9-SHP1-three-survey-field-check-v2
+
+Can the sealed panel release the registered complete-case roster counts? Withheld. Native exit 12. The launcher returned 4. No public field name was identified by this outcome.
+
+The selector released no analytical counts. Three wave-specific complete-case rosters and their intersection were submitted to the predeclared reporting forms.
+
+No released estimate. A scale stands in for a need by its name and items. The check shows what can be asked of this panel, and measures nothing. One registered short-list recovery. Descendants need a released roster. [Full table and seven-part report](docs/exchange/r48/W9-SHP1-three-survey-field-check-v2.md).
+
+### OPS-S15-W9-TRT1-invented-five-rounds
+
+Can five comment rounds return five comparisons on the same writer roster? Rehearsal passed. The installed gate released all five comparisons. The fourth reader output measures order, savings and serenity. Its validity as a measure of Meaning remains open. This pilot qualifies the release path for the cumulative study.
+
+48 invented writers contributed five comments each, 240 comments in total. The five comparisons share all writers. The reader took hash-ordered comments in whole rounds. Spearman correlations were resampled by whole writer. A 200-rotation reference, odd/even split reliability and its derived ceiling accompany each cell.
+
+Five comparisons on 48 invented writers. Writers chose to post their scores from different tests. Five comments an author measure the release path and nothing about a trait. Run the target rehearsal and the measured cumulative part under their separate caps. [Full table and seven-part report](docs/exchange/r48/W9-TRT1-invented-five-rounds.md).
+
+### OPS-S15-W9-TRT1-original-five-rounds
+
+Can five comment rounds return five comparisons on the same writer roster? Pilot released. The installed gate released all five comparisons. The fourth reader output measures order, savings and serenity. Its validity as a measure of Meaning remains open. This pilot qualifies the release path for the cumulative study.
+
+868 writers contributed five comments each, 4,340 comments in total. The five comparisons share all writers. The reader took hash-ordered comments in whole rounds. Spearman correlations were resampled by whole writer. A 200-rotation reference, odd/even split reliability and its derived ceiling accompany each cell.
+
+Five comparisons on 868 writers. Writers chose to post their scores from different tests. Five comments an author measure the release path and nothing about a trait. Run the target rehearsal and the measured cumulative part under their separate caps. [Full table and seven-part report](docs/exchange/r48/W9-TRT1-original-five-rounds.md).
+
+### S15-W9-BND1-dating
+
+Do dating choices favour partners close to the rater's own ambition? Intelligence met, band undecided. Both intelligence intervals are positive. Both distance intervals include zero, the above-self arm is positive at its point estimate, and the intervals extend beyond the equivalence margin.
+
+8,378 source rows, 8,263 dates, 542 raters and 551 partners. 115 rows excluded. Other people's ratings of a partner form the consensus. The linear probability fits compare dates within rater, with separate whole-rater and whole-partner intervals. The registered band requires a negative distance term in both resamplings and negative point estimates on both arms.
+
+absolute ambition distance / raters -0.01677 [-0.03473, +0.00271] Ambition as shown on a four-minute date stands in for status. Raters may use their own scale differently from the scale they use for others. File the two clauses separately in the closing table. [Full table and seven-part report](docs/exchange/r48/W9-BND1-dating.md).
+
+### S15-W9-FAD1-diary-0057
+
+Does shame after criticism fade more slowly than pride after admiration? Undecided. The interval includes zero with all eligible gaps and with the cap of twice the diary's median gap. The upstaging comparison is also undecided.
+
+2,272 people and 64,810 original reports. 1,881 people entered the draw roster. Each side lists its own analyzable sample. The registered two-rate operator fitted within-person lag weights at the current and previous two prompts. Whole-person draws gave the intervals. The second reading restricts the gap. The report also gives the descriptive pride regression on past, concurrent and future admiration.
+
+all / criticism / rate difference +0.18855 [-0.06690, +0.46174] Events are the rater's own report at the same prompt, and prompts are hours apart. Most shame ratings sit at the lowest step. An unanswered prompt may lengthen a gap nonrandomly. Retain both gap rules and both diaries in the closing table. [Full table and seven-part report](docs/exchange/r48/W9-FAD1-diary-0057.md).
+
+### S15-W9-FAD1-diary-0056
+
+Does shame after criticism fade more slowly than pride after admiration? Undecided. The interval includes zero with all eligible gaps and with the cap of twice the diary's median gap. The upstaging comparison is also undecided.
+
+327 people and 29,512 original reports. 310 people entered the draw roster. Each side lists its own analyzable sample. The registered two-rate operator fitted within-person lag weights at the current and previous two prompts. Whole-person draws gave the intervals. The second reading restricts the gap. The report also gives the descriptive pride regression on past, concurrent and future admiration.
+
+all / criticism / rate difference -0.04622 [-0.11729, +0.17445] Events are the rater's own report at the same prompt, and prompts are hours apart. Most shame ratings sit at the lowest step. An unanswered prompt may lengthen a gap nonrandomly. Retain both gap rules and both diaries in the closing table. [Full table and seven-part report](docs/exchange/r48/W9-FAD1-diary-0056.md).
+
+### S15-W9-FAD2-diary-0072
+
+Does sadness fade at different rates after different need shortfalls? Undecided. Each of the three rate-difference intervals includes zero. Equal rates remain possible.
+
+openESM 0072 provided 562 people, 7,747 reports and 7,747 person-days. Per-side sizes count people with usable lags. Reports were averaged by person and day. A need shortfall required a full step below that person's average satisfaction, with adverse items oriented first. The unchanged two-rate operator fitted within-person lag weights and resampled whole people 2,000 times. Draw-roster sizes can exceed the usable sample of either side.
+
+belonging minus autonomy / rate difference +0.17628 [-0.03637, +0.33037] A day is the step, and a shortfall is her own rating. Two needs that fall together cannot be told apart. Retain the single-need descriptions and same-day weight checks beside the contrasts. [Full table and seven-part report](docs/exchange/r48/W9-FAD2-diary-0072.md).
+
+### S15-W9-FAD2-diary-0062
+
+Does sadness fade at different rates after different need shortfalls? Undecided. Each of the three rate-difference intervals includes zero. Equal rates remain possible.
+
+openESM 0062 provided 322 people, 13,880 reports and 3,387 person-days. Per-side sizes count people with usable lags. Reports were averaged by person and day. A need shortfall required a full step below that person's average satisfaction, with adverse items oriented first. The unchanged two-rate operator fitted within-person lag weights and resampled whole people 2,000 times. Draw-roster sizes can exceed the usable sample of either side.
+
+belonging minus autonomy / rate difference +0.39689 [-0.11579, +0.67992] A day is the step, and a shortfall is her own rating. Two needs that fall together cannot be told apart. Retain the single-need descriptions and same-day weight checks beside the contrasts. [Full table and seven-part report](docs/exchange/r48/W9-FAD2-diary-0062.md).
+
+### S15-W9-FAD2-diary-0063
+
+Does sadness fade at different rates after different need shortfalls? Could not say. The same-day weight failed the positive lower-bound check in every comparison. The fitted weights are descriptive.
+
+openESM 0063 provided 173 people, 8,491 reports and 857 person-days. Per-side sizes count people with usable lags. Reports were averaged by person and day. A need shortfall required a full step below that person's average satisfaction, with adverse items oriented first. The unchanged two-rate operator fitted within-person lag weights and resampled whole people 2,000 times. Draw-roster sizes can exceed the usable sample of either side.
+
+belonging minus autonomy / rate difference +0.99000 [-0.99000, +0.99000] A day is the step, and a shortfall is her own rating. Two needs that fall together cannot be told apart. Retain the single-need descriptions and same-day weight checks beside the contrasts. [Full table and seven-part report](docs/exchange/r48/W9-FAD2-diary-0063.md).
+
+### S15-W9-FAD2-diary-0039
+
+Does sadness fade at different rates after different need shortfalls? Descriptive. This diary binds belonging alone. Its current-day and two lagged associations are reported.
+
+openESM 0039 provided 515 people, 28,027 reports and 28,020 person-days. Per-side sizes count people with usable lags. Reports were averaged by person and day. A need shortfall required a full step below that person's average satisfaction, with adverse items oriented first. The unchanged two-rate operator fitted within-person lag weights and resampled whole people 2,000 times. Draw-roster sizes can exceed the usable sample of either side.
+
+belonging / lag 0 +1.62121 [+1.52528, +1.72680] A day is the step, and a shortfall is her own rating. Two needs that fall together cannot be told apart. Retain the single-need descriptions and same-day weight checks beside the contrasts. [Full table and seven-part report](docs/exchange/r48/W9-FAD2-diary-0039.md).
+
+### S15-W9-FAD2-diary-0064
+
+Does sadness fade at different rates after different need shortfalls? Descriptive. This diary binds belonging alone. Its current-day and two lagged associations are reported.
+
+openESM 0064 provided 245 people, 29,178 reports and 4,736 person-days. Per-side sizes count people with usable lags. Reports were averaged by person and day. A need shortfall required a full step below that person's average satisfaction, with adverse items oriented first. The unchanged two-rate operator fitted within-person lag weights and resampled whole people 2,000 times. Draw-roster sizes can exceed the usable sample of either side.
+
+belonging / lag 0 +0.68176 [+0.48213, +0.88800] A day is the step, and a shortfall is her own rating. Two needs that fall together cannot be told apart. Retain the single-need descriptions and same-day weight checks beside the contrasts. [Full table and seven-part report](docs/exchange/r48/W9-FAD2-diary-0064.md).
+
+### S15-W9-ADP2-phone
+
+Does a bad play carry further into the next opening mood? Undecided. The bad-minus-good interval includes zero. The positive-control point estimate passed the sign check, but its interval also includes zero. The data do not establish a stronger carry-over after bad plays.
+
+14,544 players supplied 37,613 consecutive play pairs. 6,454 players supplied within-player variation. The next play's opening rating was regressed within player on the previous play's signed positive and negative surprise totals and its opening rating. Intervals use 2,000 whole-player draws.
+
+bad minus good +0.00044 [-0.00321, +0.00427] The time between two plays is not bound, and players who came back after a bad play differ from those who did not. Keep the interval for the control alongside the registered contrast. [Full table and seven-part report](docs/exchange/r48/W9-ADP2-phone.md).

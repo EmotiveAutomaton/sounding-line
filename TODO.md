@@ -1,8 +1,10 @@
 # TODO: the study queue
 
+- [ ] S15-W9-BLOCK-3. At the next block handoff file Block 2. Size the cumulative sealed continuation from its measured cost and the remaining trait allowance. Check the released survey roster before admitting any dependent panel.
+
 - [x] OPS-S15-W9-BLOCK-1. File the R39 originals and predictions, set the Week 9 clocks and ledger, and arm the first local and sealed queues.
 - [ ] S15-W9-SET1-EE. Run the single matching-library recovery in the next block. Keep the dependent phone and dating settings behind its complete replay receipt.
-- [ ] S15-W9-BLOCK-2. Close the collected local and sealed executions, then take the next registered work in packet order. [State and dependencies](docs/design/stage-15/week9/BLOCK_STATE.json).
+- [x] S15-W9-BLOCK-2. Reconciled the first block and prepared the next registered local and sealed units. [State and dependencies](docs/design/stage-15/week9/BLOCK_STATE.json).
 
 - [x] S15-W8-ATL3-DN. 215 of 554 additional event and feeling pairs met the eight-of-ten rule. With 141 of 416 in ATL2, 356 of 970 (36.7%) met it across the complete all-source atlas.
 

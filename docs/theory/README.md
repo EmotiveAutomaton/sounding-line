@@ -303,3 +303,12 @@ substrate and reader identified. Judge their strength for the claim actually tes
 controlled result may establish a property of its declared world; the corresponding human
 claim remains a separate hypothesis unless independently tested. Preserve the source,
 assumptions, and claim boundary when carrying either into the relevant section.
+
+## Round 39 evidence for G237 and G316
+
+| Hypothesis | Human observations | Reading |
+|---|---|---|
+| G237, mood and recent change | Within returning players the next-play bad-minus-good contrast was +0.00044 [−0.00321, +0.00427]. The two standing diaries left the shame versus pride fading contrast undecided under both gap rules. | Persistence across plays or diary occasions remains open. The phone control was imprecise. |
+| G316, attraction on short dates | Other people’s ratings of intelligence predicted a yes decision. The ambition-distance interval included zero under both resamplings, and the two arm estimates had opposite signs. | The intelligence clause met its bar. The two-sided band and equivalence remain undecided. |
+
+The [week table](../design/stage-15/week9/WK9T.md) links every repeat-play, diary and dating report, including controls and failed prerequisites.

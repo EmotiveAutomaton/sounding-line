@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+Block 1 closed after nine local human-data fits reproduced and both sealed five-round pilots released their tables. The three-wave survey check released no roster. The next block lists the registered survey fallback, the cumulative trait study, the settings replay and three ratings-only admissions. [Current row table](design/stage-15/week9/WK9T.md) · [Block return](exchange/WEEK9_RETURN.md).
+
 Stage 15 Week 9 opened on the six-hour block schedule. The first block prepared 17 listed units and four contingent fillers. Native launch, replay, release decisions and slot accounting are recorded separately for both hosts. [Current block return](exchange/WEEK9_RETURN.md).
 
 215 of 554 additional event and feeling pairs met the eight-of-ten rule. With 141 of 416 in ATL2, 356 of 970 (36.7%) met it across the complete all-source atlas. [Week 8 ATL3 result](../results/phase_2_4_stage_15/WEEK8/ATL3_COMPLETE_ATLAS.md).

@@ -1,0 +1,111 @@
+{
+  "unit": "BND1-dating",
+  "card": "BND1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-29T19:19:14.385866+00:00",
+  "terminal_sha256": "eb28be6ecd1f66a13f24fab52d74e5e5e2e66d2691a3bd2d65619d4d7b806c61",
+  "review_sha256": "2cb5c5a8e888fc1064bd91f106f542cf24ba8fd68c8f28f908fd93ea084c79de",
+  "cost_sha256": "7a6612a5de7d448bfc561c8d8c36720e2ae92a0fcf5b08b8fb9b4bbf7724c6a6",
+  "charged_cpu_seconds": 2.859375,
+  "basis": "Measured Windows jobs including all descendants and replay",
+  "execute_sha256": "6f926e9d7bddc92dd336d9a92dfb2071ee4644b9d37db96c8a36046eb4cc4cc5",
+  "replay_sha256": "6f926e9d7bddc92dd336d9a92dfb2071ee4644b9d37db96c8a36046eb4cc4cc5",
+  "counts": {
+    "excluded_rows": 115,
+    "keyed": 8368,
+    "missing_by_field": {
+      "amb": 712,
+      "amb3_1": 105,
+      "attr": 202,
+      "dec": 0,
+      "iid": 0,
+      "intel": 296,
+      "pid": 10
+    },
+    "occasions": 8263,
+    "partners": 551,
+    "people": 542,
+    "source_rows": 8378
+  },
+  "control": {
+    "within_rater_attractiveness_slope": 0.15241555405233992
+  },
+  "aggregate_readings": {
+    "B": 2000,
+    "above": {
+      "clear": "no",
+      "est": 0.004507856308850025,
+      "hi_p": 0.030072385681907565,
+      "hi_r": 0.027717161619773268,
+      "lo_p": -0.020330397225942945,
+      "lo_r": -0.019226170871562833
+    },
+    "amb_linear": {
+      "clear": "positive",
+      "est": 0.027266136618550558,
+      "hi_p": 0.0503474390982048,
+      "hi_r": 0.046292990133444734,
+      "lo_p": 0.0036573914169283463,
+      "lo_r": 0.007764921754619635
+    },
+    "below": {
+      "clear": "negative",
+      "est": -0.03518997049623924,
+      "hi_p": -0.011660353601133364,
+      "hi_r": -0.01576073650000723,
+      "lo_p": -0.05756898570985007,
+      "lo_r": -0.05444174443928532
+    },
+    "c_attr": {
+      "clear": "positive",
+      "est": 0.1419421402694802,
+      "hi_p": 0.15306124947924424,
+      "hi_r": 0.15239340734569717,
+      "lo_p": 0.13035477657619784,
+      "lo_r": 0.13120787105140824
+    },
+    "c_int": {
+      "clear": "positive",
+      "est": 0.033869824024541965,
+      "hi_p": 0.05831024812306826,
+      "hi_r": 0.05663635304931147,
+      "lo_p": 0.010376949939780363,
+      "lo_r": 0.012590385323318142
+    },
+    "decisions": {
+      "band": {
+        "above": 0.004507856308850025,
+        "below": -0.03518997049623924,
+        "dist": -0.016767675510414904,
+        "verdict": "undecided"
+      },
+      "inside": {
+        "dist": -0.016767675510414904,
+        "m": 0.03,
+        "verdict": "undecided"
+      },
+      "int_draws": {
+        "c_int": 0.033869824024541965,
+        "verdict": "met"
+      }
+    },
+    "dist": {
+      "clear": "no",
+      "est": -0.016767675510414904,
+      "hi_p": 0.001097272754051029,
+      "hi_r": 0.0027064316860895927,
+      "lo_p": -0.03562033573787816,
+      "lo_r": -0.03473458903298617
+    },
+    "knots": [
+      -4.964835819098012,
+      -0.7119769150592372,
+      -0.11634904000652772,
+      0.5958029416306526,
+      2.892140800227861
+    ],
+    "n_dates": 8263,
+    "n_partners": 551,
+    "n_raters": 542
+  }
+}
