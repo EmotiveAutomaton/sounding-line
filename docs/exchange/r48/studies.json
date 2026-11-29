@@ -752,5 +752,22 @@
     "withheld": "All registered fits, intervals, support counts and shuffle estimates are reported by corpus and window. [Full shuffle table](../../../results/phase_2_4_stage_15/WEEK8/LGH8_SHUFFLES.csv).",
     "headline": "ICSI, 0.5 seconds, voicing model 1",
     "status": "in full"
+  },
+  "LGH9": {
+    "week": 8,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK8/LGH9_ACOUSTIC_PROFILES_AND_MOMENTS.md",
+    "question": "What do the acoustic groups of laughs sound like, and what happened around their clearest examples?",
+    "short": "What distinguishes the sound groups and their clearest laughter examples?",
+    "prediction": "This study registered a description of each group and up to two moments per group.",
+    "source": "ICSI Meeting Corpus (Janin et al., 2003) and AMI Meeting Corpus (Carletta et al., 2005), including OpenSLR SLR16 under its modified CC BY-NC-SA terms. Each corpus has a separate fit.",
+    "sample": "ICSI contributed 4,137 held-out laughs from a census of 75 meetings. Nonempty ICSI groups contained 34 to 51 distinct speakers per group. AMI contributed 3,979 held-out laughs from a census of 171 meetings. Nonempty AMI groups contained 121 to 186 distinct speakers per group.",
+    "method": "The mixture was fitted on the original training half of laughs with all six acoustic measures. Each held-out laugh was assigned to its most probable component. Each profile gives its share of held-out laughs and the group means in their original units. Speakers can contribute to multiple groups. Within each group, the examples were selected in descending order of membership probability from distinct meetings. Floor holding refers to the preceding ten seconds. Joining delays are measured from the start of the laugh over a three-second follow-up. The registered descriptions use anonymous roles and report any speech overlap. No interval or shuffle test was registered for these descriptions.",
+    "verdict": "descriptive",
+    "basis": "In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example.",
+    "limit": "Two selected moments show what a group can look like. They cannot establish what usually happens. ICSI excludes laughter mixed with speech within the annotated utterance, which may be a kind of its own.",
+    "withheld": "All computed profiles and 22 registered example descriptions are available. [Anonymous moments](../../../results/phase_2_4_stage_15/WEEK8/LGH9_MOMENTS.csv).",
+    "headline": "ICSI, component 1, share of held-out laughs",
+    "status": "in full"
   }
 }

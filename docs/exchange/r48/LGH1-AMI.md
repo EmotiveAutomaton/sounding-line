@@ -18,6 +18,6 @@
 
 **Limit.** Only the completely delivered meeting subset contributed. Untimed marks could not be measured.
 
-**Withholding and release condition.** R48 permits the figures. The needed grouping table was never returned; recovering it requires a valid numerical sheet.
+**Withholding and release condition.** R48 permits the figures. The needed grouping table was never returned; recovering it requires a valid numerical sheet. [LGH9](LGH9.md) supplies descriptive acoustic profiles for the later, larger AMI roster.
 
 [Released table](LGH1-AMI.csv) · [Report generator](../../../tools/r48_reports.py) · [Original record](../../../results/phase_2_4_stage_15/WEEK7/LGH1_AMI_ACOUSTICS.md)

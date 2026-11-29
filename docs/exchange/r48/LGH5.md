@@ -28,6 +28,6 @@
 
 **Limit.** Marks capture only explicitly timed laughter. Laughter overlapping speech can differ from the retained sample.
 
-**Withholding and release condition.** The earlier open-corpus restriction has expired. No group estimates exist in the preserved aggregate returns; each context had code 12.
+**Withholding and release condition.** The earlier open-corpus restriction has expired. No group estimates exist in the preserved aggregate returns; each context had code 12. [LGH9](LGH9.md) supplies the full-roster descriptive profiles and examples. The four original context tests retain their recorded dispositions.
 
 [Released table](LGH5.csv) · [Report generator](../../../tools/r48_reports.py) · [Original record](../../../results/phase_2_4_stage_15/WEEK7/LGH5_AMI_FULL_ROSTER_RETURN_20261124.md)

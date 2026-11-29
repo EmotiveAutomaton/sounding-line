@@ -1,4 +1,4 @@
-The ready list is empty with 6 free shared CPU slots. LGH9, ATL3 running. Every other commissioned row has finished its run. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour.
+The ready list is empty with 6 free shared CPU slots. ATL3 running. Every other commissioned row has finished its run. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour.
 
 # Week 8 return
 
@@ -10,7 +10,7 @@ The ready list is empty with 6 free shared CPU slots. LGH9, ATL3 running. Every 
 
 ## Study roster
 
-Read at 2026-11-29T01:38:02.947202+00:00 (UTC).
+Read at 2026-11-29T01:51:31.452934+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Read at 2026-11-29T01:38:02.947202+00:00 (UTC).
 | PBK2 | Interest and play relative to anxiety | local | landed | Does play fall more than interest with sadness, relative to anxiety? filed with its replay. | Sounding Line |
 | NKY1 | Feelings associated with each need | local | landed | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
 | DRV2 | Rated anxiety and falling standing | local | landed | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
-| LGH9 | Sound groups and described moments | local | running | LGH9-AMI-profile-moments-numeric1 | Sounding Line |
+| LGH9 | Sound groups and described moments | local | awaiting report | What do the acoustic groups of laughs sound like, and what happened around their clearest examples? filed with its replay. | Sounding Line |
 | ATL3 | Remaining atlas cells | local | running | ATL3-remaining-all-source-cells-floor1 | Sounding Line |
 
 ## Filed results
@@ -85,10 +85,11 @@ Read at 2026-11-29T01:38:02.947202+00:00 (UTC).
 - [PBK2 report](r48/PBK2.md). Unsupported. Registered diaries meeting both anxiety references, 0 (3 registered diaries). Single items stand for interest and play. Diary 0070 uses nervousness for anxiety. The comparison depends on how strongly each outcome responds to anxiety. Liveliness in diary 0072 is a descriptive proxy.
 - [NKY1 report](r48/NKY1.md). No clear pooled lead for the three estimable feelings. Pooled sadness gap, 0.0333353 [-0.0583665, 0.110345] (1 diaries). Need ratings and feelings were reported together. Shared bad days and item noise affect their weights. A clear lead does not establish an exclusive mechanism, and an uncertain ranking does not establish equal weights.
 - [DRV2 report](r48/DRV2.md). Descriptive. 0056 all anxiety minus sadness, -0.0709153 [-0.212505, 0.067446] (258 people). Most anxiety ratings sit at the floor. Two successive changes in noisy standing ratings amplify error. Missed prompts can widen gaps and may be selective.
+- LGH9. In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example. Two selected moments show what a group can look like. They cannot establish what usually happens. ICSI excludes laughter mixed with speech within the annotated utterance, which may be a kind of its own.
 
 ## Sealed invocations
 
-21 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 370,979.5 seconds.
+21 of 30 are used or reserved. Week 8 CPU charges and outstanding reservations total 346,868.1 seconds.
 
 - LKG1, LKG1-liking-gap. Exit 4. Native study exit 12.
 - LKG2, LKG2-speaker-traits-standing-DN. Exit 0.

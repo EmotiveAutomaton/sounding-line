@@ -1,5 +1,9 @@
 # Week 8 results
 
+S15-W8-LGH9-DN. [What do the acoustic groups of laughs sound like, and what happened around their clearest examples?](LGH9_ACOUSTIC_PROFILES_AND_MOMENTS.md).
+
+OPS-S15-W8-LGH9-AMI-PROFILES. [AMI acoustic profiles and example replay](LGH9_AMI_PROFILE_COMPONENT.md).
+
 OPS-S15-W8-LGH9-ICSI-PROFILES. [ICSI acoustic profiles and example replay](LGH9_ICSI_PROFILE_COMPONENT.md).
 
 S15-W8-LGH8-DN. [Does a more voiced laugh draw fewer joiners when voicing is measured over the same initial half second?](LGH8_EQUAL_WINDOW_JOINING.md).

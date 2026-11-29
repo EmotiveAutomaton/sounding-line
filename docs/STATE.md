@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example. [Week 8 LGH9 result](../results/phase_2_4_stage_15/WEEK8/LGH9_ACOUSTIC_PROFILES_AND_MOMENTS.md).
+
+The original and independent replay each covered all 171 AMI meetings and produced identical aggregate and example data. [Week 8 LGH9 result](../results/phase_2_4_stage_15/WEEK8/LGH9_AMI_PROFILE_COMPONENT.md).
+
 The original and independent replay each covered all 75 ICSI meetings and produced identical aggregate and example data. [Week 8 LGH9 result](../results/phase_2_4_stage_15/WEEK8/LGH9_ICSI_PROFILE_COMPONENT.md).
 
 With the half-second window, the within-laugher coefficient was +0.085 (95% interval +0.020 to +0.152) in ICSI and -0.037 (95% interval -0.127 to +0.047) in AMI. All three ICSI intervals were positive. All three AMI intervals included zero. The earlier negative association did not reproduce across both corpora. [Week 8 LGH8 result](../results/phase_2_4_stage_15/WEEK8/LGH8_EQUAL_WINDOW_JOINING.md).

@@ -1,5 +1,25 @@
 # FINDINGS — the method archive
 
+### S15-W8-LGH9-DN
+
+What do the acoustic groups of laughs sound like, and what happened around their clearest examples?
+
+ICSI Meeting Corpus (Janin et al., 2003) and AMI Meeting Corpus (Carletta et al., 2005), including OpenSLR SLR16 under its modified CC BY-NC-SA terms. Each corpus has a separate fit. ICSI contributed 4,137 held-out laughs from a census of 75 meetings. Nonempty ICSI groups contained 34 to 51 distinct speakers per group. AMI contributed 3,979 held-out laughs from a census of 171 meetings. Nonempty AMI groups contained 121 to 186 distinct speakers per group. In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example. Two selected moments show what a group can look like. They cannot establish what usually happens. ICSI excludes laughter mixed with speech within the annotated utterance, which may be a kind of its own.
+
+The full comparison, original-source replay and limits are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH9_ACOUSTIC_PROFILES_AND_MOMENTS.md).
+
+**Curator roll-up.** R38-S4, G277. In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example. Two selected moments show what a group can look like. They cannot establish what usually happens. ICSI excludes laughter mixed with speech within the annotated utterance, which may be a kind of its own. Carry the group profiles and selected anonymous examples beside the previous meeting studies.
+
+### OPS-S15-W8-LGH9-AMI-PROFILES
+
+Did the independent run reproduce the AMI acoustic profiles and anonymous examples?
+
+The original AMI recordings and the registered held-out roster. The original and independent replay each covered all 171 AMI meetings and produced identical aggregate and example data.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH9_AMI_PROFILE_COMPONENT.md).
+
+**Curator roll-up.** LGH9. The original and independent replay each covered all 171 AMI meetings and produced identical aggregate and example data. The registered row describes both corpora. Use the verified AMI component with the independently checked ICSI component in the two-corpus descriptive report.
+
 ### OPS-S15-W8-LGH9-ICSI-PROFILES
 
 Did the independent run reproduce the ICSI acoustic profiles and anonymous examples?
