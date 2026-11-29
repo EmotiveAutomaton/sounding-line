@@ -1,6 +1,6 @@
 # Stage 15 · Week 8
 
-The ready list is empty with 5 free shared CPU slots. LGH9, ATL3 running. Every other commissioned row has finished its run. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour.
+The ready list is empty with 6 free shared CPU slots. LGH9, ATL3 running. Every other commissioned row has finished its run. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour.
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@ The ready list is empty with 5 free shared CPU slots. LGH9, ATL3 running. Every 
 | PBK2 | Interest and play relative to anxiety | local | landed | Does play fall more than interest with sadness, relative to anxiety? filed with its replay. | Sounding Line |
 | NKY1 | Feelings associated with each need | local | landed | Which reported need has the largest association with each feeling? filed with its replay. | Sounding Line |
 | DRV2 | Rated anxiety and falling standing | local | landed | Do accelerating falls in standing accompany a larger change in anxiety than sadness? filed with its replay. | Sounding Line |
-| LGH9 | Sound groups and described moments | local | running | LGH9-AMI-profile-moments-numeric1, LGH9-ICSI-profile-moments-numeric1 | Sounding Line |
+| LGH9 | Sound groups and described moments | local | running | LGH9-AMI-profile-moments-numeric1 | Sounding Line |
 | ATL3 | Remaining atlas cells | local | running | ATL3-remaining-all-source-cells-floor1 | Sounding Line |
 
 [Packet](PACKET.md) · [Originals and hashes](INTAKE.json) · [Round 37 handoff](../week6/THEORY_HANDOFF_R37.md) · [November 28 addendum](ADDENDUM_2026-11-28.md) · [Round 38 handoff](../week6/THEORY_HANDOFF_R38.md) · [Live return](../../../exchange/WEEK8_RETURN.md).

@@ -1,5 +1,7 @@
 # Week 8 results
 
+OPS-S15-W8-LGH9-ICSI-PROFILES. [ICSI acoustic profiles and example replay](LGH9_ICSI_PROFILE_COMPONENT.md).
+
 S15-W8-LGH8-DN. [Does a more voiced laugh draw fewer joiners when voicing is measured over the same initial half second?](LGH8_EQUAL_WINDOW_JOINING.md).
 
 OPS-S15-W8-LGH8-AMI-EQUAL-WINDOWS. [AMI equal-window laughter replay](LGH8_AMI_EQUAL_WINDOWS_COMPONENT.md).

@@ -1,5 +1,7 @@
 # Week 8 operating record
 
+2026-11-29T01:33:40.290585+00:00 OPS-S15-W8-LGH9-ICSI-PROFILES. The original and independent replay each covered all 75 ICSI meetings and produced identical aggregate and example data. The original used 3,291.8438 CPU-seconds and verification used 3,212.8281, for 6,504.6719 charged to this attempt.
+
 2026-11-29T00:33:56.367274+00:00 S15-W8-LGH8-DN. Original and independent replay aggregates matched for each corpus. All 2,400 shuffle estimates were checked. Across 4 charged attempts LGH8 used 17,016.7656 CPU-seconds.
 
 2026-11-29T00:33:56.367274+00:00 OPS-S15-W8-LGH8-AMI-EQUAL-WINDOWS. The original and replay passes each covered all 171 AMI meetings. The resulting aggregate files matched byte for byte. The original pass used 2,855.2812 CPU-seconds in the prior attempt. That attempt was charged 5,159.4062, including the interrupted replay. Import and verification in the recovery used 2,855.4062 CPU-seconds.

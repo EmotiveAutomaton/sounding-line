@@ -1,5 +1,15 @@
 # FINDINGS — the method archive
 
+### OPS-S15-W8-LGH9-ICSI-PROFILES
+
+Did the independent run reproduce the ICSI acoustic profiles and anonymous examples?
+
+The original ICSI recordings and the registered held-out roster. The original and independent replay each covered all 75 ICSI meetings and produced identical aggregate and example data.
+
+The source check, original-source replay and scope are filed in the [study return](results/phase_2_4_stage_15/WEEK8/LGH9_ICSI_PROFILE_COMPONENT.md).
+
+**Curator roll-up.** LGH9. The original and independent replay each covered all 75 ICSI meetings and produced identical aggregate and example data. The registered row describes both corpora. Use the verified ICSI component with the independently checked AMI component in the two-corpus descriptive report.
+
 ### S15-W8-LGH8-DN
 
 Does a more voiced laugh draw fewer joiners when voicing is measured over the same initial half second?
