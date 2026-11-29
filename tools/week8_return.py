@@ -122,6 +122,8 @@ def render():
     freeze_receipt = roster.gear.ROOT.parent/'drive-calendar-20261127-week8'/'FINAL_START_FREEZE.json'
     if freeze_receipt.is_file():
         new += ' New starts closed at 08:00 Pacific on November 29.'
+    if '### November 29 drain reconciliation' in (roster.PUBLIC/'OPS_LOG.md').read_text(encoding='utf8').splitlines():
+        new += ' The 10:00 Pacific drain is reconciled.'
     if all(r['status'] in ('landed','awaiting report') for r in current.values()):
         stops = [read(roster.gear.ROOT/unit/(terminal+'.json'))['at']
                  for attempts in snapshot['attempts'].values()

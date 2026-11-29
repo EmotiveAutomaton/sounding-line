@@ -1,4 +1,4 @@
-The ready list is empty with 8 free shared CPU slots. All 35 commissioned rows have finished their runs. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour. New starts closed at 08:00 Pacific on November 29. The last study stopped at 19:32 Pacific on Nov 28.
+The ready list is empty with 8 free shared CPU slots. All 35 commissioned rows have finished their runs. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour. New starts closed at 08:00 Pacific on November 29. The 10:00 Pacific drain is reconciled. The last study stopped at 19:32 Pacific on Nov 28.
 
 # Week 8 return
 
@@ -10,7 +10,7 @@ The ready list is empty with 8 free shared CPU slots. All 35 commissioned rows h
 
 ## Study roster
 
-Read at 2026-11-29T16:27:43.100067+00:00 (UTC).
+Read at 2026-11-29T18:02:41.445942+00:00 (UTC).
 
 | Row | Study | Host | Status | Current evidence or next input | Owner |
 |---|---|---|---|---|---|

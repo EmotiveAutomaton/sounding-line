@@ -1,5 +1,13 @@
 # Week 8 operating record
 
+### November 29 drain reconciliation
+
+At the 10:00 Pacific drain, all 77 Week 8 reservations had exactly one terminal record and a matching cost receipt. All starts preceded the freeze. Across attempts, 57 ended in completion and 20 ended in failure. Across studies, all 35 rows had a published disposition and matching report and numerical table (23 workstation, 12 Spark).
+
+The settled campaign charge was 311,063.109375 of 2,000,000 CPU-seconds. Week 8 used 21 of its 30 sealed invocations. Both queues were empty and all eight shared slots were free. The two dispatchers and successor service had exited at freeze. The calendar reader remained live for the 11:00 Pacific final addendum.
+
+Drain receipt SHA-256: `621d4adf60e3a1659d12eed7d4025b3a62422125178b767f95410095256dc686`.
+
 ### November 29 start freeze
 
 New starts closed at 08:00 Pacific. The workstation and Spark dispatchers and the successor service exited on schedule. The calendar reader remained live for the 10:00 drain and 11:00 final addendum.
