@@ -44,13 +44,16 @@ def prepare(workspace, codex, thread):
     atomic_json(STATE / "install-plan.json", plan)
     if not (STATE / "watch.json").exists():
         atomic_json(STATE / "watch.json", {"codex": str(Path(codex).resolve()),
-            "interval_seconds": 60, "owner_idle_seconds": 10800, "owner_idle_requires_work": True,
+            "interval_seconds": 60, "owner_idle_seconds": 21600, "owner_idle_requires_work": False,
+            "block_mode": True, "urgent_paths": [".agent-state/drive-20261129/week9/BLOCK_DONE.json"],
             "wake_mode": "events_and_idle", "routine_interval_seconds": 0,
             "single_pending_wake": True, "queue_transport": "native-api",
             "manifests": ["results/phase_2_4_stage_8/QUEUE_MANIFEST.json"],
             "queue_inventory": True,
             "paths": ["results/phase_2_4_stage_8/CURATOR_PACKET_FINAL.md",
-                      "results/phase_2_4_stage_8/INTERRUPTS.json"]})
+                      "results/phase_2_4_stage_8/INTERRUPTS.json",
+                      ".agent-state/drive-20261129/week9/BLOCK_DONE.json",
+                      ".agent-state/drive-20261129/week9/INTERRUPT.json"]})
     print(f"Review {STATE / 'install-plan.json'}. No external configuration changed.")
 
 

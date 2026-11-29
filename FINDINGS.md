@@ -1,5 +1,31 @@
 # FINDINGS — the method archive
 
+### OPS-S15-W9-BLOCK-1 · Replaying the registered operators
+
+The original dating-band and two-rate simulated tables reproduced every numerical entry. The four-world SET1 replay stopped at the settings comparison under the workstation's numerical libraries. These are calibration checks. Block 1 records the original failure, measured CPU charge and single matching-library retry separately. [Operator evidence and reports](results/phase_2_4_stage_15/WEEK9/OPS_LOG.md).
+
+**Method.** Each counted Windows job ran the supplied simulator and comparator in a fresh working directory. Table entries had to agree within one simulated run for proportions or 0.01 for other quantities.
+
+| Registered operator check | Simulated table rows | Result |
+|---|---:|---|
+| Two-sided dating band | 5 | All entries matched |
+| Relative fading rates | 30 | All entries matched |
+| Complete settings battery | Four reference worlds required | Stopped during the second world |
+
+**Curator roll-up.** Instrument calibration. Two operators earned admission to their respective studies. The open obligation is the one matching-library retry for SET1. No human-study claim follows from these simulations. No curator decision is required.
+
+### OPS-S15-W9-BND1-band-replay
+
+The five simulated world rows reproduced exactly. [Opening record](results/phase_2_4_stage_15/WEEK9/OPS_LOG.md).
+
+### OPS-S15-W9-FAD1-tworates-replay
+
+All thirty simulated table rows reproduced exactly. [Opening record](results/phase_2_4_stage_15/WEEK9/OPS_LOG.md).
+
+### OPS-S15-W9-SET1-operator-replay
+
+The complete calibration stopped at the settings comparison. [Opening record](results/phase_2_4_stage_15/WEEK9/OPS_LOG.md).
+
 ### S15-W8-ATL3-DN
 
 Which diary event and feeling pairs give the same result in independent halves of the participants? ATL3 completed the 554 remaining pairs in the frozen all-source atlas. For each of ten splits, both half-sample intervals had to exclude zero on the same side. A pair qualified with at least eight such splits. Each interval used 2,000 whole-person bootstrap draws. An undefined half earned no agreement.

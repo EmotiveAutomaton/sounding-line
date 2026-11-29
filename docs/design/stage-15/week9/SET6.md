@@ -1,0 +1,7 @@
+# SET6. Diaries: the model inverted (D3, second part)
+
+- **Ask.** `ops/op_settings_inv.py` for the diaries of SET5 with two or more needs (0072, 0062, 0063, ewhvs): K is the number of needs; `x` is each need's rating centred on her own mean, signed; `y` is the feeling, turned so that higher is better; `reset` false.
+- **Scored.** For each setting the gate table passes at the diary's count: the repeat of its posterior mean across odd and even days (`verdict(result, setting, bar=0.5, narrow=0.8)` for the dial and a share; `bar=0.7` for the baseline and a fading rate; `half` the day's parity), its narrowing, and which settings trade off in the posterior. A share is scored in every diary with two or more needs for the guesses below, and where the gate table does not pass it at that count the verdict is filed as a description. The bars are row SET3's.
+- **Guess (the curator's expectation, entered as his).** "I'm expecting it to be some clever bit of math that is derived from the overall model and extracts what we think are these relative weightings." Scored as: at least one need's share passes in the longest diary with two or more needs. The results thread's rival: none passes under 30 days.
+- **Limit sentence.** As SET5. Shares from a diary of sixteen days rest on a prior about people in general as much as on her.
+- **What changes in the engine.** The form of a person row: shares with a width, or nothing.

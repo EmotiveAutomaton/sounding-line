@@ -1,0 +1,3 @@
+# NUL9. A shuffle check on every landed row (rule-defined; a filler)
+
+For each unsealed row of this sheet that landed with a verdict: its operator on the same arrays, 200 times, and the share of shuffles that return "met". For rows that work inside a person (SET2 to SET6, SET9, NKY3, FAD1, FAD2, ADP2, ANX1, BND1), the occasions are shuffled inside each person. For rows that compare people (NKY2, FAD3, and WWR1's description), the score is shuffled across people. Sealed rows (SHP1 to SHP4, TRT1, TRT2, TMP6r) are not covered, nor is FLM1, whose curves are films and not people. A row whose share is over 0.10 is flagged in the week's table. Limit sentence: a shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true.

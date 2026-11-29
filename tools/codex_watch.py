@@ -41,6 +41,8 @@ def owner_active(db, now):
 
 def urgent(event, config):
     name = Path(event["path"]).name.upper()
+    if config.get("block_mode"):
+        return name in {"INTERRUPT.JSON", "INTERRUPTS.JSON"} or event["path"] in config.get("urgent_paths", ())
     prompt_events = config.get("transition_only") or config.get("owner_idle_requires_work")
     return ((prompt_events and event["path"] not in {DEADLINE_PATH, HEALTH_PATH})
             or name in {"FAILED.JSON", "PAUSED.JSON", "INTERRUPT.JSON", "INTERRUPTS.JSON"}

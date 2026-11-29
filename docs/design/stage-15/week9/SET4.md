@@ -1,0 +1,9 @@
+# SET4. Three ways to predict her next rating (D2, third part)
+
+- **Source.** As SET2: row TR1's repeat set, bound through this row's own Week 9 loader (`runners/drive/cards/week9_set4.py`).
+- **Ask.** Three sets of columns. Level: the fading sum of what she has won less what was expected. Surprises: the standard model's three terms. Level, slope and slope of slope: that level, its change since her last rating, and the change of that change (catalog line E3's first, third and fourth terms). `ops/op_model_compare.py` scores the three on ratings held out twice over, in time and in people: the weights come from other players, the level is her own, and `half` is the play's parity. Then `ops/op_person_slopes.py` on the third set gives the repeat of each player's own weight on the slope of slope.
+- **What the made world showed.** In made players with two plays of twelve ratings, a first form that fitted each player's own weights on one play called the model with more columns the worse one in every run, whatever was true. The registered form takes the weights from other players and only the level from her: with nothing to choose between the models it called a difference in 0 of 100 runs, it called the standard model over level alone in 100 where the three kinds of event truly weighed differently, and the third set over both others in 100 where a slope of slope was planted (`pf_model_compare.py`).
+- **Guesses.** The results thread's: the fourth term of E3 does not repeat for a person. The analyst's: surprises beat level alone, and the third set does not beat surprises.
+- **On record.** Row ACC1 found the group's slope of slope; this is its person-level sequel.
+- **Limit sentence.** Three sets of columns are compared on twelve ratings a play. A term can matter and still not be told apart at that count.
+- **What changes in the engine.** Whether catalog line E3 keeps a fourth term in a person's forward model.

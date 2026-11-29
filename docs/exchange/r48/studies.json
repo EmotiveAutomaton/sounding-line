@@ -786,5 +786,39 @@
     "withheld": "All 554 replayed cells, their half-sample estimates and intervals where estimable, and the available source summaries are filed. Blank estimates denote undefined fits or correlations. No interval was registered for the count of qualifying cells.",
     "headline": "all, cells with at least eight agreements",
     "status": "all replayed cells released"
+  },
+  "W9-BND1-band-replay": {
+    "week": 9,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK9/pf_band.txt",
+    "question": "Does the dating-band operator reproduce its constructed reference?",
+    "short": "Does the dating-band operator reproduce its constructed reference?",
+    "prediction": "The registered two-sided band and its rivals reproduce within the packet tolerance.",
+    "source": "Curator-supplied Round 39 constructed-data preflight.",
+    "sample": "5 registered table rows, each summarizing 100 simulated runs. Different statistics can reuse the same runs.",
+    "method": "The original operator and preflight script ran unchanged. All quantities below are transcribed from the executed table. Point entries give the finite simulation summaries. The scripts supplied no separate uncertainty interval for these summaries.",
+    "verdict": "reproduced",
+    "basis": "Every header, label and numerical entry matched the supplied table. The Windows output used CRLF line endings.",
+    "limit": "The generator specifies how simulated people behave. These figures establish operator behavior in those worlds.",
+    "withheld": "All columns of the constructed table are available in the linked original record.",
+    "headline": "BAND / share_band_met",
+    "status": "full constructed table"
+  },
+  "W9-FAD1-tworates-replay": {
+    "week": 9,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK9/pf_tworates.txt",
+    "question": "Does the fading-rate operator reproduce its constructed reference?",
+    "short": "Does the fading-rate operator reproduce its constructed reference?",
+    "prediction": "Equal-rate, different-rate and floor-control worlds reproduce within the packet tolerance.",
+    "source": "Curator-supplied Round 39 constructed-data preflight.",
+    "sample": "30 registered table rows, each summarizing 200 simulated runs. Different statistics can reuse the same runs.",
+    "method": "The original operator and preflight script ran unchanged. All quantities below are transcribed from the executed table. Point entries give the finite simulation summaries. The scripts supplied no separate uncertainty interval for these summaries.",
+    "verdict": "reproduced",
+    "basis": "Every header, label and numerical entry matched the supplied table. The Windows output used CRLF line endings.",
+    "limit": "The generator specifies how simulated people behave. These figures establish operator behavior in those worlds.",
+    "withheld": "All columns of the constructed table are available in the linked original record.",
+    "headline": "SLOW_A / BIG / diff_rho / share_met",
+    "status": "full constructed table"
   }
 }

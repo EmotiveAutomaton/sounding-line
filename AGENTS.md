@@ -75,11 +75,11 @@ transition before those families launch; never edit a live worker's pinned code.
 Every new result row includes `activation` beside the existing three tags.
 This packet does not change the completion-first, single-pending wake policy below.
 
-**Current wake and overnight build policy, updated November 28.**
+**Current wake and block build policy, updated November 29 under R52.**
 
 While a study runs, prepare the authorized work that can reasonably follow it overnight. Build the runner, source mapping, restart path, cost and known-answer checks, admission command, expected terminal files and filing steps. Record which successors are qualified and which still depend on a result or source. Start each qualified independent successor as capacity opens. Recheck the actual admission limits at launch.
 
-Wake the idle owner promptly on an actionable terminal, failure, disappearance or campaign milestone. The durable watcher collects every event arriving during an active turn or outstanding delivery. One owner wake handles the batch. Start eligible work and record every terminal against its own ID. Recheck pending events before yielding and ACK each only after its complete write-through. After three hours of owner inactivity, request one queue inspection if the current roster has work to build, admit, run, recover or file, or a dependency due for review. An empty or fully filed queue stays quiet. Keep routine queue reads in the local watcher. Register an earlier wake for a completion that frees a slot, a dependency arrival, an expected intervention or a required filing. Use that visit to prepare and start successors. Routine progress and ETA estimates stay local.
+During Week 9, prepare up to six hours of qualified work for the workstation and Spark from the standing queue. Register all listed units, dependencies and fillers before arming. Both dispatchers advance independently while the owner is away. Acknowledge collected events after their write-through, then schedule one wake at six hours or the Friday closing table, whichever comes first. A block with listed work also wakes when all listed units on both hosts are terminal. A filler-only block runs to its deadline. An interrupt can wake the owner earlier only for native sealed exit 13 or a confirmed shared disk-floor stop. The watcher collects individual completions, failures and pauses for the block return. One pending delivery covers the batch. Follow the six steps in the Week 9 packet, section 2.
 
 **Wake delivery, curator instruction 2026-11-09:** keep at most one pending
 operational wake in the owner thread. Collect later events durably while a wake

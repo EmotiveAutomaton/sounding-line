@@ -1,0 +1,3 @@
+# SHP5. A second database (E6; waits in section 4)
+
+When the curator exports the Human Connectome Project's behavioural table (step 3 of the data guide): `ops/op_shape.py` on its open scores (the five traits; meaning and purpose; self-efficacy; loneliness, friendship and the two support scores; perceived rejection and hostility; sleep quality, strength and endurance; life satisfaction). It has no measure of standing and no family id in the open table, so Respect is dropped and intervals resample people. Class and terms by the data collection thread's card. Limit sentence: a second database gives a second sample and the same questionnaires' wording; agreement between them is not agreement between methods.

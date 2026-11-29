@@ -147,3 +147,20 @@ def test_invalid_plan_is_rejected_without_replacing_prior(env, seconds, expected
     with pytest.raises(ValueError):
         watch.schedule(seconds, reason, expected_seconds=expected, state=state, now=110)
     assert watch.status(state)["wake_plan"] == prior
+
+
+@pytest.mark.parametrize("trigger", ["block/BLOCK_DONE.json", "block/INTERRUPT.json", "batch/INTERRUPTS.json", "deadline"])
+def test_block_mode_collects_intermediate_terminals_until_trigger(env, trigger):
+    repo, state, cfg = env
+    cfg.update(block_mode=True, owner_idle_seconds=21600, owner_idle_requires_work=False,
+               urgent_paths=["block/BLOCK_DONE.json"])
+    plan = watch.schedule(21600, "Block 1", state=state, now=100)
+    for name in ("COMPLETE.json", "FAILED.json", "PAUSED.json", "INPUT_FAILED.json", "other/BLOCK_DONE.json"):
+        event(state, name)
+    assert watch.deliver(cfg, state=state, repo=repo, runner=queued, now=1000) == "scheduled"
+    when = plan["due"] if trigger == "deadline" else 1001
+    if trigger == "deadline":
+        assert watch.scan(cfg, state=state, repo=repo, now=when)
+    else:
+        event(state, trigger, now=when)
+    assert watch.deliver(cfg, state=state, repo=repo, runner=queued, now=when) == "queued"

@@ -2243,3 +2243,6 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | OPS-S15-W8-LGH9-AMI-PROFILES | LGH9 | verified corpus component / passes | The original and independent replay each covered all 171 AMI meetings and produced identical aggregate and example data. |
 | S15-W8-LGH9-DN | R38-S4, G277 | descriptive / passes | In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example. |
 | S15-W8-ATL3-DN | Week 7 atlas | instrument check / passes | 215 of 554 additional event and feeling pairs met the eight-of-ten rule. With 141 of 416 in ATL2, 356 of 970 (36.7%) met it across the complete all-source atlas. |
+| OPS-S15-W9-BND1-band-replay | Operator calibration | reproduced | The five simulated world rows reproduced exactly. |
+| OPS-S15-W9-FAD1-tworates-replay | Operator calibration | reproduced | All thirty simulated table rows reproduced exactly. |
+| OPS-S15-W9-SET1-operator-replay | Operator calibration | held | The complete calibration stopped at the settings comparison. |

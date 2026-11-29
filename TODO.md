@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+- [x] OPS-S15-W9-BLOCK-1. File the R39 originals and predictions, set the Week 9 clocks and ledger, and arm the first local and sealed queues.
+- [ ] S15-W9-SET1-EE. Run the single matching-library recovery in the next block. Keep the dependent phone and dating settings behind its complete replay receipt.
+- [ ] S15-W9-BLOCK-2. Close the collected local and sealed executions, then take the next registered work in packet order. [State and dependencies](docs/design/stage-15/week9/BLOCK_STATE.json).
+
 - [x] S15-W8-ATL3-DN. 215 of 554 additional event and feeling pairs met the eight-of-ten rule. With 141 of 416 in ATL2, 356 of 970 (36.7%) met it across the complete all-source atlas.
 
 - [x] S15-W8-LGH9-DN. In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example.

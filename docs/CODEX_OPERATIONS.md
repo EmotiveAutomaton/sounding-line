@@ -22,8 +22,7 @@ Before reporting a wait, identify the dependency and the event that can clear
 it for every remaining lane. A disk, source or control hold applies to its own
 dependents. A push, an acknowledged receipt, a healthy watcher and unused CPU
 capacity do not establish that research is complete. Use the existing
-single-pending event delivery for measured state changes and the conditional three-hour
-inactivity fallback.
+single-pending event delivery at the current packet’s block boundary.
 
 The owner keeps the current campaign roster in
 `.agent-state/work-coverage.json`. Run `python tools/grind_coverage.py`
@@ -83,13 +82,13 @@ The collector retains its own data and handoff originals.
 The [filed recovery](../results/phase_2_4_stage_15/WEEK5/REBOOT_RECOVERY_20261115.md) preserves the failed chess attempt and authenticates its sealed prefix before a fresh bounded successor. Current calendar pointers identify the two restored services; the exited empty dispatcher is retired. The watcher uses the verified installed executable after its historical path disappeared. No wake cadence or scientific gate changed. Legacy AT/BK admission refuses the later-changed historical policy pin; use an explicit reviewed migration, never rewrite old evidence or bypass the byte check.
 
 
-## Completion wakes and the three-hour fallback
+## Six-hour blocks and the closing-table wake
 
 While a study runs, prepare the authorized work that can reasonably follow it overnight. Build the runner, source mapping, restart path, cost and known-answer checks, admission command, expected terminal files and filing steps. Record which successors are qualified and which still depend on a result or source. Start each qualified independent successor as capacity opens. Recheck the actual admission limits at launch.
 
-Wake the idle owner promptly on an actionable terminal, failure, disappearance or campaign milestone. The durable watcher collects every event arriving during an active turn or outstanding delivery. One owner wake handles the batch. Start eligible work and record every terminal against its own ID. Recheck pending events before yielding and ACK each only after its complete write-through. After three hours of owner inactivity, request one queue inspection if the current roster has work to build, admit, run, recover or file, or a dependency due for review. An empty or fully filed queue stays quiet. Keep routine queue reads in the local watcher. Register an earlier wake for a completion that frees a slot, a dependency arrival, an expected intervention or a required filing. Use that visit to prepare and start successors. Routine progress and ETA estimates stay local.
+During Week 9, prepare up to six hours of qualified work for the workstation and Spark from the standing queue. Register all listed units, dependencies and fillers before arming. Both dispatchers advance independently while the owner is away. Acknowledge collected events after their write-through, then schedule one wake at six hours or the Friday closing table, whichever comes first. A block with listed work also wakes when all listed units on both hosts are terminal. A filler-only block runs to its deadline. An interrupt can wake the owner earlier only for native sealed exit 13 or a confirmed shared disk-floor stop. The watcher collects individual completions, failures and pauses for the block return. One pending delivery covers the batch. Follow the six steps in the Week 9 packet, section 2.
 
-The watcher reads `owner_idle_seconds` for the inactivity deadline. The current setting is 10,800 with `owner_idle_requires_work` enabled. The running Week 6 milestone calendar pins the legacy `fallback_seconds` field at 14,400 and reads it on every tick. Keep that field on this installation until the calendar drains. The calendar only emits milestone files. The watcher records the interval it actually used at each scan in `watch_idle_seconds`. The native queue and durable pending-event ledger span service restarts.
+The live configuration sets `block_mode`, uses a 21,600-second owner deadline, and watches both block markers under `.agent-state/drive-20261129/week9/`. Only the done marker is in `urgent_paths`. A scheduled plan belongs to the bound owner. Read the pending ledger before replacing a plan. Register each unit’s terminals for collection even though a single terminal can no longer wake the owner.
 
 ## One outstanding wake, November 9
 
