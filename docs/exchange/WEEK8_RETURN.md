@@ -1,4 +1,4 @@
-The ready list is empty with 8 free shared CPU slots. All 35 commissioned rows have finished their runs. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour. New starts closed at 08:00 Pacific on November 29. The 10:00 Pacific drain is reconciled. The last study stopped at 19:32 Pacific on Nov 28.
+The ready list is empty with 8 free shared CPU slots. All 35 commissioned rows have finished their runs. 0 inventoried earlier studies lack a pushed report. Both TMP2 jobs exited with source-binding code 22 before Spark could count their cells. TMP3 returned no verified cell counts before native exit 137. TMP5 returned no verified cell counts before native exit 12. TMP6 returned no verified cell counts before native exit 12. The ready list emptied in the Nov 28 15:00 Pacific hour. New starts closed at 08:00 Pacific on November 29. The 10:00 Pacific drain is reconciled. The last study stopped at 19:32 Pacific on Nov 28. The 11:00 Pacific final is filed.
 
 # Week 8 return
 
@@ -125,3 +125,5 @@ The campaign opened November 27 at 06:50 Pacific. New starts freeze November 29 
 ## Retrospective sealed invocations
 
 1 of 10 used or reserved under R48 section 7. [Disposition by study](../design/stage-15/week8/R48_RETROSPECTIVE.md).
+
+[Final addendum and account reconciliation](WEEK8_FINAL_ADDENDUM.md).

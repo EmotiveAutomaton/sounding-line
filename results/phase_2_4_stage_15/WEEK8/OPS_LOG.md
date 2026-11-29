@@ -1,5 +1,10 @@
 # Week 8 operating record
 
+### November 29 final addendum
+
+The 11:00 Pacific final is filed. The calendar reader exited after drain. The owner verified its native identity had ended and recovered the final tick with the existing reader. All 35 reports and all 77 settlements were checked again. [Final addendum](../../../docs/exchange/WEEK8_FINAL_ADDENDUM.md).
+
+
 ### November 29 drain reconciliation
 
 At the 10:00 Pacific drain, all 77 Week 8 reservations had exactly one terminal record and a matching cost receipt. All starts preceded the freeze. Across attempts, 57 ended in completion and 20 ended in failure. Across studies, all 35 rows had a published disposition and matching report and numerical table (23 workstation, 12 Spark).
