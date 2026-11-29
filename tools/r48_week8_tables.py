@@ -181,6 +181,9 @@ def historical_laugh_profile():
 
 def atlas_tables(directory, terminal):
     partial = 'results' not in terminal
+    continuation = terminal.get('card') == 'ATL3'
+    if continuation and partial:
+        raise ValueError('ATL3 requires its verified completion')
     if partial:
         from tools.week8_atlas_coverage import capture
         if read(directory/'FAILED.json')!=terminal:
@@ -189,7 +192,13 @@ def atlas_tables(directory, terminal):
     else:
         name='ATLAS_COMPLETE.json'
         audit=read(checked(directory/name,terminal['results'][name]))
-        if not terminal['verified'] or len(audit['checksums'])!=audit['public_rows']+audit['internal_rows']:
+        if continuation:
+            if audit['planned'] != {'all': 554} or audit['reached'] != audit['planned']:
+                raise ValueError('Incomplete ATL3 all-source coverage')
+            expected = audit['planned']['all']
+        else:
+            expected = audit['public_rows']+audit['internal_rows']
+        if not terminal['verified'] or len(audit['checksums'])!=expected:
             raise ValueError('Incomplete atlas replay')
     rows=[]
     agreement_counts={}
@@ -213,7 +222,7 @@ def atlas_tables(directory, terminal):
                 rows.append(row(f'{label}, split {split} half {half}',point,[lo,hi],None,unit='half sample'))
     for scope,total in sorted(agreement_counts.items()):
         measure='replayed cells with at least eight agreements' if partial else 'cells with at least eight agreements'
-        measured = audit['reached']['internal' if scope == '0049' else scope] if partial else None
+        measured = audit['reached']['internal' if scope == '0049' else scope] if partial or continuation else None
         rows.insert(0,row(scope+', '+measure,total,None,measured,unit='cells'))
     if partial:
         coverage=[]
@@ -283,6 +292,21 @@ def project(card, directory, terminal):
         return meeting_tables(card)
     if card=='ATL2':
         return atlas_tables(directory,terminal)
+    if card=='ATL3':
+        from week8_atl3_sources import figures
+        cells = atlas_tables(directory, terminal)
+        headline = cells[0]
+        if headline[0] != 'all, cells with at least eight agreements':
+            raise ValueError('Expected the all-source continuation')
+        earlier = read(BASE/'WEEK8'/'ATL2_R48_RETURN.json')
+        total = earlier['replayed']['all'] + headline[4]
+        if total != earlier['planned']['all']:
+            raise ValueError('Combined coverage differs from the frozen roster')
+        combined = row('Full atlas, cells with at least eight agreements',
+                       earlier['threshold_counts']['all'] + headline[1], n=total, unit='cells')
+        names = ('SOURCE_HALVES.json', 'PRIOR_SOURCE_HALVES.json')
+        sources = [read(checked(directory/name, terminal['results'][name])) for name in names]
+        return [headline, combined, *figures(*sources), *cells[1:]]
     if card in SEALED:
         fname,tag,code,label,direction=SEALED[card]
         if set(terminal['aggregates'])!={fname} or not terminal['verified']:

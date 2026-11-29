@@ -1,5 +1,22 @@
 # FINDINGS — the method archive
 
+### S15-W8-ATL3-DN
+
+Which diary event and feeling pairs give the same result in independent halves of the participants? ATL3 completed the 554 remaining pairs in the frozen all-source atlas. For each of ten splits, both half-sample intervals had to exclude zero on the same side. A pair qualified with at least eight such splits. Each interval used 2,000 whole-person bootstrap draws. An undefined half earned no agreement.
+
+**Table. Event and feeling pairs meeting the split-half rule.** Each pair appears once in the full atlas. Member 0049 and the previously unexamined comparisons were filed separately in ATL2.
+
+| All-source atlas | Pairs replayed | Pairs meeting the rule |
+|---|---:|---:|
+| Earlier ATL2 run | 416 | 141 |
+| ATL3 continuation | 554 | 215 |
+| Full roster | 970 | 356 |
+
+The ten splits reuse the same participants and reports. Across the 13 sources with an estimable correction in ATL3, the descriptive Spearman–Brown correlations ranged from 0.922 to 0.996. Cells differ in scale, which can raise these correlations. Earlier checkpoints supported source-specific estimates for six sources. For 125 of the 416 earlier cells, the checkpoint could not be attributed to one source.
+
+**Curator roll-up.** Week 7 atlas · Which relationships recur across participant halves? · Infrastructure. Across the complete roster, 36.7% met the registered agreement rule. Cite the cell’s agreement count and both half intervals when using an individual relationship. The released table and descriptive source summaries are public under R48. Curator decision required? No. [Study record and qualifying pairs](results/phase_2_4_stage_15/WEEK8/ATL3_COMPLETE_ATLAS.md) · [Numerical report](docs/exchange/r48/ATL3.md).
+
+
 ### S15-W8-LGH9-DN
 
 What do the acoustic groups of laughs sound like, and what happened around their clearest examples?

@@ -1,5 +1,7 @@
 # Week 8 results
 
+S15-W8-ATL3-DN. [Which of the remaining diary event and feeling pairs recur across participant halves?](ATL3_COMPLETE_ATLAS.md).
+
 S15-W8-LGH9-DN. [What do the acoustic groups of laughs sound like, and what happened around their clearest examples?](LGH9_ACOUSTIC_PROFILES_AND_MOMENTS.md).
 
 OPS-S15-W8-LGH9-AMI-PROFILES. [AMI acoustic profiles and example replay](LGH9_AMI_PROFILE_COMPONENT.md).

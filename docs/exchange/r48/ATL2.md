@@ -10931,6 +10931,6 @@ all, replayed cells with at least eight agreements: 141 (416 cells).
 
 **Limit.** The CPU stop left a prefix of the frozen order. It cannot give a stability rate for the full atlas. Splits reuse the same participants and their reports.
 
-**Withholding and release condition.** All 436 replayed cells are reported, including the qualifying event and feeling families. The remaining 556 cells were unmeasured. No interval was registered for a count of qualifying cells.
+**Withholding and release condition.** All 436 replayed cells are reported, including the qualifying event and feeling families. The remaining 556 cells were unmeasured. No interval was registered for a count of qualifying cells. [ATL3](ATL3.md) completes the remaining 554 all-source cells and reports their separate and combined counts.
 
 [Released table](ATL2.csv) · [Report generator](../../../tools/r48_reports.py) · [Original record](../../../results/phase_2_4_stage_15/WEEK8/ATL2_R48_RETURN.md)

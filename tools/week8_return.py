@@ -1,6 +1,8 @@
 """Render the Week 8 roster with the current admission reason and native sealed codes."""
 from pathlib import Path
 import sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -117,6 +119,13 @@ def render():
             else:
                 new += f' {card} {label} awaits its producer-bound in-seal cell-count rehearsal.'
     new += roster.empty_hour(snapshot)
+    if all(r['status'] in ('landed','awaiting report') for r in current.values()):
+        stops = [read(roster.gear.ROOT/unit/(terminal+'.json'))['at']
+                 for attempts in snapshot['attempts'].values()
+                 for unit,terminal,_,_ in attempts if terminal]
+        if stops:
+            latest = max(datetime.fromisoformat(t) for t in stops).astimezone(ZoneInfo('America/Los_Angeles'))
+            new += f' The last study stopped at {latest:%H:%M} Pacific on {latest:%b %d}.'
     if any(r is None for r in reasons.values()) and free:
         new += ' Queue fault: qualified work is waiting beside a free slot.'
     text = text.replace(first, new, 1)

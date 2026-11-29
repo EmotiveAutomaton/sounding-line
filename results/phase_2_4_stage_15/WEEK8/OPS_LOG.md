@@ -1,5 +1,7 @@
 # Week 8 operating record
 
+2026-11-29T03:32:52.991214+00:00 S15-W8-ATL3-DN. 265 previously verified cells were recovered byte for byte and 289 were completed on continuation. Both attempts charged 24,194.59375 CPU-seconds in total against the 60,000-second allowance.
+
 2026-11-29T01:45:56.356342+00:00 S15-W8-LGH9-DN. Both source censuses and both independent replays were verified. All LGH9 attempts together used 12,508.2969 CPU-seconds.
 
 2026-11-29T01:45:56.356342+00:00 OPS-S15-W8-LGH9-AMI-PROFILES. The original and independent replay each covered all 171 AMI meetings and produced identical aggregate and example data. The original used 2,981.5781 CPU-seconds and verification used 2,907.0781, for 5,888.6562 charged to this attempt.

@@ -1,5 +1,7 @@
 # Week 8 evidence
 
+[Which of the remaining diary event and feeling pairs recur across participant halves?](ATL3_COMPLETE_ATLAS.md). 215 of 554 additional event and feeling pairs met the eight-of-ten rule. With 141 of 416 in ATL2, 356 of 970 (36.7%) met it across the complete all-source atlas.
+
 [What do the acoustic groups of laughs sound like, and what happened around their clearest examples?](LGH9_ACOUSTIC_PROFILES_AND_MOMENTS.md). In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example.
 
 [AMI acoustic profiles and example replay](LGH9_AMI_PROFILE_COMPONENT.md). The original and independent replay each covered all 171 AMI meetings and produced identical aggregate and example data.

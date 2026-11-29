@@ -542,7 +542,7 @@
     "verdict": "descriptive, partial coverage",
     "basis": "In the all-source atlas, 141 of 416 replayed cells met the eight-of-ten rule (970 planned). Among the previously unexamined comparisons, 2 of 4 met it (6 planned). Member 0049 contributed a separate 1 of 16 (16 planned).",
     "limit": "The CPU stop left a prefix of the frozen order. It cannot give a stability rate for the full atlas. Splits reuse the same participants and their reports.",
-    "withheld": "All 436 replayed cells are reported, including the qualifying event and feeling families. The remaining 556 cells were unmeasured. No interval was registered for a count of qualifying cells.",
+    "withheld": "All 436 replayed cells are reported, including the qualifying event and feeling families. The remaining 556 cells were unmeasured. No interval was registered for a count of qualifying cells. [ATL3](ATL3.md) completes the remaining 554 all-source cells and reports their separate and combined counts.",
     "headline": "all, replayed cells with at least eight agreements",
     "status": "all replayed cells released",
     "class": "P"
@@ -769,5 +769,22 @@
     "withheld": "All computed profiles and 22 registered example descriptions are available. [Anonymous moments](../../../results/phase_2_4_stage_15/WEEK8/LGH9_MOMENTS.csv).",
     "headline": "ICSI, component 1, share of held-out laughs",
     "status": "in full"
+  },
+  "ATL3": {
+    "week": 8,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK8/ATL3_COMPLETE_ATLAS.md",
+    "question": "Which of the remaining diary event and feeling pairs recur across participant halves?",
+    "short": "Which of the remaining diary event and feeling pairs recur across participant halves?",
+    "prediction": "No direction was registered. A cell qualifies when both half-sample intervals exclude zero on the same side in at least eight of ten splits.",
+    "source": "The November 23 atlas of fourteen original diary and time-use sources, including public openESM releases, the couples diary and the US Bureau of Labor Statistics activity ratings. Member 0049 is counted separately. [Source inventory and previously filed atlas](https://github.com/EmotiveAutomaton/sounding-line/blob/a295e74ac0b3e13c3432e6695c9373c5dcd389bb/results/phase_2_4_stage_15/WEEK7/ATL_FOURTEEN_SOURCE_EXTENSION.md).",
+    "sample": "ATL3 replayed all 554 remaining all-source cells. The earlier 416 all-source cells and these 554 cover 970 distinct pairs. Member 0049 and the separate previously unexamined comparisons retain their own denominators in [ATL2](ATL2.md). The half-sample checkpoints report estimates and intervals without participant counts for each fit.",
+    "method": "For each event and feeling pair, split participants within each source ten times using the frozen seeds. For each half, form intervals from 2,000 whole-person bootstrap draws and take the median across eligible items within each source, then across sources. Count a split when both intervals lie on the same side of zero. An undefined half contributes no agreement. Two separate reads and fits with different batch sizes had to agree for each cell. For the additional description, correlate the estimates across cells within a source for each split, average the ten correlations, then apply the Spearman–Brown correction to that mean. A missing correlation leaves the corrected value undefined.",
+    "verdict": "descriptive, complete all-source coverage",
+    "basis": "215 of 554 additional event and feeling pairs met the eight-of-ten rule. With 141 of 416 in ATL2, 356 of 970 (36.7%) met it across the complete all-source atlas. Across the 13 sources with an estimable correction in ATL3, corrected correlations ranged from 0.922 to 0.996. For the earlier checkpoints, 125 of 416 cells could not be attributed to one source. The table gives the available split estimates for 6 earlier sources.",
+    "limit": "The ten splits reuse the same participants and reports. Correlations across cells can be high because effects differ in scale. The correlations are descriptive. Each pair is still judged by its own split intervals.",
+    "withheld": "All 554 replayed cells, their half-sample estimates and intervals where estimable, and the available source summaries are filed. Blank estimates denote undefined fits or correlations. No interval was registered for the count of qualifying cells.",
+    "headline": "all, cells with at least eight agreements",
+    "status": "all replayed cells released"
   }
 }

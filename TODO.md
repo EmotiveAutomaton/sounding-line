@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+- [x] S15-W8-ATL3-DN. 215 of 554 additional event and feeling pairs met the eight-of-ten rule. With 141 of 416 in ATL2, 356 of 970 (36.7%) met it across the complete all-source atlas.
+
 - [x] S15-W8-LGH9-DN. In ICSI, the largest acoustic group accounted for 37.7% of held-out laughs. It averaged 1.00 bursts and 0.95 seconds of annotated duration. In AMI, the largest acoustic group accounted for 49.1% of held-out laughs. It averaged 1.00 bursts and 0.60 seconds of annotated duration. AMI component 3 had no held-out laughs from which to report a profile or select an example.
 
 - [x] OPS-S15-W8-LGH9-AMI-PROFILES. The original and independent replay each covered all 171 AMI meetings and produced identical aggregate and example data. Use the verified AMI component with the independently checked ICSI component in the two-corpus descriptive report.
