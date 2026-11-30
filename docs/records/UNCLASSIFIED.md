@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2282 legacy records retained; 12 reviewed annotations; 2270 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2285 legacy records retained; 12 reviewed annotations; 2273 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2247,6 +2247,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NKY3-neubauer-six-needs](../../results/phase_2_4_stage_15/WEEK9/NKY3-neubauer-six-needs.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91983) |
 | [S15-W9-NUL9-ANX1-diary-0070](../../results/phase_2_4_stage_15/WEEK9/NUL9-ANX1-diary-0070.json) | unknown / unreviewed | unknown | no clause flagged / none recorded | [original](../../FINDINGS.md#L92003) |
 | [S15-W9-NUL9-BND1-dating](../../results/phase_2_4_stage_15/WEEK9/NUL9-BND1-dating.json) | unknown / unreviewed | unknown | equivalence clause flagged / none recorded | [original](../../FINDINGS.md#L92007) |
+| [S15-W9-NUL9-FAD1-diary-0056](../../results/phase_2_4_stage_15/WEEK9/NUL9-FAD1-diary-0056.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92059) |
+| [S15-W9-NUL9-FAD1-diary-0057](../../results/phase_2_4_stage_15/WEEK9/NUL9-FAD1-diary-0057.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92055) |
+| [S15-W9-NUL9-NKY2-episodes](../../results/phase_2_4_stage_15/WEEK9/NUL9-NKY2-episodes.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92063) |
 | [S15-W9-SET1-operator-replay-libraries](../../results/phase_2_4_stage_15/WEEK9/SET1-operator-replay-libraries.json) | unknown / unreviewed | unknown | stopped / none recorded | [original](../../FINDINGS.md#L91919) |
 | [S15-W9-SET10-clock-reviewed-0039](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0039.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92011) |
 | [S15-W9-SET10-clock-reviewed-0056](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0056.json) | unknown / unreviewed | unknown | execution failed / none recorded | [original](../../FINDINGS.md#L92015) |

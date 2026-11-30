@@ -1,0 +1,94 @@
+{
+  "unit": "NUL9-FAD1-diary-0056",
+  "card": "NUL9",
+  "block": 10,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T13:50:45.859500+00:00",
+  "terminal_sha256": "6f2318a3ebbf6ce58c79beeaad7378827c26584797c6920252308788d7feee08",
+  "review_sha256": "a787e513fa463b73843778835591ab554cebfce536fd6ad2fa669c5ce512b90b",
+  "cost_sha256": "44a83a605e3873e3cf863df60e6dde75f22a826310689e23bad83fd0ab289fd0",
+  "result_sha256": {
+    "execute_SUMMARY.json": "4cad0f599506de1685ac0badb63dd2d3e0f89a0f983a606e4d9ac0d066e65364",
+    "verify_SUMMARY.json": "4cad0f599506de1685ac0badb63dd2d3e0f89a0f983a606e4d9ac0d066e65364"
+  },
+  "reservation_sha256": "39362688bc83d56f971584c9f8fa2598c06d97df834a507f86d9a65bb501d1ed",
+  "charged_cpu_seconds": 200.453125,
+  "aggregate_summary": {
+    "control": {
+      "unshuffled": {
+        "beh_criticism": "undecided",
+        "status_upstaged": "undecided"
+      }
+    },
+    "counts": {
+      "gaps": {
+        "all_pairs": 22559,
+        "bands_minutes_right_inclusive": [
+          "0-30",
+          "30-60",
+          "60-120",
+          "120-240",
+          "240-480",
+          "over 480"
+        ],
+        "cap_minutes": 241.16666666666666,
+        "clock_excluded_people": 7,
+        "gap_minutes": {
+          "max": 822.7666666666667,
+          "median": 120.58333333333333,
+          "min": 40.0,
+          "p25": 89.3,
+          "p75": 153.44166666666666,
+          "p90": 197.3266666666667,
+          "p95": 259.15
+        },
+        "paired_people": 310,
+        "pairs_by_band": [
+          0,
+          1620,
+          9530,
+          10030,
+          1282,
+          97
+        ],
+        "people": 327,
+        "reports": 29512,
+        "short_pairs": 21204
+      },
+      "interactions": 18034,
+      "missing": {
+        "beh_criticism": 11478,
+        "int_ashamed": 11478,
+        "int_proud": 11478,
+        "status_admired": 11478,
+        "status_respected": 11478,
+        "status_upstaged": 11478
+      },
+      "occasions": 29512,
+      "ordered_occasions": 28641,
+      "ordered_people": 310,
+      "people": 327,
+      "shuffles": 200
+    },
+    "readings": {
+      "flagged": {
+        "beh_criticism": false,
+        "status_upstaged": false
+      },
+      "met_share": {
+        "beh_criticism": 0.0,
+        "status_upstaged": 0.0
+      },
+      "verdict_counts": {
+        "beh_criticism": {
+          "undecided": 65,
+          "void": 135
+        },
+        "status_upstaged": {
+          "undecided": 56,
+          "void": 144
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,17 @@
 # Week 9 block return
 
+1. **Block 10.** Armed Nov 30 05:46 PT. The curator requested an early handoff to restore both hosts to Gear 2 after all three fillers completed at Nov 30 05:54 PT.
+2. **Completed units.**
+   - NUL9-FAD1-diary-0057 — below the shuffle flag. [Report](r48/W9-NUL9-FAD1-diary-0057.md).
+   - NUL9-FAD1-diary-0056 — below the shuffle flag. [Report](r48/W9-NUL9-FAD1-diary-0056.md).
+   - NUL9-NKY2-episodes — below the shuffle flag. [Report](r48/W9-NUL9-NKY2-episodes.md).
+3. **Stopped or held.** All three completed.
+4. **Against, and clear.** These are shuffle controls. No registered comparison exceeded the flag.
+5. **Sealed lane.** No new sealed study qualified. 11 invocations used, 25 available.
+6. **Compute.** Block 10 used 745.45 measured CPU-seconds. At the Block 11 opening snapshot 150,355.27 CPU-seconds had settled. 9,092 nominal slot-minutes lay outside Week 9 reservations across the campaign. Spark admission and local dependencies limited occupancy.
+7. **Next block.** Nov 30 06:11 PT to Nov 30 12:11 PT. All 18 local units are prepared. The fifteen admissible diary rosters wait on the plain-slopes replay. The phone and six-need controls can start independently. No sealed unit is ready.
+8. **Records.** [State](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 9.** Armed Nov 30 05:31 PT. The done marker was written Nov 30 05:32 PT after both repairs completed.
 2. **Completed units.**
    - SET10-valid-clock-0056 — descriptive. [Report](r48/W9-SET10-valid-clock-0056.md).

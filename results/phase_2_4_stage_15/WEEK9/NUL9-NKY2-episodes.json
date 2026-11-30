@@ -1,0 +1,84 @@
+{
+  "unit": "NUL9-NKY2-episodes",
+  "card": "NUL9",
+  "block": 10,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T13:49:35.763130+00:00",
+  "terminal_sha256": "827e3104a6529c4a99882ae035ca0b67f81c241c3450038479779e1e4be7dec3",
+  "review_sha256": "df53df856a6fb3659ba098c1bf8a5707059da5f9afaf072d71750bf6bdcc81bd",
+  "cost_sha256": "9311c3dcbe748fa54477bfb2affe925ac97fbfacc3b5cc0e17550d6b0c013b24",
+  "result_sha256": {
+    "execute_SUMMARY.json": "c11166bc98e6f0933e0b02b1f413447bba898f9489e01294f529c404932c7ca8",
+    "verify_SUMMARY.json": "c11166bc98e6f0933e0b02b1f413447bba898f9489e01294f529c404932c7ca8"
+  },
+  "reservation_sha256": "3ef6933973c57f3423850c8637835de26d71f228a1a553ab0c5eb70e639322b0",
+  "charged_cpu_seconds": 69.46875,
+  "aggregate_summary": {
+    "control": {
+      "unshuffled": {
+        "autonomy_angry": "undecided",
+        "relatedness_depressed": "undecided"
+      }
+    },
+    "counts": {
+      "missing": {
+        "af1": 3,
+        "af2": 3,
+        "af3": 3,
+        "angry": 2,
+        "as1": 3,
+        "as2": 2,
+        "as3": 3,
+        "cf1": 3,
+        "cf2": 3,
+        "cf3": 2,
+        "cs1": 3,
+        "cs2": 3,
+        "cs3": 3,
+        "depressed": 2,
+        "enjoyment": 3,
+        "frustrated": 3,
+        "happy": 2,
+        "joyful": 2,
+        "pleased": 3,
+        "rf1": 3,
+        "rf2": 2,
+        "rf3": 3,
+        "rs1": 2,
+        "rs2": 2,
+        "rs3": 2,
+        "unhappy": 2,
+        "worried": 2
+      },
+      "occasions": 398,
+      "people": 398,
+      "shuffles": 200,
+      "study_sizes": {
+        "1c": 200,
+        "2b": 198
+      },
+      "unit": "one released episode per participant"
+    },
+    "readings": {
+      "flagged": {
+        "autonomy_angry": false,
+        "relatedness_depressed": false
+      },
+      "met_share": {
+        "autonomy_angry": 0.005,
+        "relatedness_depressed": 0.0
+      },
+      "verdict_counts": {
+        "autonomy_angry": {
+          "met": 1,
+          "missed": 4,
+          "undecided": 195
+        },
+        "relatedness_depressed": {
+          "missed": 4,
+          "undecided": 196
+        }
+      }
+    }
+  }
+}

@@ -92051,3 +92051,15 @@ The first attempt exited 1 when the clock helper omitted its validity column. Th
 ### S15-W9-SET10-diary-shelf
 
 91 pairs supplied no estimate, including all 21 pairs in 0062. Across the 5 diaries with sadness estimates, adding change had a median skill gain of -0.00016 (diary range -0.00101 to +0.00434). The week table links each diary's report. 283 of 374 item pairs supplied estimates in seven of eight diaries. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-diary-shelf.md).
+
+### S15-W9-NUL9-FAD1-diary-0057
+
+Criticism met in 0 of 200. Being upstaged met in 0 of 200. 1,881 people and 61,954 occasions. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Report and numerical table](docs/exchange/r48/W9-NUL9-FAD1-diary-0057.md).
+
+### S15-W9-NUL9-FAD1-diary-0056
+
+Criticism met in 0 of 200. Being upstaged met in 0 of 200. 310 people and 28,641 occasions. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Report and numerical table](docs/exchange/r48/W9-NUL9-FAD1-diary-0056.md).
+
+### S15-W9-NUL9-NKY2-episodes
+
+Autonomy and anger met in 1 of 200. Relatedness and depressed mood met in 0 of 200. 398 people and 398 episodes. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Report and numerical table](docs/exchange/r48/W9-NUL9-NKY2-episodes.md).
