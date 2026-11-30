@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2271 legacy records retained; 12 reviewed annotations; 2259 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2282 legacy records retained; 12 reviewed annotations; 2270 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2248,6 +2248,17 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NUL9-ANX1-diary-0070](../../results/phase_2_4_stage_15/WEEK9/NUL9-ANX1-diary-0070.json) | unknown / unreviewed | unknown | no clause flagged / none recorded | [original](../../FINDINGS.md#L92003) |
 | [S15-W9-NUL9-BND1-dating](../../results/phase_2_4_stage_15/WEEK9/NUL9-BND1-dating.json) | unknown / unreviewed | unknown | equivalence clause flagged / none recorded | [original](../../FINDINGS.md#L92007) |
 | [S15-W9-SET1-operator-replay-libraries](../../results/phase_2_4_stage_15/WEEK9/SET1-operator-replay-libraries.json) | unknown / unreviewed | unknown | stopped / none recorded | [original](../../FINDINGS.md#L91919) |
+| [S15-W9-SET10-clock-reviewed-0039](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0039.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92011) |
+| [S15-W9-SET10-clock-reviewed-0056](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0056.json) | unknown / unreviewed | unknown | execution failed / none recorded | [original](../../FINDINGS.md#L92015) |
+| [S15-W9-SET10-clock-reviewed-0057](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0057.json) | unknown / unreviewed | unknown | execution failed / none recorded | [original](../../FINDINGS.md#L92019) |
+| [S15-W9-SET10-clock-reviewed-0062](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0062.json) | unknown / unreviewed | unknown | insufficient ordered ratings / none recorded | [original](../../FINDINGS.md#L92023) |
+| [S15-W9-SET10-clock-reviewed-0063](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0063.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92027) |
+| [S15-W9-SET10-clock-reviewed-0064](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0064.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92031) |
+| [S15-W9-SET10-clock-reviewed-0070](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0070.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92035) |
+| [S15-W9-SET10-clock-reviewed-0072](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0072.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92039) |
+| [S15-W9-SET10-diary-shelf](../../results/phase_2_4_stage_15/WEEK9/SET10-diary-shelf.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92051) |
+| [S15-W9-SET10-valid-clock-0056](../../results/phase_2_4_stage_15/WEEK9/SET10-valid-clock-0056.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92043) |
+| [S15-W9-SET10-valid-clock-0057](../../results/phase_2_4_stage_15/WEEK9/SET10-valid-clock-0057.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92047) |
 | [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
 | [S15-W9-SET5-ewhvs-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/SET5-ewhvs-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91927) |
 | [S15-W9-SHP1-registered-short-list](../../results/phase_2_4_stage_15/WEEK9/SHP1-registered-short-list.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91959) |

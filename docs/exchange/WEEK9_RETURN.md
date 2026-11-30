@@ -1,5 +1,35 @@
 # Week 9 block return
 
+1. **Block 9.** Armed Nov 30 05:31 PT. The done marker was written Nov 30 05:32 PT after both repairs completed.
+2. **Completed units.**
+   - SET10-valid-clock-0056 — descriptive. [Report](r48/W9-SET10-valid-clock-0056.md).
+   - SET10-valid-clock-0057 — descriptive. [Report](r48/W9-SET10-valid-clock-0057.md).
+   - SET10 across diaries — descriptive. [Combined report](r48/W9-SET10-diary-shelf.md).
+3. **Stopped or held.**
+   - Both clock repairs completed.
+4. **Against, and clear.** SET10 is descriptive. Individual intervals appear beside their estimates.
+5. **Sealed lane.** No Spark job in this block. Eleven of 36 invocations used, 25 available.
+6. **Compute.** The block used 24.4844 measured CPU-seconds including failures and replay. Across the campaign, 149,609.81 CPU-seconds settled against 3,700,000 at the Block 10 snapshot. 8,914.2 of 9,185.9 nominal slot-minutes were outside a Week 9 reservation at the snapshot. The desk was on Gear 1, and no new sealed unit qualified.
+7. **Next block.** Block 10 armed Nov 30 05:46 PT with three local NUL9 fillers. The two status diaries shuffle joint feeling ratings within person; the recalled-episode control shuffles the need profile across people. Each preserves missing positions, repeats the parent estimate first and runs 200 shuffles. The six-hour deadline is Nov 30 11:46 PT. Spark has no qualified successor.
+8. **Records.** [State](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
+1. **Block 8.** Armed Nov 29 16:39 PT. The six-hour deadline was Nov 29 22:39 PT. Its receipts were reconciled on the November 30 inspection.
+2. **Completed units.**
+   - SET10-clock-reviewed-0039 — descriptive. [Report](r48/W9-SET10-clock-reviewed-0039.md).
+   - SET10-clock-reviewed-0062 — insufficient ordered ratings. [Report](r48/W9-SET10-clock-reviewed-0062.md).
+   - SET10-clock-reviewed-0063 — descriptive. [Report](r48/W9-SET10-clock-reviewed-0063.md).
+   - SET10-clock-reviewed-0064 — descriptive. [Report](r48/W9-SET10-clock-reviewed-0064.md).
+   - SET10-clock-reviewed-0070 — descriptive. [Report](r48/W9-SET10-clock-reviewed-0070.md).
+   - SET10-clock-reviewed-0072 — descriptive. [Report](r48/W9-SET10-clock-reviewed-0072.md).
+3. **Stopped or held.**
+   - SET10-clock-reviewed-0056 — execution failed. [Report](r48/W9-SET10-clock-reviewed-0056.md). Exit 1. The clock helper omitted its validity column. The single next-block retry completed.
+   - SET10-clock-reviewed-0057 — execution failed. [Report](r48/W9-SET10-clock-reviewed-0057.md). Exit 1. The clock helper omitted its validity column. The single next-block retry completed.
+4. **Against, and clear.** SET10 is descriptive. Individual intervals appear beside their estimates.
+5. **Sealed lane.** No Spark job in this block. Eleven of 36 invocations used, 25 available.
+6. **Compute.** The block used 22.1094 measured CPU-seconds including failures and replay. Across the campaign, 149,609.81 CPU-seconds settled against 3,700,000 at the Block 10 snapshot. 8,914.2 of 9,185.9 nominal slot-minutes were outside a Week 9 reservation at the snapshot. The desk was on Gear 1, and no new sealed unit qualified.
+7. **Next block.** Block 9 took the two reviewed clock repairs.
+8. **Records.** [State](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 7 closed.** Listed work drained at 16:37 Pacific. The registered comparisons and local negative controls have terminal dispositions.
 2. **Landed.**
    - TMP6r-known-roster-hundred-turns — affect table released; trait comparison withheld. The worry score correlated positively with the recorded affect and enjoyment ratings and exceeded both matched reference bands. None of the five unpleasant tags exceeded both bands for affect. The coarse form supplied no trait table, so the trait prediction remains open. [Report](r48/W9-TMP6r-known-roster-hundred-turns.md).

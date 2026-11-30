@@ -1,0 +1,297 @@
+{
+  "unit": "SET10-clock-reviewed-0070",
+  "card": "SET10",
+  "block": 8,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T00:39:49.366360+00:00",
+  "terminal_sha256": "76352df6643111ae9f7c065f47a2202fa2b3be492e4e16872b419247973de7cd",
+  "review_sha256": "3172f2c3ae122ebe6bc82de3103a4cc845fedda268676414d11dd9ddd236aa2c",
+  "reservation_sha256": "bc44fea8d1f66ff44654476e319a700c07f8718020095307e68d8295d991f4f3",
+  "cost_sha256": "f8302757b699dc13eaf2606cc46baab2e5875690d5b6aac3dd3a02271286f980",
+  "charged_cpu_seconds": 2.78125,
+  "execute_sha256": "cb91316800dac53261b9d2482444313ad422d9e27ef2c677294117cccc73f879",
+  "replay_sha256": "cb91316800dac53261b9d2482444313ad422d9e27ef2c677294117cccc73f879",
+  "counts": {
+    "median_occasions": 51.5,
+    "missing": {
+      "angry": 812,
+      "aroused": 807,
+      "bored": 812,
+      "calm": 811,
+      "cheerful": 811,
+      "energetic": 810,
+      "enthusiastic": 807,
+      "fearful": 813,
+      "gloomy": 812,
+      "happy": 813,
+      "insecure": 813,
+      "irritable": 809,
+      "irritated": 812,
+      "lifeless": 813,
+      "nervous": 812,
+      "productive": 816,
+      "relaxed": 807,
+      "sad": 812,
+      "satisfied": 808,
+      "stressed": 814,
+      "useful": 816,
+      "worried": 814
+    },
+    "occasions": 4248,
+    "ordered_occasions": 4248,
+    "ordered_people": 82,
+    "people": 82,
+    "unbound_rating_fields": []
+  },
+  "control": {
+    "checks": [
+      "differences stay within person",
+      "second difference requires three observations",
+      "person-centered terms"
+    ]
+  },
+  "support_by_pair": {
+    "angry / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "angry / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "aroused / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "aroused / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "bored / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "bored / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "calm / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "calm / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "cheerful / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "cheerful / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "energetic / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "energetic / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "enthusiastic / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "enthusiastic / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "fearful / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "fearful / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "gloomy / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "gloomy / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "happy / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "happy / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "insecure / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "insecure / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "irritable / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "irritable / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "irritated / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "irritated / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "lifeless / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "lifeless / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "nervous / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "nervous / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "relaxed / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "relaxed / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "sad / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "sad / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "satisfied / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "satisfied / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "stressed / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "stressed / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "worried / productive": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    },
+    "worried / useful": {
+      "n_people": 79,
+      "n_obs_used": 2250,
+      "n_left_out": 3,
+      "void": false
+    }
+  },
+  "cells": 40,
+  "estimable": 40
+}

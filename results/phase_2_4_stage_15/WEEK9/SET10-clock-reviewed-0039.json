@@ -1,0 +1,43 @@
+{
+  "unit": "SET10-clock-reviewed-0039",
+  "card": "SET10",
+  "block": 8,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T00:39:20.968417+00:00",
+  "terminal_sha256": "568ff95a385ae6700cac1da85c74d149cac2ffc2ebc75fd641f08a36eeeeafd8",
+  "review_sha256": "e91c988c1b67450f5b7d899af95a86586fb40ffe416bb42c8cb5caf67f02f217",
+  "reservation_sha256": "a5f1dec30c37e97180c883f9cd7a063db2d16e285b88e2a783b4d5bbbfaec277",
+  "cost_sha256": "8b18f5924be14c840ac374647ea2d75a3ab5ddd76ae295119b07aec4bc71e6fa",
+  "charged_cpu_seconds": 1.921875,
+  "execute_sha256": "d24d7d7f7447999bc607e5ecc33f8c377fc10203e42df817cc1e2748b355b5f1",
+  "replay_sha256": "d24d7d7f7447999bc607e5ecc33f8c377fc10203e42df817cc1e2748b355b5f1",
+  "counts": {
+    "median_occasions": 64.0,
+    "missing": {
+      "depressed": 120,
+      "loneliness": 154
+    },
+    "occasions": 28027,
+    "ordered_occasions": 27638,
+    "ordered_people": 508,
+    "people": 515,
+    "unbound_rating_fields": []
+  },
+  "control": {
+    "checks": [
+      "differences stay within person",
+      "second difference requires three observations",
+      "person-centered terms"
+    ]
+  },
+  "support_by_pair": {
+    "depressed / loneliness": {
+      "n_people": 482,
+      "n_obs_used": 26212,
+      "n_left_out": 8,
+      "void": false
+    }
+  },
+  "cells": 1,
+  "estimable": 1
+}

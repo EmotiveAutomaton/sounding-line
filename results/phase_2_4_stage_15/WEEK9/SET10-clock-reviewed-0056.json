@@ -1,0 +1,15 @@
+{
+  "unit": "SET10-clock-reviewed-0056",
+  "card": "SET10",
+  "block": 8,
+  "terminal": "FAILED",
+  "terminal_at": "2026-11-30T00:39:24.992865+00:00",
+  "terminal_sha256": "83453e660eae5378545205525fa435bfd8aba79013266f55a784a8ca3409284c",
+  "review_sha256": "51ebd463e642c192dac409284217e8244440a8eb6362cb1923f77c234ccbccf3",
+  "reservation_sha256": "bba7a1e7f812f54567e009d2c9e4bf1dd6f714beaedb160a7d70a468e578c58a",
+  "cost_sha256": "f866aa6869416f2ea9a4dbde2c46cd06b8d4e8d0c0076690cf5b6352a04a79ab",
+  "charged_cpu_seconds": 1.75,
+  "error": "AttributeError: 'DataFrame' object has no attribute 'valid_clock'",
+  "exit": 1,
+  "successor": "SET10-valid-clock-0056"
+}

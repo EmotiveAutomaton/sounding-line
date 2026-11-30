@@ -92007,3 +92007,47 @@ How often do the original decisions meet after within-person shuffling? The mixt
 ### S15-W9-NUL9-BND1-dating
 
 How often do the original decisions meet after within-person shuffling? The distance-equivalence clause met in 123 of 200 shuffles. Intelligence met in six and the ambition band in five. Only the equivalence clause exceeded the registered 10% flag. 542 people and 8263 occasions. The original decisions reproduced before the dependent rating was shuffled 200 times within person. Missing positions and individual marginal distributions were preserved. Each shuffle ran the original operator and thresholds. ambition band / met share = 0.025  A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Seven-part report and table](docs/exchange/r48/W9-NUL9-BND1-dating.md).
+
+### S15-W9-SET10-clock-reviewed-0039
+
+1 of 1 registered pairs returned all three model skills. The table retains every pair and its available sample counts. 515 people and 28,027 source occasions. The median was 64 occasions per person. The ordering rule retained 508 people and 27,638 occasions before pair-specific exclusions. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-clock-reviewed-0039.md).
+
+### S15-W9-SET10-clock-reviewed-0056
+
+The first attempt exited 1 when the clock helper omitted its validity column. The reviewed retry is SET10-valid-clock-0056. Execution stopped before an analytical sample was returned. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-clock-reviewed-0056.md).
+
+### S15-W9-SET10-clock-reviewed-0057
+
+The first attempt exited 1 when the clock helper omitted its validity column. The reviewed retry is SET10-valid-clock-0057. Execution stopped before an analytical sample was returned. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-clock-reviewed-0057.md).
+
+### S15-W9-SET10-clock-reviewed-0062
+
+0 of 21 registered pairs returned all three model skills. The table retains every pair and its available sample counts. The rule excluded people with ambiguous or repeated within-day order. The remaining 11 occasions supplied no fit. 322 people and 13,880 source occasions. The median was 45 occasions per person. The ordering rule retained 6 people and 11 occasions before pair-specific exclusions. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-clock-reviewed-0062.md).
+
+### S15-W9-SET10-clock-reviewed-0063
+
+40 of 40 registered pairs returned all three model skills. The table retains every pair and its available sample counts. 173 people and 8,491 source occasions. The median was 50 occasions per person. The ordering rule retained 169 people and 8,306 occasions before pair-specific exclusions. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-clock-reviewed-0063.md).
+
+### S15-W9-SET10-clock-reviewed-0064
+
+7 of 7 registered pairs returned all three model skills. The table retains every pair and its available sample counts. 245 people and 29,178 source occasions. The median was 131 occasions per person. The ordering rule retained 245 people and 29,178 occasions before pair-specific exclusions. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-clock-reviewed-0064.md).
+
+### S15-W9-SET10-clock-reviewed-0070
+
+40 of 40 registered pairs returned all three model skills. The table retains every pair and its available sample counts. 82 people and 4,248 source occasions. The median was 51.5 occasions per person. The ordering rule retained 82 people and 4,248 occasions before pair-specific exclusions. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-clock-reviewed-0070.md).
+
+### S15-W9-SET10-clock-reviewed-0072
+
+77 of 77 registered pairs returned all three model skills. The table retains every pair and its available sample counts. 562 people and 7,747 source occasions. The median was 16 occasions per person. The ordering rule retained 562 people and 7,747 occasions before pair-specific exclusions. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-clock-reviewed-0072.md).
+
+### S15-W9-SET10-valid-clock-0056
+
+54 of 88 registered pairs returned all three model skills. The table retains every pair and its available sample counts. 323 people and 18,034 source occasions. The median was 52 occasions per person. The ordering rule retained 316 people and 17,538 occasions before pair-specific exclusions. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-valid-clock-0056.md).
+
+### S15-W9-SET10-valid-clock-0057
+
+64 of 100 registered pairs returned all three model skills. The table retains every pair and its available sample counts. 2,190 people and 39,873 source occasions. The median was 11 occasions per person. The ordering rule retained 2,122 people and 38,458 occasions before pair-specific exclusions. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-valid-clock-0057.md).
+
+### S15-W9-SET10-diary-shelf
+
+91 pairs supplied no estimate, including all 21 pairs in 0062. Across the 5 diaries with sadness estimates, adding change had a median skill gain of -0.00016 (diary range -0.00101 to +0.00434). The week table links each diary's report. 283 of 374 item pairs supplied estimates in seven of eight diaries. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Report, method and table](docs/exchange/r48/W9-SET10-diary-shelf.md).

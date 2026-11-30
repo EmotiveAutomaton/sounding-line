@@ -1,0 +1,515 @@
+{
+  "unit": "SET10-clock-reviewed-0072",
+  "card": "SET10",
+  "block": 8,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T00:39:53.226336+00:00",
+  "terminal_sha256": "45f2edbc6ef295b060edbbbe75d0f55e65d25137af634f311e4806e39a5b3bfd",
+  "review_sha256": "e06971e1f14418f5b5ee2ce46fbca09402d72393f2dc9546cfe86b6044500220",
+  "reservation_sha256": "4c21ca6afd923da424dea64098855aec357c3d3aaa10671595806b2012016750",
+  "cost_sha256": "198d3030186a1b8b634e720469694becaaaf263504e54bdb71144109708920f4",
+  "charged_cpu_seconds": 6.5,
+  "execute_sha256": "27898b1d71ae610a2c9fc28305c2e337243241d23f1d69d7889b82b531ea0021",
+  "replay_sha256": "27898b1d71ae610a2c9fc28305c2e337243241d23f1d69d7889b82b531ea0021",
+  "counts": {
+    "median_occasions": 16.0,
+    "missing": {
+      "against_own_will": 106,
+      "connected": 99,
+      "corona_worries": 116,
+      "excluded_ostracized": 99,
+      "failure": 102,
+      "mastered_challenges": 145,
+      "own_way": 98,
+      "parent_afraid": 107,
+      "parent_angry": 105,
+      "parent_balanced": 105,
+      "parent_cheerful": 106,
+      "parent_exhausted": 105,
+      "parent_happy": 104,
+      "parent_lively": 105,
+      "parent_relaxed": 104,
+      "parent_sad": 106,
+      "parent_worried": 106,
+      "unappreciated": 105
+    },
+    "occasions": 7747,
+    "ordered_occasions": 7747,
+    "ordered_people": 562,
+    "people": 562,
+    "unbound_rating_fields": []
+  },
+  "control": {
+    "checks": [
+      "differences stay within person",
+      "second difference requires three observations",
+      "person-centered terms"
+    ]
+  },
+  "support_by_pair": {
+    "corona_worries / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6267,
+      "n_left_out": 72,
+      "void": false
+    },
+    "corona_worries / connected": {
+      "n_people": 434,
+      "n_obs_used": 6280,
+      "n_left_out": 71,
+      "void": false
+    },
+    "corona_worries / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6281,
+      "n_left_out": 71,
+      "void": false
+    },
+    "corona_worries / failure": {
+      "n_people": 434,
+      "n_obs_used": 6273,
+      "n_left_out": 71,
+      "void": false
+    },
+    "corona_worries / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6231,
+      "n_left_out": 71,
+      "void": false
+    },
+    "corona_worries / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6282,
+      "n_left_out": 71,
+      "void": false
+    },
+    "corona_worries / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6270,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_afraid / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6270,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_afraid / connected": {
+      "n_people": 434,
+      "n_obs_used": 6284,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_afraid / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6284,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_afraid / failure": {
+      "n_people": 434,
+      "n_obs_used": 6276,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_afraid / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6234,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_afraid / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_afraid / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6273,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_angry / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6272,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_angry / connected": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_angry / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6286,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_angry / failure": {
+      "n_people": 434,
+      "n_obs_used": 6278,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_angry / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6236,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_angry / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6287,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_angry / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6275,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_balanced / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6271,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_balanced / connected": {
+      "n_people": 434,
+      "n_obs_used": 6284,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_balanced / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_balanced / failure": {
+      "n_people": 434,
+      "n_obs_used": 6277,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_balanced / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6235,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_balanced / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6286,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_balanced / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6274,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_cheerful / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6270,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_cheerful / connected": {
+      "n_people": 434,
+      "n_obs_used": 6283,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_cheerful / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6284,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_cheerful / failure": {
+      "n_people": 434,
+      "n_obs_used": 6276,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_cheerful / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6235,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_cheerful / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_cheerful / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6273,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_exhausted / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6271,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_exhausted / connected": {
+      "n_people": 434,
+      "n_obs_used": 6284,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_exhausted / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_exhausted / failure": {
+      "n_people": 434,
+      "n_obs_used": 6277,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_exhausted / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6235,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_exhausted / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6286,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_exhausted / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6275,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_happy / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6272,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_happy / connected": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_happy / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6286,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_happy / failure": {
+      "n_people": 434,
+      "n_obs_used": 6278,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_happy / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6236,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_happy / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6287,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_happy / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6275,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_lively / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6271,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_lively / connected": {
+      "n_people": 434,
+      "n_obs_used": 6284,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_lively / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_lively / failure": {
+      "n_people": 434,
+      "n_obs_used": 6277,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_lively / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6235,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_lively / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6286,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_lively / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6274,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_relaxed / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6272,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_relaxed / connected": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_relaxed / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6286,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_relaxed / failure": {
+      "n_people": 434,
+      "n_obs_used": 6278,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_relaxed / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6236,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_relaxed / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6287,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_relaxed / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6275,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_sad / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6271,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_sad / connected": {
+      "n_people": 434,
+      "n_obs_used": 6284,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_sad / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_sad / failure": {
+      "n_people": 434,
+      "n_obs_used": 6277,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_sad / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6235,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_sad / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6286,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_sad / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6275,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_worried / against_own_will": {
+      "n_people": 433,
+      "n_obs_used": 6271,
+      "n_left_out": 72,
+      "void": false
+    },
+    "parent_worried / connected": {
+      "n_people": 434,
+      "n_obs_used": 6284,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_worried / excluded_ostracized": {
+      "n_people": 434,
+      "n_obs_used": 6285,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_worried / failure": {
+      "n_people": 434,
+      "n_obs_used": 6277,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_worried / mastered_challenges": {
+      "n_people": 432,
+      "n_obs_used": 6235,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_worried / own_way": {
+      "n_people": 434,
+      "n_obs_used": 6286,
+      "n_left_out": 71,
+      "void": false
+    },
+    "parent_worried / unappreciated": {
+      "n_people": 433,
+      "n_obs_used": 6274,
+      "n_left_out": 72,
+      "void": false
+    }
+  },
+  "cells": 77,
+  "estimable": 77
+}

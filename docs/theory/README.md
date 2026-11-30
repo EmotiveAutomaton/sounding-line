@@ -316,3 +316,7 @@ The [week table](../design/stage-15/week9/WK9T.md) links every repeat-play, diar
 ## Round 39 film timing and need specificity
 
 The 14 film consensus curves left both predicted leads and the sadness–Undo timing equivalence undecided. In 398 recalled episodes the proposed frustration–mood pairs were positively related, but neither pair was more specific than both cross comparisons. Film-average ratings and same-sitting memories limit both readings. [Film study](../exchange/r48/W9-FLM1-consensus-curves.md) · [Need-support study](../exchange/r48/W9-NKY2-episode-comparisons.md).
+
+## Round 39 need changes in diaries
+
+Across five diaries with sadness estimates, adding the change since the previous need rating had a median held-out skill gain of −0.00016, ranging from −0.00101 to +0.00434 across diary medians. Small changes in either direction leave the value of this term for other settings open. The combined sheet reports each of the 41 estimable feeling families and retains unsupported comparisons. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Seven-part report and tables](../exchange/r48/W9-SET10-diary-shelf.md).

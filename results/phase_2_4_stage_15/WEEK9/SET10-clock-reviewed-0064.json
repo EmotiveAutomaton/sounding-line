@@ -1,0 +1,85 @@
+{
+  "unit": "SET10-clock-reviewed-0064",
+  "card": "SET10",
+  "block": 8,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T00:39:41.248759+00:00",
+  "terminal_sha256": "b6e114b2445b2be2c68765853b810060a9a40dff010006208e1dcb3f0293684e",
+  "review_sha256": "27737acb5d405cfb98dcee0d01f97c327a99007758db91a798114323687cc12f",
+  "reservation_sha256": "6cb12f0c7802eec2a7fac3af3be37de7fcbd3d882d461483f66ae03459c1e55a",
+  "cost_sha256": "93cfc624801fdcc3c55df889fb17603a6a0bc97de4ff26b6970d02c2337706f0",
+  "charged_cpu_seconds": 2.515625,
+  "execute_sha256": "d8e7b553d99ca65ebb64618119aed8aede5af77110364581e6548d85ef7b1bb1",
+  "replay_sha256": "d8e7b553d99ca65ebb64618119aed8aede5af77110364581e6548d85ef7b1bb1",
+  "counts": {
+    "median_occasions": 131.0,
+    "missing": {
+      "afraid": 322,
+      "angry": 723,
+      "enthusiastic": 3096,
+      "inspired": 2546,
+      "interested": 4840,
+      "lonely": 560,
+      "nervous": 830,
+      "sad": 681
+    },
+    "occasions": 29178,
+    "ordered_occasions": 29178,
+    "ordered_people": 245,
+    "people": 245,
+    "unbound_rating_fields": []
+  },
+  "control": {
+    "checks": [
+      "differences stay within person",
+      "second difference requires three observations",
+      "person-centered terms"
+    ]
+  },
+  "support_by_pair": {
+    "afraid / lonely": {
+      "n_people": 237,
+      "n_obs_used": 27144,
+      "n_left_out": 6,
+      "void": false
+    },
+    "angry / lonely": {
+      "n_people": 237,
+      "n_obs_used": 26830,
+      "n_left_out": 6,
+      "void": false
+    },
+    "enthusiastic / lonely": {
+      "n_people": 237,
+      "n_obs_used": 24515,
+      "n_left_out": 6,
+      "void": false
+    },
+    "inspired / lonely": {
+      "n_people": 237,
+      "n_obs_used": 25013,
+      "n_left_out": 6,
+      "void": false
+    },
+    "interested / lonely": {
+      "n_people": 237,
+      "n_obs_used": 22917,
+      "n_left_out": 6,
+      "void": false
+    },
+    "nervous / lonely": {
+      "n_people": 236,
+      "n_obs_used": 26749,
+      "n_left_out": 7,
+      "void": false
+    },
+    "sad / lonely": {
+      "n_people": 236,
+      "n_obs_used": 26928,
+      "n_left_out": 7,
+      "void": false
+    }
+  },
+  "cells": 7,
+  "estimable": 7
+}

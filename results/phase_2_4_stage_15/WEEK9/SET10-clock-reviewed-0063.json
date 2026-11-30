@@ -1,0 +1,289 @@
+{
+  "unit": "SET10-clock-reviewed-0063",
+  "card": "SET10",
+  "block": 8,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T00:39:37.172304+00:00",
+  "terminal_sha256": "d7dbe8a9fbd57edf597f6a9e445fbde7f3ade7c2fbbd1e3d74fe107d90169247",
+  "review_sha256": "a0d74618f13f37a233e73846019dd932ba6fbda8eb32c914dcd193af790c82d7",
+  "reservation_sha256": "f5e228d2626e75898510a698693e6103c5bc1504d69e79ece8e8995fdb8cc753",
+  "cost_sha256": "eef91851014d82f39a4317fe643b8a4d306dfd33fe07f5d8948d27a6ecf81fb0",
+  "charged_cpu_seconds": 2.453125,
+  "execute_sha256": "7a7478a422e2d8e0615980fa19739352e52a501df8ff53bae91ead1210c7ffff",
+  "replay_sha256": "7a7478a422e2d8e0615980fa19739352e52a501df8ff53bae91ead1210c7ffff",
+  "counts": {
+    "median_occasions": 50.0,
+    "missing": {
+      "anxious": 3334,
+      "appreciated": 4899,
+      "cheerful": 3335,
+      "chose_doing": 3348,
+      "down": 3333,
+      "energetic": 3336,
+      "good_at_this": 3349,
+      "happy": 3337,
+      "insecure": 3335,
+      "inspired": 3338,
+      "part_of_company": 4899,
+      "satisfied": 3335,
+      "satisfied_self": 3339,
+      "tired": 3335
+    },
+    "occasions": 8491,
+    "ordered_occasions": 8306,
+    "ordered_people": 169,
+    "people": 173,
+    "unbound_rating_fields": []
+  },
+  "control": {
+    "checks": [
+      "differences stay within person",
+      "second difference requires three observations",
+      "person-centered terms"
+    ]
+  },
+  "support_by_pair": {
+    "anxious / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "anxious / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "anxious / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "anxious / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "cheerful / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "cheerful / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "cheerful / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "cheerful / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "down / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "down / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "down / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "down / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "energetic / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "energetic / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "energetic / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "energetic / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "happy / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "happy / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "happy / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "happy / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "insecure / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "insecure / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "insecure / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "insecure / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "inspired / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "inspired / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "inspired / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "inspired / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "satisfied / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "satisfied / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "satisfied / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "satisfied / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "satisfied_self / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "satisfied_self / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "satisfied_self / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "satisfied_self / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "tired / appreciated": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    },
+    "tired / chose_doing": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "tired / good_at_this": {
+      "n_people": 127,
+      "n_obs_used": 2430,
+      "n_left_out": 32,
+      "void": false
+    },
+    "tired / part_of_company": {
+      "n_people": 81,
+      "n_obs_used": 947,
+      "n_left_out": 67,
+      "void": false
+    }
+  },
+  "cells": 40,
+  "estimable": 40
+}

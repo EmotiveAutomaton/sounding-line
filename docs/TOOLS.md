@@ -8751,3 +8751,5 @@ Stage 11.2 OPS-S11.2-I4: the single repaired Ollama interface passes the fixed t
 - **P7 word-event native diagnostic (2026-10-19):** nineteen constructed checks and complete CPU native replay pass. All original targets retained; exact sampled paths and losses verify. [Complete diagnostic](../results/phase_2_4_stage_15/DRIVE/P7_WORD_EVENT_NATIVE_20261019.md). Exact path and decoder agreement are instrument checks only; common-event and main admission remain false. [Build](../results/phase_2_4_stage_15/DRIVE/P7_WORD_EVENT_BUILD_20261019.md).
 
 The film and need-support operators reproduced their reference tables. The complete settings operator failed its one registered recovery. The two Worry Waves keys have no verified crosswalk for repeated values.
+
+SET10 diary projection. The filing tool verifies ten original terminals, both native charges per successful replay and the published ADM3 field catalogue. It lists all available comparisons, exclusions and the range of diary medians by provider feeling family. [Tool](../tools/week9_set10_reports.py).

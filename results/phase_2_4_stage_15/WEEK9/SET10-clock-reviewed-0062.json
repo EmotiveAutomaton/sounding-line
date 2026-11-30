@@ -1,0 +1,129 @@
+{
+  "unit": "SET10-clock-reviewed-0062",
+  "card": "SET10",
+  "block": 8,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T00:39:33.079206+00:00",
+  "terminal_sha256": "9a5b7d3e3a5e8af9774cd0b9a98eb1ecd102a47c5100aaf26171ce01d27a2764",
+  "review_sha256": "970a6c118d6379b50b4c5d6c5149466149fb2096da510c22d537e3d54b150c59",
+  "reservation_sha256": "dba5c9888ff39175c4ea4eabf5d4fc4b4ff9ccb70203c34ad34b3ee771f1fb64",
+  "cost_sha256": "64556d9d2ae44490cc953434c078c22f2c4ebbf3da21689e16e39f80aa3057a1",
+  "charged_cpu_seconds": 1.8125,
+  "execute_sha256": "de664d4f5d8b35fd48cc6b037337fd012cfb7001bda37e371807dffdd3b29cff",
+  "replay_sha256": "de664d4f5d8b35fd48cc6b037337fd012cfb7001bda37e371807dffdd3b29cff",
+  "counts": {
+    "median_occasions": 45.0,
+    "missing": {
+      "afraid_daily": 11586,
+      "against_own_will": 11582,
+      "angry_daily": 11585,
+      "connected": 11573,
+      "excluded_ostracized": 11571,
+      "failure": 11572,
+      "mastered_challenges": 11572,
+      "own_way": 11572,
+      "sad_daily": 11585,
+      "unappreciated": 11581
+    },
+    "occasions": 13880,
+    "ordered_occasions": 11,
+    "ordered_people": 6,
+    "people": 322,
+    "unbound_rating_fields": []
+  },
+  "control": {
+    "checks": [
+      "differences stay within person",
+      "second difference requires three observations",
+      "person-centered terms"
+    ]
+  },
+  "support_by_pair": {
+    "afraid_daily / against_own_will": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "afraid_daily / connected": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "afraid_daily / excluded_ostracized": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "afraid_daily / failure": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "afraid_daily / mastered_challenges": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "afraid_daily / own_way": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "afraid_daily / unappreciated": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "angry_daily / against_own_will": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "angry_daily / connected": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "angry_daily / excluded_ostracized": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "angry_daily / failure": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "angry_daily / mastered_challenges": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "angry_daily / own_way": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "angry_daily / unappreciated": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "sad_daily / against_own_will": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "sad_daily / connected": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "sad_daily / excluded_ostracized": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "sad_daily / failure": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "sad_daily / mastered_challenges": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "sad_daily / own_way": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    },
+    "sad_daily / unappreciated": {
+      "void": true,
+      "reason": "insufficient ordered ratings"
+    }
+  },
+  "cells": 21,
+  "estimable": 0
+}

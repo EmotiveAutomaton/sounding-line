@@ -1,0 +1,609 @@
+{
+  "unit": "SET10-valid-clock-0056",
+  "card": "SET10",
+  "block": 9,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T13:31:51.325616+00:00",
+  "terminal_sha256": "34770281a2af28d4a444d52f7803a8411c8a15ec39a784cf36cf9248a5959c50",
+  "review_sha256": "45e1cc73fdaf460bcf910df30a72c77402be1db0e31e469d857c56b9ff1f635d",
+  "reservation_sha256": "a6ecb593a9cabb22ae6bd76ca2521ea9a5e1faf44e4b5be6ee757a314bdf08c3",
+  "cost_sha256": "3e1b22982efa30578cb42dcf6a1f36d6c872daa11a42a1e6a90327a8442727f9",
+  "charged_cpu_seconds": 7.015625,
+  "execute_sha256": "df1fd45bbdb22816c4cd4aa3e0bfc13c4c9ea937e4cfa70ee5aed3b405418a8b",
+  "replay_sha256": "df1fd45bbdb22816c4cd4aa3e0bfc13c4c9ea937e4cfa70ee5aed3b405418a8b",
+  "counts": {
+    "median_occasions": 52.0,
+    "missing": {
+      "beh_selfesteem": 0,
+      "bored": 18034,
+      "int_activity": 17796,
+      "int_angry": 0,
+      "int_anxious": 0,
+      "int_ashamed": 0,
+      "int_enthusiastic": 0,
+      "int_envious": 0,
+      "int_insecure": 0,
+      "int_pleasure": 17939,
+      "int_proud": 0,
+      "int_relaxed": 0,
+      "int_resentful": 0,
+      "int_sad": 0,
+      "int_success": 0,
+      "int_superior": 0,
+      "motivated": 18034,
+      "occup_activity": 18034,
+      "occup_angry": 18034,
+      "occup_anxious": 18034,
+      "occup_ashamed": 18034,
+      "occup_enthusiastic": 18034,
+      "occup_envious": 18034,
+      "occup_insecure": 18034,
+      "occup_pleasure": 18034,
+      "occup_proud": 18034,
+      "occup_relaxed": 18034,
+      "occup_resentful": 18034,
+      "occup_sad": 18034,
+      "occup_success": 18034,
+      "occup_superior": 18034,
+      "status_admired": 0,
+      "status_respected": 0,
+      "worry_cullife": 10548,
+      "worry_economy": 10548,
+      "worry_friendshealth": 10589,
+      "worry_grandparentshealth": 10805,
+      "worry_healthsystem": 10548,
+      "worry_ownhealth": 10548,
+      "worry_ownsoclife": 10548,
+      "worry_ownstudies": 10548,
+      "worry_parentshealth": 10567,
+      "worry_partnerhealth": 11329,
+      "worry_peoplehealth": 10682,
+      "worry_siblingshealth": 10691,
+      "worry_soclife": 10548
+    },
+    "occasions": 18034,
+    "ordered_occasions": 17538,
+    "ordered_people": 316,
+    "people": 323,
+    "unbound_rating_fields": []
+  },
+  "control": {
+    "checks": [
+      "differences stay within person",
+      "second difference requires three observations",
+      "person-centered terms"
+    ]
+  },
+  "support_by_pair": {
+    "beh_selfesteem / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "beh_selfesteem / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "bored / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "bored / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "int_activity / status_admired": {
+      "n_people": 11,
+      "n_obs_used": 66,
+      "n_left_out": 92,
+      "void": false
+    },
+    "int_activity / status_respected": {
+      "n_people": 11,
+      "n_obs_used": 66,
+      "n_left_out": 92,
+      "void": false
+    },
+    "int_angry / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_angry / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_anxious / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_anxious / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_ashamed / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_ashamed / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_enthusiastic / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_enthusiastic / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_envious / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_envious / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_insecure / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_insecure / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_pleasure / status_admired": {
+      "n_people": 1,
+      "n_obs_used": 4,
+      "n_left_out": 59,
+      "void": true
+    },
+    "int_pleasure / status_respected": {
+      "n_people": 1,
+      "n_obs_used": 4,
+      "n_left_out": 59,
+      "void": true
+    },
+    "int_proud / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_proud / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_relaxed / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_relaxed / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_resentful / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_resentful / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_sad / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_sad / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_success / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_success / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_superior / status_admired": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "int_superior / status_respected": {
+      "n_people": 283,
+      "n_obs_used": 16863,
+      "n_left_out": 18,
+      "void": false
+    },
+    "motivated / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "motivated / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_activity / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_activity / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_angry / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_angry / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_anxious / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_anxious / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_ashamed / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_ashamed / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_enthusiastic / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_enthusiastic / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_envious / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_envious / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_insecure / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_insecure / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_pleasure / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_pleasure / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_proud / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_proud / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_relaxed / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_relaxed / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_resentful / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_resentful / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_sad / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_sad / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_success / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_success / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_superior / status_admired": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "occup_superior / status_respected": {
+      "n_people": 0,
+      "n_obs_used": 0,
+      "n_left_out": 0,
+      "void": true
+    },
+    "worry_cullife / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_cullife / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_economy / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_economy / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_friendshealth / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7169,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_friendshealth / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7169,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_grandparentshealth / status_admired": {
+      "n_people": 173,
+      "n_obs_used": 6964,
+      "n_left_out": 12,
+      "void": false
+    },
+    "worry_grandparentshealth / status_respected": {
+      "n_people": 173,
+      "n_obs_used": 6964,
+      "n_left_out": 12,
+      "void": false
+    },
+    "worry_healthsystem / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_healthsystem / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_ownhealth / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_ownhealth / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_ownsoclife / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_ownsoclife / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_ownstudies / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_ownstudies / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_parentshealth / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7190,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_parentshealth / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7190,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_partnerhealth / status_admired": {
+      "n_people": 165,
+      "n_obs_used": 6458,
+      "n_left_out": 16,
+      "void": false
+    },
+    "worry_partnerhealth / status_respected": {
+      "n_people": 165,
+      "n_obs_used": 6458,
+      "n_left_out": 16,
+      "void": false
+    },
+    "worry_peoplehealth / status_admired": {
+      "n_people": 177,
+      "n_obs_used": 7073,
+      "n_left_out": 8,
+      "void": false
+    },
+    "worry_peoplehealth / status_respected": {
+      "n_people": 177,
+      "n_obs_used": 7073,
+      "n_left_out": 8,
+      "void": false
+    },
+    "worry_siblingshealth / status_admired": {
+      "n_people": 174,
+      "n_obs_used": 7062,
+      "n_left_out": 10,
+      "void": false
+    },
+    "worry_siblingshealth / status_respected": {
+      "n_people": 174,
+      "n_obs_used": 7062,
+      "n_left_out": 10,
+      "void": false
+    },
+    "worry_soclife / status_admired": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    },
+    "worry_soclife / status_respected": {
+      "n_people": 178,
+      "n_obs_used": 7209,
+      "n_left_out": 7,
+      "void": false
+    }
+  },
+  "cells": 88,
+  "estimable": 54
+}
