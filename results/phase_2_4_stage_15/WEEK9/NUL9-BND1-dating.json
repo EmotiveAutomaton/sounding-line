@@ -1,0 +1,54 @@
+{
+  "unit": "NUL9-BND1-dating",
+  "card": "NUL9",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T00:14:25.090931+00:00",
+  "terminal_sha256": "f55133d2ac1bee2d17a0b86365f59f1cd49d81a01f1a887e8d665ff3c3996114",
+  "cost_sha256": "02fa23e0588f04eb682dbc288a28ea89c9ef4b02ab486a109f239e6970d0530a",
+  "charged_cpu_seconds": 265.78125,
+  "review_sha256": "d9c041e1987ca3e430e26f3f34a1fa75bfb927e777613e88e048946678f630b9",
+  "aggregate_summary": {
+    "control": {
+      "unshuffled": {
+        "band": "undecided",
+        "inside": "undecided",
+        "int_draws": "met"
+      }
+    },
+    "counts": {
+      "occasions": 8263,
+      "people": 542,
+      "shuffles": 200
+    },
+    "readings": {
+      "flagged": {
+        "band": false,
+        "inside": true,
+        "int_draws": false
+      },
+      "met_share": {
+        "band": 0.025,
+        "inside": 0.615,
+        "int_draws": 0.03
+      },
+      "verdict_counts": {
+        "band": {
+          "met": 5,
+          "missed": 4,
+          "undecided": 191
+        },
+        "inside": {
+          "met": 123,
+          "undecided": 77
+        },
+        "int_draws": {
+          "met": 6,
+          "missed": 6,
+          "undecided": 188
+        }
+      }
+    }
+  },
+  "execute_sha256": "8d6f1b0f46ff685bc12e5af4a7a6179fffce12f61e9838751db8295614301f75",
+  "replay_sha256": "8d6f1b0f46ff685bc12e5af4a7a6179fffce12f61e9838751db8295614301f75"
+}

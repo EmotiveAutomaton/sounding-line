@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2268 legacy records retained; 12 reviewed annotations; 2256 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2271 legacy records retained; 12 reviewed annotations; 2259 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2245,12 +2245,15 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NKY2-episode-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91935) |
 | [S15-W9-NKY2-own-cross-replay](../../results/phase_2_4_stage_15/WEEK9/NKY2-own-cross-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91939) |
 | [S15-W9-NKY3-neubauer-six-needs](../../results/phase_2_4_stage_15/WEEK9/NKY3-neubauer-six-needs.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91983) |
+| [S15-W9-NUL9-ANX1-diary-0070](../../results/phase_2_4_stage_15/WEEK9/NUL9-ANX1-diary-0070.json) | unknown / unreviewed | unknown | no clause flagged / none recorded | [original](../../FINDINGS.md#L92003) |
+| [S15-W9-NUL9-BND1-dating](../../results/phase_2_4_stage_15/WEEK9/NUL9-BND1-dating.json) | unknown / unreviewed | unknown | equivalence clause flagged / none recorded | [original](../../FINDINGS.md#L92007) |
 | [S15-W9-SET1-operator-replay-libraries](../../results/phase_2_4_stage_15/WEEK9/SET1-operator-replay-libraries.json) | unknown / unreviewed | unknown | stopped / none recorded | [original](../../FINDINGS.md#L91919) |
 | [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
 | [S15-W9-SET5-ewhvs-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/SET5-ewhvs-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91927) |
 | [S15-W9-SHP1-registered-short-list](../../results/phase_2_4_stage_15/WEEK9/SHP1-registered-short-list.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91959) |
 | [S15-W9-TMP6r-invented-equal-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-invented-equal-turns.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91987) |
 | [S15-W9-TMP6r-known-roster-five-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-known-roster-five-turns.json) | unknown / unreviewed | unknown | pilot released / none recorded | [original](../../FINDINGS.md#L91995) |
+| [S15-W9-TMP6r-known-roster-hundred-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-known-roster-hundred-turns.json) | unknown / unreviewed | unknown | affect table released; trait comparison withheld / none recorded | [original](../../FINDINGS.md#L91999) |
 | [S15-W9-TMP6r-original-five-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-original-five-turns.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91991) |
 | [S15-W9-TRT2-cumulative-through-100](../../results/phase_2_4_stage_15/WEEK9/TRT2-cumulative-through-100.json) | unknown / unreviewed | unknown | cumulative part released / none recorded | [original](../../FINDINGS.md#L91979) |
 | [S15-W9-TRT2-cumulative-through-65](../../results/phase_2_4_stage_15/WEEK9/TRT2-cumulative-through-65.json) | unknown / unreviewed | unknown | cumulative part released / none recorded | [original](../../FINDINGS.md#L91967) |

@@ -2278,3 +2278,6 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-TMP6r-invented-equal-turns | TMP6r | rehearsal passed | The invented conversations passed the installed gate. |
 | S15-W9-TMP6r-original-five-turns | TMP6r | withheld | The original pilot returned native exit 12. It released no estimate or roster count. The code does not distinguish the failed release test. |
 | S15-W9-TMP6r-known-roster-five-turns | TMP6r | pilot released | A common speaker roster released a registered comparison. |
+| S15-W9-TMP6r-known-roster-hundred-turns | TMP6r | affect table released; trait comparison withheld | The worry score correlated positively with the recorded affect and enjoyment ratings and exceeded both matched reference bands. None of the five unpleasant tags exceeded both bands for affect. The coarse form supplied no trait table, so the trait prediction remains open. |
+| S15-W9-NUL9-ANX1-diary-0070 | NUL9 | no clause flagged | The mixture met in eight of 200 shuffles and fear alone in zero. Neither exceeded the registered 10% flag. |
+| S15-W9-NUL9-BND1-dating | NUL9 | equivalence clause flagged | The distance-equivalence clause met in 123 of 200 shuffles. Intelligence met in six and the ambition band in five. Only the equivalence clause exceeded the registered 10% flag. |

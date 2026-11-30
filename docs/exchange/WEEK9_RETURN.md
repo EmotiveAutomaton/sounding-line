@@ -1,5 +1,19 @@
 # Week 9 block return
 
+1. **Block 7 closed.** Listed work drained at 16:37 Pacific. The registered comparisons and local negative controls have terminal dispositions.
+2. **Landed.**
+   - TMP6r-known-roster-hundred-turns — affect table released; trait comparison withheld. The worry score correlated positively with the recorded affect and enjoyment ratings and exceeded both matched reference bands. None of the five unpleasant tags exceeded both bands for affect. The coarse form supplied no trait table, so the trait prediction remains open. [Report](r48/W9-TMP6r-known-roster-hundred-turns.md).
+   - NUL9-ANX1-diary-0070 — no clause flagged. The mixture met in eight of 200 shuffles and fear alone in zero. Neither exceeded the registered 10% flag. [Report](r48/W9-NUL9-ANX1-diary-0070.md).
+   - NUL9-BND1-dating — equivalence clause flagged. The distance-equivalence clause met in 123 of 200 shuffles. Intelligence met in six and the ambition band in five. Only the equivalence clause exceeded the registered 10% flag. [Report](r48/W9-NUL9-BND1-dating.md).
+3. **Stopped or held.**
+   - None among listed units.
+4. **Against, and clear.** The worry output exceeded both reference bands for affect and enjoyment. None of the five unpleasant tags exceeded both bands for affect. The trait table was withheld.
+5. **Sealed lane.**
+   - TMP6r-known-roster-hundred-turns — 1617.22 seconds, native exit 0, verified gated comparison tables.
+6. **Compute.** 149,563 CPU-seconds charged and 11 of 36 sealed calls used at the filing snapshot.
+7. **Next block.** Block 8 armed at 16:39 Pacific with eight diary units under local Gear 1. The 0056 and 0057 runs stopped when the caller requested a clock-validity column the clock function omitted. Both repairs retain the original timestamp rules and have separate reviews for the next block.
+8. **Records.** [Week table](../design/stage-15/week9/WK9T.md) · [Inventory](../design/stage-15/week9/BLOCK_STATE.json) · [Report digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 6 closed.** Listed work drained at 16:09 Pacific. The historical-roster pilot released its registered table. The same-roster 100-turn job was qualified and submitted.
 2. **Landed.**
    - TMP6r-known-roster-five-turns — pilot released. A common speaker roster released a registered comparison. [Report](r48/W9-TMP6r-known-roster-five-turns.md).

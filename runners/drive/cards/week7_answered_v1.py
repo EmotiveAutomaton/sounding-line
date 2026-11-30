@@ -44,7 +44,7 @@ def seconds(value):
         return np.nan
 
 
-def chronology(clock):
+def chronology(clock, *, include_validity=False):
     f = clock.loc[clock.id.notna() & clock.id.ne(''), list(CLOCKS)].copy()
     f['created'] = f.created_esm.map(seconds)
     f['answered'] = f.ended_esm.map(seconds)
@@ -72,7 +72,8 @@ def chronology(clock):
                    pairs_by_band=[int(((gaps>lo)&(gaps<=hi)).sum()) for lo,hi in zip(edges[:-1],edges[1:])],
                    cap_minutes=cap, short_pairs=int((gaps <= cap).sum()) if len(gaps) else 0)
     assert sum(summary['pairs_by_band']) == len(gaps)
-    return f[['id','gap','block']], summary
+    columns = ['id', 'gap', 'block'] + (['valid_clock'] if include_validity else [])
+    return f[columns], summary
 
 
 def reading(main, short):

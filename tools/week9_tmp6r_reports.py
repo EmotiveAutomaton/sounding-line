@@ -76,7 +76,14 @@ def project(block):
                record=record.relative_to(ROOT).as_posix(),status="released aggregates" if ok else "withheld",
                withheld="Only the gated form is recorded." if ok else "No scientific estimate was released.")
         if "known-roster" in unit:s["method"]+=" The retry requires every member of a previously disclosed roster to qualify."
-        if "hundred-turns" in unit:s["method"]=s["method"].replace("Five hash-selected","One hundred hash-selected")
+        if "hundred-turns" in unit:
+            s["method"]=s["method"].replace("Five hash-selected","One hundred hash-selected")
+            s["question"]="Do writing-trained scores track speakers' own affect and enjoyment at 100 turns?"
+            s["short"]="Do reader scores track speakers' ratings at 100 turns?"
+            s["verdict"]="affect table released; trait comparison withheld"
+            s["basis"]="The worry score correlated positively with the recorded affect and enjoyment ratings and exceeded both matched reference bands. None of the five unpleasant tags exceeded both bands for affect. The coarse form supplied no trait table, so the trait prediction remains open."
+            s["sample"]=f"{min(sizes)} speakers with 100 turns apiece in a qualifying conversation."
+            s["withheld"]="The installed selector released the coarse affect form and its 200 indexed rotations. It withheld the trait table."
         s["class"]="S"
         if rows:s["headline"]=rows[0]["quantity"]
         else:s["no_headline"]="No estimate returned"

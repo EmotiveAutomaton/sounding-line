@@ -25,7 +25,8 @@ NAMES=["level","level_change","level_change_acceleration"]
 
 def binding(unit):
     member=unit.rsplit("-",1)[-1]
-    if unit!="SET10-clock-reviewed-"+member or member not in items.NEEDS or member=="0060":
+    prefix = "SET10-valid-clock-" if member in ("0056", "0057") else "SET10-clock-reviewed-"
+    if unit!=prefix+member or member not in items.NEEDS or member=="0060":
         raise ValueError("Outside the registered diary shelf")
     inventory=pd.read_csv(FIELDS,dtype=str).fillna("")
     inventory=inventory[inventory.diary==member]
@@ -65,6 +66,12 @@ def fixture():
     assert sets[-1].shape==(6,3)
     assert np.isnan(sets[1][3,1]) and np.isnan(sets[2][4,2])
     assert np.isclose(sets[1][1,1],-.5)
+    dates = ["2026-01-01T09:00:00Z", "2026-01-01T10:00:00Z"]
+    sample = pd.DataFrame({"id":["a","a","b","b"],"day":[1,1,1,1],
+                           "created_esm":dates+dates, "ended_esm":dates+[dates[0],dates[0]]})
+    tested,_ = clocks.chronology(sample, include_validity=True)
+    assert tested.loc[tested.valid_clock,"id"].tolist()==["a","a"]
+    assert "valid_clock" not in clocks.chronology(sample)[0]
     return dict(checks=["differences stay within person","second difference requires three observations","person-centered terms"])
 
 
@@ -80,7 +87,7 @@ def run(unit,directory,mode):
         local.summary(directory,mode,counts,control,dict(status="below seven occasions"));return
     if m in ("0056","0057"):
         raw=pd.read_csv(path,sep="\t",usecols=list(clocks.CLOCKS),dtype={"id":str})
-        clock,_=clocks.chronology(raw)
+        clock,_=clocks.chronology(raw,include_validity=True)
         clock=clock.loc[clock.valid_clock]
         f=f.loc[f.index.intersection(clock.index)].copy()
         # chronology returns rows in verified temporal order, indexed by source row.
