@@ -1,6 +1,6 @@
 # WK9T · Week 9 study table
 
-Updated at the Block 4 handoff. The [state file](BLOCK_STATE.json) records the pinned work and charges.
+Updated at the Block 6 handoff. The [state file](BLOCK_STATE.json) records the pinned work and charges.
 
 | Handoff lane | Scope | Owner or rows | Boundary |
 |---|---|---|---|
@@ -43,7 +43,7 @@ Updated at the Block 4 handoff. The [state file](BLOCK_STATE.json) records the p
 | SHP3 | The SHP1 short-list recovery released no roster. | — | — | Each need is read from scales written for other purposes, answered in one sitting. One general factor of feeling well runs through all of them, and a pair cannot be told from a chain in which one need feeds the other. | [Design](SHP3.md) |
 | SHP4 | The SHP1 short-list recovery released no roster. | — | — | Waves are about nine years apart, and people who stayed differ from people who left. A lead between two questionnaire scores is not a cause. | [Design](SHP4.md) |
 | SHP5 | Wait for the HCP behavioural table and an archive source card. | — | — | a second database gives a second sample and the same questionnaires' wording; agreement between them is not agreement between methods. | [Design](SHP5.md) |
-| TMP6r | Follows the last cumulative trait part and requires its own released pilot. | — | — | one roster and one release test; a refusal says nothing about the cells. | [Design](TMP6r.md) |
+| TMP6r | The historical-roster pilot released its registered table. The same-roster 100-turn job was qualified and submitted. | Five-turn pilot released | See gated tables. | one roster and one release test; a refusal says nothing about the cells. | [Design](TMP6r.md) · [TMP6r-invented-equal-turns](../../../exchange/r48/W9-TMP6r-invented-equal-turns.md) · [TMP6r-original-five-turns](../../../exchange/r48/W9-TMP6r-original-five-turns.md) · [TMP6r-known-roster-five-turns](../../../exchange/r48/W9-TMP6r-known-roster-five-turns.md) |
 | TRT1 | Filed the target rehearsal and original pilot. | pilot released | Five gate-approved comparisons on the same 868 writers. | Writers chose to post their scores from different tests. Five comments an author measure the release path and nothing about a trait. | [TRT1-invented-five-rounds](../../../exchange/r48/W9-TRT1-invented-five-rounds.md) · [TRT1-original-five-rounds](../../../exchange/r48/W9-TRT1-original-five-rounds.md) |
 | TRT2 | Block 3 complete | 100-round table released | See registered intervals. | As TRT1's first sentence. A tag group was built to read a need in one text and not a trait across a hundred comments. | [TRT2-invented-cumulative](../../../exchange/r48/W9-TRT2-invented-cumulative.md) · [TRT2-cumulative-through-65](../../../exchange/r48/W9-TRT2-cumulative-through-65.md) · [TRT2-cumulative-through-100](../../../exchange/r48/W9-TRT2-cumulative-through-100.md) |
 | WK9T | Updated through the first block and the second block roster. | — | — | Operational inventory of the current packet. | [Return](../../../exchange/WEEK9_RETURN.md) |

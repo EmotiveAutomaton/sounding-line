@@ -29,7 +29,7 @@ def remote(cmd):
 
 def verified_target(q):
     target=q.get('target_fixture')
-    if q['card']=='TRT1' and q.get('invocation_kind')=='research' and not target:
+    if q['card'] in ('TRT1','TMP6r') and q.get('invocation_kind')=='research' and not target:
         raise ValueError('The trait pilot needs its target-image rehearsal')
     if not target:
         return
@@ -44,6 +44,22 @@ def verified_target(q):
             or not term['verified'] or term['unit']!=unit
             or submission['entry']!=src['r48']['entry_sha256'] or submission['source']!=src['source']):
         raise ValueError('The rehearsal does not bind the reviewed target')
+    if q['card']=='TMP6r':
+        proof=Path(src['r48']['rehearsal'])
+        if filehash(proof)!=src['fixture_sha256']:
+            raise ValueError('TMP6r fixture evidence changed')
+        expected=read(proof)['expected_rows']
+        if not expected or set(term['aggregates'])!=set(expected):
+            raise ValueError('Target conversation form differs from the invented reference')
+        for name,count in expected.items():
+            path=folder/'gated-return'/name
+            if filehash(path)!=term['aggregates'][name]:
+                raise ValueError('Target conversation table changed')
+            with path.open(newline='') as stream:
+                rows=list(csv.DictReader(stream))
+            if count<=0 or len(rows)!=count or any(int(r['n'])!=target['people'] for r in rows):
+                raise ValueError('Invented conversation population differs')
+        return
     path=folder/'gated-return'/'comparisons.csv'
     if set(term['aggregates'])!={path.name} or filehash(path)!=term['aggregates'][path.name]:
         raise ValueError('The target rehearsal has no verified comparison table')

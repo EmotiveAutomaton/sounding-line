@@ -227,6 +227,22 @@ def run(lane):
             guard.write(b'x'); guard.flush()
         guard.seek(0)
         msvcrt.locking(guard.fileno(),msvcrt.LK_NBLCK,1)
+        if lane=='local' and (STATE/'LOCAL_GEAR1.json').exists():
+            # Persist the owner's workstation setting across dispatcher restarts.
+            import ctypes
+            from ctypes import wintypes
+            profile=read(STATE/'LOCAL_GEAR1.json')
+            mask=profile['affinity_mask']
+            if profile['gear']!=1 or not isinstance(mask,int) or mask<=0 or mask.bit_count()>2:
+                raise ValueError('Invalid workstation Gear 1 profile')
+            api=ctypes.WinDLL('kernel32',use_last_error=True)
+            api.GetCurrentProcess.restype=wintypes.HANDLE
+            handle=api.GetCurrentProcess()
+            api.SetProcessAffinityMask.argtypes=[wintypes.HANDLE,ctypes.c_size_t]
+            api.SetPriorityClass.argtypes=[wintypes.HANDLE,wintypes.DWORD]
+            if not api.SetProcessAffinityMask(handle,mask) or not api.SetPriorityClass(handle,0x4000):
+                raise ctypes.WinError(ctypes.get_last_error())
+            os.environ['CUDA_VISIBLE_DEVICES']=''
         current=None
         while True:
             if lane=='local':

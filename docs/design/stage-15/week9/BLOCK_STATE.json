@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T22:49:08.040782+00:00",
+  "as_of": "2026-11-30T00:11:07.414626+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -1770,6 +1770,383 @@
       "plan_sha256": "ed3751cc75ba88765c3183f4dd2fc39c0c2078789567f3a8da821e2c4ccf4d02",
       "held": {},
       "sealed": []
+    },
+    "5": {
+      "armed": "2026-11-30T00:02:35.649502+00:00",
+      "block": 5,
+      "deadline": "2026-11-30T06:02:35.649502+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 1600,
+          "card": "TMP6r",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week9_spark.ps1",
+            "-Unit",
+            "TMP6r-invented-equal-turns"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/TMP6r-invented-equal-turns",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/conversation_affect.csv",
+            "gated-return/conversation_traits.csv",
+            "gated-return/conversation_affect_rotations.csv",
+            "gated-return/conversation_traits_rotations.csv",
+            "gated-return/summary_corr.csv",
+            "gated-return/summary_stat.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/TMP6r-invented-equal-turns.json",
+          "review_sha256": "10b54c375f5502bbacbd2e4a6d28322fdae963ad91c56b07f0b573e4da3376b7",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TMP6r-invented-equal-turns",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-TMP6r-invented-equal-turns.md"
+        },
+        {
+          "cap_cpu_seconds": 20000,
+          "card": "TMP6r",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week9_spark.ps1",
+            "-Unit",
+            "TMP6r-original-five-turns"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/TMP6r-original-five-turns",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/conversation_affect.csv",
+            "gated-return/conversation_traits.csv",
+            "gated-return/conversation_affect_rotations.csv",
+            "gated-return/conversation_traits_rotations.csv",
+            "gated-return/summary_corr.csv",
+            "gated-return/summary_stat.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "TMP6r-invented-equal-turns"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/TMP6r-original-five-turns.json",
+          "review_sha256": "a6b51d30a35a7449af98dedcad4d8f6e793f1e7fecd92bdcb5174f8da0745889",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TMP6r-original-five-turns",
+          "state": "failed",
+          "expected_report": "docs/exchange/r48/W9-TMP6r-original-five-turns.md"
+        }
+      ],
+      "plan_sha256": "059909835d9f4634268d263e13a39fb2caaf945c9918a473af0b323a9c1d02ad",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "TMP6r-invented-equal-turns",
+          "state": "complete",
+          "elapsed_seconds": 11.959646799998154,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "conversation_affect.csv",
+            "conversation_affect_rotations.csv"
+          ]
+        },
+        {
+          "unit": "TMP6r-original-five-turns",
+          "state": "failed",
+          "elapsed_seconds": 135.3199437000003,
+          "launcher_exit": 4,
+          "native_exit": 12,
+          "released": []
+        }
+      ]
+    },
+    "6": {
+      "armed": "2026-11-30T00:07:51.119370+00:00",
+      "block": 6,
+      "deadline": "2026-11-30T06:07:51.119370+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 20000,
+          "card": "TMP6r",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week9_spark.ps1",
+            "-Unit",
+            "TMP6r-known-roster-five-turns"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/TMP6r-known-roster-five-turns",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/conversation_affect.csv",
+            "gated-return/conversation_traits.csv",
+            "gated-return/conversation_affect_rotations.csv",
+            "gated-return/conversation_traits_rotations.csv",
+            "gated-return/summary_corr.csv",
+            "gated-return/summary_stat.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "TMP6r-invented-equal-turns"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/TMP6r-known-roster-five-turns.json",
+          "review_sha256": "d70c595cf018a6aa214e40d2bf2b851ae49f39b79493013353c27f7097eb36b1",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TMP6r-known-roster-five-turns",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-TMP6r-known-roster-five-turns.md"
+        },
+        {
+          "cap_cpu_seconds": 24000,
+          "card": "NUL9",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL9",
+            "NUL9-ANX1-diary-0070",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL9-ANX1-diary-0070",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "ANX1-diary-0070"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL9-ANX1-diary-0070.json",
+          "review_sha256": "f9761a683f4fff14899baca1606cfd99ea155c9d13f2c5cb08f052b7b370c34c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL9-ANX1-diary-0070",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL9-ANX1-diary-0070.md"
+        },
+        {
+          "cap_cpu_seconds": 24000,
+          "card": "NUL9",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL9",
+            "NUL9-BND1-dating",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL9-BND1-dating",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "BND1-dating"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL9-BND1-dating.json",
+          "review_sha256": "d9c041e1987ca3e430e26f3f34a1fa75bfb927e777613e88e048946678f630b9",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL9-BND1-dating",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W9-NUL9-BND1-dating.md"
+        }
+      ],
+      "plan_sha256": "2947b5c5ad3ccce69a8c6db7da662ab0b718197803e607d60e2dc29ede24d5af",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "TMP6r-known-roster-five-turns",
+          "state": "complete",
+          "elapsed_seconds": 80.63152350000018,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "conversation_affect.csv",
+            "conversation_affect_rotations.csv"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "armed": "2026-11-30T00:10:06.753126+00:00",
+      "block": 7,
+      "deadline": "2026-11-30T06:10:06.753126+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 20000,
+          "card": "TMP6r",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week9_spark.ps1",
+            "-Unit",
+            "TMP6r-known-roster-hundred-turns"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/TMP6r-known-roster-hundred-turns",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/conversation_affect.csv",
+            "gated-return/conversation_traits.csv",
+            "gated-return/conversation_affect_rotations.csv",
+            "gated-return/conversation_traits_rotations.csv",
+            "gated-return/summary_corr.csv",
+            "gated-return/summary_stat.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "TMP6r-invented-equal-turns"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/TMP6r-known-roster-hundred-turns.json",
+          "review_sha256": "8e196493b5ffc41cf795ca23ca3611299aea0572068db7ec9c9db0ae4af71486",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TMP6r-known-roster-hundred-turns",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W9-TMP6r-known-roster-hundred-turns.md"
+        },
+        {
+          "cap_cpu_seconds": 24000,
+          "card": "NUL9",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL9",
+            "NUL9-ANX1-diary-0070",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL9-ANX1-diary-0070",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "ANX1-diary-0070"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL9-ANX1-diary-0070.json",
+          "review_sha256": "f9761a683f4fff14899baca1606cfd99ea155c9d13f2c5cb08f052b7b370c34c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL9-ANX1-diary-0070",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL9-ANX1-diary-0070.md"
+        },
+        {
+          "cap_cpu_seconds": 24000,
+          "card": "NUL9",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL9",
+            "NUL9-BND1-dating",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL9-BND1-dating",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "BND1-dating"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL9-BND1-dating.json",
+          "review_sha256": "d9c041e1987ca3e430e26f3f34a1fa75bfb927e777613e88e048946678f630b9",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL9-BND1-dating",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W9-NUL9-BND1-dating.md"
+        }
+      ],
+      "plan_sha256": "b5c30b97a7d7ceb51f1cfad323115f36541f51215112339d3c3f84c5d179d44c",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "TMP6r-known-roster-hundred-turns",
+          "state": "running",
+          "elapsed_seconds": null,
+          "launcher_exit": null,
+          "native_exit": null,
+          "released": []
+        }
+      ]
     }
   },
   "campaign": "S15-WEEK9",
@@ -1786,7 +2163,7 @@
     "NKY1b": 0.0,
     "NKY2": 1020.671875,
     "NKY3": 1.796875,
-    "NUL9": 0.0,
+    "NUL9": 9.796875,
     "SAD1b": 0.0,
     "SET1": 2926.0625,
     "SET10": 0.0,
@@ -1803,7 +2180,7 @@
     "SHP3": 0.0,
     "SHP4": 0.0,
     "SHP5": 0.0,
-    "TMP6r": 0.0,
+    "TMP6r": 41600.0,
     "TRT1": 21600.0,
     "TRT2": 41600.0,
     "WK9T": 0.0,
@@ -1821,7 +2198,7 @@
     "NKY1b": 0.0,
     "NKY2": 1020.671875,
     "NKY3": 1.796875,
-    "NUL9": 0.0,
+    "NUL9": 9.796875,
     "SAD1b": 0.0,
     "SET1": 2926.0625,
     "SET10": 0.0,
@@ -1844,7 +2221,10 @@
     "WK9T": 0.0,
     "WWR1": 1.421875
   },
-  "open_reservations_cpu_seconds": {},
+  "open_reservations_cpu_seconds": {
+    "NUL9-BND1-dating": 24000,
+    "TMP6r-known-roster-hundred-turns": 20000
+  },
   "rates": {
     "prior_week8_rows_per_hour": [
       1.9143117593436645,
@@ -1852,8 +2232,8 @@
     ],
     "basis": "Observed row throughput includes operator work. CPU reservations are upper bounds. Filler runtime is unmeasured."
   },
-  "sealed_calls_available": 29,
-  "sealed_calls_used": 7,
-  "nominal_slot_minutes_since_open": 1997.4721042666667,
-  "week9_slot_minutes_since_open": 230.79876663333334
+  "sealed_calls_available": 25,
+  "sealed_calls_used": 11,
+  "nominal_slot_minutes_since_open": 2653.3886168000004,
+  "week9_slot_minutes_since_open": 236.95572551666666
 }

@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+Block 6 filing. The historical-roster pilot released its registered table. The same-roster 100-turn job was qualified and submitted. Block 7 lists the 100-turn original study and both local shuffle controls. The workstation uses two logical CPUs at BelowNormal priority. Spark remains at the CPU-only Gear 2 setting.
+
+Block 5 filing. The rehearsal passed. The original pilot released no table. Its fixed code 12 does not distinguish the failed test. Block 6 uses the single historical-roster recovery on Spark and two prepared local shuffle controls.
+
 Block 4 completed at 14:45 Pacific. The six-need diary analysis and its independent replay agreed. All three proposed leads remain undecided.
 
 Block 3 closed at 14:41 Pacific. All three units completed. Block 4 armed at 14:44 with NKY3 on the admitted Neubauer diary. TMP6r requires a conversation-specific sealed pilot.

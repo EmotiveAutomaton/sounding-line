@@ -1,5 +1,30 @@
 # Week 9 block return
 
+1. **Block 6 closed.** Listed work drained at 16:09 Pacific. The historical-roster pilot released its registered table. The same-roster 100-turn job was qualified and submitted.
+2. **Landed.**
+   - TMP6r-known-roster-five-turns — pilot released. A common speaker roster released a registered comparison. [Report](r48/W9-TMP6r-known-roster-five-turns.md).
+3. **Stopped or held.**
+   - None among listed units.
+4. **Against, and clear.** The short pilot measures the release path. It carries no scientific verdict.
+5. **Sealed lane.**
+   - TMP6r-known-roster-five-turns — 80.63 seconds, native exit 0, verified gated comparison tables.
+6. **Compute.** 129,297 CPU-seconds charged and 11 of 36 sealed calls used at the filing snapshot.
+7. **Next block.** Block 7 lists the 100-turn original study and both local shuffle controls. The workstation uses two logical CPUs at BelowNormal priority. Spark remains at the CPU-only Gear 2 setting.
+8. **Records.** [Week table](../design/stage-15/week9/WK9T.md) · [Inventory](../design/stage-15/week9/BLOCK_STATE.json) · [Report digest](HELD_RESULTS_DIGEST.md).
+
+1. **Block 5 closed.** Listed work drained at 16:05 Pacific. The rehearsal passed. The original pilot released no table. Its fixed code 12 does not distinguish the failed test.
+2. **Landed.**
+   - TMP6r-invented-equal-turns — rehearsal passed. The invented conversations passed the installed gate. [Report](r48/W9-TMP6r-invented-equal-turns.md).
+3. **Stopped or held.**
+   - TMP6r-original-five-turns — withheld. The original pilot returned native exit 12. It released no estimate or roster count. The code does not distinguish the failed release test. [Report](r48/W9-TMP6r-original-five-turns.md).
+4. **Against, and clear.** The short pilot measures the release path. It carries no scientific verdict.
+5. **Sealed lane.**
+   - TMP6r-invented-equal-turns — 11.96 seconds, native exit 0, verified gated comparison tables.
+   - TMP6r-original-five-turns — 135.32 seconds, native exit 12, no released table.
+6. **Compute.** 129,297 CPU-seconds charged and 11 of 36 sealed calls used at the filing snapshot.
+7. **Next block.** Block 6 uses the single historical-roster recovery on Spark and two prepared local shuffle controls.
+8. **Records.** [Week table](../design/stage-15/week9/WK9T.md) · [Inventory](../design/stage-15/week9/BLOCK_STATE.json) · [Report digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 4 closed.** Block 4 completed at 14:45 Pacific. The six-need diary analysis and its independent replay agreed. All three proposed leads remain undecided.
 2. **Landed.**
    - NKY3-neubauer-six-needs — undecided. All three lead intervals cross zero. In the secondary bad-minus-good comparison, relatedness was positive, autonomy negative and competence uncertain. [Report](r48/W9-NKY3-neubauer-six-needs.md).

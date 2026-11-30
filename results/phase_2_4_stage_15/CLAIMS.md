@@ -2275,3 +2275,6 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-ANX1-diary-0070 | ANX1 | undecided | The mix interval crosses zero and reaches the margin. The fear-only rule missed because the sadness weight lay above its margin. |
 | S15-W9-TRT2-cumulative-through-100 | TRT2 | cumulative part released | All five point estimates are below 0.1 at 100 rounds. Four intervals include 0.1. All five upper bounds are below 0.2. The fourth comparison measures order, savings and serenity. Meaning remains unbound. |
 | S15-W9-NKY3-neubauer-six-needs | NKY3 | undecided | All three lead intervals cross zero. In the secondary bad-minus-good comparison, relatedness was positive, autonomy negative and competence uncertain. |
+| S15-W9-TMP6r-invented-equal-turns | TMP6r | rehearsal passed | The invented conversations passed the installed gate. |
+| S15-W9-TMP6r-original-five-turns | TMP6r | withheld | The original pilot returned native exit 12. It released no estimate or roster count. The code does not distinguish the failed release test. |
+| S15-W9-TMP6r-known-roster-five-turns | TMP6r | pilot released | A common speaker roster released a registered comparison. |

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2265 legacy records retained; 12 reviewed annotations; 2253 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2268 legacy records retained; 12 reviewed annotations; 2256 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2249,6 +2249,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
 | [S15-W9-SET5-ewhvs-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/SET5-ewhvs-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91927) |
 | [S15-W9-SHP1-registered-short-list](../../results/phase_2_4_stage_15/WEEK9/SHP1-registered-short-list.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91959) |
+| [S15-W9-TMP6r-invented-equal-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-invented-equal-turns.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91987) |
+| [S15-W9-TMP6r-known-roster-five-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-known-roster-five-turns.json) | unknown / unreviewed | unknown | pilot released / none recorded | [original](../../FINDINGS.md#L91995) |
+| [S15-W9-TMP6r-original-five-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-original-five-turns.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91991) |
 | [S15-W9-TRT2-cumulative-through-100](../../results/phase_2_4_stage_15/WEEK9/TRT2-cumulative-through-100.json) | unknown / unreviewed | unknown | cumulative part released / none recorded | [original](../../FINDINGS.md#L91979) |
 | [S15-W9-TRT2-cumulative-through-65](../../results/phase_2_4_stage_15/WEEK9/TRT2-cumulative-through-65.json) | unknown / unreviewed | unknown | cumulative part released / none recorded | [original](../../FINDINGS.md#L91967) |
 | [S15-W9-TRT2-invented-cumulative](../../results/phase_2_4_stage_15/WEEK9/TRT2-invented-cumulative.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91963) |
