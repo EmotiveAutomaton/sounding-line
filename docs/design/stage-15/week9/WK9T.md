@@ -1,6 +1,6 @@
 # WK9T · Week 9 study table
 
-Updated at the Block 13 completion. The [state file](BLOCK_STATE.json) records reviewed units, dependencies and measured charges.
+Updated at the Block 14 return. The [state file](BLOCK_STATE.json) records reviewed units, dependencies and measured charges.
 
 | Handoff lane | Scope | Owner or rows | Boundary |
 |---|---|---|---|
@@ -46,5 +46,5 @@ Updated at the Block 13 completion. The [state file](BLOCK_STATE.json) records r
 | TMP6r | The registered comparisons and local negative controls have terminal dispositions. | See full report | See gated tables. | one roster and one release test; a refusal says nothing about the cells. | [Design](TMP6r.md) · [TMP6r-invented-equal-turns](../../../exchange/r48/W9-TMP6r-invented-equal-turns.md) · [TMP6r-original-five-turns](../../../exchange/r48/W9-TMP6r-original-five-turns.md) · [TMP6r-known-roster-five-turns](../../../exchange/r48/W9-TMP6r-known-roster-five-turns.md) · [TMP6r-known-roster-hundred-turns](../../../exchange/r48/W9-TMP6r-known-roster-hundred-turns.md) |
 | TRT1 | Filed the target rehearsal and original pilot. | pilot released | Five gate-approved comparisons on the same 868 writers. | Writers chose to post their scores from different tests. Five comments an author measure the release path and nothing about a trait. | [TRT1-invented-five-rounds](../../../exchange/r48/W9-TRT1-invented-five-rounds.md) · [TRT1-original-five-rounds](../../../exchange/r48/W9-TRT1-original-five-rounds.md) |
 | TRT2 | Block 3 complete | 100-round table released | See registered intervals. | As TRT1's first sentence. A tag group was built to read a need in one text and not a trait across a hundred comments. | [TRT2-invented-cumulative](../../../exchange/r48/W9-TRT2-invented-cumulative.md) · [TRT2-cumulative-through-65](../../../exchange/r48/W9-TRT2-cumulative-through-65.md) · [TRT2-cumulative-through-100](../../../exchange/r48/W9-TRT2-cumulative-through-100.md) |
-| WK9T | Updated through the first block and the second block roster. | — | — | Operational inventory of the current packet. | [Return](../../../exchange/WEEK9_RETURN.md) |
+| WK9T | Updated through Block 14 and the Block 15 roster. | — | — | Operational inventory of the current packet. | [Return](../../../exchange/WEEK9_RETURN.md) |
 | WWR1 | Held. Provider documentation gives no identity rule for the repeated platform keys. | — | — | Three sittings a year apart, all about one situation. | [WWR1-ratings-admission](../../../exchange/r48/W9-WWR1-ratings-admission.md) |

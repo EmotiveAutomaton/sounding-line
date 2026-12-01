@@ -175,7 +175,8 @@ def step(plan,lane,blockdir):
             continue
         if not all(states[k]=='complete' for k in item['needs']):
             continue
-        if lane=='Spark' and any(states[k['unit']] in ('running','starting') for k in items if k['lane']=='Spark'):
+        serial = lane == 'Spark' or (STATE/'LOCAL_GEAR1.json').is_file()
+        if serial and any(states[k['unit']] in ('running','starting') for k in items if k['lane']==lane):
             continue
         rev=STATE/'reviews'/(u+'.json')
         if filehash(rev)!=item['review_sha256']:

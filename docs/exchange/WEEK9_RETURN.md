@@ -1,5 +1,14 @@
 # Week 9 block return
 
+1. **Block 14.** The ready list was empty with free slots from Nov 30 18:28 PT. The six-hour deadline arrived Dec 01 00:28 PT. The inspection finished at 04:52 PT after an interrupted wake. All inventoried earlier studies have reports.
+2. **Completed.** No study started or finished in this block.
+3. **Stopped or held.** No new failure. The HCP behavioural export and its source card, the need-diary response codes, and the Worry Waves identity rule remain outstanding.
+4. **Against, and clear.** No new scientific result.
+5. **Sealed lane.** Spark has no qualified Sounding Line job. Eleven invocations are settled and 25 remain.
+6. **Compute.** The block charged zero CPU-seconds and occupied zero study slots. Campaign charges stand at 155,570.81 CPU-seconds.
+7. **Next block.** Block 15 armed Dec 01 04:52 PT. Both dispatchers are in CPU-only Gear 2. The next scheduled check is Dec 01 10:52 PT.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 13.** Armed Nov 30 18:22 PT. The block completion marker arrived at Nov 30 18:26 PT during the Block 12 filing. The ready list is empty with free slots. All inventoried earlier studies have reports.
 2. **Completed.** SHP5-shape-reference — reference reproduced. [Report](r48/W9-SHP5-shape-reference.md).
 3. **Stopped or held.** No unit failed. The empirical panel awaits a reviewed HCP export.

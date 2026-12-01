@@ -1,5 +1,7 @@
 # Codex operating instructions for Sounding Line
 
+**Host gears.** Gear 1 applies only to the workstation. Keep Spark in Gear 2 across workstation gear changes, within the active campaign's sealed-job, CPU and admission limits.
+
 **Reporting, amendment DN.** Apply [R48](docs/design/stage-15/RULING_R48.md)
 to earlier and current returns. A landing requires a pushed seven-part report
 generated from released figures. The source classes, reporting terms, distinct-person

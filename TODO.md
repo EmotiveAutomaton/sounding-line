@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+Dec 01 04:52 PT. Both Sounding Line dispatchers are live in CPU-only Gear 2. Gear 1 applies only to the workstation. Block 14 closed with zero study starts and zero outstanding results. Block 15 is armed with an empty roster until the next source qualification or the six-hour check at Dec 01 10:52 PT.
+
+Nov 30 18:58 PT. Sounding Line is in CPU-only Gear 1 on the workstation and Spark. Each lane runs one job at a time on at most two logical CPUs. Both dispatchers are live. Block 14 has no eligible unit, and its six-hour deadline remains Dec 01 00:28 PT. The next empirical shape study needs the HCP behavioural export and archive source card.
+
 Block 13 finished its sole unit at Nov 30 18:26 PT. The original program returned 440 constructed configurations within the supplied comparator tolerance. The empirical HCP study awaits its behavioural table and source card. Block 14 has no qualified unit on either host. Both dispatchers remain available in CPU-only Gear 2. The next regular return is Dec 01 00:28 PT.
 
 Block 12 completed all six local jobs by Nov 30 12:36 PT. The two simulation extensions produced 867 settings at 100 replicates each. In three diaries, none of the nine daily fading controls crossed the shuffle flag. Some shuffled samples lacked support for a comparison. Block 13 armed at Nov 30 18:22 PT with the registered shape calibration on invented data. The HCP study awaits its behavioural export and source card. Spark has no qualified Sounding Line job.
