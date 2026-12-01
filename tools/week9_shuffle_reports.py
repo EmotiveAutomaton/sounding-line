@@ -12,7 +12,8 @@ from tools.week9_set10_reports import save_csv, save_json
 LIMIT = "A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true."
 NAMES = {"beh_criticism":"criticism", "status_upstaged":"being upstaged",
          "autonomy_angry":"autonomy and anger", "relatedness_depressed":"relatedness and depressed mood",
-         "na4":"hostility", "na5":"shame", "pa4":"inspiration", "bad_minus_good":"bad minus good"}
+         "na4":"hostility", "na5":"shame", "pa4":"inspiration", "bad_minus_good":"bad minus good",
+         "competence":"competence", "autonomy":"autonomy", "respect":"respect"}
 
 
 def project(block):
@@ -57,6 +58,10 @@ def project(block):
             roster,occasions = counts["ordered_people"],counts["ordered_occasions"]
             method = ("The two feeling ratings moved together within each person among prompts with the same missingness pattern. "
                       "Each shuffle repeated the all-gap and short-gap comparisons against both original events.")
+        elif "FAD2" in unit:
+            roster, occasions, unitname = counts["daily_people"], counts["days"], "person-days"
+            method = ("The sadness ratings moved across complete days of each person. Need ratings stayed on their original days. "
+                      "Each shuffle repeated the two-rate comparison and its support checks. Either direction clear of zero met the non-directional criterion.")
         elif "NKY2" in unit:
             method = "Each participant supplied one episode. The whole need profile moved across people with matching observed fields. The two mood comparisons retained their study adjustment."
             unitname = "episodes"

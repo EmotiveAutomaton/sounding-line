@@ -1,5 +1,57 @@
 # Week 9 block return
 
+1. **Block 13.** Armed Nov 30 18:22 PT. The block completion marker arrived at Nov 30 18:26 PT during the Block 12 filing. The ready list is empty with free slots. All inventoried earlier studies have reports.
+2. **Completed.** SHP5-shape-reference — reference reproduced. [Report](r48/W9-SHP5-shape-reference.md).
+3. **Stopped or held.** No unit failed. The empirical panel awaits a reviewed HCP export.
+4. **Against, and clear.** This calibration produced no human-data verdict.
+5. **Sealed lane.** No qualified job. Eleven Week 9 invocations used, 25 available.
+6. **Compute.** 196.78 CPU-seconds for the calibration, 155,570.81 settled in total. The calibration occupied 3.5 slot-minutes during the block. 26.9 slot-minutes were free because there was one qualified unit.
+7. **Next block.** Block 14 armed Nov 30 18:28 PT. Both dispatchers await a qualified source or job. The next six-hour check is Dec 01 00:28 PT. The HCP behavioural export and data card, the need-diary response codes, and a provider rule for repeated Worry Waves platform keys would reopen their respective studies. The robust calibration and sealed survey roster have exhausted their registered retries.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
+1. **Block 12.** Armed Nov 30 12:18 PT. The six-hour recovery check-in arrived at Nov 30 18:18 PT. The last worker finished at Nov 30 12:36 PT. The queue then stood empty beside free slots. All earlier inventory entries have reports.
+2. **Completed units.**
+   - SET1-plain-slopes-hundred — constructed description. [Report](r48/W9-SET1-plain-slopes-hundred.md).
+   - SET1-slopes-ext-reference — reproduced. [Report](r48/W9-SET1-slopes-ext-reference.md).
+   - SET1-plain-slopes-ext-hundred — constructed description. [Report](r48/W9-SET1-plain-slopes-ext-hundred.md).
+   - NUL9-FAD2-days-0062 — below the shuffle flag. [Report](r48/W9-NUL9-FAD2-days-0062.md).
+   - NUL9-FAD2-days-0063 — below the shuffle flag. [Report](r48/W9-NUL9-FAD2-days-0063.md).
+   - NUL9-FAD2-days-0072 — below the shuffle flag. [Report](r48/W9-NUL9-FAD2-days-0072.md).
+3. **Stopped or held.** All six units completed. The inverted settings model remains held after its two reference mismatches.
+4. **Against, and clear.** The simulation extensions describe recovery. None of the daily fading controls met the registered shuffle flag.
+5. **Sealed lane.** No invocation this block. Eleven used and 25 available. The complete-case survey check supplied no admissible roster. The conversation and writer panels have completed.
+6. **Compute.** Block 12 charged 2,007.81 CPU-seconds. The new snapshot has 155,374.03 settled against the 3,700,000-second ceiling. Of 2,880 available slot-minutes, 34.6 were reserved. The other 2,845.4 were free as the fillers finished before the six-hour handoff.
+7. **Next block.** Nov 30 18:22 PT to Dec 01 00:22 PT, or earlier on completion of the listed shape replay. One local calibration; no qualified sealed job. The archive inbox supplied no new source card. The HCP export, the need-diary response codes and the Worry Waves identity rule are still outstanding.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
+1. **Block 11.** Armed Nov 30 06:11 PT. The six-hour deadline woke the owner at Nov 30 12:11 PT. The last queued unit started at 06:17 PT. The last worker finished at 06:40 PT. No sealed successor had qualified. All earlier inventory entries have local reports.
+2. **Completed units.** The reports and numerical tables are linked below.
+   - ATL4-person-slopes-replay — within simulation tolerance. [Report](r48/W9-ATL4-person-slopes-replay.md).
+   - NUL9-NKY3-six-needs — below the shuffle flag. [Report](r48/W9-NUL9-NKY3-six-needs.md).
+   - NUL9-ADP2-phone — below the shuffle flag. [Report](r48/W9-NUL9-ADP2-phone.md).
+   - ATL4-person-diary-0039 — descriptive. [Report](r48/W9-ATL4-person-diary-0039.md).
+   - ATL4-person-diary-0056 — descriptive. [Report](r48/W9-ATL4-person-diary-0056.md).
+   - ATL4-person-diary-0057 — descriptive. [Report](r48/W9-ATL4-person-diary-0057.md).
+   - ATL4-person-diary-0072 — descriptive. [Report](r48/W9-ATL4-person-diary-0072.md).
+   - ATL4-person-diary-0060 — descriptive. [Report](r48/W9-ATL4-person-diary-0060.md).
+   - ATL4-person-diary-0070 — descriptive. [Report](r48/W9-ATL4-person-diary-0070.md).
+   - ATL4-person-diary-0003 — descriptive. [Report](r48/W9-ATL4-person-diary-0003.md).
+   - ATL4-person-diary-0042 — descriptive. [Report](r48/W9-ATL4-person-diary-0042.md).
+   - ATL4-person-diary-0043 — descriptive. [Report](r48/W9-ATL4-person-diary-0043.md).
+   - ATL4-person-diary-0044 — unavailable. [Report](r48/W9-ATL4-person-diary-0044.md).
+   - ATL4-person-diary-0062 — descriptive. [Report](r48/W9-ATL4-person-diary-0062.md).
+   - ATL4-person-diary-0063 — descriptive. [Report](r48/W9-ATL4-person-diary-0063.md).
+   - ATL4-person-diary-0064 — descriptive. [Report](r48/W9-ATL4-person-diary-0064.md).
+   - ATL4-person-diary-0073 — descriptive. [Report](r48/W9-ATL4-person-diary-0073.md).
+   - ATL4-person-diary-0076 — descriptive. [Report](r48/W9-ATL4-person-diary-0076.md).
+   - [Combined diary atlas and exclusions](r48/W9-ATL4-shelf.md).
+3. **Stopped or held.** All 18 units completed. Member 0044 supplied no verified day. Floor-heavy pairs await the robust settings calibration. The full settings replay exhausted its bounded recovery.
+4. **Against, and clear.** The atlas has no directional verdict. Neither shuffle control exceeded its registered flag.
+5. **Sealed lane.** No sealed unit ran in this block. Eleven invocations used, 25 available. The three-wave survey check supplied no roster for its dependent rows.
+6. **Compute.** Block 11 used 3,010.95 CPU-seconds. Week 9 had settled 153,366.22 of 3,700,000 CPU-seconds before refill. Of 2,880 available slot-minutes, 53.0 were reserved. 2,827.0 were free as the fillers drained before the scheduled return and the sealed lane lacked a qualified study.
+7. **Next block.** Nov 30 12:18 PT to Nov 30 18:18 PT. Local fillers in the pinned plan: SET1-plain-slopes-hundred, SET1-slopes-ext-reference, SET1-plain-slopes-ext-hundred, NUL9-FAD2-days-0062, NUL9-FAD2-days-0063, NUL9-FAD2-days-0072. Spark has no qualified unit. The need-diary response key, same-wave duplicate rule for Worry Waves, and HCP behavioural export and source card remain external dependencies.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 10.** Armed Nov 30 05:46 PT. The curator requested an early handoff to restore both hosts to Gear 2 after all three fillers completed at Nov 30 05:54 PT.
 2. **Completed units.**
    - NUL9-FAD1-diary-0057 — below the shuffle flag. [Report](r48/W9-NUL9-FAD1-diary-0057.md).

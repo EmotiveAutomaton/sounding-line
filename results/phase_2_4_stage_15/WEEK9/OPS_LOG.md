@@ -35,3 +35,23 @@ Block 7 filing. The registered comparisons and local negative controls have term
 Blocks 8 and 9. SET10 completed all eight diary runs, including the single clock repair in each status diary. Of 374 feeling–need pairs, 283 yielded held-out estimates. Member 0062 retained 11 ordered occasions across six people and supplied no fit. Cross-diary medians give each diary equal weight. Each diary’s intervals use whole people. The two failed attempts retain their separate costs and receipts. Block 10 armed Nov 30 05:46 PT with three local NUL9 fillers. The two status diaries shuffle joint feeling ratings within person; the recalled-episode control shuffles the need profile across people. Each preserves missing positions, repeats the parent estimate first and runs 200 shuffles. The six-hour deadline is Nov 30 11:46 PT. Spark has no qualified successor.
 
 Block 10 returned three independently reproduced shuffle controls. No comparison crossed the ten-percent flag in the two status diaries or the recalled episodes. Block 11 restores CPU-only Gear 2 on both hosts and queues a separate plain-slopes calibration, fifteen original diary units, and the phone and six-need shuffle controls. The robust settings arm still waits on its unpassed calibration. Spark has no qualified sealed successor.
+
+## Block 11 handoff
+
+Block 11 completed all 18 units at Nov 30 06:40 PT. The 15 diary receipts, their reference calibration and both shuffle controls have locally verified reports. Member 0044 lacked a verified day. Block 12 armed at Nov 30 12:18 PT with six reviewed local fillers and one six-hour deadline at Nov 30 18:18 PT. Both dispatchers use CPU-only Gear 2. Spark has no qualified sealed successor.
+
+Both dispatcher identities and the watcher were confirmed against native process creation times. Their three singleton locks were held. The final output settled at 06:40 PT. The deadline and eighteen completions arrived together. At handoff the workstation had 58.18 GiB of available RAM, 40.61 GiB of commit headroom and 639.63 GiB of free disk. No leases remained from Block 11. Spark had 89,944 MiB of available RAM, 2.8 T of free disk and an active ToMpathy worker. Eleven sealed invocations had been spent. The live watcher had no scan error. Four new jobs had already finished and the other two workers matched their pinned native identities during the liveness inspection. The owner verified the November 30 18:18 PT deadline. The native outbox awaits scientific acknowledgement of the 18 reports even after their owner delivery. A single-use Codex check-in covers this same deadline while those acknowledgements remain open. The routine watcher retains new completions for the return.
+
+[Combined atlas report](../../../docs/exchange/r48/W9-ATL4-shelf.md) · [Pairwise estimates](ATL4-shelf-cells.csv) · [Equal-weight diary groups](ATL4-shelf-groups.csv) · [Source coverage and exclusions](ATL4-shelf-coverage.json).
+
+## Block 12 handoff
+
+Block 12 completed all six local jobs by Nov 30 12:36 PT. The two simulation extensions produced 867 settings at 100 replicates each. In three diaries, none of the nine daily fading controls crossed the shuffle flag. Some shuffled samples lacked support for a comparison. Block 13 armed at Nov 30 18:22 PT with the registered shape calibration on invented data. The HCP study awaits its behavioural export and source card. Spark has no qualified Sounding Line job.
+
+Native creation times matched both dispatchers. Dispatcher and watcher locks were held. The watcher had no scan error and the six-hour app recovery reached the owner. Spark had 89,947 MiB of available memory and 2.8 T of free disk. ToMpathy was running Q45. No sealed invocation or shared disk-floor stop occurred in this block.
+
+### Registered operator rehearsal
+
+The local unit SHP5-shape-reference executes the supplied shape reference on constructed people. Its control recovers planted trait labels and body associations. Its comparator must accept the complete table. A failed calibration follows the one-retry rule. The unit needs no HCP export and admits no empirical panel. The real comparison requires both the export and its reviewed source card.
+
+Block 13 finished its sole unit at Nov 30 18:26 PT. The original program returned 440 constructed configurations within the supplied comparator tolerance. The empirical HCP study awaits its behavioural table and source card. Block 14 has no qualified unit on either host. Both dispatchers remain available in CPU-only Gear 2. The next regular return is Dec 01 00:28 PT.

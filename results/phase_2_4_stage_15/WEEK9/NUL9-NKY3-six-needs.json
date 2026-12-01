@@ -1,0 +1,107 @@
+{
+  "unit": "NUL9-NKY3-six-needs",
+  "card": "NUL9",
+  "block": 11,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T14:11:55.313175+00:00",
+  "terminal_sha256": "822377ccc96f058aca452f8a08ae8cdeef2aa1f1179dbae2939af17fd572cf99",
+  "review_sha256": "d1161925c6a9a87d843fd3c0eff06f2d8bd726416ab522590a91805422a6f75d",
+  "cost_sha256": "5b438b2cf668e46efabae60d88169a7c94e2b91e07b0ec36c3463d2f12e31e77",
+  "result_sha256": {
+    "execute_SUMMARY.json": "6634ee96437fb09a162ec996016858333d3dbb679573a71a25e4d459f2f1ded9",
+    "verify_SUMMARY.json": "6634ee96437fb09a162ec996016858333d3dbb679573a71a25e4d459f2f1ded9"
+  },
+  "reservation_sha256": "ebb7bd2a1a17b1627aa7a4106bbe687bdafbcb7263c8e64322342a89ccdae025",
+  "charged_cpu_seconds": 9.03125,
+  "aggregate_summary": {
+    "control": {
+      "unshuffled": {
+        "na4": "undecided",
+        "na5": "undecided",
+        "pa4": "undecided"
+      }
+    },
+    "counts": {
+      "complete_varied_days": 2056,
+      "complete_varied_people": 239,
+      "days_per_person_max": 10,
+      "missing": {
+        "aut_dis_1_dd": 10,
+        "aut_dis_2_dd": 10,
+        "aut_dis_3_dd": 20,
+        "aut_sat_1_dd": 9,
+        "aut_sat_2_dd": 27,
+        "aut_sat_3_dd": 21,
+        "com_dis_1_dd": 11,
+        "com_dis_2_dd": 22,
+        "com_dis_3_dd": 20,
+        "com_sat_1_dd": 9,
+        "com_sat_2_dd": 20,
+        "com_sat_3_dd": 11,
+        "na1": 38,
+        "na2": 40,
+        "na3": 38,
+        "na4": 37,
+        "na5": 40,
+        "pa1": 37,
+        "pa2": 43,
+        "pa3": 39,
+        "pa4": 39,
+        "pa5": 38,
+        "pn_aut_dis_1": 0,
+        "pn_aut_dis_2": 0,
+        "pn_aut_dis_3": 0,
+        "pn_aut_sat_1": 0,
+        "pn_aut_sat_2": 0,
+        "pn_aut_sat_3": 0,
+        "pn_com_dis_1": 0,
+        "pn_com_dis_2": 0,
+        "pn_com_dis_3": 0,
+        "pn_com_sat_1": 0,
+        "pn_com_sat_2": 0,
+        "pn_com_sat_3": 0,
+        "pn_rel_dis_1": 0,
+        "pn_rel_dis_2": 0,
+        "pn_rel_dis_3": 0,
+        "pn_rel_sat_1": 0,
+        "pn_rel_sat_2": 0,
+        "pn_rel_sat_3": 0,
+        "rel_dis_1_dd": 10,
+        "rel_dis_2_dd": 10,
+        "rel_dis_3_dd": 20,
+        "rel_sat_1_dd": 9,
+        "rel_sat_2_dd": 20,
+        "rel_sat_3_dd": 21
+      },
+      "occasions": 8600,
+      "people": 1102,
+      "shuffles": 200
+    },
+    "readings": {
+      "flagged": {
+        "na4": false,
+        "na5": false,
+        "pa4": false
+      },
+      "met_share": {
+        "na4": 0.0,
+        "na5": 0.0,
+        "pa4": 0.0
+      },
+      "verdict_counts": {
+        "na4": {
+          "missed": 15,
+          "undecided": 185
+        },
+        "na5": {
+          "missed": 35,
+          "undecided": 165
+        },
+        "pa4": {
+          "missed": 39,
+          "undecided": 161
+        }
+      }
+    }
+  }
+}

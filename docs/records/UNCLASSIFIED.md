@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2285 legacy records retained; 12 reviewed annotations; 2273 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2311 legacy records retained; 12 reviewed annotations; 2299 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2230,6 +2230,23 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-ADP2-phone](../../results/phase_2_4_stage_15/WEEK9/ADP2-phone.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91911) |
 | [S15-W9-ANX1-diary-0070](../../results/phase_2_4_stage_15/WEEK9/ANX1-diary-0070.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91975) |
 | [S15-W9-ANX1-mix-replay](../../results/phase_2_4_stage_15/WEEK9/ANX1-mix-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91971) |
+| [S15-W9-ATL4-person-diary-0003](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0003.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92139) |
+| [S15-W9-ATL4-person-diary-0039](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0039.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92091) |
+| [S15-W9-ATL4-person-diary-0042](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0042.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92147) |
+| [S15-W9-ATL4-person-diary-0043](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0043.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92155) |
+| [S15-W9-ATL4-person-diary-0044](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0044.json) | unknown / unreviewed | unknown | unavailable / none recorded | [original](../../FINDINGS.md#L92163) |
+| [S15-W9-ATL4-person-diary-0056](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0056.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92099) |
+| [S15-W9-ATL4-person-diary-0057](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0057.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92107) |
+| [S15-W9-ATL4-person-diary-0060](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0060.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92123) |
+| [S15-W9-ATL4-person-diary-0062](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0062.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92171) |
+| [S15-W9-ATL4-person-diary-0063](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0063.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92179) |
+| [S15-W9-ATL4-person-diary-0064](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0064.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92187) |
+| [S15-W9-ATL4-person-diary-0070](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0070.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92131) |
+| [S15-W9-ATL4-person-diary-0072](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0072.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92115) |
+| [S15-W9-ATL4-person-diary-0073](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0073.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92195) |
+| [S15-W9-ATL4-person-diary-0076](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-diary-0076.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92203) |
+| [S15-W9-ATL4-person-slopes-replay](../../results/phase_2_4_stage_15/WEEK9/ATL4-person-slopes-replay.json) | unknown / unreviewed | unknown | within simulation tolerance / none recorded | [original](../../FINDINGS.md#L92067) |
+| [S15-W9-ATL4-shelf](../../results/phase_2_4_stage_15/WEEK9/ATL4-shelf.json) | unknown / unreviewed | unknown | descriptive atlas / none recorded | [original](../../FINDINGS.md#L92211) |
 | [S15-W9-BND1-dating](../../results/phase_2_4_stage_15/WEEK9/BND1-dating.json) | unknown / unreviewed | unknown | intelligence met, band undecided / none recorded | [original](../../FINDINGS.md#L91847) |
 | [S15-W9-FAD1-diary-0056](../../results/phase_2_4_stage_15/WEEK9/FAD1-diary-0056.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91863) |
 | [S15-W9-FAD1-diary-0057](../../results/phase_2_4_stage_15/WEEK9/FAD1-diary-0057.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91855) |
@@ -2245,12 +2262,20 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NKY2-episode-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91935) |
 | [S15-W9-NKY2-own-cross-replay](../../results/phase_2_4_stage_15/WEEK9/NKY2-own-cross-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91939) |
 | [S15-W9-NKY3-neubauer-six-needs](../../results/phase_2_4_stage_15/WEEK9/NKY3-neubauer-six-needs.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91983) |
+| [S15-W9-NUL9-ADP2-phone](../../results/phase_2_4_stage_15/WEEK9/NUL9-ADP2-phone.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92083) |
 | [S15-W9-NUL9-ANX1-diary-0070](../../results/phase_2_4_stage_15/WEEK9/NUL9-ANX1-diary-0070.json) | unknown / unreviewed | unknown | no clause flagged / none recorded | [original](../../FINDINGS.md#L92003) |
 | [S15-W9-NUL9-BND1-dating](../../results/phase_2_4_stage_15/WEEK9/NUL9-BND1-dating.json) | unknown / unreviewed | unknown | equivalence clause flagged / none recorded | [original](../../FINDINGS.md#L92007) |
 | [S15-W9-NUL9-FAD1-diary-0056](../../results/phase_2_4_stage_15/WEEK9/NUL9-FAD1-diary-0056.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92059) |
 | [S15-W9-NUL9-FAD1-diary-0057](../../results/phase_2_4_stage_15/WEEK9/NUL9-FAD1-diary-0057.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92055) |
+| [S15-W9-NUL9-FAD2-days-0062](../../results/phase_2_4_stage_15/WEEK9/NUL9-FAD2-days-0062.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92243) |
+| [S15-W9-NUL9-FAD2-days-0063](../../results/phase_2_4_stage_15/WEEK9/NUL9-FAD2-days-0063.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92251) |
+| [S15-W9-NUL9-FAD2-days-0072](../../results/phase_2_4_stage_15/WEEK9/NUL9-FAD2-days-0072.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92259) |
 | [S15-W9-NUL9-NKY2-episodes](../../results/phase_2_4_stage_15/WEEK9/NUL9-NKY2-episodes.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92063) |
+| [S15-W9-NUL9-NKY3-six-needs](../../results/phase_2_4_stage_15/WEEK9/NUL9-NKY3-six-needs.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92075) |
 | [S15-W9-SET1-operator-replay-libraries](../../results/phase_2_4_stage_15/WEEK9/SET1-operator-replay-libraries.json) | unknown / unreviewed | unknown | stopped / none recorded | [original](../../FINDINGS.md#L91919) |
+| [S15-W9-SET1-plain-slopes-ext-hundred](../../results/phase_2_4_stage_15/WEEK9/SET1-plain-slopes-ext-hundred.json) | unknown / unreviewed | unknown | constructed description / none recorded | [original](../../FINDINGS.md#L92235) |
+| [S15-W9-SET1-plain-slopes-hundred](../../results/phase_2_4_stage_15/WEEK9/SET1-plain-slopes-hundred.json) | unknown / unreviewed | unknown | constructed description / none recorded | [original](../../FINDINGS.md#L92219) |
+| [S15-W9-SET1-slopes-ext-reference](../../results/phase_2_4_stage_15/WEEK9/SET1-slopes-ext-reference.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L92227) |
 | [S15-W9-SET10-clock-reviewed-0039](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0039.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92011) |
 | [S15-W9-SET10-clock-reviewed-0056](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0056.json) | unknown / unreviewed | unknown | execution failed / none recorded | [original](../../FINDINGS.md#L92015) |
 | [S15-W9-SET10-clock-reviewed-0057](../../results/phase_2_4_stage_15/WEEK9/SET10-clock-reviewed-0057.json) | unknown / unreviewed | unknown | execution failed / none recorded | [original](../../FINDINGS.md#L92019) |
@@ -2265,6 +2290,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
 | [S15-W9-SET5-ewhvs-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/SET5-ewhvs-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91927) |
 | [S15-W9-SHP1-registered-short-list](../../results/phase_2_4_stage_15/WEEK9/SHP1-registered-short-list.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91959) |
+| [S15-W9-SHP5-shape-reference](../../results/phase_2_4_stage_15/WEEK9/SHP5-shape-reference.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L92267) |
 | [S15-W9-TMP6r-invented-equal-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-invented-equal-turns.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91987) |
 | [S15-W9-TMP6r-known-roster-five-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-known-roster-five-turns.json) | unknown / unreviewed | unknown | pilot released / none recorded | [original](../../FINDINGS.md#L91995) |
 | [S15-W9-TMP6r-known-roster-hundred-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-known-roster-hundred-turns.json) | unknown / unreviewed | unknown | affect table released; trait comparison withheld / none recorded | [original](../../FINDINGS.md#L91999) |

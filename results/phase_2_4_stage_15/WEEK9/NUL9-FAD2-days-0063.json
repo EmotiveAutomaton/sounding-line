@@ -1,0 +1,64 @@
+{
+  "unit": "NUL9-FAD2-days-0063",
+  "card": "NUL9",
+  "block": 12,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T20:21:28.040026+00:00",
+  "terminal_sha256": "88dd8f44df68ac16d6e852ba7b4c30b635a99421a3dc9d4a25d529a7d03ea068",
+  "review_sha256": "8555522ea473a2bfd23e4305816424dee1fc5f1a37b0083f4a57e138bd9f75d4",
+  "cost_sha256": "f99024319553b93e9d3b34948a85878e26802551350063346c5ca878bc44b5b0",
+  "result_sha256": {
+    "execute_SUMMARY.json": "2aa4f790b86bc3808477cff8a844fd0ff423ef5e321d439c9b7401686980bb8e",
+    "verify_SUMMARY.json": "2aa4f790b86bc3808477cff8a844fd0ff423ef5e321d439c9b7401686980bb8e"
+  },
+  "reservation_sha256": "48ecd1afc98b773fd8b53815969e097463f2cd79d40fc573ca0fdd628cacb47a",
+  "charged_cpu_seconds": 166.484375,
+  "aggregate_summary": {
+    "control": {
+      "unshuffled": {
+        "autonomy": "void",
+        "competence": "void",
+        "respect": "void"
+      }
+    },
+    "counts": {
+      "daily_people": 173,
+      "days": 857,
+      "missing": {
+        "appreciated": 4899,
+        "chose_doing": 3348,
+        "down": 3333,
+        "good_at_this": 3349,
+        "part_of_company": 4899
+      },
+      "occasions": 8491,
+      "people": 173,
+      "shuffles": 200
+    },
+    "readings": {
+      "flagged": {
+        "autonomy": false,
+        "competence": false,
+        "respect": false
+      },
+      "met_share": {
+        "autonomy": 0.0,
+        "competence": 0.0,
+        "respect": 0.0
+      },
+      "verdict_counts": {
+        "autonomy": {
+          "void": 200
+        },
+        "competence": {
+          "undecided": 2,
+          "void": 198
+        },
+        "respect": {
+          "undecided": 1,
+          "void": 199
+        }
+      }
+    }
+  }
+}

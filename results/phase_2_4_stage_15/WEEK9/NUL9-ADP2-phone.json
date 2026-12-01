@@ -1,0 +1,47 @@
+{
+  "unit": "NUL9-ADP2-phone",
+  "card": "NUL9",
+  "block": 11,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T14:40:11.139966+00:00",
+  "terminal_sha256": "b8aa848eb9e07d5745a2bbb5a95621f9f38b090891d0b78f725da758f6224491",
+  "review_sha256": "dee574bcfa6614c5dabe16f1a4feed6416b6983057bacaf82aba5a48f2702c89",
+  "cost_sha256": "095dd481284eb33cd113e48f35dd2d1a6f430b817ec8dd7cdd0d4641c6cb1cb2",
+  "result_sha256": {
+    "execute_SUMMARY.json": "e12d7300e7e8305f6a436adbaf3b14fffbad5a7fdd46b82216444093931c3f85",
+    "verify_SUMMARY.json": "e12d7300e7e8305f6a436adbaf3b14fffbad5a7fdd46b82216444093931c3f85"
+  },
+  "reservation_sha256": "6f26ed169270d3741b0a728dc29e35ee09bff3677025a861c8418c3d2a251008",
+  "charged_cpu_seconds": 1669.265625,
+  "aggregate_summary": {
+    "control": {
+      "unshuffled": {
+        "bad_minus_good": "undecided"
+      }
+    },
+    "counts": {
+      "ambiguous_people_excluded": 5,
+      "one_play_people_excluded": 31599,
+      "paired_players": 14544,
+      "pairs": 37613,
+      "people": 15463,
+      "plays": 59291,
+      "shuffles": 200
+    },
+    "readings": {
+      "flagged": {
+        "bad_minus_good": false
+      },
+      "met_share": {
+        "bad_minus_good": 0.015
+      },
+      "verdict_counts": {
+        "bad_minus_good": {
+          "met": 3,
+          "missed": 8,
+          "undecided": 189
+        }
+      }
+    }
+  }
+}

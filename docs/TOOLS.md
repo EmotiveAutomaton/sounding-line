@@ -8753,3 +8753,5 @@ Stage 11.2 OPS-S11.2-I4: the single repaired Ollama interface passes the fixed t
 The film and need-support operators reproduced their reference tables. The complete settings operator failed its one registered recovery. The two Worry Waves keys have no verified crosswalk for repeated values.
 
 SET10 diary projection. The filing tool verifies ten original terminals, both native charges per successful replay and the published ADM3 field catalogue. It lists all available comparisons, exclusions and the range of diary medians by provider feeling family. [Tool](../tools/week9_set10_reports.py).
+
+Week 9 diary atlas reporting. The [projection](../tools/week9_atlas_reports.py) checks the original receipts and costs, reports the calibration and each diary, and links the shelf-wide adjustment and equal-weight diary summaries. The [multiplicity audit](../runners/audit_multiplicity.py) independently recomputes every adjusted probability.

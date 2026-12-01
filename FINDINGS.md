@@ -92063,3 +92063,211 @@ Criticism met in 0 of 200. Being upstaged met in 0 of 200. 310 people and 28,641
 ### S15-W9-NUL9-NKY2-episodes
 
 Autonomy and anger met in 1 of 200. Relatedness and depressed mood met in 0 of 200. 398 people and 398 episodes. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Report and numerical table](docs/exchange/r48/W9-NUL9-NKY2-episodes.md).
+
+### S15-W9-ATL4-person-slopes-replay
+
+Does the plain personal-slope operator reproduce its registered simulation table? 510 simulated settings with 30 replicates per setting.
+
+**Method.** The counted job generated the full reference table and ran the supplied comparator. Each row label gives its input configuration and measured quantity.
+
+Within one run: the largest difference is 0.0007 (row 207, true_recovery_pooled). This validates the plain operator in constructed worlds. The robust settings calibration remains held. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-slopes-replay.md).
+
+### S15-W9-NUL9-NKY3-six-needs
+
+How often did the shuffled data meet each registered prediction? 239 people and 2,056 occasions.
+
+**Method.** The intact data first reproduced the original comparisons. The ten feelings moved together across complete days of each person. Each shuffle repeated the same reliability correction and 2,000 whole-person draws.
+
+Hostility met in 0 of 200. Shame met in 0 of 200. Inspiration met in 0 of 200. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Full report and numerical table](docs/exchange/r48/W9-NUL9-NKY3-six-needs.md).
+
+### S15-W9-NUL9-ADP2-phone
+
+How often did the shuffled data meet each registered prediction? 14,544 people and 37,613 consecutive play pairs.
+
+**Method.** The intact data first reproduced the original comparisons. Next-play opening ratings moved among the same player's consecutive play pairs. Earlier-play predictors stayed fixed. Each shuffle repeated the within-player fit and its 2,000 whole-player draws.
+
+Bad minus good met in 3 of 200. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Full report and numerical table](docs/exchange/r48/W9-NUL9-ADP2-phone.md).
+
+### S15-W9-ATL4-person-diary-0039
+
+Do people's usual feelings and their responses to needs or events repeat across days? 515 people contributed 28,027 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+1 of 1 pairs returned fit summaries. 1 fell under the descriptive floor rule. 0 of 0 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0039.md).
+
+### S15-W9-ATL4-person-diary-0056
+
+Do people's usual feelings and their responses to needs or events repeat across days? 327 people contributed 29,512 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+487 of 880 pairs returned fit summaries. 299 fell under the descriptive floor rule. 39 of 188 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0056.md).
+
+### S15-W9-ATL4-person-diary-0057
+
+Do people's usual feelings and their responses to needs or events repeat across days? 2,272 people contributed 64,810 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+734 of 1,300 pairs returned fit summaries. 496 fell under the descriptive floor rule. 166 of 238 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0057.md).
+
+### S15-W9-ATL4-person-diary-0072
+
+Do people's usual feelings and their responses to needs or events repeat across days? 562 people contributed 7,747 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+253 of 660 pairs returned fit summaries. 92 fell under the descriptive floor rule. 62 of 161 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0072.md).
+
+### S15-W9-ATL4-person-diary-0060
+
+Do people's usual feelings and their responses to needs or events repeat across days? 199 people contributed 8,672 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+37 of 431 pairs returned fit summaries. 37 fell under the descriptive floor rule. 0 of 0 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0060.md).
+
+### S15-W9-ATL4-person-diary-0070
+
+Do people's usual feelings and their responses to needs or events repeat across days? 82 people contributed 4,248 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+340 of 360 pairs returned fit summaries. 102 fell under the descriptive floor rule. 37 of 238 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0070.md).
+
+### S15-W9-ATL4-person-diary-0003
+
+Do people's usual feelings and their responses to needs or events repeat across days? 122 people contributed 3,109 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+128 of 128 pairs returned fit summaries. 120 fell under the descriptive floor rule. 0 of 8 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0003.md).
+
+### S15-W9-ATL4-person-diary-0042
+
+Do people's usual feelings and their responses to needs or events repeat across days? 342 people contributed 17,761 source occasions. 1,070 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+16 of 48 pairs returned fit summaries. 9 fell under the descriptive floor rule. 2 of 7 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0042.md).
+
+### S15-W9-ATL4-person-diary-0043
+
+Do people's usual feelings and their responses to needs or events repeat across days? 330 people contributed 11,683 source occasions. 2,379 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+10 of 48 pairs returned fit summaries. 5 fell under the descriptive floor rule. 2 of 5 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0043.md).
+
+### S15-W9-ATL4-person-diary-0044
+
+Do people's usual feelings and their responses to needs or events repeat across days? 13 registered fields were reviewed. No analytical roster was formed.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+The diary has no verified day field for forming odd and even days. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0044.md).
+
+### S15-W9-ATL4-person-diary-0062
+
+Do people's usual feelings and their responses to needs or events repeat across days? 322 people contributed 13,880 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+21 of 21 pairs returned fit summaries. 21 fell under the descriptive floor rule. 0 of 0 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0062.md).
+
+### S15-W9-ATL4-person-diary-0063
+
+Do people's usual feelings and their responses to needs or events repeat across days? 173 people contributed 8,491 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+80 of 90 pairs returned fit summaries. 32 fell under the descriptive floor rule. 10 of 48 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0063.md).
+
+### S15-W9-ATL4-person-diary-0064
+
+Do people's usual feelings and their responses to needs or events repeat across days? 245 people contributed 29,178 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+7 of 7 pairs returned fit summaries. 0 fell under the descriptive floor rule. 6 of 7 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0064.md).
+
+### S15-W9-ATL4-person-diary-0073
+
+Do people's usual feelings and their responses to needs or events repeat across days? 227 people contributed 8,628 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+35 of 63 pairs returned fit summaries. 35 fell under the descriptive floor rule. 0 of 0 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0073.md).
+
+### S15-W9-ATL4-person-diary-0076
+
+Do people's usual feelings and their responses to needs or events repeat across days? 519 people contributed 43,596 source occasions. 0 occasions lacked a usable day.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only.
+
+60 of 102 pairs returned fit summaries. 0 fell under the descriptive floor rule. 35 of 60 tested slope repeats passed the shelf-wide adjustment. The original record lists every unavailable pair and its reason. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-person-diary-0076.md).
+
+### S15-W9-ATL4-shelf
+
+Do people's usual feelings and their responses to needs or events repeat across days? 35 source diaries screened. 15 had candidate pairs, including one without a verified day. 2,209 pairs supplied fitted summaries.
+
+**Method.** The operator fitted each feeling against a need or event on odd and even days. The corrected rank correlations measure how consistently people rank across halves. Held-out skill compares a person's slope pulled toward the group with the common group slope. Intervals resample whole people 2,000 times. Positive slope repeat is tested by reassigning even-day slopes among people 2,000 times. The Benjamini–Yekutieli adjustment spans all eligible pairs on the shelf. When over one fifth of observed feeling ratings were at the lowest step, the plain fit is descriptive only. Within each group the median of diary-specific medians gives equal weight to each contributing diary. These group summaries have no pooled interval.
+
+359 of 960 tested slope repeats were marked. 1,249 additional fitted pairs are plain descriptions under the floor rule. An atlas of many cells finds some by chance; a cell marked here is a lead for a registered row. [Full report and numerical table](docs/exchange/r48/W9-ATL4-shelf.md).
+
+### S15-W9-SET1-plain-slopes-hundred
+
+How consistently do personal slopes recover across the larger simulated samples? 744 configuration rows. Replicates per configuration: 100. Several estimates use the same replicates.
+
+**Method.** The original script generated the table. The registered constants raised replication to 100 and included the additional diary lengths. The operator and generated populations otherwise followed the reference script.
+
+The full grid returned 744 settings at 100 replicates each. Diary lengths included 7, 14, 21, 30, 45, 56, 90 days. The made people react by the model's own lines. Real people may not, and a setting recovered here can still fail there. [Report and table](docs/exchange/r48/W9-SET1-plain-slopes-hundred.md).
+
+### S15-W9-SET1-slopes-ext-reference
+
+Does the extended plain-slope simulation reproduce its reference? 78 configuration rows. Replicates per configuration: 30. Several estimates use the same replicates.
+
+**Method.** The original script generated the table. The supplied comparator checked row labels and numerical entries.
+
+The comparator reported identical. All 78 reference rows were checked. The made people react by the model's own lines. Real people may not, and a setting recovered here can still fail there. [Report and table](docs/exchange/r48/W9-SET1-slopes-ext-reference.md).
+
+### S15-W9-SET1-plain-slopes-ext-hundred
+
+How consistently do personal slopes recover across the larger simulated samples? 123 configuration rows. Replicates per configuration: 100. Several estimates use the same replicates.
+
+**Method.** The original script generated the table. The registered constants raised replication to 100 and included the additional diary lengths. The operator and generated populations otherwise followed the reference script.
+
+The full grid returned 123 settings at 100 replicates each. Diary lengths included 14, 21, 30, 45, 56, 90, 120 days. The made people react by the model's own lines. Real people may not, and a setting recovered here can still fail there. [Report and table](docs/exchange/r48/W9-SET1-plain-slopes-ext-hundred.md).
+
+### S15-W9-NUL9-FAD2-days-0062
+
+How often did the shuffled data meet each registered prediction? 322 people and 3,387 person-days.
+
+**Method.** The intact data first reproduced the original comparisons. The sadness ratings moved across complete days of each person. Need ratings stayed on their original days. Each shuffle repeated the two-rate comparison and its support checks. Either direction clear of zero met the non-directional criterion.
+
+Autonomy met in 0 of 200. Competence met in 0 of 200. Respect met in 0 of 200. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Report and table](docs/exchange/r48/W9-NUL9-FAD2-days-0062.md).
+
+### S15-W9-NUL9-FAD2-days-0063
+
+How often did the shuffled data meet each registered prediction? 173 people and 857 person-days.
+
+**Method.** The intact data first reproduced the original comparisons. The sadness ratings moved across complete days of each person. Need ratings stayed on their original days. Each shuffle repeated the two-rate comparison and its support checks. Either direction clear of zero met the non-directional criterion.
+
+Autonomy met in 0 of 200. Competence met in 0 of 200. Respect met in 0 of 200. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Report and table](docs/exchange/r48/W9-NUL9-FAD2-days-0063.md).
+
+### S15-W9-NUL9-FAD2-days-0072
+
+How often did the shuffled data meet each registered prediction? 562 people and 7,747 person-days.
+
+**Method.** The intact data first reproduced the original comparisons. The sadness ratings moved across complete days of each person. Need ratings stayed on their original days. Each shuffle repeated the two-rate comparison and its support checks. Either direction clear of zero met the non-directional criterion.
+
+Autonomy met in 0 of 200. Competence met in 0 of 200. Respect met in 0 of 200. A shuffle shows what the operator returns when occasions carry nothing; it cannot show that a met verdict is true. [Report and table](docs/exchange/r48/W9-NUL9-FAD2-days-0072.md).
+
+### S15-W9-SHP5-shape-reference
+
+Does the registered shape reference reproduce in constructed panels? 440 configuration rows. Replicates per configuration: 100. Several estimates use the same replicates.
+
+**Method.** The original script generated the table. The supplied comparator checked row labels and numerical entries.
+
+The original program returned 440 constructed configurations within the supplied comparator tolerance. The empirical HCP study awaits its behavioural table and source card. [Report and numerical table](docs/exchange/r48/W9-SHP5-shape-reference.md).

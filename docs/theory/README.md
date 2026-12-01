@@ -320,3 +320,7 @@ The 14 film consensus curves left both predicted leads and the sadness–Undo ti
 ## Round 39 need changes in diaries
 
 Across five diaries with sadness estimates, adding the change since the previous need rating had a median held-out skill gain of −0.00016, ranging from −0.00101 to +0.00434 across diary medians. Small changes in either direction leave the value of this term for other settings open. The combined sheet reports each of the 41 estimable feeling families and retains unsupported comparisons. Need and feeling are rated at the same prompt, and a change is noisier than a level. A term can matter and still not show at a week of days. [Seven-part report and tables](../exchange/r48/W9-SET10-diary-shelf.md).
+
+The Round 39 diary atlas screened 35 diaries for repeatable differences in how people respond to a need or event. Of 960 pairs eligible for the plain-fit test, 359 were marked after one adjustment across the shelf. The 1,249 floor-heavy pairs supplied descriptive fits only. The marks nominate comparisons for a registered test. They do not establish stable traits. [Atlas report and uncertainty](../exchange/r48/W9-ATL4-shelf.md).
+
+The extended plain-slope simulation reproduced all 78 reference settings. The two larger grids show recovery and false detections in constructed worlds at 100 replicates per setting. Their results do not establish which settings can be recovered from a human diary. [Main grid](../exchange/r48/W9-SET1-plain-slopes-hundred.md) · [Extended grid](../exchange/r48/W9-SET1-plain-slopes-ext-hundred.md).

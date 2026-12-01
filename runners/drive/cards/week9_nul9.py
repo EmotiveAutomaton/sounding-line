@@ -9,12 +9,15 @@ import pandas as pd
 from . import week9_anx1 as anxiety, week9_dating as dating, week9_local as local, week9_nul9_more as more
 from .week9_local import checked as check
 from . import week9_shuffle_continuation as continuation
+from . import week9_shuffle_fading as fading
 
 
 PARENTS={"NUL9-BND1-dating":"BND1-dating","NUL9-ANX1-diary-0070":"ANX1-diary-0070"}
 
 
 def design(unit):
+    if unit in fading.PARENTS:
+        return fading.design(unit)
     if unit in continuation.PARENTS:
         return continuation.design(unit)
     if unit in more.PARENTS:
@@ -47,10 +50,12 @@ def fixture():
     assert np.isnan(shuffled[2])
     assert sorted(shuffled[:2])==[1,2] and sorted(shuffled[-2:])==[8,9]
     return dict(checks=["within-person only","missing positions fixed","same original marginal", more.fixture(),
-                        continuation.fixture()])
+                        continuation.fixture(), fading.fixture()])
 
 
 def run(unit,directory,mode):
+    if unit in fading.PARENTS:
+        return fading.run(unit,directory,mode)
     if unit in continuation.PARENTS:
         return continuation.run(unit,directory,mode)
     if unit in more.PARENTS:

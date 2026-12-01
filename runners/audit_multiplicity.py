@@ -62,7 +62,9 @@ BH is only valid under independence or positive dependence.
 
 from __future__ import annotations
 
+import csv
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -1177,6 +1179,27 @@ def report(fam: list[tuple], title: str) -> tuple[list[dict], dict]:
     return rows, summ
 
 
+def atlas_family() -> dict:
+    """Check the separately registered descriptive family against the released table."""
+    path = REPO / "results/phase_2_4_stage_15/WEEK9/ATL4-shelf-cells.csv"
+    with path.open(encoding="utf8", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    tested = []
+    marked = 0
+    for row in rows:
+        if row["p"]:
+            assert row["floor_only"] == "False" and row["q"]
+            tested.append(row)
+        else:
+            assert not row["q"] and not row["fdr_mark"]
+    for row, adjusted in zip(tested, by([float(r["p"]) for r in tested]), strict=True):
+        assert math.isclose(adjusted, float(row["q"]), rel_tol=1e-12)
+        assert (adjusted <= .10) == (row["fdr_mark"] == "True")
+        marked += adjusted <= .10
+    return {"source": path.relative_to(REPO).as_posix(), "method": "BY", "threshold": .10,
+            "tested": len(tested), "marked": marked, "role": "descriptive atlas"}
+
+
 def main() -> None:
     fam = [t for t in TESTS if t[2] == "primary"]
     ps = [t[1] for t in fam]
@@ -1247,7 +1270,7 @@ def main() -> None:
          "controls_corrected": {"summary": summ_c, "tests": rows_c},
          "all_one_family": {"summary": summ_all, "tests": rows_all},
          "primary_conclusions_that_flip": flips,
-         "controls_that_would_stop_firing": ctrl_lost}, indent=2),
+         "controls_that_would_stop_firing": ctrl_lost, "week9_diary_atlas": atlas_family()}, indent=2),
         encoding="utf-8", newline="\n")
     print(f"\nwrote {(RESULTS / 'multiplicity.json').relative_to(REPO)}")
 

@@ -1,0 +1,67 @@
+{
+  "unit": "NUL9-FAD2-days-0062",
+  "card": "NUL9",
+  "block": 12,
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-11-30T20:21:45.371111+00:00",
+  "terminal_sha256": "df4dc35996a281cb3453dc6d9cd9eb1fffc8dd0a3b80156df321a21328abff43",
+  "review_sha256": "cb8dbd3cb6cf8cd4e4162017010abd7b5e836f474cfe1c37c502f7546dab8be8",
+  "cost_sha256": "707031a62c37f3c6cdfed01380b6f3702a301137e52eb145101797049d583586",
+  "result_sha256": {
+    "execute_SUMMARY.json": "cee42a02b8255974b76522a24b281e19da951912bb776b0c96db5ac0187a105a",
+    "verify_SUMMARY.json": "cee42a02b8255974b76522a24b281e19da951912bb776b0c96db5ac0187a105a"
+  },
+  "reservation_sha256": "c7ae76bd803c258fc134eab01c93f260bf175fb612aa5ddf77ec087f326f494b",
+  "charged_cpu_seconds": 187.859375,
+  "aggregate_summary": {
+    "control": {
+      "unshuffled": {
+        "autonomy": "undecided",
+        "competence": "undecided",
+        "respect": "undecided"
+      }
+    },
+    "counts": {
+      "daily_people": 322,
+      "days": 3387,
+      "missing": {
+        "against_own_will": 11582,
+        "connected": 11573,
+        "excluded_ostracized": 11571,
+        "failure": 11572,
+        "mastered_challenges": 11572,
+        "own_way": 11572,
+        "sad_daily": 11585,
+        "unappreciated": 11581
+      },
+      "occasions": 13880,
+      "people": 322,
+      "shuffles": 200
+    },
+    "readings": {
+      "flagged": {
+        "autonomy": false,
+        "competence": false,
+        "respect": false
+      },
+      "met_share": {
+        "autonomy": 0.0,
+        "competence": 0.0,
+        "respect": 0.0
+      },
+      "verdict_counts": {
+        "autonomy": {
+          "undecided": 1,
+          "void": 199
+        },
+        "competence": {
+          "void": 200
+        },
+        "respect": {
+          "undecided": 2,
+          "void": 198
+        }
+      }
+    }
+  }
+}
