@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+Dec 01 19:44 PT. The workstation runs serially on two logical CPUs at below-normal priority in Gear 1. Spark stays in CPU-only Gear 2. Block 16 has no qualified study; its six-hour check is Dec 02 01:44 PT. The HCP export and archive card arrived. The SHP5 runner passed its constructed rehearsal. One sealed invocation is approved and unspent pending the score fields' missing-value convention.
+
 Dec 01 04:52 PT. Both Sounding Line dispatchers are live in CPU-only Gear 2. Gear 1 applies only to the workstation. Block 14 closed with zero study starts and zero outstanding results. Block 15 is armed with an empty roster until the next source qualification or the six-hour check at Dec 01 10:52 PT.
 
 Nov 30 18:58 PT. Sounding Line is in CPU-only Gear 1 on the workstation and Spark. Each lane runs one job at a time on at most two logical CPUs. Both dispatchers are live. Block 14 has no eligible unit, and its six-hour deadline remains Dec 01 00:28 PT. The next empirical shape study needs the HCP behavioural export and archive source card.

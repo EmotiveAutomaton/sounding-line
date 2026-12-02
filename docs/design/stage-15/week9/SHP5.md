@@ -1,3 +1,14 @@
 # SHP5. A second database (E6; waits in section 4)
 
 When the curator exports the Human Connectome Project's behavioural table (step 3 of the data guide): `ops/op_shape.py` on its open scores (the five traits; meaning and purpose; self-efficacy; loneliness, friendship and the two support scores; perceived rejection and hostility; sleep quality, strength and endurance; life satisfaction). It has no measure of standing and no family id in the open table, so Respect is dropped and intervals resample people. Class and terms by the data collection thread's card. Limit sentence: a second database gives a second sample and the same questionnaires' wording; agreement between them is not agreement between methods.
+
+
+## December 1 admission
+
+The curator approved one sealed research invocation against Week 9 and the existing SHP5 allowance. The constructed reference remains a local job. The HCP behavioural source is class S. The archive confirmed the original CSV hash and 17 headers. The installed runner verifies file access and the hash inside the seal. The export's missing-value convention is outstanding. Copies of the participant table stay inside the approved environment.
+
+The registered operator requires four measured needs. The HCP branch calls its same standardization, person resampling, weighted ranks, partial-correlation and interval functions for the three observed needs. Four-need contrasts and paths conditioned on Respect are unavailable. The rehearsal matched nine gap estimates and both interval endpoints to the original four-need operator on invented data.
+
+The analysis uses complete scores across the 17 columns, unique Subject keys and 2,000 draws of whole people. Competence uses self-efficacy, Meaning uses meaning and purpose, and Belonging averages standardized friendship, emotional and instrumental support, reversed loneliness, rejection and hostility. The body averages standardized strength, endurance and reversed PSQI. General feeling uses life satisfaction. Neuroticism is reversed once. The finer table returns all ten pairwise correlations among those five scores, five trait partials per need and three registered trait gaps per need. The coarse form retains the three mapped-trait gaps. The summary uses the full-roster association of meaning and purpose with life satisfaction. Each interval uses its contributing roster and the installed release selector checks the joint disclosure surface.
+
+Table codes 100 + 10i + j give pairwise correlations, ordered Competence, Meaning, Belonging, body, life satisfaction from zero. Codes 200 + 10i + k give each need's trait partials for k = 0 to 4 (reversed N, E, O, A, C). Offsets 5, 6 and 7 give the mapped-trait gap, reversed-N gap and mapped-trait gap excluding N as a rival. Apply the HCP archive's required credit and method citations to the empirical report.

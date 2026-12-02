@@ -1,5 +1,13 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## HCP Young Adult intake
+
+| Source | Verified capability |
+|---|---|
+| HCP YA S1200 behavioral export | Curator's unchanged portal CSV held under `private/hcp-ya-open-behavioral`. All 17 SHP5 scores are present by header, along with `Subject`. The export provides no family ID. Source class S and HCP open-access agreement apply. [Provider dictionary](https://wiki.humanconnectome.org/docs/HCP-YA%20Data%20Dictionary-%20Updated%20for%20the%201200%20Subject%20Release.html) |
+| HCP S1200 Group Average v1 | Unchanged ZIP held under `private/hcp-s1200-group-average`. Group structural and task fMRI maps plus the documented participant-derived composites. Held packed under the HCP agreement. [Provider release](https://www.cpcontacts.humanconnectome.org/study/hcp-young-adult/article/s1200-group-average-data-release) |
+
+
 The sealed five-round pilot released five cells over one roster of 868 writers. Its fourth output measures order, savings and serenity. An independent binding to Meaning remains open. The three-wave field check released no roster on its first attempt. Both facts constrain how these instruments may be used. [Pilot](exchange/r48/W9-TRT1-original-five-rounds.md) · [Survey check](exchange/r48/W9-SHP1-three-survey-field-check-v2.md).
 
 ### Week 9 operator checks
@@ -8755,3 +8763,29 @@ The film and need-support operators reproduced their reference tables. The compl
 SET10 diary projection. The filing tool verifies ten original terminals, both native charges per successful replay and the published ADM3 field catalogue. It lists all available comparisons, exclusions and the range of diary medians by provider feeling family. [Tool](../tools/week9_set10_reports.py).
 
 Week 9 diary atlas reporting. The [projection](../tools/week9_atlas_reports.py) checks the original receipts and costs, reports the calibration and each diary, and links the shelf-wide adjustment and equal-weight diary summaries. The [multiplicity audit](../runners/audit_multiplicity.py) independently recomputes every adjusted probability.
+
+## Late Wave A holdings verified on December 1
+
+| Holding | Files | Bytes | Available material and terms |
+|---|---:|---:|---|
+| EmoGator vocal bursts · `emogator-vocal-bursts` | 32,130 | 523,644,979 | Apache-2.0. Provider MP3 tree only. Each actor made the bursts for the category assigned in the provider filename; the README maps the category codes. No category checkpoint or code. [Provider](https://github.com/fredbuhl/EmoGator) |
+| EmpatheticDialogues · `empatheticdialogues` | 1 | 28,022,709 | CC BY-NC 4.0. Dialogues grounded in a situation and feeling supplied by the speaker. Only the direct public data tarball. [Provider](https://github.com/facebookresearch/EmpatheticDialogues) |
+| CHEER embodied emotion · `cheer-embodied-emotion` | 3 | 27,163,141 | none stated; tests only. The gold tables use human labels on body-part mentions in personal blogs drawn from the ICWSM 2009 and 2011 Spinn3r releases. The author paper distinguishes these gold labels from automatic weak supervision. [Provider](https://github.com/yyzhuang1991/Embodied-Emotions) |
+| CHEER-Ekman · `cheer-ekman` | 3 | 4,955,033 | Apache-2.0. The paper-linked GitHub project points to this author-published edition. Use the Hugging Face files with its dataset-specific license and documented split names. Two independent annotators relabelled the eligible positive CHEER sentences and adjudicated disagreements. [Provider](https://huggingface.co/datasets/menamerai/cheer-ekman) |
+| Lancaster sensorimotor norms · `lancaster-sensorimotor-norms` | 1 | 17,196,336 | CC BY 4.0. Aggregate published word norms: six perceptual modalities including interoception, and five body effectors. The OSF Data component supplies the current aggregate CSV. [Provider](https://osf.io/rwhs6/) |
+| Glasgow lexical norms · `glasgow-word-norms` | 1 | 814,379 | none stated; tests only. Publisher ESM 2 CSV for the nine rated dimensions. Article is CC BY 4.0; its separate CSV has no explicit data-rights line. [Provider](https://link.springer.com/article/10.3758/s13428-018-1099-3) |
+| Warriner English lemma norms · `warriner-affective-word-norms` | 1 | 1,131,281 | none stated; tests only. Publisher ESM 1 ZIP; valence, arousal and dominance norms. [Provider](https://link.springer.com/article/10.3758/s13428-012-0314-x) |
+| General Social Survey cumulative Stata · `gss-1972-2024` | 1 | 47,562,980 | NORC GSS data terms. Use the GSS citation prescribed by NORC for publications and presentations. Overall site terms and the GSS access terms apply. [Provider](https://gss.norc.org/terms-and-conditions.html) |
+| Global Flourishing Study wave two · `gfs-wave2-open` | 1 | 123,447,801 | CC BY 4.0. Named public wave-two CSV only. Sensitive files and alternate formats excluded. [Provider](https://osf.io/ge2x5/) |
+| Global Flourishing Study wave-two codebook · `gfs-wave2-codebook` | 1 | 2,120,830 | CC BY 4.0. Official wave-two codebook paired with the separate public CSV release. [Provider](https://osf.io/28c5u/) |
+| COVIDiSTRESS global survey round I · `covidistress-i` | 3 | 90,473,448 | CC0 1.0. Primary current clean data file plus provider cleaning documentation. The older incremental extractions and standalone code are excluded. [Provider](https://osf.io/z39us/) |
+| COVIDiSTRESS II public measure documentation · `covidistress-ii-documentation` | 4 | 448,355 | CC BY 4.0. Official measure, translation and companion documentation only. The published analysis identifies Final_COVIDiSTRESS_Vol2_Cleaned.csv, which is not listed on the live public OSF paths reviewed in this batch. [Provider](https://osf.io/vxuf4/) |
+| Sened couples daily empathic perceptions · `sened-couples-daily` | 5 | 1,804,257 | none stated; tests only. Three dyadic day-level studies. Both partners report their own anxiety, anger and sadness and estimate the same three feelings in their partner. Exact variable spellings are pending the two provider measure lists. No SAS code or serialized R. [Provider](https://osf.io/wsuta/) |
+| Levavi-Francy couples diaries · `levavi-francy-dyadic-diary` | 4 | 7,963,195 | none stated; tests only. Both public study tables, codebook and supplement. Own mood and events including conflict and sex in three- and five-week daily designs. [Provider](https://osf.io/6apg7/) |
+| Berlamont couples conflict ratings · `berlamont-couples-conflict` | 2 | 85,943 | none stated; tests only. Only two provider spreadsheets. The source task reports video recall self/partner ratings; review workbook schema for the released reporting unit. [Provider](https://osf.io/xbytk/) |
+| Simula PMData · `pmdata` | 1 | 1,416,129,266 | CC BY 4.0. Current Simula provider terms give CC BY 4.0 and ask for citation of the 2020 paper. The earlier paper described noncommercial use. Keep the published ZIP packed, including its food-image material. [Provider](https://datasets.simula.no/pmdata/) |
+| USCMed rat ultrasonic vocalizations · `uscmed-rat-usv` | 1 | 5,947,534,635 | CC BY 4.0. Audio and human-marked ultrasonic calls from the Context trial of a conditioned-fear experiment. The release does not describe these tracks as play. See the provider release and the authors' trial methods at arXiv:2503.18928. [Provider](https://zenodo.org/records/15029872) |
+| Decoding baby calls · `decoding-baby-calls` | 2 | 321,384 | CC0 1.0. Official data for the study of adult listeners identifying eliciting situations from emotional infant calls. [Provider](https://zenodo.org/records/5003214) |
+| BIRAFFE2 allowed non-face subset · `biraffe2-biosignals-game-ratings` | 10 | 6,253,427,487 | CC BY 4.0. Provider v1.1.0 regular physiology, game and gamepad logs, NEO-FFI, gaming experience, game experience questionnaires and procedure ratings. Excludes face packages, computed face outputs, photo archives, screencast and duplicated example files. Cite the 2022 Scientific Data descriptor. [Provider](https://zenodo.org/records/5786104) |
+
+The late Wave A manifests, reporting cards and outstanding items are summarized in archive handoff `DC-20261201-WAVE-A`.

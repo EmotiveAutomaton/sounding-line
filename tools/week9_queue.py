@@ -28,10 +28,10 @@ def command(item):
     if not re.fullmatch('[A-Za-z0-9-]+',u) or card not in gear.CARDS:
         raise ValueError('Invalid unit or card')
     if item['lane']=='Spark':
-        if card not in gear.SEALED_CALLS:
+        if not gear.requires_seal(card, u):
             raise ValueError('Unregistered Spark row')
         return ['powershell.exe','-NoProfile','-File','tools/week9_spark.ps1','-Unit',u]
-    if item['lane']!='local' or card in gear.SEALED_CALLS:
+    if item['lane']!='local' or gear.requires_seal(card, u):
         raise ValueError('Wrong local row')
     return [str(ROOT/'.venv/Scripts/python.exe'),'-B','tools/week9_run.py',card,u,'dispatch']
 

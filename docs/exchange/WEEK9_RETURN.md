@@ -1,5 +1,14 @@
 # Week 9 block return
 
+1. **Block 15.** Armed Dec 01 04:52 PT with an empty ready list and free slots. The deadline wake was due at 10:52 PT. Inspection resumed after an interruption. All inventoried earlier studies have reports.
+2. **Completed.** No research unit landed. The SHP5 constructed-data rehearsal passed, including the installed gate, duplicate-key refusal, small-cell and complement checks.
+3. **Stopped or held.** No new failure. SHP5 has all 17 HCP fields and one approved invocation. The archive could not establish the CSV missing-value convention. The need diary and Worry Waves still await their provider bindings.
+4. **Against, and clear.** No new scientific result.
+5. **Sealed lane.** Eleven invocations used and 25 available. The SHP5 invocation remains unspent.
+6. **Compute.** Zero study CPU-seconds charged in this block. All 2,880 nominal slot-minutes were free during its six scheduled hours because no job qualified. Campaign total 155,570.81 CPU-seconds.
+7. **Next block.** Block 16 armed Dec 01 19:44 PT with an empty roster. Workstation Gear 1 and Spark Gear 2 are active. Next six-hour check Dec 02 01:44 PT.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 14.** The ready list was empty with free slots from Nov 30 18:28 PT. The six-hour deadline arrived Dec 01 00:28 PT. The inspection finished at 04:52 PT after an interrupted wake. All inventoried earlier studies have reports.
 2. **Completed.** No study started or finished in this block.
 3. **Stopped or held.** No new failure. The HCP behavioural export and its source card, the need-diary response codes, and the Worry Waves identity rule remain outstanding.

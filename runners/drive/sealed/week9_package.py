@@ -12,10 +12,14 @@ SUPPORT=gear.REPO/'runners/drive/cards/week6_sealed_support_v1.py'
 RELEASE=LIB/'week6-sm-science/independent_release.py'
 
 
-def package(study, modules, config, cpu_limit, fixture=False):
+def package(study, modules, config, cpu_limit, fixture=False, standalone=()):
     if study not in modules or not 0<cpu_limit<=20000:
         raise ValueError('Missing entry or invalid CPU limit')
     contents={str(p.relative_to(gear.REPO)).replace('\\','/'):p.read_bytes() for p in modules}
+    for path in standalone:
+        if not path.stem.isidentifier() or path.suffix != '.py' or path.name in contents:
+            raise ValueError('Invalid standalone module')
+        contents[path.name] = path.read_bytes()
     contents['runners/drive/cards/week6_sealed_support_v1.py']=SUPPORT.read_bytes()
     contents['independent_release.py']=RELEASE.read_bytes()
     contents['week6_sealed_support_v1.py']=b'from runners.drive.cards.week6_sealed_support_v1 import *\n'

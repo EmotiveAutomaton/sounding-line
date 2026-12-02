@@ -40,7 +40,11 @@ ROW_LIMITS = {
     'WK9T': 0, 'SAD1b': 150000, 'NKY1b': 60000,
 }
 CARDS = frozenset(ROW_LIMITS)
-SEALED_CALLS = {'SHP1': 2, 'SHP2': 2, 'SHP3': 3, 'SHP4': 2, 'TRT1': 3, 'TRT2': 20, 'TMP6r': 4}
+SEALED_CALLS = {'SHP1': 2, 'SHP2': 2, 'SHP3': 3, 'SHP4': 2, 'SHP5': 1, 'TRT1': 3, 'TRT2': 20, 'TMP6r': 4}
+
+
+def requires_seal(card, unit):
+    return card in SEALED_CALLS and (card, unit) != ('SHP5', 'SHP5-shape-reference')
 
 
 def check_sealed_call(root, card, kind, requested):
@@ -103,7 +107,7 @@ def admit(directory, *, card, source, requested, peak, sealed, pins, invocation_
     if not math.isfinite(peak) or peak <= 0 or pins.get(str(AUTHORITY)) != PACKET_SHA256:
         raise ValueError('Missing authority or resource inputs')
     pins = {**pins, str(RULING): RULING_SHA256}
-    if sealed != (card in SEALED_CALLS):
+    if sealed != requires_seal(card, directory.name):
         raise ValueError('Wrong execution host for the registered row')
     pins = {**pins, str(BUNDLE): BUNDLE_SHA256}
     owner = native_identity()
