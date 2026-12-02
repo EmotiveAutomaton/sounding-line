@@ -5,3 +5,5 @@
 - **Guess (the analyst's).** At every count real people's curves lie below the made world's middle spread.
 - **Limit sentence.** Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14.
 - **What changes in the engine.** The number of days the engine should ask for before it shows a person row.
+
+**Block 17, diary 0039.** The run uses the reviewed depressed-feeling and loneliness fields, averaging complete pairs within each person and study day. Each of 20 seeded samples draws distinct days without replacement from people with at least the requested count. The halves retain original study-day parity. Each count records support and the median corrected repeat across supported draws for the level, dial and slope. The parent diary exceeded the one-fifth floor, so plain estimates are descriptive. SET1 supplies the separate constructed comparison.

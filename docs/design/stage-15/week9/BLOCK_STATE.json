@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T03:44:45.110601+00:00",
+  "as_of": "2026-12-02T10:01:47.658030+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -3594,6 +3594,238 @@
       "plan_sha256": "d1be80da430ea565aec675baa354a8de83cd20ab538aa5065e6540684c9c913b",
       "held": {},
       "sealed": []
+    },
+    "17": {
+      "armed": "2026-12-02T09:55:39.326776+00:00",
+      "block": 17,
+      "deadline": "2026-12-02T15:55:39.326776+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 18000,
+          "card": "SET8",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET8",
+            "SET8-0039-days-7",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET8-0039-days-7",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "ATL4-person-slopes-replay",
+            "ATL4-person-diary-0039"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET8-0039-days-7.json",
+          "review_sha256": "bec823fc0bb9e990ad52e0a6483045b58bef6f1d09f2f2312b17cb6de0abb0b1",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET8-0039-days-7",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET8-0039-days-7.md"
+        },
+        {
+          "cap_cpu_seconds": 18000,
+          "card": "SET8",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET8",
+            "SET8-0039-days-14",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET8-0039-days-14",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "ATL4-person-slopes-replay",
+            "ATL4-person-diary-0039"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET8-0039-days-14.json",
+          "review_sha256": "9f802ab9ee328be5d37073dd519e6ccc63bc5dc96956cb72330ed364d02167e8",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET8-0039-days-14",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET8-0039-days-14.md"
+        },
+        {
+          "cap_cpu_seconds": 18000,
+          "card": "SET8",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET8",
+            "SET8-0039-days-21",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET8-0039-days-21",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "ATL4-person-slopes-replay",
+            "ATL4-person-diary-0039"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET8-0039-days-21.json",
+          "review_sha256": "269354633b618bbe6e0a882c25694e5a8f86a047c0f92b0add5df889d78263bb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET8-0039-days-21",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET8-0039-days-21.md"
+        },
+        {
+          "cap_cpu_seconds": 18000,
+          "card": "SET8",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET8",
+            "SET8-0039-days-30",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET8-0039-days-30",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "ATL4-person-slopes-replay",
+            "ATL4-person-diary-0039"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET8-0039-days-30.json",
+          "review_sha256": "4a22f3171bda527bba3d74b213a7bb597d237712091c566625bf1f2c2f23f65d",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET8-0039-days-30",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET8-0039-days-30.md"
+        },
+        {
+          "cap_cpu_seconds": 18000,
+          "card": "SET8",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET8",
+            "SET8-0039-days-45",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET8-0039-days-45",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "ATL4-person-slopes-replay",
+            "ATL4-person-diary-0039"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET8-0039-days-45.json",
+          "review_sha256": "fbd58792d3225096538f114212da18e25e162cb3ed48eef30878af47a579c4fb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET8-0039-days-45",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET8-0039-days-45.md"
+        },
+        {
+          "cap_cpu_seconds": 18000,
+          "card": "SET8",
+          "command": [
+            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET8",
+            "SET8-0039-days-60",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET8-0039-days-60",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "ATL4-person-slopes-replay",
+            "ATL4-person-diary-0039"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET8-0039-days-60.json",
+          "review_sha256": "7e55ac508419b5492302f4c94a2793c542ba3c1830e1029e48f87b8145a46a67",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET8-0039-days-60",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET8-0039-days-60.md"
+        }
+      ],
+      "plan_sha256": "0ee28b49b8558fb7376c73b2dd366012ea32d53de3c27d74039495ea07d0189d",
+      "held": {},
+      "sealed": []
     }
   },
   "campaign": "S15-WEEK9",
@@ -3620,7 +3852,7 @@
     "SET5": 1.40625,
     "SET6": 0.0,
     "SET7": 0.0,
-    "SET8": 0.0,
+    "SET8": 47.828125,
     "SET9": 0.0,
     "SHP1": 20000.0,
     "SHP2": 0.0,
@@ -3655,7 +3887,7 @@
     "SET5": 1.40625,
     "SET6": 0.0,
     "SET7": 0.0,
-    "SET8": 0.0,
+    "SET8": 47.828125,
     "SET9": 0.0,
     "SHP1": 0.0,
     "SHP2": 0.0,
@@ -3668,7 +3900,7 @@
     "WK9T": 0.0,
     "WWR1": 1.421875
   },
-  "nominal_slot_minutes_since_open": 27402.414746799997,
+  "nominal_slot_minutes_since_open": 30418.754404,
   "open_reservations_cpu_seconds": {},
   "rates": {
     "prior_week8_rows_per_hour": [
@@ -3679,5 +3911,5 @@
   },
   "sealed_calls_available": 25,
   "sealed_calls_used": 11,
-  "week9_slot_minutes_since_open": 374.79518843333335
+  "week9_slot_minutes_since_open": 376.0197525000001
 }

@@ -1,5 +1,14 @@
 # Week 9 block return
 
+1. **Block 16.** The ready list was empty beside free slots from Dec 01 19:44 PT. The six-hour check was due Dec 02 01:44 PT. All earlier inventoried studies have reports.
+2. **Completed.** No unit was assigned in Block 16. The native inspection found no new terminal files in that block.
+3. **Stopped or held.** No new stop. SHP5 awaits the missing-value convention for the 17 HCP score fields. The need diary and Worry Waves await their existing source bindings.
+4. **Against, and clear.** No new scientific result in Block 16.
+5. **Sealed lane.** Spark is available in Gear 2. Eleven of 36 invocations are used. The approved SHP5 invocation is unspent.
+6. **Compute.** Block 16 charged zero study CPU-seconds. Its 2,880 nominal slot-minutes were free. The closing campaign charge was 155,570.81 CPU-seconds.
+7. **Next block.** Block 17 armed at 01:55 PT with six SET8 day counts for diary 0039. The Gear 1 workstation completed and verified all six in sequence. Its filler-only block returns at 07:55 PT on Dec 02 for joint filing.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 15.** Armed Dec 01 04:52 PT with an empty ready list and free slots. The deadline wake was due at 10:52 PT. Inspection resumed after an interruption. All inventoried earlier studies have reports.
 2. **Completed.** No research unit landed. The SHP5 constructed-data rehearsal passed, including the installed gate, duplicate-key refusal, small-cell and complement checks.
 3. **Stopped or held.** No new failure. SHP5 has all 17 HCP fields and one approved invocation. The archive could not establish the CSV missing-value convention. The need diary and Worry Waves still await their provider bindings.

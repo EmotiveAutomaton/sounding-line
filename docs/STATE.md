@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+Dec 02, Block 17. The workstation completed the six SET8 day counts for diary 0039 serially in Gear 1. All six have execution, verification and cost records for the 07:55 PT block return. Spark is available in Gear 2. SHP5 awaits the HCP missing-value convention.
+
 Dec 01 19:44 PT. The workstation runs serially on two logical CPUs at below-normal priority in Gear 1. Spark stays in CPU-only Gear 2. Block 16 has no qualified study; its six-hour check is Dec 02 01:44 PT. The HCP export and archive card arrived. The SHP5 runner passed its constructed rehearsal. One sealed invocation is approved and unspent pending the score fields' missing-value convention.
 
 Dec 01 04:52 PT. Both Sounding Line dispatchers are live in CPU-only Gear 2. Gear 1 applies only to the workstation. Block 14 closed with zero study starts and zero outstanding results. Block 15 is armed with an empty roster until the next source qualification or the six-hour check at Dec 01 10:52 PT.
