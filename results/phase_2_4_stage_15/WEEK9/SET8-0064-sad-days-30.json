@@ -1,0 +1,30 @@
+{
+  "unit": "SET8-0064-sad-days-30",
+  "block": 19,
+  "card": "SET8",
+  "terminal_at": "2026-12-02T17:30:56.439880+00:00",
+  "terminal_sha256": "466f09713448aa3df70b50308fe022bdb5095785fa8956ba43dbc912ca0e5fdb",
+  "result_sha256": "0d06aa32221c6aa902484a39adfb045cb3e14961179ea70e0fa4d6f9214fc218",
+  "review_sha256": "a75a6016ce0d18742aea6e2f0d512895133d0163483088b6be947eeace45fe1c",
+  "cost_sha256": "3e993d9e097dcd88f9b35ca40457895c804314f28cbfe1a671a4b32ba525fc8b",
+  "reservation_sha256": "44d1459d54c32da7d0d137791e2e7af30cf86d48c2f93f54e2268606fbeb6dae",
+  "charged_cpu_seconds": 3.5625,
+  "counts": {
+    "complete_prompts": 28120,
+    "k": 30,
+    "people_with_k": 7,
+    "total_people_with_pair": 245,
+    "valid_days": 4705
+  },
+  "control": {
+    "day_sampling": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.0,
+  "plain_description_only": false,
+  "matched_reference": true
+}

@@ -1,0 +1,30 @@
+{
+  "unit": "SET8-0064-enthusiastic-days-30",
+  "block": 19,
+  "card": "SET8",
+  "terminal_at": "2026-12-02T17:31:46.622554+00:00",
+  "terminal_sha256": "e70993ef81ef827fdfe86bb5bf0f29b1cae4ce4c1f2ef30a0913b00fcd90d913",
+  "result_sha256": "d4fd0a0a26309018a9b0759bbbe8080f493795c2030fa8d4ad2b62362b2b331f",
+  "review_sha256": "44aaa6e88d9fe8096a2d269ce58e875d9da05ef8616592136c8abeecef543304",
+  "cost_sha256": "8cd6a1bb3dc0fb3f8faa21a21a67cd4b865006512f750a36703e2c1b29e42c78",
+  "reservation_sha256": "f08acefe6f6f91a25931d0ca755d49b03d3f45738dd1981c1ef156ff72baec0d",
+  "charged_cpu_seconds": 3.328125,
+  "counts": {
+    "complete_prompts": 25606,
+    "k": 30,
+    "people_with_k": 6,
+    "total_people_with_pair": 245,
+    "valid_days": 4649
+  },
+  "control": {
+    "day_sampling": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.0,
+  "plain_description_only": false,
+  "matched_reference": true
+}

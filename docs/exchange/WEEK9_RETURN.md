@@ -1,5 +1,32 @@
 # Week 9 block return
 
+1. **Blocks 19–21.** The 0064 original roster drained on Dec 02. Its 15:30 PT wake was held behind six delivered reports awaiting scientific acknowledgement. A manual return on Dec 03 found the workstation idle with 28 prepared jobs. The renewed queue started at 04:58 PT. Every earlier inventoried entry has a report.
+2. **Completed.** Block 19 returned 27 verified runs and one failed execution. Block 21 independently replayed all 28 requalified runs. The [original 0064 table](../../results/phase_2_4_stage_15/WEEK9/SET8-0064-curves.csv) preserves the failure. The [same-seed retry](r48/W9-SET8-0064-interested-repair1-days-30-registry2.md) records undefined draws. The [digest](HELD_RESULTS_DIGEST.md) links all 27 parent-feeling reports.
+3. **Stopped or held.** Each Block 20 job stopped before admission because its archive registry digest had changed. The original tables, dictionaries, rights record, controls and other pinned inputs matched. A new immutable review qualified each replacement.
+4. **Against, and clear.** These one-predictor counts are descriptive. The cross-diary comparison remains open.
+5. **Sealed lane.** Spark is healthy and available in Gear 2. Eleven of 36 invocations used. The HCP archive still lacks the documented missing-value convention for SHP5.
+6. **Compute.** Block 19 charged 122.84 CPU-seconds, Block 20 charged zero and Block 21 charged 187.36. Block 19 occupied 4.5 of its 2,880 nominal slot-minutes. The missed handoff added approximately 13 hours 28 minutes of waiting beyond the six-hour deadline.
+7. **Next block.** Block 22 armed Dec 03 at 05:07 PT with 51 reviewed local jobs covering 730 remaining feeling/predictor pairs at their eligible day counts. Both hosts remain in Gear 2. The six-hour check is due Dec 03 at 11:07 PT.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
+1. **Block 18.** The workstation queue emptied at 08:02 PT. The owner requested Gear 2 before the planned 14:00 PT deadline. All inventoried earlier studies have reports. Twelve new reports await remote verification.
+2. **Completed.** All six 0072 runs matched their independent verification. The [count curve](../../results/phase_2_4_stage_15/WEEK9/SET8-0072-curve.csv) lists support at each day count and links each report.
+3. **Stopped or held.** No failed run. Nobody supplied 30, 45 or 60 complete paired days. Those three counts return support only. SHP5 awaits the archive's missing-value convention for the HCP score fields.
+4. **Against, and clear.** The diary series is descriptive. Longer histories select a different set of parents. No verdict on the full count-curve prediction.
+5. **Sealed lane.** Spark is available in Gear 2. Eleven invocations have been used and 25 remain.
+6. **Compute.** The six runs consumed 24.17 CPU-seconds and 0.8 slot-minutes. The block had 717.8 nominal free slot-minutes up to the manual handoff.
+7. **Next block.** Block 19 armed at 09:30 PT. It covers the seven registered feelings in diary 0064 at 7, 14, 21 and 30 days each. The workstation and Spark are in CPU-only Gear 2. Next check 15:30 PT.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
+1. **Block 17.** The six local fillers finished at 01:57 PT on Dec 02, leaving the ready list empty with free capacity. The block returned at its 07:55 PT deadline. Every inventoried earlier study has a report. Six new reports await remote verification.
+2. **Completed.** All six 0039 day counts matched on independent execution and replay. The [count curve](../../results/phase_2_4_stage_15/WEEK9/SET8-0039-curve.csv) and the [study table](../design/stage-15/week9/WK9T.md) link all six reports.
+3. **Stopped or held.** No unit failed. The HCP export missing-value convention, need-diary response key and Worry Waves repeated-ID rule are still pending.
+4. **Against, and clear.** The floor rule makes this diary descriptive. The roster changes with the number of observed days. The registered cross-diary prediction remains open.
+5. **Sealed lane.** Eleven of 36 invocations are used. The approved SHP5 call remains available.
+6. **Compute.** The six runs charged 47.83 CPU-seconds including replay. They occupied 1.2 slot-minutes, leaving 2878.8 nominal slot-minutes free in six hours. No further unit was in the pinned block.
+7. **Next block.** Block 18 armed at 08:00 PT with six day counts for parental sadness and parenting disagreements in diary 0072. The local dispatcher ran them serially in Gear 1. Their joint filing is due at 14:00 PT. Spark remains in Gear 2.
+8. **Records.** [Block state](../design/stage-15/week9/BLOCK_STATE.json) · [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md) · [Digest](HELD_RESULTS_DIGEST.md).
+
 1. **Block 16.** The ready list was empty beside free slots from Dec 01 19:44 PT. The six-hour check was due Dec 02 01:44 PT. All earlier inventoried studies have reports.
 2. **Completed.** No unit was assigned in Block 16. The native inspection found no new terminal files in that block.
 3. **Stopped or held.** No new stop. SHP5 awaits the missing-value convention for the 17 HCP score fields. The need diary and Worry Waves await their existing source bindings.

@@ -1,0 +1,115 @@
+# W9-SET8-0064-interested-repair1-days-30-registry2 · How well do the level and slope for interested feeling and loneliness repeat with 30 observed days per person?
+
+**Registered prediction.** The analyst expected repeat below the constructed middle-spread curve at every count.
+
+**Source and sample.** Class P. openESM diary 0064, registered daily fields for interested feeling and loneliness. 6 of 245 people supplied at least 30 complete paired days. The source supplied 23918 complete prompts across 4603 person-days.
+
+**Registered quantities.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat: 0.823529 (14 day subsamples).
+
+<details><summary>All 91 released quantities</summary>
+
+| Quantity | Estimate [interval] | Size and unit | Observations | Reading |
+|---|---:|---|---:|---|
+| level / median corrected repeat | 0.823529 | 14 day subsamples | — | Descriptive |
+| level / subsample 1 / corrected repeat | 0.947368 [0.2, 1] | 5 people | — | Descriptive |
+| level / subsample 1 / raw repeat | 0.9 [0.111111, 1] | 5 people | — | Descriptive |
+| level / subsample 2 / corrected repeat | 0.823529 [-14, 1] | 5 people | — | Descriptive |
+| level / subsample 2 / raw repeat | 0.7 [-0.875, 1] | 5 people | — | Descriptive |
+| level / subsample 3 / corrected repeat | 0.75 | 5 people | — | Descriptive |
+| level / subsample 3 / raw repeat | 0.6 [-1, 1] | 5 people | — | Descriptive |
+| level / subsample 4 / corrected repeat | 0.823529 [-4, 1] | 5 people | — | Descriptive |
+| level / subsample 4 / raw repeat | 0.7 [-0.666667, 1] | 5 people | — | Descriptive |
+| level / subsample 5 / corrected repeat | 0.823529 [-4, 1] | 5 people | — | Descriptive |
+| level / subsample 5 / raw repeat | 0.7 [-0.666667, 1] | 5 people | — | Descriptive |
+| level / subsample 6 / corrected repeat | 0.947368 [0.2, 1] | 5 people | — | Descriptive |
+| level / subsample 6 / raw repeat | 0.9 [0.111111, 1] | 5 people | — | Descriptive |
+| level / subsample 8 / corrected repeat | 0.823529 [-4, 1] | 5 people | — | Descriptive |
+| level / subsample 8 / raw repeat | 0.7 [-0.666667, 1] | 5 people | — | Descriptive |
+| level / subsample 10 / corrected repeat | 0.947368 [0.2, 1] | 5 people | — | Descriptive |
+| level / subsample 10 / raw repeat | 0.9 [0.111111, 1] | 5 people | — | Descriptive |
+| level / subsample 11 / corrected repeat | 0.823529 [-4, 1] | 5 people | — | Descriptive |
+| level / subsample 11 / raw repeat | 0.7 [-0.666667, 1] | 5 people | — | Descriptive |
+| level / subsample 12 / corrected repeat | 0.947368 [0.2, 1] | 5 people | — | Descriptive |
+| level / subsample 12 / raw repeat | 0.9 [0.111111, 1] | 5 people | — | Descriptive |
+| level / subsample 14 / corrected repeat | 0.823529 [-4, 1] | 5 people | — | Descriptive |
+| level / subsample 14 / raw repeat | 0.7 [-0.666667, 1] | 5 people | — | Descriptive |
+| level / subsample 17 / corrected repeat | 0.947368 [0.2, 1] | 5 people | — | Descriptive |
+| level / subsample 17 / raw repeat | 0.9 [0.111111, 1] | 5 people | — | Descriptive |
+| level / subsample 19 / corrected repeat | 0.823529 [-4, 1] | 5 people | — | Descriptive |
+| level / subsample 19 / raw repeat | 0.7 [-0.666667, 1] | 5 people | — | Descriptive |
+| level / subsample 20 / corrected repeat | 0.823529 [-4, 1] | 5 people | — | Descriptive |
+| level / subsample 20 / raw repeat | 0.7 [-0.666667, 1] | 5 people | — | Descriptive |
+| dial / median corrected repeat | -18 | 14 day subsamples | — | Descriptive |
+| dial / subsample 1 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 1 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 2 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 2 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 3 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 3 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 4 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 4 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 5 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 5 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 6 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 6 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 8 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 8 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 10 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 10 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 11 / corrected repeat | -4.66667 | 5 people | — | Descriptive |
+| dial / subsample 11 / raw repeat | -0.7 [-1, 0.875] | 5 people | — | Descriptive |
+| dial / subsample 12 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 12 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 14 / corrected repeat | -8 | 5 people | — | Descriptive |
+| dial / subsample 14 / raw repeat | -0.8 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 17 / corrected repeat | -4.66667 | 5 people | — | Descriptive |
+| dial / subsample 17 / raw repeat | -0.7 [-1, 0.875] | 5 people | — | Descriptive |
+| dial / subsample 19 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 19 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| dial / subsample 20 / corrected repeat | -18 | 5 people | — | Descriptive |
+| dial / subsample 20 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / median corrected repeat | -18 | 14 day subsamples | — | Descriptive |
+| event slope / subsample 1 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 1 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 2 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 2 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 3 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 3 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 4 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 4 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 5 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 5 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 6 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 6 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 8 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 8 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 10 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 10 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 11 / corrected repeat | -4.66667 | 5 people | — | Descriptive |
+| event slope / subsample 11 / raw repeat | -0.7 [-1, 0.875] | 5 people | — | Descriptive |
+| event slope / subsample 12 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 12 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 14 / corrected repeat | -8 | 5 people | — | Descriptive |
+| event slope / subsample 14 / raw repeat | -0.8 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 17 / corrected repeat | -4.66667 | 5 people | — | Descriptive |
+| event slope / subsample 17 / raw repeat | -0.7 [-1, 0.875] | 5 people | — | Descriptive |
+| event slope / subsample 19 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 19 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| event slope / subsample 20 / corrected repeat | -18 | 5 people | — | Descriptive |
+| event slope / subsample 20 / raw repeat | -0.9 [-1, -0.111111] | 5 people | — | Descriptive |
+| People with the required paired days | 6 | 245 people | — | Support |
+| Constructed one-need diary / carry / base / corrected repeat | 0.9201 | 100 simulation replicates | — | Control |
+| Constructed one-need diary / carry / dial / corrected repeat | 0.3732 | 100 simulation replicates | — | Control |
+| Draws with an undefined correction | 6 | 20 day subsamples | — | Support |
+
+</details>
+
+**Verdict — descriptive.** The operator returned no estimates for 6 subsamples with an undefined correction. Medians use only supported draws. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day.
+
+**Limit.** Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days.
+
+**Withholding and release condition.** No joint confidence interval for the median was registered. Only aggregate statistics are returned.
+
+[Released table](W9-SET8-0064-interested-repair1-days-30-registry2.csv) · [Report generator](../../../tools/r48_reports.py) · [Original record](../../../results/phase_2_4_stage_15/WEEK9/SET8-0064-interested-repair1-days-30-registry2.json)

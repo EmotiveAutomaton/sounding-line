@@ -1,0 +1,30 @@
+{
+  "unit": "SET8-0064-inspired-days-7",
+  "block": 19,
+  "card": "SET8",
+  "terminal_at": "2026-12-02T17:31:50.724144+00:00",
+  "terminal_sha256": "c5c0fe4f2f63ef0eed162bd848906b27e6f74cc3ee1ab18b74a08965954a1545",
+  "result_sha256": "46799053de278d04da83eb34f744811bf82e5dd31395c3fa032a901f99872e60",
+  "review_sha256": "2effee6d1119bd79e0fe753232fe3e1d3425ac307dfcdbca5b685db6b3633487",
+  "cost_sha256": "ef1ac128f7db3cee6bc87f7959facab43fe08586de234b0a570772c971cbaa3c",
+  "reservation_sha256": "bcb50ee5d24f27e5afe9064cb6933054fd1b029d44863cb83cc350cf6c705450",
+  "charged_cpu_seconds": 4.078125,
+  "counts": {
+    "complete_prompts": 26127,
+    "k": 7,
+    "people_with_k": 226,
+    "total_people_with_pair": 245,
+    "valid_days": 4660
+  },
+  "control": {
+    "day_sampling": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.0,
+  "plain_description_only": false,
+  "matched_reference": false
+}

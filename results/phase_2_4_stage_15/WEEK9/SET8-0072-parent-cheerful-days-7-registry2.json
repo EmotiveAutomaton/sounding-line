@@ -1,0 +1,31 @@
+{
+  "unit": "SET8-0072-parent-cheerful-days-7-registry2",
+  "block": 21,
+  "card": "SET8",
+  "terminal_at": "2026-12-03T13:03:03.416666+00:00",
+  "terminal_sha256": "e4647e2409cce45e104d47b9eaf102a9296bf83ae07bb7db5936f7c69c086934",
+  "result_sha256": "d333995693362d7c2fad1ac67168c17fc5c16cd4fe89184297e8dccc9ba2c261",
+  "review_sha256": "a1ba0de9cdcdc7bec21ace949756080b96628fdac5637b9a17cbf40a8dcf5763",
+  "cost_sha256": "8edc3d10ac05382dcb93eca7d84cf081b74693ae26836af48c4bb1a2300f629e",
+  "reservation_sha256": "e7c011c75da476ec0b66f5d0534a686dce76eb995bde4bef67ffc843c0b483f4",
+  "charged_cpu_seconds": 7.453125,
+  "counts": {
+    "complete_prompts": 7590,
+    "k": 7,
+    "people_with_k": 438,
+    "total_people_with_pair": 553,
+    "valid_days": 7590
+  },
+  "control": {
+    "day_sampling": true,
+    "singular_repeat_unavailable": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.023949744797801334,
+  "plain_description_only": false,
+  "matched_reference": false
+}

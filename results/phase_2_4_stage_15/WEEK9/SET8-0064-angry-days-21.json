@@ -1,0 +1,30 @@
+{
+  "unit": "SET8-0064-angry-days-21",
+  "block": 19,
+  "card": "SET8",
+  "terminal_at": "2026-12-02T17:31:25.721102+00:00",
+  "terminal_sha256": "65729b56f8683493272f211b12e5c0c3579e69599451a0b9836e04f30a354eb1",
+  "result_sha256": "fae10af4b170706a1489b6126d59bb05184661fc6ebce8c34c52459d49d4f920",
+  "review_sha256": "9d609c4572571ddd92d1cf166ab72e31c3d69c299fb34c5cf722d7cb853af804",
+  "cost_sha256": "6ee7cfb1e51018abb659279231079016956f70e37c270eddf3d48c87e2bdbaa6",
+  "reservation_sha256": "8fa8d0caa3ae0e4a7fa766c8a59a62dd281783dc72b00072f68eac65d7e584de",
+  "charged_cpu_seconds": 5.015625,
+  "counts": {
+    "complete_prompts": 28018,
+    "k": 21,
+    "people_with_k": 148,
+    "total_people_with_pair": 245,
+    "valid_days": 4716
+  },
+  "control": {
+    "day_sampling": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.0,
+  "plain_description_only": false,
+  "matched_reference": true
+}

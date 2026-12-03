@@ -92271,3 +92271,547 @@ Does the registered shape reference reproduce in constructed panels? 440 configu
 **Method.** The original script generated the table. The supplied comparator checked row labels and numerical entries.
 
 The original program returned 440 constructed configurations within the supplied comparator tolerance. The empirical HCP study awaits its behavioural table and source card. [Report and numerical table](docs/exchange/r48/W9-SHP5-shape-reference.md).
+
+### S15-W9-SET8-0039-days-7
+
+How well do the level and slope for depressed feeling and loneliness repeat with 7 observed days per person? 486 of 514 people supplied at least 7 complete paired days. The source supplied 27827 complete prompts across 27821 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.466; dial / median corrected repeat 0.116; event slope / median corrected repeat 0.116. 486 of 514 people supplied at least 7 complete paired days. The source supplied 27827 complete prompts across 27821 person-days. The parent diary crosses the one-fifth floor threshold. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0039-days-7.md).
+
+### S15-W9-SET8-0039-days-14
+
+How well do the level and slope for depressed feeling and loneliness repeat with 14 observed days per person? 470 of 514 people supplied at least 14 complete paired days. The source supplied 27827 complete prompts across 27821 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.589; dial / median corrected repeat 0.238; event slope / median corrected repeat 0.238. 470 of 514 people supplied at least 14 complete paired days. The source supplied 27827 complete prompts across 27821 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0039-days-14.md).
+
+### S15-W9-SET8-0039-days-21
+
+How well do the level and slope for depressed feeling and loneliness repeat with 21 observed days per person? 451 of 514 people supplied at least 21 complete paired days. The source supplied 27827 complete prompts across 27821 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.684; dial / median corrected repeat 0.335; event slope / median corrected repeat 0.335. 451 of 514 people supplied at least 21 complete paired days. The source supplied 27827 complete prompts across 27821 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0039-days-21.md).
+
+### S15-W9-SET8-0039-days-30
+
+How well do the level and slope for depressed feeling and loneliness repeat with 30 observed days per person? 433 of 514 people supplied at least 30 complete paired days. The source supplied 27827 complete prompts across 27821 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.746; dial / median corrected repeat 0.442; event slope / median corrected repeat 0.442. 433 of 514 people supplied at least 30 complete paired days. The source supplied 27827 complete prompts across 27821 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0039-days-30.md).
+
+### S15-W9-SET8-0039-days-45
+
+How well do the level and slope for depressed feeling and loneliness repeat with 45 observed days per person? 381 of 514 people supplied at least 45 complete paired days. The source supplied 27827 complete prompts across 27821 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.798; dial / median corrected repeat 0.516; event slope / median corrected repeat 0.516. 381 of 514 people supplied at least 45 complete paired days. The source supplied 27827 complete prompts across 27821 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0039-days-45.md).
+
+### S15-W9-SET8-0039-days-60
+
+How well do the level and slope for depressed feeling and loneliness repeat with 60 observed days per person? 300 of 514 people supplied at least 60 complete paired days. The source supplied 27827 complete prompts across 27821 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.817; dial / median corrected repeat 0.547; event slope / median corrected repeat 0.547. 300 of 514 people supplied at least 60 complete paired days. The source supplied 27827 complete prompts across 27821 person-days. The parent diary crosses the one-fifth floor threshold. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0039-days-60.md).
+
+### S15-W9-SET8-0072-days-7
+
+How well do the level and slope for parent sadness and parenting disagreements repeat with 7 observed days per person? 438 of 552 people supplied at least 7 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.626 and dial / median corrected repeat 0.113 and event slope / median corrected repeat 0.113. 438 of 552 people supplied at least 7 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-days-7.md).
+
+### S15-W9-SET8-0072-days-14
+
+How well do the level and slope for parent sadness and parenting disagreements repeat with 14 observed days per person? 329 of 552 people supplied at least 14 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.717 and dial / median corrected repeat 0.137 and event slope / median corrected repeat 0.137. 329 of 552 people supplied at least 14 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-days-14.md).
+
+### S15-W9-SET8-0072-days-21
+
+How well do the level and slope for parent sadness and parenting disagreements repeat with 21 observed days per person? 72 of 552 people supplied at least 21 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.786 and dial / median corrected repeat 0.522 and event slope / median corrected repeat 0.522. 72 of 552 people supplied at least 21 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-days-21.md).
+
+### S15-W9-SET8-0072-days-30
+
+How well do the level and slope for parent sadness and parenting disagreements repeat with 30 observed days per person? 0 of 552 people supplied at least 30 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+Too few complete paired days for a fit. 0 of 552 people supplied at least 30 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-days-30.md).
+
+### S15-W9-SET8-0072-days-45
+
+How well do the level and slope for parent sadness and parenting disagreements repeat with 45 observed days per person? 0 of 552 people supplied at least 45 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+Too few complete paired days for a fit. 0 of 552 people supplied at least 45 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-days-45.md).
+
+### S15-W9-SET8-0072-days-60
+
+How well do the level and slope for parent sadness and parenting disagreements repeat with 60 observed days per person? 0 of 552 people supplied at least 60 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+Too few complete paired days for a fit. 0 of 552 people supplied at least 60 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-days-60.md).
+
+### S15-W9-SET8-0064-sad-days-7
+
+How well do the level and slope for sad feeling and loneliness repeat with 7 observed days per person? 228 of 245 people supplied at least 7 complete paired days. The source supplied 28120 complete prompts across 4705 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.500 and dial / median corrected repeat 0.165 and event slope / median corrected repeat 0.165. 228 of 245 people supplied at least 7 complete paired days. The source supplied 28120 complete prompts across 4705 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-sad-days-7.md).
+
+### S15-W9-SET8-0064-sad-days-14
+
+How well do the level and slope for sad feeling and loneliness repeat with 14 observed days per person? 207 of 245 people supplied at least 14 complete paired days. The source supplied 28120 complete prompts across 4705 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.585 and dial / median corrected repeat 0.305 and event slope / median corrected repeat 0.305. 207 of 245 people supplied at least 14 complete paired days. The source supplied 28120 complete prompts across 4705 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-sad-days-14.md).
+
+### S15-W9-SET8-0064-sad-days-21
+
+How well do the level and slope for sad feeling and loneliness repeat with 21 observed days per person? 145 of 245 people supplied at least 21 complete paired days. The source supplied 28120 complete prompts across 4705 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.639 and dial / median corrected repeat 0.299 and event slope / median corrected repeat 0.299. 145 of 245 people supplied at least 21 complete paired days. The source supplied 28120 complete prompts across 4705 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-sad-days-21.md).
+
+### S15-W9-SET8-0064-sad-days-30
+
+How well do the level and slope for sad feeling and loneliness repeat with 30 observed days per person? 7 of 245 people supplied at least 30 complete paired days. The source supplied 28120 complete prompts across 4705 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.906 and dial / median corrected repeat 0.056 and event slope / median corrected repeat 0.056. 7 of 245 people supplied at least 30 complete paired days. The source supplied 28120 complete prompts across 4705 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-sad-days-30.md).
+
+### S15-W9-SET8-0064-afraid-days-7
+
+How well do the level and slope for afraid feeling and loneliness repeat with 7 observed days per person? 228 of 245 people supplied at least 7 complete paired days. The source supplied 28367 complete prompts across 4715 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.373 and dial / median corrected repeat 0.275 and event slope / median corrected repeat 0.275. 228 of 245 people supplied at least 7 complete paired days. The source supplied 28367 complete prompts across 4715 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-afraid-days-7.md).
+
+### S15-W9-SET8-0064-afraid-days-14
+
+How well do the level and slope for afraid feeling and loneliness repeat with 14 observed days per person? 207 of 245 people supplied at least 14 complete paired days. The source supplied 28367 complete prompts across 4715 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.564 and dial / median corrected repeat 0.189 and event slope / median corrected repeat 0.189. 207 of 245 people supplied at least 14 complete paired days. The source supplied 28367 complete prompts across 4715 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-afraid-days-14.md).
+
+### S15-W9-SET8-0064-afraid-days-21
+
+How well do the level and slope for afraid feeling and loneliness repeat with 21 observed days per person? 148 of 245 people supplied at least 21 complete paired days. The source supplied 28367 complete prompts across 4715 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.584 and dial / median corrected repeat 0.374 and event slope / median corrected repeat 0.374. 148 of 245 people supplied at least 21 complete paired days. The source supplied 28367 complete prompts across 4715 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-afraid-days-21.md).
+
+### S15-W9-SET8-0064-afraid-days-30
+
+How well do the level and slope for afraid feeling and loneliness repeat with 30 observed days per person? 7 of 245 people supplied at least 30 complete paired days. The source supplied 28367 complete prompts across 4715 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.750 and dial / median corrected repeat -0.692 and event slope / median corrected repeat -0.692. 7 of 245 people supplied at least 30 complete paired days. The source supplied 28367 complete prompts across 4715 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-afraid-days-30.md).
+
+### S15-W9-SET8-0064-angry-days-7
+
+How well do the level and slope for angry feeling and loneliness repeat with 7 observed days per person? 228 of 245 people supplied at least 7 complete paired days. The source supplied 28018 complete prompts across 4716 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.321 and dial / median corrected repeat 0.116 and event slope / median corrected repeat 0.116. 228 of 245 people supplied at least 7 complete paired days. The source supplied 28018 complete prompts across 4716 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-angry-days-7.md).
+
+### S15-W9-SET8-0064-angry-days-14
+
+How well do the level and slope for angry feeling and loneliness repeat with 14 observed days per person? 207 of 245 people supplied at least 14 complete paired days. The source supplied 28018 complete prompts across 4716 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.524 and dial / median corrected repeat 0.385 and event slope / median corrected repeat 0.385. 207 of 245 people supplied at least 14 complete paired days. The source supplied 28018 complete prompts across 4716 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-angry-days-14.md).
+
+### S15-W9-SET8-0064-angry-days-21
+
+How well do the level and slope for angry feeling and loneliness repeat with 21 observed days per person? 148 of 245 people supplied at least 21 complete paired days. The source supplied 28018 complete prompts across 4716 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.673 and dial / median corrected repeat 0.447 and event slope / median corrected repeat 0.447. 148 of 245 people supplied at least 21 complete paired days. The source supplied 28018 complete prompts across 4716 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-angry-days-21.md).
+
+### S15-W9-SET8-0064-angry-days-30
+
+How well do the level and slope for angry feeling and loneliness repeat with 30 observed days per person? 7 of 245 people supplied at least 30 complete paired days. The source supplied 28018 complete prompts across 4716 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.947 and dial / median corrected repeat 0.250 and event slope / median corrected repeat 0.250. 7 of 245 people supplied at least 30 complete paired days. The source supplied 28018 complete prompts across 4716 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-angry-days-30.md).
+
+### S15-W9-SET8-0064-enthusiastic-days-7
+
+How well do the level and slope for enthusiastic feeling and loneliness repeat with 7 observed days per person? 226 of 245 people supplied at least 7 complete paired days. The source supplied 25606 complete prompts across 4649 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.787 and dial / median corrected repeat 0.263 and event slope / median corrected repeat 0.263. 226 of 245 people supplied at least 7 complete paired days. The source supplied 25606 complete prompts across 4649 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-enthusiastic-days-7.md).
+
+### S15-W9-SET8-0064-enthusiastic-days-14
+
+How well do the level and slope for enthusiastic feeling and loneliness repeat with 14 observed days per person? 205 of 245 people supplied at least 14 complete paired days. The source supplied 25606 complete prompts across 4649 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.898 and dial / median corrected repeat 0.367 and event slope / median corrected repeat 0.367. 205 of 245 people supplied at least 14 complete paired days. The source supplied 25606 complete prompts across 4649 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-enthusiastic-days-14.md).
+
+### S15-W9-SET8-0064-enthusiastic-days-21
+
+How well do the level and slope for enthusiastic feeling and loneliness repeat with 21 observed days per person? 139 of 245 people supplied at least 21 complete paired days. The source supplied 25606 complete prompts across 4649 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.946 and dial / median corrected repeat 0.503 and event slope / median corrected repeat 0.503. 139 of 245 people supplied at least 21 complete paired days. The source supplied 25606 complete prompts across 4649 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-enthusiastic-days-21.md).
+
+### S15-W9-SET8-0064-enthusiastic-days-30
+
+How well do the level and slope for enthusiastic feeling and loneliness repeat with 30 observed days per person? 6 of 245 people supplied at least 30 complete paired days. The source supplied 25606 complete prompts across 4649 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.667 and dial / median corrected repeat 0.091 and event slope / median corrected repeat 0.091. 6 of 245 people supplied at least 30 complete paired days. The source supplied 25606 complete prompts across 4649 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-enthusiastic-days-30.md).
+
+### S15-W9-SET8-0064-inspired-days-7
+
+How well do the level and slope for inspired feeling and loneliness repeat with 7 observed days per person? 226 of 245 people supplied at least 7 complete paired days. The source supplied 26127 complete prompts across 4660 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.731 and dial / median corrected repeat 0.136 and event slope / median corrected repeat 0.136. 226 of 245 people supplied at least 7 complete paired days. The source supplied 26127 complete prompts across 4660 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-inspired-days-7.md).
+
+### S15-W9-SET8-0064-inspired-days-14
+
+How well do the level and slope for inspired feeling and loneliness repeat with 14 observed days per person? 205 of 245 people supplied at least 14 complete paired days. The source supplied 26127 complete prompts across 4660 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.909 and dial / median corrected repeat 0.357 and event slope / median corrected repeat 0.357. 205 of 245 people supplied at least 14 complete paired days. The source supplied 26127 complete prompts across 4660 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-inspired-days-14.md).
+
+### S15-W9-SET8-0064-inspired-days-21
+
+How well do the level and slope for inspired feeling and loneliness repeat with 21 observed days per person? 139 of 245 people supplied at least 21 complete paired days. The source supplied 26127 complete prompts across 4660 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.953 and dial / median corrected repeat 0.402 and event slope / median corrected repeat 0.402. 139 of 245 people supplied at least 21 complete paired days. The source supplied 26127 complete prompts across 4660 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-inspired-days-21.md).
+
+### S15-W9-SET8-0064-inspired-days-30
+
+How well do the level and slope for inspired feeling and loneliness repeat with 30 observed days per person? 7 of 245 people supplied at least 30 complete paired days. The source supplied 26127 complete prompts across 4660 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 1.000 and dial / median corrected repeat 0.971 and event slope / median corrected repeat 0.971. 7 of 245 people supplied at least 30 complete paired days. The source supplied 26127 complete prompts across 4660 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-inspired-days-30.md).
+
+### S15-W9-SET8-0064-interested-days-7
+
+How well do the level and slope for interested feeling and loneliness repeat with 7 observed days per person? 225 of 245 people supplied at least 7 complete paired days. The source supplied 23918 complete prompts across 4603 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.739 and dial / median corrected repeat 0.142 and event slope / median corrected repeat 0.142. 225 of 245 people supplied at least 7 complete paired days. The source supplied 23918 complete prompts across 4603 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-interested-days-7.md).
+
+### S15-W9-SET8-0064-interested-days-14
+
+How well do the level and slope for interested feeling and loneliness repeat with 14 observed days per person? 204 of 245 people supplied at least 14 complete paired days. The source supplied 23918 complete prompts across 4603 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.887 and dial / median corrected repeat 0.441 and event slope / median corrected repeat 0.441. 204 of 245 people supplied at least 14 complete paired days. The source supplied 23918 complete prompts across 4603 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-interested-days-14.md).
+
+### S15-W9-SET8-0064-interested-days-21
+
+How well do the level and slope for interested feeling and loneliness repeat with 21 observed days per person? 133 of 245 people supplied at least 21 complete paired days. The source supplied 23918 complete prompts across 4603 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.926 and dial / median corrected repeat 0.378 and event slope / median corrected repeat 0.378. 133 of 245 people supplied at least 21 complete paired days. The source supplied 23918 complete prompts across 4603 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-interested-days-21.md).
+
+### S15-W9-SET8-0064-interested-days-30
+
+How consistently does interested feeling track loneliness at 30 complete diary days? The original job stopped before producing a verified sample summary.
+
+**Method.** Twenty day subsamples with original day parity and independent verification were planned.
+
+The registered operator stopped at an undefined correction for perfectly reversed ranks. No estimate was returned. The correction divided by zero for perfectly opposed ranks. A failed calculation supplies no scientific comparison. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-interested-days-30.md).
+
+### S15-W9-SET8-0064-nervous-days-7
+
+How well do the level and slope for nervous feeling and loneliness repeat with 7 observed days per person? 227 of 245 people supplied at least 7 complete paired days. The source supplied 27925 complete prompts across 4705 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.720 and dial / median corrected repeat 0.017 and event slope / median corrected repeat 0.017. 227 of 245 people supplied at least 7 complete paired days. The source supplied 27925 complete prompts across 4705 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-nervous-days-7.md).
+
+### S15-W9-SET8-0064-nervous-days-14
+
+How well do the level and slope for nervous feeling and loneliness repeat with 14 observed days per person? 207 of 245 people supplied at least 14 complete paired days. The source supplied 27925 complete prompts across 4705 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.809 and dial / median corrected repeat 0.101 and event slope / median corrected repeat 0.101. 207 of 245 people supplied at least 14 complete paired days. The source supplied 27925 complete prompts across 4705 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-nervous-days-14.md).
+
+### S15-W9-SET8-0064-nervous-days-21
+
+How well do the level and slope for nervous feeling and loneliness repeat with 21 observed days per person? 145 of 245 people supplied at least 21 complete paired days. The source supplied 27925 complete prompts across 4705 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.853 and dial / median corrected repeat 0.037 and event slope / median corrected repeat 0.037. 145 of 245 people supplied at least 21 complete paired days. The source supplied 27925 complete prompts across 4705 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-nervous-days-21.md).
+
+### S15-W9-SET8-0064-nervous-days-30
+
+How well do the level and slope for nervous feeling and loneliness repeat with 30 observed days per person? 7 of 245 people supplied at least 30 complete paired days. The source supplied 27925 complete prompts across 4705 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.871 and dial / median corrected repeat 0.600 and event slope / median corrected repeat 0.600. 7 of 245 people supplied at least 30 complete paired days. The source supplied 27925 complete prompts across 4705 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-nervous-days-30.md).
+
+### S15-W9-SET8-0064-interested-repair1-days-30-registry2
+
+How well do the level and slope for interested feeling and loneliness repeat with 30 observed days per person? 6 of 245 people supplied at least 30 complete paired days. The source supplied 23918 complete prompts across 4603 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.824 and dial / median corrected repeat -18.000 and event slope / median corrected repeat -18.000. 6 of 245 people supplied at least 30 complete paired days. The source supplied 23918 complete prompts across 4603 person-days. The operator returned no estimates for 6 subsamples with an undefined correction. Medians use only supported draws. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0064-interested-repair1-days-30-registry2.md).
+
+### S15-W9-SET8-0072-parent-afraid-days-7-registry2
+
+How well do the level and slope for parent afraid and parenting disagreements repeat with 7 observed days per person? 438 of 552 people supplied at least 7 complete paired days. The source supplied 7589 complete prompts across 7589 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.670 and dial / median corrected repeat 0.183 and event slope / median corrected repeat 0.183. 438 of 552 people supplied at least 7 complete paired days. The source supplied 7589 complete prompts across 7589 person-days. The parent diary crosses the one-fifth floor threshold. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-afraid-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-afraid-days-14-registry2
+
+How well do the level and slope for parent afraid and parenting disagreements repeat with 14 observed days per person? 329 of 552 people supplied at least 14 complete paired days. The source supplied 7589 complete prompts across 7589 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.781 and dial / median corrected repeat 0.157 and event slope / median corrected repeat 0.157. 329 of 552 people supplied at least 14 complete paired days. The source supplied 7589 complete prompts across 7589 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-afraid-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-afraid-days-21-registry2
+
+How well do the level and slope for parent afraid and parenting disagreements repeat with 21 observed days per person? 72 of 552 people supplied at least 21 complete paired days. The source supplied 7589 complete prompts across 7589 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.843 and dial / median corrected repeat 0.146 and event slope / median corrected repeat 0.146. 72 of 552 people supplied at least 21 complete paired days. The source supplied 7589 complete prompts across 7589 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-afraid-days-21-registry2.md).
+
+### S15-W9-SET8-0072-parent-angry-days-7-registry2
+
+How well do the level and slope for parent angry and parenting disagreements repeat with 7 observed days per person? 437 of 553 people supplied at least 7 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.497 and dial / median corrected repeat 0.102 and event slope / median corrected repeat 0.102. 437 of 553 people supplied at least 7 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. The parent diary crosses the one-fifth floor threshold. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-angry-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-angry-days-14-registry2
+
+How well do the level and slope for parent angry and parenting disagreements repeat with 14 observed days per person? 329 of 553 people supplied at least 14 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.645 and dial / median corrected repeat 0.250 and event slope / median corrected repeat 0.250. 329 of 553 people supplied at least 14 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-angry-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-angry-days-21-registry2
+
+How well do the level and slope for parent angry and parenting disagreements repeat with 21 observed days per person? 72 of 553 people supplied at least 21 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.782 and dial / median corrected repeat 0.399 and event slope / median corrected repeat 0.399. 72 of 553 people supplied at least 21 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-angry-days-21-registry2.md).
+
+### S15-W9-SET8-0072-parent-balanced-days-7-registry2
+
+How well do the level and slope for parent balanced and parenting disagreements repeat with 7 observed days per person? 438 of 553 people supplied at least 7 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.521 and dial / median corrected repeat 0.049 and event slope / median corrected repeat 0.049. 438 of 553 people supplied at least 7 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-balanced-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-balanced-days-14-registry2
+
+How well do the level and slope for parent balanced and parenting disagreements repeat with 14 observed days per person? 329 of 553 people supplied at least 14 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.628 and dial / median corrected repeat 0.142 and event slope / median corrected repeat 0.142. 329 of 553 people supplied at least 14 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-balanced-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-balanced-days-21-registry2
+
+How well do the level and slope for parent balanced and parenting disagreements repeat with 21 observed days per person? 72 of 553 people supplied at least 21 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.866 and dial / median corrected repeat 0.311 and event slope / median corrected repeat 0.311. 72 of 553 people supplied at least 21 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-balanced-days-21-registry2.md).
+
+### S15-W9-SET8-0072-parent-cheerful-days-7-registry2
+
+How well do the level and slope for parent cheerful and parenting disagreements repeat with 7 observed days per person? 438 of 553 people supplied at least 7 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.585 and dial / median corrected repeat 0.079 and event slope / median corrected repeat 0.079. 438 of 553 people supplied at least 7 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-cheerful-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-cheerful-days-14-registry2
+
+How well do the level and slope for parent cheerful and parenting disagreements repeat with 14 observed days per person? 329 of 553 people supplied at least 14 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.674 and dial / median corrected repeat 0.100 and event slope / median corrected repeat 0.100. 329 of 553 people supplied at least 14 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-cheerful-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-cheerful-days-21-registry2
+
+How well do the level and slope for parent cheerful and parenting disagreements repeat with 21 observed days per person? 72 of 553 people supplied at least 21 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.821 and dial / median corrected repeat 0.131 and event slope / median corrected repeat 0.131. 72 of 553 people supplied at least 21 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-cheerful-days-21-registry2.md).
+
+### S15-W9-SET8-0072-parent-exhausted-days-7-registry2
+
+How well do the level and slope for parent exhausted and parenting disagreements repeat with 7 observed days per person? 438 of 553 people supplied at least 7 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.574 and dial / median corrected repeat 0.142 and event slope / median corrected repeat 0.142. 438 of 553 people supplied at least 7 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-exhausted-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-exhausted-days-14-registry2
+
+How well do the level and slope for parent exhausted and parenting disagreements repeat with 14 observed days per person? 329 of 553 people supplied at least 14 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.656 and dial / median corrected repeat 0.213 and event slope / median corrected repeat 0.213. 329 of 553 people supplied at least 14 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-exhausted-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-exhausted-days-21-registry2
+
+How well do the level and slope for parent exhausted and parenting disagreements repeat with 21 observed days per person? 72 of 553 people supplied at least 21 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.831 and dial / median corrected repeat 0.114 and event slope / median corrected repeat 0.114. 72 of 553 people supplied at least 21 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-exhausted-days-21-registry2.md).
+
+### S15-W9-SET8-0072-parent-happy-days-7-registry2
+
+How well do the level and slope for parent happy and parenting disagreements repeat with 7 observed days per person? 438 of 553 people supplied at least 7 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.565 and dial / median corrected repeat 0.062 and event slope / median corrected repeat 0.062. 438 of 553 people supplied at least 7 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-happy-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-happy-days-14-registry2
+
+How well do the level and slope for parent happy and parenting disagreements repeat with 14 observed days per person? 329 of 553 people supplied at least 14 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.688 and dial / median corrected repeat 0.186 and event slope / median corrected repeat 0.186. 329 of 553 people supplied at least 14 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-happy-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-happy-days-21-registry2
+
+How well do the level and slope for parent happy and parenting disagreements repeat with 21 observed days per person? 72 of 553 people supplied at least 21 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.875 and dial / median corrected repeat 0.449 and event slope / median corrected repeat 0.449. 72 of 553 people supplied at least 21 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-happy-days-21-registry2.md).
+
+### S15-W9-SET8-0072-parent-lively-days-7-registry2
+
+How well do the level and slope for parent lively and parenting disagreements repeat with 7 observed days per person? 438 of 553 people supplied at least 7 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.535 and dial / median corrected repeat 0.065 and event slope / median corrected repeat 0.065. 438 of 553 people supplied at least 7 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-lively-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-lively-days-14-registry2
+
+How well do the level and slope for parent lively and parenting disagreements repeat with 14 observed days per person? 329 of 553 people supplied at least 14 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.680 and dial / median corrected repeat 0.206 and event slope / median corrected repeat 0.206. 329 of 553 people supplied at least 14 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-lively-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-lively-days-21-registry2
+
+How well do the level and slope for parent lively and parenting disagreements repeat with 21 observed days per person? 72 of 553 people supplied at least 21 complete paired days. The source supplied 7591 complete prompts across 7591 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.760 and dial / median corrected repeat 0.195 and event slope / median corrected repeat 0.195. 72 of 553 people supplied at least 21 complete paired days. The source supplied 7591 complete prompts across 7591 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-lively-days-21-registry2.md).
+
+### S15-W9-SET8-0072-parent-relaxed-days-7-registry2
+
+How well do the level and slope for parent relaxed and parenting disagreements repeat with 7 observed days per person? 438 of 553 people supplied at least 7 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.513 and dial / median corrected repeat 0.016 and event slope / median corrected repeat 0.016. 438 of 553 people supplied at least 7 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-relaxed-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-relaxed-days-14-registry2
+
+How well do the level and slope for parent relaxed and parenting disagreements repeat with 14 observed days per person? 329 of 553 people supplied at least 14 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.643 and dial / median corrected repeat 0.118 and event slope / median corrected repeat 0.118. 329 of 553 people supplied at least 14 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-relaxed-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-relaxed-days-21-registry2
+
+How well do the level and slope for parent relaxed and parenting disagreements repeat with 21 observed days per person? 72 of 553 people supplied at least 21 complete paired days. The source supplied 7592 complete prompts across 7592 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.723 and dial / median corrected repeat 0.090 and event slope / median corrected repeat 0.090. 72 of 553 people supplied at least 21 complete paired days. The source supplied 7592 complete prompts across 7592 person-days. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-relaxed-days-21-registry2.md).
+
+### S15-W9-SET8-0072-parent-worried-days-7-registry2
+
+How well do the level and slope for parent worried and parenting disagreements repeat with 7 observed days per person? 438 of 552 people supplied at least 7 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.669 and dial / median corrected repeat 0.059 and event slope / median corrected repeat 0.059. 438 of 552 people supplied at least 7 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. SET1 has no one-need reference at this exact count. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-worried-days-7-registry2.md).
+
+### S15-W9-SET8-0072-parent-worried-days-14-registry2
+
+How well do the level and slope for parent worried and parenting disagreements repeat with 14 observed days per person? 329 of 552 people supplied at least 14 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.803 and dial / median corrected repeat 0.165 and event slope / median corrected repeat 0.165. 329 of 552 people supplied at least 14 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-worried-days-14-registry2.md).
+
+### S15-W9-SET8-0072-parent-worried-days-21-registry2
+
+How well do the level and slope for parent worried and parenting disagreements repeat with 21 observed days per person? 72 of 552 people supplied at least 21 complete paired days. The source supplied 7590 complete prompts across 7590 person-days.
+
+**Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
+
+level / median corrected repeat 0.836 and dial / median corrected repeat 0.484 and event slope / median corrected repeat 0.484. 72 of 552 people supplied at least 21 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-worried-days-21-registry2.md).

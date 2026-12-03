@@ -1,5 +1,13 @@
 # STATE: the agent's operational file
 
+Dec 03, Block 22. Both dispatchers are in CPU-only Gear 2. All 28 Block 20 jobs stopped before admission after an archive registry update. All other input pins matched. The requalified Block 21 replayed all 28, including the original failed correction, and recorded every charge. Block 22 covers the remaining 487 bound pairs in diary 0056 and 243 in 0072. Fifty-one reviewed jobs group pairs by feeling. The next regular return is 11:07 PT. SHP5 awaits the HCP missing-value convention.
+
+The Block 19 roster drained under workstation Gear 2. Of its 28 original runs, 27 matched their replays and one stopped at an undefined correction. The original failure and its CPU charge are preserved. The next roster includes one same-seed retry and the nine remaining parent-feeling comparisons against parenting disagreements at three supported day counts each. Spark remains in Gear 2 awaiting the HCP missing-value convention. The regular Block 19 return is Dec 02 at 15:30 PT.
+
+Dec 02, Block 19. The workstation returned to CPU-only Gear 2 at normal priority across 24 logical CPUs. Spark remains in Gear 2. The local dispatcher admitted 28 counts for the seven bound feelings in diary 0064. The six returns for diary 0072 and the preceding six for diary 0039 have local R48 reports and verified costs. Remote confirmation is pending for both sets. The next block check is 15:30 PT.
+
+Block 17 reconciled six SET8 counts for diary 0039. All six original and replay summaries matched. The six local reports and tables await remote verification. Block 18 completed the next six counts for diary 0072 on the Gear 1 workstation. Its joint return is due Dec 02 at 14:00 PT. Spark stays available in Gear 2 for SHP5 once the HCP export's missing-value convention is verified.
+
 Dec 02, Block 17. The workstation completed the six SET8 day counts for diary 0039 serially in Gear 1. All six have execution, verification and cost records for the 07:55 PT block return. Spark is available in Gear 2. SHP5 awaits the HCP missing-value convention.
 
 Dec 01 19:44 PT. The workstation runs serially on two logical CPUs at below-normal priority in Gear 1. Spark stays in CPU-only Gear 2. Block 16 has no qualified study; its six-hour check is Dec 02 01:44 PT. The HCP export and archive card arrived. The SHP5 runner passed its constructed rehearsal. One sealed invocation is approved and unspent pending the score fields' missing-value convention.

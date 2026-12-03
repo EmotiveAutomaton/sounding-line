@@ -1,0 +1,30 @@
+{
+  "unit": "SET8-0064-afraid-days-7",
+  "block": 19,
+  "card": "SET8",
+  "terminal_at": "2026-12-02T17:31:00.463396+00:00",
+  "terminal_sha256": "ffd35bc995a9beb6f4edd3b5eec200800b7e9e7d1c8d159602bc90665d57c929",
+  "result_sha256": "4abdd547db1a5d2559e5f1c525550d886340e86ce92ad657a05a0983f4b7682a",
+  "review_sha256": "9990ebdf5a058396f2ce67ffe92e258ad968582573ec2a5280e964217f239392",
+  "cost_sha256": "dd289bb2df41bd8eb813b0e61e93958597e916f46b237d1e8d67b7067a19925d",
+  "reservation_sha256": "ea503afefb3549ac041fb95a7f9d6fe0022f7aaf594adffa3492b1ad0f2f7c30",
+  "charged_cpu_seconds": 4.203125,
+  "counts": {
+    "complete_prompts": 28367,
+    "k": 7,
+    "people_with_k": 228,
+    "total_people_with_pair": 245,
+    "valid_days": 4715
+  },
+  "control": {
+    "day_sampling": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.0,
+  "plain_description_only": false,
+  "matched_reference": false
+}

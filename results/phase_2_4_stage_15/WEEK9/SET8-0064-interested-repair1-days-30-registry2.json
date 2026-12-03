@@ -1,0 +1,31 @@
+{
+  "unit": "SET8-0064-interested-repair1-days-30-registry2",
+  "block": 21,
+  "card": "SET8",
+  "terminal_at": "2026-12-03T13:02:12.917184+00:00",
+  "terminal_sha256": "4a55136624e72fb0991542799c003125bc3b74d8545962df9d00f4741bd8e690",
+  "result_sha256": "7a1e1838efc67fdef8ba75d40874a27075c2c2a4f8a3ec6f5a811f39cd4ebccf",
+  "review_sha256": "e56dbc573b25444385e4b78742704cdbec72e7bbe2f405bc0bb344c1ad6f46f8",
+  "cost_sha256": "aa8757b4d166e8addd5c11683fab202c6a37afc3dca7e9f3382ea76db2651b0f",
+  "reservation_sha256": "9e0debde110e2934b28fe6ec53a857a0888818e78dc483d2a179f479d2498649",
+  "charged_cpu_seconds": 3.125,
+  "counts": {
+    "complete_prompts": 23918,
+    "k": 30,
+    "people_with_k": 6,
+    "total_people_with_pair": 245,
+    "valid_days": 4603
+  },
+  "control": {
+    "day_sampling": true,
+    "singular_repeat_unavailable": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.0,
+  "plain_description_only": false,
+  "matched_reference": true
+}

@@ -1,5 +1,37 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## December 2 priority intake
+
+The entries below are verified holdings. Resolve original filenames and hashes through each source’s NAS manifest. Source rights and the dated field cards live in DATA_ROOT/_registry/evidence/DC-20261202-PRIORITY and the linked R48 supplement.
+
+| Source | Files | Bytes | Verified capability |
+|---|---:|---:|---|
+| LEMON INDI allowed selection · `lemon-indi-allowed` | 7,377 | 20,478,088,579 | Verified LEMON behavioral, preprocessed EEG and physiology selection. ODC PDDL 1.0. Raw EEG and MRI were outside this selection. [Provider](https://fcon_1000.projects.nitrc.org/indi/retro/MPI_LEMON.html) |
+| SAPA SD7SVE · `sapa-sd7sve` | 5 | 52,913,802 | Held CC0 public survey and documentation. Original CSV route passed the provider MD5. [Provider](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SD7SVE) |
+| SAPA GU70EV · `sapa-gu70ev` | 4 | 122,495,333 | Held CC0 files. Three original CSV downloads passed the provider MD5. [Provider](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GU70EV) |
+| Sense of purpose and autobiographical memory · `sutin-memory-phenomenology` | 1 | 3,561,746 | Held CC BY 4.0 SAV. Provider describes a baseline purpose scale and later memories. The exact text and trait binding needs qualification. [Provider](https://osf.io/mf7d2/) |
+| Vaughn need support and LIWC · `vaughn-need-support-liwc` | 1 | 28,253,538 | Held CC0 anonymized ZIP. Confirm original narrative field and any overlap with uxneu before analysis. [Provider](https://osf.io/m2cyn/) |
+| Personae · `personae-corpus` | 1 | 2,317,406 | Held CC BY 4.0 Dutch student essays and assessment metadata. Confirm the author/trait key in the original documentation. [Provider](https://zenodo.org/records/4643756) |
+| PowerWash Simulator · `powerwash-simulator-research` | 2 | 838,356,820 | Both official CC0 files passed provider hashes. Gameplay events link to prompt-triggered mood and motivation items. Median one mood-report day, zero with 30 or 56. [Provider](https://osf.io/wpeh6/) |
+| Kossakowski 239-day experience sampling · `kossakowski-239-day-esm` | 1 | 796,068 | Public CC BY 4.0 single-case ESM original. Keep all case data local. Provider’s published study design spans 239 days. [Provider](https://osf.io/j4fg8/) |
+| Brede Automated Motive Coder · `brede-automated-motive-coder` | 13 | 2,261,770,852 | MIT revision eba310d22569b. SafeTensors and other non-pickle assets verified. Serialized head excluded. Archive-only, no model loaded. [Provider](https://huggingface.co/automatedMotiveCoder/setfit) |
+| Keller–Vosshall 2016 odor ratings · `keller-vosshall-2016` | 6 | 77,723,037 | CC BY 4.0 source supplement and Pyrfume tables at a pinned revision. Ratings retain a subject key, 20 descriptors and documented blanks. [Provider](https://github.com/pyrfume/pyrfume-data/tree/8054ea98ed675005ec10e67359902f500e4911b0/keller_2016) |
+| Jones longitudinal face preferences · `jones-hormone-face-preference` | 1 | 59,920,937 | CC BY 4.0 exact archive table. Hormone and session fields, face rating, no desire field in the header. [Provider](https://osf.io/9b4y7/) |
+| Jones longitudinal disgust · `jones-hormone-disgust` | 1 | 729,072 | Public exact CSV. No stated licence, tests only. Hormone and session fields, disgust measures, no desire field in the header. [Provider](https://osf.io/93n2d/) |
+| MFQ-2 · `moral-foundations-questionnaire-2` | 12 | 2,600,247 | CC BY 4.0 Study 2 item data, Study 3 totals, retained instruments and translations. No Study 1 data in the inventoried release. [Provider](https://osf.io/srtxn/) |
+| Pick fundamental social motives · `pick-fundamental-social-motives-42` | 6 | 11,430,417 | CC BY 4.0 master/country data and codebook. [Published data descriptor](https://doi.org/10.1038/s41597-022-01579-w) [Provider](https://osf.io/p9z2a/) |
+| Zickfeld KAVIAR · `zickfeld-kaviar-kama-muta` | 3 | 7,037,466 | Public CC BY 4.0 OSF Data component, variable dictionary and model input. Corpus covers 19 nations. [Provider](https://osf.io/evqgk/) |
+| Walter mate preferences · `walter-mate-preferences-45` | 6 | 2,581,230 | Public processed tables and preregistration, no stated licence, tests only. [Provider](https://osf.io/gb5cn/) |
+| ConvoKit GriefSupport · `convokit-reddit-griefsupport` | 1 | 7,728,700 | Original Cornell ZIP, unopened. Public with no dataset licence stated. Fetch-only, tests-only. [Provider](https://convokit.cornell.edu/documentation/subreddit.html) |
+| ConvoKit LostALovedOne · `convokit-reddit-lostalovedone` | 1 | 283,280 | Original Cornell ZIP, unopened. Public with no dataset licence stated. Fetch-only, tests-only. [Provider](https://convokit.cornell.edu/documentation/subreddit.html) |
+| ConvoKit widowers · `convokit-reddit-widowers` | 1 | 8,917,560 | Original Cornell ZIP, unopened. Public with no dataset licence stated. Fetch-only, tests-only. [Provider](https://convokit.cornell.edu/documentation/subreddit.html) |
+| ConvoKit Divorce · `convokit-reddit-divorce` | 1 | 95,184,611 | Original Cornell ZIP, unopened. Public with no dataset licence stated. Fetch-only, tests-only. [Provider](https://convokit.cornell.edu/documentation/subreddit.html) |
+| ConvoKit BreakUps · `convokit-reddit-breakups` | 1 | 107,368,374 | Original Cornell ZIP, unopened. Public with no dataset licence stated. Fetch-only, tests-only. [Provider](https://convokit.cornell.edu/documentation/subreddit.html) |
+
+Worry Waves uses the shared pair of prompts in the 2023 provider description. The archived codebook corroborates identical nine rating fields, while the earlier wave-one paper gives a different short-text limit. Emo-FilM participant and consensus ratings are pinned with their JSON sidecars. The held selections contain no documented dialogue or scene text. DreamBank's date tally is by individual-series collection, with no cross-series person binding. Author-count metrics for PANDORA and the five opaque Cornell downloads remain undocumented.
+
+LifeSnaps v4 is current and held. The held StudentLife openESM 0004 companion supplies documented daily fields. The original Dartmouth endpoint still needs a working terms and download route. The blind-date data archives need DataverseNL access. Exact wording, field inventories and previously held model paths are in the December 2 collector return.
+
 ## HCP Young Adult intake
 
 | Source | Verified capability |
@@ -13,6 +45,17 @@ The sealed five-round pilot released five cells over one roster of 868 writers. 
 ### Week 9 operator checks
 
 The unchanged dating-band and fading-rate operators reproduced all 5 and 30 rows of their supplied reference tables, respectively. The complete settings replay remains held after a tolerance mismatch under the workstation libraries. Its one matching-library recovery has a separate pinned review. These calibration results govern their respective real studies. [Checks and measured costs](../results/phase_2_4_stage_15/WEEK9/OPS_LOG.md).
+
+## NSHAP portal intake
+
+| Edition | Verified scope |
+|---|---|
+| Round 1 · ICPSR 20541 v10 | The provided ZIP lacks a usable central directory. A complete portal replacement is needed. [Release](https://doi.org/10.3886/ICPSR20541.v10) |
+| Round 2 · ICPSR 34921 v5 | Verified original portal ZIP at `private/nshap-round2/raw/ICPSR_34921-V5.zip`, with public data tables and documentation. [Release](https://doi.org/10.3886/ICPSR34921.v5) |
+| Round 3 · ICPSR 36873 v9 | Verified original portal ZIP at `private/nshap-round3/raw/ICPSR_36873-V9.zip`, with public data tables and documentation. [Release](https://doi.org/10.3886/ICPSR36873.v9) |
+| Round 4 · ICPSR 39511 v1 | Verified original ZIP at `private/nshap-round4/raw/ICPSR_39511-V1.zip`, containing six documentation files and no data table. [Release](https://doi.org/10.3886/ICPSR39511.v1) |
+
+NSHAP packages are class S. The source policy forbids public AI uploads and requires case-by-case approval for qualified institutional or isolated models. Retain the ICPSR citation, terms and confidentiality conditions. The Add Health Parent Study inbox delivery is curator-only under its separate prohibition on AI management, processing and analysis. [NSHAP policy](https://www.icpsr.umich.edu/sites/nacda/news/using-ai-with-midus-nshap-add-health-and-other-nacda-hosted-data) · [Add Health terms](https://www.icpsr.umich.edu/web/ICPSR/studies/37375/terms)
 
 ## November 28 repeated writing and published item tables
 
@@ -29,6 +72,17 @@ The collector return under `_handoffs/repo-requests/DC-20261128-EVENTS` records 
 | Held-corpus repeat-count audit | Metadata-only table and sealed implementation request at `_registry/evidence/DC-20261128-EVENTS/TEXT_PER_PERSON.md`. All 63 openESM member records screened; 0076 has explicit open connectivity-description fields. |
 | PANDORA · original author delivery | The separate three-check report records the provider’s 10,295 profile rows and the paper’s 10,288 users. Uniqueness, exact CSV time serialization and missing tokens remain unspecified in the checked delivery documentation. |
 
+
+## December 2 curator inbox additions
+
+| Source | Verified capability |
+|---|---|
+| World Values Survey · `wvs-wave-7-stata` | Original curator Stata Wave 7 v6.0 cross-national ZIP. Class S under WVSA data redistribution terms. [Provider](https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp) |
+| World Values Survey · `wvs-time-series-stata` | Original curator Stata 1981–2022 longitudinal ZIP v5.0. Distinct from the Wave 7 file. Class S. [Provider](https://www.worldvaluessurvey.org/WVSDocumentationWVL.jsp) |
+| HCP session summaries · `hcp-s1200-session-summaries` | Original S1200 and 7T session-summary ZIPs under the HCP open-access agreement and private handling. [Provider](https://www.humanconnectome.org/study/hcp-young-adult/data-use-terms) |
+| eRisk CLEF · `erisk-clef-2020-2021` | Three sealed original ZIPs for 2020 Task 2 and 2021 Task 3. Research only, no sharing, nonreconstructive summaries with the required citation. [2020](https://erisk.irlab.org/2020/eRisk2020.html) · [2021](https://erisk.irlab.org/2021/eRisk2021.html) |
+| FACED EEG · `faced-eeg-synapse` | Verified ten original Synapse package files, including raw EEG/ratings, preprocessed and feature archives, and documentation. Research-use scope. Serialized members remain packed. [Source](https://doi.org/10.7303/syn50614194) |
+| NSHAP Rounds 1 and 4 | Round 1's public-use route includes DS0001 Core or DS0008 Original Public-Use Stata. Round 4's release v1 distributes documentation publicly. The DS0001 README requires a Restricted Data Use Agreement for the actual tables. [Round 1](https://doi.org/10.3886/ICPSR20541.v10) · [Round 4](https://doi.org/10.3886/ICPSR39511.v1) |
 ## November 28 verified archive additions
 
 These releases resolve through `SOUNDING_LINE_DATA_ROOT` and the external registry. Manifest pins, source terms and field dictionaries are filed under `_handoffs/repo-requests/DC-20261128-CURATOR-0645`.
@@ -100,7 +154,7 @@ Resolve each registry slug through `SOUNDING_LINE_DATA_ROOT` and the external re
 
 The CANDOR Raw completion receipt covers 170 files and 951,716,844,531 bytes under the existing restricted terms. The TalkBank entry above covers the 23 November report's OK set. The collection registry also retains the earlier corpus-specific access, transcript and mount receipts.
 
-Wilming's Dryad API retry returned HTTP 401. All 46 selected files have exact matching size and MD5 pins on the public Zenodo deposit. Five files and 255,082,057 bytes have local SHA-256 receipts. Resume the rest through the active serial queue. [Wilming's provider deposit](https://zenodo.org/records/5017807)
+Wilming's Zenodo retry verified all 46 selected files (7,495,231,996 bytes) against the provider's sizes and MD5 pins. The local SHA-256 manifest is held under the Wilming source card. [Wilming's provider deposit](https://zenodo.org/records/5017807)
 
 The Emo-FilM ds004892 non-image selection and the four Seamless tables have verified terminal receipts. The Seamless transcript, VAD and annotation transfer is running. See the current transfer receipts in DATA_ROOT/_registry/evidence/DC-20261126-BULK/QUEUE.md. The matching NAS verification snapshot and owner review materials are in DATA_ROOT/_handoffs/repo-requests/DC-20261127-EMOFILM-ANN.
 
@@ -196,7 +250,7 @@ the curator's European Social Survey export and TalkBank CABank deposit. Use
 | Curator deposit | Available material | Before use |
 |---|---|---|
 | European Social Survey · `european-social-survey` | Portal ZIP with SPSS data and its dictionary. All 21 Human Values Scale fields are documented, along with country, round, edition and weights. | CC BY-NC-SA 4.0. Recover the portal selection or citation receipt to pin exact coverage. [ESS data portal](https://ess.sikt.no/) |
-| TalkBank CABank · `talkbank-cabank` | 35 verified transcript ZIPs. The 60 usable Santa Barbara WAVs match the 60 CHAT transcripts by recording ID. Use the manifest's paths with the saved query suffix. | Registration and corpus-specific terms apply. WAV headers and lengths passed. Full audio hashes are pending. [TalkBank rules](https://talkbank.org/0share/rules.html) · [Santa Barbara corpus](https://talkbank.org/ca/access/SBCSAE.html) |
+| TalkBank CABank · `talkbank-cabank` | 35 verified transcript ZIPs. The 60 usable Santa Barbara WAVs match the 60 CHAT transcripts by recording ID. Use the manifest's paths with the saved query suffix. | Registration and corpus-specific terms apply. WAV headers, lengths and the local SHA-256s passed for the 60 reviewed Santa Barbara recordings. The separate 2,232-path TalkBank verification is above. [TalkBank rules](https://talkbank.org/0share/rules.html) · [Santa Barbara corpus](https://talkbank.org/ca/access/SBCSAE.html) |
 
 | Need | Available now | Remaining item |
 |---|---|---|

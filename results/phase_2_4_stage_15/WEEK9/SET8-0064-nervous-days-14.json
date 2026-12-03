@@ -1,0 +1,30 @@
+{
+  "unit": "SET8-0064-nervous-days-14",
+  "block": 19,
+  "card": "SET8",
+  "terminal_at": "2026-12-02T17:32:28.543269+00:00",
+  "terminal_sha256": "836d1f537878093d84d6b3249710b2ea78d88eceab210d881c96e73809f0ee09",
+  "result_sha256": "1d432b21537122baa09ee5d09ed970117c124e8ff3aa1b085d3b7bf2b81dfd8a",
+  "review_sha256": "d342f9cbe43d04c545f37715f612f7b5b90487934849edd193014a3b778fbbc3",
+  "cost_sha256": "716b2b28341e238143f0b5ab7d70db28937a7423b2af258199fcbf24bf326085",
+  "reservation_sha256": "5a0100c98a5c5b4c7b62aba2c0516f223624f699fe42f2fcf3a841e3077a5cc0",
+  "charged_cpu_seconds": 5.140625,
+  "counts": {
+    "complete_prompts": 27925,
+    "k": 14,
+    "people_with_k": 207,
+    "total_people_with_pair": 245,
+    "valid_days": 4705
+  },
+  "control": {
+    "day_sampling": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.0,
+  "plain_description_only": false,
+  "matched_reference": true
+}

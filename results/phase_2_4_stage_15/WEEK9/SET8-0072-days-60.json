@@ -1,0 +1,30 @@
+{
+  "unit": "SET8-0072-days-60",
+  "block": 18,
+  "card": "SET8",
+  "terminal_at": "2026-12-02T16:02:54.393852+00:00",
+  "terminal_sha256": "07829bd6e4131874d20126160a3be5e5829de0599f7a1ca38d67bd03b46118cd",
+  "result_sha256": "18f5be702fdd50c39eaac1f8fde65756287a155de328295f05112825cdf35958",
+  "review_sha256": "b2f4e94f377f7cd43f73e69991b5169aebb1e0f297903ba633bebd45f5fe60d0",
+  "cost_sha256": "8565d41487a62d73e567a54ed7a0b8e5cbb1c0e9da601bbaef342d1ea245bf2d",
+  "reservation_sha256": "e40c79f9909dad3e78e883d139a913982e29558c2d6529e73ab48796e22d5d95",
+  "charged_cpu_seconds": 2.59375,
+  "counts": {
+    "complete_prompts": 7590,
+    "k": 60,
+    "people_with_k": 0,
+    "total_people_with_pair": 552,
+    "valid_days": 7590
+  },
+  "control": {
+    "day_sampling": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  },
+  "full_diary_floor": 0.42285041224970554,
+  "plain_description_only": true,
+  "matched_reference": false
+}
