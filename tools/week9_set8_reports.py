@@ -45,7 +45,9 @@ def file_grid(unit, block, data, end, cost, folder, specs):
             rows.append(cell(label+" / eligible people", eligible, sample["total_people_with_pair"], "people",
                              observations=sample["valid_days"], reading="support"))
             draws = readings["draws"]
-            assert len(draws) == (20 if eligible >= 3 else 0)
+            assert len(draws) == (20 if eligible >= 3 and not readings.get("void_reason") else 0)
+            if readings.get("void_reason"):
+                coverage[label]["void_reason"] = readings["void_reason"]
             for metric, title in METRICS.items():
                 supported = [(i,v[metric]) for i,v in enumerate(draws,1)
                              if v.get(metric) and v[metric]["repeat_sb"] is not None]
@@ -72,13 +74,13 @@ def file_grid(unit, block, data, end, cost, folder, specs):
               member=member,feeling=feeling,coverage=coverage,control=data["control"]))
     question = f"How does the repeatability of {feeling} and its event slopes vary with observed days in diary {member}?"
     specs["W9-"+unit] = dict(week=9,status="released aggregates",record=path.relative_to(ROOT).as_posix(),
-            question=question,short=question,source=f"openESM diary {member}, admitted ATL4 field bindings.",
+            question=question,short=f"Diary {member}: how does {feeling} repeat across day counts?",source=grid.get("source_credit", f"openESM diary {member}, admitted ATL4 field bindings."),
             prediction="Real-person repeats were predicted below the constructed middle-spread curve at every count.",
             method="Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor.",
             sample=f"{len(grid['pairs'])} bound predictors across {len(coverage)} predictor/count cells. Each support row gives the eligible and complete-pair rosters.",
             verdict="descriptive" if draws_supported else "unsupported",
             basis="The original summaries reproduced independently. The one-need SET1 carry curve is shown where the exact count exists. The human predictor uses the current day.",
-            limit="Selecting longer observed histories changes the roster. High floor shares restrict plain fits to description. No joint interval was registered for the medians.",
+            limit="Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians.",
             withheld="Unestimable comparisons retain their support counts. Individual values remain at source.",
             headline=next((r["quantity"] for r in rows if r["quantity"].endswith("median corrected repeat")),rows[0]["quantity"]),
             **{"class":"P"})
@@ -131,7 +133,7 @@ def file_block(block):
         usage = [read(folder/(stage+"_JOB_USAGE.json"))["cpu_seconds"] for stage in ("EXECUTE","VERIFY")]
         assert sum(usage) == cost["charged_cpu_seconds"]
         data = read(folder/"execute_SUMMARY.json")
-        if unit.startswith("SET8-grid-"):
+        if unit.startswith(("SET8-grid-", "SET8-long-")):
             file_grid(unit, block, data, end, cost, folder, specs)
             continue
         counts, readings = data["counts"], data["readings"]

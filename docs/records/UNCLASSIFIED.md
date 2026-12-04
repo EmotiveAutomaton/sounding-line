@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2379 legacy records retained; 12 reviewed annotations; 2367 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2441 legacy records retained; 12 reviewed annotations; 2429 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2357,6 +2357,68 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-SET8-0072-parent-worried-days-14-registry2](../../results/phase_2_4_stage_15/WEEK9/SET8-0072-parent-worried-days-14-registry2.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92803) |
 | [S15-W9-SET8-0072-parent-worried-days-21-registry2](../../results/phase_2_4_stage_15/WEEK9/SET8-0072-parent-worried-days-21-registry2.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92811) |
 | [S15-W9-SET8-0072-parent-worried-days-7-registry2](../../results/phase_2_4_stage_15/WEEK9/SET8-0072-parent-worried-days-7-registry2.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92795) |
+| [S15-W9-SET8-grid-0056-beh-selfesteem](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-beh-selfesteem.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92820) |
+| [S15-W9-SET8-grid-0056-bored](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-bored.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92826) |
+| [S15-W9-SET8-grid-0056-int-angry](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-angry.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92832) |
+| [S15-W9-SET8-grid-0056-int-anxious](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-anxious.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92838) |
+| [S15-W9-SET8-grid-0056-int-ashamed](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-ashamed.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92844) |
+| [S15-W9-SET8-grid-0056-int-enthusiastic](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-enthusiastic.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92850) |
+| [S15-W9-SET8-grid-0056-int-envious](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-envious.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92856) |
+| [S15-W9-SET8-grid-0056-int-insecure](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-insecure.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92862) |
+| [S15-W9-SET8-grid-0056-int-proud](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-proud.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92868) |
+| [S15-W9-SET8-grid-0056-int-relaxed](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-relaxed.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92874) |
+| [S15-W9-SET8-grid-0056-int-resentful](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-resentful.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92880) |
+| [S15-W9-SET8-grid-0056-int-sad](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-sad.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92886) |
+| [S15-W9-SET8-grid-0056-int-success](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-success.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92892) |
+| [S15-W9-SET8-grid-0056-int-superior](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-int-superior.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92898) |
+| [S15-W9-SET8-grid-0056-motivated](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-motivated.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92904) |
+| [S15-W9-SET8-grid-0056-occup-angry](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-angry.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92910) |
+| [S15-W9-SET8-grid-0056-occup-anxious](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-anxious.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92916) |
+| [S15-W9-SET8-grid-0056-occup-ashamed](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-ashamed.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92922) |
+| [S15-W9-SET8-grid-0056-occup-enthusiastic](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-enthusiastic.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92928) |
+| [S15-W9-SET8-grid-0056-occup-envious](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-envious.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92934) |
+| [S15-W9-SET8-grid-0056-occup-insecure](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-insecure.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92940) |
+| [S15-W9-SET8-grid-0056-occup-proud](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-proud.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92946) |
+| [S15-W9-SET8-grid-0056-occup-relaxed](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-relaxed.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92952) |
+| [S15-W9-SET8-grid-0056-occup-resentful](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-resentful.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92958) |
+| [S15-W9-SET8-grid-0056-occup-sad](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-sad.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92964) |
+| [S15-W9-SET8-grid-0056-occup-success](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-success.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92970) |
+| [S15-W9-SET8-grid-0056-occup-superior](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-occup-superior.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92976) |
+| [S15-W9-SET8-grid-0056-worry-cullife](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-cullife.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92982) |
+| [S15-W9-SET8-grid-0056-worry-economy](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-economy.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92988) |
+| [S15-W9-SET8-grid-0056-worry-friendshealth](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-friendshealth.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92994) |
+| [S15-W9-SET8-grid-0056-worry-grandparentshealth](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-grandparentshealth.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93000) |
+| [S15-W9-SET8-grid-0056-worry-healthsystem](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-healthsystem.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93006) |
+| [S15-W9-SET8-grid-0056-worry-ownhealth](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-ownhealth.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93012) |
+| [S15-W9-SET8-grid-0056-worry-ownsoclife](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-ownsoclife.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93018) |
+| [S15-W9-SET8-grid-0056-worry-ownstudies](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-ownstudies.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93024) |
+| [S15-W9-SET8-grid-0056-worry-parentshealth](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-parentshealth.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93030) |
+| [S15-W9-SET8-grid-0056-worry-partnerhealth](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-partnerhealth.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93036) |
+| [S15-W9-SET8-grid-0056-worry-peoplehealth](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-peoplehealth.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93042) |
+| [S15-W9-SET8-grid-0056-worry-siblingshealth](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-siblingshealth.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93048) |
+| [S15-W9-SET8-grid-0056-worry-soclife](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0056-worry-soclife.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93054) |
+| [S15-W9-SET8-grid-0072-corona-worries](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-corona-worries.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93060) |
+| [S15-W9-SET8-grid-0072-parent-afraid](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-afraid.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93066) |
+| [S15-W9-SET8-grid-0072-parent-angry](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-angry.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93072) |
+| [S15-W9-SET8-grid-0072-parent-balanced](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-balanced.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93078) |
+| [S15-W9-SET8-grid-0072-parent-cheerful](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-cheerful.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93084) |
+| [S15-W9-SET8-grid-0072-parent-exhausted](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-exhausted.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93090) |
+| [S15-W9-SET8-grid-0072-parent-happy](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-happy.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93096) |
+| [S15-W9-SET8-grid-0072-parent-lively](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-lively.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93102) |
+| [S15-W9-SET8-grid-0072-parent-relaxed](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-relaxed.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93108) |
+| [S15-W9-SET8-grid-0072-parent-sad](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-sad.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93114) |
+| [S15-W9-SET8-grid-0072-parent-worried](../../results/phase_2_4_stage_15/WEEK9/SET8-grid-0072-parent-worried.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93120) |
+| [S15-W9-SET8-long-0004-anxious](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0004-anxious.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93127) |
+| [S15-W9-SET8-long-0004-calm](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0004-calm.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93133) |
+| [S15-W9-SET8-long-0015-na](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0015-na.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93145) |
+| [S15-W9-SET8-long-0015-pa](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0015-pa.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93139) |
+| [S15-W9-SET8-long-0033-angry](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0033-angry.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93151) |
+| [S15-W9-SET8-long-0033-down](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0033-down.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93157) |
+| [S15-W9-SET8-long-0037-down](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0037-down.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93169) |
+| [S15-W9-SET8-long-0037-happy](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0037-happy.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93163) |
+| [S15-W9-SET8-long-0040-stressed](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0040-stressed.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93175) |
+| [S15-W9-SET8-long-0066-angry](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0066-angry.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93187) |
+| [S15-W9-SET8-long-0066-happy](../../results/phase_2_4_stage_15/WEEK9/SET8-long-0066-happy.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L93181) |
 | [S15-W9-SHP1-registered-short-list](../../results/phase_2_4_stage_15/WEEK9/SHP1-registered-short-list.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91959) |
 | [S15-W9-SHP5-shape-reference](../../results/phase_2_4_stage_15/WEEK9/SHP5-shape-reference.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L92267) |
 | [S15-W9-TMP6r-invented-equal-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-invented-equal-turns.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91987) |

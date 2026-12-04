@@ -92815,3 +92815,377 @@ How well do the level and slope for parent worried and parenting disagreements r
 **Method.** Sample distinct paired days without replacement within each person 20 times and retain original day parity. Rank people across odd and even halves and apply the Spearman-Brown correction. The table gives the median across supported samples and each sample's whole-person bootstrap interval. In a single-predictor fit the dial and event slope coincide.
 
 level / median corrected repeat 0.836 and dial / median corrected repeat 0.484 and event slope / median corrected repeat 0.484. 72 of 552 people supplied at least 21 complete paired days. The source supplied 7590 complete prompts across 7590 person-days. The parent diary crosses the one-fifth floor threshold. The table includes the equal-count, one-need SET1 middle-spread simulation with a carry predictor. The human predictor uses the current day. Selecting observed days also selects people who continued answering. Random day removal cannot reproduce unasked or missed days. [Full report and numerical table](docs/exchange/r48/W9-SET8-0072-parent-worried-days-21-registry2.md).
+
+
+### S15-W9-SET8-grid-0056-beh-selfesteem
+
+How does the repeatability of beh_selfesteem and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-beh-selfesteem.md).
+
+### S15-W9-SET8-grid-0056-bored
+
+How does the repeatability of bored and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-bored.md).
+
+### S15-W9-SET8-grid-0056-int-angry
+
+How does the repeatability of int_angry and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-angry.md).
+
+### S15-W9-SET8-grid-0056-int-anxious
+
+How does the repeatability of int_anxious and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-anxious.md).
+
+### S15-W9-SET8-grid-0056-int-ashamed
+
+How does the repeatability of int_ashamed and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-ashamed.md).
+
+### S15-W9-SET8-grid-0056-int-enthusiastic
+
+How does the repeatability of int_enthusiastic and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-enthusiastic.md).
+
+### S15-W9-SET8-grid-0056-int-envious
+
+How does the repeatability of int_envious and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-envious.md).
+
+### S15-W9-SET8-grid-0056-int-insecure
+
+How does the repeatability of int_insecure and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-insecure.md).
+
+### S15-W9-SET8-grid-0056-int-proud
+
+How does the repeatability of int_proud and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-proud.md).
+
+### S15-W9-SET8-grid-0056-int-relaxed
+
+How does the repeatability of int_relaxed and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-relaxed.md).
+
+### S15-W9-SET8-grid-0056-int-resentful
+
+How does the repeatability of int_resentful and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-resentful.md).
+
+### S15-W9-SET8-grid-0056-int-sad
+
+How does the repeatability of int_sad and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-sad.md).
+
+### S15-W9-SET8-grid-0056-int-success
+
+How does the repeatability of int_success and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-success.md).
+
+### S15-W9-SET8-grid-0056-int-superior
+
+How does the repeatability of int_superior and its event slopes vary with observed days in diary 0056? 48 day-count comparisons were registered across 12 predictors. 36 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-int-superior.md).
+
+### S15-W9-SET8-grid-0056-motivated
+
+How does the repeatability of motivated and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-motivated.md).
+
+### S15-W9-SET8-grid-0056-occup-angry
+
+How does the repeatability of occup_angry and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-angry.md).
+
+### S15-W9-SET8-grid-0056-occup-anxious
+
+How does the repeatability of occup_anxious and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-anxious.md).
+
+### S15-W9-SET8-grid-0056-occup-ashamed
+
+How does the repeatability of occup_ashamed and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-ashamed.md).
+
+### S15-W9-SET8-grid-0056-occup-enthusiastic
+
+How does the repeatability of occup_enthusiastic and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-enthusiastic.md).
+
+### S15-W9-SET8-grid-0056-occup-envious
+
+How does the repeatability of occup_envious and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-envious.md).
+
+### S15-W9-SET8-grid-0056-occup-insecure
+
+How does the repeatability of occup_insecure and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-insecure.md).
+
+### S15-W9-SET8-grid-0056-occup-proud
+
+How does the repeatability of occup_proud and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-proud.md).
+
+### S15-W9-SET8-grid-0056-occup-relaxed
+
+How does the repeatability of occup_relaxed and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-relaxed.md).
+
+### S15-W9-SET8-grid-0056-occup-resentful
+
+How does the repeatability of occup_resentful and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-resentful.md).
+
+### S15-W9-SET8-grid-0056-occup-sad
+
+How does the repeatability of occup_sad and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-sad.md).
+
+### S15-W9-SET8-grid-0056-occup-success
+
+How does the repeatability of occup_success and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-success.md).
+
+### S15-W9-SET8-grid-0056-occup-superior
+
+How does the repeatability of occup_superior and its event slopes vary with observed days in diary 0056? 24 day-count comparisons were registered across 6 predictors. 18 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-occup-superior.md).
+
+### S15-W9-SET8-grid-0056-worry-cullife
+
+How does the repeatability of worry_cullife and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-cullife.md).
+
+### S15-W9-SET8-grid-0056-worry-economy
+
+How does the repeatability of worry_economy and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-economy.md).
+
+### S15-W9-SET8-grid-0056-worry-friendshealth
+
+How does the repeatability of worry_friendshealth and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-friendshealth.md).
+
+### S15-W9-SET8-grid-0056-worry-grandparentshealth
+
+How does the repeatability of worry_grandparentshealth and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-grandparentshealth.md).
+
+### S15-W9-SET8-grid-0056-worry-healthsystem
+
+How does the repeatability of worry_healthsystem and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-healthsystem.md).
+
+### S15-W9-SET8-grid-0056-worry-ownhealth
+
+How does the repeatability of worry_ownhealth and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-ownhealth.md).
+
+### S15-W9-SET8-grid-0056-worry-ownsoclife
+
+How does the repeatability of worry_ownsoclife and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-ownsoclife.md).
+
+### S15-W9-SET8-grid-0056-worry-ownstudies
+
+How does the repeatability of worry_ownstudies and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-ownstudies.md).
+
+### S15-W9-SET8-grid-0056-worry-parentshealth
+
+How does the repeatability of worry_parentshealth and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-parentshealth.md).
+
+### S15-W9-SET8-grid-0056-worry-partnerhealth
+
+How does the repeatability of worry_partnerhealth and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-partnerhealth.md).
+
+### S15-W9-SET8-grid-0056-worry-peoplehealth
+
+How does the repeatability of worry_peoplehealth and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-peoplehealth.md).
+
+### S15-W9-SET8-grid-0056-worry-siblingshealth
+
+How does the repeatability of worry_siblingshealth and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-siblingshealth.md).
+
+### S15-W9-SET8-grid-0056-worry-soclife
+
+How does the repeatability of worry_soclife and its event slopes vary with observed days in diary 0056? 76 day-count comparisons were registered across 19 predictors. 38 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0056-worry-soclife.md).
+
+### S15-W9-SET8-grid-0072-corona-worries
+
+How does the repeatability of corona_worries and its event slopes vary with observed days in diary 0072? 69 day-count comparisons were registered across 23 predictors. 69 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-corona-worries.md).
+
+### S15-W9-SET8-grid-0072-parent-afraid
+
+How does the repeatability of parent_afraid and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-afraid.md).
+
+### S15-W9-SET8-grid-0072-parent-angry
+
+How does the repeatability of parent_angry and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-angry.md).
+
+### S15-W9-SET8-grid-0072-parent-balanced
+
+How does the repeatability of parent_balanced and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-balanced.md).
+
+### S15-W9-SET8-grid-0072-parent-cheerful
+
+How does the repeatability of parent_cheerful and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-cheerful.md).
+
+### S15-W9-SET8-grid-0072-parent-exhausted
+
+How does the repeatability of parent_exhausted and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-exhausted.md).
+
+### S15-W9-SET8-grid-0072-parent-happy
+
+How does the repeatability of parent_happy and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-happy.md).
+
+### S15-W9-SET8-grid-0072-parent-lively
+
+How does the repeatability of parent_lively and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-lively.md).
+
+### S15-W9-SET8-grid-0072-parent-relaxed
+
+How does the repeatability of parent_relaxed and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-relaxed.md).
+
+### S15-W9-SET8-grid-0072-parent-sad
+
+How does the repeatability of parent_sad and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-sad.md).
+
+### S15-W9-SET8-grid-0072-parent-worried
+
+How does the repeatability of parent_worried and its event slopes vary with observed days in diary 0072? 66 day-count comparisons were registered across 22 predictors. 66 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-grid-0072-parent-worried.md).
+
+
+### S15-W9-SET8-long-0004-anxious
+
+How does the repeatability of anxious and its event slopes vary with observed days in diary 0004? 6 day-count comparisons were registered across 1 predictors. 1 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0004-anxious.md).
+
+### S15-W9-SET8-long-0004-calm
+
+How does the repeatability of calm and its event slopes vary with observed days in diary 0004? 6 day-count comparisons were registered across 1 predictors. 1 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0004-calm.md).
+
+### S15-W9-SET8-long-0015-pa
+
+How does the repeatability of pa and its event slopes vary with observed days in diary 0015? 4 day-count comparisons were registered across 1 predictors. 4 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0015-pa.md).
+
+### S15-W9-SET8-long-0015-na
+
+How does the repeatability of na and its event slopes vary with observed days in diary 0015? 4 day-count comparisons were registered across 1 predictors. 4 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0015-na.md).
+
+### S15-W9-SET8-long-0033-angry
+
+How does the repeatability of angry and its event slopes vary with observed days in diary 0033? 5 day-count comparisons were registered across 1 predictors. 4 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0033-angry.md).
+
+### S15-W9-SET8-long-0033-down
+
+How does the repeatability of down and its event slopes vary with observed days in diary 0033? 5 day-count comparisons were registered across 1 predictors. 4 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0033-down.md).
+
+### S15-W9-SET8-long-0037-happy
+
+How does the repeatability of happy and its event slopes vary with observed days in diary 0037? 4 day-count comparisons were registered across 1 predictors. 4 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0037-happy.md).
+
+### S15-W9-SET8-long-0037-down
+
+How does the repeatability of down and its event slopes vary with observed days in diary 0037? 4 day-count comparisons were registered across 1 predictors. 4 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0037-down.md).
+
+### S15-W9-SET8-long-0040-stressed
+
+How does the repeatability of stressed and its event slopes vary with observed days in diary 0040? 6 day-count comparisons were registered across 1 predictors. 6 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0040-stressed.md).
+
+### S15-W9-SET8-long-0066-happy
+
+How does the repeatability of happy and its event slopes vary with observed days in diary 0066? 8 day-count comparisons were registered across 2 predictors. 8 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0066-happy.md).
+
+### S15-W9-SET8-long-0066-angry
+
+How does the repeatability of angry and its event slopes vary with observed days in diary 0066? 8 day-count comparisons were registered across 2 predictors. 8 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
+
+**Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0066-angry.md).

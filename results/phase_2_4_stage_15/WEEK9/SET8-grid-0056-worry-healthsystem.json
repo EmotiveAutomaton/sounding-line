@@ -1,0 +1,788 @@
+{
+  "unit": "SET8-grid-0056-worry-healthsystem",
+  "block": 22,
+  "card": "SET8",
+  "terminal_at": "2026-12-03T13:20:12.576220+00:00",
+  "terminal_sha256": "f0c1a26c26b8863c84e00b441279ade5481c777162abbe4fbe4a342d4cf906c4",
+  "review_sha256": "d09aaa4db2d9d539e61fadd5729f62c677916fc5ecd86754134161c492102fa2",
+  "cost_sha256": "c4ee6d5a6300d76906e9073fd1b45ddee1ba0b7caab2b4dccdd72176b896ceb6",
+  "charged_cpu_seconds": 113.78125,
+  "reservation_sha256": "e7e871e92ee1847e0108c3683c87b9b415b4a806e6edf902b50c6159e8b19f7a",
+  "result_sha256": {
+    "execute_SUMMARY.json": "012c026e6ccb3423635bc30df2b567c7778a160652609a561a7814e60ab60e44",
+    "verify_SUMMARY.json": "012c026e6ccb3423635bc30df2b567c7778a160652609a561a7814e60ab60e44"
+  },
+  "member": "0056",
+  "feeling": "worry_healthsystem",
+  "coverage": {
+    "beh_criticism / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_criticism / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_criticism / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_criticism / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_leadership / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_leadership / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_leadership / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_leadership / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_reserved / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_reserved / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_reserved / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_reserved / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_unfriendly / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_unfriendly / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_unfriendly / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_unfriendly / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_uninvolved / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_uninvolved / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_uninvolved / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "beh_uninvolved / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "communication / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "communication / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "communication / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "communication / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "digital / 7 days": {
+      "complete_prompts": 4562,
+      "k": 7,
+      "people_with_k": 149,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "digital / 14 days": {
+      "complete_prompts": 4562,
+      "k": 14,
+      "people_with_k": 39,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "digital / 21 days": {
+      "complete_prompts": 4562,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "digital / 30 days": {
+      "complete_prompts": 4562,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "done / 7 days": {
+      "complete_prompts": 4562,
+      "k": 7,
+      "people_with_k": 149,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "done / 14 days": {
+      "complete_prompts": 4562,
+      "k": 14,
+      "people_with_k": 39,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "done / 21 days": {
+      "complete_prompts": 4562,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "done / 30 days": {
+      "complete_prompts": 4562,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "fun / 7 days": {
+      "complete_prompts": 4562,
+      "k": 7,
+      "people_with_k": 149,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "fun / 14 days": {
+      "complete_prompts": 4562,
+      "k": 14,
+      "people_with_k": 39,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "fun / 21 days": {
+      "complete_prompts": 4562,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "fun / 30 days": {
+      "complete_prompts": 4562,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "intellectual / 7 days": {
+      "complete_prompts": 4562,
+      "k": 7,
+      "people_with_k": 149,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "intellectual / 14 days": {
+      "complete_prompts": 4562,
+      "k": 14,
+      "people_with_k": 39,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "intellectual / 21 days": {
+      "complete_prompts": 4562,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "intellectual / 30 days": {
+      "complete_prompts": 4562,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "interaction / 7 days": {
+      "complete_prompts": 12048,
+      "k": 7,
+      "people_with_k": 174,
+      "total_people_with_pair": 193,
+      "valid_days": 2488,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "interaction / 14 days": {
+      "complete_prompts": 12048,
+      "k": 14,
+      "people_with_k": 153,
+      "total_people_with_pair": 193,
+      "valid_days": 2488,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "interaction / 21 days": {
+      "complete_prompts": 12048,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 193,
+      "valid_days": 2488,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "interaction / 30 days": {
+      "complete_prompts": 12048,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 193,
+      "valid_days": 2488,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "overwhelmed / 7 days": {
+      "complete_prompts": 4562,
+      "k": 7,
+      "people_with_k": 149,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "overwhelmed / 14 days": {
+      "complete_prompts": 4562,
+      "k": 14,
+      "people_with_k": 39,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "overwhelmed / 21 days": {
+      "complete_prompts": 4562,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "overwhelmed / 30 days": {
+      "complete_prompts": 4562,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "pleasant / 7 days": {
+      "complete_prompts": 4562,
+      "k": 7,
+      "people_with_k": 149,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "pleasant / 14 days": {
+      "complete_prompts": 4562,
+      "k": 14,
+      "people_with_k": 39,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "pleasant / 21 days": {
+      "complete_prompts": 4562,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "pleasant / 30 days": {
+      "complete_prompts": 4562,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 183,
+      "valid_days": 1881,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_admired / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_admired / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_admired / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_admired / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_criticised / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_criticised / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_criticised / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_criticised / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_ignored / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_ignored / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_ignored / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_ignored / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_respected / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_respected / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_respected / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_respected / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_sidelined / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_sidelined / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_sidelined / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_sidelined / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_upstaged / 7 days": {
+      "complete_prompts": 7486,
+      "k": 7,
+      "people_with_k": 170,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_upstaged / 14 days": {
+      "complete_prompts": 7486,
+      "k": 14,
+      "people_with_k": 125,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_upstaged / 21 days": {
+      "complete_prompts": 7486,
+      "k": 21,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "status_upstaged / 30 days": {
+      "complete_prompts": 7486,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 192,
+      "valid_days": 2375,
+      "floor_share": 0.04556772908366534,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    }
+  },
+  "control": {
+    "day_sampling": true,
+    "singular_repeat_unavailable": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  }
+}

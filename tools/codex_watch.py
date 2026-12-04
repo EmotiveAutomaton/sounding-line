@@ -373,6 +373,25 @@ def deliver(config, *, state=STATE, repo=REPO, runner=subprocess.run, now=None, 
         lock.__exit__(None,None,None)
 
 
+def consumed_block_delivery(db, config, owner, now):
+    """Allow a later block boundary after the native owner consumed the prior wake."""
+    if not (config.get("block_mode") and config.get("single_pending_wake")
+            and config.get("queue_transport") == "native-api"):
+        return False
+    check = get(db, "native_queue_reconciliation") or {}
+    if (check.get("present") != [] or check.get("unrecognized_wakes") != []
+            or not 0 <= now - check.get("at", 0) <= max(1, config.get("interval_seconds", 60)) * 2):
+        return False
+    # A hook receipt in another session, a missing transport ID, and an
+    # uncertain or in-flight send each keep the one-pending guard closed.
+    uncertain = db.execute(
+        "SELECT 1 FROM events e LEFT JOIN deliveries d ON d.event_id=e.id "
+        "WHERE e.acknowledged IS NULL AND e.state IN ('queued','sending','unknown') "
+        "AND (e.state != 'queued' OR e.queue_id IS NULL OR d.session IS NULL "
+        "OR d.session != ? OR d.at > ?) LIMIT 1", (owner, check["at"])).fetchone()
+    return uncertain is None
+
+
 def _deliver(config, *, state=STATE, repo=REPO, runner=subprocess.run, now=None, native_sender=None):
     now = time.time() if now is None else now
     if (state / "watch.cancel").exists():
@@ -382,13 +401,22 @@ def _deliver(config, *, state=STATE, repo=REPO, runner=subprocess.run, now=None,
         owner = get(db, "owner")
         if not owner:
             return "no-owner"
-        # A queued landing is already assigned; never bombard a disconnected session.
-        if db.execute("SELECT 1 FROM events WHERE state IN ('queued','sending','unknown') "
-                      "AND acknowledged IS NULL LIMIT 1").fetchone():
+        assigned = db.execute("SELECT 1 FROM events WHERE state IN ('queued','sending','unknown') "
+                              "AND acknowledged IS NULL LIMIT 1").fetchone()
+        if assigned and not consumed_block_delivery(db, config, owner, now):
             return "awaiting-acknowledgement"
         events = [dict(r) for r in db.execute(
             "SELECT * FROM events WHERE state='pending' AND acknowledged IS NULL "
             "AND next_try<=? ORDER BY created", (now,))]
+        if assigned:
+            # A consumed message is still a scientific obligation. Only a fresh
+            # block boundary can generate another message while those reports wait.
+            plan = get(db, "wake_plan") or {}
+            events = [e for e in events if urgent(e, config) or (
+                e["path"] == DEADLINE_PATH and plan.get("owner") == owner
+                and plan.get("event_id") == e["id"] and now >= plan["due"])]
+            if not events:
+                return "awaiting-acknowledgement"
         if not events:
             return "nothing-pending"
         # A running owner will see durable events in its handoff. Urgency cannot

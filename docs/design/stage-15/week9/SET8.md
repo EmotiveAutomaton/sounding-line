@@ -15,3 +15,16 @@
 **Next block.** Complete the remaining nine registered parent-feeling fields against parenting disagreements in 0072 at 7, 14 and 21 days. The longest observed clock is 21 days. For the single 0064 retry, retain the original field, sample seeds, comparator, day counts and operator. A perfectly reversed ranking makes the Spearman-Brown correction undefined. When the unchanged operator raises at that correction, retain the draw index as unavailable; use no replacement draw. Report the number unavailable and restrict the median to supported draws. A constructed reversed ranking checks this case.
 
 **Remaining pairs in 0056 and 0072.** One unit per ADM3/ATL4 feeling covers every remaining bound event or need paired with it. The calendar-only maximum distinct days was 31 in 0056 and 21 in 0072. Use 7, 14, 21 and (0056 only) 30 days. Reuse the individual-pair SET8 procedure, availability rule, seeds, bootstrap, and floor limits. The previously run 0072 parenting-disagreement pairs are excluded. The input manifest pins the exact original atlas summary. Each archive-registry requalification retains its prior admission receipt.
+
+**Six long diaries, second roster.** The ADM3 census found no previously registered feeling/event pair for these six sources. The dictionary review binds the following continuous or ordered responses for a separate first comparison in each. We selected direct feeling or released affect ratings with explicit anchors and one documented social or goal exposure where available. All eligible day counts use the original SET8 sampling and separate execute and verification. These selected pairs do not exhaust the instruments.
+
+| Member | Feeling | Paired report | Interpretation |
+|---|---|---|---|
+| 0004 | anxious, calm (1–5) | prior-day social contact category (1–6) | The feelings concern the past 15 minutes. Contact refers to yesterday and is measured in bands. |
+| 0015 | released positive and negative affect means (1–7) | achievement of a learning goal (0–4) | Participants report their own goal attainment in the previous 24 hours. Retain fractional composite scores. |
+| 0033 | angry, down (0–100) | avoidance of people (0–100) | This is the respondent's own behavior. |
+| 0037 | happy, down (0–100) | enjoyment of interactions (0–100) | This measures perceived interaction quality. Common affect can contribute to both answers. |
+| 0040 | current stress (1–5) | time spent with other people today (1–5) | Use current stress. Two-week symptom ratings do not represent that day's feeling. |
+| 0066 | happy, angry (1–5) | daily urine and stool leakage frequency categories, separately (1–5) | The numeric codes are ordered bands. Code 99 is a refusal in both the feelings and frequency fields. |
+
+Only matched, answered measures on a valid original study day enter a pair. Derive the registered day counts from each diary clock, file support for each pair and count, and retain the existing daily averaging, parity, whole-person intervals and floor rule. An eligible roster with no predictor variation supplies counts only. The raw field names, substantive ranges, repository source class and original version hashes are checked before admission.

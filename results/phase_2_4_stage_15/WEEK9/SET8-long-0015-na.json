@@ -1,0 +1,72 @@
+{
+  "unit": "SET8-long-0015-na",
+  "block": 23,
+  "card": "SET8",
+  "terminal_at": "2026-12-03T19:19:30.370955+00:00",
+  "terminal_sha256": "877ec652d0c8a6eed81014698e810b469db4de185e94abf680cf24116d13fd99",
+  "review_sha256": "cdfb3a4fe1d9c8481892790cbd4495b36c12fd07a32826e70d816da4d0dc1d06",
+  "cost_sha256": "15e6cd529b584b320ab9110422e98ec700ebc6cc6a00b15ea3233fb3d0e8ea3c",
+  "charged_cpu_seconds": 6.34375,
+  "reservation_sha256": "60707d074e131613c5e10dcfb5e1fc3c253e538ee65c3194735e75d7f12e45ef",
+  "result_sha256": {
+    "execute_SUMMARY.json": "46b38d2dfda712af5e8e2822a21af84c5503f5b6966fccf58d714be6a4253ab5",
+    "verify_SUMMARY.json": "46b38d2dfda712af5e8e2822a21af84c5503f5b6966fccf58d714be6a4253ab5"
+  },
+  "member": "0015",
+  "feeling": "na",
+  "coverage": {
+    "learning_goal_achievement / 7 days": {
+      "complete_prompts": 2047,
+      "k": 7,
+      "people_with_k": 72,
+      "total_people_with_pair": 72,
+      "valid_days": 2047,
+      "floor_share": 0.173067804646752,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "learning_goal_achievement / 14 days": {
+      "complete_prompts": 2047,
+      "k": 14,
+      "people_with_k": 70,
+      "total_people_with_pair": 72,
+      "valid_days": 2047,
+      "floor_share": 0.173067804646752,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "learning_goal_achievement / 21 days": {
+      "complete_prompts": 2047,
+      "k": 21,
+      "people_with_k": 65,
+      "total_people_with_pair": 72,
+      "valid_days": 2047,
+      "floor_share": 0.173067804646752,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "learning_goal_achievement / 30 days": {
+      "complete_prompts": 2047,
+      "k": 30,
+      "people_with_k": 45,
+      "total_people_with_pair": 72,
+      "valid_days": 2047,
+      "floor_share": 0.173067804646752,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    }
+  },
+  "control": {
+    "day_sampling": true,
+    "long_diary_binding": {
+      "refusal_and_blank_excluded": true,
+      "released_mean_preserved": true
+    },
+    "singular_repeat_unavailable": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  }
+}

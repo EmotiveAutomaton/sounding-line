@@ -1,0 +1,82 @@
+{
+  "unit": "SET8-long-0033-down",
+  "block": 23,
+  "card": "SET8",
+  "terminal_at": "2026-12-03T19:19:39.006887+00:00",
+  "terminal_sha256": "778563b2b2e2f32ef19cdec3159ec81e551ecd960341f0375bb1fd1467999621",
+  "review_sha256": "d8da22f1c61929e90ff9531298676ad59d664fd65fc2b97089e20f417502ca90",
+  "cost_sha256": "9f5ac19a94489b899608a5022fc5a8d3a5448adfce6dddce6bbdd420d07c0ab8",
+  "charged_cpu_seconds": 5.125,
+  "reservation_sha256": "4449e39ef7e1eafebe9d73b06f73e30d64082f7457907f5958be9003979d530b",
+  "result_sha256": {
+    "execute_SUMMARY.json": "f55f23ac8076bfcc9832b99482e156fdf927fb2c008ca4604ce9125794efb45a",
+    "verify_SUMMARY.json": "f55f23ac8076bfcc9832b99482e156fdf927fb2c008ca4604ce9125794efb45a"
+  },
+  "member": "0033",
+  "feeling": "down",
+  "coverage": {
+    "avoid_people / 7 days": {
+      "complete_prompts": 4542,
+      "k": 7,
+      "people_with_k": 40,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.045134302069572876,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "avoid_people / 14 days": {
+      "complete_prompts": 4542,
+      "k": 14,
+      "people_with_k": 40,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.045134302069572876,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "avoid_people / 21 days": {
+      "complete_prompts": 4542,
+      "k": 21,
+      "people_with_k": 40,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.045134302069572876,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "avoid_people / 30 days": {
+      "complete_prompts": 4542,
+      "k": 30,
+      "people_with_k": 35,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.045134302069572876,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "avoid_people / 45 days": {
+      "complete_prompts": 4542,
+      "k": 45,
+      "people_with_k": 1,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.045134302069572876,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    }
+  },
+  "control": {
+    "day_sampling": true,
+    "long_diary_binding": {
+      "refusal_and_blank_excluded": true,
+      "released_mean_preserved": true
+    },
+    "singular_repeat_unavailable": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "unit": "SET8-long-0004-calm",
+  "block": 23,
+  "card": "SET8",
+  "terminal_at": "2026-12-03T19:19:17.775239+00:00",
+  "terminal_sha256": "eb852796e912f8ab30d010b2235ff7cfd1a07f94d270592acc545b545457a1eb",
+  "review_sha256": "9db2a898321c93563346162d71849e571aae5de136097d692793f122f3387b55",
+  "cost_sha256": "6388df6d3df462472a13f433c53c36f3c6fc66516744442ffe9ec020c7cc4bc4",
+  "charged_cpu_seconds": 2.796875,
+  "reservation_sha256": "0b0baadb595331efb28a28bd79ad3bb2d73d9a4f310b419aa3b07f0fd8deccbb",
+  "result_sha256": {
+    "execute_SUMMARY.json": "cd0bf45dc017d0dbd32e8ab8c4e564a0a3e5ed825867c6bb5589d179add2c7a5",
+    "verify_SUMMARY.json": "cd0bf45dc017d0dbd32e8ab8c4e564a0a3e5ed825867c6bb5589d179add2c7a5"
+  },
+  "member": "0004",
+  "feeling": "calm",
+  "coverage": {
+    "social_number / 7 days": {
+      "complete_prompts": 129,
+      "k": 7,
+      "people_with_k": 6,
+      "total_people_with_pair": 31,
+      "valid_days": 129,
+      "floor_share": 0.05235602094240838,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "social_number / 14 days": {
+      "complete_prompts": 129,
+      "k": 14,
+      "people_with_k": 2,
+      "total_people_with_pair": 31,
+      "valid_days": 129,
+      "floor_share": 0.05235602094240838,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "social_number / 21 days": {
+      "complete_prompts": 129,
+      "k": 21,
+      "people_with_k": 1,
+      "total_people_with_pair": 31,
+      "valid_days": 129,
+      "floor_share": 0.05235602094240838,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "social_number / 30 days": {
+      "complete_prompts": 129,
+      "k": 30,
+      "people_with_k": 0,
+      "total_people_with_pair": 31,
+      "valid_days": 129,
+      "floor_share": 0.05235602094240838,
+      "plain_description_only": false,
+      "undefined_correction_draws": [],
+      "void_reason": "Insufficient observed predictor variation for this day count"
+    },
+    "social_number / 45 days": {
+      "complete_prompts": 129,
+      "k": 45,
+      "people_with_k": 0,
+      "total_people_with_pair": 31,
+      "valid_days": 129,
+      "floor_share": 0.05235602094240838,
+      "plain_description_only": false,
+      "undefined_correction_draws": [],
+      "void_reason": "Insufficient observed predictor variation for this day count"
+    },
+    "social_number / 60 days": {
+      "complete_prompts": 129,
+      "k": 60,
+      "people_with_k": 0,
+      "total_people_with_pair": 31,
+      "valid_days": 129,
+      "floor_share": 0.05235602094240838,
+      "plain_description_only": false,
+      "undefined_correction_draws": [],
+      "void_reason": "Insufficient observed predictor variation for this day count"
+    }
+  },
+  "control": {
+    "day_sampling": true,
+    "long_diary_binding": {
+      "refusal_and_blank_excluded": true,
+      "released_mean_preserved": true
+    },
+    "singular_repeat_unavailable": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  }
+}

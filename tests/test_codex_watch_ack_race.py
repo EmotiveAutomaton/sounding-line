@@ -127,3 +127,41 @@ def test_unacknowledged_failure_still_exhausts_retries(env):
     row = event_row(state, event)
     assert row['state'] == 'failed' and row['attempts'] == 5 and row['acknowledged'] is None
     assert watch.status(state)['health_schedule']['event_id'] == event
+
+
+@pytest.mark.parametrize("case", ["verified", "no-receipt", "wrong-owner", "still-queued",
+                                  "unrecognized", "sending", "unknown", "stale", "newer-receipt",
+                                  "early", "unplanned", "ordinary", "owner-active", "no-block-mode"])
+def test_next_block_boundary_behind_unpublished_result(env, case):
+    repo, state, config, previous = env
+    config.update(block_mode=case != "no-block-mode", queue_transport="native-api",
+                  single_pending_wake=True, interval_seconds=30)
+    with database(state) as db:
+        owner = get(db, "owner")
+        db.execute("UPDATE events SET state=?, queue_id='previous-message' WHERE id=?",
+                   (case if case in ("sending", "unknown") else "queued", previous))
+        if case != "no-receipt":
+            db.execute("INSERT INTO deliveries VALUES (?,?,?)",
+                       (previous, 102 if case == "newer-receipt" else 85,
+                        "another" if case == "wrong-owner" else owner))
+        put(db, "native_queue_reconciliation",
+            dict(at=20 if case == "stale" else 100, present=["outstanding"] if case == "still-queued" else [],
+                 unrecognized_wakes=["unknown-wake"] if case == "unrecognized" else []))
+        due = watch.add_event(db, "result" if case == "ordinary" else watch.DEADLINE_PATH, "boundary", 95)
+        put(db, "wake_plan", dict(id="plan", owner=owner, event_id="unrelated" if case=="unplanned" else due,
+                                  due=120 if case=="early" else 99))
+        if case == "owner-active":
+            put(db, "owner_phase", "active")
+            put(db, "owner_seen", 101)
+    sent = []
+    def send(*args):
+        sent.append(args[-1])
+        return "next-message"
+    result = watch.deliver(config, state=state, repo=repo, now=101, native_sender=send)
+    if case == "verified":
+        assert result == "queued" and sent == [[due]]
+        assert watch.deliver(config, state=state, repo=repo, now=102, native_sender=send) == "awaiting-acknowledgement"
+        assert sent == [[due]]
+    else:
+        assert result in ("owner-active", "awaiting-acknowledgement") and not sent
+    assert event_row(state, previous)["acknowledged"] is None

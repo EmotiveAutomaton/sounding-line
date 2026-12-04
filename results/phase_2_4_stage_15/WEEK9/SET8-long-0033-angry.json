@@ -1,0 +1,82 @@
+{
+  "unit": "SET8-long-0033-angry",
+  "block": 23,
+  "card": "SET8",
+  "terminal_at": "2026-12-03T19:19:34.854626+00:00",
+  "terminal_sha256": "492d2f8a2000b72c2e8f9f6b691c956a440409b4a91db68583e25282133c0526",
+  "review_sha256": "4fbc94b4ec61d700cdc4bef56e3e0362ed4599bae546c6284e1a8e38c1f36a70",
+  "cost_sha256": "f9dee5b64312f7d22ea1f305a4a92401827a23d716e6ce125269cf3159a82a11",
+  "charged_cpu_seconds": 4.953125,
+  "reservation_sha256": "443cbb29b3941d4fb0333f59f8ecbf997c79fceea1cda00fedae3284e1069e07",
+  "result_sha256": {
+    "execute_SUMMARY.json": "34a4aa9ecea5231447ba18f7d9736a6d2b1072c43816d928e395452dc378758a",
+    "verify_SUMMARY.json": "34a4aa9ecea5231447ba18f7d9736a6d2b1072c43816d928e395452dc378758a"
+  },
+  "member": "0033",
+  "feeling": "angry",
+  "coverage": {
+    "avoid_people / 7 days": {
+      "complete_prompts": 4542,
+      "k": 7,
+      "people_with_k": 40,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.11184500220167327,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "avoid_people / 14 days": {
+      "complete_prompts": 4542,
+      "k": 14,
+      "people_with_k": 40,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.11184500220167327,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "avoid_people / 21 days": {
+      "complete_prompts": 4542,
+      "k": 21,
+      "people_with_k": 40,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.11184500220167327,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "avoid_people / 30 days": {
+      "complete_prompts": 4542,
+      "k": 30,
+      "people_with_k": 35,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.11184500220167327,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    },
+    "avoid_people / 45 days": {
+      "complete_prompts": 4542,
+      "k": 45,
+      "people_with_k": 1,
+      "total_people_with_pair": 40,
+      "valid_days": 1358,
+      "floor_share": 0.11184500220167327,
+      "plain_description_only": false,
+      "undefined_correction_draws": []
+    }
+  },
+  "control": {
+    "day_sampling": true,
+    "long_diary_binding": {
+      "refusal_and_blank_excluded": true,
+      "released_mean_preserved": true
+    },
+    "singular_repeat_unavailable": true,
+    "slope_control": {
+      "permutation_roster_checked": true,
+      "planted_slope_repeats": true,
+      "strict_floor_boundary": true
+    }
+  }
+}

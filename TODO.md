@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+Dec 03. Block 22 finished at 05:34 PT. All 51 independent replays and their charges were reconciled. Block 23 ran the qualified diary measures on 0004, 0015, 0033, 0037, 0040 and 0066. Its 11 jobs finished at 11:20 PT. Both hosts retain CPU-only Gear 2, with no qualified jobs waiting. SHP5 still awaits its export missing-value key. The 62 local reports await remote confirmation. The regular block return is 17:18 PT.
+
 Dec 03, Block 22. Both dispatchers are in CPU-only Gear 2. All 28 Block 20 jobs stopped before admission after an archive registry update. All other input pins matched. The requalified Block 21 replayed all 28, including the original failed correction, and recorded every charge. Block 22 covers the remaining 487 bound pairs in diary 0056 and 243 in 0072. Fifty-one reviewed jobs group pairs by feeling. The next regular return is 11:07 PT. SHP5 awaits the HCP missing-value convention.
 
 The Block 19 roster drained under workstation Gear 2. Of its 28 original runs, 27 matched their replays and one stopped at an undefined correction. The original failure and its CPU charge are preserved. The next roster includes one same-seed retry and the nine remaining parent-feeling comparisons against parenting disagreements at three supported day counts each. Spark remains in Gear 2 awaiting the HCP missing-value convention. The regular Block 19 return is Dec 02 at 15:30 PT.

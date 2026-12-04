@@ -77,6 +77,9 @@ def group_fields(unit):
 
 
 def design(unit):
+    from . import week9_set8_long
+    if unit.startswith(week9_set8_long.PREFIX):
+        return week9_set8_long.design(unit)
     if unit.startswith('SET8-grid-'):
         member, _, _, _, _ = group_fields(unit)
     else:
@@ -90,7 +93,7 @@ def design(unit):
         summary = receipt.with_name('execute_SUMMARY.json')
         inputs = [*inputs, summary, receipt]
         expected = {**expected, summary: read(receipt)['results'][summary.name]}
-    return local.design('SET8', f'openESM {member}, class P', [*inputs, Path(atlas.__file__)],
+    return local.design('SET8', f'openESM {member}, class P', [*inputs, Path(atlas.__file__), Path(week9_set8_long.__file__)],
                         expected, 18000, 1.8, [atlas.REPLAY, parent])
 
 
@@ -112,6 +115,8 @@ def repeat_or_unavailable(operator, outcome, predictor, people, half, seed):
 
 
 def fixture():
+    from . import week9_set8_long
+    binding_proof = week9_set8_long.fixture()
     groups = [np.arange(12), np.arange(12, 22)]
     picked = choose_days(groups, 7, np.random.default_rng(8))
     assert len(np.unique(picked)) == 14 and (picked < 12).sum() == 7
@@ -122,7 +127,7 @@ def fixture():
     predictor = np.tile([-1., 0., 1., 2.], 8)
     outcome = np.where(half == 0, people, -people) + predictor
     assert repeat_or_unavailable(op, outcome, predictor, people, half, 8) is None
-    return {'day_sampling': True, 'singular_repeat_unavailable': True, 'slope_control': atlas.fixture()}
+    return {'long_diary_binding': binding_proof, 'day_sampling': True, 'singular_repeat_unavailable': True, 'slope_control': atlas.fixture()}
 
 
 def sample_count(member, y, x, k, days, n_prompts, bounds, cell):
@@ -153,6 +158,9 @@ def sample_count(member, y, x, k, days, n_prompts, bounds, cell):
 
 
 def run(unit, directory, mode):
+    from . import week9_set8_long
+    if unit.startswith(week9_set8_long.PREFIX):
+        return week9_set8_long.run(unit, directory, mode)
     grouped = unit.startswith('SET8-grid-')
     if grouped:
         member, y, ks, cells, _ = group_fields(unit)
