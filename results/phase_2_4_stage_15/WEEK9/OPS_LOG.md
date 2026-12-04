@@ -1,5 +1,9 @@
 # Week 9 opening operations
 
+## Round 40 · Block 35 · December 4
+
+Block 35 closed at 13:09 Pacific with 3 completions, 3307.08 CPU-seconds, 55.93 occupied and 391.76 free slot-minutes. At 13:17 Pacific, Block 36 had 0 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:15 Pacific. [Return](../../../docs/exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Blocks 33 and 34 · December 4
 
 Block 33 closed at 12:02 Pacific with 5 terminal jobs, 8811.16 CPU-seconds, 150.14 occupied and 1166.26 free slot-minutes. Block 34 closed at 12:12 Pacific with 7 terminal jobs, 237.92 CPU-seconds, 4.46 occupied and 23.73 free slot-minutes. At 12:16 Pacific, Block 35 had 1 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 18:13 Pacific. [Return](../../../docs/exchange/WEEK9_RETURN.md). Two further controls qualified for the next block. They shuffle choices within each fitted rater roster on the original attraction and neighbourhood-income comparisons.

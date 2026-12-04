@@ -1,5 +1,17 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Block 35 · December 4
+
+In the original game sequence, the standard reward model improved on a level-only prediction. Across 200 within-player mood shuffles, every comparison of these two models was undecided. The personal second-difference weight missed the repeatability threshold in the original sequence and all 200 shuffles. The diary checks examined 316 people over 17,538 prompts in member 0056 and 2,122 people over 38,458 prompts in member 0057. In both diaries, zero people had five jointly complete occasions on either enthusiasm branch. No shuffle or effect estimate was possible.
+
+| Game comparison | Original decision | Shuffles matching original, out of 200 | Other decisions |
+|---|---|---:|---|
+| Standard reward model over level only | Met | 0 | 200 undecided |
+| Derivatives over standard reward model | Missed | 0 | 200 undecided |
+| Repeatability of the second-difference weight | Missed | 200 | 0 |
+
+[Reports, uncertainty and control counts](../../../exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Blocks 33 and 34 · December 4
 
 Neither half of the speed-dating sample reached the registered repeatability threshold of 0.5 for the usual yes rate or any of the three attribute weights. All four comparisons also fell below the threshold in every one of 200 within-rater shuffles. In the phone game, shuffling mood within player reproduced the advantage of personal carry settings over another player's in 3, 5 and 5 of 200 shuffles across the three play-count groups. In the four-or-more play group, none of 200 shuffles reproduced the original positive repeatability decision for any of the six reported setting and reward-model combinations. All 200 shuffles met the equivalence criterion for the two pleasant-item slopes in each of diaries 0063, 0070 and 0072. In the two full-clock diaries, zero shuffles reproduced the original positive overnight sadness-carry decision.

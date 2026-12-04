@@ -112,6 +112,21 @@ def shuffle(unit,z):
         verdict='descriptive shuffle control' if rows else 'unsupported',
         basis=(f'{draws} shuffles for each of {len(records)} comparisons. The table counts each decision and repeats of the original decision.' if rows else r['disposition']),
         limit='Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose.')
+    if unit.endswith('-support-replay') and unit.startswith('NUL10-INV3-'):
+        reasons=r['original_support']
+        accepted={'no five-occasion roster','no roster with 5 complete occasions'}
+        if (draws or records or not z['control']['original_reproduced']
+                or set(reasons)!={'int_enthusiastic','occup_enthusiastic'}
+                or not set(reasons.values())<=accepted):
+            raise ValueError('Support replay differs from the registered no-roster result')
+        for item in sorted(reasons):
+            rows.append(base.cell(item+' / people with five complete occasions',0,c['people'],
+                                  'people examined',observations=c['prompts'],reading='support'))
+        info.update(headline=rows[0]['quantity'],verdict='unsupported',
+                    basis='Zero people had five occasions jointly rating sadness, fun and either enthusiasm item. Zero shuffles ran.',
+                    method='Repeat the original complete-item and five-occasion support checks on both enthusiasm branches.',
+                    limit='The questionnaire routed the items to different prompts. These data cannot estimate the requested contrast.')
+        return rows,info
     if unit.startswith('SET4-NUL10-'):
         info['method']='Shuffle observed mood within each player. Keep the original reward histories and trial order. Repeat the comparisons of the three models and of the personal second-difference weight.'
     if unit.startswith('NUL10-INV3-'):
@@ -178,6 +193,8 @@ def project(unit,z):
                   if unit.startswith('HLF1-') else shuffle(unit,z))
     if unit.startswith('SET9-HLF1-'):
         details['short']='Does the usual yes rate repeat across dates in this half?'
+    elif unit.endswith('-support-replay'):
+        details['short']='Did anyone qualify for the paired-item shuffle?'
     elif unit.startswith('SEN1-'):
         details['short']='Does distance weighting still win under the changed game setting?'
     elif unit.startswith('HLF1-INV1-'):

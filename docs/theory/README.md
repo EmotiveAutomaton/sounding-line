@@ -360,3 +360,15 @@ Corrected odd–even repeatability of yes rates and attribute weights, with 95% 
 | Ambition weight | 0.174 [−0.074, 0.354] | 0.111 [−0.158, 0.332] |
 
 Neither half of the speed-dating sample reached the registered repeatability threshold of 0.5 for the usual yes rate or any of the three attribute weights. All four comparisons also fell below the threshold in every one of 200 within-rater shuffles. In the phone game, shuffling mood within player reproduced the advantage of personal carry settings over another player's in 3, 5 and 5 of 200 shuffles across the three play-count groups. Each dating participant made about fifteen decisions. Short histories limit estimates for an individual. The game shuffles keep a person's mood distribution and break its alignment with the sequence of rewards. Shuffle frequencies are descriptive. Pleasant feelings in one diary share an occasion and a scale. [Completed controls and limits](../exchange/WEEK9_RETURN.md).
+
+## Round 40 reward timing and diary support
+
+Within-player mood shuffles compared with the original held-out game predictions.
+
+| Game comparison | Original decision | Shuffles matching original, out of 200 | Other decisions |
+|---|---|---:|---|
+| Standard reward model over level only | Met | 0 | 200 undecided |
+| Derivatives over standard reward model | Missed | 0 | 200 undecided |
+| Repeatability of the second-difference weight | Missed | 200 | 0 |
+
+In the original game sequence, the standard reward model improved on a level-only prediction. Across 200 within-player mood shuffles, every comparison of these two models was undecided. The personal second-difference weight missed the repeatability threshold in the original sequence and all 200 shuffles. The shuffle preserves each player's distribution of mood ratings and breaks their timing against rewards. Its frequencies are descriptive. The two diaries routed the feelings to different prompts, leaving no eligible comparison. [Counts and scientific limits](../exchange/WEEK9_RETURN.md).

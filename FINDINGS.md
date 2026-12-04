@@ -93993,3 +93993,39 @@ Corrected repeatability with whole-rater intervals.
 | Ambition weight | 0.174 [−0.074, 0.354] | 0.111 [−0.158, 0.332] |
 
 **Curator roll-up.** Narrows. The dating control limits what these short histories establish about individual weights. The original within-player advantage for personal settings rarely recurred after shuffling. The diary equivalence check was insensitive to removing the link to sadness. No curator decision is needed. [Reports and numerical tables](docs/exchange/WEEK9_RETURN.md).
+
+### S15-W9-SET4-NUL10-within-player
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 3 comparisons. The table counts each decision and repeats of the original decision. derivatives over standard / same as original missed = 0.
+
+Shuffle observed mood within each player. Keep the original reward histories and trial order. Repeat the comparisons of the three models and of the personal second-difference weight. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-SET4-NUL10-within-player.md).
+
+### S15-W9-NUL10-INV3-0056-support-replay
+
+How often does a within-person shuffle give the original verdict? Zero people had five occasions jointly rating sadness, fun and either enthusiasm item. Zero shuffles ran. int_enthusiastic / people with five complete occasions = 0.
+
+Repeat the original complete-item and five-occasion support checks on both enthusiasm branches. The questionnaire routed the items to different prompts. These data cannot estimate the requested contrast. [Report and table](docs/exchange/r48/W9-NUL10-INV3-0056-support-replay.md).
+
+### S15-W9-NUL10-INV3-0057-support-replay
+
+How often does a within-person shuffle give the original verdict? Zero people had five occasions jointly rating sadness, fun and either enthusiasm item. Zero shuffles ran. int_enthusiastic / people with five complete occasions = 0.
+
+Repeat the original complete-item and five-occasion support checks on both enthusiasm branches. The questionnaire routed the items to different prompts. These data cannot estimate the requested contrast. [Report and table](docs/exchange/r48/W9-NUL10-INV3-0057-support-replay.md).
+
+### Round 40 · Reward timing and the diary item-support replays
+
+Which game comparisons survive a shuffle of each player’s mood ratings, and can the paired-item controls be estimated in the two status diaries?
+
+**Method.** Refit the three phone models on 200 within-player shuffles. Recheck both diary item branches on the original prompt clock.
+
+In the original game sequence, the standard reward model improved on a level-only prediction. Across 200 within-player mood shuffles, every comparison of these two models was undecided. The personal second-difference weight missed the repeatability threshold in the original sequence and all 200 shuffles. The diary checks examined 316 people over 17,538 prompts in member 0056 and 2,122 people over 38,458 prompts in member 0057. In both diaries, zero people had five jointly complete occasions on either enthusiasm branch. No shuffle or effect estimate was possible.
+
+Game-model decisions under shuffled mood ratings, across the original players and plays.
+
+| Game comparison | Original decision | Shuffles matching original, out of 200 | Other decisions |
+|---|---|---:|---|
+| Standard reward model over level only | Met | 0 | 200 undecided |
+| Derivatives over standard reward model | Missed | 0 | 200 undecided |
+| Repeatability of the second-difference weight | Missed | 200 | 0 |
+
+**Curator roll-up.** Narrows. The predictive advantage of the standard model did not recur under shuffling. Preserve the timing control when comparing game models. Both diary checks are unsupported. These observations concern predictive performance. No curator decision is required. [Reports and tables](docs/exchange/WEEK9_RETURN.md).

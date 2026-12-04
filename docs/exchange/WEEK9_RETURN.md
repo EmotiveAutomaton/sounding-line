@@ -1,5 +1,37 @@
 # Week 9 block return
 
+## Round 40 · Block 35 · December 4
+
+**At 13:17 Pacific, Block 36 had 0 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:15 Pacific. The qualified ready list is empty beside free slots. Both dating controls have started. Other local controls still require qualification. The sealed roster is closed. The R48 inventory has zero earlier reports outstanding.**
+
+1. **Wake.** The joint marker and three terminal receipts were reconciled against the frozen rosters, native completions, output hashes and charges.
+
+2. **Findings.** In the original game sequence, the standard reward model improved on a level-only prediction. Across 200 within-player mood shuffles, every comparison of these two models was undecided. The personal second-difference weight missed the repeatability threshold in the original sequence and all 200 shuffles. The diary checks examined 316 people over 17,538 prompts in member 0056 and 2,122 people over 38,458 prompts in member 0057. In both diaries, zero people had five jointly complete occasions on either enthusiasm branch. No shuffle or effect estimate was possible.
+
+3. **Complete reports.** Each link includes its sample, released quantities, uncertainty and limits.
+
+| Unit | Reading | Result |
+|---|---|---|
+| [NUL10-INV3-0056-support-replay](r48/W9-NUL10-INV3-0056-support-replay.md) | unsupported | Zero people had five occasions jointly rating sadness, fun and either enthusiasm item. Zero shuffles ran. |
+| [NUL10-INV3-0057-support-replay](r48/W9-NUL10-INV3-0057-support-replay.md) | unsupported | Zero people had five occasions jointly rating sadness, fun and either enthusiasm item. Zero shuffles ran. |
+| [SET4-NUL10-within-player](r48/W9-SET4-NUL10-within-player.md) | descriptive shuffle control | 200 shuffles for each of 3 comparisons. The table counts each decision and repeats of the original decision. |
+
+4. **Limits.** The shuffle preserves each player's distribution of mood ratings and breaks their timing against rewards. Its frequencies are descriptive. The two diaries routed the feelings to different prompts, leaving no eligible comparison.
+
+5. **Controls.** The game analysis retained each of the 15,463 players, all 59,291 plays and the original reward histories. The table counts how often the shuffled data reproduced each registered decision.
+
+| Game comparison | Original decision | Shuffles matching original, out of 200 | Other decisions |
+|---|---|---:|---|
+| Standard reward model over level only | Met | 0 | 200 undecided |
+| Derivatives over standard reward model | Missed | 0 | 200 undecided |
+| Repeatability of the second-difference weight | Missed | 200 | 0 |
+
+6. **Compute.** Block 35 closed at 13:09 Pacific with 3 completions, 3307.08 CPU-seconds, 55.93 occupied and 391.76 free slot-minutes. This block used zero sealed calls.
+
+7. **Next block.** Two independently qualified dating controls shuffle the choice within rater and repeat the original fits. The controls cover initial choice against attraction and shared interests, and neighbourhood income against consensus intelligence.
+
+8. **Wake and evidence.** At 13:17 Pacific, Block 36 had 0 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:15 Pacific. [Block rosters and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md).
+
 ## Round 40 · Blocks 33 and 34 · December 4
 
 **At 12:16 Pacific, Block 35 had 1 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 18:13 Pacific. The ready list is empty beside free slots. All three qualified Block 35 jobs have started. The remaining study is one within-player shuffle job. Spark has no qualified sealed successor. The R48 inventory has zero earlier reports outstanding. Two more within-rater shuffle controls qualified after arming and are prepared for the next block.**

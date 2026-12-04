@@ -1,0 +1,48 @@
+{
+  "unit": "SET4-NUL10-within-player",
+  "card": "SET4",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T21:09:28.096230+00:00",
+  "terminal_sha256": "acf16e806b9fdb536a1e1645468343454a143338e505d6610c60359d3e0f74b3",
+  "review_sha256": "18120550a812baf203d81dec5dffefcae39f5b46575c79042c21bbffbcc09710",
+  "charged_cpu_seconds": 3303.0625,
+  "cost_sha256": "d31089e7eab62741483aa959c758d74af8e2855ea5fa5521d21ea0785dfe7e78",
+  "checked_outputs": {
+    "REPLAY.json": "a74a9c99cb97ae813109df145499376eee1401e5e3a018dd0e486691cc4ad7f5",
+    "execute_SUMMARY.json": "1edc5fea62a0f39d0185f1a4893ad5e43b1b0da05ebd0b211979c6418c442e74"
+  },
+  "counts": {
+    "draws": 200,
+    "people": 15463,
+    "plays": 59291
+  },
+  "control": {
+    "checks": [
+      "same player",
+      "actual consecutive attempt",
+      "first rating precedes first reward"
+    ],
+    "clock_cases": [
+      "reset before reward",
+      "signed sum since previous rating",
+      "plays independent"
+    ],
+    "common_heldout_rows": true,
+    "constructed": true,
+    "derivatives_reset_between_plays": true,
+    "group_surprise_slope": 0.11254480692534917,
+    "original_decisions_reproduced": true,
+    "shuffle_fixture": {
+      "first_play_held_out_by_reversal": true,
+      "independent_base_agrees": true,
+      "missing_ratings_fixed": true,
+      "source_id_partition": true,
+      "trial_zero_and_missing_positions": true,
+      "unmeasurable_settings_excluded": true,
+      "whole_player_play_counts": true,
+      "whole_players_partitioned": true,
+      "within_player_histogram_preserved": true,
+      "wrong_certain_value_detected": true
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "unit": "NUL10-INV3-0057-support-replay",
+  "card": "NUL10",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T20:14:00.675405+00:00",
+  "terminal_sha256": "f6de7d0f21d2d474fc30499fe6c2f1d1e213f3000b90739dbfb1d71ed72226ca",
+  "review_sha256": "3a024b6d02be4204adb396c65e957f0382660d3b879fda4f11adb3ae55e9788c",
+  "charged_cpu_seconds": 2.140625,
+  "cost_sha256": "64b7b9374f89fd7de94291b8e04d13f7df0a794b2522f4a8612dc4dd94e8a05c",
+  "checked_outputs": {
+    "REPLAY.json": "a98eba4964422bd8980ecbe40854430ce28c2bfb9f06985dc6ee2586e772d8f4",
+    "execute_SUMMARY.json": "3fc7ca8f36c9c40597ce02b7f950ec78f688a4c47b572d21501b4b203785cba3"
+  },
+  "counts": {
+    "days": 17553,
+    "draws": 0,
+    "people": 2122,
+    "prompts": 38458
+  },
+  "control": {
+    "chronological_order": true,
+    "clock_rejects_invalid_person": true,
+    "disjoint_item_branches_preserved": true,
+    "distinct_day_floor": true,
+    "intervening_prompt_preserved": true,
+    "jointly_shuffled_pairs": true,
+    "missing_patterns_fixed": true,
+    "original_reproduced": true,
+    "signed_complete_items": true,
+    "validated_answer_time": true
+  }
+}

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2559 legacy records retained; 12 reviewed annotations; 2547 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2562 legacy records retained; 12 reviewed annotations; 2550 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2335,7 +2335,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NUL10-INV2-0072-days14](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV2-0072-days14.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93812) |
 | [S15-W9-NUL10-INV2-0072-days21](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV2-0072-days21.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93806) |
 | [S15-W9-NUL10-INV3-0056](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV3-0056.json) | unknown / unreviewed | unknown | technical stop / none recorded | [original](../../FINDINGS.md#L93936) |
+| [S15-W9-NUL10-INV3-0056-support-replay](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV3-0056-support-replay.json) | unknown / unreviewed | unknown | unsupported / none recorded | [original](../../FINDINGS.md#L94003) |
 | [S15-W9-NUL10-INV3-0057](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV3-0057.json) | unknown / unreviewed | unknown | technical stop / none recorded | [original](../../FINDINGS.md#L93942) |
+| [S15-W9-NUL10-INV3-0057-support-replay](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV3-0057-support-replay.json) | unknown / unreviewed | unknown | unsupported / none recorded | [original](../../FINDINGS.md#L94009) |
 | [S15-W9-NUL10-INV3-0063](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV3-0063.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93954) |
 | [S15-W9-NUL10-INV3-0070](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV3-0070.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93960) |
 | [S15-W9-NUL10-INV3-0072](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV3-0072.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93948) |
@@ -2384,6 +2386,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-SET10-valid-clock-0056](../../results/phase_2_4_stage_15/WEEK9/SET10-valid-clock-0056.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92043) |
 | [S15-W9-SET10-valid-clock-0057](../../results/phase_2_4_stage_15/WEEK9/SET10-valid-clock-0057.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92047) |
 | [S15-W9-SET2-phone-recovered-FM](../../results/phase_2_4_stage_15/WEEK9/SET2-phone-recovered-FM.json) | unknown / unreviewed | unknown | mixed by model / none recorded | [original](../../FINDINGS.md#L93223) |
+| [S15-W9-SET4-NUL10-within-player](../../results/phase_2_4_stage_15/WEEK9/SET4-NUL10-within-player.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93997) |
 | [S15-W9-SET4-game-model-comparison-FM](../../results/phase_2_4_stage_15/WEEK9/SET4-game-model-comparison-FM.json) | unknown / unreviewed | unknown | standard terms preferred / none recorded | [original](../../FINDINGS.md#L93229) |
 | [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
 | [S15-W9-SET5-ewhvs-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/SET5-ewhvs-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91927) |
