@@ -1,5 +1,7 @@
 # Week 9 block return
 
+**Block 31 opened at 05:30 Pacific. At 05:30, its six diary controls had 6 running, 0 queued and 0 complete. The next wake is joint completion or 11:30 Pacific.** Both hosts retain CPU-only Gear 2. Spark has no qualified sealed job. Each workstation control repeats its original fit after 200 within-person shuffles, preserving each person's observed days and missing responses. Blocks 29 and 30 completed all 12 jobs. Their terminal hashes and charges have been reconciled, and their scientific reports await the next block return.
+
 **Block 30 armed at 05:23 Pacific with seven qualified workstation jobs. At 05:24, six had finished and the within-rater shuffle was running. Spark remains in CPU-only Gear 2 with no qualified sealed job. The next wake is joint completion or 11:23 Pacific.** Blocks 27 and 28 have 31 public report packages verified on GitHub and one research-only report filed. All 34 associated events are acknowledged. Block 29 completed its five phone-game fits and awaits its own block return.
 
 ## Round 40 · Blocks 27 and 28 · December 4
