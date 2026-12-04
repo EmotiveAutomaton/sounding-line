@@ -1,0 +1,43 @@
+{
+  "unit": "INV1-first",
+  "card": "INV1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T12:57:07.000477+00:00",
+  "terminal_sha256": "c8633443395f8f6bb75c170d0989f0c490867c026d7f8e3b3137d8f774214f9f",
+  "review_sha256": "63e9a1c15ff9eccaf610d932ffdfcf3760ee76cebb47d144b1b2ffab087deb16",
+  "charged_cpu_seconds": 88.96875,
+  "cost_sha256": "2958a8e295add3b55ad2054a17eddd6ef190abb3c85c39ad095c3df12499d363",
+  "checked_outputs": {
+    "REPLAY.json": "fa00cd3a5d21dbc3267ec6f8958e825928c9e85fa13739eb4f8bc45c3b5c2f0f",
+    "execute_SUMMARY.json": "05119915bc664cb676a2ce30c583957031af9f3004994a2744e1b793e63974fe"
+  },
+  "counts": {
+    "ambiguous_people_excluded": 5,
+    "one_play_people_excluded": 31599,
+    "people": 15463,
+    "people_with_consecutive_pairs": 14544,
+    "plays": 59291
+  },
+  "control": {
+    "first held out / reward histories": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "first_play_held_out_by_reversal": true,
+    "independent_base_agrees": true,
+    "trial_zero_and_missing_positions": true,
+    "unmeasurable_settings_excluded": true,
+    "whole_player_play_counts": true,
+    "whole_players_partitioned": true,
+    "wrong_certain_value_detected": true
+  }
+}

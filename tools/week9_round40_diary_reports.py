@@ -11,6 +11,7 @@ from runners.stage14.common import filehash,read
 from tools import week9_round40_reports as base
 from tools.week8_filing import write
 from tools import week9_round40_fit_reports as fits
+from tools import week9_round40_variant_reports as variants
 
 Q={'INV0':'How often did the registered method recover each constructed diary condition?',
    'INV1':'Does a carry weighted by distance from a player’s own reference predict ratings on their last play better than the three registered alternatives?',
@@ -117,9 +118,14 @@ def phone_forms(summary):
 
 def file_item(item,specs,locks):
     card,u=item['card'],item['unit']
+    if card=='SPD3':
+        if (base.gear.ROOT/u/'COMPLETE.json').is_file():
+            variants.restricted_dating(item)
+        return
     fit_report = (u in ('INV1-own','INV1-repeat','SPD1-keyed','SPD2-keyed','KIN1-made')
                   or u.startswith('SET5-fits-'))
-    if card not in Q and not fit_report:return
+    variant_report = variants.supported(card,u)
+    if card not in Q and not (fit_report or variant_report):return
     d=base.gear.ROOT/u;end=d/'COMPLETE.json'
     if not end.is_file():return
     t=read(end);cost=read(d/'COST.json')
@@ -173,8 +179,11 @@ def file_item(item,specs,locks):
         assert all(filehash(d/k)==v for k,v in t['results'].items())
         z=read(d/'execute_SUMMARY.json');public.update(checked_outputs=t['results'],counts=z['counts'],control=z['control'])
         limit=LIMIT.get(card,'')
-        if fit_report:
-            rows,details=fits.project(u,card,d,z)
+        if fit_report or variant_report:
+            if variant_report:
+                rows,details=variants.project(item,z,sys.modules[__name__])
+            else:
+                rows,details=fits.project(u,card,d,z)
             src,sample,method,kind,basis,limit=(details[k] for k in ('source','sample','method','verdict','basis','limit'))
         elif card=='INV0':
             src='Original Round 40 constructed worlds and previously admitted diary roster metadata.'
@@ -218,7 +227,7 @@ def file_item(item,specs,locks):
         headline={'INV1':'published base / d_beats_b','INV4':'int_sad / phi_night'}.get(card,'T_minus_Flit')
         spec['headline']=next((r['quantity'] for r in rows if r['quantity']==headline),rows[0]['quantity'])
     else:spec['no_headline']='No registered numerical comparison'
-    if fit_report:
+    if fit_report or variant_report:
         spec.update(details)
     specs[k]=spec
 

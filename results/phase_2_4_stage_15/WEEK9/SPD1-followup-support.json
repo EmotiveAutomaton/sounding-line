@@ -1,0 +1,28 @@
+{
+  "unit": "SPD1-followup-support",
+  "card": "SPD1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T12:23:41.720735+00:00",
+  "terminal_sha256": "7982d584a34c1167c910d3d27e392224271a945c46fda928f73ae45f766efda5",
+  "review_sha256": "b500ad4e31ce6116ebb8ad408954a563a0b3477d1688d370a0796b3f891583aa",
+  "charged_cpu_seconds": 2.078125,
+  "cost_sha256": "8dfc491a36ff6abf67e45a613956e35e0fa69f16b4b2b485a9a10d1e21b4b502",
+  "checked_outputs": {
+    "execute_SUMMARY.json": "ed0c99565898bc3750827eda90a1858ebfc1c813016289e8043e3c3ef72bec78",
+    "verify_SUMMARY.json": "ed0c99565898bc3750827eda90a1858ebfc1c813016289e8043e3c3ef72bec78"
+  },
+  "counts": {
+    "eligible_no": 0,
+    "eligible_yes": 71,
+    "source_no": 0,
+    "source_no_single_code": 288,
+    "source_other": 169,
+    "source_yes": 94
+  },
+  "control": {
+    "followup_counts_people_once": true,
+    "unsupported_codes_never_imputed": true,
+    "whole_rater_contrast": true,
+    "within_rater_intercept_removed": true
+  }
+}

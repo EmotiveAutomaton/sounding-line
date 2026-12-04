@@ -1,0 +1,95 @@
+{
+  "unit": "INV1-bands",
+  "card": "INV1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T13:00:34.072948+00:00",
+  "terminal_sha256": "5eac356edd5dda76c8483786b0081fc8a7d8db23f72d6487a69a1f989e0af32d",
+  "review_sha256": "07c088556f9e6d677014b55bc9ba59e79cbfb96acf522d04b3bfe798d36ab606",
+  "charged_cpu_seconds": 87.09375,
+  "cost_sha256": "11ae5e511b09a51ec1f417df28b93ead06b79cafe12fcf79424ce5a99a593485",
+  "checked_outputs": {
+    "REPLAY.json": "a7358a5d9907a6fe1f5ab747ab9afb11ed37f17a1b640c2dc32d677c0d7b7f7c",
+    "execute_SUMMARY.json": "63549883e731892daea501748b0c8d25919f88125cec7a4372f0df3a7920a235"
+  },
+  "counts": {
+    "ambiguous_people_excluded": 5,
+    "one_play_people_excluded": 31599,
+    "people": 15463,
+    "people_with_consecutive_pairs": 14544,
+    "plays": 59291
+  },
+  "control": {
+    "2 / reward histories": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "3 / reward histories": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "4-5 / reward histories": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "6-7 / reward histories": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "8+ / reward histories": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "first_play_held_out_by_reversal": true,
+    "independent_base_agrees": true,
+    "trial_zero_and_missing_positions": true,
+    "unmeasurable_settings_excluded": true,
+    "whole_player_play_counts": true,
+    "whole_players_partitioned": true,
+    "wrong_certain_value_detected": true
+  }
+}

@@ -24,6 +24,7 @@ MEMBERS = ('0039','0064','0072','0056','0057','0063','0070')
 
 
 def roster(unit):
+    unit = unit.removesuffix('-registry2')
     member = unit.removeprefix('INV5-shelf-')
     if member not in MEMBERS or unit != 'INV5-shelf-'+member:
         raise ValueError('Outside the registered SET10 shelf')

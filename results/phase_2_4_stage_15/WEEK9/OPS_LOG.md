@@ -1,5 +1,9 @@
 # Week 9 opening operations
 
+## Round 40 · Blocks 27 and 28 · December 4
+
+Both joints closed with all receipts and costs reconciled. All 32 results have their reports on the appropriate route. The workstation admitted all five ordered phone comparisons when Block 29 armed. Block 27: 6.44 occupied and 291.84 free slot-minutes over the registered block window. Block 28: 3.71 occupied and 14.14 free slot-minutes over the registered block window. [Return](../../../docs/exchange/WEEK9_RETURN.md).
+
 ## Block 26 and the Friday boundary
 
 December 4, Friday close. Block 26 finished all 26 jobs at 01:49 Pacific. Its clock and cost checks are complete. Block 27 armed at 04:23. At 04:35 Pacific, Block 27 had 22 completed, 0 running and 3 waiting out of 25 reviewed jobs. 3 phone-game variants awaited the shared memory floor. Spark has completed its commissioned topic study. No new sealed study qualifies. The single regular deadline is 10:23 Pacific. The 26 checks compared review hashes, terminal output hashes, reservations and charges. The block used 4,230.66 CPU-seconds. At inspection there were no abandoned reservations, failed units or unclosed sealed submissions. The liveness event was recorded and acknowledged. Only two dispatcher locks were occupied, each by the registered native process. The block-completion message was already pending when the deadline arrived. No current watcher delivery fault was recorded. [Friday table](../../../docs/design/stage-15/week9/WK9T.md).

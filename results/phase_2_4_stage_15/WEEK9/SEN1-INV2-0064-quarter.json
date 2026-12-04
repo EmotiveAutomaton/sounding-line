@@ -1,0 +1,30 @@
+{
+  "unit": "SEN1-INV2-0064-quarter",
+  "card": "SEN1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T12:24:01.679064+00:00",
+  "terminal_sha256": "1200ccfd4b74b4c28e0a4c11d3e2921314802c3a77d5ad788d62a12822f23486",
+  "review_sha256": "1d06fdb200875a57c3fbee756cd1cce52dd93b096b0791a15d72cb30730e4ee7",
+  "charged_cpu_seconds": 1.21875,
+  "cost_sha256": "e4bcba59d3393a57e239e336697936dc8a27f7bdb1d3f9b41cba6c35d4f16aea",
+  "checked_outputs": {
+    "REPLAY.json": "51dbb1b8a52c047dd7c75dae3727a97a14a13ddf584eac1efb4c19a924015bf1",
+    "execute_SUMMARY.json": "4acb36017609f81f47a327590f8a632904f7b996f6331d9056c48b03807a9019"
+  },
+  "counts": {
+    "member": "0064",
+    "occasions": 29178,
+    "people": 245,
+    "person_days": 4736
+  },
+  "control": {
+    "chronological_order": true,
+    "clock_rejects_invalid_person": true,
+    "disjoint_item_branches_preserved": true,
+    "distinct_day_floor": true,
+    "intervening_prompt_preserved": true,
+    "original_id_bytes_preserved": true,
+    "signed_complete_items": true,
+    "validated_answer_time": true
+  }
+}

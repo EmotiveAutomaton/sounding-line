@@ -1,14 +1,16 @@
 """HLF1 diary units registered in the Round 40 addendum."""
 from .week9_r40 import check
-from . import week9_r40_diary_variants as variants
+from . import week9_r40_diary_variants as variants, week9_dating_checks as dating
 
-fixture = variants.fixture
+def fixture():
+    return {**variants.fixture(), **dating.fixture()}
 
 
 def design(unit):
     if not unit.startswith('HLF1-'):
         raise ValueError('Unit belongs to another card')
-    return variants.design(unit)
+    return (dating if unit in dating.SPLITS else variants).design(unit)
 
 
-run = variants.run
+def run(unit,directory,mode):
+    return (dating if unit in dating.SPLITS else variants).run(unit,directory,mode)

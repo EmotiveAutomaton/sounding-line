@@ -1,5 +1,59 @@
 # Week 9 block return
 
+## Round 40 · Blocks 27 and 28 · December 4
+
+**At 05:15 Pacific, Block 29 had 5 complete, 0 running and 0 queued of five reviewed phone-game sensitivity fits. Spark is available in CPU-only Gear 2. Earlier public reports outstanding: 0.**
+
+1. **Wake.** The joint markers closed Block 27 at 05:00 Pacific and Block 28 at 05:07. The owner verified 25 and seven terminal records respectively against their original reviews, outputs, reservations and charges.
+
+2. **Findings.** The distance-weighted form missed its joint comparison when the first play was held out, among players with at least four plays, and in each of the five frequency bands. Of 283 registered diary pairs, 199 supplied an estimate. In all 199, neither carry form cleared its literal future mirror. The other 84 had insufficient support. In the compatibility model, the interest-similarity coefficient was 0.0305 [−0.0303, 0.0888] over 8,184 decisions from 542 raters. The predicted positive contribution is undecided.
+
+3. **Complete reports.** The table gives the unit, its disposition and a released quantity. Brackets give the 95% interval where supplied. Each report includes the full table, sampling unit and limits. The R56 companion is filed on the research-only route.
+
+| Unit and report | Reading | Released quantity |
+|---|---|---|
+| [SPD1-followup-support](r48/W9-SPD1-followup-support.md) | unsupported | Eligible yes = 71 (71 people) |
+| [SPD4-compatibility](r48/W9-SPD4-compatibility.md) | undecided | int_corr = 0.03045 [-0.0303, 0.08875] (542 people) |
+| [INV1-first](r48/W9-INV1-first.md) | registered play selection | first held out / with_base / d_beats_b = -0.04149 [-0.04484, -0.03802] (15463 people) |
+| [INV1-four](r48/W9-INV1-four.md) | registered play selection | 4+ plays / with_base / d_beats_b = -0.02445 [-0.03092, -0.01812] (4240 people) |
+| [INV1-bands](r48/W9-INV1-bands.md) | registered play selection | 2 / with_base / d_beats_b = -0.03348 [-0.03777, -0.02911] (8229 people) |
+| [SEN1-INV2-0039-quarter](r48/W9-SEN1-INV2-0039-quarter.md) | descriptive robustness check | T_minus_Flit = -0.0002511 [-0.007445, 0.004229] (432 people) |
+| [SEN1-INV2-0039-half](r48/W9-SEN1-INV2-0039-half.md) | descriptive robustness check | T_minus_Flit = 0.0004896 [-0.002494, 0.004292] (426 people) |
+| [SEN1-INV2-0064-quarter](r48/W9-SEN1-INV2-0064-quarter.md) | descriptive robustness check | T_minus_Flit = 0.01898 [-0.003011, 0.04561] (114 people) |
+| [SEN1-INV2-0064-half](r48/W9-SEN1-INV2-0064-half.md) | descriptive robustness check | T_minus_Flit = 0.007211 [-0.01956, 0.02507] (93 people) |
+| [SEN1-INV2-0072-quarter](r48/W9-SEN1-INV2-0072-quarter.md) | descriptive robustness check | T_minus_Flit = -0.001091 [-0.03448, 0.01962] (73 people) |
+| [SEN1-INV2-0072-half](r48/W9-SEN1-INV2-0072-half.md) | descriptive robustness check | T_minus_Flit = 0.0006761 [-0.1278, 0.06209] (73 people) |
+| [SEN1-INV2-0039-days28](r48/W9-SEN1-INV2-0039-days28.md) | descriptive robustness check | T_minus_Flit = -0.001659 [-0.005775, 0.003261] (415 people) |
+| [SEN1-INV3-0056-10occasions](r48/W9-SEN1-INV3-0056-10occasions.md) | descriptive robustness check | No registered numerical comparison |
+| [SEN1-INV4-0056-10nights](r48/W9-SEN1-INV4-0056-10nights.md) | descriptive robustness check | fun / phi_night = 0.08385 [0.01863, 0.1521] (85 people) |
+| [SEN1-INV3-0057-10occasions](r48/W9-SEN1-INV3-0057-10occasions.md) | descriptive robustness check | No registered numerical comparison |
+| [SEN1-INV4-0057-6nights](r48/W9-SEN1-INV4-0057-6nights.md) | descriptive robustness check | fun / phi_night = 0.03401 [-0.01034, 0.07729] (246 people) |
+| [HLF1-INV2-0039-half0](r48/W9-HLF1-INV2-0039-half0.md) | descriptive robustness check | T_minus_Flit = -0.001687 [-0.01047, 0.005549] (226 people) |
+| [HLF1-INV2-0039-half1](r48/W9-HLF1-INV2-0039-half1.md) | descriptive robustness check | T_minus_Flit = 0.0004809 [-0.003769, 0.006087] (205 people) |
+| [HLF1-INV3-0056-half0](r48/W9-HLF1-INV3-0056-half0.md) | descriptive robustness check | No registered numerical comparison |
+| [HLF1-INV3-0056-half1](r48/W9-HLF1-INV3-0056-half1.md) | descriptive robustness check | No registered numerical comparison |
+| [HLF1-INV4-0056-half0](r48/W9-HLF1-INV4-0056-half0.md) | descriptive robustness check | fun / phi_night = 0.08884 [0.004529, 0.172] (120 people) |
+| [HLF1-INV4-0056-half1](r48/W9-HLF1-INV4-0056-half1.md) | descriptive robustness check | fun / phi_night = 0.06609 [-0.0007104, 0.1305] (126 people) |
+| [INV7-all-feelings-0056](r48/W9-INV7-all-feelings-0056.md) | descriptive overnight inventory | beh_selfesteem / phi_night = 0.1492 [0.1139, 0.1871] (279 people) |
+| [INV7-all-feelings-0057](r48/W9-INV7-all-feelings-0057.md) | descriptive overnight inventory | beh_selfesteem / phi_night = 0.08514 [0.05328, 0.1171] (1150 people) |
+| [INV5-shelf-0039-registry2](r48/W9-INV5-shelf-0039-registry2.md) | descriptive shelf | tested pairs = 1 (1 registered pairs) |
+| [INV5-shelf-0056-registry2](r48/W9-INV5-shelf-0056-registry2.md) | descriptive shelf | tested pairs = 52 (54 registered pairs) |
+| [INV5-shelf-0057-registry2](r48/W9-INV5-shelf-0057-registry2.md) | descriptive shelf | tested pairs = 62 (64 registered pairs) |
+| [INV5-shelf-0063-registry2](r48/W9-INV5-shelf-0063-registry2.md) | descriptive shelf | tested pairs = 0 (40 registered pairs) |
+| [INV5-shelf-0064-registry2](r48/W9-INV5-shelf-0064-registry2.md) | descriptive shelf | tested pairs = 7 (7 registered pairs) |
+| [INV5-shelf-0070-registry2](r48/W9-INV5-shelf-0070-registry2.md) | descriptive shelf | tested pairs = 0 (40 registered pairs) |
+| [INV5-shelf-0072-registry2](r48/W9-INV5-shelf-0072-registry2.md) | descriptive shelf | tested pairs = 77 (77 registered pairs) |
+
+4. **Limits.** The phone groups select returning players. The diary pairs share people and outcomes. The dating decision is a single encounter, and the 17 interests approximate what a pair shares. The later-date follow-up still has only one documented response category. The archive found no release-specific export key for its additional code.
+
+5. **Controls and recovery.** The intake registry changed before the seven prepared shelf fits started. Each source remained class P. Fresh reviews passed the same constructed checks and matched the previous source, model and limits. All seven completed. There were no failed jobs in either completed block.
+
+6. **Compute.** Block 27 used 314.06 CPU-seconds and Block 28 used 200.00. Neither block spent a sealed invocation. Block 27: 6.44 occupied and 291.84 free slot-minutes over the registered block window. Block 28: 3.71 occupied and 14.14 free slot-minutes over the registered block window.
+
+7. **Next block.** The five phone-game comparisons hold out plays two through five separately, then refine all registered grids with the published base. The counts, null/positive controls, roster and stopping limits are pinned before dispatch.
+
+8. **Wake and evidence.** The next joint marker or the six-hour deadline at 11:09 Pacific triggers the next block review. A registered safety interrupt can arrive earlier. [State](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md).
+
 ## Round 40 · Block 26 return and Friday closing table · December 4
 
 **The roster still has work. At 04:35 Pacific, Block 27 had 22 completed, 0 running and 3 waiting out of 25 reviewed jobs. 3 phone-game variants awaited the shared memory floor. Spark has completed its commissioned topic study. No new sealed study qualifies. Earlier studies awaiting a report: 0.**

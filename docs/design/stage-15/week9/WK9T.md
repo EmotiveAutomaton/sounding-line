@@ -1,5 +1,9 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Blocks 27 and 28 · December 4
+
+The distance-weighted form missed its joint comparison when the first play was held out, among players with at least four plays, and in each of the five frequency bands. Of 283 registered diary pairs, 199 supplied an estimate. In all 199, neither carry form cleared its literal future mirror. The other 84 had insufficient support. In the compatibility model, the interest-similarity coefficient was 0.0305 [−0.0303, 0.0888] over 8,184 decisions from 542 raters. The predicted positive contribution is undecided. [All 31 public report rows, both open-roster closures and the next block](../../../exchange/WEEK9_RETURN.md).
+
 ## Friday closing table · December 4
 The 03:00 Pacific calendar receipt recorded 195,612.86 CPU-seconds and 13 sealed invocations. All 26 jobs in Block 26 completed before that boundary. The tables below cover the eight original lanes, all 31 original rows, the two conditional need-diary rows and every Spark invocation. Round 40 continues. Its 48-hour table falls nearest December 5 at 20:10 Pacific.
 

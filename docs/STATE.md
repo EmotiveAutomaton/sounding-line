@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 4, Blocks 27 and 28. All 32 jobs finished. The 31 public reports and one research-only companion have been filed. At 05:15 Pacific, Block 29 had 5 complete, 0 running and 0 queued of five reviewed phone-game sensitivity fits. Spark is available in CPU-only Gear 2. [Block return](exchange/WEEK9_RETURN.md).
+
 December 4, Friday close. Block 26 finished all 26 jobs at 01:49 Pacific. Its clock and cost checks are complete. Block 27 armed at 04:23. At 04:35 Pacific, Block 27 had 22 completed, 0 running and 3 waiting out of 25 reviewed jobs. 3 phone-game variants awaited the shared memory floor. Spark has completed its commissioned topic study. No new sealed study qualifies. The single regular deadline is 10:23 Pacific. [Block return](exchange/WEEK9_RETURN.md).
 
 Block 25 closed at 22:04 PT on December 3 with all 14 units completed. TOP1 released all five whole-writer comparisons on 868 writers. Block 26 armed 26 workstation jobs at 22:14 PT, beginning with the individual-setting and repeat comparisons in the phone game. The Spark queue has completed its approved topic study. The next wake is block completion or the original Friday table at 03:00 PT. [Block return](exchange/WEEK9_RETURN.md).

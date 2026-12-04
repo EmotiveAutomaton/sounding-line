@@ -93512,3 +93512,197 @@ The table gives registered comparisons from completed studies. Intervals are 95%
 | Initial dating choice, neighbourhood income less consensus intelligence | −0.0782 [−0.0989, −0.0570] | The standardized income weight was smaller. Neighbourhood income is a proxy for family means. |
 
 **Curator roll-up.** Personal settings · Which fitted differences travel across occasions? · Narrows. Own carry settings beat another player's across all three phone-game bands. The seven diary comparisons of running shortfalls with future shortfalls were undecided. In the longest daily diary the personal feeling level repeated, while a need-share effect fell outside the count gate. Six clock-valid participants left 0062 below support. The three supplementary pleasant-item comparisons were all inside the 0.03 similarity margin. The constructed friendship test reproduced its reference frequencies. A human network test still needs provider admission. [All 26 reports](docs/exchange/WEEK9_RETURN.md).
+
+### Round 40 · Phone holdouts and all registered diary pairs
+
+Do the phone-game findings depend on which play is held out, and how widely do the diary forms beat their future mirrors?
+
+**Method.** Compare held-out plays and roster bands using whole-player resampling. Apply each diary form to every retained pair on days with the required support. The dating model fits interest similarity, ambition gap and their interaction within rater.
+
+The distance-weighted form missed its joint comparison when the first play was held out, among players with at least four plays, and in each of the five frequency bands. Of 283 registered diary pairs, 199 supplied an estimate. In all 199, neither carry form cleared its literal future mirror. The other 84 had insufficient support. In the compatibility model, the interest-similarity coefficient was 0.0305 [−0.0303, 0.0888] over 8,184 decisions from 542 raters. The predicted positive contribution is undecided. The phone groups select returning players. The diary pairs share people and outcomes. The dating decision is a single encounter, and the 17 interests approximate what a pair shares. [Reports and tables](docs/exchange/WEEK9_RETURN.md).
+
+### S15-W9-SPD1-followup-support
+
+Does the later-date outcome contain both documented answers among eligible respondents? Only one documented response category occurred among eligible raters. Eligible yes = 71.
+
+Count one response per eligible rater using the questionnaire key. Exclude every unbound export code. The export provides no binding for its additional code or its missing answers. No later-date effect is estimable. [Report and table](docs/exchange/r48/W9-SPD1-followup-support.md).
+
+### S15-W9-SPD4-compatibility
+
+Does interest similarity predict an initial yes after accounting for the ambition gap? The interest-similarity coefficient was 0.0305 [-0.0303, 0.0888]. The gap and product are descriptive. int_corr = 0.030453703149217238 [-0.03030298097771856, 0.0887548776036328].
+
+Fit interest correlation, the ambition gap and their product within rater. Resample whole raters for the intervals. Correlation between two lists of 17 interests is a narrow measure of what two people share. [Report and table](docs/exchange/r48/W9-SPD4-compatibility.md).
+
+### S15-W9-INV1-first
+
+Does distance-weighted carry beat the alternatives under this play selection? first held out: missed (missed, missed, missed against b, c and e). first held out / with_base / d_beats_b = -0.041491350002333394 [-0.044839224056758616, -0.038020833859097866].
+
+Hold out the first play and fit on later plays. Compare held-out gains with and without the published reward histories, using 2,000 whole-player draws. Play count selects people who returned to the game. Predicting an earlier play from later plays is a retrospective check. [Report and table](docs/exchange/r48/W9-INV1-first.md).
+
+### S15-W9-INV1-four
+
+Does distance-weighted carry beat the alternatives under this play selection? 4+ plays: missed (missed, missed, undecided against b, c and e). 4+ plays / with_base / d_beats_b = -0.024445119464044263 [-0.03091550056103834, -0.018119740133711523].
+
+Hold out the last play among players with four or more plays. Compare held-out gains with and without the published reward histories, using 2,000 whole-player draws. Play count selects people who returned to the game. Predicting an earlier play from later plays is a retrospective check. [Report and table](docs/exchange/r48/W9-INV1-four.md).
+
+### S15-W9-INV1-bands
+
+Does distance-weighted carry beat the alternatives under this play selection? 2: missed (missed, missed, undecided against b, c and e). 3: missed (missed, missed, missed against b, c and e). 4-5: missed (missed, missed, undecided against b, c and e). 6-7: missed (missed, missed, undecided against b, c and e). 8+: missed (missed, missed, undecided against b, c and e). 2 / with_base / d_beats_b = -0.033478494330186015 [-0.03776691702545965, -0.029107997900567843].
+
+Hold out the last play separately in the five registered play-count bands. Compare held-out gains with and without the published reward histories, using 2,000 whole-player draws. Play count selects people who returned to the game. Predicting an earlier play from later plays is a retrospective check. [Report and table](docs/exchange/r48/W9-INV1-bands.md).
+
+### S15-W9-SEN1-INV2-0039-quarter
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 0 decision changes against INV2-0039-days21. T_minus_Flit = -0.00025110654790372333 [-0.00744503102661283, 0.004229000198978134].
+
+Repeat the parent analysis with one change: hold out one quarter of days. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV2-0039-quarter.md).
+
+### S15-W9-SEN1-INV2-0039-half
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 1 decision changes against INV2-0039-days21: total_beats_adapting (met to undecided). T_minus_Flit = 0.0004895556127908485 [-0.0024937799744427476, 0.004291604832344245].
+
+Repeat the parent analysis with one change: hold out half of days. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV2-0039-half.md).
+
+### S15-W9-SEN1-INV2-0064-quarter
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 1 decision changes against INV2-0064-days21: total_beats_adapting (undecided to met). T_minus_Flit = 0.01898067765713307 [-0.003011272183729729, 0.04561181361024884].
+
+Repeat the parent analysis with one change: hold out one quarter of days. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV2-0064-quarter.md).
+
+### S15-W9-SEN1-INV2-0064-half
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 0 decision changes against INV2-0064-days21. T_minus_Flit = 0.007211254412985979 [-0.019563508677514115, 0.02506649789806541].
+
+Repeat the parent analysis with one change: hold out half of days. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV2-0064-half.md).
+
+### S15-W9-SEN1-INV2-0072-quarter
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 0 decision changes against INV2-0072-days21. T_minus_Flit = -0.0010908093773779326 [-0.034481916964938866, 0.019621833880010205].
+
+Repeat the parent analysis with one change: hold out one quarter of days. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV2-0072-quarter.md).
+
+### S15-W9-SEN1-INV2-0072-half
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 0 decision changes against INV2-0072-days21. T_minus_Flit = 0.0006760656697325507 [-0.12778842051566988, 0.062087771445624815].
+
+Repeat the parent analysis with one change: hold out half of days. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV2-0072-half.md).
+
+### S15-W9-SEN1-INV2-0039-days28
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 0 decision changes against INV2-0039-days21. T_minus_Flit = -0.0016588264978180112 [-0.005775479841271192, 0.0032608110418305136].
+
+Repeat the parent analysis with one change: require 28 days. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV2-0039-days28.md).
+
+### S15-W9-SEN1-INV3-0056-10occasions
+
+Does the fun item fall further than enthusiasm as sadness rises? int_enthusiastic had no supported complete occasions. occup_enthusiastic had no supported complete occasions. The source routed fun to non-interaction prompts and interaction sadness to interaction prompts. Their same-prompt overlap is zero. 0 decision changes against INV3-0056; neither roster supplied a supported comparison.
+
+Repeat the parent analysis with one change: require ten complete occasions. Retain the original decision bars and resample whole people. Each channel has one item. Similar reports can arise from shared wording, floors or noise. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV3-0056-10occasions.md).
+
+### S15-W9-SEN1-INV4-0056-10nights
+
+Does the evening feeling carry into the next morning? fun / carries met, above decay undecided. int_enthusiastic / carries met, above decay met. int_sad / carries met, above decay undecided. 1 decision changes against INV4-0056-all-prompts: fun / above_decay (met to undecided). fun / phi_night = 0.08384748774693719 [0.018633361181231156, 0.15208089308737946].
+
+Repeat the parent analysis with one change: require ten nights. Retain the original decision bars and resample whole people. The recorded clock measures when a person answered. Sleep and changes on waking are unobserved. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV4-0056-10nights.md).
+
+### S15-W9-SEN1-INV3-0057-10occasions
+
+Does the fun item fall further than enthusiasm as sadness rises? int_enthusiastic had no supported complete occasions. occup_enthusiastic had no supported complete occasions. The source routed fun to non-interaction prompts and interaction sadness to interaction prompts. Their same-prompt overlap is zero. 0 decision changes against INV3-0057; neither roster supplied a supported comparison.
+
+Repeat the parent analysis with one change: require ten complete occasions. Retain the original decision bars and resample whole people. Each channel has one item. Similar reports can arise from shared wording, floors or noise. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV3-0057-10occasions.md).
+
+### S15-W9-SEN1-INV4-0057-6nights
+
+Does the evening feeling carry into the next morning? fun / carries met, above decay undecided. int_enthusiastic / carries met, above decay met. int_sad / carries met, above decay met. 1 decision changes against INV4-0057-all-prompts: fun / carries (undecided to met). fun / phi_night = 0.034009636315961655 [-0.010338278537215886, 0.07729415971972985].
+
+Repeat the parent analysis with one change: require six nights. Retain the original decision bars and resample whole people. The recorded clock measures when a person answered. Sleep and changes on waking are unobserved. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-SEN1-INV4-0057-6nights.md).
+
+### S15-W9-HLF1-INV2-0039-half0
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 0 decision changes against INV2-0039-days21; the two halves differ on total_beats_adapting. T_minus_Flit = -0.001687149958515266 [-0.010466439030481136, 0.005548687215078535].
+
+Repeat the parent analysis with one change: use even hash parity. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-HLF1-INV2-0039-half0.md).
+
+### S15-W9-HLF1-INV2-0039-half1
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. 1 decision changes against INV2-0039-days21: total_beats_adapting (met to undecided); the two halves differ on total_beats_adapting. T_minus_Flit = 0.0004808882788684965 [-0.0037689770241371295, 0.006086873229382649].
+
+Repeat the parent analysis with one change: use odd hash parity. Retain the original decision bars and resample whole people. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-HLF1-INV2-0039-half1.md).
+
+### S15-W9-HLF1-INV3-0056-half0
+
+Does the fun item fall further than enthusiasm as sadness rises? int_enthusiastic had no supported complete occasions. occup_enthusiastic had no supported complete occasions. The source routed fun to non-interaction prompts and interaction sadness to interaction prompts. Their same-prompt overlap is zero. 0 decision changes against INV3-0056; neither roster supplied a supported comparison; the two halves differ on no supported decision.
+
+Repeat the parent analysis with one change: use even hash parity. Retain the original decision bars and resample whole people. Each channel has one item. Similar reports can arise from shared wording, floors or noise. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-HLF1-INV3-0056-half0.md).
+
+### S15-W9-HLF1-INV3-0056-half1
+
+Does the fun item fall further than enthusiasm as sadness rises? int_enthusiastic had no supported complete occasions. occup_enthusiastic had no supported complete occasions. The source routed fun to non-interaction prompts and interaction sadness to interaction prompts. Their same-prompt overlap is zero. 0 decision changes against INV3-0056; neither roster supplied a supported comparison; the two halves differ on no supported decision.
+
+Repeat the parent analysis with one change: use odd hash parity. Retain the original decision bars and resample whole people. Each channel has one item. Similar reports can arise from shared wording, floors or noise. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-HLF1-INV3-0056-half1.md).
+
+### S15-W9-HLF1-INV4-0056-half0
+
+Does the evening feeling carry into the next morning? fun / carries undecided, above decay undecided. int_enthusiastic / carries met, above decay met. int_sad / carries undecided, above decay undecided. 3 decision changes against INV4-0056-all-prompts: fun / above_decay (met to undecided), fun / carries (met to undecided), int_sad / carries (met to undecided); the two halves differ on int_enthusiastic / below_step, int_sad / above_decay, int_sad / below_step, int_sad / carries. fun / phi_night = 0.08883551358951688 [0.004528671870853616, 0.17201830250969696].
+
+Repeat the parent analysis with one change: use even hash parity. Retain the original decision bars and resample whole people. The recorded clock measures when a person answered. Sleep and changes on waking are unobserved. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-HLF1-INV4-0056-half0.md).
+
+### S15-W9-HLF1-INV4-0056-half1
+
+Does the evening feeling carry into the next morning? fun / carries undecided, above decay undecided. int_enthusiastic / carries met, above decay met. int_sad / carries met, above decay met. 5 decision changes against INV4-0056-all-prompts: fun / above_decay (met to undecided), fun / carries (met to undecided), int_enthusiastic / below_step (met to undecided), int_sad / above_decay (undecided to met), int_sad / below_step (met to undecided); the two halves differ on int_enthusiastic / below_step, int_sad / above_decay, int_sad / below_step, int_sad / carries. fun / phi_night = 0.06609374624523419 [-0.0007104447777797033, 0.13048030910553357].
+
+Repeat the parent analysis with one change: use odd hash parity. Retain the original decision bars and resample whole people. The recorded clock measures when a person answered. Sleep and changes on waking are unobserved. Smaller rosters give wider intervals. These checks do not change the primary verdict. [Report and table](docs/exchange/r48/W9-HLF1-INV4-0056-half1.md).
+
+### S15-W9-INV7-all-feelings-0056
+
+Which measured feelings carry across the night beyond ordinary waking decay? beh_selfesteem / carries met, above decay met. bored / carries met, above decay met. fun / carries met, above decay met. int_activity / carries missed, above decay void. int_angry / carries undecided, above decay undecided. int_anxious / carries met, above decay met. int_ashamed / carries met, above decay met. int_enthusiastic / carries met, above decay met. int_envious / carries undecided, above decay undecided. int_insecure / carries met, above decay met. int_pleasure / carries void, above decay void. int_proud / carries met, above decay met. int_relaxed / carries met, above decay undecided. int_resentful / carries undecided, above decay undecided. int_sad / carries met, above decay undecided. int_success / carries met, above decay met. int_superior / carries met, above decay undecided. motivated / carries undecided, above decay met. occup_activity / carries missed, above decay void. occup_angry / carries undecided, above decay undecided. occup_anxious / carries met, above decay met. occup_ashamed / carries met, above decay undecided. occup_enthusiastic / carries met, above decay met. occup_envious / carries undecided, above decay undecided. occup_insecure / carries undecided, above decay undecided. occup_pleasure / carries void, above decay void. occup_proud / carries met, above decay met. occup_relaxed / carries met, above decay met. occup_resentful / carries undecided, above decay undecided. occup_sad / carries met, above decay undecided. occup_success / carries met, above decay met. occup_superior / carries met, above decay undecided. worry_cullife / carries met, above decay void. worry_economy / carries met, above decay undecided. worry_friendshealth / carries met, above decay undecided. worry_grandparentshealth / carries met, above decay undecided. worry_healthsystem / carries met, above decay undecided. worry_ownhealth / carries met, above decay undecided. worry_ownsoclife / carries met, above decay undecided. worry_ownstudies / carries met, above decay undecided. worry_parentshealth / carries met, above decay undecided. worry_partnerhealth / carries met, above decay undecided. worry_peoplehealth / carries met, above decay undecided. worry_siblingshealth / carries met, above decay undecided. worry_soclife / carries met, above decay undecided. beh_selfesteem / phi_night = 0.14919753655940285 [0.11385984710239583, 0.1870980115998423].
+
+For each bound feeling, compare consecutive within-day and overnight prompts under the registered clock rules. Use whole-person intervals. The practical threshold came from a simulated item. Coarser response scales can miss it. The clock measures answered prompts and does not measure sleep. [Report and table](docs/exchange/r48/W9-INV7-all-feelings-0056.md).
+
+### S15-W9-INV7-all-feelings-0057
+
+Which measured feelings carry across the night beyond ordinary waking decay? beh_selfesteem / carries met, above decay met. bored / carries undecided, above decay undecided. comfort / carries met, above decay undecided. fun / carries undecided, above decay undecided. int_activity / carries undecided, above decay void. int_angry / carries met, above decay undecided. int_anxious / carries met, above decay undecided. int_ashamed / carries met, above decay undecided. int_enthusiastic / carries met, above decay met. int_envious / carries met, above decay undecided. int_excluded / carries met, above decay undecided. int_insecure / carries met, above decay met. int_lonely / carries met, above decay met. int_pleasure / carries void, above decay void. int_proud / carries met, above decay met. int_relaxed / carries met, above decay met. int_resentful / carries met, above decay undecided. int_sad / carries met, above decay met. int_success / carries met, above decay met. int_superior / carries met, above decay undecided. motivated / carries undecided, above decay undecided. occup_activity / carries undecided, above decay void. occup_angry / carries undecided, above decay undecided. occup_anxious / carries met, above decay met. occup_ashamed / carries met, above decay met. occup_enthusiastic / carries undecided, above decay undecided. occup_envious / carries undecided, above decay undecided. occup_excluded / carries met, above decay met. occup_insecure / carries met, above decay met. occup_lonely / carries met, above decay met. occup_pleasure / carries undecided, above decay void. occup_proud / carries met, above decay undecided. occup_relaxed / carries met, above decay met. occup_resentful / carries undecided, above decay undecided. occup_sad / carries met, above decay met. occup_success / carries met, above decay undecided. occup_superior / carries met, above decay undecided. worry_childrenhealth / carries met, above decay met. worry_cullife / carries met, above decay undecided. worry_economy / carries met, above decay undecided. worry_friendshealth / carries met, above decay met. worry_grandparentshealth / carries met, above decay undecided. worry_healthsystem / carries met, above decay met. worry_ownhealth / carries met, above decay met. worry_ownsoclife / carries met, above decay met. worry_ownstudies / carries met, above decay met. worry_parentshealth / carries met, above decay met. worry_partnerhealth / carries met, above decay met. worry_peoplehealth / carries met, above decay met. worry_siblingshealth / carries met, above decay met. worry_soclife / carries met, above decay met. beh_selfesteem / phi_night = 0.08514322164501366 [0.05327873323569872, 0.11708453814604437].
+
+For each bound feeling, compare consecutive within-day and overnight prompts under the registered clock rules. Use whole-person intervals. The practical threshold came from a simulated item. Coarser response scales can miss it. The clock measures answered prompts and does not measure sleep. [Report and table](docs/exchange/r48/W9-INV7-all-feelings-0057.md).
+
+### S15-W9-INV5-shelf-0039-registry2
+
+How often does either diary form beat its future mirror across the registered pairs? 1 supported pairs. Running total only 0, adapting only 0, both 0, neither 1. tested pairs = 1.
+
+Average repeated prompts within day. Require 14 distinct days and compare the two carry forms to their literal future mirrors on held-out days, with whole-person intervals. Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster. [Report and table](docs/exchange/r48/W9-INV5-shelf-0039-registry2.md).
+
+### S15-W9-INV5-shelf-0056-registry2
+
+How often does either diary form beat its future mirror across the registered pairs? 52 supported pairs. Running total only 0, adapting only 0, both 0, neither 52. tested pairs = 52.
+
+Average repeated prompts within day. Require 14 distinct days and compare the two carry forms to their literal future mirrors on held-out days, with whole-person intervals. Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster. [Report and table](docs/exchange/r48/W9-INV5-shelf-0056-registry2.md).
+
+### S15-W9-INV5-shelf-0057-registry2
+
+How often does either diary form beat its future mirror across the registered pairs? 62 supported pairs. Running total only 0, adapting only 0, both 0, neither 62. tested pairs = 62.
+
+Average repeated prompts within day. Require 14 distinct days and compare the two carry forms to their literal future mirrors on held-out days, with whole-person intervals. Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster. [Report and table](docs/exchange/r48/W9-INV5-shelf-0057-registry2.md).
+
+### S15-W9-INV5-shelf-0063-registry2
+
+How often does either diary form beat its future mirror across the registered pairs? 0 supported pairs. Running total only 0, adapting only 0, both 0, neither 0. tested pairs = 0.
+
+Average repeated prompts within day. Require 14 distinct days and compare the two carry forms to their literal future mirrors on held-out days, with whole-person intervals. Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster. [Report and table](docs/exchange/r48/W9-INV5-shelf-0063-registry2.md).
+
+### S15-W9-INV5-shelf-0064-registry2
+
+How often does either diary form beat its future mirror across the registered pairs? 7 supported pairs. Running total only 0, adapting only 0, both 0, neither 7. tested pairs = 7.
+
+Average repeated prompts within day. Require 14 distinct days and compare the two carry forms to their literal future mirrors on held-out days, with whole-person intervals. Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster. [Report and table](docs/exchange/r48/W9-INV5-shelf-0064-registry2.md).
+
+### S15-W9-INV5-shelf-0070-registry2
+
+How often does either diary form beat its future mirror across the registered pairs? 0 supported pairs. Running total only 0, adapting only 0, both 0, neither 0. tested pairs = 0.
+
+Average repeated prompts within day. Require 14 distinct days and compare the two carry forms to their literal future mirrors on held-out days, with whole-person intervals. Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster. [Report and table](docs/exchange/r48/W9-INV5-shelf-0070-registry2.md).
+
+### S15-W9-INV5-shelf-0072-registry2
+
+How often does either diary form beat its future mirror across the registered pairs? 77 supported pairs. Running total only 0, adapting only 0, both 0, neither 77. tested pairs = 77.
+
+Average repeated prompts within day. Require 14 distinct days and compare the two carry forms to their literal future mirrors on held-out days, with whole-person intervals. Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster. [Report and table](docs/exchange/r48/W9-INV5-shelf-0072-registry2.md).
