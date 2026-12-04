@@ -7,9 +7,9 @@ import numpy as np
 
 
 def design(unit):
-    if unit == "SET2-phone-recovered":
+    if unit in ("SET2-phone-recovered", "SET2-phone-recovered-FM"):
         info = science.design("SET2","SET2-phone")
-        return info | {"requires":[next_game.RETRY],"inputs":[*info["inputs"],Path(next_game.__file__)]}
+        return info | {"requires":[],"inputs":[*info["inputs"],Path(next_game.__file__)]}
     return science.design("SET2", unit)
 
 
@@ -17,7 +17,7 @@ fixture = science.fixture
 
 
 def run(unit, directory, mode):
-    if unit != "SET2-phone-recovered":
+    if unit not in ("SET2-phone-recovered", "SET2-phone-recovered-FM"):
         return science.run("SET2", unit, directory, mode)
     repeats,who,counter,counts = next_game.source()
     with np.load(science.game.SRC/"task.npz",allow_pickle=False) as data:

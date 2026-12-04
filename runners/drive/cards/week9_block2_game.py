@@ -33,7 +33,7 @@ def replay(world, directory, mode):
 def design(card, cap, peak, extra=()):
     original = phone.design("SET2","SET2-phone")
     return local.design(card,"Rutledge repeat plays, class P",[*original["inputs"],Path(__file__)],
-                        original["expected"],cap,peak,[RETRY,*extra])
+                        original["expected"],cap,peak,list(extra))
 
 
 def source():

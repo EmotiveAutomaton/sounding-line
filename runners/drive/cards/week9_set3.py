@@ -5,7 +5,7 @@ from .week9_local import checked as check
 
 
 def design(unit):
-    if unit != "SET3-game-actual-prefixes":
+    if unit not in ("SET3-game-actual-prefixes", "SET3-game-actual-prefixes-FM"):
         raise ValueError("Unknown SET3 unit")
     return game.design("SET3",145000,8.)
 

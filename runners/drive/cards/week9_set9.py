@@ -4,8 +4,8 @@ from .week9_local import checked as check
 
 
 def design(unit):
-    if unit == "SET9-dating-recovered":
-        return science.design("SET9","SET9-dating") | {"requires":["SET1-operator-replay-libraries"]}
+    if unit in ("SET9-dating-recovered", "SET9-dating-recovered-FM"):
+        return science.design("SET9","SET9-dating") | {"requires":[]}
     return science.design("SET9", unit)
 
 

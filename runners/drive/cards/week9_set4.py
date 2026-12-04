@@ -10,7 +10,7 @@ UNIT = "SET4-game-model-comparison"
 def design(unit):
     if unit == REPLAY:
         return game.replay_design("SET4",6000)
-    if unit != UNIT:
+    if unit not in (UNIT, UNIT+"-FM"):
         raise ValueError("Unknown SET4 unit")
     return game.design("SET4",52000,5.,[REPLAY])
 

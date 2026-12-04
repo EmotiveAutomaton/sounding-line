@@ -23,11 +23,15 @@ RULING = AUTHORITY.parents[1] / 'RULING_R48.md'
 RULING_SHA256 = '8e6b8b6dffa4b2241a780c0de85312497368dfe59434984b8cbe2d7475b46626'
 BUNDLE = AUTHORITY.with_name('PREFLIGHT_2026-11-29_SL.zip')
 BUNDLE_SHA256 = '2faf37f801e3363449ec071b809d076d0f8b4a7a851292c6c6185a501acc2e93'
+ADDENDUM = AUTHORITY.with_name('ADDENDUM_2026-12-03.md')
+ADDENDUM_SHA256 = 'd5181c6703d98464178e007c473b31897355c603c4ad3d0a361fab468e62fa73'
+SECOND_BUNDLE = AUTHORITY.with_name('PREFLIGHT_2026-12-03_SL.zip')
+SECOND_BUNDLE_SHA256 = '0b54beb51076e22413e7c797a4734ed7dd02b902e08ba209acbfde24c2e00da6'
 OPEN = datetime(2026, 11, 29, 18, 39, 27, tzinfo=timezone.utc)
 CLOSING_TABLE = datetime(2026, 12, 4, 11, tzinfo=timezone.utc)
-FREEZE = datetime(2026, 12, 5, 16, tzinfo=timezone.utc)
-DRAIN = datetime(2026, 12, 5, 18, tzinfo=timezone.utc)
-FINAL = datetime(2026, 12, 5, 19, tzinfo=timezone.utc)
+FREEZE = datetime(2026, 12, 7, 16, tzinfo=timezone.utc)
+DRAIN = datetime(2026, 12, 7, 18, tzinfo=timezone.utc)
+FINAL = datetime(2026, 12, 7, 19, tzinfo=timezone.utc)
 CEILING = 3_700_000
 SEALED_LIMIT = 36
 ROW_LIMITS = {
@@ -39,8 +43,14 @@ ROW_LIMITS = {
     'SHP4': 40000, 'SHP5': 20000, 'TRT1': 41600, 'TRT2': 400000, 'TMP6r': 61600,
     'WK9T': 0, 'SAD1b': 150000, 'NKY1b': 60000,
 }
+ADDENDUM_LIMITS = dict(INV0=200000, INV1=300000, INV2=100000, INV3=40000, INV4=40000,
+                       INV5=200000, INV6=100000, INV7=40000, SPD0=5000, SPD1=30000,
+                       SPD2=30000, SPD3=30000, SPD4=30000, TOP1=60000, KIN1=30000,
+                       SEN1=150000, HLF1=150000, NUL10=300000, WKAT=0)
+ROW_LIMITS.update(ADDENDUM_LIMITS)
 CARDS = frozenset(ROW_LIMITS)
 SEALED_CALLS = {'SHP1': 2, 'SHP2': 2, 'SHP3': 3, 'SHP4': 2, 'SHP5': 1, 'TRT1': 3, 'TRT2': 20, 'TMP6r': 4}
+SEALED_CALLS['TOP1'] = 3
 
 
 def requires_seal(card, unit):
@@ -107,6 +117,8 @@ def admit(directory, *, card, source, requested, peak, sealed, pins, invocation_
     if not math.isfinite(peak) or peak <= 0 or pins.get(str(AUTHORITY)) != PACKET_SHA256:
         raise ValueError('Missing authority or resource inputs')
     pins = {**pins, str(RULING): RULING_SHA256}
+    if card in ADDENDUM_LIMITS or card in {'SET2','SET3','SET4','SET5','SET9'}:
+        pins = {**pins, str(ADDENDUM): ADDENDUM_SHA256, str(SECOND_BUNDLE): SECOND_BUNDLE_SHA256}
     if sealed != requires_seal(card, directory.name):
         raise ValueError('Wrong execution host for the registered row')
     pins = {**pins, str(BUNDLE): BUNDLE_SHA256}
