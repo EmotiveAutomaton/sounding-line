@@ -1,5 +1,7 @@
 # WK9T · Week 9 study table
 
+December 3, Round 40. Week 9's two-day leg opened at 20:10 PT. Block 25 has 14 admitted units. Both lanes are in CPU-only Gear 2. The topic study passed its target rehearsal and started on the TRT2 roster. The full phone study is queued on the shared memory floor. All nine SET5 diary fits passed qualification. The 62 earlier reports and tables are on the remote. The next regular review is December 4 at 02:27 PT, and the original Friday closing table is due at 03:00 PT. [Round 40 roster and evidence](../../../exchange/WEEK9_RETURN.md).
+
 Updated through Block 23. The [state file](BLOCK_STATE.json) records reviewed units, dependencies and measured charges.
 
 | Handoff lane | Scope | Owner or rows | Boundary |

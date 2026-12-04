@@ -1,0 +1,34 @@
+{
+  "unit": "SET9-dating-recovered-FM",
+  "card": "SET9",
+  "terminal": "COMPLETE",
+  "terminal_sha256": "21105dd7cc491bd43564df4a80298212750bc7605f2d8456a40f15a1dbb4b51a",
+  "review_sha256": "a9f94032f1b7929c1c7314aa370e5f83b096a1a633a6eaf648d0583d728eb036",
+  "charged_cpu_seconds": 3.6875,
+  "cost_sha256": "183d0f8d199e63e22b0c46e67499840a23a8d88d779d489dc12279b2046f7ba0",
+  "terminal_at": "2026-12-04T04:13:57.003676+00:00",
+  "counts": {
+    "excluded_rows": 10,
+    "keyed": 8368,
+    "missing_by_field": {
+      "amb": 712,
+      "attr": 202,
+      "dec": 0,
+      "iid": 0,
+      "intel": 296,
+      "order": 0,
+      "pid": 10
+    },
+    "occasions": 8368,
+    "partners": 551,
+    "people": 551,
+    "source_rows": 8378
+  },
+  "control": {
+    "within_rater_attractiveness_slope": 0.15178847315921168
+  },
+  "checked_outputs": {
+    "execute_SUMMARY.json": "ead95445347d67e421d068995afc168bd637a1bcfbc10e40878a2fbd2a566fb2",
+    "verify_SUMMARY.json": "ead95445347d67e421d068995afc168bd637a1bcfbc10e40878a2fbd2a566fb2"
+  }
+}

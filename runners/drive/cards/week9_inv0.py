@@ -8,23 +8,25 @@ import pandas as pd
 
 from . import week9_r40 as common, week9_block2_game as game
 from .week9_diaries import clocks, items
+from . import week9_r40_diaries as diaries
 from .week9_r40 import check
 
 WORLDS = {'INV0-game': ('carry_recovery','carry_forms',()),
           'INV0-diary': ('diary_forms','diary_forms',('0039','0064','0072','0056','0057')),
           'INV0-items': ('two_items','two_items',('0056','0057','0072','0063','0070')),
           'INV0-night': ('overnight','overnight',('0056','0057'))}
+WORLDS.update({unit+'-clock1':spec for unit,spec in tuple(WORLDS.items()) if spec[2]})
 
 
 def design(unit):
-    world, op, diaries = WORLDS[unit]
-    paths = [Path(items.__file__), Path(clocks.__file__)]
+    world, op, members = WORLDS[unit]
+    paths = [Path(items.__file__), Path(clocks.__file__), Path(diaries.__file__)]
     pins = {}
-    if not diaries:
+    if not members:
         parent = game.phone.design('SET2','SET2-phone')
         paths.extend([*parent['inputs'],Path(game.__file__)])
         pins.update(parent['expected'])
-    for member in diaries:
+    for member in members:
         _,_,sources,expected = items.binding(member, [])
         paths.extend(sources)
         pins.update(expected)
@@ -38,15 +40,7 @@ def play_counts(person):
 
 
 def clock_frame(member, fields=()):
-    frame, _ = items.load(member, list(fields))
-    if member in ('0056','0057'):
-        path = items.binding(member, list(fields))[0]
-        raw = pd.read_csv(path,sep='\t',usecols=clocks.CLOCKS,dtype={'id':str})
-        clock, _ = clocks.chronology(raw,include_validity=True)
-        usable = clock.loc[clock.valid_clock]
-        frame = frame.reindex(usable.index[usable.index.isin(frame.index)]).copy()
-        frame['hour'] = (usable.answered.reindex(frame.index) % 86400) / 3600
-    return frame.dropna(subset=['ordinal'])
+    return diaries.frame_for(member, fields)
 
 
 def diary_counts(frame):
@@ -62,7 +56,7 @@ def fixture():
     assert list(play_counts(example).values())==[1,1,2,1,1]
     counts=diary_counts(pd.DataFrame({'id':[0,0,0,1],'ordinal':[1,1,2,1]}))
     assert (counts['people'],counts['person_days'],counts['occasions'])==(2,3,4)
-    return dict(constructed=True, disjoint_play_bands=True, repeated_prompts_count_separately=True)
+    return dict(diaries.fixture(),constructed=True,disjoint_play_bands=True,repeated_prompts_count_separately=True)
 
 
 def run(unit, directory, mode):

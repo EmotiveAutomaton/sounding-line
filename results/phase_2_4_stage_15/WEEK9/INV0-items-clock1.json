@@ -1,0 +1,74 @@
+{
+  "unit": "INV0-items-clock1",
+  "card": "INV0",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T04:28:43.359692+00:00",
+  "terminal_sha256": "0c6f96e88c61dcb1108c3850d9fc2f28c9bc5eebddeeb6981cd99bac19c1bf61",
+  "review_sha256": "f0df9e4dedc6adc01579c556c3d2766e93db58b7f929adf5fb1e4cd3f3d80326",
+  "charged_cpu_seconds": 40.484375,
+  "cost_sha256": "b8a46eaf92227700b4d1c4674a4a37726847bb11859540b6de325c6984de0687",
+  "checked_outputs": {
+    "REPLAY.json": "4e10e13ab371030b9bca5f94408df71e5ca03006f77a71b967b35f179ef8db16",
+    "execute_SUMMARY.json": "78c8228fa55db8f34b0d0688d11c21a9ad1e8980fa7386143aa6e6048dc588da",
+    "pf_two_items.txt": "2f977597cab57a3bcc66eb9fbbae091a946b0aa18bf0b6ba4e03dc49500e2f25"
+  },
+  "counts": {
+    "0056": {
+      "at_least_14_days": 219,
+      "at_least_21_days": 149,
+      "median_days": 16.5,
+      "median_prompts_per_observed_day": 3.0,
+      "occasions": 17538,
+      "people": 316,
+      "person_days": 5783
+    },
+    "0057": {
+      "at_least_14_days": 441,
+      "at_least_21_days": 154,
+      "median_days": 7.0,
+      "median_prompts_per_observed_day": 2.0,
+      "occasions": 38458,
+      "people": 2122,
+      "person_days": 17553
+    },
+    "0063": {
+      "at_least_14_days": 0,
+      "at_least_21_days": 0,
+      "median_days": 5.0,
+      "median_prompts_per_observed_day": 10.0,
+      "occasions": 8491,
+      "people": 173,
+      "person_days": 857
+    },
+    "0070": {
+      "at_least_14_days": 0,
+      "at_least_21_days": 0,
+      "median_days": 5.0,
+      "median_prompts_per_observed_day": 10.0,
+      "occasions": 4248,
+      "people": 82,
+      "person_days": 404
+    },
+    "0072": {
+      "at_least_14_days": 338,
+      "at_least_21_days": 73,
+      "median_days": 16.0,
+      "median_prompts_per_observed_day": 1.0,
+      "occasions": 7747,
+      "people": 562,
+      "person_days": 7747
+    }
+  },
+  "control": {
+    "chronological_order": true,
+    "clock_rejects_invalid_person": true,
+    "constructed": true,
+    "disjoint_play_bands": true,
+    "distinct_day_floor": true,
+    "repeated_prompts_count_separately": true,
+    "signed_complete_items": true,
+    "validated_answer_time": true
+  },
+  "world_table": "INV0-items-clock1-worlds.tsv",
+  "world_table_sha256": "8d0687ecc71542168559259c29016723b47f54ad59ea6786a8c820d5729c0208"
+}

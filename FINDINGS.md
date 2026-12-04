@@ -93189,3 +93189,118 @@ How does the repeatability of happy and its event slopes vary with observed days
 How does the repeatability of angry and its event slopes vary with observed days in diary 0066? 8 day-count comparisons were registered across 2 predictors. 8 had an estimable corrected repeat for at least one setting. The linked table gives support and the available estimates and intervals for each comparison.
 
 **Method.** Each person contributed the requested number of complete paired days sampled without replacement, twenty times. People were ranked across original odd and even days. The table gives medians across supported samples and each sample's raw and corrected rank correlation with a whole-person bootstrap interval. Each fit uses one predictor. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14. High floor shares restrict plain fits to description. No joint interval was registered for the medians. [Report and table](docs/exchange/r48/W9-SET8-long-0066-angry.md).
+
+### S15-W9-INV0-game
+
+Which planted settings can be recovered at the observed roster sizes? The 225-row game calibration matched the supplied table. Eligibility is read separately for each setting at each play count. 2 plays / observed players = 8229.
+
+Reproduce the four original families separately. This unit compares 100 made worlds per game cell with the null reference and reports real play-count frequencies. These recovery and null references describe the constructed worlds at their specified counts. [Report and table](docs/exchange/r48/W9-INV0-game.md).
+
+### S15-W9-INV0-diary
+
+Which planted settings can be recovered at the observed roster sizes? The clock validator returned its validity mask but omitted the answer-time column. The original failure and its charge are preserved. A distinct retry reconstructs time from the validated source rows.
+
+Construct census counts before invoking the original simulation. These recovery and null references describe the constructed worlds at their specified counts. [Report and table](docs/exchange/r48/W9-INV0-diary.md).
+
+### S15-W9-INV0-items
+
+Which planted settings can be recovered at the observed roster sizes? The clock validator returned its validity mask but omitted the answer-time column. The original failure and its charge are preserved. A distinct retry reconstructs time from the validated source rows.
+
+Construct census counts before invoking the original simulation. These recovery and null references describe the constructed worlds at their specified counts. [Report and table](docs/exchange/r48/W9-INV0-items.md).
+
+### S15-W9-INV0-night
+
+Which planted settings can be recovered at the observed roster sizes? The clock validator returned its validity mask but omitted the answer-time column. The original failure and its charge are preserved. A distinct retry reconstructs time from the validated source rows.
+
+Construct census counts before invoking the original simulation. These recovery and null references describe the constructed worlds at their specified counts. [Report and table](docs/exchange/r48/W9-INV0-night.md).
+
+### S15-W9-SPD0-binding
+
+Which new speed-dating fields and follow-up units bind? The keyed header and provider codebook bind the required predictors. Later dating is a person-level follow-up. Required fields bound = 15.
+
+Check each required column for a unique match and identify the observational unit of the follow-up. The follow-up records one answer per returning rater. It cannot identify the pair. [Report and table](docs/exchange/r48/W9-SPD0-binding.md).
+
+### S15-W9-SET2-phone-recovered-FM
+
+Do personal surprise weights improve held-out happiness ratings? The standard three-term model improved held-out ratings with pooled personal slopes. The main surprise-only estimate spanned zero. The registered count gate limits person-level interpretations to the settings it admits. four or more gains losses / dial / corrected repeat = 0.7044554211204036 [0.6835871921481035, 0.7253441445468102].
+
+Fit held-out ratings in the registered panels. Report the stepped-up repeats and predictive gains with whole-player intervals. The Week 9 SET1 table determines which are descriptions. A play lasts minutes and the stakes are points. A dial for surprises in a game need not be her dial elsewhere. [Report and table](docs/exchange/r48/W9-SET2-phone-recovered-FM.md).
+
+### S15-W9-SET4-game-model-comparison-FM
+
+Which game model improves held-out rating prediction? The standard terms improved on level alone. The derivative terms scored below the standard model. Repeatability of the second difference also fell below its registered bar. derivatives over standard = -0.01986180038909069 [-0.021584845796802633, -0.018187629882671568].
+
+Compare out-of-sample prediction on identical rows and compare personal repeat with its registered bar. Three sets of columns are compared on twelve ratings a play. A term can matter and still not be told apart at that count. [Report and table](docs/exchange/r48/W9-SET4-game-model-comparison-FM.md).
+
+### S15-W9-SET9-dating-recovered-FM
+
+Do the same raters repeat their level and attribute weights? The level and all three weights fell below the registered repeatability bar. The prediction that the level would repeat was missed. dial / corrected repeat = 0.02485929668856649 [-0.18572984530837602, 0.1936849625868937].
+
+Estimate the corrected repeat in level and attribute weights across date halves. The registered bar is 0.5. About fifteen four-minute dates a rater. No column for sex is read and no analysis by sex is made. [Report and table](docs/exchange/r48/W9-SET9-dating-recovered-FM.md).
+
+### S15-W9-INV0-items-clock1
+
+How often did the registered method recover each constructed diary condition? 15 constructed cells. The recomputed values match the supplied table. 0056 / observed person-days = 5783.
+
+Run the original simulation with its own seeds and compare all emitted rows with the pinned reference. The worlds implement their own assumptions. Recovery can differ on real diaries. [Report and table](docs/exchange/r48/W9-INV0-items-clock1.md).
+
+### S15-W9-INV0-night-clock1
+
+How often did the registered method recover each constructed diary condition? 12 constructed cells. The recomputed values match the supplied table. 0056 / observed person-days = 5783.
+
+Run the original simulation with its own seeds and compare all emitted rows with the pinned reference. The worlds implement their own assumptions. Recovery can differ on real diaries. [Report and table](docs/exchange/r48/W9-INV0-night-clock1.md).
+
+### S15-W9-INV2-0039-days21
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = -0.00029388117041684314 [-0.005975806784159867, 0.0036434306269949143].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0039-days21.md).
+
+### S15-W9-INV2-0064-days21
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = 0.010403730714880877 [-0.009290087861351192, 0.04176808158302563].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0064-days21.md).
+
+### S15-W9-INV2-0072-days21
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = 0.004551390907049591 [-0.04264732235038983, 0.028901300260510614].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0072-days21.md).
+
+### S15-W9-INV2-0056-days21
+
+Does a running shortfall beat its future mirror on unseen diary days? The first loader selected interaction prompts. A separately pinned replacement retains all answered positions and both item branches. This receipt and its charge are preserved.
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0056-days21.md).
+
+### S15-W9-INV3-0056
+
+Does the fun item fall further than enthusiasm as sadness rises? int_enthusiastic had no supported complete occasions. occup_enthusiastic had no supported complete occasions. The source routed fun to non-interaction prompts and interaction sadness to interaction prompts. Their same-prompt overlap is zero.
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Each channel has one item. Similar reports can arise from shared wording, floors or noise. [Report and table](docs/exchange/r48/W9-INV3-0056.md).
+
+### S15-W9-INV3-0057
+
+Does the fun item fall further than enthusiasm as sadness rises? int_enthusiastic had no supported complete occasions. occup_enthusiastic had no supported complete occasions. The source routed fun to non-interaction prompts and interaction sadness to interaction prompts. Their same-prompt overlap is zero.
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Each channel has one item. Similar reports can arise from shared wording, floors or noise. [Report and table](docs/exchange/r48/W9-INV3-0057.md).
+
+### S15-W9-INV4-0056
+
+Does the evening feeling carry into the next morning? The first loader selected interaction prompts. A separately pinned replacement retains all answered positions and both item branches. This receipt and its charge are preserved.
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. The recorded clock measures when a person answered. Sleep and changes on waking are unobserved. [Report and table](docs/exchange/r48/W9-INV4-0056.md).
+
+### S15-W9-INV4-0057
+
+Does the evening feeling carry into the next morning? The first loader selected interaction prompts. A separately pinned replacement retains all answered positions and both item branches. This receipt and its charge are preserved.
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. The recorded clock measures when a person answered. Sleep and changes on waking are unobserved. [Report and table](docs/exchange/r48/W9-INV4-0057.md).
+
+### S15-W9-TOP1-invented-topic-mix
+
+Does a held-out writer’s topic mix predict the five trait scores? The installed selector released 5 cells from their common roster. Extraversion / held-out correlation = 0.513677811550152 [0.2271626235894313, 0.7220359849416215].
+
+Fit 32 topics on training writers in each of five folds. Predict the held-out writers with ridge regression. The table uses whole-writer intervals and 200 score shuffles. Invented histories exercise the complete path and supply no finding about people. [Report and table](docs/exchange/r48/W9-TOP1-invented-topic-mix.md).
+

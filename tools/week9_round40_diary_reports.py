@@ -1,0 +1,169 @@
+"""Publish the aggregate receipts of the Round 40 diary and sealed-topic units."""
+import csv
+from io import StringIO
+import json
+from pathlib import Path
+import sys
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+from runners.stage14.common import filehash,read
+from tools import week9_round40_reports as base
+from tools.week8_filing import write
+
+Q={'INV0':'How often did the registered method recover each constructed diary condition?',
+   'INV2':'Does a running shortfall beat its future mirror on unseen diary days?',
+   'INV3':'Does the fun item fall further than enthusiasm as sadness rises?',
+   'INV4':'Does the evening feeling carry into the next morning?',
+   'TOP1':'Does a held-out writer’s topic mix predict the five trait scores?'}
+P={'INV0':'This method table has no directional prediction.',
+   'INV2':'The running total beats its literal mirror while the adapting reference does not.',
+   'INV3':'The fall for fun exceeds enthusiasm outside the registered 0.03 similarity margin.',
+   'INV4':'The overnight carry exceeds its registered reset value and the carry predicted by elapsed hours.',
+   'TOP1':'Each trait prediction exceeds its whole-writer shuffled reference band.'}
+LIMIT={'INV0':'The worlds implement their own assumptions. Recovery can differ on real diaries.',
+   'INV2':'Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect.',
+   'INV3':'Each channel has one item. Similar reports can arise from shared wording, floors or noise.',
+   'INV4':'The recorded clock measures when a person answered. Sleep and changes on waking are unobserved.',
+   'TOP1':'Topics are regions of an unread vector space. The study covers one site and 100 sampled comments per writer.'}
+
+
+def diary(card,u,summary):
+    r=summary['readings']; c=summary['counts']; rows=[]
+    m=c['member']; n=c['people']
+    sample=f"{m} contributed {n:,} people and {c['occasions']:,} valid source occasions before the specific comparison."
+    if u=='INV2-0056-days21' or u in ('INV4-0056','INV4-0057'):
+        return rows,sample,'clock projection under correction','The first loader selected interaction prompts. A separately pinned replacement retains all answered positions and both item branches. This receipt and its charge are preserved.'
+    if card=='INV2':
+        if 'table' not in r:
+            return rows,sample,'could not say',r['reason']
+        tab=r['table']; used=tab['counts']['n_kept']
+        for k,x in tab['diff'].items():
+            if x['est'] is not None:
+                rows.append(base.cell(k,x['est'],used,'people',(x['lo'],x['hi'])))
+        for k,x in tab['gain'].items():
+            if x['est'] is not None:
+                rows.append(base.cell('held-out gain '+k,x['est'],used,'people',(x['lo'],x['hi'])))
+        for k,x in tab['chosen'].items():
+            if isinstance(x,(float,int)):rows.append(base.cell('chosen '+k,x,used,'people'))
+        first=r['decisions']['total_beats_mirror_literal']['verdict']
+        second=r['decisions']['adapting_beats_mirror_literal']['verdict']
+        state=('running total' if first=='met' and second!='met' else
+               'adapting reference' if second=='met' and first!='met' else 'could not say')
+        basis=f"The literal-mirror readings were {first} for the running total and {second} for the adapting reference."
+    elif card=='INV3':
+        states=[]
+        for item,x in r.items():
+            if 'table' not in x:
+                states.append(item+' had no supported complete occasions')
+                continue
+            t=x['table'];count=t['counts']['n_people']
+            for k in ('d','slope_a','slope_b','d_inner'):
+                if t.get(k) is not None:
+                    rows.append(base.cell(item+' / '+k,t[k],count,'people',(t[k+'_lo'],t[k+'_hi'])))
+            states.append(item+' / falls '+x['decisions']['falls']['verdict']+', alike '+x['decisions']['alike']['verdict'])
+        state='could not say' if not rows else 'paired-item comparison'
+        basis='. '.join(states)+'.'
+        if m in ('0056','0057'):
+            basis+=' The source routed fun to non-interaction prompts and interaction sadness to interaction prompts. Their same-prompt overlap is zero.'
+    else:
+        states=[]
+        for feeling,x in r.items():
+            if 'table' not in x:
+                states.append(feeling+' has no supported timed occasions')
+                continue
+            t=x['table'];count=t['counts']['n_people']
+            for k in ('phi_night','phi_day','d_decay','d_step','tau','c'):
+                if t.get(k) is not None:
+                    rows.append(base.cell(feeling+' / '+k,t[k],count,'people',(t[k+'_lo'],t[k+'_hi'])))
+            states.append(feeling+' / carries '+x['decisions']['carries']['verdict']+', above decay '+x['decisions']['above_decay']['verdict'])
+        basis='. '.join(states)+'.';state='overnight comparison'
+    return rows,sample,state,basis
+
+
+def file_item(item,specs,locks):
+    card,u=item['card'],item['unit']
+    if card not in Q:return
+    d=base.gear.ROOT/u;end=d/'COMPLETE.json'
+    if not end.is_file():return
+    t=read(end);cost=read(d/'COST.json')
+    assert t['verified'] and t.get('review',t.get('review_sha256'))==item['review_sha256']==filehash(ROOT/item['review'])
+    assert cost['reservation_sha256']==filehash(d/'RESERVATION.json')
+    public=dict(unit=u,card=card,terminal='COMPLETE',terminal_at=t['at'],terminal_sha256=filehash(end),
+                review_sha256=item['review_sha256'],charged_cpu_seconds=cost['charged_cpu_seconds'],cost_sha256=filehash(d/'COST.json'))
+    sealed=card=='TOP1'
+    rows=[]
+    if sealed:
+        path=d/'gated-return/comparisons.csv'
+        assert t['aggregates']=={path.name:filehash(path)}
+        expected=48 if 'invented' in u else 868
+        with path.open(newline='') as stream:
+            tab=list(csv.DictReader(stream))
+        assert len(tab) in (1,2,5) and all(int(v['n'])==expected for v in tab)
+        for j,x in enumerate(tab):
+            assert int(x['cell'])==j+1
+            trait=['Extraversion','Agreeableness','Openness','Conscientiousness','Neuroticism'][j]
+            for k,description in [('estimate','held-out correlation'),('rotation_lower','shuffle band lower'),
+                                  ('rotation_upper','shuffle band upper'),('split_half','split-half'),('ceiling','ceiling')]:
+                if k in x:
+                    rows.append(base.cell(trait+' / '+description,float(x[k]),expected,'people',
+                                          (float(x['lower']),float(x['upper'])) if k=='estimate' else None))
+        src=('Constructed topic vectors and traits.' if expected==48 else
+             'PANDORA, Gjurković et al. (2021), original author-delivered archives, frozen TP72 representation.')
+        sample=f'{expected} '+('invented' if expected==48 else 'previously admitted')+' writers, 100 comments each.'
+        kind='target rehearsal passed' if expected==48 else 'released whole-writer comparison'
+        basis='The installed selector released '+str(len(tab))+' cells from their common roster.'
+        if expected!=48 and 'rotation_upper' in tab[0]:
+            above=sum(float(x['estimate'])>float(x['rotation_upper']) for x in tab)
+            basis+=f' In the released cells {above} of {len(tab)} correlations exceeded their shuffle upper limit.'
+        method='Fit 32 topics on training writers in each of five folds. Predict the held-out writers with ridge regression. The table uses whole-writer intervals and 200 score shuffles.'
+        limit=LIMIT[card] if expected!=48 else 'Invented histories exercise the complete path and supply no finding about people.'
+        public['gated_sha256']=filehash(path)
+    else:
+        assert all(filehash(d/k)==v for k,v in t['results'].items())
+        z=read(d/'execute_SUMMARY.json');public.update(checked_outputs=t['results'],counts=z['counts'],control=z['control'])
+        limit=LIMIT[card]
+        if card=='INV0':
+            src='Original Round 40 constructed worlds and previously admitted diary roster metadata.'
+            table,=[d/k for k in t['results'] if k.startswith('pf_') and k.endswith('.txt')]
+            text=table.read_text(encoding='utf8')
+            copy=base.PUBLIC/(u+'-worlds.tsv')
+            write(copy,text)
+            public['world_table']=copy.name;public['world_table_sha256']=filehash(copy)
+            for m,x in z['counts'].items():
+                rows.append(base.cell(m+' / observed person-days',x['person_days'],x['people'],'people',observations=x['occasions']))
+            r=z['readings'];kind='method table verified' if r['reference_matches'] else 'method table differs'
+            basis=f"{r['rows']} constructed cells. "+('The recomputed values match the supplied table.' if r['reference_matches'] else 'The recomputed and supplied tables differ.')
+            sample='0056 and 0057 census counts in this unit describe valid interaction prompts. The full constructed table is retained with the evidence.'
+            method='Run the original simulation with its own seeds and compare all emitted rows with the pinned reference.'
+        else:
+            src='openESM diary '+z['counts']['member']+' and its original item dictionary.'
+            rows,sample,kind,basis=diary(card,u,z)
+            method='Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind.'
+    k='W9-'+u
+    rec=base.PUBLIC/(u+'.json')
+    write(rec,json.dumps(public,indent=2,ensure_ascii=False,allow_nan=False)+'\n')
+    buf=StringIO(newline=''); w=csv.DictWriter(buf,base.reports.FIELDS,lineterminator='\n')
+    w.writeheader();w.writerows(rows)
+    path=base.reports.OUT/(k+'.csv');write(path,buf.getvalue())
+    if sealed:locks[k]=filehash(path)
+    spec=dict(week=9,question=Q[card],short=Q[card],prediction=P[card],source=src,sample=sample,method=method,
+              verdict=kind,basis=basis,limit=limit,record=rec.relative_to(ROOT).as_posix(),
+              status='released aggregates' if rows else kind,withheld='Only the approved aggregate table and its scope are reported.')
+    spec['class']='S' if sealed else 'P'
+    if rows:spec['headline']=next((r['quantity'] for r in rows if r['quantity']=='T_minus_Flit'),rows[0]['quantity'])
+    else:spec['no_headline']='No registered numerical comparison'
+    specs[k]=spec
+
+
+if __name__=='__main__':
+    specs=read(base.reports.SPECS);locks=read(base.reports.SEALED)
+    for ident in (sys.argv[1:] or ['25']):
+        plan=read(base.STATE/('block-'+str(int(ident))) / 'plan.json')
+        for item in plan['units']:
+            file_item(item,specs,locks)
+    for path,data in [(base.reports.SPECS,specs),(base.reports.SEALED,locks)]:
+        write(path,json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+    base.reports.build()
+    base.reports.build(check=True)
+

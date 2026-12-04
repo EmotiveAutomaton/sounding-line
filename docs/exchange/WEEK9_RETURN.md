@@ -1,5 +1,59 @@
 # Week 9 block return
 
+## Round 40 opening · Blocks 24 and 25 · December 3
+
+**The two-day roster is open and has not run dry.** Both lanes are in CPU-only Gear 2. At the opening return the local lane is running the diary calibration and the sealed lane is running TOP1. The full phone-game fit is first in the queue. At its last admission check it needed 26.0 GiB of shared headroom and 25.6 GiB was available. Smaller qualified studies used the free slots. Earlier studies awaiting a report: **0**.
+
+The Week 9 gear accepted the [addendum](../design/stage-15/week9/ADDENDUM_2026-12-03.md), SHA-256 `d5181c6703d98464178e007c473b31897355c603c4ad3d0a361fab468e62fa73`, and the [second preflight bundle](../design/stage-15/week9/PREFLIGHT_2026-12-03_SL.zip), SHA-256 `0b54beb51076e22413e7c797a4734ed7dd02b902e08ba209acbfde24c2e00da6`. All three delivered files, including the [Round 40 theory handoff](../design/stage-15/week6/THEORY_HANDOFF_R40.md), match the bytes published in the opening commit. The old block had zero open reservations before the change. Section 8 adds 1,835,000 seconds in row allowances under the existing 3,700,000 CPU-second campaign ceiling. TOP1 has three calls within the existing 36. Thirteen calls have been charged across Week 9, including TOP1's rehearsal and research submission.
+
+| Supplied operator | Native selftest | Exit |
+|---|---|---:|
+| carry_forms | selftest ok | 0 |
+| diary_forms | selftest ok | 0 |
+| two_items | selftest ok | 0 |
+| overnight | selftest ok | 0 |
+| topics | selftest ok (0.2 s CPU) | 0 |
+| friends | selftest ok | 0 |
+
+The curator's manual handoff opened this session. The prior 62 report events were reconciled using the report and table hashes. Their GitHub commit was verified as `9508585a6`. The old delivery deadline had passed behind the report batch. The repaired watcher was loaded using the supported refresh, both drained dispatchers loaded the new gear, and the block completion marker was observed. An idle-owner wake on the replacement is a separate delivery check.
+
+Block 24 armed at **20:10 PT on December 3**. Its last outstanding review was carried forward when the memory floor held it and both lanes had smaller eligible work. The block completion marker was recorded at **20:27 PT**. Block 25 armed 14 units at **20:27 PT**. At Week 9's observed pace of 93 units in 32 hours the addendum's 49 listed units take about 17 hours and all 142 about 49. The original Friday table remains due December 4 at 03:00 PT. The 48-hour table falls at the wake nearest **December 5 at 20:10 PT**. New starts freeze December 7 at 16:00 UTC, drain at 18:00 UTC, and the final addendum is due at 19:00 UTC.
+
+| Row | State | Work, or owner and release condition |
+|---|---|---|
+| INV0 | Running | The game calibration reproduced its 225 rows. All three diary simulations restarted from distinct reviews after the clock repair. The item and night simulations finished, and the diary-forms simulation is running. |
+| INV1 | Blocked | Sounding Line's memory guard will start the qualified group fit when shared headroom clears its floor. The person-level fits use the game calibration for each setting and count. |
+| INV2 | Runnable | Four primary diary fits finished. The returned 0056 run counted positions after restricting to interaction prompts and is held for correction. Its full-clock replacement, the 14-day checks and the 0057 descriptions have qualified. |
+| INV3 | Runnable | Both status diaries have zero same-prompt overlap between fun and interaction sadness. The descriptive comparisons for 0072, 0063 and 0070 have qualified. |
+| INV4 | Runnable | Both initial clock runs finished. Their projection dropped non-interaction prompts, including valid fun ratings. The two replacements restore every answered position before selecting an item. |
+| INV5 | Blocked | Sounding Line builds the exhaustive diary-pair units behind the registered diary forms, using the bound shelf. |
+| INV6 | Blocked | Sounding Line builds the pleasant-item pair units behind the two-item studies. |
+| INV7 | Blocked | Sounding Line builds the feeling-by-feeling night units using the corrected full clock. |
+| SET2 | Landed | Held-out personal-slope and repeatability panels filed under FM. [Report](r48/W9-SET2-phone-recovered-FM.md) |
+| SET3 | Runnable | Its immutable review is ready. FM assigns it last place and its limit carries the settings replay's two misses. |
+| SET4 | Landed | Model comparisons and the second-difference repeat were filed. [Report](r48/W9-SET4-game-model-comparison-FM.md) |
+| SET5 | Runnable | All nine registered diary fits passed native qualification, including the original 0062 roster check and Neubauer. |
+| SET9 | Landed | Level and all three attribute-weight repeats were filed. [Report](r48/W9-SET9-dating-recovered-FM.md) |
+| SPD0 | Landed | All 15 specified headers bound. Follow-up dating is one answer per returning rater. [Report](r48/W9-SPD0-binding.md) |
+| SPD1 | Runnable | The within-rater night comparison and person-level follow-up passed their fixture and source qualification. |
+| SPD2 | Runnable | The partner income, career and other-rater intelligence comparison passed qualification. |
+| SPD3 | Blocked | Sounding Line must finish the two subgroup fits and research-only reporting route. This is the sole row allowed to read rater sex. Engine and display receive no output from this row. |
+| SPD4 | Blocked | Sounding Line must qualify the compatibility fit against BND1's frozen ambition distance. |
+| TOP1 | Running | The target rehearsal released five cells on 48 invented writers. Its dependent research call was submitted on the registered TRT2 roster. One call remains for a cause-specific retry. [Rehearsal report](r48/W9-TOP1-invented-topic-mix.md) |
+| KIN1 | Runnable | The constructed-network card passed qualification. The archive owns registration of the friendship source before a study on people can begin. |
+| SEN1 | Blocked | Sounding Line builds the registered sensitivity variants from each landed parent and applies INV1's branch rule. |
+| HLF1 | Blocked | Sounding Line builds the fixed person-hash halves for eligible parents, including the new SET2 and SET9 units. |
+| NUL10 | Blocked | Sounding Line builds the 200 within-person shuffles on eligible landed units. This row is last in scientific priority. |
+| WKAT | Blocked | Sounding Line files the closing table at the wake nearest 48 hours. The film question closes there as could not say for lack of more films. |
+
+**Filed comparisons.** In SET2 the standard model's pooled personal slopes improved on group slopes by 0.333 [0.049, 0.608] on held-out ratings. This is a points game lasting minutes. In SET4 the standard terms beat level alone by 0.0302 [0.0286, 0.0318], and derivatives scored 0.0199 lower [0.0182, 0.0216 lower] than the standard terms. Each play supplies twelve ratings. In SET9 the corrected repeat for a rater's overall yes rate was 0.030 [−0.184, 0.197] across 464 raters with both halves, below the 0.5 bar. The three attribute weights also missed the bar. Each rater had about fifteen short dates. [SET2 table](r48/W9-SET2-phone-recovered-FM.csv) · [SET4 table](r48/W9-SET4-game-model-comparison-FM.csv) · [SET9 table](r48/W9-SET9-dating-recovered-FM.csv)
+
+Three INV0 attempts stopped before simulation when the validated clock projection omitted the answer-time column. The repair recovered the recorded answer time at each validated row and passed a fixture with shuffled rows and a deliberately invalid respondent clock. Source routing was separately checked for INV3 and INV4. The 0056 and 0057 questionnaires asked fun only on non-interaction prompts and interaction sadness only on interaction prompts. Their same-prompt comparison therefore has no observations. The original technical stops, their charges and the narrowed clock receipts are retained. SET6 and SET7 await a later leg after SET5's fits.
+
+At the next wake, reconcile the two active long jobs and the phone fit, carry any unstarted review forward, and dispatch the prepared units in sheet order. Twenty-four successors have immutable reviews in addition to last-position SET3. [Next block reviews](../design/stage-15/week9/R40_NEXT_BLOCK.json) · [Block state and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Report digest](HELD_RESULTS_DIGEST.md)
+
+Delivered reports were acknowledged at session opening and checked again at close. The single next deadline is **December 4 at 02:27 PT**, with an earlier wake on block completion or a registered interrupt.
+
 1. **Capacity.** Block 22 finished its last registered filler at 05:34 PT. The workstation had eight free slots for the remainder of the six-hour block. All 51 runs finished successfully. Spark had no qualified sealed run.
 2. **Verified returns.** The 0056 and 0072 runs covered 730 feeling/predictor pairs at 2,677 day-count comparisons. At least one setting had an estimable median repeat in 1,943 comparisons. Each of the other 734 retains its support counts. The released tables preserve the subsample intervals and the floor restriction. [Block 22 curves](../../results/phase_2_4_stage_15/WEEK9/SET8-block22-curves.csv) · [Report digest](HELD_RESULTS_DIGEST.md).
 3. **Scope.** These comparisons describe the subset who supplied the required days. The source roster changes with the day count. Days dropped at random are not days never asked. A person who answers for 60 days differs from one who stops at 14.

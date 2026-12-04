@@ -1,0 +1,43 @@
+{
+  "unit": "SET4-game-model-comparison-FM",
+  "card": "SET4",
+  "terminal": "COMPLETE",
+  "terminal_sha256": "92fec8bd0fdbc1e1c3694aeb5e0f3f2fd71b91aeca7cdf7240c17af9a8a24925",
+  "review_sha256": "f31146c31bf6be5b821a05481b06b2c6515fabdfa78179ca6713399389dd1a2c",
+  "charged_cpu_seconds": 122.96875,
+  "cost_sha256": "6b080618b77b094b604428d0e902ac91f3c0c9d7c291cd5a15b375838959926d",
+  "terminal_at": "2026-12-04T04:13:32.837426+00:00",
+  "counts": {
+    "ambiguous_people_excluded": 5,
+    "common_derivative_rows": 592910,
+    "missing_ratings": 0,
+    "one_play_people_excluded": 31599,
+    "original_exclusions": {
+      "conflicting_counter_groups": 5,
+      "conflicting_counter_plays_excluded": 10,
+      "conflicting_first_groups": 0,
+      "duplicate_counter_groups": 7,
+      "duplicate_counter_people": 4,
+      "first_counter_absent": 4687,
+      "first_play_retained": 42380,
+      "identical_copies_collapsed": 2,
+      "identical_counter_groups": 2,
+      "nonfinite_clock_plays": 1,
+      "participants": 47067,
+      "raw_plays": 91058,
+      "repeat_history_ineligible_people": 5,
+      "retained_missing_clock": 2,
+      "retained_plays": 91046
+    },
+    "people": 15463,
+    "plays": 59291,
+    "ratings": 711492
+  },
+  "control": {
+    "group_surprise_slope": 0.11254480692534917
+  },
+  "checked_outputs": {
+    "execute_SUMMARY.json": "7d4ee1ccb2980fc82bf4f2ce005c8848122419222f2ba35ec53be9fa2a9c3c61",
+    "verify_SUMMARY.json": "7d4ee1ccb2980fc82bf4f2ce005c8848122419222f2ba35ec53be9fa2a9c3c61"
+  }
+}

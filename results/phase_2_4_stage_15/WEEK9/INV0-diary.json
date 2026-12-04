@@ -1,0 +1,11 @@
+{
+  "unit": "INV0-diary",
+  "card": "INV0",
+  "terminal": "FAILED",
+  "terminal_sha256": "09bb871a531c46f7654921da089e98993adc53e0d2a2d28284f08f34bef9950d",
+  "review_sha256": "bbd3724616da559324e64fe08a8b6961f4e8db84ed58e98cc08f8904108c14f6",
+  "charged_cpu_seconds": 2.125,
+  "cost_sha256": "67f53777c986ad6c1ab1015229f377a9c1e29c36017b51345929e73772121e74",
+  "terminal_at": "2026-12-04T04:11:06.245416+00:00",
+  "reason": "The clock validator returned its validity mask but omitted the answer-time column. The original failure and its charge are preserved. A distinct retry reconstructs time from the validated source rows."
+}

@@ -1,0 +1,58 @@
+{
+  "unit": "SET2-phone-recovered-FM",
+  "card": "SET2",
+  "terminal": "COMPLETE",
+  "terminal_sha256": "0adff21d85058e73c4fca3e8e650e2e016734836ad5a68d9395ec05c53782fe7",
+  "review_sha256": "30e15a2f2b07bbf55ae240351d6f77e146f697985cb8c25c62c39d2be2899b8c",
+  "charged_cpu_seconds": 271.71875,
+  "cost_sha256": "b1054045f2969673b52ac628179cccd890ee2fec570e2737a554d4308dc75e2c",
+  "terminal_at": "2026-12-04T04:15:58.318564+00:00",
+  "counts": {
+    "ambiguous_people_excluded": 5,
+    "four_or_more": {
+      "people": 4240,
+      "plays": 33851,
+      "ratings": 406212
+    },
+    "heldout_first": {
+      "people": 12715,
+      "plays": 12715,
+      "ratings": 152580
+    },
+    "missing_ratings": 0,
+    "one_play_people_excluded": 31599,
+    "original_exclusions": {
+      "conflicting_counter_groups": 5,
+      "conflicting_counter_plays_excluded": 10,
+      "conflicting_first_groups": 0,
+      "duplicate_counter_groups": 7,
+      "duplicate_counter_people": 4,
+      "first_counter_absent": 4687,
+      "first_play_retained": 42380,
+      "identical_copies_collapsed": 2,
+      "identical_counter_groups": 2,
+      "nonfinite_clock_plays": 1,
+      "participants": 47067,
+      "raw_plays": 91058,
+      "repeat_history_ineligible_people": 5,
+      "retained_missing_clock": 2,
+      "retained_plays": 91046
+    },
+    "people": 15463,
+    "plays": 59291,
+    "repeat": {
+      "people": 15463,
+      "plays": 59291,
+      "ratings": 711492
+    }
+  },
+  "control": {
+    "four_or_more": 0.10861699335615604,
+    "heldout_first": 0.10620535734819139,
+    "repeat": 0.11254480692534917
+  },
+  "checked_outputs": {
+    "execute_SUMMARY.json": "d4d28905cc42579790c057701e2ee4f48759d77c2f0f3fc62b8ec70e1d106b0b",
+    "verify_SUMMARY.json": "d4d28905cc42579790c057701e2ee4f48759d77c2f0f3fc62b8ec70e1d106b0b"
+  }
+}

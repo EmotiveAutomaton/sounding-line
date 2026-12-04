@@ -1,0 +1,47 @@
+{
+  "unit": "INV0-night-clock1",
+  "card": "INV0",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T04:31:13.675078+00:00",
+  "terminal_sha256": "967487d5830ac791579d6befb5bf07f8431a6f6b7af28a1ac9c385667f00d87b",
+  "review_sha256": "9a00ced1feddc7524869d53316b5772a9fb0d3c940f15e3ae49c4d748e6d12ec",
+  "charged_cpu_seconds": 186.46875,
+  "cost_sha256": "6425290cd12c95c9f7b6138a10673e91160bc206548f8aff9bfc0a5494680ca1",
+  "checked_outputs": {
+    "REPLAY.json": "ea03473bdf332ed8f574b6b037484b4cccbb41fb4e9b23c3e696b084cd30bd4b",
+    "execute_SUMMARY.json": "f510e077fb4d5c3088de2cba368b6a22005822c47f1ab446165b714bd1e6afdf",
+    "pf_overnight.txt": "f182aca4f8af49a2febf927e010f71145293199fd2922c8bab9f264865f60e36"
+  },
+  "counts": {
+    "0056": {
+      "at_least_14_days": 219,
+      "at_least_21_days": 149,
+      "median_days": 16.5,
+      "median_prompts_per_observed_day": 3.0,
+      "occasions": 17538,
+      "people": 316,
+      "person_days": 5783
+    },
+    "0057": {
+      "at_least_14_days": 441,
+      "at_least_21_days": 154,
+      "median_days": 7.0,
+      "median_prompts_per_observed_day": 2.0,
+      "occasions": 38458,
+      "people": 2122,
+      "person_days": 17553
+    }
+  },
+  "control": {
+    "chronological_order": true,
+    "clock_rejects_invalid_person": true,
+    "constructed": true,
+    "disjoint_play_bands": true,
+    "distinct_day_floor": true,
+    "repeated_prompts_count_separately": true,
+    "signed_complete_items": true,
+    "validated_answer_time": true
+  },
+  "world_table": "INV0-night-clock1-worlds.tsv",
+  "world_table_sha256": "908e61578067a8182dd3ebf680c5fd494c7f493c2af36b588d2dafe8a88821a9"
+}
