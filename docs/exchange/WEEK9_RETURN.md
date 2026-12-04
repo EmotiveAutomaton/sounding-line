@@ -1,5 +1,7 @@
 # Week 9 block return
 
+**Block 30 armed at 05:23 Pacific with seven qualified workstation jobs. At 05:24, six had finished and the within-rater shuffle was running. Spark remains in CPU-only Gear 2 with no qualified sealed job. The next wake is joint completion or 11:23 Pacific.** Blocks 27 and 28 have 31 public report packages verified on GitHub and one research-only report filed. All 34 associated events are acknowledged. Block 29 completed its five phone-game fits and awaits its own block return.
+
 ## Round 40 · Blocks 27 and 28 · December 4
 
 **At 05:15 Pacific, Block 29 had 5 complete, 0 running and 0 queued of five reviewed phone-game sensitivity fits. Spark is available in CPU-only Gear 2. Earlier public reports outstanding: 0.**
