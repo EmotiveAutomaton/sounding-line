@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T05:03:22.703425+00:00",
+  "as_of": "2026-12-04T06:19:01.024975+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -8921,7 +8921,7 @@
           "cap_cpu_seconds": 60000,
           "card": "INV1",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV1",
@@ -8954,7 +8954,7 @@
           "cap_cpu_seconds": 48000,
           "card": "INV0",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV0",
@@ -8987,7 +8987,7 @@
           "cap_cpu_seconds": 48000,
           "card": "INV0",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV0",
@@ -9020,7 +9020,7 @@
           "cap_cpu_seconds": 48000,
           "card": "INV0",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV0",
@@ -9053,7 +9053,7 @@
           "cap_cpu_seconds": 8500,
           "card": "INV2",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV2",
@@ -9086,7 +9086,7 @@
           "cap_cpu_seconds": 8500,
           "card": "INV2",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV2",
@@ -9119,7 +9119,7 @@
           "cap_cpu_seconds": 8500,
           "card": "INV2",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV2",
@@ -9152,7 +9152,7 @@
           "cap_cpu_seconds": 8500,
           "card": "INV2",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV2",
@@ -9185,7 +9185,7 @@
           "cap_cpu_seconds": 5500,
           "card": "INV3",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV3",
@@ -9218,7 +9218,7 @@
           "cap_cpu_seconds": 5500,
           "card": "INV3",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV3",
@@ -9251,7 +9251,7 @@
           "cap_cpu_seconds": 10500,
           "card": "INV4",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV4",
@@ -9284,7 +9284,7 @@
           "cap_cpu_seconds": 10500,
           "card": "INV4",
           "command": [
-            "E:\\EmotiveAutomaton\\Projects\\SoundingLine\\sounding-line\\.venv\\Scripts\\python.exe",
+            ".venv/Scripts/python.exe",
             "-B",
             "tools/week9_run.py",
             "INV4",
@@ -9375,12 +9375,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-TOP1-registered-writers.md",
           "review": ".agent-state/drive-20261129/week9/reviews/TOP1-registered-writers.json",
           "review_sha256": "78ee8b951e4b2a926a6fc5493af5c1936cd22eff1dcd0454075993e5026e1142",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TOP1-registered-writers",
-          "state": "orphan",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-TOP1-registered-writers.md"
         }
       ],
@@ -9399,11 +9399,13 @@
         },
         {
           "unit": "TOP1-registered-writers",
-          "state": "orphan",
-          "elapsed_seconds": null,
-          "launcher_exit": null,
-          "native_exit": null,
-          "released": []
+          "state": "complete",
+          "elapsed_seconds": 5742.650580399961,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
         }
       ]
     },
@@ -10338,6 +10340,895 @@
           "unit": "SET10-valid-clock-0057"
         }
       ]
+    },
+    "26": {
+      "armed": "2026-12-04T06:14:37.385140+00:00",
+      "block": 26,
+      "deadline": "2026-12-04T11:00:00+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 35000,
+          "card": "INV1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV1",
+            "INV1-own",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV1-own",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV0-game",
+            "INV1-forms"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV1-own.json",
+          "review_sha256": "e2fb402f922f8d69faed997e68f6509b5856aa2387b9548b3d02e0a451990d61",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV1-own",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W9-INV1-own.md"
+        },
+        {
+          "cap_cpu_seconds": 35000,
+          "card": "INV1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV1",
+            "INV1-repeat",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV1-repeat",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV0-game",
+            "INV1-forms"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV1-repeat.json",
+          "review_sha256": "d8245b225285a093e65c6ac845e277eeccae07d3701d197fe3ea478c22a3cff8",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV1-repeat",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W9-INV1-repeat.md"
+        },
+        {
+          "cap_cpu_seconds": 8500,
+          "card": "INV2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV2",
+            "INV2-0056-days21-all-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV2-0056-days21-all-prompts",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV2-0056-days21-all-prompts.json",
+          "review_sha256": "f5b94c5ac5620ece8c67a97a662ea074a4bca7c1e446507837bee02b9e8e1e64",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV2-0056-days21-all-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV2-0056-days21-all-prompts.md"
+        },
+        {
+          "cap_cpu_seconds": 10500,
+          "card": "INV4",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV4",
+            "INV4-0056-all-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV4-0056-all-prompts",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV4-0056-all-prompts.json",
+          "review_sha256": "103e306c562e69b289bad4505579d3b4db6550ad81ad3fe5db931ab7a933a2e6",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV4-0056-all-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV4-0056-all-prompts.md"
+        },
+        {
+          "cap_cpu_seconds": 10500,
+          "card": "INV4",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV4",
+            "INV4-0057-all-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV4-0057-all-prompts",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV4-0057-all-prompts.json",
+          "review_sha256": "67fcee2b2a7aeafe4773a9e9d2e66e0ce07492bad4fc1c47f1be22dee3bd32a1",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV4-0057-all-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV4-0057-all-prompts.md"
+        },
+        {
+          "cap_cpu_seconds": 10000,
+          "card": "SPD1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SPD1",
+            "SPD1-keyed",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SPD1-keyed",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "SPD0-binding"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SPD1-keyed.json",
+          "review_sha256": "2a59ff2054269c6dc4914345a7c1a4c6285e4e4674679e2546be45911b8aca57",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SPD1-keyed",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SPD1-keyed.md"
+        },
+        {
+          "cap_cpu_seconds": 10000,
+          "card": "SPD2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SPD2",
+            "SPD2-keyed",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SPD2-keyed",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "SPD0-binding"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SPD2-keyed.json",
+          "review_sha256": "6d88dde08f47998e62154eb64cf1b25d8d6f848a579d81f56aa7a6df615fb76f",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SPD2-keyed",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SPD2-keyed.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV3",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV3",
+            "INV3-0072",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV3-0072",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV3-0072.json",
+          "review_sha256": "972f67a3b51369467730bfbab2b0bab10680b53299b47dd35074b253eb4c23b7",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV3-0072",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV3-0072.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV3",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV3",
+            "INV3-0063",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV3-0063",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV3-0063.json",
+          "review_sha256": "c803f5a68d55e10c9ca5a34906e7fef9d1b06405ac4a4e12633573078ee6e19c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV3-0063",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV3-0063.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV3",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV3",
+            "INV3-0070",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV3-0070",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV3-0070.json",
+          "review_sha256": "96e619175268af44a780a2591d6935f29e8d010cb3f4af1ad146e0fa5a77e52d",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV3-0070",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV3-0070.md"
+        },
+        {
+          "cap_cpu_seconds": 8500,
+          "card": "INV2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV2",
+            "INV2-0039-days14",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV2-0039-days14",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV2-0039-days14.json",
+          "review_sha256": "eaea88230b513c4c3f91163f91dd6dd71b56f1b09418f080a1500c7b86404e27",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV2-0039-days14",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV2-0039-days14.md"
+        },
+        {
+          "cap_cpu_seconds": 8500,
+          "card": "INV2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV2",
+            "INV2-0064-days14",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV2-0064-days14",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV2-0064-days14.json",
+          "review_sha256": "22302b104a38a43a23a0ea785f8445a59c434753d6d82082901cee5f5a30f053",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV2-0064-days14",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV2-0064-days14.md"
+        },
+        {
+          "cap_cpu_seconds": 8500,
+          "card": "INV2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV2",
+            "INV2-0072-days14",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV2-0072-days14",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV2-0072-days14.json",
+          "review_sha256": "5904faf228eb93f37574d9b3a85b22f81f2fc26757a4b6c48b8b32a7757bdee0",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV2-0072-days14",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV2-0072-days14.md"
+        },
+        {
+          "cap_cpu_seconds": 8500,
+          "card": "INV2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV2",
+            "INV2-0056-days14-all-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV2-0056-days14-all-prompts",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV2-0056-days14-all-prompts.json",
+          "review_sha256": "76e5388911fe05d4d6f64eb3d1e6017f8cabf0e9cf8f5faccb79c71b755f99ed",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV2-0056-days14-all-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV2-0056-days14-all-prompts.md"
+        },
+        {
+          "cap_cpu_seconds": 8500,
+          "card": "INV2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV2",
+            "INV2-0057-days14-all-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV2-0057-days14-all-prompts",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV2-0057-days14-all-prompts.json",
+          "review_sha256": "0219d5b961e03b2fad05b05da9a454942a8bccd5e9d91ae348d23162259b60eb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV2-0057-days14-all-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV2-0057-days14-all-prompts.md"
+        },
+        {
+          "cap_cpu_seconds": 8500,
+          "card": "INV2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV2",
+            "INV2-0057-days21-all-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV2-0057-days21-all-prompts",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/INV2-0057-days21-all-prompts.json",
+          "review_sha256": "f07e50d3bda1e555815ce578a2e7208d9c7c79d1ba95b4eb7ff81dd9aecf9d51",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV2-0057-days21-all-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV2-0057-days21-all-prompts.md"
+        },
+        {
+          "cap_cpu_seconds": 29000,
+          "card": "KIN1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "KIN1",
+            "KIN1-made",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/KIN1-made",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/KIN1-made.json",
+          "review_sha256": "12673ef56a0f13bc45939c0177d0c30f1e5a4d6b3020721989ce584b6481cc56",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "KIN1-made",
+          "state": "orphan",
+          "expected_report": "docs/exchange/r48/W9-KIN1-made.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-0039",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-0039",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-0039.json",
+          "review_sha256": "d43fbc8d37c2c1b1a808200957e30eb45db7e915c4d4dc92715ca963eaadb639",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-0039",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-0039.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-0064",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-0064",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-0064.json",
+          "review_sha256": "a2b5619d687ce2acba92b4fabd049dedc32fb0618aa12608add6f2379b24fd4c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-0064",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-0064.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-0056",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-0056",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-0056.json",
+          "review_sha256": "827fb16d23eb1108c971258efc8b72ae10c3fd0659f265f668c37a77605c1463",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-0056",
+          "state": "orphan",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-0056.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-0072",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-0072",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-0072.json",
+          "review_sha256": "0f431f25ec1e54447c218dcbe0c28bce1af1a85d21ac225184bdbec69382ed7a",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-0072",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-0072.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-0062",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-0062",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-0062.json",
+          "review_sha256": "06824c65a2ef9b5bbcefac493ac372e81d1969d08d4c351a9dc20a8ceed4435f",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-0062",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-0062.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-ewhvs",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-ewhvs",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-ewhvs.json",
+          "review_sha256": "6b9a2898356d5e8e4fe0ac4e91da77fadcc89f007750f3153f9757f4c2b289d7",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-ewhvs",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-ewhvs.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-0057",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-0057",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-0057.json",
+          "review_sha256": "05a6aa8c2ac9c0d4bc9b4291f1f5fab305857710bc22add862d9dfeb6d02ebb6",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-0057",
+          "state": "orphan",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-0057.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-0063",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-0063",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-0063.json",
+          "review_sha256": "893ef780d56b1d0f8f1903f324c961d7f4389df4fdd0da60ee588190ce938c05",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-0063",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-0063.md"
+        },
+        {
+          "cap_cpu_seconds": 15000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-fits-0070",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-fits-0070",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-fits-0070.json",
+          "review_sha256": "04ee79fcb9d3ab037e949c46ad41a1ad4b8c5b1a4e07f87c40b31dc2fd93241d",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-fits-0070",
+          "state": "orphan",
+          "expected_report": "docs/exchange/r48/W9-SET5-fits-0070.md"
+        }
+      ],
+      "plan_sha256": "c6707e9cde1b7a86bf5ed221aab7a32d7d3249c2d11d662693646fe4b3de46e7",
+      "held": {},
+      "sealed": []
     }
   },
   "campaign": "S15-WEEK9",
@@ -10354,9 +11245,9 @@
     "HLF1": 0.0,
     "INV0": 2170.3125,
     "INV1": 94.65625,
-    "INV2": 6.78125,
-    "INV3": 3.125,
-    "INV4": 3.640625,
+    "INV2": 20.484375,
+    "INV3": 6.03125,
+    "INV4": 7.0625,
     "INV5": 0.0,
     "INV6": 0.0,
     "INV7": 0.0,
@@ -10373,7 +11264,7 @@
     "SET2": 271.71875,
     "SET3": 0.0,
     "SET4": 154.703125,
-    "SET5": 1.40625,
+    "SET5": 330.890625,
     "SET6": 0.0,
     "SET7": 0.0,
     "SET8": 11132.671875,
@@ -10384,12 +11275,12 @@
     "SHP4": 0.0,
     "SHP5": 196.78125,
     "SPD0": 1.828125,
-    "SPD1": 0.0,
-    "SPD2": 0.0,
+    "SPD1": 2.140625,
+    "SPD2": 2.453125,
     "SPD3": 0.0,
     "SPD4": 0.0,
     "TMP6r": 61600.0,
-    "TOP1": 2000.0,
+    "TOP1": 22000.0,
     "TRT1": 21600.0,
     "TRT2": 41600.0,
     "WK9T": 0.0,
@@ -10408,9 +11299,9 @@
     "HLF1": 0.0,
     "INV0": 2170.3125,
     "INV1": 94.65625,
-    "INV2": 6.78125,
-    "INV3": 3.125,
-    "INV4": 3.640625,
+    "INV2": 20.484375,
+    "INV3": 6.03125,
+    "INV4": 7.0625,
     "INV5": 0.0,
     "INV6": 0.0,
     "INV7": 0.0,
@@ -10427,7 +11318,7 @@
     "SET2": 271.71875,
     "SET3": 0.0,
     "SET4": 154.703125,
-    "SET5": 1.40625,
+    "SET5": 330.890625,
     "SET6": 0.0,
     "SET7": 0.0,
     "SET8": 11132.671875,
@@ -10438,8 +11329,8 @@
     "SHP4": 0.0,
     "SHP5": 196.78125,
     "SPD0": 1.828125,
-    "SPD1": 0.0,
-    "SPD2": 0.0,
+    "SPD1": 2.140625,
+    "SPD2": 2.453125,
     "SPD3": 0.0,
     "SPD4": 0.0,
     "TMP6r": 0.0,
@@ -10450,9 +11341,12 @@
     "WKAT": 0.0,
     "WWR1": 1.421875
   },
-  "nominal_slot_minutes_since_open": 51071.427123333335,
+  "nominal_slot_minutes_since_open": 51676.53666333333,
   "open_reservations_cpu_seconds": {
-    "TOP1-registered-writers": 20000
+    "KIN1-made": 29000,
+    "SET5-fits-0056": 15000,
+    "SET5-fits-0057": 15000,
+    "SET5-fits-0070": 15000
   },
   "rates": {
     "prior_week8_rows_per_hour": [
@@ -10463,5 +11357,5 @@
   },
   "sealed_calls_available": 23,
   "sealed_calls_used": 13,
-  "week9_slot_minutes_since_open": 659.2236069666667
+  "week9_slot_minutes_since_open": 735.3391512666665
 }

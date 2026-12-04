@@ -23,11 +23,15 @@ COMPARISONS = ('d_beats_b','c_beats_b','e_beats_b','bk_beats_b','d_beats_c','d_b
 
 
 def design(unit):
-    if unit != 'INV1-forms':
+    if unit not in ('INV1-forms','INV1-own','INV1-repeat'):
         raise ValueError('Unregistered group-forms unit')
     source=phone.design('SET2','SET2-phone')
-    return common.design('Rutledge verified repeat plays', [*source['inputs'],Path(phone.__file__)],
-                         source['expected'],60000,12.,['carry_forms'])
+    inputs=[*source['inputs'],Path(phone.__file__)]
+    if unit=='INV1-forms':
+        return common.design('Rutledge verified repeat plays',inputs,source['expected'],60000,12.,['carry_forms'])
+    inputs.extend([common.gear.AUTHORITY.with_name('INV1.md'),common.gear.ROOT/'INV0-game'/'execute_SUMMARY.json'])
+    return common.design('Rutledge verified repeat plays',inputs,source['expected'],35000,12.,['carry_forms'],
+                         requires=['INV0-game','INV1-forms'])
 
 
 def long_trials(plays, people, attempts):
@@ -71,7 +75,14 @@ def fixture():
     assert base_check(op,plays,.7)['passed']
     plays[:,1,2]=8
     assert not base_check(op,plays,.7)['passed']
-    return dict(trial_zero_and_missing_positions=True,independent_base_agrees=True,wrong_certain_value_detected=True)
+    sample=np.array([7,9,8,9,7,8,9,8,9])
+    assert {label:sample[mask].tolist() for label,_,mask in play_groups(sample)}=={
+        '2':[7,7], '3':[8,8,8], '4+':[9,9,9,9]}
+    planted=[dict(form='b_k',setting='kappa',plays=n,usable=n>=4) for n in (2,3,4,6,8)]
+    assert not clears(planted,'b_k','kappa',2) and clears(planted,'b_k','kappa',4)
+    assert not clears(planted,'b','rho',4)
+    return dict(trial_zero_and_missing_positions=True,independent_base_agrees=True,wrong_certain_value_detected=True,
+                whole_player_play_counts=True,unmeasurable_settings_excluded=True)
 
 
 def source():
@@ -83,9 +94,69 @@ def source():
     return plays,who,attempts,audit
 
 
+def play_groups(people):
+    _, inverse, counts=np.unique(people,return_inverse=True,return_counts=True)
+    n=counts[inverse]
+    return [('2',2,n==2),('3',3,n==3),('4+',4,n>=4)]
+
+
+def clears(table,form,setting,minimum):
+    cells=[r for r in table if r['form']==form and r['setting']==setting and
+           (r['plays']==minimum or (minimum==4 and r['plays']>=minimum))]
+    required={4,6,8} if minimum==4 else {minimum}
+    return {r['plays'] for r in cells}==required and all(r['usable'] for r in cells)
+
+
+def personal(unit,directory,plays,people,attempts,counts):
+    from runners.stage14.common import read
+
+    op=common.bundle.operator('carry_forms')
+    calibration=read(common.gear.ROOT/'INV0-game'/'execute_SUMMARY.json')['readings']['recovery']
+    checks=fixture()
+    outputs={}
+    for label,minimum,mask in play_groups(people):
+        if unit=='INV1-repeat' and minimum!=4:
+            continue
+        n=int(mask.sum())
+        b_ok=all(clears(calibration,'b',setting,minimum) for setting in ('dial','rho'))
+        k_ok=b_ok and all(clears(calibration,'b_k',setting,minimum) for setting in ('dial','rho','kappa'))
+        cohort=dict(people=int(np.unique(people[mask]).size),plays=n,carry_qualified=b_ok,update_qualified=k_ok)
+        outputs[label]=cohort
+        if not b_ok or not n:
+            cohort['held']='Unqualified carry setting or empty roster'
+            continue
+        group=plays[mask]
+        arrays,g=long_trials(group,people[mask],attempts[mask])
+        for arm,baseline in [('with_base','print'),('without_base',None)]:
+            result=op.run(*arrays,forms=('b',),kappa=k_ok,base=baseline,gamble=g,
+                          B=2000,seed=40,return_people=False)
+            entry=dict(counts=result['counts'])
+            cohort[arm]=entry
+            if result.get('void'):
+                entry['void']=result['void_reason']
+                continue
+            if baseline:
+                baseline_check=base_check(op,group[:min(n,256)],result['base']['g0'])
+                checks['published_sums_'+label]=baseline_check
+                if not baseline_check['passed']:
+                    entry['void']='Independent reward-history check failed'
+                    continue
+            if unit=='INV1-own':
+                entry['comparisons']={form:{name:op.verdict(result,name,form=form)
+                    for name in ('own_beats_stranger','own_beats_group')}
+                    for form in (('b','b_k') if k_ok else ('b',))}
+            else:
+                settings=[('b','dial'),('b','rho')]+([('b_k','kappa')] if k_ok else [])
+                entry['repeats']={name:dict(measured=result['repeat'][form][name],
+                    decision=op.verdict(result,'repeats',setting=name)) for form,name in settings}
+    common.finish(directory,counts,checks,outputs)
+
+
 def run(unit,directory,mode):
     op=common.bundle.operator('carry_forms')
     plays,people,attempts,counts=source()
+    if unit in ('INV1-own','INV1-repeat'):
+        return personal(unit,directory,plays,people,attempts,counts)
     arrays,g=long_trials(plays,people,attempts)
     counts.update(ratings=int(np.isfinite(arrays[5]).sum()),sheet_players=15463,sheet_plays=59291,
                   sheet_ratings=711492,sheet_people_with_consecutive_pairs=14544)

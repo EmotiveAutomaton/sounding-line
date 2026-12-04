@@ -138,15 +138,29 @@ def file_item(item,specs,locks):
                                   ('rotation_upper','shuffle band upper'),('split_half','split-half'),('ceiling','ceiling')]:
                 if k in x:
                     rows.append(base.cell(trait+' / '+description,float(x[k]),expected,'people',
-                                          (float(x['lower']),float(x['upper'])) if k=='estimate' else None))
+                                          (float(x['lower']),float(x['upper'])) if k=='estimate' else None,
+                                          reading='positive' if expected!=48 and k=='estimate' else 'descriptive'))
         src=('Constructed topic vectors and traits.' if expected==48 else
              'PANDORA, Gjurković et al. (2021), original author-delivered archives, frozen TP72 representation.')
         sample=f'{expected} '+('invented' if expected==48 else 'previously admitted')+' writers, 100 comments each.'
         kind='target rehearsal passed' if expected==48 else 'released whole-writer comparison'
         basis='The installed selector released '+str(len(tab))+' cells from their common roster.'
         if expected!=48 and 'rotation_upper' in tab[0]:
-            above=sum(float(x['estimate'])>float(x['rotation_upper']) for x in tab)
-            basis+=f' In the released cells {above} of {len(tab)} correlations exceeded their shuffle upper limit.'
+            # op_topics.mix_predicts uses the point estimate against the shuffle
+            # band and the whole-writer interval against zero.
+            decisions=[]
+            for x in tab:
+                cutoff=float(x['rotation_upper'])
+                if float(x['lower'])>0 and float(x['estimate'])>cutoff:
+                    decisions.append('met')
+                elif float(x['upper'])<cutoff:
+                    decisions.append('missed')
+                else:
+                    decisions.append('undecided')
+            names=['extraversion','agreeableness','openness','conscientiousness','neuroticism']
+            basis+=' '+', '.join(f'{name} {decision}' for name,decision in zip(names,decisions))+'.'
+            basis+=' Each met comparison has a positive lower confidence limit and an estimate above its own shuffled-writer upper limit.'
+            kind=f'{decisions.count("met")} of {len(tab)} released traits met the registered comparison'
         method='Fit 32 topics on training writers in each of five folds. Predict the held-out writers with ridge regression. The table uses whole-writer intervals and 200 score shuffles.'
         limit=LIMIT[card] if expected!=48 else 'Invented histories exercise the complete path and supply no finding about people.'
         public['gated_sha256']=filehash(path)

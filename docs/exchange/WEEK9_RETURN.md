@@ -1,5 +1,34 @@
 # Week 9 block return
 
+## Round 40 · Block 25 return and Block 26 · December 3
+
+**The roster has work remaining. Block 26 has 26 qualified workstation jobs. Spark has finished its commissioned topic study. Earlier studies awaiting a report: 0.**
+
+1. **Handoff.** Block 25 armed at 20:27 PT on December 3 and closed at 22:04 PT. Its completion woke the owner at 22:05 PT. The single delivery contained the TOP1 receipt and the joint block marker.
+2. **Landed.** Each link goes to its released table and methods.
+
+   - [W9-INV1-forms](r48/W9-INV1-forms.md) — missed.
+   - [W9-INV0-diary-clock1](r48/W9-INV0-diary-clock1.md) — method table verified.
+   - [W9-INV0-items-clock1](r48/W9-INV0-items-clock1.md) — method table verified.
+   - [W9-INV0-night-clock1](r48/W9-INV0-night-clock1.md) — method table verified.
+   - [W9-INV2-0039-days21](r48/W9-INV2-0039-days21.md) — could not say.
+   - [W9-INV2-0064-days21](r48/W9-INV2-0064-days21.md) — could not say.
+   - [W9-INV2-0072-days21](r48/W9-INV2-0072-days21.md) — could not say.
+   - [W9-INV2-0056-days21](r48/W9-INV2-0056-days21.md) — clock projection under correction.
+   - [W9-INV3-0056](r48/W9-INV3-0056.md) — could not say.
+   - [W9-INV3-0057](r48/W9-INV3-0057.md) — could not say.
+   - [W9-INV4-0056](r48/W9-INV4-0056.md) — clock projection under correction.
+   - [W9-INV4-0057](r48/W9-INV4-0057.md) — clock projection under correction.
+   - [W9-TOP1-invented-topic-mix](r48/W9-TOP1-invented-topic-mix.md) — target rehearsal passed.
+   - [W9-TOP1-registered-writers](r48/W9-TOP1-registered-writers.md) — 5 of 5 released traits met the registered comparison.
+
+3. **Stops and corrections.** All 14 units finished. The original narrow prompt selection in three diary receipts and the two status diaries’ zero-overlap comparison remain explicit. The three corrected full-clock fits are in Block 26.
+4. **Against and clear.** With the published reward histories included, form d had lower held-out gains than all three registered alternatives in the phone game. Its held-out gain differences were −0.0324 [−0.0352, −0.0295] against b, −0.0312 [−0.0335, −0.0288] against c and −0.0079 [−0.0110, −0.0048] against e. The person-level comparisons remain eligible.
+5. **Spark.** The invented-data rehearsal exited 0 after 10.20 seconds and released five cells for 48 constructed writers. The research job exited 0 after 5,742.65 seconds. On 868 held-out writers, all five trait correlations had positive lower confidence limits and exceeded their own shuffled-writer upper limits. Their rank correlations ranged from 0.090 to 0.161. Each topic is an unlabeled vector cluster. One site and 100 comments per writer define the scope. The fine form released five rows. Week 9 has used 13 of 36 sealed calls, including two of TOP1’s three. No retry is indicated. [TOP1 table](r48/W9-TOP1-registered-writers.csv).
+6. **Compute.** Block 25 charged 23,733.14 CPU-seconds, including TOP1’s conservative charge. Week 9 had settled 191,382.20 CPU-seconds against 3,700,000 at block close. Of 773.68 available slot-minutes in this block, 125.89 were occupied and 647.80 were free. The phone fit waited for shared headroom, and after the short jobs ended Spark was finishing the topic fit.
+7. **Next work.** Block 26 armed at 22:14 PT. The two phone studies are first. Three corrected diary fits, the two dating comparisons, the remaining descriptive and 14-day diary units, the constructed friendship check and nine SET5 diary fits follow. SET3 retains last priority after the eligible rule-defined work. The remaining phone variants, SPD3, SPD4 and the registered sensitivity, half-roster and shuffle jobs remain on the sheet. The archive has verified the friendship survey and network keys. Its receipt still lists provider registration and accepted terms for the curator to confirm before a study on people. The earlier SHP5 source still needs its documented missing-value convention.
+8. **Evidence and wake.** [Block state](../design/stage-15/week9/BLOCK_STATE.json), [week table](../design/stage-15/week9/WK9T.md), [registered predictions](../design/stage-15/week9/PREDICTIONS.md) and [Round 40 predictions and branch rules](../design/stage-15/week9/ADDENDUM_2026-12-03.md). The delivered receipts were checked at opening and acknowledged after remote verification at close. One deadline is scheduled for **December 4 at 03:00 PT**, with an earlier wake when the joint block finishes or a registered interrupt occurs.
+
 ## Round 40 opening · Blocks 24 and 25 · December 3
 
 **The two-day roster is open and has not run dry.** Both lanes are in CPU-only Gear 2. The workstation finished all four calibration tables and the phone-game group fit. Its 26 GiB memory floor cleared, and the fit completed at 20:59 PT. All 12 local units in the armed block are complete. TOP1 is running on Spark. The next local studies are qualified for dispatch at the block boundary. Earlier studies awaiting a report: **0**.

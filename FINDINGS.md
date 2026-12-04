@@ -93318,3 +93318,22 @@ Does a carry weighted by distance from a player’s own reference predict rating
 
 Hold out each player’s last play. Fit the five registered carries with and without the certain and expected-value histories fitted on training plays. Compare held-out gains under 2,000 whole-player draws. The three primary contrasts compare form d with b, c and e respectively. This points game lasts minutes. The fitted reference and play outcomes can covary. The update share and the fading rate can trade off. The group fit does not settle repeatability within individual players. [Report and table](docs/exchange/r48/W9-INV1-forms.md).
 
+
+### S15-W9-TOP1-registered-writers
+
+Does a held-out writer’s topic mix predict the five trait scores? The installed selector released 5 cells from their common roster. extraversion met, agreeableness met, openness met, conscientiousness met, neuroticism met. Each met comparison has a positive lower confidence limit and an estimate above its own shuffled-writer upper limit. Extraversion / held-out correlation = 0.16050301763584626 [0.09191786776191044, 0.22580506172288162].
+
+Fit 32 topics on training writers in each of five folds. Predict the held-out writers with ridge regression. The table uses whole-writer intervals and 200 score shuffles. Topics are regions of an unread vector space. The study covers one site and 100 sampled comments per writer. [Report and table](docs/exchange/r48/W9-TOP1-registered-writers.md).
+
+
+The fine form released all five traits. Each row uses the same 868 writers and 100 sampled comments per writer. The interval resamples whole writers. The reference column gives the upper limit from 200 shuffles of the writers’ scores.
+
+| Reported trait | Held-out rank correlation | 95% interval | Shuffle upper limit |
+|---|---:|---:|---:|
+| Extraversion | 0.161 | [0.092, 0.226] | 0.066 |
+| Agreeableness | 0.135 | [0.067, 0.198] | 0.057 |
+| Openness | 0.110 | [0.043, 0.173] | 0.076 |
+| Conscientiousness | 0.090 | [0.020, 0.156] | 0.074 |
+| Neuroticism | 0.106 | [0.040, 0.169] | 0.066 |
+
+**Curator roll-up.** Topics and schemas, R40 C1. Does subject choice alone carry information about reported traits? Strengthens. All five comparisons met the registered criterion in held-out writers. Topic mix supplies a baseline for the engine’s later comparisons. Whether any topic carries a particular need remains open. Public scope is this single roster and the released aggregate comparisons. The curator has no outstanding decision. [Report and table](docs/exchange/r48/W9-TOP1-registered-writers.md).

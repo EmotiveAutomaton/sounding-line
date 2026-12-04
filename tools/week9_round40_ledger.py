@@ -50,12 +50,13 @@ def index():
             logs['evidence'].append(json.dumps(dict(id=cid,date=rec['terminal_at'][:10],question=s['question'],
                 data=s['source'],estimate=note,interval=band,bar=s['prediction'],verdict=s['verdict'],
                 limit=s['limit'],claims=[],family=card),ensure_ascii=False))
-            ledger['rows'].append(dict(id=cid,at=rec['terminal_at'],card=card,record_kind='run',estimand=s['question'],
+            claim=unit=='TOP1-registered-writers'
+            ledger['rows'].append(dict(id=cid,at=rec['terminal_at'],card=card,record_kind='claim' if claim else 'run',estimand=s['question'],
                 estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],
                 scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 40 unit'),
                 pursuit='Apply the registered row and branch rules in the addendum.',warrant=s['method'],
                 public_wording=note,detail='WEEK9/'+unit+'.json',source=dict(file='FINDINGS.md',line=0,anchor=anchor,source_sha256=''),
-                supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],theory_claims=[],activation=[],by_construction=card=='INV0'))
+                supersedes=[],superseded_by=[],correction_class=None,theory_tags=['R40-C1'] if claim else [],theory_claims=[],activation=[],by_construction=card=='INV0'))
     if not seen:
         return
     append(ROOT/'FINDINGS.md',logs['findings'])

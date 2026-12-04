@@ -1,5 +1,7 @@
 # WK9T · Week 9 study table
 
+Block 25 closed at 22:04 PT on December 3 with all 14 units completed. TOP1 released all five whole-writer comparisons on 868 writers. Block 26 armed 26 workstation jobs at 22:14 PT, beginning with the individual-setting and repeat comparisons in the phone game. The Spark queue has completed its approved topic study. The next wake is block completion or the original Friday table at 03:00 PT. [Block return](../../../exchange/WEEK9_RETURN.md).
+
 December 3, Round 40. Week 9's two-day leg opened at 20:10 PT. Block 25 has 14 admitted units. Both lanes are in CPU-only Gear 2. Four constructed calibrations reproduced 316 reference rows. The last diary table matched all 64. The topic study passed its target rehearsal and started on the TRT2 roster. The phone-game group fit cleared its memory floor and completed on 15,463 players. All 12 local units in Block 25 have finished. The registered individual-setting comparisons remain open. All nine SET5 diary fits passed qualification. The 62 earlier reports and tables are on the remote. The next regular review is December 4 at 02:27 PT, and the original Friday closing table is due at 03:00 PT. [Round 40 roster and evidence](../../../exchange/WEEK9_RETURN.md).
 
 Updated through Block 23. The [state file](BLOCK_STATE.json) records reviewed units, dependencies and measured charges.

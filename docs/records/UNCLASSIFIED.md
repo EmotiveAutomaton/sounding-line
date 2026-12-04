@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2462 legacy records retained; 12 reviewed annotations; 2450 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2463 legacy records retained; 12 reviewed annotations; 2451 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2446,6 +2446,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-TMP6r-known-roster-hundred-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-known-roster-hundred-turns.json) | unknown / unreviewed | unknown | affect table released; trait comparison withheld / none recorded | [original](../../FINDINGS.md#L91999) |
 | [S15-W9-TMP6r-original-five-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-original-five-turns.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91991) |
 | [S15-W9-TOP1-invented-topic-mix](../../results/phase_2_4_stage_15/WEEK9/TOP1-invented-topic-mix.json) | unknown / unreviewed | unknown | target rehearsal passed / none recorded | [original](../../FINDINGS.md#L93301) |
+| [S15-W9-TOP1-registered-writers](../../results/phase_2_4_stage_15/WEEK9/TOP1-registered-writers.json) | unknown / unreviewed | unknown | 5 of 5 released traits met the registered comparison / none recorded | [original](../../FINDINGS.md#L93322) |
 | [S15-W9-TRT2-cumulative-through-100](../../results/phase_2_4_stage_15/WEEK9/TRT2-cumulative-through-100.json) | unknown / unreviewed | unknown | cumulative part released / none recorded | [original](../../FINDINGS.md#L91979) |
 | [S15-W9-TRT2-cumulative-through-65](../../results/phase_2_4_stage_15/WEEK9/TRT2-cumulative-through-65.json) | unknown / unreviewed | unknown | cumulative part released / none recorded | [original](../../FINDINGS.md#L91967) |
 | [S15-W9-TRT2-invented-cumulative](../../results/phase_2_4_stage_15/WEEK9/TRT2-invented-cumulative.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91963) |

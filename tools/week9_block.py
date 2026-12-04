@@ -117,6 +117,9 @@ def snapshot():
     for i in plan['units']:
         state=queue.lifecycle(i,folder)
         i['state']=state
+        program=Path(i['command'][0])
+        if program.is_absolute() and program.is_relative_to(ROOT):
+            i['command'][0]=program.relative_to(ROOT).as_posix()
         out=queue.gear.ROOT/i['unit']
         report=ROOT/'docs/exchange/r48'/('W9-'+i['unit']+'.md')
         i['expected_report']=report.relative_to(ROOT).as_posix()

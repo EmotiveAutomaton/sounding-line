@@ -1,0 +1,12 @@
+# INV1 · Personal settings across repeat plays
+
+The group comparison is filed in the [group report](../../../exchange/r48/W9-INV1-forms.md). Each registered carry improved on level alone in both group fits. The individual-setting and half-repeat comparisons therefore proceed under the addendum's branch rule.
+
+Each job verifies the completed group fit and the original constructed recovery table before reading outcomes. It holds out the last play for each player. There are two fits per eligible group, with the published certain and expected-value histories and without them. Those histories are reconstructed independently in each group. The registered operator runs with seed 40 and 2,000 whole-player bootstrap draws.
+
+**Choice of comparison group.** For the own-versus-stranger and own-versus-group comparisons the operator is fitted separately among players with exactly two, exactly three, and at least four plays. The stranger and group reference therefore come from people with the same play-count range. Each player keeps their own fitted level for either reference. The common carry is fitted only where its settings cleared INV0. For the update-share model every jointly fitted setting must clear. A pooled four-or-more group uses the four-, six- and eight-play calibration cells. A missing or failed calibration cell excludes that model from the group. The report gives the exclusion.
+
+**Repeats.** The second job uses players with at least four plays. It records the rank correlation of settings fitted on odd and even training plays, the stepped-up repeat, and the reference obtained by pairing halves from different players. It reads dial and fading rate with the base included and update share with the base omitted. The opposite-base readings remain beside them. A positive repeat of the update share can partly reflect the fading rate.
+
+**Design check.** Under interchangeable player settings, an individual's held-out gain over strangers or the group should include zero. A positive lower interval bound meets the comparison. A wholly negative interval misses it. For repeats the registered operator compares the stepped-up interval with the upper limit from 200 derangements. Every other supported result is undecided. The fixture checks whole-player grouping, exclusion of a setting below its calibrated count, and the independently reconstructed base against a deliberately wrong certain amount. Shared data and compute floors apply. A group below the operator's support threshold keeps its count and void reason.
+
