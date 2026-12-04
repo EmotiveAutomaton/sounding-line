@@ -94029,3 +94029,32 @@ Game-model decisions under shuffled mood ratings, across the original players an
 | Repeatability of the second-difference weight | Missed | 200 | 0 |
 
 **Curator roll-up.** Narrows. The predictive advantage of the standard model did not recur under shuffling. Preserve the timing control when comparing game models. Both diary checks are unsupported. These observations concern predictive performance. No curator decision is required. [Reports and tables](docs/exchange/WEEK9_RETURN.md).
+
+### S15-W9-NUL10-SPD1-within-rater
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. attractiveness minus shared interests / same as original met = 3.
+
+Shuffle choices within rater and repeat the original fit. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-SPD1-within-rater.md).
+
+### S15-W9-NUL10-SPD2-within-rater
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. income minus consensus intelligence / same as original missed = 7.
+
+Shuffle choices within rater and repeat the original fit. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-SPD2-within-rater.md).
+
+### Round 40 · Initial dating choices under within-rater shuffling
+
+How often can shuffled choices reproduce the original attraction and income comparisons?
+
+**Method.** Shuffle initial choices within each rater 200 times and repeat the registered fits with the same partner attributes and source rows.
+
+In the original speed-dating data, attractiveness predicted an initial yes more strongly than shared interests. Shuffling choices within each rater reproduced that decision in 3 of 200 shuffles. The original income comparison missed its registered prediction against consensus intelligence, a decision reproduced in 7 of 200 shuffles.
+
+Original decisions and the outcomes of 200 shuffles for each comparison.
+
+| Initial-choice comparison | Raters | Decisions | Original | Met in shuffles | Missed | Undecided |
+|---|---:|---:|---|---:|---:|---:|
+| Attractiveness over shared interests | 534 | 7,188 | Met | 3 | 7 | 190 |
+| Neighbourhood income against consensus intelligence | 531 | 4,232 | Missed | 4 | 7 | 189 |
+
+**Curator roll-up.** Narrows. Within-rater shuffles rarely reproduced either original decision. Preserve the rater and the partner comparison in any interpretation. These are descriptive controls for initial choice. No curator decision is required. [Reports and tables](docs/exchange/WEEK9_RETURN.md).

@@ -1,5 +1,16 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Block 36 · December 4
+
+In the original speed-dating data, attractiveness predicted an initial yes more strongly than shared interests. Shuffling choices within each rater reproduced that decision in 3 of 200 shuffles. The original income comparison missed its registered prediction against consensus intelligence, a decision reproduced in 7 of 200 shuffles. Each set of 200 shuffles used the original fit and uncertainty rule. The unshuffled controls reproduced both decisions.
+
+| Initial-choice comparison | Raters | Decisions | Original | Met in shuffles | Missed | Undecided |
+|---|---:|---:|---|---:|---:|---:|
+| Attractiveness over shared interests | 534 | 7,188 | Met | 3 | 7 | 190 |
+| Neighbourhood income against consensus intelligence | 531 | 4,232 | Missed | 4 | 7 | 189 |
+
+[Reports, uncertainty and control counts](../../../exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Block 35 · December 4
 
 In the original game sequence, the standard reward model improved on a level-only prediction. Across 200 within-player mood shuffles, every comparison of these two models was undecided. The personal second-difference weight missed the repeatability threshold in the original sequence and all 200 shuffles. The diary checks examined 316 people over 17,538 prompts in member 0056 and 2,122 people over 38,458 prompts in member 0057. In both diaries, zero people had five jointly complete occasions on either enthusiasm branch. No shuffle or effect estimate was possible.
@@ -129,3 +140,5 @@ Updated at the Friday close through Block 26. The [state file](BLOCK_STATE.json)
 | TRT2 | Block 3 complete | 100-round table released | Extraversion / respect 0.06161 [-0.001741, 0.1244] (868 people) | As TRT1's first sentence. A tag group was built to read a need in one text and not a trait across a hundred comments. | [TRT2-invented-cumulative](../../../exchange/r48/W9-TRT2-invented-cumulative.md) · [TRT2-cumulative-through-65](../../../exchange/r48/W9-TRT2-cumulative-through-65.md) · [TRT2-cumulative-through-100](../../../exchange/r48/W9-TRT2-cumulative-through-100.md) |
 | WK9T | Friday closing table filed. The two-day addendum continues on its own clock. | Filed | 13 of 36 sealed invocations used | Operational inventory of the current packet. | [Return](../../../exchange/WEEK9_RETURN.md) |
 | WWR1 | Held. Provider documentation gives no identity rule for the repeated platform keys. | — | — | Three sittings a year apart, all about one situation. | [WWR1-ratings-admission](../../../exchange/r48/W9-WWR1-ratings-admission.md) |
+
+Block 37 continuation, December 4. The two HLF1 controls for SET2 passed their constructed identity and source checks. Each uses the first byte of the original player ID’s SHA-256 across all three panels and retains the original eligibility and positive control. Their measured runs wait for the next block.

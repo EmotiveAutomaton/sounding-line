@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2562 legacy records retained; 12 reviewed annotations; 2550 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2564 legacy records retained; 12 reviewed annotations; 2552 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2343,6 +2343,8 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NUL10-INV3-0072](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV3-0072.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93948) |
 | [S15-W9-NUL10-INV4-0056-all-prompts](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV4-0056-all-prompts.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93966) |
 | [S15-W9-NUL10-INV4-0057-all-prompts](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV4-0057-all-prompts.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93972) |
+| [S15-W9-NUL10-SPD1-within-rater](../../results/phase_2_4_stage_15/WEEK9/NUL10-SPD1-within-rater.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L94033) |
+| [S15-W9-NUL10-SPD2-within-rater](../../results/phase_2_4_stage_15/WEEK9/NUL10-SPD2-within-rater.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L94039) |
 | [S15-W9-NUL10-SPD4-within-rater](../../results/phase_2_4_stage_15/WEEK9/NUL10-SPD4-within-rater.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93776) |
 | [S15-W9-NUL9-ADP2-phone](../../results/phase_2_4_stage_15/WEEK9/NUL9-ADP2-phone.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92083) |
 | [S15-W9-NUL9-ANX1-diary-0070](../../results/phase_2_4_stage_15/WEEK9/NUL9-ANX1-diary-0070.json) | unknown / unreviewed | unknown | no clause flagged / none recorded | [original](../../FINDINGS.md#L92003) |

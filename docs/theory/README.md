@@ -372,3 +372,14 @@ Within-player mood shuffles compared with the original held-out game predictions
 | Repeatability of the second-difference weight | Missed | 200 | 0 |
 
 In the original game sequence, the standard reward model improved on a level-only prediction. Across 200 within-player mood shuffles, every comparison of these two models was undecided. The personal second-difference weight missed the repeatability threshold in the original sequence and all 200 shuffles. The shuffle preserves each player's distribution of mood ratings and breaks their timing against rewards. Its frequencies are descriptive. The two diaries routed the feelings to different prompts, leaving no eligible comparison. [Counts and scientific limits](../exchange/WEEK9_RETURN.md).
+
+## Round 40 controls for the pairing of partner ratings and choice
+
+Initial-choice decisions under shuffling within each rater.
+
+| Initial-choice comparison | Raters | Decisions | Original | Met in shuffles | Missed | Undecided |
+|---|---:|---:|---|---:|---:|---:|
+| Attractiveness over shared interests | 534 | 7,188 | Met | 3 | 7 | 190 |
+| Neighbourhood income against consensus intelligence | 531 | 4,232 | Missed | 4 | 7 | 189 |
+
+In the original speed-dating data, attractiveness predicted an initial yes more strongly than shared interests. Shuffling choices within each rater reproduced that decision in 3 of 200 shuffles. The original income comparison missed its registered prediction against consensus intelligence, a decision reproduced in 7 of 200 shuffles. The same raters and partner attributes appear throughout. Shuffling preserves how often each rater said yes and breaks its pairing with a particular partner. The frequencies are descriptive. The initial choice does not establish what happens on a later date. [Counts and scientific limits](../exchange/WEEK9_RETURN.md).

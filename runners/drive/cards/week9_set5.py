@@ -2,10 +2,12 @@
 import numpy as np
 from . import week9_ratings as source, week9_local as local
 from . import week9_set5_fits as fits
-from .week9_local import checked as check
+from . import week9_set5_nulls as nulls
 
 
 def design(unit):
+    if unit in nulls.UNITS:
+        return nulls.design(unit)
     if unit.startswith('SET5-fits-'):
         return fits.design(unit)
     if unit!="SET5-ewhvs-ratings-admission":
@@ -15,10 +17,12 @@ def design(unit):
 
 
 def fixture():
-    return dict(source.fixture(), **fits.fixture())
+    return dict(source.fixture(), **fits.fixture(), **nulls.fixture())
 
 
 def run(unit,directory,mode):
+    if unit in nulls.UNITS:
+        return nulls.run(unit,directory)
     if unit.startswith('SET5-fits-'):
         return fits.run(unit,directory,mode)
     f,counts=source.neubauer()
@@ -34,3 +38,7 @@ def run(unit,directory,mode):
         raise ValueError("Within-person positive-affect control failed")
     local.summary(directory,mode,counts,{"within_person_positive_affect_correlation":r,
                   "inconsistent_baseline_people":inconsistent},{"binding":"ratings and person-days only"})
+
+
+def check(unit,directory):
+    return fits.common.check(unit,directory) if unit in nulls.UNITS else local.checked(unit,directory)

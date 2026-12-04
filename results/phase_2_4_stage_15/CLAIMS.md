@@ -2585,3 +2585,6 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-SET4-NUL10-within-player | SET4 | descriptive shuffle control | 200 shuffles for each of 3 comparisons. The table counts each decision and repeats of the original decision. |
 | S15-W9-NUL10-INV3-0056-support-replay | NUL10 | unsupported | Zero people had five occasions jointly rating sadness, fun and either enthusiasm item. Zero shuffles ran. |
 | S15-W9-NUL10-INV3-0057-support-replay | NUL10 | unsupported | Zero people had five occasions jointly rating sadness, fun and either enthusiasm item. Zero shuffles ran. |
+
+| S15-W9-NUL10-SPD1-within-rater | NUL10 | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-SPD2-within-rater | NUL10 | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |

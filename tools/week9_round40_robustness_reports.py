@@ -6,7 +6,7 @@ from tools.week9_round40_fit_reports import phone as personal_settings
 
 
 def supported(unit):
-    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'HLF1-INV1-', 'NUL10-INV2-', 'NUL10-INV1-', 'NUL10-SPD1-', 'NUL10-SPD2-', 'NUL10-INV3-', 'NUL10-INV4-', 'SET9-HLF1-', 'SET9-NUL10-', 'SET4-NUL10-')) or unit=='NUL10-SPD4-within-rater'
+    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'HLF1-INV1-', 'NUL10-INV2-', 'NUL10-INV1-', 'NUL10-SPD1-', 'NUL10-SPD2-', 'NUL10-INV3-', 'NUL10-INV4-', 'SET9-HLF1-', 'SET9-NUL10-', 'SET4-NUL10-', 'SET5-NUL10-', 'SET2-HLF1-')) or unit=='NUL10-SPD4-within-rater'
 
 
 def joint(decisions):
@@ -94,6 +94,8 @@ def shuffle(unit,z):
             rows.append(base.cell(key+' / '+decision,counts.get(decision,0),draws,'shuffles'))
     if dating:
         roster=f"{c['people']} raters, {c['occasions']} decisions."
+    elif unit.startswith('SET5-NUL10-'):
+        roster=f"{c['people']:,} people and {c['occasions']:,} valid occasions before item-specific exclusions."
     elif game:
         roster=f"{c['people']:,} repeat players and {c['plays']:,} plays."
     else:
@@ -112,6 +114,17 @@ def shuffle(unit,z):
         verdict='descriptive shuffle control' if rows else 'unsupported',
         basis=(f'{draws} shuffles for each of {len(records)} comparisons. The table counts each decision and repeats of the original decision.' if rows else r['disposition']),
         limit='Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose.')
+    if unit.startswith('SET5-NUL10-'):
+        m=c['diary']
+        info.update(source=('Neubauer et al., Study 2, CC BY 4.0.' if m=='ewhvs' else
+                            'openESM member '+m+' and its original ratings dictionary.'),
+                    method='Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules.',
+                    limit='Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings.')
+        if not draws:
+            rows.append(base.cell('People with valid occasions',c['people'],c['people'],'people',
+                                  observations=c['occasions'],reading='support'))
+            info['headline']=rows[0]['quantity']
+        return rows,info
     if unit.endswith('-support-replay') and unit.startswith('NUL10-INV3-'):
         reasons=r['original_support']
         accepted={'no five-occasion roster','no roster with 5 complete occasions'}
@@ -187,7 +200,27 @@ def dating_settings_half(unit,z):
         limit='Each rater met about fifteen partners for four minutes each. Halving the rater roster widens uncertainty.')
 
 
+def settings_half(unit,summary):
+    counts,models=summary['counts'],summary['readings']
+    rows=[]
+    for label,result in models.items():
+        base.values(result,label+' / ',result['counts']['n_heldout'],rows)
+    _,limit=base.decision_info('SET2')
+    plain=models['repeat_surprise']['decisions']['pooled_vs_group']['verdict']
+    standard=models['repeat_standard']['decisions']['pooled_vs_group']['verdict']
+    return rows,dict(question='Do personal reward weights improve held-out game ratings in this player half?',
+        short='Do personal reward weights improve prediction in this player half?',
+        prediction=base.decision_info('SET2')[0],source=base.SOURCE['SET2'],
+        sample=f"Source-player hash half {unit[-1]}. {counts['people']:,} returning players and {counts['plays']:,} repeat plays. Each panel keeps its original eligibility.",
+        method='Hash the original player identifier before taking a half in each panel. Run the original fits, play and rating splits, registered count gates and whole-player intervals.',
+        verdict='registered comparisons by panel',basis=f'Personal slopes versus the group in the repeat-play panel: surprise only {plain}, standard reward predictors {standard}.',
+        limit=limit+' The two disjoint halves have less precision than the full sample.',
+        headline=rows[0]['quantity'])
+
+
 def project(unit,z):
+    if unit.startswith('SET2-HLF1-'):
+        return settings_half(unit,z)
     rows,details=(dating_settings_half(unit,z) if unit.startswith('SET9-HLF1-') else phone(unit,z) if unit.startswith('SEN1-') else phone_half(unit,z)
                   if unit.startswith('HLF1-INV1-') else split(unit,z)
                   if unit.startswith('HLF1-') else shuffle(unit,z))

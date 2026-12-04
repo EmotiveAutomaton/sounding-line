@@ -1,5 +1,35 @@
 # Week 9 block return
 
+## Round 40 · Block 36 · December 4
+
+**At 13:30 Pacific, five of seven diary controls are running and two are complete. Two phone-game player-half controls are qualified for the next fixed block. Their first-play and repeat-play panels use the same source player identifier. Both hosts retain CPU-only Gear 2. Spark has no qualified sealed job. The next wake is joint completion or 19:23 Pacific. The R48 inventory has zero earlier reports outstanding.**
+
+1. **Wake.** The joint marker and two terminal receipts were reconciled against the frozen rosters, native completions, output hashes and charges.
+
+2. **Findings.** In the original speed-dating data, attractiveness predicted an initial yes more strongly than shared interests. Shuffling choices within each rater reproduced that decision in 3 of 200 shuffles. The original income comparison missed its registered prediction against consensus intelligence, a decision reproduced in 7 of 200 shuffles. Each set of 200 shuffles used the original fit and uncertainty rule. The unshuffled controls reproduced both decisions.
+
+3. **Complete reports.** Each link includes its sample, released quantities, uncertainty and limits.
+
+| Unit | Reading | Result |
+|---|---|---|
+| [NUL10-SPD1-within-rater](r48/W9-NUL10-SPD1-within-rater.md) | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-SPD2-within-rater](r48/W9-NUL10-SPD2-within-rater.md) | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+
+4. **Limits.** The same raters and partner attributes appear throughout. Shuffling preserves how often each rater said yes and breaks its pairing with a particular partner. The frequencies are descriptive. The initial choice does not establish what happens on a later date.
+
+5. **Controls.** The table gives original sample sizes and counts the registered decisions from 200 shuffles per comparison.
+
+| Initial-choice comparison | Raters | Decisions | Original | Met in shuffles | Missed | Undecided |
+|---|---:|---:|---|---:|---:|---:|
+| Attractiveness over shared interests | 534 | 7,188 | Met | 3 | 7 | 190 |
+| Neighbourhood income against consensus intelligence | 531 | 4,232 | Missed | 4 | 7 | 189 |
+
+6. **Compute.** Block 36 closed at 13:17 Pacific with 2 completions, 90.00 CPU-seconds, 1.64 occupied and 12.02 free slot-minutes. This block used zero sealed calls.
+
+7. **Next block.** Seven SET5 diary controls were admitted under their original row allowance. They check the original support and uncertainty rules and preserve each person’s rating distribution, the jointly answered feelings and the fixed predictors. A completed draw is checkpointed. Member 0062 repeats the original clock check before any fit.
+
+8. **Wake and evidence.** At 13:25 Pacific, Block 37 had 6 running, 0 queued and 1 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:23 Pacific. [Block rosters and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md).
+
 ## Round 40 · Block 35 · December 4
 
 **At 13:17 Pacific, Block 36 had 0 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:15 Pacific. The qualified ready list is empty beside free slots. Both dating controls have started. Other local controls still require qualification. The sealed roster is closed. The R48 inventory has zero earlier reports outstanding.**

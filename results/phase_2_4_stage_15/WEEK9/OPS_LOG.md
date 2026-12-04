@@ -1,5 +1,9 @@
 # Week 9 opening operations
 
+## Round 40 · Block 36 · December 4
+
+Block 36 closed at 13:17 Pacific with 2 completions, 90.00 CPU-seconds, 1.64 occupied and 12.02 free slot-minutes. At 13:25 Pacific, Block 37 had 6 running, 0 queued and 1 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:23 Pacific. [Return](../../../docs/exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Block 35 · December 4
 
 Block 35 closed at 13:09 Pacific with 3 completions, 3307.08 CPU-seconds, 55.93 occupied and 391.76 free slot-minutes. At 13:17 Pacific, Block 36 had 0 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:15 Pacific. [Return](../../../docs/exchange/WEEK9_RETURN.md).
@@ -95,3 +99,5 @@ December 3, Round 40. Week 9's two-day leg opened at 20:10 PT. Block 25 has 14 a
 ### Block 25 closure and Block 26 admission
 
 Block 25 closed at 22:04 PT on December 3 with all 14 units completed. TOP1 released all five whole-writer comparisons on 868 writers. Block 26 armed 26 workstation jobs at 22:14 PT, beginning with the individual-setting and repeat comparisons in the phone game. The Spark queue has completed its approved topic study. The next wake is block completion or the original Friday table at 03:00 PT. The watcher delivered the block and TOP1 receipts together to the idle owner. Native exit 0, 5,742.65 seconds elapsed. The ledger charged the sealed cap of 20,000 CPU-seconds. All 14 reservations reconcile to their costs.
+
+Block 37 continuation, December 4. At 13:30 Pacific, five of seven diary controls are running and two are complete. Two phone-game player-half controls are qualified for the next fixed block. Their first-play and repeat-play panels use the same source player identifier. Both hosts retain CPU-only Gear 2. Spark has no qualified sealed job. The next wake is joint completion or 19:23 Pacific. The R48 inventory has zero earlier reports outstanding.

@@ -106,9 +106,7 @@ def load(m):
     return f,blocks,items.BOUNDS[m],control
 
 
-def run(unit,directory,mode):
-    m=member(unit)
-    frame,blocks,span,need=load(m)
+def original_support(m,frame,need):
     counts=dict(people=frame.id.nunique(),occasions=len(frame),diary=m)
     proof=fixture()
     pair=frame[[FEELINGS[m][0],need]].dropna()
@@ -116,9 +114,21 @@ def run(unit,directory,mode):
     denom=np.square(z[need]).sum()
     slope=float(-(z[need]*z.iloc[:,0]).sum()/denom) if denom>0 else None
     proof['bad_feeling_on_shortfall']=slope
-    if (m=='0062' and counts['people']<=6) or slope is None or slope<=0:
+    eligible=(m!='0062' or counts['people']>6) and slope is not None and slope>0
+    return counts,proof,eligible
+
+
+def run(unit,directory,mode):
+    m=member(unit)
+    frame,blocks,span,need=load(m)
+    counts,proof,eligible=original_support(m,frame,need)
+    if not eligible:
         local.summary(directory,mode,counts,proof,dict(disposition='could not say',reason='insufficient valid clock or directional control'))
         return
+    local.summary(directory,mode,counts,proof,fit(m,frame,blocks,span))
+
+
+def fit(m,frame,blocks,span):
     out={}
     inv=local.bundle.operator('settings_inv')
     for group,columns in blocks.items():
@@ -147,5 +157,5 @@ def run(unit,directory,mode):
                 dst['censored']=dict(repeat=fit['repeat'],narrowing=fit['mean_narrowing'],
                                       mean_ess=fit['mean_ess'],scored_settings=candidates)
             out[group+'/'+feeling]=dst
-    local.summary(directory,mode,counts,proof,out)
+    return out
 
