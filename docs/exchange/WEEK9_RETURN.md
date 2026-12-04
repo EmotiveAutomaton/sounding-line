@@ -1,5 +1,53 @@
 # Week 9 block return
 
+## Round 40 · Blocks 29–31 · December 4
+
+**At 05:45 Pacific, Block 32 had 2 running, 4 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 11:41 Pacific. Earlier public reports outstanding in the R48 inventory: 0.**
+
+1. **Wake.** Three joint markers and 18 terminal receipts were reconciled against the frozen rosters, native completions, output hashes and charges.
+
+2. **Findings.** The distance-weighted form missed its joint prediction in all five game sensitivity checks. Attraction outweighed shared interests in initial choices in both dating halves. Both halves lacked a second eligible later-date response, and neither income model supplied its complete bootstrap. Both interest-similarity intervals included zero. Of 200 within-rater shuffles, 191 reproduced the undecided interest-similarity verdict, five met the positive direction and four missed it. In diary 0039, none of the 200 shuffles at either day threshold reproduced the original positive comparison of total versus adapting carry. The two thresholds use overlapping people.
+
+3. **Complete reports.** Each link includes its sample, released quantities, uncertainty and limits.
+
+| Unit | Reading | Result |
+|---|---|---|
+| [SEN1-INV1-fine](r48/W9-SEN1-INV1-fine.md) | missed | The joint result was missed. The registered parent was missed. |
+| [SEN1-INV1-play2](r48/W9-SEN1-INV1-play2.md) | missed | The joint result was missed. The registered parent was missed. |
+| [SEN1-INV1-play3](r48/W9-SEN1-INV1-play3.md) | missed | The joint result was missed. The registered parent was missed. |
+| [SEN1-INV1-play4](r48/W9-SEN1-INV1-play4.md) | missed | The joint result was missed. The registered parent was missed. |
+| [SEN1-INV1-play5](r48/W9-SEN1-INV1-play5.md) | missed | The joint result was missed. The registered parent was missed. |
+| [HLF1-SPD1-rater-half0](r48/W9-HLF1-SPD1-rater-half0.md) | met | The primary contrast was 0.0610 [0.0351, 0.0874]. The follow-up had 36 eligible yes and 0 eligible no responses. The later-date comparison is unsupported. |
+| [HLF1-SPD1-rater-half1](r48/W9-HLF1-SPD1-rater-half1.md) | met | The primary contrast was 0.0698 [0.0380, 0.1008]. The follow-up had 35 eligible yes and 0 eligible no responses. The later-date comparison is unsupported. |
+| [HLF1-SPD2-rater-half0](r48/W9-HLF1-SPD2-rater-half0.md) | unsupported | Only 1999 of 2000 required resamples fitted. No interval or verdict is available. |
+| [HLF1-SPD2-rater-half1](r48/W9-HLF1-SPD2-rater-half1.md) | unsupported | Only 1719 of 2000 required resamples fitted. No interval or verdict is available. |
+| [HLF1-SPD4-rater-half0](r48/W9-HLF1-SPD4-rater-half0.md) | undecided | The primary contrast was 0.0081 [-0.0738, 0.0928]. |
+| [HLF1-SPD4-rater-half1](r48/W9-HLF1-SPD4-rater-half1.md) | undecided | The primary contrast was 0.0558 [-0.0367, 0.1464]. |
+| [NUL10-SPD4-within-rater](r48/W9-NUL10-SPD4-within-rater.md) | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0039-days14](r48/W9-NUL10-INV2-0039-days14.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0039-days21](r48/W9-NUL10-INV2-0039-days21.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0064-days14](r48/W9-NUL10-INV2-0064-days14.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0064-days21](r48/W9-NUL10-INV2-0064-days21.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0072-days14](r48/W9-NUL10-INV2-0072-days14.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0072-days21](r48/W9-NUL10-INV2-0072-days21.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+
+4. **Limits.** The game checks concern returning players. Smaller rater groups give wider intervals. Within-person shuffling keeps each person's levels and removes the original ordering or pairing. An undecided result reproduced by shuffling does not validate the original association.
+
+5. **Controls.** The table compares the original dating result with the two disjoint rater groups. Each half required all 2,000 whole-rater resamples.
+
+| Registered comparison | Original | Half 0 | Half 1 |
+|---|---|---|---|
+| Attraction versus shared interests on the night | Met | Met | Met |
+| Shared interests and a later date | Unsupported | Unsupported | Unsupported |
+| Income versus consensus intelligence | Missed | Unsupported, 1,999 valid draws | Unsupported, 1,719 valid draws |
+| Interest similarity and an initial yes | Undecided | Undecided | Undecided |
+
+6. **Compute.** Block 29 closed at 05:15 Pacific with 5 completions, 259.17 CPU-seconds, 4.68 occupied and 40.91 free slot-minutes. Block 30 closed at 05:25 Pacific with 7 completions, 34.00 CPU-seconds, 0.82 occupied and 9.88 free slot-minutes. Block 31 closed at 05:36 Pacific with 6 completions, 1183.89 CPU-seconds, 20.36 occupied and 28.86 free slot-minutes. These three blocks used zero sealed calls.
+
+7. **Next block.** Nine local controls passed qualification. Four divide people in the phone game by their source ID, four shuffle outcomes within the two full-clock diaries, and one repeats the phone-game forms on 200 within-player shuffles. Its first step reproduces the original intervals. The live heartbeat reports charged CPU time. The final table checks that all 200 shuffles are counted.
+
+8. **Wake and evidence.** At 05:45 Pacific, Block 32 had 2 running, 4 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 11:41 Pacific. [Block rosters and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md).
+
 **Block 31 opened at 05:30 Pacific. At 05:30, its six diary controls had 6 running, 0 queued and 0 complete. The next wake is joint completion or 11:30 Pacific.** Both hosts retain CPU-only Gear 2. Spark has no qualified sealed job. Each workstation control repeats its original fit after 200 within-person shuffles, preserving each person's observed days and missing responses. Blocks 29 and 30 completed all 12 jobs. Their terminal hashes and charges have been reconciled, and their scientific reports await the next block return.
 
 **Block 30 armed at 05:23 Pacific with seven qualified workstation jobs. At 05:24, six had finished and the within-rater shuffle was running. Spark remains in CPU-only Gear 2 with no qualified sealed job. The next wake is joint completion or 11:23 Pacific.** Blocks 27 and 28 have 31 public report packages verified on GitHub and one research-only report filed. All 34 associated events are acknowledged. Block 29 completed its five phone-game fits and awaits its own block return.

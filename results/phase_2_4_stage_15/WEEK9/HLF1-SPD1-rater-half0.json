@@ -1,0 +1,30 @@
+{
+  "unit": "HLF1-SPD1-rater-half0",
+  "card": "HLF1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T13:24:01.912602+00:00",
+  "terminal_sha256": "bca3cc484c47861b0d9e396c91a2a786e665c71ffc23874c33e776419dc9964a",
+  "review_sha256": "fab976aa5b5dad7d702537cd10f75899ab91a55e78becebc061bae1052aa6ea6",
+  "charged_cpu_seconds": 1.109375,
+  "cost_sha256": "ebd8bca0042f77f14dcb00b8be0a69a66348b5dcb61f60a397156c7f12e9d5d6",
+  "checked_outputs": {
+    "REPLAY.json": "93501eab07d85bd3542b8e3ca0951636cc6aec92e08580bfe09714b5a7afa701",
+    "execute_SUMMARY.json": "eb85cf9cf7ecda97f1b5f036ea8ab41e47926b6c37831eff924578d10e8fd5a1"
+  },
+  "counts": {
+    "occasions": 4378,
+    "people": 291
+  },
+  "control": {
+    "compatibility_fixture": {
+      "known_interaction": true,
+      "same_unit_standardization_as_BND1": true
+    },
+    "fixed_identifier_bytes": true,
+    "followup_counts_people_once": true,
+    "full_partner_lookup": true,
+    "whole_rater_contrast": true,
+    "within_person_counts": true,
+    "within_rater_intercept_removed": true
+  }
+}

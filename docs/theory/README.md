@@ -326,3 +326,14 @@ The Round 39 diary atlas screened 35 diaries for repeatable differences in how p
 The extended plain-slope simulation reproduced all 78 reference settings. The two larger grids show recovery and false detections in constructed worlds at 100 replicates per setting. Their results do not establish which settings can be recovered from a human diary. [Main grid](../exchange/r48/W9-SET1-plain-slopes-hundred.md) · [Extended grid](../exchange/r48/W9-SET1-plain-slopes-ext-hundred.md).
 
 The day-count curve for diary 0039 records how consistently people's usual depressed feeling and its association with loneliness rank across odd and even days. The group with 60 complete days is smaller than the group with seven. The floor-heavy fit is descriptive, and gives no minimum diary length for an individual decision. [Day-count table](../../results/phase_2_4_stage_15/WEEK9/SET8-0039-curve.csv).
+
+## Round 40 robustness checks for carry and dating
+
+| Registered comparison | Original | Half 0 | Half 1 |
+|---|---|---|---|
+| Attraction versus shared interests on the night | Met | Met | Met |
+| Shared interests and a later date | Unsupported | Unsupported | Unsupported |
+| Income versus consensus intelligence | Missed | Unsupported, 1,999 valid draws | Unsupported, 1,719 valid draws |
+| Interest similarity and an initial yes | Undecided | Undecided | Undecided |
+
+The distance-weighted form missed its joint prediction in all five game sensitivity checks. Attraction outweighed shared interests in initial choices in both dating halves. Both halves lacked a second eligible later-date response, and neither income model supplied its complete bootstrap. Both interest-similarity intervals included zero. The game checks concern returning players. Smaller rater groups give wider intervals. Within-person shuffling keeps each person's levels and removes the original ordering or pairing. An undecided result reproduced by shuffling does not validate the original association. [Full control tables and registered comparisons](../exchange/WEEK9_RETURN.md).

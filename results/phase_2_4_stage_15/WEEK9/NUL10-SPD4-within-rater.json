@@ -1,0 +1,31 @@
+{
+  "unit": "NUL10-SPD4-within-rater",
+  "card": "NUL10",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T13:24:53.379115+00:00",
+  "terminal_sha256": "38017cec2473465540b226ea2671c0fd639b7e59d95ac336f2f0a9690f36a4c8",
+  "review_sha256": "884484d52982c491b2b118b5c765c0f4a0006cc2190cda63ed0f9a404df54af3",
+  "charged_cpu_seconds": 27.171875,
+  "cost_sha256": "dc9f91fd8235c72b4b5c04525330855daa53e019e257ade96898b9b484a33faa",
+  "checked_outputs": {
+    "REPLAY.json": "39412411b164f7c2d79b0bdbce742ff171678a93ead479cc24232bf8432d0e8f",
+    "execute_SUMMARY.json": "4703ad62d34c30d505aff1444e6daaf0481cba77b86f81a9e2898151b723d18b"
+  },
+  "counts": {
+    "occasions": 8184,
+    "people": 542,
+    "shuffles": 200
+  },
+  "control": {
+    "compatibility_fixture": {
+      "known_interaction": true,
+      "same_unit_standardization_as_BND1": true
+    },
+    "fixed_identifier_bytes": true,
+    "followup_counts_people_once": true,
+    "full_partner_lookup": true,
+    "whole_rater_contrast": true,
+    "within_person_counts": true,
+    "within_rater_intercept_removed": true
+  }
+}

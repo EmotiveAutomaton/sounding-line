@@ -1,5 +1,9 @@
 # Week 9 opening operations
 
+## Round 40 · Blocks 29–31 · December 4
+
+Block 29 closed at 05:15 Pacific with 5 completions, 259.17 CPU-seconds, 4.68 occupied and 40.91 free slot-minutes. Block 30 closed at 05:25 Pacific with 7 completions, 34.00 CPU-seconds, 0.82 occupied and 9.88 free slot-minutes. Block 31 closed at 05:36 Pacific with 6 completions, 1183.89 CPU-seconds, 20.36 occupied and 28.86 free slot-minutes. At 05:45 Pacific, Block 32 had 2 running, 4 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 11:41 Pacific. [Return](../../../docs/exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Blocks 27 and 28 · December 4
 
 Both joints closed with all receipts and costs reconciled. All 32 results have their reports on the appropriate route. The workstation admitted all five ordered phone comparisons when Block 29 armed. Block 27: 6.44 occupied and 291.84 free slot-minutes over the registered block window. Block 28: 3.71 occupied and 14.14 free slot-minutes over the registered block window. [Return](../../../docs/exchange/WEEK9_RETURN.md).

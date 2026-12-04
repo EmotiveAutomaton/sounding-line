@@ -111,7 +111,7 @@ def clears(table,form,setting,minimum):
     return {r['plays'] for r in cells}==required and all(r['usable'] for r in cells)
 
 
-def personal(unit,directory,plays,people,attempts,counts):
+def personal(unit,directory,plays,people,attempts,counts,*,with_base_only=False):
     from runners.stage14.common import read
 
     op=common.bundle.operator('carry_forms')
@@ -131,7 +131,8 @@ def personal(unit,directory,plays,people,attempts,counts):
             continue
         group=plays[mask]
         arrays,g=long_trials(group,people[mask],attempts[mask])
-        for arm,baseline in [('with_base','print'),('without_base',None)]:
+        arms=[('with_base','print')] if with_base_only else [('with_base','print'),('without_base',None)]
+        for arm,baseline in arms:
             result=op.run(*arrays,forms=('b',),kappa=k_ok,base=baseline,gamble=g,
                           B=2000,seed=40,return_people=False)
             entry=dict(counts=result['counts'])

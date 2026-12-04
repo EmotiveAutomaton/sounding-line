@@ -5,10 +5,11 @@ from pathlib import Path
 from runners.stage14.common import read
 from tools import week9_round40_reports as base
 from tools.week9_round40_fit_reports import interval
+from tools import week9_round40_robustness_reports as robustness
 
 
 def supported(card, unit):
-    return (unit.startswith(('HLF1-INV2-', 'HLF1-INV3-', 'HLF1-INV4-',
+    return (robustness.supported(unit) or unit.startswith(('HLF1-INV2-', 'HLF1-INV3-', 'HLF1-INV4-',
                              'SEN1-INV2-', 'SEN1-INV3-', 'SEN1-INV4-'))
             or card in ('INV7','INV5','SPD4')
             or unit in ('INV1-first','INV1-four','INV1-bands','SPD1-followup-support'))
@@ -146,6 +147,7 @@ def shelf(z):
 
 def project(item,z,diary):
     u,card=item['unit'],item['card']
+    if robustness.supported(u):return robustness.project(u,z)
     if card=='INV1':return phone_panel(u,z)
     if card in ('SPD4','SPD1'):return dating(u,z)
     if card=='INV5':return shelf(z)

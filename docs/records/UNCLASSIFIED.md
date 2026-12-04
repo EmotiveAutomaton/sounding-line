@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2520 legacy records retained; 12 reviewed annotations; 2508 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2538 legacy records retained; 12 reviewed annotations; 2526 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2263,6 +2263,12 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-HLF1-INV3-0056-half1](../../results/phase_2_4_stage_15/WEEK9/HLF1-INV3-0056-half1.json) | unknown / unreviewed | unknown | descriptive robustness check / none recorded | [original](../../FINDINGS.md#L93638) |
 | [S15-W9-HLF1-INV4-0056-half0](../../results/phase_2_4_stage_15/WEEK9/HLF1-INV4-0056-half0.json) | unknown / unreviewed | unknown | descriptive robustness check / none recorded | [original](../../FINDINGS.md#L93644) |
 | [S15-W9-HLF1-INV4-0056-half1](../../results/phase_2_4_stage_15/WEEK9/HLF1-INV4-0056-half1.json) | unknown / unreviewed | unknown | descriptive robustness check / none recorded | [original](../../FINDINGS.md#L93650) |
+| [S15-W9-HLF1-SPD1-rater-half0](../../results/phase_2_4_stage_15/WEEK9/HLF1-SPD1-rater-half0.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../FINDINGS.md#L93740) |
+| [S15-W9-HLF1-SPD1-rater-half1](../../results/phase_2_4_stage_15/WEEK9/HLF1-SPD1-rater-half1.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../FINDINGS.md#L93746) |
+| [S15-W9-HLF1-SPD2-rater-half0](../../results/phase_2_4_stage_15/WEEK9/HLF1-SPD2-rater-half0.json) | unknown / unreviewed | unknown | unsupported / none recorded | [original](../../FINDINGS.md#L93752) |
+| [S15-W9-HLF1-SPD2-rater-half1](../../results/phase_2_4_stage_15/WEEK9/HLF1-SPD2-rater-half1.json) | unknown / unreviewed | unknown | unsupported / none recorded | [original](../../FINDINGS.md#L93758) |
+| [S15-W9-HLF1-SPD4-rater-half0](../../results/phase_2_4_stage_15/WEEK9/HLF1-SPD4-rater-half0.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L93764) |
+| [S15-W9-HLF1-SPD4-rater-half1](../../results/phase_2_4_stage_15/WEEK9/HLF1-SPD4-rater-half1.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L93770) |
 | [S15-W9-INV0-diary](../../results/phase_2_4_stage_15/WEEK9/INV0-diary.json) | unknown / unreviewed | unknown | technical stop / none recorded | [original](../../FINDINGS.md#L93199) |
 | [S15-W9-INV0-diary-clock1](../../results/phase_2_4_stage_15/WEEK9/INV0-diary-clock1.json) | unknown / unreviewed | unknown | method table verified / none recorded | [original](../../FINDINGS.md#L93308) |
 | [S15-W9-INV0-game](../../results/phase_2_4_stage_15/WEEK9/INV0-game.json) | unknown / unreviewed | unknown | method table verified / none recorded | [original](../../FINDINGS.md#L93193) |
@@ -2311,6 +2317,13 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NKY2-episode-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91935) |
 | [S15-W9-NKY2-own-cross-replay](../../results/phase_2_4_stage_15/WEEK9/NKY2-own-cross-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91939) |
 | [S15-W9-NKY3-neubauer-six-needs](../../results/phase_2_4_stage_15/WEEK9/NKY3-neubauer-six-needs.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91983) |
+| [S15-W9-NUL10-INV2-0039-days14](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV2-0039-days14.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93788) |
+| [S15-W9-NUL10-INV2-0039-days21](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV2-0039-days21.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93782) |
+| [S15-W9-NUL10-INV2-0064-days14](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV2-0064-days14.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93800) |
+| [S15-W9-NUL10-INV2-0064-days21](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV2-0064-days21.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93794) |
+| [S15-W9-NUL10-INV2-0072-days14](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV2-0072-days14.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93812) |
+| [S15-W9-NUL10-INV2-0072-days21](../../results/phase_2_4_stage_15/WEEK9/NUL10-INV2-0072-days21.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93806) |
+| [S15-W9-NUL10-SPD4-within-rater](../../results/phase_2_4_stage_15/WEEK9/NUL10-SPD4-within-rater.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93776) |
 | [S15-W9-NUL9-ADP2-phone](../../results/phase_2_4_stage_15/WEEK9/NUL9-ADP2-phone.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92083) |
 | [S15-W9-NUL9-ANX1-diary-0070](../../results/phase_2_4_stage_15/WEEK9/NUL9-ANX1-diary-0070.json) | unknown / unreviewed | unknown | no clause flagged / none recorded | [original](../../FINDINGS.md#L92003) |
 | [S15-W9-NUL9-BND1-dating](../../results/phase_2_4_stage_15/WEEK9/NUL9-BND1-dating.json) | unknown / unreviewed | unknown | equivalence clause flagged / none recorded | [original](../../FINDINGS.md#L92007) |
@@ -2321,6 +2334,11 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-NUL9-FAD2-days-0072](../../results/phase_2_4_stage_15/WEEK9/NUL9-FAD2-days-0072.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92259) |
 | [S15-W9-NUL9-NKY2-episodes](../../results/phase_2_4_stage_15/WEEK9/NUL9-NKY2-episodes.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92063) |
 | [S15-W9-NUL9-NKY3-six-needs](../../results/phase_2_4_stage_15/WEEK9/NUL9-NKY3-six-needs.json) | unknown / unreviewed | unknown | below the shuffle flag / none recorded | [original](../../FINDINGS.md#L92075) |
+| [S15-W9-SEN1-INV1-fine](../../results/phase_2_4_stage_15/WEEK9/SEN1-INV1-fine.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L93734) |
+| [S15-W9-SEN1-INV1-play2](../../results/phase_2_4_stage_15/WEEK9/SEN1-INV1-play2.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L93710) |
+| [S15-W9-SEN1-INV1-play3](../../results/phase_2_4_stage_15/WEEK9/SEN1-INV1-play3.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L93716) |
+| [S15-W9-SEN1-INV1-play4](../../results/phase_2_4_stage_15/WEEK9/SEN1-INV1-play4.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L93722) |
+| [S15-W9-SEN1-INV1-play5](../../results/phase_2_4_stage_15/WEEK9/SEN1-INV1-play5.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L93728) |
 | [S15-W9-SEN1-INV2-0039-days28](../../results/phase_2_4_stage_15/WEEK9/SEN1-INV2-0039-days28.json) | unknown / unreviewed | unknown | descriptive robustness check / none recorded | [original](../../FINDINGS.md#L93590) |
 | [S15-W9-SEN1-INV2-0039-half](../../results/phase_2_4_stage_15/WEEK9/SEN1-INV2-0039-half.json) | unknown / unreviewed | unknown | descriptive robustness check / none recorded | [original](../../FINDINGS.md#L93560) |
 | [S15-W9-SEN1-INV2-0039-quarter](../../results/phase_2_4_stage_15/WEEK9/SEN1-INV2-0039-quarter.json) | unknown / unreviewed | unknown | descriptive robustness check / none recorded | [original](../../FINDINGS.md#L93554) |

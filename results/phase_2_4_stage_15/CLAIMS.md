@@ -2538,3 +2538,22 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-INV5-shelf-0064-registry2 | INV5 | descriptive shelf | 7 supported pairs. Running total only 0, adapting only 0, both 0, neither 7. |
 | S15-W9-INV5-shelf-0070-registry2 | INV5 | descriptive shelf | 0 supported pairs. Running total only 0, adapting only 0, both 0, neither 0. |
 | S15-W9-INV5-shelf-0072-registry2 | INV5 | descriptive shelf | 77 supported pairs. Running total only 0, adapting only 0, both 0, neither 77. |
+
+| S15-W9-SEN1-INV1-play2 | SEN1 | missed | The joint result was missed. The registered parent was missed. |
+| S15-W9-SEN1-INV1-play3 | SEN1 | missed | The joint result was missed. The registered parent was missed. |
+| S15-W9-SEN1-INV1-play4 | SEN1 | missed | The joint result was missed. The registered parent was missed. |
+| S15-W9-SEN1-INV1-play5 | SEN1 | missed | The joint result was missed. The registered parent was missed. |
+| S15-W9-SEN1-INV1-fine | SEN1 | missed | The joint result was missed. The registered parent was missed. |
+| S15-W9-HLF1-SPD1-rater-half0 | HLF1 | met | The primary contrast was 0.0610 [0.0351, 0.0874]. The follow-up had 36 eligible yes and 0 eligible no responses. The later-date comparison is unsupported. |
+| S15-W9-HLF1-SPD1-rater-half1 | HLF1 | met | The primary contrast was 0.0698 [0.0380, 0.1008]. The follow-up had 35 eligible yes and 0 eligible no responses. The later-date comparison is unsupported. |
+| S15-W9-HLF1-SPD2-rater-half0 | HLF1 | unsupported | Only 1999 of 2000 required resamples fitted. No interval or verdict is available. |
+| S15-W9-HLF1-SPD2-rater-half1 | HLF1 | unsupported | Only 1719 of 2000 required resamples fitted. No interval or verdict is available. |
+| S15-W9-HLF1-SPD4-rater-half0 | HLF1 | undecided | The primary contrast was 0.0081 [-0.0738, 0.0928]. |
+| S15-W9-HLF1-SPD4-rater-half1 | HLF1 | undecided | The primary contrast was 0.0558 [-0.0367, 0.1464]. |
+| S15-W9-NUL10-SPD4-within-rater | NUL10 | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0039-days21 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0039-days14 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0064-days21 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0064-days14 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0072-days21 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0072-days14 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |

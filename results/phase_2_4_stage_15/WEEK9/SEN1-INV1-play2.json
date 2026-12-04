@@ -1,0 +1,61 @@
+{
+  "unit": "SEN1-INV1-play2",
+  "card": "SEN1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T13:10:38.661943+00:00",
+  "terminal_sha256": "722b4dd0d839a74cd50857ccfff136e64f3423db1696b9f72c1a48e98c7cff1b",
+  "review_sha256": "c53aeff8b82bf853191454bc7555406187a36d7e9a58e545d894c8d58264909a",
+  "charged_cpu_seconds": 37.78125,
+  "cost_sha256": "de1e75a1f2d0ab7e432e53d18b9d8b8a0ba9b2e6e8613240694a12eee8552f8b",
+  "checked_outputs": {
+    "REPLAY.json": "0715240a2ccc02c3d797aa19fea5731d7dde56ac2e8e4f97e50e9255260ce275",
+    "execute_SUMMARY.json": "ba4ecfd716a946db46f089c554cf7340bceccf6e3a6c11a23f79a1f7fbaf014b"
+  },
+  "counts": {
+    "B": 2000,
+    "forms": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "b_k"
+    ],
+    "n_dropped_no_rating": 0,
+    "n_dropped_one_play": 0,
+    "n_fit_ratings": 185556,
+    "n_heldout_ratings": 185556,
+    "n_players_in": 15463,
+    "n_players_used": 15463,
+    "n_ratings": 371112,
+    "n_repeat_players": 0,
+    "n_rows": 958706,
+    "plays_hist": {
+      "2": 15463
+    }
+  },
+  "control": {
+    "first_play_held_out_by_reversal": true,
+    "independent_base_agrees": true,
+    "midpoint_grid": true,
+    "ordinal_play_on_unsorted_histories": true,
+    "reward_histories": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "trial_zero_and_missing_positions": true,
+    "unmeasurable_settings_excluded": true,
+    "whole_player_play_counts": true,
+    "whole_players_partitioned": true,
+    "wrong_certain_value_detected": true
+  }
+}

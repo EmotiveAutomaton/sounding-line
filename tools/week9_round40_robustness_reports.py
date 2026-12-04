@@ -1,0 +1,109 @@
+"""Report the registered sensitivity, half-sample and shuffle checks on their own scales."""
+from runners.stage14.common import read
+from tools import week9_round40_reports as base
+from tools.week9_round40_fit_reports import interval
+
+
+def supported(unit):
+    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'NUL10-INV2-')) or unit=='NUL10-SPD4-within-rater'
+
+
+def joint(decisions):
+    comparisons = [decisions[k]['verdict'] for k in ('d_beats_b','d_beats_c','d_beats_e')]
+    return 'met' if comparisons==['met']*3 else ('missed' if 'missed' in comparisons else 'undecided')
+
+
+def phone(unit,z):
+    counts, result = z['counts'],z['readings']
+    people,ratings=counts['n_players_used'],counts['n_heldout_ratings']
+    reference=read(base.gear.ROOT/'INV1-forms/execute_SUMMARY.json')['readings']['registered_joint']
+    rule=('Add the midpoint between every two grid values and hold out the final play.'
+          if unit.endswith('fine') else 'Hold out repeat play '+unit[-1]+' and train on earlier plays only.')
+    rows=[interval(k,v,people,observations=ratings) for k,v in result.get('decisions',{}).items()]
+    verdict=joint(result['decisions']) if rows else 'unsupported'
+    for k in ('g0','w_CR','w_EV','w_RPE'):
+        if k in result.get('base',{}):
+            rows.append(base.cell(k,result['base'][k],people,'people'))
+    return rows,dict(question='Does the distance-weighted form still beat all three other carry forms under this setting?',
+        prediction='The original prediction requires three positive lower interval bounds. The sensitivity check has no separate prediction.',
+        source='Rutledge et al., Great Brain Experiment, original repeat-play archive.',
+        sample=f'{people:,} players and {ratings:,} held-out ratings.',
+        method=rule+' Retain the published reward histories and resample whole players 2,000 times.',
+        verdict=verdict,basis=f'The joint result was {verdict}. The registered parent was {reference}.',
+        limit='Players who return for later plays are a selected group. Each check changes just one setting.',
+        headline='d_beats_b')
+
+
+def split(unit,z):
+    card=unit.split('-')[1]
+    r=z['readings'];half=int(unit[-1])
+    model=r['night'] if card=='SPD1' else r['model']
+    n=model['people']; obs=model['occasions']; start=f'SHA-256 half {half}, {n} raters and {obs} eligible decisions.'
+    q={'SPD1':'Does attraction predict an initial yes more strongly than shared interests in this half?',
+       'SPD2':'Does neighbourhood income predict an initial yes at least as strongly as consensus intelligence in this half?',
+       'SPD4':'Does interest similarity predict an initial yes in this half?'}[card]
+    method={'SPD1':'Compare the two standardized ratings within rater and count both later-date response categories.',
+            'SPD2':'Retain all partner information, hold career categories fixed and restrict choices to the selected raters.',
+            'SPD4':'Fit interest similarity, the ambition gap and their product within rater.'}[card]
+    rows=[interval(term,v,n,observations=obs) for term,v in model.get('terms',{}).items()]
+    target='first minus second' if card!='SPD4' else 'int_corr'
+    for k in ('valid_draws','requested_draws'):
+        rows.append(base.cell(k,model[k],n,'people',observations=obs,reading='support'))
+    if 'first_minus_second' in model:
+        rows.append(interval('first minus second',model['first_minus_second'],n,observations=obs))
+    if card=='SPD1':
+        supp=r['followup_support'];size=supp['eligible_yes']+supp['eligible_no']
+        for k in ('eligible_yes','eligible_no'):
+            rows.append(base.cell(k,supp[k],size,'people',reading='support'))
+    value=model.get('terms',{}).get('int_corr') if card=='SPD4' else model.get('first_minus_second')
+    if value is None:
+        verdict='unsupported'
+        basis=f"Only {model['valid_draws']} of {model['requested_draws']} required resamples fitted. No interval or verdict is available."
+        target='valid_draws'
+    else:
+        verdict='met' if value['lo']>0 else ('missed' if value['hi']<0 else 'undecided')
+        basis=f"The primary contrast was {value['estimate']:.4f} [{value['lo']:.4f}, {value['hi']:.4f}]."
+    if card=='SPD1':
+        basis+=f" The follow-up had {supp['eligible_yes']} eligible yes and {supp['eligible_no']} eligible no responses. The later-date comparison is unsupported."
+    return rows,dict(question=q,prediction='Evaluate the original registered direction within each half. The split has no independent prediction.',
+        source='Columbia keyed speed-dating release and provider questionnaire, Fisman et al.',sample=start,
+        method=method+' Use the parity of the first SHA-256 byte of the rater ID, with 2,000 whole-rater draws.',
+        verdict=verdict,basis=basis,limit='Halving the roster widens intervals. Losing a verdict in one half does not establish a difference between halves.',
+        headline=target)
+
+
+def shuffle(unit,z):
+    c,r=z['counts'],z['readings']
+    dating=unit=='NUL10-SPD4-within-rater'
+    draws=c['shuffles'] if dating else c['draws']
+    records=({'interest similarity':dict(parent=r['original'],by_verdict=r['shuffle_decisions'],
+                 same_as_parent=r['shuffle_decisions'].get(r['original'],0))} if dating else r.get('comparisons',{}))
+    rows=[]
+    for key,a in records.items():
+        counts=a['by_verdict']
+        if sum(counts.values())!=draws or a['same_as_parent']!=counts.get(a['parent'],0):
+            raise ValueError('Shuffle count mismatch for '+key)
+        rows.append(base.cell(key+' / same as original '+a['parent'],a['same_as_parent'],draws,'shuffles'))
+        for decision in sorted(set(counts)|{'met','missed','undecided'}):
+            rows.append(base.cell(key+' / '+decision,counts.get(decision,0),draws,'shuffles'))
+    roster=(f"{c['people']} raters, {c['occasions']} decisions." if dating else f"{c['people']} people, {c['days']} eligible person-days.")
+    return rows,dict(question='How often does a within-person shuffle give the original verdict?',
+        prediction='No direction was registered for the shuffle reference.',
+        source='Columbia original keyed speed-dating release, Fisman et al.' if dating else 'openESM member '+unit.split('-')[2]+' and its original item dictionary.',
+        sample=roster,method=('Shuffle choices within rater and repeat the original fit.' if dating else
+             'Shuffle observed daily outcomes within each person, leaving missing days fixed. Repeat the original operator with its original uncertainty calculation.'),
+        verdict='descriptive shuffle control' if rows else 'unsupported',
+        basis=(f'{draws} shuffles for each of {len(records)} comparisons. The table counts each decision and repeats of the original decision.' if rows else r['disposition']),
+        limit='Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose.')
+
+
+def project(unit,z):
+    rows,details=(phone(unit,z) if unit.startswith('SEN1-') else split(unit,z)
+                  if unit.startswith('HLF1-') else shuffle(unit,z))
+    if unit.startswith('SEN1-'):
+        details['short']='Does distance weighting still win under the changed game setting?'
+    elif unit.startswith('HLF1-'):
+        details['short']='Does the registered dating contrast hold in this half?'
+    else:
+        details['short']='How often does shuffling give the original verdict?'
+    return rows,details

@@ -93706,3 +93706,128 @@ Average repeated prompts within day. Require 14 distinct days and compare the tw
 How often does either diary form beat its future mirror across the registered pairs? 77 supported pairs. Running total only 0, adapting only 0, both 0, neither 77. tested pairs = 77.
 
 Average repeated prompts within day. Require 14 distinct days and compare the two carry forms to their literal future mirrors on held-out days, with whole-person intervals. Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster. [Report and table](docs/exchange/r48/W9-INV5-shelf-0072-registry2.md).
+
+### S15-W9-SEN1-INV1-play2
+
+Does the distance-weighted form still beat all three other carry forms under this setting? The joint result was missed. The registered parent was missed. d_beats_b = -0.03675072301904059 [-0.03964937250713141, -0.03375320799212648].
+
+Hold out repeat play 2 and train on earlier plays only. Retain the published reward histories and resample whole players 2,000 times. Players who return for later plays are a selected group. Each check changes just one setting. [Report and table](docs/exchange/r48/W9-SEN1-INV1-play2.md).
+
+### S15-W9-SEN1-INV1-play3
+
+Does the distance-weighted form still beat all three other carry forms under this setting? The joint result was missed. The registered parent was missed. d_beats_b = -0.036785247393288256 [-0.040603843261486784, -0.03289287550759233].
+
+Hold out repeat play 3 and train on earlier plays only. Retain the published reward histories and resample whole players 2,000 times. Players who return for later plays are a selected group. Each check changes just one setting. [Report and table](docs/exchange/r48/W9-SEN1-INV1-play3.md).
+
+### S15-W9-SEN1-INV1-play4
+
+Does the distance-weighted form still beat all three other carry forms under this setting? The joint result was missed. The registered parent was missed. d_beats_b = -0.033458264806011995 [-0.03880936647852683, -0.028052709838733234].
+
+Hold out repeat play 4 and train on earlier plays only. Retain the published reward histories and resample whole players 2,000 times. Players who return for later plays are a selected group. Each check changes just one setting. [Report and table](docs/exchange/r48/W9-SEN1-INV1-play4.md).
+
+### S15-W9-SEN1-INV1-play5
+
+Does the distance-weighted form still beat all three other carry forms under this setting? The joint result was missed. The registered parent was missed. d_beats_b = -0.029677313717791587 [-0.03629204717554834, -0.023292317295685268].
+
+Hold out repeat play 5 and train on earlier plays only. Retain the published reward histories and resample whole players 2,000 times. Players who return for later plays are a selected group. Each check changes just one setting. [Report and table](docs/exchange/r48/W9-SEN1-INV1-play5.md).
+
+### S15-W9-SEN1-INV1-fine
+
+Does the distance-weighted form still beat all three other carry forms under this setting? The joint result was missed. The registered parent was missed. d_beats_b = -0.033361098381857524 [-0.03655315549391046, -0.030136276333949923].
+
+Add the midpoint between every two grid values and hold out the final play. Retain the published reward histories and resample whole players 2,000 times. Players who return for later plays are a selected group. Each check changes just one setting. [Report and table](docs/exchange/r48/W9-SEN1-INV1-fine.md).
+
+### S15-W9-HLF1-SPD1-rater-half0
+
+Does attraction predict an initial yes more strongly than shared interests in this half? The primary contrast was 0.0610 [0.0351, 0.0874]. The follow-up had 36 eligible yes and 0 eligible no responses. The later-date comparison is unsupported. first minus second = 0.06099273308972471 [0.03507947293769875, 0.08738158241668932].
+
+Compare the two standardized ratings within rater and count both later-date response categories. Use the parity of the first SHA-256 byte of the rater ID, with 2,000 whole-rater draws. Halving the roster widens intervals. Losing a verdict in one half does not establish a difference between halves. [Report and table](docs/exchange/r48/W9-HLF1-SPD1-rater-half0.md).
+
+### S15-W9-HLF1-SPD1-rater-half1
+
+Does attraction predict an initial yes more strongly than shared interests in this half? The primary contrast was 0.0698 [0.0380, 0.1008]. The follow-up had 35 eligible yes and 0 eligible no responses. The later-date comparison is unsupported. first minus second = 0.06976151917120049 [0.03803949661323975, 0.10081428993815725].
+
+Compare the two standardized ratings within rater and count both later-date response categories. Use the parity of the first SHA-256 byte of the rater ID, with 2,000 whole-rater draws. Halving the roster widens intervals. Losing a verdict in one half does not establish a difference between halves. [Report and table](docs/exchange/r48/W9-HLF1-SPD1-rater-half1.md).
+
+### S15-W9-HLF1-SPD2-rater-half0
+
+Does neighbourhood income predict an initial yes at least as strongly as consensus intelligence in this half? Only 1999 of 2000 required resamples fitted. No interval or verdict is available. valid_draws = 1999.
+
+Retain all partner information, hold career categories fixed and restrict choices to the selected raters. Use the parity of the first SHA-256 byte of the rater ID, with 2,000 whole-rater draws. Halving the roster widens intervals. Losing a verdict in one half does not establish a difference between halves. [Report and table](docs/exchange/r48/W9-HLF1-SPD2-rater-half0.md).
+
+### S15-W9-HLF1-SPD2-rater-half1
+
+Does neighbourhood income predict an initial yes at least as strongly as consensus intelligence in this half? Only 1719 of 2000 required resamples fitted. No interval or verdict is available. valid_draws = 1719.
+
+Retain all partner information, hold career categories fixed and restrict choices to the selected raters. Use the parity of the first SHA-256 byte of the rater ID, with 2,000 whole-rater draws. Halving the roster widens intervals. Losing a verdict in one half does not establish a difference between halves. [Report and table](docs/exchange/r48/W9-HLF1-SPD2-rater-half1.md).
+
+### S15-W9-HLF1-SPD4-rater-half0
+
+Does interest similarity predict an initial yes in this half? The primary contrast was 0.0081 [-0.0738, 0.0928]. int_corr = 0.008105380695528755 [-0.0737987367810102, 0.09280193367497727].
+
+Fit interest similarity, the ambition gap and their product within rater. Use the parity of the first SHA-256 byte of the rater ID, with 2,000 whole-rater draws. Halving the roster widens intervals. Losing a verdict in one half does not establish a difference between halves. [Report and table](docs/exchange/r48/W9-HLF1-SPD4-rater-half0.md).
+
+### S15-W9-HLF1-SPD4-rater-half1
+
+Does interest similarity predict an initial yes in this half? The primary contrast was 0.0558 [-0.0367, 0.1464]. int_corr = 0.055783253291842735 [-0.036690091013221425, 0.1463632780246639].
+
+Fit interest similarity, the ambition gap and their product within rater. Use the parity of the first SHA-256 byte of the rater ID, with 2,000 whole-rater draws. Halving the roster widens intervals. Losing a verdict in one half does not establish a difference between halves. [Report and table](docs/exchange/r48/W9-HLF1-SPD4-rater-half1.md).
+
+### S15-W9-NUL10-SPD4-within-rater
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. interest similarity / same as original undecided = 191.
+
+Shuffle choices within rater and repeat the original fit. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-SPD4-within-rater.md).
+
+### S15-W9-NUL10-INV2-0039-days21
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed daily outcomes within each person, leaving missing days fixed. Repeat the original operator with its original uncertainty calculation. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0039-days21.md).
+
+### S15-W9-NUL10-INV2-0039-days14
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed daily outcomes within each person, leaving missing days fixed. Repeat the original operator with its original uncertainty calculation. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0039-days14.md).
+
+### S15-W9-NUL10-INV2-0064-days21
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed daily outcomes within each person, leaving missing days fixed. Repeat the original operator with its original uncertainty calculation. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0064-days21.md).
+
+### S15-W9-NUL10-INV2-0064-days14
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed daily outcomes within each person, leaving missing days fixed. Repeat the original operator with its original uncertainty calculation. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0064-days14.md).
+
+### S15-W9-NUL10-INV2-0072-days21
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed daily outcomes within each person, leaving missing days fixed. Repeat the original operator with its original uncertainty calculation. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0072-days21.md).
+
+### S15-W9-NUL10-INV2-0072-days14
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed daily outcomes within each person, leaving missing days fixed. Repeat the original operator with its original uncertainty calculation. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0072-days14.md).
+
+### Round 40 · Sensitivity to settings, sample halves and within-person shuffling
+
+Do the registered results hold under specified changes of setting, roster or observation order?
+
+**Method.** Change one game setting, split the dating sample by rater and shuffle outcomes within each person in the game-independent diary and dating controls. Each sample table retains its original decision rule.
+
+The distance-weighted form missed its joint prediction in all five game sensitivity checks. Attraction outweighed shared interests in initial choices in both dating halves. Both halves lacked a second eligible later-date response, and neither income model supplied its complete bootstrap. Both interest-similarity intervals included zero. Of 200 within-rater shuffles, 191 reproduced the undecided interest-similarity verdict, five met the positive direction and four missed it. In diary 0039, none of the 200 shuffles at either day threshold reproduced the original positive comparison of total versus adapting carry. The two thresholds use overlapping people.
+
+| Registered comparison | Original | Half 0 | Half 1 |
+|---|---|---|---|
+| Attraction versus shared interests on the night | Met | Met | Met |
+| Shared interests and a later date | Unsupported | Unsupported | Unsupported |
+| Income versus consensus intelligence | Missed | Unsupported, 1,999 valid draws | Unsupported, 1,719 valid draws |
+| Interest similarity and an initial yes | Undecided | Undecided | Undecided |
+
+**Curator roll-up.** Narrows. The game conclusion survived five specified changes. The dating follow-up and income comparisons remain limited by support. These checks qualify the original studies and confer no new engine setting. No curator decision is needed. [Reports and tables](docs/exchange/WEEK9_RETURN.md).

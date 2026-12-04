@@ -1,5 +1,18 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Blocks 29–31 · December 4
+
+The distance-weighted form missed its joint prediction in all five game sensitivity checks. Attraction outweighed shared interests in initial choices in both dating halves. Both halves lacked a second eligible later-date response, and neither income model supplied its complete bootstrap. Both interest-similarity intervals included zero. Of 200 within-rater shuffles, 191 reproduced the undecided interest-similarity verdict, five met the positive direction and four missed it. In diary 0039, none of the 200 shuffles at either day threshold reproduced the original positive comparison of total versus adapting carry. The two thresholds use overlapping people.
+
+| Registered comparison | Original | Half 0 | Half 1 |
+|---|---|---|---|
+| Attraction versus shared interests on the night | Met | Met | Met |
+| Shared interests and a later date | Unsupported | Unsupported | Unsupported |
+| Income versus consensus intelligence | Missed | Unsupported, 1,999 valid draws | Unsupported, 1,719 valid draws |
+| Interest similarity and an initial yes | Undecided | Undecided | Undecided |
+
+[Reports, uncertainty and control counts](../../../exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Blocks 27 and 28 · December 4
 
 The distance-weighted form missed its joint comparison when the first play was held out, among players with at least four plays, and in each of the five frequency bands. Of 283 registered diary pairs, 199 supplied an estimate. In all 199, neither carry form cleared its literal future mirror. The other 84 had insufficient support. In the compatibility model, the interest-similarity coefficient was 0.0305 [−0.0303, 0.0888] over 8,184 decisions from 542 raters. The predicted positive contribution is undecided. [All 31 public report rows, both open-roster closures and the next block](../../../exchange/WEEK9_RETURN.md).

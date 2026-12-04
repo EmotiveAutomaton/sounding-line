@@ -11,20 +11,24 @@ from collections import Counter
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 from runners.stage14.common import read
-from . import week9_r40 as common, week9_r40_diaries as diary
+from . import week9_r40 as common, week9_r40_diaries as diary, week9_r40_status_clock as clock
 
 PARENTS = {f'NUL10-INV2-{member}-days{days}': (member, days)
            for member in ('0039', '0064', '0072') for days in (21, 14)}
+PROMPT_UNITS = {f'NUL10-INV2-{member}-days{days}-all-prompts': (member,days)
+                for member in ('0056','0057') for days in (21,14)}
+PARENTS.update(PROMPT_UNITS)
 KEYS = ('total_beats_mirror_literal', 'adapting_beats_mirror_literal',
         'total_beats_mirror', 'total_beats_adapting')
 
 
 def design(unit):
     member, days = PARENTS[unit]
-    parent = f'INV2-{member}-days{days}'
-    original = diary.design('INV2', parent)
-    return common.design('Within-person daily outcome shuffles of original INV2 fits',
+    parent = unit.removeprefix('NUL10-')
+    original = (clock if unit in PROMPT_UNITS else diary).design('INV2', parent)
+    return common.design('Within-person outcome shuffles of original INV2 fits at the registered clock',
         [*original['inputs'], Path(__file__), common.gear.ROOT/parent/'execute_SUMMARY.json'],
         original['expected'], 6800, 2.8, ['diary_forms'], requires=[parent])
 
@@ -49,20 +53,31 @@ def fixture():
     for group in groups:
         assert np.array_equal(np.sort(draw[group]), np.sort(values[group]))
     assert np.any(draw[np.isfinite(draw)] != values[np.isfinite(values)])
-    return dict(diary.fixture(), within_person_levels_preserved=True, missing_days_fixed=True)
+    return dict(clock.fixture(), within_person_levels_preserved=True, missing_days_fixed=True)
 
 
 def run(unit, directory, mode):
     member, days = PARENTS[unit]
-    parent = f'INV2-{member}-days{days}'
+    parent = unit.removeprefix('NUL10-')
     original = read(common.gear.ROOT/parent/'execute_SUMMARY.json')['readings']
-    frame = diary.frame_for(member, diary.fields('INV2', member))
+    fields = diary.fields('INV2',member)
+    if unit in PROMPT_UNITS:
+        table=diary.items.binding(member,fields)[0]
+        raw=pd.read_csv(table,sep='\t',usecols=[*diary.clocks.CLOCKS,*fields],dtype={'id':str})
+        frame=clock.prepare(raw,fields,diary.items.BOUNDS[member])
+    else:
+        frame=diary.frame_for(member,fields)
     kept = diary.eligible(frame, days, True)
     kept['z'] = diary.shortfall(kept, diary.needs(member))
     kept['y'] = kept[diary.items.SAD[member][0]]
-    panel = kept.groupby(['id','ordinal'], as_index=False)[['z','y']].mean()
-    ids, order, z, y = (panel[k].to_numpy() for k in ('id','ordinal','z','y'))
-    counts = dict(people=panel.id.nunique(), days=len(panel), draws=0)
+    if unit in PROMPT_UNITS:
+        panel=kept.rename(columns={'prompt_order':'order'})
+    else:
+        panel=kept.groupby(['id','ordinal'], as_index=False)[['z','y']].mean().rename(columns={'ordinal':'order'})
+    ids, order, z, y = (panel[k].to_numpy() for k in ('id','order','z','y'))
+    counts = dict(people=panel.id.nunique(), days=len(kept[['id','ordinal']].drop_duplicates()), draws=0)
+    if unit in PROMPT_UNITS:
+        counts['prompts']=len(panel)
     controls = fixture()
     if not len(y) or not np.any(np.isfinite(y) & np.isfinite(z)):
         if 'decisions' in original:
