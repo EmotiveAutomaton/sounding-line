@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 4, Block 32. All nine jobs completed and their reports are filed. At 09:25 Pacific, Block 33 had 1 running, 1 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 15:17 Pacific. [Return](docs/exchange/WEEK9_RETURN.md).
+
 December 4, Blocks 29–31. All 18 jobs completed and their reports are filed. At 05:45 Pacific, Block 32 had 2 running, 4 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 11:41 Pacific. [Return](docs/exchange/WEEK9_RETURN.md).
 
 December 4, Blocks 27 and 28. All 32 jobs finished. The 31 public reports and one research-only companion have been filed. At 05:15 Pacific, Block 29 had 5 complete, 0 running and 0 queued of five reviewed phone-game sensitivity fits. Spark is available in CPU-only Gear 2. [Block return](docs/exchange/WEEK9_RETURN.md).

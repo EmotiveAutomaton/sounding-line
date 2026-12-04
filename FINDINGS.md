@@ -93831,3 +93831,73 @@ The distance-weighted form missed its joint prediction in all five game sensitiv
 | Interest similarity and an initial yes | Undecided | Undecided | Undecided |
 
 **Curator roll-up.** Narrows. The game conclusion survived five specified changes. The dating follow-up and income comparisons remain limited by support. These checks qualify the original studies and confer no new engine setting. No curator decision is needed. [Reports and tables](docs/exchange/WEEK9_RETURN.md).
+
+### S15-W9-NUL10-INV1-forms-within-player
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 27 comparisons. The table counts each decision and repeats of the original decision. The joint decision with the published base matched the original in 11 of 200 shuffles. with_base / registered_joint / same as original missed = 11.
+
+Shuffle observed mood ratings within player, keeping play membership, the reward sequence and all rating positions fixed. Refit with and without the published reward histories. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV1-forms-within-player.md).
+
+### S15-W9-HLF1-INV1-forms-half0
+
+Does distance weighting outperform the three other carries in this half of the players? The joint distance-weighting decision was missed. d_beats_b = -0.0324186645967226 [-0.036344120337554395, -0.028322693609421877].
+
+Hold out the last eligible play and compare prediction gains with 2,000 whole-player draws. Use the registered source-player SHA-256 split and the published base. The game lasts minutes and the roster contains only returning players. Halving the roster widens uncertainty. [Report and table](docs/exchange/r48/W9-HLF1-INV1-forms-half0.md).
+
+### S15-W9-HLF1-INV1-forms-half1
+
+Does distance weighting outperform the three other carries in this half of the players? The joint distance-weighting decision was missed. d_beats_b = -0.03137025326284093 [-0.03549782393327868, -0.027226166298749174].
+
+Hold out the last eligible play and compare prediction gains with 2,000 whole-player draws. Use the registered source-player SHA-256 split and the published base. The game lasts minutes and the roster contains only returning players. Halving the roster widens uncertainty. [Report and table](docs/exchange/r48/W9-HLF1-INV1-forms-half1.md).
+
+### S15-W9-HLF1-INV1-own-half0
+
+Do personal carry settings predict a last play better than another player’s settings? 2 plays / with_base / b / own_beats_stranger met. 3 plays / with_base / b / own_beats_stranger met. 4+ plays / with_base / b / own_beats_stranger met. 2 plays / with_base / b / own_beats_stranger = 28.494803416028358 [19.903441263815257, 37.07503736605496].
+
+Hold out the last play in each frequency band. Compare mean squared error for own, group and other-player settings with 2,000 whole-player draws. Positive gains favour the personal settings. Use the registered source-player SHA-256 split and the published base. The game lasts minutes. The update model passed calibration only in the four-or-more band. Its settings can trade off. Halving the roster widens uncertainty. [Report and table](docs/exchange/r48/W9-HLF1-INV1-own-half0.md).
+
+### S15-W9-HLF1-INV1-own-half1
+
+Do personal carry settings predict a last play better than another player’s settings? 2 plays / with_base / b / own_beats_stranger met. 3 plays / with_base / b / own_beats_stranger met. 4+ plays / with_base / b / own_beats_stranger met. 2 plays / with_base / b / own_beats_stranger = 37.778115939524554 [29.255696279888706, 45.80862213503692].
+
+Hold out the last play in each frequency band. Compare mean squared error for own, group and other-player settings with 2,000 whole-player draws. Positive gains favour the personal settings. Use the registered source-player SHA-256 split and the published base. The game lasts minutes. The update model passed calibration only in the four-or-more band. Its settings can trade off. Halving the roster widens uncertainty. [Report and table](docs/exchange/r48/W9-HLF1-INV1-own-half1.md).
+
+### S15-W9-NUL10-INV2-0056-days21-all-prompts
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed feelings within each person across answered prompts. Preserve each missing response and the full original prompt clock. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0056-days21-all-prompts.md).
+
+### S15-W9-NUL10-INV2-0056-days14-all-prompts
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed feelings within each person across answered prompts. Preserve each missing response and the full original prompt clock. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0056-days14-all-prompts.md).
+
+### S15-W9-NUL10-INV2-0057-days21-all-prompts
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed feelings within each person across answered prompts. Preserve each missing response and the full original prompt clock. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0057-days21-all-prompts.md).
+
+### S15-W9-NUL10-INV2-0057-days14-all-prompts
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. adapting_beats_mirror_literal / same as original undecided = 200.
+
+Shuffle observed feelings within each person across answered prompts. Preserve each missing response and the full original prompt clock. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV2-0057-days14-all-prompts.md).
+
+### Round 40 · Repeat-player prediction and full-clock diary controls
+
+Do personal settings improve last-play prediction in both halves of the player sample, and what verdicts can shuffled ratings reproduce?
+
+**Method.** Repeat the phone models in disjoint player halves. Shuffle mood within player or diary ratings within respondent 200 times, retaining the original comparison rules and missing-response positions.
+
+In each of two disjoint groups of returning players, the distance-weighted model missed its registered joint prediction. A player's own simple carry settings predicted the last play better than another player's settings in each of the three play-count bands, in both groups. With the published reward predictors included, one of 200 within-player mood shuffles met the joint criterion, 11 missed and 188 were undecided. Both literal future-mirror comparisons were undecided in all 200 shuffles on each of the four full-clock diary panels. The four panels cover two diaries at two minimum day counts.
+
+| Phone-game comparison on withheld plays | First player half | Second player half |
+|---|---|---|
+| Players and plays | 7,763 players, 29,732 plays | 7,700 players, 29,559 plays |
+| Distance-weighted form, registered joint criterion | Missed | Missed |
+| Lower error with own simple carry settings than with another player's | All three play-count bands | All three play-count bands |
+
+**Curator roll-up.** Narrows. The advantage of personal settings for predicting a last play recurs in both halves. The shuffle controls leave the diary timing mechanism open. No curator decision is needed. [Reports and tables](docs/exchange/WEEK9_RETURN.md).

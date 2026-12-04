@@ -2557,3 +2557,13 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-NUL10-INV2-0064-days14 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
 | S15-W9-NUL10-INV2-0072-days21 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
 | S15-W9-NUL10-INV2-0072-days14 | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+
+| S15-W9-NUL10-INV1-forms-within-player | NUL10 | descriptive shuffle control | 200 shuffles for each of 27 comparisons. The table counts each decision and repeats of the original decision. The joint decision with the published base matched the original in 11 of 200 shuffles. |
+| S15-W9-HLF1-INV1-forms-half0 | HLF1 | missed | The joint distance-weighting decision was missed. |
+| S15-W9-HLF1-INV1-forms-half1 | HLF1 | missed | The joint distance-weighting decision was missed. |
+| S15-W9-HLF1-INV1-own-half0 | HLF1 | 3 of 3 registered comparisons met | 2 plays / with_base / b / own_beats_stranger met. 3 plays / with_base / b / own_beats_stranger met. 4+ plays / with_base / b / own_beats_stranger met. |
+| S15-W9-HLF1-INV1-own-half1 | HLF1 | 3 of 3 registered comparisons met | 2 plays / with_base / b / own_beats_stranger met. 3 plays / with_base / b / own_beats_stranger met. 4+ plays / with_base / b / own_beats_stranger met. |
+| S15-W9-NUL10-INV2-0056-days21-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0056-days14-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0057-days21-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV2-0057-days14-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |

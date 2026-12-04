@@ -112,6 +112,11 @@ def clears(table,form,setting,minimum):
 
 
 def personal(unit,directory,plays,people,attempts,counts,*,with_base_only=False):
+    checks,outputs=personal_readings(unit,plays,people,attempts,with_base_only=with_base_only)
+    common.finish(directory,counts,checks,outputs)
+
+
+def personal_readings(unit,plays,people,attempts,*,with_base_only=False):
     from runners.stage14.common import read
 
     op=common.bundle.operator('carry_forms')
@@ -154,7 +159,7 @@ def personal(unit,directory,plays,people,attempts,counts,*,with_base_only=False)
                 settings=[('b','dial'),('b','rho')]+([('b_k','kappa')] if k_ok else [])
                 entry['repeats']={name:dict(measured=result['repeat'][form][name],
                     decision=op.verdict(result,'repeats',setting=name)) for form,name in settings}
-    common.finish(directory,counts,checks,outputs)
+    return checks,outputs
 
 
 def run(unit,directory,mode):

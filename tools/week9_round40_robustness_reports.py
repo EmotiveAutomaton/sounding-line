@@ -2,10 +2,11 @@
 from runners.stage14.common import read
 from tools import week9_round40_reports as base
 from tools.week9_round40_fit_reports import interval
+from tools.week9_round40_fit_reports import phone as personal_settings
 
 
 def supported(unit):
-    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'NUL10-INV2-')) or unit=='NUL10-SPD4-within-rater'
+    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'HLF1-INV1-', 'NUL10-INV2-', 'NUL10-INV1-')) or unit=='NUL10-SPD4-within-rater'
 
 
 def joint(decisions):
@@ -75,9 +76,13 @@ def split(unit,z):
 def shuffle(unit,z):
     c,r=z['counts'],z['readings']
     dating=unit=='NUL10-SPD4-within-rater'
+    game=unit.startswith('NUL10-INV1-')
+    prompt='prompts' in c
     draws=c['shuffles'] if dating else c['draws']
     records=({'interest similarity':dict(parent=r['original'],by_verdict=r['shuffle_decisions'],
                  same_as_parent=r['shuffle_decisions'].get(r['original'],0))} if dating else r.get('comparisons',{}))
+    if game and unit=='NUL10-INV1-forms-within-player':
+        records={arm+' / '+key:data for arm,comparisons in r.items() for key,data in comparisons.items()}
     rows=[]
     for key,a in records.items():
         counts=a['by_verdict']
@@ -86,22 +91,62 @@ def shuffle(unit,z):
         rows.append(base.cell(key+' / same as original '+a['parent'],a['same_as_parent'],draws,'shuffles'))
         for decision in sorted(set(counts)|{'met','missed','undecided'}):
             rows.append(base.cell(key+' / '+decision,counts.get(decision,0),draws,'shuffles'))
-    roster=(f"{c['people']} raters, {c['occasions']} decisions." if dating else f"{c['people']} people, {c['days']} eligible person-days.")
-    return rows,dict(question='How often does a within-person shuffle give the original verdict?',
+    if dating:
+        roster=f"{c['people']} raters, {c['occasions']} decisions."
+    elif game:
+        roster=f"{c['people']:,} repeat players and {c['plays']:,} plays."
+    else:
+        roster=f"{c['people']} people, {c['days']} eligible person-days."
+        if prompt:
+            roster+=f" The original clock retained {c['prompts']:,} answered prompts."
+    info=dict(question='How often does a within-person shuffle give the original verdict?',
         prediction='No direction was registered for the shuffle reference.',
-        source='Columbia original keyed speed-dating release, Fisman et al.' if dating else 'openESM member '+unit.split('-')[2]+' and its original item dictionary.',
+        source=('Columbia original keyed speed-dating release, Fisman et al.' if dating else
+                'Rutledge et al., Great Brain Experiment, original repeat-play archive.' if game else
+                'openESM member '+unit.split('-')[2]+' and its original item dictionary.'),
         sample=roster,method=('Shuffle choices within rater and repeat the original fit.' if dating else
+             'Shuffle observed mood ratings within player, keeping play membership, the reward sequence and all rating positions fixed. Refit with and without the published reward histories.' if game else
+             'Shuffle observed feelings within each person across answered prompts. Preserve each missing response and the full original prompt clock.' if prompt else
              'Shuffle observed daily outcomes within each person, leaving missing days fixed. Repeat the original operator with its original uncertainty calculation.'),
         verdict='descriptive shuffle control' if rows else 'unsupported',
         basis=(f'{draws} shuffles for each of {len(records)} comparisons. The table counts each decision and repeats of the original decision.' if rows else r['disposition']),
         limit='Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose.')
+    if unit=='NUL10-INV1-forms-within-player':
+        joint_result=records['with_base / registered_joint']
+        info['headline']='with_base / registered_joint / same as original '+joint_result['parent']
+        info['basis']+=f" The joint decision with the published base matched the original in {joint_result['same_as_parent']} of {draws} shuffles."
+    return rows,info
+
+
+def phone_half(unit,z):
+    c,r=z['counts'],z['readings']
+    if '-own-' in unit:
+        rows,details=personal_settings('INV1-own',z)
+    else:
+        rows=[interval(key,v,c['people']) for key,v in r['decisions'].items()]
+        verdict=joint(r['decisions'])
+        if verdict!=r['registered_joint']:
+            raise ValueError('Joint decision differs from its three registered contrasts')
+        details=dict(question='Does distance weighting outperform the three other carries in this half of the players?',
+                     prediction='With the published reward histories, all three lower interval bounds must exceed zero.',
+                     source='Rutledge et al., Great Brain Experiment, original repeat-play archive.',
+                     sample=f"{c['people']:,} repeat players and {c['plays']:,} plays.",verdict=verdict,
+                     basis='The joint distance-weighting decision was '+verdict+'.',headline='d_beats_b',
+                     method='Hold out the last eligible play and compare prediction gains with 2,000 whole-player draws.',
+                     limit='The game lasts minutes and the roster contains only returning players.')
+    details['method']+=' Use the registered source-player SHA-256 split and the published base.'
+    details['limit']+=' Halving the roster widens uncertainty.'
+    return rows,details
 
 
 def project(unit,z):
-    rows,details=(phone(unit,z) if unit.startswith('SEN1-') else split(unit,z)
+    rows,details=(phone(unit,z) if unit.startswith('SEN1-') else phone_half(unit,z)
+                  if unit.startswith('HLF1-INV1-') else split(unit,z)
                   if unit.startswith('HLF1-') else shuffle(unit,z))
     if unit.startswith('SEN1-'):
         details['short']='Does distance weighting still win under the changed game setting?'
+    elif unit.startswith('HLF1-INV1-'):
+        details['short']='Does the registered game comparison hold in this half?'
     elif unit.startswith('HLF1-'):
         details['short']='Does the registered dating contrast hold in this half?'
     else:

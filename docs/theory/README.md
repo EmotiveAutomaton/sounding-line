@@ -337,3 +337,13 @@ The day-count curve for diary 0039 records how consistently people's usual depre
 | Interest similarity and an initial yes | Undecided | Undecided | Undecided |
 
 The distance-weighted form missed its joint prediction in all five game sensitivity checks. Attraction outweighed shared interests in initial choices in both dating halves. Both halves lacked a second eligible later-date response, and neither income model supplied its complete bootstrap. Both interest-similarity intervals included zero. The game checks concern returning players. Smaller rater groups give wider intervals. Within-person shuffling keeps each person's levels and removes the original ordering or pairing. An undecided result reproduced by shuffling does not validate the original association. [Full control tables and registered comparisons](../exchange/WEEK9_RETURN.md).
+
+## Round 40 repeat-player and diary controls
+
+| Phone-game comparison on withheld plays | First player half | Second player half |
+|---|---|---|
+| Players and plays | 7,763 players, 29,732 plays | 7,700 players, 29,559 plays |
+| Distance-weighted form, registered joint criterion | Missed | Missed |
+| Lower error with own simple carry settings than with another player's | All three play-count bands | All three play-count bands |
+
+In each of two disjoint groups of returning players, the distance-weighted model missed its registered joint prediction. A player's own simple carry settings predicted the last play better than another player's settings in each of the three play-count bands, in both groups. The split tests reproducibility among returning players. The two diary thresholds reuse many of the same people. Shuffling preserves personal rating levels and removes the original timing. These controls measure predictive performance and cannot identify the process that generated it. [Full control tables and registered comparisons](../exchange/WEEK9_RETURN.md).

@@ -1,5 +1,43 @@
 # Week 9 block return
 
+## Round 40 · Block 32 · December 4
+
+**At 09:25 Pacific, Block 33 had 1 running, 1 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 15:17 Pacific. The ready list includes the repeatability shuffle. It awaits its 12 GiB memory reservation. The R48 inventory has zero earlier reports outstanding.**
+
+1. **Wake.** The joint marker and nine terminal receipts were reconciled against the frozen rosters, native completions, output hashes and charges.
+
+2. **Findings.** In each of two disjoint groups of returning players, the distance-weighted model missed its registered joint prediction. A player's own simple carry settings predicted the last play better than another player's settings in each of the three play-count bands, in both groups. With the published reward predictors included, one of 200 within-player mood shuffles met the joint criterion, 11 missed and 188 were undecided. Both literal future-mirror comparisons were undecided in all 200 shuffles on each of the four full-clock diary panels. The four panels cover two diaries at two minimum day counts.
+
+3. **Complete reports.** Each link includes its sample, released quantities, uncertainty and limits.
+
+| Unit | Reading | Result |
+|---|---|---|
+| [HLF1-INV1-forms-half0](r48/W9-HLF1-INV1-forms-half0.md) | missed | The joint distance-weighting decision was missed. |
+| [HLF1-INV1-forms-half1](r48/W9-HLF1-INV1-forms-half1.md) | missed | The joint distance-weighting decision was missed. |
+| [HLF1-INV1-own-half0](r48/W9-HLF1-INV1-own-half0.md) | 3 of 3 registered comparisons met | 2 plays / with_base / b / own_beats_stranger met. 3 plays / with_base / b / own_beats_stranger met. 4+ plays / with_base / b / own_beats_stranger met. |
+| [HLF1-INV1-own-half1](r48/W9-HLF1-INV1-own-half1.md) | 3 of 3 registered comparisons met | 2 plays / with_base / b / own_beats_stranger met. 3 plays / with_base / b / own_beats_stranger met. 4+ plays / with_base / b / own_beats_stranger met. |
+| [NUL10-INV1-forms-within-player](r48/W9-NUL10-INV1-forms-within-player.md) | descriptive shuffle control | 200 shuffles for each of 27 comparisons. The table counts each decision and repeats of the original decision. The joint decision with the published base matched the original in 11 of 200 shuffles. |
+| [NUL10-INV2-0056-days14-all-prompts](r48/W9-NUL10-INV2-0056-days14-all-prompts.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0056-days21-all-prompts](r48/W9-NUL10-INV2-0056-days21-all-prompts.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0057-days14-all-prompts](r48/W9-NUL10-INV2-0057-days14-all-prompts.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV2-0057-days21-all-prompts](r48/W9-NUL10-INV2-0057-days21-all-prompts.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+
+4. **Limits.** The split tests reproducibility among returning players. The two diary thresholds reuse many of the same people. Shuffling preserves personal rating levels and removes the original timing. These controls measure predictive performance and cannot identify the process that generated it.
+
+5. **Controls.** The two player groups were assigned by hashing the source player ID. Each interval uses 2,000 whole-player resamples.
+
+| Phone-game comparison on withheld plays | First player half | Second player half |
+|---|---|---|
+| Players and plays | 7,763 players, 29,732 plays | 7,700 players, 29,559 plays |
+| Distance-weighted form, registered joint criterion | Missed | Missed |
+| Lower error with own simple carry settings than with another player's | All three play-count bands | All three play-count bands |
+
+6. **Compute.** Block 32 closed at 09:11 Pacific with 9 completions, 13411.33 CPU-seconds, 226.76 occupied and 1458.15 free slot-minutes. This block used zero sealed calls.
+
+7. **Next block.** Five local controls passed qualification. Two shuffle mood within returning players to check the personal-setting and repeatability comparisons. Two split dating raters into disjoint groups. The fifth shuffles the decision within rater. The game jobs keep separate shuffle progress and CPU heartbeat files.
+
+8. **Wake and evidence.** At 09:25 Pacific, Block 33 had 1 running, 1 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 15:17 Pacific. [Block rosters and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md).
+
 ## Round 40 · Blocks 29–31 · December 4
 
 **At 05:45 Pacific, Block 32 had 2 running, 4 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 11:41 Pacific. Earlier public reports outstanding in the R48 inventory: 0.**

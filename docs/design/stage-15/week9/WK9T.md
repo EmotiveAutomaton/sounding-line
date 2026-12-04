@@ -1,5 +1,17 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Block 32 · December 4
+
+In each of two disjoint groups of returning players, the distance-weighted model missed its registered joint prediction. A player's own simple carry settings predicted the last play better than another player's settings in each of the three play-count bands, in both groups. With the published reward predictors included, one of 200 within-player mood shuffles met the joint criterion, 11 missed and 188 were undecided. Both literal future-mirror comparisons were undecided in all 200 shuffles on each of the four full-clock diary panels. The four panels cover two diaries at two minimum day counts.
+
+| Phone-game comparison on withheld plays | First player half | Second player half |
+|---|---|---|
+| Players and plays | 7,763 players, 29,732 plays | 7,700 players, 29,559 plays |
+| Distance-weighted form, registered joint criterion | Missed | Missed |
+| Lower error with own simple carry settings than with another player's | All three play-count bands | All three play-count bands |
+
+[Reports, uncertainty and control counts](../../../exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Blocks 29–31 · December 4
 
 The distance-weighted form missed its joint prediction in all five game sensitivity checks. Attraction outweighed shared interests in initial choices in both dating halves. Both halves lacked a second eligible later-date response, and neither income model supplied its complete bootstrap. Both interest-similarity intervals included zero. Of 200 within-rater shuffles, 191 reproduced the undecided interest-similarity verdict, five met the positive direction and four missed it. In diary 0039, none of the 200 shuffles at either day threshold reproduced the original positive comparison of total versus adapting carry. The two thresholds use overlapping people.

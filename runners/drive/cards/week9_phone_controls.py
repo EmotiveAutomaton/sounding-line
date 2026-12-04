@@ -128,7 +128,7 @@ def run(unit,directory,mode):
                 tallies[arm][key][value['verdict']]+=1
             if arm=='with_base':
                 tallies[arm]['registered_joint'][joint(d)]+=1
-        atomic(directory/'PROGRESS.json',dict(completed_shuffles=draw,target=200))
+        atomic(directory/'SHUFFLE_PROGRESS.json',dict(completed_shuffles=draw,target=200))
     results={arm:{k:dict(parent=baseline[arm][k],by_verdict=dict(counter),
                   same_as_parent=counter[baseline[arm][k]]) for k,counter in rows.items()}
              for arm,rows in tallies.items()}

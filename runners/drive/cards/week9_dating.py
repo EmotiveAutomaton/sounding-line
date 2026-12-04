@@ -24,7 +24,7 @@ def fixture():
                                          'other-rater scale and count']}
 
 
-def run(card,unit,d,mode):
+def panel(card):
     _,path,rec=earlier.source()
     fields=['iid','pid','dec','attr','intel','amb','amb3_1' if card=='BND1' else 'order']
     with ZipFile(path) as z, z.open(rec['csv_member']) as stream:
@@ -37,17 +37,31 @@ def run(card,unit,d,mode):
     counts=dict(source_rows=len(frame),keyed=len(keyed),occasions=len(base),people=base.iid.nunique(),
                 partners=base.pid.nunique(),excluded_rows=len(frame)-len(base),
                 missing_by_field=frame[fields].isna().sum().to_dict())
-    # Strong, previously established attractiveness-choice control in these arrays, within rater.
+    return base,counts
+
+
+def positive_control(base):
     centered=base[['dec','c_attr']]-base.groupby('iid')[['dec','c_attr']].transform('mean')
     control=float((centered.dec*centered.c_attr).sum()/(centered.c_attr**2).sum())
     if not control>0:
         raise ValueError('Positive attractiveness control failed')
+    return control
+
+
+def settings(base):
+    targets=['level','slope_0','slope_1','slope_2']
+    return local.slopes(base.dec.to_numpy(),base[['c_attr','c_intel','c_amb']].to_numpy(),
+                        base.iid.to_numpy(int),base.order.to_numpy(int)%2,
+                        [(k,k,'repeats',.5) for k in targets])
+
+
+def run(card,unit,d,mode):
+    base,counts=panel(card)
+    control=positive_control(base)
     if card=='BND1':
         op=local.bundle.operator('band')
         result=op.run(*(base[k].to_numpy() for k in ['dec','iid','pid','c_intel','c_amb','c_attr','amb3_1']),seed=39)
         result['decisions']={k:op.verdict(result,k,m=.03) for k in ('int_draws','band','inside')}
     else:
-        targets=['level','slope_0','slope_1','slope_2']
-        result=local.slopes(base.dec.to_numpy(),base[cc].to_numpy(),base.iid.to_numpy(int),
-                            base.order.to_numpy(int)%2,[(k,k,'repeats',.5) for k in targets])
+        result=settings(base)
     local.summary(d,mode,counts,{'within_rater_attractiveness_slope':control},result)
