@@ -1,0 +1,74 @@
+{
+  "unit": "INV0-diary-clock1",
+  "card": "INV0",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T04:51:30.713585+00:00",
+  "terminal_sha256": "2c72bdca156c07865c73a629b3c7de9db28d93d8d99769baa3c763ef0448c973",
+  "review_sha256": "7b315f2590a7880433fbe7540e3a527550fd2977fb20829da52df3be8d72984e",
+  "charged_cpu_seconds": 1397.984375,
+  "cost_sha256": "c1aa80b0388dae8d5d698d11d8227c1306f4e7e5c058b50d4f1c2c6c675559fc",
+  "checked_outputs": {
+    "REPLAY.json": "f8fac91365b68d985eabb4ed73405e7d47ee512b5997818f850be97d1a896a01",
+    "execute_SUMMARY.json": "86baffe7ffc75353a90218d8666f9168be82b8716dce944324acd62da35d2779",
+    "pf_diary_forms.txt": "5a0942504ddef89669b4db2beab09f95b86cac18c13e860ea9529698b7c97c40"
+  },
+  "counts": {
+    "0039": {
+      "at_least_14_days": 472,
+      "at_least_21_days": 451,
+      "median_days": 64.0,
+      "median_prompts_per_observed_day": 1.0,
+      "occasions": 28027,
+      "people": 515,
+      "person_days": 28020
+    },
+    "0056": {
+      "at_least_14_days": 219,
+      "at_least_21_days": 149,
+      "median_days": 16.5,
+      "median_prompts_per_observed_day": 3.0,
+      "occasions": 17538,
+      "people": 316,
+      "person_days": 5783
+    },
+    "0057": {
+      "at_least_14_days": 441,
+      "at_least_21_days": 154,
+      "median_days": 7.0,
+      "median_prompts_per_observed_day": 2.0,
+      "occasions": 38458,
+      "people": 2122,
+      "person_days": 17553
+    },
+    "0064": {
+      "at_least_14_days": 208,
+      "at_least_21_days": 148,
+      "median_days": 21.0,
+      "median_prompts_per_observed_day": 6.0,
+      "occasions": 29178,
+      "people": 245,
+      "person_days": 4736
+    },
+    "0072": {
+      "at_least_14_days": 338,
+      "at_least_21_days": 73,
+      "median_days": 16.0,
+      "median_prompts_per_observed_day": 1.0,
+      "occasions": 7747,
+      "people": 562,
+      "person_days": 7747
+    }
+  },
+  "control": {
+    "chronological_order": true,
+    "clock_rejects_invalid_person": true,
+    "constructed": true,
+    "disjoint_play_bands": true,
+    "distinct_day_floor": true,
+    "repeated_prompts_count_separately": true,
+    "signed_complete_items": true,
+    "validated_answer_time": true
+  },
+  "world_table": "INV0-diary-clock1-worlds.tsv",
+  "world_table_sha256": "8970a01036198e389f24324cd27b221bf96243abb49c4471105a79cf6342abd9"
+}

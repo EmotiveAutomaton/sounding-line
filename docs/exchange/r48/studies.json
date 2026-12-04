@@ -4628,5 +4628,22 @@
     "withheld": "Only the approved aggregate table and its scope are reported.",
     "class": "S",
     "headline": "Extraversion / held-out correlation"
+  },
+  "W9-INV0-diary-clock1": {
+    "week": 9,
+    "question": "How often did the registered method recover each constructed diary condition?",
+    "short": "How often did the registered method recover each constructed diary condition?",
+    "prediction": "This method table has no directional prediction.",
+    "source": "Original Round 40 constructed worlds and previously admitted diary roster metadata.",
+    "sample": "0056 and 0057 census counts in this unit describe valid interaction prompts. The full constructed table is retained with the evidence.",
+    "method": "Run the original simulation with its own seeds and compare all emitted rows with the pinned reference.",
+    "verdict": "method table verified",
+    "basis": "64 constructed cells. The recomputed values match the supplied table.",
+    "limit": "The worlds implement their own assumptions. Recovery can differ on real diaries.",
+    "record": "results/phase_2_4_stage_15/WEEK9/INV0-diary-clock1.json",
+    "status": "released aggregates",
+    "withheld": "Only the approved aggregate table and its scope are reported.",
+    "class": "P",
+    "headline": "0039 / observed person-days"
   }
 }

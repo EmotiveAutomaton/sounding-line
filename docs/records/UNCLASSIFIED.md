@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2460 legacy records retained; 12 reviewed annotations; 2448 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2461 legacy records retained; 12 reviewed annotations; 2449 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2258,6 +2258,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-FLM1-consensus-curves](../../results/phase_2_4_stage_15/WEEK9/FLM1-consensus-curves.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91955) |
 | [S15-W9-FLM1-leadlag-replay](../../results/phase_2_4_stage_15/WEEK9/FLM1-leadlag-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91951) |
 | [S15-W9-INV0-diary](../../results/phase_2_4_stage_15/WEEK9/INV0-diary.json) | unknown / unreviewed | unknown | technical stop / none recorded | [original](../../FINDINGS.md#L93199) |
+| [S15-W9-INV0-diary-clock1](../../results/phase_2_4_stage_15/WEEK9/INV0-diary-clock1.json) | unknown / unreviewed | unknown | method table verified / none recorded | [original](../../FINDINGS.md#L93308) |
 | [S15-W9-INV0-game](../../results/phase_2_4_stage_15/WEEK9/INV0-game.json) | unknown / unreviewed | unknown | method table verified / none recorded | [original](../../FINDINGS.md#L93193) |
 | [S15-W9-INV0-items](../../results/phase_2_4_stage_15/WEEK9/INV0-items.json) | unknown / unreviewed | unknown | technical stop / none recorded | [original](../../FINDINGS.md#L93205) |
 | [S15-W9-INV0-items-clock1](../../results/phase_2_4_stage_15/WEEK9/INV0-items-clock1.json) | unknown / unreviewed | unknown | method table verified / none recorded | [original](../../FINDINGS.md#L93241) |

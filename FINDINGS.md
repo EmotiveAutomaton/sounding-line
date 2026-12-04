@@ -93304,3 +93304,10 @@ Does a held-out writer’s topic mix predict the five trait scores? The installe
 
 Fit 32 topics on training writers in each of five folds. Predict the held-out writers with ridge regression. The table uses whole-writer intervals and 200 score shuffles. Invented histories exercise the complete path and supply no finding about people. [Report and table](docs/exchange/r48/W9-TOP1-invented-topic-mix.md).
 
+
+### S15-W9-INV0-diary-clock1
+
+How often did the registered method recover each constructed diary condition? 64 constructed cells. The recomputed values match the supplied table. 0039 / observed person-days = 28020.
+
+Run the original simulation with its own seeds and compare all emitted rows with the pinned reference. The worlds implement their own assumptions. Recovery can differ on real diaries. [Report and table](docs/exchange/r48/W9-INV0-diary-clock1.md).
+

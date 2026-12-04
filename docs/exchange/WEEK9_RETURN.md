@@ -2,7 +2,7 @@
 
 ## Round 40 opening · Blocks 24 and 25 · December 3
 
-**The two-day roster is open and has not run dry.** Both lanes are in CPU-only Gear 2. At the opening return the local lane is running the diary calibration and the sealed lane is running TOP1. The full phone-game fit is first in the queue. At its last admission check it needed 26.0 GiB of shared headroom and 25.6 GiB was available. Smaller qualified studies used the free slots. Earlier studies awaiting a report: **0**.
+**The two-day roster is open and has not run dry.** Both lanes are in CPU-only Gear 2. The local lane finished all four calibration tables and is waiting for the phone fit to clear its memory floor. TOP1 is running on Spark. The full phone-game fit is first in the queue. At its last admission check it needed 26.0 GiB of shared headroom and 25.6 GiB was available. Smaller qualified studies used the free slots. Earlier studies awaiting a report: **0**.
 
 The Week 9 gear accepted the [addendum](../design/stage-15/week9/ADDENDUM_2026-12-03.md), SHA-256 `d5181c6703d98464178e007c473b31897355c603c4ad3d0a361fab468e62fa73`, and the [second preflight bundle](../design/stage-15/week9/PREFLIGHT_2026-12-03_SL.zip), SHA-256 `0b54beb51076e22413e7c797a4734ed7dd02b902e08ba209acbfde24c2e00da6`. All three delivered files, including the [Round 40 theory handoff](../design/stage-15/week6/THEORY_HANDOFF_R40.md), match the bytes published in the opening commit. The old block had zero open reservations before the change. Section 8 adds 1,835,000 seconds in row allowances under the existing 3,700,000 CPU-second campaign ceiling. TOP1 has three calls within the existing 36. Thirteen calls have been charged across Week 9, including TOP1's rehearsal and research submission.
 
@@ -21,7 +21,7 @@ Block 24 armed at **20:10 PT on December 3**. Its last outstanding review was ca
 
 | Row | State | Work, or owner and release condition |
 |---|---|---|
-| INV0 | Running | The game calibration reproduced its 225 rows. All three diary simulations restarted from distinct reviews after the clock repair. The item and night simulations finished, and the diary-forms simulation is running. |
+| INV0 | Landed | The game, diary, item and overnight calibrations reproduced all 225, 64, 15 and 12 reference rows respectively. The three original clock failures and their costs remain filed. [Diary calibration](r48/W9-INV0-diary-clock1.md) |
 | INV1 | Blocked | Sounding Line's memory guard will start the qualified group fit when shared headroom clears its floor. The person-level fits use the game calibration for each setting and count. |
 | INV2 | Runnable | Four primary diary fits finished. The returned 0056 run counted positions after restricting to interaction prompts and is held for correction. Its full-clock replacement, the 14-day checks and the 0057 descriptions have qualified. |
 | INV3 | Runnable | Both status diaries have zero same-prompt overlap between fun and interaction sadness. The descriptive comparisons for 0072, 0063 and 0070 have qualified. |
@@ -50,7 +50,7 @@ Block 24 armed at **20:10 PT on December 3**. Its last outstanding review was ca
 
 Three INV0 attempts stopped before simulation when the validated clock projection omitted the answer-time column. The repair recovered the recorded answer time at each validated row and passed a fixture with shuffled rows and a deliberately invalid respondent clock. Source routing was separately checked for INV3 and INV4. The 0056 and 0057 questionnaires asked fun only on non-interaction prompts and interaction sadness only on interaction prompts. Their same-prompt comparison therefore has no observations. The original technical stops, their charges and the narrowed clock receipts are retained. SET6 and SET7 await a later leg after SET5's fits.
 
-At the next wake, reconcile the two active long jobs and the phone fit, carry any unstarted review forward, and dispatch the prepared units in sheet order. Twenty-four successors have immutable reviews in addition to last-position SET3. [Next block reviews](../design/stage-15/week9/R40_NEXT_BLOCK.json) · [Block state and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Report digest](HELD_RESULTS_DIGEST.md)
+At the next wake, reconcile TOP1 and the admission or completion of the phone fit, carry any unstarted review forward, and dispatch the prepared units in sheet order. Twenty-four successors have immutable reviews in addition to last-position SET3. [Next block reviews](../design/stage-15/week9/R40_NEXT_BLOCK.json) · [Block state and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Report digest](HELD_RESULTS_DIGEST.md)
 
 Delivered reports were acknowledged at session opening and checked again at close. The single next deadline is **December 4 at 02:27 PT**, with an earlier wake on block completion or a registered interrupt.
 
