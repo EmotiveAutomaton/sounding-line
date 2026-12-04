@@ -30,7 +30,7 @@ def index():
     ids={r['id'] for r in ledger['rows']}
     logs={k:[] for k in ('findings','claims','evidence')}
     seen=set()
-    for block in (24,25):
+    for block in range(24,read(STATE/'active.json')['block']+1):
         for i in read(STATE/f'block-{block}/plan.json')['units']:
             unit=i['unit'];key='W9-'+unit;cid='S15-'+key;card=i['card']
             if key not in specs or cid in seen or cid in ids:continue
@@ -50,13 +50,14 @@ def index():
             logs['evidence'].append(json.dumps(dict(id=cid,date=rec['terminal_at'][:10],question=s['question'],
                 data=s['source'],estimate=note,interval=band,bar=s['prediction'],verdict=s['verdict'],
                 limit=s['limit'],claims=[],family=card),ensure_ascii=False))
-            claim=unit=='TOP1-registered-writers'
+            claim=(unit=='TOP1-registered-writers' or card in ('INV1','INV2','INV4','SPD1','SPD2','SET5')) and bool(primary)
             ledger['rows'].append(dict(id=cid,at=rec['terminal_at'],card=card,record_kind='claim' if claim else 'run',estimand=s['question'],
                 estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],
                 scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 40 unit'),
                 pursuit='Apply the registered row and branch rules in the addendum.',warrant=s['method'],
                 public_wording=note,detail='WEEK9/'+unit+'.json',source=dict(file='FINDINGS.md',line=0,anchor=anchor,source_sha256=''),
-                supersedes=[],superseded_by=[],correction_class=None,theory_tags=['R40-C1'] if claim else [],theory_claims=[],activation=[],by_construction=card=='INV0'))
+                supersedes=[],superseded_by=[],correction_class=None,theory_tags=['R40-C1'] if card=='TOP1' and claim else [],
+                theory_claims=[],activation=[],by_construction=card in ('INV0','KIN1')))
     if not seen:
         return
     append(ROOT/'FINDINGS.md',logs['findings'])

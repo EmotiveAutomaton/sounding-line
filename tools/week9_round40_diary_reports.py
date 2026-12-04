@@ -10,6 +10,7 @@ sys.path.insert(0,str(ROOT))
 from runners.stage14.common import filehash,read
 from tools import week9_round40_reports as base
 from tools.week8_filing import write
+from tools import week9_round40_fit_reports as fits
 
 Q={'INV0':'How often did the registered method recover each constructed diary condition?',
    'INV1':'Does a carry weighted by distance from a player’s own reference predict ratings on their last play better than the three registered alternatives?',
@@ -63,9 +64,10 @@ def diary(card,u,summary):
             t=x['table'];count=t['counts']['n_people']
             for k in ('d','slope_a','slope_b','d_inner'):
                 if t.get(k) is not None:
-                    rows.append(base.cell(item+' / '+k,t[k],count,'people',(t[k+'_lo'],t[k+'_hi'])))
+                    people=t['counts'].get('n_people_inner',count) if k=='d_inner' else count
+                    rows.append(base.cell(item+' / '+k,t[k],people,'people',(t[k+'_lo'],t[k+'_hi'])))
             states.append(item+' / falls '+x['decisions']['falls']['verdict']+', alike '+x['decisions']['alike']['verdict'])
-        state='could not say' if not rows else 'paired-item comparison'
+        state='could not say' if not rows else ('descriptive item comparison' if m in ('0063','0070','0072') else 'paired-item comparison')
         basis='. '.join(states)+'.'
         if m in ('0056','0057'):
             basis+=' The source routed fun to non-interaction prompts and interaction sadness to interaction prompts. Their same-prompt overlap is zero.'
@@ -78,7 +80,8 @@ def diary(card,u,summary):
             t=x['table'];count=t['counts']['n_people']
             for k in ('phi_night','phi_day','d_decay','d_step','tau','c'):
                 if t.get(k) is not None:
-                    rows.append(base.cell(feeling+' / '+k,t[k],count,'people',(t[k+'_lo'],t[k+'_hi'])))
+                    people=t['counts'].get('n_people_night_pairs',count) if k=='phi_night' else t['counts'].get('n_people_day_pairs',count) if k=='phi_day' else count
+                    rows.append(base.cell(feeling+' / '+k,t[k],people,'people',(t[k+'_lo'],t[k+'_hi'])))
             states.append(feeling+' / carries '+x['decisions']['carries']['verdict']+', above decay '+x['decisions']['above_decay']['verdict'])
         basis='. '.join(states)+'.';state='overnight comparison'
     return rows,sample,state,basis
@@ -114,7 +117,9 @@ def phone_forms(summary):
 
 def file_item(item,specs,locks):
     card,u=item['card'],item['unit']
-    if card not in Q:return
+    fit_report = (u in ('INV1-own','INV1-repeat','SPD1-keyed','SPD2-keyed','KIN1-made')
+                  or u.startswith('SET5-fits-'))
+    if card not in Q and not fit_report:return
     d=base.gear.ROOT/u;end=d/'COMPLETE.json'
     if not end.is_file():return
     t=read(end);cost=read(d/'COST.json')
@@ -167,8 +172,11 @@ def file_item(item,specs,locks):
     else:
         assert all(filehash(d/k)==v for k,v in t['results'].items())
         z=read(d/'execute_SUMMARY.json');public.update(checked_outputs=t['results'],counts=z['counts'],control=z['control'])
-        limit=LIMIT[card]
-        if card=='INV0':
+        limit=LIMIT.get(card,'')
+        if fit_report:
+            rows,details=fits.project(u,card,d,z)
+            src,sample,method,kind,basis,limit=(details[k] for k in ('source','sample','method','verdict','basis','limit'))
+        elif card=='INV0':
             src='Original Round 40 constructed worlds and previously admitted diary roster metadata.'
             table,=[d/k for k in t['results'] if k.startswith('pf_') and k.endswith('.txt')]
             text=table.read_text(encoding='utf8')
@@ -200,16 +208,18 @@ def file_item(item,specs,locks):
     w.writeheader();w.writerows(rows)
     path=base.reports.OUT/(k+'.csv');write(path,buf.getvalue())
     if sealed:locks[k]=filehash(path)
-    spec=dict(week=9,question=Q[card],short=Q[card],prediction=P[card],source=src,sample=sample,method=method,
+    spec=dict(week=9,question=Q.get(card,''),short=Q.get(card,''),prediction=P.get(card,''),source=src,sample=sample,method=method,
               verdict=kind,basis=basis,limit=limit,record=rec.relative_to(ROOT).as_posix(),
               status='released aggregates' if rows else kind,withheld='Only the approved aggregate table and its scope are reported.')
     spec['class']='S' if sealed else 'P'
     if card=='INV1':
         spec['short']='Does distance weighting outperform three alternatives on a player’s final play?'
     if rows:
-        headline='published base / d_beats_b' if card=='INV1' else 'T_minus_Flit'
+        headline={'INV1':'published base / d_beats_b','INV4':'int_sad / phi_night'}.get(card,'T_minus_Flit')
         spec['headline']=next((r['quantity'] for r in rows if r['quantity']==headline),rows[0]['quantity'])
     else:spec['no_headline']='No registered numerical comparison'
+    if fit_report:
+        spec.update(details)
     specs[k]=spec
 
 

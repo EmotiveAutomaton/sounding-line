@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2463 legacy records retained; 12 reviewed annotations; 2451 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2489 legacy records retained; 12 reviewed annotations; 2477 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2265,14 +2265,29 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-INV0-night](../../results/phase_2_4_stage_15/WEEK9/INV0-night.json) | unknown / unreviewed | unknown | technical stop / none recorded | [original](../../FINDINGS.md#L93211) |
 | [S15-W9-INV0-night-clock1](../../results/phase_2_4_stage_15/WEEK9/INV0-night-clock1.json) | unknown / unreviewed | unknown | method table verified / none recorded | [original](../../FINDINGS.md#L93247) |
 | [S15-W9-INV1-forms](../../results/phase_2_4_stage_15/WEEK9/INV1-forms.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L93315) |
+| [S15-W9-INV1-own](../../results/phase_2_4_stage_15/WEEK9/INV1-own.json) | unknown / unreviewed | unknown | 3 of 3 registered comparisons met / none recorded | [original](../../FINDINGS.md#L93341) |
+| [S15-W9-INV1-repeat](../../results/phase_2_4_stage_15/WEEK9/INV1-repeat.json) | unknown / unreviewed | unknown | 3 of 3 registered comparisons met / none recorded | [original](../../FINDINGS.md#L93347) |
+| [S15-W9-INV2-0039-days14](../../results/phase_2_4_stage_15/WEEK9/INV2-0039-days14.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93401) |
 | [S15-W9-INV2-0039-days21](../../results/phase_2_4_stage_15/WEEK9/INV2-0039-days21.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93253) |
+| [S15-W9-INV2-0056-days14-all-prompts](../../results/phase_2_4_stage_15/WEEK9/INV2-0056-days14-all-prompts.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93419) |
 | [S15-W9-INV2-0056-days21](../../results/phase_2_4_stage_15/WEEK9/INV2-0056-days21.json) | unknown / unreviewed | unknown | clock projection under correction / none recorded | [original](../../FINDINGS.md#L93271) |
+| [S15-W9-INV2-0056-days21-all-prompts](../../results/phase_2_4_stage_15/WEEK9/INV2-0056-days21-all-prompts.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93353) |
+| [S15-W9-INV2-0057-days14-all-prompts](../../results/phase_2_4_stage_15/WEEK9/INV2-0057-days14-all-prompts.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93425) |
+| [S15-W9-INV2-0057-days21-all-prompts](../../results/phase_2_4_stage_15/WEEK9/INV2-0057-days21-all-prompts.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93431) |
+| [S15-W9-INV2-0064-days14](../../results/phase_2_4_stage_15/WEEK9/INV2-0064-days14.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93407) |
 | [S15-W9-INV2-0064-days21](../../results/phase_2_4_stage_15/WEEK9/INV2-0064-days21.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93259) |
+| [S15-W9-INV2-0072-days14](../../results/phase_2_4_stage_15/WEEK9/INV2-0072-days14.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93413) |
 | [S15-W9-INV2-0072-days21](../../results/phase_2_4_stage_15/WEEK9/INV2-0072-days21.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93265) |
 | [S15-W9-INV3-0056](../../results/phase_2_4_stage_15/WEEK9/INV3-0056.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93277) |
 | [S15-W9-INV3-0057](../../results/phase_2_4_stage_15/WEEK9/INV3-0057.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93283) |
+| [S15-W9-INV3-0063](../../results/phase_2_4_stage_15/WEEK9/INV3-0063.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L93389) |
+| [S15-W9-INV3-0070](../../results/phase_2_4_stage_15/WEEK9/INV3-0070.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L93395) |
+| [S15-W9-INV3-0072](../../results/phase_2_4_stage_15/WEEK9/INV3-0072.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L93383) |
 | [S15-W9-INV4-0056](../../results/phase_2_4_stage_15/WEEK9/INV4-0056.json) | unknown / unreviewed | unknown | clock projection under correction / none recorded | [original](../../FINDINGS.md#L93289) |
+| [S15-W9-INV4-0056-all-prompts](../../results/phase_2_4_stage_15/WEEK9/INV4-0056-all-prompts.json) | unknown / unreviewed | unknown | overnight comparison / none recorded | [original](../../FINDINGS.md#L93359) |
 | [S15-W9-INV4-0057](../../results/phase_2_4_stage_15/WEEK9/INV4-0057.json) | unknown / unreviewed | unknown | clock projection under correction / none recorded | [original](../../FINDINGS.md#L93295) |
+| [S15-W9-INV4-0057-all-prompts](../../results/phase_2_4_stage_15/WEEK9/INV4-0057-all-prompts.json) | unknown / unreviewed | unknown | overnight comparison / none recorded | [original](../../FINDINGS.md#L93365) |
+| [S15-W9-KIN1-made](../../results/phase_2_4_stage_15/WEEK9/KIN1-made.json) | unknown / unreviewed | unknown | constructed reference matched / none recorded | [original](../../FINDINGS.md#L93437) |
 | [S15-W9-NKY2-cell-contrast-replay](../../results/phase_2_4_stage_15/WEEK9/NKY2-cell-contrast-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91943) |
 | [S15-W9-NKY2-episode-comparisons](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-comparisons.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L91947) |
 | [S15-W9-NKY2-episode-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/NKY2-episode-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91935) |
@@ -2307,6 +2322,15 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-SET4-game-model-comparison-FM](../../results/phase_2_4_stage_15/WEEK9/SET4-game-model-comparison-FM.json) | unknown / unreviewed | unknown | standard terms preferred / none recorded | [original](../../FINDINGS.md#L93229) |
 | [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
 | [S15-W9-SET5-ewhvs-ratings-admission](../../results/phase_2_4_stage_15/WEEK9/SET5-ewhvs-ratings-admission.json) | unknown / unreviewed | unknown | source admitted / none recorded | [original](../../FINDINGS.md#L91927) |
+| [S15-W9-SET5-fits-0039](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-0039.json) | unknown / unreviewed | unknown | registered settings by item / none recorded | [original](../../FINDINGS.md#L93443) |
+| [S15-W9-SET5-fits-0056](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-0056.json) | unknown / unreviewed | unknown | registered settings by item / none recorded | [original](../../FINDINGS.md#L93455) |
+| [S15-W9-SET5-fits-0057](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-0057.json) | unknown / unreviewed | unknown | registered settings by item / none recorded | [original](../../FINDINGS.md#L93479) |
+| [S15-W9-SET5-fits-0062](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-0062.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L93467) |
+| [S15-W9-SET5-fits-0063](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-0063.json) | unknown / unreviewed | unknown | registered settings by item / none recorded | [original](../../FINDINGS.md#L93485) |
+| [S15-W9-SET5-fits-0064](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-0064.json) | unknown / unreviewed | unknown | registered settings by item / none recorded | [original](../../FINDINGS.md#L93449) |
+| [S15-W9-SET5-fits-0070](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-0070.json) | unknown / unreviewed | unknown | registered settings by item / none recorded | [original](../../FINDINGS.md#L93491) |
+| [S15-W9-SET5-fits-0072](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-0072.json) | unknown / unreviewed | unknown | registered settings by item / none recorded | [original](../../FINDINGS.md#L93461) |
+| [S15-W9-SET5-fits-ewhvs](../../results/phase_2_4_stage_15/WEEK9/SET5-fits-ewhvs.json) | unknown / unreviewed | unknown | no settings passed the count gate / none recorded | [original](../../FINDINGS.md#L93473) |
 | [S15-W9-SET8-0039-days-14](../../results/phase_2_4_stage_15/WEEK9/SET8-0039-days-14.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92283) |
 | [S15-W9-SET8-0039-days-21](../../results/phase_2_4_stage_15/WEEK9/SET8-0039-days-21.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92291) |
 | [S15-W9-SET8-0039-days-30](../../results/phase_2_4_stage_15/WEEK9/SET8-0039-days-30.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92299) |
@@ -2441,6 +2465,8 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-SHP1-registered-short-list](../../results/phase_2_4_stage_15/WEEK9/SHP1-registered-short-list.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../FINDINGS.md#L91959) |
 | [S15-W9-SHP5-shape-reference](../../results/phase_2_4_stage_15/WEEK9/SHP5-shape-reference.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L92267) |
 | [S15-W9-SPD0-binding](../../results/phase_2_4_stage_15/WEEK9/SPD0-binding.json) | unknown / unreviewed | unknown | binding verified / none recorded | [original](../../FINDINGS.md#L93217) |
+| [S15-W9-SPD1-keyed](../../results/phase_2_4_stage_15/WEEK9/SPD1-keyed.json) | unknown / unreviewed | unknown | first prediction met, follow-up unsupported / none recorded | [original](../../FINDINGS.md#L93371) |
+| [S15-W9-SPD2-keyed](../../results/phase_2_4_stage_15/WEEK9/SPD2-keyed.json) | unknown / unreviewed | unknown | income advantage missed / none recorded | [original](../../FINDINGS.md#L93377) |
 | [S15-W9-TMP6r-invented-equal-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-invented-equal-turns.json) | unknown / unreviewed | unknown | rehearsal passed / none recorded | [original](../../FINDINGS.md#L91987) |
 | [S15-W9-TMP6r-known-roster-five-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-known-roster-five-turns.json) | unknown / unreviewed | unknown | pilot released / none recorded | [original](../../FINDINGS.md#L91995) |
 | [S15-W9-TMP6r-known-roster-hundred-turns](../../results/phase_2_4_stage_15/WEEK9/TMP6r-known-roster-hundred-turns.json) | unknown / unreviewed | unknown | affect table released; trait comparison withheld / none recorded | [original](../../FINDINGS.md#L91999) |

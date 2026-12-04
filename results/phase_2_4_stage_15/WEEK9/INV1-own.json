@@ -1,0 +1,67 @@
+{
+  "unit": "INV1-own",
+  "card": "INV1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T09:29:18.480562+00:00",
+  "terminal_sha256": "8ea91921cf82bc743c5fcf35933f22d26856519f9238f1c3be8db5c872d87964",
+  "review_sha256": "e2fb402f922f8d69faed997e68f6509b5856aa2387b9548b3d02e0a451990d61",
+  "charged_cpu_seconds": 51.15625,
+  "cost_sha256": "3dbde5fbcee412065559124416261bdc79d09503a0c11e6b4d6399973c0915d8",
+  "checked_outputs": {
+    "REPLAY.json": "23cd12532f627170650743e3ee9c1fd6c7785ef4f28fe2c9fee2f57867f2fdc4",
+    "execute_SUMMARY.json": "90f3a15dd541f4a752f6335b6675c197b2eaae18cf5e79e7aafbb7ec7804a875"
+  },
+  "counts": {
+    "ambiguous_people_excluded": 5,
+    "one_play_people_excluded": 31599,
+    "people": 15463,
+    "people_with_consecutive_pairs": 14544,
+    "plays": 59291
+  },
+  "control": {
+    "independent_base_agrees": true,
+    "published_sums_2": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "published_sums_3": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "published_sums_4+": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "trial_zero_and_missing_positions": true,
+    "unmeasurable_settings_excluded": true,
+    "whole_player_play_counts": true,
+    "wrong_certain_value_detected": true
+  }
+}

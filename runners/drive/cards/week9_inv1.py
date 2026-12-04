@@ -23,6 +23,9 @@ COMPARISONS = ('d_beats_b','c_beats_b','e_beats_b','bk_beats_b','d_beats_c','d_b
 
 
 def design(unit):
+    if unit in ('INV1-first','INV1-four','INV1-bands'):
+        from . import week9_inv1_variants as variants
+        return variants.design(unit)
     if unit not in ('INV1-forms','INV1-own','INV1-repeat'):
         raise ValueError('Unregistered group-forms unit')
     source=phone.design('SET2','SET2-phone')
@@ -64,6 +67,7 @@ def base_check(op, plays, rho):
 
 
 def fixture():
+    from .week9_inv1_variants import panel_fixture
     plays=np.zeros((2,30,15))
     plays[:,:,9]=np.nan
     plays[:,[0,3,5,8,10,13,15,18,20,23,26,29],9]=50.
@@ -81,7 +85,7 @@ def fixture():
     planted=[dict(form='b_k',setting='kappa',plays=n,usable=n>=4) for n in (2,3,4,6,8)]
     assert not clears(planted,'b_k','kappa',2) and clears(planted,'b_k','kappa',4)
     assert not clears(planted,'b','rho',4)
-    return dict(trial_zero_and_missing_positions=True,independent_base_agrees=True,wrong_certain_value_detected=True,
+    return dict(panel_fixture(),trial_zero_and_missing_positions=True,independent_base_agrees=True,wrong_certain_value_detected=True,
                 whole_player_play_counts=True,unmeasurable_settings_excluded=True)
 
 
@@ -153,6 +157,9 @@ def personal(unit,directory,plays,people,attempts,counts):
 
 
 def run(unit,directory,mode):
+    if unit in ('INV1-first','INV1-four','INV1-bands'):
+        from . import week9_inv1_variants as variants
+        return variants.run(unit,directory)
     op=common.bundle.operator('carry_forms')
     plays,people,attempts,counts=source()
     if unit in ('INV1-own','INV1-repeat'):

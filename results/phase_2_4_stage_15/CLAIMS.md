@@ -2479,3 +2479,30 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-INV1-forms | INV1 | missed | The registered three-way comparison was missed. The independent check covered 256 plays, with 0 disagreements between the two reconstructed histories. |
 
 | S15-W9-TOP1-registered-writers | TOP1 | 5 of 5 released traits met the registered comparison | The installed selector released 5 cells from their common roster. extraversion met, agreeableness met, openness met, conscientiousness met, neuroticism met. Each met comparison has a positive lower confidence limit and an estimate above its own shuffled-writer upper limit. |
+
+| S15-W9-INV1-own | INV1 | 3 of 3 registered comparisons met | 2 plays / with_base / b / own_beats_stranger met. 3 plays / with_base / b / own_beats_stranger met. 4+ plays / with_base / b / own_beats_stranger met. |
+| S15-W9-INV1-repeat | INV1 | 3 of 3 registered comparisons met | 4+ plays / with_base / dial / corrected repeat met. 4+ plays / with_base / rho / corrected repeat met. 4+ plays / without_base / kappa / corrected repeat met. |
+| S15-W9-INV2-0056-days21-all-prompts | INV2 | could not say | The literal-mirror readings were undecided for the running total and undecided for the adapting reference. |
+| S15-W9-INV4-0056-all-prompts | INV4 | overnight comparison | fun / carries met, above decay met. int_enthusiastic / carries met, above decay met. int_sad / carries met, above decay undecided. |
+| S15-W9-INV4-0057-all-prompts | INV4 | overnight comparison | fun / carries undecided, above decay undecided. int_enthusiastic / carries met, above decay met. int_sad / carries met, above decay met. |
+| S15-W9-SPD1-keyed | SPD1 | first prediction met, follow-up unsupported | Attraction exceeded shared interests on the night. The valid follow-up had 71 yes and 0 no answers. The follow-up fit supplied no interpretable contrast under the provider’s coding. |
+| S15-W9-SPD2-keyed | SPD2 | income advantage missed | The income interval included zero. The intelligence weight exceeded the income weight in the paired comparison. |
+| S15-W9-INV3-0072 | INV3 | descriptive item comparison | did_interesting / falls missed, alike met. |
+| S15-W9-INV3-0063 | INV3 | descriptive item comparison | inspired / falls met, alike met. |
+| S15-W9-INV3-0070 | INV3 | descriptive item comparison | enthusiastic / falls met, alike met. |
+| S15-W9-INV2-0039-days14 | INV2 | could not say | The literal-mirror readings were undecided for the running total and undecided for the adapting reference. |
+| S15-W9-INV2-0064-days14 | INV2 | could not say | The literal-mirror readings were undecided for the running total and undecided for the adapting reference. |
+| S15-W9-INV2-0072-days14 | INV2 | could not say | The literal-mirror readings were undecided for the running total and undecided for the adapting reference. |
+| S15-W9-INV2-0056-days14-all-prompts | INV2 | could not say | The literal-mirror readings were undecided for the running total and undecided for the adapting reference. |
+| S15-W9-INV2-0057-days14-all-prompts | INV2 | could not say | The literal-mirror readings were undecided for the running total and undecided for the adapting reference. |
+| S15-W9-INV2-0057-days21-all-prompts | INV2 | could not say | The literal-mirror readings were undecided for the running total and undecided for the adapting reference. |
+| S15-W9-KIN1-made | KIN1 | constructed reference matched | The decision frequencies were compared separately for every registered simulation condition. |
+| S15-W9-SET5-fits-0039 | SET5 | registered settings by item | Eligible settings and held-out comparisons: 1 met. |
+| S15-W9-SET5-fits-0064 | SET5 | registered settings by item | Eligible settings and held-out comparisons: 1 heldout met, 3 heldout undecided, 4 met, 3 undecided. Dial comparisons: needs/afraid undecided at 0.5, needs/angry undecided at 0.5, needs/sad undecided at 0.5. |
+| S15-W9-SET5-fits-0056 | SET5 | registered settings by item | Eligible settings and held-out comparisons: 8 met. |
+| S15-W9-SET5-fits-0072 | SET5 | registered settings by item | Eligible settings and held-out comparisons: 1 heldout met, 4 met. |
+| S15-W9-SET5-fits-0062 | SET5 | could not say | Only 6 people and 11 occasions survived the clock rule. The registered directional control and settings estimate could not be evaluated. |
+| S15-W9-SET5-fits-ewhvs | SET5 | no settings passed the count gate | Eligible settings and held-out comparisons: 1 heldout missed. |
+| S15-W9-SET5-fits-0057 | SET5 | registered settings by item | Eligible settings and held-out comparisons: 4 met. |
+| S15-W9-SET5-fits-0063 | SET5 | registered settings by item | Eligible settings and held-out comparisons: 1 heldout missed, 3 met. |
+| S15-W9-SET5-fits-0070 | SET5 | registered settings by item | Eligible settings and held-out comparisons: 3 met. |

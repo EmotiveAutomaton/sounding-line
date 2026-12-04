@@ -1,0 +1,34 @@
+{
+  "unit": "INV4-0056-all-prompts",
+  "card": "INV4",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T06:14:57.063022+00:00",
+  "terminal_sha256": "1ab9f82ea856e336b1fb66f64f97116b41f13f413a28a8bba14c43d30e7a2674",
+  "review_sha256": "103e306c562e69b289bad4505579d3b4db6550ad81ad3fe5db931ab7a933a2e6",
+  "charged_cpu_seconds": 1.40625,
+  "cost_sha256": "beedad3b69bc257db9d579651da3d32edf7b0864e39d653476fb7e30bb358b2d",
+  "checked_outputs": {
+    "REPLAY.json": "667ee437caf9749df56a049dc1565f25a1383c9aea6358cb91ec342e7508655d",
+    "execute_SUMMARY.json": "413d62cac6f9f76df4464d3eab844d14616686079e973a31774d3c71ba4e9499"
+  },
+  "counts": {
+    "member": "0056",
+    "occasions": 28652,
+    "people": 320,
+    "person_days": 6093,
+    "usable_by_item": {
+      "fun": 11114,
+      "int_enthusiastic": 17538,
+      "int_sad": 17538
+    }
+  },
+  "control": {
+    "chronological_order": true,
+    "clock_rejects_invalid_person": true,
+    "disjoint_item_branches_preserved": true,
+    "distinct_day_floor": true,
+    "intervening_prompt_preserved": true,
+    "signed_complete_items": true,
+    "validated_answer_time": true
+  }
+}

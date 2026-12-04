@@ -1,0 +1,41 @@
+{
+  "unit": "INV1-repeat",
+  "card": "INV1",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T09:49:20.343278+00:00",
+  "terminal_sha256": "0aae4deaa4ad2c9b0e44f4d79c49717b347e1e94394fd104b1588f5e584b5f19",
+  "review_sha256": "d8245b225285a093e65c6ac845e277eeccae07d3701d197fe3ea478c22a3cff8",
+  "charged_cpu_seconds": 50.703125,
+  "cost_sha256": "699aa5496b24c872b2f9528c5b07e8690450b7143fadd1f7382d76ef0971650d",
+  "checked_outputs": {
+    "REPLAY.json": "198147c50dc4bec8b621546e8f07dcbd9e03aa505ceffd6de2db26607f14a312",
+    "execute_SUMMARY.json": "9af53f0f37d44078b5c35a60781317808c40032632029f2968acbfa44c828c67"
+  },
+  "counts": {
+    "ambiguous_people_excluded": 5,
+    "one_play_people_excluded": 31599,
+    "people": 15463,
+    "people_with_consecutive_pairs": 14544,
+    "plays": 59291
+  },
+  "control": {
+    "independent_base_agrees": true,
+    "published_sums_4+": {
+      "certain_trial_value_mismatches": 0,
+      "max_abs_error": [
+        0.0,
+        0.0
+      ],
+      "mismatched_ratings": [
+        0,
+        0
+      ],
+      "passed": true,
+      "sampled_plays": 256
+    },
+    "trial_zero_and_missing_positions": true,
+    "unmeasurable_settings_excluded": true,
+    "whole_player_play_counts": true,
+    "wrong_certain_value_detected": true
+  }
+}

@@ -93337,3 +93337,178 @@ The fine form released all five traits. Each row uses the same 868 writers and 1
 | Neuroticism | 0.106 | [0.040, 0.169] | 0.066 |
 
 **Curator roll-up.** Topics and schemas, R40 C1. Does subject choice alone carry information about reported traits? Strengthens. All five comparisons met the registered criterion in held-out writers. Topic mix supplies a baseline for the engine’s later comparisons. Whether any topic carries a particular need remains open. Public scope is this single roster and the released aggregate comparisons. The curator has no outstanding decision. [Report and table](docs/exchange/r48/W9-TOP1-registered-writers.md).
+
+### S15-W9-INV1-own
+
+Do personal carry settings predict a last play better than another player’s settings? 2 plays / with_base / b / own_beats_stranger met. 3 plays / with_base / b / own_beats_stranger met. 4+ plays / with_base / b / own_beats_stranger met. 2 plays / with_base / b / own_beats_stranger = 29.302839253949987 [22.671045362286847, 36.691559687292106].
+
+Hold out the last play in each frequency band. Compare mean squared error for own, group and other-player settings with 2,000 whole-player draws. Positive gains favour the personal settings. The game lasts minutes. The update model passed calibration only in the four-or-more band. Its settings can trade off. [Report and table](docs/exchange/r48/W9-INV1-own.md).
+
+### S15-W9-INV1-repeat
+
+Does the personal update share repeat across plays? 4+ plays / with_base / dial / corrected repeat met. 4+ plays / with_base / rho / corrected repeat met. 4+ plays / without_base / kappa / corrected repeat met. 4+ plays / without_base / kappa / corrected repeat = 0.23447217981299368 [0.18723407363143046, 0.278615108688769].
+
+Use players with at least four plays. Compare corrected split-half repeats with their shuffled upper limits. Read dial and fading with the base, and the update share without it. The update share was weakly recovered even in eligible simulations (mean recovery 0.216 to 0.255). The fitted share and fading rate can trade off. [Report and table](docs/exchange/r48/W9-INV1-repeat.md).
+
+### S15-W9-INV2-0056-days21-all-prompts
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = 0.0009039895754079375 [-0.0011658712865264625, 0.0032641026816842772].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0056-days21-all-prompts.md).
+
+### S15-W9-INV4-0056-all-prompts
+
+Does the evening feeling carry into the next morning? fun / carries met, above decay met. int_enthusiastic / carries met, above decay met. int_sad / carries met, above decay undecided. int_sad / phi_night = 0.14123552488155142 [0.062193829434389794, 0.2243862796451498].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. The recorded clock measures when a person answered. Sleep and changes on waking are unobserved. [Report and table](docs/exchange/r48/W9-INV4-0056-all-prompts.md).
+
+### S15-W9-INV4-0057-all-prompts
+
+Does the evening feeling carry into the next morning? fun / carries undecided, above decay undecided. int_enthusiastic / carries met, above decay met. int_sad / carries met, above decay met. int_sad / phi_night = 0.11617049802152471 [0.07230263563513199, 0.1564201184345197].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. The recorded clock measures when a person answered. Sleep and changes on waking are unobserved. [Report and table](docs/exchange/r48/W9-INV4-0057-all-prompts.md).
+
+### S15-W9-SPD1-keyed
+
+Does attraction predict the initial yes, and shared interest predict a later date? Attraction exceeded shared interests on the night. The valid follow-up had 71 yes and 0 no answers. The follow-up fit supplied no interpretable contrast under the provider’s coding. night / first minus second = 0.06529219537083544 [0.044699711902021405, 0.08476935883505991].
+
+Fit initial choices within rater using standardized attributes. At follow-up use one response per person with complete match ratings. Resample whole raters 2,000 times. Only returning raters provide follow-up. The provider documents 1 for yes and 2 for no. [Report and table](docs/exchange/r48/W9-SPD1-keyed.md).
+
+### S15-W9-SPD2-keyed
+
+Does neighbourhood income predict acceptance more strongly than other raters’ intelligence ratings? The income interval included zero. The intelligence weight exceeded the income weight in the paired comparison. within rater / first minus second = -0.0782334554018995 [-0.09888176230311796, -0.05703153382427661].
+
+Predict choices within rater from partner log neighbourhood income and leave-one-rater-out intelligence, both standardized, holding partner career categories fixed. Use 2,000 whole-rater draws. Neighbourhood income describes where a student grew up. It approximates family means and cannot measure standing in the room. [Report and table](docs/exchange/r48/W9-SPD2-keyed.md).
+
+### S15-W9-INV3-0072
+
+Does the fun item fall further than enthusiasm as sadness rises? did_interesting / falls missed, alike met. did_interesting / d = 0.007387625166906796 [0.0005165204134248675, 0.014815879169507938].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Each channel has one item. Similar reports can arise from shared wording, floors or noise. [Report and table](docs/exchange/r48/W9-INV3-0072.md).
+
+### S15-W9-INV3-0063
+
+Does the fun item fall further than enthusiasm as sadness rises? inspired / falls met, alike met. inspired / d = -0.018863332367144728 [-0.025723308823192043, -0.01218410158911592].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Each channel has one item. Similar reports can arise from shared wording, floors or noise. [Report and table](docs/exchange/r48/W9-INV3-0063.md).
+
+### S15-W9-INV3-0070
+
+Does the fun item fall further than enthusiasm as sadness rises? enthusiastic / falls met, alike met. enthusiastic / d = -0.006186906877710861 [-0.011400744212103098, -0.0012524061054117487].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Each channel has one item. Similar reports can arise from shared wording, floors or noise. [Report and table](docs/exchange/r48/W9-INV3-0070.md).
+
+### S15-W9-INV2-0039-days14
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = -0.00038868768361011163 [-0.004873582560792011, 0.0036359846720789364].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0039-days14.md).
+
+### S15-W9-INV2-0064-days14
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = 0.0073438722013658975 [-0.01743400291352354, 0.02363345877336941].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0064-days14.md).
+
+### S15-W9-INV2-0072-days14
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = -0.001180873875403221 [-0.012949140998484867, 0.0029863752393670027].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0072-days14.md).
+
+### S15-W9-INV2-0056-days14-all-prompts
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = -0.000273953425300677 [-0.0014369233597079812, 0.0021618047546172236].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0056-days14-all-prompts.md).
+
+### S15-W9-INV2-0057-days14-all-prompts
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = 0.0004015884991843688 [-0.0017015439092937317, 0.002105364501228611].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0057-days14-all-prompts.md).
+
+### S15-W9-INV2-0057-days21-all-prompts
+
+Does a running shortfall beat its future mirror on unseen diary days? The literal-mirror readings were undecided for the running total and undecided for the adapting reference. T_minus_Flit = 0.0010235369379736348 [-0.000891566439938754, 0.004000218979425096].
+
+Apply the pinned original operator with 2,000 whole-person draws where participants support the estimate. The report retains the observed count or the explicit failure to bind. Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect. [Report and table](docs/exchange/r48/W9-INV2-0057-days21-all-prompts.md).
+
+### S15-W9-KIN1-made
+
+Can the registered friendship comparison recover its planted network patterns? The decision frequencies were compared separately for every registered simulation condition. NONE, 600 nodes, grouping 0 / mean_n_edges = 1799.23333.
+
+Rebuild the supplied network worlds and compare decision frequencies in each condition with the reference. Grouping and network structure can produce apparent likeness. Simulated frequencies cannot establish likeness in human friendships. [Report and table](docs/exchange/r48/W9-KIN1-made.md).
+
+### S15-W9-SET5-fits-0039
+
+Which personal feeling levels and need weights repeat across diary days? Eligible settings and held-out comparisons: 1 met. needs/depressed / censored / base / corrected repeat = 0.979650700516334 [0.9721245347902828, 0.9849435941218607].
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-0039.md).
+
+### S15-W9-SET5-fits-0064
+
+Which personal feeling levels and need weights repeat across diary days? Eligible settings and held-out comparisons: 1 heldout met, 3 heldout undecided, 4 met, 3 undecided. Dial comparisons: needs/afraid undecided at 0.5, needs/angry undecided at 0.5, needs/sad undecided at 0.5. needs/afraid / plain / level / corrected repeat = 0.8306400753688992 [0.7456423241108251, 0.8885429337549829].
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-0064.md).
+
+### S15-W9-SET5-fits-0056
+
+Which personal feeling levels and need weights repeat across diary days? Eligible settings and held-out comparisons: 8 met. events/int_angry / censored / base / corrected repeat = 0.8279600783139732 [0.7706047004242301, 0.8700905631951574].
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-0056.md).
+
+### S15-W9-SET5-fits-0072
+
+Which personal feeling levels and need weights repeat across diary days? Eligible settings and held-out comparisons: 1 heldout met, 4 met. needs/did_interesting / plain / level / corrected repeat = 0.8927295330742002 [0.8518009236015969, 0.9220277880854508].
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-0072.md).
+
+### S15-W9-SET5-fits-0062
+
+Which personal feeling levels and need weights repeat across diary days? Only 6 people and 11 occasions survived the clock rule. The registered directional control and settings estimate could not be evaluated. People with valid occasions = 6.
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-0062.md).
+
+### S15-W9-SET5-fits-ewhvs
+
+Which personal feeling levels and need weights repeat across diary days? Eligible settings and held-out comparisons: 1 heldout missed. needs/negative / plain / dial / corrected repeat = 0.1939559617847838 [-0.002418562793084214, 0.3509437205004169].
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-ewhvs.md).
+
+### S15-W9-SET5-fits-0057
+
+Which personal feeling levels and need weights repeat across diary days? Eligible settings and held-out comparisons: 4 met. events/int_angry / censored / base / corrected repeat = 0.7064273474768387 [0.6731252589519667, 0.7355104915550141].
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-0057.md).
+
+### S15-W9-SET5-fits-0063
+
+Which personal feeling levels and need weights repeat across diary days? Eligible settings and held-out comparisons: 1 heldout missed, 3 met. needs/anxious / censored / base / corrected repeat = 0.7719980251190425 [0.6669504404696964, 0.8463452009018922].
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-0063.md).
+
+### S15-W9-SET5-fits-0070
+
+Which personal feeling levels and need weights repeat across diary days? Eligible settings and held-out comparisons: 3 met. needs/angry / censored / base / corrected repeat = 0.8808239034313069 [0.8116837650043209, 0.9229023104854874].
+
+Split by day parity and resample whole people. Read settings only where the SET1 count gate passed. Above 20% at the scale floor, score the censored fit. Plain fits in those cells are descriptive. Needs and feelings were rated together. Multiple occasions share the same day, making the simulation’s day-count calibration optimistic. [Report and table](docs/exchange/r48/W9-SET5-fits-0070.md).
+
+
+### Round 40 · Block 26, personal weights across repeated occasions
+
+Do people's fitted settings travel to a new play or a new diary day, and which comparisons can these sources distinguish?
+
+**Method.** The phone game held out the last play and resampled whole players. The diary comparisons used whole-person intervals, preserved the original item routing and compared past need shortfalls with a literal future mirror. Personal slopes were scored only where the simulated count gate admitted the setting. The speed-dating follow-up contributed at most one answer per person.
+
+The table gives registered comparisons from completed studies. Intervals are 95% whole-person intervals. The linked block return gives all 26 receipts, complete tables, controls and source limitations.
+
+| Comparison | Estimate and interval | Interpretation at the registered scope |
+|---|---:|---|
+| Phone game, update-share repeat without the published base | 0.234 [0.187, 0.279] | Above the shuffled upper limit of 0.057 in 4,240 players. Simulated recovery was weak even in eligible bands. |
+| Night-to-morning sadness, status diary 0056 | 0.141 [0.062, 0.224] | Carry exceeded the reset reference. Excess over ordinary-hours decay was undecided. |
+| Night-to-morning sadness, status diary 0057 | 0.116 [0.072, 0.156] | Carry exceeded both the reset reference and ordinary-hours decay. |
+| Initial dating choice, attraction less shared interests | 0.0653 [0.0447, 0.0848] | The attraction weight was larger. Documented follow-up coding gave only one observed response category. |
+| Initial dating choice, neighbourhood income less consensus intelligence | −0.0782 [−0.0989, −0.0570] | The standardized income weight was smaller. Neighbourhood income is a proxy for family means. |
+
+**Curator roll-up.** Personal settings · Which fitted differences travel across occasions? · Narrows. Own carry settings beat another player's across all three phone-game bands. The seven diary comparisons of running shortfalls with future shortfalls were undecided. In the longest daily diary the personal feeling level repeated, while a need-share effect fell outside the count gate. Six clock-valid participants left 0062 below support. The three supplementary pleasant-item comparisons were all inside the 0.03 similarity margin. The constructed friendship test reproduced its reference frequencies. A human network test still needs provider admission. [All 26 reports](docs/exchange/WEEK9_RETURN.md).

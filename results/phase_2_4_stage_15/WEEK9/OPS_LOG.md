@@ -1,5 +1,9 @@
 # Week 9 opening operations
 
+## Block 26 and the Friday boundary
+
+December 4, Friday close. Block 26 finished all 26 jobs at 01:49 Pacific. Its clock and cost checks are complete. Block 27 armed at 04:23. At 04:35 Pacific, Block 27 had 22 completed, 0 running and 3 waiting out of 25 reviewed jobs. 3 phone-game variants awaited the shared memory floor. Spark has completed its commissioned topic study. No new sealed study qualifies. The single regular deadline is 10:23 Pacific. The 26 checks compared review hashes, terminal output hashes, reservations and charges. The block used 4,230.66 CPU-seconds. At inspection there were no abandoned reservations, failed units or unclosed sealed submissions. The liveness event was recorded and acknowledged. Only two dispatcher locks were occupied, each by the registered native process. The block-completion message was already pending when the deadline arrived. No current watcher delivery fault was recorded. [Friday table](../../../docs/design/stage-15/week9/WK9T.md).
+
 The first three reviewed CPU jobs ran against the Week 9 ledger while the two queue dispatchers were prepared. The two completed operator checks have seven-part reports and full constructed tables.
 
 | Unit | Disposition | CPU-seconds | Evidence |

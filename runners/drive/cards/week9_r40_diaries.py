@@ -103,7 +103,7 @@ def fixture():
                 chronological_order=True, signed_complete_items=True, distinct_day_floor=True)
 
 
-def readings(card, unit, member, frame):
+def readings(card, unit, member, frame, *, heldout_share=1/3, minimum_occasions=5, minimum_nights=0, feelings=None):
     op = common.bundle.operator(OPERATORS[card])
     if card=='INV2':
         kept=eligible(frame,int(unit.rsplit('days',1)[1]),True)
@@ -115,7 +115,7 @@ def readings(card, unit, member, frame):
             work=kept.groupby(['id','ordinal'],as_index=False)[['z','y']].mean().rename(columns={'ordinal':'order'})
         if work[['z','y']].dropna().empty:
             return {'disposition':'could not say','reason':'no eligible paired ratings'}
-        r=op.run(work.id.to_numpy(),work.order.to_numpy(),work.z,work.y,B=2000,seed=40)
+        r=op.run(work.id.to_numpy(),work.order.to_numpy(),work.z,work.y,heldout_share=heldout_share,B=2000,seed=40)
         v={k:op.verdict(r,k) for k in ('total_beats_mirror_literal','adapting_beats_mirror_literal',
                                       'total_beats_mirror','total_beats_adapting')}
         return dict(support=int(kept.id.nunique()),sheet_people_at_21=SHEET_DAYS.get(member),
@@ -124,9 +124,9 @@ def readings(card, unit, member, frame):
         sad,play,*seeking=ITEMS[member]
         result={}
         for key in seeking:
-            work=eligible(frame.dropna(subset=[sad,play,key]),5,False)
+            work=eligible(frame.dropna(subset=[sad,play,key]),minimum_occasions,False)
             if work.empty:
-                result[key]=dict(disposition='could not say',reason='no five-occasion roster')
+                result[key]=dict(disposition='could not say',reason=f'no roster with {minimum_occasions} complete occasions')
                 continue
             r=op.run(work.id,work[sad],work[play],work[key],items.BOUNDS[member],
                      items.BOUNDS[member],B=2000,seed=40)
@@ -134,11 +134,16 @@ def readings(card, unit, member, frame):
                                                   'alike':op.verdict(r,'alike',.03)})
         return result
     result={}
-    for feeling in ITEMS[member][:3]:
+    for feeling in (ITEMS[member][:3] if feelings is None else feelings):
         work=frame.dropna(subset=[feeling])
+        if minimum_nights and not work.empty:
+            ids=np.unique(work.id)
+            _,_,_,_,night=op._pairs(work.id.to_numpy(),work.ordinal.to_numpy(),work.hour.to_numpy(),work[feeling].to_numpy())
+            nights=np.bincount(night[0],minlength=len(ids))
+            work=work.loc[work.id.isin(ids[nights>=minimum_nights])]
         reset=.011 if member=='0056' else -.023
         if work.empty:
-            result[feeling]=dict(disposition='could not say',reason='no timed occasions')
+            result[feeling]=dict(disposition='could not say',reason='no timed occasions meeting the registered night count')
             continue
         r=op.run(work.id,work.ordinal,work.hour,work[feeling],B=2000,seed=40)
         result[feeling]=dict(table=r,decisions={'carries':op.verdict(r,'carries',reset),
