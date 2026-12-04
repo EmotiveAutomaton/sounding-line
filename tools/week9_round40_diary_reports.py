@@ -12,16 +12,19 @@ from tools import week9_round40_reports as base
 from tools.week8_filing import write
 
 Q={'INV0':'How often did the registered method recover each constructed diary condition?',
+   'INV1':'Does a carry weighted by distance from a player’s own reference predict ratings on their last play better than the three registered alternatives?',
    'INV2':'Does a running shortfall beat its future mirror on unseen diary days?',
    'INV3':'Does the fun item fall further than enthusiasm as sadness rises?',
    'INV4':'Does the evening feeling carry into the next morning?',
    'TOP1':'Does a held-out writer’s topic mix predict the five trait scores?'}
 P={'INV0':'This method table has no directional prediction.',
+   'INV1':'With the published base included, the distance-weighted carry beats each of the three competing forms on held-out ratings.',
    'INV2':'The running total beats its literal mirror while the adapting reference does not.',
    'INV3':'The fall for fun exceeds enthusiasm outside the registered 0.03 similarity margin.',
    'INV4':'The overnight carry exceeds its registered reset value and the carry predicted by elapsed hours.',
    'TOP1':'Each trait prediction exceeds its whole-writer shuffled reference band.'}
 LIMIT={'INV0':'The worlds implement their own assumptions. Recovery can differ on real diaries.',
+   'INV1':'This points game lasts minutes. The fitted reference and play outcomes can covary. The update share and the fading rate can trade off. The group fit does not settle repeatability within individual players.',
    'INV2':'Persistence in a noisy item can make earlier days useful. The literal future mirror controls for that effect.',
    'INV3':'Each channel has one item. Similar reports can arise from shared wording, floors or noise.',
    'INV4':'The recorded clock measures when a person answered. Sleep and changes on waking are unobserved.',
@@ -81,6 +84,34 @@ def diary(card,u,summary):
     return rows,sample,state,basis
 
 
+def phone_forms(summary):
+    counts = summary['counts']
+    readings = summary['readings']
+    sample = (f"{counts['people']:,} repeat players, {counts['plays']:,} plays and "
+              f"{counts['ratings']:,} ratings. {counts['people_with_consecutive_pairs']:,} players had consecutive plays.")
+    rows = []
+    for key, label in [('with_base', 'published base'), ('without_base', 'without base')]:
+        arm = readings[key]
+        if arm.get('void'):
+            continue
+        people = arm['counts']['n_players_used']
+        held = arm['counts']['n_heldout_ratings']
+        for contrast, result in arm['decisions'].items():
+            primary = key == 'with_base' and contrast in ('d_beats_b', 'd_beats_c', 'd_beats_e')
+            rows.append(base.cell(f'{label} / {contrast}', result['estimate'], people, 'people',
+                                  (result['lo'], result['hi']), observations=held,
+                                  reading='positive' if primary else 'descriptive'))
+        if arm.get('base'):
+            for weight in ('g0', 'w_CR', 'w_EV', 'w_RPE'):
+                rows.append(base.cell(f'{label} / {weight}', arm['base'][weight], people, 'people'))
+    control = summary['control'].get('published_sums', {})
+    basis = f"The registered three-way comparison was {readings['registered_joint']}."
+    if control:
+        basis += (f" The independent check covered {control['sampled_plays']} plays, with "
+                  f"{sum(control['mismatched_ratings'])} disagreements between the two reconstructed histories.")
+    return rows, sample, readings['registered_joint'], basis
+
+
 def file_item(item,specs,locks):
     card,u=item['card'],item['unit']
     if card not in Q:return
@@ -136,6 +167,14 @@ def file_item(item,specs,locks):
             basis=f"{r['rows']} constructed cells. "+('The recomputed values match the supplied table.' if r['reference_matches'] else 'The recomputed and supplied tables differ.')
             sample='0056 and 0057 census counts in this unit describe valid interaction prompts. The full constructed table is retained with the evidence.'
             method='Run the original simulation with its own seeds and compare all emitted rows with the pinned reference.'
+        elif card=='INV1':
+            if u!='INV1-forms':
+                return
+            src='Rutledge et al., Great Brain Experiment, released repeat-play archive.'
+            rows,sample,kind,basis=phone_forms(z)
+            method=('Hold out each player’s last play. Fit the five registered carries with and without the certain and '
+                    'expected-value histories fitted on training plays. Compare held-out gains under 2,000 whole-player draws. '
+                    'The three primary contrasts compare form d with b, c and e respectively.')
         else:
             src='openESM diary '+z['counts']['member']+' and its original item dictionary.'
             rows,sample,kind,basis=diary(card,u,z)
@@ -151,7 +190,11 @@ def file_item(item,specs,locks):
               verdict=kind,basis=basis,limit=limit,record=rec.relative_to(ROOT).as_posix(),
               status='released aggregates' if rows else kind,withheld='Only the approved aggregate table and its scope are reported.')
     spec['class']='S' if sealed else 'P'
-    if rows:spec['headline']=next((r['quantity'] for r in rows if r['quantity']=='T_minus_Flit'),rows[0]['quantity'])
+    if card=='INV1':
+        spec['short']='Does distance weighting outperform three alternatives on a player’s final play?'
+    if rows:
+        headline='published base / d_beats_b' if card=='INV1' else 'T_minus_Flit'
+        spec['headline']=next((r['quantity'] for r in rows if r['quantity']==headline),rows[0]['quantity'])
     else:spec['no_headline']='No registered numerical comparison'
     specs[k]=spec
 

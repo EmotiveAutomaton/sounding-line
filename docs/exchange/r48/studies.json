@@ -4645,5 +4645,22 @@
     "withheld": "Only the approved aggregate table and its scope are reported.",
     "class": "P",
     "headline": "0039 / observed person-days"
+  },
+  "W9-INV1-forms": {
+    "week": 9,
+    "question": "Does a carry weighted by distance from a player’s own reference predict ratings on their last play better than the three registered alternatives?",
+    "short": "Does distance weighting outperform three alternatives on a player’s final play?",
+    "prediction": "With the published base included, the distance-weighted carry beats each of the three competing forms on held-out ratings.",
+    "source": "Rutledge et al., Great Brain Experiment, released repeat-play archive.",
+    "sample": "15,463 repeat players, 59,291 plays and 711,492 ratings. 14,544 players had consecutive plays.",
+    "method": "Hold out each player’s last play. Fit the five registered carries with and without the certain and expected-value histories fitted on training plays. Compare held-out gains under 2,000 whole-player draws. The three primary contrasts compare form d with b, c and e respectively.",
+    "verdict": "missed",
+    "basis": "The registered three-way comparison was missed. The independent check covered 256 plays, with 0 disagreements between the two reconstructed histories.",
+    "limit": "This points game lasts minutes. The fitted reference and play outcomes can covary. The update share and the fading rate can trade off. The group fit does not settle repeatability within individual players.",
+    "record": "results/phase_2_4_stage_15/WEEK9/INV1-forms.json",
+    "status": "released aggregates",
+    "withheld": "Only the approved aggregate table and its scope are reported.",
+    "class": "P",
+    "headline": "published base / d_beats_b"
   }
 }

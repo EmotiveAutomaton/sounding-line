@@ -2475,3 +2475,5 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-TOP1-invented-topic-mix | TOP1 | target rehearsal passed | The installed selector released 5 cells from their common roster. |
 
 | S15-W9-INV0-diary-clock1 | INV0 | method table verified | 64 constructed cells. The recomputed values match the supplied table. |
+
+| S15-W9-INV1-forms | INV1 | missed | The registered three-way comparison was missed. The independent check covered 256 plays, with 0 disagreements between the two reconstructed histories. |

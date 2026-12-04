@@ -93311,3 +93311,10 @@ How often did the registered method recover each constructed diary condition? 64
 
 Run the original simulation with its own seeds and compare all emitted rows with the pinned reference. The worlds implement their own assumptions. Recovery can differ on real diaries. [Report and table](docs/exchange/r48/W9-INV0-diary-clock1.md).
 
+
+### S15-W9-INV1-forms
+
+Does a carry weighted by distance from a player’s own reference predict ratings on their last play better than the three registered alternatives? The registered three-way comparison was missed. The independent check covered 256 plays, with 0 disagreements between the two reconstructed histories. published base / d_beats_b = -0.03241803961423961 [-0.03521181261188702, -0.029516993070578815].
+
+Hold out each player’s last play. Fit the five registered carries with and without the certain and expected-value histories fitted on training plays. Compare held-out gains under 2,000 whole-player draws. The three primary contrasts compare form d with b, c and e respectively. This points game lasts minutes. The fitted reference and play outcomes can covary. The update share and the fading rate can trade off. The group fit does not settle repeatability within individual players. [Report and table](docs/exchange/r48/W9-INV1-forms.md).
+

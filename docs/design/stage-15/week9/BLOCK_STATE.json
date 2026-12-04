@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T04:55:17.573082+00:00",
+  "as_of": "2026-12-04T05:03:22.703425+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -8942,12 +8942,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-INV1-forms.md",
           "review": ".agent-state/drive-20261129/week9/reviews/INV1-forms.json",
           "review_sha256": "c6a9f97aae3f7f41c410fd4ce9510b245fb5877ac0b940745451ccd31397d082",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "INV1-forms",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-INV1-forms.md"
         },
         {
@@ -10353,7 +10353,7 @@
     "FLM1": 147.71875,
     "HLF1": 0.0,
     "INV0": 2170.3125,
-    "INV1": 0.0,
+    "INV1": 94.65625,
     "INV2": 6.78125,
     "INV3": 3.125,
     "INV4": 3.640625,
@@ -10407,7 +10407,7 @@
     "FLM1": 147.71875,
     "HLF1": 0.0,
     "INV0": 2170.3125,
-    "INV1": 0.0,
+    "INV1": 94.65625,
     "INV2": 6.78125,
     "INV3": 3.125,
     "INV4": 3.640625,
@@ -10450,7 +10450,7 @@
     "WKAT": 0.0,
     "WWR1": 1.421875
   },
-  "nominal_slot_minutes_since_open": 51006.743077600004,
+  "nominal_slot_minutes_since_open": 51071.427123333335,
   "open_reservations_cpu_seconds": {
     "TOP1-registered-writers": 20000
   },
@@ -10463,5 +10463,5 @@
   },
   "sealed_calls_available": 23,
   "sealed_calls_used": 13,
-  "week9_slot_minutes_since_open": 649.5050322
+  "week9_slot_minutes_since_open": 659.2236069666667
 }
