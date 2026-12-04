@@ -1,5 +1,47 @@
 # Week 9 block return
 
+## Round 40 · Blocks 33 and 34 · December 4
+
+**At 12:16 Pacific, Block 35 had 1 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 18:13 Pacific. The ready list is empty beside free slots. All three qualified Block 35 jobs have started. The remaining study is one within-player shuffle job. Spark has no qualified sealed successor. The R48 inventory has zero earlier reports outstanding. Two more within-rater shuffle controls qualified after arming and are prepared for the next block.**
+
+1. **Wake.** Two joint markers and twelve terminal receipts were reconciled against the frozen rosters, native completions, output hashes and charges.
+
+2. **Findings.** Neither half of the speed-dating sample reached the registered repeatability threshold of 0.5 for the usual yes rate or any of the three attribute weights. All four comparisons also fell below the threshold in every one of 200 within-rater shuffles. In the phone game, shuffling mood within player reproduced the advantage of personal carry settings over another player's in 3, 5 and 5 of 200 shuffles across the three play-count groups. In the four-or-more play group, none of 200 shuffles reproduced the original positive repeatability decision for any of the six reported setting and reward-model combinations. All 200 shuffles met the equivalence criterion for the two pleasant-item slopes in each of diaries 0063, 0070 and 0072. In the two full-clock diaries, zero shuffles reproduced the original positive overnight sadness-carry decision.
+
+3. **Complete reports.** Each link includes its sample, released quantities, uncertainty and limits.
+
+| Unit | Reading | Result |
+|---|---|---|
+| [NUL10-INV1-own-within-player](r48/W9-NUL10-INV1-own-within-player.md) | descriptive shuffle control | 200 shuffles for each of 16 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV1-repeat-within-player](r48/W9-NUL10-INV1-repeat-within-player.md) | descriptive shuffle control | 200 shuffles for each of 6 comparisons. The table counts each decision and repeats of the original decision. |
+| [SET9-HLF1-rater-half0](r48/W9-SET9-HLF1-rater-half0.md) | missed | The level prediction was missed. The other repeatability decisions were attractiveness weight missed, intelligence weight missed, ambition weight missed. |
+| [SET9-HLF1-rater-half1](r48/W9-SET9-HLF1-rater-half1.md) | missed | The level prediction was missed. The other repeatability decisions were attractiveness weight missed, intelligence weight missed, ambition weight missed. |
+| [SET9-NUL10-within-rater](r48/W9-SET9-NUL10-within-rater.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV3-0056](r48/W9-NUL10-INV3-0056.md) | technical stop | The operator described the five-occasion support failure with different words from the stored parent. The exact comparison stopped before the first shuffle. |
+| [NUL10-INV3-0057](r48/W9-NUL10-INV3-0057.md) | technical stop | The operator described the five-occasion support failure with different words from the stored parent. The exact comparison stopped before the first shuffle. |
+| [NUL10-INV3-0063](r48/W9-NUL10-INV3-0063.md) | descriptive shuffle control | 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV3-0070](r48/W9-NUL10-INV3-0070.md) | descriptive shuffle control | 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV3-0072](r48/W9-NUL10-INV3-0072.md) | descriptive shuffle control | 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV4-0056-all-prompts](r48/W9-NUL10-INV4-0056-all-prompts.md) | descriptive shuffle control | 200 shuffles for each of 9 comparisons. The table counts each decision and repeats of the original decision. |
+| [NUL10-INV4-0057-all-prompts](r48/W9-NUL10-INV4-0057-all-prompts.md) | descriptive shuffle control | 200 shuffles for each of 9 comparisons. The table counts each decision and repeats of the original decision. |
+
+4. **Limits.** Each dating participant made about fifteen decisions. Short histories limit estimates for an individual. The game shuffles keep a person's mood distribution and break its alignment with the sequence of rewards. Shuffle frequencies are descriptive. Pleasant feelings in one diary share an occasion and a scale.
+
+5. **Controls.** Corrected odd–even repeatability and its 95% whole-rater interval in each disjoint group. The original roster had 551 raters. Of 291 and 260 raters assigned to the two halves, 245 and 219 contributed estimates.
+
+| Registered measure | First rater half, 245 contributing raters | Second rater half, 219 contributing raters |
+|---|---:|---:|
+| Usual yes rate | −0.169 [−0.530, 0.107] | 0.206 [−0.074, 0.416] |
+| Attractiveness weight | 0.298 [0.078, 0.470] | 0.078 [−0.215, 0.310] |
+| Intelligence weight | 0.204 [−0.040, 0.394] | −0.031 [−0.362, 0.232] |
+| Ambition weight | 0.174 [−0.074, 0.354] | 0.111 [−0.158, 0.332] |
+
+6. **Compute.** Block 33 closed at 12:02 Pacific with 5 terminal jobs, 8811.16 CPU-seconds, 150.14 occupied and 1166.26 free slot-minutes. Block 34 closed at 12:12 Pacific with 7 terminal jobs, 237.92 CPU-seconds, 4.46 occupied and 23.73 free slot-minutes. These blocks used zero sealed calls.
+
+7. **Next block.** Two controls stopped because an archived five-occasion failure had different wording. Their original receipts and charges are preserved. The two support replays checked matching participant and occasion counts, the exact item roster, and zero people with five complete occasions for each pair. Both finished. The remaining phone study reruns the three-model comparison on 200 within-player shuffles and first reproduces the original verdicts and intervals.
+
+8. **Wake and evidence.** At 12:16 Pacific, Block 35 had 1 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 18:13 Pacific. [Block rosters and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md).
+
 ## Round 40 · Block 32 · December 4
 
 **At 09:25 Pacific, Block 33 had 1 running, 1 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 15:17 Pacific. The ready list includes the repeatability shuffle. It awaits its 12 GiB memory reservation. The R48 inventory has zero earlier reports outstanding.**

@@ -347,3 +347,16 @@ The distance-weighted form missed its joint prediction in all five game sensitiv
 | Lower error with own simple carry settings than with another player's | All three play-count bands | All three play-count bands |
 
 In each of two disjoint groups of returning players, the distance-weighted model missed its registered joint prediction. A player's own simple carry settings predicted the last play better than another player's settings in each of the three play-count bands, in both groups. The split tests reproducibility among returning players. The two diary thresholds reuse many of the same people. Shuffling preserves personal rating levels and removes the original timing. These controls measure predictive performance and cannot identify the process that generated it. [Full control tables and registered comparisons](../exchange/WEEK9_RETURN.md).
+
+## Round 40 repeatability of dating choices and personal game settings
+
+Corrected odd–even repeatability of yes rates and attribute weights, with 95% whole-rater intervals.
+
+| Registered measure | First rater half, 245 contributing raters | Second rater half, 219 contributing raters |
+|---|---:|---:|
+| Usual yes rate | −0.169 [−0.530, 0.107] | 0.206 [−0.074, 0.416] |
+| Attractiveness weight | 0.298 [0.078, 0.470] | 0.078 [−0.215, 0.310] |
+| Intelligence weight | 0.204 [−0.040, 0.394] | −0.031 [−0.362, 0.232] |
+| Ambition weight | 0.174 [−0.074, 0.354] | 0.111 [−0.158, 0.332] |
+
+Neither half of the speed-dating sample reached the registered repeatability threshold of 0.5 for the usual yes rate or any of the three attribute weights. All four comparisons also fell below the threshold in every one of 200 within-rater shuffles. In the phone game, shuffling mood within player reproduced the advantage of personal carry settings over another player's in 3, 5 and 5 of 200 shuffles across the three play-count groups. Each dating participant made about fifteen decisions. Short histories limit estimates for an individual. The game shuffles keep a person's mood distribution and break its alignment with the sequence of rewards. Shuffle frequencies are descriptive. Pleasant feelings in one diary share an occasion and a scale. [Completed controls and limits](../exchange/WEEK9_RETURN.md).

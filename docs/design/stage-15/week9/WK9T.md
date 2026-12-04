@@ -1,5 +1,18 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Blocks 33 and 34 · December 4
+
+Neither half of the speed-dating sample reached the registered repeatability threshold of 0.5 for the usual yes rate or any of the three attribute weights. All four comparisons also fell below the threshold in every one of 200 within-rater shuffles. In the phone game, shuffling mood within player reproduced the advantage of personal carry settings over another player's in 3, 5 and 5 of 200 shuffles across the three play-count groups. In the four-or-more play group, none of 200 shuffles reproduced the original positive repeatability decision for any of the six reported setting and reward-model combinations. All 200 shuffles met the equivalence criterion for the two pleasant-item slopes in each of diaries 0063, 0070 and 0072. In the two full-clock diaries, zero shuffles reproduced the original positive overnight sadness-carry decision.
+
+| Registered measure | First rater half, 245 contributing raters | Second rater half, 219 contributing raters |
+|---|---:|---:|
+| Usual yes rate | −0.169 [−0.530, 0.107] | 0.206 [−0.074, 0.416] |
+| Attractiveness weight | 0.298 [0.078, 0.470] | 0.078 [−0.215, 0.310] |
+| Intelligence weight | 0.204 [−0.040, 0.394] | −0.031 [−0.362, 0.232] |
+| Ambition weight | 0.174 [−0.074, 0.354] | 0.111 [−0.158, 0.332] |
+
+[Reports, uncertainty and control counts](../../../exchange/WEEK9_RETURN.md). The next roster has two qualified within-rater controls for SPD1 and SPD2.
+
 ## Round 40 · Block 32 · December 4
 
 In each of two disjoint groups of returning players, the distance-weighted model missed its registered joint prediction. A player's own simple carry settings predicted the last play better than another player's settings in each of the three play-count bands, in both groups. With the published reward predictors included, one of 200 within-player mood shuffles met the joint criterion, 11 missed and 188 were undecided. Both literal future-mirror comparisons were undecided in all 200 shuffles on each of the four full-clock diary panels. The four panels cover two diaries at two minimum day counts.

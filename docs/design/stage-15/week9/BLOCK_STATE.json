@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T17:19:09.237585+00:00",
+  "as_of": "2026-12-04T20:17:54.758242+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -13397,12 +13397,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-NUL10-INV1-own-within-player.md",
           "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV1-own-within-player.json",
           "review_sha256": "f3e055cccc1af8b2318f198bd091464ffc1eb87b33eb9c621dbac30c8aa82039",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "NUL10-INV1-own-within-player",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-NUL10-INV1-own-within-player.md"
         },
         {
@@ -13432,12 +13432,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-NUL10-INV1-repeat-within-player.md",
           "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV1-repeat-within-player.json",
           "review_sha256": "2249629bd27a4b689afb14fdbd184ae1a85260b9279b775b8bf8cb96cebdc4e0",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "NUL10-INV1-repeat-within-player",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-NUL10-INV1-repeat-within-player.md"
         },
         {
@@ -13468,7 +13468,7 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-SET9-HLF1-rater-half0.md",
           "review": ".agent-state/drive-20261129/week9/reviews/SET9-HLF1-rater-half0.json",
           "review_sha256": "f731408d295e19d6886b0cb6b9a42442515a8db25a142e255900118fec8e5031",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
@@ -13504,7 +13504,7 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-SET9-HLF1-rater-half1.md",
           "review": ".agent-state/drive-20261129/week9/reviews/SET9-HLF1-rater-half1.json",
           "review_sha256": "1ce1c518022638a817a0ad371f6460f8e95e58772988acbe49513cff94f740fd",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
@@ -13540,16 +13540,389 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-SET9-NUL10-within-rater.md",
           "review": ".agent-state/drive-20261129/week9/reviews/SET9-NUL10-within-rater.json",
           "review_sha256": "1967945362acc3bbbf643b76193ff2a7f74d41ae82002ad164a669fc9fc3d322",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET9-NUL10-within-rater",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-SET9-NUL10-within-rater.md"
         }
       ],
       "plan_sha256": "37a0575e374d3ac1c4bca2a8661372796e2e716e92599d6f7034da5d62876f48",
+      "held": {},
+      "sealed": [],
+      "closed": "2026-12-04T20:02:14.349927+00:00"
+    },
+    "34": {
+      "armed": "2026-12-04T20:09:13.547972+00:00",
+      "block": 34,
+      "deadline": "2026-12-05T02:09:13.547972+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV3-0056",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV3-0056",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV3-0056"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-NUL10-INV3-0056.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV3-0056.json",
+          "review_sha256": "059464f10af3ea1843276ec35ac6ac2aa950d24546d30e29beb341d6c843ccd5",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV3-0056",
+          "state": "failed",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV3-0056.md"
+        },
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV3-0057",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV3-0057",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV3-0057"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-NUL10-INV3-0057.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV3-0057.json",
+          "review_sha256": "8237b472a6dd1bcf62eaa1dba58bd027f677a8fea354c49a20ab29ee7b2436c9",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV3-0057",
+          "state": "failed",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV3-0057.md"
+        },
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV3-0072",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV3-0072",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV3-0072"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-NUL10-INV3-0072.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV3-0072.json",
+          "review_sha256": "b649d520f2e95621a23ce76f188a468a0005fd86fcbce894271defbc88b4ff93",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV3-0072",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV3-0072.md"
+        },
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV3-0063",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV3-0063",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV3-0063"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-NUL10-INV3-0063.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV3-0063.json",
+          "review_sha256": "4c22c90ab65a0feddd95e2e5ab74ab9f46c9d5f15bf56f7108192679bc70b9b2",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV3-0063",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV3-0063.md"
+        },
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV3-0070",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV3-0070",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV3-0070"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-NUL10-INV3-0070.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV3-0070.json",
+          "review_sha256": "96fba3672e61aebd8ba6e7f91eb6094681dccf152ea2f8460aa79447bf62aa08",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV3-0070",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV3-0070.md"
+        },
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV4-0056-all-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV4-0056-all-prompts",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV4-0056-all-prompts"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-NUL10-INV4-0056-all-prompts.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV4-0056-all-prompts.json",
+          "review_sha256": "71c0e1c39900e7fadec8b29886d2687df0c3f2c769895852be3a46fdb2cf2013",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV4-0056-all-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV4-0056-all-prompts.md"
+        },
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV4-0057-all-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV4-0057-all-prompts",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV4-0057-all-prompts"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-NUL10-INV4-0057-all-prompts.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV4-0057-all-prompts.json",
+          "review_sha256": "d1bb187eea03154517518e928f0e31dc68be244069d8bc5978a9319d1bd986ea",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV4-0057-all-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV4-0057-all-prompts.md"
+        }
+      ],
+      "plan_sha256": "6e2bdfda5ce3441a356c4aecb26d72d58587bfc31acaa7a57773bf4ab643a0b6",
+      "held": {},
+      "sealed": [],
+      "closed": "2026-12-04T20:12:44.919324+00:00"
+    },
+    "35": {
+      "armed": "2026-12-04T20:13:41.458711+00:00",
+      "block": 35,
+      "deadline": "2026-12-05T02:13:41.458711+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 27000,
+          "card": "SET4",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET4",
+            "SET4-NUL10-within-player",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET4-NUL10-within-player",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "SET4-game-model-comparison-FM",
+            "SET4-model-compare-replay"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET4-NUL10-within-player.json",
+          "review_sha256": "18120550a812baf203d81dec5dffefcae39f5b46575c79042c21bbffbcc09710",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET4-NUL10-within-player",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W9-SET4-NUL10-within-player.md"
+        },
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV3-0056-support-replay",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV3-0056-support-replay",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV3-0056"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV3-0056-support-replay.json",
+          "review_sha256": "08b22cbac0640efc01b1b1aa33d948e4675d1cfc424eb47addd1905be8918780",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV3-0056-support-replay",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV3-0056-support-replay.md"
+        },
+        {
+          "cap_cpu_seconds": 6500,
+          "card": "NUL10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "NUL10",
+            "NUL10-INV3-0057-support-replay",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/NUL10-INV3-0057-support-replay",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "INV3-0057"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/NUL10-INV3-0057-support-replay.json",
+          "review_sha256": "3a024b6d02be4204adb396c65e957f0382660d3b879fda4f11adb3ae55e9788c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL10-INV3-0057-support-replay",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-NUL10-INV3-0057-support-replay.md"
+        }
+      ],
+      "plan_sha256": "7275a97a6cf2204a65ac963339980f34bd86da18d528365148927402bfead0c6",
       "held": {},
       "sealed": []
     }
@@ -13578,7 +13951,7 @@
     "NKY1b": 0.0,
     "NKY2": 1020.671875,
     "NKY3": 1.796875,
-    "NUL10": 14338.5625,
+    "NUL10": 23205.140625,
     "NUL9": 3272.765625,
     "SAD1b": 0.0,
     "SEN1": 275.96875,
@@ -13591,7 +13964,7 @@
     "SET6": 0.0,
     "SET7": 0.0,
     "SET8": 11132.671875,
-    "SET9": 11.078125,
+    "SET9": 190.203125,
     "SHP1": 20000.0,
     "SHP2": 0.0,
     "SHP3": 0.0,
@@ -13632,7 +14005,7 @@
     "NKY1b": 0.0,
     "NKY2": 1020.671875,
     "NKY3": 1.796875,
-    "NUL10": 14338.5625,
+    "NUL10": 23205.140625,
     "NUL9": 3272.765625,
     "SAD1b": 0.0,
     "SEN1": 275.96875,
@@ -13645,7 +14018,7 @@
     "SET6": 0.0,
     "SET7": 0.0,
     "SET8": 11132.671875,
-    "SET9": 11.078125,
+    "SET9": 190.203125,
     "SHP1": 0.0,
     "SHP2": 0.0,
     "SHP3": 0.0,
@@ -13664,10 +14037,9 @@
     "WKAT": 0.0,
     "WWR1": 1.421875
   },
-  "nominal_slot_minutes_since_open": 56957.631678,
+  "nominal_slot_minutes_since_open": 58387.701098933336,
   "open_reservations_cpu_seconds": {
-    "NUL10-INV1-own-within-player": 28000,
-    "SET9-NUL10-within-rater": 12000
+    "SET4-NUL10-within-player": 27000
   },
   "rates": {
     "prior_week8_rows_per_hour": [
@@ -13678,5 +14050,5 @@
   },
   "sealed_calls_available": 23,
   "sealed_calls_used": 13,
-  "week9_slot_minutes_since_open": 1058.1606226500007
+  "week9_slot_minutes_since_open": 1215.0192201500015
 }

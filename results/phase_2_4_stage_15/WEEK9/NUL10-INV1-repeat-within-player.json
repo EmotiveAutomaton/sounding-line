@@ -1,0 +1,33 @@
+{
+  "unit": "NUL10-INV1-repeat-within-player",
+  "card": "NUL10",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-04T20:02:12.604749+00:00",
+  "terminal_sha256": "6e7ff5aa67bb6d069eb18eeef40d05dc8980c37525d3a94e5782b1a59a489466",
+  "review_sha256": "2249629bd27a4b689afb14fdbd184ae1a85260b9279b775b8bf8cb96cebdc4e0",
+  "charged_cpu_seconds": 3699.203125,
+  "cost_sha256": "017be4460daff4e961db64d7efc292cdfc39055d46ae0795dfc269534e0eb0ff",
+  "checked_outputs": {
+    "REPLAY.json": "8e9cdb9065b6130c117bfdbb2c400acbb441135f7eb2cd5ae894fc8898b0cfe9",
+    "execute_SUMMARY.json": "97daf42911eff7b1fc98d9e92c32c02d5f93aa0b39d2757f6e81bf3ed8ac4fdd"
+  },
+  "counts": {
+    "draws": 200,
+    "people": 15463,
+    "plays": 59291
+  },
+  "control": {
+    "first_play_held_out_by_reversal": true,
+    "independent_base_agrees": true,
+    "missing_ratings_fixed": true,
+    "original_band_and_arm_preserved": true,
+    "original_intervals_reproduced": true,
+    "source_id_partition": true,
+    "trial_zero_and_missing_positions": true,
+    "unmeasurable_settings_excluded": true,
+    "whole_player_play_counts": true,
+    "whole_players_partitioned": true,
+    "within_player_histogram_preserved": true,
+    "wrong_certain_value_detected": true
+  }
+}

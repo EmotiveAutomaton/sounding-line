@@ -2567,3 +2567,17 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-NUL10-INV2-0056-days14-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
 | S15-W9-NUL10-INV2-0057-days21-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
 | S15-W9-NUL10-INV2-0057-days14-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+
+| S15-W9-NUL10-INV1-own-within-player | NUL10 | descriptive shuffle control | 200 shuffles for each of 16 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV1-repeat-within-player | NUL10 | descriptive shuffle control | 200 shuffles for each of 6 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-SET9-HLF1-rater-half0 | SET9 | missed | The level prediction was missed. The other repeatability decisions were attractiveness weight missed, intelligence weight missed, ambition weight missed. |
+| S15-W9-SET9-HLF1-rater-half1 | SET9 | missed | The level prediction was missed. The other repeatability decisions were attractiveness weight missed, intelligence weight missed, ambition weight missed. |
+| S15-W9-SET9-NUL10-within-rater | SET9 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+
+| S15-W9-NUL10-INV3-0056 | NUL10 | technical stop | The operator described the five-occasion support failure with different words from the stored parent. The exact comparison stopped before the first shuffle. |
+| S15-W9-NUL10-INV3-0057 | NUL10 | technical stop | The operator described the five-occasion support failure with different words from the stored parent. The exact comparison stopped before the first shuffle. |
+| S15-W9-NUL10-INV3-0072 | NUL10 | descriptive shuffle control | 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV3-0063 | NUL10 | descriptive shuffle control | 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV3-0070 | NUL10 | descriptive shuffle control | 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV4-0056-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 9 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-NUL10-INV4-0057-all-prompts | NUL10 | descriptive shuffle control | 200 shuffles for each of 9 comparisons. The table counts each decision and repeats of the original decision. |

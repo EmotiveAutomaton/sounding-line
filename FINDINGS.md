@@ -93901,3 +93901,95 @@ In each of two disjoint groups of returning players, the distance-weighted model
 | Lower error with own simple carry settings than with another player's | All three play-count bands | All three play-count bands |
 
 **Curator roll-up.** Narrows. The advantage of personal settings for predicting a last play recurs in both halves. The shuffle controls leave the diary timing mechanism open. No curator decision is needed. [Reports and tables](docs/exchange/WEEK9_RETURN.md).
+
+### S15-W9-NUL10-INV1-own-within-player
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 16 comparisons. The table counts each decision and repeats of the original decision. 2 / with_base / b / own_beats_group / same as original missed = 28.
+
+Shuffle observed mood ratings within player, keeping play membership, the reward sequence and all rating positions fixed. Refit with and without the published reward histories. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV1-own-within-player.md).
+
+### S15-W9-NUL10-INV1-repeat-within-player
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 6 comparisons. The table counts each decision and repeats of the original decision. 4+ / with_base / dial / same as original met = 0.
+
+Shuffle observed mood ratings within player, keeping play membership, the reward sequence and all rating positions fixed. Refit with and without the published reward histories. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV1-repeat-within-player.md).
+
+### S15-W9-SET9-HLF1-rater-half0
+
+Do a rater’s usual yes rate and attribute weights repeat in this half of the roster? The level prediction was missed. The other repeatability decisions were attractiveness weight missed, intelligence weight missed, ambition weight missed. usual yes rate / corrected repeat = -0.16909351840895964 [-0.530433402539002, 0.10690824312993524].
+
+Estimate each rater’s usual yes rate and weights for partner attractiveness, intelligence and ambition as judged by the other raters. Compare odd- and even-order dates and report whole-rater intervals. Each rater met about fifteen partners for four minutes each. Halving the rater roster widens uncertainty. [Report and table](docs/exchange/r48/W9-SET9-HLF1-rater-half0.md).
+
+### S15-W9-SET9-HLF1-rater-half1
+
+Do a rater’s usual yes rate and attribute weights repeat in this half of the roster? The level prediction was missed. The other repeatability decisions were attractiveness weight missed, intelligence weight missed, ambition weight missed. usual yes rate / corrected repeat = 0.2059698473689617 [-0.07428240204161467, 0.4158258847995549].
+
+Estimate each rater’s usual yes rate and weights for partner attractiveness, intelligence and ambition as judged by the other raters. Compare odd- and even-order dates and report whole-rater intervals. Each rater met about fifteen partners for four minutes each. Halving the rater roster widens uncertainty. [Report and table](docs/exchange/r48/W9-SET9-HLF1-rater-half1.md).
+
+### S15-W9-SET9-NUL10-within-rater
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. level / same as original missed = 200.
+
+Shuffle choices within rater and repeat the original fit. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-SET9-NUL10-within-rater.md).
+
+
+### S15-W9-NUL10-INV3-0056
+
+Could the shuffle control reproduce the original five-occasion support check? The operator described the five-occasion support failure with different words from the stored parent. The exact comparison stopped before the first shuffle.
+
+Check the original two-item readings before any shuffle. This attempt supplied no numerical shuffle result. [Report and table](docs/exchange/r48/W9-NUL10-INV3-0056.md).
+
+### S15-W9-NUL10-INV3-0057
+
+Could the shuffle control reproduce the original five-occasion support check? The operator described the five-occasion support failure with different words from the stored parent. The exact comparison stopped before the first shuffle.
+
+Check the original two-item readings before any shuffle. This attempt supplied no numerical shuffle result. [Report and table](docs/exchange/r48/W9-NUL10-INV3-0057.md).
+
+### S15-W9-NUL10-INV3-0072
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. did_interesting / alike / same as original met = 200.
+
+Shuffle pairs of pleasant ratings jointly within person and response pattern, holding sadness and missing positions fixed. Repeat the original two-item comparison. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV3-0072.md).
+
+### S15-W9-NUL10-INV3-0063
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. inspired / alike / same as original met = 200.
+
+Shuffle pairs of pleasant ratings jointly within person and response pattern, holding sadness and missing positions fixed. Repeat the original two-item comparison. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV3-0063.md).
+
+### S15-W9-NUL10-INV3-0070
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 2 comparisons. The table counts each decision and repeats of the original decision. enthusiastic / alike / same as original met = 200.
+
+Shuffle pairs of pleasant ratings jointly within person and response pattern, holding sadness and missing positions fixed. Repeat the original two-item comparison. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV3-0070.md).
+
+### S15-W9-NUL10-INV4-0056-all-prompts
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 9 comparisons. The table counts each decision and repeats of the original decision. fun / above_decay / same as original met = 0.
+
+Shuffle each observed feeling within person at its original answered positions. Repeat the original overnight comparison. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV4-0056-all-prompts.md).
+
+### S15-W9-NUL10-INV4-0057-all-prompts
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 9 comparisons. The table counts each decision and repeats of the original decision. fun / above_decay / same as original undecided = 0.
+
+Shuffle each observed feeling within person at its original answered positions. Repeat the original overnight comparison. Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose. [Report and table](docs/exchange/r48/W9-NUL10-INV4-0057-all-prompts.md).
+
+### Round 40 · Repeatability of dating weights and within-person shuffle controls
+
+Do usual choices and attribute weights repeat across speed dates, and which game or diary comparisons survive removal of their original timing?
+
+**Method.** Estimate odd–even repeatability in two disjoint groups of raters. Shuffle the outcome 200 times within each person at fixed observation positions. Preserve the pairing of pleasant ratings on each diary occasion.
+
+Neither half of the speed-dating sample reached the registered repeatability threshold of 0.5 for the usual yes rate or any of the three attribute weights. All four comparisons also fell below the threshold in every one of 200 within-rater shuffles. In the phone game, shuffling mood within player reproduced the advantage of personal carry settings over another player's in 3, 5 and 5 of 200 shuffles across the three play-count groups. In the four-or-more play group, none of 200 shuffles reproduced the original positive repeatability decision for any of the six reported setting and reward-model combinations. All 200 shuffles met the equivalence criterion for the two pleasant-item slopes in each of diaries 0063, 0070 and 0072. In the two full-clock diaries, zero shuffles reproduced the original positive overnight sadness-carry decision.
+
+Corrected repeatability with whole-rater intervals.
+
+| Registered measure | First rater half, 245 contributing raters | Second rater half, 219 contributing raters |
+|---|---:|---:|
+| Usual yes rate | −0.169 [−0.530, 0.107] | 0.206 [−0.074, 0.416] |
+| Attractiveness weight | 0.298 [0.078, 0.470] | 0.078 [−0.215, 0.310] |
+| Intelligence weight | 0.204 [−0.040, 0.394] | −0.031 [−0.362, 0.232] |
+| Ambition weight | 0.174 [−0.074, 0.354] | 0.111 [−0.158, 0.332] |
+
+**Curator roll-up.** Narrows. The dating control limits what these short histories establish about individual weights. The original within-player advantage for personal settings rarely recurred after shuffling. The diary equivalence check was insensitive to removing the link to sadness. No curator decision is needed. [Reports and numerical tables](docs/exchange/WEEK9_RETURN.md).

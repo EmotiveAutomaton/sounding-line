@@ -84,16 +84,14 @@ def later_contact(frame):
     return f.loc[f.rated.eq(f.matches)].reset_index()
 
 
-def analyze(card,f):
+def choice_panel(card,f):
     f=f.loc[f.iid.notna()].copy()
     if card=='SPD1':
         for key in ('shar','attr'):f[key]=f[key].where(f[key].between(1,10))
-        follow=later_contact(f)
         panel=f.loc[f.dec.isin([0,1])].dropna(subset=['attr','shar']).copy()
         panel[['attr','shar']]=standard(panel,['attr','shar'])
         panel['y']=panel.dec
-        return dict(night=fit(panel,['attr','shar']),later=fit(follow,['shar','attr','matches'],within=False),
-                    followup_people=int(follow.y.notna().sum()),people_with_matches=int(f.loc[f.match.eq(1),'iid'].nunique()))
+        return panel,['attr','shar']
     f['intel']=f.intel.where(f.intel.between(1,10))
     # The consensus helper gives each other rater one vote. Only intelligence is required.
     proxy=f.loc[f.pid.notna(),['iid','pid','intel']].copy()
@@ -108,7 +106,19 @@ def analyze(card,f):
     panel[['log_income','consensus']]=standard(panel,['log_income','consensus'])
     panel['y']=panel.dec
     codes=pd.get_dummies(panel.career.astype(int),prefix='career',drop_first=True,dtype=float)
-    result=fit(panel.join(codes),['log_income','consensus',*codes.columns])
+    return panel.join(codes),['log_income','consensus',*codes.columns]
+
+
+def analyze(card,f):
+    panel,terms=choice_panel(card,f)
+    result=fit(panel,terms)
+    if card=='SPD1':
+        f=f.loc[f.iid.notna()].copy()
+        for key in ('shar','attr'):
+            f[key]=f[key].where(f[key].between(1,10))
+        follow=later_contact(f)
+        return dict(night=result,later=fit(follow,['shar','attr','matches'],within=False),
+                    followup_people=int(follow.y.notna().sum()),people_with_matches=int(f.loc[f.match.eq(1),'iid'].nunique()))
     return dict(model=result,career_as_categorical_block=True)
 
 

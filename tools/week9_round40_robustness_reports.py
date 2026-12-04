@@ -6,7 +6,7 @@ from tools.week9_round40_fit_reports import phone as personal_settings
 
 
 def supported(unit):
-    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'HLF1-INV1-', 'NUL10-INV2-', 'NUL10-INV1-')) or unit=='NUL10-SPD4-within-rater'
+    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'HLF1-INV1-', 'NUL10-INV2-', 'NUL10-INV1-', 'NUL10-SPD1-', 'NUL10-SPD2-', 'NUL10-INV3-', 'NUL10-INV4-', 'SET9-HLF1-', 'SET9-NUL10-', 'SET4-NUL10-')) or unit=='NUL10-SPD4-within-rater'
 
 
 def joint(decisions):
@@ -75,12 +75,13 @@ def split(unit,z):
 
 def shuffle(unit,z):
     c,r=z['counts'],z['readings']
-    dating=unit=='NUL10-SPD4-within-rater'
-    game=unit.startswith('NUL10-INV1-')
+    spd4=unit=='NUL10-SPD4-within-rater'
+    dating=unit.startswith('NUL10-SPD') or unit=='SET9-NUL10-within-rater'
+    game=unit.startswith(('NUL10-INV1-','SET4-NUL10-'))
     prompt='prompts' in c
-    draws=c['shuffles'] if dating else c['draws']
+    draws=c['shuffles'] if spd4 else c['draws']
     records=({'interest similarity':dict(parent=r['original'],by_verdict=r['shuffle_decisions'],
-                 same_as_parent=r['shuffle_decisions'].get(r['original'],0))} if dating else r.get('comparisons',{}))
+                 same_as_parent=r['shuffle_decisions'].get(r['original'],0))} if spd4 else r.get('comparisons',{}))
     if game and unit=='NUL10-INV1-forms-within-player':
         records={arm+' / '+key:data for arm,comparisons in r.items() for key,data in comparisons.items()}
     rows=[]
@@ -96,7 +97,7 @@ def shuffle(unit,z):
     elif game:
         roster=f"{c['people']:,} repeat players and {c['plays']:,} plays."
     else:
-        roster=f"{c['people']} people, {c['days']} eligible person-days."
+        roster=f"{c['people']} people, {c['days']} person-days in this panel."
         if prompt:
             roster+=f" The original clock retained {c['prompts']:,} answered prompts."
     info=dict(question='How often does a within-person shuffle give the original verdict?',
@@ -111,6 +112,12 @@ def shuffle(unit,z):
         verdict='descriptive shuffle control' if rows else 'unsupported',
         basis=(f'{draws} shuffles for each of {len(records)} comparisons. The table counts each decision and repeats of the original decision.' if rows else r['disposition']),
         limit='Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose.')
+    if unit.startswith('SET4-NUL10-'):
+        info['method']='Shuffle observed mood within each player. Keep the original reward histories and trial order. Repeat the comparisons of the three models and of the personal second-difference weight.'
+    if unit.startswith('NUL10-INV3-'):
+        info['method']='Shuffle pairs of pleasant ratings jointly within person and response pattern, holding sadness and missing positions fixed. Repeat the original two-item comparison.'
+    elif unit.startswith('NUL10-INV4-'):
+        info['method']='Shuffle each observed feeling within person at its original answered positions. Repeat the original overnight comparison.'
     if unit=='NUL10-INV1-forms-within-player':
         joint_result=records['with_base / registered_joint']
         info['headline']='with_base / registered_joint / same as original '+joint_result['parent']
@@ -139,11 +146,39 @@ def phone_half(unit,z):
     return rows,details
 
 
+def dating_settings_half(unit,z):
+    counts,fit=z['counts'],z['readings']
+    n=counts['people']
+    names={'level':'usual yes rate','slope_0':'attractiveness weight',
+           'slope_1':'intelligence weight','slope_2':'ambition weight'}
+    rows=[]
+    for key,name in names.items():
+        entry=fit['repeat'][key]
+        for label,value,lo,hi in [('corrected repeat','repeat_sb','sb_lo','sb_hi'),
+                                  ('raw repeat','r','r_lo','r_hi')]:
+            if entry[value] is not None:
+                rows.append(base.cell(name+' / '+label,entry[value],entry['n'],'raters',
+                                      (entry[lo],entry[hi])))
+    decisions=fit['decisions']
+    verdict=decisions['level']['verdict']
+    weights=', '.join(names[k]+' '+decisions[k]['verdict'] for k in names if k!='level')
+    return rows,dict(question='Do a rater’s usual yes rate and attribute weights repeat in this half of the roster?',
+        prediction='Only the usual yes rate was predicted to repeat. The registered repeatability threshold is 0.5.',
+        source='Columbia speed-dating study, original keyed distribution, Fisman et al.',
+        sample=f"Hash half {unit[-1]}, {n} raters, {counts['occasions']:,} dating decisions. Each interval uses its contributing raters.",
+        method='Estimate each rater’s usual yes rate and weights for partner attractiveness, intelligence and ambition as judged by the other raters. Compare odd- and even-order dates and report whole-rater intervals.',
+        headline='usual yes rate / corrected repeat',verdict=verdict,
+        basis='The level prediction was '+verdict+'. The other repeatability decisions were '+weights+'.',
+        limit='Each rater met about fifteen partners for four minutes each. Halving the rater roster widens uncertainty.')
+
+
 def project(unit,z):
-    rows,details=(phone(unit,z) if unit.startswith('SEN1-') else phone_half(unit,z)
+    rows,details=(dating_settings_half(unit,z) if unit.startswith('SET9-HLF1-') else phone(unit,z) if unit.startswith('SEN1-') else phone_half(unit,z)
                   if unit.startswith('HLF1-INV1-') else split(unit,z)
                   if unit.startswith('HLF1-') else shuffle(unit,z))
-    if unit.startswith('SEN1-'):
+    if unit.startswith('SET9-HLF1-'):
+        details['short']='Does the usual yes rate repeat across dates in this half?'
+    elif unit.startswith('SEN1-'):
         details['short']='Does distance weighting still win under the changed game setting?'
     elif unit.startswith('HLF1-INV1-'):
         details['short']='Does the registered game comparison hold in this half?'

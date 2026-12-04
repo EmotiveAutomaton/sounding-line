@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 4, Blocks 33 and 34. Ten completed jobs and two technical stops have reports. At 12:16 Pacific, Block 35 had 1 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 18:13 Pacific. [Return](exchange/WEEK9_RETURN.md).
+
 December 4, Block 32. All nine jobs completed and their reports are filed. At 09:25 Pacific, Block 33 had 1 running, 1 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 15:17 Pacific. [Return](exchange/WEEK9_RETURN.md).
 
 December 4, Blocks 29–31. All 18 jobs completed and their reports are filed. At 05:45 Pacific, Block 32 had 2 running, 4 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 11:41 Pacific. [Return](exchange/WEEK9_RETURN.md).

@@ -127,7 +127,32 @@ def file_item(item,specs,locks):
     variant_report = variants.supported(card,u)
     if card not in Q and not (fit_report or variant_report):return
     d=base.gear.ROOT/u;end=d/'COMPLETE.json'
-    if not end.is_file():return
+    if not end.is_file():
+        if u not in ('NUL10-INV3-0056','NUL10-INV3-0057') or not (d/'FAILED.json').is_file():
+            return
+        end=d/'FAILED.json'
+        if 'Original diary readings differ before shuffling' not in (d/'execute.stderr.log').read_text(encoding='utf8'):
+            raise ValueError('Unreviewed diary stop')
+        cost=read(d/'COST.json')
+        assert cost['reservation_sha256']==filehash(d/'RESERVATION.json')
+        assert filehash(d/'LOCAL_REVIEW.json')==item['review_sha256']
+        k='W9-'+u
+        rec=base.PUBLIC/(u+'.json')
+        write(rec,json.dumps(dict(unit=u,card=card,terminal='FAILED',terminal_at=read(end)['at'],
+               terminal_sha256=filehash(end),review_sha256=item['review_sha256'],
+               charged_cpu_seconds=cost['charged_cpu_seconds'],cost_sha256=filehash(d/'COST.json')),
+               ensure_ascii=False,indent=2)+'\n')
+        buf=StringIO(newline='');csv.DictWriter(buf,base.reports.FIELDS,lineterminator='\n').writeheader()
+        write(base.reports.OUT/(k+'.csv'),buf.getvalue())
+        specs[k]=dict(week=9,question='Could the shuffle control reproduce the original five-occasion support check?',
+            short='Did the original support check reproduce?',prediction='The same people and complete occasions were required.',
+            source='openESM member '+u.split('-')[2]+' and its original item dictionary.',
+            sample='The originally registered diary roster.',method='Check the original two-item readings before any shuffle.',
+            verdict='technical stop',basis='The operator described the five-occasion support failure with different words from the stored parent. The exact comparison stopped before the first shuffle.',
+            limit='This attempt supplied no numerical shuffle result.',no_headline='No shuffle executed',
+            record=rec.relative_to(ROOT).as_posix(),status='technical stop',withheld='The support replay has a separate receipt.')
+        specs[k]['class']='P'
+        return
     t=read(end);cost=read(d/'COST.json')
     assert t['verified'] and t.get('review',t.get('review_sha256'))==item['review_sha256']==filehash(ROOT/item['review'])
     assert cost['reservation_sha256']==filehash(d/'RESERVATION.json')
