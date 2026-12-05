@@ -1,5 +1,9 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Block 39 deadline · December 4
+
+The diary had saved 77 of 200 shuffles and the phone game 45 of 200 at 23:04 Pacific. Both workers retained their original processes, checkpoints and CPU reservations. The next registered filler is INV6 on diary 0064, which compares all 45 pairs of its ten positive-affect items. The seven-part reports are due when each unit has a terminal receipt.
+
 ## Round 40 · Blocks 37 and 38 · December 4
 
 In five diaries, all 15 tested usual feeling levels met the repeatability threshold in the original data and in all 200 within-person shuffles. In two diaries, the original advantage of personal over group predictions for interest or doing something interesting returned in only 3 of 200 shuffles each. Six diaries each completed 200 shuffles. The clock check retained six people and 11 occasions in member 0062, so no settings fit or shuffle ran there.

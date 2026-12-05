@@ -11,7 +11,7 @@ from tools import week9_round40_robustness_reports as robustness
 def supported(card, unit):
     return (robustness.supported(unit) or unit.startswith(('HLF1-INV2-', 'HLF1-INV3-', 'HLF1-INV4-',
                              'SEN1-INV2-', 'SEN1-INV3-', 'SEN1-INV4-'))
-            or card in ('INV7','INV5','SPD4')
+            or card in ('INV7','INV6','INV5','SPD4')
             or unit in ('INV1-first','INV1-four','INV1-bands','SPD1-followup-support'))
 
 
@@ -145,12 +145,42 @@ def shelf(z):
         'Many comparisons share people, prompts and feelings. Chance can produce positive intervals across this roster.')
 
 
+def pleasant_pairs(z):
+    c = z['counts']
+    pairs = z['readings']['pairs']
+    totals = Counter(pair['state'] for pair in pairs.values())
+    if sum(totals.values()) != c['possible_pairs'] or set(totals) - {'alike', 'differ', 'could not say'}:
+        raise ValueError('Invalid diary pair counts')
+    rows = [base.cell('Pairs / ' + k, totals[k], len(pairs), 'item pairs')
+            for k in ('alike', 'differ', 'could not say')]
+    rows.append(base.cell('Pairs with an estimable interval', c['estimated_pairs'], len(pairs), 'item pairs'))
+    for pair, entry in pairs.items():
+        table = entry['table']
+        if table is None:
+            continue
+        people = table['counts']['n_people']
+        if all(table.get(key) is not None for key in ('d', 'd_lo', 'd_hi')):
+            rows.append(base.cell(pair + ' / slope difference', table['d'], people, 'people',
+                                  (table['d_lo'], table['d_hi']), observations=table['counts']['n_occ']))
+        for key in ('floor_a', 'ceil_a', 'floor_b', 'ceil_b'):
+            if table.get(key) is not None:
+                rows.append(base.cell(pair + ' / ' + key, table[key], people, 'people',
+                                      observations=table['counts']['n_occ']))
+    return rows, details('How often do two pleasant feelings change alike with sadness?',
+        'No direction was registered.', 'openESM ' + c['member'] + ', released PANAS-X ratings and item dictionary.',
+        f"{c['people']:,} people and {c['occasions']:,} dated occasions before pair-specific exclusions.",
+        'Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin.',
+        'descriptive item comparison', f"{totals['alike']} pairs fell alike, {totals['differ']} differed, and {totals['could not say']} were undecided.",
+        'Items share a sitting and a rating scale. Multiple pairs share the same items and people.')
+
+
 def project(item,z,diary):
     u,card=item['unit'],item['card']
     if robustness.supported(u):return robustness.project(u,z)
     if card=='INV1':return phone_panel(u,z)
     if card in ('SPD4','SPD1'):return dating(u,z)
     if card=='INV5':return shelf(z)
+    if card=='INV6':return pleasant_pairs(z)
     return diary_variant(item,z,diary)
 
 

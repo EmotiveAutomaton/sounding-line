@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 4, Block 40. The diary had saved 77 of 200 shuffles and the phone game 45 of 200 at 23:04 Pacific. Both workers retained their original processes, checkpoints and CPU reservations. The prepared INV6 diary 0064 comparison follows the two controls. Spark has no qualified sealed job. The next wake is joint completion or 05:05 Pacific on December 5. [Return](exchange/WEEK9_RETURN.md).
+
 December 4, Blocks 37 and 38. All seven diary controls and both phone-game halves completed and their reports are filed. At 16:56 Pacific, Block 39 had 1 running, 1 queued and 0 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 22:52 Pacific. [Return](exchange/WEEK9_RETURN.md).
 
 December 4, Block 37 at 16:39 Pacific. The workstation is back in Gear 2. The local dispatcher and active study processes have normal priority and access to 24 logical CPUs. 6 of seven diary controls have verified completions. The two registered phone-game player halves are qualified for the next block. Spark remains in Gear 2. Its GB10 was serving Ollama’s qwen3.5:35b at 47% GPU utilization. Next review is joint completion or 19:23 Pacific.

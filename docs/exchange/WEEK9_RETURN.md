@@ -1,5 +1,18 @@
 # Week 9 block return
 
+## Round 40 · Block 39 deadline · December 4
+
+**Block 40 has two running local studies, one qualified filler and no sealed job. The ready list still has work behind the two running studies.** The register has zero earlier reports outstanding.
+
+1. **Wake.** Block 39 was armed at 16:52 Pacific on December 4. Its six-hour deadline was 22:52, and the owner received the deadline event at 22:54.
+2. **Landed.** Neither study reached a terminal output during this block. The diary had saved 77 of 200 shuffles and the phone game 45 of 200 at 23:04 Pacific. Both workers retained their original processes, checkpoints and CPU reservations.
+3. **Stopped or held.** No failure, pause, abandoned reservation or resource-floor stop occurred. The phone-game worker started when the shared memory guard admitted its reservation.
+4. **Against, and clear.** No new completed comparison.
+5. **Spark.** No Sounding Line sealed job was eligible. This block used zero calls. The Week 9 ledger has 13 used and 23 available.
+6. **Compute.** The two running workers had used 22,042 diary and 5,242 game CPU-seconds at inspection. Week 9 has 256,986.91 settled CPU-seconds and 130,000 reserved for these workers within the 3,700,000 ceiling. The six-hour window had 437.3 occupied and 2,442.7 free workstation slot-minutes out of 2,880. Only these two units were listed, and the game waited for Windows memory before admission.
+7. **Next block.** At 23:05 Pacific both dispatchers took over the two live workers. The prepared INV6 filler compares all 45 unordered pairs of ten positive-affect items in diary 0064. Its first constructed rehearsal lacked a study-day field. The corrected rehearsal passed common-occasion, five-occasion, equivalence and missing-support checks. The filler follows both live units under a 5,500 CPU-second cap. Other INV6 diaries still need their own item lists bound. SET3 retains its last position.
+8. **Records and next wake.** [Block state](../design/stage-15/week9/BLOCK_STATE.json), [week table](../design/stage-15/week9/WK9T.md) and [predictions](../design/stage-15/week9/PREDICTIONS.md). At the next wake, reconcile both checkpoints and any new terminal receipts. No delivered study report awaited acknowledgement at either the opening or closing check. The deadline event was acknowledged after inspection, and the next wake is set for joint completion or 05:05 Pacific on December 5.
+
 ## Round 40 · Blocks 37 and 38 · December 4
 
 **At 16:56 Pacific, Block 39 had 1 running, 1 queued and 0 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 22:52 Pacific. The qualified phone shuffle is waiting for its 12 GiB memory reservation on the shared workstation. Spark has no qualified sealed job. The R48 inventory has zero earlier reports outstanding.**
