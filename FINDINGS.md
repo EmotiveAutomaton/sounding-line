@@ -94135,3 +94135,83 @@ Diaries, valid occasions and usual-level decisions surviving every shuffle.
 | ewhvs | 1,102 | 8,600 | 200 | 0 |
 
 **Curator roll-up.** Narrows. A person’s usual diary level can repeat after removing its timing. Personal predictions for selected feelings and the game’s reward-response comparisons require separate controls. No curator decision is required. [Full results and limits](docs/exchange/WEEK9_RETURN.md).
+
+### S15-W9-SET2-NUL10-within-player
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 30 comparisons. The table counts each decision and repeats of the original decision. four_or_more_gains_losses / dial / same as original met = 0.
+
+Shuffle ratings within each player in the held-out first-play panel and separately within each repeat player across their eligible plays. Use the same repeat-play shuffle for the four-or-more subset. Keep reward histories, rating positions, within-play and between-play splits, and each original comparison fixed. The first-play and repeat-play samples overlap. The four-or-more sample is a subset of the repeat players. The decision frequencies are descriptive and the game lasts minutes. [Report and table](docs/exchange/r48/W9-SET2-NUL10-within-player.md).
+
+
+### S15-W9-INV6-pleasant-pairs-0064-v2
+
+How often do two pleasant feelings change alike with sadness? 45 pairs fell alike, 0 differed, and 0 were undecided. Pairs / alike = 45.
+
+Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin. Items were answered together. Multiple pairs share the same items and people. [Report and table](docs/exchange/r48/W9-INV6-pleasant-pairs-0064-v2.md).
+
+### S15-W9-INV6-pleasant-pairs-0063-v2
+
+How often do two pleasant feelings change alike with sadness? 10 pairs fell alike, 0 differed, and 0 were undecided. Pairs / alike = 10.
+
+Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin. Items were answered together. Multiple pairs share the same items and people. [Report and table](docs/exchange/r48/W9-INV6-pleasant-pairs-0063-v2.md).
+
+### S15-W9-INV6-pleasant-pairs-0070-v2
+
+How often do two pleasant feelings change alike with sadness? 20 pairs fell alike, 0 differed, and 1 were undecided. Pairs / alike = 20.
+
+Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin. Items were answered together. Multiple pairs share the same items and people. [Report and table](docs/exchange/r48/W9-INV6-pleasant-pairs-0070-v2.md).
+
+### S15-W9-INV6-pleasant-pairs-0072-v2
+
+How often do two pleasant feelings change alike with sadness? 10 pairs fell alike, 0 differed, and 0 were undecided. Pairs / alike = 10.
+
+Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin. Items were answered together. Multiple pairs share the same items and people. This comparison uses the parent’s ratings of their own feelings. [Report and table](docs/exchange/r48/W9-INV6-pleasant-pairs-0072-v2.md).
+
+### S15-W9-INV6-pleasant-pairs-0062-v2
+
+How often do two pleasant feelings change alike with sadness? 8 pairs fell alike, 0 differed, and 2 were undecided. Pairs / alike = 8.
+
+Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin. Items were answered together. Multiple pairs share the same items and people. This comparison uses the daily reports. [Report and table](docs/exchange/r48/W9-INV6-pleasant-pairs-0062-v2.md).
+
+### S15-W9-INV6-pleasant-pairs-0060-v2
+
+How often do two pleasant feelings change alike with sadness? 14 pairs fell alike, 4 differed, and 27 were undecided. Pairs / alike = 14.
+
+Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin. Items were answered together. Multiple pairs share the same items and people. The sadness item describes often feeling sad. The two negatively phrased positive-affect items are reverse-scored. Differences can reflect item wording. [Report and table](docs/exchange/r48/W9-INV6-pleasant-pairs-0060-v2.md).
+
+### S15-W9-INV6-pleasant-pairs-0056-v2
+
+How often do two pleasant feelings change alike with sadness? 5 pairs fell alike, 0 differed, and 40 were undecided. Pairs / alike = 5.
+
+Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin. Items were answered together. Multiple pairs share the same items and people. The sadness item applies after an interaction. Activity-only prompts give no contrast, and the satisfaction sliders have no verified numeric endpoints. [Report and table](docs/exchange/r48/W9-INV6-pleasant-pairs-0056-v2.md).
+
+### S15-W9-INV6-pleasant-pairs-0057-v2
+
+How often do two pleasant feelings change alike with sadness? 4 pairs fell alike, 1 differed, and 40 were undecided. Pairs / alike = 4.
+
+Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin. Items were answered together. Multiple pairs share the same items and people. The sadness item applies after an interaction. Activity-only prompts give no contrast, and the satisfaction sliders have no verified numeric endpoints. [Report and table](docs/exchange/r48/W9-INV6-pleasant-pairs-0057-v2.md).
+
+### Round 40 · Reward timing and the breadth of the pleasant-feeling comparison
+
+Does a player’s response to rewards survive shuffling when their usual rating level is preserved? We shuffled each player’s mood ratings against their reward history, kept the original prediction splits, and compared each model’s decisions across 200 shuffles. Among the 4,240 players who played at least four times, all three models found that players differed repeatably in how strongly their mood responded to rewards. Shuffling mood ratings within each player reproduced that decision in 0 of 200 shuffles for each model. Each model still recovered the player’s usual mood level in all 200 shuffles. The game lasted minutes. The three models used the same players. [All 30 game comparisons](docs/exchange/r48/W9-SET2-NUL10-within-player.md).
+
+Do different pleasant feelings have the same relationship with sadness within a person? The diary comparison used only occasions on which sadness and both pleasant feelings were rated. Each participant needed five such occasions for that pair. The 95% interval came from 2,000 whole-person resamples. A pair counted as alike when the entire interval fell inside ±0.03, and different when it lay wholly at or beyond either boundary. Across eight diaries, 148 of 231 possible pairs of pleasant feelings yielded an interval for the difference in how they varied with sadness. Of those 148, 116 fell within the registered similarity band, five clearly differed, and 27 were inconclusive. Another 83 pairs lacked an estimate. Four clear differences came from diary 0060 and one from diary 0057.
+
+Diaries and their possible item pairs. “With interval” counts fitted pairs. “Undecided” includes inconclusive intervals and pairs without an estimate.
+
+| Diary | Possible | With interval | Alike | Different | Undecided |
+|---|---:|---:|---:|---:|---:|
+| [0056](docs/exchange/r48/W9-INV6-pleasant-pairs-0056-v2.md) | 45 | 6 | 5 | 0 | 40 |
+| [0057](docs/exchange/r48/W9-INV6-pleasant-pairs-0057-v2.md) | 45 | 6 | 4 | 1 | 40 |
+| [0060](docs/exchange/r48/W9-INV6-pleasant-pairs-0060-v2.md) | 45 | 40 | 14 | 4 | 27 |
+| [0062](docs/exchange/r48/W9-INV6-pleasant-pairs-0062-v2.md) | 10 | 10 | 8 | 0 | 2 |
+| [0063](docs/exchange/r48/W9-INV6-pleasant-pairs-0063-v2.md) | 10 | 10 | 10 | 0 | 0 |
+| [0064](docs/exchange/r48/W9-INV6-pleasant-pairs-0064-v2.md) | 45 | 45 | 45 | 0 | 0 |
+| [0070](docs/exchange/r48/W9-INV6-pleasant-pairs-0070-v2.md) | 21 | 21 | 20 | 0 | 1 |
+| [0072](docs/exchange/r48/W9-INV6-pleasant-pairs-0072-v2.md) | 10 | 10 | 10 | 0 | 0 |
+
+Pairs share items, participants and a rating scale. The counts describe these item sets. They do not estimate the prevalence of distinct feelings in people.
+
+**Curator roll-up · Phone game.** Narrows. The reward-response comparison depended on the sequence in the repeat-play group, whereas usual mood levels survived every shuffle. Keep timing and usual levels separate in the theory pass. Engineering obligation fulfilled by the within-player control. Public scope is the repeat-play experiment. No curator decision required. [Evidence](docs/exchange/r48/W9-SET2-NUL10-within-player.md).
+
+**Curator roll-up · Diaries.** Narrows. Most estimable pairs had similar slopes, with exceptions in two diaries. The theory pass should retain item identity and support when comparing pleasant feelings. The aggregate table records every eligible pair and the reason an interval was unavailable. Public scope is these eight sets of self-reports. No curator decision required. [Return and limits](docs/exchange/WEEK9_RETURN.md).

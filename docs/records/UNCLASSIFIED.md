@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2573 legacy records retained; 12 reviewed annotations; 2561 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2582 legacy records retained; 12 reviewed annotations; 2570 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2313,6 +2313,14 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-INV5-shelf-0064-registry2](../../results/phase_2_4_stage_15/WEEK9/INV5-shelf-0064-registry2.json) | unknown / unreviewed | unknown | descriptive shelf / none recorded | [original](../../FINDINGS.md#L93692) |
 | [S15-W9-INV5-shelf-0070-registry2](../../results/phase_2_4_stage_15/WEEK9/INV5-shelf-0070-registry2.json) | unknown / unreviewed | unknown | descriptive shelf / none recorded | [original](../../FINDINGS.md#L93698) |
 | [S15-W9-INV5-shelf-0072-registry2](../../results/phase_2_4_stage_15/WEEK9/INV5-shelf-0072-registry2.json) | unknown / unreviewed | unknown | descriptive shelf / none recorded | [original](../../FINDINGS.md#L93704) |
+| [S15-W9-INV6-pleasant-pairs-0056-v2](../../results/phase_2_4_stage_15/WEEK9/INV6-pleasant-pairs-0056-v2.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L94182) |
+| [S15-W9-INV6-pleasant-pairs-0057-v2](../../results/phase_2_4_stage_15/WEEK9/INV6-pleasant-pairs-0057-v2.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L94188) |
+| [S15-W9-INV6-pleasant-pairs-0060-v2](../../results/phase_2_4_stage_15/WEEK9/INV6-pleasant-pairs-0060-v2.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L94176) |
+| [S15-W9-INV6-pleasant-pairs-0062-v2](../../results/phase_2_4_stage_15/WEEK9/INV6-pleasant-pairs-0062-v2.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L94170) |
+| [S15-W9-INV6-pleasant-pairs-0063-v2](../../results/phase_2_4_stage_15/WEEK9/INV6-pleasant-pairs-0063-v2.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L94152) |
+| [S15-W9-INV6-pleasant-pairs-0064-v2](../../results/phase_2_4_stage_15/WEEK9/INV6-pleasant-pairs-0064-v2.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L94146) |
+| [S15-W9-INV6-pleasant-pairs-0070-v2](../../results/phase_2_4_stage_15/WEEK9/INV6-pleasant-pairs-0070-v2.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L94158) |
+| [S15-W9-INV6-pleasant-pairs-0072-v2](../../results/phase_2_4_stage_15/WEEK9/INV6-pleasant-pairs-0072-v2.json) | unknown / unreviewed | unknown | descriptive item comparison / none recorded | [original](../../FINDINGS.md#L94164) |
 | [S15-W9-INV7-all-feelings-0056](../../results/phase_2_4_stage_15/WEEK9/INV7-all-feelings-0056.json) | unknown / unreviewed | unknown | descriptive overnight inventory / none recorded | [original](../../FINDINGS.md#L93656) |
 | [S15-W9-INV7-all-feelings-0057](../../results/phase_2_4_stage_15/WEEK9/INV7-all-feelings-0057.json) | unknown / unreviewed | unknown | descriptive overnight inventory / none recorded | [original](../../FINDINGS.md#L93662) |
 | [S15-W9-KIN1-made](../../results/phase_2_4_stage_15/WEEK9/KIN1-made.json) | unknown / unreviewed | unknown | constructed reference matched / none recorded | [original](../../FINDINGS.md#L93437) |
@@ -2389,6 +2397,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-SET10-valid-clock-0057](../../results/phase_2_4_stage_15/WEEK9/SET10-valid-clock-0057.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L92047) |
 | [S15-W9-SET2-HLF1-player-half0](../../results/phase_2_4_stage_15/WEEK9/SET2-HLF1-player-half0.json) | unknown / unreviewed | unknown | registered comparisons by panel / none recorded | [original](../../FINDINGS.md#L94105) |
 | [S15-W9-SET2-HLF1-player-half1](../../results/phase_2_4_stage_15/WEEK9/SET2-HLF1-player-half1.json) | unknown / unreviewed | unknown | registered comparisons by panel / none recorded | [original](../../FINDINGS.md#L94111) |
+| [S15-W9-SET2-NUL10-within-player](../../results/phase_2_4_stage_15/WEEK9/SET2-NUL10-within-player.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L94139) |
 | [S15-W9-SET2-phone-recovered-FM](../../results/phase_2_4_stage_15/WEEK9/SET2-phone-recovered-FM.json) | unknown / unreviewed | unknown | mixed by model / none recorded | [original](../../FINDINGS.md#L93223) |
 | [S15-W9-SET4-NUL10-within-player](../../results/phase_2_4_stage_15/WEEK9/SET4-NUL10-within-player.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93997) |
 | [S15-W9-SET4-game-model-comparison-FM](../../results/phase_2_4_stage_15/WEEK9/SET4-game-model-comparison-FM.json) | unknown / unreviewed | unknown | standard terms preferred / none recorded | [original](../../FINDINGS.md#L93229) |

@@ -157,21 +157,34 @@ def pleasant_pairs(z):
     for pair, entry in pairs.items():
         table = entry['table']
         if table is None:
+            reason = entry.get('reason', 'No person with five common occasions')
+            rows.append(base.cell(pair + ' / ' + reason + ' / could not say', 1, 1, 'item pair', reading='support'))
             continue
         people = table['counts']['n_people']
         if all(table.get(key) is not None for key in ('d', 'd_lo', 'd_hi')):
-            rows.append(base.cell(pair + ' / slope difference', table['d'], people, 'people',
-                                  (table['d_lo'], table['d_hi']), observations=table['counts']['n_occ']))
+            rows.append(base.cell(pair + ' / slope difference / ' + entry['state'], table['d'], people, 'people',
+                                  (table['d_lo'], table['d_hi']), observations=table['counts']['n_occ'],
+                                  reading='descriptive'))
+        for key, label in (('slope_a', 'first item slope'), ('slope_b', 'second item slope')):
+            if all(table.get(k) is not None for k in (key, key + '_lo', key + '_hi')):
+                rows.append(base.cell(pair + ' / ' + label, table[key], people, 'people',
+                                      (table[key + '_lo'], table[key + '_hi']),
+                                      observations=table['counts']['n_occ']))
         for key in ('floor_a', 'ceil_a', 'floor_b', 'ceil_b'):
             if table.get(key) is not None:
                 rows.append(base.cell(pair + ' / ' + key, table[key], people, 'people',
                                       observations=table['counts']['n_occ']))
+    scope = {'0056': 'The sadness item applies after an interaction. Activity-only prompts give no contrast, and the satisfaction sliders have no verified numeric endpoints.',
+             '0057': 'The sadness item applies after an interaction. Activity-only prompts give no contrast, and the satisfaction sliders have no verified numeric endpoints.',
+             '0060': 'The sadness item describes often feeling sad. The two negatively phrased positive-affect items are reverse-scored. Differences can reflect item wording.',
+             '0062': 'This comparison uses the daily reports.',
+             '0072': 'This comparison uses the parent’s ratings of their own feelings.'}.get(c['member'], '')
     return rows, details('How often do two pleasant feelings change alike with sadness?',
-        'No direction was registered.', 'openESM ' + c['member'] + ', released PANAS-X ratings and item dictionary.',
+        'No direction was registered.', 'openESM ' + c['member'] + ', released ratings and item dictionary.',
         f"{c['people']:,} people and {c['occasions']:,} dated occasions before pair-specific exclusions.",
         'Compare every unordered pair of positive-affect items on common occasions. Require five complete occasions per person and use 2,000 whole-person draws. Count a pair as different only when its entire interval is at or beyond one side of the registered 0.03 equivalence margin.',
         'descriptive item comparison', f"{totals['alike']} pairs fell alike, {totals['differ']} differed, and {totals['could not say']} were undecided.",
-        'Items share a sitting and a rating scale. Multiple pairs share the same items and people.')
+        ('Items were answered together. Multiple pairs share the same items and people. ' + scope).strip())
 
 
 def project(item,z,diary):

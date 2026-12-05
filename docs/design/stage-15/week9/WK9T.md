@@ -1,5 +1,9 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Block 40 deadline and Block 41 diary reports · December 5
+
+Eight diary comparisons and the phone-game shuffle have reports. The original diary worker had saved 163 of 200 shuffles. Both hosts are in Gear 2. The final phone-game study is qualified and follows the diary under the block’s filler rule. Spark has no eligible sealed job. Block 41 wakes at joint completion or 11:14 Pacific on December 5. The archive has zero earlier reports outstanding. [Block return, item tables and receipts](../../../exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Block 39 deadline · December 4
 
 The diary had saved 77 of 200 shuffles and the phone game 45 of 200 at 23:04 Pacific. Both workers retained their original processes, checkpoints and CPU reservations. The next registered filler is INV6 on diary 0064, which compares all 45 pairs of its ten positive-affect items. The seven-part reports are due when each unit has a terminal receipt.

@@ -1,5 +1,32 @@
 # Week 9 block return
 
+## Round 40 · Block 40 deadline and Block 41 diary reports · December 5
+
+**The immediately runnable list is empty beside free slots. One diary control is running. The last phone-game study is qualified and the block dispatcher admits it after the listed diary finishes. Spark has no eligible sealed row. The roster still has work, and zero earlier studies lack reports.**
+
+1. **Wake.** Block 40 reached its six-hour deadline at 05:05 Pacific. The phone-game control had finished at 03:01. Its terminal receipt, costs and all 30 comparisons were verified against their original decisions and 200 recorded shuffles.
+2. **Phone game.** Does a player’s reward response repeat after the timing between rewards and mood is removed? We shuffled ratings within each player while preserving their rewards, rating positions and usual distribution. Among the 4,240 players who played at least four times, all three models found that players differed repeatably in how strongly their mood responded to rewards. Shuffling mood ratings within each player reproduced that decision in 0 of 200 shuffles for each model. Each model still recovered the player’s usual mood level in all 200 shuffles. The surprise-only model’s personal prediction advantage over the group also returned in 0 of 200 shuffles. These overlapping comparisons concern a game lasting minutes. [Full game table](r48/W9-SET2-NUL10-within-player.md).
+3. **Diaries.** Do all pleasant feelings change alike when someone reports greater sadness? The diary comparison used only occasions on which sadness and both pleasant feelings were rated. Each participant needed five such occasions for that pair. The 95% interval came from 2,000 whole-person resamples. A pair counted as alike when the entire interval fell inside ±0.03, and different when it lay wholly at or beyond either boundary. Across eight diaries, 148 of 231 possible pairs of pleasant feelings yielded an interval for the difference in how they varied with sadness. Of those 148, 116 fell within the registered similarity band, five clearly differed, and 27 were inconclusive. Another 83 pairs lacked an estimate. Four clear differences came from diary 0060 and one from diary 0057. Pairs share items, participants and a rating scale. The counts describe these item sets. They do not estimate the prevalence of distinct feelings in people.
+
+Diaries and their possible item pairs. “With interval” counts fitted pairs. “Undecided” includes inconclusive intervals and pairs without an estimate.
+
+| Diary | Possible | With interval | Alike | Different | Undecided |
+|---|---:|---:|---:|---:|---:|
+| [0056](r48/W9-INV6-pleasant-pairs-0056-v2.md) | 45 | 6 | 5 | 0 | 40 |
+| [0057](r48/W9-INV6-pleasant-pairs-0057-v2.md) | 45 | 6 | 4 | 1 | 40 |
+| [0060](r48/W9-INV6-pleasant-pairs-0060-v2.md) | 45 | 40 | 14 | 4 | 27 |
+| [0062](r48/W9-INV6-pleasant-pairs-0062-v2.md) | 10 | 10 | 8 | 0 | 2 |
+| [0063](r48/W9-INV6-pleasant-pairs-0063-v2.md) | 10 | 10 | 10 | 0 | 0 |
+| [0064](r48/W9-INV6-pleasant-pairs-0064-v2.md) | 45 | 45 | 45 | 0 | 0 |
+| [0070](r48/W9-INV6-pleasant-pairs-0070-v2.md) | 21 | 21 | 20 | 0 | 1 |
+| [0072](r48/W9-INV6-pleasant-pairs-0072-v2.md) | 10 | 10 | 10 | 0 | 0 |
+
+4. **Against, and clear.** Neither new study registered a direction. In 0060 the pairs that differed were attentive–content, attentive–happy, enthusiastic–energetic and relaxed–attentive. In 0057 they were proud and relaxed after an interaction. Only six pairs in each status diary could be fitted. Sadness was asked after interactions, and the satisfaction sliders lacked verified numeric endpoints.
+5. **Compute and failures.** Both dispatchers and their locks were verified. The diary kept its process and reservation. At inspection the workstation had 52.4 GiB of available RAM, 34.7 GiB of commit headroom and 638.7 GiB free on the project drive. The preceding six hours used 596.6 of 2,880 available workstation slot-minutes. Listed work and the filler rule left 2,283.4 free. The game charged 19,337.98 CPU-seconds and the eight diaries together charged 13.19. The Week 9 ledger shows 276,338.08 settled and 85,000 reserved within 3,700,000. No new job failed. The first diary report build rejected an unsupported display label. The corrected reports preserve every pair’s disposition and passed the installed checks.
+6. **Spark.** No sealed job qualified. Its GB10 showed 0% utilization when sampled. Zero calls were spent this block. Week 9 has used 13 of 36.
+7. **Next block.** Block 41 armed at 05:14 Pacific. The eight diary studies completed. The earlier 0064 filler had never started or incurred a charge and was replaced by its reviewed successor. Diary 0039 lacked two eligible pleasant items. The long diary control had reached 163 of 200 shuffles by 05:21. The final phone-game study remains last. [Study table](../design/stage-15/week9/WK9T.md) · [Predictions](../design/stage-15/week9/PREDICTIONS.md).
+8. **Delivery.** The deadline inspection and recovery are recorded. One owner wake is scheduled for joint completion or 11:14 Pacific. Result events are reconciled against the published reports.
+
 ## Round 40 · Block 39 deadline · December 4
 
 **Block 40 has two running local studies, one qualified filler and no sealed job. The ready list still has work behind the two running studies.** The register has zero earlier reports outstanding.

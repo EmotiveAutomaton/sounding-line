@@ -399,3 +399,14 @@ Diaries on which the usual feeling level survived all within-person shuffles. Th
 | ewhvs | 1,102 | 8,600 | 200 | 0 |
 
 In five diaries, all 15 tested usual feeling levels met the repeatability threshold in the original data and in all 200 within-person shuffles. In two diaries, the original advantage of personal over group predictions for interest or doing something interesting returned in only 3 of 200 shuffles each. A shuffle keeps the person’s rating distribution and the pattern of answered items. A repeatable usual level can therefore survive the shuffle. Needs and feelings were reported together. The game halves use different players and have wider intervals than the full roster. The two disjoint player halves gave the same decision on 23 of 30 comparisons. Among players with four or more plays, all three reward models met the registered threshold for repeatability of the response to rewards in both halves. The surprise-only personal slopes also beat the group predictor in both halves of that panel. [Reports and whole-player comparisons](../exchange/WEEK9_RETURN.md).
+
+## Round 40 · Usual mood, reward responses and pleasant feelings
+
+Comparisons of repeatability in the phone game. Each entry counts shuffles meeting the same threshold that the original reward model met, among players with at least four plays.
+
+| Quantity | Standard reward model | Surprise-only model | Separate gains and losses |
+|---|---:|---:|---:|
+| Player’s usual mood level | 200 of 200 | 200 of 200 | 200 of 200 |
+| Player’s response to rewards | 0 of 200 | 0 of 200 | 0 of 200 |
+
+A stable usual mood can account for some personal prediction differences. The repeatability of responses to rewards depended on preserving their timing in this game. In the diary comparison, most estimable pairs of pleasant feelings changed similarly with sadness, with five clear exceptions. Pairs shared occasions and items, and 83 pairs lacked an estimate. Both results narrow the measurement claim to the quantity and sample actually tested. [Game controls and diary-by-diary evidence](../exchange/WEEK9_RETURN.md).

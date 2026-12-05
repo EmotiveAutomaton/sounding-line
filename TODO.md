@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 5, Block 41. Eight diary comparisons and the phone-game shuffle have reports. The original diary worker had saved 163 of 200 shuffles. Both hosts are in Gear 2. The final phone-game study is qualified and follows the diary under the block’s filler rule. Spark has no eligible sealed job. Block 41 wakes at joint completion or 11:14 Pacific on December 5. [Block return](docs/exchange/WEEK9_RETURN.md).
+
 December 4, Block 40. The diary had saved 77 of 200 shuffles and the phone game 45 of 200 at 23:04 Pacific. Both workers retained their original processes, checkpoints and CPU reservations. The prepared INV6 diary 0064 comparison follows the two controls. Spark has no qualified sealed job. The next wake is joint completion or 05:05 Pacific on December 5. [Return](docs/exchange/WEEK9_RETURN.md).
 
 December 4, Blocks 37 and 38. All seven diary controls and both phone-game halves completed and their reports are filed. At 16:56 Pacific, Block 39 had 1 running, 1 queued and 0 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 22:52 Pacific. [Return](docs/exchange/WEEK9_RETURN.md).

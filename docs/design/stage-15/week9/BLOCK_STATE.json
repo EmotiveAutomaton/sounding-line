@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T07:05:23.088498+00:00",
+  "as_of": "2026-12-05T13:22:15.284785+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -14495,12 +14495,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-SET2-NUL10-within-player.md",
           "review": ".agent-state/drive-20261129/week9/reviews/SET2-NUL10-within-player.json",
           "review_sha256": "bde3f7728bcb1c60e5407c3f9332e51871b113b56c7fe03765446db954cd79ba",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET2-NUL10-within-player",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-SET2-NUL10-within-player.md"
         },
         {
@@ -14534,10 +14534,354 @@
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "INV6-pleasant-pairs-0064",
           "state": "queued",
-          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0064.md"
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0064.md",
+          "disposition": "Superseded before admission by INV6-pleasant-pairs-0064-v2. No start or CPU charge."
         }
       ],
       "plan_sha256": "05e0ede9288f87c3c70a0f23a16440a65fc379833d2f2cb37dcdfa5478a8c7a1",
+      "held": {},
+      "sealed": []
+    },
+    "41": {
+      "armed": "2026-12-05T13:14:30.272635+00:00",
+      "block": 41,
+      "deadline": "2026-12-05T19:14:30.272635+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 85000,
+          "card": "SET5",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET5",
+            "SET5-NUL10-diary-0056",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET5-NUL10-diary-0056",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "SET5-fits-0056"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET5-NUL10-diary-0056.json",
+          "review_sha256": "5001189129e76127056e6e7b64e3508c253341a8d5bf694481de20bf54a95ddb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5-NUL10-diary-0056",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W9-SET5-NUL10-diary-0056.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV6",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV6",
+            "INV6-pleasant-pairs-0064-v2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV6-pleasant-pairs-0064-v2",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0064-v2.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/INV6-pleasant-pairs-0064-v2.json",
+          "review_sha256": "54bf4ef9a11aa0226665c18403a3fe5571640f31135ff2ce463d88c1ee31c808",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV6-pleasant-pairs-0064-v2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0064-v2.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV6",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV6",
+            "INV6-pleasant-pairs-0063-v2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV6-pleasant-pairs-0063-v2",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0063-v2.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/INV6-pleasant-pairs-0063-v2.json",
+          "review_sha256": "9400fab18a8c081c9e9e7897f460e5d106243d4f51128b6d452ecd73b6e8c32d",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV6-pleasant-pairs-0063-v2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0063-v2.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV6",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV6",
+            "INV6-pleasant-pairs-0070-v2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV6-pleasant-pairs-0070-v2",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0070-v2.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/INV6-pleasant-pairs-0070-v2.json",
+          "review_sha256": "21a490ca4d11be6a1db55948f7cb9548220a7519665e753eff13d9276765be03",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV6-pleasant-pairs-0070-v2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0070-v2.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV6",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV6",
+            "INV6-pleasant-pairs-0072-v2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV6-pleasant-pairs-0072-v2",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0072-v2.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/INV6-pleasant-pairs-0072-v2.json",
+          "review_sha256": "1b75b26a0840acb9cb9ed59c8d62121b18dfa01e653c43f9c6b26aebf55acbda",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV6-pleasant-pairs-0072-v2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0072-v2.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV6",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV6",
+            "INV6-pleasant-pairs-0062-v2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV6-pleasant-pairs-0062-v2",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0062-v2.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/INV6-pleasant-pairs-0062-v2.json",
+          "review_sha256": "fbc74df5e4831b0b7327d0d95d2da087ec58d5cee8c2fd513a661146d8af9731",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV6-pleasant-pairs-0062-v2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0062-v2.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV6",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV6",
+            "INV6-pleasant-pairs-0060-v2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV6-pleasant-pairs-0060-v2",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0060-v2.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/INV6-pleasant-pairs-0060-v2.json",
+          "review_sha256": "8eb4a82f4eec21bffc6404f726b6efbdf8ac617fb21571f79b74fbe3fc35a191",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV6-pleasant-pairs-0060-v2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0060-v2.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV6",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV6",
+            "INV6-pleasant-pairs-0056-v2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV6-pleasant-pairs-0056-v2",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0056-v2.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/INV6-pleasant-pairs-0056-v2.json",
+          "review_sha256": "01b1b7e58c0eec96b38d11430bc12e120449babfe2ffef3977f60911fb1cedc2",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV6-pleasant-pairs-0056-v2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0056-v2.md"
+        },
+        {
+          "cap_cpu_seconds": 5500,
+          "card": "INV6",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "INV6",
+            "INV6-pleasant-pairs-0057-v2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/INV6-pleasant-pairs-0057-v2",
+          "expected_on_success": [
+            "REPLAY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0057-v2.md",
+          "review": ".agent-state/drive-20261129/week9/reviews/INV6-pleasant-pairs-0057-v2.json",
+          "review_sha256": "00220855cc26c59475413d0680902452214b8e110f90476b8cb27b4be069946a",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "INV6-pleasant-pairs-0057-v2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W9-INV6-pleasant-pairs-0057-v2.md"
+        },
+        {
+          "cap_cpu_seconds": 145000,
+          "card": "SET3",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week9_run.py",
+            "SET3",
+            "SET3-game-actual-prefixes-FM",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week9-20261129/SET3-game-actual-prefixes-FM",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "verify_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261129/week9/reviews/SET3-game-actual-prefixes-FM.json",
+          "review_sha256": "a52038120c19850278637875a966a3bebf6afa4f2ea702790ba2ef0f6666f9d0",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET3-game-actual-prefixes-FM",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W9-SET3-game-actual-prefixes-FM.md"
+        }
+      ],
+      "plan_sha256": "ca82a04da964dbb58d1166057351039d8737a62838a96bf001569793b482b8f8",
       "held": {},
       "sealed": []
     }
@@ -14560,7 +14904,7 @@
     "INV3": 6.03125,
     "INV4": 7.0625,
     "INV5": 200.0,
-    "INV6": 0.0,
+    "INV6": 13.1875,
     "INV7": 19.546875,
     "KIN1": 367.3125,
     "NKY1b": 0.0,
@@ -14572,7 +14916,7 @@
     "SEN1": 275.96875,
     "SET1": 4360.4375,
     "SET10": 46.59375,
-    "SET2": 725.828125,
+    "SET2": 20063.8125,
     "SET3": 0.0,
     "SET4": 3457.765625,
     "SET5": 36809.59375,
@@ -14614,7 +14958,7 @@
     "INV3": 6.03125,
     "INV4": 7.0625,
     "INV5": 200.0,
-    "INV6": 0.0,
+    "INV6": 13.1875,
     "INV7": 19.546875,
     "KIN1": 367.3125,
     "NKY1b": 0.0,
@@ -14626,7 +14970,7 @@
     "SEN1": 275.96875,
     "SET1": 4360.4375,
     "SET10": 46.59375,
-    "SET2": 725.828125,
+    "SET2": 20063.8125,
     "SET3": 0.0,
     "SET4": 3457.765625,
     "SET5": 36809.59375,
@@ -14652,9 +14996,8 @@
     "WKAT": 0.0,
     "WWR1": 1.421875
   },
-  "nominal_slot_minutes_since_open": 63567.478466399996,
+  "nominal_slot_minutes_since_open": 66582.43797133333,
   "open_reservations_cpu_seconds": {
-    "SET2-NUL10-within-player": 45000,
     "SET5-NUL10-diary-0056": 85000
   },
   "rates": {
@@ -14666,5 +15009,5 @@
   },
   "sealed_calls_available": 23,
   "sealed_calls_used": 13,
-  "week9_slot_minutes_since_open": 2357.1413255333337
+  "week9_slot_minutes_since_open": 2971.199837816663
 }

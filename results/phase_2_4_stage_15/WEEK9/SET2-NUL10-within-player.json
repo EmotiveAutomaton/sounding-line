@@ -1,0 +1,47 @@
+{
+  "unit": "SET2-NUL10-within-player",
+  "card": "SET2",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-05T11:01:54.104489+00:00",
+  "terminal_sha256": "be8e6f26989abafc404f0a0da8d1997bab67714262a02a5506af4ef75ff2ee47",
+  "review_sha256": "bde3f7728bcb1c60e5407c3f9332e51871b113b56c7fe03765446db954cd79ba",
+  "charged_cpu_seconds": 19337.984375,
+  "cost_sha256": "183f9f237fad00035f0397c97ef527f301ac16c4dabceb323d2a57ef7aeb9339",
+  "checked_outputs": {
+    "REPLAY.json": "5aa4c24b8be7f4af5c2c26ab338414ee48601b4cbba0e37889a9d680021c2a9a",
+    "execute_SUMMARY.json": "1a6dc1d18b54306f094c04dbf223f2715bca5f6eb5609ed21dd7330e45d6db39"
+  },
+  "counts": {
+    "draws": 200,
+    "panels": {
+      "four_or_more": {
+        "people": 4240,
+        "plays": 33851,
+        "ratings": 406212
+      },
+      "heldout_first": {
+        "people": 12715,
+        "plays": 12715,
+        "ratings": 152580
+      },
+      "repeat": {
+        "people": 15463,
+        "plays": 59291,
+        "ratings": 711492
+      }
+    },
+    "people": 15463,
+    "plays": 59291
+  },
+  "control": {
+    "fixed_missing_ratings": true,
+    "group_reward_checks": {
+      "four_or_more": 0.10861699335615604,
+      "heldout_first": 0.10620535734819139,
+      "repeat": 0.11254480692534917
+    },
+    "registered_player_margins": true,
+    "repeat_draw_reproducible": true,
+    "unshuffled_decisions_reproduced": true
+  }
+}

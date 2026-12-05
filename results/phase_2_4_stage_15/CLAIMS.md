@@ -2599,3 +2599,14 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 
 | S15-W9-SET2-HLF1-player-half0 | SET2 | registered comparisons by panel | Personal slopes versus the group in the repeat-play panel: surprise only undecided, standard reward predictors undecided. |
 | S15-W9-SET2-HLF1-player-half1 | SET2 | registered comparisons by panel | Personal slopes versus the group in the repeat-play panel: surprise only undecided, standard reward predictors met. |
+
+| S15-W9-SET2-NUL10-within-player | SET2 | descriptive shuffle control | 200 shuffles for each of 30 comparisons. The table counts each decision and repeats of the original decision. |
+
+| S15-W9-INV6-pleasant-pairs-0064-v2 | INV6 | descriptive item comparison | 45 pairs fell alike, 0 differed, and 0 were undecided. |
+| S15-W9-INV6-pleasant-pairs-0063-v2 | INV6 | descriptive item comparison | 10 pairs fell alike, 0 differed, and 0 were undecided. |
+| S15-W9-INV6-pleasant-pairs-0070-v2 | INV6 | descriptive item comparison | 20 pairs fell alike, 0 differed, and 1 were undecided. |
+| S15-W9-INV6-pleasant-pairs-0072-v2 | INV6 | descriptive item comparison | 10 pairs fell alike, 0 differed, and 0 were undecided. |
+| S15-W9-INV6-pleasant-pairs-0062-v2 | INV6 | descriptive item comparison | 8 pairs fell alike, 0 differed, and 2 were undecided. |
+| S15-W9-INV6-pleasant-pairs-0060-v2 | INV6 | descriptive item comparison | 14 pairs fell alike, 4 differed, and 27 were undecided. |
+| S15-W9-INV6-pleasant-pairs-0056-v2 | INV6 | descriptive item comparison | 5 pairs fell alike, 0 differed, and 40 were undecided. |
+| S15-W9-INV6-pleasant-pairs-0057-v2 | INV6 | descriptive item comparison | 4 pairs fell alike, 1 differed, and 40 were undecided. |
