@@ -1,5 +1,15 @@
 # Week 9 block return
 
+## Round 40 · Block 42 deadline · December 5
+
+**The ready list emptied at 08:15 Pacific, 36 h 38 min after the curator's instruction. Both hosts had free slots throughout Block 42. All earlier reports are filed.**
+
+The 14:22 Pacific deadline reached the owner in one delivery attempt. Both Gear 2 dispatchers retained their original process identities, refreshed their status files and held their locks. Block 42 admitted zero units. The last result remains the Block 41 phone-game completion. The inspection found zero new failures, outstanding reservations or unclosed Spark submissions. The ledger reconciled to 331,081 CPU-seconds and 13 sealed invocations. ToMpathy had a separate GPU worker on Spark.
+
+Six archive handoffs arrived. Four covered another audio corpus. The two Round 41 handoffs supplied material for later studies and confirmed the outstanding Week 9 dependencies. The diary response codes, HCP missing-value convention, repeated platform-ID rule and friendship-source registration remain with their respective source owners. The full 0057 shuffle still projects 238,099 CPU-seconds against 58,754 remaining for SET5. No new job qualified.
+
+Both dispatchers loaded Block 43 with an empty roster. The prepared closing table matches its recorded hash. The opening and closing receipt checks found no scientific report to acknowledge. The deadline event was acknowledged after inspection. The next review is December 5 at 20:45:59 Pacific, the wake nearest the 48-hour mark, to file the closing table and check for new source evidence.
+
 ## Round 40 · Block 41 complete · December 5
 
 **The last phone-game study finished at 08:15 Pacific, 36 h 38 min after the December 3 instruction (36 h 05 min after the first block armed). The ready list is empty on both hosts. Both dispatchers remain in Gear 2. No earlier reports are outstanding.**
