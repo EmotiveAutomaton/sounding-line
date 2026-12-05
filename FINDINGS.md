@@ -94058,3 +94058,80 @@ Original decisions and the outcomes of 200 shuffles for each comparison.
 | Neighbourhood income against consensus intelligence | 531 | 4,232 | Missed | 4 | 7 | 189 |
 
 **Curator roll-up.** Narrows. Within-rater shuffles rarely reproduced either original decision. Preserve the rater and the partner comparison in any interpretation. These are descriptive controls for initial choice. No curator decision is required. [Reports and tables](docs/exchange/WEEK9_RETURN.md).
+
+### S15-W9-SET5-NUL10-diary-0039
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. needs/depressed / level / base / 0.5 / same as original met = 200.
+
+Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules. Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings. [Report and table](docs/exchange/r48/W9-SET5-NUL10-diary-0039.md).
+
+### S15-W9-SET5-NUL10-diary-0062
+
+How often does a within-person shuffle give the original verdict? Original clock or directional gate prevented a fit People with valid occasions = 6.
+
+Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules. Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings. [Report and table](docs/exchange/r48/W9-SET5-NUL10-diary-0062.md).
+
+### S15-W9-SET5-NUL10-diary-0063
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. needs/anxious / level / base / 0.5 / same as original met = 200.
+
+Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules. Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings. [Report and table](docs/exchange/r48/W9-SET5-NUL10-diary-0063.md).
+
+### S15-W9-SET5-NUL10-diary-0064
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 11 comparisons. The table counts each decision and repeats of the original decision. needs/afraid / dial / dial / 0.5 / same as original undecided = 22.
+
+Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules. Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings. [Report and table](docs/exchange/r48/W9-SET5-NUL10-diary-0064.md).
+
+### S15-W9-SET5-NUL10-diary-0070
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 3 comparisons. The table counts each decision and repeats of the original decision. needs/angry / level / base / 0.5 / same as original met = 200.
+
+Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules. Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings. [Report and table](docs/exchange/r48/W9-SET5-NUL10-diary-0070.md).
+
+### S15-W9-SET5-NUL10-diary-0072
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 5 comparisons. The table counts each decision and repeats of the original decision. needs/did_interesting / level / level / 0.5 / same as original met = 200.
+
+Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules. Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings. [Report and table](docs/exchange/r48/W9-SET5-NUL10-diary-0072.md).
+
+### S15-W9-SET5-NUL10-diary-ewhvs
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. needs/positive / personal prediction over group / same as original missed = 116.
+
+Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules. Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings. [Report and table](docs/exchange/r48/W9-SET5-NUL10-diary-ewhvs.md).
+
+
+### S15-W9-SET2-HLF1-player-half0
+
+Do personal reward weights improve held-out game ratings in this player half? Personal slopes versus the group in the repeat-play panel: surprise only undecided, standard reward predictors undecided. four_or_more_gains_losses / dial / corrected repeat = 0.7005576919617958 [0.6701508521160114, 0.7287766421912196].
+
+Hash the original player identifier before taking a half in each panel. Run the original fits, play and rating splits, registered count gates and whole-player intervals. A play lasts minutes and the stakes are points. A dial for surprises in a game need not be her dial elsewhere. The two disjoint halves have less precision than the full sample. [Report and table](docs/exchange/r48/W9-SET2-HLF1-player-half0.md).
+
+### S15-W9-SET2-HLF1-player-half1
+
+Do personal reward weights improve held-out game ratings in this player half? Personal slopes versus the group in the repeat-play panel: surprise only undecided, standard reward predictors met. four_or_more_gains_losses / dial / corrected repeat = 0.7079428933804106 [0.6772725223766188, 0.7354903755744865].
+
+Hash the original player identifier before taking a half in each panel. Run the original fits, play and rating splits, registered count gates and whole-player intervals. A play lasts minutes and the stakes are points. A dial for surprises in a game need not be her dial elsewhere. The two disjoint halves have less precision than the full sample. [Report and table](docs/exchange/r48/W9-SET2-HLF1-player-half1.md).
+
+### Round 40 · Stable usual feelings and reward-response repeatability
+
+Does a person’s usual feeling level still repeat after shuffling, and do the game predictions hold in two disjoint groups?
+
+**Method.** Repeat the original settings fits for 200 within-person shuffles of diary feelings where estimable, preserving the clock and joint availability. Split the game roster by the first byte of each source player’s SHA-256 and repeat all registered fits with whole-player intervals.
+
+In five diaries, all 15 tested usual feeling levels met the repeatability threshold in the original data and in all 200 within-person shuffles. In two diaries, the original advantage of personal over group predictions for interest or doing something interesting returned in only 3 of 200 shuffles each. Six diaries each completed 200 shuffles. The clock check retained six people and 11 occasions in member 0062, so no settings fit or shuffle ran there. The two disjoint player halves gave the same decision on 23 of 30 comparisons. Among players with four or more plays, all three reward models met the registered threshold for repeatability of the response to rewards in both halves. The surprise-only personal slopes also beat the group predictor in both halves of that panel.
+
+Diaries, valid occasions and usual-level decisions surviving every shuffle.
+
+| Diary | People examined | Valid occasions | Shuffles | Usual levels meeting the bar in every shuffle |
+|---|---:|---:|---:|---:|
+| 0039 | 515 | 28,027 | 200 | 1 |
+| 0062 | 6 | 11 | 0 | 0 |
+| 0063 | 173 | 8,491 | 200 | 3 |
+| 0064 | 245 | 29,178 | 200 | 4 |
+| 0070 | 82 | 4,248 | 200 | 3 |
+| 0072 | 562 | 7,747 | 200 | 4 |
+| ewhvs | 1,102 | 8,600 | 200 | 0 |
+
+**Curator roll-up.** Narrows. A person’s usual diary level can repeat after removing its timing. Personal predictions for selected feelings and the game’s reward-response comparisons require separate controls. No curator decision is required. [Full results and limits](docs/exchange/WEEK9_RETURN.md).

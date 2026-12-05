@@ -1,5 +1,56 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Blocks 37 and 38 · December 4
+
+In five diaries, all 15 tested usual feeling levels met the repeatability threshold in the original data and in all 200 within-person shuffles. In two diaries, the original advantage of personal over group predictions for interest or doing something interesting returned in only 3 of 200 shuffles each. Six diaries each completed 200 shuffles. The clock check retained six people and 11 occasions in member 0062, so no settings fit or shuffle ran there.
+
+| Diary | People examined | Valid occasions | Shuffles | Usual levels meeting the bar in every shuffle |
+|---|---:|---:|---:|---:|
+| 0039 | 515 | 28,027 | 200 | 1 |
+| 0062 | 6 | 11 | 0 | 0 |
+| 0063 | 173 | 8,491 | 200 | 3 |
+| 0064 | 245 | 29,178 | 200 | 4 |
+| 0070 | 82 | 4,248 | 200 | 3 |
+| 0072 | 562 | 7,747 | 200 | 4 |
+| ewhvs | 1,102 | 8,600 | 200 | 0 |
+
+The two disjoint player halves gave the same decision on 23 of 30 comparisons. Among players with four or more plays, all three reward models met the registered threshold for repeatability of the response to rewards in both halves. The surprise-only personal slopes also beat the group predictor in both halves of that panel.
+
+| Game panel and predictors | Comparison | First half | Second half | Same decision |
+|---|---|---|---|---|
+| four or more gains losses | Response repeatability | met | met | Yes |
+| four or more gains losses | Gain share (description) | missed | missed | Yes |
+| four or more gains losses | Usual rating repeatability | met | met | Yes |
+| four or more gains losses | Own versus another player | met | met | Yes |
+| four or more gains losses | Personal slopes versus group | undecided | met | No |
+| four or more standard | Response repeatability | met | met | Yes |
+| four or more standard | Usual rating repeatability | met | met | Yes |
+| four or more standard | Own versus another player | met | met | Yes |
+| four or more standard | Personal slopes versus group | undecided | met | No |
+| four or more surprise | Response repeatability | met | met | Yes |
+| four or more surprise | Usual rating repeatability | met | met | Yes |
+| four or more surprise | Own versus another player | met | met | Yes |
+| four or more surprise | Personal slopes versus group | met | met | Yes |
+| heldout first gains losses | Gain share (description) | missed | missed | Yes |
+| heldout first gains losses | Own versus another player | met | met | Yes |
+| heldout first gains losses | Personal slopes versus group | met | met | Yes |
+| heldout first standard | Own versus another player | undecided | met | No |
+| heldout first standard | Personal slopes versus group | missed | undecided | No |
+| heldout first surprise | Own versus another player | met | met | Yes |
+| heldout first surprise | Personal slopes versus group | met | undecided | No |
+| repeat gains losses | Gain share (description) | missed | missed | Yes |
+| repeat gains losses | Usual rating repeatability | missed | missed | Yes |
+| repeat gains losses | Own versus another player | met | met | Yes |
+| repeat gains losses | Personal slopes versus group | undecided | undecided | Yes |
+| repeat standard | Usual rating repeatability | undecided | met | No |
+| repeat standard | Own versus another player | met | met | Yes |
+| repeat standard | Personal slopes versus group | undecided | met | No |
+| repeat surprise | Usual rating repeatability | met | met | Yes |
+| repeat surprise | Own versus another player | met | met | Yes |
+| repeat surprise | Personal slopes versus group | undecided | undecided | Yes |
+
+[Reports, uncertainty and control counts](../../../exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Block 36 · December 4
 
 In the original speed-dating data, attractiveness predicted an initial yes more strongly than shared interests. Shuffling choices within each rater reproduced that decision in 3 of 200 shuffles. The original income comparison missed its registered prediction against consensus intelligence, a decision reproduced in 7 of 200 shuffles. Each set of 200 shuffles used the original fit and uncertainty rule. The unshuffled controls reproduced both decisions.

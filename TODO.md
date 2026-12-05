@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 4, Blocks 37 and 38. All seven diary controls and both phone-game halves completed and their reports are filed. At 16:56 Pacific, Block 39 had 1 running, 1 queued and 0 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 22:52 Pacific. [Return](docs/exchange/WEEK9_RETURN.md).
+
 December 4, Block 36. Both dating controls completed and their reports are filed. At 13:25 Pacific, Block 37 had 6 running, 0 queued and 1 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:23 Pacific. [Return](docs/exchange/WEEK9_RETURN.md).
 
 December 4, Block 35. All three jobs completed and their reports are filed. At 13:17 Pacific, Block 36 had 0 running, 0 queued and 2 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:15 Pacific. [Return](docs/exchange/WEEK9_RETURN.md).

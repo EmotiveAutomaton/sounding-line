@@ -17,7 +17,7 @@ import pandas as pd
 from runners.stage14.common import atomic, filehash, read
 from . import week9_set5_fits as fits
 
-CAPS = {'0039':12000,'0062':100,'0063':9500,'0064':1500,
+CAPS = {'0039':12000,'0056':85000,'0062':100,'0063':9500,'0064':1500,
         '0070':7500,'0072':20000,'ewhvs':9000}
 UNITS = {'SET5-NUL10-diary-'+m:m for m in CAPS}
 
@@ -79,6 +79,8 @@ def fixture():
                          'a':[1,2,3,4,5,6],'b':[11,12,13,np.nan,15,16]})
     groups = strata(data,['a','b'],{'needs':['need']})
     assert sorted(sorted(i) for i in groups)==[[0,1],[2],[3],[4,5]]
+    data['other'] = [np.nan,1,1,1,2,3]
+    assert sorted(sorted(i) for i in strata(data,['a','b'],{'needs':['need'],'events':['other']}))==[[0],[1],[2],[3],[4,5]]
     raw = data[['a','b']].to_numpy(float)
     moved = shuffle(raw,groups,np.random.default_rng(40))
     assert np.array_equal(np.isnan(raw),np.isnan(moved))

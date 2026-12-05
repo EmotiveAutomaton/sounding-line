@@ -1,5 +1,13 @@
 # Week 9 opening operations
 
+## Round 40 · Blocks 37 and 38 · December 4
+
+Block 37 closed at 16:45 Pacific with 7 completions, 33071.33 CPU-seconds, 618.24 occupied and 1001.73 free slot-minutes. Block 38 closed at 16:51 Pacific with 2 completions, 454.11 CPU-seconds, 7.92 occupied and 25.34 free slot-minutes. At 16:56 Pacific, Block 39 had 1 running, 1 queued and 0 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 22:52 Pacific. [Return](../../../docs/exchange/WEEK9_RETURN.md).
+
+December 4, Block 37 at 16:39 Pacific. The workstation is back in Gear 2. The local dispatcher and active study processes have normal priority and access to 24 logical CPUs. 6 of seven diary controls have verified completions. The two registered phone-game player halves are qualified for the next block. Spark remains in Gear 2. Its GB10 was serving Ollama’s qwen3.5:35b at 47% GPU utilization. Next review is joint completion or 19:23 Pacific.
+
+December 4, Block 37 at 14:35 Pacific. The workstation is in Gear 1. Its 4 active diary workers share two logical CPUs at below-normal priority and continue from their existing checkpoints. Future local jobs start one at a time. All 3 completed units retain their verified output hashes. Spark is in CPU-only Gear 2. The next block review is at joint completion or 19:23 Pacific.
+
 ## Round 40 · Block 36 · December 4
 
 Block 36 closed at 13:17 Pacific with 2 completions, 90.00 CPU-seconds, 1.64 occupied and 12.02 free slot-minutes. At 13:25 Pacific, Block 37 had 6 running, 0 queued and 1 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 19:23 Pacific. [Return](../../../docs/exchange/WEEK9_RETURN.md).

@@ -1,5 +1,82 @@
 # Week 9 block return
 
+## Round 40 · Blocks 37 and 38 · December 4
+
+**At 16:56 Pacific, Block 39 had 1 running, 1 queued and 0 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 22:52 Pacific. The qualified phone shuffle is waiting for its 12 GiB memory reservation on the shared workstation. Spark has no qualified sealed job. The R48 inventory has zero earlier reports outstanding.**
+
+1. **Wake.** Both joint markers and nine terminal receipts were reconciled against the frozen rosters, native completions, output hashes and charges.
+
+2. **Findings.** In five diaries, all 15 tested usual feeling levels met the repeatability threshold in the original data and in all 200 within-person shuffles. In two diaries, the original advantage of personal over group predictions for interest or doing something interesting returned in only 3 of 200 shuffles each. Six diaries each completed 200 shuffles. The clock check retained six people and 11 occasions in member 0062, so no settings fit or shuffle ran there. The two disjoint player halves gave the same decision on 23 of 30 comparisons. Among players with four or more plays, all three reward models met the registered threshold for repeatability of the response to rewards in both halves. The surprise-only personal slopes also beat the group predictor in both halves of that panel.
+
+3. **Complete reports.** Each link includes its sample, released quantities, uncertainty and limits.
+
+| Unit | Reading | Result |
+|---|---|---|
+| [SET5-NUL10-diary-0039](r48/W9-SET5-NUL10-diary-0039.md) | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+| [SET5-NUL10-diary-0062](r48/W9-SET5-NUL10-diary-0062.md) | unsupported | Original clock or directional gate prevented a fit |
+| [SET5-NUL10-diary-0063](r48/W9-SET5-NUL10-diary-0063.md) | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| [SET5-NUL10-diary-0064](r48/W9-SET5-NUL10-diary-0064.md) | descriptive shuffle control | 200 shuffles for each of 11 comparisons. The table counts each decision and repeats of the original decision. |
+| [SET5-NUL10-diary-0070](r48/W9-SET5-NUL10-diary-0070.md) | descriptive shuffle control | 200 shuffles for each of 3 comparisons. The table counts each decision and repeats of the original decision. |
+| [SET5-NUL10-diary-0072](r48/W9-SET5-NUL10-diary-0072.md) | descriptive shuffle control | 200 shuffles for each of 5 comparisons. The table counts each decision and repeats of the original decision. |
+| [SET5-NUL10-diary-ewhvs](r48/W9-SET5-NUL10-diary-ewhvs.md) | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+| [SET2-HLF1-player-half0](r48/W9-SET2-HLF1-player-half0.md) | registered comparisons by panel | Personal slopes versus the group in the repeat-play panel: surprise only undecided, standard reward predictors undecided. |
+| [SET2-HLF1-player-half1](r48/W9-SET2-HLF1-player-half1.md) | registered comparisons by panel | Personal slopes versus the group in the repeat-play panel: surprise only undecided, standard reward predictors met. |
+
+4. **Limits.** A shuffle keeps the person’s rating distribution and the pattern of answered items. A repeatable usual level can therefore survive the shuffle. Needs and feelings were reported together. The game halves use different players and have wider intervals than the full roster.
+
+5. **Controls.** The diary table gives support and repeatable levels. Each completed shuffle retained the original item availability and the predictors.
+
+| Diary | People examined | Valid occasions | Shuffles | Usual levels meeting the bar in every shuffle |
+|---|---:|---:|---:|---:|
+| 0039 | 515 | 28,027 | 200 | 1 |
+| 0062 | 6 | 11 | 0 | 0 |
+| 0063 | 173 | 8,491 | 200 | 3 |
+| 0064 | 245 | 29,178 | 200 | 4 |
+| 0070 | 82 | 4,248 | 200 | 3 |
+| 0072 | 562 | 7,747 | 200 | 4 |
+| ewhvs | 1,102 | 8,600 | 200 | 0 |
+
+The phone-game table compares each registered or descriptive decision in the two player halves. The repeats include 7,763 and 7,700 people respectively.
+
+| Game panel and predictors | Comparison | First half | Second half | Same decision |
+|---|---|---|---|---|
+| four or more gains losses | Response repeatability | met | met | Yes |
+| four or more gains losses | Gain share (description) | missed | missed | Yes |
+| four or more gains losses | Usual rating repeatability | met | met | Yes |
+| four or more gains losses | Own versus another player | met | met | Yes |
+| four or more gains losses | Personal slopes versus group | undecided | met | No |
+| four or more standard | Response repeatability | met | met | Yes |
+| four or more standard | Usual rating repeatability | met | met | Yes |
+| four or more standard | Own versus another player | met | met | Yes |
+| four or more standard | Personal slopes versus group | undecided | met | No |
+| four or more surprise | Response repeatability | met | met | Yes |
+| four or more surprise | Usual rating repeatability | met | met | Yes |
+| four or more surprise | Own versus another player | met | met | Yes |
+| four or more surprise | Personal slopes versus group | met | met | Yes |
+| heldout first gains losses | Gain share (description) | missed | missed | Yes |
+| heldout first gains losses | Own versus another player | met | met | Yes |
+| heldout first gains losses | Personal slopes versus group | met | met | Yes |
+| heldout first standard | Own versus another player | undecided | met | No |
+| heldout first standard | Personal slopes versus group | missed | undecided | No |
+| heldout first surprise | Own versus another player | met | met | Yes |
+| heldout first surprise | Personal slopes versus group | met | undecided | No |
+| repeat gains losses | Gain share (description) | missed | missed | Yes |
+| repeat gains losses | Usual rating repeatability | missed | missed | Yes |
+| repeat gains losses | Own versus another player | met | met | Yes |
+| repeat gains losses | Personal slopes versus group | undecided | undecided | Yes |
+| repeat standard | Usual rating repeatability | undecided | met | No |
+| repeat standard | Own versus another player | met | met | Yes |
+| repeat standard | Personal slopes versus group | undecided | met | No |
+| repeat surprise | Usual rating repeatability | met | met | Yes |
+| repeat surprise | Own versus another player | met | met | Yes |
+| repeat surprise | Personal slopes versus group | undecided | undecided | Yes |
+
+6. **Compute.** Block 37 closed at 16:45 Pacific with 7 completions, 33071.33 CPU-seconds, 618.24 occupied and 1001.73 free slot-minutes. Block 38 closed at 16:51 Pacific with 2 completions, 454.11 CPU-seconds, 7.92 occupied and 25.34 free slot-minutes. These blocks used zero sealed calls.
+
+7. **Next block.** Member 0056 repeats the original diary fits on shuffles within person and within the same predictor and feeling availability patterns. The game shuffle keeps rewards fixed, shuffles ratings within player in each fitted panel, and reuses the repeat-play draw for its four-or-more subset. Both checkpoint each draw. The two caps are 85,000 and 45,000 CPU-seconds, charged separately to SET5 and SET2.
+
+8. **Wake and evidence.** At 16:56 Pacific, Block 39 had 1 running, 1 queued and 0 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 22:52 Pacific. [Block rosters and costs](../design/stage-15/week9/BLOCK_STATE.json) · [Week table](../design/stage-15/week9/WK9T.md).
+
 ## Round 40 · Block 36 · December 4
 
 **At 13:30 Pacific, five of seven diary controls are running and two are complete. Two phone-game player-half controls are qualified for the next fixed block. Their first-play and repeat-play panels use the same source player identifier. Both hosts retain CPU-only Gear 2. Spark has no qualified sealed job. The next wake is joint completion or 19:23 Pacific. The R48 inventory has zero earlier reports outstanding.**

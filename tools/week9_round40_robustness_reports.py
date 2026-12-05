@@ -6,7 +6,7 @@ from tools.week9_round40_fit_reports import phone as personal_settings
 
 
 def supported(unit):
-    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'HLF1-INV1-', 'NUL10-INV2-', 'NUL10-INV1-', 'NUL10-SPD1-', 'NUL10-SPD2-', 'NUL10-INV3-', 'NUL10-INV4-', 'SET9-HLF1-', 'SET9-NUL10-', 'SET4-NUL10-', 'SET5-NUL10-', 'SET2-HLF1-')) or unit=='NUL10-SPD4-within-rater'
+    return unit.startswith(('SEN1-INV1-', 'HLF1-SPD', 'HLF1-INV1-', 'NUL10-INV2-', 'NUL10-INV1-', 'NUL10-SPD1-', 'NUL10-SPD2-', 'NUL10-INV3-', 'NUL10-INV4-', 'SET9-HLF1-', 'SET9-NUL10-', 'SET4-NUL10-', 'SET5-NUL10-', 'SET2-HLF1-', 'SET2-NUL10-')) or unit=='NUL10-SPD4-within-rater'
 
 
 def joint(decisions):
@@ -77,7 +77,7 @@ def shuffle(unit,z):
     c,r=z['counts'],z['readings']
     spd4=unit=='NUL10-SPD4-within-rater'
     dating=unit.startswith('NUL10-SPD') or unit=='SET9-NUL10-within-rater'
-    game=unit.startswith(('NUL10-INV1-','SET4-NUL10-'))
+    game=unit.startswith(('NUL10-INV1-','SET4-NUL10-','SET2-NUL10-'))
     prompt='prompts' in c
     draws=c['shuffles'] if spd4 else c['draws']
     records=({'interest similarity':dict(parent=r['original'],by_verdict=r['shuffle_decisions'],
@@ -114,6 +114,12 @@ def shuffle(unit,z):
         verdict='descriptive shuffle control' if rows else 'unsupported',
         basis=(f'{draws} shuffles for each of {len(records)} comparisons. The table counts each decision and repeats of the original decision.' if rows else r['disposition']),
         limit='Shuffling preserves each person’s levels and removes the original ordering or pairing. These counts do not establish why the original verdict arose.')
+    if unit.startswith('SET2-NUL10-'):
+        panels=c['panels']
+        info['sample']=' '.join(f"{k.replace('_',' ')}: {v['people']:,} players and {v['plays']:,} plays." for k,v in panels.items())
+        info['method']='Shuffle ratings within each player in the held-out first-play panel and separately within each repeat player across their eligible plays. Use the same repeat-play shuffle for the four-or-more subset. Keep reward histories, rating positions, within-play and between-play splits, and each original comparison fixed.'
+        info['limit']='The first-play and repeat-play samples overlap. The four-or-more sample is a subset of the repeat players. The decision frequencies are descriptive and the game lasts minutes.'
+        return rows,info
     if unit.startswith('SET5-NUL10-'):
         m=c['diary']
         info.update(source=('Neubauer et al., Study 2, CC BY 4.0.' if m=='ewhvs' else

@@ -383,3 +383,19 @@ Initial-choice decisions under shuffling within each rater.
 | Neighbourhood income against consensus intelligence | 531 | 4,232 | Missed | 4 | 7 | 189 |
 
 In the original speed-dating data, attractiveness predicted an initial yes more strongly than shared interests. Shuffling choices within each rater reproduced that decision in 3 of 200 shuffles. The original income comparison missed its registered prediction against consensus intelligence, a decision reproduced in 7 of 200 shuffles. The same raters and partner attributes appear throughout. Shuffling preserves how often each rater said yes and breaks its pairing with a particular partner. The frequencies are descriptive. The initial choice does not establish what happens on a later date. [Counts and scientific limits](../exchange/WEEK9_RETURN.md).
+
+## Round 40 · What survives shuffling diary occasions
+
+Diaries on which the usual feeling level survived all within-person shuffles. The final column counts items.
+
+| Diary | People examined | Valid occasions | Shuffles | Usual levels meeting the bar in every shuffle |
+|---|---:|---:|---:|---:|
+| 0039 | 515 | 28,027 | 200 | 1 |
+| 0062 | 6 | 11 | 0 | 0 |
+| 0063 | 173 | 8,491 | 200 | 3 |
+| 0064 | 245 | 29,178 | 200 | 4 |
+| 0070 | 82 | 4,248 | 200 | 3 |
+| 0072 | 562 | 7,747 | 200 | 4 |
+| ewhvs | 1,102 | 8,600 | 200 | 0 |
+
+In five diaries, all 15 tested usual feeling levels met the repeatability threshold in the original data and in all 200 within-person shuffles. In two diaries, the original advantage of personal over group predictions for interest or doing something interesting returned in only 3 of 200 shuffles each. A shuffle keeps the person’s rating distribution and the pattern of answered items. A repeatable usual level can therefore survive the shuffle. Needs and feelings were reported together. The game halves use different players and have wider intervals than the full roster. The two disjoint player halves gave the same decision on 23 of 30 comparisons. Among players with four or more plays, all three reward models met the registered threshold for repeatability of the response to rewards in both halves. The surprise-only personal slopes also beat the group predictor in both halves of that panel. [Reports and whole-player comparisons](../exchange/WEEK9_RETURN.md).

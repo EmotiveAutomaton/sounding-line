@@ -2588,3 +2588,14 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 
 | S15-W9-NUL10-SPD1-within-rater | NUL10 | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
 | S15-W9-NUL10-SPD2-within-rater | NUL10 | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+
+| S15-W9-SET5-NUL10-diary-0039 | SET5 | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-SET5-NUL10-diary-0062 | SET5 | unsupported | Original clock or directional gate prevented a fit |
+| S15-W9-SET5-NUL10-diary-0063 | SET5 | descriptive shuffle control | 200 shuffles for each of 4 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-SET5-NUL10-diary-0064 | SET5 | descriptive shuffle control | 200 shuffles for each of 11 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-SET5-NUL10-diary-0070 | SET5 | descriptive shuffle control | 200 shuffles for each of 3 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-SET5-NUL10-diary-0072 | SET5 | descriptive shuffle control | 200 shuffles for each of 5 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-SET5-NUL10-diary-ewhvs | SET5 | descriptive shuffle control | 200 shuffles for each of 1 comparisons. The table counts each decision and repeats of the original decision. |
+
+| S15-W9-SET2-HLF1-player-half0 | SET2 | registered comparisons by panel | Personal slopes versus the group in the repeat-play panel: surprise only undecided, standard reward predictors undecided. |
+| S15-W9-SET2-HLF1-player-half1 | SET2 | registered comparisons by panel | Personal slopes versus the group in the repeat-play panel: surprise only undecided, standard reward predictors met. |
