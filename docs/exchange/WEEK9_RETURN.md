@@ -1,5 +1,28 @@
 # Week 9 block return
 
+## Round 40 · Block 41 complete · December 5
+
+**The last phone-game study finished at 08:15 Pacific, 36 h 38 min after the December 3 instruction (36 h 05 min after the first block armed). The ready list is empty on both hosts. Both dispatchers remain in Gear 2. No earlier reports are outstanding.**
+
+1. **Wake and sequence.** By 08:10 Pacific all nine listed studies had completed. The eight shorter diary comparisons were already filed. The diary completed at 08:10:20. The dispatcher admitted the final game at 08:10:29. Its independent verification finished at 08:15:43.
+2. **Diary control.** Does a person’s usual feeling level still repeat when the timing of feelings is removed? In diary 0056, we shuffled each person’s feeling ratings together across comparable interaction prompts and kept the original day split and missing answers. Across 316 people and 17,538 prompts, anger, shame, pride and sadness all retained their usual-level repeatability in every one of 200 shuffles, in both the needs and events fits. The two fits use the same four feelings. Stable individual rating levels suffice for this result. This descriptive control registered no direction. [Decisions and shuffle counts](r48/W9-SET5-NUL10-diary-0056.md).
+3. **Phone game.** How many plays does it take to distinguish a player’s usual mood and response to surprise? We fitted the same model to each player’s first one, two and four consecutive plays, then compared odd and even plays. Usual mood cleared its 0.70 threshold after two plays in 12,451 players (0.714, 95% interval 0.701–0.725). At four plays, usual mood and response to surprise both cleared their thresholds. The fading rates for good and bad surprises both fell below 0.70. Fading rates are descriptive because the calibration did not support person-level readings. The one-play roster of 13,628 could supply no comparison across plays. [All estimates and sample sizes](r48/W9-SET3-game-actual-prefixes-FM.md).
+
+Four-play estimates among 2,740 returning players. Repeatability is the split-half correlation corrected for test length, with a 95% whole-player interval. The last column is the share whose posterior standard deviation exceeded 80% of its prior value.
+
+| Setting | Repeatability [95% interval] | Registered threshold | Players still uncertain |
+|---|---:|---:|---:|
+| Usual mood | 0.817 [0.799, 0.833] | 0.70 | 0.0% |
+| Response to surprise | 0.615 [0.581, 0.646] | 0.50 | 0.2% |
+| Fading of bad surprises | 0.220 [0.154, 0.281] | 0.70, descriptive | 74.3% |
+| Fading of good surprises | 0.243 [0.179, 0.307] | 0.70, descriptive | 82.2% |
+
+4. **Against, and clear.** The two four-play fading-rate intervals were wholly below 0.70, as the prediction specified. One play yielded no split-half comparison. The actual-data rerun matched byte for byte, but the earlier calibration replay missed twice. A player who uses a wider rating scale can look more responsive to surprise. The study covers minutes of play among players who returned.
+5. **What stopped or waits.** The full 0057 diary shuffle is cost-held. Scaling 0056’s measured control cost by the ratio of the two original fit costs projects 238,099 CPU-seconds for 0057. SET5 has 58,754 left under its 150,000 ceiling. This is a projection for the existing implementation. No 0057 shuffle was started or charged. Other source-dependent work remains with the archive for missing response codes, the HCP missing-value convention, the repeated platform-key rule and friendship-source admission. SET6 and SET7 are assigned to a later leg. The two new audio inventory deliveries concerned a different corpus and released no row of this leg.
+6. **Compute.** The diary charged 54,436.23 CPU-seconds and the final game charged 306.64. Week 9 has settled 331,080.95 of 3,700,000 CPU-seconds. All reservations are closed. The block used 181.7 workstation slot-minutes and left 1268.0 free through its last completion. The final game was scheduled behind the listed jobs. No sealed job was runnable. The sealed count stays at 13 of 36.
+7. **Next review.** Block 42 has no computational jobs. Both dispatchers loaded it. The next inspection will check for source arrivals and prepare the table covering every row for the wake nearest 48 hours. The campaign’s freeze, drain and final times remain December 7 at 16:00, 18:00 and 19:00 UTC. [Week table](../design/stage-15/week9/WK9T.md) · [Block ledger](../design/stage-15/week9/BLOCK_STATE.json).
+8. **Delivery.** The opening check found the joint marker and diary receipt. The final game arrived during filing. The closing acknowledgement check follows verification of the two reports on GitHub. The single next deadline is 14:22 Pacific on December 5.
+
 ## Round 40 · Block 40 deadline and Block 41 diary reports · December 5
 
 **The immediately runnable list is empty beside free slots. One diary control is running. The last phone-game study is qualified and the block dispatcher admits it after the listed diary finishes. Spark has no eligible sealed row. The roster still has work, and zero earlier studies lack reports.**

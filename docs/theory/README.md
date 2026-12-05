@@ -391,6 +391,7 @@ Diaries on which the usual feeling level survived all within-person shuffles. Th
 | Diary | People examined | Valid occasions | Shuffles | Usual levels meeting the bar in every shuffle |
 |---|---:|---:|---:|---:|
 | 0039 | 515 | 28,027 | 200 | 1 |
+| 0056 | 316 | 17,538 | 200 | 4 distinct feelings in both fits |
 | 0062 | 6 | 11 | 0 | 0 |
 | 0063 | 173 | 8,491 | 200 | 3 |
 | 0064 | 245 | 29,178 | 200 | 4 |
@@ -398,7 +399,7 @@ Diaries on which the usual feeling level survived all within-person shuffles. Th
 | 0072 | 562 | 7,747 | 200 | 4 |
 | ewhvs | 1,102 | 8,600 | 200 | 0 |
 
-In five diaries, all 15 tested usual feeling levels met the repeatability threshold in the original data and in all 200 within-person shuffles. In two diaries, the original advantage of personal over group predictions for interest or doing something interesting returned in only 3 of 200 shuffles each. A shuffle keeps the person’s rating distribution and the pattern of answered items. A repeatable usual level can therefore survive the shuffle. Needs and feelings were reported together. The game halves use different players and have wider intervals than the full roster. The two disjoint player halves gave the same decision on 23 of 30 comparisons. Among players with four or more plays, all three reward models met the registered threshold for repeatability of the response to rewards in both halves. The surprise-only personal slopes also beat the group predictor in both halves of that panel. [Reports and whole-player comparisons](../exchange/WEEK9_RETURN.md).
+In six diaries, 19 distinct usual feeling levels met the repeatability threshold in the original data and in all 200 within-person shuffles. The four feelings in diary 0056 did so under both the needs and events fits, which share the same ratings. In two diaries, the original advantage of personal over group predictions for interest or doing something interesting returned in only 3 of 200 shuffles each. A shuffle keeps the person’s rating distribution and the pattern of answered items. A repeatable usual level can therefore survive the shuffle. Needs and feelings were reported together. The game halves use different players and have wider intervals than the full roster. The two disjoint player halves gave the same decision on 23 of 30 comparisons. Among players with four or more plays, all three reward models met the registered threshold for repeatability of the response to rewards in both halves. The surprise-only personal slopes also beat the group predictor in both halves of that panel. [Reports and whole-player comparisons](../exchange/WEEK9_RETURN.md).
 
 ## Round 40 · Usual mood, reward responses and pleasant feelings
 
@@ -410,3 +411,16 @@ Comparisons of repeatability in the phone game. Each entry counts shuffles meeti
 | Player’s response to rewards | 0 of 200 | 0 of 200 | 0 of 200 |
 
 A stable usual mood can account for some personal prediction differences. The repeatability of responses to rewards depended on preserving their timing in this game. In the diary comparison, most estimable pairs of pleasant feelings changed similarly with sadness, with five clear exceptions. Pairs shared occasions and items, and 83 pairs lacked an estimate. Both results narrow the measurement claim to the quantity and sample actually tested. [Game controls and diary-by-diary evidence](../exchange/WEEK9_RETURN.md).
+
+## Round 40 · Which game settings can be distinguished across plays
+
+Four-play estimates among 2,740 returning players. Repeatability is the split-half correlation corrected for test length, with a 95% whole-player interval. The last column is the share whose posterior standard deviation exceeded 80% of its prior value.
+
+| Setting | Repeatability [95% interval] | Registered threshold | Players still uncertain |
+|---|---:|---:|---:|
+| Usual mood | 0.817 [0.799, 0.833] | 0.70 | 0.0% |
+| Response to surprise | 0.615 [0.581, 0.646] | 0.50 | 0.2% |
+| Fading of bad surprises | 0.220 [0.154, 0.281] | 0.70, descriptive | 74.3% |
+| Fading of good surprises | 0.243 [0.179, 0.307] | 0.70, descriptive | 82.2% |
+
+Usual mood and the response to surprise both repeated across plays in this roster. The uncertainty about a player’s fading rates remained broad for most players. The actual-data rerun matched byte for byte, but the earlier calibration replay missed twice. A player who uses a wider rating scale can look more responsive to surprise. The study covers minutes of play among players who returned. [Setting-by-setting report](../exchange/r48/W9-SET3-game-actual-prefixes-FM.md).

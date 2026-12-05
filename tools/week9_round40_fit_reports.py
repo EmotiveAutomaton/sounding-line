@@ -173,6 +173,54 @@ def settings(summary):
                      headline=headline or rows[0]['quantity'])
 
 
+def inverted_game(summary):
+    counts = summary['counts']
+    rows = []
+    labels = {'base': 'usual mood', 'dial': 'response to surprise',
+              'rho_bad': 'fading of bad surprises', 'rho_good': 'fading of good surprises'}
+    primary = {}
+    for panel, fit in summary['readings'].items():
+        plays, _, model = panel.split('_')
+        roster = counts['after_' + plays]
+        people, ratings = roster['people'], roster['ratings']
+        prefix = f'{plays} plays / {model} / '
+        rows.append(base.cell(prefix + 'share of ratings at the floor', fit['floor'], people,
+                              'people', observations=ratings))
+        rows.append(base.cell(prefix + 'mean effective sample size', fit['mean_ess'], people, 'people'))
+        for setting, label in labels.items():
+            rep = fit['repeat'][setting]
+            admitted = setting in fit['eligible_verdicts']
+            verdict = fit['checks'][setting]['verdict']
+            role = 'registered' if admitted else 'descriptive'
+            name = prefix + label + ' / '
+            rows.append(base.cell(name + 'mean posterior to prior width', fit['narrowing'][setting],
+                                  people, 'people', observations=ratings))
+            rows.append(base.cell(name + 'share whose setting remains uncertain', fit['cannot_tell_share'][setting],
+                                  people, 'people', observations=ratings))
+            if rep['sb'] is None:
+                rows.append(base.cell(name + 'people with an odd and an even play', rep['n'],
+                                      people, 'people', reading='support'))
+                continue
+            rows.append(interval(name + 'uncorrected repeat', rep, rep['n'], 'r', 'r_lo', 'r_hi'))
+            quantity = name + role + ' corrected repeat / ' + verdict
+            rows.append(interval(quantity, rep, rep['n'], 'sb', 'sb_lo', 'sb_hi'))
+            if admitted:
+                primary[plays, setting] = (quantity, verdict)
+    if set(primary) != {('2', 'base'), ('4', 'base'), ('4', 'dial')}:
+        raise ValueError('Unexpected set of eligible game comparisons')
+    source = 'Rutledge et al., Great Brain Experiment, original repeat-play archive.'
+    sample = '; '.join(f"{counts['after_' + str(k)]['people']:,} players with the first {k} complete"
+                       for k in (1, 2, 4)) + '.'
+    question = 'Which personal mood settings repeat after one, two and four phone-game plays?'
+    decisions = ', '.join(f"{k} plays, {labels[s]} {v}" for (k, s), (_, v) in sorted(primary.items()))
+    return rows, dict(question=question, short=question, source=source, sample=sample,
+        prediction='Usual mood and response to surprise pass. Both fading rates are predicted to fail their descriptive comparisons.',
+        method='Use each player’s first consecutive plays, split odd from even plays and resample whole players 2,000 times. Compare the corrected repeat interval with 0.7 for usual mood and 0.5 for response at four plays. Mean posterior width must fall below 0.8 of prior width. Fading rates are descriptive at all counts. One play supplies no between-play repeat.',
+        verdict='registered settings: ' + decisions, basis='The table gives the repeat intervals, mean narrowing and uncertain-player shares at each play count. The fading-rate comparisons use 0.7 and carry no individual interpretation.',
+        limit='Both attempts to reproduce the inverted model calibration missed. The actual-source rerun is checked separately. Returning players are selected, the game lasts minutes and rating-scale stretch can resemble a larger response to surprise.',
+        headline=primary['4', 'dial'][0])
+
+
 def friendship(directory,summary):
     rows=[]
     with (directory/'friend-worlds.tsv').open(encoding='utf8',newline='') as stream:
@@ -195,5 +243,6 @@ def project(unit,card,directory,summary):
     if card=='INV1':return phone(unit,summary)
     if card in ('SPD1','SPD2'):return dating(card,summary)
     if card=='SET5':return settings(summary)
+    if card=='SET3':return inverted_game(summary)
     if card=='KIN1':return friendship(directory,summary)
     raise ValueError('Unknown result projection')

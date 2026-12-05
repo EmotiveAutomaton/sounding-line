@@ -1,5 +1,9 @@
 # WK9T · Week 9 study table
 
+## Round 40 · Block 41 complete · December 5
+
+The last phone-game study finished at 08:15 Pacific, 36 h 38 min after the December 3 instruction (36 h 05 min after the first block armed). The ready list is empty on both hosts. Both dispatchers remain in Gear 2. No earlier reports are outstanding. The full 0057 diary shuffle is cost-held. Scaling 0056’s measured control cost by the ratio of the two original fit costs projects 238,099 CPU-seconds for 0057. SET5 has 58,754 left under its 150,000 ceiling. This is a projection for the existing implementation. No 0057 shuffle was started or charged. [Diary control](../../../exchange/r48/W9-SET5-NUL10-diary-0056.md) · [Phone game](../../../exchange/r48/W9-SET3-game-actual-prefixes-FM.md) · [Next review](../../../exchange/WEEK9_RETURN.md).
+
 ## Round 40 · Block 40 deadline and Block 41 diary reports · December 5
 
 Eight diary comparisons and the phone-game shuffle have reports. The original diary worker had saved 163 of 200 shuffles. Both hosts are in Gear 2. The final phone-game study is qualified and follows the diary under the block’s filler rule. Spark has no eligible sealed job. Block 41 wakes at joint completion or 11:14 Pacific on December 5. The archive has zero earlier reports outstanding. [Block return, item tables and receipts](../../../exchange/WEEK9_RETURN.md).

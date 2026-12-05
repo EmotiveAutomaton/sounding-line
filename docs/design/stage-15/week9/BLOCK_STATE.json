@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T13:22:15.284785+00:00",
+  "as_of": "2026-12-05T16:22:53.931668+00:00",
   "blocks": {
     "1": {
       "armed": "2026-11-29T19:18:52.117882+00:00",
@@ -14574,12 +14574,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-SET5-NUL10-diary-0056.md",
           "review": ".agent-state/drive-20261129/week9/reviews/SET5-NUL10-diary-0056.json",
           "review_sha256": "5001189129e76127056e6e7b64e3508c253341a8d5bf694481de20bf54a95ddb",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET5-NUL10-diary-0056",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-SET5-NUL10-diary-0056.md"
         },
         {
@@ -14872,16 +14872,25 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W9-SET3-game-actual-prefixes-FM.md",
           "review": ".agent-state/drive-20261129/week9/reviews/SET3-game-actual-prefixes-FM.json",
           "review_sha256": "a52038120c19850278637875a966a3bebf6afa4f2ea702790ba2ef0f6666f9d0",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET3-game-actual-prefixes-FM",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W9-SET3-game-actual-prefixes-FM.md"
         }
       ],
       "plan_sha256": "ca82a04da964dbb58d1166057351039d8737a62838a96bf001569793b482b8f8",
+      "held": {},
+      "sealed": []
+    },
+    "42": {
+      "armed": "2026-12-05T16:22:38.892432+00:00",
+      "block": 42,
+      "deadline": "2026-12-05T22:22:38.892432+00:00",
+      "units": [],
+      "plan_sha256": "5ca59117fb77cc3edb0dc9720c16a3c11c91eb701de94700f3a9766f52145a59",
       "held": {},
       "sealed": []
     }
@@ -14917,9 +14926,9 @@
     "SET1": 4360.4375,
     "SET10": 46.59375,
     "SET2": 20063.8125,
-    "SET3": 0.0,
+    "SET3": 306.640625,
     "SET4": 3457.765625,
-    "SET5": 36809.59375,
+    "SET5": 91245.828125,
     "SET6": 0.0,
     "SET7": 0.0,
     "SET8": 11132.671875,
@@ -14971,9 +14980,9 @@
     "SET1": 4360.4375,
     "SET10": 46.59375,
     "SET2": 20063.8125,
-    "SET3": 0.0,
+    "SET3": 306.640625,
     "SET4": 3457.765625,
-    "SET5": 36809.59375,
+    "SET5": 91245.828125,
     "SET6": 0.0,
     "SET7": 0.0,
     "SET8": 11132.671875,
@@ -14996,10 +15005,8 @@
     "WKAT": 0.0,
     "WWR1": 1.421875
   },
-  "nominal_slot_minutes_since_open": 66582.43797133333,
-  "open_reservations_cpu_seconds": {
-    "SET5-NUL10-diary-0056": 85000
-  },
+  "nominal_slot_minutes_since_open": 68027.59088906666,
+  "open_reservations_cpu_seconds": {},
   "rates": {
     "prior_week8_rows_per_hour": [
       1.9143117593436645,
@@ -15009,5 +15016,5 @@
   },
   "sealed_calls_available": 23,
   "sealed_calls_used": 13,
-  "week9_slot_minutes_since_open": 2971.199837816663
+  "week9_slot_minutes_since_open": 3144.5218117666636
 }

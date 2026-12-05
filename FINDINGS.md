@@ -94215,3 +94215,36 @@ Pairs share items, participants and a rating scale. The counts describe these it
 **Curator roll-up · Phone game.** Narrows. The reward-response comparison depended on the sequence in the repeat-play group, whereas usual mood levels survived every shuffle. Keep timing and usual levels separate in the theory pass. Engineering obligation fulfilled by the within-player control. Public scope is the repeat-play experiment. No curator decision required. [Evidence](docs/exchange/r48/W9-SET2-NUL10-within-player.md).
 
 **Curator roll-up · Diaries.** Narrows. Most estimable pairs had similar slopes, with exceptions in two diaries. The theory pass should retain item identity and support when comparing pleasant feelings. The aggregate table records every eligible pair and the reason an interval was unavailable. Public scope is these eight sets of self-reports. No curator decision required. [Return and limits](docs/exchange/WEEK9_RETURN.md).
+
+### S15-W9-SET5-NUL10-diary-0056
+
+How often does a within-person shuffle give the original verdict? 200 shuffles for each of 8 comparisons. The table counts each decision and repeats of the original decision. events/int_angry / level / base / 0.5 / same as original met = 200.
+
+Shuffle joint feeling ratings within person and within the original outcome and predictor availability patterns. Hold the day split and predictors fixed and repeat the original floor and count rules. Feelings and needs were reported together. Shuffling preserves personal rating levels and removes the original pairing with the need ratings. [Report and table](docs/exchange/r48/W9-SET5-NUL10-diary-0056.md).
+
+### S15-W9-SET3-game-actual-prefixes-FM
+
+Which personal mood settings repeat after one, two and four phone-game plays? The table gives the repeat intervals, mean narrowing and uncertain-player shares at each play count. The fading-rate comparisons use 0.7 and carry no individual interpretation. 4 plays / plain / response to surprise / registered corrected repeat / met = 0.6150385604165033 [0.5805793872530822, 0.6456264224127592].
+
+Use each player’s first consecutive plays, split odd from even plays and resample whole players 2,000 times. Compare the corrected repeat interval with 0.7 for usual mood and 0.5 for response at four plays. Mean posterior width must fall below 0.8 of prior width. Fading rates are descriptive at all counts. One play supplies no between-play repeat. Both attempts to reproduce the inverted model calibration missed. The actual-source rerun is checked separately. Returning players are selected, the game lasts minutes and rating-scale stretch can resemble a larger response to surprise. [Report and table](docs/exchange/r48/W9-SET3-game-actual-prefixes-FM.md).
+
+### Round 40 · The last diary shuffle and the final game comparison
+
+Does a person’s usual feeling level still repeat when the timing of feelings is removed? In diary 0056, we shuffled each person’s feeling ratings together across comparable interaction prompts and kept the original day split and missing answers. Across 316 people and 17,538 prompts, anger, shame, pride and sadness all retained their usual-level repeatability in every one of 200 shuffles, in both the needs and events fits. The two fits use the same four feelings. Stable individual rating levels suffice for this result. [Report](docs/exchange/r48/W9-SET5-NUL10-diary-0056.md).
+
+How many plays does it take to distinguish a player’s usual mood and response to surprise? We fitted the same model to each player’s first one, two and four consecutive plays, then compared odd and even plays. Usual mood cleared its 0.70 threshold after two plays in 12,451 players (0.714, 95% interval 0.701–0.725). At four plays, usual mood and response to surprise both cleared their thresholds. The fading rates for good and bad surprises both fell below 0.70. Fading rates are descriptive because the calibration did not support person-level readings.
+
+Four-play estimates among 2,740 returning players. Repeatability is the split-half correlation corrected for test length, with a 95% whole-player interval. The last column is the share whose posterior standard deviation exceeded 80% of its prior value.
+
+| Setting | Repeatability [95% interval] | Registered threshold | Players still uncertain |
+|---|---:|---:|---:|
+| Usual mood | 0.817 [0.799, 0.833] | 0.70 | 0.0% |
+| Response to surprise | 0.615 [0.581, 0.646] | 0.50 | 0.2% |
+| Fading of bad surprises | 0.220 [0.154, 0.281] | 0.70, descriptive | 74.3% |
+| Fading of good surprises | 0.243 [0.179, 0.307] | 0.70, descriptive | 82.2% |
+
+The actual-data rerun matched byte for byte, but the earlier calibration replay missed twice. A player who uses a wider rating scale can look more responsive to surprise. The study covers minutes of play among players who returned. [Report](docs/exchange/r48/W9-SET3-game-actual-prefixes-FM.md).
+
+**Curator roll-up · Diary control.** Narrows. Preserving each person’s rating distribution reproduced all of the usual-level decisions. The theory pass should keep stable levels separate from responses to events or needs. The shuffle obligation for 0056 is complete. Public scope is the interaction diary. No curator decision required.
+
+**Curator roll-up · Personal game settings.** Narrows. Usual mood and response to surprise repeated after four plays. The fading-rate comparisons remain descriptive and the calibration mismatch limits individual use. Keep those limits attached to the settings table. Public scope is returning game players. No curator decision required.

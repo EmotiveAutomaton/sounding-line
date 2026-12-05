@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 5, Block 41 complete. The last phone-game study finished at 08:15 Pacific, 36 h 38 min after the December 3 instruction (36 h 05 min after the first block armed). The ready list is empty on both hosts. Both dispatchers remain in Gear 2. No earlier reports are outstanding. Block 42 is a six-hour review window. Next check at 14:22 Pacific for new source evidence and the closing table. [Block return](exchange/WEEK9_RETURN.md).
+
 December 5, Block 41. Eight diary comparisons and the phone-game shuffle have reports. The original diary worker had saved 163 of 200 shuffles. Both hosts are in Gear 2. The final phone-game study is qualified and follows the diary under the block’s filler rule. Spark has no eligible sealed job. Block 41 wakes at joint completion or 11:14 Pacific on December 5. [Block return](exchange/WEEK9_RETURN.md).
 
 December 4, Block 40. The diary had saved 77 of 200 shuffles and the phone game 45 of 200 at 23:04 Pacific. Both workers retained their original processes, checkpoints and CPU reservations. The prepared INV6 diary 0064 comparison follows the two controls. Spark has no qualified sealed job. The next wake is joint completion or 05:05 Pacific on December 5. [Return](exchange/WEEK9_RETURN.md).

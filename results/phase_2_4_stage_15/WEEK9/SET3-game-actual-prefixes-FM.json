@@ -1,0 +1,60 @@
+{
+  "unit": "SET3-game-actual-prefixes-FM",
+  "card": "SET3",
+  "terminal": "COMPLETE",
+  "terminal_at": "2026-12-05T16:15:43.661584+00:00",
+  "terminal_sha256": "afe13d1a8b57e598dd497e78a2f3f6090bc59b657abf18b62b94ad08968dbcdc",
+  "review_sha256": "a52038120c19850278637875a966a3bebf6afa4f2ea702790ba2ef0f6666f9d0",
+  "charged_cpu_seconds": 306.640625,
+  "cost_sha256": "3620a7979c4d5305737e97d674006638ec559f306a8f3d1c63eb98f35b042fd5",
+  "checked_outputs": {
+    "execute_SUMMARY.json": "357a1efcedd576eb126d4e5bf16eafdceae31331b14cbf70a28c91b9d8d4dcd9",
+    "verify_SUMMARY.json": "357a1efcedd576eb126d4e5bf16eafdceae31331b14cbf70a28c91b9d8d4dcd9"
+  },
+  "counts": {
+    "after_1": {
+      "people": 13628,
+      "plays": 13628,
+      "ratings": 163536,
+      "roster_people_excluded": 1835
+    },
+    "after_2": {
+      "people": 12451,
+      "plays": 24902,
+      "ratings": 298824,
+      "roster_people_excluded": 3012
+    },
+    "after_4": {
+      "people": 2740,
+      "plays": 10960,
+      "ratings": 131520,
+      "roster_people_excluded": 12723
+    },
+    "ambiguous_people_excluded": 5,
+    "missing_ratings": 0,
+    "one_play_people_excluded": 31599,
+    "original_exclusions": {
+      "conflicting_counter_groups": 5,
+      "conflicting_counter_plays_excluded": 10,
+      "conflicting_first_groups": 0,
+      "duplicate_counter_groups": 7,
+      "duplicate_counter_people": 4,
+      "first_counter_absent": 4687,
+      "first_play_retained": 42380,
+      "identical_copies_collapsed": 2,
+      "identical_counter_groups": 2,
+      "nonfinite_clock_plays": 1,
+      "participants": 47067,
+      "raw_plays": 91058,
+      "repeat_history_ineligible_people": 5,
+      "retained_missing_clock": 2,
+      "retained_plays": 91046
+    },
+    "people": 15463,
+    "plays": 59291
+  },
+  "control": {
+    "pooled_surprise_sd": 62.93796689399752,
+    "surprise_slope": 0.07275506159478728
+  }
+}

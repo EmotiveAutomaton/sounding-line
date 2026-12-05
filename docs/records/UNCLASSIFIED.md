@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2582 legacy records retained; 12 reviewed annotations; 2570 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2584 legacy records retained; 12 reviewed annotations; 2572 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2399,10 +2399,12 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W9-SET2-HLF1-player-half1](../../results/phase_2_4_stage_15/WEEK9/SET2-HLF1-player-half1.json) | unknown / unreviewed | unknown | registered comparisons by panel / none recorded | [original](../../FINDINGS.md#L94111) |
 | [S15-W9-SET2-NUL10-within-player](../../results/phase_2_4_stage_15/WEEK9/SET2-NUL10-within-player.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L94139) |
 | [S15-W9-SET2-phone-recovered-FM](../../results/phase_2_4_stage_15/WEEK9/SET2-phone-recovered-FM.json) | unknown / unreviewed | unknown | mixed by model / none recorded | [original](../../FINDINGS.md#L93223) |
+| [S15-W9-SET3-game-actual-prefixes-FM](../../results/phase_2_4_stage_15/WEEK9/SET3-game-actual-prefixes-FM.json) | unknown / unreviewed | unknown | registered settings: 2 plays, usual mood met, 4 plays, usual mood met, 4 plays, response to surprise met / none recorded | [original](../../FINDINGS.md#L94225) |
 | [S15-W9-SET4-NUL10-within-player](../../results/phase_2_4_stage_15/WEEK9/SET4-NUL10-within-player.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L93997) |
 | [S15-W9-SET4-game-model-comparison-FM](../../results/phase_2_4_stage_15/WEEK9/SET4-game-model-comparison-FM.json) | unknown / unreviewed | unknown | standard terms preferred / none recorded | [original](../../FINDINGS.md#L93229) |
 | [S15-W9-SET4-model-compare-replay](../../results/phase_2_4_stage_15/WEEK9/SET4-model-compare-replay.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../FINDINGS.md#L91923) |
 | [S15-W9-SET5-NUL10-diary-0039](../../results/phase_2_4_stage_15/WEEK9/SET5-NUL10-diary-0039.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L94062) |
+| [S15-W9-SET5-NUL10-diary-0056](../../results/phase_2_4_stage_15/WEEK9/SET5-NUL10-diary-0056.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L94219) |
 | [S15-W9-SET5-NUL10-diary-0062](../../results/phase_2_4_stage_15/WEEK9/SET5-NUL10-diary-0062.json) | unknown / unreviewed | unknown | unsupported / none recorded | [original](../../FINDINGS.md#L94068) |
 | [S15-W9-SET5-NUL10-diary-0063](../../results/phase_2_4_stage_15/WEEK9/SET5-NUL10-diary-0063.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L94074) |
 | [S15-W9-SET5-NUL10-diary-0064](../../results/phase_2_4_stage_15/WEEK9/SET5-NUL10-diary-0064.json) | unknown / unreviewed | unknown | descriptive shuffle control / none recorded | [original](../../FINDINGS.md#L94080) |

@@ -122,7 +122,7 @@ def file_item(item,specs,locks):
         if (base.gear.ROOT/u/'COMPLETE.json').is_file():
             variants.restricted_dating(item)
         return
-    fit_report = (u in ('INV1-own','INV1-repeat','SPD1-keyed','SPD2-keyed','KIN1-made')
+    fit_report = (u in ('INV1-own','INV1-repeat','SPD1-keyed','SPD2-keyed','KIN1-made','SET3-game-actual-prefixes-FM')
                   or u.startswith('SET5-fits-'))
     variant_report = variants.supported(card,u)
     if card not in Q and not (fit_report or variant_report):return

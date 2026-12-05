@@ -2610,3 +2610,6 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W9-INV6-pleasant-pairs-0060-v2 | INV6 | descriptive item comparison | 14 pairs fell alike, 4 differed, and 27 were undecided. |
 | S15-W9-INV6-pleasant-pairs-0056-v2 | INV6 | descriptive item comparison | 5 pairs fell alike, 0 differed, and 40 were undecided. |
 | S15-W9-INV6-pleasant-pairs-0057-v2 | INV6 | descriptive item comparison | 4 pairs fell alike, 1 differed, and 40 were undecided. |
+
+| S15-W9-SET5-NUL10-diary-0056 | SET5 | descriptive shuffle control | 200 shuffles for each of 8 comparisons. The table counts each decision and repeats of the original decision. |
+| S15-W9-SET3-game-actual-prefixes-FM | SET3 | registered settings: 2 plays, usual mood met, 4 plays, usual mood met, 4 plays, response to surprise met | The table gives the repeat intervals, mean narrowing and uncertain-player shares at each play count. The fading-rate comparisons use 0.7 and carry no individual interpretation. |
