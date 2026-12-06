@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 6. Block 14 finished on both hosts. Spark released the coarse MIDUS table on 805 people. Six more diary units with 282 pairs are admitted to Block 16, subject to the shared memory floor. The open topic-and-tag calibration is filed. [Roster, reports and deadline](exchange/WEEK10_RETURN.md).
+
 Block 14 carries the running 0040 diary fit, both dependent leak readings and the MNP1 target rehearsal and dependent original panel. Diary 0039 is filed. The shared commit-memory floor is holding additional starts. [Queue and reports](exchange/WEEK10_RETURN.md).
 
 December 6, Block 11. The final five returns complete the 11-unit block. Both dispatchers switched to Block 12, with the first two daily history comparisons qualified. The weekly ledger had settled 68,345.16 CPU-seconds and four sealed calls by Block 11. [Week 10 return](exchange/WEEK10_RETURN.md).

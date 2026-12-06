@@ -1,0 +1,227 @@
+{
+  "unit": "LEK1-0040",
+  "completed": "2026-12-06T17:31:55.756487+00:00",
+  "summary": {
+    "panels": {
+      "social_level-affect-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 207,
+          "n_folds": 5,
+          "n_kept": 13,
+          "n_people_in": 220,
+          "n_rows": 77,
+          "n_rows_in": 217155,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "lam": {
+          "est": 1.0,
+          "hi": 1.0,
+          "lo": 0.0
+        },
+        "primary": "undecided",
+        "profile": [
+          {
+            "fwd_minus_mirror": -0.0006193202338924397,
+            "lam": 0.0,
+            "skill_PI2": -0.0009634239132401134,
+            "skill_PI2m": -0.0003441036793476737
+          },
+          {
+            "fwd_minus_mirror": -2.5441209248633356e-05,
+            "lam": 0.1,
+            "skill_PI2": -0.001330524187683757,
+            "skill_PI2m": -0.0013050829784351237
+          },
+          {
+            "fwd_minus_mirror": 0.000821077118848601,
+            "lam": 0.2,
+            "skill_PI2": -0.0015446778048922027,
+            "skill_PI2m": -0.0023657549237408038
+          },
+          {
+            "fwd_minus_mirror": 0.0018260128938640818,
+            "lam": 0.3,
+            "skill_PI2": -0.0015587117746840295,
+            "skill_PI2m": -0.0033847246685481114
+          },
+          {
+            "fwd_minus_mirror": 0.002885964506737837,
+            "lam": 0.4,
+            "skill_PI2": -0.0012874568533436381,
+            "skill_PI2m": -0.004173421360081475
+          },
+          {
+            "fwd_minus_mirror": 0.003983919660013324,
+            "lam": 0.5,
+            "skill_PI2": -0.0005593222659343589,
+            "skill_PI2m": -0.004543241925947683
+          },
+          {
+            "fwd_minus_mirror": 0.005311225017425758,
+            "lam": 0.6,
+            "skill_PI2": 0.0009267294091358513,
+            "skill_PI2m": -0.004384495608289907
+          },
+          {
+            "fwd_minus_mirror": 0.011965590550104377,
+            "lam": 0.7,
+            "skill_PI2": 0.00819000958408811,
+            "skill_PI2m": -0.0037755809660162676
+          },
+          {
+            "fwd_minus_mirror": 0.030225517375900512,
+            "lam": 0.8,
+            "skill_PI2": 0.027222387122191938,
+            "skill_PI2m": -0.0030031302537085747
+          },
+          {
+            "fwd_minus_mirror": 0.05653675536365754,
+            "lam": 0.9,
+            "skill_PI2": 0.05425155526850722,
+            "skill_PI2m": -0.0022852000951503193
+          },
+          {
+            "fwd_minus_mirror": 0.0641493818439447,
+            "lam": 0.95,
+            "skill_PI2": 0.062211757763865005,
+            "skill_PI2m": -0.0019376240800796918
+          },
+          {
+            "fwd_minus_mirror": 0.06837348268540366,
+            "lam": 1.0,
+            "skill_PI2": 0.06679362792104948,
+            "skill_PI2m": -0.0015798547643541827
+          }
+        ],
+        "reading": "void",
+        "shuffles": {
+          "met": 9,
+          "n": 200
+        },
+        "yesterday_leak_description": {
+          "reason": "lam_hat [0.00, 1.00]",
+          "verdict": "undecided"
+        },
+        "yesterday_shuffles": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "social_level-stressed-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 207,
+          "n_folds": 5,
+          "n_kept": 13,
+          "n_people_in": 220,
+          "n_rows": 77,
+          "n_rows_in": 217155,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "lam": {
+          "est": 0.7,
+          "hi": 0.95,
+          "lo": 0.4
+        },
+        "primary": "undecided",
+        "profile": [
+          {
+            "fwd_minus_mirror": 0.022689710966723897,
+            "lam": 0.0,
+            "skill_PI2": 0.0264352408308397,
+            "skill_PI2m": 0.003745529864115804
+          },
+          {
+            "fwd_minus_mirror": 0.02208545176999921,
+            "lam": 0.1,
+            "skill_PI2": 0.030577325429240743,
+            "skill_PI2m": 0.008491873659241533
+          },
+          {
+            "fwd_minus_mirror": 0.0241686168499734,
+            "lam": 0.2,
+            "skill_PI2": 0.03708772462230936,
+            "skill_PI2m": 0.012919107772335958
+          },
+          {
+            "fwd_minus_mirror": 0.027853121449364138,
+            "lam": 0.3,
+            "skill_PI2": 0.045297681275330404,
+            "skill_PI2m": 0.017444559825966266
+          },
+          {
+            "fwd_minus_mirror": 0.03180970528958915,
+            "lam": 0.4,
+            "skill_PI2": 0.05425474449406664,
+            "skill_PI2m": 0.02244503920447749
+          },
+          {
+            "fwd_minus_mirror": 0.034907479421265486,
+            "lam": 0.5,
+            "skill_PI2": 0.06249882971278087,
+            "skill_PI2m": 0.027591350291515382
+          },
+          {
+            "fwd_minus_mirror": 0.04222042218486943,
+            "lam": 0.6,
+            "skill_PI2": 0.07331586646493926,
+            "skill_PI2m": 0.03109544428006983
+          },
+          {
+            "fwd_minus_mirror": 0.04870273954454474,
+            "lam": 0.7,
+            "skill_PI2": 0.0783625316848664,
+            "skill_PI2m": 0.02965979214032166
+          },
+          {
+            "fwd_minus_mirror": 0.04437844470790042,
+            "lam": 0.8,
+            "skill_PI2": 0.06579929758572334,
+            "skill_PI2m": 0.021420852877822916
+          },
+          {
+            "fwd_minus_mirror": 0.0341234513231482,
+            "lam": 0.9,
+            "skill_PI2": 0.04396141862575387,
+            "skill_PI2m": 0.009837967302605666
+          },
+          {
+            "fwd_minus_mirror": 0.0293085553289969,
+            "lam": 0.95,
+            "skill_PI2": 0.033882729439683956,
+            "skill_PI2m": 0.004574174110687057
+          },
+          {
+            "fwd_minus_mirror": 0.024127783460210273,
+            "lam": 1.0,
+            "skill_PI2": 0.02568731060594276,
+            "skill_PI2m": 0.0015595271457324866
+          }
+        ],
+        "reading": "void",
+        "shuffles": {
+          "met": 5,
+          "n": 200
+        },
+        "yesterday_leak_description": {
+          "reason": "total_adds is undecided",
+          "verdict": "void"
+        },
+        "yesterday_shuffles": {
+          "met": 1,
+          "n": 200
+        }
+      }
+    },
+    "parent_sha256": "4bee10858f3b58f8b8a70f17f67f22c8ce296444e8b8fd83d053baba147d2c3a",
+    "unit": "LEK1-0040"
+  },
+  "terminal_sha256": "ff5a3ca639734b0f4fbba32da4461ad37b1152efc3015e22401bcca85e199118",
+  "review_sha256": "3a75ca3ac016dff262d5092e11c757cfdddfbb729e098fd009ddae2f0736281a",
+  "cpu_seconds": 0.203125
+}

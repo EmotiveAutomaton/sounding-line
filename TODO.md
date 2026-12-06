@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. Both MNP1 calls, the first two diary fits and their decay checks are filed. The six remaining diary shelf fits are qualified. Sounding Line owns the joint topic-and-tag rehearsal and remaining builds. The engine owns the ATLAS41 delivery. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
+
 December 6. PID1-0039 finished and its two comparisons are filed. PID1-0040 runs next to the queued leak checks and the MNP1 rehearsal. The two MIDUS entries are pinned and bound to the existing selector. [Block 14](docs/design/stage-15/week10/BLOCK_STATE.json).
 
 December 6, Block 12. The two phone-game contrasts have both completed their split-player and longer shuffle controls. The wide sealed writer table is filed. The next workstation units compare past and future shortfalls in diaries 0039 and 0040. The next independent Spark entry is the MNP1 invented-panel rehearsal. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).

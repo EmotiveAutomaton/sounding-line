@@ -468,3 +468,15 @@ Within-person scaling used all recorded days, including the days being predicted
 | Feeling left out | 436 | −0.00030 [−0.00151, 0.00097] |
 
 Both upper bounds fell below the preflight margin of 0.003 when the nearest day was omitted on each side. This narrows the evidence for a running total of social shortfalls in this diary. Feelings can shape later ratings of the same need, and the source-specific sensitivity study remains due. [Diary 0039](../exchange/r48/W10-PID1-0039.md).
+
+
+Diary 0040 supplied eligible matched windows for only 13 people. The past-minus-future skill difference was 0.063 [−0.058, 0.168] for affect and 0.034 [−0.155, 0.165] for stress. Both left the registered advantage undecided. Neither diary established the forward advantage needed to interpret the fitted decay rate. [Diary 0040](../exchange/r48/W10-PID1-0040.md) · [0039 decay](../exchange/r48/W10-LEK1-0039.md) · [0040 decay](../exchange/r48/W10-LEK1-0040.md).
+
+## Round 41 · Do mastery and generativity amplify one another in predicting purpose?
+
+| Wave-two MIDUS proxy | People | Interaction in purpose standard deviations [95% interval] | After adding squared terms |
+|---|---:|---:|---:|
+| Environmental mastery | 805 | −0.044 [−0.093, −0.003] | −0.053 [−0.113, 0.004] |
+| Sense of control | 805 | −0.027 [−0.074, 0.026] | −0.016 [−0.082, 0.053] |
+
+Both upper bounds fell below the proposed positive interaction of 0.138. The negative mastery estimate became compatible with zero when the model allowed curvature. These same-wave questionnaires leave causal direction unresolved. The sealed return did not release the corner comparisons needed to distinguish a simple sum from the other proposed relationships. [MIDUS research report](../exchange/r48/W10-MNP1-research.md).

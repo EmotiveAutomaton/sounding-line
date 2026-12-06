@@ -1,4 +1,18 @@
-A qualified Spark rehearsal and local follow-ups are queued. The shared memory guard is holding those starts while diary 0040 runs. The Block 11 ready list emptied at 09:01 PST. Successors armed at 09:10. Earlier studies awaiting reports: 0.
+Six qualified diary units are queued beside free slots. At the December 6 check the workstation had 22.43 GiB of commit headroom and required 23.21 GiB for the next start. Block 14 emptied at 09:32:37 PST. Earlier studies awaiting reports: 0.
+
+## December 6 · Block 14 and the next diary block
+
+Both hosts returned all six registered units. Block 14 settled with no open reservations, 91,597.875 CPU-seconds charged across Week 10 and six of fourteen sealed calls used. Diary 0039 was filed earlier. The five remaining reports are linked below. The next registered wake is Block 16 completion, a registered interrupt or 15:39:52 PST.
+
+| Study | What the return establishes |
+|---|---|
+| [MIDUS rehearsal](r48/W10-MNP1-rehearsal.md) | Spark recovered the planted product with both proxies on 805 invented people. All six registered rows were released. |
+| [MIDUS research](r48/W10-MNP1-research.md) | In 805 people, the upper bounds for mastery and sense of control were below the registered positive interaction of 0.138. The coarse form released two rows. The predictions about the corners of the scales remain open. |
+| [Social diary 0040](r48/W10-PID1-0040.md) | Only 13 people contributed the paired past and future windows. The intervals for affect and stress both spanned zero and the registered margin. |
+| [Decay in 0039](r48/W10-LEK1-0039.md) and [0040](r48/W10-LEK1-0040.md) | The prerequisite forward gain did not clear its criterion in either diary. The fitted rates and complete profiles are descriptive. |
+
+The [open TXT1 calibration](r48/W10-TXT1-cal.md) finished at the original study size and fixed the two gain margins before research. Spark's next independent entry is the separate invented-data TXT1 rehearsal. TRN3 awaits the engine's ATLAS41.json. Six more diary studies have individual source and fixture reviews, 282 registered pairs in total and durable pair checkpoints. Both dispatchers loaded Block 16. See the [block record](../design/stage-15/week10/BLOCK_STATE.json).
+
 
 ## December 6 diary and Spark handoff
 
@@ -89,12 +103,12 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | GEN1 | GEN1-direct | filed, [direct comparison](r48/W10-GEN1-direct.md) |
 | GEN1 | GEN1-rate | landed at 03:29:37 PST; [three-base comparison](r48/W10-GEN1-rate.md) |
 | GEN1 | GEN1-bands | filed, [repeat-play bands](r48/W10-GEN1-bands.md) |
-| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | 0039 filed. 0040 is running. Sounding Line owns the remaining diary bindings. |
-| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | 0039 is qualified and queued. 0040 follows its diary receipt. Sounding Line owns the two remaining diary bindings and the game fit. |
+| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | 0039 and 0040 filed. Six further diary units qualified in Block 16. Sounding Line owns the support branch. |
+| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | 0039 and 0040 filed. The 0056 and 0057 checks await their PID1 parents. Sounding Line owns the game fit. |
 | SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | blocked — Sounding Line; qualify the same-prompt standing contrasts |
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | blocked — Sounding Line; bind the simultaneous need and stress items |
 | TUS1 | TUS1-product (both halves and their mean), TUS1-corners-H, TUS1-corners-S, TUS1-years (the main test inside each survey year) | blocked — Sounding Line; qualify the two held-out activity-score fits |
-| MNP1 | MNP1-rehearsal, MNP1-research | Qualified and queued on Spark. The real study requires the six-cell planted result on the target image and a successful reconstruction of the released 805-person roster inside the seal. |
+| MNP1 | MNP1-rehearsal, MNP1-research | Both filed. The invented panel released six rows and the research panel released two rows on the 805-person SLD3 roster. |
 | GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | blocked — Sounding Line; qualify within-rater gaps and the standing covariates |
 | SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
 | TRN1 | TRN1-rehearsal | landed |
@@ -102,7 +116,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | TRN2 | TRN2-rehearsal | filed, [target rehearsal](r48/W10-TRN2-rehearsal.md) |
 | TRN2 | TRN2-research | Filed, [both matrices and assignment rank](r48/W10-TRN2-research.md). |
 | TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
-| TXT1 | TXT1-rehearsal, TXT1-research | blocked — Sounding Line; qualify joint topic and tag entry; TXT1-cal precedes research |
+| TXT1 | TXT1-rehearsal, TXT1-research | Sounding Line owns the joint-entry qualification. TXT1-cal is filed. |
 | TRD1 | TRD1-levels, TRD1-slopes | blocked — Sounding Line; bind baseline traits and rated needs on the same people |
 | BRS1 | BRS1-intake | landed |
 | BRS1 | BRS1-boundaries | filed, [sentence starts](r48/W10-BRS1-boundaries.md) |
@@ -114,7 +128,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | CAL1 | TRN1-cal | filed, [primary margin and sensitivity](r48/W10-TRN1-cal.md) |
 | CAL1 | SPM1-0040-cal | landed; [205-person calibration](r48/W10-SPM1-0040-cal.md) |
 | CAL1 | SPM1-0039-cal | landed; [431-person calibration](r48/W10-SPM1-0039-cal.md) |
-| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | blocked — Sounding Line, source shapes and registered simulators |
+| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TXT1-cal filed. Sounding Line owns the remaining source-shape calibrations. |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | blocked — Sounding Line, qualify each primary source and its changed setting |
 | HLF2 | Two hash halves per met verdict | Both GEN1 comparisons filed in both player halves. Subsequent units depend on other parent rows. |

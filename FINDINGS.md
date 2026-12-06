@@ -94436,3 +94436,40 @@ Average within person and study day. Compare the past seven days ending two days
 | Feeling left out | 436 | −0.00030 [−0.00151, 0.00097] | 8/200 |
 
 **Curator roll-up.** Narrows the running-total claim. Neither social shortfall cleared the mirrored comparison on this diary. Retain the registered margin, the possibility of feeling affecting later ratings, and the forthcoming source-shape calibration. The leak unit reads the prefiled fits. No curator decision is required. [Diary report](docs/exchange/r48/W10-PID1-0039.md).
+
+### S15-W10-PID1-0040
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? Both comparisons were undecided. Only 13 of 220 people supplied eligible matched windows, with 77 observations per comparison. The primary shuffled rule passed in 9 of 200 copies for affect and 5 of 200 for stress. social_level / affect / same / gain I2_minus_mirror = 0.06289561238888963 [-0.05822362941156169, 0.16786178765749118].
+
+Average within person and study day. Compare 7-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive. Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change. [Report and table](docs/exchange/r48/W10-PID1-0040.md).
+
+### S15-W10-LEK1-0039
+
+Does the fitted decay rate fall strictly between its endpoints? left_out-depressed-same = void (yesterday-based description: void). loneliness-depressed-same = void (yesterday-based description: void). left_out / depressed / same / fitted leak = 0.4 [0.0, 1.0].
+
+Read the fitted decay parameter, its whole-person interval and each grid point's forward and mirror skill from PID1. Smoothing can produce an interior rate without carry. A single leak is fitted across people. [Report and table](docs/exchange/r48/W10-LEK1-0039.md).
+
+### S15-W10-LEK1-0040
+
+Does the fitted decay rate fall strictly between its endpoints? social_level-affect-same = void (yesterday-based description: undecided). social_level-stressed-same = void (yesterday-based description: void). social_level / affect / same / fitted leak = 1.0 [0.0, 1.0].
+
+Read the fitted decay parameter, its whole-person interval and each grid point's forward and mirror skill from PID1. Smoothing can produce an interior rate without carry. A single leak is fitted across people. [Report and table](docs/exchange/r48/W10-LEK1-0040.md).
+
+### S15-W10-MNP1-rehearsal
+
+Does generativity predict more purpose when mastery is higher? The positive product survived the quadratic and rank checks for both proxies. Both upper corner-ratio bounds were below one. Environmental mastery and generativity / Interaction = 0.32459926096818964 [0.3128760101197778, 0.33667816383993504].
+
+Fit mastery and generativity jointly, then repeat with sense of control in place of mastery. Scale purpose by its standard deviation. Fill invalid scale values with the within-roster median. Use 2,000 whole-person draws and 200 shuffles. The invented data use a strong product and identical underlying mastery and control. The rehearsal tests the calculation. [Report and table](docs/exchange/r48/W10-MNP1-rehearsal.md).
+
+### S15-W10-MNP1-research
+
+Does generativity predict more purpose when mastery is higher? Both primary upper bounds fell below 0.138. The mastery interval was below zero in the plain fit and crossed zero after adding squared terms. The sense-of-control intervals included zero in both fits. Environmental mastery and generativity / Interaction = -0.044287792551061925 [-0.09286873720835133, -0.002628946646716896].
+
+Fit mastery and generativity jointly, then repeat with sense of control in place of mastery. Scale purpose by its standard deviation. Fill invalid scale values with the within-roster median. Use 2,000 whole-person draws and 200 shuffles. The three questionnaires were collected in the same wave. This comparison concerns one diary cohort and cannot establish causal direction. [Report and table](docs/exchange/r48/W10-MNP1-research.md).
+
+### S15-W10-TXT1-cal
+
+How large a gain can the joint topic and tag comparison detect? At 32 topics both directions first qualified at planted size 0.30. The gain margin was 0.2554 for adding tags and 0.2297 for adding topics. extra_adds / calibrated gain = 0.2554.
+
+Vary the source and size of the association at 16 and 32 topics. For each primary direction record the median gain at the smallest qualifying plant. Six repetitions give coarse recovery rates. Simulated topics and tags can be easier to distinguish than those in real writing. [Report and table](docs/exchange/r48/W10-TXT1-cal.md).
+

@@ -2641,3 +2641,10 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-TRN2-research | TRN2 | descriptive rank | The proposed assignment ranked 43rd of 120. The 95% whole-writer interval ran from 7th to 86th and the observed rank lay within the permutation band. |
 
 | S15-W10-PID1-0039 | PID1 | missed / missed | left out with depressed: missed. loneliness with depressed: missed. Both upper bounds fall below the sheet's 0.003 margin. Source-shape sensitivity awaits CAL1. |
+
+| S15-W10-PID1-0040 | PID1 | undecided / undecided | Both comparisons were undecided. Only 13 of 220 people supplied eligible matched windows, with 77 observations per comparison. The primary shuffled rule passed in 9 of 200 copies for affect and 5 of 200 for stress. |
+| S15-W10-LEK1-0039 | LEK1 | void; void | left_out-depressed-same = void (yesterday-based description: void). loneliness-depressed-same = void (yesterday-based description: void). |
+| S15-W10-LEK1-0040 | LEK1 | void; void | social_level-affect-same = void (yesterday-based description: undecided). social_level-stressed-same = void (yesterday-based description: void). |
+| S15-W10-MNP1-rehearsal | MNP1 | planted product recovered | The positive product survived the quadratic and rank checks for both proxies. Both upper corner-ratio bounds were below one. |
+| S15-W10-MNP1-research | MNP1 | missed the registered positive interaction for both proxies | Both primary upper bounds fell below 0.138. The mastery interval was below zero in the plain fit and crossed zero after adding squared terms. The sense-of-control intervals included zero in both fits. |
+| S15-W10-TXT1-cal | CAL1 | both primary margins fixed | At 32 topics both directions first qualified at planted size 0.30. The gain margin was 0.2554 for adding tags and 0.2297 for adding topics. |

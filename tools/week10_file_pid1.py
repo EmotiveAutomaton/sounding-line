@@ -29,17 +29,22 @@ def file_pid(unit):
             if c["n"]!=200 or c["met"]>.10*c["n"]:
                 v="void"
             readings.append((prefix+"gain I2_minus_mirror",v))
-    assert len(readings)==2
+    assert len(readings)==result.get("registered_pairs",2)
+    window = result.get("window_days",7)
     # PID1 fixes this margin from its own preflight in section 3. The CAL1
     # source-shape supplement is still due; identify it in the interpretation.
     basis = " ".join(k.split(" / ")[0]+" with "+k.split(" / ")[1]+": "+v+"." for k,v in readings)
     if all(v=="missed" for _,v in readings):
-        basis += " Both upper bounds fall below the sheet's 0.003 margin. Source-shape sensitivity awaits CAL1."
+        basis += " All primary upper bounds fall below the sheet's 0.003 margin. Source-shape sensitivity awaits CAL1."
+    if unit=="PID1-0040":
+        basis = ("Both comparisons were undecided. Only 13 of 220 people supplied eligible matched windows, "
+                 "with 77 observations per comparison. The primary shuffled rule passed in 9 of 200 copies "
+                 "for affect and 5 of 200 for stress.")
     register(unit,target,dict(question="Do earlier shortfalls predict today's feeling better than their mirror in time?",
        prediction="The historical total adds predictive skill beyond the mirrored future total when the nearest day is skipped.",
        source="openESM diary "+unit[-4:]+", original daily ratings and documented study dates.",
        sample="Each comparison uses its own matched eligible people and days. Sample sizes in the table overlap across comparisons.",
-       method="Average within person and study day. Compare the past seven days ending two days back with the seven future days starting two days on. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive.",
+       method=f"Average within person and study day. Compare {window}-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive.",
        verdict=" / ".join(v for _,v in readings),basis=basis,
        limit="Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change.",
        withheld="Each registered pair is reported separately. The operator checks in the companion JSON include the full rate profiles.",
