@@ -13,8 +13,11 @@ from runners.stage14.common import atomic, filehash, read
 from . import week10_bundle as bundle, week10_gear as gear
 
 
+PAIR_COUNTS = {"LEK1-0039": 2, "LEK1-0040": 2, "LEK1-0056": 54, "LEK1-0057": 64}
+
+
 def parent(unit):
-    if unit not in ("LEK1-0039","LEK1-0040"):
+    if unit not in PAIR_COUNTS:
         raise ValueError(unit)
     return unit.replace("LEK1", "PID1")
 
@@ -58,14 +61,14 @@ def run(unit,directory,mode):
             profile=v["profile2"],reading=interpret(primary,v["lam2_hat"]),
             yesterday_leak_description=op.verdict(v,"leak_inside",.003),
             shuffles=ctrl, yesterday_shuffles=v["shuffles"]["leak_inside"])
-    if len(panels)!=2:
-        raise ValueError("Two registered pairs required")
+    if len(panels)!=PAIR_COUNTS[unit] or original.get("registered_pairs", 2)!=len(panels):
+        raise ValueError("Incomplete registered same-occasion panel")
     atomic(directory/"execute_SUMMARY.json",dict(unit=unit,parent_sha256=filehash(source),panels=panels))
 
 
 def check(unit,directory):
     path=directory/"execute_SUMMARY.json"
     value=read(path)
-    assert value["unit"]==unit and len(value["panels"])==2
+    assert value["unit"]==unit and len(value["panels"])==PAIR_COUNTS[unit]
     assert value["parent_sha256"]==filehash(gear.ROOT/parent(unit)/"execute_SUMMARY.json")
     return {path.name:filehash(path)}

@@ -50,6 +50,10 @@ def verified_target(q):
         raise ValueError('The target rehearsal has no verified comparison table')
     with path.open(newline='') as stream:
         rows=list(csv.DictReader(stream))
+    if src['card']=='TXT1':
+        from tools.week10_check_txt1 import planted
+        planted(rows)
+        return
     if src['card']=='MNP1':
         from tools.week10_check_mnp1 import planted
         planted(rows)

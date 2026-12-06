@@ -1,8 +1,30 @@
-Six qualified diary units are queued beside free slots. At the December 6 check the workstation had 22.43 GiB of commit headroom and required 23.21 GiB for the next start. Block 14 emptied at 09:32:37 PST. Earlier studies awaiting reports: 0.
+Block 17 drained at 14:34 PST. Qualified work remains. The workstation takes the four SHF1 units serially in Gear 1. Spark is running the TXT1 retry in Gear 2. No earlier inventoried study awaits a report.
+
+## December 6 · Block 17 returns and the next two blocks
+
+The six diary units returned all 282 registered same-occasion comparisons and their next-day descriptions. Eight comparisons met the earlier-days criterion. Six comparisons with fewer than 100 eligible people are descriptive. Diaries 0063 and 0070 supplied no eligible matched windows. These counts concern overlapping comparisons across six diaries. They do not count independent replications. Future feelings can influence subsequent ratings, and source-specific sensitivity checks are pending.
+
+| Diary | Same-occasion comparisons | Full report |
+|---|---:|---|
+| 0056 | 54 | [Estimates and controls](r48/W10-PID1-0056.md) |
+| 0057 | 64 | [Estimates and controls](r48/W10-PID1-0057.md) |
+| 0063 | 40 | [Eligibility counts](r48/W10-PID1-0063.md) |
+| 0064 | 7 | [Estimates and controls](r48/W10-PID1-0064.md) |
+| 0070 | 40 | [Eligibility counts](r48/W10-PID1-0070.md) |
+| 0072 | 77 | [Estimates and controls](r48/W10-PID1-0072.md) |
+
+Block 18 read the decay profiles on the two registered status diaries. In each, three comparisons qualified to interpret the rate. None had a whole interval strictly inside the registered band. A boundary reading does not establish that the rate equals an endpoint. [0056](r48/W10-LEK1-0056.md) · [0057](r48/W10-LEK1-0057.md).
+
+The [TXT1 rehearsal](r48/W10-TXT1-rehearsal.md) passed. The [original research attempt](r48/W10-TXT1-research.md) released no table. The pinned reader supplies additional channels alongside the nineteen tags. The repaired adapter selects the nineteen declared tags by name, rejects missing or duplicate bindings, and ran the same invented comparison through the installed gate. Its table matched the original fixture byte for byte. The third and last TXT1 call uses the original roster and release forms. Block 19 started that call; Block 20 carries it forward under the same job identity and adds the four SHF1 descriptions. [Block inventory](../design/stage-15/week10/BLOCK_STATE.json).
+
+## December 6 · Block 17
+
+The topic-and-tag rehearsal recovered both planted signals across all five traits on the pinned image. Its ten comparisons passed the installed release gate. The research call uses the reviewed TOP1 roster, the source-specific margins fixed before submission and 100 comments per writer. The six diary units retain their individual source bindings and will start as memory permits. The owner wake stays at the earlier scheduled time, 15:37:30 PST, or on registered block completion or interrupt. [Rehearsal](r48/W10-TXT1-rehearsal.md) · [Both host rosters](../design/stage-15/week10/BLOCK_STATE.json).
+
 
 ## December 6 · Block 14 and the next diary block
 
-Both hosts returned all six registered units. Block 14 settled with no open reservations, 91,597.875 CPU-seconds charged across Week 10 and six of fourteen sealed calls used. Diary 0039 was filed earlier. The five remaining reports are linked below. The next registered wake is Block 16 completion, a registered interrupt or 15:39:52 PST.
+Both hosts returned all six registered units. Block 14 settled with no open reservations, 91,597.875 CPU-seconds charged across Week 10 and six of fourteen sealed calls used. Diary 0039 was filed earlier. The five remaining reports are linked below. The Block 16 plan deadline was 15:39:52 PST. The owner wake remained at the earlier 15:37:30 PST.
 
 | Study | What the return establishes |
 |---|---|
@@ -103,9 +125,9 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | GEN1 | GEN1-direct | filed, [direct comparison](r48/W10-GEN1-direct.md) |
 | GEN1 | GEN1-rate | landed at 03:29:37 PST; [three-base comparison](r48/W10-GEN1-rate.md) |
 | GEN1 | GEN1-bands | filed, [repeat-play bands](r48/W10-GEN1-bands.md) |
-| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | 0039 and 0040 filed. Six further diary units qualified in Block 16. Sounding Line owns the support branch. |
-| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | 0039 and 0040 filed. The 0056 and 0057 checks await their PID1 parents. Sounding Line owns the game fit. |
-| SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | blocked — Sounding Line; qualify the same-prompt standing contrasts |
+| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | All eight openESM diary units filed. Sounding Line owns the separate need-support diary branch. |
+| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | Four diary checks filed. Sounding Line owns the game fit. |
+| SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | All four qualified with reviewed fields and a validated clock. The workstation dispatches them serially in Block 20. |
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | blocked — Sounding Line; bind the simultaneous need and stress items |
 | TUS1 | TUS1-product (both halves and their mean), TUS1-corners-H, TUS1-corners-S, TUS1-years (the main test inside each survey year) | blocked — Sounding Line; qualify the two held-out activity-score fits |
 | MNP1 | MNP1-rehearsal, MNP1-research | Both filed. The invented panel released six rows and the research panel released two rows on the 805-person SLD3 roster. |
@@ -116,7 +138,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | TRN2 | TRN2-rehearsal | filed, [target rehearsal](r48/W10-TRN2-rehearsal.md) |
 | TRN2 | TRN2-research | Filed, [both matrices and assignment rank](r48/W10-TRN2-research.md). |
 | TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
-| TXT1 | TXT1-rehearsal, TXT1-research | Sounding Line owns the joint-entry qualification. TXT1-cal is filed. |
+| TXT1 | TXT1-rehearsal, TXT1-research | Target rehearsal filed. The first research call released no table. The repaired research entry is running on Spark. |
 | TRD1 | TRD1-levels, TRD1-slopes | blocked — Sounding Line; bind baseline traits and rated needs on the same people |
 | BRS1 | BRS1-intake | landed |
 | BRS1 | BRS1-boundaries | filed, [sentence starts](r48/W10-BRS1-boundaries.md) |

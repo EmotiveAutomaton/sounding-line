@@ -88,7 +88,7 @@ def release(route, roster, universe, known):
         "summary":[(1,"comparisons",[Entry(summary,roster)])]},universe,known)
 
 
-def run(root,out,config,fit=analyze,forms=release):
+def run(root,out,config,fit=analyze,forms=release,*,project=comment_marks,example=None):
     if config['target']:
         shell.check_image()
     layout={'payload'} if config['fixture'] else {'payload','projection'}
@@ -97,7 +97,10 @@ def run(root,out,config,fit=analyze,forms=release):
     payload=root/'payload'
     shell.verify_bundle(payload,config['payload'])
     if config['fixture']:
-        vectors,people,traits,marks=op._toy(np.random.default_rng(4101), 96, 100, 32, 16, 5, 0.95, rel=0.95)
+        if example is None:
+            vectors,people,traits,marks=op._toy(np.random.default_rng(4101), 96, 100, 32, 16, 5, 0.95, rel=0.95)
+        else:
+            vectors,people,traits,marks=example()
         roster=frozenset(range(len(traits)))
         result = fit(vectors,people,traits,marks)
         write_tables(out, forms(result,roster,roster,[roster]))
@@ -138,7 +141,7 @@ def run(root,out,config,fit=analyze,forms=release):
                     first,second=batch[text]
                     vectors[i,j,:384],vectors[i,j,384:]=first,second
             traits=np.asarray([profiles[a] for a in authors])
-            marks = comment_marks(vectors,panels,frozen)
+            marks = project(vectors,panels,frozen)
             result = fit(vectors.reshape(-1,768), np.repeat(np.arange(len(authors)),100), traits,marks)
             write_tables(out, forms(result,roster,universe,known))
     finally:

@@ -17,7 +17,7 @@ BASIS=["Openness and Competence","Neuroticism and Stress","Extraversion and Resp
        "Agreeableness and Belonging","Conscientiousness and Meaning"]
 
 
-def register(unit,target,spec,rows,sealed=False):
+def register(unit,target,spec,rows,sealed=False,status="released aggregates"):
     key="W10-"+unit
     buf=StringIO()
     writer=csv.DictWriter(buf,fieldnames=reports.FIELDS,lineterminator="\n")
@@ -32,7 +32,7 @@ def register(unit,target,spec,rows,sealed=False):
         locks[key]=filehash(path)
         save(reports.SEALED,locks)
     specs=read(reports.SPECS)
-    specs[key]=dict(week=10,record=target.relative_to(ROOT).as_posix(),status="released aggregates",short=spec["question"],
+    specs[key]=dict(week=10,record=target.relative_to(ROOT).as_posix(),status=status,short=spec["question"],
                     **{"class":"S" if sealed else "P"},**spec)
     save(reports.SPECS,specs)
 
