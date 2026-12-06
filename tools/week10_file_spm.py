@@ -67,12 +67,12 @@ def diary(unit, path, result):
     pair=[result["readings"][k]["verdict"] for k in ("own_beats_stranger","own_beats_community")]
     outcome=("own history beat both comparisons" if pair==["met","met"] else
              "missed against dated community" if pair[1]=="missed" else "combined prediction undecided")
-    register(unit,path,dict(question="Does a person's history predict their next mix of daily ratings better than another person's history and the dated community?",
+    register(unit,path,dict(question="Does personal history predict the next diary stretch better than strangers and the dated community?",
         prediction="Require both the matched-stranger and same-date community comparisons. Apply the independently calibrated margins.",
         source="The openESM "+unit[-4:]+" diary and its dictionary, original release.",
         sample=f"{result['admissible_people']} eligible people with {result['admissible_days']} complete days; {result['days_with_other_people']} days had another participant for drift adjustment.",
         method="Average daily observations, standardize each item within person, subtract each day's mean across items and compare ten-observation stretches using the supplied operator. Drift subtracts the mean of other people observed on the same calendar date. The original operator resamples whole people and shuffles histories.",
-        verdict=outcome,basis=" ".join(notes),limit="A few rated items stand in for needs. A consistent response style can produce a person's usual mix. The shift toward a set point requires a sensitive drift test.",
+        verdict=outcome,basis=" ".join(notes),limit="A few rated items stand in for needs. A consistent response style can produce a person's usual mix. Scaling over each person's full record centers every item at zero and uses the target days in that scaling. These comparisons concern fluctuations. They cannot recover stable differences in average item levels. The simulations used the eligible roster dimensions but did not apply that centering to their planted levels.",
         withheld="Only aggregate study and simulation figures are reported. Personal set points in well-being are previously described.",
         headline=rows[0]["quantity"]),rows)
 

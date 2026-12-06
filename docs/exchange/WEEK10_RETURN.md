@@ -1,4 +1,4 @@
-Qualified work remains on the ready list. At 03:41 PST December 6, both hosts were in Gear 2. Spark was running TRN2. The workstation had finished GEN1 and both diary calibrations. The two qualified diary fits were queued with 22.0 GiB of commit headroom against 24.2 GiB required by shared admission. Earlier studies awaiting reports: 0. The sheet has not run dry.
+Qualified work remains on the ready list. Both hosts are in Gear 2. The workstation finished the phone-game rate control and both daily-diary studies. Spark is running TRN2. The workstation started the combined-differences player-half check. One further player-half check and two longer shuffle checks are queued under shared admission. Earlier studies awaiting reports: 0. The sheet has not run dry.
 
 # Week 10 report · Block 6
 
@@ -14,7 +14,7 @@ All nine listed units reached verified completion at 03:01:27 PST. The six new r
 
 TRN2's rehearsal passed on 96 invented writers across 51 entries. Its research call started at 03:07:44 PST. The GEN1 control selects the base rate using only training-half ratings from training players; all expanded and baseline models use the same scored observations. The two SPM1 calibrations use the actual eligible diary size. The 0040 self-esteem codebook labels the questions as momentary assessments and gives no daily schedule, so they are excluded by the sheet's rule.
 
-Block 10 carries both real diary jobs. Both files contain calendar dates. Within each person the calendar date agrees exactly with study day plus a constant. There are 29 distinct start offsets in 0039 and 98 in 0040. On 0039 the dated-community comparison acquired no margin. Drift stays descriptive on both diaries because planted return recovery fell below eight of ten worlds.
+Block 10 completed both real diary jobs. The 0040 personal-history comparison missed against its dated community. The community margin was unresolved on 0039. Full-record within-person scaling removes average item levels and includes each target day in the scale. These results address changes around personal means, so the stronger claim about stable weights remains open. Both files contain calendar dates. Within each person the calendar date agrees exactly with study day plus a constant. There are 29 distinct start offsets in 0039 and 98 in 0040. On 0039 the dated-community comparison acquired no margin. Drift stays descriptive on both diaries because planted return recovery fell below eight of ten worlds.
 
 At the Block 6 inspection, since the first block armed, 13.81 nominal slot-hours fell outside a Week 10 reservation. This includes build time, shared reservations and memory admission limits. Block completion, a registered interrupt or the 09:20:44 PST deadline triggers the next check. The essay table is due at 06:00 PST on both December 7 and 8.
 
@@ -95,7 +95,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | BRS1 | BRS1-intake | landed |
 | BRS1 | BRS1-boundaries | filed, [sentence starts](r48/W10-BRS1-boundaries.md) |
 | BRS1 | BRS1-purity | filed, [writing bursts](r48/W10-BRS1-purity.md) |
-| SPM1 | SPM1-0040, SPM1-0039 | Qualified and queued in Block 10 under the shared memory guard. Both use the released calendar dates. |
+| SPM1 | SPM1-0040, SPM1-0039 | Landed on the released calendar dates. [0040](r48/W10-SPM1-0040.md) · [0039](r48/W10-SPM1-0039.md). |
 | SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | blocked — Sounding Line; bind the eligible PID1 diary pairs |
 | THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | blocked — Sounding Line; bind building identifiers and ordered thermal votes |
 | OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
@@ -105,8 +105,8 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | blocked — Sounding Line, source shapes and registered simulators |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | blocked — Sounding Line, qualify each primary source and its changed setting |
-| HLF2 | Two hash halves per met verdict | Sounding Line to build the two GEN1 comparisons that met on all three bases, split by player |
-| NUL11 | 2,000-shuffle run per met verdict | Sounding Line to build the long shuffles for the combined differences and the direct level comparison in GEN1 |
+| HLF2 | Two hash halves per met verdict | Two qualified Block 11 units, combined differences and the direct level comparison; each runs both player halves |
+| NUL11 | 2,000-shuffle run per met verdict | Two qualified Block 11 units, 2,000 shuffles on each of the three bases per contrast |
 | ESST | December 7 opening table and December 8 refresh | runnable for filing at the two deadlines, Sounding Line |
 | WK10T | December 12 closing table | blocked — Sounding Line, scheduled closing inventory |
 

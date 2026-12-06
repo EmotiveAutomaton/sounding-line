@@ -94358,3 +94358,24 @@ Run all three supplied tables, including length-matched strangers, the shared-co
 | 0040 | 205 | 171 | 0.036564 | 0.047560 | 5 of 10 |
 
 **Curator roll-up.** Infrastructure. Neither simulated diary population recovered a planted return often enough to justify a verdict on drift. Compare the real daily ratings with their calendar-day community, report the missing community margin for 0039, and label drift descriptive in both. These simulations establish measurement limits. No curator decision is required.
+
+### S15-W10-SPM1-0040
+
+Does personal history predict the next diary stretch better than strangers and the dated community? own beats stranger: missed. own beats community: missed. drifts: undecided (descriptive). returns to own: undecided (descriptive). own_minus_stranger = -0.18334830981017494 [-0.2007923583054847, -0.16747562787795428].
+
+Average daily observations, standardize each item within person, subtract each day's mean across items and compare ten-observation stretches using the supplied operator. Drift subtracts the mean of other people observed on the same calendar date. The original operator resamples whole people and shuffles histories. A few rated items stand in for needs. A consistent response style can produce a person's usual mix. Scaling over each person's full record centers every item at zero and uses the target days in that scaling. These comparisons concern fluctuations. They cannot recover stable differences in average item levels. The simulations used the eligible roster dimensions but did not apply that centering to their planted levels. [Report and table](docs/exchange/r48/W10-SPM1-0040.md).
+
+### S15-W10-SPM1-0039
+
+Does personal history predict the next diary stretch better than strangers and the dated community? own beats stranger: missed. own beats community: void (No calibrated margin). drifts: met (descriptive). returns to own: missed (descriptive). own_minus_stranger = -0.7430530886532982 [-0.8012549703198203, -0.6886666186425319].
+
+Average daily observations, standardize each item within person, subtract each day's mean across items and compare ten-observation stretches using the supplied operator. Drift subtracts the mean of other people observed on the same calendar date. The original operator resamples whole people and shuffles histories. A few rated items stand in for needs. A consistent response style can produce a person's usual mix. Scaling over each person's full record centers every item at zero and uses the target days in that scaling. These comparisons concern fluctuations. They cannot recover stable differences in average item levels. The simulations used the eligible roster dimensions but did not apply that centering to their planted levels. [Report and table](docs/exchange/r48/W10-SPM1-0039.md).
+
+| Personal history compared with the community on the same dates | 0040 | 0039 |
+|---|---:|---:|
+| Held-out stretch targets | 2,969 | 1,639 |
+| Personal minus community skill | −0.25556 | −1.01103 |
+| Calibrated community margin | 0.04756 | None |
+| Reading on the registered community comparison | Missed | Descriptive |
+
+**Curator roll-up.** Narrows the daily return claim. The dated community predicted 0040 fluctuations better than the person's own history. Personal standardization removed stable differences in average levels and used target days in the scale, so this cannot settle the existence of different average need weights. Drift remains descriptive. Carry the scaling limit and the missing 0039 margin into the essay table. No curator decision is required.

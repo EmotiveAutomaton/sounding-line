@@ -2630,3 +2630,6 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 
 | S15-W10-SPM1-0040-cal | CAL1 | margins filed; drift descriptive | Against the stranger, the calibrated gain was 0.036564 at a standing share of 0.02. Against the dated community, the calibrated gain was 0.04756 at a standing share of 0.1. The planted half-persistence return was detected in 5 of 10 worlds. |
 | S15-W10-SPM1-0039-cal | CAL1 | margins filed; drift descriptive | Against the stranger, the calibrated gain was 0.091945 at a standing share of 0.05. No planted share reached four-in-five recovery against the dated community. The planted half-persistence return was detected in 1 of 10 worlds. |
+
+| S15-W10-SPM1-0040 | SPM1 | missed against dated community | own beats stranger: missed. own beats community: missed. drifts: undecided (descriptive). returns to own: undecided (descriptive). |
+| S15-W10-SPM1-0039 | SPM1 | combined prediction undecided | own beats stranger: missed. own beats community: void (No calibrated margin). drifts: met (descriptive). returns to own: missed (descriptive). |

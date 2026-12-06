@@ -442,3 +442,12 @@ Topic mix previously predicted traits in these writers. The proposed ordering of
 Across 14,808 repeat players, adding both the first and second differences of the published reward sums improved held-out prediction across all three baselines. With two fading rates already in the model, the gain was 0.01368 [0.01257, 0.01483]. First differences alone missed the 0.002 margin on the training-selected single rate. The direct comparison against the prediction-error level passed on all three baselines.
 
 This supports a role for changes in reward history in this game's ratings. The comparison cannot establish a general controller for needs. Each play contributes twelve ratings and the preflight did not simulate a second fading rate. [Three-base comparison](../exchange/r48/W10-GEN1-rate.md).
+
+## Round 41 · Do people return to their usual mix of daily ratings?
+
+| Personal history compared with the community on the same dates | Eligible people | Difference in skill [95% interval] | Registered reading |
+|---|---:|---:|---|
+| 0040 | 205 | −0.256 [−0.280, −0.232] | Missed |
+| 0039 | 431 | −1.011 [−1.078, −0.953] | Descriptive; no community margin calibrated |
+
+Within-person scaling used all recorded days, including the days being predicted, and put each item's personal mean at zero. These comparisons concern fluctuations around those means. They cannot settle whether people have different stable average weights. Neither simulation recovered the planted return often enough to tell return from drift in the real diaries. [Diary 0040](../exchange/r48/W10-SPM1-0040.md) · [Diary 0039](../exchange/r48/W10-SPM1-0039.md).
