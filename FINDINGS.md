@@ -94323,3 +94323,18 @@ Cross-fit 32 topics and compare its 25 cells with 25 direct cells. Use the regis
 | Changes in game ratings. What do fixed-rate controls add? | Infrastructure | The direct fit and repeat-play bands have reports. An overall reading requires the rate controls. | Complete the selected-rate and two-rate controls before settling the row. |
 
 The reports carry the public aggregate figures, intervals, support, controls and scope limits. No curator decision is needed. [Week 10 return](docs/exchange/WEEK10_RETURN.md).
+
+### S15-W10-GEN1-rate
+
+Do slope terms improve held-out happiness predictions on the phone game? First and second differences together met on all three bases (met, met, met). First differences alone did not meet the criterion on all three bases (met, missed, met). Derivatives against the prediction-error level met on all three bases (met, met, met). The contrast between the two expanded models is descriptive. two_rates / both over standard = 0.013678337631024214 [0.012566837053225737, 0.014826081223619437].
+
+Whole-player intervals use 2,000 draws. Each of 200 controls permutes the added columns together within the eligible trials of the same play. A comparison passing more than 20 shuffles is void. Both held-out comparisons use the same trials. Each training half and fold selected its rate from 0.1 to 0.9 using only training players. The second base also includes the three sums at half that rate. Rates by training half and fold: 0-0 = 0.7, 0-1 = 0.7, 1-0 = 0.7, 1-1 = 0.7. Twelve ratings in a short gambling game give a narrow measure of the slope of a need. The preflight did not include a second fading rate. [Report and table](docs/exchange/r48/W10-GEN1-rate.md).
+
+
+| Held-out gain over baseline in 14,808 repeat players | Fixed rate | Training-selected rate | Two rates |
+|---|---:|---:|---:|
+| First differences over published sums | 0.00401 | 0.00142 | 0.00512 |
+| First and second differences over published sums | 0.01312 | 0.00941 | 0.01368 |
+| Derivatives over the prediction-error level | 0.01030 | 0.00722 | 0.01119 |
+
+**Curator roll-up.** Strengthens the claim that changes in recent rewards help predict a repeat player's happiness in this gambling game. First and second differences together exceeded the registered gain on every baseline. The player-half and longer shuffle controls now qualify for construction. The effect is a prediction result on this game. No curator decision is needed.

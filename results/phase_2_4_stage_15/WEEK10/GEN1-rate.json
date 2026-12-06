@@ -1,0 +1,102 @@
+{
+  "unit": "GEN1-rate",
+  "completed": "2026-12-06T11:29:37.190320+00:00",
+  "summary": {
+    "panels": {
+      "selected_rate": {
+        "observed": {
+          "diff": {
+            "both|slope": {
+              "diff": 0.007989879221180772,
+              "hi": 0.008659731839356883,
+              "lo": 0.007316488188968325
+            },
+            "both|standard": {
+              "diff": 0.009412405599145714,
+              "hi": 0.010212712539298606,
+              "lo": 0.00859840311909131
+            },
+            "derivatives|level": {
+              "diff": 0.007218962633075257,
+              "hi": 0.007932897993289324,
+              "lo": 0.006514145122583829
+            },
+            "slope|standard": {
+              "diff": 0.0014225263779649412,
+              "hi": 0.0016105225617103476,
+              "lo": 0.0012398567321958247
+            }
+          },
+          "n_obs_used": 579320,
+          "n_people": 14808,
+          "void": false
+        },
+        "readings": {
+          "both|standard": "met",
+          "derivatives|level": "met",
+          "slope|standard": "missed"
+        },
+        "shuffles": {
+          "done": 200,
+          "met": {
+            "both|standard": 0,
+            "derivatives|level": 0,
+            "slope|standard": 0
+          }
+        }
+      },
+      "two_rates": {
+        "observed": {
+          "diff": {
+            "both|slope": {
+              "diff": 0.00856277175852622,
+              "hi": 0.009255715877477358,
+              "lo": 0.007840207857988907
+            },
+            "both|standard": {
+              "diff": 0.013678337631024214,
+              "hi": 0.014826081223619437,
+              "lo": 0.012566837053225737
+            },
+            "derivatives|level": {
+              "diff": 0.011184748963938061,
+              "hi": 0.012214346970875428,
+              "lo": 0.010176940296131445
+            },
+            "slope|standard": {
+              "diff": 0.005115565872497996,
+              "hi": 0.005630085664472821,
+              "lo": 0.004607279634125736
+            }
+          },
+          "n_obs_used": 579320,
+          "n_people": 14808,
+          "void": false
+        },
+        "readings": {
+          "both|standard": "met",
+          "derivatives|level": "met",
+          "slope|standard": "met"
+        },
+        "shuffles": {
+          "done": 200,
+          "met": {
+            "both|standard": 0,
+            "derivatives|level": 0,
+            "slope|standard": 0
+          }
+        }
+      }
+    },
+    "selected_by_training_half_and_fold": {
+      "0-0": 0.7,
+      "0-1": 0.7,
+      "1-0": 0.7,
+      "1-1": 0.7
+    },
+    "unit": "GEN1-rate"
+  },
+  "terminal_sha256": "cd776979563ce8d0b35b8fb1c7ea280458ce89ef6920fe77c48850d0e33cd139",
+  "review_sha256": "ff63898d95b140969ab978c690717426e558d8debb59446b2709ec5edb7d1092",
+  "cpu_seconds": 1056.875
+}

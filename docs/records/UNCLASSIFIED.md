@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2594 legacy records retained; 12 reviewed annotations; 2582 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2595 legacy records retained; 12 reviewed annotations; 2583 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1591,6 +1591,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-GEN1-bands](../../results/phase_2_4_stage_15/WEEK10/GEN1-bands.json) | unknown / unreviewed | unknown | fixed-rate comparison filed / none recorded | [original](../../FINDINGS.md#L94305) |
 | [S15-W10-GEN1-direct](../../results/phase_2_4_stage_15/WEEK10/GEN1-direct.json) | unknown / unreviewed | unknown | fixed-rate comparison filed / none recorded | [original](../../FINDINGS.md#L94299) |
 | [S15-W10-GEN1-nested](../../results/phase_2_4_stage_15/WEEK10/GEN1-nested.json) | unknown / unreviewed | unknown | fixed-rate comparison filed / none recorded | [original](../../FINDINGS.md#L94262) |
+| [S15-W10-GEN1-rate](../../results/phase_2_4_stage_15/WEEK10/GEN1-rate.json) | unknown / unreviewed | unknown | First and second differences together met on all three bases; First differences alone did not meet the criterion on all three bases; Derivatives against the prediction-error level met on all three bases / none recorded | [original](../../FINDINGS.md#L94327) |
 | [S15-W10-TRN1-cal](../../results/phase_2_4_stage_15/WEEK10/TRN1-cal.json) | unknown / unreviewed | unknown | margin fixed / none recorded | [original](../../FINDINGS.md#L94275) |
 | [S15-W10-TRN1-rehearsal](../../results/phase_2_4_stage_15/WEEK10/TRN1-rehearsal.json) | unknown / unreviewed | unknown | target rehearsal passed / none recorded | [original](../../FINDINGS.md#L94256) |
 | [S15-W10-TRN1-research](../../results/phase_2_4_stage_15/WEEK10/TRN1-research.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L94281) |

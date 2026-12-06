@@ -1,6 +1,6 @@
 # STATE: the agent's operational file
 
-December 6, Block 6. All nine listed Week 10 units finished. The workstation is advancing the phone-game and diary work and Spark is running the separate TRN2 table after the target rehearsal passed. [Block return](exchange/WEEK10_RETURN.md).
+December 6, Block 6. All nine listed Week 10 units finished. The workstation has filed the last phone-game rate control and has two qualified diary calibrations on its roster and Spark is running the separate TRN2 table after the target rehearsal passed. [Block return](exchange/WEEK10_RETURN.md).
 
 December 6. Round 41 opened on a separate Week 10 CPU Gear 2 ledger. Spark passed its TRN1 rehearsal and submitted the registered writer study. Local calibration and phone-game fits use separate slots. Week 9 closed with zero outstanding reservations. [Week 10 opening return](exchange/WEEK10_RETURN.md).
 

@@ -436,3 +436,9 @@ The first row compares each of five traits with its proposed need against that t
 | Excess topic purity between pauses, two-second threshold | −0.00236 [−0.00386, −0.00074] | 61 writers | Descriptive |
 
 Topic mix previously predicted traits in these writers. The proposed ordering of the five needs did not account for that result on the registered tag projections. The writing study found a small pause association compatible with planning a new sentence, and bursts showed slightly less single-topic concentration than the sentence-position reference. These measures concern writing behaviour. The essay's claim about a brain region in focus remains open. [Trait pairing](../exchange/r48/W10-TRN1-research.md) · [Sentence boundaries](../exchange/r48/W10-BRS1-boundaries.md) · [Writing bursts](../exchange/r48/W10-BRS1-purity.md).
+
+## Round 41 · Changes in rewards and momentary happiness
+
+Across 14,808 repeat players, adding both the first and second differences of the published reward sums improved held-out prediction across all three baselines. With two fading rates already in the model, the gain was 0.01368 [0.01257, 0.01483]. First differences alone missed the 0.002 margin on the training-selected single rate. The direct comparison against the prediction-error level passed on all three baselines.
+
+This supports a role for changes in reward history in this game's ratings. The comparison cannot establish a general controller for needs. Each play contributes twelve ratings and the preflight did not simulate a second fading rate. [Three-base comparison](../exchange/r48/W10-GEN1-rate.md).

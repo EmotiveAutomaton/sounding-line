@@ -67,6 +67,32 @@ def land(unit):
             verdict="fixed-rate comparison filed",basis=". ".join(readings)+". The broader GEN1 conclusion requires the rate controls.",
             limit="Twelve ratings in a short gambling game give a narrow measure of the slope of a need. The preflight did not include a second fading rate.",
             withheld="This open-source release reports model contrasts and support. The nearest prior model predicts momentary happiness from fading rewards and expectations (Rutledge et al., 2014).",headline=headline)
+        if unit=="GEN1-rate":
+            nested=read(target.parent/"GEN1-nested.json")["summary"]["panels"]["all"]["readings"]
+            direct=read(target.parent/"GEN1-direct.json")["summary"]["panels"]["all"]["readings"]
+            fixed={"both|standard":nested["standard_plus_both|standard"],
+                   "slope|standard":nested["standard_plus_slope|standard"],
+                   "derivatives|level":direct["derivatives|level"]}
+            controls=[observed["panels"][k]["readings"] for k in ("selected_rate","two_rates")]
+            labels={"both|standard":"First and second differences together",
+                    "slope|standard":"First differences alone",
+                    "derivatives|level":"Derivatives against the prediction-error level"}
+            outcomes=[]
+            for pair,label in labels.items():
+                states=[fixed[pair],*(p[pair] for p in controls)]
+                if all(v=="met" for v in states):
+                    reading="met on all three bases"
+                elif states[0]=="missed":
+                    reading="missed on the fixed base"
+                else:
+                    reading="did not meet the criterion on all three bases"
+                outcomes.append(f"{label} {reading} ({', '.join(states)}).")
+            rates=observed["selected_by_training_half_and_fold"]
+            spec.update(source="Original Rutledge phone-game release, on the SET4 repeat-player roster.",
+                        verdict="; ".join(x.split(" (")[0] for x in outcomes),
+                        basis=" ".join(outcomes)+" The contrast between the two expanded models is descriptive.",
+                        method=spec["method"]+" Both held-out comparisons use the same trials. Each training half and fold selected its rate from 0.1 to 0.9 using only training players. The second base also includes the three sums at half that rate. Rates by training half and fold: "+", ".join(k+" = "+str(v) for k,v in sorted(rates.items()))+".",
+                        headline="two_rates / both over standard")
         if unit=="GEN1-bands":
             spec["method"]+=" Band labels 2 and 3 refer to exact repeat-play counts; 4 means 4–5, 6 means 6–7 and 8 means at least 8."
     elif unit=="BRS1-intake-ms":
@@ -91,7 +117,7 @@ def land(unit):
 
 if __name__=="__main__":
     for name in sys.argv[1:]:
-        if name not in ("GEN1-nested","GEN1-direct","GEN1-bands","BRS1-intake-ms"):
+        if name not in ("GEN1-nested","GEN1-direct","GEN1-bands","GEN1-rate","BRS1-intake-ms"):
             raise ValueError("Unknown unit")
         land(name)
     reports.build()

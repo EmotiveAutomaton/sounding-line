@@ -55,7 +55,7 @@ def index():
         logs['evidence'].append(json.dumps(dict(id=cid,date=(rec.get('finished') or rec['completed'])[:10],question=s['question'],
             data=s['source'],estimate=note,interval=band,bar=s['prediction'],verdict=s['verdict'],
             limit=s['limit'],claims=[],family=card),ensure_ascii=False))
-        claim=unit=='TRN1-research'
+        claim=unit in ('TRN1-research', 'GEN1-rate')
         ledger['rows'].append(dict(id=cid,at=rec['finished'] if 'finished' in rec else rec['completed'],card=card,record_kind='claim' if claim else 'run',estimand=s['question'],
             estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],
             scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 41 unit'),

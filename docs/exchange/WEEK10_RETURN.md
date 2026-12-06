@@ -1,4 +1,4 @@
-Qualified work remains on the ready list. At 03:22 PST December 6, the workstation and Spark were in Gear 2. Earlier studies awaiting reports: 0. The sheet has not run dry.
+Qualified work remains on the ready list. At 03:32 PST December 6, both hosts were in Gear 2. Spark was running TRN2. The workstation had finished GEN1; shared commit headroom was 22.2 GiB against about 24.3 GiB required to admit the next diary calibration. Earlier studies awaiting reports: 0. The sheet has not run dry.
 
 # Week 10 report · Block 6
 
@@ -10,7 +10,7 @@ All nine listed units reached verified completion at 03:01:27 PST. The six new r
 | TRN1 research | The mean paired-minus-other contrast was −0.0265 [−0.0657, −0.0003] in 868 writers. Its upper bound was below the calibrated margin. Zero of 200 shuffled copies met the criterion. The prediction missed on tag-projected needs in this roster. | [Five contrasts and pooled estimate](r48/W10-TRN1-research.md) |
 | BRS1 sentence starts | The pause–shift correlation was 0.0401 [0.0135, 0.0633] in 52 writers. Margin 0.03; zero of 200 controls met it. Below the support floor, descriptive. Planning a new sentence can also account for a longer pause. | [Boundary report](r48/W10-BRS1-boundaries.md) |
 | BRS1 writing bursts | Excess single-topic purity was −0.00236 [−0.00386, −0.00074] in 61 writers at two seconds. Zero of 200 controls passed. The comparisons are descriptive. | [All thresholds](r48/W10-BRS1-purity.md) |
-| GEN1 direct and repeat-play bands | Both fixed-rate units are filed, including their intervals, whole-player counts, margin and controls. The row awaits the training-half rate comparisons. | [Direct](r48/W10-GEN1-direct.md) · [Bands](r48/W10-GEN1-bands.md) |
+| GEN1 direct and repeat-play bands | Both fixed-rate units are filed, including their intervals, whole-player counts, margin and controls. The [completed rate control](r48/W10-GEN1-rate.md) finds that the first and second differences together clear the gain on all three bases. The first difference alone misses on the training-selected base. | [Direct](r48/W10-GEN1-direct.md) · [Bands](r48/W10-GEN1-bands.md) |
 
 TRN2's rehearsal passed on 96 invented writers across 51 entries. Its research call started at 03:07:44 PST. The GEN1 control selects the base rate using only training-half ratings from training players; all expanded and baseline models use the same scored observations. The two SPM1 calibrations use the actual eligible diary size. The 0040 self-esteem codebook labels the questions as momentary assessments and gives no daily schedule, so they are excluded by the sheet's rule.
 
@@ -73,7 +73,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 |---|---|---|
 | GEN1 | GEN1-nested | landed |
 | GEN1 | GEN1-direct | filed, [direct comparison](r48/W10-GEN1-direct.md) |
-| GEN1 | GEN1-rate | running |
+| GEN1 | GEN1-rate | landed at 03:29:37 PST; [three-base comparison](r48/W10-GEN1-rate.md) |
 | GEN1 | GEN1-bands | filed, [repeat-play bands](r48/W10-GEN1-bands.md) |
 | PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | blocked — Sounding Line; bind occasion-level need and feeling fields |
 | LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | blocked — Sounding Line; bind the diary mirrors and the development game rate |
@@ -103,8 +103,8 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | blocked — Sounding Line, source shapes and registered simulators |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | blocked — Sounding Line, qualify each primary source and its changed setting |
-| HLF2 | Two hash halves per met verdict, sized as 12 units | blocked — Sounding Line, an eligible landed verdict |
-| NUL11 | 2,000-shuffle run per met verdict, sized as 12 units | blocked — Sounding Line, an eligible landed verdict |
+| HLF2 | Two hash halves per met verdict | Sounding Line to build the two GEN1 comparisons that met on all three bases, split by player |
+| NUL11 | 2,000-shuffle run per met verdict | Sounding Line to build the long shuffles for the combined differences and the direct level comparison in GEN1 |
 | ESST | December 7 opening table and December 8 refresh | runnable for filing at the two deadlines, Sounding Line |
 | WK10T | December 12 closing table | blocked — Sounding Line, scheduled closing inventory |
 

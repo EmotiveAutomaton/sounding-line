@@ -1,6 +1,6 @@
 # TODO: the study queue
 
-December 6. Round 41 is current. Prioritize the trait calibration, the phone-game comparison and the writing log before the Monday essay table. The atlas from TP157 enables TRN3. The opening roster names every commissioned unit and its dependency. [Week 10 status](docs/exchange/WEEK10_RETURN.md).
+December 6. Round 41 is current. The trait calibration, phone-game comparison and writing study have landed. Build the two triggered player-half comparisons and their long shuffle controls in sheet order. The diary calibrations are qualified. The atlas from TP157 enables TRN3. The opening roster names every commissioned unit and its dependency. [Week 10 status](docs/exchange/WEEK10_RETURN.md).
 
 December 5, Block 43. The 48-hour Round 40 table is filed. All 145 distinct units have a report or disposition. Both Gear 2 dispatchers are healthy. Block 44 has no qualified work. Its deadline is December 6 at 02:50:49 Pacific. [Closing table](docs/exchange/WEEK9_RETURN.md#round-40-closing-table-wkat).
 

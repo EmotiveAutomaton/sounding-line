@@ -6906,5 +6906,22 @@
     "limit": "This establishes target-image execution on invented data only.",
     "withheld": "Only the installed gate's aggregates were read.",
     "headline": "Planted topic assignment rank"
+  },
+  "W10-GEN1-rate": {
+    "week": 10,
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK10/GEN1-rate.json",
+    "status": "released aggregates",
+    "question": "Do slope terms improve held-out happiness predictions on the phone game?",
+    "short": "Do slope terms improve held-out happiness predictions on the phone game?",
+    "prediction": "Adding slope terms improves held-out skill by at least 0.002, with a positive interval, across the three registered bases.",
+    "sample": "Repeat players with observed ratings in both chronological parity halves. Counts are reported for each fit.",
+    "source": "Original Rutledge phone-game release, on the SET4 repeat-player roster.",
+    "method": "Whole-player intervals use 2,000 draws. Each of 200 controls permutes the added columns together within the eligible trials of the same play. A comparison passing more than 20 shuffles is void. Both held-out comparisons use the same trials. Each training half and fold selected its rate from 0.1 to 0.9 using only training players. The second base also includes the three sums at half that rate. Rates by training half and fold: 0-0 = 0.7, 0-1 = 0.7, 1-0 = 0.7, 1-1 = 0.7.",
+    "verdict": "First and second differences together met on all three bases; First differences alone did not meet the criterion on all three bases; Derivatives against the prediction-error level met on all three bases",
+    "basis": "First and second differences together met on all three bases (met, met, met). First differences alone did not meet the criterion on all three bases (met, missed, met). Derivatives against the prediction-error level met on all three bases (met, met, met). The contrast between the two expanded models is descriptive.",
+    "limit": "Twelve ratings in a short gambling game give a narrow measure of the slope of a need. The preflight did not include a second fading rate.",
+    "withheld": "This open-source release reports model contrasts and support. The nearest prior model predicts momentary happiness from fading rewards and expectations (Rutledge et al., 2014).",
+    "headline": "two_rates / both over standard"
   }
 }
