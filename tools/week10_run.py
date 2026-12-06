@@ -27,6 +27,8 @@ MODULES = {name:'week10_'+name.lower() for name in gear.CARDS}
 
 
 def study(name, unit):
+    if name=="GEN1" and unit=="GEN1-rate":
+        return importlib.import_module("runners.drive.cards.week10_gen_rate")
     return importlib.import_module('runners.drive.cards.'+MODULES[name])
 
 

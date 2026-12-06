@@ -94271,3 +94271,55 @@ Do the original writing logs reproduce the timing cohort? All sessions reproduce
 
 Verify raw hashes and writer ownership, then recompute each eligible interval from its two original timestamps. The writing study has 61 writers and its comparisons are descriptive under the Week 10 support rule. [Report and table](docs/exchange/r48/W10-BRS1-intake-ms.md).
 
+
+### S15-W10-TRN1-cal
+
+What margin can the diagonal test detect at the study's actual size? At reliability 0.3 the first qualifying plant was 0.10 (20 of 20); the no-link world met in 0 of 20. At reliability 0.1 the first qualifying tested plant was 0.15, with a median contrast of 0.10361. Calibrated margin at reliability 0.3 = 0.05823018260786802.
+
+Use the supplied planted, wrong-way and null scenarios. Select the primary margin at tag reliability 0.3 and file the 0.1 sensitivity separately. Invented, well-separated topic clusters can make recovery easier than in real writing. Only 20 worlds contribute to each rate. [Report and table](docs/exchange/r48/W10-TRN1-cal.md).
+
+### S15-W10-TRN1-research
+
+Do writers' traits align most strongly with their proposed needs in held-out topic profiles? The pooled upper bound falls below the prefiled calibrated margin. Individual pair verdicts in registered order: missed, undecided, missed, missed, undecided. Mean paired-minus-other contrast = -0.02647590370425512 [-0.06571595365624207, -0.00031794133917609164].
+
+Fit 32 topics on other writers in five folds. Compare the proposed trait-need pairing with the mean magnitude of four alternatives; use 2,000 whole-writer resamples and 200 writer permutations. Need readings are vector tag projections. They cover one site's writers and 100 comments per writer. [Report and table](docs/exchange/r48/W10-TRN1-research.md).
+
+### S15-W10-BRS1-boundaries
+
+Do longer pauses precede larger changes of topic between authored sentences? 657 sessions from 52 contributing writers supported the comparison. The estimated association was positive. Weighted mean within-session pause and topic-shift correlation = 0.04006403780810469 [0.01348961038391159, 0.06334846983692906].
+
+Combine within-session rank correlations with weights equal to the number of boundaries minus three. Resample whole writers and shuffle pauses within sessions. 61 writers. A longer pause before a topic change also fits planning. Only surviving word onsets with registered timing are attributed. [Report and table](docs/exchange/r48/W10-BRS1-boundaries.md).
+
+### S15-W10-BRS1-purity
+
+Are writing bursts more concentrated on a single topic than a sentence-position-matched reference? Observed topic purity was slightly lower than the matched reference at all three thresholds. Two-second bursts, excess topic purity = -0.0023587153791760906 [-0.0038627126481407675, -0.0007437729661978876].
+
+Compare topic purity with the reference stratified by sentence position. Resample whole writers and report one- and five-second thresholds alongside the primary. 61 writers. A longer pause before a topic change also fits planning. Only surviving word onsets with registered timing are attributed. [Report and table](docs/exchange/r48/W10-BRS1-purity.md).
+
+### S15-W10-GEN1-direct
+
+Do slope terms improve held-out happiness predictions on the phone game? all derivatives over level: met. The broader GEN1 conclusion requires the rate controls. all / derivatives over level = 0.010302645469332239 [0.009359862586975798, 0.011262132899103513].
+
+Whole-player intervals use 2,000 draws. Each of 200 controls permutes the added columns together within the eligible trials of the same play. A comparison passing more than 20 shuffles is void. Twelve ratings in a short gambling game give a narrow measure of the slope of a need. The preflight did not include a second fading rate. [Report and table](docs/exchange/r48/W10-GEN1-direct.md).
+
+### S15-W10-GEN1-bands
+
+Do slope terms improve held-out happiness predictions on the phone game? 2 standard_plus_both over standard: met. 2 standard_plus_slope over standard: met. 3 standard_plus_both over standard: met. 3 standard_plus_slope over standard: met. 4 standard_plus_both over standard: met. 4 standard_plus_slope over standard: met. 6 standard_plus_both over standard: met. 6 standard_plus_slope over standard: undecided. 8 standard_plus_both over standard: met. 8 standard_plus_slope over standard: met. The broader GEN1 conclusion requires the rate controls. 2 / standard_plus_both over standard = 0.018631126297310452 [0.016181132817216025, 0.021249943359237976].
+
+Whole-player intervals use 2,000 draws. Each of 200 controls permutes the added columns together within the eligible trials of the same play. A comparison passing more than 20 shuffles is void. Twelve ratings in a short gambling game give a narrow measure of the slope of a need. The preflight did not include a second fading rate. [Report and table](docs/exchange/r48/W10-GEN1-bands.md).
+
+### S15-W10-TRN2-rehearsal
+
+Does the second sealed entry recover the planted 51-cell table on its target image? The full common-roster table passed the installed gate and both planted-route checks. Planted topic assignment rank = 1 [1.0, 1.0].
+
+Cross-fit 32 topics and compare its 25 cells with 25 direct cells. Use the registered whole-writer bootstrap draws for the rank interval and each cell. This establishes target-image execution on invented data only. [Report and table](docs/exchange/r48/W10-TRN2-rehearsal.md).
+
+### Round 41 block 6 · Curator roll-up
+
+| Theory group and question | Outcome | What the result permits | Engineering follow-through |
+|---|---|---|---|
+| Traits and needs. Is each trait closest to its nominated need? | Narrows | The registered diagonal missed in 868 writers. Topic predictability alone cannot justify those captions. | Retain the calibrated margin and run the two-route correlation table in TRN2. |
+| Attention in writing. Do pauses mark shifts and does a burst stay on one topic? | Narrows | The pause association was positive; excess purity was negative under the matched reference. Both are descriptive. | Carry the planning rival and sampling limit to the essay table. |
+| Changes in game ratings. What do fixed-rate controls add? | Infrastructure | The direct fit and repeat-play bands have reports. An overall reading requires the rate controls. | Complete the selected-rate and two-rate controls before settling the row. |
+
+The reports carry the public aggregate figures, intervals, support, controls and scope limits. No curator decision is needed. [Week 10 return](docs/exchange/WEEK10_RETURN.md).

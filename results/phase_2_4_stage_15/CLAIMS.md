@@ -2617,3 +2617,11 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-TRN1-rehearsal | TRN1 | target rehearsal passed | The installed image and selector returned the registered five contrasts on their common roster. The planted diagonal was recovered. |
 | S15-W10-GEN1-nested | GEN1 | fixed-rate comparison filed | all standard_plus_both over standard: met. all standard_plus_slope over standard: met. The broader GEN1 conclusion requires the rate controls. |
 | S15-W10-BRS1-intake-ms | BRS1 | timing intake passed | All sessions reproduced the registered timing inputs. |
+
+| S15-W10-TRN1-cal | CAL1 | margin fixed | At reliability 0.3 the first qualifying plant was 0.10 (20 of 20); the no-link world met in 0 of 20. At reliability 0.1 the first qualifying tested plant was 0.15, with a median contrast of 0.10361. |
+| S15-W10-TRN1-research | TRN1 | missed | The pooled upper bound falls below the prefiled calibrated margin. Individual pair verdicts in registered order: missed, undecided, missed, missed, undecided. |
+| S15-W10-BRS1-boundaries | BRS1 | below support floor, descriptive | 657 sessions from 52 contributing writers supported the comparison. The estimated association was positive. |
+| S15-W10-BRS1-purity | BRS1 | below support floor, descriptive | Observed topic purity was slightly lower than the matched reference at all three thresholds. |
+| S15-W10-GEN1-direct | GEN1 | fixed-rate comparison filed | all derivatives over level: met. The broader GEN1 conclusion requires the rate controls. |
+| S15-W10-GEN1-bands | GEN1 | fixed-rate comparison filed | 2 standard_plus_both over standard: met. 2 standard_plus_slope over standard: met. 3 standard_plus_both over standard: met. 3 standard_plus_slope over standard: met. 4 standard_plus_both over standard: met. 4 standard_plus_slope over standard: met. 6 standard_plus_both over standard: met. 6 standard_plus_slope over standard: undecided. 8 standard_plus_both over standard: met. 8 standard_plus_slope over standard: met. The broader GEN1 conclusion requires the rate controls. |
+| S15-W10-TRN2-rehearsal | TRN2 | target rehearsal passed | The full common-roster table passed the installed gate and both planted-route checks. |

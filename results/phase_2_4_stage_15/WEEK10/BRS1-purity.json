@@ -1,0 +1,103 @@
+{
+  "unit": "BRS1-purity",
+  "completed": "2026-12-06T10:09:29.467017+00:00",
+  "summary": {
+    "limit": "61 writers. A longer pause before a topic change also fits planning. Only surviving word onsets with registered timing are attributed.",
+    "reading": "description",
+    "result": {
+      "band_hi": 0.0008473134178712425,
+      "band_lo": -0.0007247561909993261,
+      "counts": {
+        "B": 2000,
+        "n_bursts": 23807,
+        "n_own": 365362,
+        "n_sessions": 1399,
+        "n_shuffle": 200,
+        "n_topics": 8,
+        "n_words": 594555,
+        "n_writers": 61
+      },
+      "excess": -0.0023587153791760906,
+      "hi": -0.0007437729661978876,
+      "kind": "purity",
+      "lo": -0.0038627126481407675,
+      "m": null,
+      "min_words": 5,
+      "purity": 0.9551974103893229,
+      "reason": "",
+      "ref_purity": 0.957556125768499,
+      "reference": "strata",
+      "shuffles": {
+        "one_topic_a_burst": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "threshold": 2.0,
+      "thresholds": {
+        "1.0": {
+          "band_hi": 0.0007513675788634984,
+          "band_lo": -0.0007468883255280668,
+          "excess": -0.002205897526487144,
+          "hi": -0.0008538460239552599,
+          "lo": -0.0035967349713129787,
+          "n_bursts": 25920,
+          "n_writers_used": 61,
+          "purity": 0.9654101474186689,
+          "reason": "",
+          "ref_purity": 0.9676160449451561,
+          "shuffles": {
+            "one_topic_a_burst": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "2.0": {
+          "band_hi": 0.0008473134178712425,
+          "band_lo": -0.0007247561909993261,
+          "excess": -0.0023587153791760906,
+          "hi": -0.0007437729661978876,
+          "lo": -0.0038627126481407675,
+          "n_bursts": 23807,
+          "n_writers_used": 61,
+          "purity": 0.9551974103893229,
+          "reason": "",
+          "ref_purity": 0.957556125768499,
+          "shuffles": {
+            "one_topic_a_burst": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        },
+        "5.0": {
+          "band_hi": 0.0008496508564942992,
+          "band_lo": -0.0007516982676520456,
+          "excess": -0.003259072102775651,
+          "hi": -0.0012355469011133178,
+          "lo": -0.005258790594030538,
+          "n_bursts": 21116,
+          "n_writers_used": 61,
+          "purity": 0.9441099238664589,
+          "reason": "",
+          "ref_purity": 0.9473689959692345,
+          "shuffles": {
+            "one_topic_a_burst": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "void": false
+    },
+    "unit": "BRS1-purity"
+  },
+  "terminal_sha256": "d174eab4b3e0f75d5a3ba90686cf464cf1896d54ebb6393f7dd1465b9b0944bc",
+  "review_sha256": "c500142b0022bfd228bd42d8c07b50f0ed837c04b6acda2463772a905d85bd68",
+  "cpu_seconds": 11.65625
+}

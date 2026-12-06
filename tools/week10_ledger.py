@@ -36,7 +36,7 @@ def index():
             continue
         unit=key[4:]
         cid="S15-"+key
-        card=unit.split("-")[0]
+        card='CAL1' if unit=='TRN1-cal' else unit.split("-")[0]
         if cid in ids:
             continue
         seen.add(cid)
@@ -55,14 +55,14 @@ def index():
         logs['evidence'].append(json.dumps(dict(id=cid,date=(rec.get('finished') or rec['completed'])[:10],question=s['question'],
             data=s['source'],estimate=note,interval=band,bar=s['prediction'],verdict=s['verdict'],
             limit=s['limit'],claims=[],family=card),ensure_ascii=False))
-        claim=False  # Initial fixtures, source validation and component fits do not settle a Week 10 row.
+        claim=unit=='TRN1-research'
         ledger['rows'].append(dict(id=cid,at=rec['finished'] if 'finished' in rec else rec['completed'],card=card,record_kind='claim' if claim else 'run',estimand=s['question'],
             estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],
             scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 41 unit'),
             pursuit='Apply the registered row and branch rules in the Week 10 sheet.',warrant=s['method'],
             public_wording=note,detail='WEEK10/'+unit+'.json',source=dict(file='FINDINGS.md',line=0,anchor=anchor,source_sha256=''),
             supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],
-            theory_claims=[],activation=[],by_construction=unit.endswith('rehearsal')))
+            theory_claims=[],activation=[],by_construction=unit.endswith(('rehearsal','-cal'))))
     if not seen:
         return
     append(ROOT/'FINDINGS.md',logs['findings'])

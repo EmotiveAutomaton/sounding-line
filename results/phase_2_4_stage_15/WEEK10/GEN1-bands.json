@@ -1,0 +1,337 @@
+{
+  "unit": "GEN1-bands",
+  "completed": "2026-12-06T10:23:53.488432+00:00",
+  "summary": {
+    "panels": {
+      "2": {
+        "observed": {
+          "B": 2000,
+          "diff": {
+            "standard_plus_both|standard": {
+              "diff": 0.018631126297310452,
+              "hi": 0.021249943359237976,
+              "lo": 0.016181132817216025
+            },
+            "standard_plus_both|standard_plus_slope": {
+              "diff": 0.015519573590348834,
+              "hi": 0.017662445129137515,
+              "lo": 0.013438397960703253
+            },
+            "standard_plus_slope|standard": {
+              "diff": 0.003111552706961618,
+              "hi": 0.00369286248807239,
+              "lo": 0.002572728901322674
+            }
+          },
+          "n_folds": 2,
+          "n_left_out": 610,
+          "n_obs_used": 152380,
+          "n_people": 7619,
+          "names": [
+            "standard_plus_both",
+            "standard_plus_slope",
+            "standard"
+          ],
+          "skill": {
+            "standard": {
+              "hi": -0.9914190304293726,
+              "lo": -1.13059184514345,
+              "skill": -1.0607293274794438
+            },
+            "standard_plus_both": {
+              "hi": -0.9732242005251,
+              "lo": -1.111595056076803,
+              "skill": -1.0420982011821334
+            },
+            "standard_plus_slope": {
+              "hi": -0.9883508623638848,
+              "lo": -1.127468753041132,
+              "skill": -1.0576177747724822
+            }
+          },
+          "void": false
+        },
+        "readings": {
+          "standard_plus_both|standard": "met",
+          "standard_plus_slope|standard": "met"
+        },
+        "shuffles": {
+          "done": 200,
+          "met": {
+            "standard_plus_both|standard": 0,
+            "standard_plus_slope|standard": 0
+          }
+        }
+      },
+      "3": {
+        "observed": {
+          "B": 2000,
+          "diff": {
+            "standard_plus_both|standard": {
+              "diff": 0.018790448877681998,
+              "hi": 0.021449121764482233,
+              "lo": 0.016188206755216216
+            },
+            "standard_plus_both|standard_plus_slope": {
+              "diff": 0.013722497638526843,
+              "hi": 0.015692546999069867,
+              "lo": 0.011844411705938135
+            },
+            "standard_plus_slope|standard": {
+              "diff": 0.005067951239155155,
+              "hi": 0.005882348644428342,
+              "lo": 0.0041943797951996264
+            }
+          },
+          "n_folds": 2,
+          "n_left_out": 41,
+          "n_obs_used": 88590,
+          "n_people": 2953,
+          "names": [
+            "standard_plus_both",
+            "standard_plus_slope",
+            "standard"
+          ],
+          "skill": {
+            "standard": {
+              "hi": -0.48873391561888524,
+              "lo": -0.6106994148247592,
+              "skill": -0.546884943019361
+            },
+            "standard_plus_both": {
+              "hi": -0.4712975723450522,
+              "lo": -0.5909776513409275,
+              "skill": -0.528094494141679
+            },
+            "standard_plus_slope": {
+              "hi": -0.48403883027748223,
+              "lo": -0.6055477364623856,
+              "skill": -0.5418169917802058
+            }
+          },
+          "void": false
+        },
+        "readings": {
+          "standard_plus_both|standard": "met",
+          "standard_plus_slope|standard": "met"
+        },
+        "shuffles": {
+          "done": 200,
+          "met": {
+            "standard_plus_both|standard": 0,
+            "standard_plus_slope|standard": 0
+          }
+        }
+      },
+      "4": {
+        "observed": {
+          "B": 2000,
+          "diff": {
+            "standard_plus_both|standard": {
+              "diff": 0.010998226933651267,
+              "hi": 0.013188410381424686,
+              "lo": 0.008786778790145038
+            },
+            "standard_plus_both|standard_plus_slope": {
+              "diff": 0.007545487414382102,
+              "hi": 0.00904713348303241,
+              "lo": 0.006082822573468105
+            },
+            "standard_plus_slope|standard": {
+              "diff": 0.0034527395192691657,
+              "hi": 0.004251833105553521,
+              "lo": 0.0025787448058171847
+            }
+          },
+          "n_folds": 2,
+          "n_left_out": 4,
+          "n_obs_used": 99400,
+          "n_people": 2277,
+          "names": [
+            "standard_plus_both",
+            "standard_plus_slope",
+            "standard"
+          ],
+          "skill": {
+            "standard": {
+              "hi": -0.23283346812327915,
+              "lo": -0.31603772960254783,
+              "skill": -0.27397310837520217
+            },
+            "standard_plus_both": {
+              "hi": -0.22176151808443884,
+              "lo": -0.30475448231248825,
+              "skill": -0.2629748814415509
+            },
+            "standard_plus_slope": {
+              "hi": -0.22920356673637707,
+              "lo": -0.3124770110716661,
+              "skill": -0.270520368855933
+            }
+          },
+          "void": false
+        },
+        "readings": {
+          "standard_plus_both|standard": "met",
+          "standard_plus_slope|standard": "met"
+        },
+        "shuffles": {
+          "done": 200,
+          "met": {
+            "standard_plus_both|standard": 0,
+            "standard_plus_slope|standard": 0
+          }
+        }
+      },
+      "6": {
+        "observed": {
+          "B": 2000,
+          "diff": {
+            "standard_plus_both|standard": {
+              "diff": 0.007764450946806445,
+              "hi": 0.010285940658829172,
+              "lo": 0.005206610327808075
+            },
+            "standard_plus_both|standard_plus_slope": {
+              "diff": 0.006010192622185162,
+              "hi": 0.00786347937581223,
+              "lo": 0.004223355828199599
+            },
+            "standard_plus_slope|standard": {
+              "diff": 0.0017542583246212828,
+              "hi": 0.0027294589546835776,
+              "lo": 0.0007050840603800678
+            }
+          },
+          "n_folds": 2,
+          "n_left_out": 0,
+          "n_obs_used": 51350,
+          "n_people": 803,
+          "names": [
+            "standard_plus_both",
+            "standard_plus_slope",
+            "standard"
+          ],
+          "skill": {
+            "standard": {
+              "hi": -0.0521612809352025,
+              "lo": -0.11791725797543211,
+              "skill": -0.08387654060557259
+            },
+            "standard_plus_both": {
+              "hi": -0.04407896524096787,
+              "lo": -0.11072223089581121,
+              "skill": -0.07611208965876615
+            },
+            "standard_plus_slope": {
+              "hi": -0.05060708074787477,
+              "lo": -0.11655493973127085,
+              "skill": -0.08212228228095131
+            }
+          },
+          "void": false
+        },
+        "readings": {
+          "standard_plus_both|standard": "met",
+          "standard_plus_slope|standard": "undecided"
+        },
+        "shuffles": {
+          "done": 200,
+          "met": {
+            "standard_plus_both|standard": 0,
+            "standard_plus_slope|standard": 0
+          }
+        }
+      },
+      "8": {
+        "observed": {
+          "B": 2000,
+          "diff": {
+            "standard_plus_both|standard": {
+              "diff": 0.008599995096222668,
+              "hi": 0.01032745518186646,
+              "lo": 0.0068508658147034525
+            },
+            "standard_plus_both|standard_plus_slope": {
+              "diff": 0.005732786066277029,
+              "hi": 0.006761490719867749,
+              "lo": 0.00468703112635688
+            },
+            "standard_plus_slope|standard": {
+              "diff": 0.0028672090299456388,
+              "hi": 0.003675000812511783,
+              "lo": 0.002049908289528987
+            }
+          },
+          "n_folds": 2,
+          "n_left_out": 0,
+          "n_obs_used": 187600,
+          "n_people": 1156,
+          "names": [
+            "standard_plus_both",
+            "standard_plus_slope",
+            "standard"
+          ],
+          "skill": {
+            "standard": {
+              "hi": 0.03428665133562145,
+              "lo": 0.002514501816611792,
+              "skill": 0.018679345605411513
+            },
+            "standard_plus_both": {
+              "hi": 0.04340985011125037,
+              "lo": 0.010858034504965603,
+              "skill": 0.02727934070163418
+            },
+            "standard_plus_slope": {
+              "hi": 0.03721679068110732,
+              "lo": 0.005320440713726962,
+              "skill": 0.02154655463535715
+            }
+          },
+          "void": false
+        },
+        "readings": {
+          "standard_plus_both|standard": "met",
+          "standard_plus_slope|standard": "met"
+        },
+        "shuffles": {
+          "done": 200,
+          "met": {
+            "standard_plus_both|standard": 0,
+            "standard_plus_slope|standard": 0
+          }
+        }
+      }
+    },
+    "rate": 0.65,
+    "source_counts": {
+      "ambiguous_people_excluded": 5,
+      "missing_ratings": 0,
+      "one_play_people_excluded": 31599,
+      "original_exclusions": {
+        "conflicting_counter_groups": 5,
+        "conflicting_counter_plays_excluded": 10,
+        "conflicting_first_groups": 0,
+        "duplicate_counter_groups": 7,
+        "duplicate_counter_people": 4,
+        "first_counter_absent": 4687,
+        "first_play_retained": 42380,
+        "identical_copies_collapsed": 2,
+        "identical_counter_groups": 2,
+        "nonfinite_clock_plays": 1,
+        "participants": 47067,
+        "raw_plays": 91058,
+        "repeat_history_ineligible_people": 5,
+        "retained_missing_clock": 2,
+        "retained_plays": 91046
+      },
+      "people": 15463,
+      "plays": 59291
+    },
+    "unit": "GEN1-bands"
+  },
+  "terminal_sha256": "0b7a216bb3dc6edfc5a68d8deee77c7c01da28f1cf98be9109c901bd33bcfafc",
+  "review_sha256": "b4e893f821cc569572065490d72537454c463d8df8063a084aafa60e6712d225",
+  "cpu_seconds": 387.0
+}

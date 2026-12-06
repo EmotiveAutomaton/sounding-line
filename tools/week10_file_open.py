@@ -67,6 +67,8 @@ def land(unit):
             verdict="fixed-rate comparison filed",basis=". ".join(readings)+". The broader GEN1 conclusion requires the rate controls.",
             limit="Twelve ratings in a short gambling game give a narrow measure of the slope of a need. The preflight did not include a second fading rate.",
             withheld="This open-source release reports model contrasts and support. The nearest prior model predicts momentary happiness from fading rewards and expectations (Rutledge et al., 2014).",headline=headline)
+        if unit=="GEN1-bands":
+            spec["method"]+=" Band labels 2 and 3 refer to exact repeat-play counts; 4 means 4–5, 6 means 6–7 and 8 means at least 8."
     elif unit=="BRS1-intake-ms":
         n=observed["writers"]
         for label,count in observed["eligible_intervals"].items():

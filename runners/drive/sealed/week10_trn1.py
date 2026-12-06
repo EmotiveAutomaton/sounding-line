@@ -52,7 +52,7 @@ def comment_marks(vectors, panels, frozen):
     return marks.reshape(-1,5)
 
 
-def analyze(vectors, people, traits, marks):
+def analyze(vectors, people, traits, marks, both_routes=False):
     if (traits.shape != (len(np.unique(people)),5) or
         not np.all(np.bincount(people)==100) or not np.isfinite(traits).all() or
         not np.isfinite(marks).all() or not np.isfinite(vectors).all()):
@@ -61,7 +61,7 @@ def analyze(vectors, people, traits, marks):
                     B=2000,n_perm=200,n_shuffle=200,seed=41)
     if result["void"]:
         raise SealedFailure(12,"Registered model unavailable")
-    return result["topic"]
+    return result if both_routes else result["topic"]
 
 
 def release(route, roster, universe, known):
@@ -88,7 +88,7 @@ def release(route, roster, universe, known):
         "summary":[(1,"comparisons",[Entry(summary,roster)])]},universe,known)
 
 
-def run(root,out,config):
+def run(root,out,config,fit=analyze,forms=release):
     if config['target']:
         shell.check_image()
     layout={'payload'} if config['fixture'] else {'payload','projection'}
@@ -99,8 +99,8 @@ def run(root,out,config):
     if config['fixture']:
         vectors,people,traits,marks=op._toy(np.random.default_rng(4101), 96, 100, 32, 16, 5, 0.95, rel=0.95)
         roster=frozenset(range(len(traits)))
-        result = analyze(vectors,people,traits,marks)
-        write_tables(out, release(result,roster,roster,[roster]))
+        result = fit(vectors,people,traits,marks)
+        write_tables(out, forms(result,roster,roster,[roster]))
         return
     sys.path.insert(0,str(payload))
     try:
@@ -139,8 +139,8 @@ def run(root,out,config):
                     vectors[i,j,:384],vectors[i,j,384:]=first,second
             traits=np.asarray([profiles[a] for a in authors])
             marks = comment_marks(vectors,panels,frozen)
-            result = analyze(vectors.reshape(-1,768), np.repeat(np.arange(len(authors)),100), traits,marks)
-            write_tables(out, release(result,roster,universe,known))
+            result = fit(vectors.reshape(-1,768), np.repeat(np.arange(len(authors)),100), traits,marks)
+            write_tables(out, forms(result,roster,universe,known))
     finally:
         sys.path.remove(str(payload))
 

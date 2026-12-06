@@ -296,13 +296,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-TRN1-rehearsal.md",
           "review": ".agent-state/drive-20261205/week10/reviews/TRN1-rehearsal-transport1.json",
           "review_sha256": "9e2516043540552a2e4df9d5699dd1dde7b6237fcdf0a5fcd5a6d90fa8b1c782",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TRN1-rehearsal-transport1",
           "state": "complete",
-          "expected_report": "docs/exchange/r48/W10-TRN1-rehearsal-transport1.md"
+          "expected_report": "docs/exchange/r48/W10-TRN1-rehearsal.md",
+          "terminal_sha256": "8ff639e13b8c265947e245a6c1db1effc0b5278aceaa8f67650e19c69de7b57f"
         },
         {
           "cap_cpu_seconds": 20000,
@@ -332,13 +333,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-TRN1-research.md",
           "review": ".agent-state/drive-20261205/week10/reviews/TRN1-research-transport1.json",
           "review_sha256": "f1801cf0084edf35b0c72468e25689e2ab512aa9587024be4bbeab68f5f72a07",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TRN1-research-transport1",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W10-TRN1-research-transport1.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-TRN1-research.md",
+          "terminal_sha256": "edcf1c6c42100411573ec0e05b636d9900a53a853dff2da88efe4ff29c2b3812"
         },
         {
           "cap_cpu_seconds": 60000,
@@ -365,13 +367,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-TRN1-cal.md",
           "review": ".agent-state/drive-20261205/week10/reviews/TRN1-cal.json",
           "review_sha256": "372ff1c63eabe97e30784b5b9fc3752528882d9706ce5f4fb85a4ef3c9a16a92",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TRN1-cal",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W10-TRN1-cal.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-TRN1-cal.md",
+          "terminal_sha256": "27ae104ddebfdd80a1e1a76a4102a9c774eaec753dd106acacf98cec94453d47"
         },
         {
           "cap_cpu_seconds": 22000,
@@ -404,7 +407,8 @@
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "GEN1-nested",
           "state": "complete",
-          "expected_report": "docs/exchange/r48/W10-GEN1-nested.md"
+          "expected_report": "docs/exchange/r48/W10-GEN1-nested.md",
+          "terminal_sha256": "77b0adf8ecf768451aa9eb06c259c09aabbf47677aa993b144d657fe3058a127"
         },
         {
           "cap_cpu_seconds": 8000,
@@ -437,7 +441,8 @@
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "BRS1-intake-ms",
           "state": "complete",
-          "expected_report": "docs/exchange/r48/W10-BRS1-intake-ms.md"
+          "expected_report": "docs/exchange/r48/W10-BRS1-intake-ms.md",
+          "terminal_sha256": "87f003de9212696a055b51f3083a6c4f0861e1b4b9106d1996ec6223a5c5cf01"
         },
         {
           "cap_cpu_seconds": 24500,
@@ -466,13 +471,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-BRS1-boundaries.md",
           "review": ".agent-state/drive-20261205/week10/reviews/BRS1-boundaries.json",
           "review_sha256": "25a03ae8254102ebea2a80b7b6d1ac662c660ebeee19850ac3bff7b382051843",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "BRS1-boundaries",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W10-BRS1-boundaries.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-BRS1-boundaries.md",
+          "terminal_sha256": "4e64b8715725fe924fb2cb65ac49884d46f24b0518f086542df822e922c104bd"
         },
         {
           "cap_cpu_seconds": 19000,
@@ -501,13 +507,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-BRS1-purity.md",
           "review": ".agent-state/drive-20261205/week10/reviews/BRS1-purity.json",
           "review_sha256": "c500142b0022bfd228bd42d8c07b50f0ed837c04b6acda2463772a905d85bd68",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "BRS1-purity",
-          "state": "queued",
-          "expected_report": "docs/exchange/r48/W10-BRS1-purity.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-BRS1-purity.md",
+          "terminal_sha256": "d174eab4b3e0f75d5a3ba90686cf464cf1896d54ebb6393f7dd1465b9b0944bc"
         },
         {
           "cap_cpu_seconds": 22000,
@@ -534,13 +541,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-GEN1-direct.md",
           "review": ".agent-state/drive-20261205/week10/reviews/GEN1-direct.json",
           "review_sha256": "a5bd32a230d22451bf7c4f826304467504bc09af663168ce1c24c169e9b233a0",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "GEN1-direct",
-          "state": "queued",
-          "expected_report": "docs/exchange/r48/W10-GEN1-direct.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-GEN1-direct.md",
+          "terminal_sha256": "9479c7a55c5a0d16db753d1c210b3a7af2b35f3d643ad30ed6a4c684108142b8"
         },
         {
           "cap_cpu_seconds": 34000,
@@ -567,13 +575,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-GEN1-bands.md",
           "review": ".agent-state/drive-20261205/week10/reviews/GEN1-bands.json",
           "review_sha256": "b4e893f821cc569572065490d72537454c463d8df8063a084aafa60e6712d225",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "GEN1-bands",
-          "state": "queued",
-          "expected_report": "docs/exchange/r48/W10-GEN1-bands.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-GEN1-bands.md",
+          "terminal_sha256": "0b7a216bb3dc6edfc5a68d8deee77c7c01da28f1cf98be9109c901bd33bcfafc"
         }
       ],
       "plan_sha256": "8ebfb922c60c74fb0715c1ac2873623d982ddb50e4f2f030fba65b129ec7fd7b",
@@ -591,6 +600,437 @@
         },
         {
           "unit": "TRN1-research-transport1",
+          "state": "complete",
+          "elapsed_seconds": 5501.89796219999,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
+        }
+      ],
+      "done": "2026-12-06T11:01:27.567953+00:00",
+      "done_sha256": "1601a7326e28d50e433d1f1cdc5b08cbc9481d8c089b8a80672631b1afc3cd54"
+    },
+    "7": {
+      "armed": "2026-12-06T11:07:15.419763+00:00",
+      "block": 7,
+      "deadline": "2026-12-06T17:07:15.419763+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 2000,
+          "card": "TRN2",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week10_spark.ps1",
+            "-Unit",
+            "TRN2-rehearsal"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRN2-rehearsal",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/TRN2-rehearsal.json",
+          "review_sha256": "69e94508e6cf1664921fc99b156726bfdd05b6eeafadfba20eea5f7ccddac070",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRN2-rehearsal",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-TRN2-rehearsal.md"
+        },
+        {
+          "cap_cpu_seconds": 20000,
+          "card": "TRN2",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week10_spark.ps1",
+            "-Unit",
+            "TRN2-research"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRN2-research",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "TRN2-rehearsal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/TRN2-research.json",
+          "review_sha256": "6364ccc0155a0815286006a92d0c9c76ccef27272b0e27a743421623add6affb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRN2-research",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-TRN2-research.md"
+        }
+      ],
+      "plan_sha256": "69f39bf11a71f2dd1a5d4ce057063ce7b74d8b7dda8242401ff6b9404fddf54d",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "TRN2-rehearsal",
+          "state": "queued",
+          "elapsed_seconds": null,
+          "launcher_exit": null,
+          "native_exit": null,
+          "released": []
+        },
+        {
+          "unit": "TRN2-research",
+          "state": "queued",
+          "elapsed_seconds": null,
+          "launcher_exit": null,
+          "native_exit": null,
+          "released": []
+        }
+      ]
+    },
+    "8": {
+      "armed": "2026-12-06T11:11:45.449693+00:00",
+      "block": 8,
+      "deadline": "2026-12-06T17:11:45.449693+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 2000,
+          "card": "TRN2",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week10_spark.ps1",
+            "-Unit",
+            "TRN2-rehearsal"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRN2-rehearsal",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/TRN2-rehearsal.json",
+          "review_sha256": "69e94508e6cf1664921fc99b156726bfdd05b6eeafadfba20eea5f7ccddac070",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRN2-rehearsal",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-TRN2-rehearsal.md"
+        },
+        {
+          "cap_cpu_seconds": 20000,
+          "card": "TRN2",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week10_spark.ps1",
+            "-Unit",
+            "TRN2-research"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRN2-research",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "TRN2-rehearsal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/TRN2-research.json",
+          "review_sha256": "6364ccc0155a0815286006a92d0c9c76ccef27272b0e27a743421623add6affb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRN2-research",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W10-TRN2-research.md"
+        },
+        {
+          "cap_cpu_seconds": 47000,
+          "card": "GEN1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "GEN1",
+            "GEN1-rate",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/GEN1-rate",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/GEN1-rate.json",
+          "review_sha256": "ff63898d95b140969ab978c690717426e558d8debb59446b2709ec5edb7d1092",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "GEN1-rate",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-GEN1-rate.md"
+        }
+      ],
+      "plan_sha256": "91db2e116cc48d22dfa33b3504dd44f0546f54241f2ae2cbc355def587ee1fc2",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "TRN2-rehearsal",
+          "state": "complete",
+          "elapsed_seconds": 13.677561399992555,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
+        },
+        {
+          "unit": "TRN2-research",
+          "state": "running",
+          "elapsed_seconds": null,
+          "launcher_exit": null,
+          "native_exit": null,
+          "released": []
+        }
+      ]
+    },
+    "9": {
+      "armed": "2026-12-06T11:20:44.583559+00:00",
+      "block": 9,
+      "deadline": "2026-12-06T17:20:44.583559+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 2000,
+          "card": "TRN2",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week10_spark.ps1",
+            "-Unit",
+            "TRN2-rehearsal"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRN2-rehearsal",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-TRN2-rehearsal.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/TRN2-rehearsal.json",
+          "review_sha256": "69e94508e6cf1664921fc99b156726bfdd05b6eeafadfba20eea5f7ccddac070",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRN2-rehearsal",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-TRN2-rehearsal.md"
+        },
+        {
+          "cap_cpu_seconds": 20000,
+          "card": "TRN2",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week10_spark.ps1",
+            "-Unit",
+            "TRN2-research"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRN2-research",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "TRN2-rehearsal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/TRN2-research.json",
+          "review_sha256": "6364ccc0155a0815286006a92d0c9c76ccef27272b0e27a743421623add6affb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRN2-research",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W10-TRN2-research.md"
+        },
+        {
+          "cap_cpu_seconds": 47000,
+          "card": "GEN1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "GEN1",
+            "GEN1-rate",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/GEN1-rate",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/GEN1-rate.json",
+          "review_sha256": "ff63898d95b140969ab978c690717426e558d8debb59446b2709ec5edb7d1092",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "GEN1-rate",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W10-GEN1-rate.md"
+        },
+        {
+          "cap_cpu_seconds": 46000,
+          "card": "CAL1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "CAL1",
+            "SPM1-0040-cal",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/SPM1-0040-cal",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/SPM1-0040-cal.json",
+          "review_sha256": "3dcd27f2ddc5bfbc929559ae0b6c7ddc8d7e44ca127120567ff88fe2318e0541",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SPM1-0040-cal",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-SPM1-0040-cal.md"
+        },
+        {
+          "cap_cpu_seconds": 25000,
+          "card": "CAL1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "CAL1",
+            "SPM1-0039-cal",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/SPM1-0039-cal",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/SPM1-0039-cal.json",
+          "review_sha256": "7925bd14a7ca1da3a291f2f32bf8524a2590dd81ef5fbf282bca0bebd8c6ba95",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SPM1-0039-cal",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-SPM1-0039-cal.md"
+        }
+      ],
+      "plan_sha256": "182598a49c6fcffa42e9a2606762e5e1745c5c3f337b555e3108afdac2b05fae",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "TRN2-rehearsal",
+          "state": "complete",
+          "elapsed_seconds": 13.677561399992555,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
+        },
+        {
+          "unit": "TRN2-research",
           "state": "running",
           "elapsed_seconds": null,
           "launcher_exit": null,
@@ -600,13 +1040,13 @@
       ]
     }
   },
-  "as_of": "2026-12-06T09:54:07.255876+00:00",
+  "as_of": "2026-12-06T11:20:44.867478+00:00",
   "charged_cpu_seconds_by_row": {
-    "BRS1": 44.4375,
-    "CAL1": 0.0,
+    "BRS1": 1013.03125,
+    "CAL1": 2575.015625,
     "ESST": 0.0,
     "GAP1": 0.0,
-    "GEN1": 477.34375,
+    "GEN1": 1152.546875,
     "HLF2": 0.0,
     "LAT1": 0.0,
     "LEK1": 0.0,
@@ -622,19 +1062,19 @@
     "SZ1": 0.0,
     "THM1": 0.0,
     "TRD1": 0.0,
-    "TRN1": 2000.0,
-    "TRN2": 0.0,
+    "TRN1": 22000.0,
+    "TRN2": 2000.0,
     "TRN3": 0.0,
     "TUS1": 0.0,
     "TXT1": 0.0,
     "WK10T": 0.0
   },
   "measured_local_cpu_seconds_by_row": {
-    "BRS1": 44.4375,
-    "CAL1": 0.0,
+    "BRS1": 1013.03125,
+    "CAL1": 2575.015625,
     "ESST": 0.0,
     "GAP1": 0.0,
-    "GEN1": 477.34375,
+    "GEN1": 1152.546875,
     "HLF2": 0.0,
     "LAT1": 0.0,
     "LEK1": 0.0,
@@ -658,16 +1098,15 @@
     "WK10T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "BRS1-boundaries": 24500,
-    "TRN1-cal": 60000,
-    "TRN1-research-transport1": 20000
+    "GEN1-rate": 47000,
+    "TRN2-research": 20000
   },
   "ceiling": 3700000,
-  "sealed_calls_used": 2,
-  "sealed_calls_available": 12,
+  "sealed_calls_used": 4,
+  "sealed_calls_available": 10,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 331.1548012,
-  "week10_slot_minutes_since_open": 77.27337421666668,
+  "nominal_slot_minutes_since_open": 1024.1696814666668,
+  "week10_slot_minutes_since_open": 195.8671602166667,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

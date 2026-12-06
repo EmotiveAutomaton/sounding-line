@@ -24,6 +24,11 @@ REPS = 20
 
 
 def design(unit):
+    if unit in ("SPM1-0040-cal","SPM1-0039-cal"):
+        from . import week10_spm_cal as spm
+        spec=spm.design(unit)
+        spec["inputs"].append(Path(spm.__file__))
+        return spec
     if unit != UNIT:
         raise ValueError("Unknown calibration")
     files = bundle.materialize()
@@ -33,15 +38,20 @@ def design(unit):
 
 
 def fixture():
+    from . import week10_spm_cal as spm
+    source_shape_checks=spm.fixture()
     bundle.operator("trait_need")
     pf = importlib.import_module("pf_trait_need")
     vectors, people, traits, marks, _ = pf.make(np.random.default_rng(41),18,12,"NONE",0.,0.3)
     assert vectors.shape == (216,16) and marks.shape == (216,5) and traits.shape == (18,5)
     assert np.array_equal(np.bincount(people),np.full(18,12))
-    return dict(invented=True, passed=True, production_shape=[COUNT,ROUNDS], replications=REPS)
+    return dict(**source_shape_checks,invented=True, passed=True, production_shape=[COUNT,ROUNDS], replications=REPS)
 
 
 def run(unit, directory, mode):
+    if unit in ("SPM1-0040-cal","SPM1-0039-cal"):
+        from . import week10_spm_cal as spm
+        return spm.run(unit,directory,mode)
     if unit != UNIT or mode != "execute":
         raise ValueError("Unknown operation")
     bundle.operator("trait_need")
@@ -81,6 +91,9 @@ def run(unit, directory, mode):
 
 
 def check(unit,directory):
+    if unit in ("SPM1-0040-cal","SPM1-0039-cal"):
+        from . import week10_spm_cal as spm
+        return spm.check(unit,directory)
     bundle.operator("trait_need")
     pf = importlib.import_module("pf_trait_need")
     path = directory/"execute_SUMMARY.json"

@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 6, Block 6. All nine listed Week 10 units finished. The workstation is advancing the phone-game and diary work and Spark is running the separate TRN2 table after the target rehearsal passed. [Block return](exchange/WEEK10_RETURN.md).
+
 December 6. Round 41 opened on a separate Week 10 CPU Gear 2 ledger. Spark passed its TRN1 rehearsal and submitted the registered writer study. Local calibration and phone-game fits use separate slots. Week 9 closed with zero outstanding reservations. [Week 10 opening return](exchange/WEEK10_RETURN.md).
 
 December 5, Block 43. The 48-hour Round 40 table is filed. All 145 distinct units have a report or disposition. Both Gear 2 dispatchers are healthy. Block 44 has no qualified work. Its deadline is December 6 at 02:50:49 Pacific. [Closing table](exchange/WEEK9_RETURN.md#round-40-closing-table-wkat).

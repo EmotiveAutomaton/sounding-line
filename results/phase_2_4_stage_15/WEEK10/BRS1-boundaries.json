@@ -1,0 +1,39 @@
+{
+  "unit": "BRS1-boundaries",
+  "completed": "2026-12-06T10:08:58.880003+00:00",
+  "summary": {
+    "limit": "61 writers. A longer pause before a topic change also fits planning. Only surviving word onsets with registered timing are attributed.",
+    "reading": "description",
+    "result": {
+      "band_hi": 0.020534549785493923,
+      "band_lo": -0.020642020110306827,
+      "counts": {
+        "B": 2000,
+        "n_flat": 0,
+        "n_rows": 9062,
+        "n_sessions": 1305,
+        "n_short": 648,
+        "n_shuffle": 200,
+        "n_used": 657,
+        "n_writers": 52
+      },
+      "hi": 0.06334846983692906,
+      "kind": "boundaries",
+      "lo": 0.01348961038391159,
+      "m": 0.03,
+      "reason": "",
+      "rho": 0.04006403780810469,
+      "shuffles": {
+        "pauses_at_shifts": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "unit": "BRS1-boundaries"
+  },
+  "terminal_sha256": "4e64b8715725fe924fb2cb65ac49884d46f24b0518f086542df822e922c104bd",
+  "review_sha256": "25a03ae8254102ebea2a80b7b6d1ac662c660ebeee19850ac3bff7b382051843",
+  "cpu_seconds": 956.9375
+}

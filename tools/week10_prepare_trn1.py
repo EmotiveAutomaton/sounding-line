@@ -22,22 +22,36 @@ FIXTURE='TRN1-rehearsal-transport1'
 RESEARCH='TRN1-research-transport1'
 
 
-def program(config, cap, local=False):
+def program(config, cap, local=False, *, node=NODE, modules=MODULES):
     operator=bundle.BASE/'ops/op_topics.py'
-    return package.package(NODE,MODULES,config,cap,fixture=local,standalone=[operator,operator.with_name('op_trait_need.py')])
+    return package.package(node,modules,config,cap,fixture=local,standalone=[operator,operator.with_name('op_trait_need.py')])
 
 
-def prepare():
+def prepare(card="TRN1"):
+    if card not in ("TRN1","TRN2"):
+        raise ValueError("Unexpected entry")
+    wide = card=="TRN2"
+    node = package.LIB/"week10_trn2.py" if wide else NODE
+    modules = [*MODULES,node] if wide else MODULES
+    fixture_unit = "TRN2-rehearsal" if wide else FIXTURE
+    real_unit = "TRN2-research" if wide else RESEARCH
+    def packaged(config,cap,local=False):
+        return program(config,cap,local,node=node,modules=modules)
+    if wide:
+        parent=gear.ROOT/RESEARCH
+        term=read(parent/"COMPLETE.json")
+        assert term["verified"] and term["aggregates"]["comparisons.csv"]==filehash(parent/"gated-return/comparisons.csv")
+
     members=bundle.materialize()
     operator=bundle.BASE/'ops/op_topics.py'
-    proof=tool.STATE/'fixtures/TRN1-invented-v1.json'
+    proof=tool.STATE/'fixtures'/f'{card}-invented-v1.json'
     proof.parent.mkdir(exist_ok=True,parents=True)
     field=prior.producer.configuration('fixture',True) | {'fixture':True}
     with TemporaryDirectory(dir=proof.parent) as tmp:
         scratch=Path(tmp)
         data=scratch/'data'
         shutil.copytree(prior.producer.DELIVERY/'payload',data/'payload')
-        script=program(field|{'target':False},2000,True)
+        script=packaged(field|{'target':False},2000,True)
         if sys.platform=='win32':
             key=b'    sys.path.insert(0,str(bundle))'
             if script.count(key)!=1:
@@ -53,12 +67,16 @@ def prepare():
         tool.gate(out)
         with (out/'comparisons.csv').open(newline='') as stream:
             rows=list(csv.DictReader(stream))
-        if [(int(r['cell']),int(r['n'])) for r in rows]!=[(i,96) for i in range(1,6)]:
-            raise ValueError('Constructed five-cell writer count differs')
-        if float(rows[0]['diagonal_lower'])<=0 or int(rows[0]['diagonal_shuffles'])!=200:
-            raise ValueError('Planted diagonal was not recovered')
-        if any(float(r['estimate'])<=float(r['rotation_upper']) for r in rows):
-            raise ValueError('Planted trait/topic links failed the constructed shuffle control')
+        if wide:
+            from tools.week10_check_trn2 import invented_table
+            invented_table(rows,96)
+        else:
+            if [(int(r['cell']),int(r['n'])) for r in rows]!=[(i,96) for i in range(1,6)]:
+                raise ValueError('Constructed five-cell writer count differs')
+            if float(rows[0]['diagonal_lower'])<=0 or int(rows[0]['diagonal_shuffles'])!=200:
+                raise ValueError('Planted diagonal was not recovered')
+            if any(float(r['estimate'])<=float(r['rotation_upper']) for r in rows):
+                raise ValueError('Planted trait/topic links failed the constructed shuffle control')
         sys.path[:0]=[str(package.RELEASE.parent),str(package.SUPPORT.parent)]
         from runners.drive.sealed import week9_trt1 as pilot
         from runners.drive.sealed.r48_forms import SealedFailure
@@ -74,10 +92,12 @@ def prepare():
               people=96,rounds=100,folds=5,topics=32,permutations=200,bootstrap_draws=2000,
               aggregate_diagonal_checked=True,planted_control=True,small_cell_refused=True,installed_gate_passed=True,
               operator_sha256=members[operator],table_sha256=filehash(out/'comparisons.csv')))
-    pins=[*prior.producer.inputs(),*MODULES,operator,package.SUPPORT,package.RELEASE,
+    pins=[*prior.producer.inputs(),*modules,operator,package.SUPPORT,package.RELEASE,
           Path(package.__file__),Path(__file__),gear.AUTHORITY,gear.BUNDLE,operator.with_name('op_trait_need.py')]
-    fixture_hash=tool.admit(FIXTURE,'TRN1','tp72-fixture',2000,['comparisons.csv'],
-                            program(field,2000),proof,pins,invocation_kind='rehearsal')
+    if wide:
+        pins.append(ROOT/'tools/week10_check_trn2.py')
+    fixture_hash=tool.admit(fixture_unit,card,'tp72-fixture',2000,['comparisons.csv'],
+                            packaged(field,2000),proof,pins,invocation_kind='rehearsal')
     d,terminal,evidence=prior.prior.terminal(prior.prior.SOURCE)
     census={}
     for name in terminal['aggregates']:
@@ -87,12 +107,12 @@ def prepare():
             census[name[:-4]]=[{k:int(v) for k,v in r.items()} for r in csv.DictReader(f)]
     binding=prior.prior.STATE/'TMP2_DJ_BINDING.json'
     cfg=field|dict(fixture=False,historical_counts=census,files=read(binding)['archives'])
-    research_hash=tool.admit(RESEARCH,'TRN1','pandora-tmp2-tp72',20000,['comparisons.csv'],
-             program(cfg,20000),proof,[*pins,*evidence,binding],
-             target_fixture=dict(unit=FIXTURE,review=fixture_hash,people=96))
-    print('TRN1 rehearsal',fixture_hash,'dependent research',research_hash)
+    research_hash=tool.admit(real_unit,card,'pandora-tmp2-tp72',20000,['comparisons.csv'],
+             packaged(cfg,20000),proof,[*pins,*evidence,binding],
+             target_fixture=dict(unit=fixture_unit,review=fixture_hash,people=96))
+    print(card,'rehearsal',fixture_hash,'dependent research',research_hash)
 
 
 if __name__=='__main__':
-    prepare()
+    prepare(sys.argv[1] if len(sys.argv)>1 else 'TRN1')
 

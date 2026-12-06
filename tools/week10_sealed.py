@@ -49,6 +49,10 @@ def verified_target(q):
         raise ValueError('The target rehearsal has no verified comparison table')
     with path.open(newline='') as stream:
         rows=list(csv.DictReader(stream))
+    if src['card']=='TRN2':
+        from tools.week10_check_trn2 import invented_table
+        invented_table(rows, target['people'])
+        return
     if [(int(r['cell']),int(r['n'])) for r in rows]!=[(i,target['people']) for i in range(1,6)]:
         raise ValueError('The target rehearsal did not reproduce the five invented populations')
 

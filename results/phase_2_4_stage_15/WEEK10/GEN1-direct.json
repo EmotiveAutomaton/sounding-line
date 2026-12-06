@@ -1,0 +1,79 @@
+{
+  "unit": "GEN1-direct",
+  "completed": "2026-12-06T10:16:34.478756+00:00",
+  "summary": {
+    "panels": {
+      "all": {
+        "observed": {
+          "B": 2000,
+          "diff": {
+            "derivatives|level": {
+              "diff": 0.010302645469332239,
+              "hi": 0.011262132899103513,
+              "lo": 0.009359862586975798
+            }
+          },
+          "n_folds": 2,
+          "n_left_out": 655,
+          "n_obs_used": 579320,
+          "n_people": 14808,
+          "names": [
+            "derivatives",
+            "level"
+          ],
+          "skill": {
+            "derivatives": {
+              "hi": -0.31545811720777595,
+              "lo": -0.3607410106456982,
+              "skill": -0.3369937738329356
+            },
+            "level": {
+              "hi": -0.32577866437951297,
+              "lo": -0.37091675254525214,
+              "skill": -0.34729641930226784
+            }
+          },
+          "void": false
+        },
+        "readings": {
+          "derivatives|level": "met"
+        },
+        "shuffles": {
+          "done": 200,
+          "met": {
+            "derivatives|level": 0
+          }
+        }
+      }
+    },
+    "rate": 0.65,
+    "source_counts": {
+      "ambiguous_people_excluded": 5,
+      "missing_ratings": 0,
+      "one_play_people_excluded": 31599,
+      "original_exclusions": {
+        "conflicting_counter_groups": 5,
+        "conflicting_counter_plays_excluded": 10,
+        "conflicting_first_groups": 0,
+        "duplicate_counter_groups": 7,
+        "duplicate_counter_people": 4,
+        "first_counter_absent": 4687,
+        "first_play_retained": 42380,
+        "identical_copies_collapsed": 2,
+        "identical_counter_groups": 2,
+        "nonfinite_clock_plays": 1,
+        "participants": 47067,
+        "raw_plays": 91058,
+        "repeat_history_ineligible_people": 5,
+        "retained_missing_clock": 2,
+        "retained_plays": 91046
+      },
+      "people": 15463,
+      "plays": 59291
+    },
+    "unit": "GEN1-direct"
+  },
+  "terminal_sha256": "9479c7a55c5a0d16db753d1c210b3a7af2b35f3d643ad30ed6a4c684108142b8",
+  "review_sha256": "a5bd32a230d22451bf7c4f826304467504bc09af663168ce1c24c169e9b233a0",
+  "cpu_seconds": 288.203125
+}

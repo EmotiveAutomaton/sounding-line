@@ -8918,3 +8918,7 @@ The late Wave A manifests, reporting cards and outstanding items are summarized 
 ## December 3 archive receipts
 
 The original Cornell releases, HCP coverage, EmoBank, CaSiNo and the Global Flourishing Study have archive inventory receipts in DC-20261203-TERMINALS and DC-20261203-PRIORITY. DC-20261203-VERIFIED records the Reddit feature, Bellaiche, EPITOME, DREAMER, ArtEmis and Stack Exchange holdings, their versions and use terms. Consult their source cards before use. The October 2023 HCP dictionary identifies all 17 SHP5 columns. Their CSV missing-value convention still needs a provider binding.
+
+## Round 41 · December 6 measurement checks
+
+The sealed trait/need entry reproduced the planted pairing on the target image. Its full-table successor recovered both planted tables and the rank of the known assignment in the 96-writer rehearsal. The support floor and installed three-form selector also apply to the research calls. The local phone-game rate control reproduced the registered operator's paired gains and intervals on invented inputs. Perturbing held-out ratings left rate selection on the corresponding training fold unchanged. The two diary calibration wrappers preserve the supplied worlds and substitute the eligible population and median complete-day count in each reference to the source shape. [Study return](exchange/WEEK10_RETURN.md).

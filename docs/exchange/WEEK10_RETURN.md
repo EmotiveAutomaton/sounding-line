@@ -1,4 +1,20 @@
-Ready work remains. The Round 41 roster is open. As of Dec 06 01:54:07 PST, 4.23 nominal local slot-hours since block 1 were outside a Week 10 reservation, including packaging time and shared capacity held for other work. Earlier studies awaiting reports: 0.
+Qualified work remains on the ready list. At 03:22 PST December 6, the workstation and Spark were in Gear 2. Earlier studies awaiting reports: 0. The sheet has not run dry.
+
+# Week 10 report · Block 6
+
+All nine listed units reached verified completion at 03:01:27 PST. The six new reports are linked below. Both hosts advanced to the next block. The installed selector released all five contrasts from 868 writers. Two more sealed calls have been used for TRN2, bringing the Week 10 total to four of fourteen. No Block 6 reservation remains open.
+
+| Study | Finding or disposition | Evidence |
+|---|---|---|
+| TRN1 calibration | At the primary reliability, all 20 worlds with a planted association of 0.10 met the criterion. No unlinked world met it. The prefiled margin was 0.05823. | [All 15 cells and sensitivity](r48/W10-TRN1-cal.md) |
+| TRN1 research | The mean paired-minus-other contrast was −0.0265 [−0.0657, −0.0003] in 868 writers. Its upper bound was below the calibrated margin. Zero of 200 shuffled copies met the criterion. The prediction missed on tag-projected needs in this roster. | [Five contrasts and pooled estimate](r48/W10-TRN1-research.md) |
+| BRS1 sentence starts | The pause–shift correlation was 0.0401 [0.0135, 0.0633] in 52 writers. Margin 0.03; zero of 200 controls met it. Below the support floor, descriptive. Planning a new sentence can also account for a longer pause. | [Boundary report](r48/W10-BRS1-boundaries.md) |
+| BRS1 writing bursts | Excess single-topic purity was −0.00236 [−0.00386, −0.00074] in 61 writers at two seconds. Zero of 200 controls passed. The comparisons are descriptive. | [All thresholds](r48/W10-BRS1-purity.md) |
+| GEN1 direct and repeat-play bands | Both fixed-rate units are filed, including their intervals, whole-player counts, margin and controls. The row awaits the training-half rate comparisons. | [Direct](r48/W10-GEN1-direct.md) · [Bands](r48/W10-GEN1-bands.md) |
+
+TRN2's rehearsal passed on 96 invented writers across 51 entries. Its research call started at 03:07:44 PST. The GEN1 control selects the base rate using only training-half ratings from training players; all expanded and baseline models use the same scored observations. The two SPM1 calibrations use the actual eligible diary size. The 0040 self-esteem codebook labels the questions as momentary assessments and gives no daily schedule, so they are excluded by the sheet's rule.
+
+Since the first block armed, 13.81 nominal slot-hours fell outside a Week 10 reservation. This includes build time, shared reservations and memory admission limits. Block completion, a registered interrupt or the 09:20:44 PST deadline triggers the next check. The essay table is due at 06:00 PST on both December 7 and 8.
 
 # Week 10 opening return
 
@@ -56,9 +72,9 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | Row | Units | State and next action |
 |---|---|---|
 | GEN1 | GEN1-nested | landed |
-| GEN1 | GEN1-direct | runnable; shared admission waits for committed-memory headroom |
-| GEN1 | GEN1-rate | blocked — Sounding Line, qualify training-half selection for the two rate controls |
-| GEN1 | GEN1-bands | runnable; shared admission waits for committed-memory headroom |
+| GEN1 | GEN1-direct | filed, [direct comparison](r48/W10-GEN1-direct.md) |
+| GEN1 | GEN1-rate | running |
+| GEN1 | GEN1-bands | filed, [repeat-play bands](r48/W10-GEN1-bands.md) |
 | PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | blocked — Sounding Line; bind occasion-level need and feeling fields |
 | LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | blocked — Sounding Line; bind the diary mirrors and the development game rate |
 | SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | blocked — Sounding Line; qualify the same-prompt standing contrasts |
@@ -68,20 +84,22 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | blocked — Sounding Line; qualify within-rater gaps and the standing covariates |
 | SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
 | TRN1 | TRN1-rehearsal | landed |
-| TRN1 | TRN1-research | running |
-| TRN2 | TRN2-rehearsal, TRN2-research | blocked — Sounding Line; depends on a successful TRN1 release and its own target rehearsal |
+| TRN1 | TRN1-research | filed, [registered contrasts](r48/W10-TRN1-research.md) |
+| TRN2 | TRN2-rehearsal | filed, [target rehearsal](r48/W10-TRN2-rehearsal.md) |
+| TRN2 | TRN2-research | running on Spark |
 | TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
 | TXT1 | TXT1-rehearsal, TXT1-research | blocked — Sounding Line; qualify joint topic and tag entry; TXT1-cal precedes research |
 | TRD1 | TRD1-levels, TRD1-slopes | blocked — Sounding Line; bind baseline traits and rated needs on the same people |
 | BRS1 | BRS1-intake | landed |
-| BRS1 | BRS1-boundaries | running |
-| BRS1 | BRS1-purity | blocked — Sounding Line; qualified, waiting on verified BRS1-boundaries |
+| BRS1 | BRS1-boundaries | filed, [sentence starts](r48/W10-BRS1-boundaries.md) |
+| BRS1 | BRS1-purity | filed, [writing bursts](r48/W10-BRS1-purity.md) |
 | SPM1 | SPM1-0040, SPM1-0039 | blocked — Sounding Line; bind the two observed shapes and qualify the return-versus-drift comparisons |
 | SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | blocked — Sounding Line; bind the eligible PID1 diary pairs |
 | THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | blocked — Sounding Line; bind building identifiers and ordered thermal votes |
 | OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
-| CAL1 | TRN1-cal | running |
-| CAL1 | SPM1-0040-cal, SPM1-0039-cal | blocked — Sounding Line, establish actual eligible occasion counts |
+| CAL1 | TRN1-cal | filed, [primary margin and sensitivity](r48/W10-TRN1-cal.md) |
+| CAL1 | SPM1-0040-cal | queued under shared admission |
+| CAL1 | SPM1-0039-cal | queued under shared admission |
 | CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | blocked — Sounding Line, source shapes and registered simulators |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | blocked — Sounding Line, qualify each primary source and its changed setting |

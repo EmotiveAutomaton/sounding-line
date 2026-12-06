@@ -424,3 +424,15 @@ Four-play estimates among 2,740 returning players. Repeatability is the split-ha
 | Fading of good surprises | 0.243 [0.179, 0.307] | 0.70, descriptive | 82.2% |
 
 Usual mood and the response to surprise both repeated across plays in this roster. The uncertainty about a player’s fading rates remained broad for most players. The actual-data rerun matched byte for byte, but the earlier calibration replay missed twice. A player who uses a wider rating scale can look more responsive to surprise. The study covers minutes of play among players who returned. [Setting-by-setting report](../exchange/r48/W9-SET3-game-actual-prefixes-FM.md).
+
+## Round 41 · Do a writer's topics reveal the proposed trait–need pairing?
+
+The first row compares each of five traits with its proposed need against that trait's four other associations. The last two rows describe writing sessions with fewer than the registered 100 writers.
+
+| Measure | Estimate [95% whole-writer interval] | Contributors | Reading |
+|---|---:|---:|---|
+| Mean paired-minus-other topic association | −0.0265 [−0.0657, −0.0003] | 868 writers | Missed the calibrated margin of 0.0582 |
+| Association of a sentence-start pause with topic change | 0.0401 [0.0135, 0.0633] | 52 writers | Descriptive |
+| Excess topic purity between pauses, two-second threshold | −0.00236 [−0.00386, −0.00074] | 61 writers | Descriptive |
+
+Topic mix previously predicted traits in these writers. The proposed ordering of the five needs did not account for that result on the registered tag projections. The writing study found a small pause association compatible with planning a new sentence, and bursts showed slightly less single-topic concentration than the sentence-position reference. These measures concern writing behaviour. The essay's claim about a brain region in focus remains open. [Trait pairing](../exchange/r48/W10-TRN1-research.md) · [Sentence boundaries](../exchange/r48/W10-BRS1-boundaries.md) · [Writing bursts](../exchange/r48/W10-BRS1-purity.md).
