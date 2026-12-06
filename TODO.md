@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 5, Block 43. The 48-hour Round 40 table is filed. All 145 distinct units have a report or disposition. Both Gear 2 dispatchers are healthy. Block 44 has no qualified work. Its deadline is December 6 at 02:50:49 Pacific. [Closing table](docs/exchange/WEEK9_RETURN.md#round-40-closing-table-wkat).
+
 December 5, Block 42 deadline. Both Gear 2 dispatchers loaded the empty Block 43 roster. No scientific receipt, outstanding reservation or eligible sealed job remained. The next wake is 20:45:59 Pacific for the Round 40 closing table and source holds. [Block return](docs/exchange/WEEK9_RETURN.md).
 
 December 5, Block 41 complete. The last phone-game study finished at 08:15 Pacific, 36 h 38 min after the December 3 instruction (36 h 05 min after the first block armed). The ready list is empty on both hosts. Both dispatchers remain in Gear 2. No earlier reports are outstanding. Block 42 is a six-hour review window. Next check at 14:22 Pacific for new source evidence and the closing table. The full 0057 diary shuffle is cost-held. Scaling 0056’s measured control cost by the ratio of the two original fit costs projects 238,099 CPU-seconds for 0057. SET5 has 58,754 left under its 150,000 ceiling. This is a projection for the existing implementation. No 0057 shuffle was started or charged. [Block return](docs/exchange/WEEK9_RETURN.md).

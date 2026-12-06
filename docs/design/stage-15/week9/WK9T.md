@@ -205,3 +205,7 @@ Updated at the Friday close through Block 26. The [state file](BLOCK_STATE.json)
 | WWR1 | Held. Provider documentation gives no identity rule for the repeated platform keys. | — | — | Three sittings a year apart, all about one situation. | [WWR1-ratings-admission](../../../exchange/r48/W9-WWR1-ratings-admission.md) |
 
 Block 37 continuation, December 4. The two HLF1 controls for SET2 passed their constructed identity and source checks. Each uses the first byte of the original player ID’s SHA-256 across all three panels and retains the original eligibility and positive control. Their measured runs wait for the next block.
+
+## Round 40 addendum close
+
+The [48-hour closing table](../../../exchange/WEEK9_RETURN.md#round-40-closing-table-wkat) accounts for all 145 distinct units and the outstanding source and cost holds. Week 9 continues to its December 7 freeze, drain and final addendum.
