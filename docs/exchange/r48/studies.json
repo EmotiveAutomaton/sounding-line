@@ -7076,5 +7076,22 @@
     "limit": "The need variables are tag projections. Both routes use the same writers and texts, so their agreement cannot independently validate those tags.",
     "withheld": "The installed selector released all 51 cells. Only aggregate figures leave the seal.",
     "headline": "Proposed pairing rank among 120 assignments"
+  },
+  "W10-PID1-0039": {
+    "week": 10,
+    "record": "results/phase_2_4_stage_15/WEEK10/PID1-0039.json",
+    "status": "released aggregates",
+    "short": "Do earlier shortfalls predict today's feeling better than their mirror in time?",
+    "class": "P",
+    "question": "Do earlier shortfalls predict today's feeling better than their mirror in time?",
+    "prediction": "The historical total adds predictive skill beyond the mirrored future total when the nearest day is skipped.",
+    "source": "openESM diary 0039, original daily ratings and documented study dates.",
+    "sample": "Each comparison uses its own matched eligible people and days. Sample sizes in the table overlap across comparisons.",
+    "method": "Average within person and study day. Compare the past seven days ending two days back with the seven future days starting two days on. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive.",
+    "verdict": "missed / missed",
+    "basis": "left out with depressed: missed. loneliness with depressed: missed. Both upper bounds fall below the sheet's 0.003 margin. Source-shape sensitivity awaits CAL1.",
+    "limit": "Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change.",
+    "withheld": "Each registered pair is reported separately. The operator checks in the companion JSON include the full rate profiles.",
+    "headline": "left out / depressed / same / gain I2_minus_mirror"
   }
 }

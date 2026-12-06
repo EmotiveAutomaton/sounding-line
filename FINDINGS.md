@@ -94420,3 +94420,19 @@ Estimate all 25 trait–need rank correlations from held-out topic profiles, the
 | Proposed trait–need assignment, same writer roster | 43 of 120 | Whole-writer interval 7 to 86 |
 
 **Curator roll-up.** Strengthens the evidence that changes in reward history help predict happiness ratings within this phone game. Reuse of the same players limits its reach. Narrows the claim about the particular mapping of traits to needs on tag projections. The full assignment lay inside the shuffled band. Carry the distinction into the essay table and compare the open-writing atlas when it arrives. No curator decision is required. [Block 11 return](docs/exchange/WEEK10_RETURN.md).
+
+### S15-W10-PID1-0039
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? left out with depressed: missed. loneliness with depressed: missed. Both upper bounds fall below the sheet's 0.003 margin. Source-shape sensitivity awaits CAL1. left out / depressed / same / gain I2_minus_mirror = -0.0002990618777376497 [-0.0015141574545014774, 0.0009683031706815181].
+
+Average within person and study day. Compare the past seven days ending two days back with the seven future days starting two days on. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive. Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change. [Report and table](docs/exchange/r48/W10-PID1-0039.md).
+
+
+**Diary 0039.** Gain in held-out skill from the skipped-day historical total over its future mirror, with 95% whole-person intervals.
+
+| Comparison with depressed feeling | People | Gain [interval] | Shuffled passes |
+|---|---:|---:|---:|
+| Loneliness | 441 | 0.00024 [−0.00153, 0.00192] | 8/200 |
+| Feeling left out | 436 | −0.00030 [−0.00151, 0.00097] | 8/200 |
+
+**Curator roll-up.** Narrows the running-total claim. Neither social shortfall cleared the mirrored comparison on this diary. Retain the registered margin, the possibility of feeling affecting later ratings, and the forthcoming source-shape calibration. The leak unit reads the prefiled fits. No curator decision is required. [Diary report](docs/exchange/r48/W10-PID1-0039.md).

@@ -39,7 +39,8 @@ def verified_target(q):
     folder=gear.ROOT/unit
     term=read(folder/'COMPLETE.json')
     submission=read(folder/'SUBMITTED.json')
-    if (src['source']!='tp72-fixture' or src['card']!=q['card'] or src['invocation_kind']!='rehearsal'
+    fixture_source = 'sm-family-fixture-v2' if q['card']=='MNP1' else 'tp72-fixture'
+    if (src['source']!=fixture_source or src['card']!=q['card'] or src['invocation_kind']!='rehearsal'
             or filehash(fixture)!=target['review'] or term['review']!=target['review']
             or not term['verified'] or term['unit']!=unit
             or submission['entry']!=src['r48']['entry_sha256'] or submission['source']!=src['source']):
@@ -49,6 +50,10 @@ def verified_target(q):
         raise ValueError('The target rehearsal has no verified comparison table')
     with path.open(newline='') as stream:
         rows=list(csv.DictReader(stream))
+    if src['card']=='MNP1':
+        from tools.week10_check_mnp1 import planted
+        planted(rows)
+        return
     if src['card']=='TRN2':
         from tools.week10_check_trn2 import invented_table
         invented_table(rows, target['people'])

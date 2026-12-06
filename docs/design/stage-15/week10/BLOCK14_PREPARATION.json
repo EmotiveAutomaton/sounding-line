@@ -1,0 +1,57 @@
+{
+  "block": 14,
+  "block_plan_sha256": "157a6d1ebf9922e7564e275b1a75e7c4764fcb8d9c3cf44d4cc14871c90b422e",
+  "deadline_utc": "2026-12-06T23:10:00.622473+00:00",
+  "as_of": "2026-12-06T17:27:42.013274+00:00",
+  "gear": "workstation 2, Spark 2; CPU only",
+  "sealed_calls_used": 4,
+  "rehearsal": {
+    "distinct_people_checked": true,
+    "forms": [
+      "fine",
+      "coarse",
+      "summary"
+    ],
+    "invented_people": 805,
+    "median_sentinel_test": true,
+    "native_gate_passed": true,
+    "operator_sha256": "7ff785d1b7456dacf5365151188ac18d55e37085204714d9df1fd6cf7bca0f7c",
+    "small_linked_group_refused": true,
+    "table_sha256": "4dbc05d3cd141fedc33628d03c02939e0633179e1e98bdcb54c47b24e16491ae",
+    "two_planted_products": true
+  },
+  "entries": {
+    "MNP1-rehearsal": {
+      "review_sha256": "077fc4dbea224f5130d5c908162dd80e1406ca6e81ccd5b8989dc94b3c41b878",
+      "source": "sm-family-fixture-v2",
+      "cpu_cap": 2000,
+      "requires": [],
+      "entry_sha256": "23e4b361e1b05126fb0e337ddac6ede8cbffccbe1d475cf7359074c763bd0697"
+    },
+    "MNP1-research": {
+      "review_sha256": "6b72f74bc4ff5594c2f9a44cdcb0d0652541a056a8a1a56ca2a811209cc6185f",
+      "source": "midus-m2-joined",
+      "cpu_cap": 20000,
+      "requires": [
+        "MNP1-rehearsal"
+      ],
+      "entry_sha256": "61e1a437edfc9ca5c70b3816f4e1c0eda2dffbc376ab6bd284daabd008fecc9a"
+    },
+    "LEK1-0039": {
+      "review_sha256": "ed7c032ef7256ed0f74ab1c0712a8bbc5b01b68cfb9bab1c8253ad0481a33725",
+      "source": "Verified same-occasion PID1 diary fits",
+      "cpu_cap": 120,
+      "requires": [
+        "PID1-0039"
+      ]
+    },
+    "LEK1-0040": {
+      "review_sha256": "3a75ca3ac016dff262d5092e11c757cfdddfbb729e098fd009ddae2f0736281a",
+      "source": "Verified same-occasion PID1 diary fits",
+      "cpu_cap": 120,
+      "requires": [
+        "PID1-0040"
+      ]
+    }
+  }
+}

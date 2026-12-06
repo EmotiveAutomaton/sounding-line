@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+Block 14 carries the running 0040 diary fit, both dependent leak readings and the MNP1 target rehearsal and dependent original panel. Diary 0039 is filed. The shared commit-memory floor is holding additional starts. [Queue and reports](exchange/WEEK10_RETURN.md).
+
 December 6, Block 11. The final five returns complete the 11-unit block. Both dispatchers switched to Block 12, with the first two daily history comparisons qualified. The weekly ledger had settled 68,345.16 CPU-seconds and four sealed calls by Block 11. [Week 10 return](exchange/WEEK10_RETURN.md).
 
 December 6, Block 6. All nine listed Week 10 units finished. The workstation has filed the last phone-game rate control and has finished both calibrated calendar-aligned diary fits and qualified four registered phone-game follow-ups and Spark is running the separate TRN2 table after the target rehearsal passed. [Block return](exchange/WEEK10_RETURN.md).

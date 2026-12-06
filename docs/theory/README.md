@@ -459,3 +459,12 @@ This supports a role for changes in reward history in this game's ratings. The c
 | 0039 | 431 | −1.011 [−1.078, −0.953] | Descriptive; no community margin calibrated |
 
 Within-person scaling used all recorded days, including the days being predicted, and put each item's personal mean at zero. These comparisons concern fluctuations around those means. They cannot settle whether people have different stable average weights. Neither simulation recovered the planted return often enough to tell return from drift in the real diaries. [Diary 0040](../exchange/r48/W10-SPM1-0040.md) · [Diary 0039](../exchange/r48/W10-SPM1-0039.md).
+
+## Round 41 · Do earlier shortfalls weigh more than later ones?
+
+| Need rating compared with feeling depressed in diary 0039 | People | Past minus future predictive skill [95% interval] |
+|---|---:|---:|
+| Loneliness | 441 | 0.00024 [−0.00153, 0.00192] |
+| Feeling left out | 436 | −0.00030 [−0.00151, 0.00097] |
+
+Both upper bounds fell below the preflight margin of 0.003 when the nearest day was omitted on each side. This narrows the evidence for a running total of social shortfalls in this diary. Feelings can shape later ratings of the same need, and the source-specific sensitivity study remains due. [Diary 0039](../exchange/r48/W10-PID1-0039.md).

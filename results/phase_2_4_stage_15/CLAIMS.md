@@ -2639,3 +2639,5 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-NUL11-GEN1-combined | NUL11 | met on all three bases | All three estimates reproduced the parent. Zero of 2,000 shuffled copies met the rule for each baseline. |
 | S15-W10-NUL11-GEN1-direct | NUL11 | met on all three bases | All three estimates reproduced the parent. Zero of 2,000 shuffled copies met the rule for each baseline. |
 | S15-W10-TRN2-research | TRN2 | descriptive rank | The proposed assignment ranked 43rd of 120. The 95% whole-writer interval ran from 7th to 86th and the observed rank lay within the permutation band. |
+
+| S15-W10-PID1-0039 | PID1 | missed / missed | left out with depressed: missed. loneliness with depressed: missed. Both upper bounds fall below the sheet's 0.003 margin. Source-shape sensitivity awaits CAL1. |

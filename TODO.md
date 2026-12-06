@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. PID1-0039 finished and its two comparisons are filed. PID1-0040 runs next to the queued leak checks and the MNP1 rehearsal. The two MIDUS entries are pinned and bound to the existing selector. [Block 14](docs/design/stage-15/week10/BLOCK_STATE.json).
+
 December 6, Block 12. The two phone-game contrasts have both completed their split-player and longer shuffle controls. The wide sealed writer table is filed. The next workstation units compare past and future shortfalls in diaries 0039 and 0040. The next independent Spark entry is the MNP1 invented-panel rehearsal. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
 
 December 6. Round 41 is current. The trait calibration, phone-game comparison and writing study have landed. Both diary fits have landed. The two triggered player-half checks and both longer shuffle checks are qualified in Block 11. The simulations give drift descriptive status on both sources. The atlas from TP157 enables TRN3. The opening roster names every commissioned unit and its dependency. [Week 10 status](docs/exchange/WEEK10_RETURN.md).

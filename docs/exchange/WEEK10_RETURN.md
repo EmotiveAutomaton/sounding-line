@@ -1,4 +1,10 @@
-The Block 11 ready list emptied at 09:01 PST on December 6. Commissioned work remains. Block 12 armed at 09:10 with two qualified diary jobs. Earlier studies awaiting reports: 0.
+A qualified Spark rehearsal and local follow-ups are queued. The shared memory guard is holding those starts while diary 0040 runs. The Block 11 ready list emptied at 09:01 PST. Successors armed at 09:10. Earlier studies awaiting reports: 0.
+
+## December 6 diary and Spark handoff
+
+The 0039 diary comparison finished at 09:13 PST. For loneliness and feeling left out, the upper bounds on the gain from earlier days were both below the preflight margin of 0.003. The longer total did not show the proposed advantage on this diary. Source-specific calibration remains due. [Diary report](r48/W10-PID1-0039.md).
+
+The two leak checks use their corresponding verified diary fits. The MIDUS rehearsal recovered the planted products on 805 invented records locally. Its reviewed Spark entry verifies the two files on the synthetic mount. The original MIDUS entry is queued behind the target rehearsal and checks the complete SLD3 membership inside the seal. The original calendar, grade of compute and installed disclosure gate apply. The owner wake is due at 15:10 PST or earlier when the registered block finishes or an interrupt arrives.
 
 # Week 10 report · Block 11
 
@@ -83,12 +89,12 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | GEN1 | GEN1-direct | filed, [direct comparison](r48/W10-GEN1-direct.md) |
 | GEN1 | GEN1-rate | landed at 03:29:37 PST; [three-base comparison](r48/W10-GEN1-rate.md) |
 | GEN1 | GEN1-bands | filed, [repeat-play bands](r48/W10-GEN1-bands.md) |
-| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | 0039 and 0040 qualified and armed in Block 12. Sounding Line owns the remaining diary bindings. |
-| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | blocked — Sounding Line; bind the diary mirrors and the development game rate |
+| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | 0039 filed. 0040 is running. Sounding Line owns the remaining diary bindings. |
+| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | 0039 is qualified and queued. 0040 follows its diary receipt. Sounding Line owns the two remaining diary bindings and the game fit. |
 | SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | blocked — Sounding Line; qualify the same-prompt standing contrasts |
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | blocked — Sounding Line; bind the simultaneous need and stress items |
 | TUS1 | TUS1-product (both halves and their mean), TUS1-corners-H, TUS1-corners-S, TUS1-years (the main test inside each survey year) | blocked — Sounding Line; qualify the two held-out activity-score fits |
-| MNP1 | MNP1-rehearsal, MNP1-research | blocked — Sounding Line; rebuild the SLD3 selector and qualify the invented roster before the real call |
+| MNP1 | MNP1-rehearsal, MNP1-research | Qualified and queued on Spark. The real study requires the six-cell planted result on the target image and a successful reconstruction of the released 805-person roster inside the seal. |
 | GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | blocked — Sounding Line; qualify within-rater gaps and the standing covariates |
 | SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
 | TRN1 | TRN1-rehearsal | landed |

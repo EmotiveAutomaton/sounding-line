@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2604 legacy records retained; 12 reviewed annotations; 2592 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2605 legacy records retained; 12 reviewed annotations; 2593 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1596,6 +1596,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-HLF2-GEN1-direct](../../results/phase_2_4_stage_15/WEEK10/HLF2-GEN1-direct.json) | unknown / unreviewed | unknown | met on all three bases / none recorded | [original](../../FINDINGS.md#L94389) |
 | [S15-W10-NUL11-GEN1-combined](../../results/phase_2_4_stage_15/WEEK10/NUL11-GEN1-combined.json) | unknown / unreviewed | unknown | met on all three bases / none recorded | [original](../../FINDINGS.md#L94395) |
 | [S15-W10-NUL11-GEN1-direct](../../results/phase_2_4_stage_15/WEEK10/NUL11-GEN1-direct.json) | unknown / unreviewed | unknown | met on all three bases / none recorded | [original](../../FINDINGS.md#L94401) |
+| [S15-W10-PID1-0039](../../results/phase_2_4_stage_15/WEEK10/PID1-0039.json) | unknown / unreviewed | unknown | missed / missed / none recorded | [original](../../FINDINGS.md#L94424) |
 | [S15-W10-SPM1-0039](../../results/phase_2_4_stage_15/WEEK10/SPM1-0039.json) | unknown / unreviewed | unknown | combined prediction undecided / none recorded | [original](../../FINDINGS.md#L94368) |
 | [S15-W10-SPM1-0039-cal](../../results/phase_2_4_stage_15/WEEK10/SPM1-0039-cal.json) | unknown / unreviewed | unknown | margins filed; drift descriptive / none recorded | [original](../../FINDINGS.md#L94348) |
 | [S15-W10-SPM1-0040](../../results/phase_2_4_stage_15/WEEK10/SPM1-0040.json) | unknown / unreviewed | unknown | missed against dated community / none recorded | [original](../../FINDINGS.md#L94362) |
