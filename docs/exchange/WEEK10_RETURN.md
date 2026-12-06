@@ -1,4 +1,15 @@
-Block 17 drained at 14:34 PST. Qualified work remains. The workstation takes the four SHF1 units serially in Gear 1. Spark is running the TXT1 retry in Gear 2. No earlier inventoried study awaits a report.
+Block 17 drained at 14:34 PST. Both available lanes have qualified work. The workstation is running the registered diary window checks in Gear 1. Spark is running the TXT1 retry in Gear 2. No earlier inventoried study awaits a report.
+
+## December 6 · Block 21
+
+The four SHF1 descriptions are filed. Each separates the slope inside a person at a single interaction from the correlation between people's usual ratings. The two-prompt historical comparison has its own eligible sample, interval and shuffle count. Standing and feeling were rated in the same sitting. The sheet registers no verdict for these four units.
+
+| Diary | Shame and standing shortfall | Pride and standing advantage |
+|---|---|---|
+| 0056 | [Report and table](r48/W10-SHF1-0056-ashamed.md) | [Report and table](r48/W10-SHF1-0056-proud.md) |
+| 0057 | [Report and table](r48/W10-SHF1-0057-ashamed.md) | [Report and table](r48/W10-SHF1-0057-proud.md) |
+
+The ten-day Neubauer diary used the original SET5 scoring and the registered two-day window. The [support diary report](r48/W10-PID1-support.md) includes all three comparisons. Block 22 registered the five- and ten-day sensitivity checks on diary 0039 for serial workstation dispatch. Spark retained the same submitted TXT1 job when the block advanced. [Both lanes](../design/stage-15/week10/BLOCK_STATE.json).
 
 ## December 6 · Block 17 returns and the next two blocks
 
@@ -125,9 +136,9 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | GEN1 | GEN1-direct | filed, [direct comparison](r48/W10-GEN1-direct.md) |
 | GEN1 | GEN1-rate | landed at 03:29:37 PST; [three-base comparison](r48/W10-GEN1-rate.md) |
 | GEN1 | GEN1-bands | filed, [repeat-play bands](r48/W10-GEN1-bands.md) |
-| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | All eight openESM diary units filed. Sounding Line owns the separate need-support diary branch. |
+| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | All eight openESM diary units filed. The separate need-support diary is filed. |
 | LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | Four diary checks filed. Sounding Line owns the game fit. |
-| SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | All four qualified with reviewed fields and a validated clock. The workstation dispatches them serially in Block 20. |
+| SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | All four descriptions are filed above. |
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | blocked — Sounding Line; bind the simultaneous need and stress items |
 | TUS1 | TUS1-product (both halves and their mean), TUS1-corners-H, TUS1-corners-S, TUS1-years (the main test inside each survey year) | blocked — Sounding Line; qualify the two held-out activity-score fits |
 | MNP1 | MNP1-rehearsal, MNP1-research | Both filed. The invented panel released six rows and the research panel released two rows on the 805-person SLD3 roster. |

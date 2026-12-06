@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+December 6. The TXT1 invented comparison recovered the two planted signals. The original research adapter assumed the frozen reader supplied exactly nineteen outputs. The pinned reader also supplies emotion channels. The repaired adapter looks up each registered tag once by name, checks missing and duplicate names on invented inputs, and reproduces the original rehearsal table. [Receipt and limits](exchange/WEEK10_RETURN.md).
+
 ## December 2 priority intake
 
 The entries below are verified holdings. Resolve original filenames and hashes through each source’s NAS manifest. Source rights and the dated field cards live in DATA_ROOT/_registry/evidence/DC-20261202-PRIORITY and the linked R48 supplement.

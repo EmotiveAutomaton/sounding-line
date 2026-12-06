@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. The six remaining openESM PID1 fits and both dependent status-diary decay checks have reports. The support diary and four SHF1 descriptions are filed. The two registered diary window sensitivities have qualified; the game decay fit remains open. TXT1 is on its final registered call. [Week 10 return](docs/exchange/WEEK10_RETURN.md).
+
 December 6. Both MNP1 calls, the first two diary fits and their decay checks are filed. The six remaining diary shelf fits are qualified. Sounding Line owns the joint topic-and-tag rehearsal and remaining builds. The engine owns the ATLAS41 delivery. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
 
 December 6. PID1-0039 finished and its two comparisons are filed. PID1-0040 runs next to the queued leak checks and the MNP1 rehearsal. The two MIDUS entries are pinned and bound to the existing selector. [Block 14](docs/design/stage-15/week10/BLOCK_STATE.json).

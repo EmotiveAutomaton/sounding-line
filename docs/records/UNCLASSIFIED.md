@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2611 legacy records retained; 12 reviewed annotations; 2599 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2626 legacy records retained; 12 reviewed annotations; 2614 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1596,12 +1596,25 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-HLF2-GEN1-direct](../../results/phase_2_4_stage_15/WEEK10/HLF2-GEN1-direct.json) | unknown / unreviewed | unknown | met on all three bases / none recorded | [original](../../FINDINGS.md#L94389) |
 | [S15-W10-LEK1-0039](../../results/phase_2_4_stage_15/WEEK10/LEK1-0039.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94446) |
 | [S15-W10-LEK1-0040](../../results/phase_2_4_stage_15/WEEK10/LEK1-0040.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94452) |
+| [S15-W10-LEK1-0056](../../results/phase_2_4_stage_15/WEEK10/LEK1-0056.json) | unknown / unreviewed | unknown | 3 at an end, 2 descriptive (under 100 eligible people), 49 void / none recorded | [original](../../FINDINGS.md#L94520) |
+| [S15-W10-LEK1-0057](../../results/phase_2_4_stage_15/WEEK10/LEK1-0057.json) | unknown / unreviewed | unknown | 3 at an end, 4 descriptive (under 100 eligible people), 57 void / none recorded | [original](../../FINDINGS.md#L94526) |
 | [S15-W10-MNP1-rehearsal](../../results/phase_2_4_stage_15/WEEK10/MNP1-rehearsal.json) | unknown / unreviewed | unknown | planted product recovered / none recorded | [original](../../FINDINGS.md#L94458) |
 | [S15-W10-MNP1-research](../../results/phase_2_4_stage_15/WEEK10/MNP1-research.json) | unknown / unreviewed | unknown | missed the registered positive interaction for both proxies / none recorded | [original](../../FINDINGS.md#L94464) |
 | [S15-W10-NUL11-GEN1-combined](../../results/phase_2_4_stage_15/WEEK10/NUL11-GEN1-combined.json) | unknown / unreviewed | unknown | met on all three bases / none recorded | [original](../../FINDINGS.md#L94395) |
 | [S15-W10-NUL11-GEN1-direct](../../results/phase_2_4_stage_15/WEEK10/NUL11-GEN1-direct.json) | unknown / unreviewed | unknown | met on all three bases / none recorded | [original](../../FINDINGS.md#L94401) |
 | [S15-W10-PID1-0039](../../results/phase_2_4_stage_15/WEEK10/PID1-0039.json) | unknown / unreviewed | unknown | missed / missed / none recorded | [original](../../FINDINGS.md#L94424) |
 | [S15-W10-PID1-0040](../../results/phase_2_4_stage_15/WEEK10/PID1-0040.json) | unknown / unreviewed | unknown | undecided / undecided / none recorded | [original](../../FINDINGS.md#L94440) |
+| [S15-W10-PID1-0056](../../results/phase_2_4_stage_15/WEEK10/PID1-0056.json) | unknown / unreviewed | unknown | 2 descriptive (under 100 eligible people), 3 met, 7 missed, 42 undecided / none recorded | [original](../../FINDINGS.md#L94484) |
+| [S15-W10-PID1-0057](../../results/phase_2_4_stage_15/WEEK10/PID1-0057.json) | unknown / unreviewed | unknown | 4 descriptive (under 100 eligible people), 3 met, 42 missed, 15 undecided / none recorded | [original](../../FINDINGS.md#L94490) |
+| [S15-W10-PID1-0063](../../results/phase_2_4_stage_15/WEEK10/PID1-0063.json) | unknown / unreviewed | unknown | 40 void / none recorded | [original](../../FINDINGS.md#L94496) |
+| [S15-W10-PID1-0064](../../results/phase_2_4_stage_15/WEEK10/PID1-0064.json) | unknown / unreviewed | unknown | 7 undecided / none recorded | [original](../../FINDINGS.md#L94502) |
+| [S15-W10-PID1-0070](../../results/phase_2_4_stage_15/WEEK10/PID1-0070.json) | unknown / unreviewed | unknown | 40 void / none recorded | [original](../../FINDINGS.md#L94508) |
+| [S15-W10-PID1-0072](../../results/phase_2_4_stage_15/WEEK10/PID1-0072.json) | unknown / unreviewed | unknown | 2 met, 6 missed, 69 undecided / none recorded | [original](../../FINDINGS.md#L94514) |
+| [S15-W10-PID1-support](../../results/phase_2_4_stage_15/WEEK10/PID1-support.json) | unknown / unreviewed | unknown | 1 missed, 2 undecided / none recorded | [original](../../FINDINGS.md#L94564) |
+| [S15-W10-SHF1-0056-ashamed](../../results/phase_2_4_stage_15/WEEK10/SHF1-0056-ashamed.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L94539) |
+| [S15-W10-SHF1-0056-proud](../../results/phase_2_4_stage_15/WEEK10/SHF1-0056-proud.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L94551) |
+| [S15-W10-SHF1-0057-ashamed](../../results/phase_2_4_stage_15/WEEK10/SHF1-0057-ashamed.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L94545) |
+| [S15-W10-SHF1-0057-proud](../../results/phase_2_4_stage_15/WEEK10/SHF1-0057-proud.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L94557) |
 | [S15-W10-SPM1-0039](../../results/phase_2_4_stage_15/WEEK10/SPM1-0039.json) | unknown / unreviewed | unknown | combined prediction undecided / none recorded | [original](../../FINDINGS.md#L94368) |
 | [S15-W10-SPM1-0039-cal](../../results/phase_2_4_stage_15/WEEK10/SPM1-0039-cal.json) | unknown / unreviewed | unknown | margins filed; drift descriptive / none recorded | [original](../../FINDINGS.md#L94348) |
 | [S15-W10-SPM1-0040](../../results/phase_2_4_stage_15/WEEK10/SPM1-0040.json) | unknown / unreviewed | unknown | missed against dated community / none recorded | [original](../../FINDINGS.md#L94362) |
@@ -1612,6 +1625,8 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-TRN2-rehearsal](../../results/phase_2_4_stage_15/WEEK10/TRN2-rehearsal.json) | unknown / unreviewed | unknown | target rehearsal passed / none recorded | [original](../../FINDINGS.md#L94311) |
 | [S15-W10-TRN2-research](../../results/phase_2_4_stage_15/WEEK10/TRN2-research.json) | unknown / unreviewed | unknown | descriptive rank / none recorded | [original](../../FINDINGS.md#L94407) |
 | [S15-W10-TXT1-cal](../../results/phase_2_4_stage_15/WEEK10/TXT1-cal.json) | unknown / unreviewed | unknown | both primary margins fixed / none recorded | [original](../../FINDINGS.md#L94470) |
+| [S15-W10-TXT1-rehearsal](../../results/phase_2_4_stage_15/WEEK10/TXT1-rehearsal.json) | unknown / unreviewed | unknown | planted signals recovered / none recorded | [original](../../FINDINGS.md#L94477) |
+| [S15-W10-TXT1-research](../../results/phase_2_4_stage_15/WEEK10/TXT1-research.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../FINDINGS.md#L94532) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |
 | [S15-W4-PP1-FULL-20261103](../../results/phase_2_4_stage_15/DRIVE/WEEK4_PP1_FULL_20261103.md) | unknown / unreviewed | unknown | not detected; sensitivity untested / none recorded | [original](../../FINDINGS.md#L33519) |

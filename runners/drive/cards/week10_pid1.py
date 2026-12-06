@@ -17,6 +17,7 @@ from . import week10_bundle as bundle, week10_spm_cal as cal
 PAIRS = {
     "0039": [("loneliness", "depressed"), ("left_out", "depressed")],
     "0040": [("social_level", "affect"), ("social_level", "stressed")],
+    "support": [(k, "negative") for k in ("relatedness","competence","autonomy")],
 }
 
 
@@ -24,12 +25,25 @@ def design(unit):
     member = unit.removeprefix("PID1-")
     if unit != "PID1-" + member or member not in PAIRS:
         raise ValueError(unit)
-    _, pins, extra = cal.source(member)
+    if member=="support":
+        from . import week9_set5_fits as previous
+        source=previous.ratings
+        review=bundle.gear.REPO/".agent-state/drive-20261129/week9/reviews/SET5-fits-ewhvs.json"
+        terminal=previous.common.gear.ROOT/"SET5-fits-ewhvs"/"COMPLETE.json"
+        if read(terminal)["review_sha256"]!=filehash(review) or not read(terminal)["verified"]:
+            raise ValueError("SET5 source review mismatch")
+        paths, _=source.inputs(source.DIARY,["data study 2.dat","data dictionary.docx","01_descriptive statistics.R"])
+        previous_pins=read(review)["pins"]
+        pins={p:previous_pins[str(p)] for p in paths}
+        extra=[review,terminal,Path(previous.__file__)]
+    else:
+        _, pins, extra = cal.source(member)
     op = bundle.BASE / "ops/op_pid.py"
     pins[op] = bundle.materialize()[op]
     return dict(inputs=[*pins, *extra, Path(cal.__file__), Path(bundle.__file__)],
                 expected=pins, operations=["execute"], cap=35000, peak=5.,
-                source="openESM " + member + ", date-checked daily ratings")
+                source=("Neubauer Study 2, original SET5 scoring and study days" if member=="support" else
+                        "openESM " + member + ", date-checked daily ratings"))
 
 
 def days(frame, member):
@@ -83,13 +97,25 @@ def fixture():
 
 
 def run(unit, directory, mode):
+    run_window(unit,directory,mode,unit.removeprefix("PID1-"),7)
+
+
+def run_window(unit, directory, mode, member, window):
     if mode != "execute":
         raise ValueError(mode)
-    member = unit[-4:]
-    table, _, _ = cal.source(member)
-    fields = sorted({name for pair in PAIRS[member] for name in pair})
-    frame = days(pd.read_csv(table, sep="\t", usecols=["id","day","date",*fields],
-                             low_memory=False), member)
+    if member=="support":
+        from . import week9_set5_fits as previous
+        frame = previous.load("ewhvs")[0].rename(columns={"ordinal":"day"})
+        if frame.id.nunique()!=1102 or not frame.day.between(1,10).all():
+            raise ValueError("Source differs from the admitted ten-day study")
+        for need,_ in PAIRS[member]:
+            frame[need]=-frame[need]
+        window=2
+    else:
+        table, _, _ = cal.source(member)
+        fields = sorted({name for pair in PAIRS[member] for name in pair})
+        frame = days(pd.read_csv(table, sep="\t", usecols=["id","day","date",*fields],
+                                 low_memory=False), member)
     pid = pd.factorize(frame.id, sort=True)[0]
     op = bundle.operator("pid")
     panels = {}
@@ -100,20 +126,26 @@ def run(unit, directory, mode):
             if not path.exists():
                 atomic(directory/"PROGRESS.json", dict(panel=name, finished=list(panels)))
                 result = op.run(pid, frame.day.to_numpy(), frame[z].to_numpy(),
-                                frame[y].to_numpy(), target=target, window=7,
+                                frame[y].to_numpy(), target=target, window=window,
                                 skip=int(target=="same"), m=.003, B=2000, n_shuffle=200, seed=41)
                 atomic(path, result)
             panels[name] = read(path)
-    atomic(directory/"execute_SUMMARY.json", dict(unit=unit, panels=panels,
+    metadata=(dict(registered_pairs=len(PAIRS[member]),window_days=window)
+              if member=="support" or unit.startswith("SEN2-") else {})
+    atomic(directory/"execute_SUMMARY.json", dict(unit=unit, panels=panels, **metadata,
         description="Each shortfall and feeling pair is filed separately. "
                     "For 0040, low-valence PAM images define distress. The skipped-day total "
                     "on the same occasion is primary. The next-day fit is descriptive."))
 
 
 def check(unit, directory):
+    return check_window(unit,directory,unit.removeprefix("PID1-"))
+
+
+def check_window(unit, directory, member):
     path = directory/"execute_SUMMARY.json"
     summary = read(path)
-    expected = {f"{z}-{y}-{target}" for z,y in PAIRS[unit[-4:]] for target in ("same","next")}
+    expected = {f"{z}-{y}-{target}" for z,y in PAIRS[member] for target in ("same","next")}
     if summary["unit"] != unit or set(summary["panels"]) != expected:
         raise ValueError("Incomplete panels")
     for name, panel in summary["panels"].items():

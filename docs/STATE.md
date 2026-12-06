@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 6. Block 17 settled all nine listed units. The six diary fits and the two Block 18 decay follow-ups have reports. The four standing-and-feeling descriptions and the Neubauer diary now have reports. Block 22 dispatches the two diary window checks in workstation Gear 1 while the named-tag retry runs on Spark in Gear 2. [Return and receipts](exchange/WEEK10_RETURN.md).
+
 December 6. Block 14 finished on both hosts. Spark released the coarse MIDUS table on 805 people. Six more diary units with 282 pairs are admitted to Block 16, subject to the shared memory floor. The open topic-and-tag calibration is filed. [Roster, reports and deadline](exchange/WEEK10_RETURN.md).
 
 Block 14 carries the running 0040 diary fit, both dependent leak readings and the MNP1 target rehearsal and dependent original panel. Diary 0039 is filed. The shared commit-memory floor is holding additional starts. [Queue and reports](exchange/WEEK10_RETURN.md).

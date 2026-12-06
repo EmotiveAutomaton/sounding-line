@@ -59,7 +59,8 @@ def file_pid(unit):
             basis += " The margin was 0.003. The source-specific calibration is pending."
     register(unit,target,dict(question="Do earlier shortfalls predict today's feeling better than their mirror in time?",
        prediction="The historical total adds predictive skill beyond the mirrored future total when the nearest day is skipped.",
-       source="openESM diary "+unit[-4:]+", original daily ratings and documented study dates.",
+       source=("Neubauer et al. (2020), Study 2. Original SET5 need ratings and the five-item negative affect mean."
+               if unit=="PID1-support" else "openESM diary "+("0039" if unit.startswith("SEN2-PID1-0039-") else unit[-4:])+", original daily ratings and documented study dates."),
        sample="Each comparison uses its own matched eligible people and days. Sample sizes in the table overlap across comparisons.",
        method=f"Average within person and study day. Compare {window}-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive.",
        verdict=verdict,basis=basis,

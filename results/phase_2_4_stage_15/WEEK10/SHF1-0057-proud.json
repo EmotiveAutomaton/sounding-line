@@ -1,0 +1,54 @@
+{
+  "unit": "SHF1-0057-proud",
+  "completed": "2026-12-06T22:57:06.350194+00:00",
+  "summary": {
+    "choices": "All six standing ratings required. Keep every validated answered-prompt position; noninteraction prompts have missing ratings. Resample whole people.",
+    "counts": {
+      "B": 2000,
+      "n_dropped": 1183,
+      "n_folds": 5,
+      "n_kept": 1020,
+      "n_people_in": 2203,
+      "n_rows": 15121,
+      "n_rows_in": 62519,
+      "n_shuffle": 200,
+      "skip": 1,
+      "window": 2
+    },
+    "descriptive_only": true,
+    "lag": {
+      "est": 0.024125365967357978,
+      "hi": 0.049474614448558885,
+      "lo": -0.002540776975349505
+    },
+    "levels": {
+      "between": {
+        "est": 0.3891733230911844,
+        "hi": 0.42745934104863453,
+        "lo": 0.3495696297335086,
+        "valid_draws": 2000
+      },
+      "people": 2122,
+      "prompts": 38458,
+      "within": {
+        "est": 0.4391630581061893,
+        "hi": 0.46060365394773023,
+        "lo": 0.41793683545641835,
+        "valid_draws": 2000
+      }
+    },
+    "shuffled": {
+      "met": 3,
+      "n": 200
+    },
+    "total": {
+      "est": 0.00015339895217125754,
+      "hi": 0.0006799625447810046,
+      "lo": -0.0003552416053238057
+    },
+    "unit": "SHF1-0057-proud"
+  },
+  "terminal_sha256": "651e68a16a852987f47bdedbb97fd4d86c56a7e149d9ec53f6fecb13418b9161",
+  "review_sha256": "b62a3c2134ea2703ae93b7edb8fa48aff44bc81f5c1887d0b55a8138831a37bf",
+  "cpu_seconds": 209.484375
+}
