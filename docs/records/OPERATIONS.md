@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2595 legacy records retained; 12 reviewed annotations; 2583 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2597 legacy records retained; 12 reviewed annotations; 2585 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 This is an additive view. Original OPS_LOG, failures and scientific instrument checks remain in their original locations. Failed calibration belongs in the science view, not silently in this bucket.
 

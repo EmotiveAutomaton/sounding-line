@@ -94338,3 +94338,23 @@ Whole-player intervals use 2,000 draws. Each of 200 controls permutes the added 
 | Derivatives over the prediction-error level | 0.01030 | 0.00722 | 0.01119 |
 
 **Curator roll-up.** Strengthens the claim that changes in recent rewards help predict a repeat player's happiness in this gambling game. First and second differences together exceeded the registered gain on every baseline. The player-half and longer shuffle controls now qualify for construction. The effect is a prediction result on this game. No curator decision is needed.
+
+### S15-W10-SPM1-0040-cal
+
+What personal-mix gain and return toward a set point can the registered diary design detect? Against the stranger, the calibrated gain was 0.036564 at a standing share of 0.02. Against the dated community, the calibrated gain was 0.04756 at a standing share of 0.1. The planted half-persistence return was detected in 5 of 10 worlds. Calibrated gain against stranger = 0.036564.
+
+Run all three supplied tables, including length-matched strangers, the shared-community and walk worlds. Each simulated world preserves the registered generator and scoring settings. The simulated mixes do not have the runs of similar days that real diaries can have. [Report and table](docs/exchange/r48/W10-SPM1-0040-cal.md).
+
+### S15-W10-SPM1-0039-cal
+
+What personal-mix gain and return toward a set point can the registered diary design detect? Against the stranger, the calibrated gain was 0.091945 at a standing share of 0.05. No planted share reached four-in-five recovery against the dated community. The planted half-persistence return was detected in 1 of 10 worlds. Calibrated gain against stranger = 0.091945.
+
+Run all three supplied tables, including length-matched strangers, the shared-community and walk worlds. Each simulated world preserves the registered generator and scoring settings. The simulated mixes do not have the runs of similar days that real diaries can have. [Report and table](docs/exchange/r48/W10-SPM1-0039-cal.md).
+
+
+| Calibration at the eligible diary dimensions | People | Median complete days | Gain margin against a matched stranger | Gain margin against the dated community | Planted return recovered |
+|---|---:|---:|---:|---:|---:|
+| 0039 | 431 | 66 | 0.091945 | No tested share qualified | 1 of 10 |
+| 0040 | 205 | 171 | 0.036564 | 0.047560 | 5 of 10 |
+
+**Curator roll-up.** Infrastructure. Neither simulated diary population recovered a planted return often enough to justify a verdict on drift. Compare the real daily ratings with their calendar-day community, report the missing community margin for 0039, and label drift descriptive in both. These simulations establish measurement limits. No curator decision is required.

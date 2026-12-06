@@ -36,7 +36,7 @@ def index():
             continue
         unit=key[4:]
         cid="S15-"+key
-        card='CAL1' if unit=='TRN1-cal' else unit.split("-")[0]
+        card='CAL1' if unit.endswith('-cal') else unit.split("-")[0]
         if cid in ids:
             continue
         seen.add(cid)
