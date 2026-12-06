@@ -65,9 +65,9 @@ qualified-event primaries from the separately labelled all-report preflight
 reference. New runtime admission requires its own verified transition. No
 theory text changes merely on packet arrival. Wake policy remains unchanged.
 
-**Current running packet, curator instruction November 13:** implement
-`docs/design/stage-15/week5/PACKET_TWO_DAY.md`, preserving its source and the
-back-half packet. Its sections 2 and 4 add table-card admission, packet fixtures,
+**Current sheet: Week 10, `docs/design/stage-15/week10/SHEET_2026-12-05.md` (Round 41). Wake when the listed block finishes, at six hours, or at a registered interrupt.**
+
+Historical Week 5 packet. Its sections 2 and 4 add table-card admission, packet fixtures,
 the activation log and a fixed review order with three explicitly commissioned
 builder queues. CPU-only Gear 2, eight counted slots, the original campaign clock,
 resource guards, full internal write-through and final-packet reporting continue.

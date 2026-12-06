@@ -1,0 +1,93 @@
+Ready work remains. The Round 41 roster is open. As of Dec 06 01:51:21 PST, 3.99 nominal local slot-hours since block 1 were outside a Week 10 reservation, including packaging time and shared capacity held for other work. Earlier studies awaiting reports: 0.
+
+# Week 10 opening return
+
+The December 5 handoff is Round 41. Week 9’s Round 40 closing table covered all 145 registered units; its settled charge was 331,080.95 CPU-seconds, with 13 sealed calls and no open reservations. [Week 9 closure](../design/stage-15/week9/ROUND40_CLOSURE.md).
+
+Week 10 opened with its own CPU Gear 2 on both hosts. Block 1 armed Dec 06 01:12:43 PST. Ceiling 3,700,000 CPU-seconds, eight shared slots, one sealed job at a time and 14 sealed calls. The approved row ceilings and allocations are in section 8. Window end December 14 at 16:00 UTC for starts, 18:00 for drain and 19:00 for final. Weekly closing table December 12 at 04:00 UTC. [Current sheet](../design/stage-15/week10/SHEET_2026-12-05.md).
+
+| Original | SHA-256 |
+|---|---|
+| Week 10 sheet | `14d074824a58492b2d3e525da3c49b86a2dd113cde1de02b761e5e88224ea7c7` |
+| Preflight bundle | `27d0410c41b88b51a3adc4e9cbde2cfaf32f53686af838a3a59abffff06ae786` |
+| Round 41 handoff | `c4882151bff4a76a62f24c7dbadc0b852f66a60e41dd5f0562d28a9e47641826` |
+
+The current line in AGENTS.md is
+
+**Current sheet: Week 10, `docs/design/stage-15/week10/SHEET_2026-12-05.md` (Round 41). Wake when the listed block finishes, at six hours, or at a registered interrupt.**
+
+## Operators
+
+Each operator ran its original selftest in a separate CPU process. All 16 exited successfully. Times below are measured wall seconds.
+
+| Operator | Exit | Seconds |
+|---|---:|---:|
+| op_awards | 0 | 4.08 |
+| op_bursts | 0 | 0.47 |
+| op_carry_forms | 0 | 6.06 |
+| op_cell_contrast | 0 | 0.79 |
+| op_dyad | 0 | 0.49 |
+| op_model_compare | 0 | 0.33 |
+| op_own_choice | 0 | 1.13 |
+| op_person_slopes | 0 | 1.73 |
+| op_pid | 0 | 4.12 |
+| op_product | 0 | 0.81 |
+| op_sensor_gap | 0 | 1.27 |
+| op_setpoint | 0 | 0.71 |
+| op_topics | 0 | 1.93 |
+| op_topics_extra | 0 | 2.25 |
+| op_trait_need | 0 | 2.70 |
+| op_votes | 0 | 1.66 |
+
+## First sealed and open work
+
+- TRN1 rehearsal started Dec 06 01:21:05 PST on the installed Spark image and finished Dec 06 01:21:18 PST, native exit 0. It returned all five registered contrasts on 96 invented writers. Each cleared its permutation band. An earlier pre-submission transport stall used zero calls. [Rehearsal report](r48/W10-TRN1-rehearsal.md).
+- TRN1 research start: Dec 06 01:29:35 PST. The enrolled roster is the previously released TOP1 population of 868 writers and 100 comments each. The seal retains all individual data. The local calibration fixes the margin before the research table is read.
+- TRN1-cal started Dec 06 01:12:58 PST on the workstation. It runs 20 invented worlds per cell at the real population shape.
+- BRS1 intake first stopped on a difference of 0.0000001354 seconds while reconstructing an 8-millisecond pause. The repaired check subtracts integer millisecond timestamps before conversion. The fixture preserves an 8-millisecond match and rejects a one-millisecond change. No timing, support or outcome rule changed.
+- BRS1 intake verified 1,399 logs from 61 writers. Its boundary and purity comparisons qualified; purity follows the verified boundary output. The below-100 support rule makes both readings descriptive. [Writing intake report](r48/W10-BRS1-intake-ms.md).
+- The independent fixed-rate phone-game unit finished. [GEN1 nested comparison](r48/W10-GEN1-nested.md). The row verdict awaits its direct and rate controls.
+- Monday’s essay table is due December 7 at 14:00 UTC and Tuesday’s refresh December 8 at 14:00 UTC. A pending study gets an explicit status line at each deadline.
+
+## Rows and units
+
+Units grouped in a cell share the stated status. A unit awaiting implementation is owned by Sounding Line. Conditional units are identified by their commissioning rule until their qualifying sources or results are known.
+
+| Row | Units | State and next action |
+|---|---|---|
+| GEN1 | GEN1-nested | completed; Sounding Line is filing its report |
+| GEN1 | GEN1-direct | runnable; shared admission waits for committed-memory headroom |
+| GEN1 | GEN1-rate | blocked — Sounding Line, qualify training-half selection for the two rate controls |
+| GEN1 | GEN1-bands | runnable; shared admission waits for committed-memory headroom |
+| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | blocked — Sounding Line; bind occasion-level need and feeling fields |
+| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | blocked — Sounding Line; bind the diary mirrors and the development game rate |
+| SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | blocked — Sounding Line; qualify the same-prompt standing contrasts |
+| STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | blocked — Sounding Line; bind the simultaneous need and stress items |
+| TUS1 | TUS1-product (both halves and their mean), TUS1-corners-H, TUS1-corners-S, TUS1-years (the main test inside each survey year) | blocked — Sounding Line; qualify the two held-out activity-score fits |
+| MNP1 | MNP1-rehearsal, MNP1-research | blocked — Sounding Line; rebuild the SLD3 selector and qualify the invented roster before the real call |
+| GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | blocked — Sounding Line; qualify within-rater gaps and the standing covariates |
+| SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
+| TRN1 | TRN1-rehearsal | completed; Sounding Line is filing its report |
+| TRN1 | TRN1-research | running |
+| TRN2 | TRN2-rehearsal, TRN2-research | blocked — Sounding Line; depends on a successful TRN1 release and its own target rehearsal |
+| TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
+| TXT1 | TXT1-rehearsal, TXT1-research | blocked — Sounding Line; qualify joint topic and tag entry; TXT1-cal precedes research |
+| TRD1 | TRD1-levels, TRD1-slopes | blocked — Sounding Line; bind baseline traits and rated needs on the same people |
+| BRS1 | BRS1-intake | completed; Sounding Line is filing its report |
+| BRS1 | BRS1-boundaries | runnable; shared admission waits for committed-memory headroom |
+| BRS1 | BRS1-purity | blocked — Sounding Line; qualified, waiting on verified BRS1-boundaries |
+| SPM1 | SPM1-0040, SPM1-0039 | blocked — Sounding Line; bind the two observed shapes and qualify the return-versus-drift comparisons |
+| SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | blocked — Sounding Line; bind the eligible PID1 diary pairs |
+| THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | blocked — Sounding Line; bind building identifiers and ordered thermal votes |
+| OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
+| CAL1 | TRN1-cal | running |
+| CAL1 | SPM1-0040-cal, SPM1-0039-cal | blocked — Sounding Line, establish actual eligible occasion counts |
+| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | blocked — Sounding Line, source shapes and registered simulators |
+| LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
+| SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | blocked — Sounding Line, qualify each primary source and its changed setting |
+| HLF2 | Two hash halves per met verdict, sized as 12 units | blocked — Sounding Line, an eligible landed verdict |
+| NUL11 | 2,000-shuffle run per met verdict, sized as 12 units | blocked — Sounding Line, an eligible landed verdict |
+| ESST | December 7 opening table and December 8 refresh | runnable for filing at the two deadlines, Sounding Line |
+| WK10T | December 12 closing table | blocked — Sounding Line, scheduled closing inventory |
+
+The sheet sizes 141 units and budgets no time for the contingent atlas and diary extensions. Its forecast for a dry roster is a planning estimate. The first line will record the observed hour when the roster actually empties.

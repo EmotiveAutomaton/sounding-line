@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. Round 41 is current. Prioritize the trait calibration, the phone-game comparison and the writing log before the Monday essay table. The atlas from TP157 enables TRN3. The opening roster names every commissioned unit and its dependency. [Week 10 status](docs/exchange/WEEK10_RETURN.md).
+
 December 5, Block 43. The 48-hour Round 40 table is filed. All 145 distinct units have a report or disposition. Both Gear 2 dispatchers are healthy. Block 44 has no qualified work. Its deadline is December 6 at 02:50:49 Pacific. [Closing table](docs/exchange/WEEK9_RETURN.md#round-40-closing-table-wkat).
 
 December 5, Block 42 deadline. Both Gear 2 dispatchers loaded the empty Block 43 roster. No scientific receipt, outstanding reservation or eligible sealed job remained. The next wake is 20:45:59 Pacific for the Round 40 closing table and source holds. [Block return](docs/exchange/WEEK9_RETURN.md).

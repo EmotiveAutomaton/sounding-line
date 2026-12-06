@@ -2613,3 +2613,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 
 | S15-W9-SET5-NUL10-diary-0056 | SET5 | descriptive shuffle control | 200 shuffles for each of 8 comparisons. The table counts each decision and repeats of the original decision. |
 | S15-W9-SET3-game-actual-prefixes-FM | SET3 | registered settings: 2 plays, usual mood met, 4 plays, usual mood met, 4 plays, response to surprise met | The table gives the repeat intervals, mean narrowing and uncertain-player shares at each play count. The fading-rate comparisons use 0.7 and carry no individual interpretation. |
+
+| S15-W10-TRN1-rehearsal | TRN1 | target rehearsal passed | The installed image and selector returned the registered five contrasts on their common roster. The planted diagonal was recovered. |
+| S15-W10-GEN1-nested | GEN1 | fixed-rate comparison filed | all standard_plus_both over standard: met. all standard_plus_slope over standard: met. The broader GEN1 conclusion requires the rate controls. |
+| S15-W10-BRS1-intake-ms | BRS1 | timing intake passed | All sessions reproduced the registered timing inputs. |

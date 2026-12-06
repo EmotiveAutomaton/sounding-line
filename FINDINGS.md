@@ -94248,3 +94248,26 @@ The actual-data rerun matched byte for byte, but the earlier calibration replay 
 **Curator roll-up · Diary control.** Narrows. Preserving each person’s rating distribution reproduced all of the usual-level decisions. The theory pass should keep stable levels separate from responses to events or needs. The shuffle obligation for 0056 is complete. Public scope is the interaction diary. No curator decision required.
 
 **Curator roll-up · Personal game settings.** Narrows. Usual mood and response to surprise repeated after four plays. The fading-rate comparisons remain descriptive and the calibration mismatch limits individual use. Keep those limits attached to the settings table. Public scope is returning game players. No curator decision required.
+
+### OPS-S15-W10 · Opening the Round 41 comparisons
+
+All 16 supplied operators passed their native selftests. The installed Spark image recovered the planted five-trait contrast on 96 invented writers through the unchanged release selector. The first fixed-rate phone-game comparison is recorded independently of its remaining rate controls. [Rehearsal](docs/exchange/r48/W10-TRN1-rehearsal.md) · [Fixed-rate comparison](docs/exchange/r48/W10-GEN1-nested.md).
+
+### S15-W10-TRN1-rehearsal
+
+Does the sealed entry recover the planted five-trait diagonal? The installed image and selector returned the registered five contrasts on their common roster. The planted diagonal was recovered. Mean diagonal contrast = 0.7468685567010309 [0.6607487668118189, 0.7573707355624869].
+
+Fit 32 topics on training writers in five folds. Estimate paired correlations less the mean absolute off-diagonal correlation, using 2,000 whole-writer draws and 200 trait permutations. The table also gives the met count among 200 shuffled copies. Invented writers verify the entry and cannot establish a relation in human writing. [Report and table](docs/exchange/r48/W10-TRN1-rehearsal.md).
+
+### S15-W10-GEN1-nested
+
+Do slope terms improve held-out happiness predictions on the phone game? all standard_plus_both over standard: met. all standard_plus_slope over standard: met. The broader GEN1 conclusion requires the rate controls. all / standard_plus_both over standard = 0.01312324366784079 [0.012025270268304333, 0.014201722252383553].
+
+Whole-player intervals use 2,000 draws. Each of 200 controls permutes the added columns together within the eligible trials of the same play. A comparison passing more than 20 shuffles is void. Twelve ratings in a short gambling game give a narrow measure of the slope of a need. The preflight did not include a second fading rate. [Report and table](docs/exchange/r48/W10-GEN1-nested.md).
+
+### S15-W10-BRS1-intake-ms
+
+Do the original writing logs reproduce the timing cohort? All sessions reproduced the registered timing inputs. before_sentence / eligible intervals = 22240.
+
+Verify raw hashes and writer ownership, then recompute each eligible interval from its two original timestamps. The writing study has 61 writers and its comparisons are descriptive under the Week 10 support rule. [Report and table](docs/exchange/r48/W10-BRS1-intake-ms.md).
+
