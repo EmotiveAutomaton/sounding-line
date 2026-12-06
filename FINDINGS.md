@@ -94379,3 +94379,44 @@ Average daily observations, standardize each item within person, subtract each d
 | Reading on the registered community comparison | Missed | Descriptive |
 
 **Curator roll-up.** Narrows the daily return claim. The dated community predicted 0040 fluctuations better than the person's own history. Personal standardization removed stable differences in average levels and used target days in the scale, so this cannot settle the existence of different average need weights. Drift remains descriptive. Carry the scaling limit and the missing 0039 margin into the essay table. No curator decision is required.
+
+### S15-W10-HLF2-GEN1-combined
+
+Does the reward-history gain recur in both player halves? All three gains cleared the margin in both player groups. No shuffled copy met the rule. Fixed rate / player half 0 = 0.01431768035864378 [0.012808592215317532, 0.015889910488532444].
+
+Split by a fixed hash of player ID. Add first and second differences of reward histories to their levels. Compare matched held-out ratings on all three baselines. Resample whole players and shuffle the difference columns together within each play. The same game and players supplied the original finding. A repeat play provides twelve ratings, and changes are derived from the same reward histories. [Report and table](docs/exchange/r48/W10-HLF2-GEN1-combined.md).
+
+### S15-W10-HLF2-GEN1-direct
+
+Does the prediction-error gain recur in both player halves? All three gains cleared the margin in both player groups. No shuffled copy met the rule. Fixed rate / player half 0 = 0.01114102917369153 [0.009843986002668958, 0.012496539757799617].
+
+Split by a fixed hash of player ID. Add first and second differences of the prediction-error history to its level. Compare matched held-out ratings on all three baselines. Resample whole players and shuffle the difference columns together within each play. The same game and players supplied the original finding. A repeat play provides twelve ratings, and changes are derived from the same reward histories. [Report and table](docs/exchange/r48/W10-HLF2-GEN1-direct.md).
+
+### S15-W10-NUL11-GEN1-combined
+
+Does the reward-history gain survive the longer shuffle check? All three estimates reproduced the parent. Zero of 2,000 shuffled copies met the rule for each baseline. Fixed rate / all players = 0.01312324366784079 [0.012025270268304333, 0.014201722252383553].
+
+Repeat the parent estimates and extend the control to 2,000 shuffles. Add first and second differences of reward histories to their levels. Compare matched held-out ratings on all three baselines. Resample whole players and shuffle the difference columns together within each play. The same game and players supplied the original finding. A repeat play provides twelve ratings, and changes are derived from the same reward histories. [Report and table](docs/exchange/r48/W10-NUL11-GEN1-combined.md).
+
+### S15-W10-NUL11-GEN1-direct
+
+Does the prediction-error gain survive the longer shuffle check? All three estimates reproduced the parent. Zero of 2,000 shuffled copies met the rule for each baseline. Fixed rate / all players = 0.010302645469332239 [0.009359862586975798, 0.011262132899103513].
+
+Repeat the parent estimates and extend the control to 2,000 shuffles. Add first and second differences of the prediction-error history to its level. Compare matched held-out ratings on all three baselines. Resample whole players and shuffle the difference columns together within each play. The same game and players supplied the original finding. A repeat play provides twelve ratings, and changes are derived from the same reward histories. [Report and table](docs/exchange/r48/W10-NUL11-GEN1-direct.md).
+
+### S15-W10-TRN2-research
+
+How does the proposed pairing rank among all assignments of traits to needs? The proposed assignment ranked 43rd of 120. The 95% whole-writer interval ran from 7th to 86th and the observed rank lay within the permutation band. Proposed pairing rank among 120 assignments = 43.0 [7.0, 86.0].
+
+Estimate all 25 trait–need rank correlations from held-out topic profiles, then the same 25 directly from marks. Rank the topic pairing among all 120 assignments. Resample whole writers 2,000 times and permute writer links 200 times. The need variables are tag projections. Both routes use the same writers and texts, so their agreement cannot independently validate those tags. [Report and table](docs/exchange/r48/W10-TRN2-research.md).
+
+
+**Block 11 comparison table.** The phone-game entries show held-out skill gains on the two-rate baseline. The writer entry shows the position of the proposed assignment, with first place highest.
+
+| Population and comparison | Estimate | Control or uncertainty |
+|---|---:|---|
+| Combined reward differences, two player halves | 0.01163 and 0.01215 | No shuffled copy passed in either half |
+| Prediction-error differences, two player halves | 0.00931 and 0.01024 | No shuffled copy passed in either half |
+| Proposed trait–need assignment, same writer roster | 43 of 120 | Whole-writer interval 7 to 86 |
+
+**Curator roll-up.** Strengthens the evidence that changes in reward history help predict happiness ratings within this phone game. Reuse of the same players limits its reach. Narrows the claim about the particular mapping of traits to needs on tag projections. The full assignment lay inside the shuffled band. Carry the distinction into the essay table and compare the open-writing atlas when it arrives. No curator decision is required. [Block 11 return](docs/exchange/WEEK10_RETURN.md).

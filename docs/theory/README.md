@@ -432,14 +432,22 @@ The first row compares each of five traits with its proposed need against that t
 | Measure | Estimate [95% whole-writer interval] | Contributors | Reading |
 |---|---:|---:|---|
 | Mean paired-minus-other topic association | −0.0265 [−0.0657, −0.0003] | 868 writers | Missed the calibrated margin of 0.0582 |
+| Rank of the proposed trait–need pairing among 120 assignments | 43 [7, 86] | 868 writers | Descriptive |
 | Association of a sentence-start pause with topic change | 0.0401 [0.0135, 0.0633] | 52 writers | Descriptive |
 | Excess topic purity between pauses, two-second threshold | −0.00236 [−0.00386, −0.00074] | 61 writers | Descriptive |
 
-Topic mix previously predicted traits in these writers. The proposed ordering of the five needs did not account for that result on the registered tag projections. The writing study found a small pause association compatible with planning a new sentence, and bursts showed slightly less single-topic concentration than the sentence-position reference. These measures concern writing behaviour. The essay's claim about a brain region in focus remains open. [Trait pairing](../exchange/r48/W10-TRN1-research.md) · [Sentence boundaries](../exchange/r48/W10-BRS1-boundaries.md) · [Writing bursts](../exchange/r48/W10-BRS1-purity.md).
+Topic mix previously predicted traits in these writers. The proposed ordering of the five needs did not account for that result on the registered tag projections. In the full table its assignment lay inside the shuffled rank band. The direct and topic routes reuse the same writers and tags. [Full assignment table](../exchange/r48/W10-TRN2-research.md). The writing study found a small pause association compatible with planning a new sentence, and bursts showed slightly less single-topic concentration than the sentence-position reference. These measures concern writing behaviour. The essay's claim about a brain region in focus remains open. [Trait pairing](../exchange/r48/W10-TRN1-research.md) · [Sentence boundaries](../exchange/r48/W10-BRS1-boundaries.md) · [Writing bursts](../exchange/r48/W10-BRS1-purity.md).
 
 ## Round 41 · Changes in rewards and momentary happiness
 
 Across 14,808 repeat players, adding both the first and second differences of the published reward sums improved held-out prediction across all three baselines. With two fading rates already in the model, the gain was 0.01368 [0.01257, 0.01483]. First differences alone missed the 0.002 margin on the training-selected single rate. The direct comparison against the prediction-error level passed on all three baselines.
+
+| Player group | Gain from both differences with two fading rates | Gain for prediction-error differences with two fading rates |
+|---|---:|---:|
+| First hash half (7,428 players) | 0.01163 | 0.00931 |
+| Second hash half (7,380 players) | 0.01215 | 0.01024 |
+
+Both gains held up in each player half. In the full roster, zero of 2,000 shuffled copies cleared the criterion on each baseline. These checks test robustness within this game. [Split players](../exchange/r48/W10-HLF2-GEN1-combined.md) · [Longer shuffle check](../exchange/r48/W10-NUL11-GEN1-direct.md).
 
 This supports a role for changes in reward history in this game's ratings. The comparison cannot establish a general controller for needs. Each play contributes twelve ratings and the preflight did not simulate a second fading rate. [Three-base comparison](../exchange/r48/W10-GEN1-rate.md).
 

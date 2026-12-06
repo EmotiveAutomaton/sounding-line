@@ -1,4 +1,10 @@
-Qualified work remains on the ready list. Both hosts are in Gear 2. The workstation finished the phone-game rate control and both daily-diary studies. Spark is running TRN2. The workstation started the combined-differences player-half check. One further player-half check and two longer shuffle checks are queued under shared admission. Earlier studies awaiting reports: 0. The sheet has not run dry.
+The Block 11 ready list emptied at 09:01 PST on December 6. Commissioned work remains. Block 12 armed at 09:10 with two qualified diary jobs. Earlier studies awaiting reports: 0.
+
+# Week 10 report · Block 11
+
+All 11 listed jobs finished and settled. The four new phone-game checks used the original repeat players. Both comparisons cleared their margin on three baselines in each player half. On the full roster, zero of 2,000 shuffles passed per baseline and comparison. The sealed trait study released 51 aggregate entries from 868 writers. The proposed assignment ranked 43rd of 120, with a whole-writer interval from 7th to 86th. Spark used four of fourteen calls through this block.
+
+[Full trait table](r48/W10-TRN2-research.md) · [Combined differences by half](r48/W10-HLF2-GEN1-combined.md) · [Direct comparison by half](r48/W10-HLF2-GEN1-direct.md) · [Combined shuffle control](r48/W10-NUL11-GEN1-combined.md) · [Direct shuffle control](r48/W10-NUL11-GEN1-direct.md).
 
 # Week 10 report · Block 6
 
@@ -77,7 +83,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | GEN1 | GEN1-direct | filed, [direct comparison](r48/W10-GEN1-direct.md) |
 | GEN1 | GEN1-rate | landed at 03:29:37 PST; [three-base comparison](r48/W10-GEN1-rate.md) |
 | GEN1 | GEN1-bands | filed, [repeat-play bands](r48/W10-GEN1-bands.md) |
-| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | blocked — Sounding Line; bind occasion-level need and feeling fields |
+| PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | 0039 and 0040 qualified and armed in Block 12. Sounding Line owns the remaining diary bindings. |
 | LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | blocked — Sounding Line; bind the diary mirrors and the development game rate |
 | SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | blocked — Sounding Line; qualify the same-prompt standing contrasts |
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | blocked — Sounding Line; bind the simultaneous need and stress items |
@@ -88,7 +94,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | TRN1 | TRN1-rehearsal | landed |
 | TRN1 | TRN1-research | filed, [registered contrasts](r48/W10-TRN1-research.md) |
 | TRN2 | TRN2-rehearsal | filed, [target rehearsal](r48/W10-TRN2-rehearsal.md) |
-| TRN2 | TRN2-research | running on Spark |
+| TRN2 | TRN2-research | Filed, [both matrices and assignment rank](r48/W10-TRN2-research.md). |
 | TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
 | TXT1 | TXT1-rehearsal, TXT1-research | blocked — Sounding Line; qualify joint topic and tag entry; TXT1-cal precedes research |
 | TRD1 | TRD1-levels, TRD1-slopes | blocked — Sounding Line; bind baseline traits and rated needs on the same people |
@@ -105,8 +111,8 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | blocked — Sounding Line, source shapes and registered simulators |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | blocked — Sounding Line, qualify each primary source and its changed setting |
-| HLF2 | Two hash halves per met verdict | Two qualified Block 11 units, combined differences and the direct level comparison; each runs both player halves |
-| NUL11 | 2,000-shuffle run per met verdict | Two qualified Block 11 units, 2,000 shuffles on each of the three bases per contrast |
+| HLF2 | Two hash halves per met verdict | Both GEN1 comparisons filed in both player halves. Subsequent units depend on other parent rows. |
+| NUL11 | 2,000-shuffle run per met verdict | Both GEN1 comparisons filed with 2,000 shuffles on each of three bases. Subsequent units depend on other parent rows. |
 | ESST | December 7 opening table and December 8 refresh | runnable for filing at the two deadlines, Sounding Line |
 | WK10T | December 12 closing table | blocked — Sounding Line, scheduled closing inventory |
 

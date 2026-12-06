@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6, Block 12. The two phone-game contrasts have both completed their split-player and longer shuffle controls. The wide sealed writer table is filed. The next workstation units compare past and future shortfalls in diaries 0039 and 0040. The next independent Spark entry is the MNP1 invented-panel rehearsal. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
+
 December 6. Round 41 is current. The trait calibration, phone-game comparison and writing study have landed. Both diary fits have landed. The two triggered player-half checks and both longer shuffle checks are qualified in Block 11. The simulations give drift descriptive status on both sources. The atlas from TP157 enables TRN3. The opening roster names every commissioned unit and its dependency. [Week 10 status](docs/exchange/WEEK10_RETURN.md).
 
 December 5, Block 43. The 48-hour Round 40 table is filed. All 145 distinct units have a report or disposition. Both Gear 2 dispatchers are healthy. Block 44 has no qualified work. Its deadline is December 6 at 02:50:49 Pacific. [Closing table](docs/exchange/WEEK9_RETURN.md#round-40-closing-table-wkat).

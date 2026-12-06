@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 6, Block 11. The final five returns complete the 11-unit block. Both dispatchers switched to Block 12, with the first two daily history comparisons qualified. The weekly ledger had settled 68,345.16 CPU-seconds and four sealed calls by Block 11. [Week 10 return](exchange/WEEK10_RETURN.md).
+
 December 6, Block 6. All nine listed Week 10 units finished. The workstation has filed the last phone-game rate control and has finished both calibrated calendar-aligned diary fits and qualified four registered phone-game follow-ups and Spark is running the separate TRN2 table after the target rehearsal passed. [Block return](exchange/WEEK10_RETURN.md).
 
 December 6. Round 41 opened on a separate Week 10 CPU Gear 2 ledger. Spark passed its TRN1 rehearsal and submitted the registered writer study. Local calibration and phone-game fits use separate slots. Week 9 closed with zero outstanding reservations. [Week 10 opening return](exchange/WEEK10_RETURN.md).
