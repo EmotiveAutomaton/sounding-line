@@ -471,7 +471,7 @@
           "review_sha256": "25a03ae8254102ebea2a80b7b6d1ac662c660ebeee19850ac3bff7b382051843",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "BRS1-boundaries",
-          "state": "queued",
+          "state": "running",
           "expected_report": "docs/exchange/r48/W10-BRS1-boundaries.md"
         },
         {
@@ -600,7 +600,7 @@
       ]
     }
   },
-  "as_of": "2026-12-06T09:49:33.361879+00:00",
+  "as_of": "2026-12-06T09:54:07.255876+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 44.4375,
     "CAL1": 0.0,
@@ -658,6 +658,7 @@
     "WK10T": 0.0
   },
   "open_reservations_cpu_seconds": {
+    "BRS1-boundaries": 24500,
     "TRN1-cal": 60000,
     "TRN1-research-transport1": 20000
   },
@@ -665,8 +666,8 @@
   "sealed_calls_used": 2,
   "sealed_calls_available": 12,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 294.6356016,
-  "week10_slot_minutes_since_open": 66.09683521666666,
+  "nominal_slot_minutes_since_open": 331.1548012,
+  "week10_slot_minutes_since_open": 77.27337421666668,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

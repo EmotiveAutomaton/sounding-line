@@ -1,4 +1,4 @@
-Ready work remains. The Round 41 roster is open. As of Dec 06 01:51:21 PST, 3.99 nominal local slot-hours since block 1 were outside a Week 10 reservation, including packaging time and shared capacity held for other work. Earlier studies awaiting reports: 0.
+Ready work remains. The Round 41 roster is open. As of Dec 06 01:54:07 PST, 4.23 nominal local slot-hours since block 1 were outside a Week 10 reservation, including packaging time and shared capacity held for other work. Earlier studies awaiting reports: 0.
 
 # Week 10 opening return
 
@@ -55,7 +55,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 
 | Row | Units | State and next action |
 |---|---|---|
-| GEN1 | GEN1-nested | completed; Sounding Line is filing its report |
+| GEN1 | GEN1-nested | landed |
 | GEN1 | GEN1-direct | runnable; shared admission waits for committed-memory headroom |
 | GEN1 | GEN1-rate | blocked — Sounding Line, qualify training-half selection for the two rate controls |
 | GEN1 | GEN1-bands | runnable; shared admission waits for committed-memory headroom |
@@ -67,14 +67,14 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | MNP1 | MNP1-rehearsal, MNP1-research | blocked — Sounding Line; rebuild the SLD3 selector and qualify the invented roster before the real call |
 | GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | blocked — Sounding Line; qualify within-rater gaps and the standing covariates |
 | SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
-| TRN1 | TRN1-rehearsal | completed; Sounding Line is filing its report |
+| TRN1 | TRN1-rehearsal | landed |
 | TRN1 | TRN1-research | running |
 | TRN2 | TRN2-rehearsal, TRN2-research | blocked — Sounding Line; depends on a successful TRN1 release and its own target rehearsal |
 | TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
 | TXT1 | TXT1-rehearsal, TXT1-research | blocked — Sounding Line; qualify joint topic and tag entry; TXT1-cal precedes research |
 | TRD1 | TRD1-levels, TRD1-slopes | blocked — Sounding Line; bind baseline traits and rated needs on the same people |
-| BRS1 | BRS1-intake | completed; Sounding Line is filing its report |
-| BRS1 | BRS1-boundaries | runnable; shared admission waits for committed-memory headroom |
+| BRS1 | BRS1-intake | landed |
+| BRS1 | BRS1-boundaries | running |
 | BRS1 | BRS1-purity | blocked — Sounding Line; qualified, waiting on verified BRS1-boundaries |
 | SPM1 | SPM1-0040, SPM1-0039 | blocked — Sounding Line; bind the two observed shapes and qualify the return-versus-drift comparisons |
 | SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | blocked — Sounding Line; bind the eligible PID1 diary pairs |
