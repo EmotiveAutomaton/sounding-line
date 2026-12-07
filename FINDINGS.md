@@ -94792,3 +94792,104 @@ Use the source's PID1 pairs and daily means. Require all seven preceding calenda
 | 0040, low social contact, against either stress or low-valence affect | 0 | 0 | No estimable interaction |
 
 **Curator roll-up.** The primary intervals in 0039 span zero. Both registered increases were undecided. The ranked and curved loneliness readings were negative, but the registered primary interval also permits a small increase. In 0040 neither outcome supplied a repeated eligible history. A complete week required a shortfall rating on every one of the preceding seven calendar days and at least two eligible days for the same person. The simulations gave everyone regularly spaced observations. Their detection rates cannot establish that the real calendars provide enough histories. [Diary 0039](docs/exchange/r48/W10-SNS1-0039.md) · [Diary 0040](docs/exchange/r48/W10-SNS1-0040.md).
+
+### S15-W10-CAL1-SNS1-0056
+
+What size of interaction can diary 0056's design detect? At the smallest tested crossing on the continuous scale, the planted share was 2%, the rule met in 24/25 and the median interaction was 0.06566. The continuous no-effect condition passed in 0/25. At the smallest tested crossing on the seven-point scale, the planted share was 10%, the rule met in 25/25 and the median interaction was 0.08566. The seven-point no-effect condition passed in 0/25. continuous / calibrated interaction margin = 0.0656602.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-0056.md).
+
+### S15-W10-SNS1-0056
+
+Does recent shortfall amplify today's feeling in the 0056 diary? Of 54 registered pairs, 0 met, 54 were undecided and 0 were void. A further descriptive reading found a wholly negative primary interval in 1 pairs with a valid product control. The continuous no-effect condition passed in 0/25. On the continuous scale the first crossing had a 2% share and margin 0.06566. The seven-point no-effect condition passed in 0/25. On the seven-point scale the first crossing had a 10% share and margin 0.08566. Registered pairs meeting the positive interaction rule = 0.
+
+Require today's ratings and all seven preceding calendar days of shortfall, with at least two eligible days per person. Scale the feeling by its pooled within-person spread. Fit 2,000 participant resamples and 200 shuffles per estimable pair without a margin. The two pure-product decisions are descriptive. Several feelings can be rated by the same people on the same days. The per-pair intervals are unadjusted. A positive interaction for a positively worded feeling has a different meaning from an increase in distress. Complete-week selection and calendar missingness can limit sensitivity. [Report and table](docs/exchange/r48/W10-SNS1-0056.md).
+
+### S15-W10-CAL1-SNS1-0057
+
+What size of interaction can diary 0057's design detect? At the smallest tested crossing on the continuous scale, the planted share was 1%, the rule met in 25/25 and the median interaction was 0.04423. The continuous no-effect condition passed in 1/25. At the smallest tested crossing on the seven-point scale, the planted share was 5%, the rule met in 25/25 and the median interaction was 0.04287. The seven-point no-effect condition passed in 1/25. continuous / calibrated interaction margin = 0.0442287.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-0057.md).
+
+### S15-W10-SNS1-0057
+
+Does recent shortfall amplify today's feeling in the 0057 diary? Of 64 registered pairs, 4 met, 58 were undecided and 2 were void. A further descriptive reading found a wholly negative primary interval in 4 pairs with a valid product control. The continuous no-effect condition passed in 1/25. On the continuous scale the first crossing had a 1% share and margin 0.04423. The seven-point no-effect condition passed in 1/25. On the seven-point scale the first crossing had a 5% share and margin 0.04287. Registered pairs meeting the positive interaction rule = 4.
+
+Require today's ratings and all seven preceding calendar days of shortfall, with at least two eligible days per person. Scale the feeling by its pooled within-person spread. Fit 2,000 participant resamples and 200 shuffles per estimable pair without a margin. The two pure-product decisions are descriptive. Several feelings can be rated by the same people on the same days. The per-pair intervals are unadjusted. A positive interaction for a positively worded feeling has a different meaning from an increase in distress. Complete-week selection and calendar missingness can limit sensitivity. [Report and table](docs/exchange/r48/W10-SNS1-0057.md).
+
+### S15-W10-CAL1-SNS1-0063
+
+What size of interaction can diary 0063's design detect? At the smallest tested crossing on the continuous scale, the planted share was 10%, the rule met in 20/25 and the median interaction was 0.12059. The continuous no-effect condition passed in 0/25. The seven-point response never reached four-in-five recovery in the mixtures tested. The seven-point no-effect condition passed in 3/25. continuous / calibrated interaction margin = 0.12059.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-0063.md).
+
+### S15-W10-SNS1-0063
+
+Does recent shortfall amplify today's feeling in the 0063 diary? Of 40 registered pairs, 0 met, 0 were undecided and 40 were void. A further descriptive reading found a wholly negative primary interval in 0 pairs with a valid product control. The continuous no-effect condition passed in 0/25. On the continuous scale the first crossing had a 10% share and margin 0.12059. The seven-point no-effect condition passed in 3/25. No tested mixture reached four-in-five recovery on the seven-point scale. Registered pairs meeting the positive interaction rule = 0.
+
+Require today's ratings and all seven preceding calendar days of shortfall, with at least two eligible days per person. Scale the feeling by its pooled within-person spread. Fit 2,000 participant resamples and 200 shuffles per estimable pair without a margin. The two pure-product decisions are descriptive. Several feelings can be rated by the same people on the same days. The per-pair intervals are unadjusted. A positive interaction for a positively worded feeling has a different meaning from an increase in distress. Complete-week selection and calendar missingness can limit sensitivity. [Report and table](docs/exchange/r48/W10-SNS1-0063.md).
+
+### S15-W10-CAL1-SNS1-0064
+
+What size of interaction can diary 0064's design detect? At the smallest tested crossing on the continuous scale, the planted share was 1%, the rule met in 21/25 and the median interaction was 0.04215. The continuous no-effect condition passed in 0/25. At the smallest tested crossing on the seven-point scale, the planted share was 10%, the rule met in 25/25 and the median interaction was 0.07855. The seven-point no-effect condition passed in 1/25. continuous / calibrated interaction margin = 0.0421524.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-0064.md).
+
+### S15-W10-SNS1-0064
+
+Does recent shortfall amplify today's feeling in the 0064 diary? Of 7 registered pairs, 0 met, 7 were undecided and 0 were void. A further descriptive reading found a wholly negative primary interval in 0 pairs with a valid product control. The continuous no-effect condition passed in 0/25. On the continuous scale the first crossing had a 1% share and margin 0.04215. The seven-point no-effect condition passed in 1/25. On the seven-point scale the first crossing had a 10% share and margin 0.07855. Registered pairs meeting the positive interaction rule = 0.
+
+Require today's ratings and all seven preceding calendar days of shortfall, with at least two eligible days per person. Scale the feeling by its pooled within-person spread. Fit 2,000 participant resamples and 200 shuffles per estimable pair without a margin. The two pure-product decisions are descriptive. Several feelings can be rated by the same people on the same days. The per-pair intervals are unadjusted. A positive interaction for a positively worded feeling has a different meaning from an increase in distress. Complete-week selection and calendar missingness can limit sensitivity. [Report and table](docs/exchange/r48/W10-SNS1-0064.md).
+
+### S15-W10-CAL1-SNS1-0070
+
+What size of interaction can diary 0070's design detect? The continuous response never reached four-in-five recovery in the mixtures tested. The continuous no-effect condition passed in 0/25. The seven-point response never reached four-in-five recovery in the mixtures tested. The seven-point no-effect condition passed in 0/25. CONT / NONE / B = 200.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-0070.md).
+
+### S15-W10-SNS1-0070
+
+Does recent shortfall amplify today's feeling in the 0070 diary? Of 40 registered pairs, 0 met, 0 were undecided and 40 were void. A further descriptive reading found a wholly negative primary interval in 0 pairs with a valid product control. The continuous no-effect condition passed in 0/25. No tested mixture reached four-in-five recovery on the continuous scale. The seven-point no-effect condition passed in 0/25. No tested mixture reached four-in-five recovery on the seven-point scale. Registered pairs meeting the positive interaction rule = 0.
+
+Require today's ratings and all seven preceding calendar days of shortfall, with at least two eligible days per person. Scale the feeling by its pooled within-person spread. Fit 2,000 participant resamples and 200 shuffles per estimable pair without a margin. The two pure-product decisions are descriptive. Several feelings can be rated by the same people on the same days. The per-pair intervals are unadjusted. A positive interaction for a positively worded feeling has a different meaning from an increase in distress. Complete-week selection and calendar missingness can limit sensitivity. [Report and table](docs/exchange/r48/W10-SNS1-0070.md).
+
+### S15-W10-CAL1-SNS1-0072
+
+What size of interaction can diary 0072's design detect? At the smallest tested crossing on the continuous scale, the planted share was 1%, the rule met in 24/25 and the median interaction was 0.04396. The continuous no-effect condition passed in 0/25. At the smallest tested crossing on the seven-point scale, the planted share was 5%, the rule met in 22/25 and the median interaction was 0.03411. The seven-point no-effect condition passed in 0/25. continuous / calibrated interaction margin = 0.0439565.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-0072.md).
+
+### S15-W10-SNS1-0072
+
+Does recent shortfall amplify today's feeling in the 0072 diary? Of 77 registered pairs, 1 met, 76 were undecided and 0 were void. A further descriptive reading found a wholly negative primary interval in 2 pairs with a valid product control. The continuous no-effect condition passed in 0/25. On the continuous scale the first crossing had a 1% share and margin 0.04396. The seven-point no-effect condition passed in 0/25. On the seven-point scale the first crossing had a 5% share and margin 0.03411. Registered pairs meeting the positive interaction rule = 1.
+
+Require today's ratings and all seven preceding calendar days of shortfall, with at least two eligible days per person. Scale the feeling by its pooled within-person spread. Fit 2,000 participant resamples and 200 shuffles per estimable pair without a margin. The two pure-product decisions are descriptive. Several feelings can be rated by the same people on the same days. The per-pair intervals are unadjusted. A positive interaction for a positively worded feeling has a different meaning from an increase in distress. Complete-week selection and calendar missingness can limit sensitivity. [Report and table](docs/exchange/r48/W10-SNS1-0072.md).
+
+### S15-W10-CAL1-SNS1-support
+
+What size of interaction can diary support's design detect? At the smallest tested crossing on the continuous scale, the planted share was 1%, the rule met in 24/25 and the median interaction was 0.03995. The continuous no-effect condition passed in 0/25. At the smallest tested crossing on the seven-point scale, the planted share was 5%, the rule met in 21/25 and the median interaction was 0.04401. The seven-point no-effect condition passed in 1/25. continuous / calibrated interaction margin = 0.0399469.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-support.md).
+
+### S15-W10-SNS1-support
+
+Does recent shortfall amplify today's feeling in the support diary? Of 3 registered pairs, 0 met, 3 were undecided and 0 were void. A further descriptive reading found a wholly negative primary interval in 0 pairs with a valid product control. The continuous no-effect condition passed in 0/25. On the continuous scale the first crossing had a 1% share and margin 0.03995. The seven-point no-effect condition passed in 1/25. On the seven-point scale the first crossing had a 5% share and margin 0.04401. Registered pairs meeting the positive interaction rule = 0.
+
+Require today's ratings and all seven preceding calendar days of shortfall, with at least two eligible days per person. Scale the feeling by its pooled within-person spread. Fit 2,000 participant resamples and 200 shuffles per estimable pair without a margin. The two pure-product decisions are descriptive. Several feelings can be rated by the same people on the same days. The per-pair intervals are unadjusted. A positive interaction for a positively worded feeling has a different meaning from an increase in distress. Complete-week selection and calendar missingness can limit sensitivity. [Report and table](docs/exchange/r48/W10-SNS1-support.md).
+
+
+## Round 41 · Sensitivity to recent shortfall across the remaining diary shelf
+
+Does last week's shortfall alter how a person rates today's feeling? Use the same signed need and feeling pairs as PID1. The table counts overlapping pair-level tests after requiring seven preceding calendar days and two eligible days per person. Intervals resample whole people.
+
+| Diary | Registered pairs | Positive rule met | Undecided | Void | Negative primary interval with a valid control |
+|---|---:|---:|---:|---:|---:|
+| 0056 | 54 | 0 | 54 | 0 | 1 |
+| 0057 | 64 | 4 | 58 | 2 | 4 |
+| 0063 | 40 | 0 | 0 | 40 | 0 |
+| 0064 | 7 | 0 | 7 | 0 | 0 |
+| 0070 | 40 | 0 | 0 | 40 | 0 |
+| 0072 | 77 | 1 | 76 | 0 | 2 |
+| support | 3 | 0 | 3 | 0 | 0 |
+
+**Curator roll-up.** Across seven further diaries, five of 285 pairs met the registered positive interaction rule. Seven pairs had a wholly negative primary interval with a valid control. The comparisons share participants and use unadjusted intervals. The four positive pairs in 0057 involved admiration shortfall with self-esteem, enthusiasm and worry about children's health, and respect shortfall with comfort. The positive pair in 0072 linked feeling unappreciated with parental exhaustion (0.065, 95% interval 0.005 to 0.139, 251 people). Higher self-esteem, enthusiasm or comfort has a different interpretation from greater distress. No eligible repeated history survived the complete-week rule in 0063 or 0070. [0057](docs/exchange/r48/W10-SNS1-0057.md) · [0072](docs/exchange/r48/W10-SNS1-0072.md).

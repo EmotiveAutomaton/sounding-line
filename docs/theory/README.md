@@ -532,3 +532,17 @@ The December 5 sheet predicts that the preceding week's shortfall steepens the a
 | 0040, low social contact, against either stress or low-valence affect | 0 | 0 | No estimable interaction |
 
 Neither depressed-mood comparison settled the prediction in diary 0039. In 0040 no participant supplied two eligible histories for either outcome, so the diary gave no estimate. Requiring all seven preceding days restricts the result to regularly observed weeks. [Diary 0039](../exchange/r48/W10-SNS1-0039.md) · [Diary 0040](../exchange/r48/W10-SNS1-0040.md).
+
+The remaining seven diaries gave the following pair-level readings using the same complete-week rule. A negative primary interval describes a weaker association after greater shortfall. Counts overlap across feelings.
+
+| Diary | Registered pairs | Positive rule met | Undecided | Void | Negative primary interval with a valid control |
+|---|---:|---:|---:|---:|---:|
+| 0056 | 54 | 0 | 54 | 0 | 1 |
+| 0057 | 64 | 4 | 58 | 2 | 4 |
+| 0063 | 40 | 0 | 0 | 40 | 0 |
+| 0064 | 7 | 0 | 7 | 0 | 0 |
+| 0070 | 40 | 0 | 0 | 40 | 0 |
+| 0072 | 77 | 1 | 76 | 0 | 2 |
+| support | 3 | 0 | 3 | 0 | 0 |
+
+The four positive pairs in 0057 involved admiration shortfall with self-esteem, enthusiasm and worry about children's health, and respect shortfall with comfort. The positive pair in 0072 linked feeling unappreciated with parental exhaustion (0.065, 95% interval 0.005 to 0.139, 251 people). Higher self-esteem, enthusiasm or comfort has a different interpretation from greater distress. No eligible repeated history survived the complete-week rule in 0063 or 0070. The five positive fits are source-specific and await the registered participant splits and longer shuffle checks. [Status diary](../exchange/r48/W10-SNS1-0057.md) · [Parent diary](../exchange/r48/W10-SNS1-0072.md).

@@ -1,4 +1,30 @@
-Block 29 drained at 17:38 PST Sunday. Block 30 started at 17:42 PST with seven source-sized diary calibrations for the workstation's single Gear 1 CPU slot. Spark has a free Gear 2 slot and an empty ready list while TRN3 awaits the engine's ATLAS41. Zero earlier inventoried studies lack a report.
+Block 31 drained at 17:52 PST Sunday. Block 32 opened at 17:54 PST with three source-sized history calibrations in the workstation’s single Gear 1 slot. Spark has a free Gear 2 slot and an empty ready list while TRN3 awaits ATLAS41. Zero earlier inventoried studies lack a report.
+
+## December 6 · All registered diary interaction pairs
+
+Across seven further diaries, five of 285 pairs met the registered positive interaction rule. Seven pairs had a wholly negative primary interval with a valid control. The comparisons share participants and use unadjusted intervals. The four positive pairs in 0057 involved admiration shortfall with self-esteem, enthusiasm and worry about children's health, and respect shortfall with comfort. The positive pair in 0072 linked feeling unappreciated with parental exhaustion (0.065, 95% interval 0.005 to 0.139, 251 people). Higher self-esteem, enthusiasm or comfort has a different interpretation from greater distress. No eligible repeated history survived the complete-week rule in 0063 or 0070.
+
+| Diary | Registered pairs | Positive rule met | Undecided | Void | Negative primary interval with a valid control |
+|---|---:|---:|---:|---:|---:|
+| 0056 | 54 | 0 | 54 | 0 | 1 |
+| 0057 | 64 | 4 | 58 | 2 | 4 |
+| 0063 | 40 | 0 | 0 | 40 | 0 |
+| 0064 | 7 | 0 | 7 | 0 | 0 |
+| 0070 | 40 | 0 | 0 | 40 | 0 |
+| 0072 | 77 | 1 | 76 | 0 | 2 |
+| support | 3 | 0 | 3 | 0 | 0 |
+
+Each diary's figures and source-size calibration are paired below. For 0063, the seven-point simulator passed in 3 of 25 no-effect worlds and no tested mixture reached four-in-five recovery. For 0070, neither simulated response scale reached four-in-five.
+
+| Diary | Registered pairs and decisions | Invented-world reference |
+|---|---|---|
+| 0056 | [Diary](r48/W10-SNS1-0056.md) | [Calibration](r48/W10-CAL1-SNS1-0056.md) |
+| 0057 | [Diary](r48/W10-SNS1-0057.md) | [Calibration](r48/W10-CAL1-SNS1-0057.md) |
+| 0063 | [Diary](r48/W10-SNS1-0063.md) | [Calibration](r48/W10-CAL1-SNS1-0063.md) |
+| 0064 | [Diary](r48/W10-SNS1-0064.md) | [Calibration](r48/W10-CAL1-SNS1-0064.md) |
+| 0070 | [Diary](r48/W10-SNS1-0070.md) | [Calibration](r48/W10-CAL1-SNS1-0070.md) |
+| 0072 | [Diary](r48/W10-SNS1-0072.md) | [Calibration](r48/W10-CAL1-SNS1-0072.md) |
+| support | [Diary](r48/W10-SNS1-support.md) | [Calibration](r48/W10-CAL1-SNS1-support.md) |
 
 ## December 6 · Standing checks and sensitivity to a week of unmet need
 
@@ -192,13 +218,13 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | BRS1 | BRS1-boundaries | filed, [sentence starts](r48/W10-BRS1-boundaries.md) |
 | BRS1 | BRS1-purity | filed, [writing bursts](r48/W10-BRS1-purity.md) |
 | SPM1 | SPM1-0040, SPM1-0039 | Landed on the released calendar dates. [0040](r48/W10-SPM1-0040.md) · [0039](r48/W10-SPM1-0039.md). |
-| SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | 0039 and 0040 filed. Block 30 calibrates the remaining seven diary sizes. Sounding Line owns the remaining fits. |
+| SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | All nine real diary units and their calibrations are filed. Five pair-level positives trigger participant splits and longer shuffle checks. |
 | THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | blocked — Sounding Line; bind building identifiers and ordered thermal votes |
 | OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
-| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven are listed in Block 30. |
-| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven are listed in Block 30. |
-| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven are listed in Block 30. |
-| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven are listed in Block 30. |
+| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. Block 32 carries three PID1 calibrations. |
+| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. Block 32 carries three PID1 calibrations. |
+| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. Block 32 carries three PID1 calibrations. |
+| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. Block 32 carries three PID1 calibrations. |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units landed. The ambition sensitivity without the partner-level curve is filed. |
 | HLF2 | Two hash halves per met verdict | Both GEN1 comparisons filed in both player halves. The registered ambition and intelligence checks are filed. |

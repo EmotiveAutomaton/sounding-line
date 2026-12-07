@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2658 legacy records retained; 12 reviewed annotations; 2646 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2672 legacy records retained; 12 reviewed annotations; 2660 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1595,6 +1595,13 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-CAL1-PID1-0040](../../results/phase_2_4_stage_15/WEEK10/CAL1-PID1-0040.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94621) |
 | [S15-W10-CAL1-SNS1-0039](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-0039.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94757) |
 | [S15-W10-CAL1-SNS1-0040](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-0040.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94769) |
+| [S15-W10-CAL1-SNS1-0056](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-0056.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94796) |
+| [S15-W10-CAL1-SNS1-0057](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-0057.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94808) |
+| [S15-W10-CAL1-SNS1-0063](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-0063.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94820) |
+| [S15-W10-CAL1-SNS1-0064](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-0064.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94832) |
+| [S15-W10-CAL1-SNS1-0070](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-0070.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94844) |
+| [S15-W10-CAL1-SNS1-0072](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-0072.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94856) |
+| [S15-W10-CAL1-SNS1-support](../../results/phase_2_4_stage_15/WEEK10/CAL1-SNS1-support.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94868) |
 | [S15-W10-CAL1-STR1-0039-standin](../../results/phase_2_4_stage_15/WEEK10/CAL1-STR1-0039-standin.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94671) |
 | [S15-W10-CAL1-STR1-0040](../../results/phase_2_4_stage_15/WEEK10/CAL1-STR1-0040.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94653) |
 | [S15-W10-CAL1-STR1-0070](../../results/phase_2_4_stage_15/WEEK10/CAL1-STR1-0070.json) | unknown / unreviewed | unknown | constructed calibration / none recorded | [original](../../FINDINGS.md#L94665) |
@@ -1638,6 +1645,13 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-SHF1-0057-proud](../../results/phase_2_4_stage_15/WEEK10/SHF1-0057-proud.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L94557) |
 | [S15-W10-SNS1-0039](../../results/phase_2_4_stage_15/WEEK10/SNS1-0039.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L94763) |
 | [S15-W10-SNS1-0040](../../results/phase_2_4_stage_15/WEEK10/SNS1-0040.json) | unknown / unreviewed | unknown | void / none recorded | [original](../../FINDINGS.md#L94775) |
+| [S15-W10-SNS1-0056](../../results/phase_2_4_stage_15/WEEK10/SNS1-0056.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L94802) |
+| [S15-W10-SNS1-0057](../../results/phase_2_4_stage_15/WEEK10/SNS1-0057.json) | unknown / unreviewed | unknown | positive in some pairs / none recorded | [original](../../FINDINGS.md#L94814) |
+| [S15-W10-SNS1-0063](../../results/phase_2_4_stage_15/WEEK10/SNS1-0063.json) | unknown / unreviewed | unknown | void / none recorded | [original](../../FINDINGS.md#L94826) |
+| [S15-W10-SNS1-0064](../../results/phase_2_4_stage_15/WEEK10/SNS1-0064.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L94838) |
+| [S15-W10-SNS1-0070](../../results/phase_2_4_stage_15/WEEK10/SNS1-0070.json) | unknown / unreviewed | unknown | void / none recorded | [original](../../FINDINGS.md#L94850) |
+| [S15-W10-SNS1-0072](../../results/phase_2_4_stage_15/WEEK10/SNS1-0072.json) | unknown / unreviewed | unknown | positive in some pairs / none recorded | [original](../../FINDINGS.md#L94862) |
+| [S15-W10-SNS1-support](../../results/phase_2_4_stage_15/WEEK10/SNS1-support.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L94874) |
 | [S15-W10-SPM1-0039](../../results/phase_2_4_stage_15/WEEK10/SPM1-0039.json) | unknown / unreviewed | unknown | combined prediction undecided / none recorded | [original](../../FINDINGS.md#L94368) |
 | [S15-W10-SPM1-0039-cal](../../results/phase_2_4_stage_15/WEEK10/SPM1-0039-cal.json) | unknown / unreviewed | unknown | margins filed; drift descriptive / none recorded | [original](../../FINDINGS.md#L94348) |
 | [S15-W10-SPM1-0040](../../results/phase_2_4_stage_15/WEEK10/SPM1-0040.json) | unknown / unreviewed | unknown | missed against dated community / none recorded | [original](../../FINDINGS.md#L94362) |

@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. The nine diary interaction units and their calibrations are filed. Four pairs in 0057 and one pair in 0072 trigger the registered participant splits and extended shuffles. Three diary history calibrations are in Block 32. [Week 10 return](docs/exchange/WEEK10_RETURN.md).
+
 December 6. GAP1's first-source curve sensitivity, both rater splits and both longer shuffles are filed. SNS1's first two diary fits and calibrations are filed. The next block measures sensitivity at the other seven diary sizes. [Open and completed units](docs/exchange/WEEK10_RETURN.md).
 
 December 6. GAP1's ambition, intelligence and neighbourhood-income comparisons and their source-sized simulations are filed. Block 28 carries the registered ambition sensitivity, two rater-half checks, two shuffle checks and the first two SNS1 simulations. The real SNS1 fits still need suitable pairs of need items. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).

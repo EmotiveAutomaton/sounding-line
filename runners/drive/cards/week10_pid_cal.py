@@ -18,18 +18,38 @@ from runners.stage14.common import atomic, filehash, read
 
 UNITS = {"CAL1-PID1-0039": ("0039", "a"), "CAL1-PID1-0040": ("0040", "b")}
 PROGRAMS = ("pf_pid", "pf_pid_skip")
+# These three PID1 rosters use the same seven-day window as the supplied
+# skipped-day simulator. Each has at least 16 observed days at its median.
+EXTENDED = {f"CAL1-PID1-{member}":member for member in ("0056","0064","0072")}
+
+
+def prior_shape(member):
+    root = bundle.gear.ROOT / ("CAL1-SNS1-"+member)
+    summary, terminal = root/"execute_SUMMARY.json", root/"COMPLETE.json"
+    receipt = read(terminal)
+    if not receipt["verified"] or receipt["results"][summary.name] != filehash(summary):
+        raise ValueError("Unverified source-sized calendar")
+    shape_record = read(summary)
+    if shape_record["days"] < 16:
+        raise ValueError("This route uses seven-day windows")
+    return summary, terminal, shape_record
 
 
 def design(unit):
-    member, _ = UNITS[unit]
-    _, pins, docs = source.source(member)
+    if unit in EXTENDED:
+        member = EXTENDED[unit]
+        summary, terminal, _ = prior_shape(member)
+        pins, docs = {p:filehash(p) for p in (summary,terminal)}, []
+    else:
+        member, _ = UNITS[unit]
+        _, pins, docs = source.source(member)
     manifest = bundle.materialize()
     for name in ("pf_pid.py", "pf_pid_skip.py", "ops/op_pid.py"):
         path = bundle.BASE/name
         pins[path] = manifest[path]
     return dict(inputs=[*pins, *docs, Path(source.__file__), Path(bundle.__file__), Path(__file__)],
                 expected=pins, operations=["execute"], peak=6.0,
-                cap=30000 if member == "0039" else 65000, source="Invented diaries; count-only openESM "+member)
+                cap=15000 if unit in EXTENDED else (30000 if member == "0039" else 65000), source="Invented diaries; count-only openESM "+member)
 
 
 def shape(frame):
@@ -51,17 +71,24 @@ def fixture():
 def run(unit, directory, mode):
     if mode != "execute":
         raise ValueError(mode)
-    member, label = UNITS[unit]
-    table, _, _ = source.source(member)
-    people, days = shape(pd.read_csv(table, sep="\t", usecols=["id", "day"], low_memory=False))
+    if unit in EXTENDED:
+        member = EXTENDED[unit]
+        _, _, counted = prior_shape(member)
+        people, days = counted["people"], counted["days"]
+        label = "d"
+    else:
+        member, label = UNITS[unit]
+        table, _, _ = source.source(member)
+        people, days = shape(pd.read_csv(table, sep="\t", usecols=["id", "day"], low_memory=False))
     if people < 2 or days < 16:
         raise ValueError("Insufficient support for registered seven-day simulation")
     bundle.operator("pid")
     tables = {}
     for name in PROGRAMS:
         pf = importlib.import_module(name)
-        template, = [s for s in pf.SHAPES if s[0] == label]
-        adapted = (label, people, days, *template[3:])
+        label_used = "a" if unit in EXTENDED and name == "pf_pid_skip" else label
+        template, = [s for s in pf.SHAPES if s[0] == label_used]
+        adapted = (label_used, people, days, *template[3:])
         output = directory/(name+".tsv")
         if not output.exists():
             tmp = directory/(name+".tmp")
