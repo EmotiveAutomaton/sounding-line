@@ -24,6 +24,9 @@ REPS = 20
 
 
 def design(unit):
+    if unit.startswith("CAL1-STR1-"):
+        from . import week10_stress_cal as stress
+        return stress.design(unit)
     if unit.startswith("CAL1-PID1-"):
         from . import week10_pid_cal as pid
         return pid.design(unit)
@@ -41,6 +44,8 @@ def design(unit):
 
 
 def fixture():
+    from . import week10_stress_cal as stress
+    assert stress.fixture()
     from . import week10_pid_cal as pid
     assert pid.fixture()
     from . import week10_spm_cal as spm
@@ -54,6 +59,9 @@ def fixture():
 
 
 def run(unit, directory, mode):
+    if unit.startswith("CAL1-STR1-"):
+        from . import week10_stress_cal as stress
+        return stress.run(unit, directory, mode)
     if unit.startswith("CAL1-PID1-"):
         from . import week10_pid_cal as pid
         return pid.run(unit, directory, mode)
@@ -99,6 +107,9 @@ def run(unit, directory, mode):
 
 
 def check(unit,directory):
+    if unit.startswith("CAL1-STR1-"):
+        from . import week10_stress_cal as stress
+        return stress.check(unit,directory)
     if unit.startswith("CAL1-PID1-"):
         from . import week10_pid_cal as pid
         return pid.check(unit, directory)

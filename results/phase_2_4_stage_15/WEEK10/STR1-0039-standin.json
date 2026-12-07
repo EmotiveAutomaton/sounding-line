@@ -1,0 +1,67 @@
+{
+  "unit": "STR1-0039-standin",
+  "completed": "2026-12-07T00:52:53.548141+00:00",
+  "summary": {
+    "complete_days": 27768,
+    "items": [
+      "covid_anxiety",
+      "loneliness",
+      "left_out"
+    ],
+    "people_in": 515,
+    "result": {
+      "bands": {
+        "carry_s": 0.0001609631795141752,
+        "explained": 0.0002526742671570134
+      },
+      "carry_e": {
+        "est": 0.3415234934749401,
+        "hi": 0.37378229858565004,
+        "lo": 0.31173457611644984
+      },
+      "carry_s": {
+        "est": 0.3529804087490426,
+        "hi": 0.3848226102893821,
+        "lo": 0.32380636168976895
+      },
+      "counts": {
+        "B": 2000,
+        "n_pairs": 23768,
+        "n_people": 492,
+        "n_rows_in": 27768,
+        "n_rows_used": 27726,
+        "n_shuffle": 200
+      },
+      "explained": {
+        "est": 0.013044122746780129,
+        "hi": 0.018206797515128173,
+        "lo": 0.007766484162302684
+      },
+      "ratio": {
+        "est": 0.9675423479883611,
+        "hi": 0.977726372736932,
+        "lo": 0.956957659627235
+      },
+      "shuffles": {
+        "stress_is_residual": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "shuffles_link": {
+        "stress_is_residual": {
+          "met": 0,
+          "n": 200
+        }
+      }
+    },
+    "unit": "STR1-0039-standin",
+    "verdict": {
+      "reason": "ratio [0.957, 0.978] above 0.50",
+      "verdict": "missed"
+    }
+  },
+  "terminal_sha256": "4a7673bd3d2a0fc0bcdb6f0d2a0b311ba5989b69c3d9952d27912c8c927a26aa",
+  "review_sha256": "8811f5b8c195c49ab95d8cfebde5e03e8a9e64a930f6356929d523493e2f15a0",
+  "cpu_seconds": 3.5625
+}

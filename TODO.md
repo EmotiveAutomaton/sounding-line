@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. The primary running-total calibration is filed for diaries 0039 and 0040. STR1 has three direct stress reports and a separately labelled anxiety comparison. Their four source-size calibrations are filed. At the five-day size the positive rule recovered none of 60 planted worlds. [Reports and outstanding units](docs/exchange/WEEK10_RETURN.md).
+
 December 6. TXT1, both diary-window sensitivities and the four TUS1 units have reports. The two CAL1 diary calibrations qualified for Block 24. The engine owns the ATLAS41 handoff for TRN3. [Week 10 return and next units](docs/exchange/WEEK10_RETURN.md).
 
 December 6. The six remaining openESM PID1 fits and both dependent status-diary decay checks have reports. The support diary and four SHF1 descriptions are filed. The two registered diary window sensitivities have qualified; the game decay fit remains open. TXT1 is on its final registered call. [Week 10 return](docs/exchange/WEEK10_RETURN.md).

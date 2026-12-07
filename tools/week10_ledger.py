@@ -62,7 +62,7 @@ def index():
             pursuit='Apply the registered row and branch rules in the Week 10 sheet.',warrant=s['method'],
             public_wording=note,detail='WEEK10/'+unit+'.json',source=dict(file='FINDINGS.md',line=0,anchor=anchor,source_sha256=''),
             supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],
-            theory_claims=[],activation=[],by_construction=unit.endswith(('rehearsal','-cal'))))
+            theory_claims=[],activation=[],by_construction=card=='CAL1' or unit.endswith('rehearsal')))
     if not seen:
         return
     append(ROOT/'FINDINGS.md',logs['findings'])

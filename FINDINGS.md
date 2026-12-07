@@ -94611,3 +94611,66 @@ Does company add more meaning in activities that otherwise score higher? 2010 jo
 
 Divide meaning by its standard deviation across the registered episodes. Learn activity and company scores on the other half of respondents. Fit the product within respondent with a 0.016 margin, 2,000 whole-respondent resamples and 200 shuffles. A joint positive reading requires both the interaction and the lift-ratio checks. Company is a proxy for passing something on, and activity family is a proxy for competence. Respondents usually rated three episodes. Scale curvature can change an interaction. Early activity selection was imperfect and 2021 covered March to December. Findings describe the unweighted sample. [Report and table](docs/exchange/r48/W10-TUS1-years.md).
 
+
+### S15-W10-CAL1-PID1-0039
+
+Can the running-total test distinguish present from past shortfalls in diary 0039? The skipped-day rule passed in 0/30 no-carry worlds, including 0/10 with a persistent current need only. It recovered 60/60 worlds containing a planted total and passed in 4/200 shuffled copies. Days nearest the rating omitted / false calls across three no-carry settings = 0.0.
+
+Run both supplied programs at the observed roster size and median number of distinct days. Compare past with mirrored future ratings. Rates are raw verdicts, with pooled shuffle counts shown separately. The med_ fields are medians across worlds, including medians of individual interval endpoints. The cover fields report coverage of a planted decay rate. A blank estimate means the quantity was undefined. The simulations match the source roster and median day count. They simulate regular days with 10% missing and use a decision margin of 0.005. Sensitivity at the real margin of 0.003 was unmeasured. With adjacent days included, the original total rule passed in 2/15 current-need-only worlds. [Report and table](docs/exchange/r48/W10-CAL1-PID1-0039.md).
+
+### S15-W10-CAL1-PID1-0040
+
+Can the running-total test distinguish present from past shortfalls in diary 0040? The skipped-day rule passed in 2/30 no-carry worlds, including 2/10 with a persistent current need only. It recovered 60/60 worlds containing a planted total and passed in 2/200 shuffled copies. Days nearest the rating omitted / false calls across three no-carry settings = 0.06666666666666667.
+
+Run both supplied programs at the observed roster size and median number of distinct days. Compare past with mirrored future ratings. Rates are raw verdicts, with pooled shuffle counts shown separately. The med_ fields are medians across worlds, including medians of individual interval endpoints. The cover fields report coverage of a planted decay rate. A blank estimate means the quantity was undefined. The simulations match the source roster and median day count. They simulate regular days with 10% missing and use a decision margin of 0.005. Sensitivity at the real margin of 0.003 was unmeasured. Only 13 of the 220 real people contributed eligible windows. The current-need control exceeded the 10% warning threshold. [Report and table](docs/exchange/r48/W10-CAL1-PID1-0040.md).
+
+
+### S15-W10-STR1-0040
+
+Do the measured shortfalls account for persistent rated stress in diary 0040? More than half the carry remained throughout the interval. Fraction of day-to-day carry remaining = 0.990010996360261 [0.9768825405356476, 1.0024283293585552].
+
+Fit daily stress on shortfalls in other people. Compare lag-one carry before and after the fit. Use 2,000 whole-person resamples and 200 shuffles each of days and of the stress-to-need link. Only the measured items enter the fit. Omitted needs could explain some of the remaining carry. [Report and table](docs/exchange/r48/W10-STR1-0040.md).
+
+### S15-W10-STR1-0076
+
+Do the measured shortfalls account for persistent rated stress in diary 0076? The original carry was close to zero and the interval for its ratio crossed one half. Fraction of day-to-day carry remaining = -0.322331385963467 [-11.283233813040425, 10.09585396182085].
+
+Fit daily stress on shortfalls in other people. Compare lag-one carry before and after the fit. Use 2,000 whole-person resamples and 200 shuffles each of days and of the stress-to-need link. Only the measured items enter the fit. Omitted needs could explain some of the remaining carry. [Report and table](docs/exchange/r48/W10-STR1-0076.md).
+
+### S15-W10-STR1-0070
+
+Do the measured shortfalls account for persistent rated stress in diary 0070? The original carry was close to zero and the interval for its ratio crossed one half. Fraction of day-to-day carry remaining = 0.5821877185492574 [-3.3522943614859004, 3.349343275415912].
+
+Fit daily stress on shortfalls in other people. Compare lag-one carry before and after the fit. Use 2,000 whole-person resamples and 200 shuffles each of days and of the stress-to-need link. Only the measured items enter the fit. Omitted needs could explain some of the remaining carry. [Report and table](docs/exchange/r48/W10-STR1-0070.md).
+
+### S15-W10-STR1-0039-standin
+
+Do the measured shortfalls account for persistent COVID anxiety in diary 0039? More than half the carry remained throughout the interval. Fraction of day-to-day carry remaining = 0.9675423479883611 [0.956957659627235, 0.977726372736932].
+
+Fit daily stress on shortfalls in other people. Compare lag-one carry before and after the fit. Use 2,000 whole-person resamples and 200 shuffles each of days and of the stress-to-need link. Only the measured items enter the fit. Omitted needs could explain some of the remaining carry. [Report and table](docs/exchange/r48/W10-STR1-0039-standin.md).
+
+
+### S15-W10-CAL1-STR1-0040
+
+Can diary 0040's design detect stress generated by measured shortfalls? The rule recovered 60/60 planted worlds and passed in 0/20 unrelated-stress worlds. Recovery when measured shortfalls generate stress = 1.0.
+
+Change only the roster and day counts in the supplied simulation. Fit four needs and use 200 resamples and five shuffles of each type per replicate. Percentiles describe variation across invented worlds. The real diaries have fewer need items and different missingness. No real ratings were used to calibrate the test. [Report and table](docs/exchange/r48/W10-CAL1-STR1-0040.md).
+
+### S15-W10-CAL1-STR1-0076
+
+Can diary 0076's design detect stress generated by measured shortfalls? The rule recovered 60/60 planted worlds and passed in 0/20 unrelated-stress worlds. With a separate 25% persistent component, the rule still met in 2/20 worlds. Recovery when measured shortfalls generate stress = 1.0.
+
+Change only the roster and day counts in the supplied simulation. Fit four needs and use 200 resamples and five shuffles of each type per replicate. Percentiles describe variation across invented worlds. The real diaries have fewer need items and different missingness. No real ratings were used to calibrate the test. [Report and table](docs/exchange/r48/W10-CAL1-STR1-0076.md).
+
+### S15-W10-CAL1-STR1-0070
+
+Can diary 0070's design detect stress generated by measured shortfalls? The rule recovered 0/60 planted worlds and passed in 0/20 unrelated-stress worlds. The five-day shape never met the rule at any tested reliability. Its real comparison has limited sensitivity. Recovery when measured shortfalls generate stress = 0.0.
+
+Change only the roster and day counts in the supplied simulation. Fit four needs and use 200 resamples and five shuffles of each type per replicate. Percentiles describe variation across invented worlds. The real diaries have fewer need items and different missingness. No real ratings were used to calibrate the test. [Report and table](docs/exchange/r48/W10-CAL1-STR1-0070.md).
+
+### S15-W10-CAL1-STR1-0039-standin
+
+Can diary 0039's design detect stress generated by measured shortfalls? The rule recovered 60/60 planted worlds and passed in 0/20 unrelated-stress worlds. Recovery when measured shortfalls generate stress = 1.0.
+
+Change only the roster and day counts in the supplied simulation. Fit four needs and use 200 resamples and five shuffles of each type per replicate. Percentiles describe variation across invented worlds. The real diaries have fewer need items and different missingness. No real ratings were used to calibrate the test. [Report and table](docs/exchange/r48/W10-CAL1-STR1-0039-standin.md).
+

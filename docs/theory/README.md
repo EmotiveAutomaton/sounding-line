@@ -472,10 +472,25 @@ Within-person scaling used all recorded days, including the days being predicted
 | Feeling left out, 10-day window | 419 | −0.00069 [−0.00190, 0.00049] |
 | Loneliness, 10-day window | 426 | 0.00023 [−0.00150, 0.00186] |
 
-The original seven-day test and both sensitivity windows put all upper bounds below the preflight margin of 0.003. Each test omitted the nearest day on either side. [Five days](../exchange/r48/W10-SEN2-PID1-0039-days5.md) · [Ten days](../exchange/r48/W10-SEN2-PID1-0039-days10.md). This narrows the evidence for a running total of social shortfalls in this diary. Feelings can shape later ratings of the same need, and the source-specific sensitivity study remains due. [Diary 0039](../exchange/r48/W10-PID1-0039.md).
+The original seven-day test and both sensitivity windows put all upper bounds below the preflight margin of 0.003. Each test omitted the nearest day on either side. [Five days](../exchange/r48/W10-SEN2-PID1-0039-days5.md) · [Ten days](../exchange/r48/W10-SEN2-PID1-0039-days10.md). This narrows the evidence for a running total of social shortfalls in this diary. Feelings can shape later ratings of the same need, and the exact sensitivity at the real margin of 0.003 remains unmeasured. [Diary 0039](../exchange/r48/W10-PID1-0039.md).
 
 
 Diary 0040 supplied eligible matched windows for only 13 people. The past-minus-future skill difference was 0.063 [−0.058, 0.168] for affect and 0.034 [−0.155, 0.165] for stress. Both left the registered advantage undecided. Neither diary established the forward advantage needed to interpret the fitted decay rate. [Diary 0040](../exchange/r48/W10-PID1-0040.md) · [0039 decay](../exchange/r48/W10-LEK1-0039.md) · [0040 decay](../exchange/r48/W10-LEK1-0040.md).
+
+With adjacent days omitted, a persistent current need alone produced a positive call in 0/10 simulated worlds at diary 0039's size and 2/10 at diary 0040's. In each simulation all 60 worlds containing a planted total passed. The models used a margin of 0.005 and regular observation with 10% missing days. Diary 0040's real matched-window result rests on only 13 people. [0039 calibration](../exchange/r48/W10-CAL1-PID1-0039.md) · [0040 calibration](../exchange/r48/W10-CAL1-PID1-0040.md).
+
+## Round 41 · How much of yesterday's stress persists after accounting for measured shortfalls?
+
+The ratio compares day-to-day carry after and before including the diary's need items. A ratio of one means all the original carry remains. The registered boundary is one half.
+
+| Diary and outcome | People | Ratio [95% whole-person interval] |
+|---|---:|---:|
+| [0040, stress](../exchange/r48/W10-STR1-0040.md) | 217 | 0.990 [0.977, 1.002] |
+| [0076, stress](../exchange/r48/W10-STR1-0076.md) | 419 | −0.322 [−11.283, 10.096] |
+| [0070, stress](../exchange/r48/W10-STR1-0070.md) | 78 | 0.582 [−3.352, 3.349] |
+| [0039, COVID anxiety as a stand-in](../exchange/r48/W10-STR1-0039-standin.md) | 492 | 0.968 [0.957, 0.978] |
+
+In 0040, social contact and affect explained about 1% of within-person stress variation, leaving almost all its persistence. The other two stress diaries had so little original carry that the ratios could fall on either side of one half. The anxiety comparison concerns a different outcome. At the five-day size of 0070, the registered stress rule recovered none of 60 planted examples. The other three sizes recovered all 60 each. Needs omitted from these diaries could account for some of the persistence. [Five-day calibration](../exchange/r48/W10-CAL1-STR1-0070.md).
 
 ## Round 41 · Do mastery and generativity amplify one another in predicting purpose?
 

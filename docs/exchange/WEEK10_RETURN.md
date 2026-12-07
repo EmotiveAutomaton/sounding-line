@@ -1,4 +1,12 @@
-Block 23 drained at 16:24 PST on Sunday. Block 24 has one diary calibration running in workstation Gear 1 and one ready. Spark has a free Gear 2 slot and no qualified sealed unit. TRN3 awaits the engine's ATLAS41 delivery. No earlier inventoried study lacks a report.
+Block 26 drained at 16:58 PST Sunday. The workstation has one free Gear 1 CPU slot while Sounding Line prepares the next registered comparison. Spark has a free Gear 2 slot while TRN3 awaits the engine's ATLAS41. No earlier inventoried study lacks a report.
+
+## December 6 · Running-total calibration and daily stress
+
+Block 24 finished at 16:42 PST. In the simulated diaries shaped like 0039 and 0040, the skipped-day test recovered all 60 planted-total worlds per diary. When only a persistent current need affected the rating, it passed in 0/10 and 2/10 worlds respectively. The latter exceeds the 10% warning threshold. The larger simulation gives every invented person 1,153 days before simulated missingness, while only 13 real respondents supplied eligible matched windows. Both programs used a margin of 0.005. The real comparison used 0.003. [Diary 0039](r48/W10-CAL1-PID1-0039.md) · [Diary 0040](r48/W10-CAL1-PID1-0040.md).
+
+Block 25 finished at 16:53 PST. How much did adding the measured shortfalls change the persistence of stress? In diary 0040, 99.0% of the original carry remained (95% interval 97.7% to 100.2%, 217 people). Diaries 0076 and 0070 had too little original carry to settle the ratio. In the separately labelled COVID-anxiety comparison, 96.8% remained (95.7% to 97.8%, 492 people). These results concern the measured items. [0040 stress](r48/W10-STR1-0040.md) · [0076 stress](r48/W10-STR1-0076.md) · [0070 stress](r48/W10-STR1-0070.md) · [0039 anxiety](r48/W10-STR1-0039-standin.md).
+
+The stress calibrations recovered all 60 planted worlds each at the sizes of 0040, 0076 and 0039, and none of 60 at the five-day 0070 size. The real 0070 result therefore has limited sensitivity. At 0076's size the rule also passed in two of 20 worlds with a separate 25% persistent stress component. [0040](r48/W10-CAL1-STR1-0040.md) · [0076](r48/W10-CAL1-STR1-0076.md) · [0070](r48/W10-CAL1-STR1-0070.md) · [0039](r48/W10-CAL1-STR1-0039-standin.md).
 
 ## December 6 · Time use and the next diary calibrations
 
@@ -154,7 +162,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | All eight openESM diary units filed. The separate need-support diary is filed. |
 | LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | Four diary checks filed. Sounding Line owns the game fit. |
 | SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | All four descriptions are filed above. |
-| STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | blocked — Sounding Line; bind the simultaneous need and stress items |
+| STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | All three direct stress units and the separate anxiety comparison are filed above. |
 | TUS1 | TUS1-product, TUS1-corners-H, TUS1-corners-S, TUS1-years | Landed. The complete pooled, respondent-half, coded-corner and separate-year fits are linked above. |
 | MNP1 | MNP1-rehearsal, MNP1-research | Both filed. The invented panel released six rows and the research panel released two rows on the 805-person SLD3 roster. |
 | GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | blocked — Sounding Line; qualify within-rater gaps and the standing covariates |
@@ -173,10 +181,10 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | blocked — Sounding Line; bind the eligible PID1 diary pairs |
 | THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | blocked — Sounding Line; bind building identifiers and ordered thermal votes |
 | OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
-| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Block 24 qualified both first-source PID1 calibrations. Remaining source shapes follow their parent bindings. |
-| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Block 24 qualified both first-source PID1 calibrations. Remaining source shapes follow their parent bindings. |
-| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Block 24 qualified both first-source PID1 calibrations. Remaining source shapes follow their parent bindings. |
-| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Block 24 qualified both first-source PID1 calibrations. Remaining source shapes follow their parent bindings. |
+| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. Remaining source shapes follow their parent bindings. |
+| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. Remaining source shapes follow their parent bindings. |
+| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. Remaining source shapes follow their parent bindings. |
+| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. Remaining source shapes follow their parent bindings. |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units landed. Remaining settings follow qualification of their parent sources. |
 | HLF2 | Two hash halves per met verdict | Both GEN1 comparisons filed in both player halves. Subsequent units depend on other parent rows. |

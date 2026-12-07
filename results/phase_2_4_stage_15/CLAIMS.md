@@ -2676,3 +2676,16 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-TUS1-corners-H | TUS1 | descriptive | Under H, the highest mean belongs to low competence and high propagation. Under S, it belongs to high competence and high propagation. |
 | S15-W10-TUS1-corners-S | TUS1 | descriptive | Under H, the highest mean belongs to low competence and high propagation. Under S, it belongs to high competence and high propagation. |
 | S15-W10-TUS1-years | TUS1 | see survey years | 2010 joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio void (met on 121 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). 2012 joint — interaction met (interaction, rank and curved intervals above zero), low-to-high lift ratio void (met on 61 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). 2013 joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio void (met on 155 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). 2021 joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio met (ratio interval below 1), lift in low-scoring activities met (lift_low interval above zero). |
+
+| S15-W10-CAL1-PID1-0039 | CAL1 | constructed calibration | The skipped-day rule passed in 0/30 no-carry worlds, including 0/10 with a persistent current need only. It recovered 60/60 worlds containing a planted total and passed in 4/200 shuffled copies. |
+| S15-W10-CAL1-PID1-0040 | CAL1 | constructed calibration | The skipped-day rule passed in 2/30 no-carry worlds, including 2/10 with a persistent current need only. It recovered 60/60 worlds containing a planted total and passed in 2/200 shuffled copies. |
+
+| S15-W10-STR1-0040 | STR1 | missed | More than half the carry remained throughout the interval. |
+| S15-W10-STR1-0076 | STR1 | undecided | The original carry was close to zero and the interval for its ratio crossed one half. |
+| S15-W10-STR1-0070 | STR1 | undecided | The original carry was close to zero and the interval for its ratio crossed one half. |
+| S15-W10-STR1-0039-standin | STR1 | missed | More than half the carry remained throughout the interval. |
+
+| S15-W10-CAL1-STR1-0040 | CAL1 | constructed calibration | The rule recovered 60/60 planted worlds and passed in 0/20 unrelated-stress worlds. |
+| S15-W10-CAL1-STR1-0076 | CAL1 | constructed calibration | The rule recovered 60/60 planted worlds and passed in 0/20 unrelated-stress worlds. With a separate 25% persistent component, the rule still met in 2/20 worlds. |
+| S15-W10-CAL1-STR1-0070 | CAL1 | constructed calibration | The rule recovered 0/60 planted worlds and passed in 0/20 unrelated-stress worlds. The five-day shape never met the rule at any tested reliability. Its real comparison has limited sensitivity. |
+| S15-W10-CAL1-STR1-0039-standin | CAL1 | constructed calibration | The rule recovered 60/60 planted worlds and passed in 0/20 unrelated-stress worlds. |

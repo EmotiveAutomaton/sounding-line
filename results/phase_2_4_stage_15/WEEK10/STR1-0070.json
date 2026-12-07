@@ -1,0 +1,67 @@
+{
+  "unit": "STR1-0070",
+  "completed": "2026-12-07T00:52:45.784134+00:00",
+  "summary": {
+    "complete_days": 404,
+    "items": [
+      "stressed",
+      "-productive",
+      "-useful"
+    ],
+    "people_in": 82,
+    "result": {
+      "bands": {
+        "carry_s": -0.13680662536527613,
+        "explained": 0.018782058706343564
+      },
+      "carry_e": {
+        "est": 0.043171849730994256,
+        "hi": 0.13546685536703726,
+        "lo": -0.05788261111091672
+      },
+      "carry_s": {
+        "est": 0.07415451813132261,
+        "hi": 0.1621312589878258,
+        "lo": -0.018712283034465302
+      },
+      "counts": {
+        "B": 2000,
+        "n_pairs": 312,
+        "n_people": 78,
+        "n_rows_in": 404,
+        "n_rows_used": 390,
+        "n_shuffle": 200
+      },
+      "explained": {
+        "est": 0.017145558728623556,
+        "hi": 0.05932863761733037,
+        "lo": -0.03500024176222347
+      },
+      "ratio": {
+        "est": 0.5821877185492574,
+        "hi": 3.349343275415912,
+        "lo": -3.3522943614859004
+      },
+      "shuffles": {
+        "stress_is_residual": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "shuffles_link": {
+        "stress_is_residual": {
+          "met": 0,
+          "n": 200
+        }
+      }
+    },
+    "unit": "STR1-0070",
+    "verdict": {
+      "reason": "ratio [-3.352, 3.349], bar 0.50",
+      "verdict": "undecided"
+    }
+  },
+  "terminal_sha256": "7a14e21b29fd578f66c4895f264767e2b9d82e6191eb7bfd9a7fb1d5805f5367",
+  "review_sha256": "6a4ab6212f6f344ae2aeb6913c7193fbc43a00271c2c26d24def7e099eb4cc49",
+  "cpu_seconds": 1.359375
+}
