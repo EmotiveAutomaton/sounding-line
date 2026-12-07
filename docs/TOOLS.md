@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+December 7. The within-building shuffle reproduced the warm-side ratio, but all 2,000 shuffled fits lacked enough buildings. A seven-day comparison of a need with a feeling also needs usable observations on both sides. Three further diaries demonstrate the loss of eligible people. [Thermal control](exchange/r48/W10-NUL11-THM1-warm.md) · [Diary source and window checks](exchange/WEEK10_RETURN.md).
+
 December 7. The chronological-day fixture checks whole-day halves and recovers planted personal slopes for TRD1. The thermal fixture recovers a planted warm bend and flat cool response on an ordered vote scale. [Slope binding](design/stage-15/week10/TRD1_SLOPES_BINDING.md) · [Thermal binding](design/stage-15/week10/THM1_SIDES_BINDING.md).
 
 December 7. The 0057 adapter verifies all 30 BFI-2-S keys, excludes incomplete trait scales, and checks both interaction codes before fitting. A planted four-pair fixture checks the direct route. The initial attempt stopped on code 2. [Binding and fixture](design/stage-15/week10/TRD1_BINDING.md).

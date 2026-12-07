@@ -1,0 +1,7 @@
+# Diary 0001 · Companionship and feelings
+
+The provider describes `alone` as missing companionship or closeness. Larger answers indicate greater shortfall. Five direct same-prompt ratings measure anger, irritability, nervousness, worry and tiredness. These map to the registered anger, fear and other-feeling families. The binding uses the original one-to-five response scales. Activity durations, hunger and broad symptom questions do not supply additional measures of those feelings. Absence of positive feeling, difficulty relaxing and anticipating little in the future would require separate proxy interpretations.
+
+Use the verified integer study day. A daily pair contains only occasions on which the same person answered both items. Leave holes in calendar time. The sheet chooses a two-day window for a median span of eight to ten days and seven days otherwise. Fit the skipped-day primary and the descriptive next-day comparison with the supplied operator. There are 79 people in the whole source. Any estimable interval is descriptive under the sheet’s 100-person floor.
+
+The original table has SHA-256 `6d938316e64af263577fb7ab421519618fbed631f33da53382eb20eb715e0070`. The provider dictionary has SHA-256 `e7ebf5b97fd3865626a439f871bb3c874b3d6fece6cad2e67b724cd4a48dccb7`. Check both against the ADM3 edition and current source receipt. The fixture checks shortfall direction, rejects out-of-range codes and preserves a missing pair across prompts on the same day.

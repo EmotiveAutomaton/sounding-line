@@ -24,10 +24,20 @@ HINGE = 2.5
 
 
 def design(unit):
-    if unit != "THM1-sides":
+    if unit not in {"THM1-sides", "NUL11-THM1-warm"}:
         raise ValueError(unit)
     info = parent.design("THM1-all")
-    return dict(info, inputs=[*info["inputs"], Path(parent.__file__), parent.gear.AUTHORITY.with_name("THM1_SIDES_BINDING.md")], requires=["THM1-all"])
+    inputs = [*info["inputs"], Path(parent.__file__), parent.gear.AUTHORITY.with_name("THM1_SIDES_BINDING.md")]
+    if unit == "NUL11-THM1-warm":
+        folder = parent.gear.ROOT / "THM1-sides"
+        result, terminal = folder / "execute_SUMMARY.json", folder / "COMPLETE.json"
+        receipt = read(terminal)
+        if not receipt["verified"] or receipt["results"][result.name] != filehash(result):
+            raise ValueError("Parent thermal fit is unverified")
+        if read(result)["arms"]["warm"]["decisions"]["duller_far"]["verdict"] != "met":
+            raise ValueError("The warm-side control did not trigger")
+        return dict(info, inputs=[*inputs, result, terminal], requires=["THM1-sides"])
+    return dict(info, inputs=inputs, requires=["THM1-all"])
 
 
 def fit_side(op, distance, vote, side):
@@ -46,17 +56,17 @@ def fit_side(op, distance, vote, side):
     return (params[0],params[1],far,len(d)), "used"
 
 
-def fits(op,groups,building,temp,vote):
+def fits(op,groups,building,temp,vote,sides=SIDES):
     n=len(groups)
     neutral,_,use,low,outside=op._neutral(building,n,temp,vote)
     counts={s:dict(nonpositive_slope=int(low.sum()),neutral_outside_range=int(outside.sum()),
                    under_50_votes=0,near_or_far_under_10=0,unidentified=0,near_slope_below_floor=0,used=0)
-            for s in SIDES}
-    kept={s:[] for s in SIDES}
+            for s in sides}
+    kept={s:[] for s in sides}
     for i in np.flatnonzero(use):
         idx=groups[i]
         distance=temp[idx]-neutral[i]
-        for s in SIDES:
+        for s in sides:
             params,reason=fit_side(op,distance,vote[idx],s)
             counts[s][reason]+=1
             if params is not None:
@@ -91,7 +101,7 @@ def fixture():
 
 
 def run(unit,directory,mode):
-    if unit!="THM1-sides" or mode!="execute":
+    if unit not in {"THM1-sides","NUL11-THM1-warm"} or mode!="execute":
         raise ValueError(unit)
     df=parent.roster(pd.read_parquet(parent.SOURCE/"output/comfort.parquet",columns=["building_id","top","thermal_sensation"]))
     if (len(df),df.building_id.nunique()) != (38982,213):
@@ -105,9 +115,12 @@ def run(unit,directory,mode):
     temp,vote=temps[ok][keep],votes[ok][keep]
     groups=[np.flatnonzero(bld==i) for i in range(len(ids))]
     op=parent.bundle.operator("sensor_gap")
-    result,counts=fits(op,groups,bld,temp,vote)
+    extended = unit == "NUL11-THM1-warm"
+    sides = ("warm",) if extended else SIDES
+    copies = 2000 if extended else 200
+    result,counts=fits(op,groups,bld,temp,vote,sides)
     rng=np.random.default_rng(41)
-    sh={s:{"n_void":0,**{k:{"n":200,"met":0} for k in op.KINDS}} for s in SIDES}
+    sh={s:{"n_void":0,**{k:{"n":copies,"met":0} for k in op.KINDS}} for s in sides}
     arms={}
     for s,rows in result.items():
         fit={"pool":"within","m":.2,"counts":counts[s],"void":len(rows)<30}
@@ -119,11 +132,11 @@ def run(unit,directory,mode):
             fit.update(used_votes=int(rows[:,3].sum()),kappa_within=dict(est=est,lo=lo,hi=hi),
                        kappa_ratio_within=dict(est=1+est,lo=1+lo,hi=1+hi),kappa_within_median=float(np.median(rows[:,1]/rows[:,0])))
         arms[s]=fit
-    for _ in range(200):
+    for _ in range(copies):
         perm=vote.copy()
         for idx in groups:
             perm[idx]=rng.permutation(vote[idx])
-        other,_=fits(op,groups,bld,temp,perm)
+        other,_=fits(op,groups,bld,temp,perm,sides)
         for s,rows in other.items():
             if len(rows)<30:
                 sh[s]["n_void"]+=1
@@ -144,9 +157,10 @@ def run(unit,directory,mode):
 def check(unit,directory):
     path=directory/"execute_SUMMARY.json"
     q=read(path)
-    if q["unit"]!=unit or set(q["arms"])!=set(SIDES):
+    expected = {"warm"} if unit == "NUL11-THM1-warm" else set(SIDES)
+    if q["unit"]!=unit or set(q["arms"])!=expected:
         raise ValueError("Missing side")
     for a in q["arms"].values():
-        if sum(a["counts"].values())!=q["admitted_buildings"] or a["shuffles"]["steeper_far"]["n"]!=200:
+        if sum(a["counts"].values())!=q["admitted_buildings"] or a["shuffles"]["steeper_far"]["n"]!=(2000 if unit == "NUL11-THM1-warm" else 200):
             raise ValueError("Side count differs from source support")
     return {path.name:filehash(path)}

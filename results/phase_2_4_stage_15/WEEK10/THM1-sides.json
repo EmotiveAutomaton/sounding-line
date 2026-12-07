@@ -1,0 +1,116 @@
+{
+  "unit": "THM1-sides",
+  "completed": "2026-12-07T13:12:26.371877+00:00",
+  "summary": {
+    "admitted_buildings": 153,
+    "admitted_votes": 36662,
+    "arms": {
+      "cool": {
+        "counts": {
+          "near_or_far_under_10": 30,
+          "near_slope_below_floor": 5,
+          "neutral_outside_range": 26,
+          "nonpositive_slope": 6,
+          "under_50_votes": 63,
+          "unidentified": 1,
+          "used": 22
+        },
+        "decisions": {
+          "duller_far": {
+            "reason": "fewer than 30 buildings qualify on this side",
+            "verdict": "void"
+          },
+          "steeper_far": {
+            "reason": "fewer than 30 buildings qualify on this side",
+            "verdict": "void"
+          }
+        },
+        "m": 0.2,
+        "pool": "within",
+        "shuffles": {
+          "duller_far": {
+            "met": 0,
+            "n": 200
+          },
+          "n_void": 200,
+          "steeper_far": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "void": true,
+        "void_reason": "fewer than 30 buildings qualify on this side"
+      },
+      "warm": {
+        "counts": {
+          "near_or_far_under_10": 39,
+          "near_slope_below_floor": 9,
+          "neutral_outside_range": 26,
+          "nonpositive_slope": 6,
+          "under_50_votes": 35,
+          "unidentified": 1,
+          "used": 37
+        },
+        "decisions": {
+          "duller_far": {
+            "kappa_within": {
+              "est": -0.36822759235909125,
+              "hi": -0.10573296051059074,
+              "lo": -0.5485409527331796
+            },
+            "kappa_within_median": -0.5126259465009654,
+            "reason": "kappa_within wholly below zero",
+            "shuffle_met": 0,
+            "shuffle_n": 200,
+            "verdict": "met"
+          },
+          "steeper_far": {
+            "kappa_within": {
+              "est": -0.36822759235909125,
+              "hi": -0.10573296051059074,
+              "lo": -0.5485409527331796
+            },
+            "kappa_within_median": -0.5126259465009654,
+            "reason": "neither met nor missed",
+            "shuffle_met": 0,
+            "shuffle_n": 200,
+            "verdict": "undecided"
+          }
+        },
+        "kappa_ratio_within": {
+          "est": 0.6317724076409088,
+          "hi": 0.8942670394894092,
+          "lo": 0.4514590472668204
+        },
+        "kappa_within": {
+          "est": -0.36822759235909125,
+          "hi": -0.10573296051059074,
+          "lo": -0.5485409527331796
+        },
+        "kappa_within_median": -0.5126259465009654,
+        "m": 0.2,
+        "pool": "within",
+        "shuffles": {
+          "duller_far": {
+            "met": 0,
+            "n": 200
+          },
+          "n_void": 200,
+          "steeper_far": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "used_votes": 12252,
+        "void": false
+      }
+    },
+    "hinge": 2.5,
+    "source_buildings": 213,
+    "source_votes": 38982,
+    "unit": "THM1-sides"
+  },
+  "terminal_sha256": "c71fee9fb5e5c4290fee05f19f8da0b5564994a0569c4ef0a52c6005040fbb2f",
+  "review_sha256": "bc7e1cc1b4928167fd7663eea3039927222cc795abab8833e733028917a53f6c",
+  "cpu_seconds": 2.453125
+}

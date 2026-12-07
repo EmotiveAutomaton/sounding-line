@@ -2772,3 +2772,13 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-HLF2-TRD1-neuroticism | HLF2 | met in both halves | Participant half 1: met with 0 of 200 shuffled passes. Participant half 2: met with 0 of 200 shuffled passes. |
 | S15-W10-NUL11-TRD1-extraversion | NUL11 | met with extended shuffles | Full sample: met with 4 of 2000 shuffled passes. |
 | S15-W10-NUL11-TRD1-neuroticism | NUL11 | met with extended shuffles | Full sample: met with 1 of 2000 shuffled passes. |
+
+| S15-W10-THM1-sides | THM1 | warm-side dulling met, cool side void | In the eligible warm-side buildings the slope was shallower above the hinge. The cool-side sample could not estimate a pooled ratio. All 200 shuffled copies on each side fell below the building floor. |
+| S15-W10-TRD1-slopes | TRD1 | no slope met the repeatability floor | All four corrected repeatability intervals ended below 0.70. None of the 20 trait-by-slope cells was eligible for a reading. Permuting trait profiles leaves slope repeatability fixed. |
+| S15-W10-LAT1-0062 | LAT1 | 21 void | No person had eligible matched windows for any registered same-day comparison. No same-day interval or shuffled control could be estimated. |
+
+| S15-W10-NUL11-THM1-warm | NUL11 | observed estimate reproduced, all shuffled fits void | The original warm-side estimate and both interval endpoints reproduced. All 2,000 shuffles fell below the building floor, leaving no estimable comparison under shuffling. |
+
+| S15-W10-LAT1-0060 | LAT1 | 11 descriptive (under 100 eligible people), 4 void | lonely with afraid: descriptive (under 100 eligible people). lonely with angry: descriptive (under 100 eligible people). lonely with attentive: descriptive (under 100 eligible people). lonely with content: descriptive (under 100 eligible people). lonely with curious: void. lonely with depressed: void. lonely with enthusiastic: void. lonely with excited: descriptive (under 100 eligible people). lonely with guilty: descriptive (under 100 eligible people). lonely with happy: descriptive (under 100 eligible people). lonely with proud: descriptive (under 100 eligible people). lonely with relaxed: void. lonely with sad: descriptive (under 100 eligible people). lonely with tense: descriptive (under 100 eligible people). lonely with tired: descriptive (under 100 eligible people). The margin was 0.003. The source-specific calibration is pending. |
+
+| S15-W10-LAT1-0001 | LAT1 | 5 void | No person had eligible matched windows for any registered same-day comparison. No same-day interval or shuffled control could be estimated. |

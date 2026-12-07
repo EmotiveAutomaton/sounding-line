@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 7. The local Gear 2 ready list emptied at 05:34 PST after Block 47. All six units in Blocks 45–47 have reports. Spark awaits the engine’s ATLAS41.json. The archive is checking the remaining diary sources. [Week 10 roster](exchange/WEEK10_RETURN.md).
+
 December 7. All six Block 44 control reports are filed. The workstation armed the three Block 45 units at 13:12 UTC. Spark still awaits the engine atlas. [Week 10 return](exchange/WEEK10_RETURN.md).
 
 December 7. TRD1’s direct levels comparison finished after repair. At 04:54 PST the two Gear 2 control jobs were running locally, with four companion checks queued. Spark awaits the engine’s ATLAS41.json. [Week 10 roster](exchange/WEEK10_RETURN.md).

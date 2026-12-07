@@ -95234,3 +95234,56 @@ Refit the original direct-route comparison using 2,000 shuffled copies. Retain t
 | Neuroticism and Stress | [met, met](docs/exchange/r48/W10-HLF2-TRD1-neuroticism.md) | [met](docs/exchange/r48/W10-NUL11-TRD1-neuroticism.md) |
 
 **Curator roll-up.** Traits and needs · Do the three selected results hold on splitting or reshuffling the original roster? · Narrows each reading to the checks listed above. Reusing the participants supplies no independent replication. Record the separately registered slopes. Public scope is the interaction diary. Curator decision required: No.
+
+### S15-W10-THM1-sides
+
+Does thermal sensation change slope separately on warm and cool sides? In the eligible warm-side buildings the slope was shallower above the hinge. The cool-side sample could not estimate a pooled ratio. All 200 shuffled copies on each side fell below the building floor. Warm / far-to-near slope ratio = 0.6317724076409088 [0.4514590472668204, 0.8942670394894092].
+
+Estimate each building’s neutral from its full vote series. On each side fit the registered ordered hinge at 2.5 °C and pool the far slope relative to the near slope. Re-estimate neutral within each vote shuffle and resample whole buildings for the interval. These are between-person temperature contrasts within buildings. Different buildings can enter the two sides. All shuffled copies were unsupported. The source-shaped calibration is available for the pooled study. Parkinson (2016) measured thermal pleasure, whereas this outcome is sensation. [Report and table](docs/exchange/r48/W10-THM1-sides.md).
+
+### S15-W10-TRD1-slopes
+
+Do baseline traits track repeatable personal responses to need shortfalls? All four corrected repeatability intervals ended below 0.70. None of the 20 trait-by-slope cells was eligible for a reading. Permuting trait profiles leaves slope repeatability fixed. Identifiable slopes in both halves = 324.
+
+Fit mean momentary sadness, anger and shame jointly on four shortfall ratings using the supplied person-slope operator. Split whole study days chronologically. Use 2,000 whole-person resamples and shuffle intact trait profiles across people 200 times. Short and uneven personal series constrain reliability. Missing evidence about weights cannot establish equal weights across people. Dörendahl et al. (2021) studied associations of questionnaire motives with traits. [Report and table](docs/exchange/r48/W10-TRD1-slopes.md).
+
+### S15-W10-LAT1-0062
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? No person had eligible matched windows for any registered same-day comparison. No same-day interval or shuffled control could be estimated. Zero of 21 pairs had any participants with a matched seven-day comparison.
+
+Require both items on the same original occasion before averaging by person and study day. Compare 7-day shortfall totals ending two days before and starting two days after the rated day. Keep calendar gaps. Use 2,000 whole-person resamples and 200 within-person shuffles where eligible. Next-day estimates are descriptive. Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change. Rutledge et al. (2014) fitted fading reward histories to happiness in a different source and on a different timescale. [Report and table](docs/exchange/r48/W10-LAT1-0062.md).
+
+
+### S15-W10-NUL11-THM1-warm
+
+Can the warm-side control estimate a thermal slope after shuffling votes? The original warm-side estimate and both interval endpoints reproduced. All 2,000 shuffles fell below the building floor, leaving no estimable comparison under shuffling. Warm buildings / far-to-near slope ratio = 0.6317724076409088 [0.4514590472668204, 0.8942670394894092].
+
+Reuse the registered warm-side fit. For 2,000 copies shuffle votes within each building and re-estimate its neutral temperature. Each pooled fit needs 30 eligible buildings. Temperatures and votes come from different occupants. This control does not establish a false-positive rate. Parkinson (2016) studied thermal pleasure, a different measure. [Report and table](docs/exchange/r48/W10-NUL11-THM1-warm.md).
+
+
+### S15-W10-LAT1-0060
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? lonely with afraid: descriptive (under 100 eligible people). lonely with angry: descriptive (under 100 eligible people). lonely with attentive: descriptive (under 100 eligible people). lonely with content: descriptive (under 100 eligible people). lonely with curious: void. lonely with depressed: void. lonely with enthusiastic: void. lonely with excited: descriptive (under 100 eligible people). lonely with guilty: descriptive (under 100 eligible people). lonely with happy: descriptive (under 100 eligible people). lonely with proud: descriptive (under 100 eligible people). lonely with relaxed: void. lonely with sad: descriptive (under 100 eligible people). lonely with tense: descriptive (under 100 eligible people). lonely with tired: descriptive (under 100 eligible people). The margin was 0.003. The source-specific calibration is pending. lonely / afraid / same / gain I2_minus_mirror = 0.0032574530369029464 [-0.025063007652274736, 0.0439845576452048].
+
+Require both items on the same original occasion before averaging by person and study day. Compare 7-day shortfall totals ending two days before and starting two days after the rated day. Keep calendar gaps. Use 2,000 whole-person resamples and 200 within-person shuffles where eligible. Next-day estimates are descriptive. Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change. Rutledge et al. (2014) fitted fading reward histories to happiness in a different source and on a different timescale. [Report and table](docs/exchange/r48/W10-LAT1-0060.md).
+
+
+### S15-W10-LAT1-0001
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? No person had eligible matched windows for any registered same-day comparison. No same-day interval or shuffled control could be estimated. Same-occasion pairs with eligible skipped-day windows = 0.
+
+Require both items on the same original occasion before averaging by person and study day. Compare 7-day shortfall totals ending two days before and starting two days after the rated day. Keep calendar gaps. Use 2,000 whole-person resamples and 200 within-person shuffles where eligible. Next-day estimates are descriptive. Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change. Rutledge et al. (2014) fitted fading reward histories to happiness in a different source and on a different timescale. [Report and table](docs/exchange/r48/W10-LAT1-0001.md).
+
+
+**Round 41 · What did the measurements support?** These six reports distinguish estimable contrasts from comparisons that lost the necessary observations. The table lists the actual sampling unit for each check.
+
+| Report | Source support | Registered reading |
+|---|---|---|
+| [Warm and cool sensation](docs/exchange/r48/W10-THM1-sides.md) | 37 warm-side buildings, 22 cool-side buildings | Warm far-to-near ratio 0.632 [0.451, 0.894]. The cool-side count fell below 30. |
+| [Extended thermal shuffle](docs/exchange/r48/W10-NUL11-THM1-warm.md) | 2,000 within-building permutations | All 2,000 shuffled fits lacked support. The observed estimate and both interval endpoints reproduced. |
+| [Repeatability of personal responses](docs/exchange/r48/W10-TRD1-slopes.md) | 690 all-data fits, 324 people with both halves | All four corrected repeatability intervals ended below 0.70. None of the 20 trait associations qualified. |
+| [Daily needs and feelings](docs/exchange/r48/W10-LAT1-0062.md) | 322 people, 21 pairs | No pair had eligible people on the matched skipped-day comparison. |
+| [Loneliness and 15 feelings](docs/exchange/r48/W10-LAT1-0060.md) | 199 people, 15 pairs | Eleven pairs retained 20 or fewer people. Four had no eligible windows. All estimates are descriptive. |
+| [Lack of companionship and five feelings](docs/exchange/r48/W10-LAT1-0001.md) | 79 people, five pairs | All five primary comparisons lacked anyone with matched windows. |
+
+**Curator roll-up.** The eligible warm-side buildings showed a shallower response beyond the hinge. A between-side difference and a shuffle false-positive rate remain unresolved. The trait study could not measure stable person-specific responses, and the time-mirror studies had little or no eligible support. The original claims about individual weights and shortfall histories remain open. No curator decision is required.

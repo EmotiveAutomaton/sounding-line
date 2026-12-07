@@ -1,0 +1,80 @@
+{
+  "unit": "NUL11-THM1-warm",
+  "completed": "2026-12-07T13:18:15.227273+00:00",
+  "summary": {
+    "admitted_buildings": 153,
+    "admitted_votes": 36662,
+    "arms": {
+      "warm": {
+        "counts": {
+          "near_or_far_under_10": 39,
+          "near_slope_below_floor": 9,
+          "neutral_outside_range": 26,
+          "nonpositive_slope": 6,
+          "under_50_votes": 35,
+          "unidentified": 1,
+          "used": 37
+        },
+        "decisions": {
+          "duller_far": {
+            "kappa_within": {
+              "est": -0.36822759235909125,
+              "hi": -0.10573296051059074,
+              "lo": -0.5485409527331796
+            },
+            "kappa_within_median": -0.5126259465009654,
+            "reason": "kappa_within wholly below zero",
+            "shuffle_met": 0,
+            "shuffle_n": 2000,
+            "verdict": "met"
+          },
+          "steeper_far": {
+            "kappa_within": {
+              "est": -0.36822759235909125,
+              "hi": -0.10573296051059074,
+              "lo": -0.5485409527331796
+            },
+            "kappa_within_median": -0.5126259465009654,
+            "reason": "neither met nor missed",
+            "shuffle_met": 0,
+            "shuffle_n": 2000,
+            "verdict": "undecided"
+          }
+        },
+        "kappa_ratio_within": {
+          "est": 0.6317724076409088,
+          "hi": 0.8942670394894092,
+          "lo": 0.4514590472668204
+        },
+        "kappa_within": {
+          "est": -0.36822759235909125,
+          "hi": -0.10573296051059074,
+          "lo": -0.5485409527331796
+        },
+        "kappa_within_median": -0.5126259465009654,
+        "m": 0.2,
+        "pool": "within",
+        "shuffles": {
+          "duller_far": {
+            "met": 0,
+            "n": 2000
+          },
+          "n_void": 2000,
+          "steeper_far": {
+            "met": 0,
+            "n": 2000
+          }
+        },
+        "used_votes": 12252,
+        "void": false
+      }
+    },
+    "hinge": 2.5,
+    "source_buildings": 213,
+    "source_votes": 38982,
+    "unit": "NUL11-THM1-warm"
+  },
+  "terminal_sha256": "4584ca2db01ceba197aecb2a9fcb832306a884d9a490ee9142109d4344244d01",
+  "review_sha256": "d265c401979b24bf6f78291a2d212deba479d1e05eaad2803fe94d8438a00f37",
+  "cpu_seconds": 13.96875
+}

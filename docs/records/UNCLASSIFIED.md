@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2713 legacy records retained; 12 reviewed annotations; 2701 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2719 legacy records retained; 12 reviewed annotations; 2707 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1634,6 +1634,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-HLF2-TRD1-diagonal](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-diagonal.json) | unknown / unreviewed | unknown | met in both halves / none recorded | [original](../../FINDINGS.md#L95191) |
 | [S15-W10-HLF2-TRD1-extraversion](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-extraversion.json) | unknown / unreviewed | unknown | split outcomes / none recorded | [original](../../FINDINGS.md#L95203) |
 | [S15-W10-HLF2-TRD1-neuroticism](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-neuroticism.json) | unknown / unreviewed | unknown | met in both halves / none recorded | [original](../../FINDINGS.md#L95209) |
+| [S15-W10-LAT1-0001](../../results/phase_2_4_stage_15/WEEK10/LAT1-0001.json) | unknown / unreviewed | unknown | 5 void / none recorded | [original](../../FINDINGS.md#L95271) |
+| [S15-W10-LAT1-0060](../../results/phase_2_4_stage_15/WEEK10/LAT1-0060.json) | unknown / unreviewed | unknown | 11 descriptive (under 100 eligible people), 4 void / none recorded | [original](../../FINDINGS.md#L95264) |
+| [S15-W10-LAT1-0062](../../results/phase_2_4_stage_15/WEEK10/LAT1-0062.json) | unknown / unreviewed | unknown | 21 void / none recorded | [original](../../FINDINGS.md#L95250) |
 | [S15-W10-LEK1-0039](../../results/phase_2_4_stage_15/WEEK10/LEK1-0039.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94446) |
 | [S15-W10-LEK1-0040](../../results/phase_2_4_stage_15/WEEK10/LEK1-0040.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94452) |
 | [S15-W10-LEK1-0056](../../results/phase_2_4_stage_15/WEEK10/LEK1-0056.json) | unknown / unreviewed | unknown | 3 at an end, 2 descriptive (under 100 eligible people), 49 void / none recorded | [original](../../FINDINGS.md#L94520) |
@@ -1650,6 +1653,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-NUL11-SNS1-0057-3](../../results/phase_2_4_stage_15/WEEK10/NUL11-SNS1-0057-3.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../FINDINGS.md#L94951) |
 | [S15-W10-NUL11-SNS1-0057-4](../../results/phase_2_4_stage_15/WEEK10/NUL11-SNS1-0057-4.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../FINDINGS.md#L94963) |
 | [S15-W10-NUL11-SNS1-0072-1](../../results/phase_2_4_stage_15/WEEK10/NUL11-SNS1-0072-1.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../FINDINGS.md#L94969) |
+| [S15-W10-NUL11-THM1-warm](../../results/phase_2_4_stage_15/WEEK10/NUL11-THM1-warm.json) | unknown / unreviewed | unknown | observed estimate reproduced, all shuffled fits void / none recorded | [original](../../FINDINGS.md#L95257) |
 | [S15-W10-NUL11-TRD1-diagonal](../../results/phase_2_4_stage_15/WEEK10/NUL11-TRD1-diagonal.json) | unknown / unreviewed | unknown | met with extended shuffles / none recorded | [original](../../FINDINGS.md#L95197) |
 | [S15-W10-NUL11-TRD1-extraversion](../../results/phase_2_4_stage_15/WEEK10/NUL11-TRD1-extraversion.json) | unknown / unreviewed | unknown | met with extended shuffles / none recorded | [original](../../FINDINGS.md#L95215) |
 | [S15-W10-NUL11-TRD1-neuroticism](../../results/phase_2_4_stage_15/WEEK10/NUL11-TRD1-neuroticism.json) | unknown / unreviewed | unknown | met with extended shuffles / none recorded | [original](../../FINDINGS.md#L95221) |
@@ -1698,9 +1702,11 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-SZ1-size-repair1](../../results/phase_2_4_stage_15/WEEK10/SZ1-size-repair1.json) | unknown / unreviewed | unknown | engineering failure / none recorded | [original](../../FINDINGS.md#L95041) |
 | [S15-W10-THM1-all](../../results/phase_2_4_stage_15/WEEK10/THM1-all.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L95048) |
 | [S15-W10-THM1-conditioned](../../results/phase_2_4_stage_15/WEEK10/THM1-conditioned.json) | unknown / unreviewed | unknown | void / none recorded | [original](../../FINDINGS.md#L95054) |
+| [S15-W10-THM1-sides](../../results/phase_2_4_stage_15/WEEK10/THM1-sides.json) | unknown / unreviewed | unknown | warm-side dulling met, cool side void / none recorded | [original](../../FINDINGS.md#L95238) |
 | [S15-W10-THM1-ventilated](../../results/phase_2_4_stage_15/WEEK10/THM1-ventilated.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L95060) |
 | [S15-W10-TRD1-levels](../../results/phase_2_4_stage_15/WEEK10/TRD1-levels.json) | unknown / unreviewed | unknown | engineering failure / none recorded | [original](../../FINDINGS.md#L95167) |
 | [S15-W10-TRD1-levels-routing1](../../results/phase_2_4_stage_15/WEEK10/TRD1-levels-routing1.json) | unknown / unreviewed | unknown | met for the four-pair mean / none recorded | [original](../../FINDINGS.md#L95174) |
+| [S15-W10-TRD1-slopes](../../results/phase_2_4_stage_15/WEEK10/TRD1-slopes.json) | unknown / unreviewed | unknown | no slope met the repeatability floor / none recorded | [original](../../FINDINGS.md#L95244) |
 | [S15-W10-TRN1-cal](../../results/phase_2_4_stage_15/WEEK10/TRN1-cal.json) | unknown / unreviewed | unknown | margin fixed / none recorded | [original](../../FINDINGS.md#L94275) |
 | [S15-W10-TRN1-rehearsal](../../results/phase_2_4_stage_15/WEEK10/TRN1-rehearsal.json) | unknown / unreviewed | unknown | target rehearsal passed / none recorded | [original](../../FINDINGS.md#L94256) |
 | [S15-W10-TRN1-research](../../results/phase_2_4_stage_15/WEEK10/TRN1-research.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L94281) |

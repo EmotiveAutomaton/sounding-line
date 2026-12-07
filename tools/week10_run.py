@@ -27,8 +27,12 @@ MODULES = {name:'week10_'+name.lower() for name in gear.CARDS}
 
 
 def study(name, unit):
-    if name == "THM1" and unit == "THM1-sides":
+    if (name, unit) in {("THM1", "THM1-sides"), ("NUL11", "NUL11-THM1-warm")}:
         return importlib.import_module("runners.drive.cards.week10_thm_sides")
+    if name == "LAT1" and unit == "LAT1-0001":
+        return importlib.import_module("runners.drive.cards.week10_lat_0001")
+    if name == "LAT1" and unit == "LAT1-0060":
+        return importlib.import_module("runners.drive.cards.week10_lat_0060")
     if name == "TRD1" and unit == "TRD1-slopes":
         return importlib.import_module("runners.drive.cards.week10_trd1_slopes")
     if name in {"HLF2", "NUL11"} and unit.startswith(name + "-TRD1-"):
