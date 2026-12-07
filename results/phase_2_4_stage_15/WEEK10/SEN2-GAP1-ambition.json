@@ -1,0 +1,69 @@
+{
+  "unit": "SEN2-GAP1-ambition",
+  "completed": "2026-12-07T01:16:36.465160+00:00",
+  "summary": {
+    "readings": {
+      "all": {
+        "decisions": {
+          "falls_both_ways": {
+            "reason": "slope_up [0.0532, 0.1052], slope_down [0.1053, 0.1337], a side shows no fall of size m 0.0300",
+            "verdict": "missed"
+          },
+          "flat": {
+            "reason": "slope_up [0.0532, 0.1052], slope_down [0.1053, 0.1337], an interval wholly outside plus and minus 0.0300",
+            "verdict": "missed"
+          },
+          "rises_with_gap": {
+            "reason": "slope_up [0.0532, 0.1052], slope_down [0.1053, 0.1337]",
+            "verdict": "met"
+          }
+        },
+        "result": {
+          "c1": 0.10002693633343243,
+          "c2": -0.0037194859277989985,
+          "counts": {
+            "B": 2000,
+            "n_down": 5747,
+            "n_pairs": 8263,
+            "n_raters": 542,
+            "n_shuffle": 200,
+            "n_up": 2414
+          },
+          "down_hi": 0.13369927648321053,
+          "down_lo": 0.1053196375762065,
+          "m": 0.03,
+          "op": "gap",
+          "peak": 13.44633885906691,
+          "peak_hi": 40.63976412640168,
+          "peak_lo": 7.508565427909105,
+          "peak_share": 0.998,
+          "reason": "",
+          "shuffles": {
+            "falls_both_ways": {
+              "met": 0,
+              "n": 200
+            },
+            "flat": {
+              "met": 62,
+              "n": 200
+            },
+            "rises_with_gap": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "slope_down": 0.11979020847940251,
+          "slope_up": 0.07996555808421507,
+          "up_hi": 0.1052344121768704,
+          "up_lo": 0.053217048459132776,
+          "void": false
+        }
+      }
+    },
+    "scale": 0.7572873076330311,
+    "unit": "SEN2-GAP1-ambition"
+  },
+  "terminal_sha256": "f602d59a4603ac2e03e29d5084b956b815ec68a4049623a1d36cabdddaa338ce",
+  "review_sha256": "506d66b842449ef0752da533fc4963d98dfcd0265eaaaa45b19323f3e20aeab5",
+  "cpu_seconds": 1.796875
+}

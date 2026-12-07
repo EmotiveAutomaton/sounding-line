@@ -518,3 +518,17 @@ The December 5 sheet asks whether a yes becomes less likely as a date's standing
 | Home-neighbourhood income | 281 | 2,178 | 0.007 [−0.108, 0.118] | 0.005 [−0.082, 0.089] |
 
 Ambition and intelligence both gave positive upper slopes, contrary to the predicted drop in this sample. The income intervals span both signs, and its roster recovered only three of 40 planted drops at the registered margin. The two ratings compare other people's judgments with a person's self-assessment. The choice after a four-minute date leaves felt respect and belonging unmeasured. [Ambition](../exchange/r48/W10-GAP1-ambition.md) · [Intelligence](../exchange/r48/W10-GAP1-intelligence.md) · [Neighbourhood income](../exchange/r48/W10-GAP1-income.md).
+
+The ambition result also missed the predicted drop when the partner-level curve was omitted. Both traits retained positive point estimates in both rater halves, but the registered rise was clear in only the 257-rater half. When gaps were shuffled 2,000 times within raters, the rise appeared in zero copies for ambition and two for intelligence. These checks use the same dates. [Ambition sensitivity](../exchange/r48/W10-SEN2-GAP1-ambition.md) · [Ambition halves](../exchange/r48/W10-HLF2-GAP1-ambition.md) · [Intelligence halves](../exchange/r48/W10-HLF2-GAP1-intelligence.md).
+
+## Round 41 · Does an unmet social need make the next shortfall feel worse?
+
+The December 5 sheet predicts that the preceding week's shortfall steepens the association between today's shortfall and today's feeling. The table shows the interaction on the within-person feeling scale, with whole-person intervals.
+
+| Diary and daily shortfall | Eligible people | Eligible person-days | Change in the shortfall slope [95% person interval] |
+|---|---:|---:|---:|
+| 0039, loneliness | 405 | 12,970 | −0.0413 [−0.0862, 0.0056] |
+| 0039, feeling left out | 406 | 12,949 | −0.0036 [−0.0427, 0.0335] |
+| 0040, low social contact, against either stress or low-valence affect | 0 | 0 | No estimable interaction |
+
+Neither depressed-mood comparison settled the prediction in diary 0039. In 0040 no participant supplied two eligible histories for either outcome, so the diary gave no estimate. Requiring all seven preceding days restricts the result to regularly observed weeks. [Diary 0039](../exchange/r48/W10-SNS1-0039.md) · [Diary 0040](../exchange/r48/W10-SNS1-0040.md).

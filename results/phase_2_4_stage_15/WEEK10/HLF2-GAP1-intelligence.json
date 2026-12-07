@@ -1,0 +1,131 @@
+{
+  "unit": "HLF2-GAP1-intelligence",
+  "completed": "2026-12-07T01:17:24.555095+00:00",
+  "summary": {
+    "readings": {
+      "0": {
+        "decisions": {
+          "falls_both_ways": {
+            "reason": "slope_up [-0.0373, 0.4661], slope_down [-0.0129, 0.4672]",
+            "verdict": "undecided"
+          },
+          "flat": {
+            "reason": "slope_up [-0.0373, 0.4661], slope_down [-0.0129, 0.4672]",
+            "verdict": "undecided"
+          },
+          "rises_with_gap": {
+            "reason": "slope_up [-0.0373, 0.4661], slope_down [-0.0129, 0.4672]",
+            "verdict": "undecided"
+          }
+        },
+        "result": {
+          "c1": 0.21157851061001434,
+          "c2": -0.0007622929896971247,
+          "counts": {
+            "B": 2000,
+            "center": true,
+            "level": true,
+            "n_clusters": 285,
+            "n_down": 3340,
+            "n_pairs": 4310,
+            "n_raters": 285,
+            "n_shuffle": 200,
+            "n_up": 866
+          },
+          "down_hi": 0.46716603565194076,
+          "down_lo": -0.0128706207861676,
+          "m": 0.03,
+          "op": "gap",
+          "peak": 138.77768356106685,
+          "peak_hi": 1467.5064615824504,
+          "peak_lo": -10.470735397940464,
+          "peak_share": 0.6515,
+          "reason": "",
+          "shuffles": {
+            "falls_both_ways": {
+              "met": 1,
+              "n": 200
+            },
+            "flat": {
+              "met": 0,
+              "n": 200
+            },
+            "rises_with_gap": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "slope_down": 0.21989910914893313,
+          "slope_up": 0.2105028344641413,
+          "up_hi": 0.4661377223078989,
+          "up_lo": -0.037333084875644844,
+          "void": false
+        }
+      },
+      "1": {
+        "decisions": {
+          "falls_both_ways": {
+            "reason": "slope_up [0.0053, 0.5889], slope_down [0.0146, 0.5694], a side shows no fall of size m 0.0300",
+            "verdict": "missed"
+          },
+          "flat": {
+            "reason": "slope_up [0.0053, 0.5889], slope_down [0.0146, 0.5694]",
+            "verdict": "undecided"
+          },
+          "rises_with_gap": {
+            "reason": "slope_up [0.0053, 0.5889], slope_down [0.0146, 0.5694]",
+            "verdict": "met"
+          }
+        },
+        "result": {
+          "c1": 0.2510602552967825,
+          "c2": -0.0016192217324417025,
+          "counts": {
+            "B": 2000,
+            "center": true,
+            "level": true,
+            "n_clusters": 257,
+            "n_down": 3249,
+            "n_pairs": 3953,
+            "n_raters": 257,
+            "n_shuffle": 200,
+            "n_up": 642
+          },
+          "down_hi": 0.5693551563623119,
+          "down_lo": 0.01459868488061959,
+          "m": 0.03,
+          "op": "gap",
+          "peak": 77.52497705122715,
+          "peak_hi": 1224.0255381298234,
+          "peak_lo": -6.224843463048136,
+          "peak_share": 0.737,
+          "reason": "",
+          "shuffles": {
+            "falls_both_ways": {
+              "met": 0,
+              "n": 200
+            },
+            "flat": {
+              "met": 0,
+              "n": 200
+            },
+            "rises_with_gap": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "slope_down": 0.29181539146995533,
+          "slope_up": 0.2909867797147338,
+          "up_hi": 0.5888719071412526,
+          "up_lo": 0.005263925314510808,
+          "void": false
+        }
+      }
+    },
+    "scale": 0.6192319178358477,
+    "unit": "HLF2-GAP1-intelligence"
+  },
+  "terminal_sha256": "2637238bf5b240221b54ad77551a28c33803cb2381b2203425c114c5f504fe23",
+  "review_sha256": "3f406cdd23cc8f560a695fa20cb5ebdc8114e1df72d6d23715a1c7fa838d5e27",
+  "cpu_seconds": 2.203125
+}

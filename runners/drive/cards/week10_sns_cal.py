@@ -1,6 +1,6 @@
 """CAL1. Calibrate the shortfall interaction at the two reviewed diary sizes.
 
-DESIGN CHECK (2026-12-06). Lessons read: LESSONS sections 3–5 and CONTROLS.
+DESIGN CHECK (2026-12-06). Lessons read: LESSONS sections 3â€“5 and CONTROLS.
 Under the null, additive or unrelated terms rarely pass the product rule.
 Under the alternative, the planted interaction clears the registered controls.
 Failure direction: a lower bound above zero can arise from curved single terms.
@@ -17,6 +17,48 @@ from runners.stage14.common import atomic, filehash, read
 from . import week10_bundle as bundle
 
 
+SHELF = ("0056","0057","0063","0064","0070","0072","support")
+
+
+def shelf_member(unit):
+    return unit.removeprefix("CAL1-SNS1-")
+
+
+def shelf_source(member):
+    from . import week10_pid1 as diary, week10_pid_shelf as shelf
+    card = diary if member == "support" else shelf
+    parent = "PID1-" + member
+    spec = card.design(parent)
+    root = bundle.gear.ROOT / parent
+    terminal = root / "COMPLETE.json"
+    review = bundle.gear.REPO / ".agent-state/drive-20261205/week10/reviews" / (parent + ".json")
+    receipt = read(terminal)
+    if not receipt["verified"] or receipt["review_sha256"] != filehash(review):
+        raise ValueError("Prior diary source is unverified")
+    spec["inputs"] += [Path(card.__file__), terminal, review]
+    return spec
+
+
+def shelf_shape(member):
+    import pandas as pd
+    from . import week10_pid_shelf as shelf
+    if member == "support":
+        from .week9_set5_fits import ratings
+        table = ratings.folder(ratings.DIARY) / "raw/data study 2.dat"
+        frame = pd.read_csv(table, sep="\t", usecols=["id","day"]).rename(columns={"day":"ordinal"})
+    elif member in ("0056","0057"):
+        clocks = list(shelf.shelf.diary.clocks.CLOCKS)
+        table = shelf.shelf.diary.items.binding(member, [])[0]
+        raw = pd.read_csv(table, sep="\t", usecols=clocks, dtype={"id":str})
+        frame = shelf.shelf.clock.prepare(raw, [], shelf.shelf.diary.items.BOUNDS[member])
+    else:
+        frame = shelf.shelf.diary.frame_for(member, [])
+    counts = frame.dropna(subset=["id","ordinal"]).groupby("id").ordinal.nunique()
+    if len(counts) < 20 or counts.median() < 2:
+        raise ValueError("No qualifying repeated diary roster")
+    return len(counts), int(counts.median())
+
+
 def source(unit):
     member = unit.removeprefix("CAL1-SNS1-")
     if member not in ("0039","0040") or unit != "CAL1-SNS1-"+member:
@@ -29,6 +71,15 @@ def source(unit):
 
 
 def design(unit):
+    member = shelf_member(unit)
+    if member in SHELF and unit == "CAL1-SNS1-" + member:
+        spec = shelf_source(member)
+        manifest = bundle.materialize()
+        files = [bundle.BASE/"pf_product.py",bundle.BASE/"ops/op_product.py"]
+        spec["inputs"] += files
+        spec["expected"].update({p:manifest[p] for p in files})
+        spec.update(cap=10000, peak=4.0, source="Invented diaries matching the PID1 respondent and study-day counts for "+member)
+        return spec
     path, terminal = source(unit)
     manifest = bundle.materialize()
     files = [bundle.BASE/"pf_product.py",bundle.BASE/"ops/op_product.py"]
@@ -49,8 +100,12 @@ def fixture():
 def run(unit,directory,mode):
     if mode!="execute":
         raise ValueError(mode)
-    size=read(source(unit)[0])
-    people,days=size["people"],size["median_observed_days"]
+    member = shelf_member(unit)
+    if member in SHELF:
+        people,days = shelf_shape(member)
+    else:
+        size=read(source(unit)[0])
+        people,days=size["people"],size["median_observed_days"]
     op=bundle.operator("product")
     pf=importlib.import_module("pf_product")
     template, = [s for s in pf.SHAPES if s[0]=="c"]

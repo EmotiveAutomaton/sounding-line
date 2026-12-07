@@ -1,0 +1,72 @@
+{
+  "unit": "NUL11-GAP1-intelligence",
+  "completed": "2026-12-07T01:18:20.749378+00:00",
+  "summary": {
+    "readings": {
+      "all": {
+        "decisions": {
+          "falls_both_ways": {
+            "reason": "slope_up [0.0582, 0.4341], slope_down [0.0752, 0.4294], a side shows no fall of size m 0.0300",
+            "verdict": "missed"
+          },
+          "flat": {
+            "reason": "slope_up [0.0582, 0.4341], slope_down [0.0752, 0.4294], an interval wholly outside plus and minus 0.0300",
+            "verdict": "missed"
+          },
+          "rises_with_gap": {
+            "reason": "slope_up [0.0582, 0.4341], slope_down [0.0752, 0.4294]",
+            "verdict": "met"
+          }
+        },
+        "result": {
+          "c1": 0.23031214493704938,
+          "c2": -0.0010516280586880217,
+          "counts": {
+            "B": 2000,
+            "center": true,
+            "level": true,
+            "n_clusters": 542,
+            "n_down": 6589,
+            "n_pairs": 8263,
+            "n_raters": 542,
+            "n_shuffle": 2000,
+            "n_up": 1508
+          },
+          "down_hi": 0.42938231925704023,
+          "down_lo": 0.07521782670492862,
+          "m": 0.03,
+          "op": "gap",
+          "peak": 109.50266257843083,
+          "peak_hi": 1234.3798760107968,
+          "peak_lo": 9.19643269747559,
+          "peak_share": 0.7485,
+          "reason": "",
+          "shuffles": {
+            "falls_both_ways": {
+              "met": 3,
+              "n": 2000
+            },
+            "flat": {
+              "met": 17,
+              "n": 2000
+            },
+            "rises_with_gap": {
+              "met": 2,
+              "n": 2000
+            }
+          },
+          "slope_down": 0.2502637215435856,
+          "slope_up": 0.24499897923443953,
+          "up_hi": 0.43409486428371835,
+          "up_lo": 0.05815358012667957,
+          "void": false
+        }
+      }
+    },
+    "scale": 0.6192319178358477,
+    "unit": "NUL11-GAP1-intelligence"
+  },
+  "terminal_sha256": "ad26ea576a57c9bba48b63857bad9db2051b4aa109dc4330c302485e416af906",
+  "review_sha256": "150e545b88f63399788ee1e61c5e8c3eecf11420e453d8248a50eeefe70ebefa",
+  "cpu_seconds": 9.875
+}

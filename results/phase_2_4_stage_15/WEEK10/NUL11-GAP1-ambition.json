@@ -1,0 +1,72 @@
+{
+  "unit": "NUL11-GAP1-ambition",
+  "completed": "2026-12-07T01:17:56.643348+00:00",
+  "summary": {
+    "readings": {
+      "all": {
+        "decisions": {
+          "falls_both_ways": {
+            "reason": "slope_up [0.0412, 0.3472], slope_down [0.0891, 0.3620], a side shows no fall of size m 0.0300",
+            "verdict": "missed"
+          },
+          "flat": {
+            "reason": "slope_up [0.0412, 0.3472], slope_down [0.0891, 0.3620], an interval wholly outside plus and minus 0.0300",
+            "verdict": "missed"
+          },
+          "rises_with_gap": {
+            "reason": "slope_up [0.0412, 0.3472], slope_down [0.0891, 0.3620]",
+            "verdict": "met"
+          }
+        },
+        "result": {
+          "c1": 0.18618155887320617,
+          "c2": -0.003219042534674888,
+          "counts": {
+            "B": 2000,
+            "center": true,
+            "level": true,
+            "n_clusters": 542,
+            "n_down": 5747,
+            "n_pairs": 8263,
+            "n_raters": 542,
+            "n_shuffle": 2000,
+            "n_up": 2414
+          },
+          "down_hi": 0.3620265345261322,
+          "down_lo": 0.08913938104915593,
+          "m": 0.03,
+          "op": "gap",
+          "peak": 28.918778933129232,
+          "peak_hi": 207.48680572020774,
+          "peak_lo": 4.7350704231951175,
+          "peak_share": 0.989,
+          "reason": "",
+          "shuffles": {
+            "falls_both_ways": {
+              "met": 3,
+              "n": 2000
+            },
+            "flat": {
+              "met": 612,
+              "n": 2000
+            },
+            "rises_with_gap": {
+              "met": 0,
+              "n": 2000
+            }
+          },
+          "slope_down": 0.2216383622739672,
+          "slope_up": 0.18717769860481126,
+          "up_hi": 0.34716173659415966,
+          "up_lo": 0.04115107494036236,
+          "void": false
+        }
+      }
+    },
+    "scale": 0.7572873076330311,
+    "unit": "NUL11-GAP1-ambition"
+  },
+  "terminal_sha256": "0e3b0ab8499e2268867e01ff45478158146bbccb4af79ec569ae303f6afdfa0f",
+  "review_sha256": "118718377c8020d9c3e4e36acb49f82479b064cff76f7f34795df2f3070e9145",
+  "cpu_seconds": 9.796875
+}

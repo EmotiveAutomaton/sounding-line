@@ -94723,3 +94723,72 @@ Fit separate within-rater slopes above and below equal standing on a common part
 | Home-neighbourhood income | 281 | 2,178 | 0.007 [−0.108, 0.118] | 0.005 [−0.082, 0.089] |
 
 **Curator roll-up.** The predicted drop above equality missed for ambition and intelligence. Each met the registered rising pattern. Income was undecided. Its sample detected only 3 of 40 simulated drops of the registered size, compared with 34 of 40 at the larger sample size. Neither roster produced a two-sided fall in any of 40 no-effect simulations. A yes measures willingness to meet again. The study cannot identify how much respect or belonging either person felt. The source-level decisions and their controls appear under S15-W10-GAP1-ambition, S15-W10-GAP1-intelligence and S15-W10-GAP1-income above.
+
+### S15-W10-SEN2-GAP1-ambition
+
+Does removing the partner-level curve change the ambition result? All raters (542 raters): two-sided fall missed, rise on both sides met, flat missed. All raters / slope above equality = 0.07996555808421507 [0.053217048459132776, 0.1052344121768704].
+
+Omit the squared partner-level term. Retain the same decisions, consensus ratings, person-centering and scale. Resample whole raters 2,000 times. The lower slope points toward equality and the upper slope points away from it. Both are per standard deviation of partner standing. All checks reuse the original dates and measure willingness to meet again. Ratings by peers and self-ratings can use the scale differently. [Report and table](docs/exchange/r48/W10-SEN2-GAP1-ambition.md).
+
+### S15-W10-HLF2-GAP1-ambition
+
+Does the ambition pattern repeat in both halves of the raters? Rater half 0 (285 raters): two-sided fall undecided, rise on both sides undecided, flat undecided. Rater half 1 (257 raters): two-sided fall missed, rise on both sides met, flat missed. Rater half 0 / slope above equality = 0.1399719618411777 [-0.053200801314916835, 0.32925686740247967].
+
+Divide raters by their registered hash and retain the full sample's rating scale and squared partner-level term. Resample whole raters 2,000 times. The lower slope points toward equality and the upper slope points away from it. Both are per standard deviation of partner standing. All checks reuse the original dates and measure willingness to meet again. Ratings by peers and self-ratings can use the scale differently. [Report and table](docs/exchange/r48/W10-HLF2-GAP1-ambition.md).
+
+### S15-W10-HLF2-GAP1-intelligence
+
+Does the intelligence pattern repeat in both halves of the raters? Rater half 0 (285 raters): two-sided fall undecided, rise on both sides undecided, flat undecided. Rater half 1 (257 raters): two-sided fall missed, rise on both sides met, flat undecided. Rater half 0 / slope above equality = 0.2105028344641413 [-0.037333084875644844, 0.4661377223078989].
+
+Divide raters by their registered hash and retain the full sample's rating scale and squared partner-level term. Resample whole raters 2,000 times. The lower slope points toward equality and the upper slope points away from it. Both are per standard deviation of partner standing. All checks reuse the original dates and measure willingness to meet again. Ratings by peers and self-ratings can use the scale differently. [Report and table](docs/exchange/r48/W10-HLF2-GAP1-intelligence.md).
+
+### S15-W10-NUL11-GAP1-ambition
+
+How often does shuffled ambition reproduce the rising pattern? All raters (542 raters): two-sided fall missed, rise on both sides met, flat missed. The longer control reproduced the rise in 0/2,000 copies. All raters / slope above equality = 0.18717769860481126 [0.04115107494036236, 0.34716173659415966].
+
+Shuffle gaps 2,000 times within raters, with the registered squared partner-level term. Resample whole raters 2,000 times. The lower slope points toward equality and the upper slope points away from it. Both are per standard deviation of partner standing. All checks reuse the original dates and measure willingness to meet again. Ratings by peers and self-ratings can use the scale differently. [Report and table](docs/exchange/r48/W10-NUL11-GAP1-ambition.md).
+
+### S15-W10-NUL11-GAP1-intelligence
+
+How often does shuffled intelligence reproduce the rising pattern? All raters (542 raters): two-sided fall missed, rise on both sides met, flat missed. The longer control reproduced the rise in 2/2,000 copies. All raters / slope above equality = 0.24499897923443953 [0.05815358012667957, 0.43409486428371835].
+
+Shuffle gaps 2,000 times within raters, with the registered squared partner-level term. Resample whole raters 2,000 times. The lower slope points toward equality and the upper slope points away from it. Both are per standard deviation of partner standing. All checks reuse the original dates and measure willingness to meet again. Ratings by peers and self-ratings can use the scale differently. [Report and table](docs/exchange/r48/W10-NUL11-GAP1-intelligence.md).
+
+### S15-W10-CAL1-SNS1-0039
+
+What size of interaction can diary 0039's design detect? At the smallest tested crossing on the continuous scale, the planted share was 1%, the rule met in 25/25 and the median interaction was 0.04473. The continuous no-effect condition passed in 0/25. At the smallest tested crossing on the seven-point scale, the planted share was 5%, the rule met in 25/25 and the median interaction was 0.04417. The seven-point no-effect condition passed in 0/25. continuous / calibrated interaction margin = 0.0447281.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-0039.md).
+
+### S15-W10-SNS1-0039
+
+Does a week of shortfall amplify today's feeling in diary 0039? Both primary interaction intervals included zero. Neither panel met the registered increase or showed a clear negative primary interaction. left_out-depressed: low_a_still_high undecided, not_sum_alone met, product undecided. loneliness-depressed: low_a_still_high undecided, not_sum_alone void, product undecided. left_out-depressed / interaction = -0.003596480348842001 [-0.04274802857558577, 0.03347819938872639].
+
+Use the source's PID1 pairs and daily means. Require all seven preceding calendar days for the historical mean and at least two eligible days per person. Divide feeling by its pooled within-person spread. Fit the registered product operator with no imposed margin. Only the product rule bears on amplification. The other two readings describe a pure product. Missing daily ratings exclude whole histories. The continuous and seven-point simulations have regular observations. Their margins may not transfer to these responses. A curve in how two ratings are used together can resemble an interaction. [Report and table](docs/exchange/r48/W10-SNS1-0039.md).
+
+### S15-W10-CAL1-SNS1-0040
+
+What size of interaction can diary 0040's design detect? At the smallest tested crossing on the continuous scale, the planted share was 1%, the rule met in 25/25 and the median interaction was 0.04301. The continuous no-effect condition passed in 0/25. At the smallest tested crossing on the seven-point scale, the planted share was 5%, the rule met in 25/25 and the median interaction was 0.04010. The seven-point no-effect condition passed in 1/25. continuous / calibrated interaction margin = 0.043012.
+
+Keep the supplied generators, mixture sizes and two response scales. Run 200 resamples and 20 shuffles per world. The margin is the median interaction at the first qualifying mixture. In the table, prod denotes the product rule, nsa the test against a sum alone, and lowa the low-first-term comparison. Matching the respondent count and median number of occasions does not reproduce missing weeks or establish coverage for either real rating scale. [Report and table](docs/exchange/r48/W10-CAL1-SNS1-0040.md).
+
+### S15-W10-SNS1-0040
+
+Does a week of shortfall amplify today's feeling in diary 0040? Neither pair supplied an eligible person. social_level-affect: low_a_still_high void, not_sum_alone void, product void. social_level-stressed: low_a_still_high void, not_sum_alone void, product void. social_level-affect / eligible people = 0.
+
+Use the source's PID1 pairs and daily means. Require all seven preceding calendar days for the historical mean and at least two eligible days per person. Divide feeling by its pooled within-person spread. Fit the registered product operator with no imposed margin. Only the product rule bears on amplification. The other two readings describe a pure product. Missing daily ratings exclude whole histories. The continuous and seven-point simulations have regular observations. Their margins may not transfer to these responses. A curve in how two ratings are used together can resemble an interaction. [Report and table](docs/exchange/r48/W10-SNS1-0040.md).
+
+
+## Round 41 · Checks on standing in speed dates and sensitivity to a week of shortfall
+
+**Do the speed-date findings depend on the partner-level curve, a particular rater group or a chance pairing?** Refitting ambition without the curve gave an upper slope of 0.080 [0.053, 0.105] and a lower slope of 0.120 [0.105, 0.134]. The latter rises toward equality. In the rater split the rise met for both traits among 257 raters and was undecided for both among 285. Among 2,000 within-rater shuffles, 0 ambition copies and 2 intelligence copies met the rise. These controls reuse the same choices. See the S15-W10-SEN2-GAP1, HLF2-GAP1 and NUL11-GAP1 entries above.
+
+**Does distress rise more steeply with today's social shortfall after a week of greater shortfall?** The table gives the interaction between today's shortfall and the previous week's mean, using within-person feeling as the outcome scale.
+
+| Diary and daily shortfall | Eligible people | Eligible person-days | Change in the shortfall slope [95% person interval] |
+|---|---:|---:|---:|
+| 0039, loneliness | 405 | 12,970 | −0.0413 [−0.0862, 0.0056] |
+| 0039, feeling left out | 406 | 12,949 | −0.0036 [−0.0427, 0.0335] |
+| 0040, low social contact, against either stress or low-valence affect | 0 | 0 | No estimable interaction |
+
+**Curator roll-up.** The primary intervals in 0039 span zero. Both registered increases were undecided. The ranked and curved loneliness readings were negative, but the registered primary interval also permits a small increase. In 0040 neither outcome supplied a repeated eligible history. A complete week required a shortfall rating on every one of the preceding seven calendar days and at least two eligible days for the same person. The simulations gave everyone regularly spaced observations. Their detection rates cannot establish that the real calendars provide enough histories. [Diary 0039](docs/exchange/r48/W10-SNS1-0039.md) · [Diary 0040](docs/exchange/r48/W10-SNS1-0040.md).
