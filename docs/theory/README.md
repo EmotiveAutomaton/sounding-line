@@ -432,10 +432,13 @@ The first row compares each of five traits with its proposed need against that t
 | Measure | Estimate [95% whole-writer interval] | Contributors | Reading |
 |---|---:|---:|---|
 | Mean paired-minus-other topic association | −0.0265 [−0.0657, −0.0003] | 868 writers | Missed the calibrated margin of 0.0582 |
+| Mean paired-minus-other association with directly rated needs | 0.0595 [0.0338, 0.0804] | 1,578 diary participants | Met on interaction prompts |
 | Rank of the proposed trait–need pairing among 120 assignments | 43 [7, 86] | 868 writers | Descriptive |
 | Added predictive skill from topics or tags, ten tests across five traits | All ten intervals included zero | 868 writers | All ten missed their calibrated gain |
 | Association of a sentence-start pause with topic change | 0.0401 [0.0135, 0.0633] | 52 writers | Descriptive |
 | Excess topic purity between pauses, two-second threshold | −0.00236 [−0.00386, −0.00074] | 61 writers | Descriptive |
+
+A separate diary measured rated needs directly. The mean paired advantage was 0.0595 [0.0338, 0.0804] among 1,578 people. Extraversion with Respect and Neuroticism with Stress met the individual criteria. Openness with Competence and Agreeableness with Belonging remained undecided. The study addresses average experiences during interactions. Whether shortfalls in particular needs matter more to particular people remains open. [Direct diary comparison](../exchange/r48/W10-TRD1-levels-routing1.md).
 
 Topic mix previously predicted traits in these writers. Comparing 32 topic shares and 19 tag means on held-out writers, neither feature set added the calibrated gain over the other for any of the five traits. Both came from the same comments, and the intervals admit smaller gains. [Joint prediction report](../exchange/r48/W10-TXT1-research-tags1.md). The proposed ordering of the five needs did not account for that result on the registered tag projections. In the full table its assignment lay inside the shuffled rank band. The direct and topic routes reuse the same writers and tags. [Full assignment table](../exchange/r48/W10-TRN2-research.md). The writing study found a small pause association compatible with planning a new sentence, and bursts showed slightly less single-topic concentration than the sentence-position reference. These measures concern writing behaviour. The essay's claim about a brain region in focus remains open. [Trait pairing](../exchange/r48/W10-TRN1-research.md) · [Sentence boundaries](../exchange/r48/W10-BRS1-boundaries.md) · [Writing bursts](../exchange/r48/W10-BRS1-purity.md).
 

@@ -27,6 +27,8 @@ MODULES = {name:'week10_'+name.lower() for name in gear.CARDS}
 
 
 def study(name, unit):
+    if name in {"HLF2", "NUL11"} and unit.startswith(name + "-TRD1-"):
+        return importlib.import_module("runners.drive.cards.week10_trd1_checks")
     if name == "SEN2" and unit == "SEN2-PID1-0039-prompts":
         return importlib.import_module("runners.drive.cards.week10_prompt_clock")
     if name == "CAL1" and unit in {"CAL1-PID1-0057", "CAL1-PID1-support"}:

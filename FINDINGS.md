@@ -95163,3 +95163,27 @@ Can prompts replace daily means on the first PID1 diary? All 28,027 records used
 Check the scheduled beep code, count records for each person and study day, and verify the diary date offset. Compare the cleaned prompt values to their daily means only if the keys are unique. The codebook describes one scheduled beep per day. Row position cannot resolve the repeated clock keys. The existing daily-mean fit combines responses on those days. [Report and table](docs/exchange/r48/W10-SEN2-PID1-0039-prompts.md).
 
 Curator roll-up · The first diary cannot supply the independently ordered prompt clock needed for this sensitivity check. The published daily comparison remains the evidence for this source. [Clock report](docs/exchange/r48/W10-SEN2-PID1-0039-prompts.md).
+
+### S15-W10-TRD1-levels
+
+Do four baseline traits relate most strongly to their paired rated needs in diary 0057? The routing check expected a zero for a solitary activity. The release uses code 2. The attempt stopped before estimation and used one measured CPU-second.
+
+Match the baseline and diary by the verified provider key, then check the response scale and interaction routing before constructing the four direct comparisons. This attempt cannot decide the trait–need claim. Questionnaire work by Dörendahl et al. (2021) found selective associations of motives with traits. [Report and table](docs/exchange/r48/W10-TRD1-levels.md).
+
+
+### S15-W10-TRD1-levels-routing1
+
+Do baseline traits correlate most strongly with their proposed needs in diary 0057? Extraversion with Respect and Neuroticism with Stress also met their criteria. Openness with Competence and Agreeableness with Belonging remained undecided. None of the 200 shuffled copies passed the pooled criterion. Mean paired-minus-other rank correlation = 0.05952813578260821 [0.033822983874292945, 0.0803546941615923].
+
+Score each six-item baseline scale using its documented reversals. Average each need rating over complete interaction prompts per person. From each paired rank correlation subtract the mean absolute correlation with the other three needs. Use 2,000 participant bootstrap draws, 200 person permutations for the band, and 200 shuffled copies for the verdict check. Self-reported levels describe how participants felt during interactions. They cannot establish how strongly each person weights a need. The diary supplies no Meaning item. Dörendahl, Greiff and Niepel (2021) compared motives with traits using questionnaires. [Article](https://doi.org/10.3389/fpsyg.2021.562371). [Report and table](docs/exchange/r48/W10-TRD1-levels-routing1.md).
+
+**Four prespecified pairings in diary 0057.** Each contrast subtracts the mean magnitude of the three other correlations from the proposed correlation. Intervals resample whole participants.
+
+| Pairing | Contrast [95% interval] | Decision |
+|---|---:|---|
+| Openness and Competence | 0.0349 [-0.0223, 0.0793] | undecided |
+| Extraversion and Respect | 0.0800 [0.0325, 0.1282] | met |
+| Agreeableness and Belonging | -0.0172 [-0.0736, 0.0273] | undecided |
+| Neuroticism and Stress | 0.1404 [0.0896, 0.1910] | met |
+
+**Curator roll-up.** Traits and needs · Do the proposed pairings appear in direct reports of felt need? · Strengthens the average pairing in this diary. The mean paired contrast was 0.060. Sensitivity to shortfalls still requires repeatable slopes. File the participant-half and extended-shuffle checks. Public wording is limited to the interaction ratings. Curator decision required: No. [Study report](docs/exchange/r48/W10-TRD1-levels-routing1.md).

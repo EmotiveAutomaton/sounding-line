@@ -8796,5 +8796,40 @@
     "limit": "The codebook describes one scheduled beep per day. Row position cannot resolve the repeated clock keys. The existing daily-mean fit combines responses on those days.",
     "withheld": "Aggregate clock support is reported. No participant identifier or individual diary response leaves the working area.",
     "headline": "Person-days with a repeated prompt key"
+  },
+  "W10-TRD1-levels": {
+    "week": 10,
+    "record": "results/phase_2_4_stage_15/WEEK10/TRD1-levels.json",
+    "status": "no estimate",
+    "short": "Do four baseline traits relate most strongly to their paired rated needs in diary 0057?",
+    "class": "P",
+    "question": "Do four baseline traits relate most strongly to their paired rated needs in diary 0057?",
+    "prediction": "The mean paired contrast should be positive and exceed the person-permutation band.",
+    "source": "Ryvkina et al., EMOTIONS Study 2 baseline BFI-2-S and openESM diary 0057. [Provider release](https://osf.io/6kzx3/).",
+    "sample": "The attempt stopped during validation. No analytic estimate was produced.",
+    "method": "Match the baseline and diary by the verified provider key, then check the response scale and interaction routing before constructing the four direct comparisons.",
+    "verdict": "engineering failure",
+    "basis": "The routing check expected a zero for a solitary activity. The release uses code 2. The attempt stopped before estimation and used one measured CPU-second.",
+    "limit": "This attempt cannot decide the trait–need claim. Questionnaire work by Dörendahl et al. (2021) found selective associations of motives with traits.",
+    "withheld": "No numerical scientific result was produced.",
+    "headline": null,
+    "no_headline": "No estimate"
+  },
+  "W10-TRD1-levels-routing1": {
+    "week": 10,
+    "record": "results/phase_2_4_stage_15/WEEK10/TRD1-levels-routing1.json",
+    "status": "released aggregates",
+    "short": "Do baseline traits correlate most strongly with their proposed needs in diary 0057?",
+    "class": "P",
+    "question": "Do baseline traits correlate most strongly with their proposed needs in diary 0057?",
+    "prediction": "The mean paired contrast must exceed the upper permutation bound and its whole-person interval must be above zero. More than a tenth of shuffled copies passing voids that verdict.",
+    "source": "Ryvkina et al., EMOTIONS Study 2 and openESM diary 0057. [Provider release](https://osf.io/6kzx3/) and [scoring and routing record](../../design/stage-15/week10/TRD1_BINDING.md).",
+    "sample": "2,272 diary participants supplied 64,810 prompts. Of these participants, 1,647 had all four trait scores. A further 69 lacked a complete eligible prompt. The analysis contains 1,578 people and 30,622 interaction prompts.",
+    "method": "Score each six-item baseline scale using its documented reversals. Average each need rating over complete interaction prompts per person. From each paired rank correlation subtract the mean absolute correlation with the other three needs. Use 2,000 participant bootstrap draws, 200 person permutations for the band, and 200 shuffled copies for the verdict check.",
+    "verdict": "met for the four-pair mean",
+    "basis": "Extraversion with Respect and Neuroticism with Stress also met their criteria. Openness with Competence and Agreeableness with Belonging remained undecided. None of the 200 shuffled copies passed the pooled criterion.",
+    "limit": "Self-reported levels describe how participants felt during interactions. They cannot establish how strongly each person weights a need. The diary supplies no Meaning item. Dörendahl, Greiff and Niepel (2021) compared motives with traits using questionnaires. [Article](https://doi.org/10.3389/fpsyg.2021.562371).",
+    "withheld": "The full four-by-four correlation table, all four unpaired Conscientiousness correlations, and the aggregate controls are reported. Individual scores and responses stay with the source.",
+    "headline": "Mean paired-minus-other rank correlation"
   }
 }

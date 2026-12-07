@@ -1,8 +1,12 @@
-[Monday essay table](ESSAY_TABLE_2026-12-07.md) · The ready queue emptied at 22:03 PST Sunday. Both hosts have free Gear 2 slots. Spark awaits the engine’s ATLAS41.json for TRN3. Zero earlier inventoried studies lack a report.
+[Monday essay table](ESSAY_TABLE_2026-12-07.md) · At 04:54 PST the workstation had two active Gear 2 jobs and four checks queued behind them. Spark had a free Gear 2 slot while TRN3 awaited ATLAS41.json from the engine. Zero earlier inventoried studies lack a report.
+
+## December 7 · Baseline traits and interaction ratings
+
+The corrected TRD1 fit covers 1,578 people. The mean of the four proposed pairings cleared the registered criterion. Two pairings were individually undecided. Need ratings describe a person’s experience during interactions. The separate slope unit will test sensitivity to shortfalls. The first attempt stopped before fitting when its interaction-code check failed. Block 44 opened the two participant-half and extended-shuffle fits, with four reports drawing on those same fits. [Levels report](r48/W10-TRD1-levels-routing1.md) · [First-attempt disposition](r48/W10-TRD1-levels.md).
 
 ## December 7 · Monday essay return
 
-The table covers all 11 Wave 1 rows, five Wave 2 study rows with results, three earlier reactivity studies, and four kinds of checks. The second edition is due Tuesday at 14:00 UTC. At the 04:21 PST inspection both dispatchers were live, the shared limit was eight, and all 122 reservations had a terminal and a settled cost. The interval since the last completion represents about 50 idle slot-hours at the eight-slot limit. Counts of people, buildings and simulated repetitions are identified separately in the table.
+The table covers all 11 Wave 1 rows, six Wave 2 study rows with results, three earlier reactivity studies, and four kinds of checks. The second edition is due Tuesday at 14:00 UTC. At the 04:21 PST inspection both dispatchers were live, the shared limit was eight, and all 122 reservations had a terminal and a settled cost. The interval since the last completion represents about 50 idle slot-hours at the eight-slot limit. Counts of people, buildings and simulated repetitions are identified separately in the table.
 
 
 ## December 6 · Local Gear 2 and the diary prompt clock
@@ -291,7 +295,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | TRN2 | TRN2-research | Filed, [both matrices and assignment rank](r48/W10-TRN2-research.md). |
 | TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
 | TXT1 | TXT1-rehearsal, TXT1-research, TXT1-research-tags1 | Landed. Rehearsal passed, first research call released no table, repaired call released ten comparisons. |
-| TRD1 | TRD1-levels, TRD1-slopes | blocked — Sounding Line; bind baseline traits and rated needs on the same people |
+| TRD1 | TRD1-levels, TRD1-slopes | Direct levels filed on diary 0057. Sounding Line is preparing the separate slopes unit, including its bad-feeling measure and chronological repeatability check. |
 | BRS1 | BRS1-intake | landed |
 | BRS1 | BRS1-boundaries | filed, [sentence starts](r48/W10-BRS1-boundaries.md) |
 | BRS1 | BRS1-purity | filed, [writing bursts](r48/W10-BRS1-purity.md) |

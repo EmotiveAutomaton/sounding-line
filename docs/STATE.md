@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 7. TRD1’s direct levels comparison finished after repair. At 04:54 PST the two Gear 2 control jobs were running locally, with four companion checks queued. Spark awaits the engine’s ATLAS41.json. [Week 10 roster](exchange/WEEK10_RETURN.md).
+
 December 6. The workstation is in Gear 2. Its ready list emptied at 22:03 PST Sunday after Block 41 finished. Spark is in Gear 2 with a free slot while TRN3 awaits the engine's ATLAS41.json. Zero earlier inventoried studies lack a report. [Week 10 roster](exchange/WEEK10_RETURN.md).
 
 December 6. The local ready list emptied at 18:59 PST Sunday when Block 40 finished. The single Gear 1 CPU slot is free while the next units are built. Spark has a free Gear 2 slot while TRN3 awaits ATLAS41 from the engine. Zero earlier inventoried studies lack a report. [Week 10 roster](exchange/WEEK10_RETURN.md).

@@ -6295,16 +6295,322 @@
       "plan_sha256": "91c3c3536cb71ab85c5453fc8905aac8c942951c05ef2e63317f64d172dbccda",
       "held": {},
       "sealed": []
+    },
+    "43": {
+      "armed": "2026-12-07T12:43:22.734686+00:00",
+      "block": 43,
+      "deadline": "2026-12-07T14:00:00+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 24000,
+          "card": "TRD1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "TRD1",
+            "TRD1-levels-routing1",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRD1-levels-routing1",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-TRD1-levels-routing1.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/TRD1-levels-routing1.json",
+          "review_sha256": "7bbf39a3b80638670573f731f68e4f759c250587ea5f4b98d1c0c665a3022327",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRD1-levels-routing1",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-TRD1-levels-routing1.md"
+        }
+      ],
+      "plan_sha256": "0cbff8d37a65050f43092d9c9a9386c9943772adf545784b8e5950fe147e358e",
+      "held": {},
+      "sealed": []
+    },
+    "44": {
+      "armed": "2026-12-07T12:52:57.473701+00:00",
+      "block": 44,
+      "deadline": "2026-12-07T14:00:00+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 12000,
+          "card": "HLF2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "HLF2",
+            "HLF2-TRD1-diagonal",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/HLF2-TRD1-diagonal",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TRD1-levels-routing1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/HLF2-TRD1-diagonal.json",
+          "review_sha256": "6a8911dbb0f6f8f1c5bc632664b0493e79e3d13f03298e4e4c3da24e932289a7",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "HLF2-TRD1-diagonal",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-HLF2-TRD1-diagonal.md"
+        },
+        {
+          "cap_cpu_seconds": 24000,
+          "card": "NUL11",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "NUL11",
+            "NUL11-TRD1-diagonal",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/NUL11-TRD1-diagonal",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TRD1-levels-routing1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/NUL11-TRD1-diagonal.json",
+          "review_sha256": "fb161b4a4195567c679e3b258e8fd601c5a8951f36117ceef5d0736e7b96a3ff",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL11-TRD1-diagonal",
+          "state": "orphan",
+          "expected_report": "docs/exchange/r48/W10-NUL11-TRD1-diagonal.md"
+        },
+        {
+          "cap_cpu_seconds": 180,
+          "card": "HLF2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "HLF2",
+            "HLF2-TRD1-extraversion",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/HLF2-TRD1-extraversion",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "HLF2-TRD1-diagonal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/HLF2-TRD1-extraversion.json",
+          "review_sha256": "160484255adb5809128ba84f754fd0dce45ccc6c23ec773913dc0205b260d2d1",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "HLF2-TRD1-extraversion",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-HLF2-TRD1-extraversion.md"
+        },
+        {
+          "cap_cpu_seconds": 180,
+          "card": "HLF2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "HLF2",
+            "HLF2-TRD1-neuroticism",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/HLF2-TRD1-neuroticism",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "HLF2-TRD1-diagonal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/HLF2-TRD1-neuroticism.json",
+          "review_sha256": "652c57f80e884567160b3e996196d4a0dbad7c3acc8e0dfe49eff94f80e7860d",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "HLF2-TRD1-neuroticism",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-HLF2-TRD1-neuroticism.md"
+        },
+        {
+          "cap_cpu_seconds": 180,
+          "card": "NUL11",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "NUL11",
+            "NUL11-TRD1-extraversion",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/NUL11-TRD1-extraversion",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "NUL11-TRD1-diagonal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/NUL11-TRD1-extraversion.json",
+          "review_sha256": "f7842a21f92de7496d5dbd8058ed5752bce344043021b260afd422932e43e4e6",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL11-TRD1-extraversion",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-NUL11-TRD1-extraversion.md"
+        },
+        {
+          "cap_cpu_seconds": 180,
+          "card": "NUL11",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "NUL11",
+            "NUL11-TRD1-neuroticism",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/NUL11-TRD1-neuroticism",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "NUL11-TRD1-diagonal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/NUL11-TRD1-neuroticism.json",
+          "review_sha256": "825e1f2350cfb144166c39bb936cd8d036f31a5aacd55fd25d5ec5c5db87d7a2",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "NUL11-TRD1-neuroticism",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-NUL11-TRD1-neuroticism.md"
+        }
+      ],
+      "plan_sha256": "beade49712678124d3ca2bcd8d2f666a7d37fddf5649b15cd36bc61e34eee863",
+      "held": {},
+      "sealed": []
+    },
+    "42": {
+      "armed": "2026-12-07T12:41:09.284331+00:00",
+      "block": 42,
+      "deadline": "2026-12-07T14:00:00+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 24000,
+          "card": "TRD1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "TRD1",
+            "TRD1-levels",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRD1-levels",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-TRD1-levels.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/TRD1-levels.json",
+          "review_sha256": "3a7e384b830e2f8c9465e1f8e168993819130df54412ad158267659d74bd7db7",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRD1-levels",
+          "state": "failed",
+          "expected_report": "docs/exchange/r48/W10-TRD1-levels.md"
+        }
+      ],
+      "plan_sha256": "87b6a6eb182d08a7b6a59fdef4105c851107bf3cb9b3d6c3ccc5d7dc454040c8",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-07T06:04:04.726662+00:00",
+  "as_of": "2026-12-07T12:59:33.903348+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 5659.0625,
     "ESST": 0.0,
     "GAP1": 4.8125,
     "GEN1": 2209.421875,
-    "HLF2": 2071.546875,
+    "HLF2": 2184.421875,
     "LAT1": 0.0,
     "LEK1": 29.265625,
     "MNP1": 22000.0,
@@ -6318,7 +6624,7 @@
     "STR1": 10.765625,
     "SZ1": 2.765625,
     "THM1": 4.296875,
-    "TRD1": 0.0,
+    "TRD1": 104.515625,
     "TRN1": 22000.0,
     "TRN2": 22000.0,
     "TRN3": 0.0,
@@ -6332,7 +6638,7 @@
     "ESST": 0.0,
     "GAP1": 4.8125,
     "GEN1": 2209.421875,
-    "HLF2": 2071.546875,
+    "HLF2": 2184.421875,
     "LAT1": 0.0,
     "LEK1": 29.265625,
     "MNP1": 0.0,
@@ -6346,7 +6652,7 @@
     "STR1": 10.765625,
     "SZ1": 2.765625,
     "THM1": 4.296875,
-    "TRD1": 0.0,
+    "TRD1": 104.515625,
     "TRN1": 0.0,
     "TRN2": 0.0,
     "TRN3": 0.0,
@@ -6354,13 +6660,15 @@
     "TXT1": 0.0,
     "WK10T": 0.0
   },
-  "open_reservations_cpu_seconds": {},
+  "open_reservations_cpu_seconds": {
+    "NUL11-TRD1-diagonal": 24000
+  },
   "ceiling": 3700000,
   "sealed_calls_used": 9,
   "sealed_calls_available": 5,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 10010.817572666665,
-  "week10_slot_minutes_since_open": 1214.1898241833333,
+  "nominal_slot_minutes_since_open": 13334.707797466666,
+  "week10_slot_minutes_since_open": 1224.2623939000002,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
