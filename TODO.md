@@ -1,5 +1,8 @@
 # TODO: the study queue
 
+December 7. Diary 0076 finished in Block 49. Twenty-one other editions remain under source review. The archive has the open questions about the response scales in 0033 and 0055 and the edition for 0049. OWN1 needs session order and TRN3 awaits ATLAS41.json. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
+
+
 December 7. Blocks 45–47 are filed. Archive review of the remaining 24 diary editions starts with 0061. OWN1 needs verified session order, and TRN3 needs the engine’s atlas. The Tuesday essay table is due at 14:00 UTC. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
 
 December 7. The three TRD1 participant splits and three extended shuffles are filed. Block 45 carries the registered slope, warm/cool and 0062 diary studies. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).

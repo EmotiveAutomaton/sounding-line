@@ -95287,3 +95287,22 @@ Require both items on the same original occasion before averaging by person and 
 | [Lack of companionship and five feelings](docs/exchange/r48/W10-LAT1-0001.md) | 79 people, five pairs | All five primary comparisons lacked anyone with matched windows. |
 
 **Curator roll-up.** The eligible warm-side buildings showed a shallower response beyond the hinge. A between-side difference and a shuffle false-positive rate remain unresolved. The trait study could not measure stable person-specific responses, and the time-mirror studies had little or no eligible support. The original claims about individual weights and shortfall histories remain open. No curator decision is required.
+
+### S15-W10-LAT1-0022
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? None of the 27 prompt item pairs retained a participant with the two required seven-day windows. The primary comparison therefore has no interval and no evaluable shuffles. Prompt item pairs with supported seven-day windows = 0.
+
+Average within person and study day. Compare 7-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive. The diary measures discretion over work tasks. Its short observation period prevents this source from testing the registered seven-day comparison. Feeling may also affect a later rating of autonomy. [Report and table](docs/exchange/r48/W10-LAT1-0022.md).
+
+### S15-W10-LAT1-0061
+
+Does this diary measure a need and a distinct feeling at the same occasion? The five ratings cover relationship establishedness, felt support, care, respect and connection. Hope and life satisfaction were measured separately before or after the diary. Eligible need and independent feeling pairs = 0.
+
+Review the complete set of prompt ratings against the source methods, routing and timing. Check for a separately measured affect item before forming any pair. Felt connection cannot serve as both need and independent outcome. The file also lacks the nearby-person count and willingness-to-help rating required for the conditional product study. [Report and table](docs/exchange/r48/W10-LAT1-0061.md).
+
+
+### S15-W10-LAT1-0076
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? The two daily pairs had no jointly answered row. The three momentary pairs each had 6,721 jointly observed person-days, but nobody had both required seven-day windows. No primary interval or shuffled result was estimable. Within-form pairs with supported seven-day windows = 0.
+
+Average within person and study day. Compare 7-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive. Preference for company measures a current desire. Productivity, self-esteem and stress were daily ratings. The observation period and gaps limit the skipped-day test. [Report and table](docs/exchange/r48/W10-LAT1-0076.md).

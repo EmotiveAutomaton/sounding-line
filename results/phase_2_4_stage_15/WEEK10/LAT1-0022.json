@@ -1,0 +1,6852 @@
+{
+  "unit": "LAT1-0022",
+  "completed": "2026-12-07T14:10:49.953482+00:00",
+  "summary": {
+    "inventory_sha256": "856208e869babe9d7cf75eba47e70df2cce6897fe8f1e9ebdc0a5b1f5066208c",
+    "median_calendar_span": 3.0,
+    "ordered_people": 175,
+    "panels": {
+      "change_task-awake-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 45,
+          "n_dropped_short": 130,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-awake-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "change_task-calm-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 45,
+          "n_dropped_short": 130,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-calm-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "change_task-discontent-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 45,
+          "n_dropped_short": 130,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-discontent-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "change_task-energyless-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 45,
+          "n_dropped_short": 130,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-energyless-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "change_task-placid-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 45,
+          "n_dropped_short": 130,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-placid-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "change_task-rested-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 45,
+          "n_dropped_short": 130,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-rested-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "change_task-state-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 44,
+          "n_dropped_short": 131,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-state-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "change_task-tense-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 45,
+          "n_dropped_short": 130,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-tense-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "change_task-well-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 45,
+          "n_dropped_short": 130,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "change_task-well-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-awake-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-awake-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-calm-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-calm-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-discontent-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-discontent-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-energyless-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-energyless-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-placid-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-placid-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-rested-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-rested-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-state-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-state-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-tense-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-tense-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "decide_task-well-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 48,
+          "n_dropped_short": 127,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "decide_task-well-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-awake-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 43,
+          "n_dropped_short": 132,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-awake-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-calm-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 44,
+          "n_dropped_short": 131,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-calm-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-discontent-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 44,
+          "n_dropped_short": 131,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-discontent-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-energyless-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 43,
+          "n_dropped_short": 132,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-energyless-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-placid-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 43,
+          "n_dropped_short": 132,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-placid-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-rested-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 43,
+          "n_dropped_short": 132,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-rested-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-state-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 43,
+          "n_dropped_short": 132,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-state-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-tense-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 43,
+          "n_dropped_short": 132,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-tense-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "schedule_task-well-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 43,
+          "n_dropped_short": 132,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows_ho": 0,
+          "n_rows_in": 493,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "schedule_task-well-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 175,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 175,
+          "n_rows": 0,
+          "n_rows_in": 493,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      }
+    },
+    "registered_pairs": 27,
+    "source_people": 211,
+    "support": {
+      "change_task-awake": {
+        "complete_days": 481,
+        "same_occasion_rows": 1652
+      },
+      "change_task-calm": {
+        "complete_days": 481,
+        "same_occasion_rows": 1653
+      },
+      "change_task-discontent": {
+        "complete_days": 481,
+        "same_occasion_rows": 1652
+      },
+      "change_task-energyless": {
+        "complete_days": 481,
+        "same_occasion_rows": 1653
+      },
+      "change_task-placid": {
+        "complete_days": 481,
+        "same_occasion_rows": 1654
+      },
+      "change_task-rested": {
+        "complete_days": 481,
+        "same_occasion_rows": 1653
+      },
+      "change_task-state": {
+        "complete_days": 481,
+        "same_occasion_rows": 1653
+      },
+      "change_task-tense": {
+        "complete_days": 481,
+        "same_occasion_rows": 1653
+      },
+      "change_task-well": {
+        "complete_days": 481,
+        "same_occasion_rows": 1654
+      },
+      "decide_task-awake": {
+        "complete_days": 481,
+        "same_occasion_rows": 1648
+      },
+      "decide_task-calm": {
+        "complete_days": 481,
+        "same_occasion_rows": 1649
+      },
+      "decide_task-discontent": {
+        "complete_days": 481,
+        "same_occasion_rows": 1648
+      },
+      "decide_task-energyless": {
+        "complete_days": 481,
+        "same_occasion_rows": 1649
+      },
+      "decide_task-placid": {
+        "complete_days": 481,
+        "same_occasion_rows": 1650
+      },
+      "decide_task-rested": {
+        "complete_days": 481,
+        "same_occasion_rows": 1649
+      },
+      "decide_task-state": {
+        "complete_days": 481,
+        "same_occasion_rows": 1649
+      },
+      "decide_task-tense": {
+        "complete_days": 481,
+        "same_occasion_rows": 1649
+      },
+      "decide_task-well": {
+        "complete_days": 481,
+        "same_occasion_rows": 1650
+      },
+      "schedule_task-awake": {
+        "complete_days": 480,
+        "same_occasion_rows": 1642
+      },
+      "schedule_task-calm": {
+        "complete_days": 480,
+        "same_occasion_rows": 1643
+      },
+      "schedule_task-discontent": {
+        "complete_days": 480,
+        "same_occasion_rows": 1642
+      },
+      "schedule_task-energyless": {
+        "complete_days": 480,
+        "same_occasion_rows": 1643
+      },
+      "schedule_task-placid": {
+        "complete_days": 480,
+        "same_occasion_rows": 1644
+      },
+      "schedule_task-rested": {
+        "complete_days": 480,
+        "same_occasion_rows": 1643
+      },
+      "schedule_task-state": {
+        "complete_days": 480,
+        "same_occasion_rows": 1643
+      },
+      "schedule_task-tense": {
+        "complete_days": 480,
+        "same_occasion_rows": 1643
+      },
+      "schedule_task-well": {
+        "complete_days": 480,
+        "same_occasion_rows": 1644
+      }
+    },
+    "unit": "LAT1-0022",
+    "unorderable_records": 36,
+    "window_days": 7
+  },
+  "terminal_sha256": "8bf707a4c1871b3673728a19bcf33cc7c41ae438491a6359b0e662de7789ed88",
+  "review_sha256": "ebb7bab237538326e469532707a84f55d1f2865443b360695f474d5401d6d0df",
+  "cpu_seconds": 0.96875
+}

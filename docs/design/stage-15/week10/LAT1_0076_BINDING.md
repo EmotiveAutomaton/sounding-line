@@ -1,0 +1,7 @@
+# LAT1 · Daily and momentary ratings in diary 0076
+
+Use the three proxies already named for this diary in the Week 10 sheet. On the momentary form, pair preference for company with current valence, energy and fidgetiness. On the daily form, pair productivity and self-esteem individually with stress. Reverse productivity and self-esteem on their original five-point scales. A stronger preference for company keeps its original direction. It measures a desire for company, which may be present even when company is available.
+
+**Design check.** Form the five pairs only where the respondent answered both items on the same source row. Average those pairs within person and original study day. This prevents separately answered items or different forms from producing an apparent association. The archive documents the most recent interaction as a separate reference period that can include phone calls or messages. Its counts and appraisals do not measure current company.
+
+Require the provider dictionary and original table to match both the December 7 archive crosswalk and ADM3. ADM3 counted 519 ordered participants and zero undated rows. Record the actual matched people and days separately for each comparison. The window, skipped day, temporal mirror, next-day description, resamples, shuffles and insufficient-support rule follow PID1. The fixed margin is 0.003. Only the skipped-day comparison contributes to the registered reading.

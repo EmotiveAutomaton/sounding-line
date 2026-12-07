@@ -6835,9 +6835,128 @@
       "plan_sha256": "6d38504aec4f199c29de51e831e2ba3b8d82d7e9a18895ccbc1b5f340d2058bd",
       "held": {},
       "sealed": []
+    },
+    "48": {
+      "armed": "2026-12-07T14:10:27.745506+00:00",
+      "block": 48,
+      "deadline": "2026-12-07T20:10:27.745506+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 30000,
+          "card": "LAT1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "LAT1",
+            "LAT1-0022",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/LAT1-0022",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-LAT1-0022.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/LAT1-0022.json",
+          "review_sha256": "ebb7bab237538326e469532707a84f55d1f2865443b360695f474d5401d6d0df",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "LAT1-0022",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-LAT1-0022.md"
+        },
+        {
+          "cap_cpu_seconds": 300,
+          "card": "LAT1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "LAT1",
+            "LAT1-0061",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/LAT1-0061",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-LAT1-0061.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/LAT1-0061.json",
+          "review_sha256": "23c1b33f6013757c1c9df5d725d168d6187f16d44a23afc816c6b548d63f6025",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "LAT1-0061",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-LAT1-0061.md"
+        }
+      ],
+      "plan_sha256": "4d70fd0ae4a8119676b3e365af7ad71862c14c457dbccfd282eef611976fd98b",
+      "held": {},
+      "sealed": []
+    },
+    "49": {
+      "armed": "2026-12-07T14:18:52.960558+00:00",
+      "block": 49,
+      "deadline": "2026-12-07T20:18:52.960558+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 30000,
+          "card": "LAT1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "LAT1",
+            "LAT1-0076",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/LAT1-0076",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-LAT1-0076.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/LAT1-0076.json",
+          "review_sha256": "2be98dee656c1d43f0a3a6d057bebc49cb4fb048bd497bdd6aca5f4bf59141c9",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "LAT1-0076",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-LAT1-0076.md"
+        }
+      ],
+      "plan_sha256": "f7b31473292cea7f1a8c52d7ee45db7c05059eaf1c3440489019557150b506cc",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-07T13:35:49.394598+00:00",
+  "as_of": "2026-12-07T14:22:01.024477+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 5659.0625,
@@ -6845,7 +6964,7 @@
     "GAP1": 4.8125,
     "GEN1": 2209.421875,
     "HLF2": 2184.421875,
-    "LAT1": 1060.671875,
+    "LAT1": 1137.921875,
     "LEK1": 29.265625,
     "MNP1": 22000.0,
     "NUL11": 17422.375,
@@ -6873,7 +6992,7 @@
     "GAP1": 4.8125,
     "GEN1": 2209.421875,
     "HLF2": 2184.421875,
-    "LAT1": 1060.671875,
+    "LAT1": 1137.921875,
     "LEK1": 29.265625,
     "MNP1": 0.0,
     "NUL11": 17422.375,
@@ -6899,8 +7018,8 @@
   "sealed_calls_used": 9,
   "sealed_calls_available": 5,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 13624.773297466667,
-  "week10_slot_minutes_since_open": 1253.517275383333,
+  "nominal_slot_minutes_since_open": 13994.323948000001,
+  "week10_slot_minutes_since_open": 1254.9523292500003,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

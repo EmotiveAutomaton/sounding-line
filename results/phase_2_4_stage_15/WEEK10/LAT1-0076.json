@@ -1,0 +1,1530 @@
+{
+  "unit": "LAT1-0076",
+  "completed": "2026-12-07T14:20:15.390111+00:00",
+  "summary": {
+    "inventory_sha256": "856208e869babe9d7cf75eba47e70df2cce6897fe8f1e9ebdc0a5b1f5066208c",
+    "median_calendar_span": 14.0,
+    "panels": {
+      "productive-stressed-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 519,
+          "n_dropped_short": 0,
+          "n_kept": 0,
+          "n_people_in": 519,
+          "n_rows_ho": 0,
+          "n_rows_in": 7266,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "productive-stressed-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 519,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 519,
+          "n_rows": 0,
+          "n_rows_in": 7266,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "self_esteem-stressed-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 519,
+          "n_dropped_short": 0,
+          "n_kept": 0,
+          "n_people_in": 519,
+          "n_rows_ho": 0,
+          "n_rows_in": 7266,
+          "n_rows_train": 0,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_PID": null,
+        "m": 0.003,
+        "profile": [],
+        "ridge_hat": {},
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "next"
+      },
+      "self_esteem-stressed-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 519,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 519,
+          "n_rows": 0,
+          "n_rows_in": 7266,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "want_other_people-energy-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 12,
+          "n_dropped_short": 31,
+          "n_kept": 476,
+          "n_people_in": 519,
+          "n_rows_ho": 1771,
+          "n_rows_in": 7266,
+          "n_rows_train": 4141,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": -0.0018215253626387984,
+            "hi": 0.005393579539163459,
+            "lo": -0.011308601483748649
+          },
+          "D_minus_mirror": {
+            "est": -0.0019023659148260652,
+            "hi": 0.0052293457183461576,
+            "lo": -0.011610519003158853
+          },
+          "Dm_gain": {
+            "est": 8.084055218726682e-05,
+            "hi": 0.002477169643367925,
+            "lo": -0.0016682490359119506
+          },
+          "ID_gain": {
+            "est": -0.9502478526479208,
+            "hi": -0.6186709985755446,
+            "lo": -1.1970626500020154
+          },
+          "I_gain": {
+            "est": -0.7876189632762651,
+            "hi": -0.5370601486388582,
+            "lo": -0.9870516389897344
+          },
+          "I_minus_mirror": {
+            "est": -0.46287914758432125,
+            "hi": -0.1499124676970042,
+            "lo": -0.7624498000089738
+          },
+          "Im_gain": {
+            "est": -0.3247398156919439,
+            "hi": -0.12479323514247631,
+            "lo": -0.5043164027257016
+          }
+        },
+        "lam_hat": {
+          "est": 1.0,
+          "hi": 1.0,
+          "lo": 1.0,
+          "share_at_0": 0.0,
+          "share_at_1": 1.0
+        },
+        "lam_hat_PID": 1.0,
+        "m": 0.003,
+        "profile": [
+          {
+            "lam": 0.0,
+            "skill_PI": -0.7362891386296906,
+            "skill_PIm": -0.7347484832619353,
+            "train_sse_PI": 1108.1757500804827
+          },
+          {
+            "lam": 0.1,
+            "skill_PI": -0.7505205741326166,
+            "skill_PIm": -0.7348998333070429,
+            "train_sse_PI": 1104.2141028603442
+          },
+          {
+            "lam": 0.2,
+            "skill_PI": -0.7573109857716731,
+            "skill_PIm": -0.7352009638502068,
+            "train_sse_PI": 1102.9348180335037
+          },
+          {
+            "lam": 0.3,
+            "skill_PI": -0.7667043662102262,
+            "skill_PIm": -0.7356606492210878,
+            "train_sse_PI": 1101.410292688602
+          },
+          {
+            "lam": 0.4,
+            "skill_PI": -0.7800472949381356,
+            "skill_PIm": -0.7362327671289857,
+            "train_sse_PI": 1099.5554582992645
+          },
+          {
+            "lam": 0.5,
+            "skill_PI": -0.7997490392002975,
+            "skill_PIm": -0.7361727844182169,
+            "train_sse_PI": 1097.2167593769411
+          },
+          {
+            "lam": 0.6,
+            "skill_PI": -0.8304604641502071,
+            "skill_PIm": -0.7361305285078705,
+            "train_sse_PI": 1094.1059036509703
+          },
+          {
+            "lam": 0.7,
+            "skill_PI": -0.8819637817678263,
+            "skill_PIm": -0.7336336935047973,
+            "train_sse_PI": 1089.645861551569
+          },
+          {
+            "lam": 0.8,
+            "skill_PI": -0.9764279232818571,
+            "skill_PIm": -0.7171851638436391,
+            "train_sse_PI": 1082.5952037060817
+          },
+          {
+            "lam": 0.9,
+            "skill_PI": -1.1646106436699566,
+            "skill_PIm": -0.6815791843533381,
+            "train_sse_PI": 1070.1296870299693
+          },
+          {
+            "lam": 0.95,
+            "skill_PI": -1.3205548151866622,
+            "skill_PIm": -0.74159645868464,
+            "train_sse_PI": 1060.1668426518238
+          },
+          {
+            "lam": 1.0,
+            "skill_PI": -1.5238060360242787,
+            "skill_PIm": -1.0609268884399574,
+            "train_sse_PI": 1046.5909251314706
+          }
+        ],
+        "ridge_hat": {
+          "P": 10.0,
+          "PD": 0.1,
+          "PDm": 10.0,
+          "PI": 0.0,
+          "PID": 0.0,
+          "PIm": 0.0
+        },
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 200
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 200
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "skill": {
+          "P": {
+            "est": -0.7361870727480135,
+            "hi": -0.6132595809824799,
+            "lo": -0.8834447065842129
+          },
+          "PD": {
+            "est": -0.7380085981106523,
+            "hi": -0.6137504021721805,
+            "lo": -0.8905664175329341
+          },
+          "PDm": {
+            "est": -0.7361062321958263,
+            "hi": -0.6125609258431786,
+            "lo": -0.8832509779837425
+          },
+          "PI": {
+            "est": -1.5238060360242787,
+            "hi": -1.2002881437832154,
+            "lo": -1.8182670556730385
+          },
+          "PID": {
+            "est": -1.6864349253959343,
+            "hi": -1.3170869709532547,
+            "lo": -2.01778077962151
+          },
+          "PIm": {
+            "est": -1.0609268884399574,
+            "hi": -0.8175944734345343,
+            "lo": -1.2936355539879747
+          }
+        },
+        "target": "next"
+      },
+      "want_other_people-energy-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 519,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 519,
+          "n_rows": 0,
+          "n_rows_in": 7266,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "want_other_people-fidgety-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 12,
+          "n_dropped_short": 31,
+          "n_kept": 476,
+          "n_people_in": 519,
+          "n_rows_ho": 1771,
+          "n_rows_in": 7266,
+          "n_rows_train": 4141,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": -0.0015454846190203764,
+            "hi": 0.0035566934908893007,
+            "lo": -0.009018843023606189
+          },
+          "D_minus_mirror": {
+            "est": -0.001982286057758964,
+            "hi": 0.004698601183661711,
+            "lo": -0.012347107265622648
+          },
+          "Dm_gain": {
+            "est": 0.0004368014387385877,
+            "hi": 0.006854429447152747,
+            "lo": -0.005007790928295408
+          },
+          "ID_gain": {
+            "est": -0.0007504027886631182,
+            "hi": 0.0029793671734287723,
+            "lo": -0.009907021227960161
+          },
+          "I_gain": {
+            "est": -0.0006601029301274153,
+            "hi": 0.002418071626257559,
+            "lo": -0.006516539660449777
+          },
+          "I_minus_mirror": {
+            "est": 0.05886692500363555,
+            "hi": 0.10881387989353593,
+            "lo": -0.013886011462151321
+          },
+          "Im_gain": {
+            "est": -0.059527027933762966,
+            "hi": 0.011399326259630697,
+            "lo": -0.1092723025510974
+          }
+        },
+        "lam_hat": {
+          "est": 0.0,
+          "hi": 0.6,
+          "lo": 0.0,
+          "share_at_0": 0.8725,
+          "share_at_1": 0.0145
+        },
+        "lam_hat_PID": 0.0,
+        "m": 0.003,
+        "profile": [
+          {
+            "lam": 0.0,
+            "skill_PI": -0.8320403449665608,
+            "skill_PIm": -0.8279205172104487,
+            "train_sse_PI": 1132.2629025615722
+          },
+          {
+            "lam": 0.1,
+            "skill_PI": -0.8321507205918257,
+            "skill_PIm": -0.8283366617614829,
+            "train_sse_PI": 1132.3457787505458
+          },
+          {
+            "lam": 0.2,
+            "skill_PI": -0.832473125833419,
+            "skill_PIm": -0.8290996116788483,
+            "train_sse_PI": 1132.479959130404
+          },
+          {
+            "lam": 0.3,
+            "skill_PI": -0.8331088290745106,
+            "skill_PIm": -0.8302193476731576,
+            "train_sse_PI": 1132.663320542028
+          },
+          {
+            "lam": 0.4,
+            "skill_PI": -0.8341756841960573,
+            "skill_PIm": -0.8316433902641087,
+            "train_sse_PI": 1132.8926744892017
+          },
+          {
+            "lam": 0.5,
+            "skill_PI": -0.835786153942724,
+            "skill_PIm": -0.8344377531709819,
+            "train_sse_PI": 1133.160216629979
+          },
+          {
+            "lam": 0.6,
+            "skill_PI": -0.8379949024011153,
+            "skill_PIm": -0.8352373433977143,
+            "train_sse_PI": 1133.4498530648384
+          },
+          {
+            "lam": 0.7,
+            "skill_PI": -0.8375613715569288,
+            "skill_PIm": -0.8358401398421551,
+            "train_sse_PI": 1133.5615971651337
+          },
+          {
+            "lam": 0.8,
+            "skill_PI": -0.8379992420468374,
+            "skill_PIm": -0.8361242573032417,
+            "train_sse_PI": 1133.6462687380813
+          },
+          {
+            "lam": 0.9,
+            "skill_PI": -0.8383237938219421,
+            "skill_PIm": -0.8360898235649628,
+            "train_sse_PI": 1133.7436406899023
+          },
+          {
+            "lam": 0.95,
+            "skill_PI": -0.8383640751245649,
+            "skill_PIm": -0.8373360641931078,
+            "train_sse_PI": 1133.7887457793086
+          },
+          {
+            "lam": 1.0,
+            "skill_PI": -0.8415653304766968,
+            "skill_PIm": -0.8909072699701963,
+            "train_sse_PI": 1133.6723478234267
+          }
+        ],
+        "ridge_hat": {
+          "P": 0.1,
+          "PD": 1.0,
+          "PDm": 0.1,
+          "PI": 1.0,
+          "PID": 1.0,
+          "PIm": 0.1
+        },
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 200
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 200
+          },
+          "total_adds": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "skill": {
+          "P": {
+            "est": -0.8313802420364333,
+            "hi": -0.6786965385702699,
+            "lo": -1.0026479643992408
+          },
+          "PD": {
+            "est": -0.8329257266554537,
+            "hi": -0.680061169007487,
+            "lo": -1.0074145899512257
+          },
+          "PDm": {
+            "est": -0.8309434405976948,
+            "hi": -0.6788004069585183,
+            "lo": -1.002934244665838
+          },
+          "PI": {
+            "est": -0.8320403449665608,
+            "hi": -0.6789676520470193,
+            "lo": -1.0036335137628516
+          },
+          "PID": {
+            "est": -0.8321306448250965,
+            "hi": -0.680320194587422,
+            "lo": -1.0050555326314863
+          },
+          "PIm": {
+            "est": -0.8909072699701963,
+            "hi": -0.7005154328330662,
+            "lo": -1.0565490676314215
+          }
+        },
+        "target": "next"
+      },
+      "want_other_people-fidgety-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 519,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 519,
+          "n_rows": 0,
+          "n_rows_in": 7266,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      },
+      "want_other_people-pa-next": {
+        "counts": {
+          "B": 2000,
+          "heldout_share": 0.3333333333333333,
+          "max_gap": 1,
+          "n_dropped_no_spread": 12,
+          "n_dropped_short": 31,
+          "n_kept": 476,
+          "n_people_in": 519,
+          "n_rows_ho": 1771,
+          "n_rows_in": 7266,
+          "n_rows_train": 4141,
+          "n_shuffle": 200
+        },
+        "gain": {
+          "D_gain": {
+            "est": -0.0004859710135951545,
+            "hi": 0.004929998612591501,
+            "lo": -0.006262642917974309
+          },
+          "D_minus_mirror": {
+            "est": -0.001297192767261146,
+            "hi": 0.0031847433824816803,
+            "lo": -0.00935114834401155
+          },
+          "Dm_gain": {
+            "est": 0.0008112217536659916,
+            "hi": 0.007413875536291275,
+            "lo": -0.0029361364605023474
+          },
+          "ID_gain": {
+            "est": -0.9875544866797108,
+            "hi": -0.650633292237368,
+            "lo": -1.2393108961058
+          },
+          "I_gain": {
+            "est": -0.7718535763624559,
+            "hi": -0.5055398078149015,
+            "lo": -0.966369835195699
+          },
+          "I_minus_mirror": {
+            "est": -0.280561889741366,
+            "hi": 0.06528402447683994,
+            "lo": -0.6208950827871758
+          },
+          "Im_gain": {
+            "est": -0.4912916866210899,
+            "hi": -0.21920952117331477,
+            "lo": -0.7089155655896304
+          }
+        },
+        "lam_hat": {
+          "est": 1.0,
+          "hi": 1.0,
+          "lo": 1.0,
+          "share_at_0": 0.0,
+          "share_at_1": 1.0
+        },
+        "lam_hat_PID": 1.0,
+        "m": 0.003,
+        "profile": [
+          {
+            "lam": 0.0,
+            "skill_PI": -0.8605189649067597,
+            "skill_PIm": -0.8603199793708773,
+            "train_sse_PI": 1047.3915695312958
+          },
+          {
+            "lam": 0.1,
+            "skill_PI": -0.8657514086829798,
+            "skill_PIm": -0.8607930507887016,
+            "train_sse_PI": 1047.0506577341635
+          },
+          {
+            "lam": 0.2,
+            "skill_PI": -0.8698649366502653,
+            "skill_PIm": -0.8614039591189644,
+            "train_sse_PI": 1046.274282559148
+          },
+          {
+            "lam": 0.3,
+            "skill_PI": -0.8761041431035168,
+            "skill_PIm": -0.8621083005594385,
+            "train_sse_PI": 1045.188602484371
+          },
+          {
+            "lam": 0.4,
+            "skill_PI": -0.8857179714588781,
+            "skill_PIm": -0.8627676751939257,
+            "train_sse_PI": 1043.6651836069027
+          },
+          {
+            "lam": 0.5,
+            "skill_PI": -0.9009720353004949,
+            "skill_PIm": -0.8630493145118505,
+            "train_sse_PI": 1041.5115043407618
+          },
+          {
+            "lam": 0.6,
+            "skill_PI": -0.926339281967129,
+            "skill_PIm": -0.8621922200073979,
+            "train_sse_PI": 1038.414849578876
+          },
+          {
+            "lam": 0.7,
+            "skill_PI": -0.9715727206225371,
+            "skill_PIm": -0.8590392864877354,
+            "train_sse_PI": 1033.7939756937412
+          },
+          {
+            "lam": 0.8,
+            "skill_PI": -1.0598783645608325,
+            "skill_PIm": -0.8445056977159535,
+            "train_sse_PI": 1026.4093586433135
+          },
+          {
+            "lam": 0.9,
+            "skill_PI": -1.2476651710795141,
+            "skill_PIm": -0.8275746704089397,
+            "train_sse_PI": 1013.3723958380508
+          },
+          {
+            "lam": 0.95,
+            "skill_PI": -1.4109375553849621,
+            "skill_PIm": -0.9535606827026797,
+            "train_sse_PI": 1002.9437532894352
+          },
+          {
+            "lam": 1.0,
+            "skill_PI": -1.6321595560113797,
+            "skill_PIm": -1.3515976662700138,
+            "train_sse_PI": 988.6599392839685
+          }
+        ],
+        "ridge_hat": {
+          "P": 0.1,
+          "PD": 1.0,
+          "PDm": 1.0,
+          "PI": 0.0,
+          "PID": 0.0,
+          "PIm": 0.0
+        },
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 200
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 200
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "skill": {
+          "P": {
+            "est": -0.8603059796489239,
+            "hi": -0.7149214006145821,
+            "lo": -1.0209492825901503
+          },
+          "PD": {
+            "est": -0.860791950662519,
+            "hi": -0.7145176186206376,
+            "lo": -1.0226784933332218
+          },
+          "PDm": {
+            "est": -0.8594947578952579,
+            "hi": -0.7143345379008159,
+            "lo": -1.018525350286844
+          },
+          "PI": {
+            "est": -1.6321595560113797,
+            "hi": -1.2962051634318492,
+            "lo": -1.922799733026472
+          },
+          "PID": {
+            "est": -1.8478604663286347,
+            "hi": -1.4672220057306153,
+            "lo": -2.214586967307318
+          },
+          "PIm": {
+            "est": -1.3515976662700138,
+            "hi": -1.055811120339269,
+            "lo": -1.611800387318801
+          }
+        },
+        "target": "next"
+      },
+      "want_other_people-pa-same": {
+        "counts": {
+          "B": 2000,
+          "n_dropped": 519,
+          "n_folds": 5,
+          "n_kept": 0,
+          "n_people_in": 519,
+          "n_rows": 0,
+          "n_rows_in": 7266,
+          "n_shuffle": 200,
+          "skip": 1,
+          "window": 7
+        },
+        "gain": {
+          "D_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "D_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Dm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I2_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "ID_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "IDm_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "I_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "Im_gain": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID_minus_mirror": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "lag1_asym": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam2_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat": {
+          "est": null,
+          "hi": null,
+          "lo": null
+        },
+        "lam_hat_mirror": null,
+        "m": 0.003,
+        "profile": [],
+        "profile2": [],
+        "shuffles": {
+          "leak_inside": {
+            "met": 0,
+            "n": 0
+          },
+          "slope_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds": {
+            "met": 0,
+            "n": 0
+          },
+          "total_adds_skip": {
+            "met": 0,
+            "n": 0
+          }
+        },
+        "skill": {
+          "P": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PD": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PI": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PID": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIDm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "PIm": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          }
+        },
+        "target": "same"
+      }
+    },
+    "registered_pairs": 5,
+    "source_people": 519,
+    "support": {
+      "productive-stressed": {
+        "complete_days": 0,
+        "same_occasion_rows": 0
+      },
+      "self_esteem-stressed": {
+        "complete_days": 0,
+        "same_occasion_rows": 0
+      },
+      "want_other_people-energy": {
+        "complete_days": 6721,
+        "same_occasion_rows": 32950
+      },
+      "want_other_people-fidgety": {
+        "complete_days": 6721,
+        "same_occasion_rows": 32948
+      },
+      "want_other_people-pa": {
+        "complete_days": 6721,
+        "same_occasion_rows": 32951
+      }
+    },
+    "unit": "LAT1-0076",
+    "window_days": 7
+  },
+  "terminal_sha256": "38a654769eace7056df98f248126a59036102e8d2b795a6e9699f3e2f6f06c96",
+  "review_sha256": "2be98dee656c1d43f0a3a6d057bebc49cb4fb048bd497bdd6aca5f4bf59141c9",
+  "cpu_seconds": 75.53125
+}

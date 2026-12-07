@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2719 legacy records retained; 12 reviewed annotations; 2707 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2722 legacy records retained; 12 reviewed annotations; 2710 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1635,8 +1635,11 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-HLF2-TRD1-extraversion](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-extraversion.json) | unknown / unreviewed | unknown | split outcomes / none recorded | [original](../../FINDINGS.md#L95203) |
 | [S15-W10-HLF2-TRD1-neuroticism](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-neuroticism.json) | unknown / unreviewed | unknown | met in both halves / none recorded | [original](../../FINDINGS.md#L95209) |
 | [S15-W10-LAT1-0001](../../results/phase_2_4_stage_15/WEEK10/LAT1-0001.json) | unknown / unreviewed | unknown | 5 void / none recorded | [original](../../FINDINGS.md#L95271) |
+| [S15-W10-LAT1-0022](../../results/phase_2_4_stage_15/WEEK10/LAT1-0022.json) | unknown / unreviewed | unknown | 27 void / none recorded | [original](../../FINDINGS.md#L95291) |
 | [S15-W10-LAT1-0060](../../results/phase_2_4_stage_15/WEEK10/LAT1-0060.json) | unknown / unreviewed | unknown | 11 descriptive (under 100 eligible people), 4 void / none recorded | [original](../../FINDINGS.md#L95264) |
+| [S15-W10-LAT1-0061](../../results/phase_2_4_stage_15/WEEK10/LAT1-0061.json) | unknown / unreviewed | unknown | void, no eligible pair / none recorded | [original](../../FINDINGS.md#L95297) |
 | [S15-W10-LAT1-0062](../../results/phase_2_4_stage_15/WEEK10/LAT1-0062.json) | unknown / unreviewed | unknown | 21 void / none recorded | [original](../../FINDINGS.md#L95250) |
+| [S15-W10-LAT1-0076](../../results/phase_2_4_stage_15/WEEK10/LAT1-0076.json) | unknown / unreviewed | unknown | 5 void / none recorded | [original](../../FINDINGS.md#L95304) |
 | [S15-W10-LEK1-0039](../../results/phase_2_4_stage_15/WEEK10/LEK1-0039.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94446) |
 | [S15-W10-LEK1-0040](../../results/phase_2_4_stage_15/WEEK10/LEK1-0040.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94452) |
 | [S15-W10-LEK1-0056](../../results/phase_2_4_stage_15/WEEK10/LEK1-0056.json) | unknown / unreviewed | unknown | 3 at an end, 2 descriptive (under 100 eligible people), 49 void / none recorded | [original](../../FINDINGS.md#L94520) |
