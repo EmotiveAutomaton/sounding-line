@@ -27,6 +27,10 @@ MODULES = {name:'week10_'+name.lower() for name in gear.CARDS}
 
 
 def study(name, unit):
+    if name == "CAL1" and unit in {"CAL1-PID1-0057", "CAL1-PID1-support"}:
+        return importlib.import_module("runners.drive.cards.week10_pid_short_cal")
+    if name == "LEK1" and unit == "LEK1-game":
+        return importlib.import_module("runners.drive.cards.week10_lek_game")
     if name=="CAL1" and unit.startswith("CAL1-THM1-"):
         return importlib.import_module("runners.drive.cards.week10_thm_cal")
     if name=="SEN2" and unit.startswith("SEN2-THM1-"):

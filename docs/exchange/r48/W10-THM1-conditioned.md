@@ -19,7 +19,7 @@
 
 **Verdict — void.** Only 18 buildings contributed a usable bend. The operator requires 30.
 
-**Limit.** Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias.
+**Limit.** Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias. With the air conditioned counts, the rule detected the 1.2 steepening setting in 12/30 simulations and the 0.8 dulling setting in 10/30. On flat slopes it called steepening in 0/30 and dulling in 0/30. With different building slopes but no bend inside a building, the corresponding counts were 2/30 and 1/30. Both directions fell below the sheet's one-half recovery threshold. [Source-sized calibration](W10-CAL1-THM1-conditioned.md).
 
 **Withholding and release condition.** Aggregate rates, intervals and support counts are reported. Building-level fits stay in the job.
 

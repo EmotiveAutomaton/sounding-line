@@ -25,7 +25,7 @@
 
 **Verdict — undecided.** duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity.
 
-**Limit.** Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias.
+**Limit.** Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias. With the naturally ventilated counts, the rule detected the 1.2 steepening setting in 25/30 simulations and the 0.8 dulling setting in 26/30. On flat slopes it called steepening in 2/30 and dulling in 1/30. With different building slopes but no bend inside a building, the corresponding counts were 1/30 and 1/30. Both directions exceeded the sheet's one-half recovery threshold. [Source-sized calibration](W10-CAL1-THM1-ventilated.md).
 
 **Withholding and release condition.** Aggregate rates, intervals and support counts are reported. Building-level fits stay in the job.
 

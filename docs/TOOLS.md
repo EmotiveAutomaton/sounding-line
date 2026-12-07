@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+December 6. The game-rate fixture recovered rates 0, 0.5 and 1 on held-out plays and excluded rank-deficient training folds across the full grid. The thermal simulator preserved the observed per-building vote counts. The eight- and nine-day diary simulations use the supplied two-day ordinary history and explicitly record the skipped-day simulation's calendar limit. [Reports and controls](exchange/WEEK10_RETURN.md).
+
 December 6. A constructed Columbia roster checks distinct room attendees, career categories and exclusion of the focal rater from consensus. A second fixture exercises a missing partner field and both size attempt names through the complete adapter. The empirical size runs stopped before fitting. The thermal operator binds 213 buildings and 38,982 responses to the earlier SP3 projection and explicitly counts void shuffles. [Week 10 return](exchange/WEEK10_RETURN.md).
 
 December 6. The SNS1 split now accepts the parental diary’s alphanumeric keys. Its repeat-key fixture and both source halves passed after the numeric-only adapter failed before fitting. The original failure and native cost are retained. Source-shaped history controls found no recovery of the planted total in any of three short rosters. [Instrument reports](exchange/WEEK10_RETURN.md).

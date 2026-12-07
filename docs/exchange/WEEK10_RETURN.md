@@ -1,4 +1,24 @@
-Block 38 started on the workstation at 18:38 PST Sunday. The full thermal calibration occupies the single Gear 1 slot, with two cooling-group calibrations queued. Spark has a free Gear 2 slot and an empty ready list while the engine supplies ATLAS41 for TRN3. Zero earlier inventoried studies lack a report.
+The local ready list emptied at 18:59 PST Sunday when Block 40 finished. The single Gear 1 CPU slot is free while the next units are built. Spark has a free Gear 2 slot while TRN3 awaits ATLAS41 from the engine. Zero earlier inventoried studies lack a report.
+
+## December 6 · Thermal calibration, game fading rates and short diaries
+
+Each count in the last three columns is out of 30 simulated repetitions. The simulation kept each building's vote count and generated its temperatures and votes.
+
+| Simulated building roster | Buildings / votes | False steep / dull calls on a flat slope | Detected steepening at 1.2 | Detected dulling at 0.8 |
+|---|---:|---:|---:|---:|
+| All | 213 / 38,982 | 2 / 1 | 28 | 26 |
+| Air-conditioned | 116 / 11,738 | 0 / 0 | 12 | 10 |
+| Naturally ventilated | 74 / 21,974 | 2 / 1 | 25 | 26 |
+
+The air-conditioned roster recovered fewer than half the planted changes in either direction. In the original survey only 18 air-conditioned buildings contributed, below the required 30. The all-building and naturally ventilated survey estimates remain undecided. Every fitted simulation condition averaged 20 void shuffled copies out of 20. The narrow-range and absent-signal conditions were void throughout. These checks describe what the instrument could detect at each roster size.
+
+Does a common fading rate predict a returning player's next set of ratings? With two complete plays, the best rate was 0.3 [0.3, 0.4] among 12,371 contributing players. With four plays, it was 0.4 [0.3, 0.5] among 2,740. The bracketed values are whole-player bootstrap intervals for the grid optimum. Gain and loss shared one rate, and a single play gave no held-out comparison. This establishes an interior predictive optimum. It leaves the distinction between psychological carry and ordinary smoothing open.
+
+With five percent of feeling variance assigned to a carried total, the two-day ordinary-history test recovered it in 10/10 simulations at a 0.5 leak for each diary size. At a 0.8 leak it recovered 4/10 at 2,203 people by eight days and 5/10 at 1,102 people by nine days. With nothing planted it met in 0/10 at both sizes. The source's skipped-day primary uses a different history. Its supplied seven-day simulation cannot fit either calendar.
+
+[CAL1-THM1-all](r48/W10-CAL1-THM1-all.md) · [CAL1-THM1-conditioned](r48/W10-CAL1-THM1-conditioned.md) · [CAL1-THM1-ventilated](r48/W10-CAL1-THM1-ventilated.md) · [LEK1-game](r48/W10-LEK1-game.md) · [CAL1-PID1-0057](r48/W10-CAL1-PID1-0057.md) · [CAL1-PID1-support](r48/W10-CAL1-PID1-support.md)
+
+At the Block 40 inspection, 122.6 nominal slot-hours had been unoccupied since opening. This includes capacity set aside in Gear 1 and the empty Spark lane. The archive has been asked for documented first and last session order for OWN1. The essay table is due Monday at 06:00 PST.
 
 ## December 6 · Writing pauses, company and thermal sensation
 
@@ -245,7 +265,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | GEN1 | GEN1-rate | landed at 03:29:37 PST; [three-base comparison](r48/W10-GEN1-rate.md) |
 | GEN1 | GEN1-bands | filed, [repeat-play bands](r48/W10-GEN1-bands.md) |
 | PID1 | One a diary: PID1-0039, PID1-0040, PID1-0056, PID1-0057, PID1-0063, PID1-0064, PID1-0070, PID1-0072, PID1-support (one fit for each of its three shortfalls) | All eight openESM diary units filed. The separate need-support diary is filed. |
-| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | Four diary checks filed. Sounding Line owns the game fit. |
+| LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | Four diary profiles and the common-rate game comparison are filed. |
 | SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | All four descriptions are filed above. |
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | All three direct stress units and the separate anxiety comparison are filed above. |
 | TUS1 | TUS1-product, TUS1-corners-H, TUS1-corners-S, TUS1-years | Landed. The complete pooled, respondent-half, coded-corner and separate-year fits are linked above. |
@@ -266,10 +286,10 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | All nine real diary units and their calibrations are filed. All five qualifying pairs now have split and extended-shuffle reports. |
 | THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | All-buildings and both cooling-group reports are filed. Sounding Line owns the warm/cool split: preserve the common neutral point when defining the two sides. |
 | OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
-| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. Block 38 holds three thermal calibrations. |
-| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. Block 38 holds three thermal calibrations. |
-| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. Block 38 holds three thermal calibrations. |
-| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. Block 38 holds three thermal calibrations. |
+| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. The three thermal calibrations and two ordinary-history short-diary calibrations are filed. The supplied skipped-day simulation cannot fit those short calendars. |
+| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. The three thermal calibrations and two ordinary-history short-diary calibrations are filed. The supplied skipped-day simulation cannot fit those short calendars. |
+| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. The three thermal calibrations and two ordinary-history short-diary calibrations are filed. The supplied skipped-day simulation cannot fit those short calendars. |
+| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. The three thermal calibrations and two ordinary-history short-diary calibrations are filed. The supplied skipped-day simulation cannot fit those short calendars. |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units and both 0040 stretch sensitivities landed. The three-word writing, any-company and two thermal hinge reports are filed. The ambition sensitivity without the partner-level curve is filed. |
 | HLF2 | Two hash halves per met verdict | All five qualifying SNS1 pairs have participant-half reports. Both GEN1 comparisons filed in both player halves. The registered ambition and intelligence checks are filed. |

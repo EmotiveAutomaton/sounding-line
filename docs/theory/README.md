@@ -579,3 +579,19 @@ The estimates use different scales. Correlation describes writing pauses, the in
 Admitting three-word sentences increased the number of contributing writers from 52 to 54. The association remained small and compatible with planning a sentence. In the time-use study, the low-to-high company lift ratio met its separate criterion, but the joint interaction fell below the required margin. The two respondent halves gave different interaction readings. Combining activities or companions into proxies limits what either comparison says about meaning.
 
 All 200 shuffled thermal fits in each estimable comparison lacked sufficient buildings. The two- and three-degree hinge checks also left the slope change undecided. The full-sample interval allows a substantial reduction in sensitivity farther from neutral. The ordered votes come from different occupants, and the observation counts do not identify distinct people. The Columbia relative-standing result is descriptive, and the separate size attempts supplied no estimate. [Reports, sources and controls](../exchange/WEEK10_RETURN.md).
+
+### Round 41 · A source-sized check on thermal sensitivity and fading
+
+Each count in the last three columns is out of 30 simulated repetitions. The simulation kept each building's vote count and generated its temperatures and votes.
+
+| Simulated building roster | Buildings / votes | False steep / dull calls on a flat slope | Detected steepening at 1.2 | Detected dulling at 0.8 |
+|---|---:|---:|---:|---:|
+| All | 213 / 38,982 | 2 / 1 | 28 | 26 |
+| Air-conditioned | 116 / 11,738 | 0 / 0 | 12 | 10 |
+| Naturally ventilated | 74 / 21,974 | 2 / 1 | 25 | 26 |
+
+The air-conditioned roster recovered fewer than half the planted changes in either direction. In the original survey only 18 air-conditioned buildings contributed, below the required 30. The all-building and naturally ventilated survey estimates remain undecided. Every fitted simulation condition averaged 20 void shuffled copies out of 20. The narrow-range and absent-signal conditions were void throughout. These checks describe what the instrument could detect at each roster size.
+
+Does a common fading rate predict a returning player's next set of ratings? With two complete plays, the best rate was 0.3 [0.3, 0.4] among 12,371 contributing players. With four plays, it was 0.4 [0.3, 0.5] among 2,740. The bracketed values are whole-player bootstrap intervals for the grid optimum. Gain and loss shared one rate, and a single play gave no held-out comparison. This establishes an interior predictive optimum. It leaves the distinction between psychological carry and ordinary smoothing open.
+
+With five percent of feeling variance assigned to a carried total, the two-day ordinary-history test recovered it in 10/10 simulations at a 0.5 leak for each diary size. At a 0.8 leak it recovered 4/10 at 2,203 people by eight days and 5/10 at 1,102 people by nine days. With nothing planted it met in 0/10 at both sizes. The source's skipped-day primary uses a different history. Its supplied seven-day simulation cannot fit either calendar. [Reports and sources](../exchange/WEEK10_RETURN.md).

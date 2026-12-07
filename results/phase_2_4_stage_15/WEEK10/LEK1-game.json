@@ -1,0 +1,219 @@
+{
+  "unit": "LEK1-game",
+  "completed": "2026-12-07T02:54:56.532523+00:00",
+  "summary": {
+    "common_rate": true,
+    "interpretation": "A predictive profile for a shared fading rate. It does not identify a personal leak or distinguish carry from smoothing.",
+    "panels": {
+      "1": {
+        "contributing": 0,
+        "floor_limited": false,
+        "floor_share": 0.021781136875061148,
+        "players": 13628,
+        "plays": 13628,
+        "ratings": 163536,
+        "reason": "One play has no opposing held-out play",
+        "void": true
+      },
+      "2": {
+        "best_grid": [
+          0.30000000000000004
+        ],
+        "best_interval": [
+          0.30000000000000004,
+          0.4
+        ],
+        "contributing": 12371,
+        "floor_limited": false,
+        "floor_share": 0.026885390731668138,
+        "players": 12451,
+        "plays": 24902,
+        "profile": [
+          {
+            "hi": 0.05763024842640064,
+            "lo": 0.04291167231983485,
+            "rate": 0.0,
+            "skill": 0.050540419232576794
+          },
+          {
+            "hi": 0.06367183479868697,
+            "lo": 0.04855300899585193,
+            "rate": 0.1,
+            "skill": 0.056284293970312316
+          },
+          {
+            "hi": 0.0685366374207227,
+            "lo": 0.05288326597408359,
+            "rate": 0.2,
+            "skill": 0.06073716636173587
+          },
+          {
+            "hi": 0.07152751372805624,
+            "lo": 0.055336595863455615,
+            "rate": 0.30000000000000004,
+            "skill": 0.06335858398174443
+          },
+          {
+            "hi": 0.07175610212546633,
+            "lo": 0.05465557330393203,
+            "rate": 0.4,
+            "skill": 0.0631916914064159
+          },
+          {
+            "hi": 0.06776618717814305,
+            "lo": 0.049113404627316906,
+            "rate": 0.5,
+            "skill": 0.058474433733120224
+          },
+          {
+            "hi": 0.056137375115953986,
+            "lo": 0.035088932547002634,
+            "rate": 0.6000000000000001,
+            "skill": 0.04578037204191754
+          },
+          {
+            "hi": 0.03057469789192346,
+            "lo": 0.004577595441967083,
+            "rate": 0.7000000000000001,
+            "skill": 0.018028721804245085
+          },
+          {
+            "hi": -0.023592452676888278,
+            "lo": -0.05849025086158571,
+            "rate": 0.8,
+            "skill": -0.039836142416584286
+          },
+          {
+            "hi": -0.13332523189503223,
+            "lo": -0.18664985811298404,
+            "rate": 0.9,
+            "skill": -0.15815648844554087
+          },
+          {
+            "hi": -0.34580780863506827,
+            "lo": -0.43986565701920904,
+            "rate": 1.0,
+            "skill": -0.3891438207596676
+          }
+        ],
+        "ratings": 298824,
+        "valid_draws": 2000,
+        "void": false
+      },
+      "4": {
+        "best_grid": [
+          0.4
+        ],
+        "best_interval": [
+          0.30000000000000004,
+          0.5
+        ],
+        "contributing": 2740,
+        "floor_limited": false,
+        "floor_share": 0.03365267639902676,
+        "players": 2740,
+        "plays": 10960,
+        "profile": [
+          {
+            "hi": 0.09136425687533713,
+            "lo": 0.07279486462554713,
+            "rate": 0.0,
+            "skill": 0.08226997620215504
+          },
+          {
+            "hi": 0.09846565896115785,
+            "lo": 0.07849390724607312,
+            "rate": 0.1,
+            "skill": 0.08857276820768556
+          },
+          {
+            "hi": 0.10408447183522423,
+            "lo": 0.0828173838532661,
+            "rate": 0.2,
+            "skill": 0.09366224322691452
+          },
+          {
+            "hi": 0.10850974502828428,
+            "lo": 0.08558040024570028,
+            "rate": 0.30000000000000004,
+            "skill": 0.09722069415504764
+          },
+          {
+            "hi": 0.11109985810123654,
+            "lo": 0.08637025129970613,
+            "rate": 0.4,
+            "skill": 0.0987394800769189
+          },
+          {
+            "hi": 0.11043616935477665,
+            "lo": 0.08351424730288765,
+            "rate": 0.5,
+            "skill": 0.09733887584877532
+          },
+          {
+            "hi": 0.10563233669145305,
+            "lo": 0.0761148101237251,
+            "rate": 0.6000000000000001,
+            "skill": 0.09132804498807567
+          },
+          {
+            "hi": 0.09304162134142378,
+            "lo": 0.0600665489434665,
+            "rate": 0.7000000000000001,
+            "skill": 0.0770669019626129
+          },
+          {
+            "hi": 0.06459037318284508,
+            "lo": 0.02689460843309303,
+            "rate": 0.8,
+            "skill": 0.04620386787186359
+          },
+          {
+            "hi": 0.00542661187673012,
+            "lo": -0.04027316786026928,
+            "rate": 0.9,
+            "skill": -0.018006708952538863
+          },
+          {
+            "hi": -0.09965624227561676,
+            "lo": -0.1642685124750506,
+            "rate": 1.0,
+            "skill": -0.13269097437136912
+          }
+        ],
+        "ratings": 131520,
+        "valid_draws": 2000,
+        "void": false
+      }
+    },
+    "roster": {
+      "ambiguous_people_excluded": 5,
+      "missing_ratings": 0,
+      "one_play_people_excluded": 31599,
+      "original_exclusions": {
+        "conflicting_counter_groups": 5,
+        "conflicting_counter_plays_excluded": 10,
+        "conflicting_first_groups": 0,
+        "duplicate_counter_groups": 7,
+        "duplicate_counter_people": 4,
+        "first_counter_absent": 4687,
+        "first_play_retained": 42380,
+        "identical_copies_collapsed": 2,
+        "identical_counter_groups": 2,
+        "nonfinite_clock_plays": 1,
+        "participants": 47067,
+        "raw_plays": 91058,
+        "repeat_history_ineligible_people": 5,
+        "retained_missing_clock": 2,
+        "retained_plays": 91046
+      },
+      "people": 15463,
+      "plays": 59291
+    },
+    "surprise_control": 0.07275506159478728,
+    "unit": "LEK1-game"
+  },
+  "terminal_sha256": "5943295ed2a810fc91ed0b656240fea34db00b9375ccc2365c7d0f46e5d17001",
+  "review_sha256": "da80c87c97325df1fdd72580fad222f5ef52253d0fef238b83621917c3a309a2",
+  "cpu_seconds": 28.34375
+}

@@ -95097,3 +95097,61 @@ All 200 shuffled thermal fits in each estimable comparison lacked sufficient bui
 The codebook identifies each wave as a dated session. Career codes are categories and were registered as separate contrasts. The size analysis stopped before fitting because a missing partner value could not be converted. Its bounded retry stopped because the retry name selected fields for the relative-intelligence study and omitted income. The corrected column selection passed end to end on invented dates. Both charges are recorded, and the real size comparison has no estimate.
 
 Curator roll-up · Attention and meaning · Do the original interpretations survive their definition checks? · Narrows · The time-use interaction missed the registered margin. The writing association remains descriptive and thermal sensitivity unresolved. Engineering obligation: retain both failed size attempts beside the repaired fixture. Public status: source-specific. Curator decision required: No. [Report set](docs/exchange/WEEK10_RETURN.md).
+
+### S15-W10-CAL1-THM1-all
+
+At the observed building sizes (all buildings), how often does the thermal fit detect a bend? With the all buildings counts, the rule detected the 1.2 steepening setting in 28/30 simulations and the 0.8 dulling setting in 26/30. On flat slopes it called steepening in 2/30 and dulling in 1/30. With different building slopes but no bend inside a building, the corresponding counts were 1/30 and 1/30. Both directions exceeded the sheet's one-half recovery threshold. STEEP_1.2 / steep_met = 0.933333.
+
+Preserve the number of responses in each source building and simulate nine conditions, with 30 repetitions each. Use the supplied within-building ordered fit, a hinge at 2.5 degrees, 200 building bootstraps and 20 within-building shuffles on an estimable fit. The simulation preserves vote counts. It generates temperatures and votes, so it can retain a different number of informative buildings from the survey. One repetition represents 3.3 percentage points. Where fitted, all 20 shuffled copies were void on average. The narrow-range and no-signal conditions were void throughout. Schweiker et al. (2017) found that people interpret thermal sensation scale steps unequally. [Report and table](docs/exchange/r48/W10-CAL1-THM1-all.md).
+
+### S15-W10-CAL1-THM1-conditioned
+
+At the observed building sizes (air conditioned), how often does the thermal fit detect a bend? With the air conditioned counts, the rule detected the 1.2 steepening setting in 12/30 simulations and the 0.8 dulling setting in 10/30. On flat slopes it called steepening in 0/30 and dulling in 0/30. With different building slopes but no bend inside a building, the corresponding counts were 2/30 and 1/30. Both directions fell below the sheet's one-half recovery threshold. STEEP_1.2 / steep_met = 0.400000.
+
+Preserve the number of responses in each source building and simulate nine conditions, with 30 repetitions each. Use the supplied within-building ordered fit, a hinge at 2.5 degrees, 200 building bootstraps and 20 within-building shuffles on an estimable fit. The simulation preserves vote counts. It generates temperatures and votes, so it can retain a different number of informative buildings from the survey. One repetition represents 3.3 percentage points. Where fitted, all 20 shuffled copies were void on average. The narrow-range and no-signal conditions were void throughout. Schweiker et al. (2017) found that people interpret thermal sensation scale steps unequally. [Report and table](docs/exchange/r48/W10-CAL1-THM1-conditioned.md).
+
+### S15-W10-CAL1-THM1-ventilated
+
+At the observed building sizes (naturally ventilated), how often does the thermal fit detect a bend? With the naturally ventilated counts, the rule detected the 1.2 steepening setting in 25/30 simulations and the 0.8 dulling setting in 26/30. On flat slopes it called steepening in 2/30 and dulling in 1/30. With different building slopes but no bend inside a building, the corresponding counts were 1/30 and 1/30. Both directions exceeded the sheet's one-half recovery threshold. STEEP_1.2 / steep_met = 0.833333.
+
+Preserve the number of responses in each source building and simulate nine conditions, with 30 repetitions each. Use the supplied within-building ordered fit, a hinge at 2.5 degrees, 200 building bootstraps and 20 within-building shuffles on an estimable fit. The simulation preserves vote counts. It generates temperatures and votes, so it can retain a different number of informative buildings from the survey. One repetition represents 3.3 percentage points. Where fitted, all 20 shuffled copies were void on average. The narrow-range and no-signal conditions were void throughout. Schweiker et al. (2017) found that people interpret thermal sensation scale steps unequally. [Report and table](docs/exchange/r48/W10-CAL1-THM1-ventilated.md).
+
+
+### S15-W10-LEK1-game
+
+Which fading rate predicts a returning player's ratings on other plays? At two plays the best common fading rate was 0.3 [0.3, 0.4]. At four plays it was 0.4 [0.3, 0.5]. A single play supplies no held-out comparison. 4-play prefix / best fading rate = 0.4 [0.30000000000000004, 0.5].
+
+Sum signed reward surprises between ratings and reset the carry at each play. Fit each player's baseline and sensitivity on odd plays and predict even plays, then reverse them. Skill is one minus squared prediction error divided by the error of the player's training mean. Fit one rate for both signs on eleven grid points. Resample whole players 2,000 times. These intervals describe a common predictive rate. Smoothing can improve predictions. The study does not establish each player's own rate or separate positive and negative reward histories. [Report and table](docs/exchange/r48/W10-LEK1-game.md).
+
+
+### S15-W10-CAL1-PID1-0057
+
+How often does an ordinary carried total register in a short diary? With no signal the total met in 0/10. At a five-percent planted variance share it met in 10/10 with a leak of 0.5 and 4/10 with a leak of 0.8. NONE share 0.00 leak NA / tot_met = 0.0000.
+
+Use the original two-day forward and mirrored windows, the original missingness generator, one shuffle per repetition and 200 bootstrap draws per fit. Preserve every supplied world and planted size. The real primary skips the immediately preceding occasion. The supplied skip simulator needs seven-day windows on both sides and cannot fit this calendar. Its sensitivity remains unknown. The ordinary simulator uses a gain margin of 0.005 and the observed analysis uses 0.003. [Report and table](docs/exchange/r48/W10-CAL1-PID1-0057.md).
+
+### S15-W10-CAL1-PID1-support
+
+How often does an ordinary carried total register in a short diary? With no signal the total met in 0/10. At a five-percent planted variance share it met in 10/10 with a leak of 0.5 and 5/10 with a leak of 0.8. NONE share 0.00 leak NA / tot_met = 0.0000.
+
+Use the original two-day forward and mirrored windows, the original missingness generator, one shuffle per repetition and 200 bootstrap draws per fit. Preserve every supplied world and planted size. The real primary skips the immediately preceding occasion. The supplied skip simulator needs seven-day windows on both sides and cannot fit this calendar. Its sensitivity remains unknown. The ordinary simulator uses a gain margin of 0.005 and the observed analysis uses 0.003. [Report and table](docs/exchange/r48/W10-CAL1-PID1-support.md).
+
+### Round 41 · Detection of thermal bends and a predictive game rate
+
+Can the thermal instrument recover a planted bend at the survey's building sizes, and which game fading rate predicts other plays?
+
+Each count in the last three columns is out of 30 simulated repetitions. The simulation kept each building's vote count and generated its temperatures and votes.
+
+| Simulated building roster | Buildings / votes | False steep / dull calls on a flat slope | Detected steepening at 1.2 | Detected dulling at 0.8 |
+|---|---:|---:|---:|---:|
+| All | 213 / 38,982 | 2 / 1 | 28 | 26 |
+| Air-conditioned | 116 / 11,738 | 0 / 0 | 12 | 10 |
+| Naturally ventilated | 74 / 21,974 | 2 / 1 | 25 | 26 |
+
+The air-conditioned roster recovered fewer than half the planted changes in either direction. In the original survey only 18 air-conditioned buildings contributed, below the required 30. The all-building and naturally ventilated survey estimates remain undecided. Every fitted simulation condition averaged 20 void shuffled copies out of 20. The narrow-range and absent-signal conditions were void throughout. These checks describe what the instrument could detect at each roster size.
+
+Does a common fading rate predict a returning player's next set of ratings? With two complete plays, the best rate was 0.3 [0.3, 0.4] among 12,371 contributing players. With four plays, it was 0.4 [0.3, 0.5] among 2,740. The bracketed values are whole-player bootstrap intervals for the grid optimum. Gain and loss shared one rate, and a single play gave no held-out comparison. This establishes an interior predictive optimum. It leaves the distinction between psychological carry and ordinary smoothing open.
+
+With five percent of feeling variance assigned to a carried total, the two-day ordinary-history test recovered it in 10/10 simulations at a 0.5 leak for each diary size. At a 0.8 leak it recovered 4/10 at 2,203 people by eight days and 5/10 at 1,102 people by nine days. With nothing planted it met in 0/10 at both sizes. The source's skipped-day primary uses a different history. Its supplied seven-day simulation cannot fit either calendar.
+
+Curator roll-up · The air-conditioned survey remains void and both other thermal comparisons undecided. The repeated-game profile narrows the predictive rate. No engine change follows. [Individual reports](docs/exchange/WEEK10_RETURN.md).
