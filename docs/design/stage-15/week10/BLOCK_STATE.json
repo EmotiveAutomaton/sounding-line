@@ -4012,9 +4012,217 @@
       "plan_sha256": "74ce0f018e5ab4ad34d8c4e92c80b1e375561871df7c136c9ee082eb5a505378",
       "held": {},
       "sealed": []
+    },
+    "27": {
+      "armed": "2026-12-07T01:08:06.018464+00:00",
+      "block": 27,
+      "deadline": "2026-12-07T07:08:06.018464+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 35000,
+          "card": "CAL1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "CAL1",
+            "CAL1-GAP1-ambition",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/CAL1-GAP1-ambition",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/CAL1-GAP1-ambition.json",
+          "review_sha256": "43d3cd6ffa6f722e907b56e50022265e2603454d88762aa55b2394cbda60821c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "CAL1-GAP1-ambition",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-CAL1-GAP1-ambition.md"
+        },
+        {
+          "cap_cpu_seconds": 10000,
+          "card": "GAP1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "GAP1",
+            "GAP1-ambition",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/GAP1-ambition",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/GAP1-ambition.json",
+          "review_sha256": "412e6b6f4577039d1aed26a6788a4193b8466138fcd6f4ca512efc44f7291ba8",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "GAP1-ambition",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-GAP1-ambition.md"
+        },
+        {
+          "cap_cpu_seconds": 10000,
+          "card": "GAP1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "GAP1",
+            "GAP1-intelligence",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/GAP1-intelligence",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/GAP1-intelligence.json",
+          "review_sha256": "470e47b6045b3197fdaa27decdf225216f708f885b1df185b16ff96b6ca3230f",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "GAP1-intelligence",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-GAP1-intelligence.md"
+        },
+        {
+          "cap_cpu_seconds": 10000,
+          "card": "GAP1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "GAP1",
+            "GAP1-income",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/GAP1-income",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/GAP1-income.json",
+          "review_sha256": "ea3746e59d918fd1925d295265da82d912b4c3c7c24dc4d27eb03bd94e7f840c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "GAP1-income",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-GAP1-income.md"
+        },
+        {
+          "cap_cpu_seconds": 35000,
+          "card": "CAL1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "CAL1",
+            "CAL1-GAP1-intelligence",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/CAL1-GAP1-intelligence",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/CAL1-GAP1-intelligence.json",
+          "review_sha256": "5dea3b36ea4a44f8f942a0846fb093f08bd4c1dd13f9bcb15b85e4e1b85efbeb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "CAL1-GAP1-intelligence",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-CAL1-GAP1-intelligence.md"
+        },
+        {
+          "cap_cpu_seconds": 35000,
+          "card": "CAL1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "CAL1",
+            "CAL1-GAP1-income",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/CAL1-GAP1-income",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/CAL1-GAP1-income.json",
+          "review_sha256": "2597b73048f0f31a1eb9c567279a1c3ad648a54cf167df6b7ed3dc3435d8a9bb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "CAL1-GAP1-income",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W10-CAL1-GAP1-income.md"
+        }
+      ],
+      "plan_sha256": "f089cbc1bc4d3bef3c2422be4965a22b86c07659c969ef56d40258efe754800a",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-07T00:59:28.936553+00:00",
+  "as_of": "2026-12-07T01:08:06.311224+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 4021.390625,
@@ -4076,7 +4284,7 @@
   "sealed_calls_used": 9,
   "sealed_calls_available": 5,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 7574.0455581333335,
+  "nominal_slot_minutes_since_open": 7643.0288476,
   "week10_slot_minutes_since_open": 1167.6143049666666,
   "rates": {
     "prior_round40_units_per_hour": [

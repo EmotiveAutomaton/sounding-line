@@ -1,4 +1,4 @@
-Block 26 drained at 16:58 PST Sunday. The workstation has one free Gear 1 CPU slot while Sounding Line prepares the next registered comparison. Spark has a free Gear 2 slot while TRN3 awaits the engine's ATLAS41. No earlier inventoried study lacks a report.
+Block 26 drained at 16:58 PST Sunday. At 17:08 PST Block 27 started its first calibration in the workstation's single Gear 1 CPU slot, with five more qualified units. Spark has a free Gear 2 slot and an empty ready list while TRN3 awaits the engine's ATLAS41. No earlier inventoried study lacks a report.
 
 ## December 6 · Running-total calibration and daily stress
 
@@ -165,7 +165,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | All three direct stress units and the separate anxiety comparison are filed above. |
 | TUS1 | TUS1-product, TUS1-corners-H, TUS1-corners-S, TUS1-years | Landed. The complete pooled, respondent-half, coded-corner and separate-year fits are linked above. |
 | MNP1 | MNP1-rehearsal, MNP1-research | Both filed. The invented panel released six rows and the research panel released two rows on the 805-person SLD3 roster. |
-| GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | blocked — Sounding Line; qualify within-rater gaps and the standing covariates |
+| GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | All three comparisons and their three source-size calibrations qualified for Block 27. |
 | SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
 | TRN1 | TRN1-rehearsal | landed |
 | TRN1 | TRN1-research | filed, [registered contrasts](r48/W10-TRN1-research.md) |

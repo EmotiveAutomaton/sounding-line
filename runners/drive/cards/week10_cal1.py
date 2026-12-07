@@ -24,6 +24,9 @@ REPS = 20
 
 
 def design(unit):
+    if unit.startswith("CAL1-GAP1-"):
+        from . import week10_gap1 as gap
+        return gap.design(unit)
     if unit.startswith("CAL1-STR1-"):
         from . import week10_stress_cal as stress
         return stress.design(unit)
@@ -44,6 +47,8 @@ def design(unit):
 
 
 def fixture():
+    from . import week10_gap1 as gap
+    assert gap.fixture()
     from . import week10_stress_cal as stress
     assert stress.fixture()
     from . import week10_pid_cal as pid
@@ -59,6 +64,9 @@ def fixture():
 
 
 def run(unit, directory, mode):
+    if unit.startswith("CAL1-GAP1-"):
+        from . import week10_gap1 as gap
+        return gap.run(unit, directory, mode)
     if unit.startswith("CAL1-STR1-"):
         from . import week10_stress_cal as stress
         return stress.run(unit, directory, mode)
@@ -107,6 +115,9 @@ def run(unit, directory, mode):
 
 
 def check(unit,directory):
+    if unit.startswith("CAL1-GAP1-"):
+        from . import week10_gap1 as gap
+        return gap.check(unit,directory)
     if unit.startswith("CAL1-STR1-"):
         from . import week10_stress_cal as stress
         return stress.check(unit,directory)
