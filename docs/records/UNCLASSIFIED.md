@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2704 legacy records retained; 12 reviewed annotations; 2692 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2705 legacy records retained; 12 reviewed annotations; 2693 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1660,6 +1660,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-SEN2-GAP1-ambition](../../results/phase_2_4_stage_15/WEEK10/SEN2-GAP1-ambition.json) | unknown / unreviewed | unknown | rise met without the curve / none recorded | [original](../../FINDINGS.md#L94727) |
 | [S15-W10-SEN2-PID1-0039-days10](../../results/phase_2_4_stage_15/WEEK10/SEN2-PID1-0039-days10.json) | unknown / unreviewed | unknown | 2 missed / none recorded | [original](../../FINDINGS.md#L94577) |
 | [S15-W10-SEN2-PID1-0039-days5](../../results/phase_2_4_stage_15/WEEK10/SEN2-PID1-0039-days5.json) | unknown / unreviewed | unknown | 2 missed / none recorded | [original](../../FINDINGS.md#L94571) |
+| [S15-W10-SEN2-PID1-0039-prompts](../../results/phase_2_4_stage_15/WEEK10/SEN2-PID1-0039-prompts.json) | unknown / unreviewed | unknown | void for the prompt-clock comparison / none recorded | [original](../../FINDINGS.md#L95159) |
 | [S15-W10-SEN2-SPM1-0040-days20](../../results/phase_2_4_stage_15/WEEK10/SEN2-SPM1-0040-days20.json) | unknown / unreviewed | unknown | missed against dated community / none recorded | [original](../../FINDINGS.md#L94987) |
 | [S15-W10-SEN2-SPM1-0040-days5](../../results/phase_2_4_stage_15/WEEK10/SEN2-SPM1-0040-days5.json) | unknown / unreviewed | unknown | missed against dated community / none recorded | [original](../../FINDINGS.md#L94981) |
 | [S15-W10-SEN2-THM1-hinge2](../../results/phase_2_4_stage_15/WEEK10/SEN2-THM1-hinge2.json) | unknown / unreviewed | unknown | undecided / none recorded | [original](../../FINDINGS.md#L95066) |

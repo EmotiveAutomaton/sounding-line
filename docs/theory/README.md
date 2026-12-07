@@ -595,3 +595,7 @@ The air-conditioned roster recovered fewer than half the planted changes in eith
 Does a common fading rate predict a returning player's next set of ratings? With two complete plays, the best rate was 0.3 [0.3, 0.4] among 12,371 contributing players. With four plays, it was 0.4 [0.3, 0.5] among 2,740. The bracketed values are whole-player bootstrap intervals for the grid optimum. Gain and loss shared one rate, and a single play gave no held-out comparison. This establishes an interior predictive optimum. It leaves the distinction between psychological carry and ordinary smoothing open.
 
 With five percent of feeling variance assigned to a carried total, the two-day ordinary-history test recovered it in 10/10 simulations at a 0.5 leak for each diary size. At a 0.8 leak it recovered 4/10 at 2,203 people by eight days and 5/10 at 1,102 people by nine days. With nothing planted it met in 0/10 at both sizes. The source's skipped-day primary uses a different history. Its supplied seven-day simulation cannot fit either calendar. [Reports and sources](../exchange/WEEK10_RETURN.md).
+
+### Round 41 · Can diary 0039 check the history result at prompt resolution?
+
+All 28,027 records used beep 1. Seven of 28,020 observed person-days contained two records with that same beep. The released date and beep fields cannot order the two responses on those days. A second prompt-level estimate would depend on an assumed order for tied records. The daily-mean comparison is the only reading available here. [Clock audit](../exchange/r48/W10-SEN2-PID1-0039-prompts.md).

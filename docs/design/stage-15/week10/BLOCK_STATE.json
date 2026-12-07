@@ -6250,9 +6250,54 @@
       "plan_sha256": "54ca2afc1c17761bc3fdd55233c816539ad38fd5b54b5de7ec337c4b36d04da5",
       "held": {},
       "sealed": []
+    },
+    "41": {
+      "armed": "2026-12-07T06:02:24.939064+00:00",
+      "block": 41,
+      "deadline": "2026-12-07T12:02:24.939064+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 1200,
+          "card": "SEN2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "SEN2",
+            "SEN2-PID1-0039-prompts",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/SEN2-PID1-0039-prompts",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "PID1-0039"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-SEN2-PID1-0039-prompts.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/SEN2-PID1-0039-prompts.json",
+          "review_sha256": "d287c0c0591c2255e2b6be6d28ab34aa867e1fb35c94b3f23672a93738b1f5d3",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SEN2-PID1-0039-prompts",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-SEN2-PID1-0039-prompts.md"
+        }
+      ],
+      "plan_sha256": "91c3c3536cb71ab85c5453fc8905aac8c942951c05ef2e63317f64d172dbccda",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-07T03:03:48.991991+00:00",
+  "as_of": "2026-12-07T06:04:04.726662+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 5659.0625,
@@ -6266,7 +6311,7 @@
     "NUL11": 16393.15625,
     "OWN1": 0.0,
     "PID1": 21207.390625,
-    "SEN2": 1107.375,
+    "SEN2": 1109.015625,
     "SHF1": 532.421875,
     "SNS1": 94.90625,
     "SPM1": 6.28125,
@@ -6294,7 +6339,7 @@
     "NUL11": 16393.15625,
     "OWN1": 0.0,
     "PID1": 21207.390625,
-    "SEN2": 1107.375,
+    "SEN2": 1109.015625,
     "SHF1": 532.421875,
     "SNS1": 94.90625,
     "SPM1": 6.28125,
@@ -6314,8 +6359,8 @@
   "sealed_calls_used": 9,
   "sealed_calls_available": 5,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 8568.719616533333,
-  "week10_slot_minutes_since_open": 1214.0838896833336,
+  "nominal_slot_minutes_since_open": 10010.817572666665,
+  "week10_slot_minutes_since_open": 1214.1898241833333,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

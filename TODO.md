@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. The 0039 prompt-clock check is filed. Both dispatchers are in Gear 2. OWN1 requires provider-documented cross-session order. The next scheduled deliverable is Monday's essay table. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
+
 December 6. The three thermal calibrations, the game fading profile and two short-diary calibration reports are filed. Prepare the Monday essay table and check the archive's chronology receipt for OWN1. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
 
 December 6. The writing and time-use definition checks, relative-standing comparison, three thermal fits and two hinge checks are filed. The size comparison exhausted its bounded retry. The next local block runs three source-shaped thermal calibrations. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).

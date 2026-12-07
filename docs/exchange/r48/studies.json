@@ -8779,5 +8779,22 @@
     "limit": "The real primary skips the immediately preceding occasion. The supplied skip simulator needs seven-day windows on both sides and cannot fit this calendar. Its sensitivity remains unknown. The ordinary simulator uses a gain margin of 0.005 and the observed analysis uses 0.003.",
     "withheld": "All simulated panel statistics are filed. Undefined quantities are blank.",
     "headline": "NONE share 0.00 leak NA / tot_met"
+  },
+  "W10-SEN2-PID1-0039-prompts": {
+    "week": 10,
+    "record": "results/phase_2_4_stage_15/WEEK10/SEN2-PID1-0039-prompts.json",
+    "status": "released aggregates",
+    "short": "Can prompts replace daily means on the first PID1 diary?",
+    "class": "P",
+    "question": "Can prompts replace daily means on the first PID1 diary?",
+    "prediction": "The clock must identify every prompt in a reproducible order to supply an independent sensitivity comparison.",
+    "source": "openESM diary 0039, original PID1 release, documented day, date and beep fields. The source dictionary identifies beep 1 as the only daily prompt.",
+    "sample": "515 people, 28,027 response rows, 28,020 observed person-days.",
+    "method": "Check the scheduled beep code, count records for each person and study day, and verify the diary date offset. Compare the cleaned prompt values to their daily means only if the keys are unique.",
+    "verdict": "void for the prompt-clock comparison",
+    "basis": "All 28,027 records used beep 1. Seven of 28,020 observed person-days contained two records with that same beep. The released date and beep fields cannot order the two responses on those days.",
+    "limit": "The codebook describes one scheduled beep per day. Row position cannot resolve the repeated clock keys. The existing daily-mean fit combines responses on those days.",
+    "withheld": "Aggregate clock support is reported. No participant identifier or individual diary response leaves the working area.",
+    "headline": "Person-days with a repeated prompt key"
   }
 }

@@ -2759,3 +2759,5 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 
 | S15-W10-CAL1-PID1-0057 | CAL1 | constructed ordinary-total calibration only | With no signal the total met in 0/10. At a five-percent planted variance share it met in 10/10 with a leak of 0.5 and 4/10 with a leak of 0.8. |
 | S15-W10-CAL1-PID1-support | CAL1 | constructed ordinary-total calibration only | With no signal the total met in 0/10. At a five-percent planted variance share it met in 10/10 with a leak of 0.5 and 5/10 with a leak of 0.8. |
+
+| S15-W10-SEN2-PID1-0039-prompts | SEN2 | void for the prompt-clock comparison | All 28,027 records used beep 1. Seven of 28,020 observed person-days contained two records with that same beep. The released date and beep fields cannot order the two responses on those days. |

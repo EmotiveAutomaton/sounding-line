@@ -95155,3 +95155,11 @@ Does a common fading rate predict a returning player's next set of ratings? With
 With five percent of feeling variance assigned to a carried total, the two-day ordinary-history test recovered it in 10/10 simulations at a 0.5 leak for each diary size. At a 0.8 leak it recovered 4/10 at 2,203 people by eight days and 5/10 at 1,102 people by nine days. With nothing planted it met in 0/10 at both sizes. The source's skipped-day primary uses a different history. Its supplied seven-day simulation cannot fit either calendar.
 
 Curator roll-up · The air-conditioned survey remains void and both other thermal comparisons undecided. The repeated-game profile narrows the predictive rate. No engine change follows. [Individual reports](docs/exchange/WEEK10_RETURN.md).
+
+### S15-W10-SEN2-PID1-0039-prompts
+
+Can prompts replace daily means on the first PID1 diary? All 28,027 records used beep 1. Seven of 28,020 observed person-days contained two records with that same beep. The released date and beep fields cannot order the two responses on those days. Person-days with a repeated prompt key = 7.
+
+Check the scheduled beep code, count records for each person and study day, and verify the diary date offset. Compare the cleaned prompt values to their daily means only if the keys are unique. The codebook describes one scheduled beep per day. Row position cannot resolve the repeated clock keys. The existing daily-mean fit combines responses on those days. [Report and table](docs/exchange/r48/W10-SEN2-PID1-0039-prompts.md).
+
+Curator roll-up · The first diary cannot supply the independently ordered prompt clock needed for this sensitivity check. The published daily comparison remains the evidence for this source. [Clock report](docs/exchange/r48/W10-SEN2-PID1-0039-prompts.md).
