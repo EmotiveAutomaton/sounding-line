@@ -94567,3 +94567,47 @@ Do earlier shortfalls predict today's feeling better than their mirror in time? 
 
 Average within person and study day. Compare 2-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive. Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change. [Report and table](docs/exchange/r48/W10-PID1-support.md).
 
+
+### S15-W10-SEN2-PID1-0039-days5
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? left out with depressed: missed. loneliness with depressed: missed. All primary upper bounds fall below the sheet's 0.003 margin. Source-shape sensitivity awaits CAL1. The margin was 0.003. The source-specific calibration is pending. left out / depressed / same / gain I2_minus_mirror = -0.00012451870492646844 [-0.001231390079362637, 0.0010682162717866306].
+
+Average within person and study day. Compare 5-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive. Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change. [Report and table](docs/exchange/r48/W10-SEN2-PID1-0039-days5.md).
+
+### S15-W10-SEN2-PID1-0039-days10
+
+Do earlier shortfalls predict today's feeling better than their mirror in time? left out with depressed: missed. loneliness with depressed: missed. All primary upper bounds fall below the sheet's 0.003 margin. Source-shape sensitivity awaits CAL1. The margin was 0.003. The source-specific calibration is pending. left out / depressed / same / gain I2_minus_mirror = -0.0006873299934225807 [-0.0019045316609028638, 0.0004856377485643597].
+
+Average within person and study day. Compare 10-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive. Feeling can alter how the need is rated on a later day, which can favour the mirror. A diary slope cannot distinguish that reverse influence from a response to change. [Report and table](docs/exchange/r48/W10-SEN2-PID1-0039-days10.md).
+
+### S15-W10-TXT1-research-tags1
+
+Do topics and tags together predict traits better than either alone? Openness / adding topics to tags missed. Openness / adding tags to topics missed. Neuroticism / adding topics to tags missed. Neuroticism / adding tags to topics missed. Extraversion / adding topics to tags missed. Extraversion / adding tags to topics missed. Agreeableness / adding topics to tags missed. Agreeableness / adding tags to topics missed. Conscientiousness / adding topics to tags missed. Conscientiousness / adding tags to topics missed. Openness / adding topics to tags = -0.010042715959994869 [-0.0670009408170779, 0.04404303182080782].
+
+Fit 32 topics on training writers. Compare topic shares, 19 trained tag means and both together on held-out writers. Gains are differences in held-out Spearman rank correlation. Each interval uses 2,000 whole-writer draws. The band uses 200 permutations of trait labels. A separate 200 shuffles test the added block. The calibration fixed gain margins of 0.2297 for topics and 0.2554 for tags. Traits have mixed source units in the release. Topic and tag scores come from the same writing on one site. [Report and table](docs/exchange/r48/W10-TXT1-research-tags1.md).
+
+
+### S15-W10-TUS1-product
+
+Does company add more meaning in activities that otherwise score higher? pooled half0 — interaction met (interaction, rank and curved intervals above zero), low-to-high lift ratio void (met on 200 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). pooled half1 — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio void (met on 200 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). pooled joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio void (met on 199 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). pooled joint / activity by company interaction = 0.0034966461444872303 [-0.0015314837496025067, 0.008616757632463994].
+
+Divide meaning by its standard deviation across the registered episodes. Learn activity and company scores on the other half of respondents. Fit the product within respondent with a 0.016 margin, 2,000 whole-respondent resamples and 200 shuffles. A joint positive reading requires both the interaction and the lift-ratio checks. Company is a proxy for passing something on, and activity family is a proxy for competence. Respondents usually rated three episodes. Scale curvature can change an interaction. Early activity selection was imperfect and 2021 covered March to December. Findings describe the unweighted sample. [Report and table](docs/exchange/r48/W10-TUS1-product.md).
+
+### S15-W10-TUS1-corners-H
+
+How meaningful were activities in each of four coded groups? Under H, the highest mean belongs to low competence and high propagation. Under S, it belongs to high competence and high propagation. competence low, propagation high = 0.2129022066686109 [0.20147448250747263, 0.22434120187913323].
+
+Subtract each person's mean from episode meaning on the original scale. Coding H assigns care to low competence. Religion stays low under both codings. Company adds propagation. Intervals resample whole respondents 2,000 times. Company is a proxy for passing something on, and activity family is a proxy for competence. Respondents usually rated three episodes. Scale curvature can change an interaction. Early activity selection was imperfect and 2021 covered March to December. Findings describe the unweighted sample. [Report and table](docs/exchange/r48/W10-TUS1-corners-H.md).
+
+### S15-W10-TUS1-corners-S
+
+How meaningful were activities in each of four coded groups? Under H, the highest mean belongs to low competence and high propagation. Under S, it belongs to high competence and high propagation. competence low, propagation high = 0.13646405196432398 [0.12315440328733018, 0.1501785772806673].
+
+Subtract each person's mean from episode meaning on the original scale. Coding S assigns care to high competence. Religion stays low under both codings. Company adds propagation. Intervals resample whole respondents 2,000 times. Company is a proxy for passing something on, and activity family is a proxy for competence. Respondents usually rated three episodes. Scale curvature can change an interaction. Early activity selection was imperfect and 2021 covered March to December. Findings describe the unweighted sample. [Report and table](docs/exchange/r48/W10-TUS1-corners-S.md).
+
+### S15-W10-TUS1-years
+
+Does company add more meaning in activities that otherwise score higher? 2010 joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio void (met on 121 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). 2012 joint — interaction met (interaction, rank and curved intervals above zero), low-to-high lift ratio void (met on 61 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). 2013 joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio void (met on 155 of 200 shuffles), lift in low-scoring activities met (lift_low interval above zero). 2021 joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio met (ratio interval below 1), lift in low-scoring activities met (lift_low interval above zero). 2010 joint / activity by company interaction = 0.003315154549222375 [-0.005920411206526691, 0.012772668912252186].
+
+Divide meaning by its standard deviation across the registered episodes. Learn activity and company scores on the other half of respondents. Fit the product within respondent with a 0.016 margin, 2,000 whole-respondent resamples and 200 shuffles. A joint positive reading requires both the interaction and the lift-ratio checks. Company is a proxy for passing something on, and activity family is a proxy for competence. Respondents usually rated three episodes. Scale curvature can change an interaction. Early activity selection was imperfect and 2021 covered March to December. Findings describe the unweighted sample. [Report and table](docs/exchange/r48/W10-TUS1-years.md).
+

@@ -1,0 +1,397 @@
+{
+  "unit": "TUS1-product",
+  "completed": "2026-12-07T00:22:45.328440+00:00",
+  "summary": {
+    "company_missing": 238,
+    "outcome_sd": 1.9286743616564663,
+    "results": {
+      "pooled": {
+        "half0": {
+          "fit": {
+            "corners": {
+              "lift_high": {
+                "est": 0.17078561321260077,
+                "hi": 0.19503491768178077,
+                "lo": 0.14524765225381794
+              },
+              "lift_low": {
+                "est": 0.06797589469543339,
+                "hi": 0.08211079885893088,
+                "lo": 0.05463986795834723
+              },
+              "means": {
+                "aH_bH": {
+                  "est": 0.2328829255004518,
+                  "hi": 0.24696638107392763,
+                  "lo": 0.21919974542827358
+                },
+                "aH_bL": {
+                  "est": 0.062097312287851036,
+                  "hi": 0.08286276372983636,
+                  "lo": 0.042292165759852514
+                },
+                "aL_bH": {
+                  "est": -0.01836551312531204,
+                  "hi": -0.007611937431528766,
+                  "lo": -0.02896769833831802
+                },
+                "aL_bL": {
+                  "est": -0.08634140782074542,
+                  "hi": -0.08060744546994049,
+                  "lo": -0.0923984454211118
+                }
+              },
+              "ratio": {
+                "est": 0.3980188577758846,
+                "hi": 0.514674028377268,
+                "lo": 0.3032608226836062
+              },
+              "ratio_void": false
+            },
+            "counts": {
+              "B": 2000,
+              "a_is_code": false,
+              "b_is_code": false,
+              "curved_fitted": true,
+              "n_dropped_rows": 0,
+              "n_people": 20466,
+              "n_people_left_out": 181,
+              "n_rows": 60513,
+              "n_shuffle": 200,
+              "within": true
+            },
+            "gain": {
+              "est": 0.00019867285407675352,
+              "hi": 0.0004977970296354875,
+              "lo": -9.801971815174216e-05
+            },
+            "interaction": {
+              "est": 0.011104189388749264,
+              "hi": 0.018377460205834497,
+              "lo": 0.0037670923877489177
+            },
+            "interaction_curved": {
+              "est": 0.011227923284761064,
+              "hi": 0.018650592271204955,
+              "lo": 0.004047225919092985
+            },
+            "interaction_rank": {
+              "est": 0.004361998937573583,
+              "hi": 0.0068209083438177075,
+              "lo": 0.0019064269113082608
+            },
+            "interaction_top": {
+              "est": 0.011130552044808386,
+              "hi": 0.014746258082458207,
+              "lo": 0.007445594816631627
+            },
+            "m": 0.016,
+            "notes": [],
+            "reason": "",
+            "shuffles": {
+              "low_a_still_high": {
+                "met": 6,
+                "n": 200
+              },
+              "not_sum_alone": {
+                "met": 200,
+                "n": 200
+              },
+              "product": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "readings": {
+            "low_a_still_high": {
+              "reason": "lift_low interval above zero",
+              "shuffle_met": 6,
+              "verdict": "met"
+            },
+            "not_sum_alone": {
+              "reason": "met on 200 of 200 shuffles",
+              "shuffle_met": 200,
+              "verdict": "void"
+            },
+            "product": {
+              "below_m": false,
+              "reason": "interaction, rank and curved intervals above zero",
+              "shuffle_met": 0,
+              "verdict": "met"
+            }
+          }
+        },
+        "half1": {
+          "fit": {
+            "corners": {
+              "lift_high": {
+                "est": 0.14270035890403937,
+                "hi": 0.1704502851018096,
+                "lo": 0.1170783426563743
+              },
+              "lift_low": {
+                "est": 0.07211082624437518,
+                "hi": 0.08613234230271273,
+                "lo": 0.05841390168670953
+              },
+              "means": {
+                "aH_bH": {
+                  "est": 0.22803012305690828,
+                  "hi": 0.2426902792894048,
+                  "lo": 0.21383538593949258
+                },
+                "aH_bL": {
+                  "est": 0.0853297641528689,
+                  "hi": 0.1063888320510596,
+                  "lo": 0.06324772231766718
+                },
+                "aL_bH": {
+                  "est": -0.020866705300309738,
+                  "hi": -0.009846110055519821,
+                  "lo": -0.03187419100982458
+                },
+                "aL_bL": {
+                  "est": -0.09297753154468491,
+                  "hi": -0.08690938920817917,
+                  "lo": -0.09905471174538337
+                }
+              },
+              "ratio": {
+                "est": 0.5053303775701573,
+                "hi": 0.6735151783498122,
+                "lo": 0.38123112811261856
+              },
+              "ratio_void": false
+            },
+            "counts": {
+              "B": 2000,
+              "a_is_code": false,
+              "b_is_code": false,
+              "curved_fitted": true,
+              "n_dropped_rows": 0,
+              "n_people": 20483,
+              "n_people_left_out": 164,
+              "n_rows": 60548,
+              "n_shuffle": 200,
+              "within": true
+            },
+            "gain": {
+              "est": 7.768961407327815e-08,
+              "hi": 0.00013994160584378888,
+              "lo": -0.00014086709857062137
+            },
+            "interaction": {
+              "est": -0.004721219491480937,
+              "hi": 0.002300802457719807,
+              "lo": -0.011957456914824484
+            },
+            "interaction_curved": {
+              "est": -0.003320085797678433,
+              "hi": 0.004565657742291337,
+              "lo": -0.011166494399553709
+            },
+            "interaction_rank": {
+              "est": -0.00017643586098871843,
+              "hi": 0.002132184386208606,
+              "lo": -0.0025857614624092695
+            },
+            "interaction_top": {
+              "est": 0.008368095381022348,
+              "hi": 0.011935264444587293,
+              "lo": 0.004712344673757088
+            },
+            "m": 0.016,
+            "notes": [],
+            "reason": "",
+            "shuffles": {
+              "low_a_still_high": {
+                "met": 6,
+                "n": 200
+              },
+              "not_sum_alone": {
+                "met": 200,
+                "n": 200
+              },
+              "product": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "readings": {
+            "low_a_still_high": {
+              "reason": "lift_low interval above zero",
+              "shuffle_met": 6,
+              "verdict": "met"
+            },
+            "not_sum_alone": {
+              "reason": "met on 200 of 200 shuffles",
+              "shuffle_met": 200,
+              "verdict": "void"
+            },
+            "product": {
+              "reason": "interaction interval below m = 0.016",
+              "shuffle_met": 0,
+              "verdict": "missed"
+            }
+          }
+        },
+        "joint": {
+          "fit": {
+            "corners": {
+              "lift_high": {
+                "est": 0.1929031361464018,
+                "hi": 0.20800828431047477,
+                "lo": 0.1787854350860771
+              },
+              "lift_low": {
+                "est": 0.06975021965942652,
+                "hi": 0.08144190024243575,
+                "lo": 0.057335727495531105
+              },
+              "means": {
+                "aH_bH": {
+                  "est": 0.21526369639292744,
+                  "hi": 0.22390378438157593,
+                  "lo": 0.20714760285864064
+                },
+                "aH_bL": {
+                  "est": 0.02236056024652565,
+                  "hi": 0.03394078468966835,
+                  "lo": 0.010166110427067146
+                },
+                "aL_bH": {
+                  "est": -0.03812382086033001,
+                  "hi": -0.02794083911201476,
+                  "lo": -0.047984792548786466
+                },
+                "aL_bL": {
+                  "est": -0.10787404051975653,
+                  "hi": -0.10203049315620437,
+                  "lo": -0.11373803092515458
+                }
+              },
+              "ratio": {
+                "est": 0.3615815743217898,
+                "hi": 0.43405517241936337,
+                "lo": 0.29385426708071394
+              },
+              "ratio_void": false
+            },
+            "counts": {
+              "B": 2000,
+              "a_is_code": false,
+              "b_is_code": false,
+              "curved_fitted": true,
+              "n_dropped_rows": 0,
+              "n_people": 40949,
+              "n_people_left_out": 345,
+              "n_rows": 121061,
+              "n_shuffle": 200,
+              "within": true
+            },
+            "gain": {
+              "est": 8.224837478791392e-06,
+              "hi": 7.937500655542643e-05,
+              "lo": -6.063291396942913e-05
+            },
+            "interaction": {
+              "est": 0.0034966461444872303,
+              "hi": 0.008616757632463994,
+              "lo": -0.0015314837496025067
+            },
+            "interaction_curved": {
+              "est": 0.003875245046846192,
+              "hi": 0.009406323373036558,
+              "lo": -0.0015349883964402339
+            },
+            "interaction_rank": {
+              "est": 0.0021760445694596663,
+              "hi": 0.003874584394336721,
+              "lo": 0.0004763859501153634
+            },
+            "interaction_top": {
+              "est": 0.009818094351777058,
+              "hi": 0.012429083859356477,
+              "lo": 0.007431019249195143
+            },
+            "m": 0.016,
+            "notes": [],
+            "reason": "",
+            "shuffles": {
+              "low_a_still_high": {
+                "met": 8,
+                "n": 200
+              },
+              "not_sum_alone": {
+                "met": 199,
+                "n": 200
+              },
+              "product": {
+                "met": 0,
+                "n": 200
+              }
+            },
+            "void": false
+          },
+          "readings": {
+            "low_a_still_high": {
+              "reason": "lift_low interval above zero",
+              "shuffle_met": 8,
+              "verdict": "met"
+            },
+            "not_sum_alone": {
+              "reason": "met on 199 of 200 shuffles",
+              "shuffle_met": 199,
+              "verdict": "void"
+            },
+            "product": {
+              "reason": "interaction interval below m = 0.016",
+              "shuffle_met": 0,
+              "verdict": "missed"
+            }
+          }
+        },
+        "mean_half_interaction": 0.0031914849486341635
+      }
+    },
+    "unit": "TUS1-product",
+    "unweighted": true,
+    "years": [
+      {
+        "eligible": 37724,
+        "matched": 38160,
+        "single_rated_people": 94,
+        "unavailable_company": 83,
+        "year": 2010
+      },
+      {
+        "eligible": 33298,
+        "matched": 33822,
+        "single_rated_people": 109,
+        "unavailable_company": 74,
+        "year": 2012
+      },
+      {
+        "eligible": 30345,
+        "matched": 30814,
+        "single_rated_people": 76,
+        "unavailable_company": 57,
+        "year": 2013
+      },
+      {
+        "eligible": 20277,
+        "matched": 20461,
+        "single_rated_people": 42,
+        "unavailable_company": 24,
+        "year": 2021
+      }
+    ]
+  },
+  "terminal_sha256": "d211f4e80020205f026ea8248bab69a980eb5bdc45318516231337b6a95a4369",
+  "review_sha256": "2d569db42ab202586a5476f6a167c897c80d2dde368a93459b24e022806ab66e",
+  "cpu_seconds": 52.96875
+}

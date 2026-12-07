@@ -1,4 +1,19 @@
-Block 17 drained at 14:34 PST. Both available lanes have qualified work. The workstation is running the registered diary window checks in Gear 1. Spark is running the TXT1 retry in Gear 2. No earlier inventoried study awaits a report.
+Block 23 drained at 16:24 PST on Sunday. Block 24 has one diary calibration running in workstation Gear 1 and one ready. Spark has a free Gear 2 slot and no qualified sealed unit. TRN3 awaits the engine's ATLAS41 delivery. No earlier inventoried study lacks a report.
+
+## December 6 · Time use and the next diary calibrations
+
+Did company add more meaning to activities that already scored highly? Among 40,949 respondents with at least two usable episodes, the interaction was 0.00350 in standard deviations of meaning (95% whole-person interval −0.00153 to 0.00862). The upper end was below the registered margin of 0.016. The separate lift-ratio check returned its positive result in 199 of 200 shuffles and was void. The two respondent halves gave different interaction readings. Giving care work a high or low competence code changed which descriptive corner had the highest mean. These activity and company categories are proxies, and the survey estimates are unweighted. [Main comparison](r48/W10-TUS1-product.md) · [Survey years](r48/W10-TUS1-years.md) · [Care coded low](r48/W10-TUS1-corners-H.md) · [Care coded high](r48/W10-TUS1-corners-S.md).
+
+Block 24 runs the two supplied diary simulators at the respondent count and median number of observed days of diaries 0039 and 0040. Only respondent and study-day columns are read for the shape. The simulator retains its own 0.005 margin. The registered diary comparison uses 0.003. [Block inventory](../design/stage-15/week10/BLOCK_STATE.json).
+
+## December 6 · Block 22
+
+Do the topics writers choose and the tags assigned to their writing carry different information about personality? On 868 writers with 100 comments each, the repaired Spark job released both registered comparisons for all five traits. All ten intervals included zero and stayed below the gains fixed in calibration. The two sets of features came from the same writing. Smaller gains remain possible. The first call that released no table has its own receipt. [Sealed report and table](r48/W10-TXT1-research-tags1.md) · [Original call](r48/W10-TXT1-research.md).
+
+Does the diary result depend on how many days are counted? In diary 0039, neither loneliness nor feeling left out gave earlier ratings the registered predictive advantage over later ratings at five or ten days. All four upper limits were below the 0.003 gain specified in the sheet. The sensitivity checks reuse the same diary and its source-shaped calibration is still due. [Five-day check](r48/W10-SEN2-PID1-0039-days5.md) · [Ten-day check](r48/W10-SEN2-PID1-0039-days10.md).
+
+Block 23 uses the four American Time Use Survey years already bound for MNG1. The main study fits activity and company scores on different respondents from those tested. Two descriptive readings use the sheet's alternative codings of care. The final unit repeats the main test within survey years. Episodes with missing or conflicting company are counted separately. The year and activity selection limitations from MNG1 still apply. [Plans, CPU charges and sealed-call count](../design/stage-15/week10/BLOCK_STATE.json).
+
 
 ## December 6 · Block 21
 
@@ -140,7 +155,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | LEK1 | LEK1-0039, LEK1-0040, LEK1-0056, LEK1-0057, LEK1-game | Four diary checks filed. Sounding Line owns the game fit. |
 | SHF1 | SHF1-0056-ashamed, SHF1-0057-ashamed, SHF1-0056-proud, SHF1-0057-proud | All four descriptions are filed above. |
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | blocked — Sounding Line; bind the simultaneous need and stress items |
-| TUS1 | TUS1-product (both halves and their mean), TUS1-corners-H, TUS1-corners-S, TUS1-years (the main test inside each survey year) | blocked — Sounding Line; qualify the two held-out activity-score fits |
+| TUS1 | TUS1-product, TUS1-corners-H, TUS1-corners-S, TUS1-years | Landed. The complete pooled, respondent-half, coded-corner and separate-year fits are linked above. |
 | MNP1 | MNP1-rehearsal, MNP1-research | Both filed. The invented panel released six rows and the research panel released two rows on the 805-person SLD3 roster. |
 | GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | blocked — Sounding Line; qualify within-rater gaps and the standing covariates |
 | SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
@@ -149,7 +164,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | TRN2 | TRN2-rehearsal | filed, [target rehearsal](r48/W10-TRN2-rehearsal.md) |
 | TRN2 | TRN2-research | Filed, [both matrices and assignment rank](r48/W10-TRN2-research.md). |
 | TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
-| TXT1 | TXT1-rehearsal, TXT1-research | Target rehearsal filed. The first research call released no table. The repaired research entry is running on Spark. |
+| TXT1 | TXT1-rehearsal, TXT1-research, TXT1-research-tags1 | Landed. Rehearsal passed, first research call released no table, repaired call released ten comparisons. |
 | TRD1 | TRD1-levels, TRD1-slopes | blocked — Sounding Line; bind baseline traits and rated needs on the same people |
 | BRS1 | BRS1-intake | landed |
 | BRS1 | BRS1-boundaries | filed, [sentence starts](r48/W10-BRS1-boundaries.md) |
@@ -158,12 +173,12 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | blocked — Sounding Line; bind the eligible PID1 diary pairs |
 | THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | blocked — Sounding Line; bind building identifiers and ordered thermal votes |
 | OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
-| CAL1 | TRN1-cal | filed, [primary margin and sensitivity](r48/W10-TRN1-cal.md) |
-| CAL1 | SPM1-0040-cal | landed; [205-person calibration](r48/W10-SPM1-0040-cal.md) |
-| CAL1 | SPM1-0039-cal | landed; [431-person calibration](r48/W10-SPM1-0039-cal.md) |
-| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TXT1-cal filed. Sounding Line owns the remaining source-shape calibrations. |
+| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Block 24 qualified both first-source PID1 calibrations. Remaining source shapes follow their parent bindings. |
+| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Block 24 qualified both first-source PID1 calibrations. Remaining source shapes follow their parent bindings. |
+| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Block 24 qualified both first-source PID1 calibrations. Remaining source shapes follow their parent bindings. |
+| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Block 24 qualified both first-source PID1 calibrations. Remaining source shapes follow their parent bindings. |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
-| SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | blocked — Sounding Line, qualify each primary source and its changed setting |
+| SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units landed. Remaining settings follow qualification of their parent sources. |
 | HLF2 | Two hash halves per met verdict | Both GEN1 comparisons filed in both player halves. Subsequent units depend on other parent rows. |
 | NUL11 | 2,000-shuffle run per met verdict | Both GEN1 comparisons filed with 2,000 shuffles on each of three bases. Subsequent units depend on other parent rows. |
 | ESST | December 7 opening table and December 8 refresh | runnable for filing at the two deadlines, Sounding Line |

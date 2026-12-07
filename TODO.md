@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. TXT1, both diary-window sensitivities and the four TUS1 units have reports. The two CAL1 diary calibrations qualified for Block 24. The engine owns the ATLAS41 handoff for TRN3. [Week 10 return and next units](docs/exchange/WEEK10_RETURN.md).
+
 December 6. The six remaining openESM PID1 fits and both dependent status-diary decay checks have reports. The support diary and four SHF1 descriptions are filed. The two registered diary window sensitivities have qualified; the game decay fit remains open. TXT1 is on its final registered call. [Week 10 return](docs/exchange/WEEK10_RETURN.md).
 
 December 6. Both MNP1 calls, the first two diary fits and their decay checks are filed. The six remaining diary shelf fits are qualified. Sounding Line owns the joint topic-and-tag rehearsal and remaining builds. The engine owns the ATLAS41 delivery. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).

@@ -433,10 +433,11 @@ The first row compares each of five traits with its proposed need against that t
 |---|---:|---:|---|
 | Mean paired-minus-other topic association | −0.0265 [−0.0657, −0.0003] | 868 writers | Missed the calibrated margin of 0.0582 |
 | Rank of the proposed trait–need pairing among 120 assignments | 43 [7, 86] | 868 writers | Descriptive |
+| Added predictive skill from topics or tags, ten tests across five traits | All ten intervals included zero | 868 writers | All ten missed their calibrated gain |
 | Association of a sentence-start pause with topic change | 0.0401 [0.0135, 0.0633] | 52 writers | Descriptive |
 | Excess topic purity between pauses, two-second threshold | −0.00236 [−0.00386, −0.00074] | 61 writers | Descriptive |
 
-Topic mix previously predicted traits in these writers. The proposed ordering of the five needs did not account for that result on the registered tag projections. In the full table its assignment lay inside the shuffled rank band. The direct and topic routes reuse the same writers and tags. [Full assignment table](../exchange/r48/W10-TRN2-research.md). The writing study found a small pause association compatible with planning a new sentence, and bursts showed slightly less single-topic concentration than the sentence-position reference. These measures concern writing behaviour. The essay's claim about a brain region in focus remains open. [Trait pairing](../exchange/r48/W10-TRN1-research.md) · [Sentence boundaries](../exchange/r48/W10-BRS1-boundaries.md) · [Writing bursts](../exchange/r48/W10-BRS1-purity.md).
+Topic mix previously predicted traits in these writers. Comparing 32 topic shares and 19 tag means on held-out writers, neither feature set added the calibrated gain over the other for any of the five traits. Both came from the same comments, and the intervals admit smaller gains. [Joint prediction report](../exchange/r48/W10-TXT1-research-tags1.md). The proposed ordering of the five needs did not account for that result on the registered tag projections. In the full table its assignment lay inside the shuffled rank band. The direct and topic routes reuse the same writers and tags. [Full assignment table](../exchange/r48/W10-TRN2-research.md). The writing study found a small pause association compatible with planning a new sentence, and bursts showed slightly less single-topic concentration than the sentence-position reference. These measures concern writing behaviour. The essay's claim about a brain region in focus remains open. [Trait pairing](../exchange/r48/W10-TRN1-research.md) · [Sentence boundaries](../exchange/r48/W10-BRS1-boundaries.md) · [Writing bursts](../exchange/r48/W10-BRS1-purity.md).
 
 ## Round 41 · Changes in rewards and momentary happiness
 
@@ -466,8 +467,12 @@ Within-person scaling used all recorded days, including the days being predicted
 |---|---:|---:|
 | Loneliness | 441 | 0.00024 [−0.00153, 0.00192] |
 | Feeling left out | 436 | −0.00030 [−0.00151, 0.00097] |
+| Feeling left out, 5-day window | 443 | −0.00012 [−0.00123, 0.00107] |
+| Loneliness, 5-day window | 448 | 0.00022 [−0.00117, 0.00163] |
+| Feeling left out, 10-day window | 419 | −0.00069 [−0.00190, 0.00049] |
+| Loneliness, 10-day window | 426 | 0.00023 [−0.00150, 0.00186] |
 
-Both upper bounds fell below the preflight margin of 0.003 when the nearest day was omitted on each side. This narrows the evidence for a running total of social shortfalls in this diary. Feelings can shape later ratings of the same need, and the source-specific sensitivity study remains due. [Diary 0039](../exchange/r48/W10-PID1-0039.md).
+The original seven-day test and both sensitivity windows put all upper bounds below the preflight margin of 0.003. Each test omitted the nearest day on either side. [Five days](../exchange/r48/W10-SEN2-PID1-0039-days5.md) · [Ten days](../exchange/r48/W10-SEN2-PID1-0039-days10.md). This narrows the evidence for a running total of social shortfalls in this diary. Feelings can shape later ratings of the same need, and the source-specific sensitivity study remains due. [Diary 0039](../exchange/r48/W10-PID1-0039.md).
 
 
 Diary 0040 supplied eligible matched windows for only 13 people. The past-minus-future skill difference was 0.063 [−0.058, 0.168] for affect and 0.034 [−0.155, 0.165] for stress. Both left the registered advantage undecided. Neither diary established the forward advantage needed to interpret the fitted decay rate. [Diary 0040](../exchange/r48/W10-PID1-0040.md) · [0039 decay](../exchange/r48/W10-LEK1-0039.md) · [0040 decay](../exchange/r48/W10-LEK1-0040.md).
@@ -478,5 +483,11 @@ Diary 0040 supplied eligible matched windows for only 13 people. The past-minus-
 |---|---:|---:|---:|
 | Environmental mastery | 805 | −0.044 [−0.093, −0.003] | −0.053 [−0.113, 0.004] |
 | Sense of control | 805 | −0.027 [−0.074, 0.026] | −0.016 [−0.082, 0.053] |
+
+| Time-use interaction on the standardised meaning scale | Respondents | Estimate [95% interval] | Margin |
+|---|---:|---:|---:|
+| Activity score × company score, held-out respondents | 40,949 | 0.00350 [−0.00153, 0.00862] | 0.016 |
+
+The activity-by-company interaction missed the time-use margin, and the separate lift-ratio check met in 199 of 200 shuffles. These unweighted episodes use activity and company as proxies. [Time-use study](../exchange/r48/W10-TUS1-product.md).
 
 Both upper bounds fell below the proposed positive interaction of 0.138. The negative mastery estimate became compatible with zero when the model allowed curvature. These same-wave questionnaires leave causal direction unresolved. The sealed return did not release the corner comparisons needed to distinguish a simple sum from the other proposed relationships. [MIDUS research report](../exchange/r48/W10-MNP1-research.md).

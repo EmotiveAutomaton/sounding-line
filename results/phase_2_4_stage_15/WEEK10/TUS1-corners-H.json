@@ -1,0 +1,84 @@
+{
+  "unit": "TUS1-corners-H",
+  "completed": "2026-12-07T00:23:01.715522+00:00",
+  "summary": {
+    "company_missing": 238,
+    "outcome_sd": 1.9286743616564663,
+    "results": {
+      "corners": [
+        {
+          "a": 0,
+          "b": 0,
+          "episodes": 15344,
+          "estimate": -0.21012556482446992,
+          "lower": -0.22769925148804032,
+          "n": 12068,
+          "upper": -0.19339109290007833
+        },
+        {
+          "a": 0,
+          "b": 1,
+          "episodes": 27432,
+          "estimate": 0.2129022066686109,
+          "lower": 0.20147448250747263,
+          "n": 20139,
+          "upper": 0.22434120187913323
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "episodes": 6315,
+          "estimate": -0.127025600422275,
+          "lower": -0.15522274587515603,
+          "n": 5652,
+          "upper": -0.10013677764484498
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "episodes": 7315,
+          "estimate": 0.05917065390749601,
+          "lower": 0.033870386564618264,
+          "n": 6465,
+          "upper": 0.08323133128809782
+        }
+      ],
+      "uncoded": 65238
+    },
+    "unit": "TUS1-corners-H",
+    "unweighted": true,
+    "years": [
+      {
+        "eligible": 37724,
+        "matched": 38160,
+        "single_rated_people": 94,
+        "unavailable_company": 83,
+        "year": 2010
+      },
+      {
+        "eligible": 33298,
+        "matched": 33822,
+        "single_rated_people": 109,
+        "unavailable_company": 74,
+        "year": 2012
+      },
+      {
+        "eligible": 30345,
+        "matched": 30814,
+        "single_rated_people": 76,
+        "unavailable_company": 57,
+        "year": 2013
+      },
+      {
+        "eligible": 20277,
+        "matched": 20461,
+        "single_rated_people": 42,
+        "unavailable_company": 24,
+        "year": 2021
+      }
+    ]
+  },
+  "terminal_sha256": "40a4fae5091a004c991b463b2ab0f1ddaa1aa2c3e1878e0fed00454a681f7c1b",
+  "review_sha256": "e25117f2748dbef576ef9f8bc38e3cee96da988272f51650e356df7e1302b064",
+  "cpu_seconds": 4.078125
+}

@@ -91,10 +91,10 @@ def file_unit(unit):
     register(unit,target,dict(question="Do topics and tags together predict traits better than either alone?",
         prediction="Each added feature block should improve held-out writer prediction beyond its permutation band.",
         source=("Invented writers on the reviewed Spark image." if fixture else
-                "PANDORA, GjurkoviÄ‡ et al. (2021), under the retained aggregate-reporting terms."),
+                "PANDORA, Gjurković et al. (2021), under the retained aggregate-reporting terms."),
         sample=f"{n} "+("invented" if fixture else "previously released TOP1")+" writers, with 100 comments each.",
-        method="Fit 32 topics on training writers. Compare topic shares, 19 trained tag means and both together on held-out writers. Each interval uses 2,000 whole-writer draws. Each comparison has 200 label permutations and 200 shuffled-block controls. The calibration fixed gain margins of 0.2297 for topics and 0.2554 for tags.",
-        verdict="planted signals recovered" if fixture else ("see each trait comparison" if readings else "descriptive pooled gain"),
+        method="Fit 32 topics on training writers. Compare topic shares, 19 trained tag means and both together on held-out writers. Gains are differences in held-out Spearman rank correlation. Each interval uses 2,000 whole-writer draws. The band uses 200 permutations of trait labels. A separate 200 shuffles test the added block. The calibration fixed gain margins of 0.2297 for topics and 0.2554 for tags.",
+        verdict="planted signals recovered" if fixture else ("missed" if readings and all(v.endswith(" missed") for v in readings) else ("see each trait comparison" if readings else "descriptive pooled gain")),
         basis=(". ".join(readings)+"." if readings else "The selector returned the pooled mean gain with its joint whole-writer interval."),
         limit=("The two independent signals were deliberately planted." if fixture else
                "Traits have mixed source units in the release. Topic and tag scores come from the same writing on one site."),

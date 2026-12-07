@@ -24,6 +24,9 @@ REPS = 20
 
 
 def design(unit):
+    if unit.startswith("CAL1-PID1-"):
+        from . import week10_pid_cal as pid
+        return pid.design(unit)
     if unit in ("SPM1-0040-cal","SPM1-0039-cal"):
         from . import week10_spm_cal as spm
         spec=spm.design(unit)
@@ -38,6 +41,8 @@ def design(unit):
 
 
 def fixture():
+    from . import week10_pid_cal as pid
+    assert pid.fixture()
     from . import week10_spm_cal as spm
     source_shape_checks=spm.fixture()
     bundle.operator("trait_need")
@@ -49,6 +54,9 @@ def fixture():
 
 
 def run(unit, directory, mode):
+    if unit.startswith("CAL1-PID1-"):
+        from . import week10_pid_cal as pid
+        return pid.run(unit, directory, mode)
     if unit in ("SPM1-0040-cal","SPM1-0039-cal"):
         from . import week10_spm_cal as spm
         return spm.run(unit,directory,mode)
@@ -91,6 +99,9 @@ def run(unit, directory, mode):
 
 
 def check(unit,directory):
+    if unit.startswith("CAL1-PID1-"):
+        from . import week10_pid_cal as pid
+        return pid.check(unit, directory)
     if unit in ("SPM1-0040-cal","SPM1-0039-cal"):
         from . import week10_spm_cal as spm
         return spm.check(unit,directory)

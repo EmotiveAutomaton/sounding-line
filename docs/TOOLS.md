@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+December 6. The TUS1 runner uses the four original ATUS survey-year bindings and the sheet's product operator. Invented episodes verified company precedence, both care codings, centred corner means and separation of training and held-out respondents. [Time-use runner](../runners/drive/cards/week10_tus1.py).
+
 December 6. The TXT1 invented comparison recovered the two planted signals. The original research adapter assumed the frozen reader supplied exactly nineteen outputs. The pinned reader also supplies emotion channels. The repaired adapter looks up each registered tag once by name, checks missing and duplicate names on invented inputs, and reproduces the original rehearsal table. [Receipt and limits](exchange/WEEK10_RETURN.md).
 
 ## December 2 priority intake
