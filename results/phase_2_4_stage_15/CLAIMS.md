@@ -2765,3 +2765,10 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-TRD1-levels | TRD1 | engineering failure | The routing check expected a zero for a solitary activity. The release uses code 2. The attempt stopped before estimation and used one measured CPU-second. |
 
 | S15-W10-TRD1-levels-routing1 | TRD1 | met for the four-pair mean | Extraversion with Respect and Neuroticism with Stress also met their criteria. Openness with Competence and Agreeableness with Belonging remained undecided. None of the 200 shuffled copies passed the pooled criterion. |
+
+| S15-W10-HLF2-TRD1-diagonal | HLF2 | met in both halves | Participant half 1: met with 0 of 200 shuffled passes. Participant half 2: met with 0 of 200 shuffled passes. |
+| S15-W10-NUL11-TRD1-diagonal | NUL11 | met with extended shuffles | Full sample: met with 0 of 2000 shuffled passes. |
+| S15-W10-HLF2-TRD1-extraversion | HLF2 | split outcomes | Participant half 1: undecided with 1 of 200 shuffled passes. Participant half 2: met with 0 of 200 shuffled passes. |
+| S15-W10-HLF2-TRD1-neuroticism | HLF2 | met in both halves | Participant half 1: met with 0 of 200 shuffled passes. Participant half 2: met with 0 of 200 shuffled passes. |
+| S15-W10-NUL11-TRD1-extraversion | NUL11 | met with extended shuffles | Full sample: met with 4 of 2000 shuffled passes. |
+| S15-W10-NUL11-TRD1-neuroticism | NUL11 | met with extended shuffles | Full sample: met with 1 of 2000 shuffled passes. |

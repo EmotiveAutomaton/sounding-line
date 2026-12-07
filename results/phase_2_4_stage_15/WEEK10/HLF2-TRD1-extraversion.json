@@ -1,0 +1,45 @@
+{
+  "unit": "HLF2-TRD1-extraversion",
+  "completed": "2026-12-07T12:55:27.823597+00:00",
+  "summary": {
+    "arms": {
+      "0": {
+        "band": [
+          -0.09857546020159923,
+          0.043430514375602074
+        ],
+        "estimate": 0.041570644503085105,
+        "lower": -0.02665490571003265,
+        "people": 824,
+        "prompts": 15069,
+        "shuffle": {
+          "met": 1,
+          "n": 200
+        },
+        "upper": 0.10774690580075426,
+        "verdict": "undecided"
+      },
+      "1": {
+        "band": [
+          -0.1254506011996268,
+          0.03957400802681298
+        ],
+        "estimate": 0.11993559356516538,
+        "lower": 0.05274480546295898,
+        "people": 754,
+        "prompts": 15553,
+        "shuffle": {
+          "met": 0,
+          "n": 200
+        },
+        "upper": 0.18290693620994633,
+        "verdict": "met"
+      }
+    },
+    "shared_sha256": "4b6caabc2aa6e9772b4a227a3127b8f9a31c3daedc1ed2876617d1e9e4582f3b",
+    "unit": "HLF2-TRD1-extraversion"
+  },
+  "terminal_sha256": "8f10631704f57510ebd8d56d3c41e224f618e8fc101211577b9984b1f631c6e4",
+  "review_sha256": "160484255adb5809128ba84f754fd0dce45ccc6c23ec773913dc0205b260d2d1",
+  "cpu_seconds": 0.640625
+}

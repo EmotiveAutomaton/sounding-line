@@ -95187,3 +95187,50 @@ Score each six-item baseline scale using its documented reversals. Average each 
 | Neuroticism and Stress | 0.1404 [0.0896, 0.1910] | met |
 
 **Curator roll-up.** Traits and needs · Do the proposed pairings appear in direct reports of felt need? · Strengthens the average pairing in this diary. The mean paired contrast was 0.060. Sensitivity to shortfalls still requires repeatable slopes. File the participant-half and extended-shuffle checks. Public wording is limited to the interaction ratings. Curator decision required: No. [Study report](docs/exchange/r48/W10-TRD1-levels-routing1.md).
+
+### S15-W10-HLF2-TRD1-diagonal
+
+Does the four-pair mean repeat in both participant halves? Participant half 1: met with 0 of 200 shuffled passes. Participant half 2: met with 0 of 200 shuffled passes. Person half 1 / mean of the four paired contrasts = 0.05312847221735183 [0.01588359217241909, 0.08035495560821776].
+
+Assign each original person key to one of two halves with SHA-256. Keep every eligible prompt with its person and refit the supplied direct-route operator in each half. The three prespecified contrasts share a fit within each setting. These are checks on the original diary and roster. A direct rating measures an experience during interaction. How much a person cares about a need remains a separate question. Dörendahl et al. (2021) studied questionnaire measures of motives and traits. [Report and table](docs/exchange/r48/W10-HLF2-TRD1-diagonal.md).
+
+### S15-W10-NUL11-TRD1-diagonal
+
+Does the four-pair mean pass the extended shuffle check? Full sample: met with 0 of 2000 shuffled passes. All participants / mean of the four paired contrasts = 0.05952813578260821 [0.033822983874292945, 0.0803546941615923].
+
+Refit the original direct-route comparison using 2,000 shuffled copies. Retain the 200 permutations for the reference band and 2,000 whole-person bootstrap draws. The three prespecified contrasts share a fit within each setting. These are checks on the original diary and roster. A direct rating measures an experience during interaction. How much a person cares about a need remains a separate question. Dörendahl et al. (2021) studied questionnaire measures of motives and traits. [Report and table](docs/exchange/r48/W10-NUL11-TRD1-diagonal.md).
+
+### S15-W10-HLF2-TRD1-extraversion
+
+Does the Extraversion–Respect contrast repeat in both participant halves? Participant half 1: undecided with 1 of 200 shuffled passes. Participant half 2: met with 0 of 200 shuffled passes. Person half 1 / Extraversion–Respect contrast = 0.041570644503085105 [-0.02665490571003265, 0.10774690580075426].
+
+Assign each original person key to one of two halves with SHA-256. Keep every eligible prompt with its person and refit the supplied direct-route operator in each half. The three prespecified contrasts share a fit within each setting. These are checks on the original diary and roster. A direct rating measures an experience during interaction. How much a person cares about a need remains a separate question. Dörendahl et al. (2021) studied questionnaire measures of motives and traits. [Report and table](docs/exchange/r48/W10-HLF2-TRD1-extraversion.md).
+
+### S15-W10-HLF2-TRD1-neuroticism
+
+Does the Neuroticism–Stress contrast repeat in both participant halves? Participant half 1: met with 0 of 200 shuffled passes. Participant half 2: met with 0 of 200 shuffled passes. Person half 1 / Neuroticism–Stress contrast = 0.15021562771847802 [0.07205311493683828, 0.22225317228762956].
+
+Assign each original person key to one of two halves with SHA-256. Keep every eligible prompt with its person and refit the supplied direct-route operator in each half. The three prespecified contrasts share a fit within each setting. These are checks on the original diary and roster. A direct rating measures an experience during interaction. How much a person cares about a need remains a separate question. Dörendahl et al. (2021) studied questionnaire measures of motives and traits. [Report and table](docs/exchange/r48/W10-HLF2-TRD1-neuroticism.md).
+
+### S15-W10-NUL11-TRD1-extraversion
+
+Does the Extraversion–Respect contrast pass the extended shuffle check? Full sample: met with 4 of 2000 shuffled passes. All participants / Extraversion–Respect contrast = 0.08000761551135638 [0.03254127329213624, 0.1281723181728658].
+
+Refit the original direct-route comparison using 2,000 shuffled copies. Retain the 200 permutations for the reference band and 2,000 whole-person bootstrap draws. The three prespecified contrasts share a fit within each setting. These are checks on the original diary and roster. A direct rating measures an experience during interaction. How much a person cares about a need remains a separate question. Dörendahl et al. (2021) studied questionnaire measures of motives and traits. [Report and table](docs/exchange/r48/W10-NUL11-TRD1-extraversion.md).
+
+### S15-W10-NUL11-TRD1-neuroticism
+
+Does the Neuroticism–Stress contrast pass the extended shuffle check? Full sample: met with 1 of 2000 shuffled passes. All participants / Neuroticism–Stress contrast = 0.1404162956766757 [0.08957365400820215, 0.19099763138664727].
+
+Refit the original direct-route comparison using 2,000 shuffled copies. Retain the 200 permutations for the reference band and 2,000 whole-person bootstrap draws. The three prespecified contrasts share a fit within each setting. These are checks on the original diary and roster. A direct rating measures an experience during interaction. How much a person cares about a need remains a separate question. Dörendahl et al. (2021) studied questionnaire measures of motives and traits. [Report and table](docs/exchange/r48/W10-NUL11-TRD1-neuroticism.md).
+
+
+**Block 44 control summary.** The same participant roster underlies all three contrasts. Links lead to the checks on its two halves and to its longer shuffle.
+
+| Registered contrast | Decisions in the two person halves | Decision with 2,000 shuffled copies |
+|---|---|---|
+| Four-pair mean | [met, met](docs/exchange/r48/W10-HLF2-TRD1-diagonal.md) | [met](docs/exchange/r48/W10-NUL11-TRD1-diagonal.md) |
+| Extraversion and Respect | [undecided, met](docs/exchange/r48/W10-HLF2-TRD1-extraversion.md) | [met](docs/exchange/r48/W10-NUL11-TRD1-extraversion.md) |
+| Neuroticism and Stress | [met, met](docs/exchange/r48/W10-HLF2-TRD1-neuroticism.md) | [met](docs/exchange/r48/W10-NUL11-TRD1-neuroticism.md) |
+
+**Curator roll-up.** Traits and needs · Do the three selected results hold on splitting or reshuffling the original roster? · Narrows each reading to the checks listed above. Reusing the participants supplies no independent replication. Record the separately registered slopes. Public scope is the interaction diary. Curator decision required: No.

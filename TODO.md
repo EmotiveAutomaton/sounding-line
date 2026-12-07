@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 7. The three TRD1 participant splits and three extended shuffles are filed. Block 45 carries the registered slope, warm/cool and 0062 diary studies. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
+
 December 7. TRD1 levels are filed. The registered follow-ups are participant halves, extended shuffles and a separate table of trait associations with repeatable personal slopes. The Tuesday essay refresh is due at 14:00 UTC. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
 
 December 6. The 0039 prompt-clock check is filed. Both dispatchers are in Gear 2. OWN1 requires provider-documented cross-session order. The next scheduled deliverable is Monday's essay table. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).

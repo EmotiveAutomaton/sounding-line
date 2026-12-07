@@ -1,0 +1,80 @@
+{
+  "unit": "NUL11-TRD1-diagonal",
+  "completed": "2026-12-07T13:10:22.306552+00:00",
+  "summary": {
+    "all_contrasts": {
+      "all": {
+        "diagonal": {
+          "band": [
+            -0.0523344296335837,
+            0.0053142833625360675
+          ],
+          "estimate": 0.05952813578260821,
+          "lower": 0.033822983874292945,
+          "people": 1578,
+          "prompts": 30622,
+          "shuffle": {
+            "met": 0,
+            "n": 2000
+          },
+          "upper": 0.0803546941615923,
+          "verdict": "met"
+        },
+        "extraversion": {
+          "band": [
+            -0.08980568306099546,
+            0.03219911593795204
+          ],
+          "estimate": 0.08000761551135638,
+          "lower": 0.03254127329213624,
+          "people": 1578,
+          "prompts": 30622,
+          "shuffle": {
+            "met": 4,
+            "n": 2000
+          },
+          "upper": 0.1281723181728658,
+          "verdict": "met"
+        },
+        "neuroticism": {
+          "band": [
+            -0.07359794015969945,
+            0.028954320570698057
+          ],
+          "estimate": 0.1404162956766757,
+          "lower": 0.08957365400820215,
+          "people": 1578,
+          "prompts": 30622,
+          "shuffle": {
+            "met": 1,
+            "n": 2000
+          },
+          "upper": 0.19099763138664727,
+          "verdict": "met"
+        }
+      }
+    },
+    "arms": {
+      "all": {
+        "band": [
+          -0.0523344296335837,
+          0.0053142833625360675
+        ],
+        "estimate": 0.05952813578260821,
+        "lower": 0.033822983874292945,
+        "people": 1578,
+        "prompts": 30622,
+        "shuffle": {
+          "met": 0,
+          "n": 2000
+        },
+        "upper": 0.0803546941615923,
+        "verdict": "met"
+      }
+    },
+    "unit": "NUL11-TRD1-diagonal"
+  },
+  "terminal_sha256": "8edc7edc4128d179c285f33da47344fcfb158d897709cb8e9b62d29ae4f68f5f",
+  "review_sha256": "fb161b4a4195567c679e3b258e8fd601c5a8951f36117ceef5d0736e7b96a3ff",
+  "cpu_seconds": 1014.234375
+}

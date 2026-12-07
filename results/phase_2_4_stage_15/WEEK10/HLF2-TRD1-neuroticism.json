@@ -1,0 +1,45 @@
+{
+  "unit": "HLF2-TRD1-neuroticism",
+  "completed": "2026-12-07T12:55:31.696210+00:00",
+  "summary": {
+    "arms": {
+      "0": {
+        "band": [
+          -0.0932572463299293,
+          0.040463798496294785
+        ],
+        "estimate": 0.15021562771847802,
+        "lower": 0.07205311493683828,
+        "people": 824,
+        "prompts": 15069,
+        "shuffle": {
+          "met": 0,
+          "n": 200
+        },
+        "upper": 0.22225317228762956,
+        "verdict": "met"
+      },
+      "1": {
+        "band": [
+          -0.11635661465800617,
+          0.04621834600604388
+        ],
+        "estimate": 0.12793116505568472,
+        "lower": 0.05349670267124753,
+        "people": 754,
+        "prompts": 15553,
+        "shuffle": {
+          "met": 0,
+          "n": 200
+        },
+        "upper": 0.2015937387137831,
+        "verdict": "met"
+      }
+    },
+    "shared_sha256": "4b6caabc2aa6e9772b4a227a3127b8f9a31c3daedc1ed2876617d1e9e4582f3b",
+    "unit": "HLF2-TRD1-neuroticism"
+  },
+  "terminal_sha256": "cc4dcd1da39cd209c4265753de8cb5a7ae25f5bbc9716850b99292678aeb77bb",
+  "review_sha256": "652c57f80e884567160b3e996196d4a0dbad7c3acc8e0dfe49eff94f80e7860d",
+  "cpu_seconds": 0.640625
+}

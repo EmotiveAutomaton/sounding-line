@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+December 7. The chronological-day fixture checks whole-day halves and recovers planted personal slopes for TRD1. The thermal fixture recovers a planted warm bend and flat cool response on an ordered vote scale. [Slope binding](design/stage-15/week10/TRD1_SLOPES_BINDING.md) · [Thermal binding](design/stage-15/week10/THM1_SIDES_BINDING.md).
+
 December 7. The 0057 adapter verifies all 30 BFI-2-S keys, excludes incomplete trait scales, and checks both interaction codes before fitting. A planted four-pair fixture checks the direct route. The initial attempt stopped on code 2. [Binding and fixture](design/stage-15/week10/TRD1_BINDING.md).
 
 December 6. The registered 0039 prompt-clock check counts repeated respondent-day keys before comparing prompts with daily means. The fixture accepts an unsorted, gapped singleton series and catches a repeated day or an unsupported beep. [Report](exchange/r48/W10-SEN2-PID1-0039-prompts.md).

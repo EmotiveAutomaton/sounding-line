@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2707 legacy records retained; 12 reviewed annotations; 2695 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2713 legacy records retained; 12 reviewed annotations; 2701 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1631,6 +1631,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-HLF2-SNS1-0057-4](../../results/phase_2_4_stage_15/WEEK10/HLF2-SNS1-0057-4.json) | unknown / unreviewed | unknown | undecided across halves / none recorded | [original](../../FINDINGS.md#L94957) |
 | [S15-W10-HLF2-SNS1-0072-1](../../results/phase_2_4_stage_15/WEEK10/HLF2-SNS1-0072-1.json) | unknown / unreviewed | unknown | engineering failure / none recorded | [original](../../FINDINGS.md#L94915) |
 | [S15-W10-HLF2-SNS1-0072-1-repair1](../../results/phase_2_4_stage_15/WEEK10/HLF2-SNS1-0072-1-repair1.json) | unknown / unreviewed | unknown | undecided across halves / none recorded | [original](../../FINDINGS.md#L94975) |
+| [S15-W10-HLF2-TRD1-diagonal](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-diagonal.json) | unknown / unreviewed | unknown | met in both halves / none recorded | [original](../../FINDINGS.md#L95191) |
+| [S15-W10-HLF2-TRD1-extraversion](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-extraversion.json) | unknown / unreviewed | unknown | split outcomes / none recorded | [original](../../FINDINGS.md#L95203) |
+| [S15-W10-HLF2-TRD1-neuroticism](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-neuroticism.json) | unknown / unreviewed | unknown | met in both halves / none recorded | [original](../../FINDINGS.md#L95209) |
 | [S15-W10-LEK1-0039](../../results/phase_2_4_stage_15/WEEK10/LEK1-0039.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94446) |
 | [S15-W10-LEK1-0040](../../results/phase_2_4_stage_15/WEEK10/LEK1-0040.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94452) |
 | [S15-W10-LEK1-0056](../../results/phase_2_4_stage_15/WEEK10/LEK1-0056.json) | unknown / unreviewed | unknown | 3 at an end, 2 descriptive (under 100 eligible people), 49 void / none recorded | [original](../../FINDINGS.md#L94520) |
@@ -1647,6 +1650,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-NUL11-SNS1-0057-3](../../results/phase_2_4_stage_15/WEEK10/NUL11-SNS1-0057-3.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../FINDINGS.md#L94951) |
 | [S15-W10-NUL11-SNS1-0057-4](../../results/phase_2_4_stage_15/WEEK10/NUL11-SNS1-0057-4.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../FINDINGS.md#L94963) |
 | [S15-W10-NUL11-SNS1-0072-1](../../results/phase_2_4_stage_15/WEEK10/NUL11-SNS1-0072-1.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../FINDINGS.md#L94969) |
+| [S15-W10-NUL11-TRD1-diagonal](../../results/phase_2_4_stage_15/WEEK10/NUL11-TRD1-diagonal.json) | unknown / unreviewed | unknown | met with extended shuffles / none recorded | [original](../../FINDINGS.md#L95197) |
+| [S15-W10-NUL11-TRD1-extraversion](../../results/phase_2_4_stage_15/WEEK10/NUL11-TRD1-extraversion.json) | unknown / unreviewed | unknown | met with extended shuffles / none recorded | [original](../../FINDINGS.md#L95215) |
+| [S15-W10-NUL11-TRD1-neuroticism](../../results/phase_2_4_stage_15/WEEK10/NUL11-TRD1-neuroticism.json) | unknown / unreviewed | unknown | met with extended shuffles / none recorded | [original](../../FINDINGS.md#L95221) |
 | [S15-W10-PID1-0039](../../results/phase_2_4_stage_15/WEEK10/PID1-0039.json) | unknown / unreviewed | unknown | missed / missed / none recorded | [original](../../FINDINGS.md#L94424) |
 | [S15-W10-PID1-0040](../../results/phase_2_4_stage_15/WEEK10/PID1-0040.json) | unknown / unreviewed | unknown | undecided / undecided / none recorded | [original](../../FINDINGS.md#L94440) |
 | [S15-W10-PID1-0056](../../results/phase_2_4_stage_15/WEEK10/PID1-0056.json) | unknown / unreviewed | unknown | 2 descriptive (under 100 eligible people), 3 met, 7 missed, 42 undecided / none recorded | [original](../../FINDINGS.md#L94484) |
