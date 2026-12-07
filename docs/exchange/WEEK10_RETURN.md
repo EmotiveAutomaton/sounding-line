@@ -1,4 +1,9 @@
-The workstation is in Gear 2. Its ready list emptied at 22:03 PST Sunday after Block 41 finished. Spark is in Gear 2 with a free slot while TRN3 awaits the engine's ATLAS41.json. Zero earlier inventoried studies lack a report.
+[Monday essay table](ESSAY_TABLE_2026-12-07.md) · The ready queue emptied at 22:03 PST Sunday. Both hosts have free Gear 2 slots. Spark awaits the engine’s ATLAS41.json for TRN3. Zero earlier inventoried studies lack a report.
+
+## December 7 · Monday essay return
+
+The table covers all 11 Wave 1 rows, five Wave 2 study rows with results, three earlier reactivity studies, and four kinds of checks. The second edition is due Tuesday at 14:00 UTC. At the 04:21 PST inspection both dispatchers were live, the shared limit was eight, and all 122 reservations had a terminal and a settled cost. The interval since the last completion represents about 50 idle slot-hours at the eight-slot limit. Counts of people, buildings and simulated repetitions are identified separately in the table.
+
 
 ## December 6 · Local Gear 2 and the diary prompt clock
 
@@ -302,7 +307,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units and both 0040 stretch sensitivities landed. The three-word writing, any-company and two thermal hinge reports are filed. The ambition sensitivity without the partner-level curve is filed. The 0039 prompt-clock check is void. OWN1's first-session sensitivity awaits cross-session chronology. |
 | HLF2 | Two hash halves per met verdict | All five qualifying SNS1 pairs have participant-half reports. Both GEN1 comparisons filed in both player halves. The registered ambition and intelligence checks are filed. |
 | NUL11 | 2,000-shuffle run per met verdict | All five qualifying SNS1 pairs have 2,000-shuffle reports. Both GEN1 comparisons filed with 2,000 shuffles on each of three bases. The registered ambition and intelligence checks are filed. |
-| ESST | December 7 opening table and December 8 refresh | runnable for filing at the two deadlines, Sounding Line |
+| ESST | December 7 opening table and December 8 refresh | [Monday table](ESSAY_TABLE_2026-12-07.md) filed. Sounding Line refreshes it by Tuesday 14:00 UTC. |
 | WK10T | December 12 closing table | blocked — Sounding Line, scheduled closing inventory |
 
 The sheet sizes 141 units and budgets no time for the contingent atlas and diary extensions. Its forecast for a dry roster is a planning estimate. The first line will record the observed hour when the roster actually empties.
