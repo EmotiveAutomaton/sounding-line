@@ -2689,3 +2689,10 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-CAL1-STR1-0076 | CAL1 | constructed calibration | The rule recovered 60/60 planted worlds and passed in 0/20 unrelated-stress worlds. With a separate 25% persistent component, the rule still met in 2/20 worlds. |
 | S15-W10-CAL1-STR1-0070 | CAL1 | constructed calibration | The rule recovered 0/60 planted worlds and passed in 0/20 unrelated-stress worlds. The five-day shape never met the rule at any tested reliability. Its real comparison has limited sensitivity. |
 | S15-W10-CAL1-STR1-0039-standin | CAL1 | constructed calibration | The rule recovered 60/60 planted worlds and passed in 0/20 unrelated-stress worlds. |
+
+| S15-W10-CAL1-GAP1-ambition | CAL1 | constructed calibration | The two-sided rule met in 34/40 worlds at the 0.03 margin and 0/40 with nothing planted. |
+| S15-W10-GAP1-ambition | GAP1 | missed | The two-sided fall was missed, the rise across both sides was met, and the flat reading was missed. The no-effect calibration met the two-sided rule in 0/40 worlds. The planted three-point drop was detected in 34/40. |
+| S15-W10-CAL1-GAP1-intelligence | CAL1 | constructed calibration | The two-sided rule met in 34/40 worlds at the 0.03 margin and 0/40 with nothing planted. |
+| S15-W10-GAP1-intelligence | GAP1 | missed | The two-sided fall was missed, the rise across both sides was met, and the flat reading was missed. The no-effect calibration met the two-sided rule in 0/40 worlds. The planted three-point drop was detected in 34/40. |
+| S15-W10-CAL1-GAP1-income | CAL1 | constructed calibration | The two-sided rule met in 3/40 worlds at the 0.03 margin and 0/40 with nothing planted. Sensitivity at the registered margin is below one half. |
+| S15-W10-GAP1-income | GAP1 | undecided | The two-sided fall was undecided, the rise across both sides was undecided, and the flat reading was undecided. The no-effect calibration met the two-sided rule in 0/40 worlds. The planted three-point drop was detected in 3/40. |

@@ -1,5 +1,7 @@
 # STATE: the agent's operational file
 
+December 6. Block 27 filed all three standing comparisons and their source-sized calibrations. Block 28 includes five checks on speed-dating choices and two diary interaction calibrations. The workstation uses its single Gear 1 CPU slot. Spark is in Gear 2 and awaits the engine's ATLAS41 for TRN3. [Week 10 return](exchange/WEEK10_RETURN.md).
+
 December 6. Both running-total calibrations and all four daily stress comparisons are filed. Block 26 finished the four simulations of the stress comparison at the sizes of the original diaries. The workstation runs one CPU job at a time in Gear 1. TRN3 on Spark awaits the engine's ATLAS41 delivery. [Week 10 return](exchange/WEEK10_RETURN.md).
 
 December 6. Blocks 22 and 23 drained. The sealed TXT1 repair released ten comparisons. Both diary windows and all four time-use units have reports. Block 24 runs the two source-shaped PID1 calibrations in serial workstation Gear 1. Spark stays in Gear 2 while TRN3 waits for the engine's ATLAS41 delivery. [Return and evidence](exchange/WEEK10_RETURN.md).

@@ -506,3 +506,15 @@ In 0040, social contact and affect explained about 1% of within-person stress va
 The activity-by-company interaction missed the time-use margin, and the separate lift-ratio check met in 199 of 200 shuffles. These unweighted episodes use activity and company as proxies. [Time-use study](../exchange/r48/W10-TUS1-product.md).
 
 Both upper bounds fell below the proposed positive interaction of 0.138. The negative mastery estimate became compatible with zero when the model allowed curvature. These same-wave questionnaires leave causal direction unresolved. The sealed return did not release the corner comparisons needed to distinguish a simple sum from the other proposed relationships. [MIDUS research report](../exchange/r48/W10-MNP1-research.md).
+
+## Round 41 · Does exceeding a date's own standing make another meeting less appealing?
+
+The December 5 sheet asks whether a yes becomes less likely as a date's standing moves farther away in either direction. Each slope below is per standard deviation of partner standing, conditional on the partner-level curve. A positive lower slope rises toward equality. The predicted upper slope falls beyond equality.
+
+| Mark of standing | Raters | Yes/no decisions | Above equality [95% interval] | Below equality [95% interval] |
+|---|---:|---:|---:|---:|
+| Ambition | 542 | 8,263 | 0.187 [0.041, 0.347] | 0.222 [0.089, 0.362] |
+| Intelligence | 542 | 8,263 | 0.245 [0.058, 0.434] | 0.250 [0.075, 0.429] |
+| Home-neighbourhood income | 281 | 2,178 | 0.007 [−0.108, 0.118] | 0.005 [−0.082, 0.089] |
+
+Ambition and intelligence both gave positive upper slopes, contrary to the predicted drop in this sample. The income intervals span both signs, and its roster recovered only three of 40 planted drops at the registered margin. The two ratings compare other people's judgments with a person's self-assessment. The choice after a four-minute date leaves felt respect and belonging unmeasured. [Ambition](../exchange/r48/W10-GAP1-ambition.md) · [Intelligence](../exchange/r48/W10-GAP1-intelligence.md) · [Neighbourhood income](../exchange/r48/W10-GAP1-income.md).

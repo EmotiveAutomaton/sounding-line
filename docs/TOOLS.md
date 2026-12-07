@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+December 6. The binary standing-gap test recovered a planted three-point drop per partner standard deviation on both sides in 34 of 40 simulations at 542 raters with 16 dates each, and 3 of 40 at 281 raters with seven dates each. In simulations with only a preference for middling partners, adding the partner-level curve cut false two-sided falls from 23/40 to 0/40 at the larger size. Ambition and intelligence reuse identical seeds and roster dimensions. [Larger calibration](exchange/r48/W10-CAL1-GAP1-ambition.md) · [Income calibration](exchange/r48/W10-CAL1-GAP1-income.md).
+
 December 6. With days adjacent to the feeling omitted, the running-total rule passed in 0 of 10 current-need-only worlds at diary 0039’s size and 2 of 10 at diary 0040’s size. Only 13 real respondents contributed matched windows in 0040. Both simulations used the supplied margin of 0.005. [0039 calibration](exchange/r48/W10-CAL1-PID1-0039.md) · [0040 calibration](exchange/r48/W10-CAL1-PID1-0040.md).
 
 December 6. The TUS1 runner uses the four original ATUS survey-year bindings and the sheet's product operator. Invented episodes verified company precedence, both care codings, centred corner means and separation of training and held-out respondents. [Time-use runner](../runners/drive/cards/week10_tus1.py).

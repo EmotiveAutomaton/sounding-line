@@ -1,4 +1,10 @@
-Block 26 drained at 16:58 PST Sunday. At 17:08 PST Block 27 started its first calibration in the workstation's single Gear 1 CPU slot, with five more qualified units. Spark has a free Gear 2 slot and an empty ready list while TRN3 awaits the engine's ATLAS41. No earlier inventoried study lacks a report.
+Block 27's ready list emptied at 17:10 PST Sunday. Block 28 started at 17:16 PST with seven qualified units in the workstation's single Gear 1 CPU slot. Spark has a free Gear 2 slot and an empty ready list while TRN3 awaits the engine's ATLAS41. Zero earlier inventoried studies lack a report.
+
+## December 6 · Standing and the decision to meet again
+
+The three Columbia comparisons asked whether a date becomes less appealing when the other person stands either above or below the decision-maker. For ambition and intelligence, the fitted probability of saying yes kept rising above equality after accounting for the partner-level curve. Both missed the predicted fall. For home-neighbourhood income, both slope intervals crossed zero. A four-minute date supplies a choice about meeting again, without measuring felt belonging. [Ambition](r48/W10-GAP1-ambition.md) · [Intelligence](r48/W10-GAP1-intelligence.md) · [Income](r48/W10-GAP1-income.md).
+
+The simulation recovered the registered three-point drop on both sides in 34 of 40 worlds at the ambition and intelligence roster size and 3 of 40 at the smaller income roster size. Income recovery reached 37 of 40 at an eight-point drop. The ambition and intelligence simulations share dimensions and seeds. Their figures describe one calibration at that size. Block 28 qualified a no-curve sensitivity, rater halves, extended shuffles and two diary interaction calibrations. [Ambition calibration](r48/W10-CAL1-GAP1-ambition.md) · [Intelligence calibration](r48/W10-CAL1-GAP1-intelligence.md) · [Income calibration](r48/W10-CAL1-GAP1-income.md).
 
 ## December 6 · Running-total calibration and daily stress
 
@@ -165,7 +171,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | STR1 | STR1-0040, STR1-0076, STR1-0070, STR1-0039-standin | All three direct stress units and the separate anxiety comparison are filed above. |
 | TUS1 | TUS1-product, TUS1-corners-H, TUS1-corners-S, TUS1-years | Landed. The complete pooled, respondent-half, coded-corner and separate-year fits are linked above. |
 | MNP1 | MNP1-rehearsal, MNP1-research | Both filed. The invented panel released six rows and the research panel released two rows on the 805-person SLD3 roster. |
-| GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | All three comparisons and their three source-size calibrations qualified for Block 27. |
+| GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | All three comparisons and their source-sized calibrations are filed below the opening line. |
 | SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
 | TRN1 | TRN1-rehearsal | landed |
 | TRN1 | TRN1-research | filed, [registered contrasts](r48/W10-TRN1-research.md) |
@@ -181,14 +187,14 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | blocked — Sounding Line; bind the eligible PID1 diary pairs |
 | THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | blocked — Sounding Line; bind building identifiers and ordered thermal votes |
 | OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
-| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. Remaining source shapes follow their parent bindings. |
-| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. Remaining source shapes follow their parent bindings. |
-| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. Remaining source shapes follow their parent bindings. |
-| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. Remaining source shapes follow their parent bindings. |
+| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are in Block 28. |
+| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are in Block 28. |
+| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are in Block 28. |
+| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are in Block 28. |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
-| SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units landed. Remaining settings follow qualification of their parent sources. |
-| HLF2 | Two hash halves per met verdict | Both GEN1 comparisons filed in both player halves. Subsequent units depend on other parent rows. |
-| NUL11 | 2,000-shuffle run per met verdict | Both GEN1 comparisons filed with 2,000 shuffles on each of three bases. Subsequent units depend on other parent rows. |
+| SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units landed. Block 28 includes the registered ambition comparison without the partner-level curve. |
+| HLF2 | Two hash halves per met verdict | Both GEN1 comparisons filed in both player halves. Block 28 covers ambition and intelligence in the speed-dating sample. |
+| NUL11 | 2,000-shuffle run per met verdict | Both GEN1 comparisons filed with 2,000 shuffles on each of three bases. Block 28 covers ambition and intelligence in the speed-dating sample. |
 | ESST | December 7 opening table and December 8 refresh | runnable for filing at the two deadlines, Sounding Line |
 | WK10T | December 12 closing table | blocked — Sounding Line, scheduled closing inventory |
 
