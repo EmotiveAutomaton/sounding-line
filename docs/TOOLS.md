@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+December 6. A constructed Columbia roster checks distinct room attendees, career categories and exclusion of the focal rater from consensus. A second fixture exercises a missing partner field and both size attempt names through the complete adapter. The empirical size runs stopped before fitting. The thermal operator binds 213 buildings and 38,982 responses to the earlier SP3 projection and explicitly counts void shuffles. [Week 10 return](exchange/WEEK10_RETURN.md).
+
 December 6. The SNS1 split now accepts the parental diary’s alphanumeric keys. Its repeat-key fixture and both source halves passed after the numeric-only adapter failed before fitting. The original failure and native cost are retained. Source-shaped history controls found no recovery of the planted total in any of three short rosters. [Instrument reports](exchange/WEEK10_RETURN.md).
 
 December 6. Source-size calibration could not resolve any tested continuous or seven-point interaction at four-in-five recovery on the five-day 0070 roster. On the five-day 0063 roster the seven-point rule passed in 3/25 no-effect worlds and never reached four-in-five recovery. Requiring a complete preceding week left both real diaries without eligible repeated histories. [0063 calibration](exchange/r48/W10-CAL1-SNS1-0063.md) · [0070 calibration](exchange/r48/W10-CAL1-SNS1-0070.md).

@@ -95013,3 +95013,87 @@ In diary 0040, personal histories missed both comparison criteria at stretches o
 The first 0072 participant split stopped on an alphanumeric key before any fit. Its original failure and charge are preserved. The repair hashes the original text key, passes a constructed repeat-key check and retains both half samples.
 
 Curator roll-up · Feeling and need history · Does the diary interaction recur in held-apart groups? · Narrows · No pair qualified in both halves. The parent findings remain source-specific. Keep split results beside full-sample claims in the essay table. Public status descriptive. Curator decision required: No. [Reports and links](docs/exchange/WEEK10_RETURN.md).
+
+### S15-W10-SEN2-BRS1-three-words
+
+Does the pause association persist when three-word sentences qualify? The mean correlation was 0.0349. Its interval excludes zero and includes the 0.03 margin. A total of 592 sessions had too few boundaries for the correlation. Pause before a sentence and size of topic change = 0.03485296769456055 [0.004540549309657087, 0.05819093459345087].
+
+Lower the minimum sentence length from five words to three on both sides of the boundary. Keep the authorship rule, within-session rank correlations, whole-writer resampling and within-session pause shuffles. The sheet requires 100 contributors for a verdict. Planning the next sentence can also explain a longer pause. Only surviving, timed words enter. [Report and table](docs/exchange/r48/W10-SEN2-BRS1-three-words.md).
+
+### S15-W10-SEN2-TUS1-any-company
+
+Does company add more meaning in higher-scoring activities when all companions count alike? joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio met (ratio interval below 1), lift in low-scoring activities met (lift_low interval above zero). half0 — interaction met (interaction, rank and curved intervals above zero), low-to-high lift ratio void (lift_high interval includes zero), lift in low-scoring activities void (no interval). half1 — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio void (lift_high interval includes zero), lift in low-scoring activities void (no interval). joint / activity by company interaction = 0.00476037860193262 [-0.001037646673761289, 0.010431697931758813].
+
+Compare any company with being alone. Learn activity and company scores on other respondents, fit within respondent, and use 2,000 respondent resamples and 200 shuffles. File both halves beside the joint fit. Company is a proxy for passing something on, and activity family is a proxy for competence. Respondents usually rated three episodes. Scale curvature can change an interaction. Early activity selection was imperfect and 2021 covered March to December. Findings describe the unweighted sample. [Report and table](docs/exchange/r48/W10-SEN2-TUS1-any-company.md).
+
+### S15-W10-SZ1-relative
+
+Does intelligence relative to the room predict a yes better than the raw consensus rating? The gain was -0.00412. The native reading was missed. The sheet treats a miss without a source-calibrated margin as descriptive. Held-out skill gain from intelligence relative to room = -0.004121960990599249 [-0.007444094373944962, -0.0009228615464761788].
+
+Exclude the focal rater's own ratings from each partner's consensus. Run the registered relative-standing operator with its default linear link, 2,000 session resamples and 200 shuffles. A session of strangers for one evening is a room. It gives only a limited comparison with a community. Raters appear in multiple decisions. [Report and table](docs/exchange/r48/W10-SZ1-relative.md).
+
+### S15-W10-SZ1-size
+
+Do standing marks predict more yes decisions in larger rooms? The numeric conversion rejected a missing partner field before fitting.
+
+Count distinct attendees by session. Compare neighbourhood income, other-rater ambition and each intended career category separately. This attempt provides no estimate of how room size changes the weight of a mark. [Report and table](docs/exchange/r48/W10-SZ1-size.md).
+
+### S15-W10-SZ1-size-repair1
+
+Do standing marks predict more yes decisions in larger rooms? The retry selected the relative-study fields and omitted income before fitting. The corrected column selection passed a complete invented-data test.
+
+Count distinct attendees by session. Compare neighbourhood income, other-rater ambition and each intended career category separately. This attempt provides no estimate of how room size changes the weight of a mark. [Report and table](docs/exchange/r48/W10-SZ1-size-repair1.md).
+
+
+### S15-W10-THM1-all
+
+Does thermal sensation change slope beyond 2.5 degrees from neutral (all)? duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity. kappa_ratio_within = 0.8748358791369731 [0.6098961313435645, 1.1683847808557668].
+
+Fit the ordered vote within each building on either side of its estimated neutral temperature. Pool the added far slope relative to the near slope. Bootstrap buildings and shuffle within buildings. The operator rounds fractional sensation votes to the nearest category. Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias. [Report and table](docs/exchange/r48/W10-THM1-all.md).
+
+### S15-W10-THM1-conditioned
+
+Does thermal sensation change slope beyond 2.5 degrees from neutral (air conditioned)? Only 18 buildings contributed a usable bend. The operator requires 30. n_used = 18.
+
+Fit the ordered vote within each building on either side of its estimated neutral temperature. Pool the added far slope relative to the near slope. Bootstrap buildings and shuffle within buildings. The operator rounds fractional sensation votes to the nearest category. Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias. [Report and table](docs/exchange/r48/W10-THM1-conditioned.md).
+
+### S15-W10-THM1-ventilated
+
+Does thermal sensation change slope beyond 2.5 degrees from neutral (naturally ventilated)? duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity. kappa_ratio_within = 0.9143162351233701 [0.6140589205109065, 1.2493646896664299].
+
+Fit the ordered vote within each building on either side of its estimated neutral temperature. Pool the added far slope relative to the near slope. Bootstrap buildings and shuffle within buildings. The operator rounds fractional sensation votes to the nearest category. Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias. [Report and table](docs/exchange/r48/W10-THM1-ventilated.md).
+
+### S15-W10-SEN2-THM1-hinge2
+
+Does thermal sensation change slope beyond 2 degrees from neutral (all)? duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity. kappa_ratio_within = 0.7991896258136819 [0.44961663431919985, 1.1294063752385881].
+
+Fit the ordered vote within each building on either side of its estimated neutral temperature. Pool the added far slope relative to the near slope. Bootstrap buildings and shuffle within buildings. The operator rounds fractional sensation votes to the nearest category. Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias. [Report and table](docs/exchange/r48/W10-SEN2-THM1-hinge2.md).
+
+### S15-W10-SEN2-THM1-hinge3
+
+Does thermal sensation change slope beyond 3 degrees from neutral (all)? duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity. kappa_ratio_within = 0.8988076647266214 [0.6287927969927536, 1.2201053311040522].
+
+Fit the ordered vote within each building on either side of its estimated neutral temperature. Pool the added far slope relative to the near slope. Bootstrap buildings and shuffle within buildings. The operator rounds fractional sensation votes to the nearest category. Different people can contribute the near and far votes. Occupants who stay in an uncomfortable building may differ from those who leave. The handoff's flat and steep simulations showed a small upward ratio bias. [Report and table](docs/exchange/r48/W10-SEN2-THM1-hinge3.md).
+
+### Round 41 · Writing, time-use and room sensitivity checks
+
+Do the original findings depend on how a sentence boundary, company or a room is defined? The registered fits change one definition at a time. Thermal fits resample whole buildings.
+
+The estimates use different scales. Correlation describes writing pauses, the interaction uses standardized meaning, predictive gain measures held-out performance, and a thermal ratio of one means equal slopes.
+
+| Comparison | Contributors | Estimate [95% interval] | Registered reading |
+|---|---|---:|---|
+| Writing pause and topic change, minimum sentence length three words | 54 writers, 732 usable sessions | 0.035 [0.005, 0.058] | Descriptive, below the 100-person floor |
+| Interaction of activity with any company versus alone | 40,949 people, 121,061 episodes | 0.0048 [−0.0010, 0.0104] | Missed the 0.016 margin |
+| Predictive gain for partner intelligence relative to the room versus raw intelligence | 551 raters, 21 sessions | −0.0041 [−0.0074, −0.0009] | Descriptive, no calibrated margin |
+| Far-to-near thermal slope ratio, 2.5-degree hinge | 65 contributing buildings | 0.875 [0.610, 1.168] | Undecided |
+| Same ratio in naturally ventilated buildings | 37 contributing buildings | 0.914 [0.614, 1.249] | Undecided |
+| Same ratio in air-conditioned buildings | 18 contributing buildings | No estimate | Void, minimum 30 buildings |
+
+Admitting three-word sentences increased the number of contributing writers from 52 to 54. The association remained small and compatible with planning a sentence. In the time-use study, the low-to-high company lift ratio met its separate criterion, but the joint interaction fell below the required margin. The two respondent halves gave different interaction readings. Combining activities or companions into proxies limits what either comparison says about meaning.
+
+All 200 shuffled thermal fits in each estimable comparison lacked sufficient buildings. The two- and three-degree hinge checks also left the slope change undecided. The full-sample interval allows a substantial reduction in sensitivity farther from neutral. The ordered votes come from different occupants, and the observation counts do not identify distinct people.
+
+The codebook identifies each wave as a dated session. Career codes are categories and were registered as separate contrasts. The size analysis stopped before fitting because a missing partner value could not be converted. Its bounded retry stopped because the retry name selected fields for the relative-intelligence study and omitted income. The corrected column selection passed end to end on invented dates. Both charges are recorded, and the real size comparison has no estimate.
+
+Curator roll-up · Attention and meaning · Do the original interpretations survive their definition checks? · Narrows · The time-use interaction missed the registered margin. The writing association remains descriptive and thermal sensitivity unresolved. Engineering obligation: retain both failed size attempts beside the repaired fixture. Public status: source-specific. Curator decision required: No. [Report set](docs/exchange/WEEK10_RETURN.md).

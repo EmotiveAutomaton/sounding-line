@@ -1,0 +1,39 @@
+{
+  "unit": "SEN2-BRS1-three-words",
+  "completed": "2026-12-07T02:24:23.125981+00:00",
+  "summary": {
+    "minimum_words": 3,
+    "reading": "description",
+    "result": {
+      "band_hi": 0.01760132674723952,
+      "band_lo": -0.01676630760828463,
+      "counts": {
+        "B": 2000,
+        "n_flat": 0,
+        "n_rows": 10217,
+        "n_sessions": 1324,
+        "n_short": 592,
+        "n_shuffle": 200,
+        "n_used": 732,
+        "n_writers": 54
+      },
+      "hi": 0.05819093459345087,
+      "kind": "boundaries",
+      "lo": 0.004540549309657087,
+      "m": 0.03,
+      "reason": "",
+      "rho": 0.03485296769456055,
+      "shuffles": {
+        "pauses_at_shifts": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "unit": "SEN2-BRS1-three-words"
+  },
+  "terminal_sha256": "7ae45d464eca0290d3465b0acb4b5bb7fc6821081510ec0ccc6cf58348b807aa",
+  "review_sha256": "9a2fbd5e8b3d983d663c7827b3ef8ba5a547212030568f4c7d50454e0bc0cacf",
+  "cpu_seconds": 648.21875
+}

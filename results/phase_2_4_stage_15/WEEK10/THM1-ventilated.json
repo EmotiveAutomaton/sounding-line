@@ -1,0 +1,93 @@
+{
+  "unit": "THM1-ventilated",
+  "completed": "2026-12-07T02:34:22.682020+00:00",
+  "summary": {
+    "decisions": {
+      "duller_far": {
+        "kappa_within": {
+          "est": -0.08568376487662992,
+          "hi": 0.2493646896664298,
+          "lo": -0.3859410794890935
+        },
+        "kappa_within_median": 0.10050693555245344,
+        "reason": "neither met nor missed",
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "undecided"
+      },
+      "steeper_far": {
+        "kappa_within": {
+          "est": -0.08568376487662992,
+          "hi": 0.2493646896664298,
+          "lo": -0.3859410794890935
+        },
+        "kappa_within_median": 0.10050693555245344,
+        "reason": "neither met nor missed",
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "undecided"
+      }
+    },
+    "fractional_votes_rounded": 1545,
+    "group": "naturally ventilated",
+    "hinge": 2.5,
+    "result": {
+      "counts": {
+        "B": 2000,
+        "B_shuffle": 100,
+        "cap": 0.05,
+        "hinge": 2.5,
+        "min_far": 10,
+        "min_n": 50,
+        "min_near": 10,
+        "min_near_slope": 0.1,
+        "n_buildings": 63,
+        "n_left_far": 10,
+        "n_left_fit": 0,
+        "n_left_near_slope": 1,
+        "n_left_range": 13,
+        "n_left_slope": 2,
+        "n_obs": 21556,
+        "n_shuffle": 200,
+        "n_used": 37,
+        "oracle_tn": false
+      },
+      "kappa_ratio_within": {
+        "est": 0.9143162351233701,
+        "hi": 1.2493646896664299,
+        "lo": 0.6140589205109065
+      },
+      "kappa_within": {
+        "est": -0.08568376487662992,
+        "hi": 0.2493646896664298,
+        "lo": -0.3859410794890935
+      },
+      "kappa_within_median": 0.10050693555245344,
+      "kappa_within_wmean": {
+        "est": 0.27080671003574175,
+        "hi": 0.6931605951450626,
+        "lo": -0.10105551172151597
+      },
+      "m": 0.2,
+      "pool": "within",
+      "shuffles": {
+        "duller_far": {
+          "met": 0,
+          "n": 200
+        },
+        "n_void": 200,
+        "steeper_far": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "source_buildings": 74,
+    "source_votes": 21974,
+    "unit": "THM1-ventilated"
+  },
+  "terminal_sha256": "88459f134815ccc7ceca5a303443bc7dbd1ee010d301640af1471632d58a02f1",
+  "review_sha256": "776b24e883cc08dc84f91e72ba5b358c973fceddc9df4de6bf060035f2929d33",
+  "cpu_seconds": 1.234375
+}

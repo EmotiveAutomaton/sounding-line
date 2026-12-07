@@ -1,0 +1,51 @@
+{
+  "unit": "THM1-conditioned",
+  "completed": "2026-12-07T02:34:18.604233+00:00",
+  "summary": {
+    "decisions": {
+      "duller_far": {
+        "reason": "fewer than 30 buildings qualify",
+        "verdict": "void"
+      },
+      "steeper_far": {
+        "reason": "fewer than 30 buildings qualify",
+        "verdict": "void"
+      }
+    },
+    "fractional_votes_rounded": 2937,
+    "group": "air conditioned",
+    "hinge": 2.5,
+    "result": {
+      "counts": {
+        "B": 2000,
+        "B_shuffle": 100,
+        "cap": 0.05,
+        "hinge": 2.5,
+        "min_far": 10,
+        "min_n": 50,
+        "min_near": 10,
+        "min_near_slope": 0.1,
+        "n_buildings": 75,
+        "n_left_far": 41,
+        "n_left_fit": 0,
+        "n_left_near_slope": 0,
+        "n_left_range": 12,
+        "n_left_slope": 4,
+        "n_obs": 10151,
+        "n_shuffle": 200,
+        "n_used": 18,
+        "oracle_tn": false
+      },
+      "m": 0.2,
+      "pool": "within",
+      "void": true,
+      "void_reason": "fewer than 30 buildings qualify"
+    },
+    "source_buildings": 116,
+    "source_votes": 11738,
+    "unit": "THM1-conditioned"
+  },
+  "terminal_sha256": "2d2af48001f190b46382c96992a276a9c77d685b2bae551bb81a1868332a78fe",
+  "review_sha256": "65b79885913300d34b3725d58c04bc177baa92e53b56c9791ebf1027066ece75",
+  "cpu_seconds": 0.609375
+}

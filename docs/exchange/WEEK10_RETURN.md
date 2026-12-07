@@ -1,4 +1,27 @@
-Block 35 opened at 18:12 PST Sunday. The writing-boundary sensitivity started at 18:12 PST on the single local Gear 1 CPU slot. The comparison of any company with being alone is queued behind it. Spark’s Gear 2 ready list is empty beside a free slot while TRN3 awaits the engine’s ATLAS41.json. Zero earlier inventoried studies await a report.
+Block 38 started on the workstation at 18:38 PST Sunday. The full thermal calibration occupies the single Gear 1 slot, with two cooling-group calibrations queued. Spark has a free Gear 2 slot and an empty ready list while the engine supplies ATLAS41 for TRN3. Zero earlier inventoried studies lack a report.
+
+## December 6 · Writing pauses, company and thermal sensation
+
+The estimates use different scales. Correlation describes writing pauses, the interaction uses standardized meaning, predictive gain measures held-out performance, and a thermal ratio of one means equal slopes.
+
+| Comparison | Contributors | Estimate [95% interval] | Registered reading |
+|---|---|---:|---|
+| Writing pause and topic change, minimum sentence length three words | 54 writers, 732 usable sessions | 0.035 [0.005, 0.058] | Descriptive, below the 100-person floor |
+| Interaction of activity with any company versus alone | 40,949 people, 121,061 episodes | 0.0048 [−0.0010, 0.0104] | Missed the 0.016 margin |
+| Predictive gain for partner intelligence relative to the room versus raw intelligence | 551 raters, 21 sessions | −0.0041 [−0.0074, −0.0009] | Descriptive, no calibrated margin |
+| Far-to-near thermal slope ratio, 2.5-degree hinge | 65 contributing buildings | 0.875 [0.610, 1.168] | Undecided |
+| Same ratio in naturally ventilated buildings | 37 contributing buildings | 0.914 [0.614, 1.249] | Undecided |
+| Same ratio in air-conditioned buildings | 18 contributing buildings | No estimate | Void, minimum 30 buildings |
+
+Admitting three-word sentences increased the number of contributing writers from 52 to 54. The association remained small and compatible with planning a sentence. In the time-use study, the low-to-high company lift ratio met its separate criterion, but the joint interaction fell below the required margin. The two respondent halves gave different interaction readings. Combining activities or companions into proxies limits what either comparison says about meaning.
+
+All 200 shuffled thermal fits in each estimable comparison lacked sufficient buildings. The two- and three-degree hinge checks also left the slope change undecided. The full-sample interval allows a substantial reduction in sensitivity farther from neutral. The ordered votes come from different occupants, and the observation counts do not identify distinct people.
+
+The codebook identifies each wave as a dated session. Career codes are categories and were registered as separate contrasts. The size analysis stopped before fitting because a missing partner value could not be converted. Its bounded retry stopped because the retry name selected fields for the relative-intelligence study and omitted income. The corrected column selection passed end to end on invented dates. Both charges are recorded, and the real size comparison has no estimate.
+
+[SEN2-BRS1-three-words](r48/W10-SEN2-BRS1-three-words.md) · [SEN2-TUS1-any-company](r48/W10-SEN2-TUS1-any-company.md) · [SZ1-size](r48/W10-SZ1-size.md) · [SZ1-relative](r48/W10-SZ1-relative.md) · [SZ1-size-repair1](r48/W10-SZ1-size-repair1.md) · [THM1-all](r48/W10-THM1-all.md) · [THM1-conditioned](r48/W10-THM1-conditioned.md) · [THM1-ventilated](r48/W10-THM1-ventilated.md) · [SEN2-THM1-hinge2](r48/W10-SEN2-THM1-hinge2.md) · [SEN2-THM1-hinge3](r48/W10-SEN2-THM1-hinge3.md)
+
+At the Block 38 inspection, 119.5 nominal slot-hours had been unoccupied since Week 10 opened. That total includes local capacity set aside in Gear 1 and the empty sealed lane.
 
 ## December 6 · Checks on short histories and five diary interactions
 
@@ -228,7 +251,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | TUS1 | TUS1-product, TUS1-corners-H, TUS1-corners-S, TUS1-years | Landed. The complete pooled, respondent-half, coded-corner and separate-year fits are linked above. |
 | MNP1 | MNP1-rehearsal, MNP1-research | Both filed. The invented panel released six rows and the research panel released two rows on the 805-person SLD3 roster. |
 | GAP1 | GAP1-ambition, GAP1-intelligence, GAP1-income | All three comparisons and their source-sized calibrations are filed below the opening line. |
-| SZ1 | SZ1-size, SZ1-relative | blocked — Sounding Line; bind room sizes and standing markers |
+| SZ1 | SZ1-size, SZ1-relative | The codebook and 21 room rosters bound. The relative comparison is filed. The size unit and its bounded retry failed before estimation. Both have reports. |
 | TRN1 | TRN1-rehearsal | landed |
 | TRN1 | TRN1-research | filed, [registered contrasts](r48/W10-TRN1-research.md) |
 | TRN2 | TRN2-rehearsal | filed, [target rehearsal](r48/W10-TRN2-rehearsal.md) |
@@ -241,14 +264,14 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | BRS1 | BRS1-purity | filed, [writing bursts](r48/W10-BRS1-purity.md) |
 | SPM1 | SPM1-0040, SPM1-0039 | Landed on the released calendar dates. [0040](r48/W10-SPM1-0040.md) · [0039](r48/W10-SPM1-0039.md). |
 | SNS1 | SNS1-0039, SNS1-0040, and one for each other diary of PID1 | All nine real diary units and their calibrations are filed. All five qualifying pairs now have split and extended-shuffle reports. |
-| THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | blocked — Sounding Line; bind building identifiers and ordered thermal votes |
+| THM1 | THM1-all, THM1-conditioned, THM1-ventilated, THM1-sides (warm and cool sides apart) | All-buildings and both cooling-group reports are filed. Sounding Line owns the warm/cool split: preserve the common neutral point when defining the two sides. |
 | OWN1 | OWN1-all, OWN1-by-count (visitors with 3 to 5, 6 to 9, and 10 or more choices a dimension), OWN1-by-dimension (from `by_dim` of the same call) | blocked — Sounding Line; qualify held-out choice prediction and the near-even crowd control |
-| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. |
-| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. |
-| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. |
-| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. |
+| CAL1 | TRN1-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. Block 38 holds three thermal calibrations. |
+| CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. Block 38 holds three thermal calibrations. |
+| CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. Block 38 holds three thermal calibrations. |
+| CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. Block 38 holds three thermal calibrations. |
 | LAT1 | One unit per eligible inventoried diary, up to 26 | blocked — Sounding Line, verify item pairing and day order |
-| SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units and both 0040 stretch sensitivities landed. The three-word writing and any-company units are in Block 35. The ambition sensitivity without the partner-level curve is filed. |
+| SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units and both 0040 stretch sensitivities landed. The three-word writing, any-company and two thermal hinge reports are filed. The ambition sensitivity without the partner-level curve is filed. |
 | HLF2 | Two hash halves per met verdict | All five qualifying SNS1 pairs have participant-half reports. Both GEN1 comparisons filed in both player halves. The registered ambition and intelligence checks are filed. |
 | NUL11 | 2,000-shuffle run per met verdict | All five qualifying SNS1 pairs have 2,000-shuffle reports. Both GEN1 comparisons filed with 2,000 shuffles on each of three bases. The registered ambition and intelligence checks are filed. |
 | ESST | December 7 opening table and December 8 refresh | runnable for filing at the two deadlines, Sounding Line |

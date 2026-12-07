@@ -1,0 +1,93 @@
+{
+  "unit": "SEN2-THM1-hinge3",
+  "completed": "2026-12-07T02:34:52.930524+00:00",
+  "summary": {
+    "decisions": {
+      "duller_far": {
+        "kappa_within": {
+          "est": -0.10119233527337859,
+          "hi": 0.22010533110405214,
+          "lo": -0.3712072030072464
+        },
+        "kappa_within_median": -0.04023518807722444,
+        "reason": "neither met nor missed",
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "undecided"
+      },
+      "steeper_far": {
+        "kappa_within": {
+          "est": -0.10119233527337859,
+          "hi": 0.22010533110405214,
+          "lo": -0.3712072030072464
+        },
+        "kappa_within_median": -0.04023518807722444,
+        "reason": "neither met nor missed",
+        "shuffle_met": 0,
+        "shuffle_n": 200,
+        "verdict": "undecided"
+      }
+    },
+    "fractional_votes_rounded": 4630,
+    "group": "all",
+    "hinge": 3.0,
+    "result": {
+      "counts": {
+        "B": 2000,
+        "B_shuffle": 100,
+        "cap": 0.05,
+        "hinge": 3.0,
+        "min_far": 10,
+        "min_n": 50,
+        "min_near": 10,
+        "min_near_slope": 0.1,
+        "n_buildings": 153,
+        "n_left_far": 63,
+        "n_left_fit": 0,
+        "n_left_near_slope": 3,
+        "n_left_range": 26,
+        "n_left_slope": 6,
+        "n_obs": 36662,
+        "n_shuffle": 200,
+        "n_used": 55,
+        "oracle_tn": false
+      },
+      "kappa_ratio_within": {
+        "est": 0.8988076647266214,
+        "hi": 1.2201053311040522,
+        "lo": 0.6287927969927536
+      },
+      "kappa_within": {
+        "est": -0.10119233527337859,
+        "hi": 0.22010533110405214,
+        "lo": -0.3712072030072464
+      },
+      "kappa_within_median": -0.04023518807722444,
+      "kappa_within_wmean": {
+        "est": 0.19636404603499877,
+        "hi": 0.685492189413708,
+        "lo": -0.21831853011033486
+      },
+      "m": 0.2,
+      "pool": "within",
+      "shuffles": {
+        "duller_far": {
+          "met": 0,
+          "n": 200
+        },
+        "n_void": 200,
+        "steeper_far": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "void": false
+    },
+    "source_buildings": 213,
+    "source_votes": 38982,
+    "unit": "SEN2-THM1-hinge3"
+  },
+  "terminal_sha256": "b0b44a083ca6409386ae9a7561cc9e1179b0fd6172e8554ccb508f829e8050c8",
+  "review_sha256": "900c341e64006153092e7bf388d1e35ba7a61f91dc01e637c549e6161c0335e9",
+  "cpu_seconds": 2.125
+}

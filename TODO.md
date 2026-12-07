@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 6. The writing and time-use definition checks, relative-standing comparison, three thermal fits and two hinge checks are filed. The size comparison exhausted its bounded retry. The next local block runs three source-shaped thermal calibrations. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
+
 December 6. The three short-diary history calibrations, five extended shuffle checks, five participant splits and two diary stretch comparisons are filed. The failed 0072 attempt and its successful repair have separate records. Block 35 carries the writing and time-use sensitivities. [Week 10 return](docs/exchange/WEEK10_RETURN.md).
 
 December 6. The nine diary interaction units and their calibrations are filed. Four pairs in 0057 and one pair in 0072 trigger the registered participant splits and extended shuffles. Three diary history calibrations are in Block 32. [Week 10 return](docs/exchange/WEEK10_RETURN.md).

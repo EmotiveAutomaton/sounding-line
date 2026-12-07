@@ -562,3 +562,20 @@ Five diary pairs selected on the original full-sample interaction. The final col
 All five met the full-sample rule with the longer shuffle control. None met it in both participant halves. The splits reuse the same respondents and have less precision. The original associations remain specific to these diaries. A stronger self-esteem or comfort rating has a different meaning from greater exhaustion.
 
 At each of the three diary sizes, the skipped-day history test recovered none of 60 invented worlds with an accumulated effect. The simulation used a gain margin of 0.005 and the real diaries used 0.003. Failure to detect a history effect in these short diaries therefore leaves its presence unresolved. In diary 0040, personal histories missed both comparison criteria at stretches of five and twenty observations. The gains against other people on the same dates were −0.142 [−0.157, −0.128] for 205 people and −0.546 [−0.610, −0.488] for 186. The drift readings remain descriptive. [Reports and limits](../exchange/WEEK10_RETURN.md).
+
+### Round 41 · Attention, meaning and the room comparison
+
+The estimates use different scales. Correlation describes writing pauses, the interaction uses standardized meaning, predictive gain measures held-out performance, and a thermal ratio of one means equal slopes.
+
+| Comparison | Contributors | Estimate [95% interval] | Registered reading |
+|---|---|---:|---|
+| Writing pause and topic change, minimum sentence length three words | 54 writers, 732 usable sessions | 0.035 [0.005, 0.058] | Descriptive, below the 100-person floor |
+| Interaction of activity with any company versus alone | 40,949 people, 121,061 episodes | 0.0048 [−0.0010, 0.0104] | Missed the 0.016 margin |
+| Predictive gain for partner intelligence relative to the room versus raw intelligence | 551 raters, 21 sessions | −0.0041 [−0.0074, −0.0009] | Descriptive, no calibrated margin |
+| Far-to-near thermal slope ratio, 2.5-degree hinge | 65 contributing buildings | 0.875 [0.610, 1.168] | Undecided |
+| Same ratio in naturally ventilated buildings | 37 contributing buildings | 0.914 [0.614, 1.249] | Undecided |
+| Same ratio in air-conditioned buildings | 18 contributing buildings | No estimate | Void, minimum 30 buildings |
+
+Admitting three-word sentences increased the number of contributing writers from 52 to 54. The association remained small and compatible with planning a sentence. In the time-use study, the low-to-high company lift ratio met its separate criterion, but the joint interaction fell below the required margin. The two respondent halves gave different interaction readings. Combining activities or companions into proxies limits what either comparison says about meaning.
+
+All 200 shuffled thermal fits in each estimable comparison lacked sufficient buildings. The two- and three-degree hinge checks also left the slope change undecided. The full-sample interval allows a substantial reduction in sensitivity farther from neutral. The ordered votes come from different occupants, and the observation counts do not identify distinct people. The Columbia relative-standing result is descriptive, and the separate size attempts supplied no estimate. [Reports, sources and controls](../exchange/WEEK10_RETURN.md).

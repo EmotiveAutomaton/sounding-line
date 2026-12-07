@@ -1,0 +1,71 @@
+{
+  "unit": "SZ1-relative",
+  "completed": "2026-12-07T02:29:46.471766+00:00",
+  "summary": {
+    "decision": {
+      "reason": "[-0.0074, -0.0009] below m 0.0000",
+      "verdict": "missed"
+    },
+    "dictionary_sha256": "bd8a332159f4eee9e32ab3ab841801863b98e9b75196a40fa64d288d4bfc056e",
+    "distinct_attendees": 551,
+    "raters": 551,
+    "result": {
+      "B": 2000,
+      "counts": {
+        "n_awards": 3515,
+        "n_rows": 8368,
+        "n_threads": 21
+      },
+      "kind": "relative",
+      "link": "linear",
+      "m": null,
+      "rank_minus_raw": -0.0035301028259430156,
+      "relative_minus_raw": -0.004121960990599249,
+      "rkr_hi": 0.0016648613668893875,
+      "rkr_lo": -0.008023020926164453,
+      "rmr_hi": -0.0009228615464761788,
+      "rmr_lo": -0.007444094373944962,
+      "shuffles": {
+        "rank_beats_raw": {
+          "met": 0,
+          "n": 200
+        },
+        "relative_beats_raw": {
+          "met": 4,
+          "n": 200
+        }
+      },
+      "skill_centred": 0.0012326761557879262,
+      "skill_rank01": 0.00182453432044416,
+      "skill_raw": 0.005354637146387176
+    },
+    "room_sizes": [
+      10,
+      12,
+      13,
+      14,
+      18,
+      19,
+      19,
+      20,
+      20,
+      20,
+      24,
+      28,
+      30,
+      32,
+      35,
+      36,
+      37,
+      38,
+      40,
+      42,
+      44
+    ],
+    "rooms": 21,
+    "unit": "SZ1-relative"
+  },
+  "terminal_sha256": "7799428ee6aaecb00b1c4b969d182a3585b1452fa842c0ecce9071c3f0f3c72a",
+  "review_sha256": "6f52840fb0bdb9a7cc5284f6b885107ee13108bb215f984c76ac477d6f6a68c9",
+  "cpu_seconds": 1.171875
+}

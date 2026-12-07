@@ -2738,3 +2738,15 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-HLF2-SNS1-0072-1-repair1 | HLF2 | undecided across halves | Half 0 undecided (1/200 shuffles met). Half 1 undecided (0/200 shuffles met). |
 | S15-W10-SEN2-SPM1-0040-days5 | SEN2 | missed against dated community | own beats stranger: missed. own beats community: missed. drifts: missed (descriptive). returns to own: met (descriptive). |
 | S15-W10-SEN2-SPM1-0040-days20 | SEN2 | missed against dated community | own beats stranger: missed. own beats community: missed. drifts: undecided (descriptive). returns to own: undecided (descriptive). |
+
+| S15-W10-SEN2-BRS1-three-words | SEN2 | below support floor, descriptive | The mean correlation was 0.0349. Its interval excludes zero and includes the 0.03 margin. A total of 592 sessions had too few boundaries for the correlation. |
+| S15-W10-SEN2-TUS1-any-company | SEN2 | missed | joint — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio met (ratio interval below 1), lift in low-scoring activities met (lift_low interval above zero). half0 — interaction met (interaction, rank and curved intervals above zero), low-to-high lift ratio void (lift_high interval includes zero), lift in low-scoring activities void (no interval). half1 — interaction missed (interaction interval below m = 0.016), low-to-high lift ratio void (lift_high interval includes zero), lift in low-scoring activities void (no interval). |
+| S15-W10-SZ1-relative | SZ1 | descriptive | The gain was -0.00412. The native reading was missed. The sheet treats a miss without a source-calibrated margin as descriptive. |
+| S15-W10-SZ1-size | SZ1 | engineering failure | The numeric conversion rejected a missing partner field before fitting. |
+| S15-W10-SZ1-size-repair1 | SZ1 | engineering failure | The retry selected the relative-study fields and omitted income before fitting. The corrected column selection passed a complete invented-data test. |
+
+| S15-W10-THM1-all | THM1 | undecided | duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity. |
+| S15-W10-THM1-conditioned | THM1 | void | Only 18 buildings contributed a usable bend. The operator requires 30. |
+| S15-W10-THM1-ventilated | THM1 | undecided | duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity. |
+| S15-W10-SEN2-THM1-hinge2 | SEN2 | undecided | duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity. |
+| S15-W10-SEN2-THM1-hinge3 | SEN2 | undecided | duller far undecided; steeper far undecided. 200 of 200 shuffled fits lacked sufficient buildings. The made-world calibration bears on sensitivity. |
