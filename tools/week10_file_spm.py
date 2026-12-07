@@ -43,6 +43,8 @@ def calibration(unit, path, result):
 
 
 def diary(unit, path, result):
+    stretch = result.get("stretch_days", 10)
+    member = "0040" if unit.startswith("SEN2-SPM1-0040-") else unit[-4:]
     scores = result["scores"]
     count = scores["counts"]
     n = count["n_writers_target"]
@@ -69,9 +71,9 @@ def diary(unit, path, result):
              "missed against dated community" if pair[1]=="missed" else "combined prediction undecided")
     register(unit,path,dict(question="Does personal history predict the next diary stretch better than strangers and the dated community?",
         prediction="Require both the matched-stranger and same-date community comparisons. Apply the independently calibrated margins.",
-        source="The openESM "+unit[-4:]+" diary and its dictionary, original release.",
+        source="The openESM "+member+" diary and its dictionary, original release.",
         sample=f"{result['admissible_people']} eligible people with {result['admissible_days']} complete days; {result['days_with_other_people']} days had another participant for drift adjustment.",
-        method="Average daily observations, standardize each item within person, subtract each day's mean across items and compare ten-observation stretches using the supplied operator. Drift subtracts the mean of other people observed on the same calendar date. The original operator resamples whole people and shuffles histories.",
+        method=f"Average daily observations, standardize each item within person, subtract each day's mean across items and compare {stretch}-observation stretches using the supplied operator. Drift subtracts the mean of other people observed on the same calendar date. The original operator resamples whole people and shuffles histories.",
         verdict=outcome,basis=" ".join(notes),limit="A few rated items stand in for needs. A consistent response style can produce a person's usual mix. Scaling over each person's full record centers every item at zero and uses the target days in that scaling. These comparisons concern fluctuations. They cannot recover stable differences in average item levels. The simulations used the eligible roster dimensions but did not apply that centering to their planted levels.",
         withheld="Only aggregate study and simulation figures are reported. Personal set points in well-being are previously described.",
         headline=rows[0]["quantity"]),rows)
@@ -79,7 +81,7 @@ def diary(unit, path, result):
 
 if __name__=="__main__":
     for unit in sys.argv[1:]:
-        if unit not in {"SPM1-0039","SPM1-0040","SPM1-0039-cal","SPM1-0040-cal"}:
+        if unit not in {"SEN2-SPM1-0040-days5","SEN2-SPM1-0040-days20","SPM1-0039","SPM1-0040","SPM1-0039-cal","SPM1-0040-cal"}:
             raise ValueError(unit)
         path, result = record(unit)
         (calibration if unit.endswith("-cal") else diary)(unit,path,result)

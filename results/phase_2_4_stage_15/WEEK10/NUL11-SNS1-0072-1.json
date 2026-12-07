@@ -1,0 +1,132 @@
+{
+  "unit": "NUL11-SNS1-0072-1",
+  "completed": "2026-12-07T02:02:42.111904+00:00",
+  "summary": {
+    "feeling": "parent_exhausted",
+    "need": "unappreciated",
+    "readings": {
+      "all": {
+        "decisions": {
+          "low_a_still_high": {
+            "reason": "",
+            "shuffle_met": 47,
+            "verdict": "undecided"
+          },
+          "not_sum_alone": {
+            "reason": "lift_high interval includes zero",
+            "shuffle_met": 140,
+            "verdict": "void"
+          },
+          "product": {
+            "below_m": false,
+            "reason": "interaction, rank and curved intervals above zero",
+            "shuffle_met": 4,
+            "verdict": "met"
+          }
+        },
+        "result": {
+          "corners": {
+            "lift_high": {
+              "est": 0.11207009740690314,
+              "hi": 0.3393471957579167,
+              "lo": -0.12105849579048764
+            },
+            "lift_low": {
+              "est": -0.14341582645624804,
+              "hi": 0.07055139383495958,
+              "lo": -0.32890182261161033
+            },
+            "means": {
+              "aH_bH": {
+                "est": 0.199471153016495,
+                "hi": 0.28411471065527133,
+                "lo": 0.1292775709632406
+              },
+              "aH_bL": {
+                "est": 0.08740105560959187,
+                "hi": 0.30612810236317184,
+                "lo": -0.1272002710896816
+              },
+              "aL_bH": {
+                "est": -0.16970589791995566,
+                "hi": 0.033527422514211,
+                "lo": -0.3480115071273953
+              },
+              "aL_bL": {
+                "est": -0.026290071463707626,
+                "hi": 0.018050880467812395,
+                "lo": -0.07082524758470432
+              }
+            },
+            "ratio": {
+              "est": -1.2796975265894084,
+              "hi": 8.513124123276457,
+              "lo": -13.695585511781033
+            },
+            "ratio_void": true
+          },
+          "counts": {
+            "B": 2000,
+            "a_is_code": false,
+            "b_is_code": false,
+            "curved_fitted": true,
+            "n_dropped_rows": 0,
+            "n_people": 251,
+            "n_people_left_out": 0,
+            "n_rows": 2174,
+            "n_shuffle": 2000,
+            "within": true
+          },
+          "gain": {
+            "est": 0.0005968934478956725,
+            "hi": 0.006307069095835406,
+            "lo": -0.005080469374566787
+          },
+          "interaction": {
+            "est": 0.0648215696291423,
+            "hi": 0.1385636683417997,
+            "lo": 0.005245750215844116
+          },
+          "interaction_curved": {
+            "est": 0.07446274218311848,
+            "hi": 0.15115097007499834,
+            "lo": 0.007846988299275215
+          },
+          "interaction_rank": {
+            "est": 0.020225747225820122,
+            "hi": 0.037327059430446674,
+            "lo": 0.005705209005534192
+          },
+          "interaction_top": {
+            "est": 0.02859595860417841,
+            "hi": 0.05406433355528853,
+            "lo": 0.006949424792626943
+          },
+          "m": null,
+          "notes": [],
+          "reason": "",
+          "shuffles": {
+            "low_a_still_high": {
+              "met": 47,
+              "n": 2000
+            },
+            "not_sum_alone": {
+              "met": 140,
+              "n": 2000
+            },
+            "product": {
+              "met": 4,
+              "n": 2000
+            }
+          },
+          "void": false
+        }
+      }
+    },
+    "unit": "NUL11-SNS1-0072-1",
+    "within_feeling_sd": 1.2656740736526562
+  },
+  "terminal_sha256": "86a520db4e0cb346c2bf9d9c69022e17bf995f4e59a0cb3bd81f5dea07423d88",
+  "review_sha256": "ea61a05f793344297d51f039e31b92b72a8357c8c7086138aa638e1bd07bd723",
+  "cpu_seconds": 4.765625
+}

@@ -546,3 +546,19 @@ The remaining seven diaries gave the following pair-level readings using the sam
 | support | 3 | 0 | 3 | 0 | 0 |
 
 The four positive pairs in 0057 involved admiration shortfall with self-esteem, enthusiasm and worry about children's health, and respect shortfall with comfort. The positive pair in 0072 linked feeling unappreciated with parental exhaustion (0.065, 95% interval 0.005 to 0.139, 251 people). Higher self-esteem, enthusiasm or comfort has a different interpretation from greater distress. No eligible repeated history survived the complete-week rule in 0063 or 0070. The five positive fits are source-specific and await the registered participant splits and longer shuffle checks. [Status diary](../exchange/r48/W10-SNS1-0057.md) · [Parent diary](../exchange/r48/W10-SNS1-0072.md).
+
+### Round 41 · Sensitivity of the diary results to participant and time-window choices
+
+Five diary pairs selected on the original full-sample interaction. The final column counts participant halves passing the primary, rank, curvature and shuffle checks together.
+
+| Diary and pairing | People | Full-sample interaction [95% interval] | Positive shuffles out of 2,000 | Participant halves meeting all checks |
+|---|---:|---:|---:|---:|
+| 0057 · Admiration shortfall and self-esteem | 539 | 0.087 [0.015, 0.149] | 0 | 1/2 |
+| 0057 · Admiration shortfall and enthusiasm | 539 | 0.088 [0.025, 0.153] | 1 | 0/2 |
+| 0057 · Admiration shortfall and worry about children's health | 366 | 0.201 [0.090, 0.322] | 1 | 0/2 |
+| 0057 · Respect shortfall and comfort | 539 | 0.146 [0.061, 0.227] | 1 | 0/2 |
+| 0072 · Feeling unappreciated and parental exhaustion | 251 | 0.065 [0.005, 0.139] | 4 | 0/2 |
+
+All five met the full-sample rule with the longer shuffle control. None met it in both participant halves. The splits reuse the same respondents and have less precision. The original associations remain specific to these diaries. A stronger self-esteem or comfort rating has a different meaning from greater exhaustion.
+
+At each of the three diary sizes, the skipped-day history test recovered none of 60 invented worlds with an accumulated effect. The simulation used a gain margin of 0.005 and the real diaries used 0.003. Failure to detect a history effect in these short diaries therefore leaves its presence unresolved. In diary 0040, personal histories missed both comparison criteria at stretches of five and twenty observations. The gains against other people on the same dates were −0.142 [−0.157, −0.128] for 205 people and −0.546 [−0.610, −0.488] for 186. The drift readings remain descriptive. [Reports and limits](../exchange/WEEK10_RETURN.md).

@@ -86,10 +86,13 @@ def fixture():
 
 
 def run(unit, directory, mode):
-    diary = member(unit)
+    return run_stretch(unit, directory, mode, member(unit), 10)
+
+
+def run_stretch(unit, directory, mode, diary, stretch):
     if mode != "execute":
         raise ValueError(mode)
-    calibrated = read(gear.ROOT/(unit+"-cal")/"execute_SUMMARY.json")
+    calibrated = read(gear.ROOT/("SPM1-"+diary+"-cal")/"execute_SUMMARY.json")
     table, _, _ = cal.source(diary)
     frame = pd.read_csv(table, sep="\t", usecols=["id","day","date",*cal.FIELDS[diary]], low_memory=False)
     pid, order, date, mix, residual = daily(frame, diary)
@@ -99,7 +102,7 @@ def run(unit, directory, mode):
     if observed != expected:
         raise ValueError("Calibration and research diary populations differ")
     op = bundle.operator("setpoint")
-    scored = op.run(pid, order, mix, date, block=10, match_stretches=True, seed=41)
+    scored = op.run(pid, order, mix, date, block=stretch, match_stretches=True, seed=41)
     kinds = (("own_beats_stranger","obs"),("own_beats_community","obc"))
     verdicts = {}
     for kind, key in kinds:
@@ -107,11 +110,11 @@ def run(unit, directory, mode):
         verdicts[kind] = (op.verdict(scored, kind, m=margin["gain"]) if margin is not None
                           else dict(verdict="void", reason="No calibrated margin"))
     usable = np.isfinite(residual).all(axis=1)
-    drift = op.drift(pid[usable], order[usable], residual[usable], block=10, seed=41)
+    drift = op.drift(pid[usable], order[usable], residual[usable], block=stretch, seed=41)
     world, = [v for v in calibrated["tables"]["drift"] if v["world"]=="SETPOINT" and float(v["return_rate"])==.5]
     sensitive = float(world["ret_met"]) >= .8
     drift_checks = {k:op.drift_verdict(drift,k) for k in ("returns_to_own","drifts")}
-    atomic(directory/"execute_SUMMARY.json",dict(unit=unit, clock="released calendar date",
+    atomic(directory/"execute_SUMMARY.json",dict(unit=unit, stretch_days=stretch, clock="released calendar date",
            admissible_people=observed[0], admissible_days=observed[2], days_with_other_people=int(usable.sum()),
            scores=scored, readings=verdicts, drift=drift, drift_checks=drift_checks,
            drift_reading="registered" if sensitive else "descriptive", planted_return_rate_met=float(world["ret_met"])))

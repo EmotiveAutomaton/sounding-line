@@ -94893,3 +94893,123 @@ Does last week's shortfall alter how a person rates today's feeling? Use the sam
 | support | 3 | 0 | 3 | 0 | 0 |
 
 **Curator roll-up.** Across seven further diaries, five of 285 pairs met the registered positive interaction rule. Seven pairs had a wholly negative primary interval with a valid control. The comparisons share participants and use unadjusted intervals. The four positive pairs in 0057 involved admiration shortfall with self-esteem, enthusiasm and worry about children's health, and respect shortfall with comfort. The positive pair in 0072 linked feeling unappreciated with parental exhaustion (0.065, 95% interval 0.005 to 0.139, 251 people). Higher self-esteem, enthusiasm or comfort has a different interpretation from greater distress. No eligible repeated history survived the complete-week rule in 0063 or 0070. [0057](docs/exchange/r48/W10-SNS1-0057.md) · [0072](docs/exchange/r48/W10-SNS1-0072.md).
+
+### S15-W10-CAL1-PID1-0056
+
+Can the running-total test distinguish present from past shortfalls in diary 0056? The skipped-day rule passed in 0/30 no-carry worlds, including 0/10 with a persistent current need only. It recovered 0/60 worlds containing a planted total and passed in 0/0 shuffled copies. Days nearest the rating omitted / false calls across three no-carry settings = 0.0.
+
+Run both supplied programs at the observed roster size and median number of distinct days. Compare past with mirrored future ratings. Rates are raw verdicts, with pooled shuffle counts shown separately. The med_ fields are medians across worlds, including medians of individual interval endpoints. The cover fields report coverage of a planted decay rate. A blank estimate means the quantity was undefined. The simulations match the source roster and median day count. They simulate regular days with 10% missing and use a decision margin of 0.005. Sensitivity at the real margin of 0.003 was unmeasured. With adjacent days included, the original total rule passed in 0/10 current-need-only worlds. [Report and table](docs/exchange/r48/W10-CAL1-PID1-0056.md).
+
+### S15-W10-CAL1-PID1-0064
+
+Can the running-total test distinguish present from past shortfalls in diary 0064? The skipped-day rule passed in 1/30 no-carry worlds, including 1/10 with a persistent current need only. It recovered 0/60 worlds containing a planted total and passed in 7/200 shuffled copies. Days nearest the rating omitted / false calls across three no-carry settings = 0.03333333333333333.
+
+Run both supplied programs at the observed roster size and median number of distinct days. Compare past with mirrored future ratings. Rates are raw verdicts, with pooled shuffle counts shown separately. The med_ fields are medians across worlds, including medians of individual interval endpoints. The cover fields report coverage of a planted decay rate. A blank estimate means the quantity was undefined. The simulations match the source roster and median day count. They simulate regular days with 10% missing and use a decision margin of 0.005. Sensitivity at the real margin of 0.003 was unmeasured. With adjacent days included, the original total rule passed in 0/10 current-need-only worlds. [Report and table](docs/exchange/r48/W10-CAL1-PID1-0064.md).
+
+### S15-W10-CAL1-PID1-0072
+
+Can the running-total test distinguish present from past shortfalls in diary 0072? The skipped-day rule passed in 0/30 no-carry worlds, including 0/10 with a persistent current need only. It recovered 0/60 worlds containing a planted total and passed in 0/0 shuffled copies. Days nearest the rating omitted / false calls across three no-carry settings = 0.0.
+
+Run both supplied programs at the observed roster size and median number of distinct days. Compare past with mirrored future ratings. Rates are raw verdicts, with pooled shuffle counts shown separately. The med_ fields are medians across worlds, including medians of individual interval endpoints. The cover fields report coverage of a planted decay rate. A blank estimate means the quantity was undefined. The simulations match the source roster and median day count. They simulate regular days with 10% missing and use a decision margin of 0.005. Sensitivity at the real margin of 0.003 was unmeasured. With adjacent days included, the original total rule passed in 0/10 current-need-only worlds. [Report and table](docs/exchange/r48/W10-CAL1-PID1-0072.md).
+
+### S15-W10-HLF2-SNS1-0072-1
+
+Did the parental-exhaustion interaction recur in both participant halves? The numeric conversion rejected an alphanumeric key before splitting participants.
+
+Assign each released participant key to one of two halves by hash, then repeat the registered fit. This attempt estimates no effect. The registered repair hashes each original key as text. [Report and table](docs/exchange/r48/W10-HLF2-SNS1-0072-1.md).
+
+### S15-W10-HLF2-SNS1-0057-1
+
+Does the admiration shortfall interaction with self-esteem survive a participant split? Half 0 met (0/200 shuffles met). Half 1 undecided (0/200 shuffles met). Participant halves meeting the interaction rule = 1.
+
+Verify the original roster, eligible days and feeling scale. Hash the respondent key, fit each half separately and run 200 within-person shuffles per half. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-HLF2-SNS1-0057-1.md).
+
+### S15-W10-NUL11-SNS1-0057-1
+
+Does the admiration shortfall interaction with self-esteem survive the extended shuffle check? All participants met (0/2000 shuffles met). All participants / interaction = 0.0870171819934173 [0.014554910101721566, 0.1494607221327812].
+
+Verify the original roster, eligible days and feeling scale. Refit the original people and use 2,000 within-person shuffles. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-NUL11-SNS1-0057-1.md).
+
+### S15-W10-HLF2-SNS1-0057-2
+
+Does the admiration shortfall interaction with enthusiasm survive a participant split? Half 0 undecided (1/200 shuffles met). Half 1 undecided (0/200 shuffles met). Participant halves meeting the interaction rule = 0.
+
+Verify the original roster, eligible days and feeling scale. Hash the respondent key, fit each half separately and run 200 within-person shuffles per half. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-HLF2-SNS1-0057-2.md).
+
+### S15-W10-NUL11-SNS1-0057-2
+
+Does the admiration shortfall interaction with enthusiasm survive the extended shuffle check? All participants met (1/2000 shuffles met). All participants / interaction = 0.08806482681431366 [0.02542832374755772, 0.15275839143887646].
+
+Verify the original roster, eligible days and feeling scale. Refit the original people and use 2,000 within-person shuffles. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-NUL11-SNS1-0057-2.md).
+
+### S15-W10-HLF2-SNS1-0057-3
+
+Does the admiration shortfall interaction with worry about children's health survive a participant split? Half 0 undecided (0/200 shuffles met). Half 1 undecided (0/200 shuffles met). Participant halves meeting the interaction rule = 0.
+
+Verify the original roster, eligible days and feeling scale. Hash the respondent key, fit each half separately and run 200 within-person shuffles per half. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-HLF2-SNS1-0057-3.md).
+
+### S15-W10-NUL11-SNS1-0057-3
+
+Does the admiration shortfall interaction with worry about children's health survive the extended shuffle check? All participants met (1/2000 shuffles met). All participants / interaction = 0.20119853616808459 [0.09014543063801583, 0.32199264028529145].
+
+Verify the original roster, eligible days and feeling scale. Refit the original people and use 2,000 within-person shuffles. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-NUL11-SNS1-0057-3.md).
+
+### S15-W10-HLF2-SNS1-0057-4
+
+Does the respect shortfall interaction with comfort survive a participant split? Half 0 undecided (0/200 shuffles met). Half 1 undecided (0/200 shuffles met). Participant halves meeting the interaction rule = 0.
+
+Verify the original roster, eligible days and feeling scale. Hash the respondent key, fit each half separately and run 200 within-person shuffles per half. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-HLF2-SNS1-0057-4.md).
+
+### S15-W10-NUL11-SNS1-0057-4
+
+Does the respect shortfall interaction with comfort survive the extended shuffle check? All participants met (1/2000 shuffles met). All participants / interaction = 0.14559821421100913 [0.06139084484936329, 0.2273195477657858].
+
+Verify the original roster, eligible days and feeling scale. Refit the original people and use 2,000 within-person shuffles. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-NUL11-SNS1-0057-4.md).
+
+### S15-W10-NUL11-SNS1-0072-1
+
+Does the feeling unappreciated interaction with parental exhaustion survive the extended shuffle check? All participants met (4/2000 shuffles met). All participants / interaction = 0.0648215696291423 [0.005245750215844116, 0.1385636683417997].
+
+Verify the original roster, eligible days and feeling scale. Refit the original people and use 2,000 within-person shuffles. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-NUL11-SNS1-0072-1.md).
+
+### S15-W10-HLF2-SNS1-0072-1-repair1
+
+Does the feeling unappreciated interaction with parental exhaustion survive a participant split? Half 0 undecided (1/200 shuffles met). Half 1 undecided (0/200 shuffles met). Participant halves meeting the interaction rule = 0.
+
+Verify the original roster, eligible days and feeling scale. Hash the respondent key, fit each half separately and run 200 within-person shuffles per half. Use 2,000 participant resamples in each fit. Report the other two product criteria descriptively. The pair was selected on its full-sample fit. These checks reuse the same diary, and half-samples have wider intervals. [Report and table](docs/exchange/r48/W10-HLF2-SNS1-0072-1-repair1.md).
+
+### S15-W10-SEN2-SPM1-0040-days5
+
+Does personal history predict the next diary stretch better than strangers and the dated community? own beats stranger: missed. own beats community: missed. drifts: missed (descriptive). returns to own: met (descriptive). own_minus_stranger = -0.08896797110169591 [-0.09506934200133266, -0.08354679754813121].
+
+Average daily observations, standardize each item within person, subtract each day's mean across items and compare 5-observation stretches using the supplied operator. Drift subtracts the mean of other people observed on the same calendar date. The original operator resamples whole people and shuffles histories. A few rated items stand in for needs. A consistent response style can produce a person's usual mix. Scaling over each person's full record centers every item at zero and uses the target days in that scaling. These comparisons concern fluctuations. They cannot recover stable differences in average item levels. The simulations used the eligible roster dimensions but did not apply that centering to their planted levels. [Report and table](docs/exchange/r48/W10-SEN2-SPM1-0040-days5.md).
+
+### S15-W10-SEN2-SPM1-0040-days20
+
+Does personal history predict the next diary stretch better than strangers and the dated community? own beats stranger: missed. own beats community: missed. drifts: undecided (descriptive). returns to own: undecided (descriptive). own_minus_stranger = -0.4202189466589537 [-0.47244388106089574, -0.3720052326661927].
+
+Average daily observations, standardize each item within person, subtract each day's mean across items and compare 20-observation stretches using the supplied operator. Drift subtracts the mean of other people observed on the same calendar date. The original operator resamples whole people and shuffles histories. A few rated items stand in for needs. A consistent response style can produce a person's usual mix. Scaling over each person's full record centers every item at zero and uses the target days in that scaling. These comparisons concern fluctuations. They cannot recover stable differences in average item levels. The simulations used the eligible roster dimensions but did not apply that centering to their planted levels. [Report and table](docs/exchange/r48/W10-SEN2-SPM1-0040-days20.md).
+
+### Round 41 · Sensitivity of the diary results to participant and time-window choices
+
+Could past shortfall amplify a current feeling effect in both participant halves? The original qualifying pairs were rerun with 2,000 shuffles on all eligible respondents and in two hash-defined groups. Every coefficient uses the original complete-week clock and rating scale.
+
+Five diary pairs selected on the original full-sample interaction. The final column counts participant halves passing the primary, rank, curvature and shuffle checks together.
+
+| Diary and pairing | People | Full-sample interaction [95% interval] | Positive shuffles out of 2,000 | Participant halves meeting all checks |
+|---|---:|---:|---:|---:|
+| 0057 · Admiration shortfall and self-esteem | 539 | 0.087 [0.015, 0.149] | 0 | 1/2 |
+| 0057 · Admiration shortfall and enthusiasm | 539 | 0.088 [0.025, 0.153] | 1 | 0/2 |
+| 0057 · Admiration shortfall and worry about children's health | 366 | 0.201 [0.090, 0.322] | 1 | 0/2 |
+| 0057 · Respect shortfall and comfort | 539 | 0.146 [0.061, 0.227] | 1 | 0/2 |
+| 0072 · Feeling unappreciated and parental exhaustion | 251 | 0.065 [0.005, 0.139] | 4 | 0/2 |
+
+All five met the full-sample rule with the longer shuffle control. None met it in both participant halves. The splits reuse the same respondents and have less precision. The original associations remain specific to these diaries. A stronger self-esteem or comfort rating has a different meaning from greater exhaustion.
+
+At each of the three diary sizes, the skipped-day history test recovered none of 60 invented worlds with an accumulated effect. The simulation used a gain margin of 0.005 and the real diaries used 0.003. Failure to detect a history effect in these short diaries therefore leaves its presence unresolved.
+
+In diary 0040, personal histories missed both comparison criteria at stretches of five and twenty observations. The gains against other people on the same dates were −0.142 [−0.157, −0.128] for 205 people and −0.546 [−0.610, −0.488] for 186. The drift readings remain descriptive.
+
+The first 0072 participant split stopped on an alphanumeric key before any fit. Its original failure and charge are preserved. The repair hashes the original text key, passes a constructed repeat-key check and retains both half samples.
+
+Curator roll-up · Feeling and need history · Does the diary interaction recur in held-apart groups? · Narrows · No pair qualified in both halves. The parent findings remain source-specific. Keep split results beside full-sample claims in the essay table. Public status descriptive. Curator decision required: No. [Reports and links](docs/exchange/WEEK10_RETURN.md).

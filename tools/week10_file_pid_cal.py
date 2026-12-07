@@ -59,7 +59,10 @@ def file_member(member):
     if member == "0040":
         limitation += " Only 13 of the 220 real people contributed eligible windows. The current-need control exceeded the 10% warning threshold."
     else:
-        limitation += " With adjacent days included, the original total rule passed in 2/15 current-need-only worlds."
+        current_only = [r for r in tables["pf_pid"]["rows"] if r["world"] == "P"]
+        denom = sum(int(r["N_REP"]) for r in current_only)
+        calls = sum(round(int(r["N_REP"]) * float(r["tot_met"])) for r in current_only)
+        limitation += f" With adjacent days included, the original total rule passed in {calls}/{denom} current-need-only worlds."
     register(unit, target, dict(question=f"Can the running-total test distinguish present from past shortfalls in diary {member}?",
             prediction="Recovery where a total was planted and few positive calls where no total was planted.",
             source="Round 41 invented diaries. Only respondent and day counts came from openESM "+member+".",

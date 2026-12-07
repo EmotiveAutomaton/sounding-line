@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+December 6. The SNS1 split now accepts the parental diary’s alphanumeric keys. Its repeat-key fixture and both source halves passed after the numeric-only adapter failed before fitting. The original failure and native cost are retained. Source-shaped history controls found no recovery of the planted total in any of three short rosters. [Instrument reports](exchange/WEEK10_RETURN.md).
+
 December 6. Source-size calibration could not resolve any tested continuous or seven-point interaction at four-in-five recovery on the five-day 0070 roster. On the five-day 0063 roster the seven-point rule passed in 3/25 no-effect worlds and never reached four-in-five recovery. Requiring a complete preceding week left both real diaries without eligible repeated histories. [0063 calibration](exchange/r48/W10-CAL1-SNS1-0063.md) · [0070 calibration](exchange/r48/W10-CAL1-SNS1-0070.md).
 
 December 6. At both tested diary sizes, the interaction rule recovered a 1% planted share with continuous ratings and a 5% share with seven-point ratings in 25/25 simulations each. Continuous and seven-point margins were 0.04473 and 0.04417 at 515 × 64, and 0.04301 and 0.04010 at 220 × 1,153. Complete simulated observations do not test a diary's coverage of consecutive weeks. [0039 calibration](exchange/r48/W10-CAL1-SNS1-0039.md) · [0040 calibration](exchange/r48/W10-CAL1-SNS1-0040.md).

@@ -1,0 +1,132 @@
+{
+  "unit": "NUL11-SNS1-0057-3",
+  "completed": "2026-12-07T02:01:26.414776+00:00",
+  "summary": {
+    "feeling": "worry_childrenhealth",
+    "need": "status_admired",
+    "readings": {
+      "all": {
+        "decisions": {
+          "low_a_still_high": {
+            "reason": "",
+            "shuffle_met": 81,
+            "verdict": "undecided"
+          },
+          "not_sum_alone": {
+            "reason": "lift_high interval includes zero",
+            "shuffle_met": 0,
+            "verdict": "void"
+          },
+          "product": {
+            "below_m": false,
+            "reason": "interaction, rank and curved intervals above zero",
+            "shuffle_met": 1,
+            "verdict": "met"
+          }
+        },
+        "result": {
+          "corners": {
+            "lift_high": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "lift_low": {
+              "est": 0.03619073613150475,
+              "hi": 0.31865515662087185,
+              "lo": -0.2361580578948706
+            },
+            "means": {
+              "aH_bH": {
+                "est": null,
+                "hi": null,
+                "lo": null
+              },
+              "aH_bL": {
+                "est": null,
+                "hi": null,
+                "lo": null
+              },
+              "aL_bH": {
+                "est": 0.014271163450368763,
+                "hi": 0.2503182607883802,
+                "lo": -0.23948980245526627
+              },
+              "aL_bL": {
+                "est": -0.021919572681135986,
+                "hi": 0.04917167109389141,
+                "lo": -0.10387727035862597
+              }
+            },
+            "ratio": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "ratio_void": true
+          },
+          "counts": {
+            "B": 2000,
+            "a_is_code": false,
+            "b_is_code": false,
+            "curved_fitted": true,
+            "n_dropped_rows": 0,
+            "n_people": 366,
+            "n_people_left_out": 0,
+            "n_rows": 2246,
+            "n_shuffle": 2000,
+            "within": true
+          },
+          "gain": {
+            "est": 0.010678178049445632,
+            "hi": 0.023391524362820815,
+            "lo": -0.0024394444850090896
+          },
+          "interaction": {
+            "est": 0.20119853616808459,
+            "hi": 0.32199264028529145,
+            "lo": 0.09014543063801583
+          },
+          "interaction_curved": {
+            "est": 0.11001112132228505,
+            "hi": 0.2026883619093261,
+            "lo": 0.035779451619563196
+          },
+          "interaction_rank": {
+            "est": 0.02675101897819162,
+            "hi": 0.039920501720626465,
+            "lo": 0.011892958915919129
+          },
+          "interaction_top": {
+            "est": 0.02534817554635687,
+            "hi": 0.05137136251113425,
+            "lo": 0.0046604105939121575
+          },
+          "m": null,
+          "notes": [],
+          "reason": "",
+          "shuffles": {
+            "low_a_still_high": {
+              "met": 81,
+              "n": 2000
+            },
+            "not_sum_alone": {
+              "met": 0,
+              "n": 2000
+            },
+            "product": {
+              "met": 1,
+              "n": 2000
+            }
+          },
+          "void": false
+        }
+      }
+    },
+    "unit": "NUL11-SNS1-0057-3",
+    "within_feeling_sd": 0.32432318761272466
+  },
+  "terminal_sha256": "2661d1944f24349004c52cce28f2b51a5354433a9596d05a79df089c45126227",
+  "review_sha256": "fd8e2edbc5613bf6ff8cef4091da38cab323cecbe00cbc24327aaafb0ed421f1",
+  "cpu_seconds": 5.390625
+}

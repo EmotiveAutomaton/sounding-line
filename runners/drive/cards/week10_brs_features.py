@@ -21,7 +21,7 @@ from . import week10_bundle as bundle, week10_gear as gear
 from .events_p5 import sentence_bounds
 from .timing_p6 import gzread
 
-WORD = re.compile(r"\b\w+(?:['â€™]\w+)*\b",re.UNICODE)
+WORD = re.compile(r"\b\w+(?:['Ã¢â‚¬â„¢]\w+)*\b",re.UNICODE)
 INTAKE = "BRS1-intake-ms"
 BOUND = "BRS1-boundaries"
 PURITY = "BRS1-purity"
@@ -106,7 +106,11 @@ def encode_fn():
     return encode
 
 
-def boundary_run(directory):
+def eligible_boundary_sentence(tokens, minimum_words):
+    return len(tokens) >= minimum_words and 2 * sum(t[0] == 1 for t in tokens) >= len(tokens)
+
+
+def boundary_run(directory, minimum_words=5):
     from .week10_brs1 import bindings
     from sklearn.cluster import KMeans
     src,_=bindings()
@@ -133,8 +137,7 @@ def boundary_run(directory):
         writer=codes[item["writer"]]
         previous_ok=False
         for k,(_,tokens) in enumerate(spans):
-            own=sum(z[0]==1 for z in tokens)
-            ok=len(tokens)>=5 and 2*own>=len(tokens)
+            ok=eligible_boundary_sentence(tokens, minimum_words)
             for wi,(kind,pause,where,_) in enumerate(tokens):
                 # Initial prompt and mixed-origin words cannot support an authored burst.
                 words.append((j,writer,ns+k if kind>=0 else -1,wi==0,kind==1,pause))
@@ -147,13 +150,14 @@ def boundary_run(directory):
         all_vec.append(vec);ns+=len(spans)
         if j%10==0:
             atomic(directory/"SOURCE_PROGRESS.json",dict(processed=j+1,sentences=ns))
-    vec=np.vstack(all_vec)
-    labels=KMeans(n_clusters=8,random_state=41,n_init=10).fit_predict(vec)
-    w=np.asarray(words)
-    sent=w[:,2].astype(int)
-    topics=np.full(len(w),-1,dtype=np.int16);good=sent>=0;topics[good]=labels[sent[good]]
-    np.savez_compressed(directory/"PURSUIT_INPUTS.npz",session=w[:,0].astype(int),writer=w[:,1].astype(int),
-            first=w[:,3].astype(bool),own=w[:,4].astype(bool),pause=w[:,5],topic=topics)
+    if minimum_words == 5:
+        vec=np.vstack(all_vec)
+        labels=KMeans(n_clusters=8,random_state=41,n_init=10).fit_predict(vec)
+        w=np.asarray(words)
+        sent=w[:,2].astype(int)
+        topics=np.full(len(w),-1,dtype=np.int16);good=sent>=0;topics[good]=labels[sent[good]]
+        np.savez_compressed(directory/"PURSUIT_INPUTS.npz",session=w[:,0].astype(int),writer=w[:,1].astype(int),
+                first=w[:,3].astype(bool),own=w[:,4].astype(bool),pause=w[:,5],topic=topics)
     b=np.asarray(boundaries).reshape(-1,4)
     op=bundle.operator("bursts")
     res=op.boundaries(b[:,0],b[:,1],b[:,2],b[:,3],m=.03,B=2000,n_shuffle=200,seed=41)

@@ -1,6 +1,6 @@
 """Run a reviewed local Week 10 unit and its replay in measured Windows jobs.
 
-DESIGN CHECK (LESSONS §§3–5). A changed input or an unqualified fixture refuses
+DESIGN CHECK (LESSONS Â§Â§3â€“5). A changed input or an unqualified fixture refuses
 before outcomes. Budget, resource and drain stops retain the last checkpoint.
 """
 import argparse
@@ -27,6 +27,10 @@ MODULES = {name:'week10_'+name.lower() for name in gear.CARDS}
 
 
 def study(name, unit):
+    if name=="SEN2" and unit in ("SEN2-TUS1-any-company", "SEN2-BRS1-three-words"):
+        return importlib.import_module("runners.drive.cards.week10_sen2_activity_writing")
+    if name in {"HLF2","NUL11"} and unit.startswith(name+"-SNS1-"):
+        return importlib.import_module("runners.drive.cards.week10_sns_checks")
     if name in {"SEN2","HLF2","NUL11"} and unit.startswith(name+"-GAP1-"):
         return importlib.import_module("runners.drive.cards.week10_gap_checks")
     if name=="CAL1" and unit.startswith("CAL1-SNS1-"):

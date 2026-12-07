@@ -1,0 +1,247 @@
+{
+  "unit": "HLF2-SNS1-0057-4",
+  "completed": "2026-12-07T02:01:48.453897+00:00",
+  "summary": {
+    "feeling": "comfort",
+    "need": "status_respected",
+    "readings": {
+      "0": {
+        "decisions": {
+          "low_a_still_high": {
+            "reason": "lift_low interval above zero",
+            "shuffle_met": 5,
+            "verdict": "met"
+          },
+          "not_sum_alone": {
+            "reason": "met on 31 of 200 shuffles",
+            "shuffle_met": 31,
+            "verdict": "void"
+          },
+          "product": {
+            "reason": "",
+            "shuffle_met": 0,
+            "verdict": "undecided"
+          }
+        },
+        "result": {
+          "corners": {
+            "lift_high": {
+              "est": 1.029776352831289,
+              "hi": 1.5809649269841228,
+              "lo": 0.5440136774415428
+            },
+            "lift_low": {
+              "est": 0.7195364900404861,
+              "hi": 1.033606764058915,
+              "lo": 0.422491024357028
+            },
+            "means": {
+              "aH_bH": {
+                "est": -0.1431090865523454,
+                "hi": -0.08099571840338365,
+                "lo": -0.2202514671576979
+              },
+              "aH_bL": {
+                "est": -1.1728854393836345,
+                "hi": -0.681044334154939,
+                "lo": -1.7258025609551446
+              },
+              "aL_bH": {
+                "est": 0.8158915671361558,
+                "hi": 1.120995416501424,
+                "lo": 0.5339530390049895
+              },
+              "aL_bL": {
+                "est": 0.0963550770956697,
+                "hi": 0.18350610619137817,
+                "lo": 0.025837196792079586
+              }
+            },
+            "ratio": {
+              "est": 0.6987308341876147,
+              "hi": 1.5260640587188714,
+              "lo": 0.3545878482353006
+            },
+            "ratio_void": false
+          },
+          "counts": {
+            "B": 2000,
+            "a_is_code": false,
+            "b_is_code": false,
+            "curved_fitted": true,
+            "n_dropped_rows": 0,
+            "n_people": 258,
+            "n_people_left_out": 0,
+            "n_rows": 1541,
+            "n_shuffle": 200,
+            "within": true
+          },
+          "gain": {
+            "est": 0.00977574808943431,
+            "hi": 0.019677959667846894,
+            "lo": 0.0007679826469668904
+          },
+          "interaction": {
+            "est": 0.16691444283576382,
+            "hi": 0.3088297016001741,
+            "lo": 0.050363430446643126
+          },
+          "interaction_curved": {
+            "est": 0.16073757773199454,
+            "hi": 0.33055060338186243,
+            "lo": 0.0036556054760529815
+          },
+          "interaction_rank": {
+            "est": 0.02054267345646306,
+            "hi": 0.051090985164941705,
+            "lo": -0.006029079070853187
+          },
+          "interaction_top": {
+            "est": 0.06698009780351169,
+            "hi": 0.11045434714823348,
+            "lo": 0.029516606344359153
+          },
+          "m": null,
+          "notes": [],
+          "reason": "",
+          "shuffles": {
+            "low_a_still_high": {
+              "met": 5,
+              "n": 200
+            },
+            "not_sum_alone": {
+              "met": 31,
+              "n": 200
+            },
+            "product": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      },
+      "1": {
+        "decisions": {
+          "low_a_still_high": {
+            "reason": "lift_low interval above zero",
+            "shuffle_met": 2,
+            "verdict": "met"
+          },
+          "not_sum_alone": {
+            "reason": "met on 79 of 200 shuffles",
+            "shuffle_met": 79,
+            "verdict": "void"
+          },
+          "product": {
+            "reason": "",
+            "shuffle_met": 0,
+            "verdict": "undecided"
+          }
+        },
+        "result": {
+          "corners": {
+            "lift_high": {
+              "est": 1.1902235020607108,
+              "hi": 1.8985968445688304,
+              "lo": 0.5469459080303276
+            },
+            "lift_low": {
+              "est": 0.5932305431184378,
+              "hi": 0.8948200790081899,
+              "lo": 0.3189209428683971
+            },
+            "means": {
+              "aH_bH": {
+                "est": -0.1918650030138883,
+                "hi": -0.12146535491883344,
+                "lo": -0.26763569360625605
+              },
+              "aH_bL": {
+                "est": -1.382088505074599,
+                "hi": -0.729860226039148,
+                "lo": -2.088967010884921
+              },
+              "aL_bH": {
+                "est": 0.6673689206788418,
+                "hi": 0.9668039766795516,
+                "lo": 0.3889079392042149
+              },
+              "aL_bL": {
+                "est": 0.07413837756040398,
+                "hi": 0.13172558875558296,
+                "lo": 0.021420643029851576
+              }
+            },
+            "ratio": {
+              "est": 0.4984194498691544,
+              "hi": 1.2514947466170667,
+              "lo": 0.22197682104635919
+            },
+            "ratio_void": false
+          },
+          "counts": {
+            "B": 2000,
+            "a_is_code": false,
+            "b_is_code": false,
+            "curved_fitted": true,
+            "n_dropped_rows": 0,
+            "n_people": 281,
+            "n_people_left_out": 0,
+            "n_rows": 1795,
+            "n_shuffle": 200,
+            "within": true
+          },
+          "gain": {
+            "est": 0.0025161181090482096,
+            "hi": 0.012544431583120547,
+            "lo": -0.007376885357181433
+          },
+          "interaction": {
+            "est": 0.11905273441113533,
+            "hi": 0.21913607426090825,
+            "lo": 0.000268890241552409
+          },
+          "interaction_curved": {
+            "est": 0.08852493871773634,
+            "hi": 0.215044265416556,
+            "lo": -0.06397791237588091
+          },
+          "interaction_rank": {
+            "est": 0.021885228296583972,
+            "hi": 0.04412902128250798,
+            "lo": -0.004871126736152959
+          },
+          "interaction_top": {
+            "est": 0.020777563554707962,
+            "hi": 0.04685936273389224,
+            "lo": -0.00926939466541886
+          },
+          "m": null,
+          "notes": [],
+          "reason": "",
+          "shuffles": {
+            "low_a_still_high": {
+              "met": 2,
+              "n": 200
+            },
+            "not_sum_alone": {
+              "met": 79,
+              "n": 200
+            },
+            "product": {
+              "met": 0,
+              "n": 200
+            }
+          },
+          "void": false
+        }
+      }
+    },
+    "unit": "HLF2-SNS1-0057-4",
+    "within_feeling_sd": 0.8255005253124776
+  },
+  "terminal_sha256": "0ad4a34af6ed8168915118302e7a9479b2ef21b66d4ff0d5cc02de9b5c14c472",
+  "review_sha256": "eaf0ec79630b4c084e55d792750c9e19750851cf07f8a7229393e59c3ee19485",
+  "cpu_seconds": 2.296875
+}

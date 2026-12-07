@@ -2721,3 +2721,20 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-SNS1-0072 | SNS1 | positive in some pairs | Of 77 registered pairs, 1 met, 76 were undecided and 0 were void. A further descriptive reading found a wholly negative primary interval in 2 pairs with a valid product control. The continuous no-effect condition passed in 0/25. On the continuous scale the first crossing had a 1% share and margin 0.04396. The seven-point no-effect condition passed in 0/25. On the seven-point scale the first crossing had a 5% share and margin 0.03411. |
 | S15-W10-CAL1-SNS1-support | CAL1 | constructed calibration | At the smallest tested crossing on the continuous scale, the planted share was 1%, the rule met in 24/25 and the median interaction was 0.03995. The continuous no-effect condition passed in 0/25. At the smallest tested crossing on the seven-point scale, the planted share was 5%, the rule met in 21/25 and the median interaction was 0.04401. The seven-point no-effect condition passed in 1/25. |
 | S15-W10-SNS1-support | SNS1 | undecided | Of 3 registered pairs, 0 met, 3 were undecided and 0 were void. A further descriptive reading found a wholly negative primary interval in 0 pairs with a valid product control. The continuous no-effect condition passed in 0/25. On the continuous scale the first crossing had a 1% share and margin 0.03995. The seven-point no-effect condition passed in 1/25. On the seven-point scale the first crossing had a 5% share and margin 0.04401. |
+
+| S15-W10-CAL1-PID1-0056 | CAL1 | constructed calibration | The skipped-day rule passed in 0/30 no-carry worlds, including 0/10 with a persistent current need only. It recovered 0/60 worlds containing a planted total and passed in 0/0 shuffled copies. |
+| S15-W10-CAL1-PID1-0064 | CAL1 | constructed calibration | The skipped-day rule passed in 1/30 no-carry worlds, including 1/10 with a persistent current need only. It recovered 0/60 worlds containing a planted total and passed in 7/200 shuffled copies. |
+| S15-W10-CAL1-PID1-0072 | CAL1 | constructed calibration | The skipped-day rule passed in 0/30 no-carry worlds, including 0/10 with a persistent current need only. It recovered 0/60 worlds containing a planted total and passed in 0/0 shuffled copies. |
+| S15-W10-HLF2-SNS1-0072-1 | HLF2 | engineering failure | The numeric conversion rejected an alphanumeric key before splitting participants. |
+| S15-W10-HLF2-SNS1-0057-1 | HLF2 | undecided across halves | Half 0 met (0/200 shuffles met). Half 1 undecided (0/200 shuffles met). |
+| S15-W10-NUL11-SNS1-0057-1 | NUL11 | met | All participants met (0/2000 shuffles met). |
+| S15-W10-HLF2-SNS1-0057-2 | HLF2 | undecided across halves | Half 0 undecided (1/200 shuffles met). Half 1 undecided (0/200 shuffles met). |
+| S15-W10-NUL11-SNS1-0057-2 | NUL11 | met | All participants met (1/2000 shuffles met). |
+| S15-W10-HLF2-SNS1-0057-3 | HLF2 | undecided across halves | Half 0 undecided (0/200 shuffles met). Half 1 undecided (0/200 shuffles met). |
+| S15-W10-NUL11-SNS1-0057-3 | NUL11 | met | All participants met (1/2000 shuffles met). |
+| S15-W10-HLF2-SNS1-0057-4 | HLF2 | undecided across halves | Half 0 undecided (0/200 shuffles met). Half 1 undecided (0/200 shuffles met). |
+| S15-W10-NUL11-SNS1-0057-4 | NUL11 | met | All participants met (1/2000 shuffles met). |
+| S15-W10-NUL11-SNS1-0072-1 | NUL11 | met | All participants met (4/2000 shuffles met). |
+| S15-W10-HLF2-SNS1-0072-1-repair1 | HLF2 | undecided across halves | Half 0 undecided (1/200 shuffles met). Half 1 undecided (0/200 shuffles met). |
+| S15-W10-SEN2-SPM1-0040-days5 | SEN2 | missed against dated community | own beats stranger: missed. own beats community: missed. drifts: missed (descriptive). returns to own: met (descriptive). |
+| S15-W10-SEN2-SPM1-0040-days20 | SEN2 | missed against dated community | own beats stranger: missed. own beats community: missed. drifts: undecided (descriptive). returns to own: undecided (descriptive). |
