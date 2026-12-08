@@ -7931,12 +7931,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-NUL11-OWN1-traces.md",
           "review": ".agent-state/drive-20261205/week10/reviews/NUL11-OWN1-traces.json",
           "review_sha256": "f1084614ea64bd62a5e1f9d3349309ab8950f074bda0521f209e08aecdd94f98",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "NUL11-OWN1-traces",
-          "state": "orphan",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W10-NUL11-OWN1-traces.md"
         }
       ],
@@ -7945,7 +7945,7 @@
       "sealed": []
     }
   },
-  "as_of": "2026-12-08T03:57:21.473290+00:00",
+  "as_of": "2026-12-08T05:10:30.677900+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 5659.0625,
@@ -7956,7 +7956,7 @@
     "LAT1": 1747.734375,
     "LEK1": 29.265625,
     "MNP1": 22000.0,
-    "NUL11": 17422.375,
+    "NUL11": 21667.375,
     "OWN1": 545.640625,
     "PID1": 21207.390625,
     "SEN2": 1109.015625,
@@ -7984,7 +7984,7 @@
     "LAT1": 1747.734375,
     "LEK1": 29.265625,
     "MNP1": 0.0,
-    "NUL11": 17422.375,
+    "NUL11": 21667.375,
     "OWN1": 545.640625,
     "PID1": 21207.390625,
     "SEN2": 1109.015625,
@@ -8002,15 +8002,13 @@
     "TXT1": 0.0,
     "WK10T": 0.0
   },
-  "open_reservations_cpu_seconds": {
-    "NUL11-OWN1-traces": 16000
-  },
+  "open_reservations_cpu_seconds": {},
   "ceiling": 3700000,
   "sealed_calls_used": 11,
   "sealed_calls_available": 3,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 20517.050456399997,
-  "week10_slot_minutes_since_open": 1375.01031175,
+  "nominal_slot_minutes_since_open": 21102.277737733333,
+  "week10_slot_minutes_since_open": 1445.019705566667,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

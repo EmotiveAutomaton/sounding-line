@@ -9512,5 +9512,22 @@
     "limit": "The split is not in time, so this shows that her own choices tell her other choices and does not show that earlier ones tell later ones. A fingerprint identifies a browser. Four dimensions of one game are a narrow trace, and careless answering can contribute to a gain.",
     "withheld": "The per-dimension, count-band and specific-over-general readings are descriptive. Chronological inference requires the separate ordered unit.",
     "headline": "held back, not later / own_over_crowd, nats per choice"
+  },
+  "W10-NUL11-OWN1-traces": {
+    "week": 10,
+    "record": "results/phase_2_4_stage_15/WEEK10/NUL11-OWN1-traces.json",
+    "status": "released aggregates",
+    "short": "Did a browser’s own choices predict its held-back choices better?",
+    "class": "P",
+    "question": "Did a browser’s own choices predict its held-back choices better?",
+    "prediction": "Both gains must meet the registered rule, and crowd gain must clear zero on the nearest-even dimension. The margin is 0.000136 nats per choice.",
+    "source": "Awad et al. (2018), Moral Machine. [Source archive](https://osf.io/3hvt2/).",
+    "sample": "301,689 returning browser fingerprints, 11,793,312 trace and 11,580,288 held-back dimension records. One response can supply two dimensions. The extended control permutes whole traces 2,000 times.",
+    "method": "held back, not later. Within each browser, sort distinct choice keys by seeded hash and hold back the lowest half, rounding down. Fit the registered shrinkage operator, compare whole-browser log-loss gains, and bootstrap 2,000 times. Crowd probabilities use the trace. The bands describe browser-dimension cells.",
+    "verdict": "met",
+    "basis": "Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001499 [0.001394, 0.001602].",
+    "limit": "The split is not in time, so this shows that her own choices tell her other choices and does not show that earlier ones tell later ones. A fingerprint identifies a browser. Four dimensions of one game are a narrow trace, and careless answering can contribute to a gain.",
+    "withheld": "The per-dimension, count-band and specific-over-general readings are descriptive. Chronological inference requires the separate ordered unit.",
+    "headline": "held back, not later / own_over_crowd, nats per choice"
   }
 }

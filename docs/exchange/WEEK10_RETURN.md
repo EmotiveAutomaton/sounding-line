@@ -1,4 +1,4 @@
-The qualified roster ran dry at 18:52 PST on December 7. Both Gear 2 lanes are available for qualified work. Both workstation half-sample checks landed. The extended shuffle is running in Block 62. Spark has no qualified sealed unit. Zero earlier reports are missing.
+The qualified Week 10 roster ran dry again at 21:07 PST on December 7. The workstation and Spark both have free Gear 2 slots. All Block 62 reports are filed. Zero earlier reports are missing.
 
 ## December 7 · Curator return
 
@@ -45,13 +45,13 @@ Each link identifies the disposition for one completed unit or attempt, includin
 | OWN1 in-time and SEN2-OWN1 first-session trace | Blocked, data thread. Requires documented session order. |
 | CAL1 short-day and skipped-history calibrations | Blocked at the registered source shape. PID1 0063 and 0070 cannot fit the seven-day window. The four SHF1 two-prompt calibrations and skipped-history short-calendar forms require a matching registered simulator from implementation. |
 | HLF2-OWN1-half0 and half1 | Landed. Both registered comparisons and the near-even guard met in [half 0](r48/W10-HLF2-OWN1-half0.md) and [half 1](r48/W10-HLF2-OWN1-half1.md). |
-| NUL11-OWN1-traces | Running in Block 62 on the workstation, 2,000 whole-trace shuffles. |
+| NUL11-OWN1-traces | Landed, held back, not later. Of 2,000 whole-trace shuffles, 0 met the crowd comparison and 58 met the stranger comparison (2.9%). Both are within the registered 10% limit. [Extended shuffle report and numerical table](r48/W10-NUL11-OWN1-traces.md). |
 | HLF2-THM1 | Blocked at source, no participant key for hashing. |
 | LAT1 0026, 0044 and 0053 | Source review landed. No ordered-day unit qualifies. |
 | ESST | Monday table landed. Tuesday refresh is blocked on its scheduled update, Sounding Line, December 8 at 14:00 UTC. |
 | WK10T | Blocked on closing inventory, Sounding Line, December 12 at 04:00 UTC. |
 
-The dry-roster review followed CAL1, HLF2, SEN2, LAT1 and NUL11. LAT1 supplied the new diary unit. Further halves and extended shuffles require a qualifying parent. The implementation addendum has not been admitted. [Monday essay table](ESSAY_TABLE_2026-12-07.md).
+The dry-roster review followed CAL1, HLF2, SEN2, LAT1 and NUL11. LAT1 supplied the new diary unit. The OWN1 halves and extended shuffles are complete. No further unit qualifies under the sheet. The implementation addendum has not been admitted. [Monday essay table](ESSAY_TABLE_2026-12-07.md).
 
 ## December 7 · Block 56
 
