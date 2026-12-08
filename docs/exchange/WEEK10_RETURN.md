@@ -1,8 +1,8 @@
-The qualified roster ran dry at 18:52 PST on December 7. Block 61 reopened the local Gear 2 lane for OWN1. Spark has a free slot and no qualified sealed unit. Zero earlier reports are missing.
+The qualified roster ran dry at 18:52 PST on December 7. Both Gear 2 lanes are available for qualified work. Block 62 has two workstation half-sample checks and one extended shuffle. Spark has no qualified sealed unit. Zero earlier reports are missing.
 
 ## December 7 · Curator return
 
-**OWN1 — held back, not later.** The registered operator is running on the returning B2 cohort. Within each browser, seed 41 ranks distinct response keys by SHA-256. The lowest half (rounded down) is held back. Both dimensions of a single choice stay together. The two primary verdicts, nearest-even crowd guard, three trace-count bands and per-dimension descriptions come from the same fit. Every resulting table carries “held back, not later”. The split is not in time, so the comparison can show whether her own choices tell her other choices. It cannot show whether earlier ones tell later ones. A documented chronology would open the separate in-time unit.
+**OWN1 — held back, not later.** The all-visitor, count-band and per-dimension tables landed from one call at 19:47 PST. Both registered comparisons met. The held-back choices of 301,689 browser fingerprints were more predictable from their own traces than from the crowd or a stranger. On intervention, where the crowd rate was nearest one half (0.4550), the gain over the crowd was 0.001499 nats per choice [0.001394, 0.001602]. The split is not in time, so the result shows that her own choices tell her other choices and does not show that earlier ones tell later ones. [OWN1 report and released table](r48/W10-OWN1-all-heldback-b2.md).
 
 **LAT1.** Rechecked the staged 0049 original codebook against the PDF pinned in the completed source check. The 803 respondents supplied zero qualifying need–feeling pairs. For 0044 the verified release has 8,768 missing start dates in 8,768 rows, so the converter’s elapsed-day rule has no dated input. The 0026 row number and 0053 notification number cannot preserve missed days. These are final source findings for the held editions. [0049 report](r48/W10-LAT1-0049.md) · [Day-key evidence](../design/stage-15/week10/LAT1_LAST_FOUR_BINDING.md).
 
@@ -41,10 +41,11 @@ Each link identifies the disposition for one completed unit or attempt, includin
 
 | Row or unit | Current state and owner |
 |---|---|
-| OWN1-all, by-count and by-dimension | Running, Sounding Line. All three share one call. |
+| OWN1-all, by-count and by-dimension | Landed from one call. All tables are labelled “held back, not later”. [OWN1 report and released table](r48/W10-OWN1-all-heldback-b2.md) |
 | OWN1 in-time and SEN2-OWN1 first-session trace | Blocked, data thread. Requires documented session order. |
 | CAL1 short-day and skipped-history calibrations | Blocked at the registered source shape. PID1 0063 and 0070 cannot fit the seven-day window. The four SHF1 two-prompt calibrations and skipped-history short-calendar forms require a matching registered simulator from implementation. |
-| HLF2 and NUL11 on OWN1 | Blocked, Sounding Line, pending a qualifying verdict. Prior qualified checks are linked above. |
+| HLF2-OWN1-half0 and half1 | Running in Block 62 on the workstation. |
+| NUL11-OWN1-traces | Qualified in Block 62 for 2,000 whole-trace shuffles. The dispatcher starts it when shared memory permits. |
 | HLF2-THM1 | Blocked at source, no participant key for hashing. |
 | LAT1 0026, 0044 and 0053 | Source review landed. No ordered-day unit qualifies. |
 | ESST | Monday table landed. Tuesday refresh is blocked on its scheduled update, Sounding Line, December 8 at 14:00 UTC. |
