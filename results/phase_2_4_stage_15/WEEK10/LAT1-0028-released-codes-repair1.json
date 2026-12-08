@@ -1,0 +1,272 @@
+{
+  "unit": "LAT1-0028-released-codes-repair1",
+  "completed": "2026-12-08T03:35:47.130850+00:00",
+  "summary": {
+    "ambiguous_prompt_rows_excluded": 4,
+    "observed_codes": {
+      "manage_well": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "others": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "sad": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ]
+    },
+    "panels": {
+      "manage_well": {
+        "fit": {
+          "counts": {
+            "B": 2000,
+            "heldout_share": 0.3333333333333333,
+            "max_gap": 1,
+            "n_dropped_no_spread": 0,
+            "n_dropped_short": 23,
+            "n_kept": 0,
+            "n_people_in": 23,
+            "n_rows_ho": 0,
+            "n_rows_in": 148,
+            "n_rows_train": 0,
+            "n_shuffle": 200
+          },
+          "gain": {
+            "D_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "D_minus_mirror": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "Dm_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "ID_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "I_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "I_minus_mirror": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "Im_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            }
+          },
+          "lam_hat": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "lam_hat_PID": null,
+          "m": 0.003,
+          "profile": [],
+          "ridge_hat": {},
+          "shuffles": {
+            "leak_inside": {
+              "met": 0,
+              "n": 0
+            },
+            "slope_adds": {
+              "met": 0,
+              "n": 0
+            },
+            "total_adds": {
+              "met": 0,
+              "n": 0
+            }
+          },
+          "skill": {
+            "P": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PD": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PDm": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PI": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PID": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PIm": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            }
+          },
+          "target": "next"
+        },
+        "shared_prompts": 649
+      },
+      "others": {
+        "fit": {
+          "counts": {
+            "B": 2000,
+            "heldout_share": 0.3333333333333333,
+            "max_gap": 1,
+            "n_dropped_no_spread": 0,
+            "n_dropped_short": 23,
+            "n_kept": 0,
+            "n_people_in": 23,
+            "n_rows_ho": 0,
+            "n_rows_in": 148,
+            "n_rows_train": 0,
+            "n_shuffle": 200
+          },
+          "gain": {
+            "D_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "D_minus_mirror": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "Dm_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "ID_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "I_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "I_minus_mirror": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "Im_gain": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            }
+          },
+          "lam_hat": {
+            "est": null,
+            "hi": null,
+            "lo": null
+          },
+          "lam_hat_PID": null,
+          "m": 0.003,
+          "profile": [],
+          "ridge_hat": {},
+          "shuffles": {
+            "leak_inside": {
+              "met": 0,
+              "n": 0
+            },
+            "slope_adds": {
+              "met": 0,
+              "n": 0
+            },
+            "total_adds": {
+              "met": 0,
+              "n": 0
+            }
+          },
+          "skill": {
+            "P": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PD": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PDm": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PI": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PID": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            },
+            "PIm": {
+              "est": null,
+              "hi": null,
+              "lo": null
+            }
+          },
+          "target": "next"
+        },
+        "shared_prompts": 649
+      }
+    },
+    "people": 23,
+    "released_coding": "Nine response points; reported limits 0–9; exact anchors unspecified; harmonized NA.",
+    "unit": "LAT1-0028-released-codes-repair1"
+  },
+  "terminal_sha256": "ad4d0ba8f10a5b808946e76c7ce3b809f3a3fa70452fc2793a2a683d4fa61bd4",
+  "review_sha256": "c5deec8fbc92fde1663c5b1508168219e980f38909845fa1856bd6e4247af76c",
+  "cpu_seconds": 0.953125
+}

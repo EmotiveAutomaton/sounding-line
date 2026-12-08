@@ -9426,5 +9426,40 @@
     "limit": "The atlas assigns profiles from a different body of writing to one site's topics. Seven regions lack the four reader shares. Worry is model-scored. The same 868 writers contributed to TRN1 and TRN3.",
     "withheld": "The installed selector released the five contrasts and their shared pooled summary. Each released estimate represents 868 distinct writers.",
     "headline": "Mean paired-minus-other contrast"
+  },
+  "W10-LAT1-0028-released-codes": {
+    "week": 10,
+    "record": "results/phase_2_4_stage_15/WEEK10/LAT1-0028-released-codes.json",
+    "status": "source check stopped",
+    "short": "Did the first released-code run pass its prompt-key check?",
+    "class": "P",
+    "question": "Did the first released-code run pass its prompt-key check?",
+    "prediction": "Require an unambiguous shared occasion for each pair.",
+    "source": "Contreras et al., openESM 0028 v1.0.0. [Source release](https://zenodo.org/records/17347606).",
+    "sample": "23 people and 898 diary records.",
+    "method": "Check the composite person, day and beep key before fitting.",
+    "verdict": "void, source key check",
+    "basis": "Four records shared ambiguous keys. The first attempt stopped before fitting.",
+    "limit": "A repeated key does not establish which record should stand for that prompt.",
+    "withheld": "No estimate from this attempt. The bounded repair excludes all four records.",
+    "headline": null,
+    "no_headline": "No fitted estimate"
+  },
+  "W10-LAT1-0028-released-codes-repair1": {
+    "week": 10,
+    "record": "results/phase_2_4_stage_15/WEEK10/LAT1-0028-released-codes-repair1.json",
+    "status": "released aggregates",
+    "short": "Could either pair support a next-day estimate?",
+    "class": "P",
+    "question": "Can the Contreras diary support a next-day description of sadness from closeness or ability to manage?",
+    "prediction": "Fit each next-day comparison only on people with sufficient training and held-back days.",
+    "source": "Contreras et al., openESM 0028 v1.0.0. [Source release](https://zenodo.org/records/17347606).",
+    "sample": "23 people. Each pair supplied 649 jointly rated prompts after excluding four records with repeated person, day and beep keys.",
+    "method": "Use original prompt pairs, compute daily means, reverse the need direction to shortfall, and run the registered next-day operator. The article describes nine response points and limits of 0–9. Observed values on each retained item were integers 1–9. The harmonized missing token is NA. Exact numeric anchors are undocumented.",
+    "verdict": "void, insufficient days",
+    "basis": "All 23 people fell below the operator’s duration requirement for both pairs. Neither estimate exists.",
+    "limit": "A seven-day recording period limits the design. The bilingual usefulness item was excluded because its direction differs between forms.",
+    "withheld": "No fitted gain or interval for either pair.",
+    "headline": "People retained for the next-day description"
   }
 }

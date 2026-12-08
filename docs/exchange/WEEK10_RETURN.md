@@ -1,4 +1,56 @@
-[Monday essay table](ESSAY_TABLE_2026-12-07.md). The qualified Week 10 queue ran dry again at 18:52 PST on December 7 when TRN3 finished. The workstation is in Gear 1 and Spark is in Gear 2. Both have free slots. OWN1 awaits documented session order, and three diary editions still lack usable study days. The earlier inventory has zero missing reports.
+The qualified roster ran dry at 18:52 PST on December 7. Block 61 reopened the local Gear 2 lane for OWN1. Spark has a free slot and no qualified sealed unit. Zero earlier reports are missing.
+
+## December 7 · Curator return
+
+**OWN1 — held back, not later.** The registered operator is running on the returning B2 cohort. Within each browser, seed 41 ranks distinct response keys by SHA-256. The lowest half (rounded down) is held back. Both dimensions of a single choice stay together. The two primary verdicts, nearest-even crowd guard, three trace-count bands and per-dimension descriptions come from the same fit. Every resulting table carries “held back, not later”. The split is not in time, so the comparison can show whether her own choices tell her other choices. It cannot show whether earlier ones tell later ones. A documented chronology would open the separate in-time unit.
+
+**LAT1.** Rechecked the staged 0049 original codebook against the PDF pinned in the completed source check. The 803 respondents supplied zero qualifying need–feeling pairs. For 0044 the verified release has 8,768 missing start dates in 8,768 rows, so the converter’s elapsed-day rule has no dated input. The 0026 row number and 0053 notification number cannot preserve missed days. These are final source findings for the held editions. [0049 report](r48/W10-LAT1-0049.md) · [Day-key evidence](../design/stage-15/week10/LAT1_LAST_FOUR_BINDING.md).
+
+For 0028, closeness, ability to manage problems and sadness have concordant directions. The source describes nine response points and limits of 0–9. All three stored items used integers 1 through 9, with NA for missing. Endpoint labels are unavailable. Usefulness was excluded. The first attempt stopped on ambiguous prompt keys. After excluding all four affected records, both next-day comparisons retained zero of 23 people at the duration check. [Repair report](r48/W10-LAT1-0028-released-codes-repair1.md).
+
+### Rows and units at this return
+
+Each link identifies the disposition for one completed unit or attempt, including voids and repairs. Conditional and outstanding units follow the table.
+
+| Sheet row | Landed reports and units |
+|---|---|
+
+| BRS1 | [BRS1-boundaries](r48/W10-BRS1-boundaries.md), [BRS1-intake-ms](r48/W10-BRS1-intake-ms.md), [BRS1-purity](r48/W10-BRS1-purity.md) |
+| CAL1 | [CAL1-GAP1-ambition](r48/W10-CAL1-GAP1-ambition.md), [CAL1-GAP1-income](r48/W10-CAL1-GAP1-income.md), [CAL1-GAP1-intelligence](r48/W10-CAL1-GAP1-intelligence.md), [CAL1-PID1-0039](r48/W10-CAL1-PID1-0039.md), [CAL1-PID1-0040](r48/W10-CAL1-PID1-0040.md), [CAL1-PID1-0056](r48/W10-CAL1-PID1-0056.md), [CAL1-PID1-0057](r48/W10-CAL1-PID1-0057.md), [CAL1-PID1-0064](r48/W10-CAL1-PID1-0064.md), [CAL1-PID1-0072](r48/W10-CAL1-PID1-0072.md), [CAL1-PID1-support](r48/W10-CAL1-PID1-support.md), [CAL1-SNS1-0039](r48/W10-CAL1-SNS1-0039.md), [CAL1-SNS1-0040](r48/W10-CAL1-SNS1-0040.md), [CAL1-SNS1-0056](r48/W10-CAL1-SNS1-0056.md), [CAL1-SNS1-0057](r48/W10-CAL1-SNS1-0057.md), [CAL1-SNS1-0063](r48/W10-CAL1-SNS1-0063.md), [CAL1-SNS1-0064](r48/W10-CAL1-SNS1-0064.md), [CAL1-SNS1-0070](r48/W10-CAL1-SNS1-0070.md), [CAL1-SNS1-0072](r48/W10-CAL1-SNS1-0072.md), [CAL1-SNS1-support](r48/W10-CAL1-SNS1-support.md), [CAL1-STR1-0039-standin](r48/W10-CAL1-STR1-0039-standin.md), [CAL1-STR1-0040](r48/W10-CAL1-STR1-0040.md), [CAL1-STR1-0070](r48/W10-CAL1-STR1-0070.md), [CAL1-STR1-0076](r48/W10-CAL1-STR1-0076.md), [CAL1-THM1-all](r48/W10-CAL1-THM1-all.md), [CAL1-THM1-conditioned](r48/W10-CAL1-THM1-conditioned.md), [CAL1-THM1-ventilated](r48/W10-CAL1-THM1-ventilated.md), [SPM1-0039-cal](r48/W10-SPM1-0039-cal.md), [SPM1-0040-cal](r48/W10-SPM1-0040-cal.md), [TRN1-cal](r48/W10-TRN1-cal.md), [TXT1-cal](r48/W10-TXT1-cal.md) |
+| GAP1 | [GAP1-ambition](r48/W10-GAP1-ambition.md), [GAP1-income](r48/W10-GAP1-income.md), [GAP1-intelligence](r48/W10-GAP1-intelligence.md) |
+| GEN1 | [GEN1-bands](r48/W10-GEN1-bands.md), [GEN1-direct](r48/W10-GEN1-direct.md), [GEN1-nested](r48/W10-GEN1-nested.md), [GEN1-rate](r48/W10-GEN1-rate.md) |
+| HLF2 | [HLF2-GAP1-ambition](r48/W10-HLF2-GAP1-ambition.md), [HLF2-GAP1-intelligence](r48/W10-HLF2-GAP1-intelligence.md), [HLF2-GEN1-combined](r48/W10-HLF2-GEN1-combined.md), [HLF2-GEN1-direct](r48/W10-HLF2-GEN1-direct.md), [HLF2-SNS1-0057-1](r48/W10-HLF2-SNS1-0057-1.md), [HLF2-SNS1-0057-2](r48/W10-HLF2-SNS1-0057-2.md), [HLF2-SNS1-0057-3](r48/W10-HLF2-SNS1-0057-3.md), [HLF2-SNS1-0057-4](r48/W10-HLF2-SNS1-0057-4.md), [HLF2-SNS1-0072-1-repair1](r48/W10-HLF2-SNS1-0072-1-repair1.md), [HLF2-SNS1-0072-1](r48/W10-HLF2-SNS1-0072-1.md), [HLF2-TRD1-diagonal](r48/W10-HLF2-TRD1-diagonal.md), [HLF2-TRD1-extraversion](r48/W10-HLF2-TRD1-extraversion.md), [HLF2-TRD1-neuroticism](r48/W10-HLF2-TRD1-neuroticism.md) |
+| LAT1 | [LAT1-0001](r48/W10-LAT1-0001.md), [LAT1-0003](r48/W10-LAT1-0003.md), [LAT1-0004](r48/W10-LAT1-0004.md), [LAT1-0010](r48/W10-LAT1-0010.md), [LAT1-0014](r48/W10-LAT1-0014.md), [LAT1-0015](r48/W10-LAT1-0015.md), [LAT1-0022](r48/W10-LAT1-0022.md), [LAT1-0023](r48/W10-LAT1-0023.md), [LAT1-0028-released-codes-repair1](r48/W10-LAT1-0028-released-codes-repair1.md), [LAT1-0028-released-codes](r48/W10-LAT1-0028-released-codes.md), [LAT1-0028](r48/W10-LAT1-0028.md), [LAT1-0033](r48/W10-LAT1-0033.md), [LAT1-0035](r48/W10-LAT1-0035.md), [LAT1-0037](r48/W10-LAT1-0037.md), [LAT1-0042](r48/W10-LAT1-0042.md), [LAT1-0043](r48/W10-LAT1-0043.md), [LAT1-0049](r48/W10-LAT1-0049.md), [LAT1-0050](r48/W10-LAT1-0050.md), [LAT1-0051](r48/W10-LAT1-0051.md), [LAT1-0055](r48/W10-LAT1-0055.md), [LAT1-0060](r48/W10-LAT1-0060.md), [LAT1-0061](r48/W10-LAT1-0061.md), [LAT1-0062](r48/W10-LAT1-0062.md), [LAT1-0066](r48/W10-LAT1-0066.md), [LAT1-0073](r48/W10-LAT1-0073.md), [LAT1-0076](r48/W10-LAT1-0076.md) |
+| LEK1 | [LEK1-0039](r48/W10-LEK1-0039.md), [LEK1-0040](r48/W10-LEK1-0040.md), [LEK1-0056](r48/W10-LEK1-0056.md), [LEK1-0057](r48/W10-LEK1-0057.md), [LEK1-game](r48/W10-LEK1-game.md) |
+| MNP1 | [MNP1-rehearsal](r48/W10-MNP1-rehearsal.md), [MNP1-research](r48/W10-MNP1-research.md) |
+| NUL11 | [NUL11-GAP1-ambition](r48/W10-NUL11-GAP1-ambition.md), [NUL11-GAP1-intelligence](r48/W10-NUL11-GAP1-intelligence.md), [NUL11-GEN1-combined](r48/W10-NUL11-GEN1-combined.md), [NUL11-GEN1-direct](r48/W10-NUL11-GEN1-direct.md), [NUL11-SNS1-0057-1](r48/W10-NUL11-SNS1-0057-1.md), [NUL11-SNS1-0057-2](r48/W10-NUL11-SNS1-0057-2.md), [NUL11-SNS1-0057-3](r48/W10-NUL11-SNS1-0057-3.md), [NUL11-SNS1-0057-4](r48/W10-NUL11-SNS1-0057-4.md), [NUL11-SNS1-0072-1](r48/W10-NUL11-SNS1-0072-1.md), [NUL11-THM1-warm](r48/W10-NUL11-THM1-warm.md), [NUL11-TRD1-diagonal](r48/W10-NUL11-TRD1-diagonal.md), [NUL11-TRD1-extraversion](r48/W10-NUL11-TRD1-extraversion.md), [NUL11-TRD1-neuroticism](r48/W10-NUL11-TRD1-neuroticism.md) |
+| PID1 | [PID1-0039](r48/W10-PID1-0039.md), [PID1-0040](r48/W10-PID1-0040.md), [PID1-0056](r48/W10-PID1-0056.md), [PID1-0057](r48/W10-PID1-0057.md), [PID1-0063](r48/W10-PID1-0063.md), [PID1-0064](r48/W10-PID1-0064.md), [PID1-0070](r48/W10-PID1-0070.md), [PID1-0072](r48/W10-PID1-0072.md), [PID1-support](r48/W10-PID1-support.md) |
+| SEN2 | [SEN2-BRS1-three-words](r48/W10-SEN2-BRS1-three-words.md), [SEN2-GAP1-ambition](r48/W10-SEN2-GAP1-ambition.md), [SEN2-PID1-0039-days10](r48/W10-SEN2-PID1-0039-days10.md), [SEN2-PID1-0039-days5](r48/W10-SEN2-PID1-0039-days5.md), [SEN2-PID1-0039-prompts](r48/W10-SEN2-PID1-0039-prompts.md), [SEN2-SPM1-0040-days20](r48/W10-SEN2-SPM1-0040-days20.md), [SEN2-SPM1-0040-days5](r48/W10-SEN2-SPM1-0040-days5.md), [SEN2-THM1-hinge2](r48/W10-SEN2-THM1-hinge2.md), [SEN2-THM1-hinge3](r48/W10-SEN2-THM1-hinge3.md), [SEN2-TUS1-any-company](r48/W10-SEN2-TUS1-any-company.md) |
+| SHF1 | [SHF1-0056-ashamed](r48/W10-SHF1-0056-ashamed.md), [SHF1-0056-proud](r48/W10-SHF1-0056-proud.md), [SHF1-0057-ashamed](r48/W10-SHF1-0057-ashamed.md), [SHF1-0057-proud](r48/W10-SHF1-0057-proud.md) |
+| SNS1 | [SNS1-0039](r48/W10-SNS1-0039.md), [SNS1-0040](r48/W10-SNS1-0040.md), [SNS1-0056](r48/W10-SNS1-0056.md), [SNS1-0057](r48/W10-SNS1-0057.md), [SNS1-0063](r48/W10-SNS1-0063.md), [SNS1-0064](r48/W10-SNS1-0064.md), [SNS1-0070](r48/W10-SNS1-0070.md), [SNS1-0072](r48/W10-SNS1-0072.md), [SNS1-support](r48/W10-SNS1-support.md) |
+| SPM1 | [SPM1-0039](r48/W10-SPM1-0039.md), [SPM1-0040](r48/W10-SPM1-0040.md) |
+| STR1 | [STR1-0039-standin](r48/W10-STR1-0039-standin.md), [STR1-0040](r48/W10-STR1-0040.md), [STR1-0070](r48/W10-STR1-0070.md), [STR1-0076](r48/W10-STR1-0076.md) |
+| SZ1 | [SZ1-relative](r48/W10-SZ1-relative.md), [SZ1-size-repair1](r48/W10-SZ1-size-repair1.md), [SZ1-size](r48/W10-SZ1-size.md) |
+| THM1 | [THM1-all](r48/W10-THM1-all.md), [THM1-conditioned](r48/W10-THM1-conditioned.md), [THM1-sides](r48/W10-THM1-sides.md), [THM1-ventilated](r48/W10-THM1-ventilated.md) |
+| TRD1 | [TRD1-levels-routing1](r48/W10-TRD1-levels-routing1.md), [TRD1-levels](r48/W10-TRD1-levels.md), [TRD1-slopes](r48/W10-TRD1-slopes.md) |
+| TRN1 | [TRN1-rehearsal](r48/W10-TRN1-rehearsal.md), [TRN1-research](r48/W10-TRN1-research.md) |
+| TRN2 | [TRN2-rehearsal](r48/W10-TRN2-rehearsal.md), [TRN2-research](r48/W10-TRN2-research.md) |
+| TRN3 | [TRN3-rehearsal](r48/W10-TRN3-rehearsal.md), [TRN3-research](r48/W10-TRN3-research.md) |
+| TUS1 | [TUS1-corners-H](r48/W10-TUS1-corners-H.md), [TUS1-corners-S](r48/W10-TUS1-corners-S.md), [TUS1-product](r48/W10-TUS1-product.md), [TUS1-years](r48/W10-TUS1-years.md) |
+| TXT1 | [TXT1-rehearsal](r48/W10-TXT1-rehearsal.md), [TXT1-research-tags1](r48/W10-TXT1-research-tags1.md), [TXT1-research](r48/W10-TXT1-research.md) |
+
+| Row or unit | Current state and owner |
+|---|---|
+| OWN1-all, by-count and by-dimension | Running, Sounding Line. All three share one call. |
+| OWN1 in-time and SEN2-OWN1 first-session trace | Blocked, data thread. Requires documented session order. |
+| CAL1 short-day and skipped-history calibrations | Blocked at the registered source shape. PID1 0063 and 0070 cannot fit the seven-day window. The four SHF1 two-prompt calibrations and skipped-history short-calendar forms require a matching registered simulator from implementation. |
+| HLF2 and NUL11 on OWN1 | Blocked, Sounding Line, pending a qualifying verdict. Prior qualified checks are linked above. |
+| HLF2-THM1 | Blocked at source, no participant key for hashing. |
+| LAT1 0026, 0044 and 0053 | Source review landed. No ordered-day unit qualifies. |
+| ESST | Monday table landed. Tuesday refresh is blocked on its scheduled update, Sounding Line, December 8 at 14:00 UTC. |
+| WK10T | Blocked on closing inventory, Sounding Line, December 12 at 04:00 UTC. |
+
+The dry-roster review followed CAL1, HLF2, SEN2, LAT1 and NUL11. LAT1 supplied the new diary unit. Further halves and extended shuffles require a qualifying parent. The implementation addendum has not been admitted. [Monday essay table](ESSAY_TABLE_2026-12-07.md).
 
 ## December 7 · Block 56
 
@@ -335,7 +387,7 @@ Each operator ran its original selftest in a separate CPU process. All 16 exited
 - The independent fixed-rate phone-game unit finished. [GEN1 nested comparison](r48/W10-GEN1-nested.md). The row verdict awaits its direct and rate controls.
 - Monday’s essay table is due December 7 at 14:00 UTC and Tuesday’s refresh December 8 at 14:00 UTC. A pending study gets an explicit status line at each deadline.
 
-## Rows and units
+## Earlier row and unit inventory
 
 Units grouped in a cell share the stated status. A unit awaiting implementation is owned by Sounding Line. Conditional units are identified by their commissioning rule until their qualifying sources or results are known.
 
