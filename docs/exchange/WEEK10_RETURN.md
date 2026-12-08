@@ -1,10 +1,10 @@
-The qualified Week 10 roster ran dry again at 21:07 PST on December 7. The workstation and Spark both have free Gear 2 slots. All Block 62 reports are filed. Zero earlier reports are missing.
+The qualified Week 10 roster ran dry at 00:56 PST on December 8 after the 0044 source check. The workstation and Spark both have free Gear 2 slots. Zero earlier reports are missing.
 
 ## December 7 · Curator return
 
 **OWN1 — held back, not later.** The all-visitor, count-band and per-dimension tables landed from one call at 19:47 PST. Both registered comparisons met. The held-back choices of 301,689 browser fingerprints were more predictable from their own traces than from the crowd or a stranger. On intervention, where the crowd rate was nearest one half (0.4550), the gain over the crowd was 0.001499 nats per choice [0.001394, 0.001602]. The split is not in time, so the result shows that her own choices tell her other choices and does not show that earlier ones tell later ones. [OWN1 report and released table](r48/W10-OWN1-all-heldback-b2.md).
 
-**LAT1.** Rechecked the staged 0049 original codebook against the PDF pinned in the completed source check. The 803 respondents supplied zero qualifying need–feeling pairs. For 0044 the verified release has 8,768 missing start dates in 8,768 rows, so the converter’s elapsed-day rule has no dated input. The 0026 row number and 0053 notification number cannot preserve missed days. These are final source findings for the held editions. [0049 report](r48/W10-LAT1-0049.md) · [Day-key evidence](../design/stage-15/week10/LAT1_LAST_FOUR_BINDING.md).
+**LAT1.** Block 63 corrects the earlier 0044 disposition. Its date-only field is empty, but the start timestamp preserves elapsed UTC days for all 396 people across 8,768 records. There were 2,335 observed person-days, and 62 people had a gap. The ten feeling items and three interaction-behavior fields provide zero qualifying need–feeling pairs. The 0049 codebook also yielded zero pairs. Diaries 0026 and 0053 lack a gap-preserving day key. [0044 source check](r48/W10-LAT1-0044-utc.md) · [0049 source check](r48/W10-LAT1-0049.md).
 
 For 0028, closeness, ability to manage problems and sadness have concordant directions. The source describes nine response points and limits of 0–9. All three stored items used integers 1 through 9, with NA for missing. Endpoint labels are unavailable. Usefulness was excluded. The first attempt stopped on ambiguous prompt keys. After excluding all four affected records, both next-day comparisons retained zero of 23 people at the duration check. [Repair report](r48/W10-LAT1-0028-released-codes-repair1.md).
 
@@ -42,16 +42,16 @@ Each link identifies the disposition for one completed unit or attempt, includin
 | Row or unit | Current state and owner |
 |---|---|
 | OWN1-all, by-count and by-dimension | Landed from one call. All tables are labelled “held back, not later”. [OWN1 report and released table](r48/W10-OWN1-all-heldback-b2.md) |
-| OWN1 in-time and SEN2-OWN1 first-session trace | Blocked, data thread. Requires documented session order. |
+| OWN1 in-time and SEN2-OWN1 first-session trace | Blocked on documented cross-session order, data thread. The first-completed-session companion leaves the order of subsequent visits unresolved. |
 | CAL1 short-day and skipped-history calibrations | Blocked at the registered source shape. PID1 0063 and 0070 cannot fit the seven-day window. The four SHF1 two-prompt calibrations and skipped-history short-calendar forms require a matching registered simulator from implementation. |
 | HLF2-OWN1-half0 and half1 | Landed. Both registered comparisons and the near-even guard met in [half 0](r48/W10-HLF2-OWN1-half0.md) and [half 1](r48/W10-HLF2-OWN1-half1.md). |
 | NUL11-OWN1-traces | Landed, held back, not later. Of 2,000 whole-trace shuffles, 0 met the crowd comparison and 58 met the stranger comparison (2.9%). Both are within the registered 10% limit. [Extended shuffle report and numerical table](r48/W10-NUL11-OWN1-traces.md). |
 | HLF2-THM1 | Blocked at source, no participant key for hashing. |
-| LAT1 0026, 0044 and 0053 | Source review landed. No ordered-day unit qualifies. |
-| ESST | Monday table landed. Tuesday refresh is blocked on its scheduled update, Sounding Line, December 8 at 14:00 UTC. |
+| LAT1 0026, 0044 and 0053 | Source reviews landed. 0026 and 0053 lack a gap-preserving clock. The [0044 UTC review](r48/W10-LAT1-0044-utc.md) qualified the clock and found zero eligible pairs. |
+| ESST | Monday table and [Tuesday refresh](ESSAY_TABLE_2026-12-07.md) both landed. |
 | WK10T | Blocked on closing inventory, Sounding Line, December 12 at 04:00 UTC. |
 
-The dry-roster review followed CAL1, HLF2, SEN2, LAT1 and NUL11. LAT1 supplied the new diary unit. The OWN1 halves and extended shuffles are complete. No further unit qualifies under the sheet. The implementation addendum has not been admitted. [Monday essay table](ESSAY_TABLE_2026-12-07.md).
+The dry-roster review followed CAL1, HLF2, SEN2, LAT1 and NUL11. LAT1 supplied the new diary unit. The OWN1 halves and extended shuffles are complete. No further unit qualifies under the sheet. The implementation addendum has not been admitted. [Tuesday essay table](ESSAY_TABLE_2026-12-07.md).
 
 ## December 7 · Block 56
 

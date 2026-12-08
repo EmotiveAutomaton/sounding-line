@@ -1,4 +1,4 @@
-# Monday essay table · Round 41
+# Tuesday essay table · Round 41
 
 The phone game supports one concrete prediction. Changes in recent rewards improve prediction of the next happiness rating. The writing-pause study had 52 contributing writers against a floor of 100, so the essay’s claim about attention remains open.
 
@@ -55,4 +55,4 @@ One example per rule-defined row shows what changing a definition, splitting peo
 
 ## Open comparisons
 
-TRN3 completed on Monday evening and is included above. TRD1’s levels comparison is filed. The separate slopes comparison yielded no repeatable personal slope. Only the separate chronological OWN1 comparison still needs provider-documented session order. The remaining diary source checks are tracked in the [Week 10 roster](WEEK10_RETURN.md). The second essay table is due Tuesday at 14:00 UTC.
+The separate chronological OWN1 comparison still needs a documented order across visits. The provider confirms that the scenario number orders choices only within a visit. Diary 0044 supplied a verified UTC calendar for all 396 people and zero registered need–feeling pairs. Its interaction items describe behavior. [0044 source check](r48/W10-LAT1-0044-utc.md).

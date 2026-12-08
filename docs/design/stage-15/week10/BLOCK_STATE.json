@@ -7943,9 +7943,52 @@
       "plan_sha256": "00ebe4292e0b7990dbd91cea7e241837600c2866151f9f9128218c641be65955",
       "held": {},
       "sealed": []
+    },
+    "63": {
+      "armed": "2026-12-08T08:56:14.167268+00:00",
+      "block": 63,
+      "deadline": "2026-12-08T14:00:00+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 300,
+          "card": "LAT1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week10_run.py",
+            "LAT1",
+            "LAT1-0044-utc",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/LAT1-0044-utc",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-LAT1-0044-utc.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/LAT1-0044-utc.json",
+          "review_sha256": "a920d68ee1f8561c6c7458fb14e052ca0468bb943247c53262a313d6ba589b58",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "LAT1-0044-utc",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-LAT1-0044-utc.md"
+        }
+      ],
+      "plan_sha256": "d6bb7deeb7039768bf9713aea245c0a806edf0f63e00c36b4b98cea93beed4ed",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-08T05:10:30.677900+00:00",
+  "as_of": "2026-12-08T08:58:37.634456+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 5659.0625,
@@ -7953,7 +7996,7 @@
     "GAP1": 4.8125,
     "GEN1": 2209.421875,
     "HLF2": 2876.5625,
-    "LAT1": 1747.734375,
+    "LAT1": 1748.625,
     "LEK1": 29.265625,
     "MNP1": 22000.0,
     "NUL11": 21667.375,
@@ -7981,7 +8024,7 @@
     "GAP1": 4.8125,
     "GEN1": 2209.421875,
     "HLF2": 2876.5625,
-    "LAT1": 1747.734375,
+    "LAT1": 1748.625,
     "LEK1": 29.265625,
     "MNP1": 0.0,
     "NUL11": 21667.375,
@@ -8007,8 +8050,8 @@
   "sealed_calls_used": 11,
   "sealed_calls_available": 3,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 21102.277737733333,
-  "week10_slot_minutes_since_open": 1445.019705566667,
+  "nominal_slot_minutes_since_open": 22927.205278533333,
+  "week10_slot_minutes_since_open": 1445.0725212166667,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
