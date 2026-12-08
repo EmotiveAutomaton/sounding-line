@@ -1,4 +1,27 @@
-[Monday essay table](ESSAY_TABLE_2026-12-07.md). The local Gear 2 ready list emptied beside free slots at 06:20 PST after Block 49. The remaining 21 diary editions are under source review. Spark awaits ATLAS41.json. Zero earlier inventoried studies lack a report.
+[Monday essay table](ESSAY_TABLE_2026-12-07.md). The ready list emptied beside free slots at 07:00 PST. All listed local units have finished. The workstation is in Gear 1 and Spark is in Gear 2. This return includes 18 new diary reports and their tables. The TP157 atlas has arrived and its bytes match the producer receipt. The earlier inventory has zero missing reports.
+
+<!-- December 7 source review -->
+## December 7 · Original questionnaire checks
+
+The following reports verify the original diary edition, the question each item asks, and whether a distinct need and feeling were rated on the same occasion. All 14 sources had zero verified pairs under this registration. Each report records its own reason and inventory. [0003](r48/W10-LAT1-0003.md), [0004](r48/W10-LAT1-0004.md), [0010](r48/W10-LAT1-0010.md), [0014](r48/W10-LAT1-0014.md), [0023](r48/W10-LAT1-0023.md), [0035](r48/W10-LAT1-0035.md), [0042](r48/W10-LAT1-0042.md), [0043](r48/W10-LAT1-0043.md), [0049](r48/W10-LAT1-0049.md), [0050](r48/W10-LAT1-0050.md), [0051](r48/W10-LAT1-0051.md), [0055](r48/W10-LAT1-0055.md), [0066](r48/W10-LAT1-0066.md), [0073](r48/W10-LAT1-0073.md).
+
+In [diary 0028](r48/W10-LAT1-0028.md), all 23 people had valid day labels, but the longest observed span was seven days. None could supply two seven-day windows around a rated day. The next-day numerical description still lacks verified rating codes.
+
+The Fisher diary had a separately documented acceptance rating. The 14 pairs had between 40 and 40 people with both windows. All were below the decision floor of 100. For energy, 40 people yielded a gain of 0.00363 [-0.00637, 0.01192]. The rule met in 6 of 200 shuffled copies. [0033](r48/W10-LAT1-0033.md).
+
+The three remaining inventoried diaries lack verified day order. The public 0026 release has no dated prompt key. All 8,768 original start dates in 0044 are missing. The 0053 notification counter has no documented mapping through missed prompts. [Final diary source decisions](../design/stage-15/week10/LAT1_LAST_FOUR_BINDING.md). OWN1 needs documented order across sessions. TRN3 needs the engine’s ATLAS41.json.
+<!-- end December 7 source review -->
+
+## December 7 · Blocks 50 and 51
+
+Two diaries had enough days for the temporal comparison. Both fell below the 100-person decision floor. The examples are the first feeling named in each source binding. Gain is the difference in held-out predictive skill between the earlier seven-day history and its equally distant future counterpart.
+
+| Diary and example | People with matched windows | Gain [95% interval] | Rule passes in 200 shuffles |
+|---|---:|---:|---:|
+| [Confidence in quitting smoking and anger](r48/W10-LAT1-0037.md) | 49 of 52 | 0.00057 [−0.00570, 0.00767] | 6 |
+| [Learning-goal attainment and positive affect](r48/W10-LAT1-0015.md) | 66 of 72 | 0.00952 [−0.00622, 0.02221] | 13 |
+
+The margin was 0.003. Confidence in quitting is specific to that task. Learning-goal attainment can vary with the difficulty of the goal and time available. The two tables cover all 16 registered pairs and their next-day descriptions.
 
 ## December 7 · Block 48 and the next diary
 
@@ -326,7 +349,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | TRN1 | TRN1-research | filed, [registered contrasts](r48/W10-TRN1-research.md) |
 | TRN2 | TRN2-rehearsal | filed, [target rehearsal](r48/W10-TRN2-rehearsal.md) |
 | TRN2 | TRN2-research | Filed, [both matrices and assignment rank](r48/W10-TRN2-research.md). |
-| TRN3 | TRN3-rehearsal, TRN3-research | blocked — engine/curator; deliver ATLAS41.json from TP157 |
+| TRN3 | TRN3-rehearsal, TRN3-research | Atlas received from TP157 and hash verified. Sounding Line is checking the encoder and preparing the sealed rehearsal. |
 | TXT1 | TXT1-rehearsal, TXT1-research, TXT1-research-tags1 | Landed. Rehearsal passed, first research call released no table, repaired call released ten comparisons. |
 | TRD1 | TRD1-levels, TRD1-slopes | Direct levels filed on diary 0057. The [personal-slope report](r48/W10-TRD1-slopes.md) is filed. None of the four slopes qualified for a trait comparison. |
 | BRS1 | BRS1-intake | landed |
@@ -340,7 +363,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | CAL1 | SPM1-0040-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. The three thermal calibrations and two ordinary-history short-diary calibrations are filed. The supplied skipped-day simulation cannot fit those short calendars. At the native five-day calendar sizes of PID1-0063 and 0070, seven-day windows on each side cannot fit. The four SHF1 comparisons require two-prompt windows with the nearest prompt skipped. The supplied skip simulator fixes seven occasions, and the two-occasion simulator omits that skip. Neither implements the registered calibration with only the permitted change in source size. |
 | CAL1 | SPM1-0039-cal | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. The three thermal calibrations and two ordinary-history short-diary calibrations are filed. The supplied skipped-day simulation cannot fit those short calendars. At the native five-day calendar sizes of PID1-0063 and 0070, seven-day windows on each side cannot fit. The four SHF1 comparisons require two-prompt windows with the nearest prompt skipped. The supplied skip simulator fixes seven occasions, and the two-occasion simulator omits that skip. Neither implements the registered calibration with only the permitted change in source size. |
 | CAL1 | TXT1-cal and each remaining PID1, SHF1, STR1, SPM1, SNS1, GAP1 and THM1 source-shape calibration (37 budgeted in total) | TRN1, TXT1 and the two SPM1 calibrations are filed. Both first-source PID1 calibrations are filed. All four STR1 calibrations are also filed. The three GAP1 calibrations are filed. The first two SNS1 calibrations are filed. The other seven SNS1 calibrations are filed. The three further seven-day PID1 calibrations are filed. The three thermal calibrations and two ordinary-history short-diary calibrations are filed. The supplied skipped-day simulation cannot fit those short calendars. At the native five-day calendar sizes of PID1-0063 and 0070, seven-day windows on each side cannot fit. The four SHF1 comparisons require two-prompt windows with the nearest prompt skipped. The supplied skip simulator fixes seven occasions, and the two-occasion simulator omits that skip. Neither implements the registered calibration with only the permitted change in source size. |
-| LAT1 | One unit per eligible inventoried diary, up to 26 | Six reports cover 0062, 0060, 0001, 0022, 0061 and 0076. The remaining source checks are in progress. |
+| LAT1 | One unit per qualifying inventoried diary, up to 26 | 24 units started. The 18 new reports and tables accompany this return. The three remaining inventoried diaries lack verified day order. The public 0026 release has no dated prompt key. All 8,768 original start dates in 0044 are missing. The 0053 notification counter has no documented mapping through missed prompts. [Final diary source decisions](../design/stage-15/week10/LAT1_LAST_FOUR_BINDING.md). |
 | SEN2 | PID1 windows 5 and 10 and prompt clock; TUS1 any company; GAP1 without level; THM1 hinges 2 and 3; SPM1 stretches 5 and 20; OWN1 first session; BRS1 three-word boundary | The five- and ten-day diary 0039 units and both 0040 stretch sensitivities landed. The three-word writing, any-company and two thermal hinge reports are filed. The ambition sensitivity without the partner-level curve is filed. The 0039 prompt-clock check is void. OWN1's first-session sensitivity awaits cross-session chronology. |
 | HLF2 | Two hash halves per met verdict | All five qualifying SNS1 pairs have participant-half reports. Both GEN1 comparisons filed in both player halves. The registered ambition and intelligence checks are filed. The three registered TRD1 checks are filed above. |
 | NUL11 | 2,000-shuffle run per met verdict | All five qualifying SNS1 pairs have 2,000-shuffle reports. Both GEN1 comparisons filed with 2,000 shuffles on each of three bases. The registered ambition and intelligence checks are filed. The three registered TRD1 checks are filed above. |
