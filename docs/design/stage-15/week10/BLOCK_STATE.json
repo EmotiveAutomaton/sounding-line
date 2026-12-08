@@ -7608,9 +7608,108 @@
       "plan_sha256": "0ed452ede86c09edbb9bec458df39c305def8ad1926222610399e54f4035a2fe",
       "held": {},
       "sealed": []
+    },
+    "56": {
+      "armed": "2026-12-08T01:25:34.404758+00:00",
+      "block": 56,
+      "deadline": "2026-12-08T07:25:34.404758+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 2000,
+          "card": "TRN3",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week10_spark.ps1",
+            "-Unit",
+            "TRN3-rehearsal"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRN3-rehearsal",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W10-TRN3-rehearsal.md",
+          "review": ".agent-state/drive-20261205/week10/reviews/TRN3-rehearsal.json",
+          "review_sha256": "44960896d3dcfb4d506936c0dd05e70057979000f06c4fb9987a56214468af56",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRN3-rehearsal",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W10-TRN3-rehearsal.md"
+        },
+        {
+          "cap_cpu_seconds": 20000,
+          "card": "TRN3",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week10_spark.ps1",
+            "-Unit",
+            "TRN3-research"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week10-20261205/TRN3-research",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "TRN3-rehearsal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261205/week10/reviews/TRN3-research.json",
+          "review_sha256": "50c85608d9abed5969c6507c4183a28e0c37255a4433f98410e4c5fc0c79ee91",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TRN3-research",
+          "state": "orphan",
+          "expected_report": "docs/exchange/r48/W10-TRN3-research.md"
+        }
+      ],
+      "plan_sha256": "e2c6b24df38c6732622678d8dbe76ff64822c122a55a24a33b16be460df064b2",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "TRN3-rehearsal",
+          "state": "complete",
+          "elapsed_seconds": 14.547631700057536,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
+        },
+        {
+          "unit": "TRN3-research",
+          "state": "orphan",
+          "elapsed_seconds": null,
+          "launcher_exit": null,
+          "native_exit": null,
+          "released": []
+        }
+      ]
     }
   },
-  "as_of": "2026-12-07T15:01:28.512766+00:00",
+  "as_of": "2026-12-08T01:29:03.975294+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 5659.0625,
@@ -7634,7 +7733,7 @@
     "TRD1": 107.953125,
     "TRN1": 22000.0,
     "TRN2": 22000.0,
-    "TRN3": 0.0,
+    "TRN3": 2000.0,
     "TUS1": 89.609375,
     "TXT1": 42000.0,
     "WK10T": 0.0
@@ -7667,13 +7766,15 @@
     "TXT1": 0.0,
     "WK10T": 0.0
   },
-  "open_reservations_cpu_seconds": {},
+  "open_reservations_cpu_seconds": {
+    "TRN3-research": 20000
+  },
   "ceiling": 3700000,
-  "sealed_calls_used": 9,
-  "sealed_calls_available": 5,
+  "sealed_calls_used": 11,
+  "sealed_calls_available": 3,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 14309.989053199999,
-  "week10_slot_minutes_since_open": 1265.8215025833333,
+  "nominal_slot_minutes_since_open": 19330.717390266665,
+  "week10_slot_minutes_since_open": 1268.8147787166668,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

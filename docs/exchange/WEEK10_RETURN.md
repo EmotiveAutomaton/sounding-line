@@ -1,4 +1,8 @@
-[Monday essay table](ESSAY_TABLE_2026-12-07.md). The ready list emptied beside free slots at 07:00 PST. All listed local units have finished. The workstation is in Gear 1 and Spark is in Gear 2. This return includes 18 new diary reports and their tables. The TP157 atlas has arrived and its bytes match the producer receipt. The earlier inventory has zero missing reports.
+[Monday essay table](ESSAY_TABLE_2026-12-07.md). The ready list emptied beside free slots at 07:00 PST. All listed local units have finished. The workstation is in Gear 1 and Spark is in Gear 2. This return includes 18 new diary reports and their tables. The TRN3 rehearsal passed on Spark and the research call started at 17:26 PST. The earlier inventory has zero missing reports.
+
+## December 7 · Block 56
+
+The delivered atlas matched TP157 and the three deployed base-encoder files matched Q57. The sealed rehearsal passed at 17:26 PST. Its five planted comparisons came from 96 invented writers. The research entry then started on the registered TOP1 roster. [Rehearsal report and released table](r48/W10-TRN3-rehearsal.md).
 
 <!-- December 7 source review -->
 ## December 7 · Original questionnaire checks
@@ -349,7 +353,7 @@ Units grouped in a cell share the stated status. A unit awaiting implementation 
 | TRN1 | TRN1-research | filed, [registered contrasts](r48/W10-TRN1-research.md) |
 | TRN2 | TRN2-rehearsal | filed, [target rehearsal](r48/W10-TRN2-rehearsal.md) |
 | TRN2 | TRN2-research | Filed, [both matrices and assignment rank](r48/W10-TRN2-research.md). |
-| TRN3 | TRN3-rehearsal, TRN3-research | Atlas received from TP157 and hash verified. Sounding Line is checking the encoder and preparing the sealed rehearsal. |
+| TRN3 | TRN3-rehearsal, TRN3-research | [Rehearsal passed](r48/W10-TRN3-rehearsal.md). Research running on Spark. [Encoder and atlas binding](../design/stage-15/week10/TRN3_ATLAS_BINDING.md). |
 | TXT1 | TXT1-rehearsal, TXT1-research, TXT1-research-tags1 | Landed. Rehearsal passed, first research call released no table, repaired call released ten comparisons. |
 | TRD1 | TRD1-levels, TRD1-slopes | Direct levels filed on diary 0057. The [personal-slope report](r48/W10-TRD1-slopes.md) is filed. None of the four slopes qualified for a trait comparison. |
 | BRS1 | BRS1-intake | landed |
