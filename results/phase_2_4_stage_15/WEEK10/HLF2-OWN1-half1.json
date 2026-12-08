@@ -1,0 +1,218 @@
+{
+  "unit": "HLF2-OWN1-half1",
+  "completed": "2026-12-08T03:55:47.416244+00:00",
+  "summary": {
+    "closest_to_half": "Intervention",
+    "crowd_trace_rates": [
+      0.7910534925183438,
+      0.4552068392597853,
+      0.562943207426244,
+      0.5947034876400722
+    ],
+    "dimensions": [
+      "Species",
+      "Intervention",
+      "Gender",
+      "Fitness"
+    ],
+    "fit": {
+      "a2_hat": 32.0,
+      "a_hat": 32.0,
+      "a_specific": 32.0,
+      "a_trace_loss": {
+        "0.5": 0.6980076662169932,
+        "1.0": 0.6844407649985479,
+        "128.0": 0.6649610025334767,
+        "16.0": 0.6639804095293853,
+        "2.0": 0.6748541415801254,
+        "256.0": 0.6654821721202491,
+        "32.0": 0.6638360464671024,
+        "4.0": 0.6688100022278861,
+        "64.0": 0.6643332982589276,
+        "8.0": 0.665428674363357
+      },
+      "by_dim": [
+        {
+          "d": 0,
+          "n_people": 144891,
+          "ooc_hi": 0.021812227813505083,
+          "ooc_lo": 0.02112156652753953,
+          "oos_hi": 0.023882188607088222,
+          "oos_lo": 0.023175962782602283,
+          "own_over_crowd": 0.021486511005355542,
+          "own_over_stranger": 0.023539129220871875,
+          "raw_over_crowd": -0.10662011482101076
+        },
+        {
+          "d": 1,
+          "n_people": 150595,
+          "ooc_hi": 0.001601386845903569,
+          "ooc_lo": 0.0013047454783636835,
+          "oos_hi": 0.005715817080036312,
+          "oos_lo": 0.005402352417512155,
+          "own_over_crowd": 0.001456933955200287,
+          "own_over_stranger": 0.0055634099561553884,
+          "raw_over_crowd": -0.03301659860942108
+        },
+        {
+          "d": 2,
+          "n_people": 144962,
+          "ooc_hi": 0.003073997141718462,
+          "ooc_lo": 0.0027228419732548133,
+          "oos_hi": 0.004397051184883455,
+          "oos_lo": 0.004031423341176871,
+          "own_over_crowd": 0.0029015508713752807,
+          "own_over_stranger": 0.004218361761372175,
+          "raw_over_crowd": -0.4816847945707216
+        },
+        {
+          "d": 3,
+          "n_people": 142933,
+          "ooc_hi": 0.0023133344570908645,
+          "ooc_lo": 0.0019401562255568503,
+          "oos_hi": 0.003499886054054537,
+          "oos_lo": 0.0031137727150535614,
+          "own_over_crowd": 0.0021300046266405927,
+          "own_over_stranger": 0.0033047478760115574,
+          "raw_over_crowd": -0.514549619611233
+        }
+      ],
+      "by_trace": [
+        {
+          "bin": "0",
+          "n_cells": 16171,
+          "own_over_crowd": 0.0
+        },
+        {
+          "bin": "1-2",
+          "n_cells": 226047,
+          "own_over_crowd": 0.006335611149209522
+        },
+        {
+          "bin": "3-5",
+          "n_cells": 149315,
+          "own_over_crowd": 0.012593011143471482
+        },
+        {
+          "bin": "6-9",
+          "n_cells": 28171,
+          "own_over_crowd": 0.013330099121113105
+        },
+        {
+          "bin": "10+",
+          "n_cells": 163677,
+          "own_over_crowd": 0.0022585826298294445
+        }
+      ],
+      "c_hat": 0.0,
+      "c_pooled": 0.75,
+      "counts": {
+        "B": 2000,
+        "D": 4,
+        "a_grid": [
+          0.5,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256
+        ],
+        "a_hat": 32.0,
+        "m": 0.000136,
+        "median_trace_per_dim": 3.0,
+        "min_trace": 1,
+        "n_heldout": 5709058,
+        "n_people": 150595,
+        "n_refused": 0,
+        "n_rows": 11524300,
+        "n_shuffle": 200,
+        "n_strangers": 20,
+        "n_strangers_shuffle": null,
+        "n_trace": 5815242
+      },
+      "loss": {
+        "crowd": 0.6708567700200762,
+        "general": 0.6708567700200762,
+        "own_plus": 0.667208287435702,
+        "own_plus2": 0.667208287435702,
+        "own_raw": 0.8327630261158226,
+        "pooled": 0.6697189359511895,
+        "specific": 0.6670946826657801,
+        "stranger_plus": 0.6740912138646719
+      },
+      "own_over_crowd": {
+        "d": 0.0036484825843740238,
+        "hi": 0.003750555856419921,
+        "lo": 0.003542236292428368
+      },
+      "own_over_general": {
+        "d": 0.003648482584374027,
+        "hi": 0.0037505558564199246,
+        "lo": 0.003542236292428371
+      },
+      "own_over_stranger": {
+        "d": 0.0068829264289698095,
+        "hi": 0.006988742902607793,
+        "lo": 0.006772049290053814
+      },
+      "raw_over_crowd": {
+        "d": -0.16190625609574663,
+        "hi": -0.1606789012559668,
+        "lo": -0.1631782943710257
+      },
+      "shuffles": {
+        "own_beats_crowd": {
+          "met": 0,
+          "n": 200
+        },
+        "own_beats_stranger": {
+          "met": 3,
+          "n": 200
+        },
+        "own_dimension_beats_general": {
+          "met": 0,
+          "n": 200
+        }
+      },
+      "specific_over_pooled": {
+        "d": 0.0026242532854093437,
+        "hi": 0.0027203672288399943,
+        "lo": 0.0025235586830529874
+      },
+      "verdicts": {
+        "own_beats_crowd": {
+          "reason": "own_over_crowd interval [0.00354, 0.00375], m 0.00014, shuffles met 0 of 200",
+          "verdict": "met"
+        },
+        "own_beats_stranger": {
+          "reason": "own_over_stranger interval [0.00677, 0.00699], m 0.00014, shuffles met 3 of 200",
+          "verdict": "met"
+        },
+        "own_dimension_beats_general": {
+          "reason": "specific_over_pooled interval [0.00252, 0.00272], m 0.00014, shuffles met 0 of 200",
+          "verdict": "met"
+        }
+      }
+    },
+    "label": "held back, not later",
+    "seed": 41,
+    "unit": "HLF2-OWN1-half1",
+    "verdicts": {
+      "own_beats_crowd": {
+        "reason": "own_over_crowd interval [0.00354, 0.00375], m 0.00014, shuffles met 0 of 200",
+        "verdict": "met"
+      },
+      "own_beats_stranger": {
+        "reason": "own_over_stranger interval [0.00677, 0.00699], m 0.00014, shuffles met 3 of 200",
+        "verdict": "met"
+      }
+    }
+  },
+  "terminal_sha256": "6edffda19f6b9f65fa6e26db4f1f3d335cb5b20bc227d9ceefee33d93c31d330",
+  "review_sha256": "61aa88ef7b1c5e7b91ba855428d31d3b9ae63833f89a5c17a2278cc7e5ecca92",
+  "cpu_seconds": 345.203125
+}

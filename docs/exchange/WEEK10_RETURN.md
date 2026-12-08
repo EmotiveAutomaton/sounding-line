@@ -1,4 +1,4 @@
-The qualified roster ran dry at 18:52 PST on December 7. Both Gear 2 lanes are available for qualified work. Block 62 has two workstation half-sample checks and one extended shuffle. Spark has no qualified sealed unit. Zero earlier reports are missing.
+The qualified roster ran dry at 18:52 PST on December 7. Both Gear 2 lanes are available for qualified work. Both workstation half-sample checks landed. The extended shuffle is running in Block 62. Spark has no qualified sealed unit. Zero earlier reports are missing.
 
 ## December 7 · Curator return
 
@@ -44,8 +44,8 @@ Each link identifies the disposition for one completed unit or attempt, includin
 | OWN1-all, by-count and by-dimension | Landed from one call. All tables are labelled “held back, not later”. [OWN1 report and released table](r48/W10-OWN1-all-heldback-b2.md) |
 | OWN1 in-time and SEN2-OWN1 first-session trace | Blocked, data thread. Requires documented session order. |
 | CAL1 short-day and skipped-history calibrations | Blocked at the registered source shape. PID1 0063 and 0070 cannot fit the seven-day window. The four SHF1 two-prompt calibrations and skipped-history short-calendar forms require a matching registered simulator from implementation. |
-| HLF2-OWN1-half0 and half1 | Running in Block 62 on the workstation. |
-| NUL11-OWN1-traces | Qualified in Block 62 for 2,000 whole-trace shuffles. The dispatcher starts it when shared memory permits. |
+| HLF2-OWN1-half0 and half1 | Landed. Both registered comparisons and the near-even guard met in [half 0](r48/W10-HLF2-OWN1-half0.md) and [half 1](r48/W10-HLF2-OWN1-half1.md). |
+| NUL11-OWN1-traces | Running in Block 62 on the workstation, 2,000 whole-trace shuffles. |
 | HLF2-THM1 | Blocked at source, no participant key for hashing. |
 | LAT1 0026, 0044 and 0053 | Source review landed. No ordered-day unit qualifies. |
 | ESST | Monday table landed. Tuesday refresh is blocked on its scheduled update, Sounding Line, December 8 at 14:00 UTC. |

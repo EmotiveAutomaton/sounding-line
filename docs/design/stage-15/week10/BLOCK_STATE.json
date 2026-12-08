@@ -7861,12 +7861,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-HLF2-OWN1-half0.md",
           "review": ".agent-state/drive-20261205/week10/reviews/HLF2-OWN1-half0.json",
           "review_sha256": "fb14a5bc0e6b3164337dea87c7cbcb0d880a09cf11d4c4bcc6ef10a6d6c186a6",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "HLF2-OWN1-half0",
-          "state": "orphan",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W10-HLF2-OWN1-half0.md"
         },
         {
@@ -7896,12 +7896,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-HLF2-OWN1-half1.md",
           "review": ".agent-state/drive-20261205/week10/reviews/HLF2-OWN1-half1.json",
           "review_sha256": "61aa88ef7b1c5e7b91ba855428d31d3b9ae63833f89a5c17a2278cc7e5ecca92",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "HLF2-OWN1-half1",
-          "state": "orphan",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W10-HLF2-OWN1-half1.md"
         },
         {
@@ -7936,7 +7936,7 @@
           "review_sha256": "f1084614ea64bd62a5e1f9d3349309ab8950f074bda0521f209e08aecdd94f98",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "NUL11-OWN1-traces",
-          "state": "queued",
+          "state": "orphan",
           "expected_report": "docs/exchange/r48/W10-NUL11-OWN1-traces.md"
         }
       ],
@@ -7945,14 +7945,14 @@
       "sealed": []
     }
   },
-  "as_of": "2026-12-08T03:51:26.262879+00:00",
+  "as_of": "2026-12-08T03:57:21.473290+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 5659.0625,
     "ESST": 0.0,
     "GAP1": 4.8125,
     "GEN1": 2209.421875,
-    "HLF2": 2184.421875,
+    "HLF2": 2876.5625,
     "LAT1": 1747.734375,
     "LEK1": 29.265625,
     "MNP1": 22000.0,
@@ -7980,7 +7980,7 @@
     "ESST": 0.0,
     "GAP1": 4.8125,
     "GEN1": 2209.421875,
-    "HLF2": 2184.421875,
+    "HLF2": 2876.5625,
     "LAT1": 1747.734375,
     "LEK1": 29.265625,
     "MNP1": 0.0,
@@ -8003,15 +8003,14 @@
     "WK10T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "HLF2-OWN1-half0": 4000,
-    "HLF2-OWN1-half1": 4000
+    "NUL11-OWN1-traces": 16000
   },
   "ceiling": 3700000,
   "sealed_calls_used": 11,
   "sealed_calls_available": 3,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 20469.689068266667,
-  "week10_slot_minutes_since_open": 1365.0114452166667,
+  "nominal_slot_minutes_since_open": 20517.050456399997,
+  "week10_slot_minutes_since_open": 1375.01031175,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
