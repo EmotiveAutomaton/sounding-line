@@ -95306,3 +95306,159 @@ Review the complete set of prompt ratings against the source methods, routing an
 Do earlier shortfalls predict today's feeling better than their mirror in time? The two daily pairs had no jointly answered row. The three momentary pairs each had 6,721 jointly observed person-days, but nobody had both required seven-day windows. No primary interval or shuffled result was estimable. Within-form pairs with supported seven-day windows = 0.
 
 Average within person and study day. Compare 7-day totals ending two days before and starting two days after the rated day. Use held-out people, 2,000 whole-person resamples and 200 within-person shuffles. The total starting yesterday, the difference in lag weights and next-day fits are descriptive. Preference for company measures a current desire. Productivity, self-esteem and stress were daily ratings. The observation period and gaps limit the skipped-day test. [Report and table](docs/exchange/r48/W10-LAT1-0076.md).
+
+### S15-W10-LAT1-0037
+
+Does a history of low confidence in quitting smoking help predict present feelings? All 14 comparisons were descriptive. Each had 49 people with matched windows, below the registered floor of 100. For anger, the gain in predictive skill was 0.00057 [-0.00570, 0.00767]. The rule passed in 6 of 200 shuffled copies for this comparison. Earlier versus mirrored future history for anger = 0.0005685671629329647 [-0.005703521340118649, 0.007670403705515398].
+
+Reverse confidence in quitting smoking for shortfall. Average only jointly answered ratings within person and study day. Compare seven-day histories on each side of the rated day, leaving out each adjacent day. Use 2,000 whole-person resamples and 200 within-person shuffles. The first feeling in the binding supplies the example. All comparisons, including the next-day descriptions, appear in the table. Confidence about quitting is specific to smoking. This diary cannot establish general competence or whether someone later quit. The shortfall and feeling are self-reported. Feeling can influence a later rating of the shortfall. [Report and table](docs/exchange/r48/W10-LAT1-0037.md).
+
+### S15-W10-LAT1-0015
+
+Does a history of unmet learning goals help predict present feelings? All 2 comparisons were descriptive. Each had 66 people with matched windows, below the registered floor of 100. For positive affect, the gain in predictive skill was 0.00952 [-0.00622, 0.02221]. The rule passed in 13 of 200 shuffled copies for this comparison. Earlier versus mirrored future history for positive affect = 0.009517572953076092 [-0.006215068173982532, 0.02221473921422108].
+
+Reverse attainment of self-set learning goals for shortfall. Average only jointly answered ratings within person and study day. Compare seven-day histories on each side of the rated day, leaving out each adjacent day. Use 2,000 whole-person resamples and 200 within-person shuffles. The first feeling in the binding supplies the example. All comparisons, including the next-day descriptions, appear in the table. Goal attainment depends on goal difficulty and available time. The affect scores are the provider’s daily means. The shortfall and feeling are self-reported. Feeling can influence a later rating of the shortfall. [Report and table](docs/exchange/r48/W10-LAT1-0015.md).
+
+
+### S15-W10-LAT1-0003
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The diary rates feelings, the stressfulness of events and the frequency of communication. No original prompt item separately rates felt belonging, respect, autonomy or mastery. The composite describes social functioning. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0003.md).
+
+### S15-W10-LAT1-0004
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The diary counts people contacted and asks about stress, feelings and recent personality states. Contact counts do not establish how connected a participant felt. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0004.md).
+
+### S15-W10-LAT1-0010
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The diary rates feelings and the pleasantness of an intervening event. The study-period indicator marks exposure to the study conditions. Neither supplies an independently rated need shortfall. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0010.md).
+
+### S15-W10-LAT1-0014
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The diary measures motor interference, walking and speaking, self-care and mood in Parkinson’s disease. Its activity item asks whether the respondent could do the activity unhindered. The provider classifies it as general motor function. Treating symptom interference as a felt competence or autonomy shortfall would require an additional proxy. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0014.md).
+
+### S15-W10-LAT1-0023
+
+Can this diary compare earlier personal need shortfalls with a later feeling? These items ask whether mood or thoughts needed regulation, whether a stressor occurred and whether the respondent felt overwhelmed. They do not ask whether the respondent could choose or master the activity. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0023.md).
+
+### S15-W10-LAT1-0035
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The diary rates pressure to drink, conflict, perceived capacity to delay gratification and mood. It records neither an unwanted action taken under pressure nor a directly rated shortfall in choice, belonging, respect or achievement. Using self-control as a competence measure would broaden this binding. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0035.md).
+
+### S15-W10-LAT1-0042
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The original social ratings describe the respondent’s own dominance and warmth during an interaction. The other ratings describe current or interaction-specific feelings, including feeling confident. The survey does not separately rate respect received, connection felt or success at a named task. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0042.md).
+
+### S15-W10-LAT1-0043
+
+Can this diary compare earlier personal need shortfalls with a later feeling? This sample rates the respondent’s own dominance and warmth during an interaction, alongside current and interaction-specific feelings. The social ratings do not establish respect received or connection felt. Current confidence has no named task or achievement referent. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0043.md).
+
+### S15-W10-LAT1-0050
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The respondent reports giving help, the effort required and whether an interaction occurred. The questionnaire also measures mood. Giving help and having contact do not establish the respondent’s own need satisfaction. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0050.md).
+
+### S15-W10-LAT1-0051
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The diary rates the obligation to be available by phone, concentration demands, company and mood. The obligation item measures social pressure. The diary does not ask whether the participant acted against their wishes or could choose what they did. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0051.md).
+
+### S15-W10-LAT1-0066
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The activity and symptom diary rates the amount of assistance required for cleanup, its practical components and daily feelings. Actual assistance with a physical task does not establish discretion over the task, felt social connection or self-rated mastery. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0066.md).
+
+### S15-W10-LAT1-0073
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The questionnaire measures how current emotions interfere with tasks and asks about guilt and shame about those emotions. The interpersonal items document attempts at comfort and coping advice. They supply neither an independent mastery rating nor a rating of felt connection. The registered comparison has no eligible pair. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0073.md).
+
+
+### S15-W10-LAT1-0055
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The evening items describe the family as a group. The momentary cohesion item's assessed person and scale direction could not be verified. Neither form documents support personally received. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0055.md).
+
+
+### S15-W10-LAT1-0033
+
+Does a history of low acceptance or support predict how a person feels? The 14 pairs had between 40 and 40 people with both windows. All were below the decision floor of 100. For energy, 40 people yielded a gain of 0.00363 [-0.00637, 0.01192]. The rule met in 6 of 200 shuffled copies. Earlier versus mirrored future history for feeling energetic = 0.003626876676569246 [-0.006368831838936319, 0.011923750541924618].
+
+Reverse the 0–100 acceptance or support rating. Pair it with each independently answered feeling within the original occasion, then average by person and day. Compare equal 7-day windows with the adjacent day removed. Use 2,000 whole-person resamples and 200 within-person shuffles. Energy was first in the binding. The table includes the next-day descriptions. Respondents recalled the time since the previous survey. A skipped occasion may be absent. Mood can influence later ratings of acceptance. The separate threat, judgment or intimidation item does not isolate respect. [Report and table](docs/exchange/r48/W10-LAT1-0033.md).
+
+
+### S15-W10-LAT1-0049
+
+Can this diary compare earlier personal need shortfalls with a later feeling? The questionnaire records help given, its effort, social contact and mood. It has no independent rating of the respondent's own need satisfaction. Verified same-occasion need and independent feeling pairs = 0.
+
+Check the complete original field dictionary, the documented person and construct each item refers to, its form and the original table header. Verify the edition against the archive and the earlier inventory. Use questionnaire documentation without inspecting participants' answers for this census. This source cannot identify the registered past-versus-future comparison. The field census leaves the size and direction of that relationship unknown. [Report and table](docs/exchange/r48/W10-LAT1-0049.md).
+
+<!-- December 7 diary timing and coverage -->
+### December 7 · Which additional diaries can test whether an earlier shortfall predicts a later feeling?
+
+We compared the predictive gains for seven-day histories before and after the rated feeling. At least 100 people with both windows are required. The examples below use the first feeling in each binding. The interval is the 95% whole-person bootstrap interval. The final column counts rule passes in 200 within-person shuffles.
+
+| Source and feeling | Eligible / source people | Gain [95% interval] | Shuffled passes |
+|---|---:|---:|---:|
+| [0037](docs/exchange/r48/W10-LAT1-0037.md), anger | 49 / 52 | 0.00057 [−0.00570, 0.00767] | 6 |
+| [0015](docs/exchange/r48/W10-LAT1-0015.md), positive affect | 66 / 72 | 0.00952 [−0.00622, 0.02221] | 13 |
+
+The 14 pairs had between 40 and 40 people with both windows. All were below the decision floor of 100. For energy, 40 people yielded a gain of 0.00363 [-0.00637, 0.01192]. The rule met in 6 of 200 shuffled copies. [Diary 0033](docs/exchange/r48/W10-LAT1-0033.md).
+
+**Curator roll-up.** These samples bound what the timing test can establish. Each is too small for a verdict. The 23 dated participants in diary 0028 had spans of seven days or less, too short for the primary comparison. Source review identified 14 additional questionnaires without a verified independent need and feeling pair under this registration. These are source limitations. The individual reports and tables identify which rating is missing. [Source-by-source register](docs/exchange/WEEK10_RETURN.md).
+<!-- end December 7 diary timing and coverage -->
+
+### S15-W10-LAT1-0028
+
+Can the Contreras diary observe the same person across both time windows? Zero of 23 people had a possible target day. The two seven-day windows and a central day require a span of at least 15 days. Closeness and ability to manage problems share a prompt with sadness. People whose calendar could contain the two registered windows = 0.
+
+Compute each person’s first and last original study days and count observed days at least seven days from each endpoint. This is an upper bound before any additional requirement for joint ratings. The original sources do not bind the stored numeric endpoints. Their English and Spanish versions also disagree about the usefulness item. The calendar bound is independent of those rating codes. [Report and table](docs/exchange/r48/W10-LAT1-0028.md).
+
+
+### S15-W10-TRN3-rehearsal
+
+Can the sealed atlas entry recover five planted trait and need pairings on invented writers? All five planted contrasts exceeded their permutation bands. The pooled interval lay above zero. The installed disclosure gate accepted the fine form. Mean paired-minus-other contrast on invented writers = 0.7446493488876831 [0.6548938872146478, 0.7541605652469658].
+
+Fit 32 topics in five folds. Use outside profiles, 2,000 whole-writer resamples and 200 permutations. [Atlas binding](../../design/stage-15/week10/TRN3_ATLAS_BINDING.md). The test uses invented topic clusters with known associations. Evidence about real writers comes from the separate research call. [Report and table](docs/exchange/r48/W10-TRN3-rehearsal.md).
+
+
+### S15-W10-TRN3-research
+
+Do readers’ need marks recover the proposed trait pairings in writers’ topics? The pooled contrast was -0.0574, with a 95% interval of [-0.0964, -0.0307]. 0 of 200 shuffled copies met the diagonal rule. The individual readings were Openness and Competence (missed), Neuroticism and Stress (missed), Extraversion and Respect (undecided), Agreeableness and Belonging (missed), Conscientiousness and Meaning (missed). Mean paired-minus-other contrast = -0.057377757566273724 [-0.09639039834822384, -0.03071550472304266].
+
+Fit 32 topics in five writer folds using only base vectors. Four needs come from readers’ marks in the external atlas. Stress uses its mean worry score. For each trait, subtract the mean absolute correlation with its four other needs from its correlation with the proposed need. Average the five contrasts. Intervals use 2,000 whole-writer resamples. The null comparison uses 200 writer permutations. Schwartz et al. (2013) predicted traits from social-media vocabulary and topics. [Earlier study](https://doi.org/10.1371/journal.pone.0073791) · [Atlas and field binding](docs/design/stage-15/week10/TRN3_ATLAS_BINDING.md). The atlas assigns profiles from a different body of writing to one site's topics. Seven regions lack the four reader shares. Worry is model-scored. The same 868 writers contributed to TRN1 and TRN3. [Report and table](docs/exchange/r48/W10-TRN3-research.md).
+
+The table compares each trait’s proposed need with its other four needs in the same 868 writers. Intervals resample whole writers.
+
+| Contrast | Estimate [95% interval] | Met in 200 writer shuffles | Reading |
+|---|---:|---:|---|
+| Mean paired-minus-other contrast | -0.0574 [-0.0964, -0.0307] | 0 | missed |
+| Openness and Competence | -0.1564 [-0.2521, -0.0684] | 0 | missed |
+| Neuroticism and Stress | 0.0051 [-0.0800, 0.0560] | 0 | missed |
+| Extraversion and Respect | 0.0333 [-0.0250, 0.0835] | 0 | undecided |
+| Agreeableness and Belonging | -0.0181 [-0.1002, 0.0482] | 1 | missed |
+| Conscientiousness and Meaning | -0.1508 [-0.2522, -0.0660] | 0 | missed |
+
+For the essay, both measurements on this writer roster miss the pooled advantage. The available positive diary comparison concerns directly rated needs during interactions. The two writing measurements share their participants. [Round 41 theory record](docs/theory/README.md#round-41--do-a-writers-topics-reveal-the-proposed-traitneed-pairing).
+
+**Curator roll-up.** Round 41, traits and needs (essay 3.1). Do proposed trait pairings reappear when readers supply topic profiles? Narrows. The pooled pairing missed the registered margin in these writers. The essay can describe the contrast between written topics and directly rated diary needs. Keep the two sources separate in the Tuesday table. The writing evidence does not support a one-to-one public claim. Curator decision required: No. [Full released report](docs/exchange/r48/W10-TRN3-research.md).

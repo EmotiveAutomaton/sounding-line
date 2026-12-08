@@ -432,12 +432,15 @@ The first row compares each of five traits with its proposed need against that t
 | Measure | Estimate [95% whole-writer interval] | Contributors | Reading |
 |---|---:|---:|---|
 | Mean paired-minus-other topic association | −0.0265 [−0.0657, −0.0003] | 868 writers | Missed the calibrated margin of 0.0582 |
+| Mean paired-minus-other topic association using the external atlas | -0.0574 [-0.0964, -0.0307] | 868 writers | Missed the same 0.0582 margin |
 | Mean paired-minus-other association with directly rated needs | 0.0595 [0.0338, 0.0804] | 1,578 diary participants | Met on interaction prompts |
 | Repeatable personal responses to need shortfall | 0 of 4 slopes passed the 0.70 reliability floor | 324 people with estimates in both halves | Trait associations could not be interpreted |
 | Rank of the proposed trait–need pairing among 120 assignments | 43 [7, 86] | 868 writers | Descriptive |
 | Added predictive skill from topics or tags, ten tests across five traits | All ten intervals included zero | 868 writers | All ten missed their calibrated gain |
 | Association of a sentence-start pause with topic change | 0.0401 [0.0135, 0.0633] | 52 writers | Descriptive |
 | Excess topic purity between pauses, two-second threshold | −0.00236 [−0.00386, −0.00074] | 61 writers | Descriptive |
+
+Applying the reader-marked atlas to the same writers also missed the proposed ordering. The average association with a designated need fell below the average magnitude of the other four associations. This comparison measures how writing maps onto outside topic profiles. The writers’ own need ratings were unavailable, and stress was represented by predicted worry. [External atlas comparison](../exchange/r48/W10-TRN3-research.md).
 
 A separate diary measured rated needs directly. The mean paired advantage was 0.0595 [0.0338, 0.0804] among 1,578 people. Extraversion with Respect and Neuroticism with Stress met the individual criteria. Openness with Competence and Agreeableness with Belonging remained undecided. The study addresses average experiences during interactions. In the separate test of how shortfalls affected each person, 324 people had estimable responses in both chronological halves. Even the highest upper confidence limit for corrected repeatability was 0.504. This diary leaves the proposed trait differences in personal weights unresolved. [Personal-slope report](../exchange/r48/W10-TRD1-slopes.md). The participant-half decisions on the mean contrast were met, met. The extended shuffle decision was met. These checks reuse the same respondents. [Participant halves](../exchange/r48/W10-HLF2-TRD1-diagonal.md) · [Extended shuffle](../exchange/r48/W10-NUL11-TRD1-diagonal.md). [Direct diary comparison](../exchange/r48/W10-TRD1-levels-routing1.md).
 

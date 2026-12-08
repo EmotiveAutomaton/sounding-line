@@ -1,5 +1,7 @@
 # TODO: the study queue
 
+December 7, Block 56. TRN3 finished at 18:52 PST. The proposed trait pairing missed the margin on the writer roster. No follow-up qualified. OWN1 still needs verified session order. The next essay-table deadline is Tuesday at 14:00 UTC. [Research report](docs/exchange/r48/W10-TRN3-research.md).
+
 December 7. Diary 0076 finished in Block 49. Twenty-one other editions remain under source review. The archive has the open questions about the response scales in 0033 and 0055 and the edition for 0049. OWN1 needs session order and TRN3 awaits ATLAS41.json. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
 
 

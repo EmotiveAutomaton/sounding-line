@@ -7676,12 +7676,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W10-TRN3-research.md",
           "review": ".agent-state/drive-20261205/week10/reviews/TRN3-research.json",
           "review_sha256": "50c85608d9abed5969c6507c4183a28e0c37255a4433f98410e4c5fc0c79ee91",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TRN3-research",
-          "state": "orphan",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W10-TRN3-research.md"
         }
       ],
@@ -7700,16 +7700,18 @@
         },
         {
           "unit": "TRN3-research",
-          "state": "orphan",
-          "elapsed_seconds": null,
-          "launcher_exit": null,
-          "native_exit": null,
-          "released": []
+          "state": "complete",
+          "elapsed_seconds": 5180.206531999982,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
         }
       ]
     }
   },
-  "as_of": "2026-12-08T01:29:03.975294+00:00",
+  "as_of": "2026-12-08T03:00:56.141753+00:00",
   "charged_cpu_seconds_by_row": {
     "BRS1": 1013.03125,
     "CAL1": 5659.0625,
@@ -7733,7 +7735,7 @@
     "TRD1": 107.953125,
     "TRN1": 22000.0,
     "TRN2": 22000.0,
-    "TRN3": 2000.0,
+    "TRN3": 22000.0,
     "TUS1": 89.609375,
     "TXT1": 42000.0,
     "WK10T": 0.0
@@ -7766,15 +7768,13 @@
     "TXT1": 0.0,
     "WK10T": 0.0
   },
-  "open_reservations_cpu_seconds": {
-    "TRN3-research": 20000
-  },
+  "open_reservations_cpu_seconds": {},
   "ceiling": 3700000,
   "sealed_calls_used": 11,
   "sealed_calls_available": 3,
   "first_armed_utc": "2026-12-06T09:12:43.594867+00:00",
-  "nominal_slot_minutes_since_open": 19330.717390266665,
-  "week10_slot_minutes_since_open": 1268.8147787166668,
+  "nominal_slot_minutes_since_open": 20065.672918133332,
+  "week10_slot_minutes_since_open": 1352.499340066667,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

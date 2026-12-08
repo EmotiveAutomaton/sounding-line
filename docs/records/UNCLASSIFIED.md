@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2722 legacy records retained; 12 reviewed annotations; 2710 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2742 legacy records retained; 12 reviewed annotations; 2730 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1635,10 +1635,28 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-HLF2-TRD1-extraversion](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-extraversion.json) | unknown / unreviewed | unknown | split outcomes / none recorded | [original](../../FINDINGS.md#L95203) |
 | [S15-W10-HLF2-TRD1-neuroticism](../../results/phase_2_4_stage_15/WEEK10/HLF2-TRD1-neuroticism.json) | unknown / unreviewed | unknown | met in both halves / none recorded | [original](../../FINDINGS.md#L95209) |
 | [S15-W10-LAT1-0001](../../results/phase_2_4_stage_15/WEEK10/LAT1-0001.json) | unknown / unreviewed | unknown | 5 void / none recorded | [original](../../FINDINGS.md#L95271) |
+| [S15-W10-LAT1-0003](../../results/phase_2_4_stage_15/WEEK10/LAT1-0003.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95323) |
+| [S15-W10-LAT1-0004](../../results/phase_2_4_stage_15/WEEK10/LAT1-0004.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95329) |
+| [S15-W10-LAT1-0010](../../results/phase_2_4_stage_15/WEEK10/LAT1-0010.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95335) |
+| [S15-W10-LAT1-0014](../../results/phase_2_4_stage_15/WEEK10/LAT1-0014.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95341) |
+| [S15-W10-LAT1-0015](../../results/phase_2_4_stage_15/WEEK10/LAT1-0015.json) | unknown / unreviewed | unknown | descriptive, below the 100-person floor / none recorded | [original](../../FINDINGS.md#L95316) |
 | [S15-W10-LAT1-0022](../../results/phase_2_4_stage_15/WEEK10/LAT1-0022.json) | unknown / unreviewed | unknown | 27 void / none recorded | [original](../../FINDINGS.md#L95291) |
+| [S15-W10-LAT1-0023](../../results/phase_2_4_stage_15/WEEK10/LAT1-0023.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95347) |
+| [S15-W10-LAT1-0028](../../results/phase_2_4_stage_15/WEEK10/LAT1-0028.json) | unknown / unreviewed | unknown | void, insufficient calendar span / none recorded | [original](../../FINDINGS.md#L95431) |
+| [S15-W10-LAT1-0033](../../results/phase_2_4_stage_15/WEEK10/LAT1-0033.json) | unknown / unreviewed | unknown | below the 100-person floor / none recorded | [original](../../FINDINGS.md#L95403) |
+| [S15-W10-LAT1-0035](../../results/phase_2_4_stage_15/WEEK10/LAT1-0035.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95353) |
+| [S15-W10-LAT1-0037](../../results/phase_2_4_stage_15/WEEK10/LAT1-0037.json) | unknown / unreviewed | unknown | descriptive, below the 100-person floor / none recorded | [original](../../FINDINGS.md#L95310) |
+| [S15-W10-LAT1-0042](../../results/phase_2_4_stage_15/WEEK10/LAT1-0042.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95359) |
+| [S15-W10-LAT1-0043](../../results/phase_2_4_stage_15/WEEK10/LAT1-0043.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95365) |
+| [S15-W10-LAT1-0049](../../results/phase_2_4_stage_15/WEEK10/LAT1-0049.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95410) |
+| [S15-W10-LAT1-0050](../../results/phase_2_4_stage_15/WEEK10/LAT1-0050.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95371) |
+| [S15-W10-LAT1-0051](../../results/phase_2_4_stage_15/WEEK10/LAT1-0051.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95377) |
+| [S15-W10-LAT1-0055](../../results/phase_2_4_stage_15/WEEK10/LAT1-0055.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95396) |
 | [S15-W10-LAT1-0060](../../results/phase_2_4_stage_15/WEEK10/LAT1-0060.json) | unknown / unreviewed | unknown | 11 descriptive (under 100 eligible people), 4 void / none recorded | [original](../../FINDINGS.md#L95264) |
 | [S15-W10-LAT1-0061](../../results/phase_2_4_stage_15/WEEK10/LAT1-0061.json) | unknown / unreviewed | unknown | void, no eligible pair / none recorded | [original](../../FINDINGS.md#L95297) |
 | [S15-W10-LAT1-0062](../../results/phase_2_4_stage_15/WEEK10/LAT1-0062.json) | unknown / unreviewed | unknown | 21 void / none recorded | [original](../../FINDINGS.md#L95250) |
+| [S15-W10-LAT1-0066](../../results/phase_2_4_stage_15/WEEK10/LAT1-0066.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95383) |
+| [S15-W10-LAT1-0073](../../results/phase_2_4_stage_15/WEEK10/LAT1-0073.json) | unknown / unreviewed | unknown | void, no verified same-occasion pair / none recorded | [original](../../FINDINGS.md#L95389) |
 | [S15-W10-LAT1-0076](../../results/phase_2_4_stage_15/WEEK10/LAT1-0076.json) | unknown / unreviewed | unknown | 5 void / none recorded | [original](../../FINDINGS.md#L95304) |
 | [S15-W10-LEK1-0039](../../results/phase_2_4_stage_15/WEEK10/LEK1-0039.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94446) |
 | [S15-W10-LEK1-0040](../../results/phase_2_4_stage_15/WEEK10/LEK1-0040.json) | unknown / unreviewed | unknown | void; void / none recorded | [original](../../FINDINGS.md#L94452) |
@@ -1715,6 +1733,8 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W10-TRN1-research](../../results/phase_2_4_stage_15/WEEK10/TRN1-research.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L94281) |
 | [S15-W10-TRN2-rehearsal](../../results/phase_2_4_stage_15/WEEK10/TRN2-rehearsal.json) | unknown / unreviewed | unknown | target rehearsal passed / none recorded | [original](../../FINDINGS.md#L94311) |
 | [S15-W10-TRN2-research](../../results/phase_2_4_stage_15/WEEK10/TRN2-research.json) | unknown / unreviewed | unknown | descriptive rank / none recorded | [original](../../FINDINGS.md#L94407) |
+| [S15-W10-TRN3-rehearsal](../../results/phase_2_4_stage_15/WEEK10/TRN3-rehearsal.json) | unknown / unreviewed | unknown | target rehearsal passed / none recorded | [original](../../FINDINGS.md#L95438) |
+| [S15-W10-TRN3-research](../../results/phase_2_4_stage_15/WEEK10/TRN3-research.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L95445) |
 | [S15-W10-TUS1-corners-H](../../results/phase_2_4_stage_15/WEEK10/TUS1-corners-H.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L94596) |
 | [S15-W10-TUS1-corners-S](../../results/phase_2_4_stage_15/WEEK10/TUS1-corners-S.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../FINDINGS.md#L94602) |
 | [S15-W10-TUS1-product](../../results/phase_2_4_stage_15/WEEK10/TUS1-product.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../FINDINGS.md#L94590) |
