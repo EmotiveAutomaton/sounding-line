@@ -1,0 +1,51 @@
+{
+  "unit": "CAL4-GEN3-ugm",
+  "attempt": "CAL4-GEN3-ugm",
+  "completed": "2026-12-10T14:01:20.067719+00:00",
+  "terminal_sha256": "119d524f4b39874e2b8253a884ded5fcdb19e1ef064d9afc23f049538a437c81",
+  "cost_cpu_seconds": 22.703125,
+  "aggregate": {
+    "limit": "The offer alone estimates the within-player signal in this one-session game.",
+    "margin": 0.1,
+    "measured_within_play_signal_fraction": 0.7412605015129022,
+    "noise": 1.705514096980936,
+    "people": 201,
+    "script": "93b99bda6e69215f211d362b9770c021f9cd1b31871058d6f555ad5daa09dab3",
+    "trials": 20,
+    "unit": "CAL4-GEN3-ugm",
+    "worlds": [
+      {
+        "met": 5,
+        "plant": 0.0,
+        "shuffle_met": 1,
+        "shuffles": 2000,
+        "void": 0,
+        "worlds": 100
+      },
+      {
+        "met": 100,
+        "plant": 0.1,
+        "shuffle_met": 16,
+        "shuffles": 2000,
+        "void": 0,
+        "worlds": 100
+      },
+      {
+        "met": 100,
+        "plant": 0.2,
+        "shuffle_met": 31,
+        "shuffles": 2000,
+        "void": 0,
+        "worlds": 100
+      },
+      {
+        "met": 100,
+        "plant": 0.4,
+        "shuffle_met": 31,
+        "shuffles": 2000,
+        "void": 0,
+        "worlds": 100
+      }
+    ]
+  }
+}

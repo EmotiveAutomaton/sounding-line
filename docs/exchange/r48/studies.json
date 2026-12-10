@@ -9801,5 +9801,39 @@
     "withheld": "Released aggregate fits only. Individual play histories are omitted. The Round 42 bundle contains the fixed-rate and two-rate simulation sign patterns.",
     "headline": "peak / fsb_peak vs fsb held-out gain",
     "status": "released aggregates"
+  },
+  "W11-GEN3-pws-bind": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/GEN3-pws-bind.json",
+    "short": "Does PowerWash supply scheduled mood ratings beside within-session progress?",
+    "class": "P",
+    "question": "Does PowerWash supply scheduled mood ratings beside within-session progress?",
+    "prediction": "Only a scheduled well-being response with a comparable prior progress reading in the same session qualifies.",
+    "source": "PowerWash Simulator Research Edition, Vuorre and colleagues (2023), CC0 1.0.",
+    "sample": "9,622 people with scheduled prompt records; eligibility is reported separately.",
+    "method": "Bind all six prompt types, the server receipt clock and the within-job progression field. Break the sequence at an ambiguous interval, job change, progress reversal or session restart.",
+    "verdict": "source binding filed",
+    "basis": "Only the scheduled Wellbeing item is the registered rating. The rate is nonnegative within one job and compatible launch clock. Five observed well-being/rate pairs in a segment are required. Voluntary menu reports are excluded.",
+    "limit": "The server clock includes receipt delays. Whole-minute play age includes menus, and a change of job or ambiguous timing breaks a sequence.",
+    "withheld": "Only group summaries are filed. Participant keys and trial histories are absent. The closest actual-offer comparison is UGM1; the phone-game precedent is Rutledge et al. (2014).",
+    "headline": "People with five paired well-being prompts",
+    "status": "registered aggregate return"
+  },
+  "W11-CAL4-GEN3-ugm": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/CAL4-GEN3-ugm.json",
+    "short": "Can the offers-game kernel detect a planted older-offer effect?",
+    "class": "P",
+    "question": "Can the offers-game kernel detect a planted older-offer effect?",
+    "prediction": "False positives at most 0.10 and at least 0.50 recovery at the smallest plant. Use the greater of 0.10 and the null 95th percentile.",
+    "source": "Round 42 every-trial made world matched to Heffner, Son and FeldmanHall Study 1.",
+    "sample": "201 invented responders in each world, 20 trials per responder. The real source contributes only its shape and noise setting.",
+    "method": "Use the supplied every-trial world at the original responder count, trial length and observed current-offer signal share. Run the four registered plants with their original seeds.",
+    "verdict": "source calibration filed",
+    "basis": "The no-plant world met in 5 of 100 simulations and the smallest plant met in 100 of 100. The margin and shuffle counts are shown in the table.",
+    "limit": "The offer alone estimates the within-player signal in this one-session game.",
+    "withheld": "Only group summaries are filed. Participant keys and trial histories are absent. The closest actual-offer comparison is UGM1; the phone-game precedent is Rutledge et al. (2014).",
+    "headline": "Calibrated negative-lobe margin",
+    "status": "registered aggregate return"
   }
 }

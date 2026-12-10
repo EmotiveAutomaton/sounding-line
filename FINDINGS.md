@@ -95470,6 +95470,10 @@ For the essay, both measurements on this writer roster miss the pooled advantage
 
 Which interaction categories can the two diaries support? The selection rule was evaluated separately in both codebooks and both diaries. 0056 / supported activity categories = 3. The categories describe the interaction setting as reported by the same person. [Method and released figures](docs/exchange/r48/W11-ANG1-bind.md).
 
+### S15-W11-CAL4-GEN3-ugm
+
+Can the offers-game kernel detect a planted older-offer effect? The no-plant world met in 5 of 100 simulations and the smallest plant met in 100 of 100. The margin and shuffle counts are shown in the table. Calibrated negative-lobe margin = 0.1. The offer alone estimates the within-player signal in this one-session game. [Method and released figures](docs/exchange/r48/W11-CAL4-GEN3-ugm.md).
+
 ### S15-W11-GEN2-bands
 
 How does the timing of rewards predict ratings in the phone game? 2-2 — longer memory missed, negative lobe missed, shorter memory undecided. 3-3 — longer memory missed, negative lobe missed, shorter memory undecided. 4-5 — longer memory missed, negative lobe missed, shorter memory undecided. 6-7 — longer memory missed, negative lobe missed, shorter memory undecided. 8-294 — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. 2-2, prediction_error / shape = -0.21645275587436252 [-0.24320725513884936, -0.19170987462487388]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-bands.md).
@@ -95485,6 +95489,10 @@ How does the timing of rewards predict ratings in the phone game? all — longer
 ### S15-W11-GEN2-weights
 
 How does the timing of rewards predict ratings in the phone game? All three bases and both play halves are shown. The registered handoff assigns no directional verdict. Several memory curves can produce the same sign pattern. chosen, all, level_certain / weight = 0.07902630240976216 [0.07637038952826343, 0.08176440613844606]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-weights.md).
+
+### S15-W11-GEN3-pws-bind
+
+Does PowerWash supply scheduled mood ratings beside within-session progress? Only the scheduled Wellbeing item is the registered rating. The rate is nonnegative within one job and compatible launch clock. Five observed well-being/rate pairs in a segment are required. Voluntary menu reports are excluded. People with five paired well-being prompts = 1024. The server clock includes receipt delays. Whole-minute play age includes menus, and a change of job or ambiguous timing breaks a sequence. [Method and released figures](docs/exchange/r48/W11-GEN3-pws-bind.md).
 
 ### S15-W11-MNP2-rehearsal
 

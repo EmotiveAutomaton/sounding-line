@@ -10,6 +10,14 @@ Count activity types and first reported partner categories at interaction prompt
 
 [Report and table](../../../docs/exchange/r48/W11-ANG1-bind.md) · [Dated return](ANG1-bind.json)
 
+### S15-W11-CAL4-GEN3-ugm
+
+Can the offers-game kernel detect a planted older-offer effect? The no-plant world met in 5 of 100 simulations and the smallest plant met in 100 of 100. The margin and shuffle counts are shown in the table.
+
+Use the supplied every-trial world at the original responder count, trial length and observed current-offer signal share. Run the four registered plants with their original seeds. The offer alone estimates the within-player signal in this one-session game.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-GEN3-ugm.md) · [Dated return](CAL4-GEN3-ugm.json)
+
 ### S15-W11-GEN2-bands
 
 How does the timing of rewards predict ratings in the phone game? 2-2 — longer memory missed, negative lobe missed, shorter memory undecided. 3-3 — longer memory missed, negative lobe missed, shorter memory undecided. 4-5 — longer memory missed, negative lobe missed, shorter memory undecided. 6-7 — longer memory missed, negative lobe missed, shorter memory undecided. 8-294 — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate.
@@ -41,6 +49,14 @@ How does the timing of rewards predict ratings in the phone game? All three base
 Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here.
 
 [Report and table](../../../docs/exchange/r48/W11-GEN2-weights.md) · [Dated return](GEN2-weights.json)
+
+### S15-W11-GEN3-pws-bind
+
+Does PowerWash supply scheduled mood ratings beside within-session progress? Only the scheduled Wellbeing item is the registered rating. The rate is nonnegative within one job and compatible launch clock. Five observed well-being/rate pairs in a segment are required. Voluntary menu reports are excluded.
+
+Bind all six prompt types, the server receipt clock and the within-job progression field. Break the sequence at an ambiguous interval, job change, progress reversal or session restart. The server clock includes receipt delays. Whole-minute play age includes menus, and a change of job or ambiguous timing breaks a sequence.
+
+[Report and table](../../../docs/exchange/r48/W11-GEN3-pws-bind.md) · [Dated return](GEN3-pws-bind.json)
 
 ### S15-W11-MNP2-rehearsal
 

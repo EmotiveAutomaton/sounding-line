@@ -1,0 +1,25 @@
+{
+  "unit": "GEN3-pws-bind",
+  "attempt": "GEN3-pws-bind",
+  "completed": "2026-12-10T13:56:56.465102+00:00",
+  "terminal_sha256": "30f86f64f45d9e76f258f254cabf9f5072a960e3744f77f421e2c65d956c85f8",
+  "cost_cpu_seconds": 2.984375,
+  "aggregate": {
+    "decision": "Only the scheduled Wellbeing item is the registered rating. The rate is nonnegative within one job and compatible launch clock. Five observed well-being/rate pairs in a segment are required. Voluntary menu reports are excluded.",
+    "limit": "The server clock includes receipt delays. Whole-minute play age includes menus, and a change of job or ambiguous timing breaks a sequence.",
+    "people": 9622,
+    "people_with_five": 1024,
+    "prompt_rows": 702209,
+    "qualified_segments": 1622,
+    "six_types": {
+      "Autonomy": 72529,
+      "Competence": 71975,
+      "Enjoyment": 154152,
+      "Focus": 153453,
+      "Immersion": 72298,
+      "Wellbeing": 177802
+    },
+    "unit": "GEN3-pws-bind",
+    "wellbeing_with_rate": 110075
+  }
+}

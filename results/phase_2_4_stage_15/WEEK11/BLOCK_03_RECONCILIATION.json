@@ -1,0 +1,50 @@
+{
+  "block": 3,
+  "closed": "2026-12-10T13:26:51.992933+00:00",
+  "marker_sha256": "8831d48261c8ced12700bc59dc2c24d2d0ad95feb6dd700caf5f77d88f017817",
+  "review": "All six block dispositions have verified reports. Failed attempts keep their original receipts. The two binding reports use the documented clock repairs.",
+  "units": [
+    {
+      "unit": "ANG1-bind",
+      "block_outcome": "complete",
+      "filed_attempt": "ANG1-bind",
+      "report": "W11-ANG1-bind.md",
+      "final_receipt": "ea845d7a8ad9a9cbd1e899094d8ea4ae5b79ee8a916ef235da398c23cff5739a"
+    },
+    {
+      "unit": "GEN2-free",
+      "block_outcome": "complete",
+      "filed_attempt": "GEN2-free",
+      "report": "W11-GEN2-free.md",
+      "final_receipt": "a2877ef1a27783f1f9f2fac52114b43f5e5b1bc38bbc778c64ddddaabdad5073"
+    },
+    {
+      "unit": "GEN2-kernel",
+      "block_outcome": "complete",
+      "filed_attempt": "GEN2-kernel",
+      "report": "W11-GEN2-kernel.md",
+      "final_receipt": "c10b1b52d113a44263cd13a6f725ca5f2d2ff57f4635f349a8850fc64a733465"
+    },
+    {
+      "unit": "RGE1-bind",
+      "block_outcome": "failed",
+      "filed_attempt": "RGE1-bind-answered-h1",
+      "report": "W11-RGE1-bind.md",
+      "final_receipt": "d5b224fb743e32baa0a3274682c87fd067c668bb7bfd25d38f8991ce27e0533d"
+    },
+    {
+      "unit": "STR2-bind",
+      "block_outcome": "complete",
+      "filed_attempt": "STR2-bind",
+      "report": "W11-STR2-bind.md",
+      "final_receipt": "bb2bf797130cd78055b9aebfc0cb52344e6927d33ff370ce2d1fac88735e0ecc"
+    },
+    {
+      "unit": "TRC1-bind",
+      "block_outcome": "failed",
+      "filed_attempt": "TRC1-bind-clock2",
+      "report": "W11-TRC1-bind.md",
+      "final_receipt": "004315163c1469a15fc726fea65cd564efb79a52cfbf256755c557a5901d9af3"
+    }
+  ]
+}

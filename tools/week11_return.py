@@ -72,7 +72,7 @@ def render():
     charge=round(sum(snap['charged_cpu_seconds_by_row'].values()),2)
     working=[k for k,v in lives.items() if v in ('running','starting')];ready=[k for k,v in lives.items() if v=='queued']
     asof=snap['as_of'];h=asof[11:16]
-    output=[f'The Week 11 roster has not run dry. At {h} UTC on December 10, {len(working)} units had started in the active block and {len(ready)} were queued. Spark has no eligible research retry.','','# Round 42 · first Week 11 return','',
+    output=[f'The Week 11 roster has not run dry. At {h} UTC on December 10, {len(working)} active, {len(ready)} queued in the current block. Spark has no eligible research retry.','','# Round 42 · first Week 11 return','',
     'Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. GPU use and demographic columns are outside this sheet. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.','',
     '| Pinned input | SHA-256 |','|---|---|',f'| [Round 42 sheet](../design/stage-15/week11/SHEET_2026-12-09.md) | `{g.PACKET_SHA256}` |',f'| [Round 42 preflight bundle](../design/stage-15/week11/PREFLIGHT_2026-12-09_SL.zip) | `{g.BUNDLE_SHA256}` |','',
     'The current-sheet line in AGENTS.md reads as follows.','',next(l for l in (ROOT/'AGENTS.md').read_text('utf8').splitlines() if 'Current sheet: Week 11' in l),'',
