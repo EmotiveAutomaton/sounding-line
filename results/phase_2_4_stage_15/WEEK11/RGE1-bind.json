@@ -1,0 +1,162 @@
+{
+  "unit": "RGE1-bind",
+  "attempt": "RGE1-bind-answered-h1",
+  "completed": "2026-12-10T13:56:58.173064+00:00",
+  "terminal_sha256": "d5b224fb743e32baa0a3274682c87fd067c668bb7bfd25d38f8991ce27e0533d",
+  "cost_cpu_seconds": 2.515625,
+  "aggregate": {
+    "clock_audit": {
+      "0056": {
+        "excluded_people": 7,
+        "input_rows": 29512,
+        "people_with_clock": 320,
+        "source": "Week 7 answered-prompt clock as used by SET10 and INV4"
+      },
+      "0057": {
+        "excluded_people": 69,
+        "input_rows": 64810,
+        "people_with_clock": 2203,
+        "source": "Week 7 answered-prompt clock as used by SET10 and INV4"
+      },
+      "0062": {
+        "ambiguous_duplicate": 0,
+        "input_rows": 13880,
+        "missing_or_nonintegral": 0,
+        "usable_rows": 13880
+      },
+      "0072": {
+        "ambiguous_duplicate": 0,
+        "input_rows": 7747,
+        "missing_or_nonintegral": 0,
+        "usable_rows": 7747
+      }
+    },
+    "decision": "Interactions are ordered by the previously verified answered-prompt clock. The 0056 source supports only its partial descriptive table.",
+    "diaries": {
+      "0056": {
+        "anger_at_floor": 0.7907850032782977,
+        "connection": "No connection measure; partial descriptive table only",
+        "episode_pairs": 2179,
+        "episode_people": 245,
+        "item_support": {
+          "int_angry": {
+            "people": 316,
+            "rows": 17538
+          },
+          "int_sad": {
+            "people": 316,
+            "rows": 17538
+          },
+          "status_admired": {
+            "people": 316,
+            "rows": 17538
+          },
+          "status_criticised": {
+            "people": 316,
+            "rows": 17538
+          },
+          "status_respected": {
+            "people": 316,
+            "rows": 17538
+          }
+        },
+        "pairs": 16777,
+        "pairs_people": 305,
+        "people": 316,
+        "respect_at_ceiling": 0.01627227752279907,
+        "rows": 17538
+      },
+      "0057": {
+        "anger_at_floor": 0.7766286257727056,
+        "connection": "comfort",
+        "episode_pairs": 4085,
+        "episode_people": 1017,
+        "item_support": {
+          "comfort": {
+            "people": 2122,
+            "rows": 38458
+          },
+          "int_angry": {
+            "people": 2122,
+            "rows": 38458
+          },
+          "int_excluded": {
+            "people": 2122,
+            "rows": 38458
+          },
+          "int_sad": {
+            "people": 2122,
+            "rows": 38458
+          },
+          "status_admired": {
+            "people": 2122,
+            "rows": 38458
+          },
+          "status_criticised": {
+            "people": 2122,
+            "rows": 38458
+          },
+          "status_respected": {
+            "people": 2122,
+            "rows": 38458
+          }
+        },
+        "pairs": 33648,
+        "pairs_people": 1813,
+        "people": 2122,
+        "respect_at_ceiling": 0.010936757013789824,
+        "rows": 38458
+      },
+      "0062": {
+        "complete_person_days": 2293,
+        "consecutive_pairs": 1582,
+        "item_support": {
+          "angry_daily": {
+            "people": 307,
+            "rows": 2295
+          },
+          "connected": {
+            "people": 307,
+            "rows": 2307
+          },
+          "sad_daily": {
+            "people": 307,
+            "rows": 2295
+          },
+          "unappreciated": {
+            "people": 307,
+            "rows": 2299
+          }
+        },
+        "paired_people": 254,
+        "people": 307
+      },
+      "0072": {
+        "complete_person_days": 7636,
+        "consecutive_pairs": 6010,
+        "item_support": {
+          "connected": {
+            "people": 554,
+            "rows": 7648
+          },
+          "parent_angry": {
+            "people": 553,
+            "rows": 7642
+          },
+          "parent_sad": {
+            "people": 552,
+            "rows": 7641
+          },
+          "unappreciated": {
+            "people": 553,
+            "rows": 7642
+          }
+        },
+        "paired_people": 512,
+        "people": 552
+      }
+    },
+    "source_class": "P",
+    "unit": "RGE1-bind-answered-h1"
+  }
+}

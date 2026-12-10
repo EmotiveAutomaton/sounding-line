@@ -9550,3 +9550,9 @@ died on the way and must stay dead.
 - **Mine, in order:** the two general-queue stages' write-through when they land; the post-run items still open (m: an ease ruler validated on known-answer renderings; o: the echo rule; u: the twin-abstention clause; v: the integrity runners' cell override; l: ease crossed within a route type; t: the source gate re-measured on the repaired text; b: a same-family second checkpoint that passes the gate); the two-pass Stage-3 curator packet if he wants it separate; the design-lint residue on six headers (TODO); the commit when he authorizes it. The pre-Phase-2.4 owed builds (the 9-action BST rebuild, G130c floor decomposition, G94 Taramsa, G97 maker-as-random-effect, the specification-percentile function) remain in `TODO.md`'s backlog, superseded in priority by the Stage-3 endgame.
 - **The one-maker-many-kinds corpus problem** stands (CROSSNEWS pseudo-documents only;
   Guardian small; CMCC request-only); the program's G133 commissioned pilot leads this thread.
+
+<!-- Round 42 released units -->
+## Current campaign · Round 42
+
+Week 10 is closed. [Week 11 return and unit roster](exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
+<!-- End Round 42 released units -->

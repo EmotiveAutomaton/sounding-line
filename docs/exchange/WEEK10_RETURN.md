@@ -1,5 +1,9 @@
 The qualified Week 10 roster ran dry at 00:56 PST on December 8 after the 0044 source check. The workstation and Spark both have free Gear 2 slots. Zero earlier reports are missing.
 
+## Week 10 closure
+
+The [closing table](WEEK10_CLOSING_TABLE.md) was filed when Week 11 opened. No job remained in flight. The remaining CAL1 short-diary simulators were withdrawn.
+
 ## December 7 · Curator return
 
 **OWN1 — held back, not later.** The all-visitor, count-band and per-dimension tables landed from one call at 19:47 PST. Both registered comparisons met. The held-back choices of 301,689 browser fingerprints were more predictable from their own traces than from the crowd or a stranger. On intervention, where the crowd rate was nearest one half (0.4550), the gain over the crowd was 0.001499 nats per choice [0.001394, 0.001602]. The split is not in time, so the result shows that her own choices tell her other choices and does not show that earlier ones tell later ones. [OWN1 report and released table](r48/W10-OWN1-all-heldback-b2.md).

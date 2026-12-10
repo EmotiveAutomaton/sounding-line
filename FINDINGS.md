@@ -95462,3 +95462,67 @@ The table compares each trait’s proposed need with its other four needs in the
 For the essay, both measurements on this writer roster miss the pooled advantage. The available positive diary comparison concerns directly rated needs during interactions. The two writing measurements share their participants. [Round 41 theory record](docs/theory/README.md#round-41--do-a-writers-topics-reveal-the-proposed-traitneed-pairing).
 
 **Curator roll-up.** Round 41, traits and needs (essay 3.1). Do proposed trait pairings reappear when readers supply topic profiles? Narrows. The pooled pairing missed the registered margin in these writers. The essay can describe the contrast between written topics and directly rated diary needs. Keep the two sources separate in the Tuesday table. The writing evidence does not support a one-to-one public claim. Curator decision required: No. [Full released report](docs/exchange/r48/W10-TRN3-research.md).
+
+<!-- Round 42 released units -->
+## Round 42 · Week 11
+
+### S15-W11-ANG1-bind
+
+Which interaction categories can the two diaries support? The selection rule was evaluated separately in both codebooks and both diaries. 0056 / supported activity categories = 3. The categories describe the interaction setting as reported by the same person. [Method and released figures](docs/exchange/r48/W11-ANG1-bind.md).
+
+### S15-W11-GEN2-bands
+
+How does the timing of rewards predict ratings in the phone game? 2-2 — longer memory missed, negative lobe missed, shorter memory undecided. 3-3 — longer memory missed, negative lobe missed, shorter memory undecided. 4-5 — longer memory missed, negative lobe missed, shorter memory undecided. 6-7 — longer memory missed, negative lobe missed, shorter memory undecided. 8-294 — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. 2-2, prediction_error / shape = -0.21645275587436252 [-0.24320725513884936, -0.19170987462487388]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-bands.md).
+
+### S15-W11-GEN2-free
+
+How does the timing of rewards predict ratings in the phone game? free_sb versus free missed. For the slope-reference rows the sign is interpretable only where the gain is met. free / free_sb vs free held-out gain = 0.00023211813054135888 [0.00010059925837242467, 0.0003626562470878558]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-free.md).
+
+### S15-W11-GEN2-kernel
+
+How does the timing of rewards predict ratings in the phone game? all — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. all, prediction_error / shape = -0.2161953000876119 [-0.23507614480408126, -0.19769275941328507]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-kernel.md).
+
+### S15-W11-GEN2-weights
+
+How does the timing of rewards predict ratings in the phone game? All three bases and both play halves are shown. The registered handoff assigns no directional verdict. Several memory curves can produce the same sign pattern. chosen, all, level_certain / weight = 0.07902630240976216 [0.07637038952826343, 0.08176440613844606]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-weights.md).
+
+### S15-W11-MNP2-rehearsal
+
+Does the generativity link to purpose grow with mastery? The target returned its gate-verified aggregate table from invented rows. This establishes execution only. Purpose mean, mastery third 1, generativity third 1 = 20.530524731647272 [19.85602505976256, 21.208659098887857]. Three scales from one sitting on an existing panel roster. The earlier MNP1 reading is from the same source. [Method and released figures](docs/exchange/r48/W11-MNP2-rehearsal.md).
+
+### S15-W11-MNP2-research
+
+Does the generativity link to purpose grow with mastery? The research job returned native code 12. It released no table, estimate, interval, analytical count or shuffle rate. The same form is not retried. Three scales from one sitting on an existing panel roster. The earlier MNP1 reading is from the same source. [Method and released figures](docs/exchange/r48/W11-MNP2-research.md).
+
+### S15-W11-PSL1-ends
+
+How does the timing of rewards predict ratings in the phone game? fsb_peak versus fsb missed. lsb_peak versus lsb missed. fsb_run versus fsb missed. lsb_run versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. peak / fsb_peak vs fsb held-out gain = 5.012343716370715e-05 [-4.285126767431535e-05, 0.00014449243118913602]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-ends.md).
+
+### S15-W11-PSL1-peak
+
+How does the timing of rewards predict ratings in the phone game? fsb_peak versus fsb missed. lsb_peak versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. peak / fsb_peak vs fsb held-out gain = 0.0002141232796890602 [0.00010783448440305766, 0.0003209675428581138]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-peak.md).
+
+### S15-W11-PSL1-run
+
+How does the timing of rewards predict ratings in the phone game? fsb_run versus fsb missed. lsb_run versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. run / fsb_run vs fsb held-out gain = 6.69197850728942e-05 [-0.0002552216388872651, 0.00039369029575337945]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-run.md).
+
+### S15-W11-RGE1-bind
+
+Which interaction and daily pairs can measure what follows anger? Interactions are ordered by the previously verified answered-prompt clock. The 0056 source supports only its partial descriptive table. 0057 / pairs = 33648. On 0056 there is no connection item. Respect and anger reported at the same prompt do not establish their causal order. [Method and released figures](docs/exchange/r48/W11-RGE1-bind.md).
+
+### S15-W11-STR2-bind
+
+Does the six-needs diary ask about evening stress? No evening stress item. Close the fit on this source and retain the second-diary branch. Documented evening stress items = 0. This finding applies to the evening questionnaire in this edition. A second diary with an explicit stress item remains eligible. [Method and released figures](docs/exchange/r48/W11-STR2-bind.md).
+
+### S15-W11-TRC1-bind
+
+Which registered diary marks have documented coverage and reliability? Mark bindings completed. Activity is the calm–activated slider. CARE is a reported act and descriptive only. Belonging / people_four = 1750. A reported act of helping is the descriptive CARE proxy. The anxious item does not enter the Stress mark. Documentation does not establish validity as a need measure. [Method and released figures](docs/exchange/r48/W11-TRC1-bind.md).
+
+### S15-W11-TRS1-rehearsal
+
+Is conscientiousness closest to purpose among the traits and scales? The target returned its gate-verified aggregate table from invented rows. This establishes execution only. Agreeableness with purpose = -0.021446709703183298 [-0.09229456003589834, 0.049962478771569306]. Short scales from the same sitting share response tendencies. This roster overlaps the earlier purpose studies. [Method and released figures](docs/exchange/r48/W11-TRS1-rehearsal.md).
+
+### S15-W11-TRS1-research
+
+Is conscientiousness closest to purpose among the traits and scales? The research job returned native code 12. It released no table, estimate, interval, analytical count or shuffle rate. The same form is not retried. Short scales from the same sitting share response tendencies. This roster overlaps the earlier purpose studies. [Method and released figures](docs/exchange/r48/W11-TRS1-research.md).
+<!-- End Round 42 released units -->

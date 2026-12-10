@@ -15,3 +15,9 @@ Families group individual claims; they do not share one voted standing. Dates di
 | SL-C-MD3M-QUALIFICATION: The curvature-adjusted kink instrument is qualified for human descendants / mood_instrument | Unqualified; Original positive constructed control fails; independent replay unperformed and all-twelve requirement remains | Reviewed, within recorded limits | unknown / 2026-11-11 | [OPS-S15-W5-MD3-M-POSITIVE-GATE-FAILURE-V4-20261110](results/phase_2_4_stage_15/WEEK5/MD3_M_POSITIVE_GATE_FAILURE_V4_20261110.md) (against) |
 
 Exact source wording and relationship reasons are retained in [the claim register](docs/records/CLAIM_REGISTER.json). [Science](docs/records/SCIENCE.md) · [Operations](docs/records/OPERATIONS.md) · [Unclassified](docs/records/UNCLASSIFIED.md).
+
+<!-- Round 42 released units -->
+## Round 42 released evidence
+
+[Per-unit reports and current roster](docs/exchange/WEEK11_RETURN.md). Counts and controls are carried on each report. A withheld row adds no direction to the model.
+<!-- End Round 42 released units -->

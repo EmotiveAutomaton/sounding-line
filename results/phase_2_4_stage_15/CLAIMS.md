@@ -2815,3 +2815,25 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-TRN3-rehearsal | TRN3 | target rehearsal passed | All five planted contrasts exceeded their permutation bands. The pooled interval lay above zero. The installed disclosure gate accepted the fine form. |
 
 | S15-W10-TRN3-research | TRN3 | missed | The pooled contrast was -0.0574, with a 95% interval of [-0.0964, -0.0307]. 0 of 200 shuffled copies met the diagonal rule. The individual readings were Openness and Competence (missed), Neuroticism and Stress (missed), Extraversion and Respect (undecided), Agreeableness and Belonging (missed), Conscientiousness and Meaning (missed). |
+
+<!-- Round 42 released units -->
+## Round 42 · Week 11
+
+| Evidence | Filed outcome |
+|---|---|
+| [S15-W11-ANG1-bind](../../docs/exchange/r48/W11-ANG1-bind.md) | binding filed |
+| [S15-W11-GEN2-bands](../../docs/exchange/r48/W11-GEN2-bands.md) | outcome-stream comparisons filed |
+| [S15-W11-GEN2-free](../../docs/exchange/r48/W11-GEN2-free.md) | held-out prediction comparison |
+| [S15-W11-GEN2-kernel](../../docs/exchange/r48/W11-GEN2-kernel.md) | outcome-stream comparisons filed |
+| [S15-W11-GEN2-weights](../../docs/exchange/r48/W11-GEN2-weights.md) | descriptive weights |
+| [S15-W11-MNP2-rehearsal](../../docs/exchange/r48/W11-MNP2-rehearsal.md) | constructed rehearsal passed |
+| [S15-W11-MNP2-research](../../docs/exchange/r48/W11-MNP2-research.md) | withheld |
+| [S15-W11-PSL1-ends](../../docs/exchange/r48/W11-PSL1-ends.md) | held-out prediction comparison |
+| [S15-W11-PSL1-peak](../../docs/exchange/r48/W11-PSL1-peak.md) | held-out prediction comparison |
+| [S15-W11-PSL1-run](../../docs/exchange/r48/W11-PSL1-run.md) | held-out prediction comparison |
+| [S15-W11-RGE1-bind](../../docs/exchange/r48/W11-RGE1-bind.md) | binding filed |
+| [S15-W11-STR2-bind](../../docs/exchange/r48/W11-STR2-bind.md) | binding filed |
+| [S15-W11-TRC1-bind](../../docs/exchange/r48/W11-TRC1-bind.md) | binding filed |
+| [S15-W11-TRS1-rehearsal](../../docs/exchange/r48/W11-TRS1-rehearsal.md) | constructed rehearsal passed |
+| [S15-W11-TRS1-research](../../docs/exchange/r48/W11-TRS1-research.md) | withheld |
+<!-- End Round 42 released units -->

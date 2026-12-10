@@ -8159,3 +8159,9 @@ contrast is only informative when the kinds are comparable in form.**
 ### Round 41 · Block 6 follow-through
 
 TRN1 and both BRS1 comparisons are filed. Carry the trait-pairing miss and the descriptive writing results to ESST. Finish GEN1 with the training-half rate controls. The real TRN2 table follows its target rehearsal. SPM1 requires the registered diary-shape calibrations before its real-data margins can be read. [Current block and reports](docs/exchange/WEEK10_RETURN.md).
+
+<!-- Round 42 released units -->
+## Current campaign · Round 42
+
+Week 10 is closed. [Week 11 return and unit roster](docs/exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
+<!-- End Round 42 released units -->

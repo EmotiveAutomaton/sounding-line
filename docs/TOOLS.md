@@ -8954,3 +8954,9 @@ The original Cornell releases, HCP coverage, EmoBank, CaSiNo and the Global Flou
 The sealed trait/need entry reproduced the planted pairing on the target image. Its full-table successor recovered both planted tables and the rank of the known assignment in the 96-writer rehearsal. The support floor and installed three-form selector also apply to the research calls. The local phone-game rate control reproduced the registered operator's paired gains and intervals on invented inputs. Perturbing held-out ratings left rate selection on the corresponding training fold unchanged. The two diary calibration wrappers preserve the supplied worlds and substitute the eligible population and median complete-day count in each reference to the source shape. [Study return](exchange/WEEK10_RETURN.md).
 
 Both daily-diary releases stored complete ISO calendar dates. Independent-person fixtures verified that the dated residual excludes the target person, including when different people begin on different days. The planted half-persistence experiment recovered fewer than eight in ten on both real roster shapes. Drift therefore remains descriptive. [0040 calibration](exchange/r48/W10-SPM1-0040-cal.md) · [0039 calibration](exchange/r48/W10-SPM1-0039-cal.md).
+
+<!-- Round 42 released units -->
+## Round 42 operator qualification
+
+All eight supplied operators passed their native selftests. The two sealed entries passed their invented-data rehearsals. Each source-specific margin still requires its own calibration. [Opening record](exchange/WEEK11_RETURN.md).
+<!-- End Round 42 released units -->

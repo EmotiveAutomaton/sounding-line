@@ -1,0 +1,525 @@
+{
+  "as_of": "2026-12-10T13:57:35.063578+00:00",
+  "opened": "2026-12-10T13:09:47+00:00",
+  "ceiling": 3700000,
+  "rows": {
+    "GEN2": 150000,
+    "PSL1": 100000,
+    "GEN3": 20000,
+    "STR2": 20000,
+    "TRC1": 60000,
+    "TRC2": 60000,
+    "TRS1": 60000,
+    "MNP2": 80000,
+    "RGE1": 150000,
+    "ANG1": 100000,
+    "SOC1": 100000,
+    "CAL4": 300000,
+    "SEN3": 200000,
+    "HLF3": 200000,
+    "NUL12": 600000,
+    "LAT2": 400000,
+    "SET5S": 300000,
+    "WK11T": 5000
+  },
+  "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
+  "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
+  "selftests": [
+    "replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1",
+    "op_carry_forms.py: selftest ok",
+    "op_cells.py: selftest ok",
+    "op_closes.py: selftest ok",
+    "op_kernel.py: selftest ok",
+    "op_model_compare.py: selftest ok",
+    "op_pid.py: selftest ok",
+    "op_split.py: selftest ok",
+    "op_thirds.py: selftest ok"
+  ],
+  "used_sealed_calls": 4,
+  "available_sealed_calls": 2,
+  "block": 9,
+  "next_block_deadline": "2026-12-10T19:55:16.152885+00:00",
+  "settled_cpu_seconds": 48907.62,
+  "idle_slot_hours": 4.04,
+  "roster_dry": false,
+  "units": [
+    {
+      "row": "GEN2",
+      "unit": "GEN2-weights",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "GEN2",
+      "unit": "GEN2-kernel",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "GEN2",
+      "unit": "GEN2-free",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "GEN2",
+      "unit": "GEN2-bands",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "PSL1",
+      "unit": "PSL1-run",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "PSL1",
+      "unit": "PSL1-peak",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "PSL1",
+      "unit": "PSL1-ends",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "GEN3",
+      "unit": "GEN3-ugm-kernel",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify responder trial-prefix and model adapters on the original UGM1 revision. The kernel requires CAL4-GEN3-ugm for a verdict."
+    },
+    {
+      "row": "GEN3",
+      "unit": "GEN3-ugm-terms",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify responder trial-prefix and model adapters on the original UGM1 revision. The kernel requires CAL4-GEN3-ugm for a verdict."
+    },
+    {
+      "row": "STR2",
+      "unit": "STR2-bind",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "STR2",
+      "unit": "STR2-ewhvs",
+      "state": "blocked",
+      "evidence": "Sounding Line. Binding found no separate evening stress item. Closed on this source."
+    },
+    {
+      "row": "TRC1",
+      "unit": "TRC1-bind",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "TRC1",
+      "unit": "TRC1-levels",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "TRC1",
+      "unit": "TRC1-needs-row",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "TRC2",
+      "unit": "TRC2-general",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "TRS1",
+      "unit": "TRS1-rehearsal",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "TRS1",
+      "unit": "TRS1-research",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "MNP2",
+      "unit": "MNP2-rehearsal",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "MNP2",
+      "unit": "MNP2-research",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "MNP2",
+      "unit": "MNP2-tus",
+      "state": "blocked",
+      "evidence": "Sounding Line. Verify both the seeded one-episode selector and Week 10 cross-fit score adapter. Calibration determines whether a verdict can be read."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-bind",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-table-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-table-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-0062",
+      "state": "blocked",
+      "evidence": "Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-0072",
+      "state": "blocked",
+      "evidence": "Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive."
+    },
+    {
+      "row": "ANG1",
+      "unit": "ANG1-bind",
+      "state": "blocked",
+      "evidence": "Sounding Line. Final study report prepared. Publication or verification pending."
+    },
+    {
+      "row": "ANG1",
+      "unit": "ANG1-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the setting and split-half adapter against the selected activity codes. The requested margins depend on the source-matched simulation."
+    },
+    {
+      "row": "ANG1",
+      "unit": "ANG1-feelings",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the setting and split-half adapter against the selected activity codes. The requested margins depend on the source-matched simulation."
+    },
+    {
+      "row": "ANG1",
+      "unit": "ANG1-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the setting and split-half adapter against the selected activity codes. The requested margins depend on the source-matched simulation."
+    },
+    {
+      "row": "SOC1",
+      "unit": "SOC1-replay",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants."
+    },
+    {
+      "row": "SOC1",
+      "unit": "SOC1-grid",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants."
+    },
+    {
+      "row": "SOC1",
+      "unit": "SOC1-rules",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-GEN3-ugm",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-TRC1-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-RGE1-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-RGE1-0062",
+      "state": "blocked",
+      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-RGE1-0072",
+      "state": "blocked",
+      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-ANG1-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-ANG1-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-MNP2-tus",
+      "state": "running",
+      "evidence": "Local CPU process has a native start or a current reservation."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-replay",
+      "state": "blocked",
+      "evidence": "Sounding Line. Spare slot after waiting primary work. This replay holds no study."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-TRC1-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. The LAT2-0056 intake must first file its source shape."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-GEN2-K6",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-GEN2-K10",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-GEN2-lobe2",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-GEN2-lobe4",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-TRC1-stress",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-TRC1-interactions",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-TRC1-other",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-RGE1-same-day",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-RGE1-upper-half-anger",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-RGE1-respected",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-RGE1-other-connection",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-ANG1-min-cell2",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-ANG1-other-kind",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-ANG1-first-last-days",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-MNP2-second-episode",
+      "state": "blocked",
+      "evidence": "Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-each-met-open-verdict",
+      "state": "blocked",
+      "evidence": "Sounding Line. One unit per met open verdict only. Register each eligible contrast and its fixed sampling or shuffle rule."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-each-met-open-verdict",
+      "state": "blocked",
+      "evidence": "Sounding Line. One unit per met open verdict only. Register each eligible contrast and its fixed sampling or shuffle rule."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-census",
+      "state": "blocked",
+      "evidence": "Sounding Line. Match the three eligibility rules against every held diary dictionary."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-cells-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-cells-0010",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-remaining-split",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-remaining-closes",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-remaining-cells",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-pooled-setting",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-pooled-closing",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-pooled-trait",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "SET5S",
+      "unit": "SET5S-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. Confirm the unchanged Week 9 shuffle adapter and use a spare slot after other work. Independent 300,000 CPU-second limit."
+    },
+    {
+      "row": "WK11T",
+      "unit": "WK11T-closing-table",
+      "state": "blocked",
+      "evidence": "Sounding Line. Due Saturday December 19 at 04:00 UTC, Friday December 18 at 20:00 Pacific."
+    }
+  ],
+  "conditional": [
+    {
+      "unit": "GEN3-pws-bind",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "unit": "GEN3-pws-kernel",
+      "state": "blocked",
+      "evidence": "Sounding Line. The new binding must quantify comparable progress histories and its own calibration must pass."
+    },
+    {
+      "unit": "PSL1 / cleaning-game running and peaked forms",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires the same source binding, qualifying plays and source-matched margins."
+    },
+    {
+      "unit": "CAL4 / cleaning-game calibration",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires the real within-play shape and measured signal share from its binding."
+    },
+    {
+      "unit": "STR2 / second diary",
+      "state": "blocked",
+      "evidence": "Sounding Line and archive. Open Play 0075 has 30 days and conditional stressor-severity ratings. A day without a stressor cannot be assigned a severity. Check eligibility for the registered daily stress measure and calibrate any supported reading."
+    },
+    {
+      "unit": "RGE1 / forgiving versus anger",
+      "state": "blocked",
+      "evidence": "Sounding Line. Beck 0060 has repeated forgivingness and anger items. Verify the other registered comparison fields on the same occasions. The forgivingness item identifies no specific wrong."
+    },
+    {
+      "unit": "MNP2 / independent sample",
+      "state": "blocked",
+      "evidence": "Archive. The Rochester release has the three separate scores and independent people. The archive verified provider metadata and export code. Admission needs the pinned eligible files and the terms disposition."
+    },
+    {
+      "unit": "KIN1 / friendship",
+      "state": "blocked",
+      "evidence": "Curator and provider. Provider registration and acceptance of the retained terms. Coverage of standing and closeness on the same pairs remains unverified."
+    },
+    {
+      "unit": "Week 10 lines 2.1, 2.7 and 3.2",
+      "state": "blocked",
+      "evidence": "Archive and curator. The Week 10 source and terms requirements stand, including acceptance for the daily stress release on 3.2."
+    },
+    {
+      "unit": "SHP5, SAD1b, NKY1b, WWR1 and FAD3",
+      "state": "blocked",
+      "evidence": "Archive and provider. The unresolved release, code or source requirements remain those registered in the Week 9 closing record."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# RGE1 interaction clock
+
+The first implementation required a literal prompt number. The binding failed on missing numbers. Its first repair stopped before reading data because its dispatch name differed from its reviewed name. Its second repair reached the end of the source pass but could not serialize an undefined share. No valid numerical return survived those attempts.
+
+The separate answered-clock unit uses the documented creation and answer timestamps on 0057 and 0056. It applies the same person, date, duplicate and answer-order checks used in Week 9. Within a validated person and day it orders by answer time. It never infers order across an ambiguous clock. Daily sources continue to use their actual day keys. A share with no denominator remains undefined. The original attempts and their costs remain recorded. The unit reports how many records and people the clock excludes. This change concerns the prompt clock only. Feelings, episodes, item roles, maximum one-day gap and comparison are unchanged.
