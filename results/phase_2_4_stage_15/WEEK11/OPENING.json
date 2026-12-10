@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T14:16:47.262172+00:00",
+  "as_of": "2026-12-10T14:27:14.961717+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,10 +37,10 @@
   ],
   "used_sealed_calls": 4,
   "available_sealed_calls": 2,
-  "block": 11,
-  "next_block_deadline": "2026-12-10T20:14:57.589585+00:00",
+  "block": 12,
+  "next_block_deadline": "2026-12-10T20:22:48.886848+00:00",
   "settled_cpu_seconds": 48930.33,
-  "idle_slot_hours": 6.28,
+  "idle_slot_hours": 7.5,
   "roster_dry": false,
   "units": [
     {
@@ -160,8 +160,8 @@
     {
       "row": "MNP2",
       "unit": "MNP2-tus",
-      "state": "runnable",
-      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+      "state": "blocked",
+      "evidence": "Sounding Line dispatcher. The tested unit waits for CAL4-MNP2-tus."
     },
     {
       "row": "RGE1",
@@ -208,8 +208,8 @@
     {
       "row": "ANG1",
       "unit": "ANG1-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line. Qualify the setting and split-half adapter against the selected activity codes. The requested margins depend on the source-matched simulation."
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
     },
     {
       "row": "ANG1",
@@ -251,13 +251,13 @@
       "row": "CAL4",
       "unit": "CAL4-TRC1-0057",
       "state": "blocked",
-      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+      "evidence": "Sounding Line. The source-shape reader is built and its missing-value fixture passed. The source-specific made world still needs qualification before it can set a verdict margin."
     },
     {
       "row": "CAL4",
       "unit": "CAL4-RGE1-0057",
       "state": "blocked",
-      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+      "evidence": "Sounding Line. The source-shape reader is built and its missing-value fixture passed. The source-specific made world still needs qualification before it can set a verdict margin."
     },
     {
       "row": "CAL4",
@@ -275,13 +275,13 @@
       "row": "CAL4",
       "unit": "CAL4-ANG1-0057",
       "state": "blocked",
-      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+      "evidence": "Sounding Line. The source adapter and invented three-setting fixture passed. The new calibration awaits a measured dispatch with its own immutable runner. No empirical margin is available."
     },
     {
       "row": "CAL4",
       "unit": "CAL4-ANG1-0056",
       "state": "blocked",
-      "evidence": "Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch."
+      "evidence": "Sounding Line. The source adapter and invented three-setting fixture passed. The new calibration awaits a measured dispatch with its own immutable runner. No empirical margin is available."
     },
     {
       "row": "CAL4",
@@ -304,26 +304,26 @@
     {
       "row": "SEN3",
       "unit": "SEN3-GEN2-K6",
-      "state": "runnable",
-      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+      "state": "blocked",
+      "evidence": "Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence."
     },
     {
       "row": "SEN3",
       "unit": "SEN3-GEN2-K10",
-      "state": "runnable",
-      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+      "state": "blocked",
+      "evidence": "Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence."
     },
     {
       "row": "SEN3",
       "unit": "SEN3-GEN2-lobe2",
-      "state": "runnable",
-      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+      "state": "blocked",
+      "evidence": "Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence."
     },
     {
       "row": "SEN3",
       "unit": "SEN3-GEN2-lobe4",
-      "state": "runnable",
-      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+      "state": "blocked",
+      "evidence": "Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence."
     },
     {
       "row": "SEN3",

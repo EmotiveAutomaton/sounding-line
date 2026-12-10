@@ -1,4 +1,4 @@
-The Week 11 roster has not run dry. At 14:16 UTC on December 10, 1 active, 10 queued in the current block. Spark has no eligible research retry.
+The Week 11 roster has not run dry. The current block has 1 running and 11 queued as of 2026-12-10 at 14:27 UTC. Spark has no eligible research retry.
 
 # Round 42 · first Week 11 return
 
@@ -43,7 +43,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 14:16 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 14:27 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -66,7 +66,7 @@ Snapshot taken at 14:16 UTC. The report link on each landed line carries the est
 | TRS1 | TRS1-research | landed | [Filed report](r48/W11-TRS1-research.md) · withheld. |
 | MNP2 | MNP2-rehearsal | landed | [Filed report](r48/W11-MNP2-rehearsal.md) · constructed rehearsal passed. |
 | MNP2 | MNP2-research | landed | [Filed report](r48/W11-MNP2-research.md) · withheld. |
-| MNP2 | MNP2-tus | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| MNP2 | MNP2-tus | blocked | Sounding Line dispatcher. The tested unit waits for CAL4-MNP2-tus. |
 | RGE1 | RGE1-bind | landed | [Filed report](r48/W11-RGE1-bind.md) · binding filed. |
 | RGE1 | RGE1-0057 | blocked | Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive. |
 | RGE1 | RGE1-table-0057 | blocked | Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive. |
@@ -74,26 +74,26 @@ Snapshot taken at 14:16 UTC. The report link on each landed line carries the est
 | RGE1 | RGE1-0062 | blocked | Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive. |
 | RGE1 | RGE1-0072 | blocked | Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive. |
 | ANG1 | ANG1-bind | landed | [Filed report](r48/W11-ANG1-bind.md) · binding filed. |
-| ANG1 | ANG1-0057 | blocked | Sounding Line. Qualify the setting and split-half adapter against the selected activity codes. The requested margins depend on the source-matched simulation. |
+| ANG1 | ANG1-0057 | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
 | ANG1 | ANG1-feelings | blocked | Sounding Line. Qualify the setting and split-half adapter against the selected activity codes. The requested margins depend on the source-matched simulation. |
 | ANG1 | ANG1-0056 | blocked | Sounding Line. Qualify the setting and split-half adapter against the selected activity codes. The requested margins depend on the source-matched simulation. |
 | SOC1 | SOC1-replay | blocked | Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants. |
 | SOC1 | SOC1-grid | blocked | Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants. |
 | SOC1 | SOC1-rules | blocked | Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants. |
 | CAL4 | CAL4-GEN3-ugm | landed | [Filed report](r48/W11-CAL4-GEN3-ugm.md) · source calibration filed. |
-| CAL4 | CAL4-TRC1-0057 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
-| CAL4 | CAL4-RGE1-0057 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
+| CAL4 | CAL4-TRC1-0057 | blocked | Sounding Line. The source-shape reader is built and its missing-value fixture passed. The source-specific made world still needs qualification before it can set a verdict margin. |
+| CAL4 | CAL4-RGE1-0057 | blocked | Sounding Line. The source-shape reader is built and its missing-value fixture passed. The source-specific made world still needs qualification before it can set a verdict margin. |
 | CAL4 | CAL4-RGE1-0062 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
 | CAL4 | CAL4-RGE1-0072 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
-| CAL4 | CAL4-ANG1-0057 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
-| CAL4 | CAL4-ANG1-0056 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
+| CAL4 | CAL4-ANG1-0057 | blocked | Sounding Line. The source adapter and invented three-setting fixture passed. The new calibration awaits a measured dispatch with its own immutable runner. No empirical margin is available. |
+| CAL4 | CAL4-ANG1-0056 | blocked | Sounding Line. The source adapter and invented three-setting fixture passed. The new calibration awaits a measured dispatch with its own immutable runner. No empirical margin is available. |
 | CAL4 | CAL4-MNP2-tus | running | Local CPU process has a native start or a current reservation. |
 | CAL4 | CAL4-replay | blocked | Sounding Line. Spare slot after waiting primary work. This replay holds no study. |
 | CAL4 | CAL4-TRC1-0056 | blocked | Sounding Line. The LAT2-0056 intake must first file its source shape. |
-| SEN3 | SEN3-GEN2-K6 | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
-| SEN3 | SEN3-GEN2-K10 | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
-| SEN3 | SEN3-GEN2-lobe2 | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
-| SEN3 | SEN3-GEN2-lobe4 | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| SEN3 | SEN3-GEN2-K6 | blocked | Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence. |
+| SEN3 | SEN3-GEN2-K10 | blocked | Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence. |
+| SEN3 | SEN3-GEN2-lobe2 | blocked | Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence. |
+| SEN3 | SEN3-GEN2-lobe4 | blocked | Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence. |
 | SEN3 | SEN3-TRC1-stress | blocked | Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source. |
 | SEN3 | SEN3-TRC1-interactions | blocked | Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source. |
 | SEN3 | SEN3-TRC1-other | blocked | Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source. |
@@ -136,7 +136,7 @@ Snapshot taken at 14:16 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-48,930.33 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 6.28 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+48,930.33 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 7.50 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
 Block completion, the registered six-hour deadline or a genuine interrupt triggers the next inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 

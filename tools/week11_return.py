@@ -30,6 +30,8 @@ def reasons(u,row):
     if row=='SOC1':return 'Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants.'
     if row=='CAL4':
         if u.endswith('replay'):return 'Sounding Line. Spare slot after waiting primary work. This replay holds no study.'
+        if u in ('CAL4-ANG1-0057','CAL4-ANG1-0056'):return 'Sounding Line. The source adapter and invented three-setting fixture passed. The new calibration awaits a measured dispatch with its own immutable runner. No empirical margin is available.'
+        if u in ('CAL4-TRC1-0057','CAL4-RGE1-0057'):return 'Sounding Line. The source-shape reader is built and its missing-value fixture passed. The source-specific made world still needs qualification before it can set a verdict margin.'
         if u.endswith('TRC1-0056'):return 'Sounding Line. The LAT2-0056 intake must first file its source shape.'
         return 'Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch.'
     if row=='SEN3':return 'Sounding Line. Qualify the registered sensitivity against the corresponding verified parent and source.'
@@ -58,7 +60,13 @@ def render():
         a=lives.get(actual)
         if a in ('running','starting'):return 'running','Local CPU process has a native start or a current reservation.'
         if a in ('held','orphan'):return 'blocked','Sounding Line. Inspect the recorded admission stop or process owner.'
-        if (STATE/'reviews'/(actual+'.json')).exists():return 'runnable','Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit.'
+        review=STATE/'reviews'/(actual+'.json')
+        if review.is_file():
+            dependencies=[v for v in read(review).get('requires',[]) if not (RAW/v/'COMPLETE.json').exists()]
+            if dependencies:return 'blocked','Sounding Line dispatcher. The tested unit waits for '+', '.join(dependencies)+'.'
+            filler=next((i['filler'] for i in plan['units'] if i['unit']==actual),False)
+            if filler and any(i['lane']=='local' and not i['filler'] and lives.get(i['unit']) not in block.queue.FINAL_STATES for i in plan['units']):return 'blocked','Sounding Line dispatcher. Qualified filler. Listed primary work still takes precedence.'
+            return 'runnable','Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit.'
         return 'blocked',reasons(u,row)
     rows=[]
     for family,names in ROWS.items():
@@ -72,7 +80,7 @@ def render():
     charge=round(sum(snap['charged_cpu_seconds_by_row'].values()),2)
     working=[k for k,v in lives.items() if v in ('running','starting')];ready=[k for k,v in lives.items() if v=='queued']
     asof=snap['as_of'];h=asof[11:16]
-    output=[f'The Week 11 roster has not run dry. At {h} UTC on December 10, {len(working)} active, {len(ready)} queued in the current block. Spark has no eligible research retry.','','# Round 42 · first Week 11 return','',
+    output=[f'The Week 11 roster has not run dry. The current block has {len(working)} running and {len(ready)} queued as of {asof[:10]} at {h} UTC. Spark has no eligible research retry.','','# Round 42 · first Week 11 return','',
     'Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. GPU use and demographic columns are outside this sheet. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.','',
     '| Pinned input | SHA-256 |','|---|---|',f'| [Round 42 sheet](../design/stage-15/week11/SHEET_2026-12-09.md) | `{g.PACKET_SHA256}` |',f'| [Round 42 preflight bundle](../design/stage-15/week11/PREFLIGHT_2026-12-09_SL.zip) | `{g.BUNDLE_SHA256}` |','',
     'The current-sheet line in AGENTS.md reads as follows.','',next(l for l in (ROOT/'AGENTS.md').read_text('utf8').splitlines() if 'Current sheet: Week 11' in l),'',
