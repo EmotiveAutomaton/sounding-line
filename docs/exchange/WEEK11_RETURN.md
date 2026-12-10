@@ -1,4 +1,4 @@
-The Week 11 roster has not run dry. At 14:12 UTC on December 10, 1 units had started in the active block and 9 were queued. Spark has no eligible research retry.
+The Week 11 roster has not run dry. At 14:16 UTC on December 10, 1 active, 10 queued in the current block. Spark has no eligible research retry.
 
 # Round 42 · first Week 11 return
 
@@ -43,7 +43,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 14:12 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 14:16 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -66,7 +66,7 @@ Snapshot taken at 14:12 UTC. The report link on each landed line carries the est
 | TRS1 | TRS1-research | landed | [Filed report](r48/W11-TRS1-research.md) · withheld. |
 | MNP2 | MNP2-rehearsal | landed | [Filed report](r48/W11-MNP2-rehearsal.md) · constructed rehearsal passed. |
 | MNP2 | MNP2-research | landed | [Filed report](r48/W11-MNP2-research.md) · withheld. |
-| MNP2 | MNP2-tus | blocked | Sounding Line. Verify both the seeded one-episode selector and Week 10 cross-fit score adapter. Calibration determines whether a verdict can be read. |
+| MNP2 | MNP2-tus | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
 | RGE1 | RGE1-bind | landed | [Filed report](r48/W11-RGE1-bind.md) · binding filed. |
 | RGE1 | RGE1-0057 | blocked | Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive. |
 | RGE1 | RGE1-table-0057 | blocked | Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive. |
@@ -80,7 +80,7 @@ Snapshot taken at 14:12 UTC. The report link on each landed line carries the est
 | SOC1 | SOC1-replay | blocked | Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants. |
 | SOC1 | SOC1-grid | blocked | Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants. |
 | SOC1 | SOC1-rules | blocked | Sounding Line. Qualify the unchanged agent-world replay and the separately registered grid or rule variants. |
-| CAL4 | CAL4-GEN3-ugm | blocked | Sounding Line. Final study report prepared. Publication or verification pending. |
+| CAL4 | CAL4-GEN3-ugm | landed | [Filed report](r48/W11-CAL4-GEN3-ugm.md) · source calibration filed. |
 | CAL4 | CAL4-TRC1-0057 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
 | CAL4 | CAL4-RGE1-0057 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
 | CAL4 | CAL4-RGE1-0062 | blocked | Sounding Line. Reproduce the source-specific counts, categories, answer cuts and null-percentile extraction before dispatch. |
@@ -123,7 +123,7 @@ Snapshot taken at 14:12 UTC. The report link on each landed line carries the est
 
 | Unit | State | Input or owner |
 |---|---|---|
-| GEN3-pws-bind | blocked | Sounding Line. Final study report prepared. Publication or verification pending. |
+| GEN3-pws-bind | landed | [Filed report](r48/W11-GEN3-pws-bind.md) · source binding filed. |
 | GEN3-pws-kernel | blocked | Sounding Line. The new binding must quantify comparable progress histories and its own calibration must pass. |
 | PSL1 / cleaning-game running and peaked forms | blocked | Sounding Line. Requires the same source binding, qualifying plays and source-matched margins. |
 | CAL4 / cleaning-game calibration | blocked | Sounding Line. Requires the real within-play shape and measured signal share from its binding. |
@@ -136,7 +136,7 @@ Snapshot taken at 14:12 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-48,930.33 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 5.78 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+48,930.33 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 6.28 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
 Block completion, the registered six-hour deadline or a genuine interrupt triggers the next inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
