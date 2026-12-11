@@ -1,6 +1,6 @@
-The Week 11 roster has not run dry. The current block has 1 running and 0 queued as of 2026-12-11 at 15:56 UTC. Spark has no eligible research retry.
+The Week 11 roster has not run dry. The current block has 1 running and 0 queued as of 2026-12-11 at 22:03 UTC. Spark has no eligible research retry.
 
-# Round 42 · Week 11 return, Block 31
+# Round 42 · Week 11 return, Block 32
 
 Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. GPU use and demographic columns are outside this sheet. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
 
@@ -43,7 +43,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 15:56 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 22:03 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -107,9 +107,9 @@ Snapshot taken at 15:56 UTC. The report link on each landed line carries the est
 | SEN3 | SEN3-MNP2-second-episode | landed | [Filed report](r48/W11-SEN3-MNP2-second-episode.md) · Product comparison descriptive, equivalence comparison void. |
 | HLF3 | HLF3-GEN2-K6-shorter-memory | landed | [Filed report](r48/W11-HLF3-GEN2-K6-shorter-memory.md) · met · met. |
 | NUL12 | NUL12-GEN2-K6-shorter-memory | landed | [Filed report](r48/W11-NUL12-GEN2-K6-shorter-memory.md) · met. |
-| LAT2 | LAT2-census | blocked | Sounding Line verified 35 openESM dictionaries and 1,403 entries in the [field register](../../results/phase_2_4_stage_15/WEEK8/ADM3_FIELDS.csv). Next, verify which settings and ratings occur together, which traits were measured beforehand, and which admitted diaries lie outside that register. |
-| LAT2 | LAT2-cells-0056 | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
-| LAT2 | LAT2-cells-0010 | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
+| LAT2 | LAT2-census | blocked | Sounding Line. The field register covers 35 dictionaries. The five baseline-period feelings in 0010 and the activity form in 0056 are bound. Complete the remaining sources and questionnaire routes. The archive was asked for the outside-register admission receipts and the encoding of 0063 company choices. |
+| LAT2 | LAT2-cells-0056 | blocked | Sounding Line. Baseline Neuroticism and the activity-form fear, sadness and stress items are bound. The source counts and descriptive fit follow the census; a verdict also needs the diary-specific calibration. |
+| LAT2 | LAT2-cells-0010 | blocked | Sounding Line. The baseline score and five first-period feelings are bound. The descriptive trait table follows the census. The diary has no need item. |
 | LAT2 | LAT2-remaining-split | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
 | LAT2 | LAT2-remaining-closes | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
 | LAT2 | LAT2-remaining-cells | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
@@ -136,9 +136,9 @@ Snapshot taken at 15:56 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-85,303.55 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 182.02 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+85,303.55 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 224.79 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
-The next owner deadline is 2026-12-11 21:52 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-12 03:57 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 

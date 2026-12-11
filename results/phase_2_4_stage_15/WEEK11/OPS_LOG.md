@@ -79,3 +79,9 @@ PSL1 reached the final memory check twice in Block 29. Both attempts ended befor
 PSL1 completed in Block 30 using 55.97 of its 8,000 approved CPU-seconds. The [report and released table](../../../docs/exchange/r48/W11-PSL1-pws-pairs.md) distinguish the running-average and distance comparisons. The source, model differences, participant intervals, shuffle checkpoints and measured job cost were checked against the admitted run.
 
 At 15:52 UTC on December 11 the diary shuffle had saved 56 of 200 shuffles on its original worker. Both Gear 2 dispatchers carried that reservation into Block 31. No other reviewed unit was ready; Spark had no eligible research retry. The block deadline is 21:52 UTC.
+
+## Block 32 · Diary shuffle and census intake
+
+The six-hour check found the diary worker had advanced from 57 to 73 of 200 saved shuffles. By the handoff it had saved 74. Both Gear 2 dispatchers held their locks and loaded Block 32; the original worker and reservation continued. No new failure, unpaid terminal or reviewed job awaiting a free slot was found. Spark had no eligible retry. The next owner deadline is December 12 at 03:57 UTC.
+
+The LAT2 source check bound five first-period feelings to the baseline Neuroticism record for diary 0010. For 0056, the overwhelmed, anxious and sad items can be paired on the no-interaction activity form. Feelings reported after an interaction refer to a different occasion. Four checks rejected wrong forms, referents or scales. These are source bindings; no participant responses or estimates were used. The remaining census covers other source forms and editions; the archive was asked for the outside-register admission receipts and the 0063 company coding.
