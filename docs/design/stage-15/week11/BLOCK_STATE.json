@@ -3951,7 +3951,7 @@
           "unit": "SET5S-0057",
           "state": "running",
           "expected_report": "docs/exchange/r48/W11-SET5S-0057.md",
-          "state_observed_at": "2026-12-11T06:25:29.777135+00:00"
+          "state_observed_at": "2026-12-11T08:40:36.052137+00:00"
         }
       ],
       "plan_sha256": "1b7666adec99e12021537db300cf396dad4d415d40cdd60bbbe0b6dd3796f968",
@@ -3959,9 +3959,89 @@
       "sealed": [],
       "completed_utc": "2026-12-11T00:11:52.527754+00:00",
       "block_done_sha256": "567f14a54751c2d8e03e7549045e853091c8e3f916b0f90fc9e212ad651172ba"
+    },
+    "29": {
+      "armed": "2026-12-11T08:40:36.045991+00:00",
+      "block": 29,
+      "deadline": "2026-12-11T14:40:36.045991+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 8000,
+          "card": "PSL1",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "PSL1",
+            "PSL1-pws-pairs",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/PSL1-pws-pairs",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "GEN3-pws-bind",
+            "GEN3-pws-kernel",
+            "CAL4-GEN3-pws"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/PSL1-pws-pairs.json",
+          "review_sha256": "f624cd827e226bc139b7fccafb23f26558ba68d38481be7cba50033a5743afed",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "PSL1-pws-pairs",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W11-PSL1-pws-pairs.md"
+        },
+        {
+          "cap_cpu_seconds": 300000,
+          "card": "SET5S",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "SET5S",
+            "SET5S-0057",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/SET5S-0057",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/SET5S-0057.json",
+          "review_sha256": "faaad482bea5d8e5d6e626a6c9110d0585ba1340ff5fa3579189a0ede1d3dcdb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5S-0057",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-SET5S-0057.md"
+        }
+      ],
+      "plan_sha256": "ef5df81371245a7810cec09e32c67e05e6f8700b9784aab30cfe9c1ad187ef85",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-11T06:25:29.777135+00:00",
+  "as_of": "2026-12-11T08:41:11.873932+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22598.5625,
@@ -4009,8 +4089,8 @@
   "sealed_calls_used": 4,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 8252.115352666668,
-  "week11_slot_minutes_since_open": 1328.7584706666667,
+  "nominal_slot_minutes_since_open": 9337.728258933332,
+  "week11_slot_minutes_since_open": 1464.4600839500001,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

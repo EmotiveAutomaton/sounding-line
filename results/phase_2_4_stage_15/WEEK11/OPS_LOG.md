@@ -63,3 +63,7 @@ GitHub verification matched all 63 report files, their numerical tables, their d
 The workstation diary shuffle advanced from 13 to 30 of 200 checkpoints on the same worker. One of eight slots was occupied. Both Gear 2 dispatchers held their locks. Spark had no active Week 11 research job. Its two original calls ended with code 12, and their registered branches are closed. The 63 filed reports still match their publication receipts.
 
 The cleaning-game fixture passed. Its next start needs curator approval and sufficient Windows commit headroom. At this check the admission threshold was 21.49 GiB and 15.66 GiB was available. The existing diary run has its full CPU reservation. The owner acknowledged the delivered deadline and verified one next check for December 11 at 12:10 UTC.
+
+## Block 29 · Cleaning-game start
+
+The curator approved PSL1 on the cleaning-game data with an 8,000 CPU-second cap. Both Gear 2 dispatchers loaded the plan. At the first admission check, Windows had 16.81 GiB of commit headroom and the shared start threshold was 27.31 GiB. The local dispatcher checks again every 20 seconds while the job is queued. The diary shuffle continued on its original worker and reservation with 37 of 200 shuffles checkpointed. The next owner check is December 11 at 14:40 UTC, or earlier on block completion or a registered interrupt.
