@@ -1,0 +1,699 @@
+{
+  "unit": "CAL4-RGE1-0057",
+  "attempt": "CAL4-RGE1-0057",
+  "completed": "2026-12-10T16:34:56.112190+00:00",
+  "terminal_sha256": "6f69faf0ef21dc3bc95d53d20e7bd601ca29d2f2ba088852e70caaff91c26f2b",
+  "cost_cpu_seconds": 631.546875,
+  "aggregate": {
+    "bootstrap": 2000,
+    "counts": {
+      "complete_pairs": 33648,
+      "days": 85,
+      "episode_pairs": 4085,
+      "people": 2203,
+      "prompts": 9,
+      "valid_interaction_rows": 38458,
+      "valid_prompt_rows": 62519
+    },
+    "limit": "The simulation samples the measured interaction share independently across the available slots. Fitting source-specific thresholds makes the two floor-only null variants alike. The result cannot calibrate person-specific missingness.",
+    "margins": {
+      "closes_specifically-all": 0.11,
+      "closes_specifically-episode": 0.2875559167261801,
+      "ends_carry-all": 0.53
+    },
+    "shuffles": 20,
+    "source_answer_counts": {
+      "connection": {
+        "counts": [
+          5605,
+          3630,
+          7068,
+          9007,
+          7090,
+          6058
+        ],
+        "cumulative_below_max": [
+          0.14574340839357222,
+          0.24013209215247802,
+          0.4239170003640335,
+          0.6581205470903323,
+          0.8424775079307296
+        ],
+        "values": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0
+        ]
+      },
+      "int_angry": {
+        "counts": [
+          29792,
+          3454,
+          2153,
+          1504,
+          841,
+          714
+        ],
+        "cumulative_below_max": [
+          0.7746632690207499,
+          0.8644755317489209,
+          0.9204586821987623,
+          0.959566280097769,
+          0.9814342919548599
+        ],
+        "values": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0
+        ]
+      },
+      "int_sad": {
+        "counts": [
+          28826,
+          3826,
+          2479,
+          1672,
+          922,
+          733
+        ],
+        "cumulative_below_max": [
+          0.7495449581361485,
+          0.8490301107701909,
+          0.9134900410837797,
+          0.9569660408757605,
+          0.9809402465026782
+        ],
+        "values": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0
+        ]
+      },
+      "respect": {
+        "counts": [
+          1518,
+          911,
+          3008,
+          5753,
+          7180,
+          9502,
+          4211,
+          3297,
+          1974,
+          682,
+          422
+        ],
+        "cumulative_below_max": [
+          0.039471631390087886,
+          0.06315981070258464,
+          0.14137500650059806,
+          0.29096676894274276,
+          0.4776639450829476,
+          0.7247386759581882,
+          0.8342347495969629,
+          0.9199646367465807,
+          0.971293358989027,
+          0.9890269904831245
+        ],
+        "values": [
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0,
+          3.5,
+          4.0,
+          4.5,
+          5.0,
+          5.5,
+          6.0
+        ]
+      },
+      "status_criticised": {
+        "counts": [
+          29826,
+          4180,
+          2110,
+          1288,
+          618,
+          436
+        ],
+        "cumulative_below_max": [
+          0.7755473503562328,
+          0.884237349836185,
+          0.9391023974205627,
+          0.9725934786000312,
+          0.9886629569920433
+        ],
+        "values": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0
+        ]
+      }
+    },
+    "unit": "CAL4-RGE1-0057",
+    "worlds": [
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 0,
+          "missed": 6,
+          "undecided": 14,
+          "void": 0
+        },
+        "world": "ONE",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 0,
+          "missed": 11,
+          "undecided": 9,
+          "void": 0
+        },
+        "world": "ONE",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 1,
+          "missed": 11,
+          "undecided": 8,
+          "void": 0
+        },
+        "world": "ONE",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 0,
+          "missed": 6,
+          "undecided": 14,
+          "void": 0
+        },
+        "world": "UNEQ",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 1,
+          "missed": 4,
+          "undecided": 15,
+          "void": 0
+        },
+        "world": "UNEQ",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 0,
+          "missed": 17,
+          "undecided": 3,
+          "void": 0
+        },
+        "world": "UNEQ",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 1,
+          "missed": 6,
+          "undecided": 13,
+          "void": 0
+        },
+        "world": "FLOORX",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 0,
+          "missed": 10,
+          "undecided": 10,
+          "void": 0
+        },
+        "world": "FLOORX",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 0,
+          "missed": 7,
+          "undecided": 13,
+          "void": 0
+        },
+        "world": "FLOORX",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 0,
+          "missed": 12,
+          "undecided": 8,
+          "void": 0
+        },
+        "world": "ANY",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 0,
+          "missed": 13,
+          "undecided": 7,
+          "void": 0
+        },
+        "world": "ANY",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 0,
+          "missed": 13,
+          "undecided": 7,
+          "void": 0
+        },
+        "world": "ANY",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 7,
+          "missed": 1,
+          "undecided": 12,
+          "void": 0
+        },
+        "world": "STATUS_0.1",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 4,
+          "missed": 3,
+          "undecided": 13,
+          "void": 0
+        },
+        "world": "STATUS_0.1",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 1,
+          "missed": 2,
+          "undecided": 17,
+          "void": 0
+        },
+        "world": "STATUS_0.1",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 19,
+          "missed": 0,
+          "undecided": 1,
+          "void": 0
+        },
+        "world": "STATUS_0.2",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 7,
+          "missed": 0,
+          "undecided": 13,
+          "void": 0
+        },
+        "world": "STATUS_0.2",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 4,
+          "missed": 2,
+          "undecided": 14,
+          "void": 0
+        },
+        "world": "STATUS_0.2",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 20,
+          "missed": 0,
+          "undecided": 0,
+          "void": 0
+        },
+        "world": "STATUS_0.4",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 14,
+          "missed": 1,
+          "undecided": 5,
+          "void": 0
+        },
+        "world": "STATUS_0.4",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 4,
+          "missed": 1,
+          "undecided": 15,
+          "void": 0
+        },
+        "world": "STATUS_0.4",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 20,
+          "missed": 0,
+          "undecided": 0,
+          "void": 0
+        },
+        "world": "CROSS",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 16,
+          "missed": 0,
+          "undecided": 4,
+          "void": 0
+        },
+        "world": "CROSS",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 12,
+          "missed": 0,
+          "undecided": 8,
+          "void": 0
+        },
+        "world": "CROSS",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 0,
+          "missed": 20,
+          "undecided": 0,
+          "void": 0
+        },
+        "world": "REVERSE",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 0,
+          "missed": 16,
+          "undecided": 4,
+          "void": 0
+        },
+        "world": "REVERSE",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 0,
+          "missed": 9,
+          "undecided": 11,
+          "void": 0
+        },
+        "world": "REVERSE",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 2,
+          "missed": 2,
+          "undecided": 16,
+          "void": 0
+        },
+        "world": "CARRYONLY",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 4,
+          "missed": 5,
+          "undecided": 11,
+          "void": 0
+        },
+        "world": "CARRYONLY",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 7,
+          "missed": 0,
+          "undecided": 13,
+          "void": 0
+        },
+        "world": "CARRYONLY",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 1,
+          "missed": 7,
+          "undecided": 12,
+          "void": 0
+        },
+        "world": "ONE_ep05",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 1,
+          "missed": 7,
+          "undecided": 12,
+          "void": 0
+        },
+        "world": "ONE_ep05",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 0,
+          "missed": 8,
+          "undecided": 12,
+          "void": 0
+        },
+        "world": "ONE_ep05",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 1,
+          "missed": 14,
+          "undecided": 5,
+          "void": 0
+        },
+        "world": "ONE_ep10",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 0,
+          "missed": 9,
+          "undecided": 11,
+          "void": 0
+        },
+        "world": "ONE_ep10",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 0,
+          "missed": 6,
+          "undecided": 14,
+          "void": 0
+        },
+        "world": "ONE_ep10",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 2,
+          "missed": 9,
+          "undecided": 9,
+          "void": 0
+        },
+        "world": "ONE_ep20",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 0,
+          "missed": 16,
+          "undecided": 4,
+          "void": 0
+        },
+        "world": "ONE_ep20",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 0,
+          "missed": 5,
+          "undecided": 15,
+          "void": 0
+        },
+        "world": "ONE_ep20",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 19,
+          "missed": 0,
+          "undecided": 1,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep05",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 4,
+          "missed": 0,
+          "undecided": 16,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep05",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 4,
+          "missed": 2,
+          "undecided": 14,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep05",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 20,
+          "missed": 0,
+          "undecided": 0,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep10",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 6,
+          "missed": 1,
+          "undecided": 13,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep10",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 1,
+          "missed": 2,
+          "undecided": 17,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep10",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-all",
+        "counts": {
+          "met": 17,
+          "missed": 0,
+          "undecided": 3,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep20",
+        "worlds": 20
+      },
+      {
+        "contrast": "closes_specifically-episode",
+        "counts": {
+          "met": 8,
+          "missed": 2,
+          "undecided": 10,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep20",
+        "worlds": 20
+      },
+      {
+        "contrast": "ends_carry-all",
+        "counts": {
+          "met": 3,
+          "missed": 3,
+          "undecided": 14,
+          "void": 0
+        },
+        "world": "STATUS_0.2_ep20",
+        "worlds": 20
+      }
+    ]
+  }
+}

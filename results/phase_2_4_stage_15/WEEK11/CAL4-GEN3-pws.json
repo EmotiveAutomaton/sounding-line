@@ -1,0 +1,57 @@
+{
+  "unit": "CAL4-GEN3-pws",
+  "attempt": "CAL4-GEN3-pws",
+  "completed": "2026-12-10T18:43:04.252881+00:00",
+  "terminal_sha256": "f520080d707dd86173d525df200927514a008f9867199e9eab33368a52d4a831",
+  "cost_cpu_seconds": 155.921875,
+  "aggregate": {
+    "diff_sha256": "71cd744cc07c39d7fd00dfecb9cbe2f5ccf5f269d44615a4cc224822300cc2b8",
+    "exposures": 21812,
+    "limit": "Only scheduled mood responses are sampled. Uniform simulated progress and a linear immediate signal are assumptions of the supplied world.",
+    "margin": 0.9616420365384001,
+    "max_length": 46,
+    "min_length": 5,
+    "noise": 80.21001401330591,
+    "people": 1024,
+    "projected_cpu_seconds": 131.25,
+    "ratings": 9485,
+    "script_sha256": "cc4b44e9622307ac94c04498b9a4d1bd337516c8ee1320111307dee237e50a70",
+    "sessions": 1622,
+    "unit": "CAL4-GEN3-pws",
+    "within_session_signal_fraction": 0.0012935982020342977,
+    "worlds": [
+      {
+        "met": 2,
+        "plant": 0.0,
+        "shuffle_met": 0,
+        "shuffles": 2000,
+        "void": 6,
+        "worlds": 100
+      },
+      {
+        "met": 5,
+        "plant": 0.1,
+        "shuffle_met": 1,
+        "shuffles": 2000,
+        "void": 6,
+        "worlds": 100
+      },
+      {
+        "met": 9,
+        "plant": 0.2,
+        "shuffle_met": 2,
+        "shuffles": 2000,
+        "void": 12,
+        "worlds": 100
+      },
+      {
+        "met": 11,
+        "plant": 0.4,
+        "shuffle_met": 4,
+        "shuffles": 2000,
+        "void": 11,
+        "worlds": 100
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "unit": "CAL4-replay",
+  "attempt": "CAL4-replay",
+  "completed": "2026-12-10T19:46:07.996666+00:00",
+  "terminal_sha256": "e0d820bbec9bb587137c4ff5f66a2706f3dc90d0e8255af19b38e72a47c5bff2",
+  "cost_cpu_seconds": 8793.234375,
+  "aggregate": {
+    "comparator_exit": 0,
+    "different": 0,
+    "failed": 0,
+    "identical": 9,
+    "scripts": 9,
+    "tables": [
+      {
+        "line": "pf_cells.txt: identical (1083 s)",
+        "reading": "identical",
+        "table": "pf_cells.txt"
+      },
+      {
+        "line": "pf_cells_tie.txt: identical (622 s)",
+        "reading": "identical",
+        "table": "pf_cells_tie.txt"
+      },
+      {
+        "line": "pf_closes.txt: identical (811 s)",
+        "reading": "identical",
+        "table": "pf_closes.txt"
+      },
+      {
+        "line": "pf_kernel.txt: identical (1435 s)",
+        "reading": "identical",
+        "table": "pf_kernel.txt"
+      },
+      {
+        "line": "pf_kernel_every.txt: identical (12 s)",
+        "reading": "identical",
+        "table": "pf_kernel_every.txt"
+      },
+      {
+        "line": "pf_social.txt: identical (121 s)",
+        "reading": "identical",
+        "table": "pf_social.txt"
+      },
+      {
+        "line": "pf_split.txt: identical (280 s)",
+        "reading": "identical",
+        "table": "pf_split.txt"
+      },
+      {
+        "line": "pf_stress_short.txt: identical (58 s)",
+        "reading": "identical",
+        "table": "pf_stress_short.txt"
+      },
+      {
+        "line": "pf_thirds.txt: identical (890 s)",
+        "reading": "identical",
+        "table": "pf_thirds.txt"
+      }
+    ],
+    "unit": "CAL4-replay",
+    "within_one_run": 0
+  }
+}

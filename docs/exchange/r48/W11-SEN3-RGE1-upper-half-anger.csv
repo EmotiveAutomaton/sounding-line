@@ -1,0 +1,44 @@
+quantity,estimate,lower,upper,size,unit,observations,reading
+all / angle,-0.5131586238812305,-0.6027934097565624,-0.41561569077014876,1813,people,33648,descriptive
+all / angle_carry,0.5688431808384693,-0.9633646514865132,0.9945383949682566,1813,people,33648,descriptive
+all / naive,0.3471049150862473,0.30875458294054625,0.38544809270215225,1813,people,33648,descriptive
+all / B / int_angry with respect,-0.21450283863254543,-0.2352766832617863,-0.19284679981798827,1813,people,33648,descriptive
+all / B / int_angry with connection,-0.1782301335711035,-0.19781925190905744,-0.15984867913206077,1813,people,33648,descriptive
+all / B / int_sad with respect,-0.1573300474184571,-0.17595481033234794,-0.13826609283109803,1813,people,33648,descriptive
+all / B / int_sad with connection,-0.02449291230994657,-0.04261947482947244,-0.0071384002657295656,1813,people,33648,descriptive
+all / M / int_angry with respect,-0.009834502567670883,-0.025080133796241435,0.006784055736262954,1813,people,33648,descriptive
+all / M / int_angry with connection,0.004758611225331542,-0.011314202627671641,0.020747576564346136,1813,people,33648,descriptive
+all / M / int_sad with respect,0.0018849589213573827,-0.01781427262754959,0.0209117994054976,1813,people,33648,descriptive
+all / M / int_sad with connection,-0.007211386851505927,-0.025833709111495805,0.01157479871466802,1813,people,33648,descriptive
+"all / next rating at floor, int_angry",0.779273656680932,,,1813,people,33648,descriptive
+"all / next rating at floor, int_sad",0.7559141702330004,,,1813,people,33648,descriptive
+all / next respect at ceiling,0.010936757013789824,,,1813,people,33648,descriptive
+episode / angle,-0.3859019049042459,-0.5684180068323406,-0.17614864415952425,969,people,3313,descriptive
+episode / angle_carry,-0.023654524796051683,-0.941654197895564,0.7466606021225661,969,people,3313,descriptive
+episode / naive,0.5867075404813589,0.46354882006724335,0.7120066744847161,969,people,3313,descriptive
+episode / B / int_angry with respect,-0.3054524598244589,-0.362640395005397,-0.24754352994267967,969,people,3313,descriptive
+episode / B / int_angry with connection,-0.2686300690423647,-0.3312758160725096,-0.2106326055341833,969,people,3313,descriptive
+episode / B / int_sad with respect,-0.2534100485550957,-0.31210234983141477,-0.1948716402681463,969,people,3313,descriptive
+episode / B / int_sad with connection,-0.0854309203300489,-0.14338082771579597,-0.027213353230550897,969,people,3313,descriptive
+episode / M / int_angry with respect,-0.044231883285525804,-0.08453707523376335,-0.0016653213567047302,969,people,3313,descriptive
+episode / M / int_angry with connection,-0.016086579676215396,-0.06088473825489264,0.026736470696229496,969,people,3313,descriptive
+episode / M / int_sad with respect,-0.0069125999833504976,-0.05224450834303316,0.040024296510084066,969,people,3313,descriptive
+episode / M / int_sad with connection,-0.020891798411622427,-0.06355806021300538,0.02628272382021013,969,people,3313,descriptive
+"episode / next rating at floor, int_angry",0.6112284938122547,,,969,people,3313,descriptive
+"episode / next rating at floor, int_sad",0.616963477210987,,,969,people,3313,descriptive
+episode / next respect at ceiling,0.008149713250830063,,,969,people,3313,descriptive
+closes_specifically-all / shuffled passes,0,,,200,shuffled copies,,control
+closes_specifically-all / calibrated margin,0.11,,,1813,people,,control
+closes_specifically-all / largest null pass fraction,0.05,,,20,worlds per condition,,control
+closes_specifically-all / smallest plant recovered,0.35,,,20,invented worlds,,control
+closes_specifically-episode / shuffled passes,0,,,200,shuffled copies,,control
+closes_specifically-episode / calibrated margin,0.2875559167261801,,,969,people,,control
+closes_specifically-episode / largest null pass fraction,0.05,,,20,worlds per condition,,control
+closes_specifically-episode / smallest plant recovered,0.2,,,20,invented worlds,,control
+ends_carry-all / shuffled passes,0,,,200,shuffled copies,,control
+ends_carry-all / calibrated margin,0.53,,,1813,people,,control
+ends_carry-all / largest null pass fraction,0.05,,,20,worlds per condition,,control
+ends_carry-all / smallest plant recovered,0.05,,,20,invented worlds,,control
+Complete adjacent pairs on all four items,33648,,,1813,people,,support
+Complete pairs before changing the setting,33648,,,2122,diarists in roster,,support
+Complete episode pairs under changed setting,3313,,,2122,diarists in roster,,support

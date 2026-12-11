@@ -2,6 +2,22 @@
 
 The figures, limits and controls for each registration are in its seven-part report. A gate refusal releases no scientific estimate.
 
+### S15-W11-ANG1-0056
+
+How much of what separates people in anger depends on the type of interaction? setting bound was missed (operator missed, 0/200 shuffled intervals passed and 12/20 smallest plants recovered). person bound was void on shuffles (operator undecided, 198/200 shuffled intervals passed and 0/20 smallest plants recovered).
+
+Split each person’s rated interactions by odd and even study day. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+[Report and table](../../../docs/exchange/r48/W11-ANG1-0056.md) · [Dated return](ANG1-0056.json)
+
+### S15-W11-ANG1-0057
+
+How much of what separates people in anger depends on the type of interaction? setting bound was missed (operator missed, 0/200 shuffled intervals passed and 20/20 smallest plants recovered). person bound was void on shuffles (operator met, 200/200 shuffled intervals passed and 0/20 smallest plants recovered).
+
+Split each person’s rated interactions by odd and even study day. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+[Report and table](../../../docs/exchange/r48/W11-ANG1-0057.md) · [Dated return](ANG1-0057.json)
+
 ### S15-W11-ANG1-bind
 
 Which interaction categories can the two diaries support? The selection rule was evaluated separately in both codebooks and both diaries.
@@ -10,6 +26,38 @@ Count activity types and first reported partner categories at interaction prompt
 
 [Report and table](../../../docs/exchange/r48/W11-ANG1-bind.md) · [Dated return](ANG1-bind.json)
 
+### S15-W11-ANG1-feelings
+
+Is the setting share of anger larger than the setting shares of other feelings? Anger ranked 1 among 16 interpretable point estimates. The paired difference and its 95% interval appear in the table. The ranks order point estimates.
+
+Split occasions by odd and even study day and fit the original activity categories. Each item uses 2,000 whole-person bootstrap draws and 200 activity shuffles. Estimate the anger-minus-sadness interval with the same resampling weight for each person across both items. Read a share only when the lower bound on combined stable variance is positive. Activity categories and response floors affect each observed variance. The study does not trace development from a feeling to a habit or identity.
+
+[Report and table](../../../docs/exchange/r48/W11-ANG1-feelings.md) · [Dated return](ANG1-feelings.json)
+
+### S15-W11-CAL4-ANG1-0056
+
+Can the diary separate stable anger differences from setting-specific differences? At an even split, each direction passed in at most one of twenty worlds. The setting bound direction recovered 12 of 20 worlds at share 0.6. The person bound direction recovered 0 of 20 worlds at share 0.4.
+
+Use the published split world with the observed setting frequencies, ordinal floor, study-day halves and diary size. Each world uses 2,000 bootstrap draws and 50 shuffles. Fixed day effects and published kind offsets survive the change to three kinds. How anger is reported in each kind can still shape the measured split.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-ANG1-0056.md) · [Dated return](CAL4-ANG1-0056.json)
+
+### S15-W11-CAL4-ANG1-0057
+
+Can the diary separate stable anger differences from setting-specific differences? At an even split, each direction passed in at most one of twenty worlds. The setting bound direction recovered 20 of 20 worlds at share 0.6. The person bound direction recovered 0 of 20 worlds at share 0.4.
+
+Use the published split world with the observed setting frequencies, ordinal floor, study-day halves and diary size. Each world uses 2,000 bootstrap draws and 50 shuffles. Fixed day effects and published kind offsets survive the change to three kinds. How anger is reported in each kind can still shape the measured split.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-ANG1-0057.md) · [Dated return](CAL4-ANG1-0057.json)
+
+### S15-W11-CAL4-GEN3-pws
+
+Can the cleaning-game schedule detect a planted opposing contribution from earlier progress? The null passed in 2 of 100 worlds. The smallest plant passed in 5 of 100.
+
+Use the observed counts, response positions, shared players and within-session signal fraction. Shuffle only actual progress intervals within their own session. The dated return identifies the exact simulation script and difference whenever the simulation ran. Only scheduled mood responses are sampled. Uniform simulated progress and a linear immediate signal are assumptions of the supplied world.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-GEN3-pws.md) · [Dated return](CAL4-GEN3-pws.json)
+
 ### S15-W11-CAL4-GEN3-ugm
 
 Can the offers-game kernel detect a planted older-offer effect? The no-plant world met in 5 of 100 simulations and the smallest plant met in 100 of 100. The margin and shuffle counts are shown in the table.
@@ -17,6 +65,54 @@ Can the offers-game kernel detect a planted older-offer effect? The no-plant wor
 Use the supplied every-trial world at the original responder count, trial length and observed current-offer signal share. Run the four registered plants with their original seeds. The offer alone estimates the within-player signal in this one-session game.
 
 [Report and table](../../../docs/exchange/r48/W11-CAL4-GEN3-ugm.md) · [Dated return](CAL4-GEN3-ugm.json)
+
+### S15-W11-CAL4-MNP2-tus
+
+On a seven-point episode scale, can the rank contrast distinguish a sum from a product? The product rule passed in every pure-product world and in zero pure-sum worlds. For the half-product on a top-heavy scale, it passed in zero of forty. Both the raw contrasts and the ceiling-guarded results are retained.
+
+Compare high and low activity-score thirds using Kendall’s tau. Reproduce the source rating histogram through shared cut points. The no-plant and planted rates in the table use the supplied calibration’s decision rule, with shuffle rates listed separately. The same sampled episode and seven-answer scale as the time-use comparison; response functions share fixed cuts.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-MNP2-tus.md) · [Dated return](CAL4-MNP2-tus.json)
+
+### S15-W11-CAL4-RGE1-0057
+
+Can the 0057 diary distinguish respect-specific anger change from shared pleasantness? closes_specifically-all recovered 7 of 20 at the smallest status-specific plant. closes_specifically-episode recovered 4 of 20 at the smallest status-specific plant. ends_carry-all recovered 1 of 20 at the smallest status-specific plant. The thresholds apply to this diary and population of pairs.
+
+Fit the crossed comparison at the observed item cuts and interaction frequency. Set separate thresholds for all pairs, angry and criticised episodes, and carry. The four registered null worlds are ONE, UNEQ, FLOORX and ANY. The simulation samples the measured interaction share independently across the available slots. Fitting source-specific thresholds makes the two floor-only null variants alike. The result cannot calibrate person-specific missingness.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-RGE1-0057.md) · [Dated return](CAL4-RGE1-0057.json)
+
+### S15-W11-CAL4-RGE1-0062
+
+Can diary 0062 distinguish respect-specific anger change from shared pleasantness? closes_specifically-all recovered 0 of 20 at the smallest status-specific plant. ends_carry-all recovered 0 of 20 at the smallest status-specific plant. The thresholds apply to this diary and population of pairs.
+
+Use one daily opportunity, the observed answer cuts and the source’s missing-day rate. Set thresholds for adjacent-day change and carry. The daily questionnaire supplies no episode population. The four registered null worlds are ONE, UNEQ, FLOORX and ANY. One opportunity per calendar day with independently sampled missing days. This cannot reproduce person-specific missingness. The daily source supplies no episode comparison.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-RGE1-0062.md) · [Dated return](CAL4-RGE1-0062.json)
+
+### S15-W11-CAL4-RGE1-0072
+
+Can diary 0072 distinguish respect-specific anger change from shared pleasantness? closes_specifically-all recovered 3 of 20 at the smallest status-specific plant. ends_carry-all recovered 0 of 20 at the smallest status-specific plant. The thresholds apply to this diary and population of pairs.
+
+Use one daily opportunity, the observed answer cuts and the source’s missing-day rate. Set thresholds for adjacent-day change and carry. The daily questionnaire supplies no episode population. The four registered null worlds are ONE, UNEQ, FLOORX and ANY. One opportunity per calendar day with independently sampled missing days. This cannot reproduce person-specific missingness. The daily source supplies no episode comparison.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-RGE1-0072.md) · [Dated return](CAL4-RGE1-0072.json)
+
+### S15-W11-CAL4-TRC1-0057
+
+At this diary’s response frequencies, which trait comparisons can recover a known difference? On the original table, the smallest planted difference was recovered in fewer than half the worlds for all eight directional comparisons. The four-need ranking and the full 23-mark factor have no dedicated source-shaped calibration.
+
+Use source-specific item availability and response scales. Require agreement of the raw and reliability-corrected differences. Set a separate margin in each direction and before and after the general factor. Eight in the first three repetitions of every world, as in the bundle. The four simulated contrasts retain the independent traits of the supplied made world. The two real Neuroticism contrasts share one scale. The twelve auxiliary items in the world leave the complete 23-mark general-factor comparison and the need-row ranking without a separate source-matched calibration.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-TRC1-0057.md) · [Dated return](CAL4-TRC1-0057.json)
+
+### S15-W11-CAL4-replay
+
+Do the nine supplied made worlds reproduce their reference tables here? 9 tables were identical, 0 were within one run, and 0 differed.
+
+Run the unmodified bundle comparator with --all on the workstation. It runs the scripts in scratch directories. The dated record retains the comparator’s line and elapsed time for each table. Reproduction concerns the numerical implementation of these made worlds. Every empirical study has its own source and calibration.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-replay.md) · [Dated return](CAL4-replay.json)
 
 ### S15-W11-GEN2-bands
 
@@ -58,6 +154,38 @@ Bind all six prompt types, the server receipt clock and the within-job progressi
 
 [Report and table](../../../docs/exchange/r48/W11-GEN3-pws-bind.md) · [Dated return](GEN3-pws-bind.json)
 
+### S15-W11-GEN3-pws-kernel
+
+Does earlier cleaning progress contribute in the opposite direction from the most recent progress? The source-shaped null or smallest planted recovery failed its registered threshold.
+
+Use actual progress per minute over consecutive scheduled prompts. Fit four separate lags and a fading older tail to eligible scheduled mood ratings. The bootstrap resamples players with all their sessions. [Source-matched calibration](W11-CAL4-GEN3-pws.md). Only eligible scheduled mood ratings in compatible sessions enter the fit. Progress and mood may both change with play time.
+
+[Report and table](../../../docs/exchange/r48/W11-GEN3-pws-kernel.md) · [Dated return](GEN3-pws-kernel.json)
+
+### S15-W11-GEN3-ugm-kernel
+
+Do older offers affect felt valence beyond the current offer? Actual offer: missed. Expectation-adjusted stream: met. See CAL4-GEN3-ugm for sensitivity. The actual-offer calibration passed in 5 of 100 no-plant worlds and 100 of 100 at the smallest plant. The companion uses the offer minus the responder's expectation.
+
+Time starts at the first trial. Estimate four free lag weights and the older tail, with 2,000 whole-responder bootstrap draws and 200 shuffles. The primary and expectation-adjusted streams are fitted separately. Responders rated how they felt after each computer offer. Each responder played one sequence.
+
+[Report and table](../../../docs/exchange/r48/W11-GEN3-ugm-kernel.md) · [Dated return](GEN3-ugm-kernel.json)
+
+### S15-W11-GEN3-ugm-terms
+
+Do older offers affect felt valence beyond the current offer? Void. Each responder supplies one play, so no responder occurs in both play halves. GEN1 cannot select its rate or estimate the paired held-out gain. The fixed-rate operator check reproduces the structural refusal. No substitute gain or directional verdict.
+
+Test the registered gain operator on the one-play-per-responder split. Check eligibility before assigning a selected rate or a weight. Responders rated how they felt after each computer offer. Each responder played one sequence.
+
+[Report and table](../../../docs/exchange/r48/W11-GEN3-ugm-terms.md) · [Dated return](GEN3-ugm-terms.json)
+
+### S15-W11-HLF3-GEN2-K6-shorter-memory
+
+Does the six-lag shorter-memory reading recur in both halves of the players? The half 0 reading was met, with 0 of 200 shuffle passes. The half 1 reading was met, with 0 of 200 shuffle passes.
+
+Divide whole players by the first byte of SHA-256 of their original person key modulo two. Retain each player’s eligible plays. Use 200 within-play shuffles per half. Keep the original play parity, learning rate, six lags, start index and 2,000 person bootstraps. The comparison reuses the same players and game. It tests the six-lag observation window.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-GEN2-K6-shorter-memory.md) · [Dated return](HLF3-GEN2-K6-shorter-memory.json)
+
 ### S15-W11-MNP2-rehearsal
 
 Does the generativity link to purpose grow with mastery? The target returned its gate-verified aggregate table from invented rows. This establishes execution only.
@@ -73,6 +201,30 @@ Does the generativity link to purpose grow with mastery? The research job return
 Register fine, coarse and summary forms before launch. The CPU-only sealed job counts distinct contributors and linked groups inside the boundary, with a floor of eleven. Three scales from one sitting on an existing panel roster. The earlier MNP1 reading is from the same source.
 
 [Report and table](../../../docs/exchange/r48/W11-MNP2-research.md) · [Dated return](MNP2-research.json)
+
+### S15-W11-MNP2-rochester
+
+In Rochester, does the association of generativity with purpose differ across thirds of mastery? The criterion for a weaker association in the high-mastery third was met (5 of 200 shuffled passes). The product criterion was missed (8 of 200 shuffled passes). The equivalence criterion was undecided (0 of 200 shuffled passes). The sheet supplies no simulation matched to these Rochester scores. Raw lifts are descriptive.
+
+Use the first released wave. Fit the registered thirds operator to purpose, environmental mastery and generativity on a 0–1 scale, with 2,000 person bootstraps, 200 within-third shuffles and a floor of 11 for cell means. The provider averaged available items to score each instrument. The questionnaires were completed at the same wave. Shared response tendencies can contribute to the associations, and the score does not observe anyone spreading competence.
+
+[Report and table](../../../docs/exchange/r48/W11-MNP2-rochester.md) · [Dated return](MNP2-rochester.json)
+
+### S15-W11-MNP2-tus
+
+Does company’s association with episode meaning grow across thirds of the activity score? The rank contrast meets both numerical bands. The product criterion had 0/200 shuffled passes, but the half-product in HALF_CEIL recovered less than half its known effects. The equivalence criterion passed 200/200 shuffles. The operator treats those as informative for equivalence. Under the sheet’s common shuffle rule that reading is void. The two overlapping bands do not distinguish an additive from a multiplicative process in these data.
+
+Train activity and company scores on other respondents. Use the meaning rating from one seeded episode per person, nine raw and rank-normal cell means, three Kendall correlations, 2,000 respondent bootstraps and 200 shuffles. Activity family and company are proxies. One episode cannot establish a mechanism of personal purpose, and these respondents already contributed to TUS1.
+
+[Report and table](../../../docs/exchange/r48/W11-MNP2-tus.md) · [Dated return](MNP2-tus.json)
+
+### S15-W11-NUL12-GEN2-K6-shorter-memory
+
+Does the six-lag shorter-memory reading survive 2,000 within-play shuffles? The all reading was met, with 3 of 2000 shuffle passes.
+
+First reproduce the original fit and its 200 shuffles. Run the same operator with 2,000 shuffles and check that every observed weight and interval matches the parent. Keep the original play parity, learning rate, six lags, start index and 2,000 person bootstraps. The comparison reuses the same players and game. It tests the six-lag observation window.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-GEN2-K6-shorter-memory.md) · [Dated return](NUL12-GEN2-K6-shorter-memory.json)
 
 ### S15-W11-PSL1-ends
 
@@ -98,6 +250,30 @@ Use the three registered event streams, hold apart play halves, and resample who
 
 [Report and table](../../../docs/exchange/r48/W11-PSL1-run.md) · [Dated return](PSL1-run.json)
 
+### S15-W11-RGE1-0057
+
+Does respect predict a more specific fall in anger than connection does? closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description.
+
+Use the next occasion of the same person on the same or following day. Retain intervening rows with missing items. The angle contrasts the two feelings across both features. Use 2,000 person bootstrap draws and 200 within-person feature shuffles. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+[Report and table](../../../docs/exchange/r48/W11-RGE1-0057.md) · [Dated return](RGE1-0057.json)
+
+### S15-W11-RGE1-0062
+
+Does respect predict a more specific fall in anger than connection does? closes_specifically-all was descriptive at 0.2877 (0/20 smallest plants). ends_carry-all was descriptive at 0.9885 (0/20 smallest plants). The simple fall in anger is shown as a description.
+
+Use the next occasion of the same person on the same or following day. Retain intervening rows with missing items. The angle contrasts the two feelings across both features. Use 2,000 person bootstrap draws and 200 within-person feature shuffles. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+[Report and table](../../../docs/exchange/r48/W11-RGE1-0062.md) · [Dated return](RGE1-0062.json)
+
+### S15-W11-RGE1-0072
+
+Does respect predict a more specific fall in anger than connection does? closes_specifically-all was descriptive at 0.1881 (3/20 smallest plants). ends_carry-all was descriptive at 0.765 (0/20 smallest plants). The simple fall in anger is shown as a description.
+
+Use the next occasion of the same person on the same or following day. Retain intervening rows with missing items. The angle contrasts the two feelings across both features. Use 2,000 person bootstrap draws and 200 within-person feature shuffles. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+[Report and table](../../../docs/exchange/r48/W11-RGE1-0072.md) · [Dated return](RGE1-0072.json)
+
 ### S15-W11-RGE1-bind
 
 Which interaction and daily pairs can measure what follows anger? Interactions are ordered by the previously verified answered-prompt clock. The 0056 source supports only its partial descriptive table.
@@ -105,6 +281,174 @@ Which interaction and daily pairs can measure what follows anger? Interactions a
 Use the source-validated answer timestamps to order interaction prompts. A next interaction must fall on the same day or the following day. Calculate daily comparisons from complete days with a one-day calendar gap. A missing denominator supplies no rate. On 0056 there is no connection item. Respect and anger reported at the same prompt do not establish their causal order.
 
 [Report and table](../../../docs/exchange/r48/W11-RGE1-bind.md) · [Dated return](RGE1-bind.json)
+
+### S15-W11-RGE1-forgiving-0060
+
+Does reported forgivingness accompany a change in anger between consecutive diary days? Of 2,504 consecutive day pairs, 481 supplied all four ratings on both days. The operator checks its participant floor before item exclusions. The complete-pair estimates use 146 people.
+
+Average each available rating by respondent and study day. A reported absence of loneliness supplies the second feature. The operator centres within person and pairs adjacent days. The intervals resample whole respondents. There is no indexed criticism episode. The forgivingness rating identifies neither a wrong nor its recipient. A day without reported loneliness can include time alone. Daily averages leave the order of events within a day unresolved.
+
+[Report and table](../../../docs/exchange/r48/W11-RGE1-forgiving-0060.md) · [Dated return](RGE1-forgiving-0060.json)
+
+### S15-W11-RGE1-table-0056
+
+Which reported feelings change with the social features of the next interaction? 420 of 420 registered estimates were available. Missing estimates in all pairs and episode pairs were 0 and 0, respectively. The 0056 diary has no connection item. This table describes respect and four status ratings.
+
+Pair adjacent answered interactions across at most one day. Centre each item on the person and scale by its pooled within-person deviation. The slope holds the previous feeling and social ratings fixed. The carry term measures how a next-interaction feature changes the association with the previous feeling. Intervals use 2,000 whole-person bootstrap draws. The ordinal items and the two 0–100 sliders retain their source identities. Both occasions are self-reported. Removing the best rank-one slope pattern can leave other shared influences. These cells have no registered directional decision.
+
+[Report and table](../../../docs/exchange/r48/W11-RGE1-table-0056.md) · [Dated return](RGE1-table-0056.json)
+
+### S15-W11-RGE1-table-0057
+
+Which reported feelings change with the social features of the next interaction? 576 of 576 registered estimates were available. Missing estimates in all pairs and episode pairs were 0 and 0, respectively. The connection feature is comfort.
+
+Pair adjacent answered interactions across at most one day. Centre each item on the person and scale by its pooled within-person deviation. The slope holds the previous feeling and social ratings fixed. The carry term measures how a next-interaction feature changes the association with the previous feeling. Intervals use 2,000 whole-person bootstrap draws. The ordinal items and the two 0–100 sliders retain their source identities. Both occasions are self-reported. Removing the best rank-one slope pattern can leave other shared influences. These cells have no registered directional decision.
+
+[Report and table](../../../docs/exchange/r48/W11-RGE1-table-0057.md) · [Dated return](RGE1-table-0057.json)
+
+### S15-W11-SEN3-ANG1-first-last-days
+
+How much of what separates people in anger depends on the type of interaction? setting bound was undecided (operator undecided, 0/200 shuffled intervals passed and 20/20 smallest plants recovered). person bound was void on shuffles (operator undecided, 193/200 shuffled intervals passed and 0/20 smallest plants recovered).
+
+Use the first four and last four calendar days of each recorded diary span. Require two disjoint windows. The margins and calibration worlds are from the primary 0057 study. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-ANG1-first-last-days.md) · [Dated return](SEN3-ANG1-first-last-days.json)
+
+### S15-W11-SEN3-ANG1-min-cell2
+
+How much of what separates people in anger depends on the type of interaction? setting bound was missed (operator missed, 0/200 shuffled intervals passed and 20/20 smallest plants recovered). person bound was void on shuffles (operator met, 200/200 shuffled intervals passed and 0/20 smallest plants recovered).
+
+Require two observations per person, activity and half. The margins and calibration worlds are from the primary 0057 study. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-ANG1-min-cell2.md) · [Dated return](SEN3-ANG1-min-cell2.json)
+
+### S15-W11-SEN3-ANG1-other-kind
+
+How much of what separates people in anger depends on the type of interaction? setting bound was missed (operator missed, 0/200 shuffled intervals passed and 20/20 smallest plants recovered). person bound was void on shuffles (operator undecided, 200/200 shuffled intervals passed and 0/20 smallest plants recovered).
+
+Use the first reported partner category. Pool categories under 2% into other. The margins and calibration worlds are from the primary 0057 study. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-ANG1-other-kind.md) · [Dated return](SEN3-ANG1-other-kind.json)
+
+### S15-W11-SEN3-GEN2-K10
+
+How does the timing of rewards predict ratings in the phone game? all — longer memory void, negative lobe missed, shorter memory missed. The three comparisons are separate.
+
+Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. This sensitivity fit uses 10 free lag weights and an older-event contrast starting at lag 3. Each play contains twelve ratings. The older-event contrast uses lags 3 through 9. A different memory shape can account for a slope or bend in the original model.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-GEN2-K10.md) · [Dated return](SEN3-GEN2-K10.json)
+
+### S15-W11-SEN3-GEN2-K6
+
+How does the timing of rewards predict ratings in the phone game? all — longer memory missed, negative lobe missed, shorter memory met. The three comparisons are separate.
+
+Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. This sensitivity fit uses 6 free lag weights and an older-event contrast starting at lag 3. Each play contains twelve ratings. The older-event contrast uses lags 3 through 5. A different memory shape can account for a slope or bend in the original model.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-GEN2-K6.md) · [Dated return](SEN3-GEN2-K6.json)
+
+### S15-W11-SEN3-GEN2-lobe2
+
+How does the timing of rewards predict ratings in the phone game? all — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate.
+
+Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. This sensitivity fit uses 8 free lag weights and an older-event contrast starting at lag 2. Each play contains twelve ratings. The older-event contrast uses lags 2 through 7. A different memory shape can account for a slope or bend in the original model.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-GEN2-lobe2.md) · [Dated return](SEN3-GEN2-lobe2.json)
+
+### S15-W11-SEN3-GEN2-lobe4
+
+How does the timing of rewards predict ratings in the phone game? all — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate.
+
+Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. This sensitivity fit uses 8 free lag weights and an older-event contrast starting at lag 4. Each play contains twelve ratings. The older-event contrast uses lags 4 through 7. A different memory shape can account for a slope or bend in the original model.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-GEN2-lobe4.md) · [Dated return](SEN3-GEN2-lobe4.json)
+
+### S15-W11-SEN3-MNP2-second-episode
+
+Does the activity-by-company contrast recur on a different episode? The product comparison was met by its operator and descriptive after controls. 0 of 200 empirical shuffles passed. The primary calibration’s highest null pass rate was 0.0% and lowest planted recovery was 0.0%. The equivalence comparison was met by its operator and void after controls. 200 of 200 empirical shuffles passed. The primary calibration’s highest null pass rate was 0.0% and lowest planted recovery was 100.0%.
+
+Draw among each respondent’s remaining episodes using a separate seeded hash of the respondent key. Train both scores on the other respondents. Retain the seven-point response, nine cells, 2,000 person bootstraps and 200 shuffles. The calibration used the primary episode distribution. The second draw reuses respondents, and activity and company are proxies for mastery and generativity.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-MNP2-second-episode.md) · [Dated return](SEN3-MNP2-second-episode.json)
+
+### S15-W11-SEN3-RGE1-other-connection
+
+Does respect predict a more specific fall in anger than connection does? closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. These comparisons use the original 0057 calibration margins. The changed setting has no separate source-sized calibration.
+
+Use the other of comfort and reverse-coded exclusion for the connection feature. Retain the parent clock and all other settings, with 2,000 person bootstrap draws and 200 within-person feature shuffles. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-RGE1-other-connection.md) · [Dated return](SEN3-RGE1-other-connection.json)
+
+### S15-W11-SEN3-RGE1-respected
+
+Does respect predict a more specific fall in anger than connection does? closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. These comparisons use the original 0057 calibration margins. The changed setting has no separate source-sized calibration.
+
+Use the single respected item for the respect feature. Retain the parent clock and all other settings, with 2,000 person bootstrap draws and 200 within-person feature shuffles. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-RGE1-respected.md) · [Dated return](SEN3-RGE1-respected.json)
+
+### S15-W11-SEN3-RGE1-same-day
+
+Does respect predict a more specific fall in anger than connection does? closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. These comparisons use the original 0057 calibration margins. The changed setting has no separate source-sized calibration.
+
+Allow the next interaction on the same study day only. Retain the parent clock and all other settings, with 2,000 person bootstrap draws and 200 within-person feature shuffles. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-RGE1-same-day.md) · [Dated return](SEN3-RGE1-same-day.json)
+
+### S15-W11-SEN3-RGE1-upper-half-anger
+
+Does respect predict a more specific fall in anger than connection does? closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. These comparisons use the original 0057 calibration margins. The changed setting has no separate source-sized calibration.
+
+An episode requires anger strictly above the person’s median on recorded interactions and criticism above the lowest response. Ties at the median do not qualify. Retain the parent clock and all other settings, with 2,000 person bootstrap draws and 200 within-person feature shuffles. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-RGE1-upper-half-anger.md) · [Dated return](SEN3-RGE1-upper-half-anger.json)
+
+### S15-W11-SEN3-TRC1-interactions
+
+How do the trait and feeling comparisons change under the registered diary sensitivity? Extraversion, PLAY minus Respect was void. Extraversion, Respect minus PLAY was void. Neuroticism, FEAR minus Stress was void. Neuroticism, Stress minus FEAR was void. Neuroticism, SADNESS minus Stress was void. Neuroticism, Stress minus SADNESS was void. Openness, SEEKING minus Competence was descriptive. Openness, Competence minus SEEKING was descriptive.
+
+Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Use interaction prompts only (provider code 1). Prompt selection changes which items have answers. The parent margins were calibrated on the original prompt mixture. A shared item cannot distinguish two constructs.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-TRC1-interactions.md) · [Dated return](SEN3-TRC1-interactions.json)
+
+### S15-W11-SEN3-TRC1-other
+
+How do the trait and feeling comparisons change under the registered diary sensitivity? Extraversion, PLAY minus Respect was void. Extraversion, Respect minus PLAY was void. Neuroticism, FEAR minus Stress was descriptive. Neuroticism, Stress minus FEAR was descriptive. Neuroticism, SADNESS minus Stress was descriptive. Neuroticism, Stress minus SADNESS was descriptive. Openness, SEEKING minus Competence was descriptive. Openness, Competence minus SEEKING was descriptive.
+
+Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Use other prompts only (provider code 2). Prompt selection changes which items have answers. The parent margins were calibrated on the original prompt mixture. A shared item cannot distinguish two constructs.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-TRC1-other.md) · [Dated return](SEN3-TRC1-other.json)
+
+### S15-W11-SEN3-TRC1-stress
+
+How do the trait and feeling comparisons change under the registered diary sensitivity? Extraversion, PLAY minus Respect was descriptive. Extraversion, Respect minus PLAY was descriptive. Neuroticism, FEAR minus Stress was descriptive. Neuroticism, Stress minus FEAR was descriptive. Neuroticism, SADNESS minus Stress was descriptive. Neuroticism, Stress minus SADNESS was descriptive. Openness, SEEKING minus Competence was descriptive. Openness, Competence minus SEEKING was descriptive.
+
+Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Replace overwhelmed with the original TRD1 stress composite. Prompt selection changes which items have answers. The parent margins were calibrated on the original prompt mixture. A shared item cannot distinguish two constructs.
+
+[Report and table](../../../docs/exchange/r48/W11-SEN3-TRC1-stress.md) · [Dated return](SEN3-TRC1-stress.json)
+
+### S15-W11-SOC1-grid
+
+Do the specified rules produce a ranking and reciprocal help in invented groups? The table extends the original grid to 12 and 96 agents. Six forms at zero spread use 100 worlds per condition at 24 agents.
+
+Each world runs for 4,000 rounds of paired encounters. The table shows medians with 10th and 90th percentiles across worlds. These ranges describe simulation variability. Six chosen rules represent six affective channels. Their constants have no human fit. The simulation alone supplies no evidence about people.
+
+[Report and table](../../../docs/exchange/r48/W11-SOC1-grid.md) · [Dated return](SOC1-grid.json)
+
+### S15-W11-SOC1-replay
+
+Do the specified rules produce a ranking and reciprocal help in invented groups? Both native tables are byte-identical. The supplied table uses different line endings. All headers, labels and numerical rows match after comparing line endings.
+
+Each world runs for 4,000 rounds of paired encounters. The table shows medians with 10th and 90th percentiles across worlds. These ranges describe simulation variability. Six chosen rules represent six affective channels. Their constants have no human fit. The simulation alone supplies no evidence about people.
+
+[Report and table](../../../docs/exchange/r48/W11-SOC1-replay.md) · [Dated return](SOC1-replay.json)
+
+### S15-W11-SOC1-rules
+
+Which conclusions of the original social-world comparison change when one rule changes? all contests reversed a larger status step increased ranking, FULL / 24 agents / ranking rose at spread 0.25 to 0.5. belief decay reversed fear reduced ranking, STATUS_OFF / 24 agents / ranking rose at spread 0 to 0.25. step eight reversed fear reduced ranking. step four reversed no measured direction.
+
+Within each condition, the table gives the median and 10th and 90th percentiles across worlds. Signed comparisons use the four-decimal precision of the original replay. A shared contest gives neither agent a status win. No threshold was registered for calling a hierarchy shallow or established. These comparisons concern the specified model and supply no human effect.
+
+[Report and table](../../../docs/exchange/r48/W11-SOC1-rules.md) · [Dated return](SOC1-rules.json)
 
 ### S15-W11-STR2-bind
 
@@ -121,6 +465,30 @@ Which registered diary marks have documented coverage and reliability? Mark bind
 For each registered mark, count people with four answers, branch-specific responses, and both odd and even days. Report the odd/even correlation and Spearman–Brown reliability. No prompt number is required to assign a day to either half. A reported act of helping is the descriptive CARE proxy. The anxious item does not enter the Stress mark. Documentation does not establish validity as a need measure.
 
 [Report and table](../../../docs/exchange/r48/W11-TRC1-bind.md) · [Dated return](TRC1-bind.json)
+
+### S15-W11-TRC1-levels
+
+Does each trait correlate more closely with its feeling or its need rating? None of the eight directional comparisons reached 50% recovery at the smallest planted difference. The count of traits established on either side is zero. Agreeableness has only a behavioural CARE proxy and stays separate.
+
+Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. The diary measures average reported feelings and need levels. It cannot estimate a person’s need weights. Each channel uses one item in one student sample.
+
+[Report and table](../../../docs/exchange/r48/W11-TRC1-levels.md) · [Dated return](TRC1-levels.json)
+
+### S15-W11-TRC1-needs-row
+
+Does each baseline trait have its largest signed association with its designated need? The registered four-need ranking has no separate source-matched calibration. Its three contrasts and shuffled pass counts at the registered 0.05 margin are descriptive.
+
+Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Students reported how met their needs were. Estimating the importance each student gives a need requires a different measure.
+
+[Report and table](../../../docs/exchange/r48/W11-TRC1-needs-row.md) · [Dated return](TRC1-needs-row.json)
+
+### S15-W11-TRC2-general
+
+How do the trait associations change after the shared diary factor is removed? At the calibrated margins, 0 of eight nominal operator readings changed after adjustment. These are descriptions. The factor used all 23 measured marks and the separate calibration used 20.
+
+Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Tables include the factor loadings and trait–factor correlations. This component can mix mood, response style and common experiences during the term. A residual correlation does not identify one mechanism.
+
+[Report and table](../../../docs/exchange/r48/W11-TRC2-general.md) · [Dated return](TRC2-general.json)
 
 ### S15-W11-TRS1-rehearsal
 
