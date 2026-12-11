@@ -55,3 +55,5 @@ The half-sample and extended-shuffle controls both finished. The extended run re
 Block 28 used the original Rochester 2002 wave and the independently reviewed local route for this class P source. All three scores were available for 265 of 271 people. The job generated the registered rank comparisons and group means and settled at 28.625 CPU-seconds. Both blocks' terminal output hashes, immutable reviews, dependency receipts and costs matched. [Rochester report and table](../../../docs/exchange/r48/W11-MNP2-rochester.md).
 
 The cleaning-game successor passed the workstation fixture for earlier-interval construction, repeat-session support and within-session shuffling. Its block start awaits explicit authorization. The diary shuffle carries forward under its original reservation.
+
+GitHub verification matched all 63 report files, their numerical tables, their dated aggregate records and their digest entries at [the report commit](https://github.com/EmotiveAutomaton/sounding-line/commit/ecb4a235d6661838407bc59b51d7315c2d3349e9). The verified filing covers 46 terminal receipts and 15 block receipts.
