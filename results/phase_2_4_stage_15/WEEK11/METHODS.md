@@ -242,6 +242,14 @@ Use the three registered event streams, hold apart play halves, and resample who
 
 [Report and table](../../../docs/exchange/r48/W11-PSL1-peak.md) · [Dated return](PSL1-peak.json)
 
+### S15-W11-PSL1-pws-pairs
+
+Does knowing a player’s earlier cleaning rate improve prediction of mood in another session? Across both base models, adding the average of earlier cleaning rates reduced prediction skill on held-out sessions. For distance from that average, both intervals included zero. None of the 200 within-session shuffles met the phone-game reference gain for any of the four comparisons. The cleaning-game calibration established a margin for lag weights only. The added weights do not establish a preferred rate.
+
+Use the scheduled mood item, the previous interval rates from the same session, and two bases: level, slope and bend, and four free lags with a tail, slope and bend. Hold out sessions within player, resample players 2,000 times and shuffle the added term within session 200 times. The shuffle counts use the phone-game reference gain of 0.002. Session conditions and the timing of scheduled prompts can change both progress and mood. The available calibration measures lag weights and supplies no margin for these gains.
+
+[Report and table](../../../docs/exchange/r48/W11-PSL1-pws-pairs.md) · [Dated return](PSL1-pws-pairs.json)
+
 ### S15-W11-PSL1-run
 
 How does the timing of rewards predict ratings in the phone game? fsb_run versus fsb missed. lsb_run versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met.

@@ -4074,14 +4074,61 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-PSL1-pws-pairs.md",
           "review": ".agent-state/drive-20261209/week11/reviews/PSL1-pws-pairs.json",
           "review_sha256": "f624cd827e226bc139b7fccafb23f26558ba68d38481be7cba50033a5743afed",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "PSL1-pws-pairs",
-          "state": "queued",
-          "expected_report": "docs/exchange/r48/W11-PSL1-pws-pairs.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-PSL1-pws-pairs.md",
+          "state_observed_at": "2026-12-11T15:44:37.459533+00:00"
         },
+        {
+          "cap_cpu_seconds": 300000,
+          "card": "SET5S",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "SET5S",
+            "SET5S-0057",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/SET5S-0057",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/SET5S-0057.json",
+          "review_sha256": "faaad482bea5d8e5d6e626a6c9110d0585ba1340ff5fa3579189a0ede1d3dcdb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5S-0057",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-SET5S-0057.md",
+          "state_observed_at": "2026-12-11T15:52:35.502635+00:00"
+        }
+      ],
+      "plan_sha256": "957149ba1e5835de39a6d5a0a73660426dd833d78423950279d339c5d5e89f67",
+      "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-11T15:44:37.459533+00:00",
+      "block_done_sha256": "d7d93c4c08f64d383c7960f9880a439f93d772520e6ce43469361355610ad551"
+    },
+    "31": {
+      "armed": "2026-12-11T15:52:35.498790+00:00",
+      "block": 31,
+      "deadline": "2026-12-11T21:52:35.498790+00:00",
+      "units": [
         {
           "cap_cpu_seconds": 300000,
           "card": "SET5S",
@@ -4116,12 +4163,12 @@
           "expected_report": "docs/exchange/r48/W11-SET5S-0057.md"
         }
       ],
-      "plan_sha256": "957149ba1e5835de39a6d5a0a73660426dd833d78423950279d339c5d5e89f67",
+      "plan_sha256": "cd8b06a19063236d4ea224ea8061b7400346b4cccbda412f5dd7e51ab4eab89b",
       "held": {},
       "sealed": []
     }
   },
-  "as_of": "2026-12-11T14:45:23.172849+00:00",
+  "as_of": "2026-12-11T15:53:51.741920+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22598.5625,
@@ -4131,7 +4178,7 @@
     "LAT2": 0.0,
     "MNP2": 22433.96875,
     "NUL12": 6847.546875,
-    "PSL1": 3063.609375,
+    "PSL1": 3119.578125,
     "RGE1": 563.96875,
     "SEN3": 3388.34375,
     "SET5S": 0.0,
@@ -4151,7 +4198,7 @@
     "LAT2": 0.0,
     "MNP2": 433.96875,
     "NUL12": 6847.546875,
-    "PSL1": 3063.609375,
+    "PSL1": 3119.578125,
     "RGE1": 563.96875,
     "SEN3": 3388.34375,
     "SET5S": 0.0,
@@ -4169,8 +4216,8 @@
   "sealed_calls_used": 4,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 12251.2347812,
-  "week11_slot_minutes_since_open": 1828.6483992333335,
+  "nominal_slot_minutes_since_open": 12799.043990666667,
+  "week11_slot_minutes_since_open": 1898.3647170666663,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

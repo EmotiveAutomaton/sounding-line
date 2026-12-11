@@ -73,3 +73,9 @@ The curator approved PSL1 on the cleaning-game data with an 8,000 CPU-second cap
 The diary shuffle advanced from 37 to 53 of 200 on its original worker. Both dispatchers held their locks. The two original Spark studies had already exited with code 12 and neither had an eligible retry.
 
 PSL1 reached the final memory check twice in Block 29. Both attempts ended before taking a research reservation. At the six-hour inspection, Windows had 15.55 GiB of commit headroom and PSL1 needed 21.47 GiB. Block 30 carries the same reviewed job and 8,000 CPU-second cap. Both dispatchers loaded that plan. The owner acknowledged the deadline after verifying the handoff and scheduled the next check for December 11 at 20:43 UTC.
+
+## Block 31 · Cleaning pace and mood
+
+PSL1 completed in Block 30 using 55.97 of its 8,000 approved CPU-seconds. The [report and released table](../../../docs/exchange/r48/W11-PSL1-pws-pairs.md) distinguish the running-average and distance comparisons. The source, model differences, participant intervals, shuffle checkpoints and measured job cost were checked against the admitted run.
+
+At 15:52 UTC on December 11 the diary shuffle had saved 56 of 200 shuffles on its original worker. Both Gear 2 dispatchers carried that reservation into Block 31. No other reviewed unit was ready; Spark had no eligible research retry. The block deadline is 21:52 UTC.
