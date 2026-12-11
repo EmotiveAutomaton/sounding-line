@@ -1,0 +1,527 @@
+{
+  "as_of": "2026-12-11T06:25:29.777135+00:00",
+  "opened": "2026-12-10T13:09:47+00:00",
+  "ceiling": 3700000,
+  "rows": {
+    "GEN2": 150000,
+    "PSL1": 100000,
+    "GEN3": 20000,
+    "STR2": 20000,
+    "TRC1": 60000,
+    "TRC2": 60000,
+    "TRS1": 60000,
+    "MNP2": 80000,
+    "RGE1": 150000,
+    "ANG1": 100000,
+    "SOC1": 100000,
+    "CAL4": 300000,
+    "SEN3": 200000,
+    "HLF3": 200000,
+    "NUL12": 600000,
+    "LAT2": 400000,
+    "SET5S": 300000,
+    "WK11T": 5000
+  },
+  "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
+  "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
+  "selftests": [
+    "replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1",
+    "op_carry_forms.py: selftest ok",
+    "op_cells.py: selftest ok",
+    "op_closes.py: selftest ok",
+    "op_kernel.py: selftest ok",
+    "op_model_compare.py: selftest ok",
+    "op_pid.py: selftest ok",
+    "op_split.py: selftest ok",
+    "op_thirds.py: selftest ok"
+  ],
+  "used_sealed_calls": 4,
+  "available_sealed_calls": 2,
+  "block": 28,
+  "next_block_deadline": "2026-12-11T06:10:52.915003+00:00",
+  "next_owner_deadline": "2026-12-11T12:10:52.915003+00:00",
+  "settled_cpu_seconds": 85247.58,
+  "idle_slot_hours": 115.39,
+  "roster_dry": false,
+  "roster_dry_at": null,
+  "units": [
+    {
+      "row": "GEN2",
+      "unit": "GEN2-weights",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-GEN2-weights.md) · descriptive weights."
+    },
+    {
+      "row": "GEN2",
+      "unit": "GEN2-kernel",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-GEN2-kernel.md) · outcome-stream comparisons filed."
+    },
+    {
+      "row": "GEN2",
+      "unit": "GEN2-free",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-GEN2-free.md) · held-out prediction comparison."
+    },
+    {
+      "row": "GEN2",
+      "unit": "GEN2-bands",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-GEN2-bands.md) · outcome-stream comparisons filed."
+    },
+    {
+      "row": "PSL1",
+      "unit": "PSL1-run",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-PSL1-run.md) · held-out prediction comparison."
+    },
+    {
+      "row": "PSL1",
+      "unit": "PSL1-peak",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-PSL1-peak.md) · held-out prediction comparison."
+    },
+    {
+      "row": "PSL1",
+      "unit": "PSL1-ends",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-PSL1-ends.md) · held-out prediction comparison."
+    },
+    {
+      "row": "GEN3",
+      "unit": "GEN3-ugm-kernel",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-GEN3-ugm-kernel.md) · missed."
+    },
+    {
+      "row": "GEN3",
+      "unit": "GEN3-ugm-terms",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-GEN3-ugm-terms.md) · void due to unpaired plays."
+    },
+    {
+      "row": "STR2",
+      "unit": "STR2-bind",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-STR2-bind.md) · binding filed."
+    },
+    {
+      "row": "STR2",
+      "unit": "STR2-ewhvs",
+      "state": "blocked",
+      "evidence": "Sounding Line. Binding found no separate evening stress item. Closed on this source."
+    },
+    {
+      "row": "TRC1",
+      "unit": "TRC1-bind",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-TRC1-bind.md) · binding filed."
+    },
+    {
+      "row": "TRC1",
+      "unit": "TRC1-levels",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-TRC1-levels.md) · descriptive trait comparisons."
+    },
+    {
+      "row": "TRC1",
+      "unit": "TRC1-needs-row",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-TRC1-needs-row.md) · descriptive trait comparisons."
+    },
+    {
+      "row": "TRC2",
+      "unit": "TRC2-general",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-TRC2-general.md) · descriptive trait comparisons."
+    },
+    {
+      "row": "TRS1",
+      "unit": "TRS1-rehearsal",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-TRS1-rehearsal.md) · constructed rehearsal passed."
+    },
+    {
+      "row": "TRS1",
+      "unit": "TRS1-research",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-TRS1-research.md) · withheld."
+    },
+    {
+      "row": "MNP2",
+      "unit": "MNP2-rehearsal",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-MNP2-rehearsal.md) · constructed rehearsal passed."
+    },
+    {
+      "row": "MNP2",
+      "unit": "MNP2-research",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-MNP2-research.md) · withheld."
+    },
+    {
+      "row": "MNP2",
+      "unit": "MNP2-tus",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-MNP2-tus.md) · descriptive rank increase; equivalence void on shuffles."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-bind",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-RGE1-bind.md) · binding filed."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-0057",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-RGE1-0057.md) · source-calibrated comparisons filed."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-table-0057",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-RGE1-table-0057.md) · descriptive matrices filed."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-table-0056",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-RGE1-table-0056.md) · descriptive matrices filed."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-0062",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-RGE1-0062.md) · source-calibrated comparisons filed."
+    },
+    {
+      "row": "RGE1",
+      "unit": "RGE1-0072",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-RGE1-0072.md) · source-calibrated comparisons filed."
+    },
+    {
+      "row": "ANG1",
+      "unit": "ANG1-bind",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-ANG1-bind.md) · binding filed."
+    },
+    {
+      "row": "ANG1",
+      "unit": "ANG1-0057",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-ANG1-0057.md) · setting and person comparisons filed."
+    },
+    {
+      "row": "ANG1",
+      "unit": "ANG1-feelings",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-ANG1-feelings.md) · descriptive setting shares filed."
+    },
+    {
+      "row": "ANG1",
+      "unit": "ANG1-0056",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-ANG1-0056.md) · setting and person comparisons filed."
+    },
+    {
+      "row": "SOC1",
+      "unit": "SOC1-replay",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SOC1-replay.md) · constructed comparison filed."
+    },
+    {
+      "row": "SOC1",
+      "unit": "SOC1-grid",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SOC1-grid.md) · constructed comparison filed."
+    },
+    {
+      "row": "SOC1",
+      "unit": "SOC1-rules",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SOC1-rules.md) · descriptive model-rule comparison."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-GEN3-ugm",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-GEN3-ugm.md) · source calibration filed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-TRC1-0057",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-TRC1-0057.md) · source calibration filed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-RGE1-0057",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-RGE1-0057.md) · source calibration filed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-RGE1-0062",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-RGE1-0062.md) · source calibration filed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-RGE1-0072",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-RGE1-0072.md) · source calibration filed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-ANG1-0057",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-ANG1-0057.md) · source calibration filed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-ANG1-0056",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-ANG1-0056.md) · source calibration filed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-MNP2-tus",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-MNP2-tus.md) · source calibration filed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-replay",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-replay.md) · registered replay completed."
+    },
+    {
+      "row": "CAL4",
+      "unit": "CAL4-TRC1-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. The LAT2-0056 intake must first file its source shape."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-GEN2-K6",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-GEN2-K6.md) · outcome-stream comparisons filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-GEN2-K10",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-GEN2-K10.md) · outcome-stream comparisons filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-GEN2-lobe2",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-GEN2-lobe2.md) · outcome-stream comparisons filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-GEN2-lobe4",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-GEN2-lobe4.md) · outcome-stream comparisons filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-TRC1-stress",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-TRC1-stress.md) · descriptive trait comparisons."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-TRC1-interactions",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-TRC1-interactions.md) · descriptive trait comparisons."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-TRC1-other",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-TRC1-other.md) · descriptive trait comparisons."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-RGE1-same-day",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-RGE1-same-day.md) · registered sensitivity filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-RGE1-upper-half-anger",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-RGE1-upper-half-anger.md) · registered sensitivity filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-RGE1-respected",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-RGE1-respected.md) · registered sensitivity filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-RGE1-other-connection",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-RGE1-other-connection.md) · registered sensitivity filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-ANG1-min-cell2",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-ANG1-min-cell2.md) · setting and person comparisons filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-ANG1-other-kind",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-ANG1-other-kind.md) · setting and person comparisons filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-ANG1-first-last-days",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-ANG1-first-last-days.md) · setting and person comparisons filed."
+    },
+    {
+      "row": "SEN3",
+      "unit": "SEN3-MNP2-second-episode",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-SEN3-MNP2-second-episode.md) · Product comparison descriptive, equivalence comparison void."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-GEN2-K6-shorter-memory",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-HLF3-GEN2-K6-shorter-memory.md) · met · met."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-GEN2-K6-shorter-memory",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-NUL12-GEN2-K6-shorter-memory.md) · met."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-census",
+      "state": "blocked",
+      "evidence": "Sounding Line verified 35 openESM dictionaries and 1,403 entries in the [field register](../../results/phase_2_4_stage_15/WEEK8/ADM3_FIELDS.csv). Next, verify which settings and ratings occur together, which traits were measured beforehand, and which admitted diaries lie outside that register."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-cells-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-cells-0010",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-remaining-split",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-remaining-closes",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-remaining-cells",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-pooled-setting",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-pooled-closing",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-pooled-trait",
+      "state": "blocked",
+      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+    },
+    {
+      "row": "SET5S",
+      "unit": "SET5S-0057",
+      "state": "running",
+      "evidence": "Local CPU process has a native start or a current reservation."
+    },
+    {
+      "row": "WK11T",
+      "unit": "WK11T-closing-table",
+      "state": "blocked",
+      "evidence": "Sounding Line. Due Saturday December 19 at 04:00 UTC, Friday December 18 at 20:00 Pacific."
+    }
+  ],
+  "conditional": [
+    {
+      "unit": "GEN3-pws-bind",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-GEN3-pws-bind.md) · source binding filed."
+    },
+    {
+      "unit": "GEN3-pws-kernel",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-GEN3-pws-kernel.md) · descriptive."
+    },
+    {
+      "unit": "PSL1 / cleaning-game running and peaked forms",
+      "state": "blocked",
+      "evidence": "The workstation fixture passed. The next block needs explicit authorization to start this study."
+    },
+    {
+      "unit": "CAL4 / cleaning-game calibration",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-CAL4-GEN3-pws.md) · source calibration filed."
+    },
+    {
+      "unit": "STR2 / second diary",
+      "state": "blocked",
+      "evidence": "Sounding Line and archive. Open Play 0075 has 30 days and conditional stressor-severity ratings. A day without a stressor cannot be assigned a severity. Check eligibility for the registered daily stress measure and calibrate any supported reading."
+    },
+    {
+      "unit": "RGE1 / forgiving versus anger",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-RGE1-forgiving-0060.md) · descriptive daily comparison."
+    },
+    {
+      "unit": "MNP2 / independent sample",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-MNP2-rochester.md) · Descriptive independent-source comparison."
+    },
+    {
+      "unit": "KIN1 / friendship",
+      "state": "blocked",
+      "evidence": "Curator and provider. Provider registration and acceptance of the retained terms. Coverage of standing and closeness on the same pairs remains unverified."
+    },
+    {
+      "unit": "Week 10 lines 2.1, 2.7 and 3.2",
+      "state": "blocked",
+      "evidence": "Archive and curator. The Week 10 source and terms requirements stand, including acceptance for the daily stress release on 3.2."
+    },
+    {
+      "unit": "SHP5, SAD1b, NKY1b, WWR1 and FAD3",
+      "state": "blocked",
+      "evidence": "Archive and provider. The unresolved release, code or source requirements remain those registered in the Week 9 closing record."
+    }
+  ]
+}
