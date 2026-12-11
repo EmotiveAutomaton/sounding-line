@@ -67,3 +67,9 @@ The cleaning-game fixture passed. Its next start needs curator approval and suff
 ## Block 29 · Cleaning-game start
 
 The curator approved PSL1 on the cleaning-game data with an 8,000 CPU-second cap. Both Gear 2 dispatchers loaded the plan. At the first admission check, Windows had 16.81 GiB of commit headroom and the shared start threshold was 27.31 GiB. The local dispatcher checks again every 20 seconds while the job is queued. The diary shuffle continued on its original worker and reservation with 37 of 200 shuffles checkpointed. The next owner check is December 11 at 14:40 UTC, or earlier on block completion or a registered interrupt.
+
+## Block 30 · Cleaning-game memory check
+
+The diary shuffle advanced from 37 to 53 of 200 on its original worker. Both dispatchers held their locks. The two original Spark studies had already exited with code 12 and neither had an eligible retry.
+
+PSL1 reached the final memory check twice in Block 29. Both attempts ended before taking a research reservation. At the six-hour inspection, Windows had 15.55 GiB of commit headroom and PSL1 needed 21.47 GiB. Block 30 carries the same reviewed job and 8,000 CPU-second cap. Both dispatchers loaded that plan. The owner acknowledged the deadline after verifying the handoff and scheduled the next check for December 11 at 20:43 UTC.
