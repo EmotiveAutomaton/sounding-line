@@ -109,3 +109,13 @@ At 10:03 UTC both Gear 2 dispatchers matched their native identities and held th
 Block 34 ran the LAT2 census and independently reproduced all 48 source dispositions. Block 35 completed the six named comparisons in source order. All seven reports and their tables were verified on GitHub. The deadline and nine completion receipts were acknowledged. [Census and source routing](../../../docs/exchange/r48/W11-LAT2-census.md).
 
 Block 36 began at 10:26 UTC with the 0056 source-matched calibration, 25 participant-half controls and 25 extended-shuffle controls. The existing diary continues in a spare slot. The owner wake is joint completion, a registered interrupt or 16:26 UTC on December 12.
+
+### December 12 · Blocks 36–38
+
+All 51 listed Block 36 jobs finished. Their 51 reports, numerical tables and aggregate receipts were verified at GitHub revision `e2b81b74d`. Four directional comparisons in the 0056 calibration remained descriptive. The source generated no further participant-half or shuffle controls.
+
+Block 37 completed the three commissioned LAT2 tables at 10:42 UTC. Independent workers reproduced 210 setting entries, 1,036 closing entries and 118 trait entries from the released source tables. The diary, source fit, measure and original denominator identify each entry. The combined tables were verified at GitHub revision `3061e05a9`. [Setting](../../../docs/exchange/r48/W11-LAT2-pooled-setting.md), [closing](../../../docs/exchange/r48/W11-LAT2-pooled-closing.md), [trait](../../../docs/exchange/r48/W11-LAT2-pooled-trait.md).
+
+The workstation entered Block 38 with the original SET5S-0057 worker. At inspection it had checkpointed 111 of 200 shuffles. Both Gear 2 dispatcher identities and locks matched. The Spark check found zero Week 11 sealed jobs. The two research calls closed under their original release tests. Four of six sealed calls have been used.
+
+The source review found only conditional stress severities on diary 0075. The archive is checking for a documented daily score or an eligible alternative from its prior census. The friendship comparison awaits provider registration and curator acceptance of the terms. Its standing and closeness measures must refer to the same pairs for the E4 reading. The closing table is due December 19 at 04:00 UTC. Block 38's six-hour owner check is December 12 at 16:44 UTC.
