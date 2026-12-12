@@ -43,7 +43,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 10:52 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 10:56 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -181,7 +181,7 @@ Snapshot taken at 10:52 UTC. The report link on each landed line carries the est
 | GEN3-pws-kernel | landed | [Filed report](r48/W11-GEN3-pws-kernel.md) · descriptive. |
 | PSL1 / cleaning-game running and peaked forms | landed | [Filed report](r48/W11-PSL1-pws-pairs.md) · Descriptive held-out comparison. |
 | CAL4 / cleaning-game calibration | landed | [Filed report](r48/W11-CAL4-GEN3-pws.md) · source calibration filed. |
-| STR2 / second diary | blocked | Sounding Line and archive. Open Play 0075 has 30 days and conditional stressor-severity ratings. A day without a stressor cannot be assigned a severity. Check eligibility for the registered daily stress measure and calibrate any supported reading. |
+| STR2 / second diary | blocked | Archive. The Open Play 0075 codebook, Daily rows 29–43, leaves days without a reported event unscored. The Round 42 census has no confirmed second diary with three needs, same-occasion stress and at least twenty days. Resume when a source documents all three. |
 | RGE1 / forgiving versus anger | landed | [Filed report](r48/W11-RGE1-forgiving-0060.md) · descriptive daily comparison. |
 | MNP2 / independent sample | landed | [Filed report](r48/W11-MNP2-rochester.md) · Descriptive independent-source comparison. |
 | KIN1 / friendship | blocked | Curator and provider. Provider registration and acceptance of the retained terms. Coverage of standing and closeness on the same pairs remains unverified. |
@@ -190,7 +190,7 @@ Snapshot taken at 10:52 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-86,002.56 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 314.21 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+86,002.56 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 314.77 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
 The next owner deadline is 2026-12-12 16:44 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
