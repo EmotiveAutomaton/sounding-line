@@ -123,3 +123,7 @@ The archive and repository checks matched the original Open Play 0075 codebook. 
 ### December 12 · Block 39
 
 At 16:46 UTC the original diary worker had advanced from 111 to 127 of 200 shuffles and used 162,985 of its reserved 300,000 CPU-seconds. Both Gear 2 dispatchers held their locks. Spark had no eligible research call. All completed reservations reconciled. The watcher delivered the six-hour deadline, and the owner acknowledged it after inspection. The diary continues in Block 39.
+
+### December 12 · Block 40
+
+At 22:49 UTC the original workstation diary had completed 146 of 200 shuffles, up from 141 at the shift to Gear 1. Its worker was running on two CPUs at below-normal priority. Spark remained in Gear 2 with no eligible sealed call. Both dispatcher locks and all completed reservations reconciled. The owner inspected and acknowledged the watcher deadline. The Round 43 archive manifest verified. Its baseline-diary leads still require source-specific bindings. Week 11 continues pending the new sheet.
