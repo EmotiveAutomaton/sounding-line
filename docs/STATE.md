@@ -1,8 +1,27 @@
 # STATE: the agent's operational file
 
+<!-- Round 42 released units -->
+## Current campaign · Round 42
+
+Week 10 is closed. [Week 11 return and unit roster](exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
+<!-- End Round 42 released units -->
+
+December 8, Block 63. The UTC day binding passed for 0044. No distinct need item qualified. Both lanes are empty. The Tuesday essay refresh is filed.
+
+
+December 7, Block 62. OWN1 landed on a within-browser held-back split. Both registered checks met. Both visitor halves and the extended shuffle landed. Block 62 drained at 21:07 PST. The Tuesday essay refresh is due at 06:00 PST. The 0028 next-day check finished with no eligible histories. See the [current Week 10 return](exchange/WEEK10_RETURN.md).
+
 December 7, Block 56. TRN3 finished at 18:52 PST. The proposed trait pairing missed the margin on the writer roster. No follow-up qualified. OWN1 still needs verified session order. The next essay-table deadline is Tuesday at 14:00 UTC. [Research report](exchange/r48/W10-TRN3-research.md).
 
+<!-- December 7 diary source pass -->
+December 7. The workstation dispatched 24 registered LAT1 units to date. All listed local units have finished. The two Gear 2 dispatchers passed the native identity check. Spark awaits the atlas. 18 new local reports await remote verification. [Current return](exchange/WEEK10_RETURN.md).
+<!-- end December 7 diary source pass -->
+
+December 7. At 06:28 PST the native worker for LAT1 diary 0037 was advancing in Block 50 on the Gear 2 workstation. The Spark lane awaits the engine atlas. [Week 10 return](exchange/WEEK10_RETURN.md).
+
+
 December 7. Both Block 48 diaries and the Block 49 diary completed. The local Gear 2 ready list emptied at 06:20 PST. Spark awaits the engine’s ATLAS41.json. [Week 10 roster](exchange/WEEK10_RETURN.md).
+
 
 December 7. The local Gear 2 ready list emptied at 05:34 PST after Block 47. All six units in Blocks 45–47 have reports. Spark awaits the engine’s ATLAS41.json. The archive is checking the remaining diary sources. [Week 10 roster](exchange/WEEK10_RETURN.md).
 
@@ -30,6 +49,8 @@ December 6. Blocks 22 and 23 drained. The sealed TXT1 repair released ten compar
 
 December 6. Block 17 settled all nine listed units. The six diary fits and the two Block 18 decay follow-ups have reports. The four standing-and-feeling descriptions and the Neubauer diary now have reports. Block 22 dispatches the two diary window checks in workstation Gear 1 while the named-tag retry runs on Spark in Gear 2. [Return and receipts](exchange/WEEK10_RETURN.md).
 
+December 6. Spark admitted the real TXT1 call after its ten-cell rehearsal passed on the target image. CPU Gear 2 is active on both hosts. The six reviewed local diary units wait for commit headroom. Block 17 retains the earlier owner wake. [Current return](exchange/WEEK10_RETURN.md).
+
 December 6. Block 14 finished on both hosts. Spark released the coarse MIDUS table on 805 people. Six more diary units with 282 pairs are admitted to Block 16, subject to the shared memory floor. The open topic-and-tag calibration is filed. [Roster, reports and deadline](exchange/WEEK10_RETURN.md).
 
 Block 14 carries the running 0040 diary fit, both dependent leak readings and the MNP1 target rehearsal and dependent original panel. Diary 0039 is filed. The shared commit-memory floor is holding additional starts. [Queue and reports](exchange/WEEK10_RETURN.md).
@@ -46,13 +67,13 @@ December 5, Block 42 deadline. Both Gear 2 dispatchers loaded the empty Block 43
 
 December 5, Block 41 complete. The last phone-game study finished at 08:15 Pacific, 36 h 38 min after the December 3 instruction (36 h 05 min after the first block armed). The ready list is empty on both hosts. Both dispatchers remain in Gear 2. No earlier reports are outstanding. Block 42 is a six-hour review window. Next check at 14:22 Pacific for new source evidence and the closing table. [Block return](exchange/WEEK9_RETURN.md).
 
-December 5, Block 41. Eight diary comparisons and the phone-game shuffle have reports. The original diary worker had saved 163 of 200 shuffles. Both hosts are in Gear 2. The final phone-game study is qualified and follows the diary under the block’s filler rule. Spark has no eligible sealed job. Block 41 wakes at joint completion or 11:14 Pacific on December 5. [Block return](exchange/WEEK9_RETURN.md).
+December 5, Block 41. Eight diary comparisons and the phone-game shuffle have reports. The original diary worker had saved 163 of 200 shuffles. Both hosts are in Gear 2. The final phone-game study is qualified and follows the diary under the blockâ€™s filler rule. Spark has no eligible sealed job. Block 41 wakes at joint completion or 11:14 Pacific on December 5. [Block return](exchange/WEEK9_RETURN.md).
 
 December 4, Block 40. The diary had saved 77 of 200 shuffles and the phone game 45 of 200 at 23:04 Pacific. Both workers retained their original processes, checkpoints and CPU reservations. The prepared INV6 diary 0064 comparison follows the two controls. Spark has no qualified sealed job. The next wake is joint completion or 05:05 Pacific on December 5. [Return](exchange/WEEK9_RETURN.md).
 
 December 4, Blocks 37 and 38. All seven diary controls and both phone-game halves completed and their reports are filed. At 16:56 Pacific, Block 39 had 1 running, 1 queued and 0 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 22:52 Pacific. [Return](exchange/WEEK9_RETURN.md).
 
-December 4, Block 37 at 16:39 Pacific. The workstation is back in Gear 2. The local dispatcher and active study processes have normal priority and access to 24 logical CPUs. 6 of seven diary controls have verified completions. The two registered phone-game player halves are qualified for the next block. Spark remains in Gear 2. Its GB10 was serving Ollama’s qwen3.5:35b at 47% GPU utilization. Next review is joint completion or 19:23 Pacific.
+December 4, Block 37 at 16:39 Pacific. The workstation is back in Gear 2. The local dispatcher and active study processes have normal priority and access to 24 logical CPUs. 6 of seven diary controls have verified completions. The two registered phone-game player halves are qualified for the next block. Spark remains in Gear 2. Its GB10 was serving Ollamaâ€™s qwen3.5:35b at 47% GPU utilization. Next review is joint completion or 19:23 Pacific.
 
 December 4, Block 37 at 14:35 Pacific. The workstation is in Gear 1. Its 4 active diary workers share two logical CPUs at below-normal priority and continue from their existing checkpoints. Future local jobs start one at a time. All 3 completed units retain their verified output hashes. Spark is in CPU-only Gear 2. The next block review is at joint completion or 19:23 Pacific.
 
@@ -64,7 +85,7 @@ December 4, Blocks 33 and 34. Ten completed jobs and two technical stops have re
 
 December 4, Block 32. All nine jobs completed and their reports are filed. At 09:25 Pacific, Block 33 had 1 running, 1 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 15:17 Pacific. [Return](exchange/WEEK9_RETURN.md).
 
-December 4, Blocks 29–31. All 18 jobs completed and their reports are filed. At 05:45 Pacific, Block 32 had 2 running, 4 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 11:41 Pacific. [Return](exchange/WEEK9_RETURN.md).
+December 4, Blocks 29â€“31. All 18 jobs completed and their reports are filed. At 05:45 Pacific, Block 32 had 2 running, 4 queued and 3 complete on the workstation. Spark had no qualified sealed job. The next wake is joint completion or 11:41 Pacific. [Return](exchange/WEEK9_RETURN.md).
 
 December 4, Blocks 27 and 28. All 32 jobs finished. The 31 public reports and one research-only companion have been filed. At 05:15 Pacific, Block 29 had 5 complete, 0 running and 0 queued of five reviewed phone-game sensitivity fits. Spark is available in CPU-only Gear 2. [Block return](exchange/WEEK9_RETURN.md).
 
@@ -100,7 +121,7 @@ Block 11 completed all 18 units at Nov 30 06:40 PT. The 15 diary receipts, their
 
 Block 10 returned three independently reproduced shuffle controls. No comparison crossed the ten-percent flag in the two status diaries or the recalled episodes. Block 11 restores CPU-only Gear 2 on both hosts and queues a separate plain-slopes calibration, fifteen original diary units, and the phone and six-need shuffle controls. The robust settings arm still waits on its unpassed calibration. Spark has no qualified sealed successor.
 
-Blocks 8 and 9. SET10 completed all eight diary runs, including the single clock repair in each status diary. Of 374 feeling–need pairs, 283 yielded held-out estimates. Member 0062 retained 11 ordered occasions across six people and supplied no fit. Cross-diary medians give each diary equal weight. Each diary’s intervals use whole people. The two failed attempts retain their separate costs and receipts. Block 10 armed Nov 30 05:46 PT with three local NUL9 fillers. The two status diaries shuffle joint feeling ratings within person; the recalled-episode control shuffles the need profile across people. Each preserves missing positions, repeats the parent estimate first and runs 200 shuffles. The six-hour deadline is Nov 30 11:46 PT. Spark has no qualified successor.
+Blocks 8 and 9. SET10 completed all eight diary runs, including the single clock repair in each status diary. Of 374 feelingâ€“need pairs, 283 yielded held-out estimates. Member 0062 retained 11 ordered occasions across six people and supplied no fit. Cross-diary medians give each diary equal weight. Each diaryâ€™s intervals use whole people. The two failed attempts retain their separate costs and receipts. Block 10 armed Nov 30 05:46 PT with three local NUL9 fillers. The two status diaries shuffle joint feeling ratings within person; the recalled-episode control shuffles the need profile across people. Each preserves missing positions, repeats the parent estimate first and runs 200 shuffles. The six-hour deadline is Nov 30 11:46 PT. Spark has no qualified successor.
 
 Block 7 filing. The registered comparisons and local negative controls have terminal dispositions. Block 8 armed at 16:39 Pacific with eight diary units under local Gear 1. The 0056 and 0057 runs stopped when the caller requested a clock-validity column the clock function omitted. Both repairs retain the original timestamp rules and have separate reviews for the next block.
 
@@ -114,7 +135,7 @@ Block 3 closed at 14:41 Pacific. All three units completed. Block 4 armed at 14:
 
 Block 2 closed. The film leads and the two need-specificity hypotheses remain undecided. Spark released 65 rounds and started the 100-round study. The registered settings recovery and the short survey roster closed without passing.
 
-Block 1 closed after nine local human-data fits reproduced and both sealed five-round pilots released their tables. The three-wave survey check released no roster. The next block lists the registered survey fallback, the cumulative trait study, the settings replay and three ratings-only admissions. [Current row table](design/stage-15/week9/WK9T.md) · [Block return](exchange/WEEK9_RETURN.md).
+Block 1 closed after nine local human-data fits reproduced and both sealed five-round pilots released their tables. The three-wave survey check released no roster. The next block lists the registered survey fallback, the cumulative trait study, the settings replay and three ratings-only admissions. [Current row table](design/stage-15/week9/WK9T.md) Â· [Block return](exchange/WEEK9_RETURN.md).
 
 Stage 15 Week 9 opened on the six-hour block schedule. The first block prepared 17 listed units and four contingent fillers. Native launch, replay, release decisions and slot accounting are recorded separately for both hosts. [Current block return](exchange/WEEK9_RETURN.md).
 
@@ -214,7 +235,7 @@ The Spark research job ended with native exit 137 after 9,009 seconds elapsed. T
 
 Both the original count and the study using TP72 exited with source-binding code 22 before producing a table. The code covers several checks and does not identify which one failed. Neither run reached the scientific comparison. [Week 8 TMP2 result](../results/phase_2_4_stage_15/WEEK8/TMP2_R48_RETURN.md).
 
-The ICSI held-out within-speaker coefficient was -0.125 (95% interval -0.226 to -0.016). All three held-out intervals lay below zero. All three descriptive ICSI intervals using all eligible laughs included zero. The AMI held-out within-speaker coefficient was -0.073 (95% interval -0.149 to -0.001). All three held-out intervals lay below zero. The earlier ICSI component made up about 4.2% of held-out laughs. Its targets’ mean speaking share fell by about 8.2 percentage points. These descriptive statistics and its six acoustic means come from previously released tables; they have no registered intervals. [Week 8 LGH6 result](../results/phase_2_4_stage_15/WEEK8/LGH6_R48_RETURN.md).
+The ICSI held-out within-speaker coefficient was -0.125 (95% interval -0.226 to -0.016). All three held-out intervals lay below zero. All three descriptive ICSI intervals using all eligible laughs included zero. The AMI held-out within-speaker coefficient was -0.073 (95% interval -0.149 to -0.001). All three held-out intervals lay below zero. The earlier ICSI component made up about 4.2% of held-out laughs. Its targetsâ€™ mean speaking share fell by about 8.2 percentage points. These descriptive statistics and its six acoustic means come from previously released tables; they have no registered intervals. [Week 8 LGH6 result](../results/phase_2_4_stage_15/WEEK8/LGH6_R48_RETURN.md).
 
 In the 75 ICSI meetings the intervals for absolute change, mean level and a high followed by a fall all included zero. Every AMI meeting had an untimed laugh annotation, preventing a separate AMI estimate. [Week 8 RML1 result](../results/phase_2_4_stage_15/WEEK8/RML1_R48_RETURN.md).
 
@@ -478,7 +499,7 @@ The registered panels of openESM diary 0057. Held in all three forms: expanded a
 
 The registered panels of openESM diary 0056. Held in all three forms: expanded admired_proud, expanded admired_proud_minus_relaxed. [All slopes and diagnostics](../results/phase_2_4_stage_15/WEEK5/BR_DIARY_0056_20261121.md).
 
-All eligible local November 21 panels have completed independent replay. Both writing-log studies used their separate BO allowances. WLG1 compares each writer’s pooled sentence-start and within-sentence pauses across sessions. The original open-source copy and the three qualified MIDUS jobs await the curator’s storage handback. [November 21 return](../results/phase_2_4_stage_15/WEEK5/NOVEMBER_21_EXTENSION_RETURN.md).
+All eligible local November 21 panels have completed independent replay. Both writing-log studies used their separate BO allowances. WLG1 compares each writerâ€™s pooled sentence-start and within-sentence pauses across sessions. The original open-source copy and the three qualified MIDUS jobs await the curatorâ€™s storage handback. [November 21 return](../results/phase_2_4_stage_15/WEEK5/NOVEMBER_21_EXTENSION_RETURN.md).
 
 519 people in an interaction diary supplied 1,878 dated reports in the registered context. We compared how each person's feelings differed on event and other occasions in the earlier and later halves of their diary. [Full record](../results/phase_2_4_stage_15/WEEK5/PST_PERSON_SLOPES_0076_MORE_20261121.md).
 
@@ -508,7 +529,7 @@ temporary root verified, bulk store no longer read
 
 DRT1-20261121 serves the verified workstation copies. Manifest SHA-256: cc63f8f6ffb5a47845b98b0d754b6412c18b0e6c79ea5badd8466d5589075f6d. Sealed starts and downloads over 1 GB are on hold until the curator releases the store.
 
-**Next-minute speech.** The target’s adjusted share of speech was 2.90 percentage points higher after leaving a laugh unjoined (95% whole-meeting interval 1.06 to 4.61). The registered prediction was a lower share. [Original comparison](../results/phase_2_4_stage_15/WEEK5/LA8_NEXT_MINUTE_BG_20261120.md).
+**Next-minute speech.** The targetâ€™s adjusted share of speech was 2.90 percentage points higher after leaving a laugh unjoined (95% whole-meeting interval 1.06 to 4.61). The registered prediction was a lower share. [Original comparison](../results/phase_2_4_stage_15/WEEK5/LA8_NEXT_MINUTE_BG_20261120.md).
 
 **Typing and revision.** The deletion comparison could not estimate an odds ratio. Longer pauses predicted a modest increase in surprise over the next three words, including away from sentence boundaries. The raw pause showed the same pattern. [Full table](../results/phase_2_4_stage_15/WEEK5/KP1_PAUSE_REPAIR_20261121.md).
 
@@ -552,19 +573,19 @@ DRT1-20261121 serves the verified workstation copies. Manifest SHA-256: cc63f8f6
 
 **November 20 student diary.** All seven registered comparisons used the original source, 2,000 whole-student draws and a fresh replay. [Methods, denominators and results](../results/phase_2_4_stage_15/WEEK5/LB1_STUDENT_DIARY_0060_20261120.md).
 
-**November 20 feeling-word studies.** The large diary and its smaller four-anchor comparison have 2,000 whole-person draws and a fresh replay apiece. Each report includes the full weight table, anchor checks, limits and native accounting. [Registered comparison](../results/phase_2_4_stage_15/WEEK5/LD4_DIARY_0057_20261120.md) · [Four-anchor description](../results/phase_2_4_stage_15/WEEK5/LD4_DIARY_0056_20261120.md).
+**November 20 feeling-word studies.** The large diary and its smaller four-anchor comparison have 2,000 whole-person draws and a fresh replay apiece. Each report includes the full weight table, anchor checks, limits and native accounting. [Registered comparison](../results/phase_2_4_stage_15/WEEK5/LD4_DIARY_0057_20261120.md) Â· [Four-anchor description](../results/phase_2_4_stage_15/WEEK5/LD4_DIARY_0056_20261120.md).
 
 **November 20 CANDOR, questionnaire and sealed diary.** Spark finished the [CANDOR source check](../results/phase_2_4_stage_15/WEEK5/SC1_SEALED_CODEBOOK_20261120.md) across four transcript editions. The [original questionnaire comparison](../results/phase_2_4_stage_15/WEEK5/R1_ISEAR_EXPECTEDNESS_20261120.md) completed its independent replay. Both MIDUS jobs are frozen under amendment BF. The [complete synthetic rehearsal](../results/phase_2_4_stage_15/WEEK5/SPARK_COMPLETE_PACKAGE_REHEARSAL_20261120.md) passed in the sealed image. The archive owner has the request to mount the same artificial files for the final source-reading check. The local [KP1 continuation](../results/phase_2_4_stage_15/WEEK5/KP1_CHECKPOINT_1200_20261120.md) reached 1,200 authenticated draws and 200 controls.
 
-**November 20 diary and Spark.** Both original diary samples have complete execution and independent replay. The [larger diary](../results/phase_2_4_stage_15/WEEK5/LD1_DIARY_0057_20261120.md) resumed from its 1,940-draw replay checkpoint. Spark verified all seven daily coefficients through 2,000 whole-family draws on the constructed source. Amendment BF fixes the argument comparisons before real data. Both scientific jobs are built. The full joined-source rehearsal needs the archived artificial pair. [Constructed Spark return](../results/phase_2_4_stage_15/WEEK5/SPARK_FAMILY_REHEARSAL_AND_BF_20261120.md) · [Pooled-meeting pilot and cost](../results/phase_2_4_stage_15/WEEK5/LA9_POOLED_PILOT_20261120.md).
+**November 20 diary and Spark.** Both original diary samples have complete execution and independent replay. The [larger diary](../results/phase_2_4_stage_15/WEEK5/LD1_DIARY_0057_20261120.md) resumed from its 1,940-draw replay checkpoint. Spark verified all seven daily coefficients through 2,000 whole-family draws on the constructed source. Amendment BF fixes the argument comparisons before real data. Both scientific jobs are built. The full joined-source rehearsal needs the archived artificial pair. [Constructed Spark return](../results/phase_2_4_stage_15/WEEK5/SPARK_FAMILY_REHEARSAL_AND_BF_20261120.md) Â· [Pooled-meeting pilot and cost](../results/phase_2_4_stage_15/WEEK5/LA9_POOLED_PILOT_20261120.md).
 
-**November 20 meeting comparisons.** The strict-onset and length-matched analyses both finished in the two original windows. Each has a full 2,000-draw independent replay. KP1 resumed from 1,000 authenticated draws and 200 controls. The larger diary's original execution is complete and its independent replay has a time-bound checkpoint. [Strict onset](../results/phase_2_4_stage_15/WEEK5/LA6_STRICT_ONSETS_20261120.md) · [Length-matched onset](../results/phase_2_4_stage_15/WEEK5/LA6_LENGTH_HELD_ONSETS_20261120.md) · [KP1 checkpoint](../results/phase_2_4_stage_15/WEEK5/KP1_CHECKPOINT_1000_20261120.md).
+**November 20 meeting comparisons.** The strict-onset and length-matched analyses both finished in the two original windows. Each has a full 2,000-draw independent replay. KP1 resumed from 1,000 authenticated draws and 200 controls. The larger diary's original execution is complete and its independent replay has a time-bound checkpoint. [Strict onset](../results/phase_2_4_stage_15/WEEK5/LA6_STRICT_ONSETS_20261120.md) Â· [Length-matched onset](../results/phase_2_4_stage_15/WEEK5/LA6_LENGTH_HELD_ONSETS_20261120.md) Â· [KP1 checkpoint](../results/phase_2_4_stage_15/WEEK5/KP1_CHECKPOINT_1000_20261120.md).
 
-**November 20 meeting source and sealed daily component.** The strict laughter source and fresh reconstruction cover all 214 original meetings. KP1 resumed from 900 draws and 200 controls. The sealed daily component passed 16 constructed checks. The meeting comparisons and full scientific Spark run still require their analytic runners. [Meeting source](../results/phase_2_4_stage_15/WEEK5/LA_STRICT_SOURCE_COMPLETE_20261120.md) · [KP1 checkpoint](../results/phase_2_4_stage_15/WEEK5/KP1_CHECKPOINT_0900_20261120.md) · [Daily source and model](../results/phase_2_4_stage_15/WEEK5/SM_DAILY_TRAIT_FIXTURE_20261120.md).
+**November 20 meeting source and sealed daily component.** The strict laughter source and fresh reconstruction cover all 214 original meetings. KP1 resumed from 900 draws and 200 controls. The sealed daily component passed 16 constructed checks. The meeting comparisons and full scientific Spark run still require their analytic runners. [Meeting source](../results/phase_2_4_stage_15/WEEK5/LA_STRICT_SOURCE_COMPLETE_20261120.md) Â· [KP1 checkpoint](../results/phase_2_4_stage_15/WEEK5/KP1_CHECKPOINT_0900_20261120.md) Â· [Daily source and model](../results/phase_2_4_stage_15/WEEK5/SM_DAILY_TRAIT_FIXTURE_20261120.md).
 
-**November 20 diary, checkpoint and sealed build.** Both diary samples have complete rank and solitary-activity records. The criticism follow-up reached its registered stopping decision in the larger diary. KP1 resumed from 700 verified draws and 200 controls while the LD1 analysis of the second sample continued. The sealed build now reads the two-wave mount and implements family resampling. The scientific Spark run still requires qualification of its six tables. [Criticism follow-up](../results/phase_2_4_stage_15/WEEK5/NT1_CRITICISM_CARRY_0057_20261120.md) · [Second diary rank comparison](../results/phase_2_4_stage_15/WEEK5/LD2_DIARY_0056_20261120.md) · [Checkpoint](../results/phase_2_4_stage_15/WEEK5/KP1_CHECKPOINT_0700_20261120.md).
+**November 20 diary, checkpoint and sealed build.** Both diary samples have complete rank and solitary-activity records. The criticism follow-up reached its registered stopping decision in the larger diary. KP1 resumed from 700 verified draws and 200 controls while the LD1 analysis of the second sample continued. The sealed build now reads the two-wave mount and implements family resampling. The scientific Spark run still requires qualification of its six tables. [Criticism follow-up](../results/phase_2_4_stage_15/WEEK5/NT1_CRITICISM_CARRY_0057_20261120.md) Â· [Second diary rank comparison](../results/phase_2_4_stage_15/WEEK5/LD2_DIARY_0056_20261120.md) Â· [Checkpoint](../results/phase_2_4_stage_15/WEEK5/KP1_CHECKPOINT_0700_20261120.md).
 
-**November 20 late-play and diary results.** The registered phone-game comparison and its 2,000-draw independent replay are filed. The complete solitary-activity results for both diary samples and the three rank comparisons for member 0057 are in the evidence ledger. KP1 resumed in CPU-only Gear 2 after the 600-draw checkpoint. The sealed MIDUS structure probes passed. The expanded scientific Spark job is in development. [Late-play comparison](../results/phase_2_4_stage_15/WEEK5/D3_LATE_REPEAT_BE_20261120.md) · [Checkpoint and handoff record](../results/phase_2_4_stage_15/WEEK5/DIARY_PILOTS_KP1_0600_20261120.md) · [Scientific ledger](../results/EVIDENCE_LEDGER.jsonl).
+**November 20 late-play and diary results.** The registered phone-game comparison and its 2,000-draw independent replay are filed. The complete solitary-activity results for both diary samples and the three rank comparisons for member 0057 are in the evidence ledger. KP1 resumed in CPU-only Gear 2 after the 600-draw checkpoint. The sealed MIDUS structure probes passed. The expanded scientific Spark job is in development. [Late-play comparison](../results/phase_2_4_stage_15/WEEK5/D3_LATE_REPEAT_BE_20261120.md) Â· [Checkpoint and handoff record](../results/phase_2_4_stage_15/WEEK5/DIARY_PILOTS_KP1_0600_20261120.md) Â· [Scientific ledger](../results/EVIDENCE_LEDGER.jsonl).
 
 **November 20 diary and KP1 update.** The common diary producer passed 36 constructed checks. LD2 and LD3 preserved their first 100 original-source draws. LD2 and KP1 resumed under counted CPU-only Gear 2. [Execution record](../results/phase_2_4_stage_15/WEEK5/DIARY_OPENING_KP1_0400_20261120.md).
 
@@ -594,9 +615,9 @@ DRT1-20261121 serves the verified workstation copies. Manifest SHA-256: cc63f8f6
 
 **Theory-days closed:** [Final curator digest](../results/phase_2_4_stage_15/THEORY_DAYS/DIGEST.md) and [drain reconciliation](../results/phase_2_4_stage_15/THEORY_DAYS/FINAL_DRAIN_20261108.md). The original November 8, 07:00 PST drain is complete: all 55 attempts and declared outputs reconcile; unrun cards remain explicit and scientific claims unchanged. Week 5 continues separately in the gear shown above.
 
-**November 7 Jangraw source release:** [Verified source and privacy projection](../results/phase_2_4_stage_15/THEORY_DAYS/JANGRAW_LOCAL_SOURCE_20261107.md) (OPS-S15-TD-JANGRAW-LOCAL-SOURCE-20261107). The version-2 archive matches its pin; packaged notice, identifier removal and neutral filenames verify. The curator accepts the NIMH notice for B1 and later source use with citation, acknowledgement and derivative identification, dated November 7. **B1 source/licence hold released.** Scientific mapping, validation and cost admission remain pending. Rutledge TD1–TD3 retrieval remains released; other holds, CPU-only bounds and monitoring deadlines are unchanged.
+**November 7 Jangraw source release:** [Verified source and privacy projection](../results/phase_2_4_stage_15/THEORY_DAYS/JANGRAW_LOCAL_SOURCE_20261107.md) (OPS-S15-TD-JANGRAW-LOCAL-SOURCE-20261107). The version-2 archive matches its pin; packaged notice, identifier removal and neutral filenames verify. The curator accepts the NIMH notice for B1 and later source use with citation, acknowledgement and derivative identification, dated November 7. **B1 source/licence hold released.** Scientific mapping, validation and cost admission remain pending. Rutledge TD1â€“TD3 retrieval remains released; other holds, CPU-only bounds and monitoring deadlines are unchanged.
 
-**November 7 Rutledge source release:** [Verified local intake](../results/phase_2_4_stage_15/THEORY_DAYS/RUTLEDGE_LOCAL_SOURCE_20261107.md) (OPS-S15-TD-RUTLEDGE-LOCAL-SOURCE-20261107). The supplied ZIP and README match both MD5 checksums and the registered Dryad SHA-256 pins; extraction and private provenance are complete. **TD1–TD3 retrieval hold released.** Field mapping, known-answer validation, controls and cost admission remain pending. The tools catalog is updated. CPU-only Gear 2 bounds, other holds and monitoring deadlines are unchanged; no new scientific worker was started. Earlier retrieval-blocked snapshots below are historical.
+**November 7 Rutledge source release:** [Verified local intake](../results/phase_2_4_stage_15/THEORY_DAYS/RUTLEDGE_LOCAL_SOURCE_20261107.md) (OPS-S15-TD-RUTLEDGE-LOCAL-SOURCE-20261107). The supplied ZIP and README match both MD5 checksums and the registered Dryad SHA-256 pins; extraction and private provenance are complete. **TD1â€“TD3 retrieval hold released.** Field mapping, known-answer validation, controls and cost admission remain pending. The tools catalog is updated. CPU-only Gear 2 bounds, other holds and monitoring deadlines are unchanged; no new scientific worker was started. Earlier retrieval-blocked snapshots below are historical.
 
 **November 7 morning health:** [Verified inspection](../results/phase_2_4_stage_15/THEORY_DAYS/HEALTH_20261107_0706.md) (OPS-S15-TD-HEALTH-20261107-0706). Evidence, locks, resources and monitoring verify. CPU-only Gear 2 is idle: research 0/4, ready 0/8. No new result, orphan or recoverable runtime fault; existing source, control, cost and build holds remain. Paid dispatch stays closed at $1.12 reconciled. Theory-days freezes new starts today at 19:00 PST; both original campaign clocks and final-packet policies remain. Earlier snapshots are historical.
 
@@ -1160,7 +1181,7 @@ Earlier dated launch/status snapshots below are historical.
 
 **October 19 feature return:** [The consolidated table](../results/phase_2_4_stage_15/DRIVE/ENGINE_FEATURE_TABLE.md) is prepared and source-verified. EV1-EV3 are recorded; EV3 remains control-invalid. Tuesday delivery and dictionary release review remain. D30/P7/D24 and other commissioned work are still open; this is not a drained queue.
 
-**October 19, 06:17 PDT:** [Departure-pause comparison](../results/phase_2_4_stage_15/DRIVE/EV1_PAUSES_V1.md) is independently verified complete, with a positive conditional association and passing permutation reference. EV1–3 are recorded; EV3 remains control-invalid. Workers exited and released their slot. The feature table and other commissioned backlog remain unfinished. Gear 2 authorization, demo reservation and GPU resource hold remain.
+**October 19, 06:17 PDT:** [Departure-pause comparison](../results/phase_2_4_stage_15/DRIVE/EV1_PAUSES_V1.md) is independently verified complete, with a positive conditional association and passing permutation reference. EV1â€“3 are recorded; EV3 remains control-invalid. Workers exited and released their slot. The feature table and other commissioned backlog remain unfinished. Gear 2 authorization, demo reservation and GPU resource hold remain.
 
 **October 19, 06:13 PDT:** [Departure-pause comparison](../results/phase_2_4_stage_15/DRIVE/EV1_BUILD_20261019.md) is running in a counted Gear 2 CPU slot after targeted and native validation. EV2 and EV3 results are recorded, including EV3 control failures. The feature table remains unfinished. Demo reservation, GPU resource hold and monitoring remain.
 
@@ -1210,7 +1231,7 @@ fits the 72-hour ceiling. The native main worker, GPU lease, fresh compressed
 checkpoints, 96 source pins and terminal/disappearance monitoring verify.
 No paid batch is active. Typed sentences, writer history and other unbuilt cards
 remain open; suggestion execution alone does not complete P1 or the commission.
-[Complete admission](../results/phase_2_4_stage_15/DRIVE/SUGGESTION_PILOT_V4.md) ·
+[Complete admission](../results/phase_2_4_stage_15/DRIVE/SUGGESTION_PILOT_V4.md) Â·
 [Launch verification](../results/phase_2_4_stage_15/DRIVE/SUGGESTION_MAIN_V4_LAUNCH.json).
 
 **October 17 08:53 health:** exact native/GPU ownership, advancing checkpoint
@@ -1400,7 +1421,7 @@ immediate terminal/failure/disappearance monitoring. At queue drain, review and
 build the next useful bounded commissioned successor under this authority;
 do not restart valid work or invent tests merely to occupy the machine.
 
-[Continuation](../docs/design/stage-15/OVERNIGHT_CONTINUATION.md) · [Verified launch](../results/phase_2_4_stage_15/OVERNIGHT_SETUP_PUBLIC.json). Earlier snapshots below retain their dated state.
+[Continuation](../docs/design/stage-15/OVERNIGHT_CONTINUATION.md) Â· [Verified launch](../results/phase_2_4_stage_15/OVERNIGHT_SETUP_PUBLIC.json). Earlier snapshots below retain their dated state.
 
 
 ## October 15 six-hour inspection: finished queues drained; Stage 15 remains open
@@ -8008,7 +8029,7 @@ Current watcher transport uses the verified native queue API after five CLI fail
 
 **Rewritten 2026-08-14 immediately before an expected compaction; consolidated 2026-08-16 at
 the curator's direction for the Phase-1 wrap (the distilled-chronology section is the load-
-bearing addition — it exists because interim summaries kept outliving their corrections).**
+bearing addition â€” it exists because interim summaries kept outliving their corrections).**
 Historical snapshots below retain their dates. The latest dated entry and current run
 receipts determine execution state; later ratified stage contracts override older defaults.
 
@@ -8031,7 +8052,7 @@ its $50 limit is campaign-specific. Current local execution remains as recorded 
 
 **Latest operating override:** retain Gear 2 authority and cooling limits. The finite local Stage 10 queues and separate Gear 3 Round 1 are now complete. Native transition-only supervision remains; no healthy-process polling, duplicate runs or automatic scope expansion. Next is curator review of L388 and its final packet.
 
-**Historical September 12–13 setup handoff, superseded by completion above.** The curator explicitly requested assessment and implementation of the new [reader prototype study](design/archive/stage-10/PHASE_2_4_STAGE_10_CONTEXT.md), retaining Gear 2. Assessment found the local Qwen 3.5 model, public Ghost archive and prepared human sources available. The initial task/model interface and discarded Ghost/CoAuthor checks pass (OPS-S10-I1). The initial CoAuthor and Ghost development producers are complete, and the direct/example and matched-deliberation CoAuthor evaluations are complete; the fitted effort policy has completed its reserved prediction producer; the native-procedure reading prediction producers are complete and verified; the human executable-rule predictions are complete and verified, and the complete procedure-memory producer and literal human effort pilot are verified and internally landed, with reserved-budget development and its policy fit complete, human policy evaluation complete and internally landed, and three central evaluation comparisons frozen before answer access, while broader human-reader and task implementation remains. The supplied theory errata was applied September 13 under the later explicit apply-now instruction, archived unchanged and recorded in provenance. Six reader strategies and matched compute remain in scope. CPU boost-off/90% maximum remains; Gear 3 Round 1 now has its separate September 13 commission, with a discarded $3 pilot and campaign-wide ceilings required before scientific dispatch. Private implementation continuity is recorded in `.agent-state/stage10-implementation-progress.json`. Stage 9's selected closure below remains historical; its 632 deferred declarations are not commissioned by Stage 10.
+**Historical September 12â€“13 setup handoff, superseded by completion above.** The curator explicitly requested assessment and implementation of the new [reader prototype study](design/archive/stage-10/PHASE_2_4_STAGE_10_CONTEXT.md), retaining Gear 2. Assessment found the local Qwen 3.5 model, public Ghost archive and prepared human sources available. The initial task/model interface and discarded Ghost/CoAuthor checks pass (OPS-S10-I1). The initial CoAuthor and Ghost development producers are complete, and the direct/example and matched-deliberation CoAuthor evaluations are complete; the fitted effort policy has completed its reserved prediction producer; the native-procedure reading prediction producers are complete and verified; the human executable-rule predictions are complete and verified, and the complete procedure-memory producer and literal human effort pilot are verified and internally landed, with reserved-budget development and its policy fit complete, human policy evaluation complete and internally landed, and three central evaluation comparisons frozen before answer access, while broader human-reader and task implementation remains. The supplied theory errata was applied September 13 under the later explicit apply-now instruction, archived unchanged and recorded in provenance. Six reader strategies and matched compute remain in scope. CPU boost-off/90% maximum remains; Gear 3 Round 1 now has its separate September 13 commission, with a discarded $3 pilot and campaign-wide ceilings required before scientific dispatch. Private implementation continuity is recorded in `.agent-state/stage10-implementation-progress.json`. Stage 9's selected closure below remains historical; its 632 deferred declarations are not commissioned by Stage 10.
 
 ## Previous operating handoff: Stage 9
 
@@ -8041,7 +8062,7 @@ its $50 limit is campaign-specific. Current local execution remains as recorded 
 
 **Independent audit reproduction verified, September 11 at 7:50 p.m. Pacific.** The original ledger, all fourteen component files and retained attempt ledger reproduce byte for byte. Both audit processes have exited; all 120 compiled sources, 382 frozen source files and thirteen pinned inputs verify. Both scientific queues are finished and internally landed, with no GPU experiment active. Gear 2 authorization and CPU boost-off/90% maximum remain. The obsolete reproduction check-in is being retired. Combined integrity, complete case populations and final packet validation are the remaining work. Original audit failures, the unrun original packet and 632 deferred catalog jobs remain explicit; scientific acceptance is still pending.
 
-**Overnight execution inspected 2026-09-11T17:33:39.301790+00:00.** All 26 jobs are COMPLETE; no scientific job is running or pending, and all original owner/wrapper/worker identities have exited. Both complete diagnostic branches, including all producers, calibration consumers and grouped profiles, are internally landed (L378-L383). Recorded GPU reservation was 12.973 hours. CPU 63.9 °C / GPU 48.0 °C; boost-off/90% maximum retained. Watcher and all 380 frozen sources verify. Gear 2 authorization continues, with final-integrity repair and the scoped packet next; scientific acceptance remains pending.
+**Overnight execution inspected 2026-09-11T17:33:39.301790+00:00.** All 26 jobs are COMPLETE; no scientific job is running or pending, and all original owner/wrapper/worker identities have exited. Both complete diagnostic branches, including all producers, calibration consumers and grouped profiles, are internally landed (L378-L383). Recorded GPU reservation was 12.973 hours. CPU 63.9 Â°C / GPU 48.0 Â°C; boost-off/90% maximum retained. Watcher and all 380 frozen sources verify. Gear 2 authorization continues, with final-integrity repair and the scoped packet next; scientific acceptance remains pending.
 
 **Wake policy updated 2026-09-11.** Routine successful outputs are collected for an explicitly estimated early check-in, with a thirty-minute default cooldown when no plan exists. Failures, pauses, interrupts and active-queue completion bypass the delay. The first scheduled deadline reached this same owner after its prior final response; actual delivery and continued queue liveness were verified at 16:04 UTC. Next checks remain tied to expected intervention points. Project/shared rules require recording and refreshing the plan. Gear 2, cooling limits, current science and its frozen source remain unchanged.
 
@@ -8051,11 +8072,11 @@ its $50 limit is campaign-specific. Current local execution remains as recorded 
 
 **Thermal operating limit adopted 2026-09-10.** User reported Wristwork CPU100C/GPU65C and delegated judgment. The owned queue tree was temporarily suspended, then resumed after verified Windows AC CPU boost-off/90% maximum processor state. Six resumed-load samples show CPU73.8?75.4C/GPU59?63C with the same supplied-Qwen job and healthy heartbeat. Preserve the cooler setting; on future wakes inspect sensors and hold/reassess sustained CPU90C+ or a renewed warning. No GPU power reduction, scientific source change, job restart or clock/cap extension. The occupied/reserved interval includes the hold. Current exact reversal/identity evidence remains private; see OPS-S9-RECOVERY-1.
 
-**Execution recovery launched ? 2026-09-10, 14:47 UTC.** The adopted addendum is implemented and the 28-job selected scientific queue is running in Gear 2. All nine launch evidence categories pass; 391 affected scope checks and 79 affected discovery-closure checks pass, with 21 locks and design lint. Three actual isolation probes and the full discovery constructor have completed and landed; all four Qwen/SmolLM package calibrations have completed and each three-variant/33-call record reconstructs. All four supplied-information packages, their exact-package calibration consumers and complete analyses are internally landed in L373/L374/L375/L376. The entire original ArgRewrite branch, including separate comparator selection and all eight grouped evaluation contrasts, is complete and internally landed in L377. All selected experimental jobs are finished; the final selected integrity audit is running. Twenty-six jobs are complete, one running and one pending, with no failures or pauses at inspection. The latest inspection measured CPU 69.5 °C/GPU 42.0 °C under the retained CPU limit. All 658 exclusions and 42 card dispositions are retained. Source and manifest are frozen for the live queue. No scientific scores, full-stage completion or confirmation are claimed.
+**Execution recovery launched ? 2026-09-10, 14:47 UTC.** The adopted addendum is implemented and the 28-job selected scientific queue is running in Gear 2. All nine launch evidence categories pass; 391 affected scope checks and 79 affected discovery-closure checks pass, with 21 locks and design lint. Three actual isolation probes and the full discovery constructor have completed and landed; all four Qwen/SmolLM package calibrations have completed and each three-variant/33-call record reconstructs. All four supplied-information packages, their exact-package calibration consumers and complete analyses are internally landed in L373/L374/L375/L376. The entire original ArgRewrite branch, including separate comparator selection and all eight grouped evaluation contrasts, is complete and internally landed in L377. All selected experimental jobs are finished; the final selected integrity audit is running. Twenty-six jobs are complete, one running and one pending, with no failures or pauses at inspection. The latest inspection measured CPU 69.5 Â°C/GPU 42.0 Â°C under the retained CPU limit. All 658 exclusions and 42 card dispositions are retained. Source and manifest are frozen for the live queue. No scientific scores, full-stage completion or confirmation are claimed.
 
 The original 92 GPU-hour cap and September 11, 17:07 UTC horizon remain. Conservative selected scheduling is roughly half a day, including closure; incomplete preparation accounting is covered by an explicit conservative reservation, not silently treated as zero. Recovery launched within its work limit. Routine unchanged-receipt checks and arithmetic update the existing infrastructure record/handoff. Scientific results and material defects retain full internal write-through, followed by one final scoped packet. Initial theory read and prior errata/filing remain complete. Current exact paths and next action are in [CURRENT_STATUS](../CURRENT_STATUS.md), the [decision table](design/archive/stage-09/STAGE9_FORECAST_REVIEW.md) and [launch receipt](../results/phase_2_4_stage_9/EXECUTION_RECOVERY_LAUNCH.json). Older full-workload preparation priorities below are dated history.
 
-**Verified current report - 2026-09-10T12:48:11.361112+00:00.** Gear 2/GPU available; watcher healthy, 52 post-landing ACKs verified. Latest wake beb3fdb6d5d9021993c9aad0 fully written through and acknowledged: original 981 cases/147 test files/361 archived sources and 21 locks verify, without rerun or current full-suite acceptance. Copied-source review now binds eleven registered runtime maps and 175 relative imports; nine unrun probes gate 275 consumers through 303 successful predicates. Four terminal reporting jobs have ordering-only dependencies. Initial inspector conflation retained and corrected, with no job/source changes. Latest preparation overlay: results/phase_2_4_stage_9/private/copied-source-bindings-v1/PREPARATIONS.json; review: results/phase_2_4_stage_9/private/copied-source-bindings-v1/INSPECTION.json. I02 external data, I04 attribution and I05 borrowed-operation preparation remain complete within their bounded scopes; thirteen requirements verified, three unresolved: I01 source identities, inherited failures and dependency scope. Complete inherited-failure/consumer and final source/data/package manifest integration remains owed; declared maps are not executed-source acceptance. Current production source remains 378 files, aa6f774f3e8be0760a294e317ab2b7746b4782bf9dbaabe7f0971e39d423ab7c; latest production repair is still the two revision-output prefixes (101 affected checks/seven files/17 new guards/21 locks). Actual attribution and entry validation passes 41 affected checks/five files/21 locks; the failed fixture attempt is retained. All 686 ordered job objects, 38 scheduled-role/four preparation cards, and 24 scientific fits remain unchanged and unrun. Exact attacks, original card/sample/dependence gaps, all-card confirmation, final claim limits and integrated B03/launch acceptance remain incomplete; the 27 C08 candidates are not selected claims. No active/paused compute queue, source freeze, unexplained terminal or Git deletion. Original 92 GPU-hour cap/campaign clock and 102 queues/787 attempts unchanged; standalone attribution and existing resource decision pending. Initial theory read, 76 errata and three document filings complete. No new research tests or ETA calculation. Health: results/phase_2_4_stage_9/private/copied-source-bindings-v1/HEALTH.json. Next integrate inherited failure/consumer and source/data/package evidence, then remaining card/attack/confirmation/launch requirements. Current requested status and liveness inspected: no queue running; ACK follows documented inspection of 3dd4663f7447e85f4e286695. Latest health: .agent-state/wake-inspections/3dd4663f7447e85f4e286695.json. User requested rough timing only: another 2–4 days to first scientific runs, around two weeks from now to finish, with risk of longer; conditional on routine integration and the pending resource decision. No new forecast calculation, deadline, cap or scope change. Publication checkpoint now validated: 1,811 pytest cases pass across the initial 1,790 passes and corrected 21-case temporary-root rerun; Stage 7/8 guards 30/22 and 21 locks/linters pass. Original failure retained. Raw IteraTeR pilot receipt excluded; separate public export removes eleven case payloads while retaining all other metadata. User-authorized commit/push is next; scientific launch stays unaccepted. Receipt: results/phase_2_4_stage_9/pilot/REPOSITORY_CHECKPOINT_VALIDATION_20260910.json.
+**Verified current report - 2026-09-10T12:48:11.361112+00:00.** Gear 2/GPU available; watcher healthy, 52 post-landing ACKs verified. Latest wake beb3fdb6d5d9021993c9aad0 fully written through and acknowledged: original 981 cases/147 test files/361 archived sources and 21 locks verify, without rerun or current full-suite acceptance. Copied-source review now binds eleven registered runtime maps and 175 relative imports; nine unrun probes gate 275 consumers through 303 successful predicates. Four terminal reporting jobs have ordering-only dependencies. Initial inspector conflation retained and corrected, with no job/source changes. Latest preparation overlay: results/phase_2_4_stage_9/private/copied-source-bindings-v1/PREPARATIONS.json; review: results/phase_2_4_stage_9/private/copied-source-bindings-v1/INSPECTION.json. I02 external data, I04 attribution and I05 borrowed-operation preparation remain complete within their bounded scopes; thirteen requirements verified, three unresolved: I01 source identities, inherited failures and dependency scope. Complete inherited-failure/consumer and final source/data/package manifest integration remains owed; declared maps are not executed-source acceptance. Current production source remains 378 files, aa6f774f3e8be0760a294e317ab2b7746b4782bf9dbaabe7f0971e39d423ab7c; latest production repair is still the two revision-output prefixes (101 affected checks/seven files/17 new guards/21 locks). Actual attribution and entry validation passes 41 affected checks/five files/21 locks; the failed fixture attempt is retained. All 686 ordered job objects, 38 scheduled-role/four preparation cards, and 24 scientific fits remain unchanged and unrun. Exact attacks, original card/sample/dependence gaps, all-card confirmation, final claim limits and integrated B03/launch acceptance remain incomplete; the 27 C08 candidates are not selected claims. No active/paused compute queue, source freeze, unexplained terminal or Git deletion. Original 92 GPU-hour cap/campaign clock and 102 queues/787 attempts unchanged; standalone attribution and existing resource decision pending. Initial theory read, 76 errata and three document filings complete. No new research tests or ETA calculation. Health: results/phase_2_4_stage_9/private/copied-source-bindings-v1/HEALTH.json. Next integrate inherited failure/consumer and source/data/package evidence, then remaining card/attack/confirmation/launch requirements. Current requested status and liveness inspected: no queue running; ACK follows documented inspection of 3dd4663f7447e85f4e286695. Latest health: .agent-state/wake-inspections/3dd4663f7447e85f4e286695.json. User requested rough timing only: another 2â€“4 days to first scientific runs, around two weeks from now to finish, with risk of longer; conditional on routine integration and the pending resource decision. No new forecast calculation, deadline, cap or scope change. Publication checkpoint now validated: 1,811 pytest cases pass across the initial 1,790 passes and corrected 21-case temporary-root rerun; Stage 7/8 guards 30/22 and 21 locks/linters pass. Original failure retained. Raw IteraTeR pilot receipt excluded; separate public export removes eleven case payloads while retaining all other metadata. User-authorized commit/push is next; scientific launch stays unaccepted. Receipt: results/phase_2_4_stage_9/pilot/REPOSITORY_CHECKPOINT_VALIDATION_20260910.json.
 
 **Purpose/context CPU forecast complete - 2026-09-09T17:48:36.180964+00:00.** v2 full24 literal readers/48 saved rows/62,424 bound inputs/current370 source files independently verified and full write-through before ACK. Four old selection rows translate only exact outer scope sentence; all other fields match, first refusal retained. Nested model/case/input work, cached reconstruction and original fresh-call costs separated; pilot-mix vs severe all-logical-call maximum-time sensitivity/payload scenarios explicit, not bounds or charges. Builder absent; no reader/fit/handler executed. Coverage273 complete CPU estimates/157 remaining;ledger100/763 unchanged. Gear2/GPU available,646commands/24fits UNRUN,launch unaccepted; originalcap/clock and pending schedule decision unchanged. Next remaining CPU/reader rates, standalone attribution, final integration. No tests harvested; completed theory read retained.
 
@@ -8872,19 +8893,19 @@ write boundary; reference edits remain forbidden by project instruction.
 jobs merely to keep gear two busy. All seven original and three maintenance events are acknowledged after full write-through
 and final-packet delivery; the watcher is healthy with no pending events. No delegation or Ghost/reference edits.
 
-## ⚠ HARD CONSTRAINTS AND STANDING RULINGS, SET BY THE CURATOR
+## âš  HARD CONSTRAINTS AND STANDING RULINGS, SET BY THE CURATOR
 
-1. **SUBAGENTS ONLY WHEN HE ASKS.** He asks → spawn (recent asks have been Opus referees and a
-   nine-agent consensus fleet, all his explicit orders); "ultracode" → per-task Codex delegation; otherwise
+1. **SUBAGENTS ONLY WHEN HE ASKS.** He asks â†’ spawn (recent asks have been Opus referees and a
+   nine-agent consensus fleet, all his explicit orders); "ultracode" â†’ per-task Codex delegation; otherwise
    inline. The consensus-ballot form (fixed claims, dual coverage, capped findings channel) is
-   the preferred fleet shape — he ordered it because open-ended agents each returned a new path.
+   the preferred fleet shape â€” he ordered it because open-ended agents each returned a new path.
 2. **AUTHOR CONTACT IS OFF THE TABLE (2026-08-14).** Never suggest contacting a paper's authors
-   for any purpose — not for irreproducibility, not for corpora. Irreproducibility wording
-   stands on exhausted-public-routes evidence alone. This ruling is also in LESSONS §1c.
+   for any purpose â€” not for irreproducibility, not for corpora. Irreproducibility wording
+   stands on exhausted-public-routes evidence alone. This ruling is also in LESSONS Â§1c.
 3. **The recreation pass standard (his ruling, 08-10):** a recreation passes only by reproducing
    published exact values; a large shortfall is a defect in our model of their pipeline, hunted
    not caveated. Refined by the referee arc: verdicts on fine-tune arms need the three-seed
-   interval (§1c), faithful means the training framework not the printed hyperparameters (§1b),
+   interval (Â§1c), faithful means the training framework not the printed hyperparameters (Â§1b),
    and underdetermined protocols report the specification curve.
 4. **Token posture:** he opens budget explicitly when he wants fleets; otherwise dense and
    inline. The coding operator is Codex; user configuration is `gpt-6-astra` at xhigh effort.
@@ -8896,11 +8917,11 @@ and final-packet delivery; the watcher is healthy with no pending events. No del
    accounting, not a stop.** The engine exiting is a wake-and-decide event.
 6. **GEAR 3 (cloud burst, Modal) IS STONE (his ruling 2026-08-16): it NEVER runs without his
    explicit per-use approval, and no more than $10 may ever run without a fresh detailed
-   final-approval request to him (exact commands, durations, test details, total dollars) —
+   final-approval request to him (exact commands, durations, test details, total dollars) â€”
    both enforced in code by `runners/gear3.py` (refusal paths, the ledger at
    `results/gear3_ledger.json`), never by memory. Gear 3 is for RARE bursts; recreation-gate
    arms stay local (hardware/precision drift). The Modal token lives in `~/.modal.toml`,
-   outside the repo, and was pasted in-chat 2026-08-16 — rotation owed on his side.**
+   outside the repo, and was pasted in-chat 2026-08-16 â€” rotation owed on his side.**
 7. **ALL MATERIAL SPEND IS GATED BEHIND POSITIVE RESULTS (his ruling 2026-08-16).** The $120
    pilot generation envelope is NOT APPROVED, and no comparable dollar amount will be, unless
    prior free-path results make an unequivocally positive outcome close to certain. His words:
@@ -8911,7 +8932,7 @@ and final-packet delivery; the watcher is healthy with no pending events. No del
    held corpora, CPU/local-GPU analysis); frontier-API acquisition unlocks only after (a) the
    decision reader passes its known-answer gates AND (b) the stack shows held-out lift on the
    local-family benchmark, so spend buys generalization evidence, never discovery. **Research
-   grant applications are likewise REJECTED as premature** — no initial results justify them,
+   grant applications are likewise REJECTED as premature** â€” no initial results justify them,
    they slow us down, and actual research funding "would require a different conversation
    entirely." Do not re-raise either without new positive results in hand.
 
@@ -8941,7 +8962,7 @@ rules in `docs/theory/README.md`; the linter enforces the mechanical half.
 **Shared-architecture inversion and affective-prior engineering.** Briefs at
 `docs/design/PHASE_2_4_CONTEXT.md` + `_EXPLORATION_ADDENDUM.md`; live registry
 `docs/design/PHASE_2_4_REGISTRY.md` (which also carries the Phase 2.3 closure
-dispositions — the ratification closed the 2.3 Stage-1 gate; the audit-interface
+dispositions â€” the ratification closed the 2.3 Stage-1 gate; the audit-interface
 product is DEFERRED, not dropped). The Phase 2.4 theory errata is applied
 (2026-08-22; every errata file was removed 2026-08-30 on curator ruling, the theory owners
 now the record): invertibility is reader-qualified three
@@ -8965,7 +8986,7 @@ theory errata applied same day; three waves, six-queue-day arc, daily cold maps 
 SmolLM2-instruct pair added as the non-Qwen instruct family). **DAY-2 STATE
 (2026-08-24 early), findings L161-L170:** Tree S holds the CROSSED REVERSAL (each maker
 family's artifacts read best by its own relatives, surviving mechanical normalization,
-cross-family erasure, and the mirror arm — the advantage follows the original maker, and
+cross-family erasure, and the mirror arm â€” the advantage follows the original maker, and
 it dies at literal instruction wording, so it is not surface-shaped) plus the
 twice-measured geometry correlate (alignment predicts who-inverts-whom at 0.50
 process-matched and 0.77 neutral, double-centered), with the causal transfer branch
@@ -8986,15 +9007,15 @@ gate on every promotion and successor construction.
 complete with Experiments 2-3 open behind their stimulus decodes, PAN's tail (wqd test
 gates, ernie head-scope, vote, the deberta stabilizer ladder) in the machine. Phase 2 is
 OPEN and its first result is in: the detector-layering A/B ran on gear 3 and returned a
-NULL under its preregistered rule (L125) — the channels lose to the substrate at naive
+NULL under its preregistered rule (L125) â€” the channels lose to the substrate at naive
 late-fusion (means 0.8278 vs 0.8343), with the channels-alone reference at 0.6283 and the
 next designs filed (more seeds, earlier fusion, the document-grain task). Gear 3 itself is
 VALIDATED and live-fired (L124/L125), stone rules enforced in code.** The
 scorecard, settled by two adversarial Opus referees, a nine-agent consensus fleet, and an
 eight-agent external-verification fleet (L107, L108, L109, L123):
 
-- **Armstrong–Mindermann**: PASSED exactly (analytic 0.5/0.5), extended (bounded family 20×,
-  both priors 40×).
+- **Armstrongâ€“Mindermann**: PASSED exactly (analytic 0.5/0.5), extended (bounded family 20Ã—,
+  both priors 40Ã—).
 - **ScholaWrite: CLOSED (L117), the F1 headline REPRODUCED on the seed interval.** The
   framework-faithful three-seed interval [0.639, 0.660] contains the printed 0.64; seed 44
   finals on it to the third decimal; all four trajectories (both architectures) cross it
@@ -9006,14 +9027,14 @@ eight-agent external-verification fleet (L107, L108, L109, L123):
 - **ArgRewrite: FULLY SETTLED (L115), nothing left to run.** Composition exact (3,236/3,238);
   binary Majority to the digit; the printed Majority rows mutually incompatible (fleet's
   strengthening); the oversampling claim inference only; faithful Features .883 vs .90; the
-  embedding rows TERMINALLY CLOSED as not reproduced from the released materials — grid-max
+  embedding rows TERMINALLY CLOSED as not reproduced from the released materials â€” grid-max
   refuted (fixed config ranks 15/26 of 36) and the four-block encoding refuted (+1 point,
   still 3-4 short), every public route measured, gap bounded.
 - **PAN 2024**: two members above their validation gates under the corrected recipe
   (ernie 0.8798, roberta 0.8558), but all validation numbers (theirs and ours) blend ~16%
   cross-year memorization. **The contamination account is CLOSED from three directions
-  (L118): rescore 0.8273 / strict tier 0.8235 / retrain-leak-free 0.8108 (−0.032 below the
-  winner's own gate) — the recipe's edge IS the leak; capability is 0.81-0.83.** The
+  (L118): rescore 0.8273 / strict tier 0.8235 / retrain-leak-free 0.8108 (âˆ’0.032 below the
+  winner's own gate) â€” the recipe's edge IS the leak; capability is 0.81-0.83.** The
   all-module dropout collapse is stochastic (L118 fold to L111). **THE ANCHOR IS CLOSED
   (L133). 2024: all three head-scope members above gate (roberta +0.021, ernie +0.030,
   deberta +0.0045 at seed 43 after the collapse account closed as seed fragility) and the
@@ -9024,13 +9045,13 @@ eight-agent external-verification fleet (L107, L108, L109, L123):
   for the Phase 2.0 detector (2.0E). The recreation scorecard is complete across all five
   anchors; BST Experiments 2 and 3 are the one open extension.**
 - **BST**: reference data validated (Exp 1 fully; Exp 2 fully after the fleet found the
-  column-major grouping — stimulus i = rows i, i+95, i+190; all sums pass; my earlier
+  column-major grouping â€” stimulus i = rows i, i+95, i+190; all sums pass; my earlier
   narrowing was wrong and is reversed). Design corrected by the referees: NINE actions
-  including Stay at cost −1, 36 = 4 goal configs × 3 path groups × 3 route conditions, the
-  goal prior is a source contradiction (both readings run as arms; it sets K in the γ factor).
+  including Stay at cost âˆ’1, 36 = 4 goal configs Ã— 3 path groups Ã— 3 route conditions, the
+  goal prior is a source contradiction (both readings run as arms; it sets K in the Î³ factor).
   **EXPERIMENT 1 COMPLETE AT EXACT-VALUE GRADE (L119/L120/L122): fourteen printed values
-  reproduced at printed precision — the four Fig-5 correlations, the cell-level prediction
-  columns (≤0.001 across 297 cells), the goal prior resolved at K=3 (only the cell-level
+  reproduced at printed precision â€” the four Fig-5 correlations, the cell-level prediction
+  columns (â‰¤0.001 across 297 cells), the goal prior resolved at K=3 (only the cell-level
   gate could tell), the appendix grid maxima with the argmaxes reproducing their best-fit
   parameters model for model, and the Table-1 BSCV at N=10,000. The 99-vs-100
   contradiction is located (ref index 92). Remaining: Exp 2 and Exp 3, each behind its own
@@ -9044,9 +9065,9 @@ mission: a deployable binary AI-provenance classifier whose differentiating cont
 recoverable decision structure, one vertical slice from benchmark through release, with the
 decision representation validated on known answers BEFORE any fusion and the curator
 interface running at theory-group level (roll-ups: Strengthens | Narrows | Kills |
-Infrastructure — the contract is folded into `CLAUDE.md` and the grind skill). **2.0D STATUS RECLASSIFIED
+Infrastructure â€” the contract is folded into `CLAUDE.md` and the grind skill). **2.0D STATUS RECLASSIFIED
 (2026-08-19, curator-ratified after an external read-only audit he commissioned): the G129
-battery stands as STRONG REPLICATION, not confirmatory grade — recovery replicates (0.4854
+battery stands as STRONG REPLICATION, not confirmatory grade â€” recovery replicates (0.4854
 vs the 0.25 analytic floor), the balanced matched margin survives at 16.5 points at the
 pilot evidence tier (n 176 of the powered 283, the card's own downgrade clause now
 applied), fabrication is 0.000 on no-op deltas, and the 19-dim change block beats the
@@ -9057,14 +9078,14 @@ Confirmatory grade requires the fresh G129b battery. **CURED SAME WEEK (L141, 20
 afternoon): G129b ran with every gate carrying both expectations and a direction from
 freeze, all gates landed quiet (shuffle 0.1136 beside its frozen 0.125 alternative
 expectation), recovery replicated seed-stable (0.4805), fabrication 0.000 again, the
-change block beat the reader a second time — confirmatory grade EARNED and the 2.0D
+change block beat the reader a second time â€” confirmatory grade EARNED and the 2.0D
 real-text gate is formally MET, scope one corpus one reader family, matched arm at its
 pre-committed pilot tier (200 of 283 after the one specified caliper relaxation).**
 
 **Phase 2.1 is DECLARED (2026-08-19, his naming): the repair-and-foraging phase between
 the 2.0D evidence and any stacking. Sub-items 2.1.1 to 2.1.6 in `TODO.md`: reclassification
 (landed), the inference-input interface freeze in the evaluation contract, the G131
-epistemic-foraging battery (G158 — the corpus is reclassified EXPLORATORY: ~36% of
+epistemic-foraging battery (G158 â€” the corpus is reclassified EXPLORATORY: ~36% of
 mechanically checkable assigned instructions were not executed, so assigned-instruction
 ground truth is invalid for a known-answer test until realization is adjudicated), the
 G129b fresh confirmatory, the decisive G131 rebuild on paired base material, and the
@@ -9075,18 +9096,18 @@ process-recorded artifacts, two local lineages) remains complete at zero dollars
 **Phase 2.2 is GOVERNED (2026-08-19 evening: his second handoff brief, archived at
 `docs/design/archive/PHASE_2_2_CONTEXT.md`; sub-goal map 2.2A to 2.2G with identifiers G159 to
 G164 in `TODO.md`).** The pivot: binary adjudication of who "made the decisions" is
-retired as the primitive question — the curator's standing unease about the adjudication
-ask, named. The core representation is the trajectory reconstruction profile (brief §9)
+retired as the primitive question â€” the curator's standing unease about the adjudication
+ask, named. The core representation is the trajectory reconstruction profile (brief Â§9)
 over the visual map's nine objects; provenance and reconstruction are separate outputs
 forever; the observational-equivalence rule and twelve ruler gates bind every new reader;
 "decision weight" is retired as a primitive in favor of five separated quantities
 (formation difficulty, trajectory leverage, episode control, trace support, historical
-shaping — temporary labels, not canon). Execution order: G159's realized-choice card
+shaping â€” temporary labels, not canon). Execution order: G159's realized-choice card
 first (written to Phase 2.1's question, unreshaped), then schema and interface guards,
 then the anomaly-handling ruler in a constructed world BEFORE any natural-text anomaly
 battery. 2.0F stacking now sits behind the Phase 2.1 gates AND 2.2G's eligibility ruling.
 The adjudication set is unfrozen, superseded as ontology, retained as history. The
-curator-first theory loop (brief §13) is folded into `CLAUDE.md`.**
+curator-first theory loop (brief Â§13) is folded into `CLAUDE.md`.**
 
 **Phase 2.3 STAGE 1 IS COMPLETE (2026-08-21, one gear-2 day, L151 to L160; the root
 map at `docs/design/archive/PHASE_2_3_ROOT_MAP.md` waits on the curator's pass and Stage 2 is
@@ -9117,11 +9138,11 @@ declared outcome state, routing predeclared; the reconciliation against the live
 morning: Wing D enters at its predeclared repair (the L150 null's own redesigns), the
 brief moved to its canonical home, second gear loaded for the day. Stage 0 landed same
 pass: the process-record / contribution-network / anomaly-trajectory schemas with the
-curator's §2.1 non-recognition ruling enforced in code (twelve new guard tests pass,
+curator's Â§2.1 non-recognition ruling enforced in code (twelve new guard tests pass,
 the author-share scalar raises by construction), the reading profile extended with the
-§3.4 sections, the G165 reader-ablation card frozen with its pipeline-purity gate
+Â§3.4 sections, the G165 reader-ablation card frozen with its pipeline-purity gate
 passed, and the G166 route-varied corpus construction queued. Detector stacking stays
-prohibited; drives and values stay deferred (brief §2.4). The design folder now carries
+prohibited; drives and values stay deferred (brief Â§2.4). The design folder now carries
 an authority index (its README: one OPERATIVE phase, status labels on every file); the
 evaluation contract is v0.3 DRAFT DO-NOT-FREEZE with the reconstruction profile as the
 primary task and the binary form demoted to the optional downstream product layer. What
@@ -9134,7 +9155,7 @@ limits.**
 its self-gate (correction markers 0.75 where instructed, 0.00 where forbidden, clean
 uncontaminated) and the reading battery returned the harshest preregistered branch,
 cleanly: validation-first PASSES at 0.95 with 0.054 false-yes, and the reader is BLIND
-on concealed-vs-unnoticed (0.417 vs 0.5) on BOTH interfaces — an honest instrument
+on concealed-vs-unnoticed (0.417 vs 0.5) on BOTH interfaces â€” an honest instrument
 finding no signal at essay grain. Error handling is real in construction (L147) and
 unmeasurable in short text at current resolution; redesigns owed are span-level asking,
 longer artifacts, audited hedging density. Secondary: deliberate constructions read as
@@ -9142,17 +9163,17 @@ nothing; rewritten clean text pulls 0.30 over-attribution (L146's effect replica
 First gear from 16:59 on his call; the machine is his.**
 
 **Phase 2.2 first wave (2026-08-20 morning): the anomaly-handling ruler PASSES all six
-gates in the constructed world and replicates on fresh seeds (L147) — 2.2C met, 2.2D
+gates in the constructed world and replicates on fresh seeds (L147) â€” 2.2C met, 2.2D
 licensed, with the six build iterations recorded as design knowledge. The echo
 decomposition (L148) then overturned L146's cap: where word overlap points at the wrong
 candidate the reader still recovers executed instructions at 0.852 against chance-level
-twins — the realized-choice evidence is echo-independent semantic reading, and the
+twins â€” the realized-choice evidence is echo-independent semantic reading, and the
 stacking gates stand three-quarters green in exploratory form. Next careful design: the
 2.2D process-recorded text corpus (the does-instructed-concealment-actually-conceal
 question), deliberately not rushed.**
 
 **PHASE 2.1 CLOSED (2026-08-19 night, L146): the G159 realized-choice battery landed
-SUPPORTED under its frozen card — execution effect 0.64 (recovery 0.86 in BOTH families
+SUPPORTED under its frozen card â€” execution effect 0.64 (recovery 0.86 in BOTH families
 against 0.22 on uninstructed twins, z = 9.1), every gate quiet in its guarded direction,
 and the echo-disclosure rule fired honestly: word overlap alone recovers executed
 instructions at 0.73 (execution embeds vocabulary), so the reader's demonstrated
@@ -9164,10 +9185,10 @@ conditional organizations, the calibration rule split, ALIGNMENT's governor and
 anti-capture logic repaired, value-similarity trust gating held unresolved in the errata).**
 
 **Phase 2.1 execution status (2026-08-19, same day):** the foraging battery's first
-stages landed and cut deep — checkable realization 0.586 (L138), cheap features read the
+stages landed and cut deep â€” checkable realization 0.586 (L138), cheap features read the
 factorial target axis at 0.95 (L138), and the reader adjudicator FAILED its validation
 (L139: over-credit 0.688 on exact-grade rows; a yes-machine in verification format,
-honest in forced choice — realization ground truth is mechanical-only). Stage (c)
+honest in forced choice â€” realization ground truth is mechanical-only). Stage (c)
 recovery runs on the mechanical exact-grade subset with verified-unsatisfied decoys.
 `prereg/g129b.py` is frozen with directional gates carrying both expectations; its
 manifest's pre-committed caliper relaxation fired (matched 200 of the powered 283), so
@@ -9175,7 +9196,7 @@ H-B runs at the pilot tier declared BEFORE any arm ran. **Both batteries LANDED 
 G129b all-gates-quiet, confirmatory EARNED (L141). Stage (c) split (L140): the reader is
 chance on mechanically verified surface constraints once truth-balanced (word-echo beats
 it, 0.375 vs 0.25) but clears the problem-pool echo bar by 11 points in BOTH families
-(0.909 vs 0.798) — a transferring margin the exploratory corpus cannot split into
+(0.909 vs 0.798) â€” a transferring margin the exploratory corpus cannot split into
 executed choices versus assignment-vocabulary leak. Stacking gate 1 (realized
 problem-directed recovery, artifact-only) is unmeasurable until the 2.1.5 rebuild;
 gates 2/4 behave; gate 3 is the open contest. The rebuild's design constraints are now
@@ -9183,11 +9204,11 @@ measured: echo equalized by construction, consequence-matched decoys, mechanical
 for formal constraints, forced-choice-with-none formats only (L139/L140).**
 
 **The artifact-side science meanwhile (the movement family, settled at four generator
-families):** rising positional polish is the machine default (3 of 4 base × post-training
+families):** rising positional polish is the machine default (3 of 4 base Ã— post-training
 cells, window-robust in the llama cells), the lone human-direction decay is one model at one
 window, the magnitude square is window-conditional (the wide-window post-training alignment
 scrambled at 40 words, L116), and the one constant across instruments and windows is
-qwen-instruct — mobile on the artifact side at both windows AND the reader-side instrument's
+qwen-instruct â€” mobile on the artifact side at both windows AND the reader-side instrument's
 lone mobile family, so the dissociated instruments reconverge on that single model (G146's
 re-aimed question). The scaffolding instrument measures prompt burden not provenance, and
 the no-maker control is clean at n=108 with the reader family-neutral (weakness 6's
@@ -9223,7 +9244,7 @@ survive the fair induction control on the two strong ladders (G76/L94).
   returns both readers to DOM. 18:59 the localization block whole (L362): the trained readers' surprise is
   anti-aligned with the maker's events (AUROC 0.34 / 0.37 against DOM 0.56), the purpose supplied moves the residue
   by under 0.01, the first explanation fires under chance; the difference gate failed on both. 19:22 G02, G03, X05
-  (L363): the purpose route is inert (proposed purpose −0.03 / −0.08 against the plain reader; a nat over DOM on the
+  (L363): the purpose route is inert (proposed purpose âˆ’0.03 / âˆ’0.08 against the plain reader; a nat over DOM on the
   tail either way); X05's FM order bound reset to fp16 batch noise (0.01), rows restored, verdict recomputed; relaunched
   19:21:51 in gear one after the reset. The purpose-execution gate failed. 19:33 G05, G08, X07 (L364): the pull
   ordering is the easier goal object (recall 0.59 / 0.70 against the purpose's 0.35 / 0.55); the frontier names the
@@ -9241,7 +9262,7 @@ survive the fair induction control on the two strong ladders (G76/L94).
   on 334 worlds). HOLE REPAIRED: the rung's E03 rerun re-admitted the readers in EXPERTISE_GATE with E04 failed, and
   D01/x1 closed as a claim; admission now reads both gates (engines.admitted_readers), D01/x1 reset and recomputed as
   diagnosis; relaunched 03:35:39 in gear two. 05:25 G01/x1 holds (0.33 / 0.53 on 384; L369 addendum). 08:47 G02/x1
-  (L370): the proposed purpose hurts at 327 worlds (−0.09 / −0.06, intervals below zero). A01/x1 running (rung 1's last).
+  (L370): the proposed purpose hurts at 327 worlds (âˆ’0.09 / âˆ’0.06, intervals below zero). A01/x1 running (rung 1's last).
   13:40 committed and pushed on his order (374839b1e); the adapter weights stay OUT of git by the standing safetensors
   ignore rule (hashes in ADAPTERS.json, recipe in TRAINING.json); the run continues live.
 
@@ -9276,11 +9297,11 @@ survive the fair induction control on the two strong ladders (G76/L94).
   6 to 12 percent; belief reversal followed 0 of 14): the solver's gain, not the reader's. REVERSED
   in part by the tolerant-grammar rerun: belief recall 0.39 and both readers above the floor
   with the belief withheld (+0.29, +0.36); the twin reversal still followed 1 of 14.
-  K13 (L338): the subjective action set is not reconstructed (recall 5 percent; −5 and −11.5 nats
+  K13 (L338): the subjective action set is not reconstructed (recall 5 percent; âˆ’5 and âˆ’11.5 nats
   against the domain model under the arm's full commitment to its proposal).
   K14 (L339): the law is recoverable by two programs (selection +0.59, learned from two demos
   +0.57, the Stage 6 survivor replicated clean); neither reader proposes one.
-  K16 (L340): size does not cross the state-use boundary (the 9B route −1.06 nats under the
+  K16 (L340): size does not cross the state-use boundary (the 9B route âˆ’1.06 nats under the
   domain model, the best of four); the K trunk is closed.
   R01 (L341): goal recall 0.23, the gate closed; R02: belief recall 0.37, closed; R03: law recall
   0.33 pooled (Qwen 0.67 alone, SmolLM2 0.00), closed pooled; R04: action-set recall 0.03, closed;
@@ -9288,9 +9309,9 @@ survive the fair induction control on the two strong ladders (G76/L94).
   R09 (L342): the law learned from three demonstrations transfers at the oracle's level (+0.64);
   Qwen's proposed law clears the floor (+0.56), the first reader pass on a reconstruction rung.
   R10 (L343): the inferred context improves the changed-context choice by exactly what copying
-  the brief gives (−0.03 against the copied-context rival, itself the oracle here).
+  the brief gives (âˆ’0.03 against the copied-context rival, itself the oracle here).
   R11 (L344): goal and belief inferred together do not collapse (recall 0.23, 0.34) and do not
-  pay (Qwen −1.4 nats under DOM under full commitment to wrong pairs); R12: the law from the prefix
+  pay (Qwen âˆ’1.4 nats under DOM under full commitment to wrong pairs); R12: the law from the prefix
   alone, shape right in 56 percent of worlds for Qwen, a tenth of a nat, inconclusive. R13's first
   landing (20:09) was an instrument hole (the residue grammar; every joint set unsolvable),
   repaired, reset, rerun 20:42: cold, the realizing reader (Qwen) 1.3 nats under the domain model,
@@ -9300,7 +9321,7 @@ survive the fair induction control on the two strong ladders (G76/L94).
   (the shared guard), reset with R14 and P01, relaunched 20:56 on the same clock. R14's first
   landing (21:15) ran only its cold regime (L345, the batches shared unit ids); repaired, reset
   with R15, R16, P02, relaunched 21:21; X20 infrastructure; P01 reproduces R13. R14 rerun (L345):
-  maker familiarity leaves the failing reader failing (Qwen −1.75 under DOM) and the generic law
+  maker familiarity leaves the failing reader failing (Qwen âˆ’1.75 under DOM) and the generic law
   silences it (prose answers, the set unsolvable); the demonstrations carry the law alone (E-S7,
   RG-S7). P02, P03 fold into L344. R16 (L346, EQ-S7): abstention does not track the prefix's
   ambiguity (false abstention 0.73 against 0.59), SmolLM2 abstaining by failure to propose; the
@@ -9332,25 +9353,25 @@ survive the fair induction control on the two strong ladders (G76/L94).
   under uniform where it changes); the support label rests on two sessions.
   V01 (L354, V-S7): the compiled habit is named on half the worlds and the redirecting goal is
   not; the joint arm is under the domain model in the opposed and unopposed cells alike. V02: with
-  everything but the goal supplied, the reader's goal is worth less than none (−0.33 against the
+  everything but the goal supplied, the reader's goal is worth less than none (âˆ’0.33 against the
   goal-blind solver) while the oracle's goal is worth 0.47 over DOM. V03: the law and the goal both
   withheld, the reader names neither; the opposed worlds cost the committed arm more (0.77) than
   the aligned (0.45); a lagging expertise is invisible to a prefix reader. V04: a mixture over
-  dated episodes and a forced point date predict the present episode alike (−0.01). V05: the dated,
+  dated episodes and a forced point date predict the present episode alike (âˆ’0.01). V05: the dated,
   ordered, and aggregate views of earlier episodes predict a later one alike (valid nulls). V06: the
   dated trajectory carries the law and nothing beyond the aggregate for a later costly choice.
   X19 passes. The V family is closed (V-S7, TT-S7); the ladder began 02:06 (P09/x4). Rung 4's P09
   (02:32) agrees with the base on every line over the tail. R13/x4 (02:56): the cold rung on a
   fresh draw sits at the domain model. THE FREEZE FIRED 02:56 (ladder exhausted): K14 (slot 1) and
-  A11 (slot 2: +2.86 against the direct reader, −0.72 against DOM; L356). A08 (L355) and A11
+  A11 (slot 2: +2.86 against the direct reader, âˆ’0.72 against DOM; L356). A08 (L355) and A11
   entered. B05 failed by timing (coverage counted the pending closure tail) and double-started;
   patched for its rerun after B03. B01 (03:15) CONFIRMED the learned-law claim on untouched
   lineages (+0.62 [+0.25, +1.02] over DOM; readers inconclusive). B02 (03:24) CONFIRMED the
   synthesized-model claim against the direct reader (Qwen +3.59) and found it counterevidence
-  against DOM (pooled −0.32). B03 not run (no third claim). B01/x9 (rung 9) runs; B06 started early
+  against DOM (pooled âˆ’0.32). B03 not run (no third claim). B01/x9 (rung 9) runs; B06 started early
   on the failed B05. STAGE 7 CLOSED SHORT 2026-09-03 03:43 at hour 15.0 (L357): 124 of 124 cells,
   two program effects confirmed on untouched lineages (the learned law +0.62; a synthesized model
-  +3.6 over free text and −0.32 against DOM), no reader effect; the packet at
+  +3.6 over free text and âˆ’0.32 against DOM), no reader effect; the packet at
   results/phase_2_4_stage_7/CURATOR_PACKET_FINAL.md; B05 and X24 rerun as addendum cells (clean).
   Decisions open: a Stage 8; whether to regenerate the packet (recommended no).
 - **2026-08-30 15:39, STAGE 6 LAUNCHED: the one 168-hour clock started at the discarded pilot; deadline
@@ -9367,7 +9388,7 @@ survive the fair induction control on the two strong ladders (G76/L94).
   synthesis written, the waiter cancelled; his read is the open item). Earlier the same day: the five Stage-5 receipts ran to empty
   (07:40 to 08:04) and are written through (L310 to L314); the Stage-5 open items that remain need a reader
   this machine does not hold, a gear-3 question for him, or a design pass ((l2), (m2)).
-- **Two infra defects found and structurally fixed 2026-08-19 (LESSONS §5, both):** the GPU
+- **Two infra defects found and structurally fixed 2026-08-19 (LESSONS Â§5, both):** the GPU
   lock self-deadlocked a runner that acquired per arm (five hours of a live window; the lock
   is now reentrant by pid and runners acquire once per invocation), and shard ownership by
   list index re-owned stages when the list changed under a live lineage (a blocked stage
@@ -9479,7 +9500,7 @@ survive the fair induction control on the two strong ladders (G76/L94).
   (`make_lesson_world` ignores its domain argument; 128 nominal T01 units are 31 distinct
   worlds). This is the project's named recurring death, a criterion that could not fire.
 - **Stage-4 theory errata APPLIED 2026-08-28** (folded into the four owners; the errata files
-  were removed 2026-08-30 on curator ruling — the canonical theory files are the record). Five small theory additions across the four owners, each carrying a
+  were removed 2026-08-30 on curator ruling â€” the canonical theory files are the record). Five small theory additions across the four owners, each carrying a
   reconstructed-speech attribution; eight evidence corrections to the Stage-3 record; six
   afterwords revised in the same edit. The corrections narrow how existing measurements may be
   read and retract none of the larger hypotheses. Where the working tree had moved past the
@@ -9495,34 +9516,34 @@ survive the fair induction control on the two strong ladders (G76/L94).
   verification fleet). The old solo-audit scope table this file used to carry is superseded by
   that chain.
 
-## THE PHASE-1 CHRONOLOGY, DISTILLED — read before believing any summary of Phase 1
+## THE PHASE-1 CHRONOLOGY, DISTILLED â€” read before believing any summary of Phase 1
 
 Compactions preserve summaries, and several interim summaries of this phase were later walked
 back by our own audits. This section exists so a future context lands on the END STATES and
 cannot resurrect a dead interim claim. Per anchor: the final verdict, then the claims that
 died on the way and must stay dead.
 
-- **Armstrong–Mindermann.** Final: PASSED exactly, extended (bounded family 20×, both priors
-  40×). Never swung, and carried ZERO internal contradictions — never lump it into the
+- **Armstrongâ€“Mindermann.** Final: PASSED exactly, extended (bounded family 20Ã—, both priors
+  40Ã—). Never swung, and carried ZERO internal contradictions â€” never lump it into the
   contradiction tally (L123 corrected the loose "all five papers" phrasing; the true tally is
   four of five works, matching meta-research base rates).
-- **ScholaWrite.** Final (L117): the printed F1 headline is REPRODUCED — inside the
+- **ScholaWrite.** Final (L117): the printed F1 headline is REPRODUCED â€” inside the
   three-seed framework interval, one seed on it to the third decimal, every trajectory
   crossing it on both architectures. The paper stays internally inconsistent (its own table
   implies 0.59, accuracy 0.56), explicable as one pipeline read at different checkpoints; the
   shipped split leaks by construction; the accuracy residue is open. DEAD, do not resurrect:
-  "0.64 is stale/unreachable" (the 08-11/08-12 closed-as-correction story — reversed when the
+  "0.64 is stale/unreachable" (the 08-11/08-12 closed-as-correction story â€” reversed when the
   framework arms landed); "flawlessly matched" (never true at any point); 0.741 as anything
   but the non-faithful recipe.
 - **ArgRewrite.** Final (L115/L123): composition exact (3,236/3,238); binary Majority to the
   digit; faithful Features .883 vs .90; the embedding rows not reproduced from public
   materials with the gap bounded at 3-4 points AND the surviving candidates named (search
-  optimism past their grid; an unstated vector combination — "nothing left WE can run," never
+  optimism past their grid; an unstated vector combination â€” "nothing left WE can run," never
   "nothing left to run"); the fine half rests on the independently confirmed Table-4
   contradiction, with the augmentation story held as inference-with-counter-evidence. DEAD,
   do not resurrect: ".895 Features reproduced" (it carried our change block); "fine half
   closed, composition demonstrated in-pipeline" (downgraded by L107); L109's "Majority rows
-  mutually incompatible independent of Table 4" (downgraded by L123 — a second derivation
+  mutually incompatible independent of Table 4" (downgraded by L123 â€” a second derivation
   could not reconstruct it).
 - **PAN.** Final: the metric is POOLED two-class macro-F1 (evaluator read verbatim in all
   three years, twice-derived, no reconciling reading); the contamination account is closed
@@ -9531,15 +9552,15 @@ died on the way and must stay dead.
   test values are the phase's exact-value crown. DEAD: "nothing here has the inflation
   signature" (L104, falsified by L106); "their run cannot have been all-module dropout"
   (downgraded to knife-edge instability by L118).
-- **BST.** Final (L119/L120/L122): Experiment 1 complete at exact-value grade — fourteen
+- **BST.** Final (L119/L120/L122): Experiment 1 complete at exact-value grade â€” fourteen
   printed values at printed precision, the sweep re-deriving their best-fit parameters, the
   goal prior resolved at K=3 by the cell-level gate, the 99-stimulus set decoded label-perfect
   (L114). Experiments 2 and 3 open behind their own stimulus decodes. DEAD: the 4-action
   hard-max engine (the paper's Eq. 4 is the SOFT Bellman fixed point); my Exp-2 reference
-  narrowing (reversed by L109 — column-major grouping validates the file); "text says 99,
+  narrowing (reversed by L109 â€” column-major grouping validates the file); "text says 99,
   caption says 100" (both say 99; the 100th datum exists only in the plotted vector content).
 - **The shape to internalize:** every one of those dead claims was retired by the audit chain
-  above, not by outside correction — and each was, for a time, the confident summary a
+  above, not by outside correction â€” and each was, for a time, the confident summary a
   compacted context would have inherited. The standing conclusions live in the TODO Phase-1
   rows and FINDINGS end-states as folded; an interim summary, including one written by a
   previous self in chat, is evidence of what was believed, never of what is true.
@@ -9550,9 +9571,3 @@ died on the way and must stay dead.
 - **Mine, in order:** the two general-queue stages' write-through when they land; the post-run items still open (m: an ease ruler validated on known-answer renderings; o: the echo rule; u: the twin-abstention clause; v: the integrity runners' cell override; l: ease crossed within a route type; t: the source gate re-measured on the repaired text; b: a same-family second checkpoint that passes the gate); the two-pass Stage-3 curator packet if he wants it separate; the design-lint residue on six headers (TODO); the commit when he authorizes it. The pre-Phase-2.4 owed builds (the 9-action BST rebuild, G130c floor decomposition, G94 Taramsa, G97 maker-as-random-effect, the specification-percentile function) remain in `TODO.md`'s backlog, superseded in priority by the Stage-3 endgame.
 - **The one-maker-many-kinds corpus problem** stands (CROSSNEWS pseudo-documents only;
   Guardian small; CMCC request-only); the program's G133 commissioned pilot leads this thread.
-
-<!-- Round 42 released units -->
-## Current campaign · Round 42
-
-Week 10 is closed. [Week 11 return and unit roster](exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
-<!-- End Round 42 released units -->

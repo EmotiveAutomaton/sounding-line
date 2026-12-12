@@ -2,7 +2,7 @@
 
 Generated from the reviewed register, not inferred from runs. Check freshness with `python tools/record_views.py check`.
 
-Coverage: 2742 legacy records retained; 12 reviewed annotations; 2730 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2874 legacy records retained; 12 reviewed annotations; 2862 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Families group individual claims; they do not share one voted standing. Dates distinguish standing changes from annotation review. Unknown dates are explicit. A control/source/dependency failure can invalidate evidence immediately; theory interpretation remains curator-owned.
 
@@ -15,9 +15,3 @@ Families group individual claims; they do not share one voted standing. Dates di
 | SL-C-MD3M-QUALIFICATION: The curvature-adjusted kink instrument is qualified for human descendants / mood_instrument | Unqualified; Original positive constructed control fails; independent replay unperformed and all-twelve requirement remains | Reviewed, within recorded limits | unknown / 2026-11-11 | [OPS-S15-W5-MD3-M-POSITIVE-GATE-FAILURE-V4-20261110](results/phase_2_4_stage_15/WEEK5/MD3_M_POSITIVE_GATE_FAILURE_V4_20261110.md) (against) |
 
 Exact source wording and relationship reasons are retained in [the claim register](docs/records/CLAIM_REGISTER.json). [Science](docs/records/SCIENCE.md) · [Operations](docs/records/OPERATIONS.md) · [Unclassified](docs/records/UNCLASSIFIED.md).
-
-<!-- Round 42 released units -->
-## Round 42 released evidence
-
-[Per-unit reports and current roster](docs/exchange/WEEK11_RETURN.md). Counts and controls are carried on each report. A withheld row adds no direction to the model.
-<!-- End Round 42 released units -->

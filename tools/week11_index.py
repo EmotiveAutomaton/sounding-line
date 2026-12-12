@@ -28,7 +28,73 @@ def evidence_rows(units,lines):
         note=s['basis']+(' '+h['quantity']+' = '+str(mean)+(' ['+h['lower']+', '+h['upper']+']' if band else '')+'.' if h else '')
         anchor='### '+cid
         result.append(dict(id=cid,at=r['completed'],card=card,record_kind='run',estimand=s['question'],estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 42 unit'),pursuit='Use the registered comparisons, source-specific calibrations and branches on the Week 11 sheet.',warrant=s['method'],public_wording=note,detail='WEEK11/'+u+'.json',source=dict(file=METHOD,line=lines.index(anchor)+1,anchor=anchor,source_sha256=filehash(ROOT/METHOD)),supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],theory_claims=[],activation=[],by_construction=u.endswith('rehearsal') or card=='CAL4'))
+    for row in result:
+        unit=row['id'].removeprefix('S15-W11-')
+        if row['card']=='SOC1':
+            row['by_construction']=True
+        rollup=unit_rollup(unit)
+        if rollup:
+            row['theory_claims']=[rollup[0]]
+            row['curator_rollup']=dict(outcome_class=rollup[1],result=rollup[2],
+                next_obligation=rollup[3],public_claim=rollup[4],curator_decision='No')
     return result
+
+
+def unit_rollup(unit):
+    if unit=='PSL1-pws-pairs':
+        return ('G237','Narrows','Adding earlier average cleaning pace worsened mood prediction in held-out sessions on both models. The distance from that average remained inconclusive.',
+                'Keep the player intervals and distinguish the phone-game reference gain from the cleaning-game lag calibration.','unchanged')
+    if unit in ('HLF3-GEN2-K6-shorter-memory','NUL12-GEN2-K6-shorter-memory'):
+        return ('G237','Narrows','The control tests the shorter memory found in the six-lag prediction-error fit on the phone game.',
+                'Read it with the original eight-lag result and distinguish the participant halves from the within-play shuffle.','unchanged')
+    if unit=='MNP2-rochester':
+        return ('G313','Narrows','At the 2002 Rochester wave, generativity and purpose tracked one another more closely in the lowest third of mastery.',
+                'Keep the rank contrast, the raw lifts, and their source-specific limits with this cohort.','unchanged')
+    if unit.startswith('CAL4-'):
+        family=unit.split('-')[1]
+        groups={'TRC1':'G285','ANG1':'G309','RGE1':'G309','MNP2':'G313'}
+        if family in groups:
+            return (groups[family],'Infrastructure','The simulation quantifies the detection limit at the source’s own shape.',
+                    'Apply the calibrated margin, null pass rate and smallest-plant recovery to this source.','unchanged')
+    if unit in ('TRC1-levels','TRC1-needs-row','TRC2-general'):
+        return ('G285','Narrows','This diary supplies descriptive trait associations and leaves personal need weights unresolved.',
+                'Keep each comparison with its source-matched calibration and report Agreeableness separately.','unchanged')
+    if unit.startswith('SEN3-TRC1-'):
+        return ('G285','Narrows','Changing the stress measure or the prompt population left the proposed ranking of trait associations unresolved.',
+                'Read the observed and reliability-corrected estimates with their prompt coverage, shared items and shuffle checks.','unchanged')
+    if unit=='SEN3-MNP2-second-episode':
+        return ('G313','Narrows','The second draw checks sensitivity to the choice of a time-use episode in the same respondents.',
+                'Read each rank comparison with its calibrated sensitivity and empirical shuffles.','unchanged')
+    if unit=='MNP2-tus':
+        return ('G313','Narrows','The rank contrast clears overlapping bands in the same time-use sample.',
+                'Keep the shuffle and top-heavy response results beside the rank contrast.','unchanged')
+    if unit in ('ANG1-0057','ANG1-0056'):
+        return ('G309','Narrows','The dominant-setting criterion missed at its calibrated threshold.',
+                'Compare the registered feelings and report whether the person-side shuffle was informative.','newly licensed for reported anger by activity')
+    if unit=='ANG1-feelings':
+        return ('G309','Narrows','The share attributable to activity was larger for anger than sadness in this interaction diary.',
+                'Keep the estimate with its paired person interval and observed-scale limitation.','unchanged')
+    if unit.startswith('SEN3-ANG1-'):
+        return ('G309','Narrows','The sensitivity study changed one assumption about how occasions or settings were grouped.',
+                'Read this comparison at the original margins and keep its within-person shuffle count beside it.','unchanged')
+    if unit=='GEN3-ugm-kernel':
+        return ('G237','Narrows','The primary actual-offer stream missed the registered older-event reversal.',
+                'Keep the expectation-adjusted companion separate from the primary result.','newly licensed for computer offers in this responder sample')
+    if unit=='GEN3-ugm-terms':
+        return ('G237','Infrastructure','A single play per responder leaves the registered paired comparison void.',
+                'Keep the gain and weights unestimated on these records.','unchanged')
+    if unit.startswith('SEN3-GEN2-'):
+        return ('G237','Narrows','The sensitivity comparison isolates one change to the memory window on the original game.',
+                'Retain the primary memory window and identify the changed setting in its report.','unchanged')
+    if unit in ('RGE1-table-0056','RGE1-table-0057'):
+        return ('G309','Narrows','The two sets of descriptive matrices compare reported feelings across adjacent interactions.',
+                'Keep the partial 0056 table separate from the 0057 table with connection.','unchanged')
+    if unit=='RGE1-forgiving-0060':
+        return ('G309','Narrows','The daily estimates concern self-reported forgivingness and anger. The diary does not tie either rating to redress for a particular wrong.',
+                'Keep complete-pair support and the loneliness coding with the descriptive estimates.','unchanged')
+    if unit in ('RGE1-0057','RGE1-0062','RGE1-0072'):
+        return ('G309','Narrows','The source-sized simulation leaves the specificity and carry comparisons descriptive.',
+                'Read each contrast at the margin and recovery rate for its own source.','unchanged')
 def replace_section(b,body,start,end):
     previous=b.decode('utf8')
     if start in previous:
@@ -38,23 +104,61 @@ def transform(name,raw,rows):
     header='<!-- Round 42 released units -->';end='<!-- End Round 42 released units -->'
     if name==ST+'CLAIM_LEDGER.json':
         j=json.loads(raw);j['rows']=[r for r in j['rows'] if not r['id'].startswith('S15-W11-')]+rows
-        j['at']=max(x['at'] for x in j['rows'] if x.get('at'));j['source_anchors_checked']=len(list(record_views.bindings(j)))
+        from tools.week8_filing import rebind
+        refs=list(record_views.bindings(j))
+        rebind({'refs':[ref for ref in refs if ref['file']=='FINDINGS.md']})
+        j['at']=max(x['at'] for x in j['rows'] if x.get('at'));j['source_anchors_checked']=len(refs)
         return (json.dumps(j,ensure_ascii=False,sort_keys=True,separators=(',',':'),allow_nan=False)+'\n').encode()
     if name=='results/EVIDENCE_LEDGER.jsonl':
         original=[l for l in raw.decode('utf8').splitlines() if l.strip() and not json.loads(l).get('id','').startswith('S15-W11-')]
         for row in rows:
-            original.append(json.dumps(dict(id=row['id'],date=row['at'][:10],question=row['estimand'],data=row['scope'],estimate=row['estimate'],bar=row['warrant'],verdict=row['outcome'],limit=row['strongest_rival'],claims=[],family=row['card']),ensure_ascii=False))
+            original.append(json.dumps(dict(id=row['id'],date=row['at'][:10],question=row['estimand'],data=row['scope'],estimate=row['estimate'],bar=row['warrant'],verdict=row['outcome'],limit=row['strongest_rival'],claims=row['theory_claims'],family=row['card']),ensure_ascii=False))
         return ('\n'.join(original)+'\n').encode()
     if name=='FINDINGS.md':
-        text='## Round 42 · Week 11\n\n'+ '\n\n'.join('### '+r['id']+'\n\n'+r['estimand']+' '+r['public_wording']+' '+r['strongest_rival']+' [Method and released figures](docs/exchange/r48/'+r['id'][4:]+'.md).' for r in rows)
+        entries=[]
+        for r in rows:
+            body=r['estimand']+'\n\n**Method.** '+r['warrant']+'\n\n'+r['public_wording']+' '+r['strongest_rival']
+            if r['id']=='S15-W11-PSL1-pws-pairs':
+                with (rr.OUT/'W11-PSL1-pws-pairs.csv').open(encoding='utf8',newline='') as f:
+                    gains=[x for x in csv.DictReader(f) if x['quantity'].endswith(' / held-out gain')]
+                assert len(gains)==4
+                body+='\n\nChange in held-out mood prediction across 327 players, 925 sessions and 3,748 ratings. Intervals resample players.\n\n| Added term | Base model | Skill change [95% interval] |\n|---|---|---:|'
+                for x in gains:
+                    term,comparison,_=x['quantity'].split(' / ')
+                    basis='Four lags and a tail, slope and bend' if comparison.startswith('fsb') else 'Level, slope and bend'
+                    label='Earlier average pace' if term=='run' else 'Distance from earlier average pace'
+                    body+=f"\n| {label} | {basis} | {float(x['estimate']):.4f} [{float(x['lower']):.4f}, {float(x['upper']):.4f}] |"
+            if v:=r.get('curator_rollup'):
+                body+='\n\n'+', '.join(r['theory_claims'])+' · '+v['outcome_class']+'. '+v['result']+' '+v['next_obligation']+' Public claim '+v['public_claim']+'. No curator decision is needed.'
+            entries.append('### '+r['id']+'\n\n'+body+' [Method and released figures](docs/exchange/r48/'+r['id'][4:]+'.md).')
+        text='## Round 42 · Week 11\n\n'+'\n\n'.join(entries)
     elif name==ST+'CLAIMS.md':text='## Round 42 · Week 11\n\n| Evidence | Filed outcome |\n|---|---|\n'+'\n'.join('| ['+r['id']+'](../../docs/exchange/r48/'+r['id'][4:]+'.md) | '+r['outcome']+' |' for r in rows)
     else:
         isdocs=name.startswith('docs/')
         ptr='exchange/WEEK11_RETURN.md' if isdocs else 'docs/exchange/WEEK11_RETURN.md'
-        if name=='docs/TOOLS.md':text='## Round 42 operator qualification\n\nAll eight supplied operators passed their native selftests. The two sealed entries passed their invented-data rehearsals. Each source-specific margin still requires its own calibration. [Opening record]('+ptr+').'
+        if name=='docs/TOOLS.md':
+            text='## Round 42 operator qualification\n\nAll eight supplied operators passed their native selftests. The two sealed entries passed their invented-data rehearsals. Each source-specific margin still requires its own calibration. [Opening record]('+ptr+').'
+            filed={r['id'] for r in rows}
+            if 'S15-W11-SOC1-replay' in filed:
+                text+='\n\nTwo native runs of the social model reproduced all 80 supplied rows after normalizing line endings. [Replay and comparison](exchange/r48/W11-SOC1-replay.md).'
+            if 'S15-W11-SOC1-grid' in filed:
+                text+=' The extended grid covers 92 conditions, including 12- and 96-agent groups and the 24-agent zero-spread check. The ranges describe variation across invented worlds. [Population grid](exchange/r48/W11-SOC1-grid.md).'
+            if 'S15-W11-SOC1-rules' in filed:
+                text+=' The four single-rule changes use the original 80 model conditions and matched random seeds. The report lists which comparisons reversed. [Social-world rule comparisons](exchange/r48/W11-SOC1-rules.md).'
+            if 'S15-W11-CAL4-replay' in filed:
+                text+=' The full bundle replay records each table’s agreement with its reference. [Workstation replay](exchange/r48/W11-CAL4-replay.md).'
         elif name=='SCOREBOARD.md':text='## Round 42 released evidence\n\n[Per-unit reports and current roster]('+ptr+'). Counts and controls are carried on each report. A withheld row adds no direction to the model.'
         else:text='## Current campaign · Round 42\n\nWeek 10 is closed. [Week 11 return and unit roster]('+ptr+'). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.'
-    return replace_section(raw,'\n'.join((header,text,end)),header,end)
+    section='\n'.join((header,text,end))
+    if name in ('docs/STATE.md','TODO.md'):
+        old=raw.decode('utf8')
+        if header in old:
+            before, rest=old.split(header,1)
+            _, after=rest.split(end,1)
+            old=before.rstrip('\r\n')+'\n\n'+after.lstrip('\r\n') if after.strip() else before.rstrip('\r\n')+'\n'
+        title, sep, history=old.partition('\n')
+        return (title+sep+'\n'+section+'\n\n'+history.lstrip('\r\n')).encode('utf8')
+    return replace_section(raw,section,header,end)
 NAMES=['FINDINGS.md',ST+'CLAIMS.md',ST+'CLAIM_LEDGER.json','results/EVIDENCE_LEDGER.jsonl','docs/TOOLS.md','SCOREBOARD.md','docs/STATE.md','TODO.md']
 def run():
     units,lines=details();rows=evidence_rows(units,lines)

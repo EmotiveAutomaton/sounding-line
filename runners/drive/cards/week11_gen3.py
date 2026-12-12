@@ -6,6 +6,9 @@ import numpy as np
 from runners.stage14.common import read,atomic,filehash
 from . import week11_gen3_powerwash as pws,week11_open_sources as src,week11_bundle as bundle
 def design(u):
+    if u=='GEN3-pws-kernel':
+        from . import week11_cleaning as cleaning
+        return cleaning.design(u)
     if u=='GEN3-pws-bind':
         d=pws.design(u);d['inputs'].append(Path(pws.__file__));return d
     if u not in ('GEN3-ugm-kernel','GEN3-ugm-terms'):raise ValueError(u)
@@ -15,8 +18,12 @@ def fixture():
     op=bundle.operator('kernel');rng=np.random.default_rng(42);n=40;T=10;x=rng.normal(size=(n,T,1));y=rng.normal(size=(n,T));a=np.tile(np.arange(1,T+1),(n,1));p=np.arange(n);h=p%2
     f=op.features(x,a,.5,K=4,first=2);r=op.gains(y[:,2:],f,{'level':['level'],'lsb':['level','slope','bend']},p,h,B=30,pairs=[('lsb','level')])
     if not r['void']:raise ValueError('The registered gain no longer excludes unpaired people')
-    return dict(single_play_has_no_comparable_halves=True,wellbeing_clock=pws.fixture())
+    from . import week11_cleaning as cleaning
+    return dict(single_play_has_no_comparable_halves=True,wellbeing_clock=pws.fixture(),cleaning_histories=cleaning.fixture())
 def run(u,d,mode):
+    if u=='GEN3-pws-kernel':
+        from . import week11_cleaning as cleaning
+        return cleaning.run(u,d,mode)
     if u=='GEN3-pws-bind':return pws.run(u,d,mode)
     if mode!='execute':raise ValueError(mode)
     y,s,a,p,h,n=src.ugm();op=bundle.operator('kernel')

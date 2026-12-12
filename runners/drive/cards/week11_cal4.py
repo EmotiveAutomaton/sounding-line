@@ -8,6 +8,17 @@ from scipy.special import ndtri
 from runners.stage14.common import read,atomic,filehash
 from . import week11_open_sources as src,week11_bundle as bundle
 def design(unit):
+    if unit == 'CAL4-TRC1-0056':
+        from . import week11_lat2_calibration as calibration
+        spec = calibration.design(unit)
+        spec['inputs'].append(Path(calibration.__file__))
+        return spec
+    if unit=='CAL4-replay':
+        from . import week11_full_replay as replay
+        return replay.design()
+    if unit in ('CAL4-RGE1-0062','CAL4-RGE1-0072'):
+        from . import week11_cal4_daily as daily
+        return daily.design(unit)
     pins=bundle.materialize()
     if unit=='CAL4-GEN3-ugm':
         b=src.ugm_inputs(); cap=18000;peak=2
@@ -23,7 +34,11 @@ def fixture():
     assert src.prefix(f).trial.tolist()==[1,2]
     x=np.arange(8,dtype=float).reshape(2,4);assert abs(signal_fraction(x,2*x+5)-1)<1e-12
     cuts=38+7*ndtri(np.arange(1,7)/7);assert np.all(np.diff(cuts)>0)
-    return dict(first_gap_excluded=True,within_play_signal_recovered=True,seven_answers=True)
+    from . import week11_cal4_daily as daily
+    from . import week11_full_replay as replay
+    from . import week11_lat2_calibration as calibration
+    return dict(first_gap_excluded=True,within_play_signal_recovered=True,seven_answers=True,daily=daily.fixture(),
+                full_table_comparator=replay.fixture(), lat2_shape=calibration.fixture())
 def signal_fraction(x,y):
     valid=np.isfinite(y)
     x=np.where(valid,x,np.nan);x=x-np.nanmean(x,axis=1,keepdims=True);y=y-np.nanmean(y,axis=1,keepdims=True)
@@ -39,6 +54,15 @@ def copyedit(source,d,edits):
 def load(name,p):
     spec=importlib.util.spec_from_file_location(name,p); m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
 def run(unit,d,mode):
+    if unit == 'CAL4-TRC1-0056':
+        from . import week11_lat2_calibration as calibration
+        return calibration.run(unit,d,mode)
+    if unit=='CAL4-replay' and mode=='execute':
+        from . import week11_full_replay as replay
+        return replay.run(d)
+    if unit in ('CAL4-RGE1-0062','CAL4-RGE1-0072'):
+        from . import week11_cal4_daily as daily
+        return daily.run(unit,d,mode)
     if mode!='execute':raise ValueError(mode)
     base=bundle.BASE;ops=base/'ops';sys.path.insert(0,str(ops))
     if unit=='CAL4-GEN3-ugm':
@@ -95,6 +119,15 @@ def run(unit,d,mode):
         atomic(d/'execute_SUMMARY.json',{**basis,'world_rows':rows,'null_95':float(np.quantile(null,.95)),'margin_product':max(.10,float(np.quantile(null,.95))),'margin_sum':max(.15,float(np.quantile(null,.95))),'limit':'The same sampled episode and seven-answer scale as the time-use comparison; response functions share fixed cuts.'})
     else:raise ValueError(unit)
 def check(unit,d):
+    if unit == 'CAL4-TRC1-0056':
+        from . import week11_lat2_calibration as calibration
+        return calibration.check(unit,d)
+    if unit=='CAL4-replay':
+        from . import week11_full_replay as replay
+        return replay.check(d)
+    if unit in ('CAL4-RGE1-0062','CAL4-RGE1-0072'):
+        from . import week11_cal4_daily as daily
+        return daily.check(unit,d)
     p=d/'execute_SUMMARY.json'
     if read(p)['unit']!=unit:raise ValueError('Missing calibration summary')
     return {p.name:filehash(p)}

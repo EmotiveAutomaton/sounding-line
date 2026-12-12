@@ -2816,26 +2816,146 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 
 | S15-W10-TRN3-research | TRN3 | missed | The pooled contrast was -0.0574, with a 95% interval of [-0.0964, -0.0307]. 0 of 200 shuffled copies met the diagonal rule. The individual readings were Openness and Competence (missed), Neuroticism and Stress (missed), Extraversion and Respect (undecided), Agreeableness and Belonging (missed), Conscientiousness and Meaning (missed). |
 
+| S15-W10-LAT1-0028-released-codes | LAT1 | void, source key check | Four records shared ambiguous keys. The first attempt stopped before fitting. |
+| S15-W10-LAT1-0028-released-codes-repair1 | LAT1 | void, insufficient days | All 23 people fell below the operator’s duration requirement for both pairs. Neither estimate exists. |
+
+| S15-W10-OWN1-all-heldback-b2 | OWN1 | met | Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001499 [0.001394, 0.001602]. |
+
+| S15-W10-HLF2-OWN1-half0 | HLF2 | met | Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001541 [0.001397, 0.001691]. |
+| S15-W10-HLF2-OWN1-half1 | HLF2 | met | Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001457 [0.001305, 0.001601]. |
+
+| S15-W10-NUL11-OWN1-traces | NUL11 | met | Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001499 [0.001394, 0.001602]. |
+
+| S15-W10-LAT1-0044-utc | LAT1 | source finding, no registered pair | The UTC calendar qualified. Ten feeling items and three fields describing interaction occurrence, dominance and warmth supplied zero independent need–feeling pairs. |
+
 <!-- Round 42 released units -->
 ## Round 42 · Week 11
 
 | Evidence | Filed outcome |
 |---|---|
+| [S15-W11-ANG1-0056](../../docs/exchange/r48/W11-ANG1-0056.md) | setting and person comparisons filed |
+| [S15-W11-ANG1-0057](../../docs/exchange/r48/W11-ANG1-0057.md) | setting and person comparisons filed |
 | [S15-W11-ANG1-bind](../../docs/exchange/r48/W11-ANG1-bind.md) | binding filed |
+| [S15-W11-ANG1-feelings](../../docs/exchange/r48/W11-ANG1-feelings.md) | descriptive setting shares filed |
+| [S15-W11-CAL4-ANG1-0056](../../docs/exchange/r48/W11-CAL4-ANG1-0056.md) | source calibration filed |
+| [S15-W11-CAL4-ANG1-0057](../../docs/exchange/r48/W11-CAL4-ANG1-0057.md) | source calibration filed |
+| [S15-W11-CAL4-GEN3-pws](../../docs/exchange/r48/W11-CAL4-GEN3-pws.md) | source calibration filed |
 | [S15-W11-CAL4-GEN3-ugm](../../docs/exchange/r48/W11-CAL4-GEN3-ugm.md) | source calibration filed |
+| [S15-W11-CAL4-MNP2-tus](../../docs/exchange/r48/W11-CAL4-MNP2-tus.md) | source calibration filed |
+| [S15-W11-CAL4-RGE1-0057](../../docs/exchange/r48/W11-CAL4-RGE1-0057.md) | source calibration filed |
+| [S15-W11-CAL4-RGE1-0062](../../docs/exchange/r48/W11-CAL4-RGE1-0062.md) | source calibration filed |
+| [S15-W11-CAL4-RGE1-0072](../../docs/exchange/r48/W11-CAL4-RGE1-0072.md) | source calibration filed |
+| [S15-W11-CAL4-TRC1-0056](../../docs/exchange/r48/W11-CAL4-TRC1-0056.md) | FEAR minus Stress descriptive. Stress minus FEAR descriptive. SADNESS minus Stress descriptive. Stress minus SADNESS descriptive |
+| [S15-W11-CAL4-TRC1-0057](../../docs/exchange/r48/W11-CAL4-TRC1-0057.md) | source calibration filed |
+| [S15-W11-CAL4-replay](../../docs/exchange/r48/W11-CAL4-replay.md) | registered replay completed |
 | [S15-W11-GEN2-bands](../../docs/exchange/r48/W11-GEN2-bands.md) | outcome-stream comparisons filed |
 | [S15-W11-GEN2-free](../../docs/exchange/r48/W11-GEN2-free.md) | held-out prediction comparison |
 | [S15-W11-GEN2-kernel](../../docs/exchange/r48/W11-GEN2-kernel.md) | outcome-stream comparisons filed |
 | [S15-W11-GEN2-weights](../../docs/exchange/r48/W11-GEN2-weights.md) | descriptive weights |
 | [S15-W11-GEN3-pws-bind](../../docs/exchange/r48/W11-GEN3-pws-bind.md) | source binding filed |
+| [S15-W11-GEN3-pws-kernel](../../docs/exchange/r48/W11-GEN3-pws-kernel.md) | descriptive |
+| [S15-W11-GEN3-ugm-kernel](../../docs/exchange/r48/W11-GEN3-ugm-kernel.md) | missed |
+| [S15-W11-GEN3-ugm-terms](../../docs/exchange/r48/W11-GEN3-ugm-terms.md) | void due to unpaired plays |
+| [S15-W11-HLF3-GEN2-K6-shorter-memory](../../docs/exchange/r48/W11-HLF3-GEN2-K6-shorter-memory.md) | met · met |
+| [S15-W11-HLF3-LAT2-0056-int-anxious-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-anxious-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-ashamed-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-ashamed-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-enthusiastic-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-enthusiastic-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-envious-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-envious-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-insecure-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-insecure-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-pleasure-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-pleasure-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-proud-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-proud-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-relaxed-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-relaxed-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-sad-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-sad-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-success-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-success-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0056-int-superior-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-superior-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0062-afraid-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-afraid-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0062-angry-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-angry-person-bound.md) | 0 undecided. 1 met |
+| [S15-W11-HLF3-LAT2-0062-balanced-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-balanced-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0062-cheerful-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-cheerful-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0062-exhausted-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-exhausted-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0062-happy-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-happy-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0062-lively-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-lively-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0062-relaxed-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-relaxed-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0062-sad-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-sad-person-bound.md) | 0 undecided. 1 met |
+| [S15-W11-HLF3-LAT2-0062-worried-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0062-worried-person-bound.md) | 0 met. 1 met |
+| [S15-W11-HLF3-LAT2-0076-energy-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0076-energy-person-bound.md) | 0 descriptive below support floor. 1 descriptive below support floor |
+| [S15-W11-HLF3-LAT2-0076-fidgety-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0076-fidgety-person-bound.md) | 0 descriptive below support floor. 1 descriptive below support floor |
+| [S15-W11-HLF3-LAT2-0076-pa-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0076-pa-person-bound.md) | 0 descriptive below support floor. 1 descriptive below support floor |
+| [S15-W11-HLF3-LAT2-0076-want-other-people-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0076-want-other-people-person-bound.md) | 0 descriptive below support floor. 1 descriptive below support floor |
+| [S15-W11-LAT2-cells-0010](../../docs/exchange/r48/W11-LAT2-cells-0010.md) | Descriptive trait table |
+| [S15-W11-LAT2-cells-0056](../../docs/exchange/r48/W11-LAT2-cells-0056.md) | Descriptive trait table |
+| [S15-W11-LAT2-census](../../docs/exchange/r48/W11-LAT2-census.md) | Source census |
+| [S15-W11-LAT2-pooled-closing](../../docs/exchange/r48/W11-LAT2-pooled-closing.md) | Descriptive table across diaries |
+| [S15-W11-LAT2-pooled-setting](../../docs/exchange/r48/W11-LAT2-pooled-setting.md) | Descriptive table across diaries |
+| [S15-W11-LAT2-pooled-trait](../../docs/exchange/r48/W11-LAT2-pooled-trait.md) | Descriptive table across diaries |
+| [S15-W11-LAT2-split-0014](../../docs/exchange/r48/W11-LAT2-split-0014.md) | Descriptive below the support floor |
+| [S15-W11-LAT2-split-0056](../../docs/exchange/r48/W11-LAT2-split-0056.md) | Registered setting and person readings by feeling |
+| [S15-W11-LAT2-split-0062](../../docs/exchange/r48/W11-LAT2-split-0062.md) | Registered setting and person readings by feeling |
+| [S15-W11-LAT2-split-0076](../../docs/exchange/r48/W11-LAT2-split-0076.md) | Registered setting and person readings by feeling |
 | [S15-W11-MNP2-rehearsal](../../docs/exchange/r48/W11-MNP2-rehearsal.md) | constructed rehearsal passed |
 | [S15-W11-MNP2-research](../../docs/exchange/r48/W11-MNP2-research.md) | withheld |
+| [S15-W11-MNP2-rochester](../../docs/exchange/r48/W11-MNP2-rochester.md) | Descriptive independent-source comparison |
+| [S15-W11-MNP2-tus](../../docs/exchange/r48/W11-MNP2-tus.md) | descriptive rank increase; equivalence void on shuffles |
+| [S15-W11-NUL12-GEN2-K6-shorter-memory](../../docs/exchange/r48/W11-NUL12-GEN2-K6-shorter-memory.md) | met |
+| [S15-W11-NUL12-LAT2-0056-int-anxious-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-anxious-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-ashamed-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-ashamed-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-enthusiastic-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-enthusiastic-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-envious-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-envious-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-insecure-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-insecure-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-pleasure-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-pleasure-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-proud-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-proud-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-relaxed-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-relaxed-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-sad-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-sad-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-success-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-success-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0056-int-superior-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-superior-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-afraid-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-afraid-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-angry-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-angry-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-balanced-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-balanced-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-cheerful-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-cheerful-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-exhausted-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-exhausted-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-happy-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-happy-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-lively-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-lively-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-relaxed-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-relaxed-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-sad-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-sad-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0062-worried-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0062-worried-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0076-energy-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0076-energy-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0076-fidgety-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0076-fidgety-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0076-pa-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0076-pa-person-bound.md) | full met |
+| [S15-W11-NUL12-LAT2-0076-want-other-people-person-bound](../../docs/exchange/r48/W11-NUL12-LAT2-0076-want-other-people-person-bound.md) | full met |
 | [S15-W11-PSL1-ends](../../docs/exchange/r48/W11-PSL1-ends.md) | held-out prediction comparison |
 | [S15-W11-PSL1-peak](../../docs/exchange/r48/W11-PSL1-peak.md) | held-out prediction comparison |
+| [S15-W11-PSL1-pws-pairs](../../docs/exchange/r48/W11-PSL1-pws-pairs.md) | Descriptive held-out comparison |
 | [S15-W11-PSL1-run](../../docs/exchange/r48/W11-PSL1-run.md) | held-out prediction comparison |
+| [S15-W11-RGE1-0057](../../docs/exchange/r48/W11-RGE1-0057.md) | source-calibrated comparisons filed |
+| [S15-W11-RGE1-0062](../../docs/exchange/r48/W11-RGE1-0062.md) | source-calibrated comparisons filed |
+| [S15-W11-RGE1-0072](../../docs/exchange/r48/W11-RGE1-0072.md) | source-calibrated comparisons filed |
 | [S15-W11-RGE1-bind](../../docs/exchange/r48/W11-RGE1-bind.md) | binding filed |
+| [S15-W11-RGE1-forgiving-0060](../../docs/exchange/r48/W11-RGE1-forgiving-0060.md) | descriptive daily comparison |
+| [S15-W11-RGE1-table-0056](../../docs/exchange/r48/W11-RGE1-table-0056.md) | descriptive matrices filed |
+| [S15-W11-RGE1-table-0057](../../docs/exchange/r48/W11-RGE1-table-0057.md) | descriptive matrices filed |
+| [S15-W11-SEN3-ANG1-first-last-days](../../docs/exchange/r48/W11-SEN3-ANG1-first-last-days.md) | setting and person comparisons filed |
+| [S15-W11-SEN3-ANG1-min-cell2](../../docs/exchange/r48/W11-SEN3-ANG1-min-cell2.md) | setting and person comparisons filed |
+| [S15-W11-SEN3-ANG1-other-kind](../../docs/exchange/r48/W11-SEN3-ANG1-other-kind.md) | setting and person comparisons filed |
+| [S15-W11-SEN3-GEN2-K10](../../docs/exchange/r48/W11-SEN3-GEN2-K10.md) | outcome-stream comparisons filed |
+| [S15-W11-SEN3-GEN2-K6](../../docs/exchange/r48/W11-SEN3-GEN2-K6.md) | outcome-stream comparisons filed |
+| [S15-W11-SEN3-GEN2-lobe2](../../docs/exchange/r48/W11-SEN3-GEN2-lobe2.md) | outcome-stream comparisons filed |
+| [S15-W11-SEN3-GEN2-lobe4](../../docs/exchange/r48/W11-SEN3-GEN2-lobe4.md) | outcome-stream comparisons filed |
+| [S15-W11-SEN3-MNP2-second-episode](../../docs/exchange/r48/W11-SEN3-MNP2-second-episode.md) | Product comparison descriptive, equivalence comparison void |
+| [S15-W11-SEN3-RGE1-other-connection](../../docs/exchange/r48/W11-SEN3-RGE1-other-connection.md) | registered sensitivity filed |
+| [S15-W11-SEN3-RGE1-respected](../../docs/exchange/r48/W11-SEN3-RGE1-respected.md) | registered sensitivity filed |
+| [S15-W11-SEN3-RGE1-same-day](../../docs/exchange/r48/W11-SEN3-RGE1-same-day.md) | registered sensitivity filed |
+| [S15-W11-SEN3-RGE1-upper-half-anger](../../docs/exchange/r48/W11-SEN3-RGE1-upper-half-anger.md) | registered sensitivity filed |
+| [S15-W11-SEN3-TRC1-interactions](../../docs/exchange/r48/W11-SEN3-TRC1-interactions.md) | descriptive trait comparisons |
+| [S15-W11-SEN3-TRC1-other](../../docs/exchange/r48/W11-SEN3-TRC1-other.md) | descriptive trait comparisons |
+| [S15-W11-SEN3-TRC1-stress](../../docs/exchange/r48/W11-SEN3-TRC1-stress.md) | descriptive trait comparisons |
+| [S15-W11-SOC1-grid](../../docs/exchange/r48/W11-SOC1-grid.md) | constructed comparison filed |
+| [S15-W11-SOC1-replay](../../docs/exchange/r48/W11-SOC1-replay.md) | constructed comparison filed |
+| [S15-W11-SOC1-rules](../../docs/exchange/r48/W11-SOC1-rules.md) | descriptive model-rule comparison |
 | [S15-W11-STR2-bind](../../docs/exchange/r48/W11-STR2-bind.md) | binding filed |
 | [S15-W11-TRC1-bind](../../docs/exchange/r48/W11-TRC1-bind.md) | binding filed |
+| [S15-W11-TRC1-levels](../../docs/exchange/r48/W11-TRC1-levels.md) | descriptive trait comparisons |
+| [S15-W11-TRC1-needs-row](../../docs/exchange/r48/W11-TRC1-needs-row.md) | descriptive trait comparisons |
+| [S15-W11-TRC2-general](../../docs/exchange/r48/W11-TRC2-general.md) | descriptive trait comparisons |
 | [S15-W11-TRS1-rehearsal](../../docs/exchange/r48/W11-TRS1-rehearsal.md) | constructed rehearsal passed |
 | [S15-W11-TRS1-research](../../docs/exchange/r48/W11-TRS1-research.md) | withheld |
 <!-- End Round 42 released units -->

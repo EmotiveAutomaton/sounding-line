@@ -17,6 +17,9 @@ from .week10_gear import ROOT as W10
 PREV=W10/'GEN1-rate'
 STREAMS=['certain','gamble_mean','prediction_error']
 def design(unit):
+    if unit == 'PSL1-pws-pairs':
+        from . import week11_cleaning_reference
+        return week11_cleaning_reference.design(unit)
     if unit not in CAPS and unit not in VARIANTS: raise ValueError(unit)
     info=game.design('SET4',10000,5.)
     files=bundle.materialize()
@@ -32,13 +35,15 @@ def signals(plays):
     take=plays[:,:,6]; ev=(plays[:,:,3]+plays[:,:,4])*.5
     return np.stack([plays[:,:,2]*(1-take),ev*take,(plays[:,:,7]-ev)*take],axis=-1)
 def fixture():
+    from . import week11_cleaning_reference
     op=bundle.operator('kernel')
     p=np.zeros((2,30,15));p[:,:,9]=np.nan;p[:,[0,3,5,8,10,13,15,18,20,23,26,29],9]=50
     p[:,:,2]=2.;p[:,:,3]=3;p[:,:,4]=1.;p[:,:,6]=np.arange(30)%2;p[:,:,7]=4
     y,c=game.phone.game.clock(p);x,yy,_=game.phone.history(p,.7)
     np.testing.assert_allclose(op.features(signals(p),c,.7,first=2)['level'],x[:,2:],atol=1e-10)
     np.testing.assert_array_equal(y,yy)
-    return dict(clock_and_three_streams=True,operator_selftest=True,known_answer=True)
+    return dict(clock_and_three_streams=True,operator_selftest=True,known_answer=True,
+                cleaning_reference=week11_cleaning_reference.fixture())
 def gains(op,y,f,models,comp,who,half,added,dir,key):
     def call(ff):return op.gains(y,ff,models,who,half,pairs=comp,B=2000,seed=42,min_gain=.002)
     fit=call(f)
@@ -57,6 +62,9 @@ def gains(op,y,f,models,comp,who,half,added,dir,key):
         state['done']=i+1;atomic(ck,state)
     return dict(fit=fit,shuffles=state)
 def run(unit,d,mode):
+    if unit == 'PSL1-pws-pairs':
+        from . import week11_cleaning_reference
+        return week11_cleaning_reference.run(unit, d, mode)
     if mode!='execute':raise ValueError(mode)
     op=bundle.operator('kernel')
     plays,who,attempt,counts=game.source()
@@ -103,6 +111,9 @@ def run(unit,d,mode):
                 res['panels'][add]=p
     atomic(d/'execute_SUMMARY.json',res)
 def check(unit,d):
+    if unit == 'PSL1-pws-pairs':
+        from . import week11_cleaning_reference
+        return week11_cleaning_reference.check(unit, d)
     p=d/'execute_SUMMARY.json';r=read(p)
     if r['unit']!=unit or not r['panels']:raise ValueError('Missing fit')
     for v in r['panels'].values():

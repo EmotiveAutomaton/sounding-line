@@ -82,6 +82,11 @@ def game(u):
         v='held-out prediction comparison';basis='. '.join(findings)+'. For the slope-reference rows the sign is interpretable only where the gain is met.'
         pred='The added term must increase held-out skill by at least 0.002 with a positive interval and passing shuffles.'
     spec=dict(question='How does the timing of rewards predict ratings in the phone game?',prediction=pred,source='The released Rutledge smartphone gambling game. Prior work: Rutledge, Skandali, Dayan and Dolan (2014) modeled momentary happiness using fading reward and expectation histories.',sample=f'{s["people"]:,} repeat players and {s["plays"]:,} plays on the matched roster before any endpoint exclusions. Counts by fit appear below.',method='Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together.',verdict=v,basis=basis,limit='Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here.',withheld='Released aggregate fits only. Individual play histories are omitted. The Round 42 bundle contains the fixed-rate and two-rate simulation sign patterns.',headline=head,status='released aggregates')
+    if u.startswith('SEN3-GEN2-'):
+        from runners.drive.cards.week11_game import VARIANTS
+        length, start=VARIANTS[u]
+        spec['method']+=f' This sensitivity fit uses {length} free lag weights and an older-event contrast starting at lag {start}.'
+        spec['limit']=f'Each play contains twelve ratings. The older-event contrast uses lags {start} through {length-1}. A different memory shape can account for a slope or bend in the original model.'
     register(u,rows,rec,spec)
 def sealed(u):
     d=RAW/u;c=read(d/'COST.json');is_m=u.startswith('MNP2');rehearse=u.endswith('rehearsal')

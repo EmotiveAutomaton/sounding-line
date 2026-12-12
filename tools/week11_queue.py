@@ -27,13 +27,25 @@ def command(item):
     u,card=item['unit'],item['card']
     if not re.fullmatch('[A-Za-z0-9-]+',u) or card not in gear.CARDS:
         raise ValueError('Invalid unit or card')
+    if card == 'MNP2' and u == 'MNP2-rochester':
+        if item['lane'] != 'local':
+            raise ValueError('The Rochester export is registered for local testing only')
+        route = read(STATE / 'route-reviews' / (u+'.json'))
+        if route['unit'] != u or route['card'] != card or route['source_class'] != 'P':
+            raise ValueError('Rochester host review differs')
+        if any(filehash(p) != digest for p,digest in route['pins'].items()):
+            raise ValueError('Rochester host review pins differ')
+        return [str(ROOT/'.venv/Scripts/python.exe'),'-B','tools/week11_rochester_run.py',card,u,'dispatch']
     if item['lane']=='Spark':
         if not gear.requires_seal(card, u):
             raise ValueError('Unregistered Spark row')
         return ['powershell.exe','-NoProfile','-File','tools/week11_spark.ps1','-Unit',u]
     if item['lane']!='local' or gear.requires_seal(card, u):
         raise ValueError('Wrong local row')
-    return [str(ROOT/'.venv/Scripts/python.exe'),'-B','tools/week11_run.py',card,u,'dispatch']
+    entry='tools/week11_run.py'
+    if card=='CAL4' and u in ('CAL4-ANG1-0057','CAL4-ANG1-0056','CAL4-RGE1-0057','CAL4-TRC1-0057','CAL4-GEN3-pws'):
+        entry='tools/week11_calibration_run.py'
+    return [str(ROOT/'.venv/Scripts/python.exe'),'-B',entry,card,u,'dispatch']
 
 
 def validate(plan):

@@ -2414,9 +2414,12 @@ The table separates the proposed claim from its evidence and scope.
 | # | Hypothesis | Status and evidence |
 |---|---|---|
 | **G234** | Consistent departures from a group reveal a personal preference when maintaining the departure carries a cost | **OPEN, logic only.** Curator proposal, Week 3 Appendix B. Group smoothing is proposed evidence about resistance, not proof that every stable outlier paid a cost or pursued a distinct end. |
+| **S15-W9-TOP1-registered-writers** | Does the mix of topics in a writer’s comments predict their reported Big Five scores on writers held out of training? | **SUPPORTED on this roster (test, R40 C1).** With 100 comments each from 868 writers, all five rank correlations had positive lower confidence limits and exceeded their own shuffled-writer upper limits. The correlations ranged from 0.090 to 0.161. The topics were clusters in a vector representation. Their subject matter remains unidentified. [Report and intervals](../exchange/r48/W9-TOP1-registered-writers.md) |
 | **G223** | A departure from a competent criterion reveals preference | **OPEN.** Independent quality and payoff information are required; the approved SDT1 diagnostic measures population-relative behavior and retains the competence gap (curator decision, WEEK_REVIEW_20261018). The proposed distribution of higher goals and overuse or underuse of needs must retain this independent-optimum gap; context-conditioned population deviations are not competence labels. |
 
 **What the table says.** A baseline must predict what counts as success independently of the writer being explained. Agreement with other writers cannot certify that baseline or isolate preference from belief and sensitivity. Persistent group departure becomes evidence of a valued difference only when the relevant opportunity and cost of resisting convergence are independently established. The proposed distribution of needs remains conditional on those constraints. Confidence: untested, logic only.
+
+For studies that infer traits from writing, the topics a writer chooses supply a measured baseline. On this one-site roster that baseline predicted all five reported scores weakly in held-out writers. Inferring a particular need from an individual topic would require a separate test. Confidence in the topic result: one bad test away.
 
 ## §10. Reliability and ground truth
 

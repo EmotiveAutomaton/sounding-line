@@ -57,6 +57,10 @@ def pin(number,names,fillers):
     previous=read(active)['block'] if active.exists() else 0
     if number<previous or number>previous+1:
         raise ValueError('Expected the next consecutive block')
+    if previous and number > previous:
+        # Keep the outgoing marker available until its inventory is recorded.
+        # A return rendered after the handoff can only describe the new block.
+        snapshot()
     # Delete only the previous, identified block's transient signal. Its original
     # is retained in its own block directory.
     for name in ('BLOCK_DONE','INTERRUPT'):
@@ -71,7 +75,10 @@ def pin(number,names,fillers):
     signal_dir=queue.STATE.relative_to(ROOT).as_posix()
     expected=set(cfg['paths'])
     expected.update(signal_dir+'/'+marker+'.json' for marker in ('BLOCK_DONE','INTERRUPT'))
-    cfg['urgent_paths']=sorted(set(cfg.get('urgent_paths',())) | {signal_dir+'/BLOCK_DONE.json'})
+    calendar=(queue.gear.ROOT.parent/'drive-calendar-20261209-week11').relative_to(ROOT).as_posix()
+    clocks={calendar+'/'+name+'.json' for name in ('CLOSING_TABLE_DUE','FINAL_START_FREEZE','DRAIN_DUE','FINAL_ADDENDUM_DUE')}
+    expected.update(clocks)
+    cfg['urgent_paths']=sorted(set(cfg.get('urgent_paths',())) | {signal_dir+'/BLOCK_DONE.json'} | clocks)
     cfg['interrupt_paths']=sorted(set(cfg.get('interrupt_paths',())) | {signal_dir+'/INTERRUPT.json'})
     for i in plan['units']:
         expected.update(i['directory']+'/'+marker+'.json' for marker in queue.DATA_MARKERS)
@@ -131,7 +138,21 @@ def snapshot():
                                else (0 if end.get('code')==0 else None),released=sorted(aggregate)))
     book=queue.DESIGN/'BLOCK_STATE.json'
     data=read(book) if book.exists() else {'campaign':queue.gear.CAMPAIGN,'blocks':{}}
-    data['blocks'][str(plan['block'])]=plan|dict(plan_sha256=active['sha256'],held=blocked,sealed=sealed)
+    entry=plan|dict(plan_sha256=active['sha256'],held=blocked,sealed=sealed)
+    done=folder/'done-record.json'
+    if done.is_file():
+        marker=folder/'BLOCK_DONE.json'
+        if not marker.is_file():
+            marker=queue.STATE/'BLOCK_DONE.json'
+        if marker.is_file() and filehash(marker)==filehash(done):
+            closed=read(done)
+            listed={i['unit']:i['state'] for i in plan['units'] if not i['filler']}
+            if closed.get('block')!=plan['block'] or closed.get('states')!=listed:
+                raise ValueError('Completed block states differ from the listed terminal receipts')
+            entry.update(completed_utc=closed['at'],block_done_sha256=filehash(marker))
+            for i in plan['units']:
+                i['state_observed_at']=observed.isoformat() if i['filler'] else closed['at']
+    data['blocks'][str(plan['block'])]=entry
     _,_,calls=queue.gear.balance()
     data.update(as_of=observed.isoformat(),charged_cpu_seconds_by_row=settlement,
         measured_local_cpu_seconds_by_row=confirmed,open_reservations_cpu_seconds=pending,

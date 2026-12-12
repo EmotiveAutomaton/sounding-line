@@ -1,6 +1,24 @@
 # TODO: the study queue
 
+<!-- Round 42 released units -->
+## Current campaign · Round 42
+
+Week 10 is closed. [Week 11 return and unit roster](docs/exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
+<!-- End Round 42 released units -->
+
+December 8, Block 63. The UTC day binding passed for 0044. No distinct need item qualified. Both lanes are empty. The Tuesday essay refresh is filed.
+
+
+December 7, Block 62. OWN1 landed on a within-browser held-back split. Both registered checks met. Both visitor halves and the extended shuffle landed. Block 62 drained at 21:07 PST. The Tuesday essay refresh is due at 06:00 PST. The 0028 next-day check finished with no eligible histories. See the [current Week 10 return](docs/exchange/WEEK10_RETURN.md).
+
 December 7, Block 56. TRN3 finished at 18:52 PST. The proposed trait pairing missed the margin on the writer roster. No follow-up qualified. OWN1 still needs verified session order. The next essay-table deadline is Tuesday at 14:00 UTC. [Research report](docs/exchange/r48/W10-TRN3-research.md).
+
+<!-- December 7 diary source pass -->
+December 7. The three remaining inventoried diaries lack verified day order. The public 0026 release has no dated prompt key. All 8,768 original start dates in 0044 are missing. The 0053 notification counter has no documented mapping through missed prompts. [Final diary source decisions](docs/design/stage-15/week10/LAT1_LAST_FOUR_BINDING.md). OWN1 needs documented order across sessions. TRN3 needs the engine’s ATLAS41.json. The next scheduled essay table is Tuesday at 14:00 UTC. [Current return](docs/exchange/WEEK10_RETURN.md).
+<!-- end December 7 diary source pass -->
+
+December 7. Block 50 runs the smoking diary’s task-specific confidence comparison. Twenty other candidate editions remain for at most 19 additional LAT1 units. The archive is checking 0033, 0049 and 0055. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
+
 
 December 7. Diary 0076 finished in Block 49. Twenty-one other editions remain under source review. The archive has the open questions about the response scales in 0033 and 0055 and the edition for 0049. OWN1 needs session order and TRN3 awaits ATLAS41.json. [Week 10 roster](docs/exchange/WEEK10_RETURN.md).
 
@@ -8159,9 +8177,3 @@ contrast is only informative when the kinds are comparable in form.**
 ### Round 41 · Block 6 follow-through
 
 TRN1 and both BRS1 comparisons are filed. Carry the trait-pairing miss and the descriptive writing results to ESST. Finish GEN1 with the training-half rate controls. The real TRN2 table follows its target rehearsal. SPM1 requires the registered diary-shape calibrations before its real-data margins can be read. [Current block and reports](docs/exchange/WEEK10_RETURN.md).
-
-<!-- Round 42 released units -->
-## Current campaign · Round 42
-
-Week 10 is closed. [Week 11 return and unit roster](docs/exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
-<!-- End Round 42 released units -->

@@ -27,12 +27,31 @@ MODULES = {name:'week10_'+name.lower() for name in gear.CARDS}
 
 
 def study(name, unit):
+    if (name, unit) == ("LAT1", "LAT1-0044-utc"):
+        return importlib.import_module("runners.drive.cards.week10_lat_0044")
+    if (name == "HLF2" and unit in {"HLF2-OWN1-half0", "HLF2-OWN1-half1"}) or (name, unit) == ("NUL11", "NUL11-OWN1-traces"):
+        return importlib.import_module("runners.drive.cards.week10_own1")
+    if name == "LAT1" and unit in {"LAT1-0028-released-codes", "LAT1-0028-released-codes-repair1"}:
+        return importlib.import_module("runners.drive.cards.week10_lat_0028_codes")
     if (name, unit) in {("THM1", "THM1-sides"), ("NUL11", "NUL11-THM1-warm")}:
         return importlib.import_module("runners.drive.cards.week10_thm_sides")
     if name == "LAT1" and unit in {"LAT1-0022", "LAT1-0061"}:
         return importlib.import_module("runners.drive.cards.week10_lat_crosswalk")
     if name == "LAT1" and unit == "LAT1-0076":
         return importlib.import_module("runners.drive.cards.week10_lat_0076")
+    if name == "LAT1" and unit in {"LAT1-0033", "LAT1-0049", "LAT1-0055"}:
+        return importlib.import_module("runners.drive.cards.week10_lat_followup")
+    if name == "LAT1" and unit == "LAT1-0015":
+        return importlib.import_module("runners.drive.cards.week10_lat_0015")
+    if name == "LAT1" and unit == "LAT1-0028":
+        return importlib.import_module("runners.drive.cards.week10_lat_0028")
+    if name == "LAT1" and unit == "LAT1-0037":
+        return importlib.import_module("runners.drive.cards.week10_lat_0037")
+    if name == "LAT1" and unit in {
+        "LAT1-0003", "LAT1-0004", "LAT1-0010", "LAT1-0014", "LAT1-0023", "LAT1-0035",
+        "LAT1-0042", "LAT1-0043", "LAT1-0050", "LAT1-0051", "LAT1-0066", "LAT1-0073",
+    }:
+        return importlib.import_module("runners.drive.cards.week10_lat_census")
     if name == "LAT1" and unit == "LAT1-0001":
         return importlib.import_module("runners.drive.cards.week10_lat_0001")
     if name == "LAT1" and unit == "LAT1-0060":

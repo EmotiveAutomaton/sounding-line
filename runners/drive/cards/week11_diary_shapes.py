@@ -53,7 +53,7 @@ def closes():
     ordered,pairs,episodes=bind.pairs(mark,cols,mark.int_angry.gt(1)&mark.status_criticised.gt(1))
     if (int(pairs.sum()),int(episodes.sum()))!=(prior['pairs'],prior['episode_pairs']):raise ValueError('Measured pair support differs from filed binding')
     complete=ordered.dropna(subset=cols)
-    return dict(people=int(f.id.nunique()),valid_prompt_rows=len(f),valid_interaction_rows=len(complete),complete_interactions_per_answered_prompt=len(complete)/len(f),days_per_person=hist(f.groupby('id').day.nunique()),answered_prompts_per_person=hist(opportunities),answered_prompts_per_day=hist(f.groupby(['id','day']).size()),complete_pairs=int(pairs.sum()),episode_pairs=int(episodes.sum()),answers={k:hist(complete[k]) for k in cols+['status_criticised']},respect_input_answers={k:hist(complete[k]) for k in ('status_respected','status_admired')})
+    return dict(people=int(f.id.nunique()),days=int(f.day.max()-f.day.min()+1),prompts=int(f.groupby(['id','day']).size().max()),valid_prompt_rows=len(f),valid_interaction_rows=len(complete),complete_interactions_per_answered_prompt=len(complete)/len(f),days_per_person=hist(f.groupby('id').day.nunique()),answered_prompts_per_person=hist(opportunities),answered_prompts_per_day=hist(f.groupby(['id','day']).size()),complete_pairs=int(pairs.sum()),episode_pairs=int(episodes.sum()),answers={k:hist(complete[k]) for k in cols+['status_criticised']},respect_input_answers={k:hist(complete[k]) for k in ('status_respected','status_admired')})
 
 def split(diary):
     if diary not in ('0057','0056'):raise ValueError(diary)

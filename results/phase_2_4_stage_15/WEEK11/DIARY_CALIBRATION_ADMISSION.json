@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-12-10T14:41:55.710331+00:00",
+  "block": 13,
+  "purpose": "Native fixture and admission record. No empirical verdicts.",
+  "scientific_workers_preserved": [
+    "CAL4-MNP2-tus"
+  ],
+  "rows": [
+    {
+      "unit": "CAL4-TRC1-0057",
+      "review_sha256": "3cff66b2e434c0200c9f2461b382233709f7ffc60c196acd34bb9d84ccdf559e",
+      "fixture": {
+        "missing_trait_excluded": true,
+        "source_ordinal_support": true,
+        "unequal_prompt_masks": true,
+        "whole_study_day_preserved": true
+      },
+      "source_note": "The simulated trait score is present only on its eligible roster. Differences are scored in both directions at the greater of the raw and corrected null percentiles and 0.05. The first table has twelve auxiliary items and cannot independently calibrate the full 23-mark general factor or the row ranking.",
+      "expected_report": "docs/exchange/r48/W11-CAL4-TRC1-0057.md"
+    },
+    {
+      "unit": "CAL4-RGE1-0057",
+      "review_sha256": "ea42f65cb519da270b8a39b67cefe2c9c85217fe120a900a6fd4a1a381f13969",
+      "fixture": {
+        "half_point_respect": true,
+        "missing_slots_excluded": true,
+        "real_answer_support_retained": true
+      },
+      "source_note": "Original ordered pairs and the source categories are checked before simulation. The mean respect item retains its half-points. Each of the two angle margins and the carry margin is estimated separately.",
+      "expected_report": "docs/exchange/r48/W11-CAL4-RGE1-0057.md"
+    },
+    {
+      "unit": "CAL4-ANG1-0057",
+      "review_sha256": "2a6da14fe6bda60ae35e4aa449d1a9e1288ca74ff741270989b04b8d58006a68",
+      "fixture": {
+        "even_world_margin_moves_separately": true,
+        "observed_ordinals": true,
+        "published_offsets_in_provider_order": true,
+        "three_source_settings": true
+      },
+      "source_note": "The three published planted shares use the observed activity frequencies and ordinal cuts. The two margins move independently until at most one of twenty even worlds passes.",
+      "expected_report": "docs/exchange/r48/W11-CAL4-ANG1-0057.md"
+    },
+    {
+      "unit": "CAL4-ANG1-0056",
+      "review_sha256": "196f2e4cd11958369c5687ab46bf7461fd32f0ed5f589f3c445fa7d1b7073e72",
+      "fixture": {
+        "even_world_margin_moves_separately": true,
+        "observed_ordinals": true,
+        "published_offsets_in_provider_order": true,
+        "three_source_settings": true
+      },
+      "source_note": "The same tests use the smaller diary’s own distribution and separate margins.",
+      "expected_report": "docs/exchange/r48/W11-CAL4-ANG1-0056.md"
+    }
+  ],
+  "runtime": "Separate pinned local execution entry. The active time-use calibration, Spark launcher and release gate keep their original bytes."
+}

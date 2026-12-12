@@ -459,6 +459,17 @@ Both gains held up in each player half. In the full roster, zero of 2,000 shuffl
 
 This supports a role for changes in reward history in this game's ratings. The comparison cannot establish a general controller for needs. Each play contributes twelve ratings and the preflight did not simulate a second fading rate. [Three-base comparison](../exchange/r48/W10-GEN1-rate.md).
 
+### December 11, 2026 · Does a player's earlier cleaning pace help predict mood?
+
+The cleaning game provides a separate check on G237. Its outcome was a mood rating during play. Each model learned on one set of a player's sessions and predicted ratings in her other sessions. Across 327 players, 925 sessions supplied 3,748 ratings.
+
+| Addition to the model | Skill change: level, slope and bend | Skill change: four lags and a tail, slope and bend |
+|---|---:|---:|
+| Average earlier cleaning pace in the same session | −0.0203 [−0.0307, −0.0109] | −0.0196 [−0.0313, −0.0102] |
+| Distance of the current pace from that average | −0.0069 [−0.0241, 0.0051] | −0.0066 [−0.0243, 0.0056] |
+
+**Afterword.** In both models, adding the earlier average made predictions worse in held-out sessions. The intervals for distance from that average included zero. This leaves a preferred cleaning pace unresolved. The cleaning-game calibration covers lag weights; it does not establish a meaningful size for a change in prediction skill. [PSL1 report, player intervals and shuffle checks](../exchange/r48/W11-PSL1-pws-pairs.md).
+
 ## Round 41 · Do people return to their usual mix of daily ratings?
 
 | Personal history compared with the community on the same dates | Eligible people | Difference in skill [95% interval] | Registered reading |
@@ -486,7 +497,7 @@ Diary 0040 supplied eligible matched windows for only 13 people. The past-minus-
 
 With adjacent days omitted, a persistent current need alone produced a positive call in 0/10 simulated worlds at diary 0039's size and 2/10 at diary 0040's. In each simulation all 60 worlds containing a planted total passed. The models used a margin of 0.005 and regular observation with 10% missing days. Diary 0040's real matched-window result rests on only 13 people. [0039 calibration](../exchange/r48/W10-CAL1-PID1-0039.md) · [0040 calibration](../exchange/r48/W10-CAL1-PID1-0040.md).
 
-Three further diaries illustrate how much of a time series this comparison uses. In 0062, 322 people contributed observations, but no one supplied both windows for any of 21 pairs. In 0060, 11 of 15 pairs yielded estimates on at most 20 of 199 people. The other four were void. In 0001, none of the 79 respondents had matched windows for any of five comparisons with lack of companionship. [Diary 0001](../exchange/r48/W10-LAT1-0001.md). Diary 0022 had joint prompt observations, but none of its 27 work-autonomy and feeling pairs supplied both required seven-day windows. Diary 0061 measured connection without a separate prompt rating of affect. In [diary 0076](../exchange/r48/W10-LAT1-0076.md), none of five same-form pairs had the necessary two windows. These sources leave the proposed advantage of earlier shortfall unresolved. [Diary 0022](../exchange/r48/W10-LAT1-0022.md) · [Diary 0061](../exchange/r48/W10-LAT1-0061.md). [Diary 0062](../exchange/r48/W10-LAT1-0062.md) · [Diary 0060](../exchange/r48/W10-LAT1-0060.md).
+Three further diaries illustrate how much of a time series this comparison uses. In 0062, 322 people contributed observations, but no one supplied both windows for any of 21 pairs. In 0060, 11 of 15 pairs yielded estimates on at most 20 of 199 people. The other four were void. In 0001, none of the 79 respondents had matched windows for any of five comparisons with lack of companionship. [Diary 0001](../exchange/r48/W10-LAT1-0001.md). Diary 0022 had joint prompt observations, but none of its 27 work-autonomy and feeling pairs supplied both required seven-day windows. Diary 0061 measured connection without a separate prompt rating of affect. In [diary 0076](../exchange/r48/W10-LAT1-0076.md), none of five same-form pairs had the necessary two windows. Three diaries measured confidence in quitting, success at learning goals and felt acceptance. Their comparisons retained 49, 66 and 40 people respectively, below the 100-person decision floor. [Acceptance diary](../exchange/r48/W10-LAT1-0033.md). These sources leave the proposed advantage of earlier shortfall unresolved. [Confidence in quitting](../exchange/r48/W10-LAT1-0037.md) · [Learning goals](../exchange/r48/W10-LAT1-0015.md). [Diary 0022](../exchange/r48/W10-LAT1-0022.md) · [Diary 0061](../exchange/r48/W10-LAT1-0061.md). [Diary 0062](../exchange/r48/W10-LAT1-0062.md) · [Diary 0060](../exchange/r48/W10-LAT1-0060.md).
 
 ## Round 41 · How much of yesterday's stress persists after accounting for measured shortfalls?
 

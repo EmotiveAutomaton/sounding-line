@@ -8,9 +8,12 @@ import pandas as pd
 from runners.stage14.common import atomic,read,filehash
 from . import week11_bindings as binding,week11_bundle as bundle
 def design(u):
-    if u!='ANG1-0057':raise ValueError(u)
+    if u=='ANG1-feelings':
+        from . import week11_ang1_feelings as feelings
+        return feelings.design()
+    if u not in ('ANG1-0057','ANG1-0056'):raise ValueError(u)
     f=binding.files('ANG1-bind')
-    return dict(inputs=[*f,Path(binding.__file__),bundle.BASE/'ops/op_split.py'],expected=f,operations=['execute'],peak=1.5,cap=18000,requires=['ANG1-bind'],source='OpenESM 0057 EMOTIONS diary, interaction ratings on dated study days.')
+    return dict(inputs=[*f,Path(binding.__file__),bundle.BASE/'ops/op_split.py'],expected=f,operations=['execute'],peak=1.5,cap=18000,requires=['ANG1-bind'],source='OpenESM diary '+u[-4:]+', interaction ratings on dated study days.')
 def rated(frame,codecounts,column='int_angry'):
     if codecounts['chosen']!='type_interaction':raise ValueError('Activity did not qualify on this edition')
     f=frame.loc[frame.interaction.eq(1),['id','day','type_interaction',column]].copy()
@@ -31,16 +34,25 @@ def fixture():
     arr,labels,scope=rated(z,meta);assert arr[3].tolist()==[0,1,0] and scope['people']==2 and scope['missing_or_undated']==1 and labels==[binding.KIND[1],binding.KIND[3]]
     op=bundle.operator('split');fit=op.run(*op._toy(51,160,0.1,1.0,T=26),B=80,n_shuffle=0)
     assert fit['setting_share']['est']>.55
-    return dict(original_day_parity=True,missing_day_excluded=True,interaction_only=True,known_setting_effect=True)
+    from . import week11_ang1_feelings as feelings
+    return dict(original_day_parity=True,missing_day_excluded=True,interaction_only=True,known_setting_effect=True,
+                paired_feelings=feelings.fixture())
 def run(u,d,mode):
-    if u!='ANG1-0057' or mode!='execute':raise ValueError((u,mode))
-    rec=read(bundle.gear.ROOT/'ANG1-bind/execute_SUMMARY.json')['diaries']['0057']
-    f=binding.get('0057',['id','day','interaction','type_interaction','int_angry'])
+    if u=='ANG1-feelings' and mode=='execute':
+        from . import week11_ang1_feelings as feelings
+        return feelings.run(d)
+    if u not in ('ANG1-0057','ANG1-0056') or mode!='execute':raise ValueError((u,mode))
+    diary=u[-4:]
+    rec=read(bundle.gear.ROOT/'ANG1-bind/execute_SUMMARY.json')['diaries'][diary]
+    f=binding.get(diary,['id','day','interaction','type_interaction','int_angry'])
     args,names,scope=rated(f,rec)
     result=bundle.operator('split').run(*args,names=names,seed=42,B=2000,n_shuffle=200)
     # No call to verdict here. Thresholds must come from the filed source-sized calibration.
-    atomic(d/'execute_SUMMARY.json',dict(unit=u,source_shape=scope,fit=result,calibration='CAL4-ANG1-0057',decision='Estimates are held for the source calibration before the two registered threshold readings.'))
+    atomic(d/'execute_SUMMARY.json',dict(unit=u,source_shape=scope,fit=result,calibration='CAL4-'+u,decision='Estimates are held for the source calibration before the two registered threshold readings.'))
 def check(u,d):
+    if u=='ANG1-feelings':
+        from . import week11_ang1_feelings as feelings
+        return feelings.check(d)
     p=d/'execute_SUMMARY.json';r=read(p)
     if r['unit']!=u or not r['fit'] or sum(r['source_shape']['answer_counts'])!=r['source_shape']['eligible']:raise ValueError('Unverified setting fit')
     return {p.name:filehash(p)}

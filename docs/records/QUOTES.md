@@ -2220,14 +2220,14 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-e2c89ece1801f855b4d4-1
 
-[Filed source, lines 1651–1652](../theory/THREE_COGNITIVE_LAYERS.md#L1651); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1698–1699](../theory/THREE_COGNITIVE_LAYERS.md#L1698); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I do not think mirror neurons are magic. It is more like: I see your eyebrows move, I understand
 > how my eyebrows would move in that situation, and from that I can extrapolate how I might feel.
 
 ## Q-d58b9fba635a03edfeb7-1
 
-[Filed source, lines 1654–1656](../theory/THREE_COGNITIVE_LAYERS.md#L1654); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1701–1703](../theory/THREE_COGNITIVE_LAYERS.md#L1701); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > My understanding of mirror neurons is that they're kind of like physical bootstraps to this whole
 > process. [...] I don't know what the relationship is between these physical mirrorings and the
@@ -2235,7 +2235,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-555dda1a8c882acb7b1b-1
 
-[Filed source, lines 1674–1676](../theory/THREE_COGNITIVE_LAYERS.md#L1674); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1721–1723](../theory/THREE_COGNITIVE_LAYERS.md#L1721); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > When I say the model leaked involuntary affect, **I'm not assigning affect to the model.** It's that
 > they're **trying to predict the human brain and failing to do so.** They're trying to have empathy
@@ -2243,7 +2243,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-3581dcc529089038439e-1
 
-[Filed source, lines 1678–1682](../theory/THREE_COGNITIVE_LAYERS.md#L1678); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1725–1729](../theory/THREE_COGNITIVE_LAYERS.md#L1725); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > They're not automatically trying to empathize; that's speaking in high-level terms. Practically,
 > because they're trained on human-produced text, you'd expect them to **reconstruct the functional
@@ -2253,27 +2253,27 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-bbcfad7fae688c397e79-1
 
-[Filed source, lines 1684–1685](../theory/THREE_COGNITIVE_LAYERS.md#L1684); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1731–1732](../theory/THREE_COGNITIVE_LAYERS.md#L1731); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > **You're seeing ghosts of a human brain, not an actual human brain.** [...] The lines will be
 > **softer** on an AI modelling.
 
 ## Q-2b6653c8223df0c55788-1
 
-[Filed source, lines 1687–1688](../theory/THREE_COGNITIVE_LAYERS.md#L1687); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1734–1735](../theory/THREE_COGNITIVE_LAYERS.md#L1734); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > That's what I mean by ghosts of a human brain. An **imperfect reconstruction of functional aspects
 > of human anatomy**, or expertise and experience, perhaps even distributed.
 
 ## Q-ef92daa5446c85852471-1
 
-[Filed source, lines 1696–1696](../theory/THREE_COGNITIVE_LAYERS.md#L1696); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1743–1743](../theory/THREE_COGNITIVE_LAYERS.md#L1743); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > There will be some kind of simulation-based advantage.
 
 ## Q-8349c91037647e63a417-1
 
-[Filed source, lines 1743–1750](../theory/THREE_COGNITIVE_LAYERS.md#L1743); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1790–1797](../theory/THREE_COGNITIVE_LAYERS.md#L1790); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > We are trying to find **any kind of correlates that could be explored or used functionally** to
 > help identify value data. That may include finding a mapping space for valence and arousal, or
@@ -2286,7 +2286,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-4bc114f438ca2514a6fb-1
 
-[Filed source, lines 1776–1778](../theory/THREE_COGNITIVE_LAYERS.md#L1776); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1823–1825](../theory/THREE_COGNITIVE_LAYERS.md#L1823); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > **The latent variable is the midbrain misalignment that I suggest.** It could absolutely be simply
 > a **poor reconstruction of conserved drive constraints**, the goals that arise from the midbrain.
@@ -2294,7 +2294,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-de3673695ef7f448b61b-1
 
-[Filed source, lines 1789–1793](../theory/THREE_COGNITIVE_LAYERS.md#L1789); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1836–1840](../theory/THREE_COGNITIVE_LAYERS.md#L1836); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > Nonverbal drive constraints from Panksepp are systematically underdetermined from human text, so
 > that when a model reconstructs them, it has worse access to them than surface affect or learned
@@ -2304,7 +2304,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-94935809caafd25a85a6-1
 
-[Filed source, lines 1846–1851](../theory/THREE_COGNITIVE_LAYERS.md#L1846); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1893–1898](../theory/THREE_COGNITIVE_LAYERS.md#L1893); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > This stapling of solution channels in between everything in the middle of other problems is
 > something that I do wonder whether it has relevance to, like, mechanistic interpretability. Do we
@@ -2315,28 +2315,28 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-9d36ec68d48e2769c0b1-1
 
-[Filed source, lines 1887–1888](../theory/THREE_COGNITIVE_LAYERS.md#L1887); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1934–1935](../theory/THREE_COGNITIVE_LAYERS.md#L1934); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > Machines may only have the autocomplete, yeah? The second layer of attention-grabbing? Machines
 > don't have that, do they? That's all humans. We always do that.
 
 ## Q-c7b6b222a5b35bf65152-1
 
-[Filed source, lines 1892–1893](../theory/THREE_COGNITIVE_LAYERS.md#L1892); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1939–1940](../theory/THREE_COGNITIVE_LAYERS.md#L1939); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > Okay, so it's not attention, it's the autocomplete, [for] "Attention Is All You Need". [...] It's
 > just associative memory. All this is, is just the vectorization.
 
 ## Q-a2ad21ee11e042f4a21a-1
 
-[Filed source, lines 1895–1896](../theory/THREE_COGNITIVE_LAYERS.md#L1895); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1942–1943](../theory/THREE_COGNITIVE_LAYERS.md#L1942); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I don't know that a machine that is autocomplete all the way down can grow it. Attention is a
 > separate thing. It's the corrector.
 
 ## Q-6cb22736ca8cb35ec77e-1
 
-[Filed source, lines 1898–1901](../theory/THREE_COGNITIVE_LAYERS.md#L1898); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1945–1948](../theory/THREE_COGNITIVE_LAYERS.md#L1945); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > Self-reflection, verification, dynamic strategy adaptation. I'm not convinced that people are
 > actually seeing those events, and that they aren't seeing echoes of the strategies humans use,
@@ -2345,14 +2345,14 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-da66ec9349c6839028dd-1
 
-[Filed source, lines 1970–1971](../theory/THREE_COGNITIVE_LAYERS.md#L1970); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 2017–2018](../theory/THREE_COGNITIVE_LAYERS.md#L2017); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > We're finding **ratio variance relationships between early and late** despite there being a peak in
 > the middle. It implies a sort of shape that **I don't think anyone else has glommed on to.**
 
 ## Q-2a2530a29b4f89191cb5-1
 
-[Filed source, lines 2050–2054](../theory/THREE_COGNITIVE_LAYERS.md#L2050); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 2097–2101](../theory/THREE_COGNITIVE_LAYERS.md#L2097); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > There is a lexical mapping to valence and arousal through **the emotion wheel we all use**, but
 > that's not quite what they're catching. What it's really doing is **defining and elaborating these
@@ -2362,7 +2362,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-ab631a2295b4906045f5-1
 
-[Filed source, lines 2089–2092](../theory/THREE_COGNITIVE_LAYERS.md#L2089); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 2136–2139](../theory/THREE_COGNITIVE_LAYERS.md#L2136); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > If this structure is not what happens in naturally occurring language models, **I wonder if we could
 > force it** – make an empathic bot with lower-order valence and arousal, medium human-mapped
@@ -2371,7 +2371,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-0fdc4682bb8d5cdb8dd2-1
 
-[Filed source, lines 2094–2096](../theory/THREE_COGNITIVE_LAYERS.md#L2094); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 2141–2143](../theory/THREE_COGNITIVE_LAYERS.md#L2141); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > It's a weakness to the alignment consequence, because **we have to provide that weighting somehow.**
 > [...] But at the very least it seems like all it needs is a **bootstrap.** You don't need a ton – a
@@ -2379,7 +2379,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-e96579d6c9c97643e724-1
 
-[Filed source, lines 2114–2117](../theory/THREE_COGNITIVE_LAYERS.md#L2114); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 2161–2164](../theory/THREE_COGNITIVE_LAYERS.md#L2161); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > What if it's not the **location** of where they are, but rather their **shape** that we need to care
 > about? What if the values are somehow **extractable and repositionable as meta-concepts**? They'd
@@ -2388,7 +2388,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-652ec534c710134f74df-1
 
-[Filed source, lines 2192–2193](../theory/THREE_COGNITIVE_LAYERS.md#L2192); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 2239–2240](../theory/THREE_COGNITIVE_LAYERS.md#L2239); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > **You probably do not need interoceptive states. You probably need an interoceptive generative
 > model.**
@@ -2786,7 +2786,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-ef6dd11c9d42872dec03-1
 
-[Filed source, lines 922–928](../theory/DECISION_TRACES.md#L922); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 924–930](../theory/DECISION_TRACES.md#L924); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I would expect, in general, for most consecutive edits to serve a continuing intention. Not
 > always.
@@ -2798,7 +2798,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-553e2490b41391bdcd27-1
 
-[Filed source, lines 939–942](../theory/DECISION_TRACES.md#L939); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 941–944](../theory/DECISION_TRACES.md#L941); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I would also expect them to find ways of using their old skill in the new space. It would
 > actually change how they practiced the new skill in that they'd find similar ways to
@@ -2807,14 +2807,14 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-de4c5e76c7f923e0db21-1
 
-[Filed source, lines 959–960](../theory/DECISION_TRACES.md#L959); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 961–962](../theory/DECISION_TRACES.md#L961); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I want to note that stated purpose is not actually 100%, because you are relying on the creator's
 > self-model of their own motivation.
 
 ## Q-95eaab0092b6e37c8c81-1
 
-[Filed source, lines 964–967](../theory/DECISION_TRACES.md#L964); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 966–969](../theory/DECISION_TRACES.md#L966); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > The artist can tell you what she was attending to. She can tell you what her higher-order goal was
 > that she was trying to realign with. The problem was, as she was doing it, bits of her expertise
@@ -2823,7 +2823,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-8a6dfd5ce26fa1b1e43d-1
 
-[Filed source, lines 969–977](../theory/DECISION_TRACES.md#L969); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 971–979](../theory/DECISION_TRACES.md#L971); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > Strictly speaking, afterwards, when she looks at it, she can give you two things. She can give you
 > what she was trying to do as she did it, her stated goal, and she can also go back and read it and
@@ -2837,7 +2837,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-b7e9ebfbea30e07e70ab-1
 
-[Filed source, lines 979–982](../theory/DECISION_TRACES.md#L979); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 981–984](../theory/DECISION_TRACES.md#L981); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > It doesn't surprise me that people defend choices they never made. We have this habit of owning
 > all of our expertise. [...] So if you convince someone that their brain autocompleted a decision,
@@ -2846,7 +2846,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-6afb3bc833ee0f60b441-1
 
-[Filed source, lines 984–996](../theory/DECISION_TRACES.md#L984); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 986–998](../theory/DECISION_TRACES.md#L986); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > You can put, for example, at the very top of the pyramid, I want to make a Dungeon Crawler Carl
 > book. And as you're doing it, you decide to make distracting metaphors. So you let your brain just
@@ -2864,7 +2864,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-ce81da4592537a72bb1a-1
 
-[Filed source, lines 1027–1035](../theory/DECISION_TRACES.md#L1027); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1029–1037](../theory/DECISION_TRACES.md#L1029); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > My fingers are going to move in a rather similar cadence to my internal speech, assuming I can
 > keep up with them, and they basically never can keep up with my internal speech, which makes me
@@ -2878,7 +2878,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-e08534dc1433f0032dbe-1
 
-[Filed source, lines 1037–1040](../theory/DECISION_TRACES.md#L1037); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1039–1042](../theory/DECISION_TRACES.md#L1039); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I'm trying to imagine how we could get more textured information, like word ordering, or some kind
 > of word-choice mechanism, grabbing the words that are higher-information and treating that as
@@ -2887,14 +2887,14 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-701df0e66bf01ac291d1-1
 
-[Filed source, lines 1044–1045](../theory/DECISION_TRACES.md#L1044); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1046–1047](../theory/DECISION_TRACES.md#L1046); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I agree, the pause is a mixed signal. Though I do think you'd have different boxes in terms of how
 > long those pauses tend to take. It'd still be messy.
 
 ## Q-9c5e33a3c45d64e1a028-1
 
-[Filed source, lines 1074–1079](../theory/DECISION_TRACES.md#L1074); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1076–1081](../theory/DECISION_TRACES.md#L1076); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > Obviously, if you have the ScholaWrite corpus, where we have the entry delays, we can hunt for
 > long periods in which there were low delays to identify flow states, and in doing so identify
@@ -2905,7 +2905,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-52919ea2808bd367632c-1
 
-[Filed source, lines 1081–1084](../theory/DECISION_TRACES.md#L1081); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1083–1086](../theory/DECISION_TRACES.md#L1083); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > Yeah, you definitely wouldn't be able to predict planning. The moments when someone stops to plan
 > are kind of explicitly System 2. And if anything, it's snippets of System 1 that are your
@@ -2914,7 +2914,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-a40bb5c6eeba44c2fa6f-1
 
-[Filed source, lines 1086–1092](../theory/DECISION_TRACES.md#L1086); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1088–1094](../theory/DECISION_TRACES.md#L1088); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > For global revision, it sure does seem like that's a very critical thing. [...] So global revision
 > would occur when you have allowed your expertise to slot in words automatically, and then you need
@@ -2926,7 +2926,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-41dc10770d98e040e643-1
 
-[Filed source, lines 1094–1098](../theory/DECISION_TRACES.md#L1094); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1096–1100](../theory/DECISION_TRACES.md#L1096); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I didn't know we had cursor movements on CoAuthor. [...] We have cursor moves. We have the
 > keyboard typing. But I would imagine people would often have the mouse in their hand while they
@@ -2936,31 +2936,31 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-69ade61afa9c37a85930-1
 
-[Filed source, lines 1326–1326](../theory/DECISION_TRACES.md#L1326); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1328–1328](../theory/DECISION_TRACES.md#L1328); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > If someone corrected something in order to align with a higher order value, at the expense of a lower order value, that would be meaningful [...] the direction of the edits would be the key
 
 ## Q-7f569d597c383db8cbc3-1
 
-[Filed source, lines 1346–1346](../theory/DECISION_TRACES.md#L1346); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1348–1348](../theory/DECISION_TRACES.md#L1348); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > far easier to reattach them [than to break them]
 
 ## Q-7328d4d5cf868d8949dc-1
 
-[Filed source, lines 1348–1348](../theory/DECISION_TRACES.md#L1348); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1350–1350](../theory/DECISION_TRACES.md#L1350); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > an overlaid habit of fixing things as you do them
 
 ## Q-727c40d6b1744bec20ab-1
 
-[Filed source, lines 1350–1350](../theory/DECISION_TRACES.md#L1350); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1352–1352](../theory/DECISION_TRACES.md#L1352); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > catch the thought [...] stop the follow-up actions [...] eventually never even think about it
 
 ## Q-b994d630212446727a64-1
 
-[Filed source, lines 1384–1389](../theory/DECISION_TRACES.md#L1384); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1386–1391](../theory/DECISION_TRACES.md#L1386); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > **Depth does start as expertise being used.** That's more or less what it is. But it's explicitly
 > removing the goals that are either too buried through the repetition process to be baked in
@@ -2971,7 +2971,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-14e85ce8a86dfb3516e2-1
 
-[Filed source, lines 1397–1400](../theory/DECISION_TRACES.md#L1397); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1399–1402](../theory/DECISION_TRACES.md#L1399); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > **Repeated reader-directed practices can become automatic and survive a subtraction.** So the
 > remainder can contain polished habits as well as the expected problem-directed expertise. This is
@@ -2980,7 +2980,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-e111ebffca902904328b-1
 
-[Filed source, lines 1420–1422](../theory/DECISION_TRACES.md#L1420); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1422–1424](../theory/DECISION_TRACES.md#L1422); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > Partialling out – I'm familiar with it, but I'm not sure it's mathematically appropriate for what
 > we're doing here. We kind of need to find something that works with the alignment research as much
@@ -2988,7 +2988,7 @@ Generated exact blockquote inventory, not authenticated original transcripts. Al
 
 ## Q-344efd4decf7b93f2d10-1
 
-[Filed source, lines 1445–1450](../theory/DECISION_TRACES.md#L1445); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
+[Filed source, lines 1447–1452](../theory/DECISION_TRACES.md#L1447); status: unreviewed; source/filing dates: unknown; transcript: not independently checked.
 
 > I actually find that line about the attack on chaîne opératoire to be **quite optimistic**.
 > Something that's over-formalised and also gives the illusion of reading the minds of people that

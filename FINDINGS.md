@@ -95463,74 +95463,1153 @@ For the essay, both measurements on this writer roster miss the pooled advantage
 
 **Curator roll-up.** Round 41, traits and needs (essay 3.1). Do proposed trait pairings reappear when readers supply topic profiles? Narrows. The pooled pairing missed the registered margin in these writers. The essay can describe the contrast between written topics and directly rated diary needs. Keep the two sources separate in the Tuesday table. The writing evidence does not support a one-to-one public claim. Curator decision required: No. [Full released report](docs/exchange/r48/W10-TRN3-research.md).
 
+### S15-W10-LAT1-0028-released-codes
+
+Did the first released-code run pass its prompt-key check? Four records shared ambiguous keys. The first attempt stopped before fitting.
+
+Check the composite person, day and beep key before fitting. A repeated key does not establish which record should stand for that prompt. [Report and table](docs/exchange/r48/W10-LAT1-0028-released-codes.md).
+
+### S15-W10-LAT1-0028-released-codes-repair1
+
+Can the Contreras diary support a next-day description of sadness from closeness or ability to manage? All 23 people fell below the operator’s duration requirement for both pairs. Neither estimate exists. People retained for the next-day description = 0.
+
+Use original prompt pairs, compute daily means, reverse the need direction to shortfall, and run the registered next-day operator. The article describes nine response points and limits of 0–9. Observed values on each retained item were integers 1–9. The harmonized missing token is NA. Exact numeric anchors are undocumented. A seven-day recording period limits the design. The bilingual usefulness item was excluded because its direction differs between forms. [Report and table](docs/exchange/r48/W10-LAT1-0028-released-codes-repair1.md).
+
+
+### S15-W10-OWN1-all-heldback-b2
+
+Did a browser’s own choices predict its held-back choices better? Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001499 [0.001394, 0.001602]. held back, not later / own_over_crowd, nats per choice = 0.0036903265038529627 [0.0036120928299934432, 0.003764569325452822].
+
+held back, not later. Within each browser, sort distinct choice keys by seeded hash and hold back the lowest half, rounding down. Fit the registered shrinkage operator, compare whole-browser log-loss gains, and bootstrap 2,000 times. Crowd probabilities use the trace. The bands describe browser-dimension cells. The split is not in time, so this shows that her own choices tell her other choices and does not show that earlier ones tell later ones. A fingerprint identifies a browser. Four dimensions of one game are a narrow trace, and careless answering can contribute to a gain. [Report and table](docs/exchange/r48/W10-OWN1-all-heldback-b2.md).
+
+The following gains are reductions in log loss, in nats per held-back choice, on 301,689 returning browsers. Intervals resample whole browsers.
+
+| held back, not later | Gain | 95% interval | Shuffles meeting the rule |
+|---|---:|---:|---:|
+| Own trace over crowd | 0.003690 | 0.003612 to 0.003765 | 0 of 200 |
+| Own trace over stranger | 0.006915 | 0.006836 to 0.006990 | 7 of 200 |
+
+**Curator roll-up.** Decision traces, essay 5.3. Can a browser's choices tell its other choices? Strengthens. The browser's trace beat both baselines, including a gain over the crowd on the nearest-even dimension. This supports within-game recovery across held-back choices. Engineering follow-up runs the visitor halves and extended shuffles. The claim is public at the held-back browser level. No curator decision is required. [Released comparison](docs/exchange/r48/W10-OWN1-all-heldback-b2.md).
+
+### S15-W10-HLF2-OWN1-half0
+
+Did a browser’s own choices predict its held-back choices better? Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001541 [0.001397, 0.001691]. held back, not later / own_over_crowd, nats per choice = 0.0037321303603174492 [0.003623805691685567, 0.003839900074404501].
+
+held back, not later. Within each browser, sort distinct choice keys by seeded hash and hold back the lowest half, rounding down. Fit the registered shrinkage operator, compare whole-browser log-loss gains, and bootstrap 2,000 times. Crowd probabilities use the trace. The bands describe browser-dimension cells. The split is not in time, so this shows that her own choices tell her other choices and does not show that earlier ones tell later ones. A fingerprint identifies a browser. Four dimensions of one game are a narrow trace, and careless answering can contribute to a gain. [Report and table](docs/exchange/r48/W10-HLF2-OWN1-half0.md).
+
+### S15-W10-HLF2-OWN1-half1
+
+Did a browser’s own choices predict its held-back choices better? Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001457 [0.001305, 0.001601]. held back, not later / own_over_crowd, nats per choice = 0.0036484825843740238 [0.003542236292428368, 0.003750555856419921].
+
+held back, not later. Within each browser, sort distinct choice keys by seeded hash and hold back the lowest half, rounding down. Fit the registered shrinkage operator, compare whole-browser log-loss gains, and bootstrap 2,000 times. Crowd probabilities use the trace. The bands describe browser-dimension cells. The split is not in time, so this shows that her own choices tell her other choices and does not show that earlier ones tell later ones. A fingerprint identifies a browser. Four dimensions of one game are a narrow trace, and careless answering can contribute to a gain. [Report and table](docs/exchange/r48/W10-HLF2-OWN1-half1.md).
+
+
+### S15-W10-NUL11-OWN1-traces
+
+Did a browser’s own choices predict its held-back choices better? Own versus crowd met. Own versus stranger met. The nearest-even dimension was Intervention, with crowd gain 0.001499 [0.001394, 0.001602]. held back, not later / own_over_crowd, nats per choice = 0.0036903265038529627 [0.0036120928299934432, 0.003764569325452822].
+
+held back, not later. Within each browser, sort distinct choice keys by seeded hash and hold back the lowest half, rounding down. Fit the registered shrinkage operator, compare whole-browser log-loss gains, and bootstrap 2,000 times. Crowd probabilities use the trace. The bands describe browser-dimension cells. The split is not in time, so this shows that her own choices tell her other choices and does not show that earlier ones tell later ones. A fingerprint identifies a browser. Four dimensions of one game are a narrow trace, and careless answering can contribute to a gain. [Report and table](docs/exchange/r48/W10-NUL11-OWN1-traces.md).
+
+Whole-trace exchanges over the full returning-browser roster test how often each comparison passes after breaking the link between a browser and its trace.
+
+| held back, not later | Passed exchanges | Share | Registered upper limit |
+|---|---:|---:|---:|
+| Own over crowd | 0 of 2,000 | 0% | 10% |
+| Own over stranger | 58 of 2,000 | 2.9% | 10% |
+
+**Curator roll-up.** Decision traces, essay 5.3. Does exchanging visitors' traces often reproduce the held-back advantage? Strengthens. Both comparisons passed the extended control. This supports the within-browser finding on the registered game and split. No further shuffle is commissioned. The public claim concerns held-back choices. Only a documented session order can open the temporal comparison. No curator decision is required. [Extended control](docs/exchange/r48/W10-NUL11-OWN1-traces.md).
+
+### S15-W10-LAT1-0044-utc
+
+Does diary 0044 supply dated need and feeling pairs? The UTC calendar qualified. Ten feeling items and three fields describing interaction occurrence, dominance and warmth supplied zero independent need–feeling pairs. Verified same-occasion need and feeling pairs = 0.
+
+Parse each UTC start and finish, check their order, then subtract each person’s first observed UTC date and add one. Review all repeated-form items against the registered item families. UTC midnight can differ from local midnight. Interaction behavior does not establish how satisfied a person felt with a need. [Report and table](docs/exchange/r48/W10-LAT1-0044-utc.md).
+
 <!-- Round 42 released units -->
 ## Round 42 · Week 11
 
+### S15-W11-ANG1-0056
+
+How much of what separates people in anger depends on the type of interaction?
+
+**Method.** Split each person’s rated interactions by odd and even study day. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences.
+
+setting bound was missed (operator missed, 0/200 shuffled intervals passed and 12/20 smallest plants recovered). person bound was void on shuffles (operator undecided, 198/200 shuffled intervals passed and 0/20 smallest plants recovered). setting_share = 0.31863231419426324 [0.08920465881984214, 0.5021610830692959]. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+G309 · Narrows. The dominant-setting criterion missed at its calibrated threshold. Compare the registered feelings and report whether the person-side shuffle was informative. Public claim newly licensed for reported anger by activity. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-ANG1-0056.md).
+
+### S15-W11-ANG1-0057
+
+How much of what separates people in anger depends on the type of interaction?
+
+**Method.** Split each person’s rated interactions by odd and even study day. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences.
+
+setting bound was missed (operator missed, 0/200 shuffled intervals passed and 20/20 smallest plants recovered). person bound was void on shuffles (operator met, 200/200 shuffled intervals passed and 0/20 smallest plants recovered). setting_share = 0.27749732769969315 [0.15074209785052864, 0.41485212533671273]. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+G309 · Narrows. The dominant-setting criterion missed at its calibrated threshold. Compare the registered feelings and report whether the person-side shuffle was informative. Public claim newly licensed for reported anger by activity. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-ANG1-0057.md).
+
 ### S15-W11-ANG1-bind
 
-Which interaction categories can the two diaries support? The selection rule was evaluated separately in both codebooks and both diaries. 0056 / supported activity categories = 3. The categories describe the interaction setting as reported by the same person. [Method and released figures](docs/exchange/r48/W11-ANG1-bind.md).
+Which interaction categories can the two diaries support?
+
+**Method.** Count activity types and first reported partner categories at interaction prompts. Use activity if three to eight codes each cover at least five percent. Combine rare partner codes under the registered alternative.
+
+The selection rule was evaluated separately in both codebooks and both diaries. 0056 / supported activity categories = 3. The categories describe the interaction setting as reported by the same person. [Method and released figures](docs/exchange/r48/W11-ANG1-bind.md).
+
+### S15-W11-ANG1-feelings
+
+Is the setting share of anger larger than the setting shares of other feelings?
+
+**Method.** Split occasions by odd and even study day and fit the original activity categories. Each item uses 2,000 whole-person bootstrap draws and 200 activity shuffles. Estimate the anger-minus-sadness interval with the same resampling weight for each person across both items. Read a share only when the lower bound on combined stable variance is positive.
+
+Anger ranked 1 among 16 interpretable point estimates. The paired difference and its 95% interval appear in the table. The ranks order point estimates. Anger minus sadness, difference in setting shares = 0.18803475341505865 [0.06055324382930657, 0.3231829633197729]. Activity categories and response floors affect each observed variance. The study does not trace development from a feeling to a habit or identity.
+
+G309 · Narrows. The share attributable to activity was larger for anger than sadness in this interaction diary. Keep the estimate with its paired person interval and observed-scale limitation. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-ANG1-feelings.md).
+
+### S15-W11-CAL4-ANG1-0056
+
+Can the diary separate stable anger differences from setting-specific differences?
+
+**Method.** Use the published split world with the observed setting frequencies, ordinal floor, study-day halves and diary size. Each world uses 2,000 bootstrap draws and 50 shuffles.
+
+At an even split, each direction passed in at most one of twenty worlds. The setting bound direction recovered 12 of 20 worlds at share 0.6. The person bound direction recovered 0 of 20 worlds at share 0.4. Setting-bound margin = 0.55. Fixed day effects and published kind offsets survive the change to three kinds. How anger is reported in each kind can still shape the measured split.
+
+G309 · Infrastructure. The simulation quantifies the detection limit at the source’s own shape. Apply the calibrated margin, null pass rate and smallest-plant recovery to this source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-CAL4-ANG1-0056.md).
+
+### S15-W11-CAL4-ANG1-0057
+
+Can the diary separate stable anger differences from setting-specific differences?
+
+**Method.** Use the published split world with the observed setting frequencies, ordinal floor, study-day halves and diary size. Each world uses 2,000 bootstrap draws and 50 shuffles.
+
+At an even split, each direction passed in at most one of twenty worlds. The setting bound direction recovered 20 of 20 worlds at share 0.6. The person bound direction recovered 0 of 20 worlds at share 0.4. Setting-bound margin = 0.55. Fixed day effects and published kind offsets survive the change to three kinds. How anger is reported in each kind can still shape the measured split.
+
+G309 · Infrastructure. The simulation quantifies the detection limit at the source’s own shape. Apply the calibrated margin, null pass rate and smallest-plant recovery to this source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-CAL4-ANG1-0057.md).
+
+### S15-W11-CAL4-GEN3-pws
+
+Can the cleaning-game schedule detect a planted opposing contribution from earlier progress?
+
+**Method.** Use the observed counts, response positions, shared players and within-session signal fraction. Shuffle only actual progress intervals within their own session. The dated return identifies the exact simulation script and difference whenever the simulation ran.
+
+The null passed in 2 of 100 worlds. The smallest plant passed in 5 of 100. Calibrated negative-lobe margin = 0.9616420365384001. Only scheduled mood responses are sampled. Uniform simulated progress and a linear immediate signal are assumptions of the supplied world. [Method and released figures](docs/exchange/r48/W11-CAL4-GEN3-pws.md).
 
 ### S15-W11-CAL4-GEN3-ugm
 
-Can the offers-game kernel detect a planted older-offer effect? The no-plant world met in 5 of 100 simulations and the smallest plant met in 100 of 100. The margin and shuffle counts are shown in the table. Calibrated negative-lobe margin = 0.1. The offer alone estimates the within-player signal in this one-session game. [Method and released figures](docs/exchange/r48/W11-CAL4-GEN3-ugm.md).
+Can the offers-game kernel detect a planted older-offer effect?
+
+**Method.** Use the supplied every-trial world at the original responder count, trial length and observed current-offer signal share. Run the four registered plants with their original seeds.
+
+The no-plant world met in 5 of 100 simulations and the smallest plant met in 100 of 100. The margin and shuffle counts are shown in the table. Calibrated negative-lobe margin = 0.1. The offer alone estimates the within-player signal in this one-session game. [Method and released figures](docs/exchange/r48/W11-CAL4-GEN3-ugm.md).
+
+### S15-W11-CAL4-MNP2-tus
+
+On a seven-point episode scale, can the rank contrast distinguish a sum from a product?
+
+**Method.** Compare high and low activity-score thirds using Kendall’s tau. Reproduce the source rating histogram through shared cut points. The no-plant and planted rates in the table use the supplied calibration’s decision rule, with shuffle rates listed separately.
+
+The product rule passed in every pure-product world and in zero pure-sum worlds. For the half-product on a top-heavy scale, it passed in zero of forty. Both the raw contrasts and the ceiling-guarded results are retained. margin_product = 0.1. The same sampled episode and seven-answer scale as the time-use comparison; response functions share fixed cuts.
+
+G313 · Infrastructure. The simulation quantifies the detection limit at the source’s own shape. Apply the calibrated margin, null pass rate and smallest-plant recovery to this source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-CAL4-MNP2-tus.md).
+
+### S15-W11-CAL4-RGE1-0057
+
+Can the 0057 diary distinguish respect-specific anger change from shared pleasantness?
+
+**Method.** Fit the crossed comparison at the observed item cuts and interaction frequency. Set separate thresholds for all pairs, angry and criticised episodes, and carry. The four registered null worlds are ONE, UNEQ, FLOORX and ANY.
+
+closes_specifically-all recovered 7 of 20 at the smallest status-specific plant. closes_specifically-episode recovered 4 of 20 at the smallest status-specific plant. ends_carry-all recovered 1 of 20 at the smallest status-specific plant. The thresholds apply to this diary and population of pairs. closes_specifically-all / margin = 0.11. The simulation samples the measured interaction share independently across the available slots. Fitting source-specific thresholds makes the two floor-only null variants alike. The result cannot calibrate person-specific missingness.
+
+G309 · Infrastructure. The simulation quantifies the detection limit at the source’s own shape. Apply the calibrated margin, null pass rate and smallest-plant recovery to this source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-CAL4-RGE1-0057.md).
+
+### S15-W11-CAL4-RGE1-0062
+
+Can diary 0062 distinguish respect-specific anger change from shared pleasantness?
+
+**Method.** Use one daily opportunity, the observed answer cuts and the source’s missing-day rate. Set thresholds for adjacent-day change and carry. The daily questionnaire supplies no episode population. The four registered null worlds are ONE, UNEQ, FLOORX and ANY.
+
+closes_specifically-all recovered 0 of 20 at the smallest status-specific plant. ends_carry-all recovered 0 of 20 at the smallest status-specific plant. The thresholds apply to this diary and population of pairs. closes_specifically-all / margin = 0.2877493666541379. One opportunity per calendar day with independently sampled missing days. This cannot reproduce person-specific missingness. The daily source supplies no episode comparison.
+
+G309 · Infrastructure. The simulation quantifies the detection limit at the source’s own shape. Apply the calibrated margin, null pass rate and smallest-plant recovery to this source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-CAL4-RGE1-0062.md).
+
+### S15-W11-CAL4-RGE1-0072
+
+Can diary 0072 distinguish respect-specific anger change from shared pleasantness?
+
+**Method.** Use one daily opportunity, the observed answer cuts and the source’s missing-day rate. Set thresholds for adjacent-day change and carry. The daily questionnaire supplies no episode population. The four registered null worlds are ONE, UNEQ, FLOORX and ANY.
+
+closes_specifically-all recovered 3 of 20 at the smallest status-specific plant. ends_carry-all recovered 0 of 20 at the smallest status-specific plant. The thresholds apply to this diary and population of pairs. closes_specifically-all / margin = 0.1881265873974022. One opportunity per calendar day with independently sampled missing days. This cannot reproduce person-specific missingness. The daily source supplies no episode comparison.
+
+G309 · Infrastructure. The simulation quantifies the detection limit at the source’s own shape. Apply the calibrated margin, null pass rate and smallest-plant recovery to this source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-CAL4-RGE1-0072.md).
+
+### S15-W11-CAL4-TRC1-0056
+
+Can diary 0056 distinguish Neuroticism’s associations with fear, sadness and stress?
+
+**Method.** Use the observed item response distributions and masks. For each direction take the larger of 0.05 and the raw and corrected null 95th percentiles. Retain independent world counts and score the earlier empirical pairs.
+
+Each directional comparison has its own null and recovery check. The aggregate record gives both rates and the empirical reading. FEAR minus Stress / registered margin = 0.1690199762345197. The two calibrations are marginal. Their simulated trait slots are independent. The two empirical comparisons share one baseline score.
+
+G285 · Infrastructure. The simulation quantifies the detection limit at the source’s own shape. Apply the calibrated margin, null pass rate and smallest-plant recovery to this source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-CAL4-TRC1-0056.md).
+
+### S15-W11-CAL4-TRC1-0057
+
+At this diary’s response frequencies, which trait comparisons can recover a known difference?
+
+**Method.** Use source-specific item availability and response scales. Require agreement of the raw and reliability-corrected differences. Set a separate margin in each direction and before and after the general factor. Eight in the first three repetitions of every world, as in the bundle.
+
+On the original table, the smallest planted difference was recovered in fewer than half the worlds for all eight directional comparisons. The four-need ranking and the full 23-mark factor have no dedicated source-shaped calibration. Extraversion, PLAY minus Respect, original / margin = 0.07275004427527254. The four simulated contrasts retain the independent traits of the supplied made world. The two real Neuroticism contrasts share one scale. The twelve auxiliary items in the world leave the complete 23-mark general-factor comparison and the need-row ranking without a separate source-matched calibration.
+
+G285 · Infrastructure. The simulation quantifies the detection limit at the source’s own shape. Apply the calibrated margin, null pass rate and smallest-plant recovery to this source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-CAL4-TRC1-0057.md).
+
+### S15-W11-CAL4-replay
+
+Do the nine supplied made worlds reproduce their reference tables here?
+
+**Method.** Run the unmodified bundle comparator with --all on the workstation. It runs the scripts in scratch directories. The dated record retains the comparator’s line and elapsed time for each table.
+
+9 tables were identical, 0 were within one run, and 0 differed. Made-world scripts completed = 9. Reproduction concerns the numerical implementation of these made worlds. Every empirical study has its own source and calibration. [Method and released figures](docs/exchange/r48/W11-CAL4-replay.md).
 
 ### S15-W11-GEN2-bands
 
-How does the timing of rewards predict ratings in the phone game? 2-2 — longer memory missed, negative lobe missed, shorter memory undecided. 3-3 — longer memory missed, negative lobe missed, shorter memory undecided. 4-5 — longer memory missed, negative lobe missed, shorter memory undecided. 6-7 — longer memory missed, negative lobe missed, shorter memory undecided. 8-294 — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. 2-2, prediction_error / shape = -0.21645275587436252 [-0.24320725513884936, -0.19170987462487388]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-bands.md).
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together.
+
+2-2 — longer memory missed, negative lobe missed, shorter memory undecided. 3-3 — longer memory missed, negative lobe missed, shorter memory undecided. 4-5 — longer memory missed, negative lobe missed, shorter memory undecided. 6-7 — longer memory missed, negative lobe missed, shorter memory undecided. 8-294 — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. 2-2, prediction_error / shape = -0.21645275587436252 [-0.24320725513884936, -0.19170987462487388]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-bands.md).
 
 ### S15-W11-GEN2-free
 
-How does the timing of rewards predict ratings in the phone game? free_sb versus free missed. For the slope-reference rows the sign is interpretable only where the gain is met. free / free_sb vs free held-out gain = 0.00023211813054135888 [0.00010059925837242467, 0.0003626562470878558]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-free.md).
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together.
+
+free_sb versus free missed. For the slope-reference rows the sign is interpretable only where the gain is met. free / free_sb vs free held-out gain = 0.00023211813054135888 [0.00010059925837242467, 0.0003626562470878558]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-free.md).
 
 ### S15-W11-GEN2-kernel
 
-How does the timing of rewards predict ratings in the phone game? all — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. all, prediction_error / shape = -0.2161953000876119 [-0.23507614480408126, -0.19769275941328507]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-kernel.md).
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together.
+
+all — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. all, prediction_error / shape = -0.2161953000876119 [-0.23507614480408126, -0.19769275941328507]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-kernel.md).
 
 ### S15-W11-GEN2-weights
 
-How does the timing of rewards predict ratings in the phone game? All three bases and both play halves are shown. The registered handoff assigns no directional verdict. Several memory curves can produce the same sign pattern. chosen, all, level_certain / weight = 0.07902630240976216 [0.07637038952826343, 0.08176440613844606]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-weights.md).
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together.
+
+All three bases and both play halves are shown. The registered handoff assigns no directional verdict. Several memory curves can produce the same sign pattern. chosen, all, level_certain / weight = 0.07902630240976216 [0.07637038952826343, 0.08176440613844606]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-GEN2-weights.md).
 
 ### S15-W11-GEN3-pws-bind
 
-Does PowerWash supply scheduled mood ratings beside within-session progress? Only the scheduled Wellbeing item is the registered rating. The rate is nonnegative within one job and compatible launch clock. Five observed well-being/rate pairs in a segment are required. Voluntary menu reports are excluded. People with five paired well-being prompts = 1024. The server clock includes receipt delays. Whole-minute play age includes menus, and a change of job or ambiguous timing breaks a sequence. [Method and released figures](docs/exchange/r48/W11-GEN3-pws-bind.md).
+Does PowerWash supply scheduled mood ratings beside within-session progress?
+
+**Method.** Bind all six prompt types, the server receipt clock and the within-job progression field. Break the sequence at an ambiguous interval, job change, progress reversal or session restart.
+
+Only the scheduled Wellbeing item is the registered rating. The rate is nonnegative within one job and compatible launch clock. Five observed well-being/rate pairs in a segment are required. Voluntary menu reports are excluded. People with five paired well-being prompts = 1024. The server clock includes receipt delays. Whole-minute play age includes menus, and a change of job or ambiguous timing breaks a sequence. [Method and released figures](docs/exchange/r48/W11-GEN3-pws-bind.md).
+
+### S15-W11-GEN3-pws-kernel
+
+Does earlier cleaning progress contribute in the opposite direction from the most recent progress?
+
+**Method.** Use actual progress per minute over consecutive scheduled prompts. Fit four separate lags and a fading older tail to eligible scheduled mood ratings. The bootstrap resamples players with all their sessions. [Source-matched calibration](W11-CAL4-GEN3-pws.md).
+
+The source-shaped null or smallest planted recovery failed its registered threshold. Progress / lobe_ratio = 0.20654853743216556 [-0.9470352206142872, 1.3674479428544435]. Only eligible scheduled mood ratings in compatible sessions enter the fit. Progress and mood may both change with play time. [Method and released figures](docs/exchange/r48/W11-GEN3-pws-kernel.md).
+
+### S15-W11-GEN3-ugm-kernel
+
+Do older offers affect felt valence beyond the current offer?
+
+**Method.** Time starts at the first trial. Estimate four free lag weights and the older tail, with 2,000 whole-responder bootstrap draws and 200 shuffles. The primary and expectation-adjusted streams are fitted separately.
+
+Actual offer: missed. Expectation-adjusted stream: met. See CAL4-GEN3-ugm for sensitivity. The actual-offer calibration passed in 5 of 100 no-plant worlds and 100 of 100 at the smallest plant. The companion uses the offer minus the responder's expectation. offer / lobe_ratio = 0.010092260327503407 [-0.019226879477824442, 0.040074719035039494]. Responders rated how they felt after each computer offer. Each responder played one sequence.
+
+G237 · Narrows. The primary actual-offer stream missed the registered older-event reversal. Keep the expectation-adjusted companion separate from the primary result. Public claim newly licensed for computer offers in this responder sample. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-GEN3-ugm-kernel.md).
+
+### S15-W11-GEN3-ugm-terms
+
+Do older offers affect felt valence beyond the current offer?
+
+**Method.** Test the registered gain operator on the one-play-per-responder split. Check eligibility before assigning a selected rate or a weight.
+
+Void. Each responder supplies one play, so no responder occurs in both play halves. GEN1 cannot select its rate or estimate the paired held-out gain. The fixed-rate operator check reproduces the structural refusal. No substitute gain or directional verdict. Responders present in both play halves = 0. Responders rated how they felt after each computer offer. Each responder played one sequence.
+
+G237 · Infrastructure. A single play per responder leaves the registered paired comparison void. Keep the gain and weights unestimated on these records. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-GEN3-ugm-terms.md).
+
+### S15-W11-HLF3-GEN2-K6-shorter-memory
+
+Does the six-lag shorter-memory reading recur in both halves of the players?
+
+**Method.** Divide whole players by the first byte of SHA-256 of their original person key modulo two. Retain each player’s eligible plays. Use 200 within-play shuffles per half. Keep the original play parity, learning rate, six lags, start index and 2,000 person bootstraps.
+
+The half 0 reading was met, with 0 of 200 shuffle passes. The half 1 reading was met, with 0 of 200 shuffle passes. half 0 / memory shape = -0.28426699291092494 [-0.30377048265347395, -0.2639157285417602]. The comparison reuses the same players and game. It tests the six-lag observation window.
+
+G237 · Narrows. The control tests the shorter memory found in the six-lag prediction-error fit on the phone game. Read it with the original eight-lag result and distinguish the participant halves from the within-play shuffle. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-HLF3-GEN2-K6-shorter-memory.md).
+
+### S15-W11-HLF3-LAT2-0056-int-anxious-person-bound
+
+Does the person_bound reading for int_anxious recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.020878128038361646 [-0.20987412096433786, 0.2337865289297575]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-anxious-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-ashamed-person-bound
+
+Does the person_bound reading for int_ashamed recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.2171771951989087 [0.009636028247750273, 0.37372213573759466]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-ashamed-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-enthusiastic-person-bound
+
+Does the person_bound reading for int_enthusiastic recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.1519096333452001 [0.04026747784553673, 0.2776855410294096]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-enthusiastic-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-envious-person-bound
+
+Does the person_bound reading for int_envious recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.2211724783487972 [-0.10633239817064111, 0.4244373849763527]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-envious-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-insecure-person-bound
+
+Does the person_bound reading for int_insecure recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = -0.05726444457342807 [-0.332548867029102, 0.15071461798460897]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-insecure-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-pleasure-person-bound
+
+Does the person_bound reading for int_pleasure recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.18631058463474415 [0.01630517109941235, 0.334438895397919]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-pleasure-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-proud-person-bound
+
+Does the person_bound reading for int_proud recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.09288164343100591 [0.020177657311876814, 0.17323487411475003]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-proud-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-relaxed-person-bound
+
+Does the person_bound reading for int_relaxed recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.03181542220433154 [-0.11682769648690815, 0.15694211688079282]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-relaxed-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-sad-person-bound
+
+Does the person_bound reading for int_sad recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.11768073676706713 [-0.007770461068026897, 0.2680827217285443]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-sad-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-success-person-bound
+
+Does the person_bound reading for int_success recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.10199737321238896 [-0.00938926792471239, 0.20958024939918835]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-success-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0056-int-superior-person-bound
+
+Does the person_bound reading for int_superior recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.1549698738052538 [0.05209560277435419, 0.2733280766445944]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0056-int-superior-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-afraid-person-bound
+
+Does the person_bound reading for afraid recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.09957407449952912 [-0.14882454241112011, 0.3121785753652015]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-afraid-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-angry-person-bound
+
+Does the person_bound reading for angry recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.1909234383309076 [-0.08592065564440311, 0.49147894992591173]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-angry-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-balanced-person-bound
+
+Does the person_bound reading for balanced recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.15860976071900676 [0.05263459013040064, 0.2763988349275853]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-balanced-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-cheerful-person-bound
+
+Does the person_bound reading for cheerful recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.2024988172049348 [0.023936537004798964, 0.3491210997921601]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-cheerful-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-exhausted-person-bound
+
+Does the person_bound reading for exhausted recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.12197019999746125 [-0.09478333715924213, 0.32247292300293756]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-exhausted-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-happy-person-bound
+
+Does the person_bound reading for happy recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.20028829219197175 [0.05340132271184512, 0.3806066006964172]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-happy-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-lively-person-bound
+
+Does the person_bound reading for lively recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.08197528331492714 [-0.051110727649336836, 0.24471036015396386]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-lively-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-relaxed-person-bound
+
+Does the person_bound reading for relaxed recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.16822512361697695 [0.02240939957926761, 0.2847756031937144]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-relaxed-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-sad-person-bound
+
+Does the person_bound reading for sad recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.3044958968402953 [0.16474102231787352, 0.46432285945611196]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-sad-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0062-worried-person-bound
+
+Does the person_bound reading for worried recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / setting_share = 0.18418991089262712 [0.03890526722430651, 0.34154755606241355]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0062-worried-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0076-energy-person-bound
+
+Does the person_bound reading for energy recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / contributing people = 85. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0076-energy-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0076-fidgety-person-bound
+
+Does the person_bound reading for fidgety recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / contributing people = 85. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0076-fidgety-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0076-pa-person-bound
+
+Does the person_bound reading for pa recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / contributing people = 85. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0076-pa-person-bound.md).
+
+### S15-W11-HLF3-LAT2-0076-want-other-people-person-bound
+
+Does the person_bound reading for want_other_people recur in both participant halves?
+
+**Method.** Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / contributing people = 85. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0076-want-other-people-person-bound.md).
+
+### S15-W11-LAT2-cells-0010
+
+How does baseline Neuroticism relate to the registered momentary marks?
+
+**Method.** Join the reviewed baseline score by person, retain the registered prompt form and run the cells operator with odd/even study-day reliability, 2,000 person bootstraps and 200 permutations.
+
+The registered reading is the five associations with intervals and reliability corrections. worried / raw Neuroticism association = 0.4448861489473746 [0.28432033070128326, 0.5780427583416087]. 0010 contains five first-period feelings and no need item. The sample came from a clinical trial. [Method and released figures](docs/exchange/r48/W11-LAT2-cells-0010.md).
+
+### S15-W11-LAT2-cells-0056
+
+How does baseline Neuroticism relate to the registered momentary marks?
+
+**Method.** Join the reviewed baseline score by person, retain the registered prompt form and run the cells operator with odd/even study-day reliability, 2,000 person bootstraps and 200 permutations.
+
+Descriptive trait table. A margin reading on 0056 requires its filed source-sized calibration. Stress / raw Neuroticism association = 0.2153062973348261 [0.0963147309080271, 0.3296935301351452]. Stress and the two feelings come from the no-interaction activity form. The source-specific calibration precedes any margin reading. [Method and released figures](docs/exchange/r48/W11-LAT2-cells-0056.md).
+
+### S15-W11-LAT2-census
+
+Which diary editions can carry each of the three registered comparisons?
+
+**Method.** Check the occasion, stored category codes, trait scoring and person join against source documentation. Repeat the census in a fresh process.
+
+Each edition has a separate disposition and reason for each comparison in the aggregate record. setting routes recorded as bound = 4. Counts for ordering are catalogue counts. Each empirical unit must measure its own eligible people, day halves and occasion support. [Method and released figures](docs/exchange/r48/W11-LAT2-census.md).
+
+### S15-W11-LAT2-pooled-closing
+
+How does each occasion feature relate to each feeling at the next observation?
+
+**Method.** Select the registered quantities from the filed aggregate tables, identify the diary and original fit, and independently reconstruct every output cell.
+
+The table reproduces 1036 numerical entries from 6 source reports. Measures retain their original scales. 0056 / RGE1-table-0056 / all / next feeling slope / int_angry with respect = -0.17306266277430915 [-0.1962209729247513, -0.14993487837803035]. The 0056 table lacks a separate connection item. The partial and complete-case models use different exclusions. Diary 0060 measures forgiveness on a daily interval. Participants recur across measures, so the counts cannot be added. [Method and released figures](docs/exchange/r48/W11-LAT2-pooled-closing.md).
+
+### S15-W11-LAT2-pooled-setting
+
+How much stable variation in each feeling tracks setting across the diaries?
+
+**Method.** Select the registered quantities from the filed aggregate tables, identify the diary and original fit, and independently reconstruct every output cell.
+
+The table reproduces 210 numerical entries from 6 source reports. Measures retain their original scales. 0056 / ANG1-0056 / setting_share = 0.31863231419426324 [0.08920465881984214, 0.5021610830692959]. Diary 0014 contributes support counts and descriptive ratings. Its 20 people fall below the 100-person floor for a setting share. Locations, activities and interactions measure different settings. Participants recur across measures, so the counts cannot be added. [Method and released figures](docs/exchange/r48/W11-LAT2-pooled-setting.md).
+
+### S15-W11-LAT2-pooled-trait
+
+How do baseline traits relate to the momentary marks in each diary?
+
+**Method.** Select the registered quantities from the filed aggregate tables, identify the diary and original fit, and independently reconstruct every output cell.
+
+The table reproduces 118 numerical entries from 4 source reports. Measures retain their original scales. 0057 / TRC1-levels / Original / Openness, Competence / raw = 0.11695629605045484 [0.06462488686687069, 0.17133991844688945]. Mark wording, available traits and reliability vary by diary. The four directional readings for 0056 remain descriptive under its source-matched calibration. Participants recur across measures, so the counts cannot be added. [Method and released figures](docs/exchange/r48/W11-LAT2-pooled-trait.md).
+
+### S15-W11-LAT2-split-0014
+
+How much of each feeling's stable person difference depends on the reported setting?
+
+**Method.** Pool rare coded settings across the eligible form. Fit the registered person-by-setting operator for each feeling with 2,000 person bootstraps and up to 200 within-person setting shuffles. Give the contributing counts for each item.
+
+well descriptive (fewer than 100 people with usable cell pairs (20)). down descriptive (fewer than 100 people with usable cell pairs (20)). frightened descriptive (fewer than 100 people with usable cell pairs (20)). tense descriptive (fewer than 100 people with usable cell pairs (20)). sleepy descriptive (fewer than 100 people with usable cell pairs (20)). tired descriptive (fewer than 100 people with usable cell pairs (20)). cheerful descriptive (fewer than 100 people with usable cell pairs (20)). relaxed descriptive (fewer than 100 people with usable cell pairs (20)). well / observed occasions = 1538. Catalogue roster of 20. Report descriptively. Location is a single coded place. Additional company and activity selections require their own routing review. Floor use and the number of available settings affect the observed-scale share. [Method and released figures](docs/exchange/r48/W11-LAT2-split-0014.md).
+
+### S15-W11-LAT2-split-0056
+
+How much of each feeling's stable person difference depends on the reported setting?
+
+**Method.** Pool rare coded settings across the eligible form. Fit the registered person-by-setting operator for each feeling with 2,000 person bootstraps and up to 200 within-person setting shuffles. Give the contributing counts for each item.
+
+int_proud person_bound met. int_proud setting_bound missed. int_success person_bound met. int_success setting_bound missed. int_superior person_bound met. int_superior setting_bound missed. int_envious person_bound met. int_envious setting_bound missed. int_resentful person_bound undecided. int_resentful setting_bound missed. int_ashamed person_bound met. int_ashamed setting_bound missed. int_insecure person_bound met. int_insecure setting_bound missed. int_enthusiastic person_bound met. int_enthusiastic setting_bound missed. int_relaxed person_bound met. int_relaxed setting_bound missed. int_anxious person_bound met. int_anxious setting_bound missed. int_sad person_bound met. int_sad setting_bound missed. int_pleasure person_bound met. int_pleasure setting_bound missed. int_activity person_bound undecided. int_activity setting_bound missed. int_proud / observed occasions = 18034. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. Floor use and the number of available settings affect the observed-scale share. [Method and released figures](docs/exchange/r48/W11-LAT2-split-0056.md).
+
+### S15-W11-LAT2-split-0062
+
+How much of each feeling's stable person difference depends on the reported setting?
+
+**Method.** Pool rare coded settings across the eligible form. Fit the registered person-by-setting operator for each feeling with 2,000 person bootstraps and up to 200 within-person setting shuffles. Give the contributing counts for each item.
+
+happy person_bound met. happy setting_bound missed. afraid person_bound met. afraid setting_bound missed. sad person_bound met. sad setting_bound missed. balanced person_bound met. balanced setting_bound missed. exhausted person_bound met. exhausted setting_bound missed. cheerful person_bound met. cheerful setting_bound missed. worried person_bound met. worried setting_bound missed. lively person_bound met. lively setting_bound missed. angry person_bound met. angry setting_bound missed. relaxed person_bound met. relaxed setting_bound missed. happy / observed occasions = 11473. Use prompt-level place and feelings. Keep evening appraisals on their own form. Floor use and the number of available settings affect the observed-scale share. [Method and released figures](docs/exchange/r48/W11-LAT2-split-0062.md).
+
+### S15-W11-LAT2-split-0076
+
+How much of each feeling's stable person difference depends on the reported setting?
+
+**Method.** Pool rare coded settings across the eligible form. Fit the registered person-by-setting operator for each feeling with 2,000 person bootstraps and up to 200 within-person setting shuffles. Give the contributing counts for each item.
+
+pa person_bound met. pa setting_bound missed. energy person_bound met. energy setting_bound missed. fidgety person_bound met. fidgety setting_bound missed. want_other_people person_bound met. want_other_people setting_bound missed. pa / observed occasions = 11135. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. Floor use and the number of available settings affect the observed-scale share. [Method and released figures](docs/exchange/r48/W11-LAT2-split-0076.md).
 
 ### S15-W11-MNP2-rehearsal
 
-Does the generativity link to purpose grow with mastery? The target returned its gate-verified aggregate table from invented rows. This establishes execution only. Purpose mean, mastery third 1, generativity third 1 = 20.530524731647272 [19.85602505976256, 21.208659098887857]. Three scales from one sitting on an existing panel roster. The earlier MNP1 reading is from the same source. [Method and released figures](docs/exchange/r48/W11-MNP2-rehearsal.md).
+Does the generativity link to purpose grow with mastery?
+
+**Method.** Register fine, coarse and summary forms before launch. The CPU-only sealed job counts distinct contributors and linked groups inside the boundary, with a floor of eleven.
+
+The target returned its gate-verified aggregate table from invented rows. This establishes execution only. Purpose mean, mastery third 1, generativity third 1 = 20.530524731647272 [19.85602505976256, 21.208659098887857]. Three scales from one sitting on an existing panel roster. The earlier MNP1 reading is from the same source. [Method and released figures](docs/exchange/r48/W11-MNP2-rehearsal.md).
 
 ### S15-W11-MNP2-research
 
-Does the generativity link to purpose grow with mastery? The research job returned native code 12. It released no table, estimate, interval, analytical count or shuffle rate. The same form is not retried. Three scales from one sitting on an existing panel roster. The earlier MNP1 reading is from the same source. [Method and released figures](docs/exchange/r48/W11-MNP2-research.md).
+Does the generativity link to purpose grow with mastery?
+
+**Method.** Register fine, coarse and summary forms before launch. The CPU-only sealed job counts distinct contributors and linked groups inside the boundary, with a floor of eleven.
+
+The research job returned native code 12. It released no table, estimate, interval, analytical count or shuffle rate. The same form is not retried. Three scales from one sitting on an existing panel roster. The earlier MNP1 reading is from the same source. [Method and released figures](docs/exchange/r48/W11-MNP2-research.md).
+
+### S15-W11-MNP2-rochester
+
+In Rochester, does the association of generativity with purpose differ across thirds of mastery?
+
+**Method.** Use the first released wave. Fit the registered thirds operator to purpose, environmental mastery and generativity on a 0–1 scale, with 2,000 person bootstraps, 200 within-third shuffles and a floor of 11 for cell means. The provider averaged available items to score each instrument.
+
+The criterion for a weaker association in the high-mastery third was met (5 of 200 shuffled passes). The product criterion was missed (8 of 200 shuffled passes). The equivalence criterion was undecided (0 of 200 shuffled passes). The sheet supplies no simulation matched to these Rochester scores. Raw lifts are descriptive. Kendall tau contrast, high minus low = -0.23473536619661595 [-0.4108103865930093, -0.0060314103478254335]. The questionnaires were completed at the same wave. Shared response tendencies can contribute to the associations, and the score does not observe anyone spreading competence.
+
+G313 · Narrows. At the 2002 Rochester wave, generativity and purpose tracked one another more closely in the lowest third of mastery. Keep the rank contrast, the raw lifts, and their source-specific limits with this cohort. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-MNP2-rochester.md).
+
+### S15-W11-MNP2-tus
+
+Does company’s association with episode meaning grow across thirds of the activity score?
+
+**Method.** Train activity and company scores on other respondents. Use the meaning rating from one seeded episode per person, nine raw and rank-normal cell means, three Kendall correlations, 2,000 respondent bootstraps and 200 shuffles.
+
+The rank contrast meets both numerical bands. The product criterion had 0/200 shuffled passes, but the half-product in HALF_CEIL recovered less than half its known effects. The equivalence criterion passed 200/200 shuffles. The operator treats those as informative for equivalence. Under the sheet’s common shuffle rule that reading is void. The two overlapping bands do not distinguish an additive from a multiplicative process in these data. Kendall tau contrast, high minus low = 0.1297193281612776 [0.11194486483108099, 0.14896211421020095]. Activity family and company are proxies. One episode cannot establish a mechanism of personal purpose, and these respondents already contributed to TUS1.
+
+G313 · Narrows. The rank contrast clears overlapping bands in the same time-use sample. Keep the shuffle and top-heavy response results beside the rank contrast. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-MNP2-tus.md).
+
+### S15-W11-NUL12-GEN2-K6-shorter-memory
+
+Does the six-lag shorter-memory reading survive 2,000 within-play shuffles?
+
+**Method.** First reproduce the original fit and its 200 shuffles. Run the same operator with 2,000 shuffles and check that every observed weight and interval matches the parent. Keep the original play parity, learning rate, six lags, start index and 2,000 person bootstraps.
+
+The all reading was met, with 3 of 2000 shuffle passes. all / memory shape = -0.2908394265418728 [-0.30812010987712135, -0.2750609767956267]. The comparison reuses the same players and game. It tests the six-lag observation window.
+
+G237 · Narrows. The control tests the shorter memory found in the six-lag prediction-error fit on the phone game. Read it with the original eight-lag result and distinguish the participant halves from the within-play shuffle. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-NUL12-GEN2-K6-shorter-memory.md).
+
+### S15-W11-NUL12-LAT2-0056-int-anxious-person-bound
+
+Does the person_bound reading for int_anxious recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.09691488889154772 [-0.03277552696756957, 0.22976011319697864]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-anxious-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-ashamed-person-bound
+
+Does the person_bound reading for int_ashamed recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.07463013574144196 [-0.14612331899431547, 0.22923002920892116]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-ashamed-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-enthusiastic-person-bound
+
+Does the person_bound reading for int_enthusiastic recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.16953255600522538 [0.08819006273290261, 0.2515277035764839]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-enthusiastic-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-envious-person-bound
+
+Does the person_bound reading for int_envious recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = -0.0025025026444491782 [-0.3464302229439233, 0.24029088018288527]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-envious-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-insecure-person-bound
+
+Does the person_bound reading for int_insecure recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.04815726889514495 [-0.10565524965449828, 0.19315600128410326]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-insecure-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-pleasure-person-bound
+
+Does the person_bound reading for int_pleasure recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.16579595442051054 [0.03343160393058953, 0.27797256190966324]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-pleasure-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-proud-person-bound
+
+Does the person_bound reading for int_proud recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.09566250080298003 [0.03966366286660259, 0.15305841295127617]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-proud-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-relaxed-person-bound
+
+Does the person_bound reading for int_relaxed recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.14230387546481463 [0.050305946198920835, 0.2380278038559837]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-relaxed-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-sad-person-bound
+
+Does the person_bound reading for int_sad recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.07303860710090293 [-0.05482659834665974, 0.19688256995247636]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-sad-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-success-person-bound
+
+Does the person_bound reading for int_success recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.1090827112868697 [0.03444265458611909, 0.18275117245746764]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-success-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0056-int-superior-person-bound
+
+Does the person_bound reading for int_superior recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.11334547328250483 [0.042168178378865266, 0.19077439678555813]. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0056-int-superior-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-afraid-person-bound
+
+Does the person_bound reading for afraid recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.08339570009907532 [-0.07739456018240733, 0.20732116119187324]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-afraid-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-angry-person-bound
+
+Does the person_bound reading for angry recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.14819120078764383 [-0.04680868387798664, 0.3184419846927344]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-angry-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-balanced-person-bound
+
+Does the person_bound reading for balanced recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.18303433847440065 [0.07974982365581773, 0.2781185569131107]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-balanced-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-cheerful-person-bound
+
+Does the person_bound reading for cheerful recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.2007405680639123 [0.0856947233713437, 0.3075998037310175]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-cheerful-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-exhausted-person-bound
+
+Does the person_bound reading for exhausted recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.09423505935262068 [-0.06629384275539879, 0.23220462283378823]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-exhausted-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-happy-person-bound
+
+Does the person_bound reading for happy recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.19509365058325961 [0.07655602807670756, 0.3139621387933052]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-happy-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-lively-person-bound
+
+Does the person_bound reading for lively recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.15006293631494866 [0.036986398791440486, 0.2639261026140429]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-lively-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-relaxed-person-bound
+
+Does the person_bound reading for relaxed recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.18952647131103365 [0.0812958769326362, 0.2911512783807848]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-relaxed-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-sad-person-bound
+
+Does the person_bound reading for sad recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.2397708072517424 [0.15040867270814876, 0.33547833601469695]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-sad-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0062-worried-person-bound
+
+Does the person_bound reading for worried recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.20050022256871902 [0.10276867103607112, 0.2910582259300508]. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0062-worried-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0076-energy-person-bound
+
+Does the person_bound reading for energy recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.12390195227109758 [-0.07845932048443496, 0.30201003325507314]. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0076-energy-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0076-fidgety-person-bound
+
+Does the person_bound reading for fidgety recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = -0.05080802867405906 [-0.20480063277939056, 0.07881455288128787]. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0076-fidgety-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0076-pa-person-bound
+
+Does the person_bound reading for pa recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.04393410204492717 [-0.16148883984593673, 0.2452737491050103]. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0076-pa-person-bound.md).
+
+### S15-W11-NUL12-LAT2-0076-want-other-people-person-bound
+
+Does the person_bound reading for want_other_people recur with 2,000 setting shuffles?
+
+**Method.** Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent.
+
+Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. full / setting_share = 0.14577452173710514 [-0.06497967845576079, 0.32277474009383533]. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-NUL12-LAT2-0076-want-other-people-person-bound.md).
 
 ### S15-W11-PSL1-ends
 
-How does the timing of rewards predict ratings in the phone game? fsb_peak versus fsb missed. lsb_peak versus lsb missed. fsb_run versus fsb missed. lsb_run versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. peak / fsb_peak vs fsb held-out gain = 5.012343716370715e-05 [-4.285126767431535e-05, 0.00014449243118913602]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-ends.md).
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together.
+
+fsb_peak versus fsb missed. lsb_peak versus lsb missed. fsb_run versus fsb missed. lsb_run versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. peak / fsb_peak vs fsb held-out gain = 5.012343716370715e-05 [-4.285126767431535e-05, 0.00014449243118913602]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-ends.md).
 
 ### S15-W11-PSL1-peak
 
-How does the timing of rewards predict ratings in the phone game? fsb_peak versus fsb missed. lsb_peak versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. peak / fsb_peak vs fsb held-out gain = 0.0002141232796890602 [0.00010783448440305766, 0.0003209675428581138]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-peak.md).
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together.
+
+fsb_peak versus fsb missed. lsb_peak versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. peak / fsb_peak vs fsb held-out gain = 0.0002141232796890602 [0.00010783448440305766, 0.0003209675428581138]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-peak.md).
+
+### S15-W11-PSL1-pws-pairs
+
+Does knowing a player’s earlier cleaning rate improve prediction of mood in another session?
+
+**Method.** Use the scheduled mood item, the previous interval rates from the same session, and two bases: level, slope and bend, and four free lags with a tail, slope and bend. Hold out sessions within player, resample players 2,000 times and shuffle the added term within session 200 times. The shuffle counts use the phone-game reference gain of 0.002.
+
+Across both base models, adding the average of earlier cleaning rates reduced prediction skill on held-out sessions. For distance from that average, both intervals included zero. None of the 200 within-session shuffles met the phone-game reference gain for any of the four comparisons. The cleaning-game calibration established a margin for lag weights only. The added weights do not establish a preferred rate. run / lsb_run versus lsb / held-out gain = -0.020296886903117706 [-0.0307431112995394, -0.010909471639448864]. Session conditions and the timing of scheduled prompts can change both progress and mood. The available calibration measures lag weights and supplies no margin for these gains.
+
+Change in held-out mood prediction across 327 players, 925 sessions and 3,748 ratings. Intervals resample players.
+
+| Added term | Base model | Skill change [95% interval] |
+|---|---|---:|
+| Distance from earlier average pace | Four lags and a tail, slope and bend | -0.0066 [-0.0243, 0.0056] |
+| Distance from earlier average pace | Level, slope and bend | -0.0069 [-0.0241, 0.0051] |
+| Earlier average pace | Four lags and a tail, slope and bend | -0.0196 [-0.0313, -0.0102] |
+| Earlier average pace | Level, slope and bend | -0.0203 [-0.0307, -0.0109] |
+
+G237 · Narrows. Adding earlier average cleaning pace worsened mood prediction in held-out sessions on both models. The distance from that average remained inconclusive. Keep the player intervals and distinguish the phone-game reference gain from the cleaning-game lag calibration. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-PSL1-pws-pairs.md).
 
 ### S15-W11-PSL1-run
 
-How does the timing of rewards predict ratings in the phone game? fsb_run versus fsb missed. lsb_run versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. run / fsb_run vs fsb held-out gain = 6.69197850728942e-05 [-0.0002552216388872651, 0.00039369029575337945]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-run.md).
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together.
+
+fsb_run versus fsb missed. lsb_run versus lsb missed. For the slope-reference rows the sign is interpretable only where the gain is met. run / fsb_run vs fsb held-out gain = 6.69197850728942e-05 [-0.0002552216388872651, 0.00039369029575337945]. Each play contains twelve ratings in a gambling game. The primary older-event contrast uses lags three through seven. Faster forgetting and tracking a rise can look alike here. [Method and released figures](docs/exchange/r48/W11-PSL1-run.md).
+
+### S15-W11-RGE1-0057
+
+Does respect predict a more specific fall in anger than connection does?
+
+**Method.** Use the next occasion of the same person on the same or following day. Retain intervening rows with missing items. The angle contrasts the two feelings across both features. Use 2,000 person bootstrap draws and 200 within-person feature shuffles.
+
+closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. all / angle = -0.5131586238812305 [-0.6027934097565624, -0.41561569077014876]. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+G309 · Narrows. The source-sized simulation leaves the specificity and carry comparisons descriptive. Read each contrast at the margin and recovery rate for its own source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-RGE1-0057.md).
+
+### S15-W11-RGE1-0062
+
+Does respect predict a more specific fall in anger than connection does?
+
+**Method.** Use the next occasion of the same person on the same or following day. Retain intervening rows with missing items. The angle contrasts the two feelings across both features. Use 2,000 person bootstrap draws and 200 within-person feature shuffles.
+
+closes_specifically-all was descriptive at 0.2877 (0/20 smallest plants). ends_carry-all was descriptive at 0.9885 (0/20 smallest plants). The simple fall in anger is shown as a description. all / angle = -0.07921818528318758 [-0.5243249041276542, 0.3256298908067061]. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+G309 · Narrows. The source-sized simulation leaves the specificity and carry comparisons descriptive. Read each contrast at the margin and recovery rate for its own source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-RGE1-0062.md).
+
+### S15-W11-RGE1-0072
+
+Does respect predict a more specific fall in anger than connection does?
+
+**Method.** Use the next occasion of the same person on the same or following day. Retain intervening rows with missing items. The angle contrasts the two feelings across both features. Use 2,000 person bootstrap draws and 200 within-person feature shuffles.
+
+closes_specifically-all was descriptive at 0.1881 (3/20 smallest plants). ends_carry-all was descriptive at 0.765 (0/20 smallest plants). The simple fall in anger is shown as a description. all / angle = 0.17552441624863763 [0.07585576298689732, 0.2787211563925644]. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible.
+
+G309 · Narrows. The source-sized simulation leaves the specificity and carry comparisons descriptive. Read each contrast at the margin and recovery rate for its own source. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-RGE1-0072.md).
 
 ### S15-W11-RGE1-bind
 
-Which interaction and daily pairs can measure what follows anger? Interactions are ordered by the previously verified answered-prompt clock. The 0056 source supports only its partial descriptive table. 0057 / pairs = 33648. On 0056 there is no connection item. Respect and anger reported at the same prompt do not establish their causal order. [Method and released figures](docs/exchange/r48/W11-RGE1-bind.md).
+Which interaction and daily pairs can measure what follows anger?
+
+**Method.** Use the source-validated answer timestamps to order interaction prompts. A next interaction must fall on the same day or the following day. Calculate daily comparisons from complete days with a one-day calendar gap. A missing denominator supplies no rate.
+
+Interactions are ordered by the previously verified answered-prompt clock. The 0056 source supports only its partial descriptive table. 0057 / pairs = 33648. On 0056 there is no connection item. Respect and anger reported at the same prompt do not establish their causal order. [Method and released figures](docs/exchange/r48/W11-RGE1-bind.md).
+
+### S15-W11-RGE1-forgiving-0060
+
+Does reported forgivingness accompany a change in anger between consecutive diary days?
+
+**Method.** Average each available rating by respondent and study day. A reported absence of loneliness supplies the second feature. The operator centres within person and pairs adjacent days. The intervals resample whole respondents. There is no indexed criticism episode.
+
+Of 2,504 consecutive day pairs, 481 supplied all four ratings on both days. The operator checks its participant floor before item exclusions. The complete-pair estimates use 146 people. angry / forgiving / next-day slope = -0.13817270869690787 [-0.2745375992387094, -0.00100040790321227]. The forgivingness rating identifies neither a wrong nor its recipient. A day without reported loneliness can include time alone. Daily averages leave the order of events within a day unresolved.
+
+G309 · Narrows. The daily estimates concern self-reported forgivingness and anger. The diary does not tie either rating to redress for a particular wrong. Keep complete-pair support and the loneliness coding with the descriptive estimates. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-RGE1-forgiving-0060.md).
+
+### S15-W11-RGE1-table-0056
+
+Which reported feelings change with the social features of the next interaction?
+
+**Method.** Pair adjacent answered interactions across at most one day. Centre each item on the person and scale by its pooled within-person deviation. The slope holds the previous feeling and social ratings fixed. The carry term measures how a next-interaction feature changes the association with the previous feeling. Intervals use 2,000 whole-person bootstrap draws. The ordinal items and the two 0–100 sliders retain their source identities.
+
+420 of 420 registered estimates were available. Missing estimates in all pairs and episode pairs were 0 and 0, respectively. The 0056 diary has no connection item. This table describes respect and four status ratings. Adjacent pairs before item-specific exclusions = 16777. Both occasions are self-reported. Removing the best rank-one slope pattern can leave other shared influences. These cells have no registered directional decision.
+
+G309 · Narrows. The two sets of descriptive matrices compare reported feelings across adjacent interactions. Keep the partial 0056 table separate from the 0057 table with connection. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-RGE1-table-0056.md).
+
+### S15-W11-RGE1-table-0057
+
+Which reported feelings change with the social features of the next interaction?
+
+**Method.** Pair adjacent answered interactions across at most one day. Centre each item on the person and scale by its pooled within-person deviation. The slope holds the previous feeling and social ratings fixed. The carry term measures how a next-interaction feature changes the association with the previous feeling. Intervals use 2,000 whole-person bootstrap draws. The ordinal items and the two 0–100 sliders retain their source identities.
+
+576 of 576 registered estimates were available. Missing estimates in all pairs and episode pairs were 0 and 0, respectively. The connection feature is comfort. Adjacent pairs before item-specific exclusions = 33648. Both occasions are self-reported. Removing the best rank-one slope pattern can leave other shared influences. These cells have no registered directional decision.
+
+G309 · Narrows. The two sets of descriptive matrices compare reported feelings across adjacent interactions. Keep the partial 0056 table separate from the 0057 table with connection. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-RGE1-table-0057.md).
+
+### S15-W11-SEN3-ANG1-first-last-days
+
+How much of what separates people in anger depends on the type of interaction?
+
+**Method.** Use the first four and last four calendar days of each recorded diary span. Require two disjoint windows. The margins and calibration worlds are from the primary 0057 study. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences.
+
+setting bound was undecided (operator undecided, 0/200 shuffled intervals passed and 20/20 smallest plants recovered). person bound was void on shuffles (operator undecided, 193/200 shuffled intervals passed and 0/20 smallest plants recovered). setting_share = 0.4039195925781173 [0.21834486515487747, 0.5883881097849539]. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+G309 · Narrows. The sensitivity study changed one assumption about how occasions or settings were grouped. Read this comparison at the original margins and keep its within-person shuffle count beside it. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-ANG1-first-last-days.md).
+
+### S15-W11-SEN3-ANG1-min-cell2
+
+How much of what separates people in anger depends on the type of interaction?
+
+**Method.** Require two observations per person, activity and half. The margins and calibration worlds are from the primary 0057 study. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences.
+
+setting bound was missed (operator missed, 0/200 shuffled intervals passed and 20/20 smallest plants recovered). person bound was void on shuffles (operator met, 200/200 shuffled intervals passed and 0/20 smallest plants recovered). setting_share = 0.16414221369346152 [0.020559362827807282, 0.30645598153908254]. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+G309 · Narrows. The sensitivity study changed one assumption about how occasions or settings were grouped. Read this comparison at the original margins and keep its within-person shuffle count beside it. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-ANG1-min-cell2.md).
+
+### S15-W11-SEN3-ANG1-other-kind
+
+How much of what separates people in anger depends on the type of interaction?
+
+**Method.** Use the first reported partner category. Pool categories under 2% into other. The margins and calibration worlds are from the primary 0057 study. Resample people 2,000 times. The shuffle table counts intervals on the appropriate side of each margin. A setting-label shuffle preserves stable person differences.
+
+setting bound was missed (operator missed, 0/200 shuffled intervals passed and 20/20 smallest plants recovered). person bound was void on shuffles (operator undecided, 200/200 shuffled intervals passed and 0/20 smallest plants recovered). setting_share = 0.4054625549088874 [0.2911686077622759, 0.5134344459093901]. The split places anger differences on the observed rating scale. A floor compresses that scale. This diary cannot show a feeling becoming a habit or an identity over years.
+
+G309 · Narrows. The sensitivity study changed one assumption about how occasions or settings were grouped. Read this comparison at the original margins and keep its within-person shuffle count beside it. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-ANG1-other-kind.md).
+
+### S15-W11-SEN3-GEN2-K10
+
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. This sensitivity fit uses 10 free lag weights and an older-event contrast starting at lag 3.
+
+all — longer memory void, negative lobe missed, shorter memory missed. The three comparisons are separate. all, prediction_error / shape = -0.1185251150957598 [-0.14028013885671992, -0.09709127168494684]. Each play contains twelve ratings. The older-event contrast uses lags 3 through 9. A different memory shape can account for a slope or bend in the original model.
+
+G237 · Narrows. The sensitivity comparison isolates one change to the memory window on the original game. Retain the primary memory window and identify the changed setting in its report. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-GEN2-K10.md).
+
+### S15-W11-SEN3-GEN2-K6
+
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. This sensitivity fit uses 6 free lag weights and an older-event contrast starting at lag 3.
+
+all — longer memory missed, negative lobe missed, shorter memory met. The three comparisons are separate. all, prediction_error / shape = -0.2908394265418728 [-0.30812010987712135, -0.2750609767956267]. Each play contains twelve ratings. The older-event contrast uses lags 3 through 5. A different memory shape can account for a slope or bend in the original model.
+
+G237 · Narrows. The sensitivity comparison isolates one change to the memory window on the original game. Retain the primary memory window and identify the changed setting in its report. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-GEN2-K6.md).
+
+### S15-W11-SEN3-GEN2-lobe2
+
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. This sensitivity fit uses 8 free lag weights and an older-event contrast starting at lag 2.
+
+all — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. all, prediction_error / shape = -0.2161953000876119 [-0.23507614480408126, -0.19769275941328507]. Each play contains twelve ratings. The older-event contrast uses lags 2 through 7. A different memory shape can account for a slope or bend in the original model.
+
+G237 · Narrows. The sensitivity comparison isolates one change to the memory window on the original game. Retain the primary memory window and identify the changed setting in its report. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-GEN2-lobe2.md).
+
+### S15-W11-SEN3-GEN2-lobe4
+
+How does the timing of rewards predict ratings in the phone game?
+
+**Method.** Use the three registered event streams, hold apart play halves, and resample whole players 2,000 times. The fixed and chosen rates come from GEN1. The weights are descriptive. Where the sheet defines a shuffled comparison, its pass count and denominator appear together. This sensitivity fit uses 8 free lag weights and an older-event contrast starting at lag 4.
+
+all — longer memory missed, negative lobe missed, shorter memory undecided. The three comparisons are separate. all, prediction_error / shape = -0.2161953000876119 [-0.23507614480408126, -0.19769275941328507]. Each play contains twelve ratings. The older-event contrast uses lags 4 through 7. A different memory shape can account for a slope or bend in the original model.
+
+G237 · Narrows. The sensitivity comparison isolates one change to the memory window on the original game. Retain the primary memory window and identify the changed setting in its report. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-GEN2-lobe4.md).
+
+### S15-W11-SEN3-MNP2-second-episode
+
+Does the activity-by-company contrast recur on a different episode?
+
+**Method.** Draw among each respondent’s remaining episodes using a separate seeded hash of the respondent key. Train both scores on the other respondents. Retain the seven-point response, nine cells, 2,000 person bootstraps and 200 shuffles.
+
+The product comparison was met by its operator and descriptive after controls. 0 of 200 empirical shuffles passed. The primary calibration’s highest null pass rate was 0.0% and lowest planted recovery was 0.0%. The equivalence comparison was met by its operator and void after controls. 200 of 200 empirical shuffles passed. The primary calibration’s highest null pass rate was 0.0% and lowest planted recovery was 100.0%. Kendall tau contrast, high minus low = 0.11680926926400506 [0.1018344608177878, 0.13924479629294104]. The calibration used the primary episode distribution. The second draw reuses respondents, and activity and company are proxies for mastery and generativity.
+
+G313 · Narrows. The second draw checks sensitivity to the choice of a time-use episode in the same respondents. Read each rank comparison with its calibrated sensitivity and empirical shuffles. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-MNP2-second-episode.md).
+
+### S15-W11-SEN3-RGE1-other-connection
+
+Does respect predict a more specific fall in anger than connection does?
+
+**Method.** Use the other of comfort and reverse-coded exclusion for the connection feature. Retain the parent clock and all other settings, with 2,000 person bootstrap draws and 200 within-person feature shuffles.
+
+closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. These comparisons use the original 0057 calibration margins. The changed setting has no separate source-sized calibration. all / angle = 0.41910658771540077 [0.36082590838266465, 0.47744507853387197]. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible. [Method and released figures](docs/exchange/r48/W11-SEN3-RGE1-other-connection.md).
+
+### S15-W11-SEN3-RGE1-respected
+
+Does respect predict a more specific fall in anger than connection does?
+
+**Method.** Use the single respected item for the respect feature. Retain the parent clock and all other settings, with 2,000 person bootstrap draws and 200 within-person feature shuffles.
+
+closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. These comparisons use the original 0057 calibration margins. The changed setting has no separate source-sized calibration. all / angle = -0.41826302025941997 [-0.5134511236551681, -0.31996631273079773]. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible. [Method and released figures](docs/exchange/r48/W11-SEN3-RGE1-respected.md).
+
+### S15-W11-SEN3-RGE1-same-day
+
+Does respect predict a more specific fall in anger than connection does?
+
+**Method.** Allow the next interaction on the same study day only. Retain the parent clock and all other settings, with 2,000 person bootstrap draws and 200 within-person feature shuffles.
+
+closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. These comparisons use the original 0057 calibration margins. The changed setting has no separate source-sized calibration. all / angle = -0.4885227170406477 [-0.5981428523456105, -0.36981382839479754]. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible. [Method and released figures](docs/exchange/r48/W11-SEN3-RGE1-same-day.md).
+
+### S15-W11-SEN3-RGE1-upper-half-anger
+
+Does respect predict a more specific fall in anger than connection does?
+
+**Method.** An episode requires anger strictly above the person’s median on recorded interactions and criticism above the lowest response. Ties at the median do not qualify. Retain the parent clock and all other settings, with 2,000 person bootstrap draws and 200 within-person feature shuffles.
+
+closes_specifically-all was descriptive at 0.11 (7/20 smallest plants). closes_specifically-episode was descriptive at 0.2876 (4/20 smallest plants). ends_carry-all was descriptive at 0.53 (1/20 smallest plants). The simple fall in anger is shown as a description. These comparisons use the original 0057 calibration margins. The changed setting has no separate source-sized calibration. all / angle = -0.5131586238812305 [-0.6027934097565624, -0.41561569077014876]. The person reports both the feeling and the feature. The comparison can remove one common pleasantness factor. Multiple common factors and reverse influence remain possible. [Method and released figures](docs/exchange/r48/W11-SEN3-RGE1-upper-half-anger.md).
+
+### S15-W11-SEN3-TRC1-interactions
+
+How do the trait and feeling comparisons change under the registered diary sensitivity?
+
+**Method.** Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Use interaction prompts only (provider code 1).
+
+Extraversion, PLAY minus Respect was void. Extraversion, Respect minus PLAY was void. Neuroticism, FEAR minus Stress was void. Neuroticism, Stress minus FEAR was void. Neuroticism, SADNESS minus Stress was void. Neuroticism, Stress minus SADNESS was void. Openness, SEEKING minus Competence was descriptive. Openness, Competence minus SEEKING was descriptive. Original / Competence reliability = 0.819453369465737 [0.7928184410877264, 0.8429211994552981]. Prompt selection changes which items have answers. The parent margins were calibrated on the original prompt mixture. A shared item cannot distinguish two constructs.
+
+G285 · Narrows. Changing the stress measure or the prompt population left the proposed ranking of trait associations unresolved. Read the observed and reliability-corrected estimates with their prompt coverage, shared items and shuffle checks. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-TRC1-interactions.md).
+
+### S15-W11-SEN3-TRC1-other
+
+How do the trait and feeling comparisons change under the registered diary sensitivity?
+
+**Method.** Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Use other prompts only (provider code 2).
+
+Extraversion, PLAY minus Respect was void. Extraversion, Respect minus PLAY was void. Neuroticism, FEAR minus Stress was descriptive. Neuroticism, Stress minus FEAR was descriptive. Neuroticism, SADNESS minus Stress was descriptive. Neuroticism, Stress minus SADNESS was descriptive. Openness, SEEKING minus Competence was descriptive. Openness, Competence minus SEEKING was descriptive. Original / Competence reliability = 0.7548830359702384 [0.7183853349840271, 0.7884779551297821]. Prompt selection changes which items have answers. The parent margins were calibrated on the original prompt mixture. A shared item cannot distinguish two constructs.
+
+G285 · Narrows. Changing the stress measure or the prompt population left the proposed ranking of trait associations unresolved. Read the observed and reliability-corrected estimates with their prompt coverage, shared items and shuffle checks. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-TRC1-other.md).
+
+### S15-W11-SEN3-TRC1-stress
+
+How do the trait and feeling comparisons change under the registered diary sensitivity?
+
+**Method.** Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Replace overwhelmed with the original TRD1 stress composite.
+
+Extraversion, PLAY minus Respect was descriptive. Extraversion, Respect minus PLAY was descriptive. Neuroticism, FEAR minus Stress was descriptive. Neuroticism, Stress minus FEAR was descriptive. Neuroticism, SADNESS minus Stress was descriptive. Neuroticism, Stress minus SADNESS was descriptive. Openness, SEEKING minus Competence was descriptive. Openness, Competence minus SEEKING was descriptive. Original / Competence reliability = 0.843291375202789 [0.8199817742821485, 0.8643118277024278]. Prompt selection changes which items have answers. The parent margins were calibrated on the original prompt mixture. A shared item cannot distinguish two constructs.
+
+G285 · Narrows. Changing the stress measure or the prompt population left the proposed ranking of trait associations unresolved. Read the observed and reliability-corrected estimates with their prompt coverage, shared items and shuffle checks. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-TRC1-stress.md).
+
+### S15-W11-SOC1-grid
+
+Do the specified rules produce a ranking and reciprocal help in invented groups?
+
+**Method.** Each world runs for 4,000 rounds of paired encounters. The table shows medians with 10th and 90th percentiles across worlds. These ranges describe simulation variability.
+
+The table extends the original grid to 12 and 96 agents. Six forms at zero spread use 100 worlds per condition at 24 agents. MAIN / 12 agents / spread 0.00 / FULL / abilities equal / steps 0.20,0.50 / h_first = 0.535 [0.3944, 0.6664]. Six chosen rules represent six affective channels. Their constants have no human fit. The simulation alone supplies no evidence about people. [Method and released figures](docs/exchange/r48/W11-SOC1-grid.md).
+
+### S15-W11-SOC1-replay
+
+Do the specified rules produce a ranking and reciprocal help in invented groups?
+
+**Method.** Each world runs for 4,000 rounds of paired encounters. The table shows medians with 10th and 90th percentiles across worlds. These ranges describe simulation variability.
+
+Both native tables are byte-identical. The supplied table uses different line endings. All headers, labels and numerical rows match after comparing line endings. Identical tables across two native runs = 1. Six chosen rules represent six affective channels. Their constants have no human fit. The simulation alone supplies no evidence about people. [Method and released figures](docs/exchange/r48/W11-SOC1-replay.md).
+
+### S15-W11-SOC1-rules
+
+Which conclusions of the original social-world comparison change when one rule changes?
+
+**Method.** Within each condition, the table gives the median and 10th and 90th percentiles across worlds. Signed comparisons use the four-decimal precision of the original replay. A shared contest gives neither agent a status win.
+
+all contests reversed a larger status step increased ranking, FULL / 24 agents / ranking rose at spread 0.25 to 0.5. belief decay reversed fear reduced ranking, STATUS_OFF / 24 agents / ranking rose at spread 0 to 0.25. step eight reversed fear reduced ranking. step four reversed no measured direction. all_contests / MAIN / 24 agents / spread 0.0 / FULL / unequal 0 / prior steps 0.2, 0.5 / fight_first = 0.12902982502577162 [0.1219626408247336, 0.1357345791313862]. No threshold was registered for calling a hierarchy shallow or established. These comparisons concern the specified model and supply no human effect. [Method and released figures](docs/exchange/r48/W11-SOC1-rules.md).
 
 ### S15-W11-STR2-bind
 
-Does the six-needs diary ask about evening stress? No evening stress item. Close the fit on this source and retain the second-diary branch. Documented evening stress items = 0. This finding applies to the evening questionnaire in this edition. A second diary with an explicit stress item remains eligible. [Method and released figures](docs/exchange/r48/W11-STR2-bind.md).
+Does the six-needs diary ask about evening stress?
+
+**Method.** Compare every documented evening item with the registered stress construct. An item about fear or feeling upset cannot stand in for stress.
+
+No evening stress item. Close the fit on this source and retain the second-diary branch. Documented evening stress items = 0. This finding applies to the evening questionnaire in this edition. A second diary with an explicit stress item remains eligible. [Method and released figures](docs/exchange/r48/W11-STR2-bind.md).
 
 ### S15-W11-TRC1-bind
 
-Which registered diary marks have documented coverage and reliability? Mark bindings completed. Activity is the calm–activated slider. CARE is a reported act and descriptive only. Belonging / people_four = 1750. A reported act of helping is the descriptive CARE proxy. The anxious item does not enter the Stress mark. Documentation does not establish validity as a need measure. [Method and released figures](docs/exchange/r48/W11-TRC1-bind.md).
+Which registered diary marks have documented coverage and reliability?
+
+**Method.** For each registered mark, count people with four answers, branch-specific responses, and both odd and even days. Report the odd/even correlation and Spearman–Brown reliability. No prompt number is required to assign a day to either half.
+
+Mark bindings completed. Activity is the calm–activated slider. CARE is a reported act and descriptive only. Belonging / people_four = 1750. A reported act of helping is the descriptive CARE proxy. The anxious item does not enter the Stress mark. Documentation does not establish validity as a need measure. [Method and released figures](docs/exchange/r48/W11-TRC1-bind.md).
+
+### S15-W11-TRC1-levels
+
+Does each trait correlate more closely with its feeling or its need rating?
+
+**Method.** Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only.
+
+None of the eight directional comparisons reached 50% recovery at the smallest planted difference. The count of traits established on either side is zero. Agreeableness has only a behavioural CARE proxy and stays separate. Original / Competence reliability = 0.843291375202789 [0.8199817742821485, 0.8643118277024278]. The diary measures average reported feelings and need levels. It cannot estimate a person’s need weights. Each channel uses one item in one student sample.
+
+G285 · Narrows. This diary supplies descriptive trait associations and leaves personal need weights unresolved. Keep each comparison with its source-matched calibration and report Agreeableness separately. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-TRC1-levels.md).
+
+### S15-W11-TRC1-needs-row
+
+Does each baseline trait have its largest signed association with its designated need?
+
+**Method.** Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only.
+
+The registered four-need ranking has no separate source-matched calibration. Its three contrasts and shuffled pass counts at the registered 0.05 margin are descriptive. Original / Competence reliability = 0.843291375202789 [0.8199817742821485, 0.8643118277024278]. Students reported how met their needs were. Estimating the importance each student gives a need requires a different measure.
+
+G285 · Narrows. This diary supplies descriptive trait associations and leaves personal need weights unresolved. Keep each comparison with its source-matched calibration and report Agreeableness separately. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-TRC1-needs-row.md).
+
+### S15-W11-TRC2-general
+
+How do the trait associations change after the shared diary factor is removed?
+
+**Method.** Estimate rank correlations between baseline traits and each person’s mean rating. Show raw and odd/even reliability-corrected associations, whole-person 95% bootstrap intervals and shuffled-trait controls. A care-related act is a descriptive proxy only. Tables include the factor loadings and trait–factor correlations.
+
+At the calibrated margins, 0 of eight nominal operator readings changed after adjustment. These are descriptions. The factor used all 23 measured marks and the separate calibration used 20. Original / Competence reliability = 0.843291375202789 [0.8199817742821485, 0.8643118277024278]. This component can mix mood, response style and common experiences during the term. A residual correlation does not identify one mechanism.
+
+G285 · Narrows. This diary supplies descriptive trait associations and leaves personal need weights unresolved. Keep each comparison with its source-matched calibration and report Agreeableness separately. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-TRC2-general.md).
 
 ### S15-W11-TRS1-rehearsal
 
-Is conscientiousness closest to purpose among the traits and scales? The target returned its gate-verified aggregate table from invented rows. This establishes execution only. Agreeableness with purpose = -0.021446709703183298 [-0.09229456003589834, 0.049962478771569306]. Short scales from the same sitting share response tendencies. This roster overlaps the earlier purpose studies. [Method and released figures](docs/exchange/r48/W11-TRS1-rehearsal.md).
+Is conscientiousness closest to purpose among the traits and scales?
+
+**Method.** Register fine, coarse and summary forms before launch. The CPU-only sealed job counts distinct contributors and linked groups inside the boundary, with a floor of eleven.
+
+The target returned its gate-verified aggregate table from invented rows. This establishes execution only. Agreeableness with purpose = -0.021446709703183298 [-0.09229456003589834, 0.049962478771569306]. Short scales from the same sitting share response tendencies. This roster overlaps the earlier purpose studies. [Method and released figures](docs/exchange/r48/W11-TRS1-rehearsal.md).
 
 ### S15-W11-TRS1-research
 
-Is conscientiousness closest to purpose among the traits and scales? The research job returned native code 12. It released no table, estimate, interval, analytical count or shuffle rate. The same form is not retried. Short scales from the same sitting share response tendencies. This roster overlaps the earlier purpose studies. [Method and released figures](docs/exchange/r48/W11-TRS1-research.md).
+Is conscientiousness closest to purpose among the traits and scales?
+
+**Method.** Register fine, coarse and summary forms before launch. The CPU-only sealed job counts distinct contributors and linked groups inside the boundary, with a floor of eleven.
+
+The research job returned native code 12. It released no table, estimate, interval, analytical count or shuffle rate. The same form is not retried. Short scales from the same sitting share response tendencies. This roster overlaps the earlier purpose studies. [Method and released figures](docs/exchange/r48/W11-TRS1-research.md).
 <!-- End Round 42 released units -->
