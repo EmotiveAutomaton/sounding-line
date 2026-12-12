@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0062-worried-person-bound",
+  "attempt": "NUL12-LAT2-0062-worried-person-bound",
+  "completed": "2026-12-12T10:30:50.052160+00:00",
+  "terminal_sha256": "f630983d6bb5185fd517171767d8aba3d76f64bd19621dfc644e7adc5017ba70",
+  "cost_cpu_seconds": 12.390625,
+  "aggregate": {
+    "parent": "LAT2-split-0062",
+    "mark": "worried",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 596,
+          "n_cells": 1706,
+          "n_kinds": 6,
+          "n_occasions": 11473,
+          "n_ordered_pairs": 2018,
+          "n_people": 321,
+          "n_people_two_kinds": 274,
+          "n_people_used": 269,
+          "n_rows": 11473
+        },
+        "scored_shuffles": 2000,
+        "crossed": 2000,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "unit": "HLF3-LAT2-0076-energy-person-bound",
+  "attempt": "HLF3-LAT2-0076-energy-person-bound",
+  "completed": "2026-12-12T10:26:49.765643+00:00",
+  "terminal_sha256": "fd70f88d20c5d1b555545e018501623f11020bfa7214473f9ada1a4a36e98852",
+  "cost_cpu_seconds": 1.96875,
+  "aggregate": {
+    "parent": "LAT2-split-0076",
+    "mark": "energy",
+    "reading": "person_bound",
+    "panels": {
+      "0": {
+        "status": "descriptive below support floor",
+        "reason": "fewer than 100 people with usable cell pairs (85)",
+        "counts": {
+          "n_cell_pairs": 225,
+          "n_cells": 505,
+          "n_kinds": 4,
+          "n_occasions": 5607,
+          "n_ordered_pairs": 534,
+          "n_people": 86,
+          "n_people_two_kinds": 85,
+          "n_people_used": 85,
+          "n_rows": 5607
+        },
+        "scored_shuffles": 0,
+        "crossed": 0,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      },
+      "1": {
+        "status": "descriptive below support floor",
+        "reason": "fewer than 100 people with usable cell pairs (85)",
+        "counts": {
+          "n_cell_pairs": 217,
+          "n_cells": 499,
+          "n_kinds": 4,
+          "n_occasions": 5528,
+          "n_ordered_pairs": 509,
+          "n_people": 88,
+          "n_people_two_kinds": 86,
+          "n_people_used": 85,
+          "n_rows": 5528
+        },
+        "scored_shuffles": 0,
+        "crossed": 0,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      }
+    }
+  }
+}

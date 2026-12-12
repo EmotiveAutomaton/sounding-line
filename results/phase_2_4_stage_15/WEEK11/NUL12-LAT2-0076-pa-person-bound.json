@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0076-pa-person-bound",
+  "attempt": "NUL12-LAT2-0076-pa-person-bound",
+  "completed": "2026-12-12T10:27:18.926650+00:00",
+  "terminal_sha256": "a3abd90aabe0104ea2397c0be9ccd8a6ace0bd60db82e5bd846bc7f61b94bd10",
+  "cost_cpu_seconds": 9.515625,
+  "aggregate": {
+    "parent": "LAT2-split-0076",
+    "mark": "pa",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 442,
+          "n_cells": 1004,
+          "n_kinds": 4,
+          "n_occasions": 11135,
+          "n_ordered_pairs": 1043,
+          "n_people": 174,
+          "n_people_two_kinds": 171,
+          "n_people_used": 170,
+          "n_rows": 11135
+        },
+        "scored_shuffles": 2000,
+        "crossed": 1999,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}

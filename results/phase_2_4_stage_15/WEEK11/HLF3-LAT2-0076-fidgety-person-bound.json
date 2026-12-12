@@ -1,0 +1,52 @@
+{
+  "unit": "HLF3-LAT2-0076-fidgety-person-bound",
+  "attempt": "HLF3-LAT2-0076-fidgety-person-bound",
+  "completed": "2026-12-12T10:26:58.290384+00:00",
+  "terminal_sha256": "fedcf77b85c7de39502560f314d1a6ee69f525a59a746691f80cf2c403e2c681",
+  "cost_cpu_seconds": 1.96875,
+  "aggregate": {
+    "parent": "LAT2-split-0076",
+    "mark": "fidgety",
+    "reading": "person_bound",
+    "panels": {
+      "0": {
+        "status": "descriptive below support floor",
+        "reason": "fewer than 100 people with usable cell pairs (85)",
+        "counts": {
+          "n_cell_pairs": 225,
+          "n_cells": 505,
+          "n_kinds": 4,
+          "n_occasions": 5607,
+          "n_ordered_pairs": 534,
+          "n_people": 86,
+          "n_people_two_kinds": 85,
+          "n_people_used": 85,
+          "n_rows": 5607
+        },
+        "scored_shuffles": 0,
+        "crossed": 0,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      },
+      "1": {
+        "status": "descriptive below support floor",
+        "reason": "fewer than 100 people with usable cell pairs (85)",
+        "counts": {
+          "n_cell_pairs": 217,
+          "n_cells": 499,
+          "n_kinds": 4,
+          "n_occasions": 5528,
+          "n_ordered_pairs": 509,
+          "n_people": 88,
+          "n_people_two_kinds": 86,
+          "n_people_used": 85,
+          "n_rows": 5528
+        },
+        "scored_shuffles": 0,
+        "crossed": 0,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      }
+    }
+  }
+}

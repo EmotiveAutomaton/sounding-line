@@ -1,0 +1,52 @@
+{
+  "unit": "HLF3-LAT2-0062-lively-person-bound",
+  "attempt": "HLF3-LAT2-0062-lively-person-bound",
+  "completed": "2026-12-12T10:30:09.969902+00:00",
+  "terminal_sha256": "4cbf81ad004fa1548566899e3b7ed1c4e05d368a4eda06ce4aa10b3dc25fc646",
+  "cost_cpu_seconds": 3.09375,
+  "aggregate": {
+    "parent": "LAT2-split-0062",
+    "mark": "lively",
+    "reading": "person_bound",
+    "panels": {
+      "0": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 302,
+          "n_cells": 870,
+          "n_kinds": 6,
+          "n_occasions": 5626,
+          "n_ordered_pairs": 1062,
+          "n_people": 161,
+          "n_people_two_kinds": 140,
+          "n_people_used": 137,
+          "n_rows": 5626
+        },
+        "scored_shuffles": 200,
+        "crossed": 200,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      },
+      "1": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 294,
+          "n_cells": 836,
+          "n_kinds": 6,
+          "n_occasions": 5846,
+          "n_ordered_pairs": 956,
+          "n_people": 160,
+          "n_people_two_kinds": 134,
+          "n_people_used": 132,
+          "n_rows": 5846
+        },
+        "scored_shuffles": 200,
+        "crossed": 200,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      }
+    }
+  }
+}

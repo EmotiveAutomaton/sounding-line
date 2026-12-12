@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0076-want-other-people-person-bound",
+  "attempt": "NUL12-LAT2-0076-want-other-people-person-bound",
+  "completed": "2026-12-12T10:27:27.580444+00:00",
+  "terminal_sha256": "c388cb470016876565dfdbbb64ac07cffa7b52f080671b9dd7a897ddda62186a",
+  "cost_cpu_seconds": 9.5,
+  "aggregate": {
+    "parent": "LAT2-split-0076",
+    "mark": "want_other_people",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 442,
+          "n_cells": 1004,
+          "n_kinds": 4,
+          "n_occasions": 11135,
+          "n_ordered_pairs": 1043,
+          "n_people": 174,
+          "n_people_two_kinds": 171,
+          "n_people_used": 170,
+          "n_rows": 11135
+        },
+        "scored_shuffles": 2000,
+        "crossed": 1994,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}

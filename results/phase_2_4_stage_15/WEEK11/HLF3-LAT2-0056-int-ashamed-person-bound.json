@@ -1,0 +1,52 @@
+{
+  "unit": "HLF3-LAT2-0056-int-ashamed-person-bound",
+  "attempt": "HLF3-LAT2-0056-int-ashamed-person-bound",
+  "completed": "2026-12-12T10:27:32.370800+00:00",
+  "terminal_sha256": "534f629c7e932691acee504f1d0b884359fe3f97fee6172163852b78616443c4",
+  "cost_cpu_seconds": 3.25,
+  "aggregate": {
+    "parent": "LAT2-split-0056",
+    "mark": "int_ashamed",
+    "reading": "person_bound",
+    "panels": {
+      "0": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 378,
+          "n_cells": 820,
+          "n_kinds": 3,
+          "n_occasions": 8771,
+          "n_ordered_pairs": 733,
+          "n_people": 159,
+          "n_people_two_kinds": 148,
+          "n_people_used": 147,
+          "n_rows": 8771
+        },
+        "scored_shuffles": 200,
+        "crossed": 178,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      },
+      "1": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 389,
+          "n_cells": 840,
+          "n_kinds": 3,
+          "n_occasions": 9263,
+          "n_ordered_pairs": 742,
+          "n_people": 164,
+          "n_people_two_kinds": 154,
+          "n_people_used": 149,
+          "n_rows": 9263
+        },
+        "scored_shuffles": 200,
+        "crossed": 192,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      }
+    }
+  }
+}

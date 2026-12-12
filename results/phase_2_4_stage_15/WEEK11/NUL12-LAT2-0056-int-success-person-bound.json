@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0056-int-success-person-bound",
+  "attempt": "NUL12-LAT2-0056-int-success-person-bound",
+  "completed": "2026-12-12T10:28:57.230104+00:00",
+  "terminal_sha256": "6458a6846c9606c8b687f87766bd1250e31413bd01f4d31ebec5ea2fac7a0767",
+  "cost_cpu_seconds": 15.0625,
+  "aggregate": {
+    "parent": "LAT2-split-0056",
+    "mark": "int_success",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 767,
+          "n_cells": 1660,
+          "n_kinds": 3,
+          "n_occasions": 18034,
+          "n_ordered_pairs": 1475,
+          "n_people": 323,
+          "n_people_two_kinds": 302,
+          "n_people_used": 296,
+          "n_rows": 18034
+        },
+        "scored_shuffles": 2000,
+        "crossed": 2000,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}

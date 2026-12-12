@@ -98,6 +98,14 @@ Use one daily opportunity, the observed answer cuts and the source’s missing-d
 
 [Report and table](../../../docs/exchange/r48/W11-CAL4-RGE1-0072.md) · [Dated return](CAL4-RGE1-0072.json)
 
+### S15-W11-CAL4-TRC1-0056
+
+Can diary 0056 distinguish Neuroticism’s associations with fear, sadness and stress? Each directional comparison has its own null and recovery check. The aggregate record gives both rates and the empirical reading.
+
+Use the observed item response distributions and masks. For each direction take the larger of 0.05 and the raw and corrected null 95th percentiles. Retain independent world counts and score the earlier empirical pairs. The two calibrations are marginal. Their simulated trait slots are independent. The two empirical comparisons share one baseline score.
+
+[Report and table](../../../docs/exchange/r48/W11-CAL4-TRC1-0056.md) · [Dated return](CAL4-TRC1-0056.json)
+
 ### S15-W11-CAL4-TRC1-0057
 
 At this diary’s response frequencies, which trait comparisons can recover a known difference? On the original table, the smallest planted difference was recovered in fewer than half the worlds for all eight directional comparisons. The four-need ranking and the full 23-mark factor have no dedicated source-shaped calibration.
@@ -185,6 +193,206 @@ Does the six-lag shorter-memory reading recur in both halves of the players? The
 Divide whole players by the first byte of SHA-256 of their original person key modulo two. Retain each player’s eligible plays. Use 200 within-play shuffles per half. Keep the original play parity, learning rate, six lags, start index and 2,000 person bootstraps. The comparison reuses the same players and game. It tests the six-lag observation window.
 
 [Report and table](../../../docs/exchange/r48/W11-HLF3-GEN2-K6-shorter-memory.md) · [Dated return](HLF3-GEN2-K6-shorter-memory.json)
+
+### S15-W11-HLF3-LAT2-0056-int-anxious-person-bound
+
+Does the person_bound reading for int_anxious recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-anxious-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-anxious-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-ashamed-person-bound
+
+Does the person_bound reading for int_ashamed recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-ashamed-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-ashamed-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-enthusiastic-person-bound
+
+Does the person_bound reading for int_enthusiastic recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-enthusiastic-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-enthusiastic-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-envious-person-bound
+
+Does the person_bound reading for int_envious recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-envious-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-envious-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-insecure-person-bound
+
+Does the person_bound reading for int_insecure recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-insecure-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-insecure-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-pleasure-person-bound
+
+Does the person_bound reading for int_pleasure recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-pleasure-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-pleasure-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-proud-person-bound
+
+Does the person_bound reading for int_proud recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-proud-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-proud-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-relaxed-person-bound
+
+Does the person_bound reading for int_relaxed recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-relaxed-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-relaxed-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-sad-person-bound
+
+Does the person_bound reading for int_sad recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-sad-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-sad-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-success-person-bound
+
+Does the person_bound reading for int_success recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-success-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-success-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0056-int-superior-person-bound
+
+Does the person_bound reading for int_superior recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0056-int-superior-person-bound.md) · [Dated return](HLF3-LAT2-0056-int-superior-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-afraid-person-bound
+
+Does the person_bound reading for afraid recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-afraid-person-bound.md) · [Dated return](HLF3-LAT2-0062-afraid-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-angry-person-bound
+
+Does the person_bound reading for angry recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-angry-person-bound.md) · [Dated return](HLF3-LAT2-0062-angry-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-balanced-person-bound
+
+Does the person_bound reading for balanced recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-balanced-person-bound.md) · [Dated return](HLF3-LAT2-0062-balanced-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-cheerful-person-bound
+
+Does the person_bound reading for cheerful recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-cheerful-person-bound.md) · [Dated return](HLF3-LAT2-0062-cheerful-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-exhausted-person-bound
+
+Does the person_bound reading for exhausted recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-exhausted-person-bound.md) · [Dated return](HLF3-LAT2-0062-exhausted-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-happy-person-bound
+
+Does the person_bound reading for happy recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-happy-person-bound.md) · [Dated return](HLF3-LAT2-0062-happy-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-lively-person-bound
+
+Does the person_bound reading for lively recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-lively-person-bound.md) · [Dated return](HLF3-LAT2-0062-lively-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-relaxed-person-bound
+
+Does the person_bound reading for relaxed recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-relaxed-person-bound.md) · [Dated return](HLF3-LAT2-0062-relaxed-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-sad-person-bound
+
+Does the person_bound reading for sad recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-sad-person-bound.md) · [Dated return](HLF3-LAT2-0062-sad-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0062-worried-person-bound
+
+Does the person_bound reading for worried recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0062-worried-person-bound.md) · [Dated return](HLF3-LAT2-0062-worried-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0076-energy-person-bound
+
+Does the person_bound reading for energy recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0076-energy-person-bound.md) · [Dated return](HLF3-LAT2-0076-energy-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0076-fidgety-person-bound
+
+Does the person_bound reading for fidgety recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0076-fidgety-person-bound.md) · [Dated return](HLF3-LAT2-0076-fidgety-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0076-pa-person-bound
+
+Does the person_bound reading for pa recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0076-pa-person-bound.md) · [Dated return](HLF3-LAT2-0076-pa-person-bound.json)
+
+### S15-W11-HLF3-LAT2-0076-want-other-people-person-bound
+
+Does the person_bound reading for want_other_people recur in both participant halves? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Split by the SHA-256 hash of the provider person key and carry all that person's prompts together. Use 200 within-person shuffles per half. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0076-want-other-people-person-bound.md) · [Dated return](HLF3-LAT2-0076-want-other-people-person-bound.json)
 
 ### S15-W11-LAT2-cells-0010
 
@@ -281,6 +489,206 @@ Does the six-lag shorter-memory reading survive 2,000 within-play shuffles? The 
 First reproduce the original fit and its 200 shuffles. Run the same operator with 2,000 shuffles and check that every observed weight and interval matches the parent. Keep the original play parity, learning rate, six lags, start index and 2,000 person bootstraps. The comparison reuses the same players and game. It tests the six-lag observation window.
 
 [Report and table](../../../docs/exchange/r48/W11-NUL12-GEN2-K6-shorter-memory.md) · [Dated return](NUL12-GEN2-K6-shorter-memory.json)
+
+### S15-W11-NUL12-LAT2-0056-int-anxious-person-bound
+
+Does the person_bound reading for int_anxious recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-anxious-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-anxious-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-ashamed-person-bound
+
+Does the person_bound reading for int_ashamed recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-ashamed-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-ashamed-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-enthusiastic-person-bound
+
+Does the person_bound reading for int_enthusiastic recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-enthusiastic-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-enthusiastic-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-envious-person-bound
+
+Does the person_bound reading for int_envious recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-envious-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-envious-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-insecure-person-bound
+
+Does the person_bound reading for int_insecure recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-insecure-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-insecure-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-pleasure-person-bound
+
+Does the person_bound reading for int_pleasure recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-pleasure-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-pleasure-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-proud-person-bound
+
+Does the person_bound reading for int_proud recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-proud-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-proud-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-relaxed-person-bound
+
+Does the person_bound reading for int_relaxed recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-relaxed-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-relaxed-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-sad-person-bound
+
+Does the person_bound reading for int_sad recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-sad-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-sad-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-success-person-bound
+
+Does the person_bound reading for int_success recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-success-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-success-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0056-int-superior-person-bound
+
+Does the person_bound reading for int_superior recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0056-int-superior-person-bound.md) · [Dated return](NUL12-LAT2-0056-int-superior-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-afraid-person-bound
+
+Does the person_bound reading for afraid recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-afraid-person-bound.md) · [Dated return](NUL12-LAT2-0062-afraid-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-angry-person-bound
+
+Does the person_bound reading for angry recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-angry-person-bound.md) · [Dated return](NUL12-LAT2-0062-angry-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-balanced-person-bound
+
+Does the person_bound reading for balanced recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-balanced-person-bound.md) · [Dated return](NUL12-LAT2-0062-balanced-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-cheerful-person-bound
+
+Does the person_bound reading for cheerful recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-cheerful-person-bound.md) · [Dated return](NUL12-LAT2-0062-cheerful-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-exhausted-person-bound
+
+Does the person_bound reading for exhausted recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-exhausted-person-bound.md) · [Dated return](NUL12-LAT2-0062-exhausted-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-happy-person-bound
+
+Does the person_bound reading for happy recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-happy-person-bound.md) · [Dated return](NUL12-LAT2-0062-happy-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-lively-person-bound
+
+Does the person_bound reading for lively recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-lively-person-bound.md) · [Dated return](NUL12-LAT2-0062-lively-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-relaxed-person-bound
+
+Does the person_bound reading for relaxed recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-relaxed-person-bound.md) · [Dated return](NUL12-LAT2-0062-relaxed-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-sad-person-bound
+
+Does the person_bound reading for sad recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-sad-person-bound.md) · [Dated return](NUL12-LAT2-0062-sad-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0062-worried-person-bound
+
+Does the person_bound reading for worried recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. Use prompt-level place and feelings. Keep evening appraisals on their own form. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0062-worried-person-bound.md) · [Dated return](NUL12-LAT2-0062-worried-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0076-energy-person-bound
+
+Does the person_bound reading for energy recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0076-energy-person-bound.md) · [Dated return](NUL12-LAT2-0076-energy-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0076-fidgety-person-bound
+
+Does the person_bound reading for fidgety recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0076-fidgety-person-bound.md) · [Dated return](NUL12-LAT2-0076-fidgety-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0076-pa-person-bound
+
+Does the person_bound reading for pa recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0076-pa-person-bound.md) · [Dated return](NUL12-LAT2-0076-pa-person-bound.json)
+
+### S15-W11-NUL12-LAT2-0076-want-other-people-person-bound
+
+Does the person_bound reading for want_other_people recur with 2,000 setting shuffles? Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description.
+
+Extend the within-person setting shuffle to 2,000. Verify that the empirical counts, estimates and bootstrap intervals reproduce the parent. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents.
+
+[Report and table](../../../docs/exchange/r48/W11-NUL12-LAT2-0076-want-other-people-person-bound.md) · [Dated return](NUL12-LAT2-0076-want-other-people-person-bound.json)
 
 ### S15-W11-PSL1-ends
 

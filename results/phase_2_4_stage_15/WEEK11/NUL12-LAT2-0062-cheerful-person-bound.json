@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0062-cheerful-person-bound",
+  "attempt": "NUL12-LAT2-0062-cheerful-person-bound",
+  "completed": "2026-12-12T10:29:38.203515+00:00",
+  "terminal_sha256": "2b132f476b9e07df95544bae3874741532e46cc5845188ce6e19caec07a55de3",
+  "cost_cpu_seconds": 12.328125,
+  "aggregate": {
+    "parent": "LAT2-split-0062",
+    "mark": "cheerful",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 596,
+          "n_cells": 1706,
+          "n_kinds": 6,
+          "n_occasions": 11471,
+          "n_ordered_pairs": 2018,
+          "n_people": 321,
+          "n_people_two_kinds": 274,
+          "n_people_used": 269,
+          "n_rows": 11471
+        },
+        "scored_shuffles": 2000,
+        "crossed": 2000,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}

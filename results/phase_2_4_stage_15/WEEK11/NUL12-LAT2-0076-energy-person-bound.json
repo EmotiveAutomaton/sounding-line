@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0076-energy-person-bound",
+  "attempt": "NUL12-LAT2-0076-energy-person-bound",
+  "completed": "2026-12-12T10:27:02.062347+00:00",
+  "terminal_sha256": "74d1f8c05d627520f53902de66a7c91f94237270ed6ebca7b4cf483f726ea287",
+  "cost_cpu_seconds": 9.796875,
+  "aggregate": {
+    "parent": "LAT2-split-0076",
+    "mark": "energy",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 442,
+          "n_cells": 1004,
+          "n_kinds": 4,
+          "n_occasions": 11135,
+          "n_ordered_pairs": 1043,
+          "n_people": 174,
+          "n_people_two_kinds": 171,
+          "n_people_used": 170,
+          "n_rows": 11135
+        },
+        "scored_shuffles": 2000,
+        "crossed": 1983,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}

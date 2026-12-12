@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0062-lively-person-bound",
+  "attempt": "NUL12-LAT2-0062-lively-person-bound",
+  "completed": "2026-12-12T10:30:24.312093+00:00",
+  "terminal_sha256": "d0224c6fcef895a053087000a18c7c8daa92496c82adacc1cac913ae748d6897",
+  "cost_cpu_seconds": 13.09375,
+  "aggregate": {
+    "parent": "LAT2-split-0062",
+    "mark": "lively",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 596,
+          "n_cells": 1706,
+          "n_kinds": 6,
+          "n_occasions": 11472,
+          "n_ordered_pairs": 2018,
+          "n_people": 321,
+          "n_people_two_kinds": 274,
+          "n_people_used": 269,
+          "n_rows": 11472
+        },
+        "scored_shuffles": 2000,
+        "crossed": 2000,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}

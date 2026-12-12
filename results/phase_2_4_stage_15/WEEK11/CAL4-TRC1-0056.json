@@ -1,0 +1,567 @@
+{
+  "unit": "CAL4-TRC1-0056",
+  "attempt": "CAL4-TRC1-0056",
+  "completed": "2026-12-12T10:30:46.996491+00:00",
+  "terminal_sha256": "291d8ac3ecd239f7679240c5a507bcd4279e8dd2c0a62b9d972695f63f605990",
+  "cost_cpu_seconds": 238.609375,
+  "aggregate": {
+    "diff_sha256": "5fda04574cab575a6becaeff8f5929134c2c500b4cb01ae511631658286719a7",
+    "limit": "The two calibrations are marginal. Their simulated trait slots are independent. The two empirical comparisons share one baseline score.",
+    "margins": [
+      0.1690199762345197,
+      0.14184368973707237,
+      0.1380558365434348,
+      0.11904002406467587
+    ],
+    "pairs": [
+      "FEAR minus Stress",
+      "Stress minus FEAR",
+      "SADNESS minus Stress",
+      "Stress minus SADNESS"
+    ],
+    "people": 311,
+    "prompts": 11478,
+    "unit": "CAL4-TRC1-0056",
+    "worlds": [
+      {
+        "counts": {
+          "met": 1,
+          "missed": 13,
+          "undecided": 6,
+          "void": 0
+        },
+        "pair_index": 0,
+        "world": "NONE",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 1,
+          "missed": 3,
+          "undecided": 15,
+          "void": 1
+        },
+        "pair_index": 1,
+        "world": "NONE",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 1,
+          "missed": 3,
+          "undecided": 15,
+          "void": 1
+        },
+        "pair_index": 2,
+        "world": "NONE",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 5,
+          "undecided": 14,
+          "void": 1
+        },
+        "pair_index": 3,
+        "world": "NONE",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 9,
+          "undecided": 10,
+          "void": 1
+        },
+        "pair_index": 0,
+        "world": "HALO",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 7,
+          "undecided": 12,
+          "void": 1
+        },
+        "pair_index": 1,
+        "world": "HALO",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 9,
+          "undecided": 11,
+          "void": 0
+        },
+        "pair_index": 2,
+        "world": "HALO",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 6,
+          "undecided": 14,
+          "void": 0
+        },
+        "pair_index": 3,
+        "world": "HALO",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 19,
+          "undecided": 0,
+          "void": 1
+        },
+        "pair_index": 0,
+        "world": "NEED",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 19,
+          "missed": 0,
+          "undecided": 0,
+          "void": 1
+        },
+        "pair_index": 1,
+        "world": "NEED",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 20,
+          "undecided": 0,
+          "void": 0
+        },
+        "pair_index": 2,
+        "world": "NEED",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 19,
+          "missed": 0,
+          "undecided": 1,
+          "void": 0
+        },
+        "pair_index": 3,
+        "world": "NEED",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 15,
+          "missed": 0,
+          "undecided": 5,
+          "void": 0
+        },
+        "pair_index": 0,
+        "world": "FEEL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 20,
+          "undecided": 0,
+          "void": 0
+        },
+        "pair_index": 1,
+        "world": "FEEL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 16,
+          "missed": 0,
+          "undecided": 3,
+          "void": 1
+        },
+        "pair_index": 2,
+        "world": "FEEL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 18,
+          "undecided": 1,
+          "void": 1
+        },
+        "pair_index": 3,
+        "world": "FEEL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 9,
+          "undecided": 9,
+          "void": 2
+        },
+        "pair_index": 0,
+        "world": "EQUAL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 6,
+          "undecided": 13,
+          "void": 1
+        },
+        "pair_index": 1,
+        "world": "EQUAL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 4,
+          "undecided": 15,
+          "void": 1
+        },
+        "pair_index": 2,
+        "world": "EQUAL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 3,
+          "undecided": 16,
+          "void": 1
+        },
+        "pair_index": 3,
+        "world": "EQUAL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 18,
+          "undecided": 1,
+          "void": 1
+        },
+        "pair_index": 0,
+        "world": "NEED_small",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 8,
+          "missed": 0,
+          "undecided": 11,
+          "void": 1
+        },
+        "pair_index": 1,
+        "world": "NEED_small",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 16,
+          "undecided": 3,
+          "void": 1
+        },
+        "pair_index": 2,
+        "world": "NEED_small",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 7,
+          "missed": 0,
+          "undecided": 13,
+          "void": 0
+        },
+        "pair_index": 3,
+        "world": "NEED_small",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 8,
+          "missed": 0,
+          "undecided": 12,
+          "void": 0
+        },
+        "pair_index": 0,
+        "world": "FEEL_small",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 17,
+          "undecided": 1,
+          "void": 2
+        },
+        "pair_index": 1,
+        "world": "FEEL_small",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 7,
+          "missed": 1,
+          "undecided": 12,
+          "void": 0
+        },
+        "pair_index": 2,
+        "world": "FEEL_small",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 16,
+          "undecided": 3,
+          "void": 1
+        },
+        "pair_index": 3,
+        "world": "FEEL_small",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 16,
+          "missed": 0,
+          "undecided": 3,
+          "void": 1
+        },
+        "pair_index": 0,
+        "world": "HALO+FEEL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 19,
+          "undecided": 0,
+          "void": 1
+        },
+        "pair_index": 1,
+        "world": "HALO+FEEL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 15,
+          "missed": 0,
+          "undecided": 4,
+          "void": 1
+        },
+        "pair_index": 2,
+        "world": "HALO+FEEL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 19,
+          "undecided": 1,
+          "void": 0
+        },
+        "pair_index": 3,
+        "world": "HALO+FEEL",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 20,
+          "undecided": 0,
+          "void": 0
+        },
+        "pair_index": 0,
+        "world": "SHARED",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 20,
+          "undecided": 0,
+          "void": 0
+        },
+        "pair_index": 1,
+        "world": "SHARED",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 20,
+          "undecided": 0,
+          "void": 0
+        },
+        "pair_index": 2,
+        "world": "SHARED",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 20,
+          "undecided": 0,
+          "void": 0
+        },
+        "pair_index": 3,
+        "world": "SHARED",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 14,
+          "undecided": 6,
+          "void": 0
+        },
+        "pair_index": 0,
+        "world": "NEED_tiny",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 2,
+          "missed": 2,
+          "undecided": 13,
+          "void": 3
+        },
+        "pair_index": 1,
+        "world": "NEED_tiny",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 12,
+          "undecided": 7,
+          "void": 1
+        },
+        "pair_index": 2,
+        "world": "NEED_tiny",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 3,
+          "undecided": 17,
+          "void": 0
+        },
+        "pair_index": 3,
+        "world": "NEED_tiny",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 2,
+          "missed": 2,
+          "undecided": 16,
+          "void": 0
+        },
+        "pair_index": 0,
+        "world": "FEEL_tiny",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 15,
+          "undecided": 4,
+          "void": 1
+        },
+        "pair_index": 1,
+        "world": "FEEL_tiny",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 2,
+          "undecided": 18,
+          "void": 0
+        },
+        "pair_index": 2,
+        "world": "FEEL_tiny",
+        "worlds": 20
+      },
+      {
+        "counts": {
+          "met": 0,
+          "missed": 7,
+          "undecided": 13,
+          "void": 0
+        },
+        "pair_index": 3,
+        "world": "FEEL_tiny",
+        "worlds": 20
+      }
+    ],
+    "empirical_readings": [
+      {
+        "pair": "FEAR minus Stress",
+        "margin": 0.1690199762345197,
+        "max_null_rate": 0.05,
+        "smallest_plant_rate": 0.1,
+        "raw_reading": {
+          "verdict": "met",
+          "reason": "interval above 0 and estimate at least 0.16902",
+          "shuffle_met": 0
+        },
+        "qualified": false,
+        "reading": "descriptive"
+      },
+      {
+        "pair": "Stress minus FEAR",
+        "margin": 0.14184368973707237,
+        "max_null_rate": 0.05,
+        "smallest_plant_rate": 0.1,
+        "raw_reading": {
+          "verdict": "missed",
+          "reason": "interval high end below 0.141844",
+          "shuffle_met": 0
+        },
+        "qualified": false,
+        "reading": "descriptive"
+      },
+      {
+        "pair": "SADNESS minus Stress",
+        "margin": 0.1380558365434348,
+        "max_null_rate": 0.05,
+        "smallest_plant_rate": 0.0,
+        "raw_reading": {
+          "verdict": "undecided",
+          "reason": "interval reaches across the margin",
+          "shuffle_met": 2
+        },
+        "qualified": false,
+        "reading": "descriptive"
+      },
+      {
+        "pair": "Stress minus SADNESS",
+        "margin": 0.11904002406467587,
+        "max_null_rate": 0.0,
+        "smallest_plant_rate": 0.0,
+        "raw_reading": {
+          "verdict": "missed",
+          "reason": "interval high end below 0.11904",
+          "shuffle_met": 6
+        },
+        "qualified": false,
+        "reading": "descriptive"
+      }
+    ],
+    "parent_terminal": "8f29ccd4ccdafea72728fe9aa1e813dd4d769c246d4e4a6fa0ec92dc7a316d22"
+  }
+}

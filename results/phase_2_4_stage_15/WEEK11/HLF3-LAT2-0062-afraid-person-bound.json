@@ -1,0 +1,52 @@
+{
+  "unit": "HLF3-LAT2-0062-afraid-person-bound",
+  "attempt": "HLF3-LAT2-0062-afraid-person-bound",
+  "completed": "2026-12-12T10:28:58.184998+00:00",
+  "terminal_sha256": "901e6e06e9360e43c0fa1acc30ad484807d61edefe2d183f4ba280e17d1d12fe",
+  "cost_cpu_seconds": 3.140625,
+  "aggregate": {
+    "parent": "LAT2-split-0062",
+    "mark": "afraid",
+    "reading": "person_bound",
+    "panels": {
+      "0": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 302,
+          "n_cells": 870,
+          "n_kinds": 6,
+          "n_occasions": 5626,
+          "n_ordered_pairs": 1062,
+          "n_people": 161,
+          "n_people_two_kinds": 140,
+          "n_people_used": 137,
+          "n_rows": 5626
+        },
+        "scored_shuffles": 200,
+        "crossed": 200,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      },
+      "1": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 294,
+          "n_cells": 836,
+          "n_kinds": 6,
+          "n_occasions": 5846,
+          "n_ordered_pairs": 956,
+          "n_people": 160,
+          "n_people_two_kinds": 134,
+          "n_people_used": 132,
+          "n_rows": 5846
+        },
+        "scored_shuffles": 200,
+        "crossed": 200,
+        "requested_shuffles": 200,
+        "margin": 0.45
+      }
+    }
+  }
+}

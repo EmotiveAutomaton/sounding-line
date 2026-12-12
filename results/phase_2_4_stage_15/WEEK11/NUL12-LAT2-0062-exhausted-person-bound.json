@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0062-exhausted-person-bound",
+  "attempt": "NUL12-LAT2-0062-exhausted-person-bound",
+  "completed": "2026-12-12T10:29:46.738462+00:00",
+  "terminal_sha256": "16e850d01c5060e08006f9795400e9d5b6e6e18c501655a03f789374fd57f21c",
+  "cost_cpu_seconds": 12.703125,
+  "aggregate": {
+    "parent": "LAT2-split-0062",
+    "mark": "exhausted",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 597,
+          "n_cells": 1709,
+          "n_kinds": 6,
+          "n_occasions": 11478,
+          "n_ordered_pairs": 2020,
+          "n_people": 321,
+          "n_people_two_kinds": 275,
+          "n_people_used": 270,
+          "n_rows": 11478
+        },
+        "scored_shuffles": 2000,
+        "crossed": 2000,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}

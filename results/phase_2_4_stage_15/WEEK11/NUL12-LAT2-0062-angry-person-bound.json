@@ -1,0 +1,33 @@
+{
+  "unit": "NUL12-LAT2-0062-angry-person-bound",
+  "attempt": "NUL12-LAT2-0062-angry-person-bound",
+  "completed": "2026-12-12T10:29:20.896288+00:00",
+  "terminal_sha256": "e99cffee38c60606f62809b940c39997b7559c45d1c6d35b563c271222866b64",
+  "cost_cpu_seconds": 12.375,
+  "aggregate": {
+    "parent": "LAT2-split-0062",
+    "mark": "angry",
+    "reading": "person_bound",
+    "panels": {
+      "full": {
+        "status": "met",
+        "reason": "share interval below 0.45",
+        "counts": {
+          "n_cell_pairs": 596,
+          "n_cells": 1706,
+          "n_kinds": 6,
+          "n_occasions": 11474,
+          "n_ordered_pairs": 2018,
+          "n_people": 321,
+          "n_people_two_kinds": 274,
+          "n_people_used": 269,
+          "n_rows": 11474
+        },
+        "scored_shuffles": 2000,
+        "crossed": 2000,
+        "requested_shuffles": 2000,
+        "margin": 0.45
+      }
+    }
+  }
+}
