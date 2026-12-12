@@ -186,6 +186,14 @@ Divide whole players by the first byte of SHA-256 of their original person key m
 
 [Report and table](../../../docs/exchange/r48/W11-HLF3-GEN2-K6-shorter-memory.md) · [Dated return](HLF3-GEN2-K6-shorter-memory.json)
 
+### S15-W11-LAT2-census
+
+Which diary editions can carry each of the three registered comparisons? Each edition has a separate disposition and reason for each comparison in the aggregate record.
+
+Check the occasion, stored category codes, trait scoring and person join against source documentation. Repeat the census in a fresh process. Counts for ordering are catalogue counts. Each empirical unit must measure its own eligible people, day halves and occasion support.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-census.md) · [Dated return](LAT2-census.json)
+
 ### S15-W11-MNP2-rehearsal
 
 Does the generativity link to purpose grow with mastery? The target returned its gate-verified aggregate table from invented rows. This establishes execution only.
