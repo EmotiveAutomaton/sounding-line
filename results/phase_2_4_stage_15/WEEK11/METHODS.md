@@ -418,6 +418,30 @@ Check the occasion, stored category codes, trait scoring and person join against
 
 [Report and table](../../../docs/exchange/r48/W11-LAT2-census.md) · [Dated return](LAT2-census.json)
 
+### S15-W11-LAT2-pooled-closing
+
+How does each occasion feature relate to each feeling at the next observation? The table reproduces 1036 numerical entries from 6 source reports. Measures retain their original scales.
+
+Select the registered quantities from the filed aggregate tables, identify the diary and original fit, and independently reconstruct every output cell. The 0056 table lacks a separate connection item. The partial and complete-case models use different exclusions. Diary 0060 measures forgiveness on a daily interval. Participants recur across measures, so the counts cannot be added.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-pooled-closing.md) · [Dated return](LAT2-pooled-closing.json)
+
+### S15-W11-LAT2-pooled-setting
+
+How much stable variation in each feeling tracks setting across the diaries? The table reproduces 210 numerical entries from 6 source reports. Measures retain their original scales.
+
+Select the registered quantities from the filed aggregate tables, identify the diary and original fit, and independently reconstruct every output cell. Diary 0014 contributes support counts and descriptive ratings. Its 20 people fall below the 100-person floor for a setting share. Locations, activities and interactions measure different settings. Participants recur across measures, so the counts cannot be added.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-pooled-setting.md) · [Dated return](LAT2-pooled-setting.json)
+
+### S15-W11-LAT2-pooled-trait
+
+How do baseline traits relate to the momentary marks in each diary? The table reproduces 118 numerical entries from 4 source reports. Measures retain their original scales.
+
+Select the registered quantities from the filed aggregate tables, identify the diary and original fit, and independently reconstruct every output cell. Mark wording, available traits and reliability vary by diary. The four directional readings for 0056 remain descriptive under its source-matched calibration. Participants recur across measures, so the counts cannot be added.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-pooled-trait.md) · [Dated return](LAT2-pooled-trait.json)
+
 ### S15-W11-LAT2-split-0014
 
 How much of each feeling's stable person difference depends on the reported setting? well descriptive (fewer than 100 people with usable cell pairs (20)). down descriptive (fewer than 100 people with usable cell pairs (20)). frightened descriptive (fewer than 100 people with usable cell pairs (20)). tense descriptive (fewer than 100 people with usable cell pairs (20)). sleepy descriptive (fewer than 100 people with usable cell pairs (20)). tired descriptive (fewer than 100 people with usable cell pairs (20)). cheerful descriptive (fewer than 100 people with usable cell pairs (20)). relaxed descriptive (fewer than 100 people with usable cell pairs (20)).

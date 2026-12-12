@@ -53,6 +53,9 @@ def directory(member):
 
 
 def downstream(unit):
+    if unit in {"LAT2-pooled-setting", "LAT2-pooled-closing", "LAT2-pooled-trait"}:
+        from . import week11_lat2_pooled
+        return week11_lat2_pooled
     if unit in {"LAT2-cells-0010", "LAT2-cells-0056"}:
         from . import week11_lat2_cells
         return week11_lat2_cells
@@ -199,7 +202,8 @@ def fixture():
             continue
         raise ValueError("Invalid constructed setting route passed")
     return dict(known_route=True, wrong_form_rejected=True, incorrect_code_count_rejected=True, empty_outcomes_rejected=True,
-                trait=downstream("LAT2-cells-0010").fixture(), setting=downstream("LAT2-split-0076").fixture())
+                trait=downstream("LAT2-cells-0010").fixture(), setting=downstream("LAT2-split-0076").fixture(),
+                pooled=downstream("LAT2-pooled-setting").fixture())
 
 
 def run(unit, directory_path, mode):

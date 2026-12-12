@@ -5,6 +5,38 @@ from runners.stage14.common import read
 from tools.week11_reports import field, proof, register
 
 
+def pooled(unit):
+    directory, receipt = proof(unit)
+    data = read(directory / "execute_SUMMARY.json")
+    replay = read(directory / "verify_SUMMARY.json")
+    if not replay["matched"] or replay["source_cells"] != len(data["cells"]):
+        raise ValueError("Pooled table did not reproduce")
+    kind = unit.rsplit("-", 1)[1]
+    question, limit = {
+        "setting": ("How much stable variation in each feeling tracks setting across the diaries?",
+                    "Diary 0014 contributes support counts and descriptive ratings. Its 20 people fall below the 100-person floor for a setting share. Locations, activities and interactions measure different settings."),
+        "closing": ("How does each occasion feature relate to each feeling at the next observation?",
+                    "The 0056 table lacks a separate connection item. The partial and complete-case models use different exclusions. Diary 0060 measures forgiveness on a daily interval."),
+        "trait": ("How do baseline traits relate to the momentary marks in each diary?",
+                  "Mark wording, available traits and reliability vary by diary. The four directional readings for 0056 remain descriptive under its source-matched calibration."),
+    }[kind]
+    rows = []
+    for cell in data["cells"]:
+        row = {k: v for k, v in cell.items() if k not in ("source", "diary")}
+        row["quantity"] = f"{cell['diary']} / {cell['source']} / {cell['quantity']}"
+        rows.append(row)
+    receipt["aggregate"] = data
+    sources = ", ".join("W11-" + source for source in data["source_reports"])
+    register(unit, rows, receipt, dict(
+        question=question, prediction="The commissioned table is descriptive. Keep the estimate, uncertainty and denominator of each source measure together.",
+        source=sources + ".", sample=f"Diaries {', '.join(data['diaries'])}. Each row retains the contributing count and unit from its source.",
+        method="Select the registered quantities from the filed aggregate tables, identify the diary and original fit, and independently reconstruct every output cell.",
+        verdict="Descriptive table across diaries", basis=f"The table reproduces {len(rows)} numerical entries from {len(data['source_reports'])} source reports. Measures retain their original scales.",
+        limit=limit + " Participants recur across measures, so the counts cannot be added.",
+        headline=next((r["quantity"] for r in rows if r["lower"] and r["upper"]), rows[0]["quantity"]),
+        status="verified aggregate reconstruction", withheld="The table includes the defined source estimates and identifies support limits."))
+
+
 def census():
     unit = "LAT2-census"
     directory, receipt = proof(unit)
