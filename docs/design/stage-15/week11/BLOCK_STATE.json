@@ -4209,9 +4209,52 @@
       "plan_sha256": "206f7ebc45b9ba871409416e992a4fe93e739068a6ed47ddc38c8d95d2d0e9e3",
       "held": {},
       "sealed": []
+    },
+    "33": {
+      "armed": "2026-12-12T04:00:51.634168+00:00",
+      "block": 33,
+      "deadline": "2026-12-12T10:00:51.634168+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 300000,
+          "card": "SET5S",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "SET5S",
+            "SET5S-0057",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/SET5S-0057",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/SET5S-0057.json",
+          "review_sha256": "faaad482bea5d8e5d6e626a6c9110d0585ba1340ff5fa3579189a0ede1d3dcdb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5S-0057",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-SET5S-0057.md"
+        }
+      ],
+      "plan_sha256": "8e91e460eabfa84741e1bc33abef5fcdd5e2150d073671d45dd3523acce9d75d",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-11T22:03:25.038192+00:00",
+  "as_of": "2026-12-12T04:05:28.416441+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22598.5625,
@@ -4259,8 +4302,8 @@
   "sealed_calls_used": 4,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 15755.4834936,
-  "week11_slot_minutes_since_open": 2267.9196549333333,
+  "nominal_slot_minutes_since_open": 18651.933926799997,
+  "week11_slot_minutes_since_open": 2629.9759590833332,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
