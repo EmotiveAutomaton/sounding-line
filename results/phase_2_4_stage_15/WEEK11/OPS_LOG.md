@@ -101,3 +101,11 @@ At 08:21 UTC on December 12, the original SET5S worker had checkpointed 104 of 2
 The local LAT2 census passed its four constructed checks. Its frozen review is `87a4dff122bb72e1d853268496b18e550f03b9dc73fc575839634fed4875ec2f`. The first successor for Block 34 passed the dispatcher's review, command and dependency checks. The live filler-only block keeps its scheduled handoff at 10:00 UTC on December 12. [Census registration](../../../docs/design/stage-15/week11/LAT2_CENSUS.md).
 
 The 0010 and 0056 trait adapters passed invented-data checks for person joins, missing scores, reverse scoring, prompt routing and both signed table shapes. Both pairs of original file hashes matched their earlier admissions. These two empirical fits await the verified census and native admission. The census report writer also reproduced the expected 15 status counts on invented metadata.
+
+### December 12 deadline and Blocks 34–36
+
+At 10:03 UTC both Gear 2 dispatchers matched their native identities and held their locks. The diary had advanced from 104 to 109 of 200 shuffles on the original worker. The workstation had 58.0 GiB of available RAM and 35.5 GiB of commit headroom. Spark had 87.4 GiB available and no eligible sealed retry. The completed reservations reconciled, and the watcher delivered the deadline to its registered owner.
+
+Block 34 ran the LAT2 census and independently reproduced all 48 source dispositions. Block 35 completed the six named comparisons in source order. All seven reports and their tables were verified on GitHub. The deadline and nine completion receipts were acknowledged. [Census and source routing](../../../docs/exchange/r48/W11-LAT2-census.md).
+
+Block 36 began at 10:26 UTC with the 0056 source-matched calibration, 25 participant-half controls and 25 extended-shuffle controls. The existing diary continues in a spare slot. The owner wake is joint completion, a registered interrupt or 16:26 UTC on December 12.

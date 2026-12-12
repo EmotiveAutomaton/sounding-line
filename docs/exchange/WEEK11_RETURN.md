@@ -1,6 +1,6 @@
-The Week 11 roster has not run dry. The current block has 1 running and 0 queued as of 2026-12-12 at 08:38 UTC. Spark has no eligible research retry.
+The Week 11 roster has not run dry. The current block has 5 running and 17 queued as of 2026-12-12 at 10:29 UTC. Spark has no eligible research retry.
 
-# Round 42 · Week 11 return, Block 33
+# Round 42 · Week 11 return, Block 36
 
 Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. GPU use and demographic columns are outside this sheet. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
 
@@ -43,7 +43,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 08:38 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 10:29 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Snapshot taken at 08:38 UTC. The report link on each landed line carries the est
 | CAL4 | CAL4-ANG1-0056 | landed | [Filed report](r48/W11-CAL4-ANG1-0056.md) · source calibration filed. |
 | CAL4 | CAL4-MNP2-tus | landed | [Filed report](r48/W11-CAL4-MNP2-tus.md) · source calibration filed. |
 | CAL4 | CAL4-replay | landed | [Filed report](r48/W11-CAL4-replay.md) · registered replay completed. |
-| CAL4 | CAL4-TRC1-0056 | blocked | Sounding Line. The LAT2-0056 intake must first file its source shape. |
+| CAL4 | CAL4-TRC1-0056 | running | Local CPU process has a native start or a current reservation. |
 | SEN3 | SEN3-GEN2-K6 | landed | [Filed report](r48/W11-SEN3-GEN2-K6.md) · outcome-stream comparisons filed. |
 | SEN3 | SEN3-GEN2-K10 | landed | [Filed report](r48/W11-SEN3-GEN2-K10.md) · outcome-stream comparisons filed. |
 | SEN3 | SEN3-GEN2-lobe2 | landed | [Filed report](r48/W11-SEN3-GEN2-lobe2.md) · outcome-stream comparisons filed. |
@@ -106,16 +106,70 @@ Snapshot taken at 08:38 UTC. The report link on each landed line carries the est
 | SEN3 | SEN3-ANG1-first-last-days | landed | [Filed report](r48/W11-SEN3-ANG1-first-last-days.md) · setting and person comparisons filed. |
 | SEN3 | SEN3-MNP2-second-episode | landed | [Filed report](r48/W11-SEN3-MNP2-second-episode.md) · Product comparison descriptive, equivalence comparison void. |
 | HLF3 | HLF3-GEN2-K6-shorter-memory | landed | [Filed report](r48/W11-HLF3-GEN2-K6-shorter-memory.md) · met · met. |
+| HLF3 | HLF3-LAT2-0056-int-anxious-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-ashamed-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-enthusiastic-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-envious-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-insecure-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-pleasure-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-proud-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-relaxed-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-sad-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-success-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0056-int-superior-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0062-afraid-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0062-angry-person-bound | running | Local CPU process has a native start or a current reservation. |
+| HLF3 | HLF3-LAT2-0062-balanced-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| HLF3 | HLF3-LAT2-0062-cheerful-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| HLF3 | HLF3-LAT2-0062-exhausted-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| HLF3 | HLF3-LAT2-0062-happy-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| HLF3 | HLF3-LAT2-0062-lively-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| HLF3 | HLF3-LAT2-0062-relaxed-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| HLF3 | HLF3-LAT2-0062-sad-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| HLF3 | HLF3-LAT2-0062-worried-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| HLF3 | HLF3-LAT2-0076-energy-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0076-fidgety-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0076-pa-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| HLF3 | HLF3-LAT2-0076-want-other-people-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
 | NUL12 | NUL12-GEN2-K6-shorter-memory | landed | [Filed report](r48/W11-NUL12-GEN2-K6-shorter-memory.md) · met. |
-| LAT2 | LAT2-census | runnable | Sounding Line. First local study registered for the next block handoff. Its source, constructed checks and workstation route are qualified. |
-| LAT2 | LAT2-cells-0056 | blocked | Sounding Line. Baseline Neuroticism and the activity-form fear, sadness and stress items are bound. The source counts and descriptive fit follow the census; a verdict also needs the diary-specific calibration. |
-| LAT2 | LAT2-cells-0010 | blocked | Sounding Line. The baseline score and five first-period feelings are bound. The descriptive trait table follows the census. The diary has no need item. |
-| LAT2 | LAT2-remaining-split | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
-| LAT2 | LAT2-remaining-closes | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
-| LAT2 | LAT2-remaining-cells | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
-| LAT2 | LAT2-pooled-setting | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
-| LAT2 | LAT2-pooled-closing | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
-| LAT2 | LAT2-pooled-trait | blocked | Sounding Line. The census and qualifying source bindings determine which operator calls can contribute. |
+| NUL12 | NUL12-LAT2-0056-int-anxious-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-ashamed-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-enthusiastic-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-envious-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-insecure-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-pleasure-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-proud-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-relaxed-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-sad-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-success-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0056-int-superior-person-bound | running | Local CPU process has a native start or a current reservation. |
+| NUL12 | NUL12-LAT2-0062-afraid-person-bound | running | Local CPU process has a native start or a current reservation. |
+| NUL12 | NUL12-LAT2-0062-angry-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0062-balanced-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0062-cheerful-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0062-exhausted-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0062-happy-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0062-lively-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0062-relaxed-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0062-sad-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0062-worried-person-bound | runnable | Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit. |
+| NUL12 | NUL12-LAT2-0076-energy-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0076-fidgety-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0076-pa-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| NUL12 | NUL12-LAT2-0076-want-other-people-person-bound | blocked | Sounding Line. Native attempt ended. Verify and file the disposition. |
+| LAT2 | LAT2-census | landed | [Filed report](r48/W11-LAT2-census.md) · Source census. |
+| LAT2 | LAT2-cells-0056 | landed | [Filed report](r48/W11-LAT2-cells-0056.md) · Descriptive trait table. |
+| LAT2 | LAT2-cells-0010 | landed | [Filed report](r48/W11-LAT2-cells-0010.md) · Descriptive trait table. |
+| LAT2 | LAT2-remaining-split | landed | All 4 census-named comparisons are filed on their individual lines below. |
+| LAT2 | LAT2-remaining-closes | landed | [Source census](r48/W11-LAT2-census.md). No additional diary bound this comparison. |
+| LAT2 | LAT2-remaining-cells | landed | All 2 census-named comparisons are filed on their individual lines below. |
+| LAT2 | LAT2-pooled-setting | blocked | Sounding Line. Assemble the end-of-lattice table from the filed primary and LAT2 reports. The final trait interpretation also requires the 0056 calibration. |
+| LAT2 | LAT2-pooled-closing | blocked | Sounding Line. Assemble the end-of-lattice table from the filed primary and LAT2 reports. The final trait interpretation also requires the 0056 calibration. |
+| LAT2 | LAT2-pooled-trait | blocked | Sounding Line. Assemble the end-of-lattice table from the filed primary and LAT2 reports. The final trait interpretation also requires the 0056 calibration. |
+| LAT2 | LAT2-split-0076 | landed | [Filed report](r48/W11-LAT2-split-0076.md) · Registered setting and person readings by feeling. |
+| LAT2 | LAT2-split-0056 | landed | [Filed report](r48/W11-LAT2-split-0056.md) · Registered setting and person readings by feeling. |
+| LAT2 | LAT2-split-0062 | landed | [Filed report](r48/W11-LAT2-split-0062.md) · Registered setting and person readings by feeling. |
+| LAT2 | LAT2-split-0014 | landed | [Filed report](r48/W11-LAT2-split-0014.md) · Descriptive below the support floor. |
 | SET5S | SET5S-0057 | running | Local CPU process has a native start or a current reservation. |
 | WK11T | WK11T-closing-table | blocked | Sounding Line. Due Saturday December 19 at 04:00 UTC, Friday December 18 at 20:00 Pacific. |
 
@@ -136,9 +190,9 @@ Snapshot taken at 08:38 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-85,303.55 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 298.86 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+85,591.84 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 311.62 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
-The next owner deadline is 2026-12-12 10:00 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-12 16:26 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 

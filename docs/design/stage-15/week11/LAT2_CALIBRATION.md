@@ -1,0 +1,7 @@
+# CAL4 for the activity form of diary 0056
+
+Use the observed people, study days, prompt counts, missing items and marginal answer frequencies for the registered stress, fear and sadness measures. Verify these counts against the filed 0056 trait table before fitting the invented worlds. Each mark uses one item. Each artificial trait has the observed availability of the baseline score.
+
+Preserve the latent equations, eleven worlds, seed series, twenty repetitions, 300 bootstrap draws and shuffle schedule of the supplied table-1 simulator. File the source-shape diff. The first two artificial trait slots reproduce the marginal fear–stress and sadness–stress comparisons. The other slots preserve the supplied generator's dimensions. They contribute no additional replications. The twelve artificial auxiliary items retain their original generator. The empirical question reads the original-scale and reliability-corrected contrasts.
+
+For each of four directions, take the largest of 0.05 and the 95th percentiles of the raw and corrected estimates across NONE, HALO, EQUAL and SHARED. Report the four operator outcomes in each world. A null met rate above 0.10 or a met rate below 0.50 at the smallest directional planting limits the corresponding empirical reading to a description. The two synthetic pairs have independent trait slots. The empirical pairs share one Neuroticism score, so the calibration measures sensitivity separately for each contrast.

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T08:38:17.397280+00:00",
+  "as_of": "2026-12-12T10:29:02.018226+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,11 +37,11 @@
   ],
   "used_sealed_calls": 4,
   "available_sealed_calls": 2,
-  "block": 33,
-  "next_block_deadline": "2026-12-12T10:00:51.634168+00:00",
-  "next_owner_deadline": "2026-12-12T10:00:51.634168+00:00",
-  "settled_cpu_seconds": 85303.55,
-  "idle_slot_hours": 298.86,
+  "block": 36,
+  "next_block_deadline": "2026-12-12T16:26:31.934267+00:00",
+  "next_owner_deadline": "2026-12-12T16:26:31.934282+00:00",
+  "settled_cpu_seconds": 85591.84,
+  "idle_slot_hours": 311.62,
   "roster_dry": false,
   "roster_dry_at": null,
   "units": [
@@ -300,8 +300,8 @@
     {
       "row": "CAL4",
       "unit": "CAL4-TRC1-0056",
-      "state": "blocked",
-      "evidence": "Sounding Line. The LAT2-0056 intake must first file its source shape."
+      "state": "running",
+      "evidence": "Local CPU process has a native start or a current reservation."
     },
     {
       "row": "SEN3",
@@ -400,64 +400,388 @@
       "evidence": "[Filed report](r48/W11-HLF3-GEN2-K6-shorter-memory.md) · met · met."
     },
     {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-anxious-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-ashamed-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-enthusiastic-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-envious-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-insecure-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-pleasure-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-proud-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-relaxed-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-sad-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-success-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0056-int-superior-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-afraid-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-angry-person-bound",
+      "state": "running",
+      "evidence": "Local CPU process has a native start or a current reservation."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-balanced-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-cheerful-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-exhausted-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-happy-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-lively-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-relaxed-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-sad-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0062-worried-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0076-energy-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0076-fidgety-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0076-pa-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "HLF3",
+      "unit": "HLF3-LAT2-0076-want-other-people-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
       "row": "NUL12",
       "unit": "NUL12-GEN2-K6-shorter-memory",
       "state": "landed",
       "evidence": "[Filed report](r48/W11-NUL12-GEN2-K6-shorter-memory.md) · met."
     },
     {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-anxious-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-ashamed-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-enthusiastic-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-envious-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-insecure-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-pleasure-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-proud-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-relaxed-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-sad-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-success-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0056-int-superior-person-bound",
+      "state": "running",
+      "evidence": "Local CPU process has a native start or a current reservation."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-afraid-person-bound",
+      "state": "running",
+      "evidence": "Local CPU process has a native start or a current reservation."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-angry-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-balanced-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-cheerful-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-exhausted-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-happy-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-lively-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-relaxed-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-sad-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0062-worried-person-bound",
+      "state": "runnable",
+      "evidence": "Pinned review and fixture present. The dispatcher starts it when the shared resource floors permit."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0076-energy-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0076-fidgety-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0076-pa-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
+      "row": "NUL12",
+      "unit": "NUL12-LAT2-0076-want-other-people-person-bound",
+      "state": "blocked",
+      "evidence": "Sounding Line. Native attempt ended. Verify and file the disposition."
+    },
+    {
       "row": "LAT2",
       "unit": "LAT2-census",
-      "state": "runnable",
-      "evidence": "Sounding Line. First local study registered for the next block handoff. Its source, constructed checks and workstation route are qualified."
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-LAT2-census.md) · Source census."
     },
     {
       "row": "LAT2",
       "unit": "LAT2-cells-0056",
-      "state": "blocked",
-      "evidence": "Sounding Line. Baseline Neuroticism and the activity-form fear, sadness and stress items are bound. The source counts and descriptive fit follow the census; a verdict also needs the diary-specific calibration."
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-LAT2-cells-0056.md) · Descriptive trait table."
     },
     {
       "row": "LAT2",
       "unit": "LAT2-cells-0010",
-      "state": "blocked",
-      "evidence": "Sounding Line. The baseline score and five first-period feelings are bound. The descriptive trait table follows the census. The diary has no need item."
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-LAT2-cells-0010.md) · Descriptive trait table."
     },
     {
       "row": "LAT2",
       "unit": "LAT2-remaining-split",
-      "state": "blocked",
-      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+      "state": "landed",
+      "evidence": "All 4 census-named comparisons are filed on their individual lines below."
     },
     {
       "row": "LAT2",
       "unit": "LAT2-remaining-closes",
-      "state": "blocked",
-      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+      "state": "landed",
+      "evidence": "[Source census](r48/W11-LAT2-census.md). No additional diary bound this comparison."
     },
     {
       "row": "LAT2",
       "unit": "LAT2-remaining-cells",
-      "state": "blocked",
-      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+      "state": "landed",
+      "evidence": "All 2 census-named comparisons are filed on their individual lines below."
     },
     {
       "row": "LAT2",
       "unit": "LAT2-pooled-setting",
       "state": "blocked",
-      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+      "evidence": "Sounding Line. Assemble the end-of-lattice table from the filed primary and LAT2 reports. The final trait interpretation also requires the 0056 calibration."
     },
     {
       "row": "LAT2",
       "unit": "LAT2-pooled-closing",
       "state": "blocked",
-      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+      "evidence": "Sounding Line. Assemble the end-of-lattice table from the filed primary and LAT2 reports. The final trait interpretation also requires the 0056 calibration."
     },
     {
       "row": "LAT2",
       "unit": "LAT2-pooled-trait",
       "state": "blocked",
-      "evidence": "Sounding Line. The census and qualifying source bindings determine which operator calls can contribute."
+      "evidence": "Sounding Line. Assemble the end-of-lattice table from the filed primary and LAT2 reports. The final trait interpretation also requires the 0056 calibration."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-split-0076",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-LAT2-split-0076.md) · Registered setting and person readings by feeling."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-split-0056",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-LAT2-split-0056.md) · Registered setting and person readings by feeling."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-split-0062",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-LAT2-split-0062.md) · Registered setting and person readings by feeling."
+    },
+    {
+      "row": "LAT2",
+      "unit": "LAT2-split-0014",
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-LAT2-split-0014.md) · Descriptive below the support floor."
     },
     {
       "row": "SET5S",
