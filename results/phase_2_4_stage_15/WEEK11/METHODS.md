@@ -186,6 +186,22 @@ Divide whole players by the first byte of SHA-256 of their original person key m
 
 [Report and table](../../../docs/exchange/r48/W11-HLF3-GEN2-K6-shorter-memory.md) · [Dated return](HLF3-GEN2-K6-shorter-memory.json)
 
+### S15-W11-LAT2-cells-0010
+
+How does baseline Neuroticism relate to the registered momentary marks? The registered reading is the five associations with intervals and reliability corrections.
+
+Join the reviewed baseline score by person, retain the registered prompt form and run the cells operator with odd/even study-day reliability, 2,000 person bootstraps and 200 permutations. 0010 contains five first-period feelings and no need item. The sample came from a clinical trial.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-cells-0010.md) · [Dated return](LAT2-cells-0010.json)
+
+### S15-W11-LAT2-cells-0056
+
+How does baseline Neuroticism relate to the registered momentary marks? Descriptive trait table. A margin reading on 0056 requires its filed source-sized calibration.
+
+Join the reviewed baseline score by person, retain the registered prompt form and run the cells operator with odd/even study-day reliability, 2,000 person bootstraps and 200 permutations. Stress and the two feelings come from the no-interaction activity form. The source-specific calibration precedes any margin reading.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-cells-0056.md) · [Dated return](LAT2-cells-0056.json)
+
 ### S15-W11-LAT2-census
 
 Which diary editions can carry each of the three registered comparisons? Each edition has a separate disposition and reason for each comparison in the aggregate record.
@@ -193,6 +209,38 @@ Which diary editions can carry each of the three registered comparisons? Each ed
 Check the occasion, stored category codes, trait scoring and person join against source documentation. Repeat the census in a fresh process. Counts for ordering are catalogue counts. Each empirical unit must measure its own eligible people, day halves and occasion support.
 
 [Report and table](../../../docs/exchange/r48/W11-LAT2-census.md) · [Dated return](LAT2-census.json)
+
+### S15-W11-LAT2-split-0014
+
+How much of each feeling's stable person difference depends on the reported setting? well descriptive (fewer than 100 people with usable cell pairs (20)). down descriptive (fewer than 100 people with usable cell pairs (20)). frightened descriptive (fewer than 100 people with usable cell pairs (20)). tense descriptive (fewer than 100 people with usable cell pairs (20)). sleepy descriptive (fewer than 100 people with usable cell pairs (20)). tired descriptive (fewer than 100 people with usable cell pairs (20)). cheerful descriptive (fewer than 100 people with usable cell pairs (20)). relaxed descriptive (fewer than 100 people with usable cell pairs (20)).
+
+Pool rare coded settings across the eligible form. Fit the registered person-by-setting operator for each feeling with 2,000 person bootstraps and up to 200 within-person setting shuffles. Give the contributing counts for each item. Catalogue roster of 20. Report descriptively. Location is a single coded place. Additional company and activity selections require their own routing review. Floor use and the number of available settings affect the observed-scale share.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-split-0014.md) · [Dated return](LAT2-split-0014.json)
+
+### S15-W11-LAT2-split-0056
+
+How much of each feeling's stable person difference depends on the reported setting? int_proud person_bound met. int_proud setting_bound missed. int_success person_bound met. int_success setting_bound missed. int_superior person_bound met. int_superior setting_bound missed. int_envious person_bound met. int_envious setting_bound missed. int_resentful person_bound undecided. int_resentful setting_bound missed. int_ashamed person_bound met. int_ashamed setting_bound missed. int_insecure person_bound met. int_insecure setting_bound missed. int_enthusiastic person_bound met. int_enthusiastic setting_bound missed. int_relaxed person_bound met. int_relaxed setting_bound missed. int_anxious person_bound met. int_anxious setting_bound missed. int_sad person_bound met. int_sad setting_bound missed. int_pleasure person_bound met. int_pleasure setting_bound missed. int_activity person_bound undecided. int_activity setting_bound missed.
+
+Pool rare coded settings across the eligible form. Fit the registered person-by-setting operator for each feeling with 2,000 person bootstraps and up to 200 within-person setting shuffles. Give the contributing counts for each item. Carry the anger fit from ANG1-0056. Apply the same interaction routing to the remaining registered feelings. Floor use and the number of available settings affect the observed-scale share.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-split-0056.md) · [Dated return](LAT2-split-0056.json)
+
+### S15-W11-LAT2-split-0062
+
+How much of each feeling's stable person difference depends on the reported setting? happy person_bound met. happy setting_bound missed. afraid person_bound met. afraid setting_bound missed. sad person_bound met. sad setting_bound missed. balanced person_bound met. balanced setting_bound missed. exhausted person_bound met. exhausted setting_bound missed. cheerful person_bound met. cheerful setting_bound missed. worried person_bound met. worried setting_bound missed. lively person_bound met. lively setting_bound missed. angry person_bound met. angry setting_bound missed. relaxed person_bound met. relaxed setting_bound missed.
+
+Pool rare coded settings across the eligible form. Fit the registered person-by-setting operator for each feeling with 2,000 person bootstraps and up to 200 within-person setting shuffles. Give the contributing counts for each item. Use prompt-level place and feelings. Keep evening appraisals on their own form. Floor use and the number of available settings affect the observed-scale share.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-split-0062.md) · [Dated return](LAT2-split-0062.json)
+
+### S15-W11-LAT2-split-0076
+
+How much of each feeling's stable person difference depends on the reported setting? pa person_bound met. pa setting_bound missed. energy person_bound met. energy setting_bound missed. fidgety person_bound met. fidgety setting_bound missed. want_other_people person_bound met. want_other_people setting_bound missed.
+
+Pool rare coded settings across the eligible form. Fit the registered person-by-setting operator for each feeling with 2,000 person bootstraps and up to 200 within-person setting shuffles. Give the contributing counts for each item. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. Floor use and the number of available settings affect the observed-scale share.
+
+[Report and table](../../../docs/exchange/r48/W11-LAT2-split-0076.md) · [Dated return](LAT2-split-0076.json)
 
 ### S15-W11-MNP2-rehearsal
 

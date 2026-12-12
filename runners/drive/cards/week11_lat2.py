@@ -52,9 +52,22 @@ def directory(member):
     return week8_adm2.data_root() / "open" / ("openesm-" + member)
 
 
+def downstream(unit):
+    if unit in {"LAT2-cells-0010", "LAT2-cells-0056"}:
+        from . import week11_lat2_cells
+        return week11_lat2_cells
+    if unit in {"LAT2-split-0014", "LAT2-split-0056", "LAT2-split-0062", "LAT2-split-0076"}:
+        from . import week11_lat2_split
+        return week11_lat2_split
+    raise ValueError(unit)
+
+
 def design(unit):
     if unit != UNIT:
-        raise ValueError(unit)
+        adapter = downstream(unit)
+        info = adapter.design(unit)
+        info["inputs"] = [*info["inputs"], Path(adapter.__file__), Path(gear.AUTHORITY).parent / "LAT2_EMPIRICAL.md"]
+        return info
     cross = read(CROSSWALK)
     traits = read(TRAITS)
     nas = week8_adm2.data_root()
@@ -185,10 +198,13 @@ def fixture():
         except ValueError:
             continue
         raise ValueError("Invalid constructed setting route passed")
-    return dict(known_route=True, wrong_form_rejected=True, incorrect_code_count_rejected=True, empty_outcomes_rejected=True)
+    return dict(known_route=True, wrong_form_rejected=True, incorrect_code_count_rejected=True, empty_outcomes_rejected=True,
+                trait=downstream("LAT2-cells-0010").fixture(), setting=downstream("LAT2-split-0076").fixture())
 
 
 def run(unit, directory_path, mode):
+    if unit != UNIT:
+        return downstream(unit).run(unit, directory_path, mode)
     if unit != UNIT or mode not in ("execute","verify"):
         raise ValueError((unit, mode))
     result = census()
@@ -200,6 +216,8 @@ def run(unit, directory_path, mode):
 
 
 def check(unit, directory_path):
+    if unit != UNIT:
+        return downstream(unit).check(unit, directory_path)
     first = directory_path / "execute_SUMMARY.json"
     second = directory_path / "verify_SUMMARY.json"
     result = read(first)

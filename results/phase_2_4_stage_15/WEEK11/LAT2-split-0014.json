@@ -1,0 +1,471 @@
+{
+  "unit": "LAT2-split-0014",
+  "attempt": "LAT2-split-0014",
+  "completed": "2026-12-12T10:15:38.019481+00:00",
+  "terminal_sha256": "9dac161958ef19478fa4547e8e0f1718581bba46db8a508a6d31f94eaa12d0b7",
+  "cost_cpu_seconds": 1.125,
+  "aggregate": {
+    "carried": null,
+    "field": "loc_where",
+    "margins": {
+      "person_bound": 0.45,
+      "setting_bound": 0.55
+    },
+    "pooled_codes": [],
+    "ratings": {
+      "cheerful": {
+        "fit": {
+          "counts": {
+            "n_cell_pairs": 68,
+            "n_cells": 170,
+            "n_kinds": 7,
+            "n_occasions": 1538,
+            "n_ordered_pairs": 300,
+            "n_people": 20,
+            "n_people_two_kinds": 20,
+            "n_people_used": 20,
+            "n_rows": 1538
+          },
+          "names": [
+            "10",
+            "20",
+            "25",
+            "30",
+            "55",
+            "70",
+            "90"
+          ],
+          "params": {
+            "B": 2000,
+            "B_shuffle": 200,
+            "min_cell": 1,
+            "n_shuffle": 200,
+            "seed": 42
+          },
+          "reason": "fewer than 100 people with usable cell pairs (20)",
+          "setting_share": null,
+          "shuffles": {
+            "B_shuffle": 200,
+            "n": 200,
+            "setting_bound_met": 0,
+            "setting_share_hi": [],
+            "setting_share_lo": [],
+            "share_above_zero": null,
+            "some_setting_met": 0,
+            "var_setting_hi": [],
+            "var_setting_lo": []
+          },
+          "var_occasion": null,
+          "var_person": null,
+          "var_person_plus_setting": null,
+          "var_setting": null,
+          "void": true
+        },
+        "mean_person_rating": 5.5582966796029645,
+        "occasions": 1538,
+        "people": 20,
+        "readings": {},
+        "status": "descriptive below support floor"
+      },
+      "down": {
+        "fit": {
+          "counts": {
+            "n_cell_pairs": 68,
+            "n_cells": 170,
+            "n_kinds": 7,
+            "n_occasions": 1538,
+            "n_ordered_pairs": 300,
+            "n_people": 20,
+            "n_people_two_kinds": 20,
+            "n_people_used": 20,
+            "n_rows": 1538
+          },
+          "names": [
+            "10",
+            "20",
+            "25",
+            "30",
+            "55",
+            "70",
+            "90"
+          ],
+          "params": {
+            "B": 2000,
+            "B_shuffle": 200,
+            "min_cell": 1,
+            "n_shuffle": 200,
+            "seed": 42
+          },
+          "reason": "fewer than 100 people with usable cell pairs (20)",
+          "setting_share": null,
+          "shuffles": {
+            "B_shuffle": 200,
+            "n": 200,
+            "setting_bound_met": 0,
+            "setting_share_hi": [],
+            "setting_share_lo": [],
+            "share_above_zero": null,
+            "some_setting_met": 0,
+            "var_setting_hi": [],
+            "var_setting_lo": []
+          },
+          "var_occasion": null,
+          "var_person": null,
+          "var_person_plus_setting": null,
+          "var_setting": null,
+          "void": true
+        },
+        "mean_person_rating": 1.6218824596197314,
+        "occasions": 1538,
+        "people": 20,
+        "readings": {},
+        "status": "descriptive below support floor"
+      },
+      "frightened": {
+        "fit": {
+          "counts": {
+            "n_cell_pairs": 68,
+            "n_cells": 170,
+            "n_kinds": 7,
+            "n_occasions": 1538,
+            "n_ordered_pairs": 300,
+            "n_people": 20,
+            "n_people_two_kinds": 20,
+            "n_people_used": 20,
+            "n_rows": 1538
+          },
+          "names": [
+            "10",
+            "20",
+            "25",
+            "30",
+            "55",
+            "70",
+            "90"
+          ],
+          "params": {
+            "B": 2000,
+            "B_shuffle": 200,
+            "min_cell": 1,
+            "n_shuffle": 200,
+            "seed": 42
+          },
+          "reason": "fewer than 100 people with usable cell pairs (20)",
+          "setting_share": null,
+          "shuffles": {
+            "B_shuffle": 200,
+            "n": 200,
+            "setting_bound_met": 0,
+            "setting_share_hi": [],
+            "setting_share_lo": [],
+            "share_above_zero": null,
+            "some_setting_met": 0,
+            "var_setting_hi": [],
+            "var_setting_lo": []
+          },
+          "var_occasion": null,
+          "var_person": null,
+          "var_person_plus_setting": null,
+          "var_setting": null,
+          "void": true
+        },
+        "mean_person_rating": 1.3770783629030672,
+        "occasions": 1538,
+        "people": 20,
+        "readings": {},
+        "status": "descriptive below support floor"
+      },
+      "relaxed": {
+        "fit": {
+          "counts": {
+            "n_cell_pairs": 68,
+            "n_cells": 170,
+            "n_kinds": 7,
+            "n_occasions": 1538,
+            "n_ordered_pairs": 300,
+            "n_people": 20,
+            "n_people_two_kinds": 20,
+            "n_people_used": 20,
+            "n_rows": 1538
+          },
+          "names": [
+            "10",
+            "20",
+            "25",
+            "30",
+            "55",
+            "70",
+            "90"
+          ],
+          "params": {
+            "B": 2000,
+            "B_shuffle": 200,
+            "min_cell": 1,
+            "n_shuffle": 200,
+            "seed": 42
+          },
+          "reason": "fewer than 100 people with usable cell pairs (20)",
+          "setting_share": null,
+          "shuffles": {
+            "B_shuffle": 200,
+            "n": 200,
+            "setting_bound_met": 0,
+            "setting_share_hi": [],
+            "setting_share_lo": [],
+            "share_above_zero": null,
+            "some_setting_met": 0,
+            "var_setting_hi": [],
+            "var_setting_lo": []
+          },
+          "var_occasion": null,
+          "var_person": null,
+          "var_person_plus_setting": null,
+          "var_setting": null,
+          "void": true
+        },
+        "mean_person_rating": 5.494347562022044,
+        "occasions": 1538,
+        "people": 20,
+        "readings": {},
+        "status": "descriptive below support floor"
+      },
+      "sleepy": {
+        "fit": {
+          "counts": {
+            "n_cell_pairs": 68,
+            "n_cells": 170,
+            "n_kinds": 7,
+            "n_occasions": 1538,
+            "n_ordered_pairs": 300,
+            "n_people": 20,
+            "n_people_two_kinds": 20,
+            "n_people_used": 20,
+            "n_rows": 1538
+          },
+          "names": [
+            "10",
+            "20",
+            "25",
+            "30",
+            "55",
+            "70",
+            "90"
+          ],
+          "params": {
+            "B": 2000,
+            "B_shuffle": 200,
+            "min_cell": 1,
+            "n_shuffle": 200,
+            "seed": 42
+          },
+          "reason": "fewer than 100 people with usable cell pairs (20)",
+          "setting_share": null,
+          "shuffles": {
+            "B_shuffle": 200,
+            "n": 200,
+            "setting_bound_met": 0,
+            "setting_share_hi": [],
+            "setting_share_lo": [],
+            "share_above_zero": null,
+            "some_setting_met": 0,
+            "var_setting_hi": [],
+            "var_setting_lo": []
+          },
+          "var_occasion": null,
+          "var_person": null,
+          "var_person_plus_setting": null,
+          "var_setting": null,
+          "void": true
+        },
+        "mean_person_rating": 2.518354477010259,
+        "occasions": 1538,
+        "people": 20,
+        "readings": {},
+        "status": "descriptive below support floor"
+      },
+      "tense": {
+        "fit": {
+          "counts": {
+            "n_cell_pairs": 68,
+            "n_cells": 170,
+            "n_kinds": 7,
+            "n_occasions": 1538,
+            "n_ordered_pairs": 300,
+            "n_people": 20,
+            "n_people_two_kinds": 20,
+            "n_people_used": 20,
+            "n_rows": 1538
+          },
+          "names": [
+            "10",
+            "20",
+            "25",
+            "30",
+            "55",
+            "70",
+            "90"
+          ],
+          "params": {
+            "B": 2000,
+            "B_shuffle": 200,
+            "min_cell": 1,
+            "n_shuffle": 200,
+            "seed": 42
+          },
+          "reason": "fewer than 100 people with usable cell pairs (20)",
+          "setting_share": null,
+          "shuffles": {
+            "B_shuffle": 200,
+            "n": 200,
+            "setting_bound_met": 0,
+            "setting_share_hi": [],
+            "setting_share_lo": [],
+            "share_above_zero": null,
+            "some_setting_met": 0,
+            "var_setting_hi": [],
+            "var_setting_lo": []
+          },
+          "var_occasion": null,
+          "var_person": null,
+          "var_person_plus_setting": null,
+          "var_setting": null,
+          "void": true
+        },
+        "mean_person_rating": 1.7272075321480187,
+        "occasions": 1538,
+        "people": 20,
+        "readings": {},
+        "status": "descriptive below support floor"
+      },
+      "tired": {
+        "fit": {
+          "counts": {
+            "n_cell_pairs": 68,
+            "n_cells": 170,
+            "n_kinds": 7,
+            "n_occasions": 1538,
+            "n_ordered_pairs": 300,
+            "n_people": 20,
+            "n_people_two_kinds": 20,
+            "n_people_used": 20,
+            "n_rows": 1538
+          },
+          "names": [
+            "10",
+            "20",
+            "25",
+            "30",
+            "55",
+            "70",
+            "90"
+          ],
+          "params": {
+            "B": 2000,
+            "B_shuffle": 200,
+            "min_cell": 1,
+            "n_shuffle": 200,
+            "seed": 42
+          },
+          "reason": "fewer than 100 people with usable cell pairs (20)",
+          "setting_share": null,
+          "shuffles": {
+            "B_shuffle": 200,
+            "n": 200,
+            "setting_bound_met": 0,
+            "setting_share_hi": [],
+            "setting_share_lo": [],
+            "share_above_zero": null,
+            "some_setting_met": 0,
+            "var_setting_hi": [],
+            "var_setting_lo": []
+          },
+          "var_occasion": null,
+          "var_person": null,
+          "var_person_plus_setting": null,
+          "var_setting": null,
+          "void": true
+        },
+        "mean_person_rating": 2.937016199117504,
+        "occasions": 1538,
+        "people": 20,
+        "readings": {},
+        "status": "descriptive below support floor"
+      },
+      "well": {
+        "fit": {
+          "counts": {
+            "n_cell_pairs": 68,
+            "n_cells": 170,
+            "n_kinds": 7,
+            "n_occasions": 1538,
+            "n_ordered_pairs": 300,
+            "n_people": 20,
+            "n_people_two_kinds": 20,
+            "n_people_used": 20,
+            "n_rows": 1538
+          },
+          "names": [
+            "10",
+            "20",
+            "25",
+            "30",
+            "55",
+            "70",
+            "90"
+          ],
+          "params": {
+            "B": 2000,
+            "B_shuffle": 200,
+            "min_cell": 1,
+            "n_shuffle": 200,
+            "seed": 42
+          },
+          "reason": "fewer than 100 people with usable cell pairs (20)",
+          "setting_share": null,
+          "shuffles": {
+            "B_shuffle": 200,
+            "n": 200,
+            "setting_bound_met": 0,
+            "setting_share_hi": [],
+            "setting_share_lo": [],
+            "share_above_zero": null,
+            "some_setting_met": 0,
+            "var_setting_hi": [],
+            "var_setting_lo": []
+          },
+          "var_occasion": null,
+          "var_person": null,
+          "var_person_plus_setting": null,
+          "var_setting": null,
+          "void": true
+        },
+        "mean_person_rating": 5.795148829535762,
+        "occasions": 1538,
+        "people": 20,
+        "readings": {},
+        "status": "descriptive below support floor"
+      }
+    },
+    "registered_feelings": [
+      "well",
+      "down",
+      "frightened",
+      "tense",
+      "sleepy",
+      "tired",
+      "cheerful",
+      "relaxed"
+    ],
+    "setting_counts": {
+      "10": 1112,
+      "20": 82,
+      "25": 42,
+      "30": 79,
+      "55": 119,
+      "70": 72,
+      "90": 32
+    },
+    "source_limit": "Catalogue roster of 20. Report descriptively. Location is a single coded place. Additional company and activity selections require their own routing review.",
+    "unit": "LAT2-split-0014"
+  }
+}
