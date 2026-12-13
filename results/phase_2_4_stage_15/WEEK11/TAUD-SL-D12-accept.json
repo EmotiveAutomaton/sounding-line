@@ -1,0 +1,33 @@
+{
+  "unit": "TAUD-SL-D12-accept",
+  "attempt": "TAUD-SL-D12-accept",
+  "completed": "2026-12-13T01:49:47.926630+00:00",
+  "terminal_sha256": "a2278ff4cab1ee4bc68af70e09326fb9b2df13a44f9729b0ecde787484c75715",
+  "cost_cpu_seconds": 6.0625,
+  "aggregate": {
+    "deals": 200,
+    "excess": 0.562401671322958,
+    "limit": "This comparison measures repeatability of accepting suggestions across recorded sessions.",
+    "null95": [
+      -0.26098252292411983,
+      0.21786058621413373
+    ],
+    "original": {
+      "ci95": [
+        0.5918841277938333,
+        0.9014921096981804
+      ],
+      "draws": 2000,
+      "effect": 0.7802622575370918,
+      "p_approx": 1.1052973621359818e-21,
+      "standard_error": 0.08156148650897391,
+      "state": "positive",
+      "undefined_draws": 0
+    },
+    "people": 53,
+    "reading": "could not say",
+    "unit": "TAUD-SL-D12-accept",
+    "world": "No matching D12 acceptance-rate world was found in the pinned bundles."
+  },
+  "source_class": "P"
+}

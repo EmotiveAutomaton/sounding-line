@@ -1,0 +1,78 @@
+{
+  "unit": "T81-0057",
+  "attempt": "T81-0057",
+  "completed": "2026-12-13T01:45:11.161247+00:00",
+  "terminal_sha256": "b72fb260c9df0865c6b23e8a4b2722f46cb134cedd421668d043041cdd8e6225",
+  "cost_cpu_seconds": 5.59375,
+  "aggregate": {
+    "limit": "Shares are fitted on reported interaction features. The reliability adjustment is descriptive and unstable when repeat is small.",
+    "panels": {
+      "int_pleasure": {
+        "calibration_cell": "SPLIT_0.25",
+        "links": {
+          "belonging vs extraversion plus agreeableness": {
+            "corrected": -0.04456679277806969,
+            "deal_hi": 0.07634588933043059,
+            "deal_lo": -0.06923660337806191,
+            "est": -0.016334720535600308,
+            "hi": 0.04837466237359403,
+            "lo": -0.07995515051355069,
+            "n": 906,
+            "repeat": 0.13433854940404008,
+            "seen": false
+          },
+          "belonging vs neuroticism": {
+            "corrected": 0.0859369195220225,
+            "deal_hi": 0.06302578441442035,
+            "deal_lo": -0.06504501861540128,
+            "est": 0.031497791888972726,
+            "hi": 0.0972460318188383,
+            "lo": -0.03193736505942483,
+            "n": 906,
+            "repeat": 0.13433854940404008,
+            "seen": false
+          },
+          "dial vs neuroticism": {
+            "corrected": 0.05035951460475634,
+            "deal_hi": 0.06677789407164207,
+            "deal_lo": -0.07082543676162961,
+            "est": 0.029301048731250518,
+            "hi": 0.09373623203417399,
+            "lo": -0.03673590754120969,
+            "n": 906,
+            "repeat": 0.3385347528375183,
+            "seen": false
+          },
+          "status vs extraversion minus agreeableness": {
+            "corrected": -0.054150278320118934,
+            "deal_hi": 0.058608981568828475,
+            "deal_lo": -0.06459820887171029,
+            "est": -0.016076313991468184,
+            "hi": 0.047739783585876716,
+            "lo": -0.07756324221466868,
+            "n": 906,
+            "repeat": 0.08813970114222411,
+            "seen": false
+          },
+          "status vs neuroticism": {
+            "corrected": -0.022999393725767026,
+            "deal_hi": 0.07051341049173361,
+            "deal_lo": -0.05943723569532597,
+            "est": -0.006828136190972433,
+            "hi": 0.05524468111024136,
+            "lo": -0.07040644168485803,
+            "n": 906,
+            "repeat": 0.08813970114222411,
+            "seen": false
+          }
+        },
+        "neuroticism_inside_both": true,
+        "point_three_worlds": 20,
+        "power_at_point_three": 0.65,
+        "reading": "could not say"
+      }
+    },
+    "unit": "T81-0057"
+  },
+  "source_class": "P"
+}

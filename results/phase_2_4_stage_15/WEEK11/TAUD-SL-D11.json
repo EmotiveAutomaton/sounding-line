@@ -1,0 +1,45 @@
+{
+  "unit": "TAUD-SL-D11",
+  "attempt": "TAUD-SL-D11",
+  "completed": "2026-12-13T01:39:27.726685+00:00",
+  "terminal_sha256": "6fee10b8cbc672d033a7e90510c5b4ab8b42ecfdd1f6a88779346dc9a293751b",
+  "cost_cpu_seconds": 277.9375,
+  "aggregate": {
+    "adjusted": {
+      "ci95": [
+        0.6874273040389849,
+        3.204279850151767
+      ],
+      "draws": 2000,
+      "effect": 1.8310815446758475,
+      "p_approx": 0.00487001906684058,
+      "standard_error": 0.6503556628105966,
+      "state": "positive",
+      "undefined_draws": 18
+    },
+    "controls": [
+      "original position and menu size",
+      "log full-session duration",
+      "log total session decisions"
+    ],
+    "limit": "Total session duration is known only after a session ends. This is a descriptive comparison.",
+    "menus": 15827,
+    "original": {
+      "ci95": [
+        0.6594940908307728,
+        3.2184769182518203
+      ],
+      "draws": 2000,
+      "effect": 1.8339968097937815,
+      "p_approx": 0.00497451891501332,
+      "standard_error": 0.6529748260242499,
+      "state": "positive",
+      "undefined_draws": 24
+    },
+    "people": 61,
+    "reading": "could not say",
+    "unit": "TAUD-SL-D11",
+    "world": "No matched source-sized made world for this augmented D11 specification."
+  },
+  "source_class": "P"
+}
