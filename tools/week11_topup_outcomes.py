@@ -176,6 +176,39 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
+    elif u.startswith('TAUD-SL-ES1'):
+        public=s;rows=[]
+        for panel in s['panels']:
+            name=panel['panel']+' / '+panel['contrast']
+            rows.append(base.field(name+' / observed contrast',panel['estimate'],panel['people'],*panel['interval'],obs=panel['occasions']))
+            for tail,x in zip(('lower','upper'),panel['null95']):
+                rows.append(base.field(name+' / '+tail+' within-person shuffle reference',x,s['deals'],kind='control',unit='shuffles'))
+        source='OpenESM diary '+u[-4:]+', original ES1 interaction items and qualified roster.'
+        sample='Counts are specific to the complete-case panel. Each person supplies at least ten eligible occasions.'
+        q='How does the original interaction-rating contrast compare with a within-person shuffle?'
+        pred='Preserve the joint feeling vector and change its pairing with events inside each person.'
+        method='Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.'
+        v=s['reading'];basis='Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.'
+        limit=s['limit'];headline=rows[0]['quantity'];status='within-person timing control'
+    elif u=='TAUD-SL-IN13A':
+        public=s
+        rows=[]
+        for panel in s['panels']:
+            name=panel['label']+' / '+panel['item']
+            rows.append(base.field(name+' / signed original contrast',panel['estimate'],s['people'],*panel['interval'],obs=s['observations']))
+            rows.append(base.field(name+' / lower whole-writer deal reference',panel['null95'][0],s['deals'],kind='control',unit='deals'))
+            rows.append(base.field(name+' / upper whole-writer deal reference',panel['null95'][1],s['deals'],kind='control',unit='deals'))
+            if panel['within'] is not None:
+                rows.append(base.field(name+' / within-writer contrast',panel['within'],s['within_people'],kind='descriptive'))
+            rows.append(base.field(name+' / original sensitivity',panel['sensitivity'],s['people'],kind='support'))
+        headline=rows[0]['quantity']
+        source='Crowd-enVENT qualified numeric reports. The published IN13A analysis fixed the directions in a separate set of writers.'
+        sample=f"{s['people']:,} held-out writers and {s['observations']:,} reports. {s['within_people']:,} writers supplied repeated reports."
+        q='How do the 273 held-out emotion and appraisal contrasts compare with whole-writer reassignments?'
+        pred='Audit each original contrast with the discovery direction fixed. A kept judgment requires a matched simulation.'
+        method='Dealt whole appraisal and response-style profiles 200 times between writers with the same number of reports, aligned in source order. Also estimated the signed contrast after centering labels, ratings and response style within each writer. The original interval is simultaneous across the 273 contrasts. Deal bounds are pointwise.'
+        v=s['reading'];basis='Every observed contrast replayed. Each panel reports its original sensitivity, reference band and estimable within-writer comparison. No overall effect was registered.'
+        limit=s['limit'];status='whole-writer profile control'
     elif u in ('TAUD-SL-IN5','TAUD-SL-TR1','TAUD-SL-TR1-carry','TAUD-SL-IN11','TAUD-SL-IN12'):
         public=s;v=s['reading'];limit=s['limit']
         if u=='TAUD-SL-IN5':

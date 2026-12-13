@@ -3,7 +3,7 @@
 <!-- Round 42 released units -->
 ## Current campaign · Rounds 42–43
 
-Week 10 is closed. [Week 11 return and unit roster](exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
+Week 10 is closed. [Week 11 return and unit roster](exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear. The 200-shuffle diary control is complete. [Result](exchange/r48/W11-SET5S-0057.md).
 
 The two diary rank tests, their source-sized calibrations and the descriptive slider comparison are filed. Continue the older-study audits in sheet order. The blind revision meter opens when the workstation reader returns its keyed scores. [Diary comparison](theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings).
 <!-- End Round 42 released units -->

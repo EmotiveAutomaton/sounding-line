@@ -157,6 +157,8 @@ def transform(name,raw,rows):
         if name=='docs/TOOLS.md':
             text='## Round 42 operator qualification\n\nAll eight supplied operators passed their native selftests. The two sealed entries passed their invented-data rehearsals. Each source-specific margin still requires its own calibration. [Opening record]('+ptr+').'
             filed={r['id'] for r in rows}
+            if 'S15-W11-SET5S-0057' in filed:
+                text+=' On diary 0057 the four usual-level decisions recurred in all 200 within-person shuffles. The control preserves personal feeling distributions and cannot establish timing-specific need weights. [Shuffle report](exchange/r48/W11-SET5S-0057.md).'
             if 'S15-W11-SOC1-replay' in filed:
                 text+='\n\nTwo native runs of the social model reproduced all 80 supplied rows after normalizing line endings. [Replay and comparison](exchange/r48/W11-SOC1-replay.md).'
             if 'S15-W11-SOC1-grid' in filed:
@@ -167,6 +169,8 @@ def transform(name,raw,rows):
                 text+=' The full bundle replay records each table’s agreement with its reference. [Workstation replay](exchange/r48/W11-CAL4-replay.md).'
         elif name=='SCOREBOARD.md':text='## Round 42 released evidence\n\n[Per-unit reports and current roster]('+ptr+'). Counts and controls are carried on each report. A withheld row adds no direction to the model.'
         else:text='## Current campaign · Round 42\n\nWeek 10 is closed. [Week 11 return and unit roster]('+ptr+'). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.'
+    if name in ('TODO.md','docs/STATE.md') and any(r['id']=='S15-W11-SET5S-0057' for r in rows):
+        text+=' The 200-shuffle diary control is complete. [Result]('+('exchange/' if isdocs else 'docs/exchange/')+'r48/W11-SET5S-0057.md).'
     if any(r['scope_qualifiers']['role']=='registered Round 43 unit' for r in rows):
         if name=='docs/TOOLS.md':
             text+='\n\nRound 43 adds four calibrated operators. The carried model comparison also passed its selftest. All four simulator tables reproduced their reference values. [Five selftests and replay](exchange/r48/W11-T20-qualify.md).'

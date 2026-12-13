@@ -34,6 +34,12 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u.startswith('TAUD-SL-ES1'):
+        from . import week11_topup_audit_es1 as diary
+        return diary.design(u)
+    if u=='TAUD-SL-IN13A':
+        from . import week11_topup_audit_in13a as profiles
+        return profiles.design(u)
     if u in ('TAUD-SL-IN11','TAUD-SL-IN12'):
         from . import week11_topup_audit_ordinal as ordinal
         return ordinal.design(u)
@@ -102,6 +108,12 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit.startswith('TAUD-SL-ES1'):
+        from . import week11_topup_audit_es1 as diary
+        return diary.run(unit,d)
+    if unit=='TAUD-SL-IN13A':
+        from . import week11_topup_audit_in13a as profiles
+        return profiles.run(unit,d)
     if unit in ('TAUD-SL-IN11','TAUD-SL-IN12'):
         from . import week11_topup_audit_ordinal as ordinal
         return ordinal.run(unit,d)

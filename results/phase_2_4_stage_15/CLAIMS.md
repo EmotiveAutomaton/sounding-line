@@ -2950,6 +2950,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-SEN3-TRC1-interactions](../../docs/exchange/r48/W11-SEN3-TRC1-interactions.md) | descriptive trait comparisons |
 | [S15-W11-SEN3-TRC1-other](../../docs/exchange/r48/W11-SEN3-TRC1-other.md) | descriptive trait comparisons |
 | [S15-W11-SEN3-TRC1-stress](../../docs/exchange/r48/W11-SEN3-TRC1-stress.md) | descriptive trait comparisons |
+| [S15-W11-SET5S-0057](../../docs/exchange/r48/W11-SET5S-0057.md) | descriptive shuffle control |
 | [S15-W11-SOC1-grid](../../docs/exchange/r48/W11-SOC1-grid.md) | constructed comparison filed |
 | [S15-W11-SOC1-replay](../../docs/exchange/r48/W11-SOC1-replay.md) | constructed comparison filed |
 | [S15-W11-SOC1-rules](../../docs/exchange/r48/W11-SOC1-rules.md) | descriptive model-rule comparison |
@@ -3037,6 +3038,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-TAUD-SL-IN1](../../docs/exchange/r48/W11-TAUD-SL-IN1.md) | could not say |
 | [S15-W11-TAUD-SL-IN11](../../docs/exchange/r48/W11-TAUD-SL-IN11.md) | could not say |
 | [S15-W11-TAUD-SL-IN12](../../docs/exchange/r48/W11-TAUD-SL-IN12.md) | could not say |
+| [S15-W11-TAUD-SL-IN13A](../../docs/exchange/r48/W11-TAUD-SL-IN13A.md) | could not say |
 | [S15-W11-TAUD-SL-IN5](../../docs/exchange/r48/W11-TAUD-SL-IN5.md) | could not say |
 | [S15-W11-TAUD-SL-MD1](../../docs/exchange/r48/W11-TAUD-SL-MD1.md) | could not say |
 | [S15-W11-TAUD-SL-MD3](../../docs/exchange/r48/W11-TAUD-SL-MD3.md) | kept |

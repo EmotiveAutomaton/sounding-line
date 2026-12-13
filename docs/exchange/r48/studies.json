@@ -13320,5 +13320,39 @@
     "withheld": "Release requires the registered measurement and historical membership protections to clear the installed disclosure procedure. The exit identifies neither a failing group nor a numerical result.",
     "headline": null,
     "status": "withheld"
+  },
+  "W11-SET5S-0057": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/SET5S-0057.json",
+    "short": "How often does shuffling the timing of feelings reproduce the original diary decision?",
+    "class": "P",
+    "question": "How often does shuffling the timing of feelings reproduce the original diary decision?",
+    "prediction": "Count each original SET5 decision and how often it recurs in 200 registered within-person shuffles.",
+    "source": "OpenESM 0057 and its original ratings dictionary. [Week 9 parent fit](W9-SET5-fits-0057.md).",
+    "sample": "2,122 people and 38,458 valid occasions in the original roster.",
+    "method": "Shuffle complete feeling vectors within person and matching item-availability pattern. Keep the need ratings, day split, floor handling, original thresholds and seeds. Reproduce the original conclusions before the first shuffle.",
+    "verdict": "descriptive shuffle control",
+    "basis": "For anger, 200 of 200 shuffles reproduced the original decision. For shame, 200 of 200 shuffles reproduced the original decision. For pride, 200 of 200 shuffles reproduced the original decision. For sadness, 200 of 200 shuffles reproduced the original decision.",
+    "limit": "Personal response distributions and same-prompt relationships among feelings survive the shuffle. Reproducing a decision under this control limits what its timing can establish.",
+    "headline": "events/int_angry / level / base / 0.5 / same as original met",
+    "status": "within-person shuffle control",
+    "withheld": "The released table contains group summaries. The dated record preserves the operator output, including unavailable estimates."
+  },
+  "W11-TAUD-SL-IN13A": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-SL-IN13A.json",
+    "short": "How do the 273 held-out emotion and appraisal contrasts compare with whole-writer reassignments?",
+    "class": "P",
+    "question": "How do the 273 held-out emotion and appraisal contrasts compare with whole-writer reassignments?",
+    "prediction": "Audit each original contrast with the discovery direction fixed. A kept judgment requires a matched simulation.",
+    "source": "Crowd-enVENT qualified numeric reports. The published IN13A analysis fixed the directions in a separate set of writers.",
+    "sample": "1,170 held-out writers and 3,188 reports. 584 writers supplied repeated reports.",
+    "method": "Dealt whole appraisal and response-style profiles 200 times between writers with the same number of reports, aligned in source order. Also estimated the signed contrast after centering labels, ratings and response style within each writer. The original interval is simultaneous across the 273 contrasts. Deal bounds are pointwise.",
+    "verdict": "could not say",
+    "basis": "Every observed contrast replayed. Each panel reports its original sensitivity, reference band and estimable within-writer comparison. No overall effect was registered.",
+    "limit": "The deal bands describe individual contrasts. Report counts constrain who can exchange profiles. No matched source-sized made world supplies an audit margin.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "anger / suddenness / signed original contrast",
+    "status": "whole-writer profile control"
   }
 }

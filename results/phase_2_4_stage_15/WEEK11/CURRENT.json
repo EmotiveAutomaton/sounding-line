@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T21:41:17.227176+00:00",
+  "as_of": "2026-12-13T22:32:30.468256+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,13 +37,13 @@
   ],
   "used_sealed_calls": 6,
   "available_sealed_calls": 2,
-  "block": 63,
-  "next_block_deadline": "2026-12-14T03:38:42.998032+00:00",
-  "next_owner_deadline": "2026-12-14T03:38:42.998042+00:00",
-  "settled_cpu_seconds": 356703.39,
-  "idle_slot_hours": 558.7,
-  "roster_dry": true,
-  "roster_dry_at": "2026-12-13T21:40:19.578218+00:00",
+  "block": 65,
+  "next_block_deadline": "2026-12-14T04:32:30.100475+00:00",
+  "next_owner_deadline": "2026-12-14T04:32:30.100487+00:00",
+  "settled_cpu_seconds": 359023.8,
+  "idle_slot_hours": 564.9,
+  "roster_dry": false,
+  "roster_dry_at": null,
   "units": [
     {
       "row": "GEN2",
@@ -786,8 +786,8 @@
     {
       "row": "SET5S",
       "unit": "SET5S-0057",
-      "state": "running",
-      "evidence": "Local CPU process has a native start or a current reservation."
+      "state": "blocked",
+      "evidence": "Sounding Line. [Local report and table](r48/W11-SET5S-0057.md) prepared. Publication and remote verification are pending."
     },
     {
       "row": "WK11T",
@@ -863,15 +863,31 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-13T21:40:19.578218+00:00",
-  "ready_units": [],
+  "ready_state_since": "2026-12-13T22:32:14.195173+00:00",
+  "ready_units": [
+    "TAUD-SL-ES1-table-0057",
+    "TAUD-SL-ES1a-0056",
+    "TAUD-SL-ES1a-0057",
+    "TAUD-SL-ES1c-0056",
+    "TAUD-SL-ES1c-0057",
+    "TAUD-SL-ES1e-0057"
+  ],
   "admission": {
-    "active_reservations": 1,
-    "limits": {},
+    "active_reservations": 0,
+    "limits": {
+      "awaiting dispatcher": [
+        "TAUD-SL-ES1-table-0057",
+        "TAUD-SL-ES1a-0056",
+        "TAUD-SL-ES1a-0057",
+        "TAUD-SL-ES1c-0056",
+        "TAUD-SL-ES1c-0057",
+        "TAUD-SL-ES1e-0057"
+      ]
+    },
     "resources": {
-      "ram_available_GiB": 50.34304428100586,
-      "commit_headroom_GiB": 23.151451110839844,
-      "disk_free_GiB": 635.6671295166016
+      "ram_available_GiB": 46.066043853759766,
+      "commit_headroom_GiB": 22.181747436523438,
+      "disk_free_GiB": 635.6662712097168
     }
   },
   "topup_units": [
@@ -1569,43 +1585,43 @@
       "row": "TAUD · B",
       "unit": "TAUD-SL-IN13A",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN13A](r48/W11-TAUD-SL-IN13A.md)"
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-SL-ES1a-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-SL-ES1c-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-SL-ES1e-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-SL-ES1-table-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-SL-ES1a-0056",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-SL-ES1c-0056",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · C",

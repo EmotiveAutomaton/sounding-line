@@ -938,6 +938,14 @@ Estimate rank correlations between baseline traits and each person’s mean rati
 
 [Report and table](../../../docs/exchange/r48/W11-SEN3-TRC1-stress.md) · [Dated return](SEN3-TRC1-stress.json)
 
+### S15-W11-SET5S-0057
+
+How often does shuffling the timing of feelings reproduce the original diary decision? For anger, 200 of 200 shuffles reproduced the original decision. For shame, 200 of 200 shuffles reproduced the original decision. For pride, 200 of 200 shuffles reproduced the original decision. For sadness, 200 of 200 shuffles reproduced the original decision.
+
+Shuffle complete feeling vectors within person and matching item-availability pattern. Keep the need ratings, day split, floor handling, original thresholds and seeds. Reproduce the original conclusions before the first shuffle. Personal response distributions and same-prompt relationships among feelings survive the shuffle. Reproducing a decision under this control limits what its timing can establish.
+
+[Report and table](../../../docs/exchange/r48/W11-SET5S-0057.md) · [Dated return](SET5S-0057.json)
+
 ### S15-W11-SOC1-grid
 
 Do the specified rules produce a ranking and reciprocal help in invented groups? The table extends the original grid to 12 and 96 agents. Six forms at zero spread use 100 worlds per condition at 24 agents.
@@ -1633,6 +1641,14 @@ Does a fixed two-item instability score predict the reported intensity of negati
 Replayed the original pooled negative-prompt model. Reassigned one complete instability score per writer 200 times, keeping each writer’s reports, prompt, confidence and response-style controls fixed. This two-item trait is constant within each writer. The outcome is reported intensity; the comparison does not measure duration. No source-sized matched world supplies an audit margin.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-IN12.md) · [Dated return](TAUD-SL-IN12.json)
+
+### S15-W11-TAUD-SL-IN13A
+
+How do the 273 held-out emotion and appraisal contrasts compare with whole-writer reassignments? Every observed contrast replayed. Each panel reports its original sensitivity, reference band and estimable within-writer comparison. No overall effect was registered.
+
+Dealt whole appraisal and response-style profiles 200 times between writers with the same number of reports, aligned in source order. Also estimated the signed contrast after centering labels, ratings and response style within each writer. The original interval is simultaneous across the 273 contrasts. Deal bounds are pointwise. The deal bands describe individual contrasts. Report counts constrain who can exchange profiles. No matched source-sized made world supplies an audit margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-IN13A.md) · [Dated return](TAUD-SL-IN13A.json)
 
 ### S15-W11-TAUD-SL-IN5
 

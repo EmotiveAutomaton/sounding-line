@@ -9008,7 +9008,7 @@ Both daily-diary releases stored complete ISO calendar dates. Independent-person
 <!-- Round 42 released units -->
 ## Round 42 operator qualification
 
-All eight supplied operators passed their native selftests. The two sealed entries passed their invented-data rehearsals. Each source-specific margin still requires its own calibration. [Opening record](exchange/WEEK11_RETURN.md).
+All eight supplied operators passed their native selftests. The two sealed entries passed their invented-data rehearsals. Each source-specific margin still requires its own calibration. [Opening record](exchange/WEEK11_RETURN.md). On diary 0057 the four usual-level decisions recurred in all 200 within-person shuffles. The control preserves personal feeling distributions and cannot establish timing-specific need weights. [Shuffle report](exchange/r48/W11-SET5S-0057.md).
 
 Two native runs of the social model reproduced all 80 supplied rows after normalizing line endings. [Replay and comparison](exchange/r48/W11-SOC1-replay.md). The extended grid covers 92 conditions, including 12- and 96-agent groups and the 24-agent zero-spread check. The ranges describe variation across invented worlds. [Population grid](exchange/r48/W11-SOC1-grid.md). The four single-rule changes use the original 80 model conditions and matched random seeds. The report lists which comparisons reversed. [Social-world rule comparisons](exchange/r48/W11-SOC1-rules.md). The full bundle replay records each table’s agreement with its reference. [Workstation replay](exchange/r48/W11-CAL4-replay.md).
 

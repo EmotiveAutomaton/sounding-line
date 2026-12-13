@@ -96543,6 +96543,14 @@ Extraversion, PLAY minus Respect was descriptive. Extraversion, Respect minus PL
 
 G285 · Narrows. Changing the stress measure or the prompt population left the proposed ranking of trait associations unresolved. Read the observed and reliability-corrected estimates with their prompt coverage, shared items and shuffle checks. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-SEN3-TRC1-stress.md).
 
+### S15-W11-SET5S-0057
+
+How often does shuffling the timing of feelings reproduce the original diary decision?
+
+**Method.** Shuffle complete feeling vectors within person and matching item-availability pattern. Keep the need ratings, day split, floor handling, original thresholds and seeds. Reproduce the original conclusions before the first shuffle.
+
+For anger, 200 of 200 shuffles reproduced the original decision. For shame, 200 of 200 shuffles reproduced the original decision. For pride, 200 of 200 shuffles reproduced the original decision. For sadness, 200 of 200 shuffles reproduced the original decision. events/int_angry / level / base / 0.5 / same as original met = 200. Personal response distributions and same-prompt relationships among feelings survive the shuffle. Reproducing a decision under this control limits what its timing can establish. [Method and released figures](docs/exchange/r48/W11-SET5S-0057.md).
+
 ### S15-W11-SOC1-grid
 
 Do the specified rules produce a ranking and reciprocal help in invented groups?
@@ -97248,6 +97256,14 @@ Does a fixed two-item instability score predict the reported intensity of negati
 **Method.** Replayed the original pooled negative-prompt model. Reassigned one complete instability score per writer 200 times, keeping each writer’s reports, prompt, confidence and response-style controls fixed.
 
 The deal interval is the central 95 percent of 200 control estimates. The original uncertainty interval resamples whole people. Negative-emotion intensity SD per inventory point = 0.04060650838660529 [0.008987815217148004, 0.0710605115279041]. This two-item trait is constant within each writer. The outcome is reported intensity; the comparison does not measure duration. No source-sized matched world supplies an audit margin. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-IN12.md).
+
+### S15-W11-TAUD-SL-IN13A
+
+How do the 273 held-out emotion and appraisal contrasts compare with whole-writer reassignments?
+
+**Method.** Dealt whole appraisal and response-style profiles 200 times between writers with the same number of reports, aligned in source order. Also estimated the signed contrast after centering labels, ratings and response style within each writer. The original interval is simultaneous across the 273 contrasts. Deal bounds are pointwise.
+
+Every observed contrast replayed. Each panel reports its original sensitivity, reference band and estimable within-writer comparison. No overall effect was registered. anger / suddenness / signed original contrast = 0.4457309202950875 [0.2475814983490021, 0.6438803422411729]. The deal bands describe individual contrasts. Report counts constrain who can exchange profiles. No matched source-sized made world supplies an audit margin. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-IN13A.md).
 
 ### S15-W11-TAUD-SL-IN5
 

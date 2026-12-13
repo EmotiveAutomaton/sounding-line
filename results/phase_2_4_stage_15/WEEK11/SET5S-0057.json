@@ -1,0 +1,60 @@
+{
+  "unit": "SET5S-0057",
+  "attempt": "SET5S-0057-resume2",
+  "completed": "2026-12-13T22:19:23.054593+00:00",
+  "terminal_sha256": "13ea97c5a7fc542db76a9152fb0da2d0d4e0be3f6aff17d874a097d761459f9c",
+  "cost_cpu_seconds": 256366.984375,
+  "attempt_costs_cpu_seconds": {
+    "SET5S-0057": 230647.328125,
+    "SET5S-0057-resume1": 23400.90625,
+    "SET5S-0057-resume2": 2318.75
+  },
+  "aggregate": {
+    "control": {
+      "bad_feeling_on_shortfall": 0.1902956374824857,
+      "complete_count_grid": true,
+      "original_day_parity": true,
+      "original_floor_scoring_checked": true,
+      "shuffle_person_and_complete_rows_preserved": true,
+      "within_person_shortfall_direction": true
+    },
+    "counts": {
+      "diary": "0057",
+      "draws": 200,
+      "occasions": 38458,
+      "people": 2122
+    },
+    "readings": {
+      "comparisons": {
+        "events/int_angry / level / base / 0.5": {
+          "by_verdict": {
+            "met": 200
+          },
+          "parent": "met",
+          "same_as_parent": 200
+        },
+        "events/int_ashamed / level / base / 0.5": {
+          "by_verdict": {
+            "met": 200
+          },
+          "parent": "met",
+          "same_as_parent": 200
+        },
+        "events/int_proud / level / base / 0.5": {
+          "by_verdict": {
+            "met": 200
+          },
+          "parent": "met",
+          "same_as_parent": 200
+        },
+        "events/int_sad / level / base / 0.5": {
+          "by_verdict": {
+            "met": 200
+          },
+          "parent": "met",
+          "same_as_parent": 200
+        }
+      }
+    }
+  }
+}

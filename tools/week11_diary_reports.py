@@ -61,13 +61,19 @@ def set5s(unit='SET5S-0057', attempt=None):
         for verdict, number in sorted(item['by_verdict'].items()):
             rows.append(field(label+' / classified '+verdict, number, draws, kind='control', unit='shuffles'))
     rows.append(field('Measured CPU-seconds across attempts',receipt['cost_cpu_seconds'],len(charges),kind='support',unit='attempts'))
+    names = {'int_angry':'anger', 'int_ashamed':'shame', 'int_proud':'pride', 'int_sad':'sadness'}
+    sentences = []
+    for label, item in comparisons.items():
+        feeling = label.split(' / ')[0].split('/')[-1]
+        sentences.append(f'For {names.get(feeling, feeling)}, {item["same_as_parent"]} of {draws} shuffles reproduced the original decision.')
+    basis = ' '.join(sentences) if sentences else 'No eligible original comparison.'
     finish(unit,receipt,data,rows,'How often does shuffling the timing of feelings reproduce the original diary decision?',
            'Count each original SET5 decision and how often it recurs in 200 registered within-person shuffles.',
            'OpenESM 0057 and its original ratings dictionary. [Week 9 parent fit](W9-SET5-fits-0057.md).',
            f"{counts['people']:,} people and {counts['occasions']:,} valid occasions in the original roster.",
            'Shuffle complete feeling vectors within person and matching item-availability pattern. Keep the need ratings, day split, floor handling, original thresholds and seeds. Reproduce the original conclusions before the first shuffle.',
            'descriptive shuffle control' if draws else 'original comparison unavailable',
-           f'{draws} shuffles for each of {len(comparisons)} original comparisons. Each cell reports its decision counts. The table includes the measured job cost.',
+           basis,
            'Personal response distributions and same-prompt relationships among feelings survive the shuffle. Reproducing a decision under this control limits what its timing can establish.',
            rows[0]['quantity'],status='within-person shuffle control')
 
