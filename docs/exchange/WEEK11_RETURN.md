@@ -1,6 +1,6 @@
-The local ready list has been empty since 2026-12-13 17:33 UTC. Running units are counted separately below.
+The local ready list has been empty since 2026-12-13 21:40 UTC. Running units are counted separately below.
 
-# Week 11 · Round 43, Block 62
+# Week 11 · Round 43, Block 63
 
 The December 12 top-up and December 9 sheet share the existing ceiling of 3,700,000 CPU-seconds and eight local CPU slots. The top-up uses the workstation in Gear 2. The original diary shuffle is running. The closing table is due December 19 at 04:00 UTC.
 
@@ -14,9 +14,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 19:03 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-13 21:41 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-2 shared reservations were active. Available memory was 51.6 GiB and commit headroom was 34.8 GiB.
+1 shared reservations were active. Available memory was 50.3 GiB and commit headroom was 23.2 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -191,11 +191,11 @@ Snapshot 2026-12-13 19:03 UTC. Runnable means a reviewed, unstarted unit with it
 
 The audit ordering, measurements and control decisions for all 74 studies are in the [classification report](r48/W11-TAUD-class.md). The worksheet behind it stays local.
 
-The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-14 00:55 UTC.
+The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-14 03:38 UTC.
 
 ## December 9 sheet and carried work
 
-# Round 42 · Week 11 return, Block 62
+# Round 42 · Week 11 return, Block 63
 
 Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. The Round 42 studies use CPUs. T75 alone may read gender. The December 13 amendment permits baseline age solely for the historical disclosure check. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
 
@@ -238,7 +238,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 19:03 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 21:41 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -387,9 +387,9 @@ Snapshot taken at 19:03 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-333,302.48 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 540.23 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+356,703.39 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 558.70 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
-The next owner deadline is 2026-12-14 00:55 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-14 03:38 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 

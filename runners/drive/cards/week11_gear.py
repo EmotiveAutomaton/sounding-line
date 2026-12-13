@@ -115,7 +115,13 @@ def admit(directory, *, card, source, requested, peak, sealed, pins, invocation_
             for path, digest in pins.items():
                 if filehash(path) != digest:
                     raise ValueError('Reviewed input changed: ' + str(path))
-            if card == 'SET5S' and directory.name == 'SET5S-0057-resume1':
+            if card == 'SET5S' and directory.name == 'SET5S-0057-resume2':
+                from . import week11_income_gear as current
+                if (pins.get(str(current.TOPUP)) != current.TOPUP_SHA256
+                        or pins.get(str(current.INCOME_SHEET)) != current.INCOME_SHA256):
+                    raise ValueError('Missing current continuation authority')
+                total, rows, calls = current.balance()
+            elif card == 'SET5S' and directory.name == 'SET5S-0057-resume1':
                 from . import week11_topup_gear as current
                 if pins.get(str(current.TOPUP)) != current.TOPUP_SHA256:
                     raise ValueError('Missing current continuation authority')

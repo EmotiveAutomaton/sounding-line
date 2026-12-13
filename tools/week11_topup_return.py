@@ -44,9 +44,12 @@ def queue_history(asof,folder):
     # A reviewed, unstarted unit becomes ready at its last dependency. A
     # working job is already served and is not itself evidence of a ready list.
     changes=defaultdict(list)
-    for p in (STATE/'reviews').glob('T*.json'):
+    reviews=STATE/'reviews'
+    listed_local={i['unit'] for i in read(folder/'plan.json')['units'] if i['lane']=='local'}
+    paths=set(reviews.glob('T*.json')) | {reviews/(u+'.json') for u in listed_local}
+    for p in paths:
         q=read(p)
-        if q['card'] not in gear.TOPUP_CARDS:continue
+        if q['card'] not in gear.TOPUP_CARDS and q['unit'] not in listed_local:continue
         u=q['unit'];points=[datetime.fromtimestamp(p.stat().st_mtime,timezone.utc)]
         if not all((RAW/k/'COMPLETE.json').is_file() for k in q['requires']):continue
         points.extend(t(read(RAW/k/'COMPLETE.json')['at']) for k in q['requires'])
@@ -162,9 +165,15 @@ def overlay(asof,plan,state,published,previous_text):
     line=f'The local ready list has been {"empty" if flag else "nonempty"} since {since:%Y-%m-%d %H:%M} UTC.'
     if ready:line+=f' {len(ready)} qualified unit'+('s await' if len(ready)!=1 else ' awaits')+' a start.'
     else:line+=' Running units are counted separately below.'
-    own='SET5S-0057-resume1' if (RAW/'SET5S-0057-resume1/RESERVATION.json').exists() else 'SET5S-0057'
-    reserved=read(RAW/own/'RESERVATION.json')
-    diary='complete' if (RAW/own/'COMPLETE.json').exists() else 'running' if queue.is_same_live_process(reserved['native']) else 'needs inspection'
+    own=next(u for u in ('SET5S-0057-resume2','SET5S-0057-resume1','SET5S-0057') if (STATE/'reviews'/(u+'.json')).is_file())
+    if (RAW/own/'COMPLETE.json').is_file():
+        diary='complete'
+    elif (RAW/own/'FAILED.json').is_file():
+        diary='stopped'
+    elif (RAW/own/'RESERVATION.json').is_file():
+        diary='running' if queue.is_same_live_process(read(RAW/own/'RESERVATION.json')['native']) else 'awaiting owner reconciliation'
+    else:
+        diary='qualified and awaiting admission'
     limits=defaultdict(list)
     for u in ready:
         gate=queue.headroom(read(STATE/'reviews'/(u+'.json')))

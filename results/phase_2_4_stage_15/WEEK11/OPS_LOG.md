@@ -149,3 +149,9 @@ The IN1, SP1 and SP2 audit reports accompany this return. The three controls are
 The repaired B2 run finished on the original choices. Seven more audits passed their constructed checks and finished on the workstation. MD1 and MD3 used the phone-game records. IN5, TR1, TR1-carry, IN11 and IN12 used their registered source rosters. Each audit has a separate receipt, cost, released table and report. The diary shuffle continued from its authenticated checkpoint throughout these blocks.
 
 The companion engine completed its five queued Spark CPU dispositions. The Spark GPU completed Q81 and began Q82. The Sounding Line top-up runs locally under its own gear. [Unit reports and current roster](../../../docs/exchange/WEEK11_RETURN.md).
+
+### December 13 · Block 62 close and Block 63 recovery
+
+The local diary shuffle stopped at 21:33 UTC when Windows commit headroom fell to 5.996 GiB. The running floor is 6 GiB. Both native processes exited and the reservation settled. The first two attempts used 230,647.328125 and 23,400.90625 CPU-seconds. The saved checkpoint contains 199 of 200 permutations. This is an operational interruption. The scientific return awaits the full control.
+
+Block 63 qualified the checkpoint against its original review, the unchanged shuffle implementation and its constructed tests. It queues draw 200 with its registered seed, within the remaining 45,951 whole CPU-seconds. Both Gear 2 dispatchers accepted the new plan. At the inspection, Windows had 23.17 GiB of commit headroom and 50.35 GiB of available RAM. The dispatcher admitted the continuation at 21:40 UTC. The reserved process and measured child were both live, and the child’s CPU use was advancing. The verified checkpoint carried forward all 199 completed draws. Block 62's two Spark dispositions were already filed. The next owner check is at block completion, an interrupt or 03:38 UTC on December 14. [Week 11 return](../../../docs/exchange/WEEK11_RETURN.md).

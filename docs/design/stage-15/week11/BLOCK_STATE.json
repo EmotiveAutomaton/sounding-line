@@ -12993,7 +12993,8 @@
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "IS27-rehearsal",
           "state": "complete",
-          "expected_report": "docs/exchange/r48/W11-IS27-rehearsal.md"
+          "expected_report": "docs/exchange/r48/W11-IS27-rehearsal.md",
+          "state_observed_at": "2026-12-13T21:33:59.187370+00:00"
         },
         {
           "cap_cpu_seconds": 2000,
@@ -13029,7 +13030,8 @@
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "IS27-research",
           "state": "failed",
-          "expected_report": "docs/exchange/r48/W11-IS27-research.md"
+          "expected_report": "docs/exchange/r48/W11-IS27-research.md",
+          "state_observed_at": "2026-12-13T21:33:59.187370+00:00"
         },
         {
           "cap_cpu_seconds": 69352,
@@ -13061,8 +13063,9 @@
           "review_sha256": "ce7b55a3e60c39f16e73c288e89a71d84798b83d4a7ac910e286b623f8146e32",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "SET5S-0057-resume1",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-SET5S-0057-resume1.md"
+          "state": "failed",
+          "expected_report": "docs/exchange/r48/W11-SET5S-0057-resume1.md",
+          "state_observed_at": "2026-12-13T21:33:59.187370+00:00"
         }
       ],
       "plan_sha256": "4cd14e6578b05322aa522bd501ff0201a572bb47a07b8ce106323a15ef452cfb",
@@ -13086,10 +13089,55 @@
           "native_exit": 12,
           "released": []
         }
-      ]
+      ],
+      "completed_utc": "2026-12-13T21:33:59.187370+00:00",
+      "block_done_sha256": "6ef7751ca47a7cf3ac38175acaf1149e358269608e47a5eac275a0bed47c77a4"
+    },
+    "63": {
+      "armed": "2026-12-13T21:38:42.998032+00:00",
+      "block": 63,
+      "deadline": "2026-12-14T03:38:42.998032+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 45951,
+          "card": "SET5S",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "SET5S",
+            "SET5S-0057-resume2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/SET5S-0057-resume2",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/SET5S-0057-resume2.json",
+          "review_sha256": "6d9dc1ce845a1f3a74088d0d03f357525a3b1d56e670546cf08120da3e804d6a",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5S-0057-resume2",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-SET5S-0057-resume2.md"
+        }
+      ],
+      "plan_sha256": "bf3172c490096844a5ea241716380355ed38f88db2f0a58f2c6b7b3b4f537b13",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-13T19:03:54.464457+00:00",
+  "as_of": "2026-12-13T21:41:17.227176+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -13103,7 +13151,7 @@
     "PSL1": 3119.578125,
     "RGE1": 563.96875,
     "SEN3": 3388.34375,
-    "SET5S": 230647.328125,
+    "SET5S": 254048.234375,
     "SOC1": 1495.90625,
     "STR2": 0.828125,
     "T20": 1898.96875,
@@ -13142,7 +13190,7 @@
     "PSL1": 3119.578125,
     "RGE1": 563.96875,
     "SEN3": 3388.34375,
-    "SET5S": 230647.328125,
+    "SET5S": 254048.234375,
     "SOC1": 1495.90625,
     "STR2": 0.828125,
     "T20": 1898.96875,
@@ -13169,14 +13217,14 @@
     "WK11T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "SET5S-0057-resume1": 69352
+    "SET5S-0057-resume2": 45951
   },
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 37359.406995599995,
-  "week11_slot_minutes_since_open": 4945.582766016669,
+  "nominal_slot_minutes_since_open": 38618.4420248,
+  "week11_slot_minutes_since_open": 5096.306124433336,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

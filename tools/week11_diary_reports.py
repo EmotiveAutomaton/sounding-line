@@ -32,8 +32,25 @@ def rate_row(label, passes, total):
     return field(label, passes/total, total, kind='control', unit='invented worlds')
 
 
-def set5s(unit='SET5S-0057'):
-    data, receipt = summary(unit)
+def set5s(unit='SET5S-0057', attempt=None):
+    # Register the logical study once. Its measured cost includes every interrupted attempt.
+    from tools.week11_reports import RAW, filehash
+    directory, receipt = proof(unit, attempt)
+    terminal = read(directory/'COMPLETE.json')
+    if terminal['unit'] != directory.name or terminal['review_sha256'] != filehash(directory/'LOCAL_REVIEW.json'):
+        raise ValueError('Final shuffle review differs')
+    data = read(directory/'execute_SUMMARY.json')
+    charges = {}
+    for reservation in RAW.glob('SET5S-0057*/RESERVATION.json'):
+        folder = reservation.parent
+        cost = read(folder/'COST.json')
+        if cost['reservation_sha256'] != filehash(reservation) or read(reservation)['card'] != 'SET5S':
+            raise ValueError('Mismatched shuffle charge')
+        if folder != directory and not (folder/'FAILED.json').is_file():
+            raise ValueError('Unsettled or duplicate shuffle run')
+        charges[folder.name] = cost['charged_cpu_seconds']
+    receipt['attempt_costs_cpu_seconds'] = charges
+    receipt['cost_cpu_seconds'] = sum(charges.values())
     counts = data['counts']
     draws = counts['draws']
     rows = []
@@ -43,7 +60,7 @@ def set5s(unit='SET5S-0057'):
                           kind='control', unit='shuffles'))
         for verdict, number in sorted(item['by_verdict'].items()):
             rows.append(field(label+' / classified '+verdict, number, draws, kind='control', unit='shuffles'))
-    rows.append(field('Measured CPU-seconds',receipt['cost_cpu_seconds'],1,kind='support',unit='completed job'))
+    rows.append(field('Measured CPU-seconds across attempts',receipt['cost_cpu_seconds'],len(charges),kind='support',unit='attempts'))
     finish(unit,receipt,data,rows,'How often does shuffling the timing of feelings reproduce the original diary decision?',
            'Count each original SET5 decision and how often it recurs in 200 registered within-person shuffles.',
            'OpenESM 0057 and its original ratings dictionary. [Week 9 parent fit](W9-SET5-fits-0057.md).',
