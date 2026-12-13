@@ -1,0 +1,53 @@
+{
+  "unit": "T42-cal",
+  "attempt": "T42-cal",
+  "completed": "2026-12-13T01:03:26.744044+00:00",
+  "terminal_sha256": "01c230a7a8edf3382ba84c8e274836a8c6fa6caf6c084a40c1f0f926e583bcf2",
+  "cost_cpu_seconds": 113.375,
+  "aggregate": {
+    "source_settings": {
+      "PF_FLOOR": 0.775186216236551,
+      "PF_P": 2190,
+      "PF_PROV": 0.4835364999299426,
+      "PF_T": 18.206849315068492,
+      "PF_U": 0.1789933037393725
+    },
+    "margins": {
+      "m_hi": 0.1611,
+      "m_lo": -0.2304
+    },
+    "table_lines": [
+      "# pf_sort.py (round 43): made diaries for op_sort. People 2190, interactions a person 18.2068, unpleasant 0.178993, provoked 0.483536, floor 0.775186, level SD 1, N_REP 20. Column meanings are in the docstring of pf_sort.py.",
+      "cell\tN_REP\tpeople\trows_even\tlink_lor_med\tlink_lor_p05\tlink_lor_p95\tlink_dp_med\tlink_dp_p05\tlink_dp_p95\ttrap_med\tvoid",
+      "BAR_L\t20\t2190\t7037\t0.1075\t-0.4413\t0.4860\t0.0020\t-0.1488\t0.1587\t-0.0959\t0.0000",
+      "BAR_N\t20\t2189\t6984\t0.1534\t-0.2702\t0.7733\t0.0374\t-0.1228\t0.1611\t-0.0820\t0.0000",
+      "BAR_T\t20\t2190\t6979\t0.0216\t-0.9031\t0.2241\t-0.0282\t-0.2304\t0.0948\t-0.1341\t0.0000",
+      "BARWIDE_L\t20\t2189\t6994\t0.0430\t-0.3455\t0.3358\t0.0456\t-0.1188\t0.1206\t-0.0393\t0.0000",
+      "BARWIDE_N\t20\t2190\t6994\t0.0245\t-0.2625\t0.4780\t0.0670\t-0.0969\t0.1600\t-0.0218\t0.0000",
+      "BARWIDE_T\t20\t2190\t7026\t-0.1051\t-0.4258\t0.5325\t-0.0073\t-0.2103\t0.1037\t-0.0666\t0.0000",
+      "UP_0.25_L\t20\t2189\t7003\t0.6157\t0.1678\t0.9158\t0.1844\t0.0311\t0.2910\t-0.0618\t0.0000",
+      "UP_0.5_L\t20\t2189\t7022\t0.8460\t0.3668\t1.4168\t0.3466\t0.2827\t0.4640\t-0.0152\t0.0000",
+      "DOWN_0.25_L\t20\t2189\t6981\t-0.4539\t-0.9758\t-0.0864\t-0.2633\t-0.3323\t-0.1356\t-0.1590\t0.0000",
+      "DOWN_0.5_L\t20\t2190\t6952\t-1.0729\t-1.4769\t-0.5678\t-0.5634\t-0.6771\t-0.3803\t-0.2295\t0.0000",
+      "UP_0.25_N\t20\t2190\t7014\t0.6773\t0.2515\t1.1747\t0.2254\t0.1075\t0.3429\t-0.0402\t0.0000",
+      "UP_0.5_N\t20\t2189\t7004\t1.1131\t0.7001\t1.3453\t0.4061\t0.3073\t0.6064\t0.0283\t0.0000",
+      "DOWN_0.25_N\t20\t2190\t6975\t-0.5417\t-0.7949\t-0.3111\t-0.2604\t-0.3970\t-0.1347\t-0.1581\t0.0000",
+      "DOWN_0.5_N\t20\t2190\t7013\t-0.9458\t-1.4218\t-0.6812\t-0.5815\t-0.6629\t-0.4288\t-0.2145\t0.0000",
+      "# link_dp\tm_lo\t-0.2304\tm_hi\t0.1611",
+      "# link_dp\tread above at the margins\tBAR_L\t0.0000\tBAR_N\t0.0000\tBAR_T\t0.0000\tBARWIDE_L\t0.0000\tBARWIDE_N\t0.0000\tBARWIDE_T\t0.0000\tUP_0.25_L\t0.0500\tUP_0.5_L\t0.6000\tDOWN_0.25_L\t0.0000\tDOWN_0.5_L\t0.0000\tUP_0.25_N\t0.1000\tUP_0.5_N\t0.8500\tDOWN_0.25_N\t0.0000\tDOWN_0.5_N\t0.0000",
+      "# link_dp\tread below at the margins\tBAR_L\t0.0000\tBAR_N\t0.0000\tBAR_T\t0.0000\tBARWIDE_L\t0.0000\tBARWIDE_N\t0.0000\tBARWIDE_T\t0.0000\tUP_0.25_L\t0.0000\tUP_0.5_L\t0.0000\tDOWN_0.25_L\t0.0000\tDOWN_0.5_L\t0.9000\tUP_0.25_N\t0.0000\tUP_0.5_N\t0.0000\tDOWN_0.25_N\t0.0500\tDOWN_0.5_N\t1.0000",
+      "# link_dp\tsmallest planted slope found\tup\tnone in this table\tdown\t0.5",
+      "# link_lor\tm_lo\t-0.9031\tm_hi\t0.7733",
+      "# link_lor\tread above at the margins\tBAR_L\t0.0000\tBAR_N\t0.0000\tBAR_T\t0.0000\tBARWIDE_L\t0.0000\tBARWIDE_N\t0.0000\tBARWIDE_T\t0.0000\tUP_0.25_L\t0.0000\tUP_0.5_L\t0.1000\tDOWN_0.25_L\t0.0000\tDOWN_0.5_L\t0.0000\tUP_0.25_N\t0.0000\tUP_0.5_N\t0.0500\tDOWN_0.25_N\t0.0000\tDOWN_0.5_N\t0.0000",
+      "# link_lor\tread below at the margins\tBAR_L\t0.0000\tBAR_N\t0.0000\tBAR_T\t0.0000\tBARWIDE_L\t0.0000\tBARWIDE_N\t0.0000\tBARWIDE_T\t0.0000\tUP_0.25_L\t0.0000\tUP_0.5_L\t0.0000\tDOWN_0.25_L\t0.0000\tDOWN_0.5_L\t0.2000\tUP_0.25_N\t0.0000\tUP_0.5_N\t0.0000\tDOWN_0.25_N\t0.0000\tDOWN_0.5_N\t0.1500",
+      "# link_lor\tsmallest planted slope found\tup\tnone in this table\tdown\tnone in this table",
+      "# the trap in the bar-alone cells\tBAR_L\t-0.0959\tBAR_N\t-0.0820\tBAR_T\t-0.1341\tBARWIDE_L\t-0.0393\tBARWIDE_N\t-0.0218\tBARWIDE_T\t-0.0666"
+    ],
+    "detectable": {
+      "DOWN": true,
+      "UP": false
+    },
+    "table_sha256": "54022d0cc38e53b8ed62503f2f4c4ca74ffc1fa563062f5edfcac42df05f0bf4"
+  },
+  "source_class": "P"
+}

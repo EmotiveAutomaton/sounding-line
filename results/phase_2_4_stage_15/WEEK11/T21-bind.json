@@ -1,0 +1,178 @@
+{
+  "unit": "T21-bind",
+  "attempt": "T21-bind-repair1",
+  "completed": "2026-12-13T00:59:08.850760+00:00",
+  "terminal_sha256": "50ad2591f5ed76fd10c78860808fee29c1815ab8d8290545d60f994331bc23c0",
+  "cost_cpu_seconds": 1.265625,
+  "source_class": "P",
+  "aggregate": {
+    "0056": {
+      "all_people": 323,
+      "answers": {
+        "status_criticised": {
+          "1": 13035,
+          "2": 2650,
+          "3": 1227,
+          "4": 773,
+          "5": 238,
+          "6": 111
+        },
+        "status_ignored": {
+          "1": 15092,
+          "2": 1730,
+          "3": 676,
+          "4": 372,
+          "5": 108,
+          "6": 56
+        },
+        "status_respected": {
+          "1": 263,
+          "2": 338,
+          "3": 1079,
+          "4": 3022,
+          "5": 5745,
+          "6": 7587
+        },
+        "status_sidelined": {
+          "1": 15686,
+          "2": 1461,
+          "3": 532,
+          "4": 273,
+          "5": 53,
+          "6": 29
+        },
+        "status_upstaged": {
+          "1": 16199,
+          "2": 1211,
+          "3": 395,
+          "4": 172,
+          "5": 35,
+          "6": 22
+        }
+      },
+      "clock": {
+        "ambiguous_duplicate": 0,
+        "input_rows": 18034,
+        "missing_or_nonintegral": 0,
+        "usable_rows": 18034
+      },
+      "complete_interactions": 18034,
+      "count_file": "0056-counts.txt",
+      "days_quartiles": [
+        13.0,
+        17.0,
+        27.0
+      ],
+      "features": [
+        "status_respected",
+        "status_criticised",
+        "status_sidelined",
+        "status_ignored",
+        "status_upstaged"
+      ],
+      "interactions_quartiles": [
+        30.0,
+        52.0,
+        81.0
+      ],
+      "mean_days": 18.436532507739937,
+      "mean_interactions": 55.8328173374613,
+      "negative_floor": 0.8319285793501165,
+      "observed_interactions": 18034,
+      "people": 323,
+      "slider_hundred": 0.12786957968282134,
+      "slider_zero": 0.01264278584895198,
+      "unavailable": [
+        "comfort"
+      ]
+    },
+    "0057": {
+      "all_people": 2190,
+      "answers": {
+        "comfort": {
+          "1": 5839,
+          "2": 3779,
+          "3": 7352,
+          "4": 9334,
+          "5": 7328,
+          "6": 6241
+        },
+        "status_criticised": {
+          "1": 30953,
+          "2": 4329,
+          "3": 2173,
+          "4": 1327,
+          "5": 646,
+          "6": 445
+        },
+        "status_ignored": {
+          "1": 34346,
+          "2": 2617,
+          "3": 1284,
+          "4": 802,
+          "5": 382,
+          "6": 442
+        },
+        "status_respected": {
+          "1": 1893,
+          "2": 1150,
+          "3": 4247,
+          "4": 9133,
+          "5": 11570,
+          "6": 11880
+        },
+        "status_sidelined": {
+          "1": 35578,
+          "2": 2302,
+          "3": 986,
+          "4": 495,
+          "5": 231,
+          "6": 281
+        },
+        "status_upstaged": {
+          "1": 36240,
+          "2": 2003,
+          "3": 776,
+          "4": 425,
+          "5": 216,
+          "6": 213
+        }
+      },
+      "clock": {
+        "ambiguous_duplicate": 0,
+        "input_rows": 39873,
+        "missing_or_nonintegral": 0,
+        "usable_rows": 39873
+      },
+      "complete_interactions": 39873,
+      "count_file": "0057-counts.txt",
+      "days_quartiles": [
+        2.0,
+        7.0,
+        13.0
+      ],
+      "features": [
+        "status_respected",
+        "comfort",
+        "status_criticised",
+        "status_sidelined",
+        "status_ignored",
+        "status_upstaged"
+      ],
+      "interactions_quartiles": [
+        3.0,
+        11.0,
+        27.0
+      ],
+      "mean_days": 8.288584474885845,
+      "mean_interactions": 18.206849315068492,
+      "negative_floor": 0.8597108318912547,
+      "observed_interactions": 39873,
+      "people": 2190,
+      "slider_hundred": 0.12838261480199634,
+      "slider_zero": 0.014320467484262533,
+      "unavailable": []
+    }
+  },
+  "operational_attempt": "T21-bind-repair1"
+}

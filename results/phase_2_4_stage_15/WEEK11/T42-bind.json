@@ -1,0 +1,37 @@
+{
+  "unit": "T42-bind",
+  "attempt": "T42-bind-repair1",
+  "completed": "2026-12-13T00:59:17.768874+00:00",
+  "terminal_sha256": "14ac4567b210c2f614dedab8fce64316b05e4189d8aa4f4d924badba82c68fb1",
+  "cost_cpu_seconds": 1.25,
+  "source_class": "P",
+  "aggregate": {
+    "0057": {
+      "clock": {
+        "ambiguous_duplicate": 0,
+        "input_rows": 39873,
+        "missing_or_nonintegral": 0,
+        "usable_rows": 39873
+      },
+      "even_kept_quartiles": [
+        0.0,
+        0.0,
+        2.0
+      ],
+      "floor": 0.775186216236551,
+      "interactions": 39873,
+      "kept": 7137,
+      "kept_floor": 0.41894353369763204,
+      "mean_interactions": 18.206849315068492,
+      "odd_kept_quartiles": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "people": 2190,
+      "provocation_among_kept": 0.4835364999299426,
+      "unpleasant_share": 0.1789933037393725
+    }
+  },
+  "operational_attempt": "T42-bind-repair1"
+}

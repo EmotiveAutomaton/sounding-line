@@ -1,0 +1,229 @@
+{
+  "unit": "T21-0057",
+  "attempt": "T21-0057",
+  "completed": "2026-12-13T01:27:34.122092+00:00",
+  "terminal_sha256": "a2537d897457d714e7f18e1aded1bc629eb466ab9aa0e14aee9b3902c0efe437",
+  "cost_cpu_seconds": 12.90625,
+  "aggregate": {
+    "margins": {
+      "m_dial": 0.222619,
+      "m_drop": 0.030927,
+      "m_gain": 0.001086,
+      "m_repeat": 0.069368,
+      "m_split": 0.027387
+    },
+    "panels": {
+      "all-features": {
+        "counts": {
+          "B": 2000,
+          "features": 6,
+          "min_half": 3,
+          "n_shuffle": 200,
+          "outcomes": 1,
+          "people": 1252,
+          "rows": 36663
+        },
+        "dials": null,
+        "features": [
+          "status_respected",
+          "comfort",
+          "status_criticised",
+          "status_sidelined",
+          "status_ignored",
+          "status_upstaged"
+        ],
+        "outcomes": {
+          "int_pleasure": {
+            "drop": {
+              "est": 0.07604165434263643,
+              "hi": 0.11376832274072884,
+              "lo": 0.04034920306525775
+            },
+            "gain": {
+              "est": 0.02409532698661243,
+              "hi": 0.03138920041293257,
+              "lo": 0.017457293169428158
+            },
+            "lam": [
+              79.15564018321164,
+              75.95242322077385
+            ],
+            "lam2": [
+              83.62529714164276,
+              72.35006884568548
+            ],
+            "lam_split": [
+              84.22178445166399,
+              70.36491510252127
+            ],
+            "repeat": {
+              "est": 0.24855749126635668,
+              "hi": 0.285513334154835,
+              "lo": 0.21176484346690302
+            },
+            "repeat2": {
+              "est": 0.17251583692372024,
+              "hi": 0.2073493766229724,
+              "lo": 0.13900294162404264
+            },
+            "repeat_dial": {
+              "est": 0.36886888644421334,
+              "hi": 0.42651016414331233,
+              "lo": 0.30511205184591456
+            },
+            "repeat_split": {
+              "est": 0.14684784297747147,
+              "hi": 0.1915466702021086,
+              "lo": 0.10253268274455637
+            },
+            "s2": [
+              348.9587860658097,
+              354.32395040079035
+            ],
+            "shuffles": {
+              "gain": 0,
+              "n": 200,
+              "repeat": 0,
+              "repeat_dial": 0,
+              "repeat_split": 0
+            },
+            "t2": [
+              4.408514481824902,
+              4.665077628542057
+            ],
+            "w": [
+              3.7058925717959394,
+              3.2497755534248975,
+              -3.805992451627795,
+              -2.2735192209161665,
+              -0.9615518009131581,
+              1.0702538766446992
+            ]
+          }
+        },
+        "readings": {
+          "a": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "b": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "dial": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "whole": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          }
+        },
+        "reason": "",
+        "void": false
+      },
+      "all-net": {
+        "counts": {
+          "B": 2000,
+          "features": 2,
+          "min_half": 3,
+          "n_shuffle": 200,
+          "outcomes": 1,
+          "people": 1252,
+          "rows": 36663
+        },
+        "dials": null,
+        "features": [
+          "status_net",
+          "belonging_net"
+        ],
+        "outcomes": {
+          "int_pleasure": {
+            "drop": {
+              "est": 0.08721665265187334,
+              "hi": 0.1332704985005274,
+              "lo": 0.041631505589128766
+            },
+            "gain": {
+              "est": 0.03044085560387988,
+              "hi": 0.04067762556378363,
+              "lo": 0.020499632050330428
+            },
+            "lam": [
+              22.406606124264478,
+              19.508739897932838
+            ],
+            "lam2": [
+              20.247810624904673,
+              21.985607864374966
+            ],
+            "lam_split": [
+              18.145760561259113,
+              20.885490100597963
+            ],
+            "repeat": {
+              "est": 0.3298109134128462,
+              "hi": 0.3733269473637851,
+              "lo": 0.28629307797979164
+            },
+            "repeat2": {
+              "est": 0.24259426076097285,
+              "hi": 0.2875079809739878,
+              "lo": 0.199259993866869
+            },
+            "repeat_dial": {
+              "est": 0.38698633291492346,
+              "hi": 0.4414585610768497,
+              "lo": 0.33116303845438017
+            },
+            "repeat_split": {
+              "est": 0.18938535092613962,
+              "hi": 0.2630639081760209,
+              "lo": 0.11495360642800419
+            },
+            "s2": [
+              355.68253477528316,
+              357.79232068299996
+            ],
+            "shuffles": {
+              "gain": 0,
+              "n": 200,
+              "repeat": 0,
+              "repeat_dial": 0,
+              "repeat_split": 0
+            },
+            "t2": [
+              15.87400308653209,
+              18.34010410487414
+            ],
+            "w": [
+              5.680495547198656,
+              4.227926875345626
+            ]
+          }
+        },
+        "readings": {
+          "a": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "b": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "dial": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "whole": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          }
+        },
+        "reason": "",
+        "void": false
+      }
+    }
+  },
+  "source_class": "P"
+}

@@ -1,0 +1,25 @@
+{
+  "unit": "T23-drift-0056",
+  "attempt": "T23-drift-0056",
+  "completed": "2026-12-13T01:27:54.932758+00:00",
+  "terminal_sha256": "254bb87990ba59f267a62cf35d62201429f8be5639e696f95cba1493b9dde5fa",
+  "cost_cpu_seconds": 1.21875,
+  "aggregate": {
+    "drop": {
+      "est": 0.0203935480352061,
+      "hi": 0.09190864664896803,
+      "lo": -0.0559267540423263
+    },
+    "interactions": 17904,
+    "limit": "Day splits use the available observation span. Short diaries have little power for gradual drift.",
+    "m_drop": 0.061766,
+    "people": 288,
+    "power": "At this source size the slow and fast planted drifts were detected in 1 and 20 of 20 simulated diaries.",
+    "reading": {
+      "reason": "est 0.0204 [-0.0559, 0.0919]; 0 of 200 shuffles reach it",
+      "verdict": "undecided"
+    },
+    "unit": "T23-drift-0056"
+  },
+  "source_class": "P"
+}

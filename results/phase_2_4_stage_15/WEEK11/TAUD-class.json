@@ -1,0 +1,696 @@
+{
+  "unit": "TAUD-class",
+  "attempt": "TAUD-class",
+  "completed": "2026-12-13T01:20:42.421747+00:00",
+  "terminal_sha256": "54209ef61398800b263efd5366fa480573c0b72b475aef71617dc5629a79f7ac",
+  "cost_cpu_seconds": 0.5,
+  "aggregate": {
+    "all_rows": 1723,
+    "by_form": {
+      "A": 26,
+      "B": 22,
+      "C": 7,
+      "D": 19
+    },
+    "by_status": {
+      "audit required": 62,
+      "complete controls; skip": 1,
+      "existing group tables only": 2,
+      "reader required": 6,
+      "sealed; listed only": 3
+    },
+    "edition_sha256": "cb2d05daf553db0cc94afbfde41ef24f588123403814a6770dabc0c0bcd363a3",
+    "green_rows": 74,
+    "repository_rows": 983,
+    "rows": [
+      {
+        "aggregate_only": false,
+        "control_evidence": "Original D11 includes decision position, menu size and elapsed time. Full-session length and decision count still need checking.",
+        "day": "2026-10-25",
+        "form": "D",
+        "quantity": "Are suggestions closer to a writer's recent wording accepted more often?",
+        "status": "audit required",
+        "study": "SL-D11"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "The randomization on preferred options has a different endpoint from acceptance-rate reliability.",
+        "day": "2026-10-25",
+        "form": "B",
+        "quantity": "Is how often a writer accepts suggestions stable across her sessions?",
+        "status": "audit required",
+        "study": "SL-D12-accept"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "B",
+        "quantity": "Is a writer's share of slow pauses stable across her sessions?",
+        "status": "audit required",
+        "study": "SL-D17"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "C",
+        "quantity": "Do words from dismissed suggestions still show up in the writer's next text?",
+        "status": "reader required",
+        "study": "SL-D20"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "B",
+        "quantity": "Do writers stop at a consistent length across sessions?",
+        "status": "audit required",
+        "study": "SL-D29"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "D",
+        "quantity": "Do writers pause longer on words that surprise their own history, beyond the crowd's?",
+        "status": "audit required",
+        "study": "SL-D33"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "D",
+        "quantity": "After a heavily corrected suggestion, do writers avoid similar suggestions more over time?",
+        "status": "audit required",
+        "study": "SL-D38"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "D",
+        "quantity": "Do words the engine flags come after longer typing pauses?",
+        "status": "audit required",
+        "study": "SL-EV1"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "C",
+        "quantity": "Do a writer's flagged habits recur in her other work?",
+        "status": "reader required",
+        "study": "SL-EV2"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "B",
+        "quantity": "Does typing rhythm identify writers better than handling of offers?",
+        "status": "audit required",
+        "study": "SL-PMAP-rhythm"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "D",
+        "quantity": "Do saved per-writer forecasts beat population rates at predicting her choices?",
+        "status": "audit required",
+        "study": "SL-V2"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "C",
+        "quantity": "Do a writer's final-page habits identify her beyond the prompt she wrote to?",
+        "status": "reader required",
+        "study": "SL-WA0-h1"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-25",
+        "form": "B",
+        "quantity": "Do people's harm judgments recur by topic, beyond demographics and overall severity?",
+        "status": "audit required",
+        "study": "SL-CA5"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-26",
+        "form": "B",
+        "quantity": "Do people's joke-topic tastes recur beyond their average and the joke's average?",
+        "status": "audit required",
+        "study": "SL-CA5r"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-10-29",
+        "form": "B",
+        "quantity": "Does a writer's session-summary style identify her beyond the context reference?",
+        "status": "audit required",
+        "study": "SL-DR1-context"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-03",
+        "form": "B",
+        "quantity": "Does a writer's way of browsing menus recur across session halves?",
+        "status": "audit required",
+        "study": "SL-S4b-rel"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-04",
+        "form": "D",
+        "quantity": "Does surprise against her own history still predict a writer's pause after crowd conflict terms?",
+        "status": "audit required",
+        "study": "SL-S6"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-06",
+        "form": "D",
+        "quantity": "Do people refuse to trade on species or intervention more often than on gender or fitness?",
+        "status": "audit required",
+        "study": "SL-B2"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-07",
+        "form": "B",
+        "quantity": "Does how well an event fits a channel's trigger predict how strong the feeling is?",
+        "status": "audit required",
+        "study": "SL-IN1"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-07",
+        "form": "B",
+        "quantity": "Does preferred indoor temperature follow outdoor weather more in buildings without air conditioning?",
+        "status": "audit required",
+        "study": "SL-SP1"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-07",
+        "form": "B",
+        "quantity": "Are people in air-conditioned buildings more sensitive per degree of temperature?",
+        "status": "audit required",
+        "study": "SL-SP2"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-07",
+        "form": "A",
+        "quantity": "Does total winnings add to recent expectations in predicting happiness?",
+        "status": "audit required",
+        "study": "SL-MD1"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-07",
+        "form": "D",
+        "quantity": "When the score falls below its start, do people take less risk?",
+        "status": "audit required",
+        "study": "SL-MD3"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-11",
+        "form": "B",
+        "quantity": "Do the three proposed fear trigger profiles predict fear strength?",
+        "status": "audit required",
+        "study": "SL-IN5"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-11",
+        "form": "C",
+        "quantity": "Does reader-judged unresolved, uncontrollable harm predict feeling strength?",
+        "status": "reader required",
+        "study": "SL-IN6-u"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-13",
+        "form": "B",
+        "quantity": "Does a person's mood response to recent luck recur from play to play?",
+        "status": "audit required",
+        "study": "SL-TR1"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-13",
+        "form": "A",
+        "quantity": "Does mood carry over from one play to the next?",
+        "status": "audit required",
+        "study": "SL-TR1-carry"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-15",
+        "form": "B",
+        "quantity": "Does suddenness raise intensity while a hard-to-remedy event lengthens the feeling?",
+        "status": "audit required",
+        "study": "SL-IN11"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-15",
+        "form": "B",
+        "quantity": "Do people high on a two-item instability score report stronger negative feelings?",
+        "status": "audit required",
+        "study": "SL-IN12"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-16",
+        "form": "B",
+        "quantity": "On held-out writers, do feelings have different appraisal profiles?",
+        "status": "audit required",
+        "study": "SL-IN13A"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-17",
+        "form": "A",
+        "quantity": "Is shame tied more to being criticised than to being ignored?",
+        "status": "audit required",
+        "study": "SL-ES1a-0057"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-17",
+        "form": "A",
+        "quantity": "Is anger tied more to being criticised than to being ignored or sidelined?",
+        "status": "audit required",
+        "study": "SL-ES1c-0057"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-17",
+        "form": "A",
+        "quantity": "Does envy follow being upstaged?",
+        "status": "audit required",
+        "study": "SL-ES1e-0057"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-17",
+        "form": "A",
+        "quantity": "Does one kind of moment move several feelings at once?",
+        "status": "audit required",
+        "study": "SL-ES1-table-0057"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-18",
+        "form": "A",
+        "quantity": "In a second diary, is shame tied more to criticism than being ignored?",
+        "status": "audit required",
+        "study": "SL-ES1a-0056"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-18",
+        "form": "A",
+        "quantity": "In a second diary, is anger tied more to criticism?",
+        "status": "audit required",
+        "study": "SL-ES1c-0056"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-19",
+        "form": "C",
+        "quantity": "Can words, conversation acts and preceding context distinguish utterances associated with laughter in held-out meetings?",
+        "status": "reader required",
+        "study": "S15-W6-LA6-COMPLETE-20261119"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-20",
+        "form": "A",
+        "quantity": "Which feelings accompanied an intellectual or overwhelming solitary activity within the same person?",
+        "status": "audit required",
+        "study": "S15-W6-LD3-0057-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-20",
+        "form": "A",
+        "quantity": "Did failure predict a larger increase in reported shame than sadness in company compared with time alone?",
+        "status": "audit required",
+        "study": "S15-W6-LD1-0056-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-20",
+        "form": "A",
+        "quantity": "How do intellectual demands, perceived romantic opportunity and arguments relate to students’ reports of feelings within the same person?",
+        "status": "audit required",
+        "study": "S15-W6-LB1-0060-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-20",
+        "form": "A",
+        "quantity": "When a parent reports a stressful event or a distressed child, which feelings change more strongly within that same parent's reports?",
+        "status": "audit required",
+        "study": "S15-W6-LB3-0072-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-20",
+        "form": "A",
+        "quantity": "In unpleasant interactions, does acting more dominantly change the odds of reporting anger more strongly than the odds of reporting nervousness?",
+        "status": "audit required",
+        "study": "S15-W6-LB2-0042-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-20",
+        "form": "A",
+        "quantity": "In unpleasant interactions, does acting more dominantly change the odds of reporting anger more strongly than the odds of reporting nervousness?",
+        "status": "audit required",
+        "study": "S15-W6-LB2-0043-20261120"
+      },
+      {
+        "aggregate_only": true,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-20",
+        "form": "B",
+        "quantity": "Does rated humor track how much a partner likes someone more closely than it tracks the status that partner assigns them?",
+        "status": "existing group tables only",
+        "study": "S15-W6-SC2-CANDOR-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-21",
+        "form": "A",
+        "quantity": "Which appraisals and feelings track silliness within the same student?",
+        "status": "audit required",
+        "study": "S15-W6-LB4-0070-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-21",
+        "form": "A",
+        "quantity": "Does a person report less playfulness on more stressful occasions after pleasantness is held?",
+        "status": "audit required",
+        "study": "S15-W6-LB4-0076-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-21",
+        "form": "A",
+        "quantity": "Which workplace ratings track a person's inspiration after other ratings and cheerfulness are held?",
+        "status": "audit required",
+        "study": "S15-W6-LB6-0063-20261120"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-21",
+        "form": "D",
+        "quantity": "Does a longer pause than expected for this writer and word predict a nearby deletion or a less predictable continuation?",
+        "status": "audit required",
+        "study": "S15-W6-KP1-COMPLETE-20261121"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-21",
+        "form": "A",
+        "quantity": "Is admiration more closely associated with feeling proud than enthusiastic?",
+        "status": "audit required",
+        "study": "S15-W6-PRD1-20261121"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-21",
+        "form": "D",
+        "quantity": "How much longer was the typical writer pause at the first word of a sentence and at another word in that sentence?",
+        "status": "audit required",
+        "study": "S15-W6-WLG1-20261121"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-21",
+        "form": "B",
+        "quantity": "Do personal responses to recorded events repeat beyond usual feeling level and spread?",
+        "status": "audit required",
+        "study": "S15-W6-PST-0056-MORE-20261121"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-22",
+        "form": "A",
+        "quantity": "Does being criticised raise shame more than being admired lowers it?",
+        "status": "audit required",
+        "study": "S15-W6-PSD1-20261122"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-23",
+        "form": "A",
+        "quantity": "Which reported events move which feelings within a diary?",
+        "status": "audit required",
+        "study": "S15-W7-ATL-DIARIES"
+      },
+      {
+        "aggregate_only": true,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-23",
+        "form": "B",
+        "quantity": "Is the anger-group association smaller for agreeableness and extraversion than for Neuroticism?",
+        "status": "sealed; listed only",
+        "study": "S15-W7-SLD4-ANGER-TRAITS"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-23",
+        "form": "D",
+        "quantity": "Which held-out meeting contexts differ across the previously fitted laughter groups?",
+        "status": "audit required",
+        "study": "S15-W7-LGH3-ICSI-CONTEXT"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-25",
+        "form": "D",
+        "quantity": "Do speakers raise and widen pitch when addressing an infant?",
+        "status": "audit required",
+        "study": "CRV1-pitch"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-25",
+        "form": "D",
+        "quantity": "Does shared interest strengthen the association between partner ratings and a yes?",
+        "status": "audit required",
+        "study": "GAT1"
+      },
+      {
+        "aggregate_only": true,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-26",
+        "form": "D",
+        "quantity": "Do unexpected words follow longer pauses within speakers?",
+        "status": "existing group tables only",
+        "study": "CAD2"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-26",
+        "form": "D",
+        "quantity": "Does infant-directed reading lengthen vowels and slow articulation?",
+        "status": "audit required",
+        "study": "CRV1-timing"
+      },
+      {
+        "aggregate_only": true,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-27",
+        "form": "B",
+        "quantity": "Does Neuroticism predict stressor reactivity in the first MIDUS diary?",
+        "status": "sealed; listed only",
+        "study": "S15-W8-SLD8-R48"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-27",
+        "form": "B",
+        "quantity": "Do liking errors vary with personality and perceived standing?",
+        "status": "audit required",
+        "study": "S15-W8-LKG2-R48"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-27",
+        "form": "A",
+        "quantity": "Does a change in reward trajectory predict first-play happiness?",
+        "status": "audit required",
+        "study": "S15-W8-ACC1-R48"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-27",
+        "form": "A",
+        "quantity": "Do bad surprises fade more slowly than good surprises?",
+        "status": "audit required",
+        "study": "S15-W8-ADP1-R48"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-28",
+        "form": "D",
+        "quantity": "Did other raters’ judgments of ambition and intelligence predict a yes?",
+        "status": "audit required",
+        "study": "S15-W8-GAT3-DN"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-29",
+        "form": "D",
+        "quantity": "Do dating choices favour partners close to the rater's own ambition?",
+        "status": "audit required",
+        "study": "W9-BND1-dating"
+      },
+      {
+        "aggregate_only": true,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-11-30",
+        "form": "C",
+        "quantity": "Do reader scores track speakers' ratings at 100 turns?",
+        "status": "reader required",
+        "study": "W9-TMP6r-known-roster-hundred-turns"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "The exact NUL10 within-person shuffle exists. Confirm its source-sized null-world companion.",
+        "day": "2026-12-04",
+        "form": "A",
+        "quantity": "Do personal carry settings predict a last play better than another player’s settings?",
+        "status": "audit required",
+        "study": "W9-INV1-own"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "The exact NUL10 within-person shuffle exists. Confirm its source-sized null-world companion.",
+        "day": "2026-12-04",
+        "form": "A",
+        "quantity": "Does the evening feeling carry into the next morning?",
+        "status": "audit required",
+        "study": "W9-INV4-0057-all-prompts"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-12-04",
+        "form": "A",
+        "quantity": "Do personal surprise weights improve held-out happiness ratings?",
+        "status": "audit required",
+        "study": "W9-SET2-phone-recovered-FM"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-12-04",
+        "form": "D",
+        "quantity": "Does attraction predict the initial yes, and shared interest predict a later date?",
+        "status": "audit required",
+        "study": "W9-SPD1-keyed"
+      },
+      {
+        "aggregate_only": true,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-12-04",
+        "form": "C",
+        "quantity": "Does a held-out writer’s topic mix predict the five trait scores?",
+        "status": "sealed; listed only",
+        "study": "W9-TOP1-registered-writers"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-12-07",
+        "form": "A",
+        "quantity": "Which fading rate predicts a returning player's ratings on other plays?",
+        "status": "audit required",
+        "study": "W10-LEK1-game"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "W10-NUL11-TRD1-diagonal repeats the original whole-person deal 2,000 times. Baseline traits and diary ratings use different forms.",
+        "day": "2026-12-07",
+        "form": "B",
+        "quantity": "Do baseline traits correlate most strongly with their proposed needs in diary 0057?",
+        "status": "complete controls; skip",
+        "study": "W10-TRD1-levels-routing1"
+      },
+      {
+        "aggregate_only": false,
+        "control_evidence": "No complete control record verified for this exact quantity.",
+        "day": "2026-12-08",
+        "form": "D",
+        "quantity": "Did a browser’s own choices predict its held-back choices better?",
+        "status": "audit required",
+        "study": "W10-OWN1-all-heldback-b2"
+      }
+    ],
+    "unit": "TAUD-class"
+  },
+  "source_class": "P"
+}

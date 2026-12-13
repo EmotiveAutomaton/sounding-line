@@ -1,0 +1,108 @@
+{
+  "unit": "T31-bind",
+  "attempt": "T31-bind-repair1",
+  "completed": "2026-12-13T00:59:25.488618+00:00",
+  "terminal_sha256": "fd3ec278ff90755d35e9660ec39c5c0047a45bd0f334d2527fd9909cda38b087",
+  "cost_cpu_seconds": 13.25,
+  "source_class": "P",
+  "aggregate": {
+    "ATUS": {
+      "caring": {
+        "adult": {
+          "episodes": 973,
+          "people_care_and_other": 898
+        },
+        "child": {
+          "episodes": 6241,
+          "people_care_and_other": 4977
+        }
+      },
+      "codebooks": {
+        "wbmintcodebk.pdf": {
+          "WUHAPPY": [
+            14
+          ],
+          "WUMEANING": [
+            14
+          ],
+          "WUPAIN": [
+            15
+          ],
+          "WUSAD": [
+            15
+          ],
+          "WUSTRESS": [
+            15
+          ],
+          "WUTIRED": [
+            15
+          ]
+        },
+        "wbmintcodebk21.pdf": {
+          "WUHAPPY": [
+            14
+          ],
+          "WUMEANING": [
+            14
+          ],
+          "WUPAIN": [
+            14
+          ],
+          "WUSAD": [
+            15
+          ],
+          "WUSTRESS": [
+            15
+          ],
+          "WUTIRED": [
+            15
+          ]
+        }
+      },
+      "company_observed": 121406,
+      "distinct_stress_people": 40951,
+      "episodes_per_person": {
+        "1": 321,
+        "2": 1599,
+        "3": 39375
+      },
+      "families": {
+        "01": 696,
+        "02": 21635,
+        "03": 5966,
+        "04": 1251,
+        "05": 8002,
+        "06": 1016,
+        "07": 4596,
+        "08": 652,
+        "09": 138,
+        "10": 39,
+        "11": 19062,
+        "12": 24306,
+        "13": 2237,
+        "14": 1417,
+        "15": 834,
+        "16": 1320,
+        "18": 27230,
+        "50": 1247
+      },
+      "people": 41295,
+      "people_two_or_more": 40974,
+      "rated_episodes": 121644,
+      "scale": [
+        0,
+        6
+      ],
+      "valid_by_field": {
+        "WUHAPPY": 121644,
+        "WUMEANING": 121644,
+        "WUPAIN": 121551,
+        "WUSAD": 121519,
+        "WUSTRESS": 121553,
+        "WUTIRED": 121531
+      },
+      "varying_stress_share": 0.5716099728944348
+    }
+  },
+  "operational_attempt": "T31-bind-repair1"
+}

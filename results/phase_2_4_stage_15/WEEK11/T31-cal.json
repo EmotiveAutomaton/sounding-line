@@ -1,0 +1,50 @@
+{
+  "unit": "T31-cal",
+  "attempt": "T31-cal",
+  "completed": "2026-12-13T01:27:06.246998+00:00",
+  "terminal_sha256": "d403aff120f1c8fb08869722ccca589d7db1a65af7c67b796c0c80b9a943c27b",
+  "cost_cpu_seconds": 2477.109375,
+  "aggregate": {
+    "source_settings": {
+      "PF_E": 3,
+      "PF_P": 40974
+    },
+    "margins": {
+      "m_family": 0.00984,
+      "m_lift": 0.005958,
+      "m_plain": 0.006655
+    },
+    "table_lines": [
+      "# pf_held.py (round 43): a made time-use survey for op_held. 40974 people, 3 episodes each, N_REP 20, B 300, n_shuffle 50. Column meanings are in the docstring of pf_held.py.",
+      "cell\tfeed\town\tP\tN_REP\tplain_med\tplain_p05\tplain_p95\tplain_above\tplain_below\tbetween_med\tbetween_above\theld_med\theld_above\tinfamily_med\tinfamily_above\tinfamily_p05\tinfamily_p95\tlift_b_med\tlift_beta_med\tlift_beta_p95\tlift_above\thappier_b_med\thappier_above\thappier_below",
+      "NOFEED\t0\t0\t40974\t20\t-0.001809\t-0.006655\t0.001927\t0.0000\t0.0000\t0.000255\t0.0500\t0.149277\t1.0000\t-0.001819\t0.0000\t-0.006654\t0.001931\t0.000108\t0.000033\t0.004436\t0.0000\t-0.000724\t0.0500\t0.0500",
+      "STYLE\t0\t0\t40974\t20\t0.000356\t-0.005754\t0.004862\t0.0000\t0.0500\t0.356157\t1.0000\t0.136554\t1.0000\t0.000365\t0.0000\t-0.005750\t0.004869\t-0.002637\t-0.000841\t0.004716\t0.0500\t0.004089\t0.0500\t0.0000",
+      "FEED_-0.2\t-0.2\t0\t40974\t20\t-0.153648\t-0.158611\t-0.150808\t0.0000\t1.0000\t0.242054\t1.0000\t-0.004532\t0.0000\t-0.153656\t0.0000\t-0.158610\t-0.150805\t-0.001048\t-0.000324\t0.004073\t0.0500\t0.002604\t0.0000\t0.0000",
+      "FEED_-0.1\t-0.1\t0\t40974\t20\t-0.077057\t-0.080589\t-0.075154\t0.0000\t1.0000\t0.299550\t1.0000\t0.066336\t1.0000\t-0.077056\t0.0000\t-0.080595\t-0.075153\t0.002002\t0.000632\t0.002898\t0.0000\t-0.000557\t0.1000\t0.0500",
+      "FEED_0.1\t0.1\t0\t40974\t20\t0.078901\t0.072409\t0.083706\t1.0000\t0.0000\t0.410318\t1.0000\t0.206427\t1.0000\t0.078901\t1.0000\t0.072414\t0.083706\t0.000339\t0.000107\t0.003706\t0.0000\t0.000629\t0.1000\t0.0500",
+      "FEED_0.2\t0.2\t0\t40974\t20\t0.154820\t0.151218\t0.158428\t1.0000\t0.0000\t0.463458\t1.0000\t0.272874\t1.0000\t0.154826\t1.0000\t0.151225\t0.158420\t-0.001597\t-0.000498\t0.004411\t0.0500\t-0.000632\t0.0000\t0.0000",
+      "WORK\t0\t0\t40974\t20\t0.084825\t0.079340\t0.087539\t1.0000\t0.0000\t0.389082\t1.0000\t0.220581\t1.0000\t-0.000232\t0.0000\t-0.005829\t0.001643\t0.001757\t0.000544\t0.002642\t0.0000\t-0.001116\t0.0000\t0.0000",
+      "CARE_0\t0\t0\t40974\t20\t0.001217\t-0.004518\t0.004006\t0.0000\t0.0500\t0.358369\t1.0000\t0.138283\t1.0000\t0.001217\t0.0000\t-0.004508\t0.004001\t0.000289\t0.000092\t0.005958\t0.0500\t-0.005618\t0.1000\t0.0000",
+      "CARE_BETTER\t0\t0\t40974\t20\t0.001153\t-0.004091\t0.003857\t0.0000\t0.0000\t0.355995\t1.0000\t0.138552\t1.0000\t0.001151\t0.0000\t-0.004090\t0.003858\t0.249450\t0.079148\t0.083595\t1.0000\t0.349913\t1.0000\t0.0000",
+      "CARE_0.1\t0\t0.1\t40974\t20\t0.000272\t-0.004923\t0.006236\t0.0500\t0.0000\t0.358043\t1.0000\t0.137003\t1.0000\t0.000263\t0.0500\t-0.004917\t0.006213\t0.118393\t0.037616\t0.043436\t1.0000\t-0.001471\t0.0500\t0.1000",
+      "CARE_0.2\t0\t0.2\t40974\t20\t-0.000349\t-0.004085\t0.005970\t0.0000\t0.0000\t0.356399\t1.0000\t0.136627\t1.0000\t-0.000340\t0.0000\t-0.004100\t0.005972\t0.237115\t0.075297\t0.079565\t1.0000\t0.001415\t0.0500\t0.0500",
+      "CARE_0.3\t0\t0.3\t40974\t20\t0.000475\t-0.003481\t0.002174\t0.0000\t0.0000\t0.357628\t1.0000\t0.135450\t1.0000\t0.000473\t0.0000\t-0.003480\t0.002172\t0.361830\t0.114950\t0.118471\t1.0000\t-0.003613\t0.0000\t0.1000",
+      "CARE_WORSE\t0\t0\t40974\t20\t0.000062\t-0.006850\t0.006740\t0.1000\t0.0500\t0.356265\t1.0000\t0.138961\t1.0000\t0.000073\t0.1000\t-0.006860\t0.006740\t-0.261896\t-0.082197\t-0.078689\t0.0000\t-0.362528\t0.0000\t1.0000",
+      "CARE_WORSE_0.2\t0\t0.2\t40974\t20\t-0.001064\t-0.004764\t0.005872\t0.1000\t0.0000\t0.356100\t1.0000\t0.135936\t1.0000\t-0.001065\t0.1000\t-0.004763\t0.005872\t-0.011854\t-0.003766\t0.002910\t0.0000\t-0.363558\t0.0000\t1.0000",
+      "# m_plain\t0.006655",
+      "# plain link, smallest feed found below 0\tFEED_-0.1\tabove 0\tFEED_0.1",
+      "# m_family\t0.009840\tset by cell\tCARE_WORSE",
+      "# in-family link read above 0 at m_family\tNOFEED\t0.0000\tSTYLE\t0.0000\tWORK\t0.0000\tCARE_0\t0.0000\tCARE_BETTER\t0.0000\tCARE_0.1\t0.0000\tCARE_0.2\t0.0000\tCARE_0.3\t0.0000\tCARE_WORSE\t0.0000\tCARE_WORSE_0.2\t0.0000",
+      "# in-family link read below 0 at m_family\tNOFEED\t0.0000\tSTYLE\t0.0000\tWORK\t0.0500\tCARE_0\t0.0500\tCARE_BETTER\t0.0000\tCARE_0.1\t0.0000\tCARE_0.2\t0.0000\tCARE_0.3\t0.0000\tCARE_WORSE\t0.0500\tCARE_WORSE_0.2\t0.0000",
+      "# in-family link found on its own side at m_family\tFEED_-0.2\t1.0000\tFEED_-0.1\t1.0000\tFEED_0.1\t1.0000\tFEED_0.2\t1.0000",
+      "# in-family link, smallest feed found below 0\tFEED_-0.1\tabove 0\tFEED_0.1",
+      "# m_lift\t0.005958\tset by cell\tCARE_0",
+      "# lift met at m_lift and caring not happier\tNOFEED\t0.0000\tSTYLE\t0.0500\tFEED_-0.2\t0.0000\tFEED_-0.1\t0.0000\tFEED_0.1\t0.0000\tFEED_0.2\t0.0500\tWORK\t0.0000\tCARE_0\t0.0500\tCARE_BETTER\t0.0000\tCARE_0.1\t0.9500\tCARE_0.2\t0.9500\tCARE_0.3\t1.0000\tCARE_WORSE\t0.0000\tCARE_WORSE_0.2\t0.0000",
+      "# lift met at m_lift alone\tCARE_0\t0.0500\tCARE_BETTER\t1.0000\tCARE_0.1\t1.0000\tCARE_0.2\t1.0000\tCARE_0.3\t1.0000\tCARE_WORSE\t0.0000\tCARE_WORSE_0.2\t0.0000",
+      "# smallest caring feed found\tCARE_0.1"
+    ],
+    "detectable": {},
+    "table_sha256": "448f07b9ec5039384cb00449f8fb29c1bbd2029a6188da5960a8920f0278672e"
+  },
+  "source_class": "P"
+}

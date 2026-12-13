@@ -1,0 +1,62 @@
+{
+  "unit": "T42-0057",
+  "attempt": "T42-0057",
+  "completed": "2026-12-13T01:19:17.026977+00:00",
+  "terminal_sha256": "7b2fe4d5e90dae9e987b01f272d3c7c33ade4bacb9c0e5b0a499f951abbbcbf6",
+  "cost_cpu_seconds": 3.65625,
+  "aggregate": {
+    "detectable": {
+      "DOWN": true,
+      "UP": false
+    },
+    "margins": {
+      "m_hi": 0.1611,
+      "m_lo": -0.2304
+    },
+    "reading": {
+      "verdict": "could not say",
+      "why": "the interval reaches into the band a moved bar alone can give"
+    },
+    "result": {
+      "counts": {
+        "bar_by_group": [
+          0.025725501130517737,
+          0.17990709428555518,
+          0.49887867716151596
+        ],
+        "hit_share": 0.5828554180501057,
+        "people": 1452,
+        "people_with_pairs": 411,
+        "prov_share": 0.4808330817989737,
+        "rows": 6530,
+        "rows_by_group": [
+          609,
+          1156,
+          1548
+        ]
+      },
+      "dp": [
+        1.0550110171344664,
+        1.1299596725018746,
+        0.9221700229051537
+      ],
+      "link_dp": {
+        "est": -0.13284099422931273,
+        "hi": 0.09268631769765553,
+        "lo": -0.36054221680352966
+      },
+      "link_lor": {
+        "est": 0.3120295153125907,
+        "hi": 0.7969083135326979,
+        "lo": -0.25034779270912844
+      },
+      "lor": [
+        1.4112506551893258,
+        1.8896111894206995,
+        1.7232801705019165
+      ],
+      "trap": -0.05076229029339447
+    }
+  },
+  "source_class": "P"
+}

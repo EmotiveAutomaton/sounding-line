@@ -1,0 +1,227 @@
+{
+  "unit": "T21-0056",
+  "attempt": "T21-0056",
+  "completed": "2026-12-13T01:03:40.449758+00:00",
+  "terminal_sha256": "3b420681f215a8757148125d1e8f11537b72b364016ceb679bf0b13459183a04",
+  "cost_cpu_seconds": 6.859375,
+  "aggregate": {
+    "margins": {
+      "m_dial": 0.403602,
+      "m_drop": 0.061766,
+      "m_gain": 0.002177,
+      "m_repeat": 0.125849,
+      "m_split": 0.070687
+    },
+    "panels": {
+      "all-features": {
+        "counts": {
+          "B": 2000,
+          "features": 5,
+          "min_half": 3,
+          "n_shuffle": 200,
+          "outcomes": 1,
+          "people": 288,
+          "rows": 17904
+        },
+        "dials": null,
+        "features": [
+          "status_respected",
+          "status_criticised",
+          "status_sidelined",
+          "status_ignored",
+          "status_upstaged"
+        ],
+        "outcomes": {
+          "int_pleasure": {
+            "drop": {
+              "est": 0.0203935480352061,
+              "hi": 0.09190864664896803,
+              "lo": -0.0559267540423263
+            },
+            "gain": {
+              "est": 0.015509991774483756,
+              "hi": 0.03082134885955165,
+              "lo": 0.002637499531607346
+            },
+            "lam": [
+              60.90291301389608,
+              109.06931081389068
+            ],
+            "lam2": [
+              101.74649504101751,
+              66.74192504944006
+            ],
+            "lam_split": [
+              130.53522613652282,
+              178.53495135143973
+            ],
+            "repeat": {
+              "est": 0.27153648448809997,
+              "hi": 0.3645865403347563,
+              "lo": 0.1812508450074804
+            },
+            "repeat2": {
+              "est": 0.2511429364528939,
+              "hi": 0.3313750683354145,
+              "lo": 0.17213610366165047
+            },
+            "repeat_dial": {
+              "est": 0.46683886376379813,
+              "hi": 0.5973846114233015,
+              "lo": 0.31681473914856695
+            },
+            "repeat_split": {
+              "est": 0.1206940207483279,
+              "hi": 0.2039114877192176,
+              "lo": 0.03420445626795288
+            },
+            "s2": [
+              331.14919750418,
+              368.752524112235
+            ],
+            "shuffles": {
+              "gain": 0,
+              "n": 200,
+              "repeat": 0,
+              "repeat_dial": 0,
+              "repeat_split": 2
+            },
+            "t2": [
+              5.437329367621913,
+              3.3809008359964072
+            ],
+            "w": [
+              5.636721142892335,
+              -3.259449531006869,
+              -1.6258250132922303,
+              -1.6604859600257584,
+              0.4462452701585995
+            ]
+          }
+        },
+        "readings": {
+          "a": {
+            "reason": "interval above 0; 2 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "b": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "dial": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "whole": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          }
+        },
+        "reason": "",
+        "void": false
+      },
+      "all-net": {
+        "counts": {
+          "B": 2000,
+          "features": 2,
+          "min_half": 3,
+          "n_shuffle": 200,
+          "outcomes": 1,
+          "people": 288,
+          "rows": 17904
+        },
+        "dials": null,
+        "features": [
+          "status_net",
+          "belonging_net"
+        ],
+        "outcomes": {
+          "int_pleasure": {
+            "drop": {
+              "est": -0.0035730721044824887,
+              "hi": 0.0922713832955845,
+              "lo": -0.09996487571151313
+            },
+            "gain": {
+              "est": 0.01811429550164656,
+              "hi": 0.031915270741113826,
+              "lo": 0.005576487985297462
+            },
+            "lam": [
+              29.185906285361582,
+              56.2027119865028
+            ],
+            "lam2": [
+              45.502669434012525,
+              31.73717892503261
+            ],
+            "lam_split": [
+              59.20435024221516,
+              112.7067610073681
+            ],
+            "repeat": {
+              "est": 0.3696840875653865,
+              "hi": 0.4721891808675919,
+              "lo": 0.2598946564611472
+            },
+            "repeat2": {
+              "est": 0.373257159669869,
+              "hi": 0.4722295071543079,
+              "lo": 0.2665001589346181
+            },
+            "repeat_dial": {
+              "est": 0.4456941749470787,
+              "hi": 0.5658489121598212,
+              "lo": 0.3143859529191533
+            },
+            "repeat_split": {
+              "est": 0.19256131792608835,
+              "hi": 0.3502384556547418,
+              "lo": 0.0206121861805681
+            },
+            "s2": [
+              341.0460534343467,
+              378.8846940656839
+            ],
+            "shuffles": {
+              "gain": 0,
+              "n": 200,
+              "repeat": 0,
+              "repeat_dial": 0,
+              "repeat_split": 3
+            },
+            "t2": [
+              11.68529940786526,
+              6.7413952222923665
+            ],
+            "w": [
+              7.0704826532948575,
+              2.2789784183041366
+            ]
+          }
+        },
+        "readings": {
+          "a": {
+            "reason": "interval above 0; 3 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "b": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "dial": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          },
+          "whole": {
+            "reason": "interval above 0; 0 of 200 shuffles reach it",
+            "verdict": "met"
+          }
+        },
+        "reason": "",
+        "void": false
+      }
+    }
+  },
+  "source_class": "P"
+}

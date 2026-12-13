@@ -1,0 +1,159 @@
+{
+  "unit": "T91-bind",
+  "attempt": "T91-bind-repair1",
+  "completed": "2026-12-13T00:59:26.079944+00:00",
+  "terminal_sha256": "8e11616bb023ffe38ef968371a7df3f09ad0f33e4ec4acd056cf76301787b9c0",
+  "cost_cpu_seconds": 1.46875,
+  "source_class": "P",
+  "aggregate": {
+    "0056": {
+      "floors": {
+        "int_angry": {
+          "at_one": 0.7886769435510702,
+          "observed": 18034
+        },
+        "int_anxious": {
+          "at_one": 0.8076411223244981,
+          "observed": 18034
+        },
+        "int_ashamed": {
+          "at_one": 0.8511700121991793,
+          "observed": 18034
+        },
+        "int_enthusiastic": {
+          "at_one": 0.21049129422202506,
+          "observed": 18034
+        },
+        "int_envious": {
+          "at_one": 0.9038482865698125,
+          "observed": 18034
+        },
+        "int_insecure": {
+          "at_one": 0.6501608073638683,
+          "observed": 18034
+        },
+        "int_proud": {
+          "at_one": 0.289342353332594,
+          "observed": 18034
+        },
+        "int_relaxed": {
+          "at_one": 0.06742819119441056,
+          "observed": 18034
+        },
+        "int_resentful": {
+          "at_one": 0.9209825884440501,
+          "observed": 18034
+        },
+        "int_sad": {
+          "at_one": 0.7948874348452922,
+          "observed": 18034
+        },
+        "int_success": {
+          "at_one": 0.23439059554175445,
+          "observed": 18034
+        },
+        "int_superior": {
+          "at_one": 0.701120106465565,
+          "observed": 18034
+        }
+      },
+      "people": 323,
+      "repeat_definition": "Across people, correlate their odd-day and even-day means. Each mean is formed within its person.",
+      "sliders": {
+        "int_activity": {
+          "both_halves": 302,
+          "odd_even": 0.7880134198077731,
+          "people_four": 302,
+          "rows": 18034,
+          "spearman_brown": 0.8814401626722593
+        },
+        "int_pleasure": {
+          "both_halves": 302,
+          "odd_even": 0.7932952017122136,
+          "people_four": 302,
+          "rows": 18034,
+          "spearman_brown": 0.8847346504410274
+        }
+      }
+    },
+    "0057": {
+      "floors": {
+        "int_angry": {
+          "at_one": 0.775186216236551,
+          "observed": 39873
+        },
+        "int_anxious": {
+          "at_one": 0.7822085120256815,
+          "observed": 39873
+        },
+        "int_ashamed": {
+          "at_one": 0.9021142126250846,
+          "observed": 39873
+        },
+        "int_enthusiastic": {
+          "at_one": 0.35164146164070925,
+          "observed": 39873
+        },
+        "int_envious": {
+          "at_one": 0.9279963885335941,
+          "observed": 39873
+        },
+        "int_excluded": {
+          "at_one": 0.852556868056078,
+          "observed": 39873
+        },
+        "int_insecure": {
+          "at_one": 0.7241742532540817,
+          "observed": 39873
+        },
+        "int_lonely": {
+          "at_one": 0.7864469691269782,
+          "observed": 39873
+        },
+        "int_proud": {
+          "at_one": 0.4321219873097083,
+          "observed": 39873
+        },
+        "int_relaxed": {
+          "at_one": 0.08770345848067615,
+          "observed": 39873
+        },
+        "int_resentful": {
+          "at_one": 0.9397838136082061,
+          "observed": 39873
+        },
+        "int_sad": {
+          "at_one": 0.7507837383693226,
+          "observed": 39873
+        },
+        "int_success": {
+          "at_one": 0.30747623705264215,
+          "observed": 39873
+        },
+        "int_superior": {
+          "at_one": 0.7040603917437865,
+          "observed": 39873
+        }
+      },
+      "people": 2190,
+      "repeat_definition": "Across people, correlate their odd-day and even-day means. Each mean is formed within its person.",
+      "sliders": {
+        "int_activity": {
+          "both_halves": 1585,
+          "odd_even": 0.684813673638475,
+          "people_four": 1612,
+          "rows": 39873,
+          "spearman_brown": 0.8129251137421876
+        },
+        "int_pleasure": {
+          "both_halves": 1585,
+          "odd_even": 0.6864361355993134,
+          "people_four": 1612,
+          "rows": 39873,
+          "spearman_brown": 0.8140671574917039
+        }
+      }
+    }
+  },
+  "operational_attempt": "T91-bind-repair1"
+}

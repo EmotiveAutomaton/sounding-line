@@ -1,0 +1,31 @@
+{
+  "unit": "T20-qualify",
+  "attempt": "T20-qualify",
+  "completed": "2026-12-13T00:52:13.334859+00:00",
+  "terminal_sha256": "87f2390d325b1d932d027d7d567a05d5d9cde7a87e9250fb7e9e8ad5096482dd",
+  "cost_cpu_seconds": 1898.96875,
+  "source_class": "P",
+  "aggregate": {
+    "operator_selftests_passed": 5,
+    "exact_table_replays": 4,
+    "transcripts": {
+      "selftests": [
+        "replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1",
+        "op_held.py: selftest ok",
+        "op_model_compare.py: selftest ok",
+        "op_rank.py: selftest ok",
+        "op_sort.py: selftest ok",
+        "op_weights.py: selftest ok"
+      ],
+      "all": [
+        "replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1",
+        "pf_held.txt: identical (180 s)",
+        "pf_rank.txt: identical (242 s)",
+        "pf_sort.txt: identical (48 s)",
+        "pf_weights.txt: identical (499 s)",
+        "replay of 4 made worlds: 4 tables identical, 0 within one run, 0 differ, 0 scripts failed"
+      ]
+    }
+  },
+  "operational_attempt": "T20-qualify"
+}
