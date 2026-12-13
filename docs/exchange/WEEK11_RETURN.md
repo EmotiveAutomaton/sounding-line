@@ -13,9 +13,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 17:36 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-13 17:42 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-2 shared reservations were active. Available memory was 58.8 GiB and commit headroom was 46.9 GiB.
+2 shared reservations were active. Available memory was 57.8 GiB and commit headroom was 45.1 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -122,18 +122,18 @@ Snapshot 2026-12-13 17:36 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · B | TAUD-SL-DR1-context | landed | [W11-TAUD-SL-DR1-context](r48/W11-TAUD-SL-DR1-context.md) |
 | TAUD · B | TAUD-SL-S4b-rel | landed | [W11-TAUD-SL-S4b-rel](r48/W11-TAUD-SL-S4b-rel.md) |
 | TAUD · D | TAUD-SL-S6 | landed | [W11-TAUD-SL-S6](r48/W11-TAUD-SL-S6.md) |
-| TAUD · D | TAUD-SL-B2 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-B2](r48/W11-TAUD-SL-B2.md) |
+| TAUD · D | TAUD-SL-B2 | landed | [W11-TAUD-SL-B2](r48/W11-TAUD-SL-B2.md) |
 | TAUD · B | TAUD-SL-IN1 | landed | [W11-TAUD-SL-IN1](r48/W11-TAUD-SL-IN1.md) |
 | TAUD · B | TAUD-SL-SP1 | landed | [W11-TAUD-SL-SP1](r48/W11-TAUD-SL-SP1.md) |
 | TAUD · B | TAUD-SL-SP2 | landed | [W11-TAUD-SL-SP2](r48/W11-TAUD-SL-SP2.md) |
-| TAUD · A | TAUD-SL-MD1 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-MD1](r48/W11-TAUD-SL-MD1.md) |
-| TAUD · D | TAUD-SL-MD3 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-MD3](r48/W11-TAUD-SL-MD3.md) |
-| TAUD · B | TAUD-SL-IN5 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN5](r48/W11-TAUD-SL-IN5.md) |
+| TAUD · A | TAUD-SL-MD1 | landed | [W11-TAUD-SL-MD1](r48/W11-TAUD-SL-MD1.md) |
+| TAUD · D | TAUD-SL-MD3 | landed | [W11-TAUD-SL-MD3](r48/W11-TAUD-SL-MD3.md) |
+| TAUD · B | TAUD-SL-IN5 | landed | [W11-TAUD-SL-IN5](r48/W11-TAUD-SL-IN5.md) |
 | TAUD · C | TAUD-SL-IN6-u | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
-| TAUD · B | TAUD-SL-TR1 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-TR1](r48/W11-TAUD-SL-TR1.md) |
-| TAUD · A | TAUD-SL-TR1-carry | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-TR1-carry](r48/W11-TAUD-SL-TR1-carry.md) |
-| TAUD · B | TAUD-SL-IN11 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN11](r48/W11-TAUD-SL-IN11.md) |
-| TAUD · B | TAUD-SL-IN12 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN12](r48/W11-TAUD-SL-IN12.md) |
+| TAUD · B | TAUD-SL-TR1 | landed | [W11-TAUD-SL-TR1](r48/W11-TAUD-SL-TR1.md) |
+| TAUD · A | TAUD-SL-TR1-carry | landed | [W11-TAUD-SL-TR1-carry](r48/W11-TAUD-SL-TR1-carry.md) |
+| TAUD · B | TAUD-SL-IN11 | landed | [W11-TAUD-SL-IN11](r48/W11-TAUD-SL-IN11.md) |
+| TAUD · B | TAUD-SL-IN12 | landed | [W11-TAUD-SL-IN12](r48/W11-TAUD-SL-IN12.md) |
 | TAUD · B | TAUD-SL-IN13A | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · A | TAUD-SL-ES1a-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · A | TAUD-SL-ES1c-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
@@ -237,7 +237,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 17:36 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 17:42 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -384,9 +384,9 @@ Snapshot taken at 17:36 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-330,702.48 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 530.07 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+330,702.48 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 530.77 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
-The next owner deadline is 2026-12-13 20:59 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-13 23:33 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 
