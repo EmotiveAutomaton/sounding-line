@@ -97233,6 +97233,22 @@ Do solitary activity and feeling contrasts survive shuffling ratings within each
 
 Both primary contrasts fall outside their respective pointwise shuffle bands, in opposite directions. The intellectual-activity contrast is positive and the overwhelmed contrast is negative. The other 112 coefficients are descriptive. Without a matched null simulation the audit remains undecided. 0057 / contrast/intellectual_enthusiastic_minus_relaxed / observed contrast = 0.05394276159568011 [0.029456528407169842, 0.07751863170414375]. The shuffle retains each person’s response distribution. References are pointwise, and no matched source-sized simulation supplies an audit margin. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md).
 
+### S15-W11-TAUD-S15-W6-PRD1-20261121
+
+Is perceived admiration more closely associated with pride than enthusiasm?
+
+**Method.** Replayed the original six-event occurrence model within each diary. Shuffled paired feelings within each respondent. Each diary has 200 draws. The combined reference uses independent diary permutations and the published inverse-variance weights.
+
+In both diaries, perceived admiration had a stronger positive association with reporting pride than with reporting enthusiasm. The pooled contrast exceeded its fixed-weight shuffle reference. Neither comparison establishes which report reflects an earlier event. The audit remains undecided without a matched null simulation. published combination / a/contrast = 0.21465665428281608 [0.17048750561990056, 0.2588258029457316]. Feelings and perceived treatment were reported together. The combined control holds the published diary weights fixed. It does not re-estimate their variances on each shuffle. No matched source-sized null simulation was identified. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-PRD1-20261121.md).
+
+### S15-W11-TAUD-S15-W6-PSD1-20261122
+
+Does criticism raise shame more than admiration lowers it?
+
+**Method.** Replayed shame occurrence on the six original status events. Shuffled shame within each respondent and recalculated the joint coefficient contrast. Each diary has 200 draws. The combined reference uses independent diary permutations and the published inverse-variance weights.
+
+In both diaries, the positive criticism slope for shame was larger than the absolute negative admiration slope. The pooled contrast exceeded its fixed-weight shuffle reference. Neither comparison establishes which report reflects an earlier event. The audit remains undecided without a matched null simulation. published combination / criticised_minus_abs_admired = 0.2767749713632695 [0.23666618464836803, 0.316883758078171]. Feelings and perceived treatment were reported together. The combined control holds the published diary weights fixed. It does not re-estimate their variances on each shuffle. No matched source-sized null simulation was identified. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-PSD1-20261122.md).
+
 ### S15-W11-TAUD-SL-B2
 
 Does the refusal difference persist at matched scenario positions and visit sizes?

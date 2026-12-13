@@ -191,12 +191,12 @@ def file_one(u):
                 rows.append(base.field(name+' / '+word+' within-person shuffle reference',val,s['deals'],kind='control',unit='shuffles'))
             rows.append(base.field(name+' / defined shuffles',panel['defined_deals'],s['deals'],kind='control',unit='shuffles'))
         is_pride='-PRD1-' in u
-        source='OpenESM 0056 and 0057, original status diaries and archived pooling records.'
+        source='[Ryvkina (2023)](https://doi.org/10.5334/jopd.83), openESM diaries [0056](https://zenodo.org/records/17386601) and [0057](https://zenodo.org/records/17361658), CC BY 4.0. The archived analyses supply the pooling records.'
         sample='Respondents and eligible prompts are counted separately in each diary. The combined estimate uses two diaries.'
         q=('Is perceived admiration more closely associated with pride than enthusiasm?' if is_pride else 'Does criticism raise shame more than admiration lowers it?')
         pred=('The registered admiration slope for proud occurrence exceeds the one for enthusiastic occurrence.' if is_pride else 'The registered shame contrast is the criticism slope minus the absolute admiration slope.')
         method=('Replayed the original six-event occurrence model within each diary. Shuffled paired feelings within each respondent.' if is_pride else 'Replayed shame occurrence on the six original status events. Shuffled shame within each respondent and recalculated the joint coefficient contrast.')+' Each diary has 200 draws. The combined reference uses independent diary permutations and the published inverse-variance weights.'
-        basis='The original member and pooled estimates had to reproduce before filing. The table reports original participant intervals and separate pointwise shuffle references.'
+        basis=('In both diaries, perceived admiration had a stronger positive association with reporting pride than with reporting enthusiasm. ' if is_pride else 'In both diaries, the positive criticism slope for shame was larger than the absolute negative admiration slope. ')+'The pooled contrast exceeded its fixed-weight shuffle reference. Neither comparison establishes which report reflects an earlier event. The audit remains undecided without a matched null simulation.'
         v=s['reading'];limit=s['limit'];headline=rows[0]['quantity'];status='within-person control and fixed-weight combined reference'
     elif u.startswith('TAUD-SL-ES1') or u in ('TAUD-S15-W6-LB4-0070-20261120','TAUD-S15-W6-LB4-0076-20261120','TAUD-S15-W6-LB6-0063-20261120') or u in ('TAUD-S15-W6-LB2-0042-20261120','TAUD-S15-W6-LB2-0043-20261120') or u=='TAUD-S15-W6-LB3-0072-20261120' or u in ('TAUD-S15-W6-LD1-0056-20261120','TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1') or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
         public=s;rows=[]

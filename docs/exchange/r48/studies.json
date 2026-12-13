@@ -13609,5 +13609,39 @@
     "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
     "headline": "0063 / row/32 good_at_this / observed contrast",
     "status": "within-person timing control"
+  },
+  "W11-TAUD-S15-W6-PRD1-20261121": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-S15-W6-PRD1-20261121.json",
+    "short": "Is perceived admiration more closely associated with pride than enthusiasm?",
+    "class": "P",
+    "question": "Is perceived admiration more closely associated with pride than enthusiasm?",
+    "prediction": "The registered admiration slope for proud occurrence exceeds the one for enthusiastic occurrence.",
+    "source": "[Ryvkina (2023)](https://doi.org/10.5334/jopd.83), openESM diaries [0056](https://zenodo.org/records/17386601) and [0057](https://zenodo.org/records/17361658), CC BY 4.0. The archived analyses supply the pooling records.",
+    "sample": "Respondents and eligible prompts are counted separately in each diary. The combined estimate uses two diaries.",
+    "method": "Replayed the original six-event occurrence model within each diary. Shuffled paired feelings within each respondent. Each diary has 200 draws. The combined reference uses independent diary permutations and the published inverse-variance weights.",
+    "verdict": "could not say",
+    "basis": "In both diaries, perceived admiration had a stronger positive association with reporting pride than with reporting enthusiasm. The pooled contrast exceeded its fixed-weight shuffle reference. Neither comparison establishes which report reflects an earlier event. The audit remains undecided without a matched null simulation.",
+    "limit": "Feelings and perceived treatment were reported together. The combined control holds the published diary weights fixed. It does not re-estimate their variances on each shuffle. No matched source-sized null simulation was identified.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "published combination / a/contrast",
+    "status": "within-person control and fixed-weight combined reference"
+  },
+  "W11-TAUD-S15-W6-PSD1-20261122": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-S15-W6-PSD1-20261122.json",
+    "short": "Does criticism raise shame more than admiration lowers it?",
+    "class": "P",
+    "question": "Does criticism raise shame more than admiration lowers it?",
+    "prediction": "The registered shame contrast is the criticism slope minus the absolute admiration slope.",
+    "source": "[Ryvkina (2023)](https://doi.org/10.5334/jopd.83), openESM diaries [0056](https://zenodo.org/records/17386601) and [0057](https://zenodo.org/records/17361658), CC BY 4.0. The archived analyses supply the pooling records.",
+    "sample": "Respondents and eligible prompts are counted separately in each diary. The combined estimate uses two diaries.",
+    "method": "Replayed shame occurrence on the six original status events. Shuffled shame within each respondent and recalculated the joint coefficient contrast. Each diary has 200 draws. The combined reference uses independent diary permutations and the published inverse-variance weights.",
+    "verdict": "could not say",
+    "basis": "In both diaries, the positive criticism slope for shame was larger than the absolute negative admiration slope. The pooled contrast exceeded its fixed-weight shuffle reference. Neither comparison establishes which report reflects an earlier event. The audit remains undecided without a matched null simulation.",
+    "limit": "Feelings and perceived treatment were reported together. The combined control holds the published diary weights fixed. It does not re-estimate their variances on each shuffle. No matched source-sized null simulation was identified.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "published combination / criticised_minus_abs_admired",
+    "status": "within-person control and fixed-weight combined reference"
   }
 }

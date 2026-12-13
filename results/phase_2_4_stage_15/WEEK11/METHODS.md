@@ -1618,6 +1618,22 @@ Refitted the original LD3 operator on each of 200 whole-feeling-vector shuffles 
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md) · [Dated return](TAUD-S15-W6-LD3-0057-20261120.json)
 
+### S15-W11-TAUD-S15-W6-PRD1-20261121
+
+Is perceived admiration more closely associated with pride than enthusiasm? In both diaries, perceived admiration had a stronger positive association with reporting pride than with reporting enthusiasm. The pooled contrast exceeded its fixed-weight shuffle reference. Neither comparison establishes which report reflects an earlier event. The audit remains undecided without a matched null simulation.
+
+Replayed the original six-event occurrence model within each diary. Shuffled paired feelings within each respondent. Each diary has 200 draws. The combined reference uses independent diary permutations and the published inverse-variance weights. Feelings and perceived treatment were reported together. The combined control holds the published diary weights fixed. It does not re-estimate their variances on each shuffle. No matched source-sized null simulation was identified.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-PRD1-20261121.md) · [Dated return](TAUD-S15-W6-PRD1-20261121.json)
+
+### S15-W11-TAUD-S15-W6-PSD1-20261122
+
+Does criticism raise shame more than admiration lowers it? In both diaries, the positive criticism slope for shame was larger than the absolute negative admiration slope. The pooled contrast exceeded its fixed-weight shuffle reference. Neither comparison establishes which report reflects an earlier event. The audit remains undecided without a matched null simulation.
+
+Replayed shame occurrence on the six original status events. Shuffled shame within each respondent and recalculated the joint coefficient contrast. Each diary has 200 draws. The combined reference uses independent diary permutations and the published inverse-variance weights. Feelings and perceived treatment were reported together. The combined control holds the published diary weights fixed. It does not re-estimate their variances on each shuffle. No matched source-sized null simulation was identified.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-PSD1-20261122.md) · [Dated return](TAUD-S15-W6-PSD1-20261122.json)
+
 ### S15-W11-TAUD-SL-B2
 
 Does the refusal difference persist at matched scenario positions and visit sizes? No made world for this position- and visit-size-matched contrast.
