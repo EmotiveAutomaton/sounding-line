@@ -34,6 +34,15 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-SL-B2':
+        from . import week11_topup_audit_refusals
+        return week11_topup_audit_refusals.design()
+    if u=='TAUD-SL-IN1':
+        from . import week11_topup_audit_appraisals
+        return week11_topup_audit_appraisals.design()
+    if u in ('TAUD-SL-SP1','TAUD-SL-SP2'):
+        from . import week11_topup_audit_comfort
+        return week11_topup_audit_comfort.design(u.rsplit('-',1)[1])
     if u=='TAUD-SL-S4b-rel':
         from . import week11_topup_audit_menu_repeat
         return week11_topup_audit_menu_repeat.design()
@@ -84,6 +93,15 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-SL-B2':
+        from . import week11_topup_audit_refusals
+        return week11_topup_audit_refusals.run(unit,d)
+    if unit=='TAUD-SL-IN1':
+        from . import week11_topup_audit_appraisals
+        return week11_topup_audit_appraisals.run(unit,d)
+    if unit in ('TAUD-SL-SP1','TAUD-SL-SP2'):
+        from . import week11_topup_audit_comfort
+        return week11_topup_audit_comfort.run(unit,d)
     if unit=='TAUD-SL-S4b-rel':
         from . import week11_topup_audit_menu_repeat
         return week11_topup_audit_menu_repeat.run(unit,d)

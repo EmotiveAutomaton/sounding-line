@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T05:06:10.655361+00:00",
+  "as_of": "2026-12-13T11:16:00.945923+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,13 +37,13 @@
   ],
   "used_sealed_calls": 4,
   "available_sealed_calls": 2,
-  "block": 56,
-  "next_block_deadline": "2026-12-13T10:55:35.072488+00:00",
-  "next_owner_deadline": "2026-12-13T10:55:35.493962+00:00",
+  "block": 57,
+  "next_block_deadline": "2026-12-13T17:10:43.122373+00:00",
+  "next_owner_deadline": "2026-12-13T17:10:42.901178+00:00",
   "settled_cpu_seconds": 98170.77,
-  "idle_slot_hours": 439.84,
-  "roster_dry": true,
-  "roster_dry_at": "2026-12-13T04:55:49.683356+00:00",
+  "idle_slot_hours": 482.98,
+  "roster_dry": false,
+  "roster_dry_at": null,
   "units": [
     {
       "row": "GEN2",
@@ -850,15 +850,27 @@
   ],
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-13T04:55:49.683356+00:00",
-  "ready_units": [],
+  "ready_state_since": "2026-12-13T11:10:01.113580+00:00",
+  "ready_units": [
+    "TAUD-SL-B2",
+    "TAUD-SL-IN1",
+    "TAUD-SL-SP1",
+    "TAUD-SL-SP2"
+  ],
   "admission": {
-    "active_reservations": 1,
-    "limits": {},
+    "active_reservations": 2,
+    "limits": {
+      "memory": [
+        "TAUD-SL-B2",
+        "TAUD-SL-IN1",
+        "TAUD-SL-SP1",
+        "TAUD-SL-SP2"
+      ]
+    },
     "resources": {
-      "ram_available_GiB": 48.18976593017578,
-      "commit_headroom_GiB": 23.38941192626953,
-      "disk_free_GiB": 635.7240104675293
+      "ram_available_GiB": 43.351783752441406,
+      "commit_headroom_GiB": 10.73065185546875,
+      "disk_free_GiB": 635.7166786193848
     }
   },
   "topup_units": [
@@ -1483,26 +1495,26 @@
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-B2",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-IN1",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-SP1",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-SP2",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · A",

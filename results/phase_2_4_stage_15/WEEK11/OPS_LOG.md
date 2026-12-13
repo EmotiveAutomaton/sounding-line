@@ -127,3 +127,11 @@ At 16:46 UTC the original diary worker had advanced from 111 to 127 of 200 shuff
 ### December 12 · Block 40
 
 At 22:49 UTC the original workstation diary had completed 146 of 200 shuffles, up from 141 at the shift to Gear 1. Its worker was running on two CPUs at below-normal priority. Spark remained in Gear 2 with no eligible sealed call. Both dispatcher locks and all completed reservations reconciled. The owner inspected and acknowledged the watcher deadline. The Round 43 archive manifest verified. Its baseline-diary leads still require source-specific bindings. Week 11 continues pending the new sheet.
+
+### December 13 · Block 57
+
+The watcher delivered Block 56’s six-hour deadline on its first attempt. At the inspection the original local diary shuffle had advanced from 163 to 180 of 200 checkpoints. Both dispatchers held their native locks. Every earlier failure had a settled cost. The local reader handoff still contained only its blind input. Spark has no eligible unit in this top-up.
+
+The ready list had been empty since 04:55 UTC. It became nonempty at 11:10 UTC when the next four controls qualified. Block 57 carries the original diary and four local audits, in order. B2 checks refusal rates after matching the position and number of decisions in a visit. Elapsed visit time is unavailable. IN1 reassigns whole-writer intensity profiles and checks the same ratings within repeat writers. SP1 and SP2 check respondent-key coverage on the original thermal-comfort rosters before dealing profiles.
+
+At admission the workstation had 43.2 GiB of available physical memory and 11.2 GiB of commit headroom. The least demanding new unit required 24.8 GiB under the shared launch rule. Both occupied slots belonged to live workers. The dispatcher continues to check the qualified units as headroom changes. The six-hour block ends at 17:10 UTC.

@@ -176,7 +176,44 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17','TAUD-SL-PMAP-rhythm','TAUD-SL-CA5r','TAUD-SL-DR1-context','TAUD-SL-S4b-rel'):
+    elif u=='TAUD-SL-B2':
+        public=s;v=s['reading'];basis=s['world'];limit=s['limit']
+        source='Awad et al. (2018), Moral Machine, original CC BY all-session choice release.'
+        q='Does the refusal difference persist at matched scenario positions and visit sizes?'
+        pred='The matched contrast exceeds five percentage points.'
+        method='Replayed the original equal-exposure comparison. Within each fingerprint, matched the counts for all four scenario types at the same visit size and scenario position. Reapplied the original three-choice floor and fingerprint interval. No elapsed visit clock is available.'
+        headline='Original equal-exposure difference'
+        rows=[base.field(headline,s['original']['difference'],s['people'],*s['original']['interval'],unit='fingerprints'),
+              base.field('Fingerprints with sufficient matched exposure',s['matched'],s['people'],unit='fingerprints'),
+              base.field('Fingerprints below matched exposure',s['unsupported'],s['people'],unit='fingerprints'),
+              base.field('Eligible cohort decisions without a consistent position',s['invalid_positions'],s['people'],unit='fingerprints')]
+        if s['adjusted']:
+            est=s['adjusted'];headline='Position- and visit-size-matched difference'
+            rows.append(base.field(headline,est['difference'],s['matched'],*est['interval'],unit='fingerprints'))
+        else:
+            basis+=' Fewer than 1,000 fingerprints met the original support floor under position matching.'
+    elif u in ('TAUD-SL-SP1','TAUD-SL-SP2'):
+        public=s;v=s['reading'];basis=s['world'];limit=s['limit']
+        source='Földváry Ličina et al. (2018), ASHRAE Global Thermal Comfort Database II, v2.1, CC BY 4.0.'
+        q=('Does neutral temperature track outdoor weather differently across cooling types after respondent reassignment?'
+           if u.endswith('SP1') else 'Does sensation change more per degree in air-conditioned buildings after respondent reassignment?')
+        pred='The original positive building contrast exceeds the whole-respondent shuffle band.'
+        method='Reproduced the original building estimate and checked respondent coverage within its contributing cooling groups. Repeated respondents keep their score profiles in record-key order. Reassignment requires donors in the same building with the same number of reports.'
+        headline=('Neutral-temperature response to outdoor temperature, naturally ventilated minus air-conditioned'
+                  if u.endswith('SP1') else 'Sensation per degree, air-conditioned minus naturally ventilated')
+        rows=[base.field(headline,s['original'],s['all_buildings'],*s['original_ci'],obs=s['original_rows'],unit='buildings'),
+              base.field('Measurements contributing to the two target groups',s['target_rows'],s['target_rows'],unit='measurements'),
+              base.field('Measurements missing respondent codes',s['missing_id'],s['target_rows'],unit='measurements'),
+              base.field('Measurements with codes shared across buildings',s['ambiguous_id'],s['target_rows'],unit='measurements'),
+              base.field('Measurements on the person-control roster',s['restricted_rows'],s['target_rows'],unit='measurements'),
+              base.field('Respondents with an exchangeable profile',s['movable'],s['people'],unit='respondents')]
+        if s.get('null95'):
+            rows.extend([base.field('Contrast on the identifiable roster',s['restricted_effect'],s['restricted_buildings'],unit='buildings'),
+                         base.field('Whole-profile shuffle lower limit',s['null95'][0],s['people'],unit='respondents'),
+                         base.field('Whole-profile shuffle upper limit',s['null95'][1],s['people'],unit='respondents')])
+        else:
+            basis+=' The supported roster cannot supply the registered whole-respondent reassignment.'
+    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17','TAUD-SL-PMAP-rhythm','TAUD-SL-CA5r','TAUD-SL-DR1-context','TAUD-SL-S4b-rel','TAUD-SL-IN1'):
         public=s;source='CoAuthor. Verified D12 acceptance proportions in odd and even sessions.'
         n=s['people'];obs=s['original'];lo,hi=s['null95']
         rows=[base.field('Matched half correlation',obs['effect'],n,*obs['ci95']),
@@ -186,6 +223,18 @@ def file_one(u):
         headline='Matched half correlation';v=s['reading'];pred='Correctly paired halves exceed correlations after dealing whole halves to other writers.'
         method='Reproduced the original correlation on its exact writer roster, then dealt complete even-session halves across writers 200 times. Both fits used the same acceptance rates.'
         basis=s['world'];limit=s['limit']
+        if u=='TAUD-SL-IN1':
+            source='Crowd-enVENT. The original numeric generation ratings for the four prompted emotions.'
+            q='Do writers report stronger feelings when their appraisals match the prompted emotion?'
+            pred='The observed trigger-fit slope exceeds the upper limit after whole-writer intensity profiles are reassigned.'
+            method='Reproduced the original adjusted slope and reassigned entire intensity profiles 200 times among writers with identical prompt rosters. Centered ratings and controls within repeat writers for a second fit with a 2,000-draw writer bootstrap.'
+            rows[0]['quantity']=headline='Standardized trigger-fit slope'
+            rows.append(base.field('Writers with an exchangeable prompt roster',s['movable'],n))
+            w=s['within']
+            if w.get('status')=='ok':
+                rows.append(base.field('Within-writer trigger-fit slope',w['estimate'][0],w['clusters'],*w['interval'][0],obs=w['rows']))
+            else:
+                basis+=' The within-writer fit returned '+w['status']+'.'
         if u=='TAUD-SL-S4b-rel':
             source='CoAuthor. Original S4(b) whole-session halves and logged suggestion-menu navigation.'
             q='Does a writer’s preference for pointer browsing repeat across sessions?'
