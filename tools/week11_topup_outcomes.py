@@ -234,7 +234,9 @@ def file_one(u):
             source='OpenESM '+m+', original matched within-person panel.'
             sample='Each quantity retains its original people and complete occasions.'
             method='Replayed each registered estimate with both original implementations. Shuffled the outcome 200 times across eligible occasions within person, keeping all predictors fixed. Retained the participant intervals and counted undefined fits before computing pointwise references.'
-            basis='The table compares the original estimates with the within-person references. A shuffle band requires all 200 fits. No matched null simulation supplies a calibrated exclusion margin.'
+            basis={'0070':'Students reported more silliness when the situation was less expected. The importance slope lay inside its shuffle band. The fear-minus-sadness contrast exceeded the upper shuffle reference, in the opposite direction to the prediction, but its participant interval included zero.',
+                   '0076':'The stress slope was negative after accounting for pleasantness. Its participant interval excluded zero, and the estimate fell below the lower shuffle reference.',
+                   '0063':'Both inspiration slopes were positive. Task competence and appreciation each had a participant interval above zero and an estimate above its own upper shuffle reference.'}[m]+' The audit remains undecided without a matched null simulation.'
     elif u=='TAUD-SL-IN13A':
         public=s
         rows=[]

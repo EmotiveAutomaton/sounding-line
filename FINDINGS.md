@@ -97193,6 +97193,30 @@ How do the five family-diary contrasts compare with shuffling outcomes within pa
 
 All five original estimates reproduced. Threat and child distress had positive participant intervals and lay above their shuffle bands. Blocked action and fun also lay above their bands, but their participant intervals included zero. Exclusion lay inside its band. Without a matched null simulation the audit cannot rule out a calibrated effect size. 0072 / row/21 blocked contrast / observed contrast = 0.04119683983610781 [-0.002948004671654464, 0.08230273782675322]. The events and feelings share a day and reporter. The conditional shuffle keeps the recorded predictors fixed. No matched source-sized null simulation was identified. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB3-0072-20261120.md).
 
+### S15-W11-TAUD-S15-W6-LB4-0070-20261120
+
+Which ratings of the situation and feelings track student silliness?
+
+**Method.** Replayed each registered estimate with both original implementations. Shuffled the outcome 200 times across eligible occasions within person, keeping all predictors fixed. Retained the participant intervals and counted undefined fits before computing pointwise references.
+
+Students reported more silliness when the situation was less expected. The importance slope lay inside its shuffle band. The fear-minus-sadness contrast exceeded the upper shuffle reference, in the opposite direction to the prediction, but its participant interval included zero. The audit remains undecided without a matched null simulation. 0070 / row/26 expected / observed contrast = -0.1511845486345218 [-0.204195434602234, -0.09907984230976088]. The student rated both the occasion and their feelings. Sampling included sensor-triggered prompts. No matched source-sized null simulation was identified. The reference is pointwise and supplies no calibrated exclusion margin. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB4-0070-20261120.md).
+
+### S15-W11-TAUD-S15-W6-LB4-0076-20261120
+
+Does playfulness decrease with stress after accounting for pleasantness?
+
+**Method.** Replayed each registered estimate with both original implementations. Shuffled the outcome 200 times across eligible occasions within person, keeping all predictors fixed. Retained the participant intervals and counted undefined fits before computing pointwise references.
+
+The stress slope was negative after accounting for pleasantness. Its participant interval excluded zero, and the estimate fell below the lower shuffle reference. The audit remains undecided without a matched null simulation. 0076 / row/29 stressed / observed contrast = -0.13972317276934326 [-0.18742144446498687, -0.09064435413125047]. Stress and playfulness are self-reports. The choice of partner and which encounters were reported may matter. No matched source-sized null simulation was identified. The reference is pointwise and supplies no calibrated exclusion margin. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB4-0076-20261120.md).
+
+### S15-W11-TAUD-S15-W6-LB6-0063-20261120
+
+Which workplace ratings track inspiration after other ratings are held fixed?
+
+**Method.** Replayed each registered estimate with both original implementations. Shuffled the outcome 200 times across eligible occasions within person, keeping all predictors fixed. Retained the participant intervals and counted undefined fits before computing pointwise references.
+
+Both inspiration slopes were positive. Task competence and appreciation each had a participant interval above zero and an estimate above its own upper shuffle reference. The audit remains undecided without a matched null simulation. 0063 / row/32 good_at_this / observed contrast = 0.13449587328125528 [0.09016279128683324, 0.17691698702965608]. Appreciation was rated in company. The same worker appraised the task, their feelings and their surroundings. No matched source-sized null simulation was identified. The reference is pointwise and supplies no calibrated exclusion margin. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB6-0063-20261120.md).
+
 ### S15-W11-TAUD-S15-W6-LD1-0056-20261120
 
 Does company change how failure relates to shame compared with sadness?

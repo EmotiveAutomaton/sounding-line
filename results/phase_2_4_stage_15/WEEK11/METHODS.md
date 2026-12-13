@@ -1578,6 +1578,30 @@ Replayed all five original estimates and rosters. Assigned the joint outcome vec
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB3-0072-20261120.md) · [Dated return](TAUD-S15-W6-LB3-0072-20261120.json)
 
+### S15-W11-TAUD-S15-W6-LB4-0070-20261120
+
+Which ratings of the situation and feelings track student silliness? Students reported more silliness when the situation was less expected. The importance slope lay inside its shuffle band. The fear-minus-sadness contrast exceeded the upper shuffle reference, in the opposite direction to the prediction, but its participant interval included zero. The audit remains undecided without a matched null simulation.
+
+Replayed each registered estimate with both original implementations. Shuffled the outcome 200 times across eligible occasions within person, keeping all predictors fixed. Retained the participant intervals and counted undefined fits before computing pointwise references. The student rated both the occasion and their feelings. Sampling included sensor-triggered prompts. No matched source-sized null simulation was identified. The reference is pointwise and supplies no calibrated exclusion margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB4-0070-20261120.md) · [Dated return](TAUD-S15-W6-LB4-0070-20261120.json)
+
+### S15-W11-TAUD-S15-W6-LB4-0076-20261120
+
+Does playfulness decrease with stress after accounting for pleasantness? The stress slope was negative after accounting for pleasantness. Its participant interval excluded zero, and the estimate fell below the lower shuffle reference. The audit remains undecided without a matched null simulation.
+
+Replayed each registered estimate with both original implementations. Shuffled the outcome 200 times across eligible occasions within person, keeping all predictors fixed. Retained the participant intervals and counted undefined fits before computing pointwise references. Stress and playfulness are self-reports. The choice of partner and which encounters were reported may matter. No matched source-sized null simulation was identified. The reference is pointwise and supplies no calibrated exclusion margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB4-0076-20261120.md) · [Dated return](TAUD-S15-W6-LB4-0076-20261120.json)
+
+### S15-W11-TAUD-S15-W6-LB6-0063-20261120
+
+Which workplace ratings track inspiration after other ratings are held fixed? Both inspiration slopes were positive. Task competence and appreciation each had a participant interval above zero and an estimate above its own upper shuffle reference. The audit remains undecided without a matched null simulation.
+
+Replayed each registered estimate with both original implementations. Shuffled the outcome 200 times across eligible occasions within person, keeping all predictors fixed. Retained the participant intervals and counted undefined fits before computing pointwise references. Appreciation was rated in company. The same worker appraised the task, their feelings and their surroundings. No matched source-sized null simulation was identified. The reference is pointwise and supplies no calibrated exclusion margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB6-0063-20261120.md) · [Dated return](TAUD-S15-W6-LB6-0063-20261120.json)
+
 ### S15-W11-TAUD-S15-W6-LD1-0056-20261120
 
 Does company change how failure relates to shame compared with sadness? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.
