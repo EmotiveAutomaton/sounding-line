@@ -1554,6 +1554,14 @@ Replayed each registered contrast and eligible roster. The same joint outcome pe
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB1-0060-20261120.md) · [Dated return](TAUD-S15-W6-LB1-0060-20261120.json)
 
+### S15-W11-TAUD-S15-W6-LB3-0072-20261120
+
+How do the five family-diary contrasts compare with shuffling outcomes within parents? All five original estimates reproduced. Threat and child distress had positive participant intervals and lay above their shuffle bands. Blocked action and fun also lay above their bands, but their participant intervals included zero. Exclusion lay inside its band. Without a matched null simulation the audit cannot rule out a calibrated effect size.
+
+Replayed all five original estimates and rosters. Assigned the joint outcome vector to other eligible days within parent and availability pattern, retaining the original predictors. The table separates participant intervals from pointwise shuffle bands. The events and feelings share a day and reporter. The conditional shuffle keeps the recorded predictors fixed. No matched source-sized null simulation was identified.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB3-0072-20261120.md) · [Dated return](TAUD-S15-W6-LB3-0072-20261120.json)
+
 ### S15-W11-TAUD-S15-W6-LD1-0056-20261120
 
 Does company change how failure relates to shame compared with sadness? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.

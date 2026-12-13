@@ -175,3 +175,7 @@ Block 68 completed the 0056 audit on 327 people and 29,512 eligible prompts. The
 ### December 13 · Student-diary audit
 
 Block 69 replayed seven frozen contrasts on diary 0060. It stopped after the shuffles when the reporting check encountered an undefined fit. The failed run charged 6.84375 CPU-seconds. Block 70 repeated the same seeds, counted every undefined fit, and required 200 defined draws before releasing a reference band. Six contrasts supplied full bands. Row 17 supplied 199 defined draws, so its band is withheld. Its original point estimate remains available. Its original bootstrap interval was also unavailable. [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB1-0060-20261120.md).
+
+### December 13 · Parent-diary audit
+
+Block 71 completed the five registered comparisons for diary 0072 on 552 parents. All original estimates and eligible parent-day counts reproduced. All 200 within-parent shuffles returned a defined fit for every contrast. The audit remains undecided without a matched source-sized null simulation. Native cost was 11.34375 CPU-seconds. [Released estimates, intervals and shuffle references](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB3-0072-20261120.md).

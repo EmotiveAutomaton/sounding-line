@@ -97169,6 +97169,14 @@ How do the seven student-diary contrasts compare with shuffling outcomes within 
 
 The seven original estimates reproduced. Six contrasts returned 200 defined shuffle fits. Row 17 returned 199, so its shuffle band is withheld. The original bootstrap also withheld its interval after 327 of 2,000 draws were undefined. 0060 / row/11 curious minus content on intellect / observed contrast = 0.19078035177070005 [0.12829325865215813, 0.25639609062359037]. These pointwise references keep the observed lagged predictors fixed. They do not reproduce serial dependence. No matching source-sized null simulation was identified. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB1-0060-20261120.md).
 
+### S15-W11-TAUD-S15-W6-LB3-0072-20261120
+
+How do the five family-diary contrasts compare with shuffling outcomes within parents?
+
+**Method.** Replayed all five original estimates and rosters. Assigned the joint outcome vector to other eligible days within parent and availability pattern, retaining the original predictors. The table separates participant intervals from pointwise shuffle bands.
+
+All five original estimates reproduced. Threat and child distress had positive participant intervals and lay above their shuffle bands. Blocked action and fun also lay above their bands, but their participant intervals included zero. Exclusion lay inside its band. Without a matched null simulation the audit cannot rule out a calibrated effect size. 0072 / row/21 blocked contrast / observed contrast = 0.04119683983610781 [-0.002948004671654464, 0.08230273782675322]. The events and feelings share a day and reporter. The conditional shuffle keeps the recorded predictors fixed. No matched source-sized null simulation was identified. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB3-0072-20261120.md).
+
 ### S15-W11-TAUD-S15-W6-LD1-0056-20261120
 
 Does company change how failure relates to shame compared with sadness?

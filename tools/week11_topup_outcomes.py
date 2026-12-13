@@ -176,7 +176,7 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u.startswith('TAUD-SL-ES1') or u=='TAUD-S15-W6-LB3-0072-20261120' or u in ('TAUD-S15-W6-LD1-0056-20261120','TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1') or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
+    elif u.startswith('TAUD-SL-ES1') or u in ('TAUD-S15-W6-LB2-0042-20261120','TAUD-S15-W6-LB2-0043-20261120') or u=='TAUD-S15-W6-LB3-0072-20261120' or u in ('TAUD-S15-W6-LD1-0056-20261120','TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1') or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
         public=s;rows=[]
         for panel in s['panels']:
             name=panel['panel']+' / '+panel['contrast']
@@ -215,7 +215,16 @@ def file_one(u):
             sample='Each comparison uses its registered complete parent-days.'
             q='How do the five family-diary contrasts compare with shuffling outcomes within parents?'
             method='Replayed all five original estimates and rosters. Assigned the joint outcome vector to other eligible days within parent and availability pattern, retaining the original predictors. The table separates participant intervals from pointwise shuffle bands.'
-            basis='Each registered contrast reproduced. The table gives defined and undefined fits for all 200 deals. A reference band requires every fit to be defined.'
+            pred='Shuffle the daily outcomes within each parent. The registered positive contrasts concern blocked action, threat, exclusion and child distress. The fun contrast was predicted to be negative.'
+            basis='All five original estimates reproduced. Threat and child distress had positive participant intervals and lay above their shuffle bands. Blocked action and fun also lay above their bands, but their participant intervals included zero. Exclusion lay inside its band. Without a matched null simulation the audit cannot rule out a calibrated effect size.'
+        if u in ('TAUD-S15-W6-LB2-0042-20261120','TAUD-S15-W6-LB2-0043-20261120'):
+            member=s['panels'][0]['panel']
+            source='OpenESM '+member+' interaction diary, original LB2 complete-case roster.'
+            sample='Anger and nervousness use the same interactions for each estimate.'
+            q='Does dominance change the association of unpleasantness with anger more than with nervousness?'
+            pred='The registered interaction contrast is positive. The linear contrast is a sensitivity check.'
+            method='Replayed the original occurrence contrast using ratings above 5 on the 0 to 100 slider and the linear sensitivity. Held the predictors fixed and jointly shuffled both feelings within each respondent 200 times.'
+            basis='The table separates the original participant intervals and pointwise shuffle references. A reference requires 200 defined fits. A matched source-sized null simulation is unavailable.'
     elif u=='TAUD-SL-IN13A':
         public=s
         rows=[]
