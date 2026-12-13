@@ -14,9 +14,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 19:02 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-13 19:03 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-2 shared reservations were active. Available memory was 51.6 GiB and commit headroom was 34.9 GiB.
+2 shared reservations were active. Available memory was 51.6 GiB and commit headroom was 34.8 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -238,7 +238,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 19:02 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 19:03 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -367,8 +367,8 @@ Snapshot taken at 19:02 UTC. The report link on each landed line carries the est
 | LAT2 | LAT2-split-0014 | landed | [Filed report](r48/W11-LAT2-split-0014.md) · Descriptive below the support floor. |
 | SET5S | SET5S-0057 | running | Local CPU process has a native start or a current reservation. |
 | WK11T | WK11T-closing-table | blocked | Sounding Line. Due Saturday December 19 at 04:00 UTC, Friday December 18 at 20:00 Pacific. |
-| IS27 | IS27-rehearsal | blocked | Sounding Line. [Local report and table](r48/W11-IS27-rehearsal.md) prepared. Publication and remote verification are pending. |
-| IS27 | IS27-research | blocked | Sounding Line. [Local report and table](r48/W11-IS27-research.md) prepared. Publication and remote verification are pending. |
+| IS27 | IS27-rehearsal | landed | [Filed report](r48/W11-IS27-rehearsal.md) · constructed rehearsal passed. |
+| IS27 | IS27-research | landed | [Filed report](r48/W11-IS27-research.md) · withheld. |
 
 ## Source-dependent branches
 
@@ -387,7 +387,7 @@ Snapshot taken at 19:02 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-333,302.48 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 540.03 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+333,302.48 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 540.23 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
 The next owner deadline is 2026-12-14 00:55 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 

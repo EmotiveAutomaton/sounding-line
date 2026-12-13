@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T19:02:11.326211+00:00",
+  "as_of": "2026-12-13T19:03:54.464457+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -41,7 +41,7 @@
   "next_block_deadline": "2026-12-14T00:55:44.802946+00:00",
   "next_owner_deadline": "2026-12-14T00:55:44.802953+00:00",
   "settled_cpu_seconds": 333302.48,
-  "idle_slot_hours": 540.03,
+  "idle_slot_hours": 540.23,
   "roster_dry": true,
   "roster_dry_at": "2026-12-13T17:33:18.367946+00:00",
   "units": [
@@ -798,14 +798,14 @@
     {
       "row": "IS27",
       "unit": "IS27-rehearsal",
-      "state": "blocked",
-      "evidence": "Sounding Line. [Local report and table](r48/W11-IS27-rehearsal.md) prepared. Publication and remote verification are pending."
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-IS27-rehearsal.md) · constructed rehearsal passed."
     },
     {
       "row": "IS27",
       "unit": "IS27-research",
-      "state": "blocked",
-      "evidence": "Sounding Line. [Local report and table](r48/W11-IS27-research.md) prepared. Publication and remote verification are pending."
+      "state": "landed",
+      "evidence": "[Filed report](r48/W11-IS27-research.md) · withheld."
     }
   ],
   "conditional": [
@@ -869,9 +869,9 @@
     "active_reservations": 2,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 51.56601333618164,
-      "commit_headroom_GiB": 34.88405227661133,
-      "disk_free_GiB": 635.7013053894043
+      "ram_available_GiB": 51.592254638671875,
+      "commit_headroom_GiB": 34.785762786865234,
+      "disk_free_GiB": 635.6950988769531
     }
   },
   "topup_units": [
