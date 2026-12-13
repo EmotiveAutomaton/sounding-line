@@ -34,6 +34,9 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u in ('TAUD-S15-W6-LB4-0070-20261120','TAUD-S15-W6-LB4-0076-20261120','TAUD-S15-W6-LB6-0063-20261120'):
+        from . import week11_topup_audit_lb46 as diary_slopes
+        return diary_slopes.design(u)
     if u in ('TAUD-S15-W6-LB2-0042-20261120','TAUD-S15-W6-LB2-0043-20261120'):
         from . import week11_topup_audit_lb2 as interaction
         return interaction.design(u)
@@ -123,6 +126,9 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit in ('TAUD-S15-W6-LB4-0070-20261120','TAUD-S15-W6-LB4-0076-20261120','TAUD-S15-W6-LB6-0063-20261120'):
+        from . import week11_topup_audit_lb46 as diary_slopes
+        return diary_slopes.run(unit,d)
     if unit in ('TAUD-S15-W6-LB2-0042-20261120','TAUD-S15-W6-LB2-0043-20261120'):
         from . import week11_topup_audit_lb2 as interaction
         return interaction.run(unit,d)

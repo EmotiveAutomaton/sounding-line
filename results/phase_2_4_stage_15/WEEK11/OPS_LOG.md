@@ -179,3 +179,7 @@ Block 69 replayed seven frozen contrasts on diary 0060. It stopped after the shu
 ### December 13 · Parent-diary audit
 
 Block 71 completed the five registered comparisons for diary 0072 on 552 parents. All original estimates and eligible parent-day counts reproduced. All 200 within-parent shuffles returned a defined fit for every contrast. The audit remains undecided without a matched source-sized null simulation. Native cost was 11.34375 CPU-seconds. [Released estimates, intervals and shuffle references](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB3-0072-20261120.md).
+
+### December 13 · Paired anger and nervousness controls
+
+Block 72 replayed the original interaction and linear sensitivity separately for diaries [0042](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB2-0042-20261120.md) and [0043](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB2-0043-20261120.md). The first included 340 respondents and 11,766 reports, the second 328 respondents and 7,769 reports. All fits were defined on all 200 within-respondent shuffles in each diary. No cohort was pooled. Both primary estimates exceeded their own pointwise shuffle bands. Respondents rated their behaviour and feelings in the same interaction, so their order is unknown. The audits remain undecided without matched source-sized null simulations. Native costs were 4.921875 and 4.109375 CPU-seconds, respectively.

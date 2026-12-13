@@ -97169,6 +97169,22 @@ How do the seven student-diary contrasts compare with shuffling outcomes within 
 
 The seven original estimates reproduced. Six contrasts returned 200 defined shuffle fits. Row 17 returned 199, so its shuffle band is withheld. The original bootstrap also withheld its interval after 327 of 2,000 draws were undefined. 0060 / row/11 curious minus content on intellect / observed contrast = 0.19078035177070005 [0.12829325865215813, 0.25639609062359037]. These pointwise references keep the observed lagged predictors fixed. They do not reproduce serial dependence. No matching source-sized null simulation was identified. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB1-0060-20261120.md).
 
+### S15-W11-TAUD-S15-W6-LB2-0042-20261120
+
+Does dominance change the association of unpleasantness with anger more than with nervousness?
+
+**Method.** Replayed the original occurrence contrast using ratings above 5 on the 0 to 100 slider and the linear sensitivity. Held the predictors fixed and jointly shuffled both feelings within each respondent 200 times.
+
+The registered contrast and its linear sensitivity were positive, had participant intervals above zero, and exceeded their respective pointwise shuffle bands. The audit remains undecided without a matched source-sized null simulation. 0042 / row/18 / observed contrast = 0.05769122488127765 [0.019457364567224644, 0.09959904693938666]. Respondents rated their own behaviour and feelings during the same interaction. Their order is unknown. No matching source-sized null simulation was identified, so the audit supplies no calibrated exclusion margin. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB2-0042-20261120.md).
+
+### S15-W11-TAUD-S15-W6-LB2-0043-20261120
+
+Does dominance change the association of unpleasantness with anger more than with nervousness?
+
+**Method.** Replayed the original occurrence contrast using ratings above 5 on the 0 to 100 slider and the linear sensitivity. Held the predictors fixed and jointly shuffled both feelings within each respondent 200 times.
+
+The registered contrast and its linear sensitivity were positive, had participant intervals above zero, and exceeded their respective pointwise shuffle bands. The audit remains undecided without a matched source-sized null simulation. 0043 / row/19 / observed contrast = 0.08725410214777565 [0.045829573234639445, 0.13205835170672775]. Respondents rated their own behaviour and feelings during the same interaction. Their order is unknown. No matching source-sized null simulation was identified, so the audit supplies no calibrated exclusion margin. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB2-0043-20261120.md).
+
 ### S15-W11-TAUD-S15-W6-LB3-0072-20261120
 
 How do the five family-diary contrasts compare with shuffling outcomes within parents?

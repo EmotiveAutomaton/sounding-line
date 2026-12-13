@@ -1554,6 +1554,22 @@ Replayed each registered contrast and eligible roster. The same joint outcome pe
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB1-0060-20261120.md) · [Dated return](TAUD-S15-W6-LB1-0060-20261120.json)
 
+### S15-W11-TAUD-S15-W6-LB2-0042-20261120
+
+Does dominance change the association of unpleasantness with anger more than with nervousness? The registered contrast and its linear sensitivity were positive, had participant intervals above zero, and exceeded their respective pointwise shuffle bands. The audit remains undecided without a matched source-sized null simulation.
+
+Replayed the original occurrence contrast using ratings above 5 on the 0 to 100 slider and the linear sensitivity. Held the predictors fixed and jointly shuffled both feelings within each respondent 200 times. Respondents rated their own behaviour and feelings during the same interaction. Their order is unknown. No matching source-sized null simulation was identified, so the audit supplies no calibrated exclusion margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB2-0042-20261120.md) · [Dated return](TAUD-S15-W6-LB2-0042-20261120.json)
+
+### S15-W11-TAUD-S15-W6-LB2-0043-20261120
+
+Does dominance change the association of unpleasantness with anger more than with nervousness? The registered contrast and its linear sensitivity were positive, had participant intervals above zero, and exceeded their respective pointwise shuffle bands. The audit remains undecided without a matched source-sized null simulation.
+
+Replayed the original occurrence contrast using ratings above 5 on the 0 to 100 slider and the linear sensitivity. Held the predictors fixed and jointly shuffled both feelings within each respondent 200 times. Respondents rated their own behaviour and feelings during the same interaction. Their order is unknown. No matching source-sized null simulation was identified, so the audit supplies no calibrated exclusion margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LB2-0043-20261120.md) · [Dated return](TAUD-S15-W6-LB2-0043-20261120.json)
+
 ### S15-W11-TAUD-S15-W6-LB3-0072-20261120
 
 How do the five family-diary contrasts compare with shuffling outcomes within parents? All five original estimates reproduced. Threat and child distress had positive participant intervals and lay above their shuffle bands. Blocked action and fun also lay above their bands, but their participant intervals included zero. Exclusion lay inside its band. Without a matched null simulation the audit cannot rule out a calibrated effect size.

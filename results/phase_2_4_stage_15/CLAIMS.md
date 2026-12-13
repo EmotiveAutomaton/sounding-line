@@ -3027,6 +3027,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T91-rank-0057](../../docs/exchange/r48/W11-T91-rank-0057.md) | met |
 | [S15-W11-T92-export](../../docs/exchange/r48/W11-T92-export.md) | roster verified |
 | [S15-W11-TAUD-S15-W6-LB1-0060-20261120](../../docs/exchange/r48/W11-TAUD-S15-W6-LB1-0060-20261120.md) | could not say |
+| [S15-W11-TAUD-S15-W6-LB2-0042-20261120](../../docs/exchange/r48/W11-TAUD-S15-W6-LB2-0042-20261120.md) | could not say |
+| [S15-W11-TAUD-S15-W6-LB2-0043-20261120](../../docs/exchange/r48/W11-TAUD-S15-W6-LB2-0043-20261120.md) | could not say |
 | [S15-W11-TAUD-S15-W6-LB3-0072-20261120](../../docs/exchange/r48/W11-TAUD-S15-W6-LB3-0072-20261120.md) | could not say |
 | [S15-W11-TAUD-S15-W6-LD1-0056-20261120](../../docs/exchange/r48/W11-TAUD-S15-W6-LD1-0056-20261120.md) | could not say |
 | [S15-W11-TAUD-S15-W6-LD3-0057-20261120](../../docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md) | could not say |

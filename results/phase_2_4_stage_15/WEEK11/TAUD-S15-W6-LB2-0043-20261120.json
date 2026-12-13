@@ -1,0 +1,50 @@
+{
+  "unit": "TAUD-S15-W6-LB2-0043-20261120",
+  "attempt": "TAUD-S15-W6-LB2-0043-20261120",
+  "completed": "2026-12-13T23:10:52.001180+00:00",
+  "terminal_sha256": "5e3738ebc480edf5dbe21da5ce1ef4128208484baa80f0996c7e18a045eb0aa5",
+  "cost_cpu_seconds": 4.109375,
+  "aggregate": {
+    "deals": 200,
+    "limit": "Respondents rated their own behaviour and feelings during the same interaction. Their order is unknown. No matching source-sized null simulation was identified, so the audit supplies no calibrated exclusion margin.",
+    "panels": [
+      {
+        "contrast": "row/19",
+        "defined_deals": 200,
+        "estimate": 0.08725410214777565,
+        "interval": [
+          0.045829573234639445,
+          0.13205835170672775
+        ],
+        "null95": [
+          -0.004918803468757527,
+          0.060800715280205135
+        ],
+        "occasions": 7769,
+        "panel": "0043",
+        "people": 328,
+        "undefined_deals": 0
+      },
+      {
+        "contrast": "linear_sensitivity/19",
+        "defined_deals": 200,
+        "estimate": 0.09218437075841404,
+        "interval": [
+          0.05599615198854233,
+          0.12920486638315212
+        ],
+        "null95": [
+          -0.02420523738010304,
+          0.025841593091689253
+        ],
+        "occasions": 7769,
+        "panel": "0043",
+        "people": 328,
+        "undefined_deals": 0
+      }
+    ],
+    "reading": "could not say",
+    "unit": "TAUD-S15-W6-LB2-0043-20261120"
+  },
+  "source_class": "P"
+}

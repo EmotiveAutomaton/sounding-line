@@ -176,7 +176,7 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u.startswith('TAUD-SL-ES1') or u in ('TAUD-S15-W6-LB2-0042-20261120','TAUD-S15-W6-LB2-0043-20261120') or u=='TAUD-S15-W6-LB3-0072-20261120' or u in ('TAUD-S15-W6-LD1-0056-20261120','TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1') or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
+    elif u.startswith('TAUD-SL-ES1') or u in ('TAUD-S15-W6-LB4-0070-20261120','TAUD-S15-W6-LB4-0076-20261120','TAUD-S15-W6-LB6-0063-20261120') or u in ('TAUD-S15-W6-LB2-0042-20261120','TAUD-S15-W6-LB2-0043-20261120') or u=='TAUD-S15-W6-LB3-0072-20261120' or u in ('TAUD-S15-W6-LD1-0056-20261120','TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1') or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
         public=s;rows=[]
         for panel in s['panels']:
             name=panel['panel']+' / '+panel['contrast']
@@ -224,7 +224,17 @@ def file_one(u):
             q='Does dominance change the association of unpleasantness with anger more than with nervousness?'
             pred='The registered interaction contrast is positive. The linear contrast is a sensitivity check.'
             method='Replayed the original occurrence contrast using ratings above 5 on the 0 to 100 slider and the linear sensitivity. Held the predictors fixed and jointly shuffled both feelings within each respondent 200 times.'
-            basis='The table separates the original participant intervals and pointwise shuffle references. A reference requires 200 defined fits. A matched source-sized null simulation is unavailable.'
+            above=all(len(p['null95'])==2 and p['estimate']>p['null95'][1] and p['interval'] is not None and p['interval'][0]>0 for p in s['panels'])
+            basis=('The registered contrast and its linear sensitivity were positive, had participant intervals above zero, and exceeded their respective pointwise shuffle bands. ' if above else 'The table gives each original interval and pointwise shuffle reference. ')+'The audit remains undecided without a matched source-sized null simulation.'
+        if u in ('TAUD-S15-W6-LB4-0070-20261120','TAUD-S15-W6-LB4-0076-20261120','TAUD-S15-W6-LB6-0063-20261120'):
+            m=s['panels'][0]['panel']
+            q,pred={'0070':('Which ratings of the situation and feelings track student silliness?', 'The expectedness and importance slopes and the fear-minus-sadness contrast were predicted to be negative.'),
+                    '0076':('Does playfulness decrease with stress after accounting for pleasantness?', 'The registered stress slope for playfulness is negative.'),
+                    '0063':('Which workplace ratings track inspiration after other ratings are held fixed?', 'The registered task-competence and appreciation slopes are positive.')}[m]
+            source='OpenESM '+m+', original matched within-person panel.'
+            sample='Each quantity retains its original people and complete occasions.'
+            method='Replayed each registered estimate with both original implementations. Shuffled the outcome 200 times across eligible occasions within person, keeping all predictors fixed. Retained the participant intervals and counted undefined fits before computing pointwise references.'
+            basis='The table compares the original estimates with the within-person references. A shuffle band requires all 200 fits. No matched null simulation supplies a calibrated exclusion margin.'
     elif u=='TAUD-SL-IN13A':
         public=s
         rows=[]
