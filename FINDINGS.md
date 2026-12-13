@@ -96711,6 +96711,22 @@ Do personal weights on interaction features repeat and forecast pleasure on held
 
 16to24-features / split repeat could not say. 16to24-features / held-out gain could not say. 16to24-features / dial repeat met. 16to24-features / whole repeat met. over24-features / split repeat met. over24-features / held-out gain met. over24-features / dial repeat met. over24-features / whole repeat met. under16-features / split repeat could not say. under16-features / held-out gain could not say. under16-features / dial repeat could not say. under16-features / whole repeat met. shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.2. 16to24-features / int_pleasure / repeat_split = 0.02567988452023852 [-0.05312088764943754, 0.1029231483142917]. Six or fewer reported features cover part of what moved her. A missing feature can look like a personal weight. Pleasure and features are measured at one prompt, and the dial may reflect slider use. [Method and released figures](docs/exchange/r48/W11-T21-strata-0057.md).
 
+### S15-W11-T22-0056
+
+Does reported pleasure improve prediction of feelings after accounting for interaction features?
+
+**Method.** Compared features alone with features plus reported pleasure. Repeated the comparison after 20 within-person pleasure shuffles for each feeling. The registered model comparison used odd and even diary days and 2,000 bootstrap draws on the real data.
+
+Each feeling has its own complete-response roster, estimate and interval. int_angry / held-out gain = 0.09154162514654118 [0.07436561579810148, 0.10796699382275914]. Pleasure and feelings were reported at one prompt. Unmeasured features can account for a gain in either account. [Method and released figures](docs/exchange/r48/W11-T22-0056.md).
+
+### S15-W11-T22-0057
+
+Does reported pleasure improve prediction of feelings after accounting for interaction features?
+
+**Method.** Compared features alone with features plus reported pleasure. Repeated the comparison after 20 within-person pleasure shuffles for each feeling. The registered model comparison used odd and even diary days and 2,000 bootstrap draws on the real data.
+
+Each feeling has its own complete-response roster, estimate and interval. int_angry / held-out gain = 0.11093163317267551 [0.09882190608501533, 0.12272731000672597]. Pleasure and feelings were reported at one prompt. Unmeasured features can account for a gain in either account. [Method and released figures](docs/exchange/r48/W11-T22-0057.md).
+
 ### S15-W11-T23-dial-0057
 
 Does the shared dial across feelings track Conscientiousness?
@@ -96863,6 +96879,102 @@ Can the offers-game design distinguish a second reference rate from a slope?
 
 Each responder occurs in one play half only. The empirical forms comparison is closed. second_reference / correctly selected = 0. Each responder contributes one 20-trial play. The registered comparison requires the same responder in both play halves. [Method and released figures](docs/exchange/r48/W11-T51-forms-cal.md).
 
+### S15-W11-T52-0039
+
+Do older days of a reported need predict feelings in the opposite direction?
+
+**Method.** Fitted today and seven older need ratings to the target day’s feeling within uninterrupted diary runs. Resampled whole people 2,000 times for the interval and shuffled need ratings within runs 200 times.
+
+The decision uses the oldest-day comparisons jointly, the same-day anchor, and the diary’s own calibration. Need weight / lag 0 = 0.40801495432556606 [0.37875410742350063, 0.43618881382891994]. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-0039.md).
+
+### S15-W11-T52-0056
+
+Do older days of a reported need predict feelings in the opposite direction?
+
+**Method.** Fitted today and seven older need ratings to the target day’s feeling within uninterrupted diary runs. Resampled whole people 2,000 times for the interval and shuffled need ratings within runs 200 times.
+
+The decision uses the oldest-day comparisons jointly, the same-day anchor, and the diary’s own calibration. Need weight / lag 0 = 10.968829495682868 [9.205821614940723, 12.691678060757255]. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-0056.md).
+
+### S15-W11-T52-0060
+
+Do older days of a reported need predict feelings in the opposite direction?
+
+**Method.** Fitted today and seven older need ratings to the target day’s feeling within uninterrupted diary runs. Resampled whole people 2,000 times for the interval and shuffled need ratings within runs 200 times.
+
+The decision uses the oldest-day comparisons jointly, the same-day anchor, and the diary’s own calibration. Need weight / lag 0 = 1.173390062778937 [0.9158897962458922, 1.4598983400613712]. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-0060.md).
+
+### S15-W11-T52-0062
+
+Do older days of a reported need predict feelings in the opposite direction?
+
+**Method.** Fitted today and seven older need ratings to the target day’s feeling within uninterrupted diary runs. Resampled whole people 2,000 times for the interval and shuffled need ratings within runs 200 times.
+
+The decision uses the oldest-day comparisons jointly, the same-day anchor, and the diary’s own calibration. Need weight / lag 0 = 0.2788988530118061 [0.1538076714257285, 0.407458350247369]. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-0062.md).
+
+### S15-W11-T52-0064
+
+Do older days of a reported need predict feelings in the opposite direction?
+
+**Method.** Fitted today and seven older need ratings to the target day’s feeling within uninterrupted diary runs. Resampled whole people 2,000 times for the interval and shuffled need ratings within runs 200 times.
+
+The decision uses the oldest-day comparisons jointly, the same-day anchor, and the diary’s own calibration. Need weight / lag 0 = 0.539161592884555 [0.4676114940945339, 0.6118998442755733]. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-0064.md).
+
+### S15-W11-T52-0072
+
+Do older days of a reported need predict feelings in the opposite direction?
+
+**Method.** Fitted today and seven older need ratings to the target day’s feeling within uninterrupted diary runs. Resampled whole people 2,000 times for the interval and shuffled need ratings within runs 200 times.
+
+The decision uses the oldest-day comparisons jointly, the same-day anchor, and the diary’s own calibration. Need weight / lag 0 = 0.36045539243409824 [0.30676529014098197, 0.4150870905880771]. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-0072.md).
+
+### S15-W11-T52-cal-0039
+
+How large an opposite older-day effect can this diary recover?
+
+**Method.** Reproduced each run of consecutive days and resampled whole people. Tested four planted older-day shares, including zero, in 100 worlds each. Twenty within-run shuffles per world checked the decision rule. The null worlds set the margin across all seven older days.
+
+The source met its sensitivity and null criteria. Planted share 0.0 / reversal detected = 0. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-cal-0039.md).
+
+### S15-W11-T52-cal-0056
+
+How large an opposite older-day effect can this diary recover?
+
+**Method.** Reproduced each run of consecutive days and resampled whole people. Tested four planted older-day shares, including zero, in 100 worlds each. Twenty within-run shuffles per world checked the decision rule. The null worlds set the margin across all seven older days.
+
+The source did not meet both its sensitivity and null criteria. Planted share 0.0 / reversal detected = 0. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-cal-0056.md).
+
+### S15-W11-T52-cal-0060
+
+How large an opposite older-day effect can this diary recover?
+
+**Method.** Reproduced each run of consecutive days and resampled whole people. Tested four planted older-day shares, including zero, in 100 worlds each. Twenty within-run shuffles per world checked the decision rule. The null worlds set the margin across all seven older days.
+
+The source did not meet both its sensitivity and null criteria. Planted share 0.0 / reversal detected = 0. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-cal-0060.md).
+
+### S15-W11-T52-cal-0062
+
+How large an opposite older-day effect can this diary recover?
+
+**Method.** Reproduced each run of consecutive days and resampled whole people. Tested four planted older-day shares, including zero, in 100 worlds each. Twenty within-run shuffles per world checked the decision rule. The null worlds set the margin across all seven older days.
+
+The source did not meet both its sensitivity and null criteria. Planted share 0.0 / reversal detected = 0. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-cal-0062.md).
+
+### S15-W11-T52-cal-0064
+
+How large an opposite older-day effect can this diary recover?
+
+**Method.** Reproduced each run of consecutive days and resampled whole people. Tested four planted older-day shares, including zero, in 100 worlds each. Twenty within-run shuffles per world checked the decision rule. The null worlds set the margin across all seven older days.
+
+The source did not meet both its sensitivity and null criteria. Planted share 0.0 / reversal detected = 0. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-cal-0064.md).
+
+### S15-W11-T52-cal-0072
+
+How large an opposite older-day effect can this diary recover?
+
+**Method.** Reproduced each run of consecutive days and resampled whole people. Tested four planted older-day shares, including zero, in 100 worlds each. Twenty within-run shuffles per world checked the decision rule. The null worlds set the margin across all seven older days.
+
+The source did not meet both its sensitivity and null criteria. Planted share 0.0 / reversal detected = 0. The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected. [Method and released figures](docs/exchange/r48/W11-T52-cal-0072.md).
+
 ### S15-W11-T52-list
 
 Which diaries supply both ratings across a seven-lag window?
@@ -96975,6 +97087,14 @@ Do the blind revision pairs reconstruct the historical balanced roster?
 
 All 616 event positions matched both archived arms across 86 authors. Matched revision events = 616. The original author roster was exposed in earlier work. This handoff establishes file integrity only. [Method and released figures](docs/exchange/r48/W11-T92-export.md).
 
+### S15-W11-TAUD-SL-CA5r
+
+Do joke-topic preferences repeat more within a person than across randomly paired people?
+
+**Method.** Reconstructed the original paired topic correlations. Reassigned complete second-half profiles across raters 200 times, preserving the covariance of topics within each profile. Resampled whole raters 2,000 times for the point estimate interval.
+
+No supplied simulation matches this complete-profile deal on the released topic scores. Mean within-person topic correlation = 0.02466947448086336 [0.020884456416965978, 0.02847963823165322]. Joke topics use frozen lexical features. The estimate concerns recurrence in the jokes each participant rated. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-CA5r.md).
+
 ### S15-W11-TAUD-SL-D11
 
 Does the suggestion-acceptance result survive controls for full session duration and decision count?
@@ -97014,6 +97134,14 @@ Does later avoidance of similar suggestions survive adjustment for session lengt
 **Method.** Reproduced the original equal-writer, equal-half contrast. Added full session length, position of the correction, and decision count while retaining session and event weights. Resampled whole writers 2,000 times.
 
 No source-sized made world is registered for the adjusted canonical contrast. Adjusted coefficient = 0.1995855951699458 [0.011228140177630696, 0.36610258597664674]. Only writers with a supported event in both halves contribute. Total session length and count are known at the end of the session. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-D38.md).
+
+### S15-W11-TAUD-SL-DR1-context
+
+Does writing style identify authors beyond prompt context when whole profiles are reassigned?
+
+**Method.** Rebuilt the three original galleries and their independent context predictions. Reassigned complete second-half author profiles 200 times within their assigned roles. The same reassignment was used for style and context.
+
+No supplied simulation matches this role-preserving whole-profile reassignment. Style minus context identification accuracy = 0.7586206896551724 [0.5862068965517241, 0.896551724137931]. Each writer was tested once in a reduced gallery. Prompt and recording conditions can still contribute to style. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-DR1-context.md).
 
 ### S15-W11-TAUD-SL-EV1
 

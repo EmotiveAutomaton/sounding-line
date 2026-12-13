@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T03:22:14.690222+00:00",
+  "as_of": "2026-12-13T03:43:56.916455+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,11 +37,11 @@
   ],
   "used_sealed_calls": 4,
   "available_sealed_calls": 2,
-  "block": 54,
-  "next_block_deadline": "2026-12-13T09:19:58.949150+00:00",
-  "next_owner_deadline": "2026-12-13T09:19:59.410398+00:00",
-  "settled_cpu_seconds": 97186.84,
-  "idle_slot_hours": 427.9,
+  "block": 55,
+  "next_block_deadline": "2026-12-13T09:39:55.733377+00:00",
+  "next_owner_deadline": "2026-12-13T09:39:56.096321+00:00",
+  "settled_cpu_seconds": 97609.27,
+  "idle_slot_hours": 430.33,
   "roster_dry": false,
   "roster_dry_at": null,
   "units": [
@@ -850,31 +850,23 @@
   ],
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-13T03:15:53.425395+00:00",
+  "ready_state_since": "2026-12-13T03:31:16.976973+00:00",
   "ready_units": [
-    "T52-cal-calendar1-0056",
-    "T52-cal-calendar1-0060",
-    "T52-cal-calendar1-0062",
-    "T52-cal-calendar1-0064",
-    "T52-cal-calendar1-0072",
-    "TAUD-SL-CA5r"
+    "T91-cal-0056",
+    "T91-cal-0057"
   ],
   "admission": {
-    "active_reservations": 3,
+    "active_reservations": 2,
     "limits": {
       "memory": [
-        "T52-cal-calendar1-0056",
-        "T52-cal-calendar1-0060",
-        "T52-cal-calendar1-0062",
-        "T52-cal-calendar1-0064",
-        "T52-cal-calendar1-0072",
-        "TAUD-SL-CA5r"
+        "T91-cal-0056",
+        "T91-cal-0057"
       ]
     },
     "resources": {
-      "ram_available_GiB": 52.96591567993164,
-      "commit_headroom_GiB": 26.603065490722656,
-      "disk_free_GiB": 635.7536582946777
+      "ram_available_GiB": 51.48158264160156,
+      "commit_headroom_GiB": 26.463088989257812,
+      "disk_free_GiB": 635.7378730773926
     }
   },
   "topup_units": [
@@ -1241,8 +1233,8 @@
     {
       "row": "T71–T75",
       "unit": "T75",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T75](r48/W11-T75.md)"
+      "state": "landed",
+      "evidence": "[W11-T75](r48/W11-T75.md)"
     },
     {
       "row": "T52",
@@ -1253,74 +1245,74 @@
     {
       "row": "T52",
       "unit": "T52-cal-0039",
-      "state": "running",
-      "evidence": "Counted local worker in Block 54."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-cal-0039](r48/W11-T52-cal-0039.md)"
     },
     {
       "row": "T52",
       "unit": "T52-0039",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0039."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-0039](r48/W11-T52-0039.md)"
     },
     {
       "row": "T52",
       "unit": "T52-cal-0056",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-cal-0056](r48/W11-T52-cal-0056.md)"
     },
     {
       "row": "T52",
       "unit": "T52-0056",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0056."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-0056](r48/W11-T52-0056.md)"
     },
     {
       "row": "T52",
       "unit": "T52-cal-0060",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-cal-0060](r48/W11-T52-cal-0060.md)"
     },
     {
       "row": "T52",
       "unit": "T52-0060",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0060."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-0060](r48/W11-T52-0060.md)"
     },
     {
       "row": "T52",
       "unit": "T52-cal-0062",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-cal-0062](r48/W11-T52-cal-0062.md)"
     },
     {
       "row": "T52",
       "unit": "T52-0062",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0062."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-0062](r48/W11-T52-0062.md)"
     },
     {
       "row": "T52",
       "unit": "T52-cal-0064",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-cal-0064](r48/W11-T52-cal-0064.md)"
     },
     {
       "row": "T52",
       "unit": "T52-0064",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0064."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-0064](r48/W11-T52-0064.md)"
     },
     {
       "row": "T52",
       "unit": "T52-cal-0072",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-cal-0072](r48/W11-T52-cal-0072.md)"
     },
     {
       "row": "T52",
       "unit": "T52-0072",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0072."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T52-0072](r48/W11-T52-0072.md)"
     },
     {
       "row": "T91",
@@ -1331,44 +1323,44 @@
     {
       "row": "T91",
       "unit": "T91-cal-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "T91",
       "unit": "T91-cal-0056",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "T91",
       "unit": "T91-rank-0057",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires a rank calibration and frozen feature/feeling order for this diary."
+      "evidence": "Sounding Line. Required native completion: T91-cal-0057."
     },
     {
       "row": "T91",
       "unit": "T91-rank-0056",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires a rank calibration and frozen feature/feeling order for this diary."
+      "evidence": "Sounding Line. Required native completion: T91-cal-0056."
     },
     {
       "row": "T91",
       "unit": "T91-cond-0057",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line. Required native completion: T91-cal-0057."
     },
     {
       "row": "T22",
       "unit": "T22-0057",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T22-0057](r48/W11-T22-0057.md)"
     },
     {
       "row": "T22",
       "unit": "T22-0056",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T22-0056](r48/W11-T22-0056.md)"
     },
     {
       "row": "T43",
@@ -1451,14 +1443,14 @@
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-PMAP-rhythm",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-PMAP-rhythm](r48/W11-TAUD-SL-PMAP-rhythm.md)"
+      "state": "landed",
+      "evidence": "[W11-TAUD-SL-PMAP-rhythm](r48/W11-TAUD-SL-PMAP-rhythm.md)"
     },
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-V2",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-V2](r48/W11-TAUD-SL-V2.md)"
+      "state": "landed",
+      "evidence": "[W11-TAUD-SL-V2](r48/W11-TAUD-SL-V2.md)"
     },
     {
       "row": "TAUD · C",
@@ -1475,14 +1467,14 @@
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-CA5r",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-CA5r](r48/W11-TAUD-SL-CA5r.md)"
     },
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-DR1-context",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-DR1-context](r48/W11-TAUD-SL-DR1-context.md)"
     },
     {
       "row": "TAUD · B",

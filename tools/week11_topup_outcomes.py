@@ -171,7 +171,7 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17','TAUD-SL-PMAP-rhythm','TAUD-SL-CA5r'):
+    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17','TAUD-SL-PMAP-rhythm','TAUD-SL-CA5r','TAUD-SL-DR1-context'):
         public=s;source='CoAuthor. Verified D12 acceptance proportions in odd and even sessions.'
         n=s['people'];obs=s['original'];lo,hi=s['null95']
         rows=[base.field('Matched half correlation',obs['effect'],n,*obs['ci95']),
@@ -199,6 +199,57 @@ def file_one(u):
             pred='The mean within-person correlation exceeds the upper bound from reassigning whole topic profiles.'
             method='Reconstructed the original paired topic correlations. Reassigned complete second-half profiles across raters 200 times, preserving the covariance of topics within each profile. Resampled whole raters 2,000 times for the point estimate interval.'
             rows[0]['quantity']=headline='Mean within-person topic correlation'
+        if u=='TAUD-SL-DR1-context':
+            source='CoAuthor. Original writing-style galleries and independent prompt-context donors.'
+            q='Does writing style identify authors beyond prompt context when whole profiles are reassigned?'
+            pred='The paired accuracy advantage exceeds the upper bound from reassignment within the three fixed roles.'
+            method='Rebuilt the three original galleries and their independent context predictions. Reassigned complete second-half author profiles 200 times within their assigned roles. The same reassignment was used for style and context.'
+            rows[0]['quantity']=headline='Style minus context identification accuracy'
+    elif card=='T22' or u=='T91-cond-0057':
+        public=s;rows=[];conditional=card=='T91'
+        q=('Do interaction features predict feelings after accounting for both reported sliders?' if conditional else
+           'Does reported pleasure improve prediction of feelings after accounting for interaction features?')
+        pred='Describe the change in held-out prediction for each feeling.'
+        method=('Used indicators for the tenths of both sliders and their standardized product, then added the features.' if conditional else
+                'Compared features alone with features plus reported pleasure. Repeated the comparison after 20 within-person pleasure shuffles for each feeling.')
+        method+=' The registered model comparison used odd and even diary days and 2,000 bootstrap draws on the real data.'
+        for name,c in s['panels'].items():
+            if c.get('void'):
+                rows.append(base.field(name+' / usable respondents',c['people'],c['people'],obs=c['observations']))
+                continue
+            rows.append(base.field(name+' / held-out gain',c['est'],c['people'],c['lo'],c['hi'],obs=c['observations']))
+            if 'reach_real' in c:rows.append(base.field(name+' / shuffles reaching observed gain',c['reach_real'],c['shuffles'],unit='within-person shuffles'))
+        headline=rows[0]['quantity'];v='description';basis='Each feeling has its own complete-response roster, estimate and interval.';limit=s['limit']
+    elif card=='T91' and '-cal-' in u:
+        public=s;rows=[];source='Round 43 rank simulator at the verified diary respondent count and mean interaction count.'
+        q='Which third patterns can the rank test detect at this diary’s observed size?'
+        pred='Fewer than two in twelve null worlds cross the source-specific threshold, and recovery is tabulated at each planted size.'
+        method='Replayed all eight registered cells, with twelve constructed diaries per cell. Tested the held-out share beyond two dimensions. Took the largest 95th percentile across the three specified null cells for this diary.'
+        rows.append(base.field('Margin for held-out share',s['margin'],s['people'],obs=s['observations']))
+        grid=(line for line in (d/s['table']).read_text('utf8').splitlines() if line and not line.startswith('#'))
+        for c in csv.DictReader(grid,delimiter='\t'):
+            if c.get('shape')!=s['source_shape']:raise ValueError('Rank calibration shape differs')
+            for k in c:
+                if k not in ('cell','shape','N_REP'):
+                    rows.append(base.field(c['cell']+' / '+k,float(c[k]),int(c['N_REP']),unit='constructed diaries'))
+        for label,val in s['recovery'].items():
+            rows.append(base.field(label+' / fraction detected at calibrated margin',val,12,unit='constructed diaries'))
+        headline='Margin for held-out share';v='source calibration filed';status='constructed calibration'
+        basis='The smallest planted third pattern recovered in at least 80% of worlds was recorded as '+s['detection']+'.'
+        limit='The simulator fixes twelve feelings and six features. Source-specific calibration matches respondent count and mean occasions.'
+    elif card=='T91':
+        public=s;r=s['result'];n=r['counts'].get('people',0);rows=[]
+        q='Do the effects of interaction features on feelings require more than two patterns?'
+        pred='The held-out share beyond two patterns clears this diary’s margin and its within-person shuffle check.'
+        method='Fitted the registered rank operator on ten person-held-out folds. Tested the share beyond two dimensions against 20 within-person shuffles. Estimated third and fourth pattern loadings on the fitted feature-by-feeling table.'
+        rows.extend(binding.numbers({k:r[k] for k in ('beyond','share','strength','shuffles','counts') if k in r},'Rank test',n))
+        for index,pattern in enumerate(r.get('patterns',[])[2:4],3):
+            rows.extend(binding.numbers(pattern,'Pattern '+str(index),n))
+        rows.append(base.field('Source-specific share margin',s['margin'],n))
+        headline=next((x['quantity'] for x in rows if x['quantity']=='Rank test / share'),rows[0]['quantity'])
+        v=word(s['reading']['verdict']);basis=s['reading']['reason']+'. The source calibration reports '+s['detection']+' as its smallest recovered third pattern.'
+        if v=='missed' and s['detection']=='none in this table':v='could not say'
+        limit=s['limit']
     elif card=='T52':
         public=s;n=s['people'];windows=s['windows'];limit=s['limit']
         source='OpenESM diary '+u.rsplit('-',1)[-1]+'. Daily need and feeling ratings on the calendar admitted by T52-list.'

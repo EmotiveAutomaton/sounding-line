@@ -503,6 +503,21 @@ With adjacent days omitted, a persistent current need alone produced a positive 
 
 Three further diaries illustrate how much of a time series this comparison uses. In 0062, 322 people contributed observations, but no one supplied both windows for any of 21 pairs. In 0060, 11 of 15 pairs yielded estimates on at most 20 of 199 people. The other four were void. In 0001, none of the 79 respondents had matched windows for any of five comparisons with lack of companionship. [Diary 0001](../exchange/r48/W10-LAT1-0001.md). Diary 0022 had joint prompt observations, but none of its 27 work-autonomy and feeling pairs supplied both required seven-day windows. Diary 0061 measured connection without a separate prompt rating of affect. In [diary 0076](../exchange/r48/W10-LAT1-0076.md), none of five same-form pairs had the necessary two windows. Three diaries measured confidence in quitting, success at learning goals and felt acceptance. Their comparisons retained 49, 66 and 40 people respectively, below the 100-person decision floor. [Acceptance diary](../exchange/r48/W10-LAT1-0033.md). These sources leave the proposed advantage of earlier shortfall unresolved. [Confidence in quitting](../exchange/r48/W10-LAT1-0037.md) · [Learning goals](../exchange/r48/W10-LAT1-0015.md). [Diary 0022](../exchange/r48/W10-LAT1-0022.md) · [Diary 0061](../exchange/r48/W10-LAT1-0061.md). [Diary 0062](../exchange/r48/W10-LAT1-0062.md) · [Diary 0060](../exchange/r48/W10-LAT1-0060.md).
 
+### December 13, 2026 · Can an earlier day’s need predict a feeling in the opposite direction?
+
+Each diary fit compared the same day’s need rating with the preceding seven days. A gap restarted the series. The table gives the people and eight-day windows in each diary, and the number of simulated diaries in which the test recovered the largest planted reversal. That plant gave the mean of the three previous days an opposite effect 40% as large as the current day’s effect.
+
+| Diary | People | Eight-day windows | Largest plant recovered, out of 100 | Observed diary |
+|---|---:|---:|---:|---|
+| [0039](../exchange/r48/W11-T52-0039.md) | 424 | 12,932 | 100 | Could not say |
+| [0064](../exchange/r48/W11-T52-0064.md) | 224 | 3,080 | 30 | Could not say |
+| [0056](../exchange/r48/W11-T52-0056.md) | 244 | 2,184 | 5 | Could not say |
+| [0072](../exchange/r48/W11-T52-0072.md) | 272 | 2,195 | 14 | Could not say |
+| [0060](../exchange/r48/W11-T52-0060.md) | 153 | 1,304 | 1 | Could not say |
+| [0062](../exchange/r48/W11-T52-0062.md) | 69 | 298 | 0 | Could not say |
+
+**Afterword.** Even the diary that reliably recovered the planted reversal left the sign of the older-day contribution unresolved. In the other five diaries the calibration could miss the largest effect tested. The evidence from changes in reward across minutes of play therefore leaves open what happens to a need across days. [Source-specific calibration for 0039](../exchange/r48/W11-T52-cal-0039.md).
+
 ## Round 41 · How much of yesterday's stress persists after accounting for measured shortfalls?
 
 The ratio compares day-to-day carry after and before including the diary's need items. A ratio of one means all the original carry remains. The registered boundary is one half.

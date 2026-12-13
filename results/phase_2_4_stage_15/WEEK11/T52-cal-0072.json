@@ -1,0 +1,41 @@
+{
+  "unit": "T52-cal-0072",
+  "attempt": "T52-cal-calendar1-0072",
+  "completed": "2026-12-13T03:27:11.410538+00:00",
+  "terminal_sha256": "478b030e2fed902de899c4fb604559fc235ff50a78eddbdcb85272faea48e32a",
+  "cost_cpu_seconds": 31.46875,
+  "aggregate": {
+    "cells": {
+      "0.0": {
+        "anchored": 100,
+        "met": 0,
+        "worlds": 100
+      },
+      "0.1": {
+        "anchored": 100,
+        "met": 0,
+        "worlds": 100
+      },
+      "0.2": {
+        "anchored": 100,
+        "met": 0,
+        "worlds": 100
+      },
+      "0.4": {
+        "anchored": 100,
+        "met": 14,
+        "worlds": 100
+      }
+    },
+    "informative_people": 250,
+    "limit": "The day averages use paired reports. Calendar gaps restart the history. Short runs and noisy single-item needs limit the size of an older contribution that can be detected.",
+    "margin": 0.11525437655425562,
+    "people": 272,
+    "runs": 304,
+    "smallest_recovered": null,
+    "source_has_power": false,
+    "unit": "T52-cal-calendar1-0072",
+    "windows": 2195
+  },
+  "source_class": "P"
+}

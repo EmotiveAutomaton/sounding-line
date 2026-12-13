@@ -2971,6 +2971,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T21-feelings-list-0056](../../docs/exchange/r48/W11-T21-feelings-list-0056.md) | feeling roster filed |
 | [S15-W11-T21-feelings-list-0057](../../docs/exchange/r48/W11-T21-feelings-list-0057.md) | feeling roster filed |
 | [S15-W11-T21-strata-0057](../../docs/exchange/r48/W11-T21-strata-0057.md) | interaction-count strata described |
+| [S15-W11-T22-0056](../../docs/exchange/r48/W11-T22-0056.md) | description |
+| [S15-W11-T22-0057](../../docs/exchange/r48/W11-T22-0057.md) | description |
 | [S15-W11-T23-dial-0057](../../docs/exchange/r48/W11-T23-dial-0057.md) | could not say |
 | [S15-W11-T23-drift-0056](../../docs/exchange/r48/W11-T23-drift-0056.md) | could not say |
 | [S15-W11-T23-drift-0057](../../docs/exchange/r48/W11-T23-drift-0057.md) | met |
@@ -2990,6 +2992,18 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T43-bind](../../docs/exchange/r48/W11-T43-bind.md) | binding filed |
 | [S15-W11-T51-bind](../../docs/exchange/r48/W11-T51-bind.md) | binding filed |
 | [S15-W11-T51-forms-cal](../../docs/exchange/r48/W11-T51-forms-cal.md) | could not say |
+| [S15-W11-T52-0039](../../docs/exchange/r48/W11-T52-0039.md) | could not say |
+| [S15-W11-T52-0056](../../docs/exchange/r48/W11-T52-0056.md) | could not say |
+| [S15-W11-T52-0060](../../docs/exchange/r48/W11-T52-0060.md) | could not say |
+| [S15-W11-T52-0062](../../docs/exchange/r48/W11-T52-0062.md) | could not say |
+| [S15-W11-T52-0064](../../docs/exchange/r48/W11-T52-0064.md) | could not say |
+| [S15-W11-T52-0072](../../docs/exchange/r48/W11-T52-0072.md) | could not say |
+| [S15-W11-T52-cal-0039](../../docs/exchange/r48/W11-T52-cal-0039.md) | source calibration filed |
+| [S15-W11-T52-cal-0056](../../docs/exchange/r48/W11-T52-cal-0056.md) | source calibration filed |
+| [S15-W11-T52-cal-0060](../../docs/exchange/r48/W11-T52-cal-0060.md) | source calibration filed |
+| [S15-W11-T52-cal-0062](../../docs/exchange/r48/W11-T52-cal-0062.md) | source calibration filed |
+| [S15-W11-T52-cal-0064](../../docs/exchange/r48/W11-T52-cal-0064.md) | source calibration filed |
+| [S15-W11-T52-cal-0072](../../docs/exchange/r48/W11-T52-cal-0072.md) | source calibration filed |
 | [S15-W11-T52-list](../../docs/exchange/r48/W11-T52-list.md) | binding filed |
 | [S15-W11-T71-bind](../../docs/exchange/r48/W11-T71-bind.md) | binding filed |
 | [S15-W11-T72](../../docs/exchange/r48/W11-T72.md) | could not say |
@@ -3004,11 +3018,13 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T81-feelings-0057](../../docs/exchange/r48/W11-T81-feelings-0057.md) | trait comparisons filed |
 | [S15-W11-T91-bind](../../docs/exchange/r48/W11-T91-bind.md) | binding filed |
 | [S15-W11-T92-export](../../docs/exchange/r48/W11-T92-export.md) | roster verified |
+| [S15-W11-TAUD-SL-CA5r](../../docs/exchange/r48/W11-TAUD-SL-CA5r.md) | could not say |
 | [S15-W11-TAUD-SL-D11](../../docs/exchange/r48/W11-TAUD-SL-D11.md) | could not say |
 | [S15-W11-TAUD-SL-D12-accept](../../docs/exchange/r48/W11-TAUD-SL-D12-accept.md) | could not say |
 | [S15-W11-TAUD-SL-D17](../../docs/exchange/r48/W11-TAUD-SL-D17.md) | could not say |
 | [S15-W11-TAUD-SL-D33](../../docs/exchange/r48/W11-TAUD-SL-D33.md) | could not say |
 | [S15-W11-TAUD-SL-D38](../../docs/exchange/r48/W11-TAUD-SL-D38.md) | could not say |
+| [S15-W11-TAUD-SL-DR1-context](../../docs/exchange/r48/W11-TAUD-SL-DR1-context.md) | could not say |
 | [S15-W11-TAUD-SL-EV1](../../docs/exchange/r48/W11-TAUD-SL-EV1.md) | could not say |
 | [S15-W11-TAUD-SL-PMAP-rhythm](../../docs/exchange/r48/W11-TAUD-SL-PMAP-rhythm.md) | could not say |
 | [S15-W11-TAUD-SL-V2](../../docs/exchange/r48/W11-TAUD-SL-V2.md) | could not say |

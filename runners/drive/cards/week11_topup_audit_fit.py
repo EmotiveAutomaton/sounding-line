@@ -34,6 +34,9 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-SL-DR1-context':
+        from . import week11_topup_audit_context
+        return week11_topup_audit_context.design()
     if u=='TAUD-SL-CA5r':
         from . import week11_topup_audit_tastes
         return week11_topup_audit_tastes.design()
@@ -75,6 +78,9 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-SL-DR1-context':
+        from . import week11_topup_audit_context
+        return week11_topup_audit_context.run(unit,d)
     if unit=='TAUD-SL-CA5r':
         from . import week11_topup_audit_tastes
         return week11_topup_audit_tastes.run(unit,d)
