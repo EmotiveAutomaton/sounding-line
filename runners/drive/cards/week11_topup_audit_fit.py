@@ -34,6 +34,15 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u in ('TAUD-SL-IN11','TAUD-SL-IN12'):
+        from . import week11_topup_audit_ordinal as ordinal
+        return ordinal.design(u)
+    if u in ('TAUD-SL-IN5','TAUD-SL-TR1','TAUD-SL-TR1-carry'):
+        from . import week11_topup_audit_fear_repeat as panel
+        return panel.design(u)
+    if u in ('TAUD-SL-MD1','TAUD-SL-MD3'):
+        from . import week11_topup_audit_phone_game as phone
+        return phone.design(u)
     if u in ('TAUD-SL-B2','TAUD-SL-B2-reader1'):
         from . import week11_topup_audit_refusals
         return week11_topup_audit_refusals.design()
@@ -93,6 +102,15 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit in ('TAUD-SL-IN11','TAUD-SL-IN12'):
+        from . import week11_topup_audit_ordinal as ordinal
+        return ordinal.run(unit,d)
+    if unit in ('TAUD-SL-IN5','TAUD-SL-TR1','TAUD-SL-TR1-carry'):
+        from . import week11_topup_audit_fear_repeat as panel
+        return panel.run(unit,d)
+    if unit in ('TAUD-SL-MD1','TAUD-SL-MD3'):
+        from . import week11_topup_audit_phone_game as phone
+        return phone.run(unit,d)
     if unit in ('TAUD-SL-B2','TAUD-SL-B2-reader1'):
         from . import week11_topup_audit_refusals
         return week11_topup_audit_refusals.run(unit,d)

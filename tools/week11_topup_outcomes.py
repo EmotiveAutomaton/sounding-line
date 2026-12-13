@@ -176,6 +176,65 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
+    elif u in ('TAUD-SL-IN5','TAUD-SL-TR1','TAUD-SL-TR1-carry','TAUD-SL-IN11','TAUD-SL-IN12'):
+        public=s;v=s['reading'];limit=s['limit']
+        if u=='TAUD-SL-IN5':
+            q='Does unresolved threat predict the strength of reported fear after reassigning intensity profiles?'
+            pred='The original slope exceeds its whole-profile deal and the registered practical threshold.'
+            source='Troiano et al., Crowd-enVENT, original fear-event numeric appraisal release.'
+            headline='Standardized unresolved-threat slope'
+            method='Replayed the original fit with unpleasantness, confidence and response style held. Reassigned intensity profiles to writers with the same number of reports. Estimated a separate within-writer slope on repeated fear reports.'
+        elif u in ('TAUD-SL-IN11','TAUD-SL-IN12'):
+            source='Troiano et al., Crowd-enVENT, qualified numeric ratings on elicited emotion reports.'
+            if u.endswith('IN11'):
+                q='Are suddenness and lack of remedy differently associated with intensity and duration?'
+                pred='The original crossover exceeds 0.10 and the whole-profile reassignment.'
+                headline='Standardized intensity-duration crossover'
+                method='Refit both outcomes with the original prompt, event duration, unpleasantness and response-style controls. Dealt paired intensity and duration outcomes across writers with matching prompt rosters. Refit the crossover on repeated reports after removing each writer’s mean.'
+            else:
+                q='Does a fixed two-item instability score predict the reported intensity of negative feelings?'
+                pred='The original pooled intensity slope exceeds the registered 0.10 bar and the shuffled score slope.'
+                headline='Negative-emotion intensity SD per inventory point'
+                method='Replayed the original pooled negative-prompt model. Reassigned one complete instability score per writer 200 times, keeping each writer’s reports, prompt, confidence and response-style controls fixed.'
+        else:
+            source='Rutledge et al., CC0 phone-game release, Dryad doi:10.5061/dryad.prr4xgxkk.'
+            if u.endswith('-carry'):
+                q='Does previous-play luck predict the first happiness rating of the next observed play?'
+                pred='The original within-person slope exceeds its within-person shuffle.'
+                headline='Within-player carryover slope'
+                method='Verified and replayed the original adjacent observed pairs. Permuted later-play ratings among eligible pairs inside each player and applied the original within-person slope on each draw.'
+            else:
+                q='Does a player’s response sensitivity recur across plays after accounting for estimation noise?'
+                pred='Noise-corrected persistence exceeds the whole-player deal and the original practical threshold.'
+                headline='Noise-corrected sensitivity correlation'
+                method='Replayed the original correction on supported adjacent plays. Dealt complete later-play profiles between players with equal numbers of eligible pairs, retaining the order and sampling errors in each profile.'
+        sample='The table gives the source roster and eligible report or play-pair count.'
+        basis='The deal interval is the central 95 percent of 200 control estimates. The original uncertainty interval resamples whole people.'
+        rows=[base.field(headline,s['estimate'],s['people'],*s['interval'],obs=s['observations']),
+              base.field('Lower control percentile',s['null95'][0],s['deals'],unit='deals'),
+              base.field('Upper control percentile',s['null95'][1],s['deals'],unit='deals')]
+        if s.get('within') is not None:
+            rows.append(base.field('Within-writer slope',s['within'],s['within_people'],unit='repeat writers'))
+    elif u in ('TAUD-SL-MD1','TAUD-SL-MD3'):
+        public=s;v=s['reading'];limit=s['limit']
+        source='Rutledge et al., CC0 phone-game release, Dryad doi:10.5061/dryad.prr4xgxkk.'
+        sample='One verified first play per person. The table gives the number entering the reported model.'
+        if u=='TAUD-SL-MD1':
+            q='Does accumulated reward improve prediction of the two held-out happiness ratings?'
+            pred='The original proportional error gain must reach one percent with a nonzero level coefficient.'
+            method='Replayed the original fit and selected the forgetting factor anew for each of 200 within-person shuffles. Training and held-out ratings were shuffled separately. Reapplied the zero-dose fixed-design instrument at the original counts.'
+            headline='Proportional held-out error gain'
+            basis='The observed gain and its original participant interval are shown beside the shuffled and zero-dose controls.'
+            labels={'shuffles':'Within-person shuffles','at_least_observed':'Shuffles reaching the original gain','shuffle_upper':'95th percentile of shuffled gains','null_gain':'Zero-dose gain'}
+        else:
+            q='Does the below-start standing slope survive adjustment for session size, position and count?'
+            pred='The interval for the original below-start slope clears the standing-free trajectory margin.'
+            method='Replayed the original participant-intercept logit and checked trial position and cumulative prior risky choices for every trial. One complete session per person makes total session characteristics constant inside the intercept. The original interval and trajectory controls therefore apply to the same fit.'
+            headline='Below-start slope per game-score SD in log odds'
+            basis='The interval is compared with the original standing-free trajectory margin.'
+            labels={'decisions_per_person':'Decisions in each first play','bar':'Registered trajectory margin','null_trajectories':'Original standing-free trajectories'}
+        rows=[base.field(headline,s['estimate'],s['people'],*s['interval'],unit='people')]
+        rows.extend(base.field(label,s[key],s['people'],unit='people') for key,label in labels.items())
     elif u in ('TAUD-SL-B2','TAUD-SL-B2-reader1'):
         public=s;v=s['reading'];basis=s['world'];limit=s['limit']
         source='Awad et al. (2018), Moral Machine, original CC BY all-session choice release.'

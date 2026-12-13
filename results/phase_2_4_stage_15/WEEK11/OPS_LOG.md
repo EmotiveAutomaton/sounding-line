@@ -143,3 +143,9 @@ The original B2 archive pass stopped in pandas before it could scan the choices.
 The diary shuffle had stopped at 11:47 UTC when Windows commit headroom fell to 5.41 GiB, below the 6 GiB worker floor. Its settled charge was 230647.328125 CPU-seconds. The continuation authenticated the original 182-draw checkpoint and the original numeric data and instrument, rechecked the current source and reporting catalogues, and resumed with a cap of 69,352 CPU-seconds. Each remaining permutation uses its original draw number and seed. Original failure receipts and costs remain in the ledger. The live diary and B2 workers held separate local slots, alongside the live companion job.
 
 The IN1, SP1 and SP2 audit reports accompany this return. The three controls are inconclusive at their registered scope. The [Week 11 return](../../../docs/exchange/WEEK11_RETURN.md) records the next block deadline.
+
+### December 13 · Blocks 59–61
+
+The repaired B2 run finished on the original choices. Seven more audits passed their constructed checks and finished on the workstation. MD1 and MD3 used the phone-game records. IN5, TR1, TR1-carry, IN11 and IN12 used their registered source rosters. Each audit has a separate receipt, cost, released table and report. The diary shuffle continued from its authenticated checkpoint throughout these blocks.
+
+The companion engine completed its five queued Spark CPU dispositions. The Spark GPU completed Q81 and began Q82. The Sounding Line top-up runs locally under its own gear. [Unit reports and current roster](../../../docs/exchange/WEEK11_RETURN.md).

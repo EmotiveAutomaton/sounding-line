@@ -1522,6 +1522,14 @@ Reconstructed the seeded balanced roster, matched every author and purpose to bo
 
 [Report and table](../../../docs/exchange/r48/W11-T92-export.md) · [Dated return](T92-export.json)
 
+### S15-W11-TAUD-SL-B2
+
+Does the refusal difference persist at matched scenario positions and visit sizes? No made world for this position- and visit-size-matched contrast.
+
+Replayed the original equal-exposure comparison. Within each fingerprint, matched the counts for all four scenario types at the same visit size and scenario position. Reapplied the original three-choice floor and fingerprint interval. No elapsed visit clock is available. A browser fingerprint can represent more than one person. The release records position and number of decisions but no elapsed visit time. The position-matched comparison describes only fingerprints with sufficient common exposure.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-B2.md) · [Dated return](TAUD-SL-B2.json)
+
 ### S15-W11-TAUD-SL-CA5r
 
 Do joke-topic preferences repeat more within a person than across randomly paired people? No supplied simulation matches this complete-profile deal on the released topic scores.
@@ -1594,6 +1602,46 @@ Reproduced the original adjusted slope and reassigned entire intensity profiles 
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-IN1.md) · [Dated return](TAUD-SL-IN1.json)
 
+### S15-W11-TAUD-SL-IN11
+
+Are suddenness and lack of remedy differently associated with intensity and duration? The deal interval is the central 95 percent of 200 control estimates. The original uncertainty interval resamples whole people.
+
+Refit both outcomes with the original prompt, event duration, unpleasantness and response-style controls. Dealt paired intensity and duration outcomes across writers with matching prompt rosters. Refit the crossover on repeated reports after removing each writer’s mean. The within-writer reading uses repeat reporters. Event duration is ordinal and both outcomes come from the same report. No source-sized matched world supplies an audit margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-IN11.md) · [Dated return](TAUD-SL-IN11.json)
+
+### S15-W11-TAUD-SL-IN12
+
+Does a fixed two-item instability score predict the reported intensity of negative feelings? The deal interval is the central 95 percent of 200 control estimates. The original uncertainty interval resamples whole people.
+
+Replayed the original pooled negative-prompt model. Reassigned one complete instability score per writer 200 times, keeping each writer’s reports, prompt, confidence and response-style controls fixed. This two-item trait is constant within each writer. The outcome is reported intensity; the comparison does not measure duration. No source-sized matched world supplies an audit margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-IN12.md) · [Dated return](TAUD-SL-IN12.json)
+
+### S15-W11-TAUD-SL-IN5
+
+Does unresolved threat predict the strength of reported fear after reassigning intensity profiles? The deal interval is the central 95 percent of 200 control estimates. The original uncertainty interval resamples whole people.
+
+Replayed the original fit with unpleasantness, confidence and response style held. Reassigned intensity profiles to writers with the same number of reports. Estimated a separate within-writer slope on repeated fear reports. Intensity and unresolved threat came from the same fear report. The within-writer slope uses repeat reporters only. No matched whole-writer null world was supplied.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-IN5.md) · [Dated return](TAUD-SL-IN5.json)
+
+### S15-W11-TAUD-SL-MD1
+
+Does accumulated reward improve prediction of the two held-out happiness ratings? The observed gain and its original participant interval are shown beside the shuffled and zero-dose controls.
+
+Replayed the original fit and selected the forgetting factor anew for each of 200 within-person shuffles. Training and held-out ratings were shuffled separately. Reapplied the zero-dose fixed-design instrument at the original counts. The original gain was under its registered one-percent point threshold. A permutation check alone cannot establish that prediction.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-MD1.md) · [Dated return](TAUD-SL-MD1.json)
+
+### S15-W11-TAUD-SL-MD3
+
+Does the below-start standing slope survive adjustment for session size, position and count? The interval is compared with the original standing-free trajectory margin.
+
+Replayed the original participant-intercept logit and checked trial position and cumulative prior risky choices for every trial. One complete session per person makes total session characteristics constant inside the intercept. The original interval and trajectory controls therefore apply to the same fit. The first-play model holds trial position and prior choice count. All 30 trials share one session intercept per person. The result concerns game choices only.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-MD3.md) · [Dated return](TAUD-SL-MD3.json)
+
 ### S15-W11-TAUD-SL-PMAP-rhythm
 
 Does typing rhythm identify writers better than handling after accounting for chance matches? The dealt band preserves complete profiles and ties. No matched source-sized made world was verified.
@@ -1633,6 +1681,22 @@ Does sensation change more per degree in air-conditioned buildings after respond
 Reproduced the original building estimate and checked respondent coverage within its contributing cooling groups. Repeated respondents keep their score profiles in record-key order. Reassignment requires donors in the same building with the same number of reports. Missing or ambiguous respondent codes reduce the eligible buildings. The source measures temperature and sensation in occupied buildings. Cooling type also reflects differences in exposure and control.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-SP2.md) · [Dated return](TAUD-SL-SP2.json)
+
+### S15-W11-TAUD-SL-TR1
+
+Does a player’s response sensitivity recur across plays after accounting for estimation noise? The deal interval is the central 95 percent of 200 control estimates. The original uncertainty interval resamples whole people.
+
+Replayed the original correction on supported adjacent plays. Dealt complete later-play profiles between players with equal numbers of eligible pairs, retaining the order and sampling errors in each profile. The original calibration used 2,000 constructed trajectories. It does not calibrate this donor comparison at the full roster size. The two sides are estimates from separate plays.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-TR1.md) · [Dated return](TAUD-SL-TR1.json)
+
+### S15-W11-TAUD-SL-TR1-carry
+
+Does previous-play luck predict the first happiness rating of the next observed play? The deal interval is the central 95 percent of 200 control estimates. The original uncertainty interval resamples whole people.
+
+Verified and replayed the original adjacent observed pairs. Permuted later-play ratings among eligible pairs inside each player and applied the original within-person slope on each draw. There is no registered source-sized null world for the carryover slope. Missing attempts preserve gaps in observed play order.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-TR1-carry.md) · [Dated return](TAUD-SL-TR1-carry.json)
 
 ### S15-W11-TAUD-SL-V2
 

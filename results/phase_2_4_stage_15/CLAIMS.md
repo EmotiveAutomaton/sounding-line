@@ -3023,6 +3023,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T91-rank-0056](../../docs/exchange/r48/W11-T91-rank-0056.md) | met |
 | [S15-W11-T91-rank-0057](../../docs/exchange/r48/W11-T91-rank-0057.md) | met |
 | [S15-W11-T92-export](../../docs/exchange/r48/W11-T92-export.md) | roster verified |
+| [S15-W11-TAUD-SL-B2](../../docs/exchange/r48/W11-TAUD-SL-B2.md) | could not say |
 | [S15-W11-TAUD-SL-CA5r](../../docs/exchange/r48/W11-TAUD-SL-CA5r.md) | could not say |
 | [S15-W11-TAUD-SL-D11](../../docs/exchange/r48/W11-TAUD-SL-D11.md) | could not say |
 | [S15-W11-TAUD-SL-D12-accept](../../docs/exchange/r48/W11-TAUD-SL-D12-accept.md) | could not say |
@@ -3032,11 +3033,18 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-TAUD-SL-DR1-context](../../docs/exchange/r48/W11-TAUD-SL-DR1-context.md) | could not say |
 | [S15-W11-TAUD-SL-EV1](../../docs/exchange/r48/W11-TAUD-SL-EV1.md) | could not say |
 | [S15-W11-TAUD-SL-IN1](../../docs/exchange/r48/W11-TAUD-SL-IN1.md) | could not say |
+| [S15-W11-TAUD-SL-IN11](../../docs/exchange/r48/W11-TAUD-SL-IN11.md) | could not say |
+| [S15-W11-TAUD-SL-IN12](../../docs/exchange/r48/W11-TAUD-SL-IN12.md) | could not say |
+| [S15-W11-TAUD-SL-IN5](../../docs/exchange/r48/W11-TAUD-SL-IN5.md) | could not say |
+| [S15-W11-TAUD-SL-MD1](../../docs/exchange/r48/W11-TAUD-SL-MD1.md) | could not say |
+| [S15-W11-TAUD-SL-MD3](../../docs/exchange/r48/W11-TAUD-SL-MD3.md) | kept |
 | [S15-W11-TAUD-SL-PMAP-rhythm](../../docs/exchange/r48/W11-TAUD-SL-PMAP-rhythm.md) | could not say |
 | [S15-W11-TAUD-SL-S4b-rel](../../docs/exchange/r48/W11-TAUD-SL-S4b-rel.md) | could not say |
 | [S15-W11-TAUD-SL-S6](../../docs/exchange/r48/W11-TAUD-SL-S6.md) | could not say |
 | [S15-W11-TAUD-SL-SP1](../../docs/exchange/r48/W11-TAUD-SL-SP1.md) | could not say |
 | [S15-W11-TAUD-SL-SP2](../../docs/exchange/r48/W11-TAUD-SL-SP2.md) | could not say |
+| [S15-W11-TAUD-SL-TR1](../../docs/exchange/r48/W11-TAUD-SL-TR1.md) | could not say |
+| [S15-W11-TAUD-SL-TR1-carry](../../docs/exchange/r48/W11-TAUD-SL-TR1-carry.md) | could not say |
 | [S15-W11-TAUD-SL-V2](../../docs/exchange/r48/W11-TAUD-SL-V2.md) | could not say |
 | [S15-W11-TAUD-class](../../docs/exchange/r48/W11-TAUD-class.md) | audit roster classified |
 | [S15-W11-TRC1-bind](../../docs/exchange/r48/W11-TRC1-bind.md) | binding filed |

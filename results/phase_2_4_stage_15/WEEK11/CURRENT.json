@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T15:06:44.442704+00:00",
+  "as_of": "2026-12-13T17:36:48.528161+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,13 +37,13 @@
   ],
   "used_sealed_calls": 4,
   "available_sealed_calls": 2,
-  "block": 58,
-  "next_block_deadline": "2026-12-13T20:59:34.894238+00:00",
+  "block": 61,
+  "next_block_deadline": "2026-12-13T23:33:05.021328+00:00",
   "next_owner_deadline": "2026-12-13T20:59:35.221910+00:00",
-  "settled_cpu_seconds": 328835.69,
-  "idle_slot_hours": 512.98,
+  "settled_cpu_seconds": 330702.48,
+  "idle_slot_hours": 530.07,
   "roster_dry": true,
-  "roster_dry_at": "2026-12-13T14:59:46.075261+00:00",
+  "roster_dry_at": "2026-12-13T17:33:18.367946+00:00",
   "units": [
     {
       "row": "GEN2",
@@ -850,15 +850,15 @@
   ],
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-13T14:59:46.075261+00:00",
+  "ready_state_since": "2026-12-13T17:33:18.367946+00:00",
   "ready_units": [],
   "admission": {
-    "active_reservations": 3,
+    "active_reservations": 2,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 60.70842361450195,
-      "commit_headroom_GiB": 46.37907791137695,
-      "disk_free_GiB": 634.2228775024414
+      "ram_available_GiB": 58.75267791748047,
+      "commit_headroom_GiB": 46.894100189208984,
+      "disk_free_GiB": 635.7077102661133
     }
   },
   "topup_units": [
@@ -1483,8 +1483,8 @@
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-B2",
-      "state": "running",
-      "evidence": "Counted local worker in Block 58."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-B2](r48/W11-TAUD-SL-B2.md)"
     },
     {
       "row": "TAUD · B",
@@ -1508,19 +1508,19 @@
       "row": "TAUD · A",
       "unit": "TAUD-SL-MD1",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-MD1](r48/W11-TAUD-SL-MD1.md)"
     },
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-MD3",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-MD3](r48/W11-TAUD-SL-MD3.md)"
     },
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-IN5",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN5](r48/W11-TAUD-SL-IN5.md)"
     },
     {
       "row": "TAUD · C",
@@ -1532,25 +1532,25 @@
       "row": "TAUD · B",
       "unit": "TAUD-SL-TR1",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-TR1](r48/W11-TAUD-SL-TR1.md)"
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-SL-TR1-carry",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-TR1-carry](r48/W11-TAUD-SL-TR1-carry.md)"
     },
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-IN11",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN11](r48/W11-TAUD-SL-IN11.md)"
     },
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-IN12",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN12](r48/W11-TAUD-SL-IN12.md)"
     },
     {
       "row": "TAUD · B",

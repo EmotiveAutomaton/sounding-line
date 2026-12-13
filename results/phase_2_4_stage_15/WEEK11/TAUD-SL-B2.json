@@ -1,0 +1,37 @@
+{
+  "unit": "TAUD-SL-B2",
+  "attempt": "TAUD-SL-B2-reader1",
+  "completed": "2026-12-13T15:30:28.559394+00:00",
+  "terminal_sha256": "6f4a5be2650dcafc5802139fd514cadd85b94f5f1d71531013a6f3a10b841bfe",
+  "cost_cpu_seconds": 1822.03125,
+  "aggregate": {
+    "adjusted": {
+      "difference": 0.09043702516205479,
+      "interval": [
+        0.08555795636718477,
+        0.09535094444831672
+      ],
+      "interval_method": "fingerprint_cluster_percentile",
+      "verdict": "supports"
+    },
+    "invalid_positions": 0,
+    "limit": "A browser fingerprint can represent more than one person. The release records position and number of decisions but no elapsed visit time. The position-matched comparison describes only fingerprints with sufficient common exposure.",
+    "matched": 14347,
+    "original": {
+      "difference": 0.14509146836643033,
+      "interval": [
+        0.14370419538001053,
+        0.14653666524135783
+      ],
+      "interval_method": "fingerprint_cluster_percentile",
+      "verdict": "supports"
+    },
+    "people": 301689,
+    "reading": "could not say",
+    "source_rows": 70332355,
+    "unit": "TAUD-SL-B2-reader1",
+    "unsupported": 287342,
+    "world": "No made world for this position- and visit-size-matched contrast."
+  },
+  "source_class": "P"
+}
