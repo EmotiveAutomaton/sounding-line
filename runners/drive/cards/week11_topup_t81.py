@@ -23,7 +23,7 @@ GROUPS={'status':['status_respected','status_criticised'],'belonging':['comfort'
 
 
 def design(u):
-    if u not in ('T81-cal-0057','T81-0057','T81-feelings-0057'):raise ValueError(u)
+    if u not in ('T81-cal-0057','T81-0057','T81-feelings-0057-order1'):raise ValueError(u)
     parent=read(ROOT/'T21-0057/execute_SUMMARY.json')['panels']['all-features']
     if parent['readings']['a']['verdict']!='met':raise ValueError('0057 gate is closed')
     p=diary.pins('T23-facets-bind')
@@ -38,7 +38,21 @@ def design(u):
 def fixture():
     a=pd.Series([1.,4.],index=['a','b'])
     assert a.reindex(['b','a']).tolist()==[4.,1.]
-    return {'keyed_reordering':True,'standardizes_within_analytic_roster':True}
+    sample={'outcomes':{'a':{'w':[1.]},'b':{'w':[9.]}}}
+    assert list(fitted_order(sample,['b','a'],[[9.],[1.]]))==['b','a']
+    try:fitted_order(sample,['a','b'],[[9.],[1.]])
+    except ValueError:pass
+    else:raise ValueError('An exchanged outcome axis survived the fixture')
+    return {'keyed_reordering':True,'standardizes_within_analytic_roster':True,'outcome_axis_checked':True}
+
+
+def fitted_order(result,names,stored):
+    if len(names)!=len(set(names)) or set(names)!=set(result['outcomes']) or len(stored)!=len(names):
+        raise ValueError('Outcome roster differs from fitted array dimensions')
+    for name,weights in zip(names,stored):
+        if not np.array_equal(weights,result['outcomes'][name]['w']):
+            raise ValueError('Private feature weights differ from their named aggregate')
+    return {name:result['outcomes'][name] for name in names}
 
 
 def baseline():
@@ -79,6 +93,8 @@ def run(u,d,mode):
     multi='feelings' in u;parent='T21-feelings-0057' if multi else 'T21-0057'
     raw=read(ROOT/parent/'execute_SUMMARY.json');r=raw['joint'] if multi else raw['panels']['all-features']
     private=read(ROOT/parent/'local-weights.json')
+    names=['int_pleasure',*raw['eligible']] if multi else ['int_pleasure']
+    r['outcomes']=fitted_order(r,names,private['w'])
     r['people']={k:np.asarray(v) for k,v in private.items()}
     roster=t.reindex([str(x) for x in private['id']]);op=worlds.operator('weights')
     with (ROOT/'T81-cal-0057/pf_weights.txt').open(encoding='utf8') as f:

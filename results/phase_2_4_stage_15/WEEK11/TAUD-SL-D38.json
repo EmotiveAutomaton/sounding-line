@@ -1,0 +1,38 @@
+{
+  "unit": "TAUD-SL-D38",
+  "attempt": "TAUD-SL-D38",
+  "completed": "2026-12-13T02:41:30.017408+00:00",
+  "terminal_sha256": "e941749ac5ef26b96008375813b673fc489f96cfbc3a3446ad8add33bbd80f3e",
+  "cost_cpu_seconds": 2.71875,
+  "aggregate": {
+    "adjusted": {
+      "ci95": [
+        0.011228140177630696,
+        0.36610258597664674
+      ],
+      "effect": 0.1995855951699458
+    },
+    "bootstraps": 2000,
+    "events": 91,
+    "limit": "Only writers with a supported event in both halves contribute. Total session length and count are known at the end of the session.",
+    "original": {
+      "ci95": [
+        0.019753581497133105,
+        0.34633816473184864
+      ],
+      "effect": 0.18564395848126006,
+      "p_approx": 0.02390331308219502,
+      "p_method": "two-sided normal-reference Wald approximation; descriptive, not permutation p",
+      "standard_error": 0.08219135917537854,
+      "state": "positive",
+      "writers": 9,
+      "z": 2.258679748623406
+    },
+    "people": 9,
+    "reading": "could not say",
+    "unit": "TAUD-SL-D38",
+    "valid_bootstraps": 2000,
+    "world": "No source-sized made world is registered for the adjusted canonical contrast."
+  },
+  "source_class": "P"
+}

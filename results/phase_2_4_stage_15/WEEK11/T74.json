@@ -1,0 +1,132 @@
+{
+  "unit": "T74",
+  "attempt": "T74",
+  "completed": "2026-12-13T02:48:59.238382+00:00",
+  "terminal_sha256": "67596125163bcef5512c881495cf02a730131ce360f1ee38ae04c590f55fff08",
+  "cost_cpu_seconds": 4.984375,
+  "aggregate": {
+    "difference": {
+      "est": -0.008362757786903062,
+      "hi": 0.0709740990847305,
+      "lo": -0.09500649837617071,
+      "valid_draws": 1000
+    },
+    "liked": {
+      "deal_hi": 0.09260052165915011,
+      "deal_lo": -0.09222476383600159,
+      "est": 0.07187071244078046,
+      "hi": 0.1544444006858991,
+      "lo": -0.01558655467171951,
+      "n": 541,
+      "seen": false
+    },
+    "limit": "Preferences and first-meeting choices are observational. The two-group slope comparison has no made-world calibration.",
+    "out_of_scale_liking": 8,
+    "reading": "could not say",
+    "self_median": 8.0,
+    "slopes": {
+      "high_share_low_own": {
+        "counts": {
+          "B": 1000,
+          "held_columns": 1,
+          "n_shuffle": 200,
+          "people": 63,
+          "q": 1,
+          "rows": 906,
+          "within": true
+        },
+        "held": {
+          "ambition": {
+            "b": {
+              "est": 0.03755459996120316,
+              "hi": 0.09748288468593397,
+              "lo": -0.0186518602948953
+            },
+            "beta": {
+              "est": 0.053193515635805176,
+              "hi": 0.13532547895669653,
+              "lo": -0.026912040266340052
+            },
+            "n_shuffle": 200,
+            "shuffles": 16
+          }
+        },
+        "plain": {
+          "ambition": {
+            "b": {
+              "est": 0.13963954129076428,
+              "hi": 0.19416628253515839,
+              "lo": 0.08769345889657824
+            },
+            "beta": {
+              "est": 0.19778983481918466,
+              "hi": 0.2683706915946789,
+              "lo": 0.12683632824649746
+            },
+            "n_shuffle": 200,
+            "shuffles": 0
+          }
+        },
+        "reason": "",
+        "void": false,
+        "x_names": [
+          "ambition"
+        ]
+      },
+      "other_raters": {
+        "counts": {
+          "B": 1000,
+          "held_columns": 1,
+          "n_shuffle": 200,
+          "people": 476,
+          "q": 1,
+          "rows": 7317,
+          "within": true
+        },
+        "held": {
+          "ambition": {
+            "b": {
+              "est": 0.04353818502977021,
+              "hi": 0.05943442756628632,
+              "lo": 0.026688520281807567
+            },
+            "beta": {
+              "est": 0.06155627342270824,
+              "hi": 0.08393173025270982,
+              "lo": 0.03805801551033404
+            },
+            "n_shuffle": 200,
+            "shuffles": 0
+          }
+        },
+        "plain": {
+          "ambition": {
+            "b": {
+              "est": 0.14385925831423307,
+              "hi": 0.1602572963396271,
+              "lo": 0.12664504935965637
+            },
+            "beta": {
+              "est": 0.20339478628068303,
+              "hi": 0.22481833931546916,
+              "lo": 0.1785048341416403
+            },
+            "n_shuffle": 200,
+            "shuffles": 0
+          }
+        },
+        "reason": "",
+        "void": false,
+        "x_names": [
+          "ambition"
+        ]
+      }
+    },
+    "third_cutoffs": [
+      0.1,
+      0.15
+    ],
+    "unit": "T74"
+  },
+  "source_class": "P"
+}

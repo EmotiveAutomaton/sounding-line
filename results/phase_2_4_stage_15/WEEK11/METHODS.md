@@ -994,6 +994,38 @@ Replayed the pinned simulator at the source counts with its registered seeds and
 
 [Report and table](../../../docs/exchange/r48/W11-T21-cal-0056.md) · [Dated return](T21-cal-0056.json)
 
+### S15-W11-T21-cal-0056-int-enthusiastic
+
+What size of effect could the registered procedure distinguish at this source’s observed counts? shape 323:56:17 smallest split found SPLIT_0.25. shape 323:56:17 smallest dial found DIAL_0.4.
+
+Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
+
+[Report and table](../../../docs/exchange/r48/W11-T21-cal-0056-int-enthusiastic.md) · [Dated return](T21-cal-0056-int-enthusiastic.json)
+
+### S15-W11-T21-cal-0056-int-proud
+
+What size of effect could the registered procedure distinguish at this source’s observed counts? shape 323:56:17 smallest split found SPLIT_0.25. shape 323:56:17 smallest dial found DIAL_0.4.
+
+Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
+
+[Report and table](../../../docs/exchange/r48/W11-T21-cal-0056-int-proud.md) · [Dated return](T21-cal-0056-int-proud.json)
+
+### S15-W11-T21-cal-0056-int-relaxed
+
+What size of effect could the registered procedure distinguish at this source’s observed counts? shape 323:56:17 smallest split found SPLIT_0.25. shape 323:56:17 smallest dial found DIAL_0.2.
+
+Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
+
+[Report and table](../../../docs/exchange/r48/W11-T21-cal-0056-int-relaxed.md) · [Dated return](T21-cal-0056-int-relaxed.json)
+
+### S15-W11-T21-cal-0056-int-success
+
+What size of effect could the registered procedure distinguish at this source’s observed counts? shape 323:56:17 smallest split found SPLIT_0.25. shape 323:56:17 smallest dial found DIAL_0.4.
+
+Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
+
+[Report and table](../../../docs/exchange/r48/W11-T21-cal-0056-int-success.md) · [Dated return](T21-cal-0056-int-success.json)
+
 ### S15-W11-T21-cal-0057
 
 What size of effect could the registered procedure distinguish at this source’s observed counts? shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.2.
@@ -1001,6 +1033,14 @@ What size of effect could the registered procedure distinguish at this source’
 Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
 
 [Report and table](../../../docs/exchange/r48/W11-T21-cal-0057.md) · [Dated return](T21-cal-0057.json)
+
+### S15-W11-T21-cal-0057-int-enthusiastic
+
+What size of effect could the registered procedure distinguish at this source’s observed counts? shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.4.
+
+Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
+
+[Report and table](../../../docs/exchange/r48/W11-T21-cal-0057-int-enthusiastic.md) · [Dated return](T21-cal-0057-int-enthusiastic.json)
 
 ### S15-W11-T21-cal-0057-int-proud
 
@@ -1010,6 +1050,14 @@ Replayed the pinned simulator at the source counts with its registered seeds and
 
 [Report and table](../../../docs/exchange/r48/W11-T21-cal-0057-int-proud.md) · [Dated return](T21-cal-0057-int-proud.json)
 
+### S15-W11-T21-cal-0057-int-relaxed
+
+What size of effect could the registered procedure distinguish at this source’s observed counts? shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.2.
+
+Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
+
+[Report and table](../../../docs/exchange/r48/W11-T21-cal-0057-int-relaxed.md) · [Dated return](T21-cal-0057-int-relaxed.json)
+
 ### S15-W11-T21-cal-0057-int-success
 
 What size of effect could the registered procedure distinguish at this source’s observed counts? shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.4.
@@ -1017,6 +1065,22 @@ What size of effect could the registered procedure distinguish at this source’
 Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
 
 [Report and table](../../../docs/exchange/r48/W11-T21-cal-0057-int-success.md) · [Dated return](T21-cal-0057-int-success.json)
+
+### S15-W11-T21-feelings-0056
+
+Do individual weights on interaction features repeat across eligible feelings? int_enthusiastic: split met, gain met. int_pleasure: split met, gain met. int_proud: split met, gain met. int_relaxed: split met, gain met. int_success: split met, gain met.
+
+Fitted all eligible ratings and pleasure in one shrinkage model. The odd/even and early/late day splits, 2,000 whole-person draws and 200 shuffles match T21. The common complete-response roster and the exclusion of floor-heavy items constrain the interpretation. The complementary SET5S shuffle has its own report when complete.
+
+[Report and table](../../../docs/exchange/r48/W11-T21-feelings-0056.md) · [Dated return](T21-feelings-0056.json)
+
+### S15-W11-T21-feelings-0057
+
+Do individual weights on interaction features repeat across eligible feelings? int_enthusiastic: split met, gain met. int_pleasure: split met, gain met. int_proud: split met, gain met. int_relaxed: split met, gain met. int_success: split met, gain met.
+
+Fitted all eligible ratings and pleasure in one shrinkage model. The odd/even and early/late day splits, 2,000 whole-person draws and 200 shuffles match T21. The common complete-response roster and the exclusion of floor-heavy items constrain the interpretation. The complementary SET5S shuffle has its own report when complete.
+
+[Report and table](../../../docs/exchange/r48/W11-T21-feelings-0057.md) · [Dated return](T21-feelings-0057.json)
 
 ### S15-W11-T21-feelings-list-0056
 
@@ -1041,6 +1105,14 @@ Do personal weights on interaction features repeat and forecast pleasure on held
 Fitted the supplied shrinkage operator to the reported interactions using odd and even days, 2,000 whole-person draws and 200 shuffles. The net-feature panel and the dial are descriptions. Six or fewer reported features cover part of what moved her. A missing feature can look like a personal weight. Pleasure and features are measured at one prompt, and the dial may reflect slider use.
 
 [Report and table](../../../docs/exchange/r48/W11-T21-strata-0057.md) · [Dated return](T21-strata-0057.json)
+
+### S15-W11-T23-dial-0057
+
+Does the shared dial across feelings track Conscientiousness? The retained outcomes are none. The chronological comparison is filed for the same diary.
+
+Averaged dials on the two fitted day halves for feelings and pleasure passing all three source nulls. Linked them to keyed baseline traits with 2,000 person draws and 200 trait deals. The facet difference uses paired person draws. Two items measure each facet. This diary has no Meaning item. A forecast that learns more slowly than the diary can resolve remains open.
+
+[Report and table](../../../docs/exchange/r48/W11-T23-dial-0057.md) · [Dated return](T23-dial-0057.json)
 
 ### S15-W11-T23-drift-0056
 
@@ -1178,6 +1250,14 @@ Checked the held original study archive and the second release’s field diction
 
 [Report and table](../../../docs/exchange/r48/W11-T51-bind.md) · [Dated return](T51-bind.json)
 
+### S15-W11-T51-forms-cal
+
+Can the offers-game design distinguish a second reference rate from a slope? Each responder occurs in one play half only. The empirical forms comparison is closed.
+
+Generated the December 9 offers-game worlds at 201 responders with 20 trials each. Both plants matched the original older-event ratio. Applied the registered paired-play gain operator to each world. Each responder contributes one 20-trial play. The registered comparison requires the same responder in both play halves.
+
+[Report and table](../../../docs/exchange/r48/W11-T51-forms-cal.md) · [Dated return](T51-forms-cal.json)
+
 ### S15-W11-T52-list
 
 Which diaries supply both ratings across a seven-lag window? Six diaries have observed consecutive windows. The remaining three named calendars are too short under the sheet.
@@ -1193,6 +1273,46 @@ Which partner ratings, self-ratings and preference allocations are present? Sour
 Checked the projected Columbia fields. Calculated each unambiguous rater-wave allocation and normalized six preferences by their sum. Six normalized allocations conceal differences in response format between waves.
 
 [Report and table](../../../docs/exchange/r48/W11-T71-bind.md) · [Dated return](T71-bind.json)
+
+### S15-W11-T72
+
+Do speed daters prefer partners whose warmth matches their own? The source-shaped calibration recovered a planted peak beyond the registered margin in 0 of 100 worlds.
+
+Excluded each deciding rater from the partner’s warmth consensus. Fitted the registered two-sided band operator, holding consensus intelligence and attractiveness. Bootstrapped raters and partners separately. Self-rated warmth and other raters’ consensus both contain measurement error. Dates are first encounters.
+
+[Report and table](../../../docs/exchange/r48/W11-T72.md) · [Dated return](T72.json)
+
+### S15-W11-T72-cal
+
+Can this date roster distinguish an own-warmth peak from a monotone preference? The table gives recovery for the planted peak and all four alternatives.
+
+Replayed all five Week 9 worlds on the retained rater-partner roster, with 100 repeats per world and separate rater and partner uncertainty. Selected the smallest candidate margin covering the null widths. Self-rated warmth and other raters’ consensus both contain measurement error. Dates are first encounters.
+
+[Report and table](../../../docs/exchange/r48/W11-T72-cal.md) · [Dated return](T72-cal.json)
+
+### S15-W11-T73
+
+Do raters who prioritize ambition favor partners rated more intelligent than ambitious? Only the top third was registered. The other two slopes are descriptions.
+
+Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles. The calibration holds an activity family. The observed study holds consensus attractiveness. Its margin is a stand-in.
+
+[Report and table](../../../docs/exchange/r48/W11-T73.md) · [Dated return](T73.json)
+
+### S15-W11-T73-cal
+
+What gap effect could the three preference groups distinguish in simulated dates? Numerical tables preserve all three simulations and their separate margins.
+
+For each third, reran the binary-outcome simulator at its unique rater count, median date count and observed yes fraction. Tied boundary shares stay together. The calibration holds an activity family. The observed study holds consensus attractiveness. Its margin is a stand-in.
+
+[Report and table](../../../docs/exchange/r48/W11-T73-cal.md) · [Dated return](T73-cal.json)
+
+### S15-W11-T74
+
+Are daters who give ambition more weight liked less by their partners? The interval and dealt band refer to received liking. The high-share, lower-self-rating slope difference is descriptive.
+
+Averaged received liking over other people on the provider’s 1–10 scale. Compared ranks with 200 deals and 2,000 rater draws. The separate within-rater comparison holds consensus attractiveness and resamples whole raters for the slope difference. Preferences and first-meeting choices are observational. The two-group slope comparison has no made-world calibration.
+
+[Report and table](../../../docs/exchange/r48/W11-T74.md) · [Dated return](T74.json)
 
 ### S15-W11-T81-0057
 
@@ -1217,6 +1337,14 @@ What size of effect could the registered procedure distinguish at this source’
 Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only.
 
 [Report and table](../../../docs/exchange/r48/W11-T81-cal-0057.md) · [Dated return](T81-cal-0057.json)
+
+### S15-W11-T81-feelings-0057
+
+Do baseline traits track the shares of personal weights assigned to Status and Belonging? int_enthusiastic — axis outside dealt band at simulated 0.3-link recovery 0.65. int_proud — could not say at simulated 0.3-link recovery 0.65. int_relaxed — could not say at simulated 0.3-link recovery 0.65. int_success — missed at simulated 0.3-link recovery 1.0.
+
+Aligned source-keyed baseline traits with fitted weights and drew whole respondents 2,000 times. Each link has 200 dealt-trait comparisons. Corrected links divide by the square root of positive repeat. The corrected fit verifies each stored weight vector against its named outcome before linking traits. Shares are fitted on reported interaction features. The reliability adjustment is descriptive and unstable when repeat is small.
+
+[Report and table](../../../docs/exchange/r48/W11-T81-feelings-0057.md) · [Dated return](T81-feelings-0057.json)
 
 ### S15-W11-T91-bind
 
@@ -1250,9 +1378,41 @@ Reproduced the original correlation on its exact writer roster, then dealt compl
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-D12-accept.md) · [Dated return](TAUD-SL-D12-accept.json)
 
+### S15-W11-TAUD-SL-D17
+
+Does the share of slow pauses repeat across the same writer’s sessions? No matched bundle world for the source’s slow-pause mixture-weight intraclass estimator was verified.
+
+Recovered the original intraclass correlation and its full roster. Repeated the original session-weight deal 200 times, preserving the number of sessions per writer. The measure is the fitted share of the slowest pause component in a session. Several writing activities can contribute to that component.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-D17.md) · [Dated return](TAUD-SL-D17.json)
+
+### S15-W11-TAUD-SL-D33
+
+Does personal word surprise still predict pauses after position and session size are included? No matching bundle world for this augmented word-pause model was verified.
+
+Reproduced the original random-intercept fit on its exact words. Added word position, full session duration and completed word count. The adjusted interval uses the original 2,000 whole-writer bootstrap refits. Recorded pauses include several activities. Total session length and word count are measured after the word.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-D33.md) · [Dated return](TAUD-SL-D33.json)
+
+### S15-W11-TAUD-SL-D38
+
+Does later avoidance of similar suggestions survive adjustment for session length, position and count? No source-sized made world is registered for the adjusted canonical contrast.
+
+Reproduced the original equal-writer, equal-half contrast. Added full session length, position of the correction, and decision count while retaining session and event weights. Resampled whole writers 2,000 times. Only writers with a supported event in both halves contribute. Total session length and count are known at the end of the session.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-D38.md) · [Dated return](TAUD-SL-D38.json)
+
+### S15-W11-TAUD-SL-EV1
+
+Does engine departure predict longer pauses when word position is held fixed? The session fixed effects already absorb full session length and count. No source-sized null world for the position-adjusted fit was verified.
+
+Reproduced the verified within-session fit before adding log word position. Session fixed effects absorb full session duration and total counts. The 2,000 bootstrap samples resampled whole writers. Only scored words that survived to the final text enter this comparison. A longer pause can reflect several activities.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-EV1.md) · [Dated return](TAUD-SL-EV1.json)
+
 ### S15-W11-TAUD-class
 
-Which previously positive Sounding Line results need which controls? 26 within-person effects, 22 between-person comparisons, seven readings of text and 19 acts or choices. Three sealed rows are listed only. The earlier trait-routing control satisfies the registered check. The original measurements and row-by-row decisions are in the dated record.
+Which previously positive Sounding Line results need which controls? 26 within-person effects, 22 between-person comparisons, seven readings of text and 19 acts or choices. Three sealed rows are listed only. The earlier trait-routing control satisfies the registered check. The original measurements and row-by-row decisions are in the dated record. The original D29 stopped-word count analysis already dealt even-session means across the 53 writers 2,000 times. The dated record preserves the opening classification and this subsequent control review.
 
 Matched the exact December 12 table by repository and the word green, then read each registered quantity. Undated week labels were ordered by the corresponding dated returns. The source order resolves equal dates. This is an inventory. Each audit tests its original quantity separately. For the seven text readings one is also sealed.
 

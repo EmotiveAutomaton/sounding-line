@@ -1,0 +1,78 @@
+{
+  "unit": "T73-cal",
+  "attempt": "T73-cal",
+  "completed": "2026-12-13T02:42:54.463401+00:00",
+  "terminal_sha256": "941c6f936529836d7480f1ba94f446402ae12916cec572821a7f31d99bb300e7",
+  "cost_cpu_seconds": 179.3125,
+  "aggregate": {
+    "cells": {
+      "lower": {
+        "dates": 4563,
+        "margins": {
+          "m_family": 0.033256,
+          "m_lift": 0.024093,
+          "m_plain": 0.033141
+        },
+        "people": 296,
+        "planted_lines": [
+          "# plain link, smallest feed found below 0\tFEED_-0.1\tabove 0\tFEED_0.1",
+          "# in-family link, smallest feed found below 0\tFEED_-0.1\tabove 0\tFEED_0.1",
+          "# smallest caring feed found\tCARE_0.2"
+        ],
+        "settings": {
+          "PF_E": 18,
+          "PF_P": 296,
+          "PF_YES": 0.43063773833004604
+        },
+        "table": "lower-pf_held.txt"
+      },
+      "middle": {
+        "dates": 1988,
+        "margins": {
+          "m_family": 0.049777,
+          "m_lift": 0.038484,
+          "m_plain": 0.040929
+        },
+        "people": 130,
+        "planted_lines": [
+          "# plain link, smallest feed found below 0\tFEED_-0.1\tabove 0\tFEED_0.2",
+          "# in-family link, smallest feed found below 0\tFEED_-0.1\tabove 0\tFEED_0.2",
+          "# smallest caring feed found\tCARE_0.3"
+        ],
+        "settings": {
+          "PF_E": 16,
+          "PF_P": 130,
+          "PF_YES": 0.43762575452716296
+        },
+        "table": "middle-pf_held.txt"
+      },
+      "upper": {
+        "dates": 1698,
+        "margins": {
+          "m_family": 0.058987,
+          "m_lift": 0.054679,
+          "m_plain": 0.053035
+        },
+        "people": 115,
+        "planted_lines": [
+          "# plain link, smallest feed found below 0\tFEED_-0.2\tabove 0\tFEED_0.2",
+          "# in-family link, smallest feed found below 0\tFEED_-0.2\tabove 0\tFEED_0.2",
+          "# smallest caring feed found\tCARE_0.3"
+        ],
+        "settings": {
+          "PF_E": 16,
+          "PF_P": 115,
+          "PF_YES": 0.38103651354534745
+        },
+        "table": "upper-pf_held.txt"
+      }
+    },
+    "cutoffs": [
+      0.1,
+      0.15
+    ],
+    "limit": "The calibration holds an activity family. The observed study holds consensus attractiveness. Its margin is a stand-in.",
+    "unit": "T73-cal"
+  },
+  "source_class": "P"
+}

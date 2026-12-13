@@ -1,0 +1,29 @@
+{
+  "unit": "TAUD-SL-D17",
+  "attempt": "TAUD-SL-D17",
+  "completed": "2026-12-13T02:14:43.785226+00:00",
+  "terminal_sha256": "c62afa078bb00bbd5e2db0497b456e3a53e42254ffb05fb9c95a36e5e5e0a0de",
+  "cost_cpu_seconds": 2.234375,
+  "aggregate": {
+    "deals": 200,
+    "excess": 0.7035015936484341,
+    "limit": "The measure is the fitted share of the slowest pause component in a session. Several writing activities can contribute to that component.",
+    "null95": [
+      -0.014584585922693835,
+      0.02058455640065818
+    ],
+    "original": {
+      "ci95": [
+        0.5386715265887597,
+        0.7989506283738639
+      ],
+      "effect": 0.7240861500490923
+    },
+    "people": 53,
+    "reading": "could not say",
+    "sessions": 1389,
+    "unit": "TAUD-SL-D17",
+    "world": "No matched bundle world for the source’s slow-pause mixture-weight intraclass estimator was verified."
+  },
+  "source_class": "P"
+}

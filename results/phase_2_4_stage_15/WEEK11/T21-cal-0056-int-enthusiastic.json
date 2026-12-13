@@ -1,0 +1,56 @@
+{
+  "unit": "T21-cal-0056-int-enthusiastic",
+  "attempt": "T21-cal-0056-int-enthusiastic",
+  "completed": "2026-12-13T02:05:44.023434+00:00",
+  "terminal_sha256": "e8a01a0bfad66e29820a3863f2abf49324b506e1ebdb83e827c7202f9ba7f2a0",
+  "cost_cpu_seconds": 260.984375,
+  "aggregate": {
+    "source_settings": {
+      "PF_COUNTS": "0056-counts.txt",
+      "PF_NEG_FLOOR": 0.8319285793501165,
+      "PF_SHAPES": "323:56:17",
+      "PF_TOP": 0.21049129422202506
+    },
+    "margins": {
+      "m_dial": 0.54058,
+      "m_drop": 0.061766,
+      "m_gain": 0.006239,
+      "m_repeat": 0.192973,
+      "m_split": 0.064933
+    },
+    "table_lines": [
+      "# pf_weights.py (round 43): made diaries for op_weights. N_REP 20, B 500, n_shuffle 100. Column meanings are in the docstring of pf_weights.py.",
+      "shape\tcell\tsd_dial\tsd_split\tN_REP\tpeople_med\tlam_med\ttop_share\trepeat_med\trepeat_p95\trep_met\tdial_med\tdial_p95\tdial_met\tsplit_med\tsplit_p95\tsplit_met\tgain_med\tgain_p95\tgain_met\tdrop_med\tdrop_p95\tdrift_met\tlink_seen_0\tlink_seen_0.2\tlink_seen_0.3\tdlink_seen_0\tdlink_seen_0.2\tdlink_seen_0.3",
+      "323:56:17\tNOTHING\t0\t0\t20\t287\t3736\t0.0423\t0.000000\t0.042276\t0.0000\t0.000000\t0.155526\t0.2000\t0.000000\t0.030726\t0.0000\t0.000024\t0.000233\t0.0500\t0.000000\t0.014108\t0.0000\t\t\t\t\t\t",
+      "323:56:17\tNOTHING_CURVE\t0\t0\t20\t287\t1955\t0.0563\t0.000000\t0.069611\t0.0500\t0.020271\t0.182371\t0.1000\t0.000000\t0.003143\t0.0000\t-0.000042\t0.000306\t0.0000\t0.000000\t0.041432\t0.0500\t\t\t\t\t\t",
+      "323:56:17\tNOTHING_PILE\t0\t0\t20\t287\t249.6\t0.1999\t0.154867\t0.192973\t1.0000\t0.458861\t0.540580\t1.0000\t0.000595\t0.064933\t0.0500\t0.003220\t0.006239\t0.5500\t-0.007613\t0.046295\t0.0500\t\t\t\t\t\t",
+      "323:56:17\tDIAL_0.2\t0.2\t0\t20\t287\t276.4\t0.0447\t0.152492\t0.184691\t0.9500\t0.444296\t0.511687\t0.9500\t0.000000\t0.041020\t0.0000\t0.003092\t0.004993\t0.8000\t-0.006526\t0.043539\t0.0000\t\t\t\t0.1000\t0.4500\t0.7000",
+      "323:56:17\tDIAL_0.4\t0.4\t0\t20\t287\t79.75\t0.0557\t0.366995\t0.397679\t1.0000\t0.725271\t0.761314\t1.0000\t0.000000\t0.075498\t0.1000\t0.029747\t0.038466\t1.0000\t-0.000968\t0.032390\t0.0000\t\t\t\t0.1500\t0.6000\t1.0000",
+      "323:56:17\tSPLIT_0.25\t0\t0.25\t20\t288\t238.9\t0.0436\t0.205154\t0.239707\t1.0000\t0.266860\t0.355587\t1.0000\t0.173010\t0.224132\t1.0000\t0.006106\t0.008714\t1.0000\t0.000662\t0.061766\t0.1500\t0.0000\t0.4000\t0.5000\t\t\t",
+      "323:56:17\tSPLIT_0.5\t0\t0.5\t20\t286\t67.07\t0.0504\t0.417898\t0.463064\t1.0000\t0.525745\t0.568145\t1.0000\t0.377326\t0.424489\t1.0000\t0.044478\t0.059158\t1.0000\t-0.005641\t0.026908\t0.0000\t0.0000\t0.3500\t0.8500\t\t\t",
+      "323:56:17\tSPLIT_1\t0\t1\t20\t287\t18.75\t0.0861\t0.647136\t0.664590\t1.0000\t0.729889\t0.746267\t1.0000\t0.612028\t0.635001\t1.0000\t0.202960\t0.219739\t1.0000\t-0.004527\t0.013773\t0.0000\t0.2000\t0.3000\t0.6000\t\t\t",
+      "323:56:17\tBOTH\t0.3\t0.5\t20\t288\t46.43\t0.0620\t0.484804\t0.516138\t1.0000\t0.691679\t0.743763\t1.0000\t0.378809\t0.420414\t1.0000\t0.071348\t0.078401\t1.0000\t0.003169\t0.024458\t0.0000\t0.0500\t0.3500\t0.8500\t0.1500\t0.5000\t0.9500",
+      "323:56:17\tFIXED_0.75\t0\t0.75\t20\t287\t30.39\t0.0690\t0.571908\t0.589818\t1.0000\t0.671779\t0.720931\t1.0000\t0.533053\t0.548358\t1.0000\t0.124498\t0.130953\t1.0000\t0.000267\t0.031631\t0.0500\t0.1500\t0.5500\t0.7500\t\t\t",
+      "323:56:17\tDRIFT_SLOW\t0\t0.75\t20\t287\t33.91\t0.0697\t0.541204\t0.562615\t1.0000\t0.626347\t0.679575\t1.0000\t0.504574\t0.526835\t1.0000\t0.105273\t0.116334\t1.0000\t0.028701\t0.059691\t0.4000\t0.2000\t0.6000\t0.8000\t\t\t",
+      "323:56:17\tDRIFT_FAST\t0\t0.75\t20\t287\t43.42\t0.0696\t0.480679\t0.514037\t1.0000\t0.583182\t0.637048\t1.0000\t0.443642\t0.475463\t1.0000\t0.075129\t0.081616\t1.0000\t0.116510\t0.148234\t1.0000\t0.0500\t0.4500\t0.6500\t\t\t",
+      "# shape 323:56:17\tm_repeat\t0.192973\tm_dial\t0.540580\tm_split\t0.064933\tm_gain\t0.006239\tm_drop\t0.061766",
+      "# shape 323:56:17\tmet at margin\tNOTHING\trepeat\t0.0000\tdial\t0.0000\tsplit\t0.0000\tgain\t0.0000\tdrop\t0.0000",
+      "# shape 323:56:17\tmet at margin\tNOTHING_CURVE\trepeat\t0.0000\tdial\t0.0000\tsplit\t0.0000\tgain\t0.0000\tdrop\t0.0500",
+      "# shape 323:56:17\tmet at margin\tNOTHING_PILE\trepeat\t0.0500\tdial\t0.0500\tsplit\t0.0500\tgain\t0.0500\tdrop\t0.0500",
+      "# shape 323:56:17\tmet at margin\tDIAL_0.2\trepeat\t0.0500\tdial\t0.0500\tsplit\t0.0000\tgain\t0.0000\tdrop\t0.0000",
+      "# shape 323:56:17\tmet at margin\tDIAL_0.4\trepeat\t1.0000\tdial\t1.0000\tsplit\t0.1000\tgain\t1.0000\tdrop\t0.0000",
+      "# shape 323:56:17\tmet at margin\tSPLIT_0.25\trepeat\t0.6000\tdial\t0.0000\tsplit\t1.0000\tgain\t0.3500\tdrop\t0.0500",
+      "# shape 323:56:17\tmet at margin\tSPLIT_0.5\trepeat\t1.0000\tdial\t0.3000\tsplit\t1.0000\tgain\t1.0000\tdrop\t0.0000",
+      "# shape 323:56:17\tmet at margin\tSPLIT_1\trepeat\t1.0000\tdial\t1.0000\tsplit\t1.0000\tgain\t1.0000\tdrop\t0.0000",
+      "# shape 323:56:17\tmet at margin\tBOTH\trepeat\t1.0000\tdial\t1.0000\tsplit\t1.0000\tgain\t1.0000\tdrop\t0.0000",
+      "# shape 323:56:17\tmet at margin\tFIXED_0.75\trepeat\t1.0000\tdial\t0.9500\tsplit\t1.0000\tgain\t1.0000\tdrop\t0.0000",
+      "# shape 323:56:17\tmet at margin\tDRIFT_SLOW\trepeat\t1.0000\tdial\t1.0000\tsplit\t1.0000\tgain\t1.0000\tdrop\t0.0500",
+      "# shape 323:56:17\tmet at margin\tDRIFT_FAST\trepeat\t1.0000\tdial\t0.8500\tsplit\t1.0000\tgain\t1.0000\tdrop\t1.0000",
+      "# shape 323:56:17\tsmallest split found\tSPLIT_0.25",
+      "# shape 323:56:17\tsmallest dial found\tDIAL_0.4"
+    ],
+    "detectable": {},
+    "table_sha256": "bc4022702746e0c585d991603088f54c515d8f4ab7768b8b07e82f2d47970107"
+  },
+  "source_class": "P"
+}

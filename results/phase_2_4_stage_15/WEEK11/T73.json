@@ -1,0 +1,204 @@
+{
+  "unit": "T73",
+  "attempt": "T73",
+  "completed": "2026-12-13T02:43:12.970209+00:00",
+  "terminal_sha256": "23780c9711dda2fe7710061728c62bc0da09a352a755d6c7ce85d08e2d618d1d",
+  "cost_cpu_seconds": 1.78125,
+  "aggregate": {
+    "cells": {
+      "lower": {
+        "dates": 4563,
+        "fit": {
+          "counts": {
+            "B": 1000,
+            "held_columns": 1,
+            "n_shuffle": 200,
+            "people": 296,
+            "q": 1,
+            "rows": 4563,
+            "within": true
+          },
+          "held": {
+            "gap": {
+              "b": {
+                "est": -0.0038907193318544002,
+                "hi": 0.019017321112528508,
+                "lo": -0.02847361379851766
+              },
+              "beta": {
+                "est": -0.0047196610478162804,
+                "hi": 0.023048170658312068,
+                "lo": -0.03416471790645935
+              },
+              "n_shuffle": 200,
+              "shuffles": 141
+            }
+          },
+          "plain": {
+            "gap": {
+              "b": {
+                "est": -0.07347780172391079,
+                "hi": -0.047555314179956315,
+                "lo": -0.10089995449391084
+              },
+              "beta": {
+                "est": -0.08913269991907177,
+                "hi": -0.05841332465626436,
+                "lo": -0.1196439144731782
+              },
+              "n_shuffle": 200,
+              "shuffles": 0
+            }
+          },
+          "reason": "",
+          "void": false,
+          "x_names": [
+            "gap"
+          ]
+        },
+        "m_family": 0.033256,
+        "people": 296,
+        "reading": {
+          "reason": "beta -0.0047 [-0.0342, 0.0230]",
+          "verdict": "missed"
+        },
+        "settings": {
+          "PF_E": 18,
+          "PF_P": 296,
+          "PF_YES": 0.43063773833004604
+        }
+      },
+      "middle": {
+        "dates": 1988,
+        "fit": {
+          "counts": {
+            "B": 1000,
+            "held_columns": 1,
+            "n_shuffle": 200,
+            "people": 130,
+            "q": 1,
+            "rows": 1988,
+            "within": true
+          },
+          "held": {
+            "gap": {
+              "b": {
+                "est": -0.011809621058313626,
+                "hi": 0.025692747374936317,
+                "lo": -0.05343424463963096
+              },
+              "beta": {
+                "est": -0.014421996593565443,
+                "hi": 0.03150381638170899,
+                "lo": -0.06468459847261289
+              },
+              "n_shuffle": 200,
+              "shuffles": 102
+            }
+          },
+          "plain": {
+            "gap": {
+              "b": {
+                "est": -0.07541404934975625,
+                "hi": -0.028606734885823284,
+                "lo": -0.12230617961820302
+              },
+              "beta": {
+                "est": -0.09209619491249531,
+                "hi": -0.03491714100613237,
+                "lo": -0.14914713469452065
+              },
+              "n_shuffle": 200,
+              "shuffles": 0
+            }
+          },
+          "reason": "",
+          "void": false,
+          "x_names": [
+            "gap"
+          ]
+        },
+        "m_family": 0.049777,
+        "people": 130,
+        "reading": {
+          "reason": "beta -0.0144 [-0.0647, 0.0315]",
+          "verdict": "missed"
+        },
+        "settings": {
+          "PF_E": 16,
+          "PF_P": 130,
+          "PF_YES": 0.43762575452716296
+        }
+      },
+      "upper": {
+        "dates": 1698,
+        "fit": {
+          "counts": {
+            "B": 1000,
+            "held_columns": 1,
+            "n_shuffle": 200,
+            "people": 115,
+            "q": 1,
+            "rows": 1698,
+            "within": true
+          },
+          "held": {
+            "gap": {
+              "b": {
+                "est": -0.0016426690908585536,
+                "hi": 0.034101347667725525,
+                "lo": -0.039626971384839456
+              },
+              "beta": {
+                "est": -0.002126640215664257,
+                "hi": 0.04542559409976272,
+                "lo": -0.05098643685269018
+              },
+              "n_shuffle": 200,
+              "shuffles": 184
+            }
+          },
+          "plain": {
+            "gap": {
+              "b": {
+                "est": -0.07607603154518444,
+                "hi": -0.040024502368388434,
+                "lo": -0.1127077804822489
+              },
+              "beta": {
+                "est": -0.09848992047909842,
+                "hi": -0.05175860121828537,
+                "lo": -0.14313876768767722
+              },
+              "n_shuffle": 200,
+              "shuffles": 0
+            }
+          },
+          "reason": "",
+          "void": false,
+          "x_names": [
+            "gap"
+          ]
+        },
+        "m_family": 0.058987,
+        "people": 115,
+        "reading": {
+          "reason": "beta -0.0021 [-0.0510, 0.0454]",
+          "verdict": "missed"
+        },
+        "settings": {
+          "PF_E": 16,
+          "PF_P": 115,
+          "PF_YES": 0.38103651354534745
+        }
+      }
+    },
+    "cutoffs": [
+      0.1,
+      0.15
+    ],
+    "limit": "The calibration holds an activity family. The observed study holds consensus attractiveness. Its margin is a stand-in.",
+    "unit": "T73"
+  },
+  "source_class": "P"
+}

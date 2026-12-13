@@ -2,7 +2,7 @@
 import csv
 import re
 
-from runners.stage14.common import read
+from runners.stage14.common import read,filehash
 from tools import week11_reports as base
 from tools import week11_topup_reports as binding
 
@@ -32,31 +32,122 @@ def calibration(d, s):
 
 
 def file_one(u):
+    if u=='T81-feelings-0057':return False
     d,rec=base.proof(u);s=read(d/'execute_SUMMARY.json')
     card=u.split('-')[0]
     source=binding.SOURCES.get(card,binding.DIARY)
     sample='Separate counts are reported for each fitted panel.'
     status='released aggregates'
     if u=='TAUD-class':
+        old=read(base.PUBLIC.parent/'DRIVE/D29.json')
+        receipt=base.RAW.parent/'drive-wave-20261017-w1/D29/COMPLETE.json'
+        model=base.ROOT/'runners/drive/cards/timing_stopping.py'
+        if (filehash(receipt)!=old['verification']['complete_sha256'] or old['bootstrap_draws']!=2000
+                or filehash(model)!='8295e81b1e32ac246a9e36f727230a95562b71c641aeec9a8e76a794b7388635'
+                or old['permutation_p_two_sided'] is None):
+            raise ValueError('The earlier D29 control can no longer be verified')
+        later='The original D29 stopped-word count analysis already dealt even-session means across the 53 writers 2,000 times.'
+        s['later_control_reviews']={'SL-D29':dict(disposition='complete controls; skip',reason=later,
+                                                    source='results/phase_2_4_stage_15/DRIVE/D29.json',
+                                                    terminal_sha256=filehash(receipt),original_deals=2000)}
         rows=[base.field('Sounding Line green rows',s['green_rows'],s['repository_rows'],unit='Sounding Line records')]
         for name,n in s['by_form'].items():rows.append(base.field('Form '+name,n,74,unit='green rows'))
-        rows.extend(base.field(r['study']+' / '+r['form']+' / '+r['status'],1,1,unit='registered row') for r in s['rows'])
+        rows.extend(base.field(r['study']+' / '+r['form']+' / '+s['later_control_reviews'].get(r['study'],{}).get('disposition',r['status']),1,1,unit='registered row') for r in s['rows'])
         public=s;headline=rows[0]['quantity'];v='audit roster classified';status='source binding'
         q='Which previously positive Sounding Line results need which controls?'
         pred='Classify all 74 registered quantities before any new control refit.'
         method='Matched the exact December 12 table by repository and the word green, then read each registered quantity. Undated week labels were ordered by the corresponding dated returns. The source order resolves equal dates.'
         basis='26 within-person effects, 22 between-person comparisons, seven readings of text and 19 acts or choices. Three sealed rows are listed only. The earlier trait-routing control satisfies the registered check. The original measurements and row-by-row decisions are in the dated record.'
+        basis+=' '+later+' The dated record preserves the opening classification and this subsequent control review.'
         source='December 12 cross-project results inventory. Only Sounding Line registrations enter the table.'
         limit='This is an inventory. Each audit tests its original quantity separately. For the seven text readings one is also sealed.'
-    elif u=='TAUD-SL-D11':
+    elif u in ('TAUD-SL-D11','TAUD-SL-D33','TAUD-SL-D38','TAUD-SL-EV1'):
         public=s;source='CoAuthor. Original D11 data and verified predecision fit.'
-        rows=[base.field(label,v['effect'],s['people'],*(v['ci95'] or ['','']),obs=s['menus'])
+        rows=[base.field(label,v['effect'],s['people'],*(v['ci95'] or ['','']),obs=s.get('menus',s.get('words',s.get('events'))))
               for label,v in [('Original coefficient',s['original']),('Adjusted coefficient',s['adjusted'])]]
         headline='Adjusted coefficient';v=s['reading'];q='Does the suggestion-acceptance result survive controls for full session duration and decision count?'
         pred='The positive own-fit coefficient survives the original position controls plus full length and count.'
         method='Reconstructed the original design and point result before adding the two session covariates. Refit the same partially pooled logistic model and its 2,000 whole-writer bootstrap replicates.'
         basis=s['world'];limit=s['limit']
-    elif u=='TAUD-SL-D12-accept':
+        if u=='TAUD-SL-D33':
+            source='CoAuthor. Verified D33 evaluation words and original P6 session clocks.'
+            q='Does personal word surprise still predict pauses after position and session size are included?'
+            pred='The positive own-history coefficient survives the added position, duration and word-count controls.'
+            method='Reproduced the original random-intercept fit on its exact words. Added word position, full session duration and completed word count. The adjusted interval uses the original 2,000 whole-writer bootstrap refits.'
+        if u=='TAUD-SL-D38':
+            source='CoAuthor. Authenticated corrected-choice D38 event gradients and original session clocks.'
+            q='Does later avoidance of similar suggestions survive adjustment for session length, position and count?'
+            pred='The positive change in the acceptance gradient survives the three recorded session controls.'
+            method='Reproduced the original equal-writer, equal-half contrast. Added full session length, position of the correction, and decision count while retaining session and event weights. Resampled whole writers 2,000 times.'
+            rows.append(base.field('Estimable full-rank draws',s['valid_bootstraps'],s['bootstraps'],unit='bootstrap draws'))
+        if u=='TAUD-SL-EV1':
+            source='CoAuthor. Original EV1 scored words and logged pre-word pauses.'
+            q='Does engine departure predict longer pauses when word position is held fixed?'
+            pred='The departure slope stays positive after word position is held.'
+            method='Reproduced the verified within-session fit before adding log word position. Session fixed effects absorb full session duration and total counts. The 2,000 bootstrap samples resampled whole writers.'
+    elif card=='T74':
+        public=s;v=s['reading'];limit=s['limit'];source='Keyed Columbia speed dates and the provider’s liking scale.'
+        q='Are daters who give ambition more weight liked less by their partners?'
+        pred='Mean received liking correlates negatively with the share assigned to ambition and falls below the dealt-share band.'
+        method='Averaged received liking over other people on the provider’s 1–10 scale. Compared ranks with 200 deals and 2,000 rater draws. The separate within-rater comparison holds consensus attractiveness and resamples whole raters for the slope difference.'
+        rows=list(binding.numbers(s['liked'],'Received liking and ambition share'))
+        rows.append(base.field('Out-of-scale liking responses excluded',s['out_of_scale_liking'],'',unit='responses'))
+        rows.extend(binding.numbers(s['slopes'],'Descriptive group slopes'))
+        rows.extend(binding.numbers(s['difference'],'Descriptive difference'))
+        headline=rows[0]['quantity']
+        basis='The interval and dealt band refer to received liking. The high-share, lower-self-rating slope difference is descriptive.'
+    elif card=='T72':
+        public=s;n=s['people']
+        source='Keyed Columbia speed dates. The warmth measure averages fun and sincerity.'
+        limit='Self-rated warmth and other raters’ consensus both contain measurement error. Dates are first encounters.'
+        if u=='T72-cal':
+            q='Can this date roster distinguish an own-warmth peak from a monotone preference?'
+            pred='The calibrated interval separates an own-level peak from the registered alternatives.'
+            method='Replayed all five Week 9 worlds on the retained rater-partner roster, with 100 repeats per world and separate rater and partner uncertainty. Selected the smallest candidate margin covering the null widths.'
+            rows=[base.field('Calibrated distance margin',s['margin'],n,obs=s['dates'])]
+            for name,c in s['cells'].items():rows.extend(binding.numbers(c,name,c['worlds'],unit='made worlds'))
+            basis='The table gives recovery for the planted peak and all four alternatives.'
+            v='source calibration filed';status='constructed calibration'
+        else:
+            q='Do speed daters prefer partners whose warmth matches their own?'
+            pred='A negative distance coefficient beyond the calibrated margin, with declines on both sides, indicates a peak.'
+            method='Excluded each deciding rater from the partner’s warmth consensus. Fitted the registered two-sided band operator, holding consensus intelligence and attractiveness. Bootstrapped raters and partners separately.'
+            rows=[]
+            for name,t in s['fit'].items():
+                if not isinstance(t,dict) or 'est' not in t:continue
+                for group,unit,n_group in [('r','raters',n),('p','partners',s['fit']['n_partners'])]:
+                    rows.append(base.field(name+' / '+unit,t['est'],n_group,t['lo_'+group],t['hi_'+group],unit=unit,obs=s['dates']))
+            v=s['reading'];basis='The source-shaped calibration recovered a planted peak beyond the registered margin in '+str(read(base.RAW/'T72-cal/execute_SUMMARY.json')['cells']['BAND']['peak_beyond_margin'])+' of 100 worlds.'
+        headline='dist / raters' if u=='T72' else rows[0]['quantity']
+    elif card=='T73':
+        public={k:v for k,v in s.items() if k!='local_files'}
+        source='Keyed Columbia speed dates. The share of preference points allocated to ambition sets each rater’s third.'
+        limit=s['limit'];rows=[]
+        pred='In the top third the intelligence-minus-ambition slope clears its source-calibrated margin after holding partner attractiveness.'
+        for third,c in s['cells'].items():
+            rows.append(base.field(third+' / raters',c['people'],c['people'],obs=c['dates']))
+            if u=='T73-cal':
+                rows.extend(binding.numbers(c['margins'],third,20,unit='made surveys per cell'))
+                with (d/c['table']).open(encoding='utf8') as stream:
+                    table=list(csv.DictReader((l for l in stream if l.strip() and not l.startswith('#')),delimiter='\t'))
+                for i,cell in enumerate(table,1):
+                    for label,value in cell.items():
+                        try:x=float(value)
+                        except (ValueError,TypeError):continue
+                        rows.append(base.field(f'{third} / simulation row {i} / {label}',x,20,unit='made surveys per cell'))
+            else:
+                rows.extend(binding.numbers(c['fit'],third,c['people']))
+                rows.append(base.field(third+' / margin',c['m_family'],c['people']))
+        if u=='T73-cal':
+            q='What gap effect could the three preference groups distinguish in simulated dates?'
+            method='For each third, reran the binary-outcome simulator at its unique rater count, median date count and observed yes fraction. Tied boundary shares stay together.'
+            v='source calibration filed';status='constructed calibration';basis='Numerical tables preserve all three simulations and their separate margins.'
+        else:
+            q='Do raters who prioritize ambition favor partners rated more intelligent than ambitious?'
+            method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
+            v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
+        headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
+    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17'):
         public=s;source='CoAuthor. Verified D12 acceptance proportions in odd and even sessions.'
         n=s['people'];obs=s['original'];lo,hi=s['null95']
         rows=[base.field('Matched half correlation',obs['effect'],n,*obs['ci95']),
@@ -66,6 +157,12 @@ def file_one(u):
         headline='Matched half correlation';v=s['reading'];pred='Correctly paired halves exceed correlations after dealing whole halves to other writers.'
         method='Reproduced the original correlation on its exact writer roster, then dealt complete even-session halves across writers 200 times. Both fits used the same acceptance rates.'
         basis=s['world'];limit=s['limit']
+        if u=='TAUD-SL-D17':
+            rows[0]['quantity']=headline='Writer intraclass correlation'
+            source='CoAuthor. Verified D17 per-character typing intervals and original mixture weights.'
+            q='Does the share of slow pauses repeat across the same writer’s sessions?'
+            pred='The original writer intraclass correlation exceeds the upper limit after dealing session weights.'
+            method='Recovered the original intraclass correlation and its full roster. Repeated the original session-weight deal 200 times, preserving the number of sessions per writer.'
     elif s.get('table') and 'margins' in s:
         rows,public,basis=calibration(d,s)
         q='What size of effect could the registered procedure distinguish at this source’s observed counts?'
@@ -146,6 +243,27 @@ def file_one(u):
         basis='Full and held comparisons, reference margins, return counts and shuffled exceedances are tabulated separately.'
         headline=next((row['quantity'] for row in rows if '/ held /' in row['quantity'] and row['quantity'].endswith('beta')),rows[0]['quantity'])
         limit=s['limit']
+    elif u=='T51-forms-cal':
+        public=s;rows=[]
+        for k,v1 in s['plants'].items():
+            rows.extend([base.field(k+' / correctly selected',v1['correct'],v1['worlds'],unit='worlds'),
+                         base.field(k+' / void paired comparisons',v1['void'],v1['worlds'],unit='worlds')])
+        headline=rows[0]['quantity'];q='Can the offers-game design distinguish a second reference rate from a slope?'
+        pred='Each planted form must win in at least 16 of its 20 worlds before the empirical comparison opens.'
+        method='Generated the December 9 offers-game worlds at 201 responders with 20 trials each. Both plants matched the original older-event ratio. Applied the registered paired-play gain operator to each world.'
+        v=s['reading'];basis='Each responder occurs in one play half only. The empirical forms comparison is closed.' if not s['opens'] else 'Both forms cleared the recovery gate.'
+        source='December 9 constructed game and earlier aggregate expectation-adjusted kernel.';limit=s['limit'];status='constructed calibration'
+    elif u=='T23-dial-0057':
+        public=s;v=s['reading'];n=s['people']
+        rows=[base.field('Outcomes passing their null calibrations',len(s['eligible']),n)]
+        for k in ('links','facet_difference','dials','power'):
+            if k in s:rows.extend(binding.numbers(s[k],k,'' if k=='power' else n))
+        q='Does the shared dial across feelings track Conscientiousness?'
+        headline=next((r['quantity'] for r in rows if r['quantity']=='links / Conscientiousness'),rows[0]['quantity'])
+        pred='Compare the general response dial with Conscientiousness and with the dealt-trait band.'
+        method='Averaged dials on the two fitted day halves for feelings and pleasure passing all three source nulls. Linked them to keyed baseline traits with 2,000 person draws and 200 trait deals. The facet difference uses paired person draws.'
+        basis='The retained outcomes are '+(', '.join(s['eligible']) or 'none')+'. The chronological comparison is filed for the same diary.'
+        limit='Two items measure each facet. This diary has no Meaning item. A forecast that learns more slowly than the diary can resolve remains open.'
     elif card=='T23' and 'drift' in u:
         public=s;n=s['people'];ci=s['drop']
         rows=[base.field('Decline in split repeat across time',ci['est'],n,ci['lo'],ci['hi'],obs=s['interactions']),base.field('Source margin',s['m_drop'],n)]
@@ -170,4 +288,8 @@ def file_one(u):
     spec=dict(question=q,prediction=pred,source=source,sample=sample,method=method,verdict=v,
               basis=basis,limit=limit,withheld='Public group summaries. Source rows and individual fits stay on the workstation.',
               headline=headline,status=status)
-    base.register(u,rows,rec,spec);return True
+    name='T81-feelings-0057' if u=='T81-feelings-0057-order1' else u
+    if name!=u:
+        rec['unit']=name
+        spec['method']+=' The corrected fit verifies each stored weight vector against its named outcome before linking traits.'
+    base.register(name,rows,rec,spec);return True

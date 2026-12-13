@@ -1,0 +1,270 @@
+{
+  "unit": "T81-feelings-0057",
+  "attempt": "T81-feelings-0057-order1",
+  "completed": "2026-12-13T02:14:51.341637+00:00",
+  "terminal_sha256": "8a78ce2c5ea2d3f2bfecc1443370a2db969042a3d4383b28492b5f215841e9fc",
+  "cost_cpu_seconds": 15.28125,
+  "aggregate": {
+    "limit": "Shares are fitted on reported interaction features. The reliability adjustment is descriptive and unstable when repeat is small.",
+    "panels": {
+      "int_enthusiastic": {
+        "calibration_cell": "SPLIT_0.25",
+        "links": {
+          "belonging vs extraversion plus agreeableness": {
+            "corrected": -0.22480731071935614,
+            "deal_hi": 0.05976404678264483,
+            "deal_lo": -0.07260533240365237,
+            "est": -0.07347241410901946,
+            "hi": -0.007809515998489267,
+            "lo": -0.13641109094218548,
+            "n": 906,
+            "repeat": 0.10681389670935235,
+            "seen": true
+          },
+          "belonging vs neuroticism": {
+            "corrected": 0.09234515187797775,
+            "deal_hi": 0.06291265178717845,
+            "deal_lo": -0.054376743604964146,
+            "est": 0.030180607641399522,
+            "hi": 0.09275543531878346,
+            "lo": -0.03440694482411257,
+            "n": 906,
+            "repeat": 0.10681389670935235,
+            "seen": false
+          },
+          "dial vs neuroticism": {
+            "corrected": -0.013822407113121674,
+            "deal_hi": 0.06343324222096373,
+            "deal_lo": -0.06848259297569916,
+            "est": -0.0075874866966699215,
+            "hi": 0.059111440665830024,
+            "lo": -0.07643702047221232,
+            "n": 906,
+            "repeat": 0.3013203928274255,
+            "seen": false
+          },
+          "status vs extraversion minus agreeableness": {
+            "corrected": -0.13526932455387844,
+            "deal_hi": 0.06372098709873282,
+            "deal_lo": -0.07001909611831034,
+            "est": -0.04503590342974,
+            "hi": 0.01758422619794014,
+            "lo": -0.11016355136955773,
+            "n": 906,
+            "repeat": 0.11084576768091768,
+            "seen": false
+          },
+          "status vs neuroticism": {
+            "corrected": -0.08619169901075877,
+            "deal_hi": 0.06693504568001538,
+            "deal_lo": -0.0612839915467897,
+            "est": -0.028696240229599435,
+            "hi": 0.03663737803513478,
+            "lo": -0.09761322749458147,
+            "n": 906,
+            "repeat": 0.11084576768091768,
+            "seen": false
+          }
+        },
+        "neuroticism_inside_both": true,
+        "point_three_worlds": 20,
+        "power_at_point_three": 0.65,
+        "reading": "axis outside dealt band"
+      },
+      "int_proud": {
+        "calibration_cell": "SPLIT_0.25",
+        "links": {
+          "belonging vs extraversion plus agreeableness": {
+            "corrected": 0.05212636990307658,
+            "deal_hi": 0.06419789667073267,
+            "deal_lo": -0.05828373940852167,
+            "est": 0.016734377991837315,
+            "hi": 0.08477479210391461,
+            "lo": -0.04920255916928141,
+            "n": 906,
+            "repeat": 0.10306333363787255,
+            "seen": false
+          },
+          "belonging vs neuroticism": {
+            "corrected": -0.05349505027919703,
+            "deal_hi": 0.05598192052027013,
+            "deal_lo": -0.07001747746113224,
+            "est": -0.017173772003094903,
+            "hi": 0.04640090206285293,
+            "lo": -0.08525029089482339,
+            "n": 906,
+            "repeat": 0.10306333363787255,
+            "seen": false
+          },
+          "dial vs neuroticism": {
+            "corrected": 0.10429255937360518,
+            "deal_hi": 0.051586090752426525,
+            "deal_lo": -0.057332365080533174,
+            "est": 0.05902553337578722,
+            "hi": 0.12193045605530294,
+            "lo": -0.011730342972487347,
+            "n": 906,
+            "repeat": 0.32031198571616804,
+            "seen": true
+          },
+          "status vs extraversion minus agreeableness": {
+            "corrected": 0.11199818387121083,
+            "deal_hi": 0.0654613411976979,
+            "deal_lo": -0.06747917934531485,
+            "est": 0.04396672510719929,
+            "hi": 0.11000622365067794,
+            "lo": -0.018363171599295913,
+            "n": 906,
+            "repeat": 0.1541083872302103,
+            "seen": false
+          },
+          "status vs neuroticism": {
+            "corrected": 0.23279503364151685,
+            "deal_hi": 0.05482224802035407,
+            "deal_lo": -0.06315101862973001,
+            "est": 0.09138751091006533,
+            "hi": 0.15700048080788262,
+            "lo": 0.025459308467664865,
+            "n": 906,
+            "repeat": 0.1541083872302103,
+            "seen": true
+          }
+        },
+        "neuroticism_inside_both": false,
+        "point_three_worlds": 20,
+        "power_at_point_three": 0.65,
+        "reading": "could not say"
+      },
+      "int_relaxed": {
+        "calibration_cell": "SPLIT_0.25",
+        "links": {
+          "belonging vs extraversion plus agreeableness": {
+            "corrected": -0.10922040842016624,
+            "deal_hi": 0.0583815855881695,
+            "deal_lo": -0.060811311105078834,
+            "est": -0.0327613473348587,
+            "hi": 0.03095790808213985,
+            "lo": -0.09780347944823616,
+            "n": 906,
+            "repeat": 0.08997376949984431,
+            "seen": false
+          },
+          "belonging vs neuroticism": {
+            "corrected": 0.24077386610234122,
+            "deal_hi": 0.07138317737727243,
+            "deal_lo": -0.06105619280556592,
+            "est": 0.0722216330320838,
+            "hi": 0.13634775707274738,
+            "lo": 0.00746897413093426,
+            "n": 906,
+            "repeat": 0.08997376949984431,
+            "seen": true
+          },
+          "dial vs neuroticism": {
+            "corrected": 0.0707507915759855,
+            "deal_hi": 0.05696798361003192,
+            "deal_lo": -0.07089317656130135,
+            "est": 0.03351890321963024,
+            "hi": 0.10136421550860612,
+            "lo": -0.03443515882826536,
+            "n": 906,
+            "repeat": 0.22444864745206144,
+            "seen": false
+          },
+          "status vs extraversion minus agreeableness": {
+            "corrected": -0.0550423862049223,
+            "deal_hi": 0.05708982144130618,
+            "deal_lo": -0.07636002984385637,
+            "est": -0.015707446209481956,
+            "hi": 0.04974182042280514,
+            "lo": -0.08069649677869377,
+            "n": 906,
+            "repeat": 0.08143604165094824,
+            "seen": false
+          },
+          "status vs neuroticism": {
+            "corrected": -0.3318812949405649,
+            "deal_hi": 0.05843665234271481,
+            "deal_lo": -0.056363185171385714,
+            "est": -0.09470896789983195,
+            "hi": -0.033122703551901174,
+            "lo": -0.156422624343698,
+            "n": 906,
+            "repeat": 0.08143604165094824,
+            "seen": true
+          }
+        },
+        "neuroticism_inside_both": false,
+        "point_three_worlds": 20,
+        "power_at_point_three": 0.65,
+        "reading": "could not say"
+      },
+      "int_success": {
+        "calibration_cell": "BOTH",
+        "links": {
+          "belonging vs extraversion plus agreeableness": {
+            "corrected": 0.029038668841898874,
+            "deal_hi": 0.061810158174091245,
+            "deal_lo": -0.06725154351583368,
+            "est": 0.011544099088305775,
+            "hi": 0.07562529688063169,
+            "lo": -0.05270689300193322,
+            "n": 906,
+            "repeat": 0.15803987722158375,
+            "seen": false
+          },
+          "belonging vs neuroticism": {
+            "corrected": 0.05059338995571868,
+            "deal_hi": 0.053627461855096564,
+            "deal_lo": -0.07069711462280093,
+            "est": 0.020113012412586832,
+            "hi": 0.08149966412539643,
+            "lo": -0.04449683919305824,
+            "n": 906,
+            "repeat": 0.15803987722158375,
+            "seen": false
+          },
+          "dial vs neuroticism": {
+            "corrected": 0.06883113719092471,
+            "deal_hi": 0.06318506141286635,
+            "deal_lo": -0.059245991677843585,
+            "est": 0.03400849518216101,
+            "hi": 0.09848048067086938,
+            "lo": -0.03566533758223284,
+            "n": 906,
+            "repeat": 0.24412088828161882,
+            "seen": false
+          },
+          "status vs extraversion minus agreeableness": {
+            "corrected": -0.11196791041640529,
+            "deal_hi": 0.06580066843763954,
+            "deal_lo": -0.06334938033405953,
+            "est": -0.03658155436180058,
+            "hi": 0.027027856214162753,
+            "lo": -0.09801121645177582,
+            "n": 906,
+            "repeat": 0.10674244909556493,
+            "seen": false
+          },
+          "status vs neuroticism": {
+            "corrected": -0.11074713811189744,
+            "deal_hi": 0.056956264905320006,
+            "deal_lo": -0.06188983726262113,
+            "est": -0.0361827101906925,
+            "hi": 0.027812242695482967,
+            "lo": -0.10067021476660483,
+            "n": 906,
+            "repeat": 0.10674244909556493,
+            "seen": false
+          }
+        },
+        "neuroticism_inside_both": true,
+        "point_three_worlds": 20,
+        "power_at_point_three": 1.0,
+        "reading": "missed"
+      }
+    },
+    "unit": "T81-feelings-0057-order1"
+  },
+  "source_class": "P"
+}

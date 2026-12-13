@@ -547,6 +547,12 @@ Ambition and intelligence both gave positive upper slopes, contrary to the predi
 
 The ambition result also missed the predicted drop when the partner-level curve was omitted. Both traits retained positive point estimates in both rater halves, but the registered rise was clear in only the 257-rater half. When gaps were shuffled 2,000 times within raters, the rise appeared in zero copies for ambition and two for intelligence. These checks use the same dates. [Ambition sensitivity](../exchange/r48/W10-SEN2-GAP1-ambition.md) · [Ambition halves](../exchange/r48/W10-HLF2-GAP1-ambition.md) · [Intelligence halves](../exchange/r48/W10-HLF2-GAP1-intelligence.md).
 
+### December 12, 2026 · What did daters who prioritized ambition choose?
+
+The upper third by share of points assigned to ambition comprised 115 raters who made 1,698 decisions. Raters with the same share stayed together. After holding the partner’s attractiveness fixed, the standardized slope for intelligence minus ambition was −0.002 [−0.051, 0.045]. Other raters supplied all three partner ratings. The entire interval fell below the registered positive margin of 0.059. This narrows the proposed preference for a gap between intelligence and ambition on these dates. The margin comes from a simulation that holds activity type fixed, whereas the dating study holds attractiveness fixed. [Registered comparison](../exchange/r48/W11-T73.md) · [Calibration](../exchange/r48/W11-T73-cal.md).
+
+The own-warmth comparison could not tell whether people preferred a partner at their own level of fun and sincerity. Its simulated peak cleared the registered margin in zero of 100 planted worlds. The separate comparison of how much a person was liked with the share of points they gave ambition was also inconclusive. [Warmth comparison](../exchange/r48/W11-T72.md) · [Received liking](../exchange/r48/W11-T74.md).
+
 ## Round 41 · Does an unmet social need make the next shortfall feel worse?
 
 The December 5 sheet predicts that the preceding week's shortfall steepens the association between today's shortfall and today's feeling. The table shows the interaction on the within-person feeling scale, with whole-person intervals.

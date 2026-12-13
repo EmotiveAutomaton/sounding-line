@@ -87,21 +87,23 @@ def roster(asof,plan,published):
         return 'blocked','Sounding Line filing. '+why+' The binding or parent report awaits remote verification.'
     def status(u):
         if filed(u):return 'landed',source_link(u)
-        actual=u+'-repair1' if u in REPAIRS else u
+        actual='T81-feelings-0057-order1' if u=='T81-feelings-0057' else (u+'-repair1' if u in REPAIRS else u)
         if (RAW/actual/'COMPLETE.json').is_file():
             return 'blocked','Sounding Line filing. Native completion verified. '+(source_link(u) if (base.ROOT/'docs/exchange/r48'/('W11-'+u+'.md')).exists() else 'Report in preparation.')
-        if u in items:
-            state=queue.lifecycle(items[u],folder)
+        if actual in items:
+            state=queue.lifecycle(items[actual],folder)
             if state in ('running','starting'):return 'running','Counted local worker in Block '+str(plan['block'])+'.'
             if state in ('failed','held','orphan','paused'):return 'blocked','Sounding Line recovery. '+state+' on the active plan.'
-        if u in ready:return 'runnable','Reviewed local source and fixture. Awaits dispatch under the shared resource floors.'
-        review=STATE/'reviews'/(u+'.json')
+        if actual in ready:return 'runnable','Reviewed local source and fixture. Awaits dispatch under the shared resource floors.'
+        review=STATE/'reviews'/(actual+'.json')
         if review.is_file():
             dep=[d for d in read(review)['requires'] if not (RAW/d/'COMPLETE.json').is_file()]
             return 'blocked','Sounding Line. Required native completion: '+', '.join(dep)+'.' if dep else 'Sounding Line. Inspect the native attempt or its held disposition.'
-        if u=='T92-meter':return 'blocked','ToMpathy. The blind 616-event reader input was verified locally. Its keyed eight-field G62 output is due.'
+        if u=='T92-meter':return 'blocked','ToMpathy verified the 616-event blind input. G62 awaits an available workstation GPU run. Its keyed eight-field return opens the meter.'
         if u=='T51-kernel':return 'blocked','Archive. Only the original first study is verified. A second ordered roster is required.'
-        if u=='T51-forms':return 'blocked','Sounding Line. Each planted form must be recovered in at least 16 of 20 worlds by T51-forms-cal.'
+        if u=='T51-forms':
+            if summary('T51-forms-cal').get('opens') is False:return closure('T51-forms-cal','Both sets of twenty planted worlds lacked paired plays.')
+            return 'blocked','Sounding Line. Each planted form must be recovered in at least 16 of 20 worlds by T51-forms-cal.'
         if u=='T81-0056':return closure('T81-bind-0056','The baseline lacks the required Extraversion and Agreeableness pair.')
         if u.startswith('T23-') and u[-4:] in ('0039','0064','0072','0060','0062'):
             return closure('T23-lattice-bind',summary('T23-lattice-bind')['cells'][u[-4:]]['decision'])
@@ -131,6 +133,12 @@ def roster(asof,plan,published):
             d=summary('TAUD-class')
             for row in d.get('rows',[]):
                 u='TAUD-'+row['study'];r=row['status']
+                if row['study']=='SL-D29' and base.PUBLIC.joinpath('TAUD-class.json').is_file():
+                    checked=read(base.PUBLIC/'TAUD-class.json').get('aggregate',{}).get('later_control_reviews',{}).get('SL-D29')
+                    if checked:
+                        state,why=closure('TAUD-class',checked['reason'])
+                        rows.append(('TAUD · '+row['form'],u,state,why))
+                        continue
                 if r in ('sealed; listed only','complete controls; skip'):state,why=closure('TAUD-class',r+'. '+row['control_evidence'])
                 elif r=='reader required':state,why='blocked','ToMpathy. The reader must supply pleasantness for this specific source.'
                 elif r=='existing group tables only':state,why='blocked','Sounding Line. Verify whether the released group tables supply this control.'

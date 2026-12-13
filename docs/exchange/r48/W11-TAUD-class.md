@@ -21,7 +21,7 @@ Sounding Line green rows: 74 (983 Sounding Line records).
 | SL-D12-accept / B / audit required | 1 | 1 registered row | — | Descriptive |
 | SL-D17 / B / audit required | 1 | 1 registered row | — | Descriptive |
 | SL-D20 / C / reader required | 1 | 1 registered row | — | Descriptive |
-| SL-D29 / B / audit required | 1 | 1 registered row | — | Descriptive |
+| SL-D29 / B / complete controls; skip | 1 | 1 registered row | — | Descriptive |
 | SL-D33 / D / audit required | 1 | 1 registered row | — | Descriptive |
 | SL-D38 / D / audit required | 1 | 1 registered row | — | Descriptive |
 | SL-EV1 / D / audit required | 1 | 1 registered row | — | Descriptive |
@@ -94,7 +94,7 @@ Sounding Line green rows: 74 (983 Sounding Line records).
 
 </details>
 
-**Verdict — audit roster classified.** 26 within-person effects, 22 between-person comparisons, seven readings of text and 19 acts or choices. Three sealed rows are listed only. The earlier trait-routing control satisfies the registered check. The original measurements and row-by-row decisions are in the dated record.
+**Verdict — audit roster classified.** 26 within-person effects, 22 between-person comparisons, seven readings of text and 19 acts or choices. Three sealed rows are listed only. The earlier trait-routing control satisfies the registered check. The original measurements and row-by-row decisions are in the dated record. The original D29 stopped-word count analysis already dealt even-session means across the 53 writers 2,000 times. The dated record preserves the opening classification and this subsequent control review.
 
 **Limit.** This is an inventory. Each audit tests its original quantity separately. For the seven text readings one is also sealed.
 

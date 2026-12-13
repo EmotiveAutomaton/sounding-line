@@ -34,6 +34,18 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-SL-EV1':
+        from . import week11_topup_audit_departure
+        return week11_topup_audit_departure.design()
+    if u=='TAUD-SL-D38':
+        from . import week11_topup_audit_corrections
+        return week11_topup_audit_corrections.design()
+    if u=='TAUD-SL-D33':
+        from . import week11_topup_audit_words
+        return week11_topup_audit_words.design()
+    if u=='TAUD-SL-D17':
+        from . import week11_topup_audit_pauses
+        return week11_topup_audit_pauses.design()
     if u=='TAUD-SL-D12-accept':
         from . import week11_topup_audit_people
         return week11_topup_audit_people.design(u)
@@ -54,6 +66,18 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-SL-EV1':
+        from . import week11_topup_audit_departure
+        return week11_topup_audit_departure.run(unit,d)
+    if unit=='TAUD-SL-D38':
+        from . import week11_topup_audit_corrections
+        return week11_topup_audit_corrections.run(unit,d)
+    if unit=='TAUD-SL-D33':
+        from . import week11_topup_audit_words
+        return week11_topup_audit_words.run(unit,d)
+    if unit=='TAUD-SL-D17':
+        from . import week11_topup_audit_pauses
+        return week11_topup_audit_pauses.run(unit,d)
     if unit=='TAUD-SL-D12-accept':
         from . import week11_topup_audit_people
         return week11_topup_audit_people.run(unit,d,mode)

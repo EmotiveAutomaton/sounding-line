@@ -18,6 +18,9 @@ def eligible(r):
 
 
 def design(u):
+    if u=='T23-dial-0057':
+        from . import week11_topup_dial
+        return week11_topup_dial.design()
     diary=u.split('-')[-1]
     if diary not in ('0056','0057') or u!='T23-drift-'+diary:raise ValueError(u)
     parent=ROOT/('T21-'+diary)/'execute_SUMMARY.json'
@@ -32,6 +35,9 @@ def fixture():
 
 
 def run(u,d,mode):
+    if u=='T23-dial-0057':
+        from . import week11_topup_dial
+        return week11_topup_dial.run(u,d)
     k=u[-4:];source=read(ROOT/('T21-'+k)/'execute_SUMMARY.json')
     if not eligible(source):raise ValueError('Closed branch')
     panel=source['panels']['all-features'];m=source['margins']['m_drop']

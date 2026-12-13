@@ -2957,12 +2957,21 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T21-0057](../../docs/exchange/r48/W11-T21-0057.md) | personal-weight comparisons filed |
 | [S15-W11-T21-bind](../../docs/exchange/r48/W11-T21-bind.md) | binding filed |
 | [S15-W11-T21-cal-0056](../../docs/exchange/r48/W11-T21-cal-0056.md) | source calibration filed |
+| [S15-W11-T21-cal-0056-int-enthusiastic](../../docs/exchange/r48/W11-T21-cal-0056-int-enthusiastic.md) | source calibration filed |
+| [S15-W11-T21-cal-0056-int-proud](../../docs/exchange/r48/W11-T21-cal-0056-int-proud.md) | source calibration filed |
+| [S15-W11-T21-cal-0056-int-relaxed](../../docs/exchange/r48/W11-T21-cal-0056-int-relaxed.md) | source calibration filed |
+| [S15-W11-T21-cal-0056-int-success](../../docs/exchange/r48/W11-T21-cal-0056-int-success.md) | source calibration filed |
 | [S15-W11-T21-cal-0057](../../docs/exchange/r48/W11-T21-cal-0057.md) | source calibration filed |
+| [S15-W11-T21-cal-0057-int-enthusiastic](../../docs/exchange/r48/W11-T21-cal-0057-int-enthusiastic.md) | source calibration filed |
 | [S15-W11-T21-cal-0057-int-proud](../../docs/exchange/r48/W11-T21-cal-0057-int-proud.md) | source calibration filed |
+| [S15-W11-T21-cal-0057-int-relaxed](../../docs/exchange/r48/W11-T21-cal-0057-int-relaxed.md) | source calibration filed |
 | [S15-W11-T21-cal-0057-int-success](../../docs/exchange/r48/W11-T21-cal-0057-int-success.md) | source calibration filed |
+| [S15-W11-T21-feelings-0056](../../docs/exchange/r48/W11-T21-feelings-0056.md) | joint feeling comparisons filed |
+| [S15-W11-T21-feelings-0057](../../docs/exchange/r48/W11-T21-feelings-0057.md) | joint feeling comparisons filed |
 | [S15-W11-T21-feelings-list-0056](../../docs/exchange/r48/W11-T21-feelings-list-0056.md) | feeling roster filed |
 | [S15-W11-T21-feelings-list-0057](../../docs/exchange/r48/W11-T21-feelings-list-0057.md) | feeling roster filed |
 | [S15-W11-T21-strata-0057](../../docs/exchange/r48/W11-T21-strata-0057.md) | interaction-count strata described |
+| [S15-W11-T23-dial-0057](../../docs/exchange/r48/W11-T23-dial-0057.md) | could not say |
 | [S15-W11-T23-drift-0056](../../docs/exchange/r48/W11-T23-drift-0056.md) | could not say |
 | [S15-W11-T23-drift-0057](../../docs/exchange/r48/W11-T23-drift-0057.md) | met |
 | [S15-W11-T23-facets-bind](../../docs/exchange/r48/W11-T23-facets-bind.md) | binding filed |
@@ -2980,15 +2989,26 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T42-grain](../../docs/exchange/r48/W11-T42-grain.md) | description |
 | [S15-W11-T43-bind](../../docs/exchange/r48/W11-T43-bind.md) | binding filed |
 | [S15-W11-T51-bind](../../docs/exchange/r48/W11-T51-bind.md) | binding filed |
+| [S15-W11-T51-forms-cal](../../docs/exchange/r48/W11-T51-forms-cal.md) | could not say |
 | [S15-W11-T52-list](../../docs/exchange/r48/W11-T52-list.md) | binding filed |
 | [S15-W11-T71-bind](../../docs/exchange/r48/W11-T71-bind.md) | binding filed |
+| [S15-W11-T72](../../docs/exchange/r48/W11-T72.md) | could not say |
+| [S15-W11-T72-cal](../../docs/exchange/r48/W11-T72-cal.md) | source calibration filed |
+| [S15-W11-T73](../../docs/exchange/r48/W11-T73.md) | missed |
+| [S15-W11-T73-cal](../../docs/exchange/r48/W11-T73-cal.md) | source calibration filed |
+| [S15-W11-T74](../../docs/exchange/r48/W11-T74.md) | could not say |
 | [S15-W11-T81-0057](../../docs/exchange/r48/W11-T81-0057.md) | trait comparisons filed |
 | [S15-W11-T81-bind-0056](../../docs/exchange/r48/W11-T81-bind-0056.md) | binding filed |
 | [S15-W11-T81-cal-0057](../../docs/exchange/r48/W11-T81-cal-0057.md) | source calibration filed |
+| [S15-W11-T81-feelings-0057](../../docs/exchange/r48/W11-T81-feelings-0057.md) | trait comparisons filed |
 | [S15-W11-T91-bind](../../docs/exchange/r48/W11-T91-bind.md) | binding filed |
 | [S15-W11-T92-export](../../docs/exchange/r48/W11-T92-export.md) | roster verified |
 | [S15-W11-TAUD-SL-D11](../../docs/exchange/r48/W11-TAUD-SL-D11.md) | could not say |
 | [S15-W11-TAUD-SL-D12-accept](../../docs/exchange/r48/W11-TAUD-SL-D12-accept.md) | could not say |
+| [S15-W11-TAUD-SL-D17](../../docs/exchange/r48/W11-TAUD-SL-D17.md) | could not say |
+| [S15-W11-TAUD-SL-D33](../../docs/exchange/r48/W11-TAUD-SL-D33.md) | could not say |
+| [S15-W11-TAUD-SL-D38](../../docs/exchange/r48/W11-TAUD-SL-D38.md) | could not say |
+| [S15-W11-TAUD-SL-EV1](../../docs/exchange/r48/W11-TAUD-SL-EV1.md) | could not say |
 | [S15-W11-TAUD-class](../../docs/exchange/r48/W11-TAUD-class.md) | audit roster classified |
 | [S15-W11-TRC1-bind](../../docs/exchange/r48/W11-TRC1-bind.md) | binding filed |
 | [S15-W11-TRC1-levels](../../docs/exchange/r48/W11-TRC1-levels.md) | descriptive trait comparisons |

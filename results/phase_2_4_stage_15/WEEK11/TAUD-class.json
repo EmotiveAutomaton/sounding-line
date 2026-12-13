@@ -690,7 +690,16 @@
         "study": "W10-OWN1-all-heldback-b2"
       }
     ],
-    "unit": "TAUD-class"
+    "unit": "TAUD-class",
+    "later_control_reviews": {
+      "SL-D29": {
+        "disposition": "complete controls; skip",
+        "reason": "The original D29 stopped-word count analysis already dealt even-session means across the 53 writers 2,000 times.",
+        "source": "results/phase_2_4_stage_15/DRIVE/D29.json",
+        "terminal_sha256": "ed0e03086e84756ed6c448f55e0a99815ce89ec8f7c5e1866ab888f57955da43",
+        "original_deals": 2000
+      }
+    }
   },
   "source_class": "P"
 }

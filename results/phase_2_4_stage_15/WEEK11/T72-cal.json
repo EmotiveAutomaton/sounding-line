@@ -1,0 +1,52 @@
+{
+  "unit": "T72-cal",
+  "attempt": "T72-cal",
+  "completed": "2026-12-13T02:35:09.698036+00:00",
+  "terminal_sha256": "e6aec73f692bfbf570214380ccf789b79de580d4ea500f53e8f2af19ea7b350a",
+  "cost_cpu_seconds": 74.75,
+  "aggregate": {
+    "bootstrap_per_world": 300,
+    "cells": {
+      "ABOVE_ONLY": {
+        "band_met": 30,
+        "mean_distance": -0.01339877210334375,
+        "peak_beyond_margin": 0,
+        "upper_width_80": 0.035418487389133536,
+        "worlds": 100
+      },
+      "BAND": {
+        "band_met": 91,
+        "mean_distance": -0.026328996801307503,
+        "peak_beyond_margin": 0,
+        "upper_width_80": 0.0482342082392375,
+        "worlds": 100
+      },
+      "BAND0": {
+        "band_met": 2,
+        "mean_distance": -0.0003868320542871443,
+        "peak_beyond_margin": 0,
+        "upper_width_80": 0.026061260238065292,
+        "worlds": 100
+      },
+      "DIMRET": {
+        "band_met": 0,
+        "mean_distance": -0.00046311933630830874,
+        "peak_beyond_margin": 0,
+        "upper_width_80": 0.023170522333262368,
+        "worlds": 100
+      },
+      "SCALE": {
+        "band_met": 0,
+        "mean_distance": -4.950024981915835e-06,
+        "peak_beyond_margin": 0,
+        "upper_width_80": 0.022707380097223052,
+        "worlds": 100
+      }
+    },
+    "dates": 8263,
+    "margin": 0.03,
+    "people": 542,
+    "unit": "T72-cal"
+  },
+  "source_class": "P"
+}
