@@ -97161,6 +97161,22 @@ Do the blind revision pairs reconstruct the historical balanced roster?
 
 All 616 event positions matched both archived arms across 86 authors. Matched revision events = 616. The original author roster was exposed in earlier work. This handoff establishes file integrity only. [Method and released figures](docs/exchange/r48/W11-T92-export.md).
 
+### S15-W11-TAUD-S15-W6-LD1-0056-20261120
+
+Does company change how failure relates to shame compared with sadness?
+
+**Method.** Replayed the registered difference between two logistic interaction coefficients. Shuffled the paired feelings 200 times within person while keeping failure and company fixed. The original participant bootstrap supplies the interval.
+
+Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band. 0056 / company.O.ashamed_minus_sad / observed contrast = -0.17015795073795706 [-0.27690938697186934, -0.07106320333586418]. The feelings and success rating share a prompt. The reference preserves paired feelings within people. No matched source-sized null simulation was identified for this operator. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LD1-0056-20261120.md).
+
+### S15-W11-TAUD-S15-W6-LD3-0057-20261120
+
+Do solitary activity and feeling contrasts survive shuffling ratings within each person?
+
+**Method.** Refitted the original LD3 operator on each of 200 whole-feeling-vector shuffles within person and missingness pattern. Each table row retains its registered complete-case roster and original interval.
+
+Both primary contrasts fall outside their respective pointwise shuffle bands, in opposite directions. The intellectual-activity contrast is positive and the overwhelmed contrast is negative. The other 112 coefficients are descriptive. Without a matched null simulation the audit remains undecided. 0057 / contrast/intellectual_enthusiastic_minus_relaxed / observed contrast = 0.05394276159568011 [0.029456528407169842, 0.07751863170414375]. The shuffle retains each person’s response distribution. References are pointwise, and no matched source-sized simulation supplies an audit margin. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md).
+
 ### S15-W11-TAUD-SL-B2
 
 Does the refusal difference persist at matched scenario positions and visit sizes?

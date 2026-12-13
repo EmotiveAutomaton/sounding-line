@@ -13456,5 +13456,39 @@
     "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
     "headline": "c / c / observed contrast",
     "status": "within-person timing control"
+  },
+  "W11-TAUD-S15-W6-LD3-0057-20261120": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-S15-W6-LD3-0057-20261120.json",
+    "short": "Do solitary activity and feeling contrasts survive shuffling ratings within each person?",
+    "class": "P",
+    "question": "Do solitary activity and feeling contrasts survive shuffling ratings within each person?",
+    "prediction": "Preserve the joint feeling vector and change its pairing with events inside each person.",
+    "source": "OpenESM 0057, qualified LD3 solitary-activity prompts.",
+    "sample": "The original eligible respondent and occasion counts are given for each registered contrast.",
+    "method": "Refitted the original LD3 operator on each of 200 whole-feeling-vector shuffles within person and missingness pattern. Each table row retains its registered complete-case roster and original interval.",
+    "verdict": "could not say",
+    "basis": "Both primary contrasts fall outside their respective pointwise shuffle bands, in opposite directions. The intellectual-activity contrast is positive and the overwhelmed contrast is negative. The other 112 coefficients are descriptive. Without a matched null simulation the audit remains undecided.",
+    "limit": "The shuffle retains each person’s response distribution. References are pointwise, and no matched source-sized simulation supplies an audit margin.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "0057 / contrast/intellectual_enthusiastic_minus_relaxed / observed contrast",
+    "status": "within-person timing control"
+  },
+  "W11-TAUD-S15-W6-LD1-0056-20261120": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-S15-W6-LD1-0056-20261120.json",
+    "short": "Does company change how failure relates to shame compared with sadness?",
+    "class": "P",
+    "question": "Does company change how failure relates to shame compared with sadness?",
+    "prediction": "Preserve the joint feeling vector and change its pairing with events inside each person.",
+    "source": "OpenESM 0056, original LD1 paired diary ratings.",
+    "sample": "The registered occurrence contrast uses the same eligible prompts for shame and sadness.",
+    "method": "Replayed the registered difference between two logistic interaction coefficients. Shuffled the paired feelings 200 times within person while keeping failure and company fixed. The original participant bootstrap supplies the interval.",
+    "verdict": "could not say",
+    "basis": "Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.",
+    "limit": "The feelings and success rating share a prompt. The reference preserves paired feelings within people. No matched source-sized null simulation was identified for this operator.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "0056 / company.O.ashamed_minus_sad / observed contrast",
+    "status": "within-person timing control"
   }
 }

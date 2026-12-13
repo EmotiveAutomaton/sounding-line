@@ -176,7 +176,7 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u.startswith('TAUD-SL-ES1') or u=='TAUD-S15-W6-LD3-0057-20261120':
+    elif u.startswith('TAUD-SL-ES1') or u=='TAUD-S15-W6-LD1-0056-20261120' or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
         public=s;rows=[]
         for panel in s['panels']:
             name=panel['panel']+' / '+panel['contrast']
@@ -190,11 +190,17 @@ def file_one(u):
         method='Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.'
         v=s['reading'];basis='Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.'
         limit=s['limit'];headline=rows[0]['quantity'];status='within-person timing control'
-        if u=='TAUD-S15-W6-LD3-0057-20261120':
+        if u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
             source='OpenESM 0057, qualified LD3 solitary-activity prompts.'
             sample='The original eligible respondent and occasion counts are given for each registered contrast.'
-            q='How do the original solitary activity and feeling contrasts compare with a shuffle inside each person?'
+            basis='Both primary contrasts fall outside their respective pointwise shuffle bands, in opposite directions. The intellectual-activity contrast is positive and the overwhelmed contrast is negative. The other 112 coefficients are descriptive. Without a matched null simulation the audit remains undecided.'
+            q='Do solitary activity and feeling contrasts survive shuffling ratings within each person?'
             method='Refitted the original LD3 operator on each of 200 whole-feeling-vector shuffles within person and missingness pattern. Each table row retains its registered complete-case roster and original interval.'
+        if u=='TAUD-S15-W6-LD1-0056-20261120':
+            source='OpenESM 0056, original LD1 paired diary ratings.'
+            sample='The registered occurrence contrast uses the same eligible prompts for shame and sadness.'
+            q='Does company change how failure relates to shame compared with sadness?'
+            method='Replayed the registered difference between two logistic interaction coefficients. Shuffled the paired feelings 200 times within person while keeping failure and company fixed. The original participant bootstrap supplies the interval.'
     elif u=='TAUD-SL-IN13A':
         public=s
         rows=[]
@@ -582,10 +588,14 @@ def file_one(u):
     spec=dict(question=q,prediction=pred,source=source,sample=sample,method=method,verdict=v,
               basis=basis,limit=limit,withheld='Public group summaries. Source rows and individual fits stay on the workstation.',
               headline=headline,status=status)
-    canonical={'T81-feelings-0057-order1':'T81-feelings-0057','TAUD-SL-B2-reader1':'TAUD-SL-B2'}
+    canonical={'TAUD-S15-W6-LD3-0057-20261120-repair1':'TAUD-S15-W6-LD3-0057-20261120','T81-feelings-0057-order1':'T81-feelings-0057','TAUD-SL-B2-reader1':'TAUD-SL-B2'}
     name=canonical.get(u,u.replace('-calendar1-','-'))
     if name!=u:
         rec['unit']=name
+        if u=='TAUD-S15-W6-LD3-0057-20261120-repair1':
+            predecessor=read(base.RAW/name/'COST.json')['charged_cpu_seconds']
+            rec['attempt_costs_cpu_seconds']={name:predecessor,u:rec['cost_cpu_seconds']}
+            rec['total_cost_cpu_seconds']=predecessor+rec['cost_cpu_seconds']
         if card=='T81':
             spec['method']+=' The corrected fit verifies each stored weight vector against its named outcome before linking traits.'
     base.register(name,rows,rec,spec);return True

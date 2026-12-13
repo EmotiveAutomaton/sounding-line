@@ -91,6 +91,7 @@ def roster(asof,plan,published):
     def status(u):
         if filed(u):return 'landed',source_link(u)
         actual='T81-feelings-0057-order1' if u=='T81-feelings-0057' else (u+'-repair1' if u in REPAIRS else u)
+        if u=='TAUD-S15-W6-LD3-0057-20261120' and (STATE/'reviews'/(u+'-repair1.json')).is_file():actual=u+'-repair1'
         if u=='TAUD-SL-B2' and (STATE/'reviews/TAUD-SL-B2-reader1.json').is_file():
             actual='TAUD-SL-B2-reader1'
         if u.startswith('T52-') and u[-4:].isdigit():

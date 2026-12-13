@@ -14,6 +14,7 @@ from . import week6_ld3_v1 as ld3, week6_ld_runtime_v1 as runtime
 from . import week6_ld12_common_v1 as source, week11_topup_taud as audit, week11_topup_worlds as worlds
 
 UNIT='TAUD-S15-W6-LD3-0057-20261120'
+REPAIR=UNIT+'-repair1'
 OLD=audit.ROOT.parent/'drive-week6-20261115/LD3-rows-0057-full-20261120'
 
 
@@ -32,7 +33,42 @@ def moved_indices(n,groups,rng):
     return idx
 
 
+def panel_record(key, row):
+    people, rows = row['people'], row['rows']
+    if type(people) is not int or type(rows) is not int or not 0 < people <= rows:
+        raise ValueError('Invalid LD3 panel support: '+key)
+    if 'eligible_people' in row or 'eligible_prompts' in row:
+        if (row.get('eligible_people'), row.get('eligible_prompts')) != (people, rows):
+            raise ValueError('Conflicting LD3 panel support: '+key)
+    interval=row['interval']
+    if len(interval)!=2 or interval[0]>interval[1] or not np.isfinite([*interval,row['estimate']]).all():
+        raise ValueError('Invalid LD3 estimate or interval: '+key)
+    return dict(panel='0057', contrast=key, estimate=row['estimate'], interval=interval,
+                people=people, occasions=rows)
+
+
+def failed_attempt(pins):
+    old=audit.ROOT/UNIT
+    cost=read(old/'COST.json')
+    if (read(old/'FAILED.json')['unit']!=UNIT or read(old/'AUDIT_PROGRESS.json')['completed_deals']!=200
+            or cost['reservation_sha256']!=filehash(old/'RESERVATION.json')
+            or read(old/'EXECUTE_JOB_USAGE.json')['cpu_seconds']!=cost['charged_cpu_seconds']
+            or not 0<cost['charged_cpu_seconds']<7200):
+        raise ValueError('Unverified LD3 predecessor')
+    for name in ('FAILED.json','COST.json','RESERVATION.json','AUDIT_PROGRESS.json','EXECUTE_JOB_USAGE.json','LOCAL_REVIEW.json'):
+        pins[old/name]=filehash(old/name)
+    return cost['charged_cpu_seconds']
+
+
 def fixture():
+    toy=dict(people=3,rows=9,estimate=0.,interval=[-.1,.1])
+    ordinary=panel_record('table',toy)
+    primary=panel_record('primary',dict(toy,eligible_people=3,eligible_prompts=9))
+    assert (ordinary['people'],ordinary['occasions'])==(primary['people'],primary['occasions'])==(3,9)
+    for bad in (dict(toy,eligible_people=3),dict(toy,eligible_people=4,eligible_prompts=9)):
+        try: panel_record('mismatch',bad)
+        except ValueError: pass
+        else: raise ValueError('Failed conflicting-count fixture')
     ids=np.repeat(np.arange(2),10)
     ratings=np.column_stack((np.arange(20,dtype=float),np.arange(20)+4.))
     ratings[4:7,0]=np.nan
@@ -43,7 +79,7 @@ def fixture():
 
 
 def design(unit):
-    if unit!=UNIT:raise ValueError(unit)
+    if unit!=REPAIR:raise ValueError(unit)
     fixture();terminal=read(OLD/'COMPLETE.json');plan=read(OLD/'PLAN.json')
     if not terminal['fresh_process_verified'] or terminal['status']!='COMPLETE':
         raise ValueError('Original LD3 fit unverified')
@@ -54,8 +90,11 @@ def design(unit):
     for path,digest in plan['pins'].items():
         if Path(path).name.startswith(('week6_ld','week6_lattice')) and path.endswith('.py'):
             pins[Path(path)]=digest
+    prior=read(OLD/'output/execute/ENGINE_RESULT.json')['metrics']
+    for key,row in prior.items():panel_record(key,row)
+    cap=int(7200-failed_attempt(pins))
     return dict(source='OpenESM 0057 original solitary-activity panel and frozen LD3 estimates',
-                peak=2.5,cap=7200,operations=['execute'],requires=['TAUD-class'],inputs=[*pins,Path(__file__)],expected=pins)
+                peak=2.5,cap=cap,operations=['execute'],requires=['TAUD-class'],inputs=[*pins,Path(__file__)],expected=pins)
 
 
 def run(unit,d):
@@ -75,6 +114,7 @@ def run(unit,d):
         return ld3.evaluate(prepared,None,lambda:None)
     prior=read(OLD/'output/execute/ENGINE_RESULT.json')['metrics']
     keys=sorted(prior)
+    panels=[panel_record(k,prior[k]) for k in keys]
     observed=fit(np.arange(len(y)))
     if set(observed)!=set(keys) or not np.allclose([observed[k] for k in keys],[prior[k]['estimate'] for k in keys],atol=1e-9,rtol=0):
         raise ValueError('A frozen LD3 contrast or table entry did not replay')
@@ -86,10 +126,6 @@ def run(unit,d):
         atomic(d/'AUDIT_PROGRESS.json',dict(at=now(),completed_deals=i+1,target=200))
     if not np.isfinite(bank).all():raise ValueError('Undefined permutation fit')
     bands=np.quantile(bank,[.025,.975],axis=0).T
-    panels=[]
-    for k,band in zip(keys,bands):
-        row=prior[k]
-        panels.append(dict(panel='0057',contrast=k,estimate=row['estimate'],interval=row['interval'],null95=band,
-                           people=row['eligible_people'],occasions=row['eligible_prompts']))
+    for panel,band in zip(panels,bands,strict=True):panel['null95']=band
     worlds.summary(d,unit,panels=panels,deals=200,reading='could not say',
                    limit='The shuffle retains each person’s response distribution. References are pointwise, and no matched source-sized simulation supplies an audit margin.')

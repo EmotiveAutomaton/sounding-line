@@ -3026,6 +3026,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T91-rank-0056](../../docs/exchange/r48/W11-T91-rank-0056.md) | met |
 | [S15-W11-T91-rank-0057](../../docs/exchange/r48/W11-T91-rank-0057.md) | met |
 | [S15-W11-T92-export](../../docs/exchange/r48/W11-T92-export.md) | roster verified |
+| [S15-W11-TAUD-S15-W6-LD1-0056-20261120](../../docs/exchange/r48/W11-TAUD-S15-W6-LD1-0056-20261120.md) | could not say |
+| [S15-W11-TAUD-S15-W6-LD3-0057-20261120](../../docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md) | could not say |
 | [S15-W11-TAUD-SL-B2](../../docs/exchange/r48/W11-TAUD-SL-B2.md) | could not say |
 | [S15-W11-TAUD-SL-CA5r](../../docs/exchange/r48/W11-TAUD-SL-CA5r.md) | could not say |
 | [S15-W11-TAUD-SL-D11](../../docs/exchange/r48/W11-TAUD-SL-D11.md) | could not say |

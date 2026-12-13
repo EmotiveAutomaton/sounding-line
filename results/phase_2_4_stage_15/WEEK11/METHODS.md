@@ -1546,6 +1546,22 @@ Reconstructed the seeded balanced roster, matched every author and purpose to bo
 
 [Report and table](../../../docs/exchange/r48/W11-T92-export.md) · [Dated return](T92-export.json)
 
+### S15-W11-TAUD-S15-W6-LD1-0056-20261120
+
+Does company change how failure relates to shame compared with sadness? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.
+
+Replayed the registered difference between two logistic interaction coefficients. Shuffled the paired feelings 200 times within person while keeping failure and company fixed. The original participant bootstrap supplies the interval. The feelings and success rating share a prompt. The reference preserves paired feelings within people. No matched source-sized null simulation was identified for this operator.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LD1-0056-20261120.md) · [Dated return](TAUD-S15-W6-LD1-0056-20261120.json)
+
+### S15-W11-TAUD-S15-W6-LD3-0057-20261120
+
+Do solitary activity and feeling contrasts survive shuffling ratings within each person? Both primary contrasts fall outside their respective pointwise shuffle bands, in opposite directions. The intellectual-activity contrast is positive and the overwhelmed contrast is negative. The other 112 coefficients are descriptive. Without a matched null simulation the audit remains undecided.
+
+Refitted the original LD3 operator on each of 200 whole-feeling-vector shuffles within person and missingness pattern. Each table row retains its registered complete-case roster and original interval. The shuffle retains each person’s response distribution. References are pointwise, and no matched source-sized simulation supplies an audit margin.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md) · [Dated return](TAUD-S15-W6-LD3-0057-20261120.json)
+
 ### S15-W11-TAUD-SL-B2
 
 Does the refusal difference persist at matched scenario positions and visit sizes? No made world for this position- and visit-size-matched contrast.

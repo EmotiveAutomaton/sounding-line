@@ -165,3 +165,9 @@ Block 64 used the local Gear 2 lane for the commissioned IN13A audit. The runner
 ### December 13 · Six interaction controls and the solitary-activity audit
 
 Block 65 finished all six ES1 controls for diaries 0057 and 0056. Every original contrast matched before shuffling. Each registered panel has 200 within-person reference draws, the original participant interval and its own eligible roster. The six attempts charged 100.20312 CPU-seconds together. The 0057 table retains 84 separate coefficients. Block 66 qualified the next dated audit, LD3 on diary 0057. [Current roster and individual reports](../../../docs/exchange/WEEK11_RETURN.md).
+
+### December 13 · Solitary-activity audit recovery
+
+Block 66 completed 200 within-person shuffles on diary 0057 and failed while assembling the table. The two primary contrasts had additional count fields absent from the 112 descriptive rows. Only a progress counter survived. The failure charged 203.859375 CPU-seconds. Block 67 checked both count formats and replayed the same seeds under the remaining allowance. The retry charged 198.703125 CPU-seconds, for 402.5625 total. All 114 original estimates reproduced. Both primary estimates lie outside their pointwise shuffle references. The audit remains undecided without a matched source-sized simulation. [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md). Block 68 qualified the next registered audit of failure, shame and sadness on diary 0056.
+
+Block 68 completed the 0056 audit on 327 people and 29,512 eligible prompts. The original difference in occurrence slopes reproduced before all 200 paired within-person shuffles. It fell below the lower shuffle reference. The source does not separate unequal answer noise from the proposed explanation, and no matched source-sized simulation supplies an audit margin. [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-LD1-0056-20261120.md).
