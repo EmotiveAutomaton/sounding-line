@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T17:49:18.206701+00:00",
+  "as_of": "2026-12-13T19:02:11.326211+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -35,13 +35,13 @@
     "op_split.py: selftest ok",
     "op_thirds.py: selftest ok"
   ],
-  "used_sealed_calls": 4,
+  "used_sealed_calls": 6,
   "available_sealed_calls": 2,
-  "block": 61,
-  "next_block_deadline": "2026-12-13T23:33:05.021328+00:00",
-  "next_owner_deadline": "2026-12-13T23:33:05.021338+00:00",
-  "settled_cpu_seconds": 330702.48,
-  "idle_slot_hours": 531.53,
+  "block": 62,
+  "next_block_deadline": "2026-12-14T00:55:44.802946+00:00",
+  "next_owner_deadline": "2026-12-14T00:55:44.802953+00:00",
+  "settled_cpu_seconds": 333302.48,
+  "idle_slot_hours": 540.03,
   "roster_dry": true,
   "roster_dry_at": "2026-12-13T17:33:18.367946+00:00",
   "units": [
@@ -794,6 +794,18 @@
       "unit": "WK11T-closing-table",
       "state": "blocked",
       "evidence": "Sounding Line. Due Saturday December 19 at 04:00 UTC, Friday December 18 at 20:00 Pacific."
+    },
+    {
+      "row": "IS27",
+      "unit": "IS27-rehearsal",
+      "state": "blocked",
+      "evidence": "Sounding Line. [Local report and table](r48/W11-IS27-rehearsal.md) prepared. Publication and remote verification are pending."
+    },
+    {
+      "row": "IS27",
+      "unit": "IS27-research",
+      "state": "blocked",
+      "evidence": "Sounding Line. [Local report and table](r48/W11-IS27-research.md) prepared. Publication and remote verification are pending."
     }
   ],
   "conditional": [
@@ -840,7 +852,7 @@
     {
       "unit": "Week 10 lines 2.1, 2.7 and 3.2",
       "state": "blocked",
-      "evidence": "For 2.1, diary 0061 lacks a count of people nearby and a rating of willingness to help. For 2.7, MIDUS pairs household income with self-ranked community standing within respondent (wave 2 B1STINC1/B1SE3, wave 3 C1STINC/C1SE3). A curator addendum must commission the sealed row. For 3.2, an admitted second source must link an earlier trait score to daily stressors for the same people. The restricted route also requires the curator’s acceptance of its terms."
+      "evidence": "For 2.1, diary 0061 lacks a count of people nearby and a rating of willingness to help. For 2.7, MIDUS pairs household income with self-ranked community standing within respondent (wave 2 B1STINC1/B1SE3, wave 3 C1STINC/C1SE3). The [December 13 amendment](../design/stage-15/week11/LINE_2_7_2026-12-13.md) commissioned IS27; its two units are listed above. For 3.2, an admitted second source must link an earlier trait score to daily stressors for the same people. The restricted route also requires the curator’s acceptance of its terms."
     },
     {
       "unit": "SHP5, SAD1b, NKY1b, WWR1 and FAD3",
@@ -848,6 +860,7 @@
       "evidence": "SHP5 awaits the exporter’s missing-value convention for 17 HCP fields. SAD1b and NKY1b await the stored BWR2A response, skip and missing codes. WWR1 and FAD3 await the provider’s rule for repeated platform IDs."
     }
   ],
+  "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
   "ready_state_since": "2026-12-13T17:33:18.367946+00:00",
@@ -856,9 +869,9 @@
     "active_reservations": 2,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 56.30170440673828,
-      "commit_headroom_GiB": 43.51325607299805,
-      "disk_free_GiB": 635.7014198303223
+      "ram_available_GiB": 51.56601333618164,
+      "commit_headroom_GiB": 34.88405227661133,
+      "disk_free_GiB": 635.7013053894043
     }
   },
   "topup_units": [
@@ -1866,7 +1879,7 @@
     },
     {
       "row": "Carried",
-      "unit": "STR2 second diary, KIN1, 2.1, 2.7, 3.2, SHP5, SAD1b, NKY1b, WWR1 and FAD3",
+      "unit": "STR2 second diary, KIN1, 2.1, 3.2, SHP5, SAD1b, NKY1b, WWR1 and FAD3",
       "state": "blocked",
       "evidence": "The archive, providers and curator retain the individual source and admission dependencies named in the Round 42 roster."
     }

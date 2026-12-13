@@ -3,7 +3,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from runners.stage14.common import read, filehash
-from runners.drive.cards import week11_topup_gear as gear
+from runners.drive.cards import week11_income_gear as gear
 from tools import week11_reports as base, week11_queue as queue
 
 STATE=base.STATE
@@ -29,7 +29,7 @@ EXTERNAL={
  'Co-writing pause and rejection markers':'Archive. The marker definitions and a pleasantness word list are missing.',
  'Question-site persistence':'Archive. The held parse lacks reputation, acceptance and view counts.',
  'Settling-point simulations':'Theory and Research / curator. The proposed worlds require a simulation-repository sheet.',
- 'STR2 second diary, KIN1, 2.1, 2.7, 3.2, SHP5, SAD1b, NKY1b, WWR1 and FAD3':'The archive, providers and curator retain the individual source and admission dependencies named in the Round 42 roster.'}
+ 'STR2 second diary, KIN1, 2.1, 3.2, SHP5, SAD1b, NKY1b, WWR1 and FAD3':'The archive, providers and curator retain the individual source and admission dependencies named in the Round 42 roster.'}
 
 
 def t(s):return datetime.fromisoformat(s)
@@ -177,6 +177,7 @@ def overlay(asof,plan,state,published,previous_text):
     lines=[line,'',f'# Week 11 · Round 43, Block {plan["block"]}','',
         'The December 12 top-up and December 9 sheet share the existing ceiling of 3,700,000 CPU-seconds and eight local CPU slots. The top-up uses the workstation in Gear 2. The original diary shuffle is '+diary+'. The closing table is due December 19 at 04:00 UTC.','',
         '| Pinned addition | SHA-256 |','|---|---|',
+        f'| [Line 2.7 amendment](../design/stage-15/week11/LINE_2_7_2026-12-13.md) | `{gear.INCOME_SHA256}` |',
         f'| [Top-up](../design/stage-15/week11/TOPUP_2026-12-12.md) | `{gear.TOPUP_SHA256}` |',
         f'| [Preflight bundle](../design/stage-15/week11/PREFLIGHT_2026-12-12_SL.zip) | `{gear.TOPUP_BUNDLE_SHA256}` |','',
         'T20 passed five selftests. The held, rank, sort and weights simulators each reproduced their entire reference table exactly. [Qualification](r48/W11-T20-qualify.md).','',
@@ -186,11 +187,11 @@ def overlay(asof,plan,state,published,previous_text):
     lines+=['','The audit ordering, measurements and control decisions for all 74 studies are in the [classification report](r48/W11-TAUD-class.md). The worksheet behind it stays local.','',
             'The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline '+t(plan['deadline']).strftime('%Y-%m-%d %H:%M UTC')+'.','']
     snapshot='\n'.join(lines)
-    state.update(topup_sheet=gear.TOPUP_SHA256,topup_bundle=gear.TOPUP_BUNDLE_SHA256,roster_dry=flag,
+    state.update(income_amendment=gear.INCOME_SHA256,topup_sheet=gear.TOPUP_SHA256,topup_bundle=gear.TOPUP_BUNDLE_SHA256,roster_dry=flag,
                  roster_dry_at=since.isoformat() if flag else None,ready_state_since=since.isoformat(),
                  ready_units=ready,admission=dict(active_reservations=seats,limits=dict(limits),resources=room),
                  topup_units=[dict(row=a,unit=b,state=c,evidence=d) for a,b,c,d in rows])
     # Keep the original sheet's unit-by-unit return, without its superseded
     # opening status. The Round 42 title distinguishes it from the live roster.
-    old=previous_text.split('\n',1)[1].replace('GPU use and demographic columns are outside this sheet.','The Round 42 studies use CPUs. The Round 43 group branch T75 alone may read gender.')
+    old=previous_text.split('\n',1)[1].replace('GPU use and demographic columns are outside this sheet.','The Round 42 studies use CPUs. T75 alone may read gender. The December 13 amendment permits baseline age solely for the historical disclosure check.')
     return snapshot+'\n## December 9 sheet and carried work\n'+old, state

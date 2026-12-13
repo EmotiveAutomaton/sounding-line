@@ -394,6 +394,22 @@ Split by the SHA-256 hash of the provider person key and carry all that person's
 
 [Report and table](../../../docs/exchange/r48/W11-HLF3-LAT2-0076-want-other-people-person-bound.md) · [Dated return](HLF3-LAT2-0076-want-other-people-person-bound.json)
 
+### S15-W11-IS27-rehearsal
+
+Does household income track self-rated community standing in MIDUS waves 2 and 3? The target-image run recovered both planted directions in both invented populations.
+
+Spearman correlations use average ranks, 2,000 whole-family bootstrap draws and 200 family-size-matched income-profile shuffles. Higher recoded ladder values mean higher community standing. The installed selector checks distinct people and historical intersections inside the seal. Household income is top-coded, community standing is self-rated, and the two populations overlap. The comparison cannot establish that income buys respect.
+
+[Report and table](../../../docs/exchange/r48/W11-IS27-rehearsal.md) · [Dated return](IS27-rehearsal.json)
+
+### S15-W11-IS27-research
+
+Does household income track self-rated community standing in MIDUS waves 2 and 3? The in-seal entry returned native code 12 before any output table reached the outer gate. Neither roster has a released estimate or analytical count.
+
+Spearman correlations use average ranks, 2,000 whole-family bootstrap draws and 200 family-size-matched income-profile shuffles. Higher recoded ladder values mean higher community standing. The installed selector checks distinct people and historical intersections inside the seal. Household income is top-coded, community standing is self-rated, and the two populations overlap. The comparison cannot establish that income buys respect.
+
+[Report and table](../../../docs/exchange/r48/W11-IS27-research.md) · [Dated return](IS27-research.json)
+
 ### S15-W11-LAT2-cells-0010
 
 How does baseline Neuroticism relate to the registered momentary marks? The registered reading is the five associations with intervals and reliability corrections.

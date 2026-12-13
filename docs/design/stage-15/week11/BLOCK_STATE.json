@@ -12953,15 +12953,150 @@
       "plan_sha256": "94963eea7d2a1a461115f8b6d27efb4224b79fa07c8b91352024ef27b198ea70",
       "held": {},
       "sealed": []
+    },
+    "62": {
+      "armed": "2026-12-13T18:55:44.802946+00:00",
+      "block": 62,
+      "deadline": "2026-12-14T00:55:44.802946+00:00",
+      "filler_dependency": "TAUD-class requires the exact Round 43 results-table edition before an audit can start.",
+      "named_filler": "TAUD",
+      "units": [
+        {
+          "cap_cpu_seconds": 600,
+          "card": "IS27",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week11_spark.ps1",
+            "-Unit",
+            "IS27-rehearsal"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/IS27-rehearsal",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W11-IS27-rehearsal.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/IS27-rehearsal.json",
+          "review_sha256": "975a16ff139a740ddfa5aca3aa0a2b4d656bbdb91a8e2438cffbd66a34cff6f6",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "IS27-rehearsal",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-IS27-rehearsal.md"
+        },
+        {
+          "cap_cpu_seconds": 2000,
+          "card": "IS27",
+          "command": [
+            "powershell.exe",
+            "-NoProfile",
+            "-File",
+            "tools/week11_spark.ps1",
+            "-Unit",
+            "IS27-research"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/IS27-research",
+          "expected_on_success": [
+            "SUBMITTED.json",
+            "EXIT.json",
+            "gated-return/comparisons.csv",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "Spark",
+          "needs": [
+            "IS27-rehearsal"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W11-IS27-research.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/IS27-research.json",
+          "review_sha256": "1fcb9a7f8b5c62c97e2aec71a49b5a93f6f4b5b0cd2f0a1d98cc6a632768d51d",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "IS27-research",
+          "state": "failed",
+          "expected_report": "docs/exchange/r48/W11-IS27-research.md"
+        },
+        {
+          "cap_cpu_seconds": 69352,
+          "card": "SET5S",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "SET5S",
+            "SET5S-0057-resume1",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/SET5S-0057-resume1",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/SET5S-0057-resume1.json",
+          "review_sha256": "ce7b55a3e60c39f16e73c288e89a71d84798b83d4a7ac910e286b623f8146e32",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "SET5S-0057-resume1",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-SET5S-0057-resume1.md"
+        }
+      ],
+      "plan_sha256": "4cd14e6578b05322aa522bd501ff0201a572bb47a07b8ce106323a15ef452cfb",
+      "held": {},
+      "sealed": [
+        {
+          "unit": "IS27-rehearsal",
+          "state": "complete",
+          "elapsed_seconds": 1.8405924998223782,
+          "launcher_exit": 0,
+          "native_exit": 0,
+          "released": [
+            "comparisons.csv"
+          ]
+        },
+        {
+          "unit": "IS27-research",
+          "state": "failed",
+          "elapsed_seconds": 3.0517144999466836,
+          "launcher_exit": 4,
+          "native_exit": 12,
+          "released": []
+        }
+      ]
     }
   },
-  "as_of": "2026-12-13T17:49:18.206701+00:00",
+  "as_of": "2026-12-13T19:02:11.326211+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
     "GEN2": 1829.546875,
     "GEN3": 41.75,
     "HLF3": 725.6875,
+    "IS27": 2600.0,
     "LAT2": 55.484375,
     "MNP2": 22433.96875,
     "NUL12": 7177.578125,
@@ -13000,6 +13135,7 @@
     "GEN2": 1829.546875,
     "GEN3": 41.75,
     "HLF3": 725.6875,
+    "IS27": 0.0,
     "LAT2": 55.484375,
     "MNP2": 433.96875,
     "NUL12": 7177.578125,
@@ -13036,11 +13172,11 @@
     "SET5S-0057-resume1": 69352
   },
   "ceiling": 3700000,
-  "sealed_calls_used": 4,
+  "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 36762.57262813333,
-  "week11_slot_minutes_since_open": 4870.794649383334,
+  "nominal_slot_minutes_since_open": 37345.65522946666,
+  "week11_slot_minutes_since_open": 4943.863795250002,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

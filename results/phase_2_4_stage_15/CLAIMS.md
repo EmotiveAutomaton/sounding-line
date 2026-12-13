@@ -2882,6 +2882,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-HLF3-LAT2-0076-fidgety-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0076-fidgety-person-bound.md) | 0 descriptive below support floor. 1 descriptive below support floor |
 | [S15-W11-HLF3-LAT2-0076-pa-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0076-pa-person-bound.md) | 0 descriptive below support floor. 1 descriptive below support floor |
 | [S15-W11-HLF3-LAT2-0076-want-other-people-person-bound](../../docs/exchange/r48/W11-HLF3-LAT2-0076-want-other-people-person-bound.md) | 0 descriptive below support floor. 1 descriptive below support floor |
+| [S15-W11-IS27-rehearsal](../../docs/exchange/r48/W11-IS27-rehearsal.md) | constructed rehearsal passed |
+| [S15-W11-IS27-research](../../docs/exchange/r48/W11-IS27-research.md) | withheld |
 | [S15-W11-LAT2-cells-0010](../../docs/exchange/r48/W11-LAT2-cells-0010.md) | Descriptive trait table |
 | [S15-W11-LAT2-cells-0056](../../docs/exchange/r48/W11-LAT2-cells-0056.md) | Descriptive trait table |
 | [S15-W11-LAT2-census](../../docs/exchange/r48/W11-LAT2-census.md) | Source census |

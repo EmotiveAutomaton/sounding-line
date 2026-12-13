@@ -29,7 +29,7 @@ def remote(cmd):
 
 def verified_target(q):
     target=q.get('target_fixture')
-    if q['card'] in gear.SEALED_CALLS and q.get('invocation_kind')=='research' and not target:
+    if (q['card'] in gear.SEALED_CALLS or q['card']=='IS27') and q.get('invocation_kind')=='research' and not target:
         raise ValueError('The trait pilot needs its target-image rehearsal')
     if not target:
         return
@@ -60,9 +60,12 @@ def launch(unit):
     review=STATE/'reviews'/(unit+'.json')
     q=read(review)
     card,alias,job=q['card'],q['source'],'w11-'+unit.lower()
-    if q['unit']!=unit or card not in gear.CARDS or not re.fullmatch('[a-zA-Z0-9-]+',alias):
+    if q['unit']!=unit or (card not in gear.CARDS and card!='IS27') or not re.fullmatch('[a-zA-Z0-9-]+',alias):
         raise ValueError('Invalid review')
-    if (card not in gear.SEALED_CALLS or alias != ('sm-family-fixture-v2' if q['invocation_kind']=='rehearsal' else 'midus-m2-joined')):
+    from runners.drive.cards import week11_income_gear as amended
+    active = amended if card == 'IS27' else gear
+    original = 'midus-m1m2m3-surveys' if card=='IS27' else 'midus-m2-joined'
+    if (card not in active.SEALED_CALLS or alias != ('sm-family-fixture-v2' if q['invocation_kind']=='rehearsal' else original)):
         raise ValueError('Sealed source not registered for this invocation')
     verified_target(q)
     d=gear.ROOT/unit
@@ -86,7 +89,7 @@ def launch(unit):
     pins=q['pins']|{str(review):filehash(review)}
     if pins[str(entry)]!=filehash(entry) or not q['fixture_gate_passed']:
         raise ValueError('Entry lacks a matching rehearsal')
-    with gear.admit(d,card=card,source=alias,requested=cap,peak=.5,sealed=True,pins=pins,
+    with active.admit(d,card=card,source=alias,requested=cap,peak=.5,sealed=True,pins=pins,
                     invocation_kind=q.get('invocation_kind')):
         try:
             dest='/home/agent/sealed-jobs/'+job

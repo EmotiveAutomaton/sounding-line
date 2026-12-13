@@ -95948,6 +95948,22 @@ Does the person_bound reading for want_other_people recur in both participant ha
 
 Read person_bound at 0.45 separately for every eligible panel. Below-floor panels supply a description. 0 / contributing people = 85. The setting is the mode of the most recent interaction. The feeling rating describes the prompt. Preserve that timing distinction. These checks reuse the original respondents. [Method and released figures](docs/exchange/r48/W11-HLF3-LAT2-0076-want-other-people-person-bound.md).
 
+### S15-W11-IS27-rehearsal
+
+Does household income track self-rated community standing in MIDUS waves 2 and 3?
+
+**Method.** Spearman correlations use average ranks, 2,000 whole-family bootstrap draws and 200 family-size-matched income-profile shuffles. Higher recoded ladder values mean higher community standing. The installed selector checks distinct people and historical intersections inside the seal.
+
+The target-image run recovered both planted directions in both invented populations. Matched panel / wave 2 / rank correlation = 1.0 [1.0, 1.0]. Household income is top-coded, community standing is self-rated, and the two populations overlap. The comparison cannot establish that income buys respect. [Method and released figures](docs/exchange/r48/W11-IS27-rehearsal.md).
+
+### S15-W11-IS27-research
+
+Does household income track self-rated community standing in MIDUS waves 2 and 3?
+
+**Method.** Spearman correlations use average ranks, 2,000 whole-family bootstrap draws and 200 family-size-matched income-profile shuffles. Higher recoded ladder values mean higher community standing. The installed selector checks distinct people and historical intersections inside the seal.
+
+The in-seal entry returned native code 12 before any output table reached the outer gate. Neither roster has a released estimate or analytical count. Household income is top-coded, community standing is self-rated, and the two populations overlap. The comparison cannot establish that income buys respect. [Method and released figures](docs/exchange/r48/W11-IS27-research.md).
+
 ### S15-W11-LAT2-cells-0010
 
 How does baseline Neuroticism relate to the registered momentary marks?

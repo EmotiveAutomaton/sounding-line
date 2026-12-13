@@ -12,7 +12,7 @@ SUPPORT=gear.REPO/'runners/drive/cards/week6_sealed_support_v1.py'
 RELEASE=LIB/'week6-sm-science/independent_release.py'
 
 
-def package(study, modules, config, cpu_limit, fixture=False, standalone=()):
+def package(study, modules, config, cpu_limit, fixture=False, standalone=(), drain=None):
     if study not in modules or not 0<cpu_limit<=20000:
         raise ValueError('Missing entry or invalid CPU limit')
     contents={str(p.relative_to(gear.REPO)).replace('\\','/'):p.read_bytes() for p in modules}
@@ -47,7 +47,7 @@ if os.name=='posix':
     hard=resource.getrlimit(resource.RLIMIT_CPU)[1]
     cap={cpu_limit} if hard==resource.RLIM_INFINITY else min(hard,{cpu_limit})
     resource.setrlimit(resource.RLIMIT_CPU,(cap,cap))
-    seconds_left=int({int(gear.DRAIN.timestamp())}-time.time())
+    seconds_left=int({int((drain or gear.DRAIN).timestamp())}-time.time())
     if seconds_left<=0: sys.exit(20)
     signal.alarm(min(21600,seconds_left))
 {start}

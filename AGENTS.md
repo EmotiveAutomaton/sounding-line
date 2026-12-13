@@ -65,7 +65,7 @@ qualified-event primaries from the separately labelled all-report preflight
 reference. New runtime admission requires its own verified transition. No
 theory text changes merely on packet arrival. Wake policy remains unchanged.
 
-**Current sheet: Week 11, `docs/design/stage-15/week11/SHEET_2026-12-09.md` (Round 42) and `docs/design/stage-15/week11/TOPUP_2026-12-12.md` (Round 43, amendments HJ to HM). Wake when the listed block finishes, at six hours, or at a registered interrupt.**
+**Current sheet: Week 11, `docs/design/stage-15/week11/SHEET_2026-12-09.md` (Round 42) and `docs/design/stage-15/week11/TOPUP_2026-12-12.md` (Round 43, amendments HJ to HM), with the [December 13 line 2.7 amendment](docs/design/stage-15/week11/LINE_2_7_2026-12-13.md). Wake when the listed block finishes, at six hours, or at a registered interrupt.**
 
 Historical Week 5 packet. Its sections 2 and 4 add table-card admission, packet fixtures,
 the activation log and a fixed review order with three explicitly commissioned

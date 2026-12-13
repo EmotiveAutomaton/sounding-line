@@ -16,7 +16,7 @@ for variable in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','NUM
 os.environ['CUDA_VISIBLE_DEVICES'] = ''
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from runners.drive.cards import week11_topup_gear as gear
+from runners.drive.cards import week11_income_gear as gear
 from runners.drive.cards.batch_runtime_v8 import measured_child, job_cpu
 from runners.stage14.common import read, freeze, atomic, filehash, now
 from runners.stage9.process_identity import native_identity

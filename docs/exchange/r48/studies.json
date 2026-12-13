@@ -13286,5 +13286,39 @@
     "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
     "headline": "Negative-emotion intensity SD per inventory point",
     "status": "released aggregates"
+  },
+  "W11-IS27-rehearsal": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/IS27-rehearsal.json",
+    "short": "Does household income track self-rated community standing in MIDUS waves 2 and 3?",
+    "class": "S",
+    "question": "Does household income track self-rated community standing in MIDUS waves 2 and 3?",
+    "prediction": "Higher household income is expected to accompany higher self-rated standing within each wave. This is a descriptive association.",
+    "source": "Invented original-format surveys on the Spark fixture mount.",
+    "sample": "Both fixture rosters are constructed.",
+    "method": "Spearman correlations use average ranks, 2,000 whole-family bootstrap draws and 200 family-size-matched income-profile shuffles. Higher recoded ladder values mean higher community standing. The installed selector checks distinct people and historical intersections inside the seal.",
+    "verdict": "constructed rehearsal passed",
+    "basis": "The target-image run recovered both planted directions in both invented populations.",
+    "limit": "Household income is top-coded, community standing is self-rated, and the two populations overlap. The comparison cannot establish that income buys respect.",
+    "withheld": "Only group statistics from the selected form left the job.",
+    "headline": "Matched panel / wave 2 / rank correlation",
+    "status": "invented aggregates"
+  },
+  "W11-IS27-research": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/IS27-research.json",
+    "short": "Does household income track self-rated community standing in MIDUS waves 2 and 3?",
+    "class": "S",
+    "question": "Does household income track self-rated community standing in MIDUS waves 2 and 3?",
+    "prediction": "Higher household income is expected to accompany higher self-rated standing within each wave. This is a descriptive association.",
+    "source": "MIDUS 2 (ICPSR 4652) and MIDUS 3 (ICPSR 36346) main surveys, class S. MIDUS and ICPSR permit non-identifying aggregate reporting under the retained terms.",
+    "sample": "The matched original panel and its previously released marital-loss subgroup were requested. Counts are reported only with a released estimate.",
+    "method": "Spearman correlations use average ranks, 2,000 whole-family bootstrap draws and 200 family-size-matched income-profile shuffles. Higher recoded ladder values mean higher community standing. The installed selector checks distinct people and historical intersections inside the seal.",
+    "verdict": "withheld",
+    "basis": "The in-seal entry returned native code 12 before any output table reached the outer gate. Neither roster has a released estimate or analytical count.",
+    "limit": "Household income is top-coded, community standing is self-rated, and the two populations overlap. The comparison cannot establish that income buys respect.",
+    "withheld": "Release requires the registered measurement and historical membership protections to clear the installed disclosure procedure. The exit identifies neither a failing group nor a numerical result.",
+    "headline": null,
+    "status": "withheld"
   }
 }

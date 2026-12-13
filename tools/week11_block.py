@@ -51,7 +51,7 @@ def pin(number,names,fillers):
         deadline=min(deadline,queue.gear.FINAL)
         plan=dict(block=number,armed=armed.isoformat(),deadline=deadline.isoformat(),
                   units=[item(u,False,number) for u in names]+[item(u,True,number) for u in fillers])
-        if any(i['card'] in queue.gear.TOPUP_CARDS for i in plan['units']):
+        if any(i['card'] in queue.gear.TOPUP_CARDS or i['card']=='IS27' for i in plan['units']):
             plan['named_filler']='TAUD'
             plan['filler_dependency']=('See the listed audit reviews.' if any(u.startswith('TAUD-') for u in names+fillers)
                 else 'TAUD-class requires the exact Round 43 results-table edition before an audit can start.')

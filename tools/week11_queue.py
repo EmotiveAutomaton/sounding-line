@@ -11,7 +11,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from runners.drive.cards import week11_topup_gear as gear
+from runners.drive.cards import week11_income_gear as gear
 from runners.stage14.common import atomic, freeze, read, filehash, now
 from runners.stage9.process_identity import native_identity, is_same_live_process
 

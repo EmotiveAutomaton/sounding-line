@@ -22,6 +22,14 @@ This supersedes the commit prerequisite in amendments K and Q and older packets.
 Keep source capsules, all costs, full write-through, native ownership, privacy,
 campaign dates and ceilings unchanged. Historical pinned records stay intact.
 
+## Result-driven follow-ups · December 13, 2026
+
+At each completed study, check whether a replication, competing explanation, sensitivity check or exploratory comparison could change the reading. When it could, the curator authorizes the operator to register it immediately, build its fixture and queue it for the next eligible slot. A follow-up can itself motivate another study. Close the branch when the answer would add no material information.
+
+Before inspecting follow-up outcomes, record the parent result, the question, why the answer matters, the source and population, the comparison, its interpretation and the expected cost. Label a question prompted by observed results as exploratory. Keep the parent's original result and count the new work separately. If an ordinary row, family or campaign allocation is too small, record and apply the smallest justified increase in the active gear and ledger before dispatch. The operator owns those decisions without another routine approval. Source terms, release checks, host ownership and explicit restrictions on paid work, hardware, deadlines or a particular study still apply.
+
+At the next return, give the parent and follow-up IDs, the allowance change, actual cost, result or active worker, and what would make another follow-up worthwhile.
+
 ## Scheduled wakes and resuming a queue
 
 Use this same contract on a scheduled, completion-driven or manual wake. From the workspace parent the repository is `sounding-line/`. Load its `AGENTS.md`, this skill and the active packet and amendments. Read the compact queue, cost ledger and unacknowledged receipts first. Run `python tools/grind_coverage.py` for actionable roster entries. Follow the project’s startup and theory-reading rules before interpreting evidence.

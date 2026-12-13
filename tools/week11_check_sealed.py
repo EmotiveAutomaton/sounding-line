@@ -1,5 +1,12 @@
 """Known-answer check of the aggregated 805-person constructed fixture."""
 def planted(card,rows):
+    if card == 'IS27':
+        assert len(rows)==4
+        for r,(roster,w,n) in zip(rows,[(1,2,400),(1,3,400),(2,2,160),(2,3,160)],strict=True):
+            sign=1 if w==2 else -1
+            if (int(r['roster']),int(r['wave']),int(r['n']))!=(roster,w,n) or any(abs(float(r[k])-sign)>1e-8 for k in ('estimate','lower','upper')):
+                raise ValueError('Invented income and standing comparison differs')
+        return
     if card not in {'MNP2','TRS1'} or not rows or any(int(r['n'])<11 for r in rows):
         raise ValueError('Invalid fixture or group size')
     by={int(r['cell']):r for r in rows}
