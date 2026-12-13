@@ -88,6 +88,8 @@ def roster(asof,plan,published):
     def status(u):
         if filed(u):return 'landed',source_link(u)
         actual='T81-feelings-0057-order1' if u=='T81-feelings-0057' else (u+'-repair1' if u in REPAIRS else u)
+        if u=='TAUD-SL-B2' and (STATE/'reviews/TAUD-SL-B2-reader1.json').is_file():
+            actual='TAUD-SL-B2-reader1'
         if u.startswith('T52-') and u[-4:].isdigit():
             prefix,source=u.rsplit('-',1)
             retry=prefix+'-calendar1-'+source
@@ -160,7 +162,8 @@ def overlay(asof,plan,state,published,previous_text):
     line=f'The local ready list has been {"empty" if flag else "nonempty"} since {since:%Y-%m-%d %H:%M} UTC.'
     if ready:line+=f' {len(ready)} qualified unit'+('s await' if len(ready)!=1 else ' awaits')+' a start.'
     else:line+=' Running units are counted separately below.'
-    own='SET5S-0057';reserved=read(RAW/own/'RESERVATION.json')
+    own='SET5S-0057-resume1' if (RAW/'SET5S-0057-resume1/RESERVATION.json').exists() else 'SET5S-0057'
+    reserved=read(RAW/own/'RESERVATION.json')
     diary='complete' if (RAW/own/'COMPLETE.json').exists() else 'running' if queue.is_same_live_process(reserved['native']) else 'needs inspection'
     limits=defaultdict(list)
     for u in ready:

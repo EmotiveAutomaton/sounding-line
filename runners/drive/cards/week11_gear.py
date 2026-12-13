@@ -115,7 +115,13 @@ def admit(directory, *, card, source, requested, peak, sealed, pins, invocation_
             for path, digest in pins.items():
                 if filehash(path) != digest:
                     raise ValueError('Reviewed input changed: ' + str(path))
-            total, rows, calls = balance()
+            if card == 'SET5S' and directory.name == 'SET5S-0057-resume1':
+                from . import week11_topup_gear as current
+                if pins.get(str(current.TOPUP)) != current.TOPUP_SHA256:
+                    raise ValueError('Missing current continuation authority')
+                total, rows, calls = current.balance()
+            else:
+                total, rows, calls = balance()
             if total + requested > CEILING or rows.get(card, 0) + requested > ROW_LIMITS[card]:
                 raise RuntimeError('Week 11 CPU allowance exhausted')
             if sealed and calls >= SEALED_LIMIT:

@@ -1,0 +1,46 @@
+{
+  "unit": "TAUD-SL-IN1",
+  "attempt": "TAUD-SL-IN1",
+  "completed": "2026-12-13T11:48:14.274279+00:00",
+  "terminal_sha256": "dbbe52f8dfa0e97b9587c6a3f57dd1d95f465b3e2d7759ff885c1e26fa8770d1",
+  "cost_cpu_seconds": 2.0625,
+  "aggregate": {
+    "deals": 200,
+    "excess": 0.10101967260660492,
+    "limit": "Both ratings came from the same writer on the same form. Only repeat writers inform the within-writer comparison. Prompt rosters without another donor stay fixed.",
+    "movable": 1272,
+    "null95": [
+      -0.010906198475509703,
+      0.07023191583585027
+    ],
+    "original": {
+      "ci95": [
+        0.13251685791039908,
+        0.20884080670160873
+      ],
+      "effect": 0.17125158844245553
+    },
+    "people": 1322,
+    "reading": "could not say",
+    "reports": 2190,
+    "strata": 86,
+    "unit": "TAUD-SL-IN1",
+    "within": {
+      "clusters": 460,
+      "draws": 2000,
+      "estimate": [
+        0.10162522344982955
+      ],
+      "interval": [
+        [
+          0.04265729984539735,
+          0.15974798941137278
+        ]
+      ],
+      "rows": 1328,
+      "status": "ok"
+    },
+    "world": "No made world for this whole-writer reassignment of the four original prompts."
+  },
+  "source_class": "P"
+}

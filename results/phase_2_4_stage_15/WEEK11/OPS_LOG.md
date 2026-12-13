@@ -135,3 +135,11 @@ The watcher delivered Block 56’s six-hour deadline on its first attempt. At th
 The ready list had been empty since 04:55 UTC. It became nonempty at 11:10 UTC when the next four controls qualified. Block 57 carries the original diary and four local audits, in order. B2 checks refusal rates after matching the position and number of decisions in a visit. Elapsed visit time is unavailable. IN1 reassigns whole-writer intensity profiles and checks the same ratings within repeat writers. SP1 and SP2 check respondent-key coverage on the original thermal-comfort rosters before dealing profiles.
 
 At admission the workstation had 43.2 GiB of available physical memory and 11.2 GiB of commit headroom. The least demanding new unit required 24.8 GiB under the shared launch rule. Both occupied slots belonged to live workers. The dispatcher continues to check the qualified units as headroom changes. The six-hour block ends at 17:10 UTC.
+
+### December 13 · Block 58
+
+The original B2 archive pass stopped in pandas before it could scan the choices. Its compressed member did not support the file operation the reader requested. The attempt charged 11 CPU-seconds and produced no estimate. The repaired reader passed a compressed-file fixture and resumed the same registered comparison in a fresh attempt. By 15:01 UTC it had read four million source rows.
+
+The diary shuffle had stopped at 11:47 UTC when Windows commit headroom fell to 5.41 GiB, below the 6 GiB worker floor. Its settled charge was 230647.328125 CPU-seconds. The continuation authenticated the original 182-draw checkpoint and the original numeric data and instrument, rechecked the current source and reporting catalogues, and resumed with a cap of 69,352 CPU-seconds. Each remaining permutation uses its original draw number and seed. Original failure receipts and costs remain in the ledger. The live diary and B2 workers held separate local slots, alongside the live companion job.
+
+The IN1, SP1 and SP2 audit reports accompany this return. The three controls are inconclusive at their registered scope. The [Week 11 return](../../../docs/exchange/WEEK11_RETURN.md) records the next block deadline.

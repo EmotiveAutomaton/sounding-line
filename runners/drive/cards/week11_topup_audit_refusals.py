@@ -11,6 +11,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import csv
 import gzip
+import io
 import json
 import sqlite3
 import tarfile
@@ -85,6 +86,20 @@ def matched(records, rng):
     return total, exposure, mask, bad_positions
 
 
+def frames(archive):
+    # pandas checks seekability even when consuming the member in chunks.
+    with tarfile.open(archive, 'r:gz') as container:
+        member = next(iter(container))
+        if not member.isfile() or not member.name.lower().endswith('.csv'):
+            raise ValueError('Expected the original CSV')
+        with container.extractfile(member) as stream:
+            header = next(csv.reader([stream.readline().decode('utf-8-sig')]))
+            if any('time' in col.lower() or 'date' in col.lower() for col in header):
+                raise ValueError('An elapsed-clock candidate requires a new source review')
+            yield from pd.read_csv(stream, names=header, usecols=[*moral.COLUMNS,'ScenarioOrder'],
+                                   keep_default_na=False, dtype=str, chunksize=100000)
+
+
 def fixture():
     db = sqlite3.connect(':memory:')
     try:
@@ -92,7 +107,15 @@ def fixture():
         frame = pd.DataFrame([['r','s','v','0','1','Pets','Species','Species',1],
                               ['r','s','v','1','0','Humans','Species','Species',2]],
                              columns=[*moral.COLUMNS,'ScenarioOrder'])
-        add_frame(db, frame)
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp)/'fixture.tar.gz'
+            contents = frame.to_csv(index=False).encode()
+            with tarfile.open(path, 'w:gz') as archive:
+                member = tarfile.TarInfo('fixture.csv')
+                member.size = len(contents)
+                archive.addfile(member, io.BytesIO(contents))
+            projected, = frames(path)
+            add_frame(db, projected)
         rows = list(order_counts(db))
         assert rows == [('v',1,-1,'Species',1,0,1)]
     finally:
@@ -138,21 +161,12 @@ def run(unit, directory):
             db.execute('PRAGMA temp_store=FILE')
             db.execute("PRAGMA temp_store_directory='" + work.replace("'", "''") + "'")
             db.execute(CREATE)
-            with tarfile.open(archive, 'r|gz') as container:
-                member = next(iter(container))
-                if not member.isfile() or not member.name.lower().endswith('.csv'):
-                    raise ValueError('Expected the original CSV')
-                with container.extractfile(member) as stream:
-                    header = next(csv.reader([stream.readline().decode('utf-8-sig')]))
-                    if any('time' in col.lower() or 'date' in col.lower() for col in header):
-                        raise ValueError('An elapsed-clock candidate requires a new source review')
-                    for frame in pd.read_csv(stream, names=header, usecols=[*moral.COLUMNS,'ScenarioOrder'],
-                                             keep_default_na=False, dtype=str, chunksize=100000):
-                        add_frame(db,frame)
-                        db.commit()
-                        total_rows += len(frame)
-                        if total_rows % 1000000 == 0:
-                            atomic(directory/'POSITION_PROGRESS.json',dict(at=now(),rows=total_rows))
+            for frame in frames(archive):
+                add_frame(db,frame)
+                db.commit()
+                total_rows += len(frame)
+                if total_rows % 1000000 == 0:
+                    atomic(directory/'POSITION_PROGRESS.json',dict(at=now(),rows=total_rows))
             if total_rows != census['rows']:
                 raise ValueError('Incomplete source traversal')
             grouped = groupby(order_counts(db), key=lambda row: row[0])

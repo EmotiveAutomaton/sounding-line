@@ -97201,6 +97201,14 @@ Does engine departure predict longer pauses when word position is held fixed?
 
 The session fixed effects already absorb full session length and count. No source-sized null world for the position-adjusted fit was verified. Adjusted coefficient = 0.0722750710407921 [0.05920692661153351, 0.08601944251123536]. Only scored words that survived to the final text enter this comparison. A longer pause can reflect several activities. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-EV1.md).
 
+### S15-W11-TAUD-SL-IN1
+
+Do writers report stronger feelings when their appraisals match the prompted emotion?
+
+**Method.** Reproduced the original adjusted slope and reassigned entire intensity profiles 200 times among writers with identical prompt rosters. Centered ratings and controls within repeat writers for a second fit with a 2,000-draw writer bootstrap.
+
+No made world for this whole-writer reassignment of the four original prompts. Standardized trigger-fit slope = 0.17125158844245553 [0.13251685791039908, 0.20884080670160873]. Both ratings came from the same writer on the same form. Only repeat writers inform the within-writer comparison. Prompt rosters without another donor stay fixed. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-IN1.md).
+
 ### S15-W11-TAUD-SL-PMAP-rhythm
 
 Does typing rhythm identify writers better than handling after accounting for chance matches?
@@ -97224,6 +97232,22 @@ Does personal word surprise still predict pauses after controlling for session p
 **Method.** Reproduced the original joint own-history, donor-history and crowd-conflict fit. Refit it on the same word onsets with three additional session controls. The interval resamples whole writers 2,000 times.
 
 No bundled null world matches the joint S6 model with these three session controls. Adjusted coefficient = 0.03373381743315321 [0.017821675419600093, 0.05062938209238263]. Full duration and total word count are known after the session. The logged association cannot establish deliberation. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-S6.md).
+
+### S15-W11-TAUD-SL-SP1
+
+Does neutral temperature track outdoor weather differently across cooling types after respondent reassignment?
+
+**Method.** Reproduced the original building estimate and checked respondent coverage within its contributing cooling groups. Repeated respondents keep their score profiles in record-key order. Reassignment requires donors in the same building with the same number of reports.
+
+No made world for the whole-respondent control on this building statistic. The supported roster cannot supply the registered whole-respondent reassignment. Neutral-temperature response to outdoor temperature, naturally ventilated minus air-conditioned = 0.30496884470607777 [0.24107110697501058, 0.3708500662415716]. Missing or ambiguous respondent codes reduce the eligible buildings. The source measures temperature and sensation in occupied buildings. Cooling type also reflects differences in exposure and control. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-SP1.md).
+
+### S15-W11-TAUD-SL-SP2
+
+Does sensation change more per degree in air-conditioned buildings after respondent reassignment?
+
+**Method.** Reproduced the original building estimate and checked respondent coverage within its contributing cooling groups. Repeated respondents keep their score profiles in record-key order. Reassignment requires donors in the same building with the same number of reports.
+
+No made world for the whole-respondent control on this building statistic. Sensation per degree, air-conditioned minus naturally ventilated = 0.15204718004135803 [0.06874469613450146, 0.2115100913857242]. Missing or ambiguous respondent codes reduce the eligible buildings. The source measures temperature and sensation in occupied buildings. Cooling type also reflects differences in exposure and control. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-SP2.md).
 
 ### S15-W11-TAUD-SL-V2
 

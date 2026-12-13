@@ -27,6 +27,8 @@ MODULES = {name:'week11_'+name.lower() for name in gear.CARDS}
 
 
 def study(name, unit):
+    if name == 'SET5S' and unit == 'SET5S-0057-resume1':
+        return importlib.import_module('runners.drive.cards.week11_set5s_resume')
     if name in {'GEN2', 'PSL1'} or (name=='SEN3' and unit.startswith('SEN3-GEN2-')):
         return importlib.import_module('runners.drive.cards.week11_game')
     if unit.endswith('-bind') and name in {'TRC1','RGE1','ANG1','STR2'}:

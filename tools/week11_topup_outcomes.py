@@ -176,7 +176,7 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u=='TAUD-SL-B2':
+    elif u in ('TAUD-SL-B2','TAUD-SL-B2-reader1'):
         public=s;v=s['reading'];basis=s['world'];limit=s['limit']
         source='Awad et al. (2018), Moral Machine, original CC BY all-session choice release.'
         q='Does the refusal difference persist at matched scenario positions and visit sizes?'
@@ -485,7 +485,8 @@ def file_one(u):
     spec=dict(question=q,prediction=pred,source=source,sample=sample,method=method,verdict=v,
               basis=basis,limit=limit,withheld='Public group summaries. Source rows and individual fits stay on the workstation.',
               headline=headline,status=status)
-    name='T81-feelings-0057' if u=='T81-feelings-0057-order1' else u.replace('-calendar1-','-')
+    canonical={'T81-feelings-0057-order1':'T81-feelings-0057','TAUD-SL-B2-reader1':'TAUD-SL-B2'}
+    name=canonical.get(u,u.replace('-calendar1-','-'))
     if name!=u:
         rec['unit']=name
         if card=='T81':

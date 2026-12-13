@@ -107,6 +107,8 @@ def render():
         if census_units and u.startswith('LAT2-pooled-') and not (STATE/'reviews'/(u+'.json')).exists():
             return 'blocked','Sounding Line. Assemble the end-of-lattice table from the filed primary and LAT2 reports. The final trait interpretation also requires the 0056 calibration.'
         actual={'TRC1-bind':'TRC1-bind-clock2','RGE1-bind':'RGE1-bind-answered-h1'}.get(u,u)
+        if u=='SET5S-0057' and (STATE/'reviews/SET5S-0057-resume1.json').is_file():
+            actual='SET5S-0057-resume1'
         if u in specs:return 'blocked','Sounding Line. [Local report and table](r48/W11-'+u+'.md) prepared. Publication and remote verification are pending.'
         d=RAW/actual
         if u in ('RGE1-0062','RGE1-0072') and (d/'COMPLETE.json').is_file() and 'CAL4-'+u not in specs:

@@ -3031,9 +3031,12 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-TAUD-SL-D38](../../docs/exchange/r48/W11-TAUD-SL-D38.md) | could not say |
 | [S15-W11-TAUD-SL-DR1-context](../../docs/exchange/r48/W11-TAUD-SL-DR1-context.md) | could not say |
 | [S15-W11-TAUD-SL-EV1](../../docs/exchange/r48/W11-TAUD-SL-EV1.md) | could not say |
+| [S15-W11-TAUD-SL-IN1](../../docs/exchange/r48/W11-TAUD-SL-IN1.md) | could not say |
 | [S15-W11-TAUD-SL-PMAP-rhythm](../../docs/exchange/r48/W11-TAUD-SL-PMAP-rhythm.md) | could not say |
 | [S15-W11-TAUD-SL-S4b-rel](../../docs/exchange/r48/W11-TAUD-SL-S4b-rel.md) | could not say |
 | [S15-W11-TAUD-SL-S6](../../docs/exchange/r48/W11-TAUD-SL-S6.md) | could not say |
+| [S15-W11-TAUD-SL-SP1](../../docs/exchange/r48/W11-TAUD-SL-SP1.md) | could not say |
+| [S15-W11-TAUD-SL-SP2](../../docs/exchange/r48/W11-TAUD-SL-SP2.md) | could not say |
 | [S15-W11-TAUD-SL-V2](../../docs/exchange/r48/W11-TAUD-SL-V2.md) | could not say |
 | [S15-W11-TAUD-class](../../docs/exchange/r48/W11-TAUD-class.md) | audit roster classified |
 | [S15-W11-TRC1-bind](../../docs/exchange/r48/W11-TRC1-bind.md) | binding filed |

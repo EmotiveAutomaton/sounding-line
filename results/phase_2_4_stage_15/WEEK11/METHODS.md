@@ -1586,6 +1586,14 @@ Reproduced the verified within-session fit before adding log word position. Sess
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-EV1.md) · [Dated return](TAUD-SL-EV1.json)
 
+### S15-W11-TAUD-SL-IN1
+
+Do writers report stronger feelings when their appraisals match the prompted emotion? No made world for this whole-writer reassignment of the four original prompts.
+
+Reproduced the original adjusted slope and reassigned entire intensity profiles 200 times among writers with identical prompt rosters. Centered ratings and controls within repeat writers for a second fit with a 2,000-draw writer bootstrap. Both ratings came from the same writer on the same form. Only repeat writers inform the within-writer comparison. Prompt rosters without another donor stay fixed.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-IN1.md) · [Dated return](TAUD-SL-IN1.json)
+
 ### S15-W11-TAUD-SL-PMAP-rhythm
 
 Does typing rhythm identify writers better than handling after accounting for chance matches? The dealt band preserves complete profiles and ties. No matched source-sized made world was verified.
@@ -1609,6 +1617,22 @@ Does personal word surprise still predict pauses after controlling for session p
 Reproduced the original joint own-history, donor-history and crowd-conflict fit. Refit it on the same word onsets with three additional session controls. The interval resamples whole writers 2,000 times. Full duration and total word count are known after the session. The logged association cannot establish deliberation.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-S6.md) · [Dated return](TAUD-SL-S6.json)
+
+### S15-W11-TAUD-SL-SP1
+
+Does neutral temperature track outdoor weather differently across cooling types after respondent reassignment? No made world for the whole-respondent control on this building statistic. The supported roster cannot supply the registered whole-respondent reassignment.
+
+Reproduced the original building estimate and checked respondent coverage within its contributing cooling groups. Repeated respondents keep their score profiles in record-key order. Reassignment requires donors in the same building with the same number of reports. Missing or ambiguous respondent codes reduce the eligible buildings. The source measures temperature and sensation in occupied buildings. Cooling type also reflects differences in exposure and control.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-SP1.md) · [Dated return](TAUD-SL-SP1.json)
+
+### S15-W11-TAUD-SL-SP2
+
+Does sensation change more per degree in air-conditioned buildings after respondent reassignment? No made world for the whole-respondent control on this building statistic.
+
+Reproduced the original building estimate and checked respondent coverage within its contributing cooling groups. Repeated respondents keep their score profiles in record-key order. Reassignment requires donors in the same building with the same number of reports. Missing or ambiguous respondent codes reduce the eligible buildings. The source measures temperature and sensation in occupied buildings. Cooling type also reflects differences in exposure and control.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-SP2.md) · [Dated return](TAUD-SL-SP2.json)
 
 ### S15-W11-TAUD-SL-V2
 

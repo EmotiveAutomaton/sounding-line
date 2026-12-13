@@ -34,7 +34,7 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
-    if u=='TAUD-SL-B2':
+    if u in ('TAUD-SL-B2','TAUD-SL-B2-reader1'):
         from . import week11_topup_audit_refusals
         return week11_topup_audit_refusals.design()
     if u=='TAUD-SL-IN1':
@@ -93,7 +93,7 @@ def design(u):
 
 
 def run(unit,d,mode):
-    if unit=='TAUD-SL-B2':
+    if unit in ('TAUD-SL-B2','TAUD-SL-B2-reader1'):
         from . import week11_topup_audit_refusals
         return week11_topup_audit_refusals.run(unit,d)
     if unit=='TAUD-SL-IN1':
