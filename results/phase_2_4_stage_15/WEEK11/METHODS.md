@@ -1314,6 +1314,14 @@ Averaged received liking over other people on the provider’s 1–10 scale. Com
 
 [Report and table](../../../docs/exchange/r48/W11-T74.md) · [Dated return](T74.json)
 
+### S15-W11-T75
+
+How do the three dating comparisons read within each recorded gender group? The table gives the estimate, interval and contributor count for each estimable comparison within its own group.
+
+Repeated the warmth, intelligence versus ambition, and received-liking comparisons within rater group. Uncertainty follows the corresponding rater or partner resampling. Each released estimate counts distinct contributors after exclusions. The labels are the two categories in this release. Each quantity describes a group of raters. No between-group difference was registered.
+
+[Report and table](../../../docs/exchange/r48/W11-T75.md) · [Dated return](T75.json)
+
 ### S15-W11-T81-0057
 
 Do baseline traits track the shares of personal weights assigned to Status and Belonging? int_pleasure — could not say at simulated 0.3-link recovery 0.65.
@@ -1409,6 +1417,22 @@ Does engine departure predict longer pauses when word position is held fixed? Th
 Reproduced the verified within-session fit before adding log word position. Session fixed effects absorb full session duration and total counts. The 2,000 bootstrap samples resampled whole writers. Only scored words that survived to the final text enter this comparison. A longer pause can reflect several activities.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-EV1.md) · [Dated return](TAUD-SL-EV1.json)
+
+### S15-W11-TAUD-SL-PMAP-rhythm
+
+Does typing rhythm identify writers better than handling after accounting for chance matches? The dealt band preserves complete profiles and ties. No matched source-sized made world was verified.
+
+Reproduced each writer’s original identification scores for rhythm and handling. Applied the same random reassignment to both sets of complete second-half profiles 200 times and recomputed the accuracy difference. Typing rhythm can reflect the recording device and setting. Both halves come from the same corpus.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-PMAP-rhythm.md) · [Dated return](TAUD-SL-PMAP-rhythm.json)
+
+### S15-W11-TAUD-SL-V2
+
+Do personal forecasts still outperform population forecasts after accounting for three session measures? The two forecasts use the same covariates and held-out writers. No matched null world was verified.
+
+Reconstructed the original difference in half-Brier loss. Adjusted both forecasts for the same three session measures using five whole-writer folds. Estimated uncertainty with 2,000 whole-writer bootstrap samples. Full session length and count are known only after the last decision. The adjusted comparison is retrospective.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-V2.md) · [Dated return](TAUD-SL-V2.json)
 
 ### S15-W11-TAUD-class
 

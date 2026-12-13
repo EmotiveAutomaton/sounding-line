@@ -47,3 +47,22 @@ The [original D29 stopping study](../DRIVE/D29.json) already includes 2,000 rand
 Block 50 opened at 02:41 for the intelligence-minus-ambition comparison and its simulation. The writing audit replayed the corrected-choice D38 study and added session duration, position and count. Block 51 opened at 02:48 for received liking and the engine-departure pause audit. The dating studies through T74 excluded the gender field from their input projection. The provider's dictionary gives a 1–10 scale for received liking. T74 excludes out-of-range entries and reports their count.
 
 The engine confirmed receipt of all 616 blind revision pairs and is waiting for its next available workstation GPU run. Its returned fields remain the prerequisite for T92-meter.
+
+## Block 52 and the diary-calendar repair
+
+Block 52 finished at 03:00 UTC on December 13. T75 repeated the three registered dating comparisons separately in the two categories documented by the release. All 26 reported cells clear the 11-person floor. PMAP verified the original writing profiles before applying 200 whole-profile deals. The forecast audit in the following block used the original probabilities and one held-out fold per writer.
+
+Block 53 opened at 03:12 UTC. All six calibration workers stopped before fitting because the installed dataframe library requires an array-like index for factorization. Their six dependent empirical units were held before admission. The blocked marker and all charges are preserved.
+
+| Diary | Failed (UTC) | CPU-seconds | Failed receipt SHA-256 | CPU receipt SHA-256 |
+|---|---|---:|---|---|
+| 0039 | 03:12:53 | 1.546875 | `06f5d1ee0c8d27d8b311e83e4d2c07e1ff5f978a32e572c3bc27bf265da81969` | `f22602053303db7b2f32952ebfa4e6de8ba3ce224544cb9cd2de8965ecf85007` |
+| 0056 | 03:13:21 | 1.59375 | `d651361f504c9e96a2e71377924ac5910c44883f1e1e527d45d18d6a2fa80a17` | `aaf56f2678881f321473ca6e7d7ca606f6603a597489fa35e933c4244fc2f499` |
+| 0060 | 03:13:29 | 1.390625 | `da4d40b78334a0754d40eb3f1f068308160b7732b2a4142e79151d730d4ad078` | `c36562d3ac679c3aa63b73ddda72e318d069b0ea2f564d40ca1ed91cba94dbf7` |
+| 0062 | 03:13:34 | 1.375 | `ac87bf3ee290752661fccad9504680cb2cbdf118dd566ecfb36259f601adc267` | `d3ca64cacf8688adb7341b21c566b060aa82aafa1641850e85df7257871963f1` |
+| 0064 | 03:13:16 | 1.296875 | `bdd45b49029dca100367df6bfcec726d0e149b08595f451efff9e31287cc40d0` | `7e805d31cefa2d208e30247b5750f23a4e17efbebe7ca08227ce1fe728096f30` |
+| 0072 | 03:13:25 | 1.28125 | `74301265409eac8fc79aa059f013d6df9f3f4d81a81780edaa50e4640dc8e338` | `3105ba6a5ead6f9d1c44b56c958ee7a420998c318f5a40946947369f55139752` |
+
+The replacement fixture passes two separate eight-day runs from one respondent and a third run from another through the same calendar packer used on source data. Each repaired calendar reproduced its original binding counts. Block 54 opened at 03:19 UTC with six independently reviewed calibrations, their six dependent fits, the numeric Jester profile audit and the continuing SET5S-0057 worker. Its scheduled deadline is 09:19 UTC.
+
+The historical DICES run preserved its group summary and item-wise permutation control. A whole-profile deal requires the already-adjusted, paired half-profiles. Reconstructing them from demographic inputs falls outside this audit. The row records that source dependency.

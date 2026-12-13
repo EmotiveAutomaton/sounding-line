@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T02:51:51.048350+00:00",
+  "as_of": "2026-12-13T03:22:14.690222+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,13 +37,13 @@
   ],
   "used_sealed_calls": 4,
   "available_sealed_calls": 2,
-  "block": 51,
-  "next_block_deadline": "2026-12-13T08:48:47.242032+00:00",
-  "next_owner_deadline": "2026-12-13T08:48:47.612496+00:00",
-  "settled_cpu_seconds": 97164.16,
-  "idle_slot_hours": 424.4,
-  "roster_dry": true,
-  "roster_dry_at": "2026-12-13T02:48:56.013759+00:00",
+  "block": 54,
+  "next_block_deadline": "2026-12-13T09:19:58.949150+00:00",
+  "next_owner_deadline": "2026-12-13T09:19:59.410398+00:00",
+  "settled_cpu_seconds": 97186.84,
+  "idle_slot_hours": 427.9,
+  "roster_dry": false,
+  "roster_dry_at": null,
   "units": [
     {
       "row": "GEN2",
@@ -850,15 +850,31 @@
   ],
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-13T02:48:56.013759+00:00",
-  "ready_units": [],
+  "ready_state_since": "2026-12-13T03:15:53.425395+00:00",
+  "ready_units": [
+    "T52-cal-calendar1-0056",
+    "T52-cal-calendar1-0060",
+    "T52-cal-calendar1-0062",
+    "T52-cal-calendar1-0064",
+    "T52-cal-calendar1-0072",
+    "TAUD-SL-CA5r"
+  ],
   "admission": {
-    "active_reservations": 2,
-    "limits": {},
+    "active_reservations": 3,
+    "limits": {
+      "memory": [
+        "T52-cal-calendar1-0056",
+        "T52-cal-calendar1-0060",
+        "T52-cal-calendar1-0062",
+        "T52-cal-calendar1-0064",
+        "T52-cal-calendar1-0072",
+        "TAUD-SL-CA5r"
+      ]
+    },
     "resources": {
-      "ram_available_GiB": 48.65623092651367,
-      "commit_headroom_GiB": 28.969554901123047,
-      "disk_free_GiB": 635.7619743347168
+      "ram_available_GiB": 52.96591567993164,
+      "commit_headroom_GiB": 26.603065490722656,
+      "disk_free_GiB": 635.7536582946777
     }
   },
   "topup_units": [
@@ -919,44 +935,44 @@
     {
       "row": "T21",
       "unit": "T21-feelings-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-feelings-0057](r48/W11-T21-feelings-0057.md)"
+      "state": "landed",
+      "evidence": "[W11-T21-feelings-0057](r48/W11-T21-feelings-0057.md)"
     },
     {
       "row": "T21",
       "unit": "T21-feelings-0056",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-feelings-0056](r48/W11-T21-feelings-0056.md)"
+      "state": "landed",
+      "evidence": "[W11-T21-feelings-0056](r48/W11-T21-feelings-0056.md)"
     },
     {
       "row": "T21",
       "unit": "T21-cal-0056-int-enthusiastic",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-cal-0056-int-enthusiastic](r48/W11-T21-cal-0056-int-enthusiastic.md)"
+      "state": "landed",
+      "evidence": "[W11-T21-cal-0056-int-enthusiastic](r48/W11-T21-cal-0056-int-enthusiastic.md)"
     },
     {
       "row": "T21",
       "unit": "T21-cal-0056-int-proud",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-cal-0056-int-proud](r48/W11-T21-cal-0056-int-proud.md)"
+      "state": "landed",
+      "evidence": "[W11-T21-cal-0056-int-proud](r48/W11-T21-cal-0056-int-proud.md)"
     },
     {
       "row": "T21",
       "unit": "T21-cal-0056-int-relaxed",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-cal-0056-int-relaxed](r48/W11-T21-cal-0056-int-relaxed.md)"
+      "state": "landed",
+      "evidence": "[W11-T21-cal-0056-int-relaxed](r48/W11-T21-cal-0056-int-relaxed.md)"
     },
     {
       "row": "T21",
       "unit": "T21-cal-0056-int-success",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-cal-0056-int-success](r48/W11-T21-cal-0056-int-success.md)"
+      "state": "landed",
+      "evidence": "[W11-T21-cal-0056-int-success](r48/W11-T21-cal-0056-int-success.md)"
     },
     {
       "row": "T21",
       "unit": "T21-cal-0057-int-enthusiastic",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-cal-0057-int-enthusiastic](r48/W11-T21-cal-0057-int-enthusiastic.md)"
+      "state": "landed",
+      "evidence": "[W11-T21-cal-0057-int-enthusiastic](r48/W11-T21-cal-0057-int-enthusiastic.md)"
     },
     {
       "row": "T21",
@@ -967,8 +983,8 @@
     {
       "row": "T21",
       "unit": "T21-cal-0057-int-relaxed",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-cal-0057-int-relaxed](r48/W11-T21-cal-0057-int-relaxed.md)"
+      "state": "landed",
+      "evidence": "[W11-T21-cal-0057-int-relaxed](r48/W11-T21-cal-0057-int-relaxed.md)"
     },
     {
       "row": "T21",
@@ -1069,8 +1085,8 @@
     {
       "row": "T23",
       "unit": "T23-dial-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T23-dial-0057](r48/W11-T23-dial-0057.md)"
+      "state": "landed",
+      "evidence": "[W11-T23-dial-0057](r48/W11-T23-dial-0057.md)"
     },
     {
       "row": "T23",
@@ -1153,8 +1169,8 @@
     {
       "row": "T81",
       "unit": "T81-feelings-0057",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T81-feelings-0057](r48/W11-T81-feelings-0057.md)"
+      "state": "landed",
+      "evidence": "[W11-T81-feelings-0057](r48/W11-T81-feelings-0057.md)"
     },
     {
       "row": "T81",
@@ -1171,8 +1187,8 @@
     {
       "row": "T51",
       "unit": "T51-forms-cal",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T51-forms-cal](r48/W11-T51-forms-cal.md)"
+      "state": "landed",
+      "evidence": "[W11-T51-forms-cal](r48/W11-T51-forms-cal.md)"
     },
     {
       "row": "T51",
@@ -1183,8 +1199,8 @@
     {
       "row": "T51",
       "unit": "T51-forms",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Both sets of twenty planted worlds lacked paired plays. The binding or parent report awaits remote verification."
+      "state": "landed",
+      "evidence": "Both sets of twenty planted worlds lacked paired plays. [W11-T51-forms-cal](r48/W11-T51-forms-cal.md)"
     },
     {
       "row": "T71–T75",
@@ -1195,38 +1211,38 @@
     {
       "row": "T71–T75",
       "unit": "T72-cal",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T72-cal](r48/W11-T72-cal.md)"
+      "state": "landed",
+      "evidence": "[W11-T72-cal](r48/W11-T72-cal.md)"
     },
     {
       "row": "T71–T75",
       "unit": "T72",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T72](r48/W11-T72.md)"
+      "state": "landed",
+      "evidence": "[W11-T72](r48/W11-T72.md)"
     },
     {
       "row": "T71–T75",
       "unit": "T73-cal",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T73-cal](r48/W11-T73-cal.md)"
+      "state": "landed",
+      "evidence": "[W11-T73-cal](r48/W11-T73-cal.md)"
     },
     {
       "row": "T71–T75",
       "unit": "T73",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T73](r48/W11-T73.md)"
+      "state": "landed",
+      "evidence": "[W11-T73](r48/W11-T73.md)"
     },
     {
       "row": "T71–T75",
       "unit": "T74",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-T74](r48/W11-T74.md)"
+      "state": "landed",
+      "evidence": "[W11-T74](r48/W11-T74.md)"
     },
     {
       "row": "T71–T75",
       "unit": "T75",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires the T72–T74 group fits and the 11-person reporting check."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T75](r48/W11-T75.md)"
     },
     {
       "row": "T52",
@@ -1237,74 +1253,74 @@
     {
       "row": "T52",
       "unit": "T52-cal-0039",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "running",
+      "evidence": "Counted local worker in Block 54."
     },
     {
       "row": "T52",
       "unit": "T52-0039",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0039."
     },
     {
       "row": "T52",
       "unit": "T52-cal-0056",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "T52",
       "unit": "T52-0056",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0056."
     },
     {
       "row": "T52",
       "unit": "T52-cal-0060",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "T52",
       "unit": "T52-0060",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0060."
     },
     {
       "row": "T52",
       "unit": "T52-cal-0062",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "T52",
       "unit": "T52-0062",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0062."
     },
     {
       "row": "T52",
       "unit": "T52-cal-0064",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "T52",
       "unit": "T52-0064",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0064."
     },
     {
       "row": "T52",
       "unit": "T52-cal-0072",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "T52",
       "unit": "T52-0072",
       "state": "blocked",
-      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+      "evidence": "Sounding Line. Required native completion: T52-cal-calendar1-0072."
     },
     {
       "row": "T91",
@@ -1375,8 +1391,8 @@
     {
       "row": "TAUD",
       "unit": "TAUD-class",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-class](r48/W11-TAUD-class.md)"
+      "state": "landed",
+      "evidence": "[W11-TAUD-class](r48/W11-TAUD-class.md)"
     },
     {
       "row": "TAUD · D",
@@ -1393,8 +1409,8 @@
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-D17",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-D17](r48/W11-TAUD-SL-D17.md)"
+      "state": "landed",
+      "evidence": "[W11-TAUD-SL-D17](r48/W11-TAUD-SL-D17.md)"
     },
     {
       "row": "TAUD · C",
@@ -1405,26 +1421,26 @@
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-D29",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. The original D29 stopped-word count analysis already dealt even-session means across the 53 writers 2,000 times. The binding or parent report awaits remote verification."
+      "state": "landed",
+      "evidence": "The original D29 stopped-word count analysis already dealt even-session means across the 53 writers 2,000 times. [W11-TAUD-class](r48/W11-TAUD-class.md)"
     },
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-D33",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-D33](r48/W11-TAUD-SL-D33.md)"
+      "state": "landed",
+      "evidence": "[W11-TAUD-SL-D33](r48/W11-TAUD-SL-D33.md)"
     },
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-D38",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-D38](r48/W11-TAUD-SL-D38.md)"
+      "state": "landed",
+      "evidence": "[W11-TAUD-SL-D38](r48/W11-TAUD-SL-D38.md)"
     },
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-EV1",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-EV1](r48/W11-TAUD-SL-EV1.md)"
+      "state": "landed",
+      "evidence": "[W11-TAUD-SL-EV1](r48/W11-TAUD-SL-EV1.md)"
     },
     {
       "row": "TAUD · C",
@@ -1436,13 +1452,13 @@
       "row": "TAUD · B",
       "unit": "TAUD-SL-PMAP-rhythm",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-PMAP-rhythm](r48/W11-TAUD-SL-PMAP-rhythm.md)"
     },
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-V2",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-V2](r48/W11-TAUD-SL-V2.md)"
     },
     {
       "row": "TAUD · C",
@@ -1454,13 +1470,13 @@
       "row": "TAUD · B",
       "unit": "TAUD-SL-CA5",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line source intake. The original local run retained group summaries and item-wise deals. The whole-profile audit needs already-adjusted, paired half-profiles. The top-up permits gender data only in T75."
     },
     {
       "row": "TAUD · B",
       "unit": "TAUD-SL-CA5r",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
     },
     {
       "row": "TAUD · B",
@@ -1699,8 +1715,8 @@
     {
       "row": "TAUD · B",
       "unit": "TAUD-S15-W7-SLD4-ANGER-TRAITS",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. sealed; listed only. No complete control record verified for this exact quantity. The binding or parent report awaits remote verification."
+      "state": "landed",
+      "evidence": "sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md)"
     },
     {
       "row": "TAUD · D",
@@ -1735,8 +1751,8 @@
     {
       "row": "TAUD · B",
       "unit": "TAUD-S15-W8-SLD8-R48",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. sealed; listed only. No complete control record verified for this exact quantity. The binding or parent report awaits remote verification."
+      "state": "landed",
+      "evidence": "sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md)"
     },
     {
       "row": "TAUD · B",
@@ -1801,8 +1817,8 @@
     {
       "row": "TAUD · C",
       "unit": "TAUD-W9-TOP1-registered-writers",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. sealed; listed only. No complete control record verified for this exact quantity. The binding or parent report awaits remote verification."
+      "state": "landed",
+      "evidence": "sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md)"
     },
     {
       "row": "TAUD · A",
@@ -1813,8 +1829,8 @@
     {
       "row": "TAUD · B",
       "unit": "TAUD-W10-TRD1-levels-routing1",
-      "state": "blocked",
-      "evidence": "Sounding Line filing. complete controls; skip. W10-NUL11-TRD1-diagonal repeats the original whole-person deal 2,000 times. Baseline traits and diary ratings use different forms. The binding or parent report awaits remote verification."
+      "state": "landed",
+      "evidence": "complete controls; skip. W10-NUL11-TRD1-diagonal repeats the original whole-person deal 2,000 times. Baseline traits and diary ratings use different forms. [W11-TAUD-class](r48/W11-TAUD-class.md)"
     },
     {
       "row": "TAUD · D",

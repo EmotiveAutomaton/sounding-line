@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 2932 legacy records retained; 12 reviewed annotations; 2920 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 2935 legacy records retained; 12 reviewed annotations; 2923 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -1914,25 +1914,28 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W11-T73](../../results/phase_2_4_stage_15/WEEK11/T73.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1293) |
 | [S15-W11-T73-cal](../../results/phase_2_4_stage_15/WEEK11/T73-cal.json) | unknown / unreviewed | unknown | source calibration filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1301) |
 | [S15-W11-T74](../../results/phase_2_4_stage_15/WEEK11/T74.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1309) |
-| [S15-W11-T81-0057](../../results/phase_2_4_stage_15/WEEK11/T81-0057.json) | unknown / unreviewed | unknown | trait comparisons filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1317) |
-| [S15-W11-T81-bind-0056](../../results/phase_2_4_stage_15/WEEK11/T81-bind-0056.json) | unknown / unreviewed | unknown | binding filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1325) |
-| [S15-W11-T81-cal-0057](../../results/phase_2_4_stage_15/WEEK11/T81-cal-0057.json) | unknown / unreviewed | unknown | source calibration filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1333) |
-| [S15-W11-T81-feelings-0057](../../results/phase_2_4_stage_15/WEEK11/T81-feelings-0057.json) | unknown / unreviewed | unknown | trait comparisons filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1341) |
-| [S15-W11-T91-bind](../../results/phase_2_4_stage_15/WEEK11/T91-bind.json) | unknown / unreviewed | unknown | binding filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1349) |
-| [S15-W11-T92-export](../../results/phase_2_4_stage_15/WEEK11/T92-export.json) | unknown / unreviewed | unknown | roster verified / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1357) |
-| [S15-W11-TAUD-SL-D11](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D11.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1365) |
-| [S15-W11-TAUD-SL-D12-accept](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D12-accept.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1373) |
-| [S15-W11-TAUD-SL-D17](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D17.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1381) |
-| [S15-W11-TAUD-SL-D33](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D33.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1389) |
-| [S15-W11-TAUD-SL-D38](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D38.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1397) |
-| [S15-W11-TAUD-SL-EV1](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-EV1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1405) |
-| [S15-W11-TAUD-class](../../results/phase_2_4_stage_15/WEEK11/TAUD-class.json) | unknown / unreviewed | unknown | audit roster classified / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1413) |
-| [S15-W11-TRC1-bind](../../results/phase_2_4_stage_15/WEEK11/TRC1-bind.json) | unknown / unreviewed | unknown | binding filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1421) |
-| [S15-W11-TRC1-levels](../../results/phase_2_4_stage_15/WEEK11/TRC1-levels.json) | unknown / unreviewed | unknown | descriptive trait comparisons / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1429) |
-| [S15-W11-TRC1-needs-row](../../results/phase_2_4_stage_15/WEEK11/TRC1-needs-row.json) | unknown / unreviewed | unknown | descriptive trait comparisons / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1437) |
-| [S15-W11-TRC2-general](../../results/phase_2_4_stage_15/WEEK11/TRC2-general.json) | unknown / unreviewed | unknown | descriptive trait comparisons / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1445) |
-| [S15-W11-TRS1-rehearsal](../../results/phase_2_4_stage_15/WEEK11/TRS1-rehearsal.json) | unknown / unreviewed | unknown | constructed rehearsal passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1453) |
-| [S15-W11-TRS1-research](../../results/phase_2_4_stage_15/WEEK11/TRS1-research.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1461) |
+| [S15-W11-T75](../../results/phase_2_4_stage_15/WEEK11/T75.json) | unknown / unreviewed | unknown | within-group descriptions / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1317) |
+| [S15-W11-T81-0057](../../results/phase_2_4_stage_15/WEEK11/T81-0057.json) | unknown / unreviewed | unknown | trait comparisons filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1325) |
+| [S15-W11-T81-bind-0056](../../results/phase_2_4_stage_15/WEEK11/T81-bind-0056.json) | unknown / unreviewed | unknown | binding filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1333) |
+| [S15-W11-T81-cal-0057](../../results/phase_2_4_stage_15/WEEK11/T81-cal-0057.json) | unknown / unreviewed | unknown | source calibration filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1341) |
+| [S15-W11-T81-feelings-0057](../../results/phase_2_4_stage_15/WEEK11/T81-feelings-0057.json) | unknown / unreviewed | unknown | trait comparisons filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1349) |
+| [S15-W11-T91-bind](../../results/phase_2_4_stage_15/WEEK11/T91-bind.json) | unknown / unreviewed | unknown | binding filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1357) |
+| [S15-W11-T92-export](../../results/phase_2_4_stage_15/WEEK11/T92-export.json) | unknown / unreviewed | unknown | roster verified / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1365) |
+| [S15-W11-TAUD-SL-D11](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D11.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1373) |
+| [S15-W11-TAUD-SL-D12-accept](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D12-accept.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1381) |
+| [S15-W11-TAUD-SL-D17](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D17.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1389) |
+| [S15-W11-TAUD-SL-D33](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D33.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1397) |
+| [S15-W11-TAUD-SL-D38](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-D38.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1405) |
+| [S15-W11-TAUD-SL-EV1](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-EV1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1413) |
+| [S15-W11-TAUD-SL-PMAP-rhythm](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-PMAP-rhythm.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1421) |
+| [S15-W11-TAUD-SL-V2](../../results/phase_2_4_stage_15/WEEK11/TAUD-SL-V2.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1429) |
+| [S15-W11-TAUD-class](../../results/phase_2_4_stage_15/WEEK11/TAUD-class.json) | unknown / unreviewed | unknown | audit roster classified / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1437) |
+| [S15-W11-TRC1-bind](../../results/phase_2_4_stage_15/WEEK11/TRC1-bind.json) | unknown / unreviewed | unknown | binding filed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1445) |
+| [S15-W11-TRC1-levels](../../results/phase_2_4_stage_15/WEEK11/TRC1-levels.json) | unknown / unreviewed | unknown | descriptive trait comparisons / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1453) |
+| [S15-W11-TRC1-needs-row](../../results/phase_2_4_stage_15/WEEK11/TRC1-needs-row.json) | unknown / unreviewed | unknown | descriptive trait comparisons / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1461) |
+| [S15-W11-TRC2-general](../../results/phase_2_4_stage_15/WEEK11/TRC2-general.json) | unknown / unreviewed | unknown | descriptive trait comparisons / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1469) |
+| [S15-W11-TRS1-rehearsal](../../results/phase_2_4_stage_15/WEEK11/TRS1-rehearsal.json) | unknown / unreviewed | unknown | constructed rehearsal passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1477) |
+| [S15-W11-TRS1-research](../../results/phase_2_4_stage_15/WEEK11/TRS1-research.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L1485) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |
 | [S15-W4-PP1-FULL-20261103](../../results/phase_2_4_stage_15/DRIVE/WEEK4_PP1_FULL_20261103.md) | unknown / unreviewed | unknown | not detected; sensitivity untested / none recorded | [original](../../FINDINGS.md#L33519) |

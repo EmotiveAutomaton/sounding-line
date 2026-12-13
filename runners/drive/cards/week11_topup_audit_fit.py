@@ -34,6 +34,15 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-SL-CA5r':
+        from . import week11_topup_audit_tastes
+        return week11_topup_audit_tastes.design()
+    if u=='TAUD-SL-V2':
+        from . import week11_topup_audit_forecasts
+        return week11_topup_audit_forecasts.design()
+    if u=='TAUD-SL-PMAP-rhythm':
+        from . import week11_topup_audit_profiles
+        return week11_topup_audit_profiles.design()
     if u=='TAUD-SL-EV1':
         from . import week11_topup_audit_departure
         return week11_topup_audit_departure.design()
@@ -66,6 +75,15 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-SL-CA5r':
+        from . import week11_topup_audit_tastes
+        return week11_topup_audit_tastes.run(unit,d)
+    if unit=='TAUD-SL-V2':
+        from . import week11_topup_audit_forecasts
+        return week11_topup_audit_forecasts.run(unit,d)
+    if unit=='TAUD-SL-PMAP-rhythm':
+        from . import week11_topup_audit_profiles
+        return week11_topup_audit_profiles.run(unit,d)
     if unit=='TAUD-SL-EV1':
         from . import week11_topup_audit_departure
         return week11_topup_audit_departure.run(unit,d)

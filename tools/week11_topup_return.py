@@ -88,6 +88,10 @@ def roster(asof,plan,published):
     def status(u):
         if filed(u):return 'landed',source_link(u)
         actual='T81-feelings-0057-order1' if u=='T81-feelings-0057' else (u+'-repair1' if u in REPAIRS else u)
+        if u.startswith('T52-') and u[-4:].isdigit():
+            prefix,source=u.rsplit('-',1)
+            retry=prefix+'-calendar1-'+source
+            if (STATE/'reviews'/(retry+'.json')).is_file():actual=retry
         if (RAW/actual/'COMPLETE.json').is_file():
             return 'blocked','Sounding Line filing. Native completion verified. '+(source_link(u) if (base.ROOT/'docs/exchange/r48'/('W11-'+u+'.md')).exists() else 'Report in preparation.')
         if actual in items:
@@ -101,6 +105,7 @@ def roster(asof,plan,published):
             return 'blocked','Sounding Line. Required native completion: '+', '.join(dep)+'.' if dep else 'Sounding Line. Inspect the native attempt or its held disposition.'
         if u=='T92-meter':return 'blocked','ToMpathy verified the 616-event blind input. G62 awaits an available workstation GPU run. Its keyed eight-field return opens the meter.'
         if u=='T51-kernel':return 'blocked','Archive. Only the original first study is verified. A second ordered roster is required.'
+        if u=='TAUD-SL-CA5':return 'blocked','Sounding Line source intake. The original local run retained group summaries and item-wise deals. The whole-profile audit needs already-adjusted, paired half-profiles. The top-up permits gender data only in T75.'
         if u=='T51-forms':
             if summary('T51-forms-cal').get('opens') is False:return closure('T51-forms-cal','Both sets of twenty planted worlds lacked paired plays.')
             return 'blocked','Sounding Line. Each planted form must be recovered in at least 16 of 20 worlds by T51-forms-cal.'

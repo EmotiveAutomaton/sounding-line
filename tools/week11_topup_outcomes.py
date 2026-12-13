@@ -61,9 +61,9 @@ def file_one(u):
         basis+=' '+later+' The dated record preserves the opening classification and this subsequent control review.'
         source='December 12 cross-project results inventory. Only Sounding Line registrations enter the table.'
         limit='This is an inventory. Each audit tests its original quantity separately. For the seven text readings one is also sealed.'
-    elif u in ('TAUD-SL-D11','TAUD-SL-D33','TAUD-SL-D38','TAUD-SL-EV1'):
+    elif u in ('TAUD-SL-D11','TAUD-SL-D33','TAUD-SL-D38','TAUD-SL-EV1','TAUD-SL-V2'):
         public=s;source='CoAuthor. Original D11 data and verified predecision fit.'
-        rows=[base.field(label,v['effect'],s['people'],*(v['ci95'] or ['','']),obs=s.get('menus',s.get('words',s.get('events'))))
+        rows=[base.field(label,v['effect'],s['people'],*(v['ci95'] or ['','']),obs=s.get('menus',s.get('words',s.get('events',s.get('decisions')))))
               for label,v in [('Original coefficient',s['original']),('Adjusted coefficient',s['adjusted'])]]
         headline='Adjusted coefficient';v=s['reading'];q='Does the suggestion-acceptance result survive controls for full session duration and decision count?'
         pred='The positive own-fit coefficient survives the original position controls plus full length and count.'
@@ -85,6 +85,30 @@ def file_one(u):
             q='Does engine departure predict longer pauses when word position is held fixed?'
             pred='The departure slope stays positive after word position is held.'
             method='Reproduced the verified within-session fit before adding log word position. Session fixed effects absorb full session duration and total counts. The 2,000 bootstrap samples resampled whole writers.'
+        if u=='TAUD-SL-V2':
+            source='CoAuthor. Frozen personal and population action forecasts and their original session clocks.'
+            q='Do personal forecasts still outperform population forecasts after accounting for three session measures?'
+            pred='The personal forecast retains a lower mean squared probability error on held-out writers.'
+            method='Reconstructed the original difference in half-Brier loss. Adjusted both forecasts for the same three session measures using five whole-writer folds. Estimated uncertainty with 2,000 whole-writer bootstrap samples.'
+            rows[0]['quantity']='Original personal forecast gain'
+            rows[1]['quantity']=headline='Adjusted personal forecast gain'
+    elif card=='T75':
+        q='How do the three dating comparisons read within each recorded gender group?'
+        source='Keyed Columbia speed-dating release. The original codebook identifies two rater gender categories.'
+        pred='Describe the prior three dating comparisons separately within each recorded group.'
+        method='Repeated the warmth, intelligence versus ambition, and received-liking comparisons within rater group. Uncertainty follows the corresponding rater or partner resampling. Each released estimate counts distinct contributors after exclusions.'
+        rows=[]
+        if s['floor']!=11 or set(s['groups'])-{'female','male'}:
+            raise ValueError('Unregistered group or reporting floor in T75')
+        for category,group in s['groups'].items():
+            for name,cell in group.items():
+                if set(cell)!={'est','lo','hi','people','observations'} or cell['people']<s['floor']:
+                    raise ValueError('Unreleasable T75 cell')
+                rows.append(base.field(category+' / '+name,cell['est'],cell['people'],cell['lo'],cell['hi'],
+                                       obs=cell['observations'] if cell['observations'] is not None else ''))
+        public=s;headline=rows[0]['quantity'];v='within-group descriptions'
+        basis='The table gives the estimate, interval and contributor count for each estimable comparison within its own group.'
+        limit=s['limit']
     elif card=='T74':
         public=s;v=s['reading'];limit=s['limit'];source='Keyed Columbia speed dates and the provider’s liking scale.'
         q='Are daters who give ambition more weight liked less by their partners?'
@@ -147,7 +171,7 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17'):
+    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17','TAUD-SL-PMAP-rhythm','TAUD-SL-CA5r'):
         public=s;source='CoAuthor. Verified D12 acceptance proportions in odd and even sessions.'
         n=s['people'];obs=s['original'];lo,hi=s['null95']
         rows=[base.field('Matched half correlation',obs['effect'],n,*obs['ci95']),
@@ -163,6 +187,49 @@ def file_one(u):
             q='Does the share of slow pauses repeat across the same writer’s sessions?'
             pred='The original writer intraclass correlation exceeds the upper limit after dealing session weights.'
             method='Recovered the original intraclass correlation and its full roster. Repeated the original session-weight deal 200 times, preserving the number of sessions per writer.'
+        if u=='TAUD-SL-PMAP-rhythm':
+            source='CoAuthor. The original PMAP rhythm and handling profiles and frozen comparison roster.'
+            q='Does typing rhythm identify writers better than handling after accounting for chance matches?'
+            pred='The identification advantage for rhythm exceeds the upper limit after whole profiles are reassigned.'
+            method='Reproduced each writer’s original identification scores for rhythm and handling. Applied the same random reassignment to both sets of complete second-half profiles 200 times and recomputed the accuracy difference.'
+            rows[0]['quantity']=headline='Rhythm minus handling identification accuracy'
+        if u=='TAUD-SL-CA5r':
+            source='Jester. The verified full original roster, numeric ratings and frozen joke-topic weights.'
+            q='Do joke-topic preferences repeat more within a person than across randomly paired people?'
+            pred='The mean within-person correlation exceeds the upper bound from reassigning whole topic profiles.'
+            method='Reconstructed the original paired topic correlations. Reassigned complete second-half profiles across raters 200 times, preserving the covariance of topics within each profile. Resampled whole raters 2,000 times for the point estimate interval.'
+            rows[0]['quantity']=headline='Mean within-person topic correlation'
+    elif card=='T52':
+        public=s;n=s['people'];windows=s['windows'];limit=s['limit']
+        source='OpenESM diary '+u.rsplit('-',1)[-1]+'. Daily need and feeling ratings on the calendar admitted by T52-list.'
+        rows=[base.field('Eight-day windows',windows,n,obs=windows),
+              base.field('People with more than one window in a run',s['informative_people'],n)]
+        if s['margin'] is not None:
+            rows.append(base.field('Source-specific older-to-current weight ratio margin',s['margin'],n))
+        if s['smallest_recovered'] is not None:
+            rows.append(base.field('Smallest recovered planted older share',s['smallest_recovered'],n))
+        if '-cal-' in u:
+            q='How large an opposite older-day effect can this diary recover?'
+            pred='The source-shaped calibration recovers a reversal in at least 80 of 100 worlds while passing its null check.'
+            method='Reproduced each run of consecutive days and resampled whole people. Tested four planted older-day shares, including zero, in 100 worlds each. Twenty within-run shuffles per world checked the decision rule. The null worlds set the margin across all seven older days.'
+            for plant,c in s['cells'].items():
+                for metric,title in [('anchored','positive same-day anchor'),('met','reversal detected')]:
+                    rows.append(base.field('Planted share '+plant+' / '+title,c[metric],c['worlds'],unit='constructed diaries'))
+            v='source calibration filed';status='constructed calibration';headline='Planted share 0.0 / reversal detected'
+            basis='The source met its sensitivity and null criteria.' if s['source_has_power'] else 'The source did not meet both its sensitivity and null criteria.'
+        else:
+            q='Do older days of a reported need predict feelings in the opposite direction?'
+            pred='An older-to-current weight ratio falls below the source-specific negative margin with a positive current-day anchor.'
+            method='Fitted today and seven older need ratings to the target day’s feeling within uninterrupted diary runs. Resampled whole people 2,000 times for the interval and shuffled need ratings within runs 200 times.'
+            fit=s.get('fit')
+            if fit:
+                for start,key,low,high,label in [(0,'weights','weight_lo','weight_hi','Need weight'),(1,'ratios','ratio_lo','ratio_hi','Older-to-current ratio')]:
+                    for i,(value,lo,hi) in enumerate(zip(fit[key],fit[low],fit[high]),start):
+                        rows.append(base.field(label+' / lag '+str(i),value,fit['people'],lo,hi,obs=windows))
+            if s['shuffled_crossings'] is not None:
+                rows.append(base.field('Shuffles crossing the source margin',s['shuffled_crossings'],s['shuffles'],unit='shuffled diaries'))
+            headline='Need weight / lag 0' if fit else rows[0]['quantity'];v=s['reading']
+            basis='The decision uses the oldest-day comparisons jointly, the same-day anchor, and the diary’s own calibration.'
     elif s.get('table') and 'margins' in s:
         rows,public,basis=calibration(d,s)
         q='What size of effect could the registered procedure distinguish at this source’s observed counts?'
@@ -288,8 +355,9 @@ def file_one(u):
     spec=dict(question=q,prediction=pred,source=source,sample=sample,method=method,verdict=v,
               basis=basis,limit=limit,withheld='Public group summaries. Source rows and individual fits stay on the workstation.',
               headline=headline,status=status)
-    name='T81-feelings-0057' if u=='T81-feelings-0057-order1' else u
+    name='T81-feelings-0057' if u=='T81-feelings-0057-order1' else u.replace('-calendar1-','-')
     if name!=u:
         rec['unit']=name
-        spec['method']+=' The corrected fit verifies each stored weight vector against its named outcome before linking traits.'
+        if card=='T81':
+            spec['method']+=' The corrected fit verifies each stored weight vector against its named outcome before linking traits.'
     base.register(name,rows,rec,spec);return True

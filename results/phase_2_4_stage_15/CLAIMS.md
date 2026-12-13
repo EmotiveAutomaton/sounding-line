@@ -2997,6 +2997,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-T73](../../docs/exchange/r48/W11-T73.md) | missed |
 | [S15-W11-T73-cal](../../docs/exchange/r48/W11-T73-cal.md) | source calibration filed |
 | [S15-W11-T74](../../docs/exchange/r48/W11-T74.md) | could not say |
+| [S15-W11-T75](../../docs/exchange/r48/W11-T75.md) | within-group descriptions |
 | [S15-W11-T81-0057](../../docs/exchange/r48/W11-T81-0057.md) | trait comparisons filed |
 | [S15-W11-T81-bind-0056](../../docs/exchange/r48/W11-T81-bind-0056.md) | binding filed |
 | [S15-W11-T81-cal-0057](../../docs/exchange/r48/W11-T81-cal-0057.md) | source calibration filed |
@@ -3009,6 +3010,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-TAUD-SL-D33](../../docs/exchange/r48/W11-TAUD-SL-D33.md) | could not say |
 | [S15-W11-TAUD-SL-D38](../../docs/exchange/r48/W11-TAUD-SL-D38.md) | could not say |
 | [S15-W11-TAUD-SL-EV1](../../docs/exchange/r48/W11-TAUD-SL-EV1.md) | could not say |
+| [S15-W11-TAUD-SL-PMAP-rhythm](../../docs/exchange/r48/W11-TAUD-SL-PMAP-rhythm.md) | could not say |
+| [S15-W11-TAUD-SL-V2](../../docs/exchange/r48/W11-TAUD-SL-V2.md) | could not say |
 | [S15-W11-TAUD-class](../../docs/exchange/r48/W11-TAUD-class.md) | audit roster classified |
 | [S15-W11-TRC1-bind](../../docs/exchange/r48/W11-TRC1-bind.md) | binding filed |
 | [S15-W11-TRC1-levels](../../docs/exchange/r48/W11-TRC1-levels.md) | descriptive trait comparisons |

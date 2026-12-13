@@ -96919,6 +96919,14 @@ Are daters who give ambition more weight liked less by their partners?
 
 The interval and dealt band refer to received liking. The high-share, lower-self-rating slope difference is descriptive. Received liking and ambition share = 0.07187071244078046 [-0.01558655467171951, 0.1544444006858991]. Preferences and first-meeting choices are observational. The two-group slope comparison has no made-world calibration. [Method and released figures](docs/exchange/r48/W11-T74.md).
 
+### S15-W11-T75
+
+How do the three dating comparisons read within each recorded gender group?
+
+**Method.** Repeated the warmth, intelligence versus ambition, and received-liking comparisons within rater group. Uncertainty follows the corresponding rater or partner resampling. Each released estimate counts distinct contributors after exclusions.
+
+The table gives the estimate, interval and contributor count for each estimable comparison within its own group. female / consensus ambition / high share and lower self-rating = 0.03598537714703479 [-0.06319794763918729, 0.13184223123130961]. The labels are the two categories in this release. Each quantity describes a group of raters. No between-group difference was registered. [Method and released figures](docs/exchange/r48/W11-T75.md).
+
 ### S15-W11-T81-0057
 
 Do baseline traits track the shares of personal weights assigned to Status and Belonging?
@@ -97014,6 +97022,22 @@ Does engine departure predict longer pauses when word position is held fixed?
 **Method.** Reproduced the verified within-session fit before adding log word position. Session fixed effects absorb full session duration and total counts. The 2,000 bootstrap samples resampled whole writers.
 
 The session fixed effects already absorb full session length and count. No source-sized null world for the position-adjusted fit was verified. Adjusted coefficient = 0.0722750710407921 [0.05920692661153351, 0.08601944251123536]. Only scored words that survived to the final text enter this comparison. A longer pause can reflect several activities. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-EV1.md).
+
+### S15-W11-TAUD-SL-PMAP-rhythm
+
+Does typing rhythm identify writers better than handling after accounting for chance matches?
+
+**Method.** Reproduced each writer’s original identification scores for rhythm and handling. Applied the same random reassignment to both sets of complete second-half profiles 200 times and recomputed the accuracy difference.
+
+The dealt band preserves complete profiles and ties. No matched source-sized made world was verified. Rhythm minus handling identification accuracy = 0.8222222222222222 [0.7111111111111111, 0.9333333333333333]. Typing rhythm can reflect the recording device and setting. Both halves come from the same corpus. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-PMAP-rhythm.md).
+
+### S15-W11-TAUD-SL-V2
+
+Do personal forecasts still outperform population forecasts after accounting for three session measures?
+
+**Method.** Reconstructed the original difference in half-Brier loss. Adjusted both forecasts for the same three session measures using five whole-writer folds. Estimated uncertainty with 2,000 whole-writer bootstrap samples.
+
+The two forecasts use the same covariates and held-out writers. No matched null world was verified. Adjusted personal forecast gain = 0.013405087464698925 [0.005079512884940502, 0.024842905200494817]. Full session length and count are known only after the last decision. The adjusted comparison is retrospective. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-V2.md).
 
 ### S15-W11-TAUD-class
 

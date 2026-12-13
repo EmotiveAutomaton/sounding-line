@@ -1,0 +1,30 @@
+{
+  "unit": "TAUD-SL-V2",
+  "attempt": "TAUD-SL-V2",
+  "completed": "2026-12-13T03:13:44.974621+00:00",
+  "terminal_sha256": "da9d62dbda2d69cfaa2226c17f199b5d0eae67ecf9daa5e7f90f974d60dcb8aa",
+  "cost_cpu_seconds": 4.453125,
+  "aggregate": {
+    "adjusted": {
+      "ci95": [
+        0.005079512884940502,
+        0.024842905200494817
+      ],
+      "effect": 0.013405087464698925
+    },
+    "decisions": 16855,
+    "limit": "Full session length and count are known only after the last decision. The adjusted comparison is retrospective.",
+    "original": {
+      "ci95": [
+        0.008204475937649072,
+        0.025631223809021948
+      ],
+      "effect": 0.016947817788086152
+    },
+    "people": 61,
+    "reading": "could not say",
+    "unit": "TAUD-SL-V2",
+    "world": "The two forecasts use the same covariates and held-out writers. No matched null world was verified."
+  },
+  "source_class": "P"
+}
