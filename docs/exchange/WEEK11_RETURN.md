@@ -13,9 +13,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 15:03 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-13 15:06 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-3 shared reservations were active. Available memory was 60.8 GiB and commit headroom was 46.4 GiB.
+3 shared reservations were active. Available memory was 60.7 GiB and commit headroom was 46.4 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -123,9 +123,9 @@ Snapshot 2026-12-13 15:03 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · B | TAUD-SL-S4b-rel | landed | [W11-TAUD-SL-S4b-rel](r48/W11-TAUD-SL-S4b-rel.md) |
 | TAUD · D | TAUD-SL-S6 | landed | [W11-TAUD-SL-S6](r48/W11-TAUD-SL-S6.md) |
 | TAUD · D | TAUD-SL-B2 | running | Counted local worker in Block 58. |
-| TAUD · B | TAUD-SL-IN1 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN1](r48/W11-TAUD-SL-IN1.md) |
-| TAUD · B | TAUD-SL-SP1 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-SP1](r48/W11-TAUD-SL-SP1.md) |
-| TAUD · B | TAUD-SL-SP2 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-SP2](r48/W11-TAUD-SL-SP2.md) |
+| TAUD · B | TAUD-SL-IN1 | landed | [W11-TAUD-SL-IN1](r48/W11-TAUD-SL-IN1.md) |
+| TAUD · B | TAUD-SL-SP1 | landed | [W11-TAUD-SL-SP1](r48/W11-TAUD-SL-SP1.md) |
+| TAUD · B | TAUD-SL-SP2 | landed | [W11-TAUD-SL-SP2](r48/W11-TAUD-SL-SP2.md) |
 | TAUD · A | TAUD-SL-MD1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · D | TAUD-SL-MD3 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · B | TAUD-SL-IN5 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
@@ -237,7 +237,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 15:03 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 15:06 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -384,7 +384,7 @@ Snapshot taken at 15:03 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-328,835.69 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 512.71 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+328,835.69 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 512.98 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
 The next owner deadline is 2026-12-13 20:59 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
