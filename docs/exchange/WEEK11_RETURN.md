@@ -1,4 +1,4 @@
-The local ready list has been empty since 2026-12-13 23:26 UTC. Running units are counted separately below.
+The local ready list has been nonempty since 2026-12-13 23:42 UTC. 1 qualified unit awaits a start.
 
 # Week 11 · Round 43, Block 74
 
@@ -14,9 +14,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 23:35 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-13 23:42 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-0 shared reservations were active. Available memory was 43.8 GiB and commit headroom was 22.3 GiB.
+0 shared reservations were active. Available memory was 55.6 GiB and commit headroom was 39.7 GiB. At this snapshot the ready units were awaiting dispatcher: 1.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -158,7 +158,7 @@ Snapshot 2026-12-13 23:35 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · D | TAUD-S15-W6-WLG1-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · B | TAUD-S15-W6-PST-0056-MORE-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · A | TAUD-S15-W6-PSD1-20261122 | landed | [W11-TAUD-S15-W6-PSD1-20261122](r48/W11-TAUD-S15-W6-PSD1-20261122.md) |
-| TAUD · A | TAUD-S15-W7-ATL-DIARIES | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W7-ATL-DIARIES | runnable | Reviewed local source and fixture. Awaits dispatch under the shared resource floors. |
 | TAUD · B | TAUD-S15-W7-SLD4-ANGER-TRAITS | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
 | TAUD · D | TAUD-S15-W7-LGH3-ICSI-CONTEXT | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · D | TAUD-CRV1-pitch | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
@@ -238,7 +238,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 23:35 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 23:42 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -387,7 +387,7 @@ Snapshot taken at 23:35 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-359,625.25 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 573.17 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+359,625.25 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 574.07 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
 The next owner deadline is 2026-12-14 05:26 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 

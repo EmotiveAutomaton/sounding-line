@@ -34,6 +34,9 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-S15-W7-ATL-DIARIES':
+        from . import week11_topup_audit_atlas as atlas
+        return atlas.design(u)
     if u in ('TAUD-S15-W6-PRD1-20261121','TAUD-S15-W6-PSD1-20261122'):
         from . import week11_topup_audit_status as status_diaries
         return status_diaries.design(u)
@@ -129,6 +132,9 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-S15-W7-ATL-DIARIES':
+        from . import week11_topup_audit_atlas as atlas
+        return atlas.run(unit,d)
     if unit in ('TAUD-S15-W6-PRD1-20261121','TAUD-S15-W6-PSD1-20261122'):
         from . import week11_topup_audit_status as status_diaries
         return status_diaries.run(unit,d)
