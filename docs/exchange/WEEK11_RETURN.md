@@ -13,9 +13,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 05:01 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-13 05:06 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-1 shared reservations were active. Available memory was 48.4 GiB and commit headroom was 23.7 GiB.
+1 shared reservations were active. Available memory was 48.2 GiB and commit headroom was 23.4 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -94,11 +94,11 @@ Snapshot 2026-12-13 05:01 UTC. Runnable means a reviewed, unstarted unit with it
 | T52 | T52-cal-0072 | landed | [W11-T52-cal-0072](r48/W11-T52-cal-0072.md) |
 | T52 | T52-0072 | landed | [W11-T52-0072](r48/W11-T52-0072.md) |
 | T91 | T91-bind | landed | [W11-T91-bind](r48/W11-T91-bind.md) |
-| T91 | T91-cal-0057 | blocked | Sounding Line filing. Native completion verified. [W11-T91-cal-0057](r48/W11-T91-cal-0057.md) |
-| T91 | T91-cal-0056 | blocked | Sounding Line filing. Native completion verified. [W11-T91-cal-0056](r48/W11-T91-cal-0056.md) |
-| T91 | T91-rank-0057 | blocked | Sounding Line filing. Native completion verified. [W11-T91-rank-0057](r48/W11-T91-rank-0057.md) |
-| T91 | T91-rank-0056 | blocked | Sounding Line filing. Native completion verified. [W11-T91-rank-0056](r48/W11-T91-rank-0056.md) |
-| T91 | T91-cond-0057 | blocked | Sounding Line filing. Native completion verified. [W11-T91-cond-0057](r48/W11-T91-cond-0057.md) |
+| T91 | T91-cal-0057 | landed | [W11-T91-cal-0057](r48/W11-T91-cal-0057.md) |
+| T91 | T91-cal-0056 | landed | [W11-T91-cal-0056](r48/W11-T91-cal-0056.md) |
+| T91 | T91-rank-0057 | landed | [W11-T91-rank-0057](r48/W11-T91-rank-0057.md) |
+| T91 | T91-rank-0056 | landed | [W11-T91-rank-0056](r48/W11-T91-rank-0056.md) |
+| T91 | T91-cond-0057 | landed | [W11-T91-cond-0057](r48/W11-T91-cond-0057.md) |
 | T22 | T22-0057 | landed | [W11-T22-0057](r48/W11-T22-0057.md) |
 | T22 | T22-0056 | landed | [W11-T22-0056](r48/W11-T22-0056.md) |
 | T43 | T43-bind | landed | [W11-T43-bind](r48/W11-T43-bind.md) |
@@ -120,8 +120,8 @@ Snapshot 2026-12-13 05:01 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · B | TAUD-SL-CA5 | blocked | Sounding Line source intake. The original local run retained group summaries and item-wise deals. The whole-profile audit needs already-adjusted, paired half-profiles. The top-up permits gender data only in T75. |
 | TAUD · B | TAUD-SL-CA5r | landed | [W11-TAUD-SL-CA5r](r48/W11-TAUD-SL-CA5r.md) |
 | TAUD · B | TAUD-SL-DR1-context | landed | [W11-TAUD-SL-DR1-context](r48/W11-TAUD-SL-DR1-context.md) |
-| TAUD · B | TAUD-SL-S4b-rel | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-S4b-rel](r48/W11-TAUD-SL-S4b-rel.md) |
-| TAUD · D | TAUD-SL-S6 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-S6](r48/W11-TAUD-SL-S6.md) |
+| TAUD · B | TAUD-SL-S4b-rel | landed | [W11-TAUD-SL-S4b-rel](r48/W11-TAUD-SL-S4b-rel.md) |
+| TAUD · D | TAUD-SL-S6 | landed | [W11-TAUD-SL-S6](r48/W11-TAUD-SL-S6.md) |
 | TAUD · D | TAUD-SL-B2 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · B | TAUD-SL-IN1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · B | TAUD-SL-SP1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
@@ -237,7 +237,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 05:01 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 05:06 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -384,7 +384,7 @@ Snapshot taken at 05:01 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-98,170.77 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 439.26 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+98,170.77 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 439.84 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
 The next owner deadline is 2026-12-13 10:55 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
