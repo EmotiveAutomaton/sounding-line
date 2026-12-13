@@ -13999,13 +13999,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-TAUD-S15-W6-PRD1-20261121.md",
           "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-PRD1-20261121.json",
           "review_sha256": "ac853da65082d76dbac727844b632ba125a42bb301dd5ee9dc7e79bc2f96cb67",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TAUD-S15-W6-PRD1-20261121",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-PRD1-20261121.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-PRD1-20261121.md",
+          "state_observed_at": "2026-12-13T23:27:29.000622+00:00"
         },
         {
           "cap_cpu_seconds": 7200,
@@ -14036,21 +14037,24 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-TAUD-S15-W6-PSD1-20261122.md",
           "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-PSD1-20261122.json",
           "review_sha256": "98b8917f7342f66ed4a5fc56d5f676cc84ef3161f550bb99ff4f77c8b41fae22",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TAUD-S15-W6-PSD1-20261122",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-PSD1-20261122.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-PSD1-20261122.md",
+          "state_observed_at": "2026-12-13T23:27:29.000622+00:00"
         }
       ],
       "plan_sha256": "ddcbf6b36aa001c57dc5ea2d1357c8049cdbda0f270cb61d60c5dce447321fd1",
       "held": {},
-      "sealed": []
+      "sealed": [],
+      "completed_utc": "2026-12-13T23:27:29.000622+00:00",
+      "block_done_sha256": "cdd24f38ba2b9b5f91c8abe558157c0369414d90f2c99cb7dc9d209eb67a8fe9"
     }
   },
-  "as_of": "2026-12-13T23:26:47.755000+00:00",
+  "as_of": "2026-12-13T23:35:57.139107+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -14084,7 +14088,7 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 2790.609375,
+    "TAUD": 2837.125,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
@@ -14123,22 +14127,19 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 2790.609375,
+    "TAUD": 2837.125,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
     "WK11T": 0.0
   },
-  "open_reservations_cpu_seconds": {
-    "TAUD-S15-W6-PRD1-20261121": 7200,
-    "TAUD-S15-W6-PSD1-20261122": 7200
-  },
+  "open_reservations_cpu_seconds": {},
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 39462.51240133333,
-  "week11_slot_minutes_since_open": 5144.842097033335,
+  "nominal_slot_minutes_since_open": 39535.76361559999,
+  "week11_slot_minutes_since_open": 5145.598632216669,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

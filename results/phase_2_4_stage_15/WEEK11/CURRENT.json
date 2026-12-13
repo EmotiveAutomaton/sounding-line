@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T23:26:47.755000+00:00",
+  "as_of": "2026-12-13T23:35:57.139107+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -40,8 +40,8 @@
   "block": 74,
   "next_block_deadline": "2026-12-14T05:26:33.331697+00:00",
   "next_owner_deadline": "2026-12-14T05:26:33.331707+00:00",
-  "settled_cpu_seconds": 359578.73,
-  "idle_slot_hours": 571.96,
+  "settled_cpu_seconds": 359625.25,
+  "idle_slot_hours": 573.17,
   "roster_dry": true,
   "roster_dry_at": "2026-12-13T23:26:45.159210+00:00",
   "units": [
@@ -866,12 +866,12 @@
   "ready_state_since": "2026-12-13T23:26:45.159210+00:00",
   "ready_units": [],
   "admission": {
-    "active_reservations": 2,
+    "active_reservations": 0,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 45.4370231628418,
-      "commit_headroom_GiB": 25.47785186767578,
-      "disk_free_GiB": 635.6207008361816
+      "ram_available_GiB": 43.7880973815918,
+      "commit_headroom_GiB": 22.3265380859375,
+      "disk_free_GiB": 635.6143569946289
     }
   },
   "topup_units": [
@@ -1682,8 +1682,8 @@
     {
       "row": "TAUD · A",
       "unit": "TAUD-S15-W6-PRD1-20261121",
-      "state": "running",
-      "evidence": "Counted local worker in Block 74."
+      "state": "landed",
+      "evidence": "[W11-TAUD-S15-W6-PRD1-20261121](r48/W11-TAUD-S15-W6-PRD1-20261121.md)"
     },
     {
       "row": "TAUD · D",
@@ -1700,8 +1700,8 @@
     {
       "row": "TAUD · A",
       "unit": "TAUD-S15-W6-PSD1-20261122",
-      "state": "running",
-      "evidence": "Counted local worker in Block 74."
+      "state": "landed",
+      "evidence": "[W11-TAUD-S15-W6-PSD1-20261122](r48/W11-TAUD-S15-W6-PSD1-20261122.md)"
     },
     {
       "row": "TAUD · A",
