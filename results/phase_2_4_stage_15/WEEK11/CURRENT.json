@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T23:03:21.061089+00:00",
+  "as_of": "2026-12-13T23:10:46.387306+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,13 +37,13 @@
   ],
   "used_sealed_calls": 6,
   "available_sealed_calls": 2,
-  "block": 70,
-  "next_block_deadline": "2026-12-14T04:59:11.941154+00:00",
-  "next_owner_deadline": "2026-12-14T04:59:11.941165+00:00",
-  "settled_cpu_seconds": 359551.17,
-  "idle_slot_hours": 568.85,
+  "block": 72,
+  "next_block_deadline": "2026-12-14T05:10:35.430151+00:00",
+  "next_owner_deadline": "2026-12-14T05:10:35.430162+00:00",
+  "settled_cpu_seconds": 359562.52,
+  "idle_slot_hours": 569.83,
   "roster_dry": true,
-  "roster_dry_at": "2026-12-13T22:59:31.045399+00:00",
+  "roster_dry_at": "2026-12-13T23:10:43.807570+00:00",
   "units": [
     {
       "row": "GEN2",
@@ -863,15 +863,15 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-13T22:59:31.045399+00:00",
+  "ready_state_since": "2026-12-13T23:10:43.807570+00:00",
   "ready_units": [],
   "admission": {
-    "active_reservations": 0,
+    "active_reservations": 2,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 52.58861541748047,
-      "commit_headroom_GiB": 33.6063117980957,
-      "disk_free_GiB": 635.6396751403809
+      "ram_available_GiB": 50.46492385864258,
+      "commit_headroom_GiB": 32.90443420410156,
+      "disk_free_GiB": 635.6333541870117
     }
   },
   "topup_units": [
@@ -1634,20 +1634,20 @@
     {
       "row": "TAUD · A",
       "unit": "TAUD-S15-W6-LB3-0072-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "landed",
+      "evidence": "[W11-TAUD-S15-W6-LB3-0072-20261120](r48/W11-TAUD-S15-W6-LB3-0072-20261120.md)"
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-S15-W6-LB2-0042-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "running",
+      "evidence": "Counted local worker in Block 72."
     },
     {
       "row": "TAUD · A",
       "unit": "TAUD-S15-W6-LB2-0043-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "state": "running",
+      "evidence": "Counted local worker in Block 72."
     },
     {
       "row": "TAUD · B",
