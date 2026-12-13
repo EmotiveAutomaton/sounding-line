@@ -61,7 +61,7 @@ def file_one(u):
         basis+=' '+later+' The dated record preserves the opening classification and this subsequent control review.'
         source='December 12 cross-project results inventory. Only Sounding Line registrations enter the table.'
         limit='This is an inventory. Each audit tests its original quantity separately. For the seven text readings one is also sealed.'
-    elif u in ('TAUD-SL-D11','TAUD-SL-D33','TAUD-SL-D38','TAUD-SL-EV1','TAUD-SL-V2'):
+    elif u in ('TAUD-SL-D11','TAUD-SL-D33','TAUD-SL-D38','TAUD-SL-EV1','TAUD-SL-V2','TAUD-SL-S6'):
         public=s;source='CoAuthor. Original D11 data and verified predecision fit.'
         rows=[base.field(label,v['effect'],s['people'],*(v['ci95'] or ['','']),obs=s.get('menus',s.get('words',s.get('events',s.get('decisions')))))
               for label,v in [('Original coefficient',s['original']),('Adjusted coefficient',s['adjusted'])]]
@@ -69,6 +69,11 @@ def file_one(u):
         pred='The positive own-fit coefficient survives the original position controls plus full length and count.'
         method='Reconstructed the original design and point result before adding the two session covariates. Refit the same partially pooled logistic model and its 2,000 whole-writer bootstrap replicates.'
         basis=s['world'];limit=s['limit']
+        if u=='TAUD-SL-S6':
+            source='CoAuthor. Original supported word onsets, crowd conflict measures and recorded session clocks.'
+            q='Does personal word surprise still predict pauses after controlling for session progress and length?'
+            pred='The own-history coefficient stays positive after holding word position, session duration and word count fixed.'
+            method='Reproduced the original joint own-history, donor-history and crowd-conflict fit. Refit it on the same word onsets with three additional session controls. The interval resamples whole writers 2,000 times.'
         if u=='TAUD-SL-D33':
             source='CoAuthor. Verified D33 evaluation words and original P6 session clocks.'
             q='Does personal word surprise still predict pauses after position and session size are included?'
@@ -171,7 +176,7 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17','TAUD-SL-PMAP-rhythm','TAUD-SL-CA5r','TAUD-SL-DR1-context'):
+    elif u in ('TAUD-SL-D12-accept','TAUD-SL-D17','TAUD-SL-PMAP-rhythm','TAUD-SL-CA5r','TAUD-SL-DR1-context','TAUD-SL-S4b-rel'):
         public=s;source='CoAuthor. Verified D12 acceptance proportions in odd and even sessions.'
         n=s['people'];obs=s['original'];lo,hi=s['null95']
         rows=[base.field('Matched half correlation',obs['effect'],n,*obs['ci95']),
@@ -181,6 +186,11 @@ def file_one(u):
         headline='Matched half correlation';v=s['reading'];pred='Correctly paired halves exceed correlations after dealing whole halves to other writers.'
         method='Reproduced the original correlation on its exact writer roster, then dealt complete even-session halves across writers 200 times. Both fits used the same acceptance rates.'
         basis=s['world'];limit=s['limit']
+        if u=='TAUD-SL-S4b-rel':
+            source='CoAuthor. Original S4(b) whole-session halves and logged suggestion-menu navigation.'
+            q='Does a writer’s preference for pointer browsing repeat across sessions?'
+            pred='The correlation for correctly paired writers exceeds the upper bound after reassigning second halves.'
+            method='Reproduced the pointer share among menus browsed exclusively by pointer or exclusively by keyboard on both original halves. Reassigned complete second halves across writers 200 times. The original interval resamples whole writers.'
         if u=='TAUD-SL-D17':
             rows[0]['quantity']=headline='Writer intraclass correlation'
             source='CoAuthor. Verified D17 per-character typing intervals and original mixture weights.'
@@ -220,6 +230,10 @@ def file_one(u):
             rows.append(base.field(name+' / held-out gain',c['est'],c['people'],c['lo'],c['hi'],obs=c['observations']))
             if 'reach_real' in c:rows.append(base.field(name+' / shuffles reaching observed gain',c['reach_real'],c['shuffles'],unit='within-person shuffles'))
         headline=rows[0]['quantity'];v='description';basis='Each feeling has its own complete-response roster, estimate and interval.';limit=s['limit']
+        if conditional:
+            sample='OpenESM diary 0057. The contributing people and interactions are counted separately for each feeling.'
+            basis=('Adding the six features improved held-out prediction of anger, loneliness and pride. '
+                   'Each gain is a difference in predictive skill, measured against a person’s own baseline prediction error.')
     elif card=='T91' and '-cal-' in u:
         public=s;rows=[];source='Round 43 rank simulator at the verified diary respondent count and mean interaction count.'
         q='Which third patterns can the rank test detect at this diary’s observed size?'
@@ -235,21 +249,37 @@ def file_one(u):
         for label,val in s['recovery'].items():
             rows.append(base.field(label+' / fraction detected at calibrated margin',val,12,unit='constructed diaries'))
         headline='Margin for held-out share';v='source calibration filed';status='constructed calibration'
-        basis='The smallest planted third pattern recovered in at least 80% of worlds was recorded as '+s['detection']+'.'
+        hits=s['recovery']
+        smallest=s['detection'].removeprefix('THIRD_')
+        basis=(f'The smallest planted third pattern recovered in at least 80% of worlds was {smallest}. '
+               f'At sizes 0.2 and 0.4 the test detected {round(12*hits["THIRD_0.2"])} and '
+               f'{round(12*hits["THIRD_0.4"])} of 12 respectively. '
+               'The calibrated margin is the share of held-out pattern strength beyond the first two.')
         limit='The simulator fixes twelve feelings and six features. Source-specific calibration matches respondent count and mean occasions.'
     elif card=='T91':
         public=s;r=s['result'];n=r['counts'].get('people',0);rows=[]
         q='Do the effects of interaction features on feelings require more than two patterns?'
         pred='The held-out share beyond two patterns clears this diary’s margin and its within-person shuffle check.'
-        method='Fitted the registered rank operator on ten person-held-out folds. Tested the share beyond two dimensions against 20 within-person shuffles. Estimated third and fourth pattern loadings on the fitted feature-by-feeling table.'
-        rows.extend(binding.numbers({k:r[k] for k in ('beyond','share','strength','shuffles','counts') if k in r},'Rank test',n))
+        method=('Split each feeling rating at its most balanced threshold and estimated within-person feature associations. '
+                'Learned patterns on nine groups of people and measured their strength on the tenth, rotating through all ten. '
+                'The share is the held-out strength after the first two patterns divided by total held-out strength. '
+                'Its interval omits one group at a time. The control shuffled occasions within each person.')
+        sample=(f'OpenESM diary {u[-4:]}, {n:,} people and {r["counts"]["rows"]:,} interactions. '
+                f'{r["counts"]["features"]} features and {r["counts"]["feelings"]} feelings entered the fit.')
+        rows.extend(binding.numbers({k:r[k] for k in ('beyond','share','strength','counts','cuts')},'Rank test',n))
+        rows.append(base.field('Shuffles reaching observed excess strength',r['shuffles']['beyond'],r['shuffles']['n'],unit='within-person shuffles'))
         for index,pattern in enumerate(r.get('patterns',[])[2:4],3):
             rows.extend(binding.numbers(pattern,'Pattern '+str(index),n))
         rows.append(base.field('Source-specific share margin',s['margin'],n))
         headline=next((x['quantity'] for x in rows if x['quantity']=='Rank test / share'),rows[0]['quantity'])
-        v=word(s['reading']['verdict']);basis=s['reading']['reason']+'. The source calibration reports '+s['detection']+' as its smallest recovered third pattern.'
+        v=word(s['reading']['verdict'])
+        beyond=r['share']
+        basis=(f'{beyond["est"]:.1%} of held-out pattern strength lay beyond two patterns '
+               f'(95% interval {beyond["lo"]:.1%} to {beyond["hi"]:.1%}). The diary’s calibrated margin was '
+               f'{s["margin"]:.2%}. {r["shuffles"]["beyond"]} of {r["shuffles"]["n"]} shuffles reached the observed excess. '
+               'The third and fourth sets of loadings are in the table. A loading describes a pattern across ratings.')
         if v=='missed' and s['detection']=='none in this table':v='could not say'
-        limit=s['limit']
+        limit=s['limit']+' Nonlinear responses to two underlying dimensions can generate additional patterns.'
     elif card=='T52':
         public=s;n=s['people'];windows=s['windows'];limit=s['limit']
         source='OpenESM diary '+u.rsplit('-',1)[-1]+'. Daily need and feeling ratings on the calendar admitted by T52-list.'

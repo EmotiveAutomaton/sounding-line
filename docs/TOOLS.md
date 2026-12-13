@@ -9013,4 +9013,6 @@ All eight supplied operators passed their native selftests. The two sealed entri
 Two native runs of the social model reproduced all 80 supplied rows after normalizing line endings. [Replay and comparison](exchange/r48/W11-SOC1-replay.md). The extended grid covers 92 conditions, including 12- and 96-agent groups and the 24-agent zero-spread check. The ranges describe variation across invented worlds. [Population grid](exchange/r48/W11-SOC1-grid.md). The four single-rule changes use the original 80 model conditions and matched random seeds. The report lists which comparisons reversed. [Social-world rule comparisons](exchange/r48/W11-SOC1-rules.md). The full bundle replay records each table’s agreement with its reference. [Workstation replay](exchange/r48/W11-CAL4-replay.md).
 
 Round 43 adds four calibrated operators. The carried model comparison also passed its selftest. All four simulator tables reproduced their reference values. [Five selftests and replay](exchange/r48/W11-T20-qualify.md).
+
+The rank test recovered a planted third pattern of size 0.4 in 11 of 12 simulated diaries shaped like 0057 and 10 of 12 shaped like 0056. At size 0.2 it recovered 6 and 4 of 12 respectively. [0057 calibration](exchange/r48/W11-T91-cal-0057.md) · [0056 calibration](exchange/r48/W11-T91-cal-0056.md).
 <!-- End Round 42 released units -->

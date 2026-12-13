@@ -4,6 +4,8 @@
 ## Current campaign · Rounds 42–43
 
 Week 10 is closed. [Week 11 return and unit roster](exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
+
+The two diary rank tests, their source-sized calibrations and the descriptive slider comparison are filed. Continue the older-study audits in sheet order. The blind revision meter opens when the workstation reader returns its keyed scores. [Diary comparison](theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings).
 <!-- End Round 42 released units -->
 
 December 8, Block 63. The UTC day binding passed for 0044. No distinct need item qualified. Both lanes are empty. The Tuesday essay refresh is filed.

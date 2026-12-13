@@ -1474,6 +1474,46 @@ Counted rating floors and correlated respondents’ odd- and even-day mean slide
 
 [Report and table](../../../docs/exchange/r48/W11-T91-bind.md) · [Dated return](T91-bind.json)
 
+### S15-W11-T91-cal-0056
+
+Which third patterns can the rank test detect at this diary’s observed size? The smallest planted third pattern recovered in at least 80% of worlds was 0.4. At sizes 0.2 and 0.4 the test detected 4 and 10 of 12 respectively. The calibrated margin is the share of held-out pattern strength beyond the first two.
+
+Replayed all eight registered cells, with twelve constructed diaries per cell. Tested the held-out share beyond two dimensions. Took the largest 95th percentile across the three specified null cells for this diary. The simulator fixes twelve feelings and six features. Source-specific calibration matches respondent count and mean occasions.
+
+[Report and table](../../../docs/exchange/r48/W11-T91-cal-0056.md) · [Dated return](T91-cal-0056.json)
+
+### S15-W11-T91-cal-0057
+
+Which third patterns can the rank test detect at this diary’s observed size? The smallest planted third pattern recovered in at least 80% of worlds was 0.4. At sizes 0.2 and 0.4 the test detected 6 and 11 of 12 respectively. The calibrated margin is the share of held-out pattern strength beyond the first two.
+
+Replayed all eight registered cells, with twelve constructed diaries per cell. Tested the held-out share beyond two dimensions. Took the largest 95th percentile across the three specified null cells for this diary. The simulator fixes twelve feelings and six features. Source-specific calibration matches respondent count and mean occasions.
+
+[Report and table](../../../docs/exchange/r48/W11-T91-cal-0057.md) · [Dated return](T91-cal-0057.json)
+
+### S15-W11-T91-cond-0057
+
+Do interaction features predict feelings after accounting for both reported sliders? Adding the six features improved held-out prediction of anger, loneliness and pride. Each gain is a difference in predictive skill, measured against a person’s own baseline prediction error.
+
+Used indicators for the tenths of both sliders and their standardized product, then added the features. The registered model comparison used odd and even diary days and 2,000 bootstrap draws on the real data. A noisy or nonlinear slider allows the features to add predictive value even in a two-dimensional world.
+
+[Report and table](../../../docs/exchange/r48/W11-T91-cond-0057.md) · [Dated return](T91-cond-0057.json)
+
+### S15-W11-T91-rank-0056
+
+Do the effects of interaction features on feelings require more than two patterns? 15.4% of held-out pattern strength lay beyond two patterns (95% interval 11.4% to 19.3%). The diary’s calibrated margin was 4.46%. 0 of 20 shuffles reached the observed excess. The third and fourth sets of loadings are in the table. A loading describes a pattern across ratings.
+
+Split each feeling rating at its most balanced threshold and estimated within-person feature associations. Learned patterns on nine groups of people and measured their strength on the tenth, rotating through all ten. The share is the held-out strength after the first two patterns divided by total held-out strength. Its interval omits one group at a time. The control shuffled occasions within each person. A third pattern could be a general dimension such as dominance. Feelings and features were answered at one prompt. A weak third pattern can fall below this diary’s sensitivity. Nonlinear responses to two underlying dimensions can generate additional patterns.
+
+[Report and table](../../../docs/exchange/r48/W11-T91-rank-0056.md) · [Dated return](T91-rank-0056.json)
+
+### S15-W11-T91-rank-0057
+
+Do the effects of interaction features on feelings require more than two patterns? 30.2% of held-out pattern strength lay beyond two patterns (95% interval 28.3% to 32.1%). The diary’s calibrated margin was 3.39%. 0 of 20 shuffles reached the observed excess. The third and fourth sets of loadings are in the table. A loading describes a pattern across ratings.
+
+Split each feeling rating at its most balanced threshold and estimated within-person feature associations. Learned patterns on nine groups of people and measured their strength on the tenth, rotating through all ten. The share is the held-out strength after the first two patterns divided by total held-out strength. Its interval omits one group at a time. The control shuffled occasions within each person. A third pattern could be a general dimension such as dominance. Feelings and features were answered at one prompt. A weak third pattern can fall below this diary’s sensitivity. Nonlinear responses to two underlying dimensions can generate additional patterns.
+
+[Report and table](../../../docs/exchange/r48/W11-T91-rank-0057.md) · [Dated return](T91-rank-0057.json)
+
 ### S15-W11-T92-export
 
 Do the blind revision pairs reconstruct the historical balanced roster? All 616 event positions matched both archived arms across 86 authors.
@@ -1553,6 +1593,22 @@ Does typing rhythm identify writers better than handling after accounting for ch
 Reproduced each writer’s original identification scores for rhythm and handling. Applied the same random reassignment to both sets of complete second-half profiles 200 times and recomputed the accuracy difference. Typing rhythm can reflect the recording device and setting. Both halves come from the same corpus.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-PMAP-rhythm.md) · [Dated return](TAUD-SL-PMAP-rhythm.json)
+
+### S15-W11-TAUD-SL-S4b-rel
+
+Does a writer’s preference for pointer browsing repeat across sessions? No bundled null simulator matches exclusive pointer and keyboard menu profiles across session halves.
+
+Reproduced the pointer share among menus browsed exclusively by pointer or exclusively by keyboard on both original halves. Reassigned complete second halves across writers 200 times. The original interval resamples whole writers. The logs record visible menu navigation. A hover event cannot establish where a writer looked.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-S4b-rel.md) · [Dated return](TAUD-SL-S4b-rel.json)
+
+### S15-W11-TAUD-SL-S6
+
+Does personal word surprise still predict pauses after controlling for session progress and length? No bundled null world matches the joint S6 model with these three session controls.
+
+Reproduced the original joint own-history, donor-history and crowd-conflict fit. Refit it on the same word onsets with three additional session controls. The interval resamples whole writers 2,000 times. Full duration and total word count are known after the session. The logged association cannot establish deliberation.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-S6.md) · [Dated return](TAUD-SL-S6.json)
 
 ### S15-W11-TAUD-SL-V2
 

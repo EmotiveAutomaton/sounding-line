@@ -34,6 +34,12 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-SL-S4b-rel':
+        from . import week11_topup_audit_menu_repeat
+        return week11_topup_audit_menu_repeat.design()
+    if u=='TAUD-SL-S6':
+        from . import week11_topup_audit_conflict
+        return week11_topup_audit_conflict.design()
     if u=='TAUD-SL-DR1-context':
         from . import week11_topup_audit_context
         return week11_topup_audit_context.design()
@@ -78,6 +84,12 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-SL-S4b-rel':
+        from . import week11_topup_audit_menu_repeat
+        return week11_topup_audit_menu_repeat.run(unit,d)
+    if unit=='TAUD-SL-S6':
+        from . import week11_topup_audit_conflict
+        return week11_topup_audit_conflict.run(unit,d)
     if unit=='TAUD-SL-DR1-context':
         from . import week11_topup_audit_context
         return week11_topup_audit_context.run(unit,d)

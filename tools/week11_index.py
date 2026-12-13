@@ -34,20 +34,30 @@ def evidence_rows(units,lines):
         if row['card'] in TOPUP_CARDS:
             row['scope_qualifiers']['role']='registered Round 43 unit'
             row['by_construction']=row['card']=='T20' or '-cal' in unit
-            if unit in ('T21-0056','T21-0057','T42-0057','T31-stress','T31-care-child','T31-care-adult') or unit.startswith('T23-drift-'):
+            if unit in ('T21-0056','T21-0057','T42-0057','T31-stress','T31-care-child','T31-care-adult') or unit.startswith(('T23-drift-', 'T91-rank-')):
                 row['record_kind']='claim'
                 row['theory_tags']=['Round 43 '+row['card']]
         if row['card']=='SOC1':
             row['by_construction']=True
         rollup=unit_rollup(unit)
         if rollup:
-            row['theory_claims']=[rollup[0]]
+            row['theory_claims']=[rollup[0]] if rollup[0] else []
             row['curator_rollup']=dict(outcome_class=rollup[1],result=rollup[2],
                 next_obligation=rollup[3],public_claim=rollup[4],curator_decision='No')
     return result
 
 
 def unit_rollup(unit):
+    if unit.startswith('T91-rank-'):
+        return (None,'Narrows','More than two patterns recurred in held-out diary respondents.',
+                'Carry the measured feature and feeling loadings. The comparison leaves the underlying needs and possible nonlinear readouts open.',
+                'scoped to the tested feature and feeling ratings')
+    if unit.startswith('T91-cal-'):
+        return (None,'Infrastructure','The rank test recovered the largest planted third pattern reliably.',
+                'Use the margin and recovery counts for this diary when reading its rank test.','calibration only')
+    if unit=='T91-cond-0057':
+        return (None,'Narrows','Interaction features added predictive information after accounting for the two sliders.',
+                'Keep this as a description because a noisy slider can produce a gain with just two dimensions.','descriptive')
     if unit=='PSL1-pws-pairs':
         return ('G237','Narrows','Adding earlier average cleaning pace worsened mood prediction in held-out sessions on both models. The distance from that average remained inconclusive.',
                 'Keep the player intervals and distinguish the phone-game reference gain from the cleaning-game lag calibration.','unchanged')
@@ -136,7 +146,8 @@ def transform(name,raw,rows):
                     label='Earlier average pace' if term=='run' else 'Distance from earlier average pace'
                     body+=f"\n| {label} | {basis} | {float(x['estimate']):.4f} [{float(x['lower']):.4f}, {float(x['upper']):.4f}] |"
             if v:=r.get('curator_rollup'):
-                body+='\n\n'+', '.join(r['theory_claims'])+' · '+v['outcome_class']+'. '+v['result']+' '+v['next_obligation']+' Public claim '+v['public_claim']+'. No curator decision is needed.'
+                group=', '.join(r['theory_claims']) or 'Interaction features and feelings'
+                body+='\n\n'+group+' · '+v['outcome_class']+'. '+v['result']+' '+v['next_obligation']+' Public claim '+v['public_claim']+'. No curator decision is needed.'
             entries.append('### '+r['id']+'\n\n'+body+' [Method and released figures](docs/exchange/r48/'+r['id'][4:]+'.md).')
         text='## Round 42 · Week 11\n\n'+'\n\n'.join(entries)
     elif name==ST+'CLAIMS.md':text='## Round 42 · Week 11\n\n| Evidence | Filed outcome |\n|---|---|\n'+'\n'.join('| ['+r['id']+'](../../docs/exchange/r48/'+r['id'][4:]+'.md) | '+r['outcome']+' |' for r in rows)
@@ -159,6 +170,10 @@ def transform(name,raw,rows):
     if any(r['scope_qualifiers']['role']=='registered Round 43 unit' for r in rows):
         if name=='docs/TOOLS.md':
             text+='\n\nRound 43 adds four calibrated operators. The carried model comparison also passed its selftest. All four simulator tables reproduced their reference values. [Five selftests and replay](exchange/r48/W11-T20-qualify.md).'
+            if {'S15-W11-T91-cal-0057','S15-W11-T91-cal-0056'}<=filed:
+                text+='\n\nThe rank test recovered a planted third pattern of size 0.4 in 11 of 12 simulated diaries shaped like 0057 and 10 of 12 shaped like 0056. At size 0.2 it recovered 6 and 4 of 12 respectively. [0057 calibration](exchange/r48/W11-T91-cal-0057.md) · [0056 calibration](exchange/r48/W11-T91-cal-0056.md).'
+        elif name in ('TODO.md','docs/STATE.md') and any(r['id']=='S15-W11-T91-rank-0056' for r in rows):
+            text=text.replace('Round 42','Rounds 42–43')+'\n\nThe two diary rank tests, their source-sized calibrations and the descriptive slider comparison are filed. Continue the older-study audits in sheet order. The blind revision meter opens when the workstation reader returns its keyed scores. [Diary comparison](%s).' % ('theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings' if isdocs else 'docs/theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings')
         else:
             text=text.replace('Round 42 · Week 11','Rounds 42–43 · Week 11').replace('Current campaign · Round 42','Current campaign · Rounds 42–43').replace('Round 42 released evidence','Rounds 42–43 released evidence')
     section='\n'.join((header,text,end))

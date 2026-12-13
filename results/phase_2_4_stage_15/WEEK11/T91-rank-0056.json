@@ -1,0 +1,216 @@
+{
+  "unit": "T91-rank-0056",
+  "attempt": "T91-rank-0056",
+  "completed": "2026-12-13T04:44:02.329912+00:00",
+  "terminal_sha256": "ed68ff6e32f9fb974549e7d29c1e03631ae49c042b5c40b2e3d571551d5e72cf",
+  "cost_cpu_seconds": 3.125,
+  "aggregate": {
+    "detection": "THIRD_0.4",
+    "limit": "A third pattern could be a general dimension such as dominance. Feelings and features were answered at one prompt. A weak third pattern can fall below this diary’s sensitivity.",
+    "margin": 0.044582,
+    "reading": {
+      "reason": "beyond 4.614 [3.446, 5.782]; share 0.154 [0.114, 0.193]; 0 of 20 shuffles reach it",
+      "verdict": "met"
+    },
+    "result": {
+      "beyond": {
+        "est": 4.614342075833689,
+        "hi": 5.782292772377423,
+        "lo": 3.446391379289955
+      },
+      "counts": {
+        "features": 5,
+        "feelings": 12,
+        "n_folds": 10,
+        "n_shuffle": 20,
+        "people": 296,
+        "rank": 2,
+        "rows": 17969
+      },
+      "cuts": {
+        "int_angry": {
+          "at": 2.0,
+          "share_above": 0.2113640158049975
+        },
+        "int_anxious": {
+          "at": 2.0,
+          "share_above": 0.19233123713061384
+        },
+        "int_ashamed": {
+          "at": 2.0,
+          "share_above": 0.14875619121820913
+        },
+        "int_enthusiastic": {
+          "at": 4.0,
+          "share_above": 0.4378652123100896
+        },
+        "int_envious": {
+          "at": 2.0,
+          "share_above": 0.09588736156714342
+        },
+        "int_insecure": {
+          "at": 2.0,
+          "share_above": 0.3500473036896878
+        },
+        "int_proud": {
+          "at": 3.0,
+          "share_above": 0.540820301630586
+        },
+        "int_relaxed": {
+          "at": 5.0,
+          "share_above": 0.43380266013690244
+        },
+        "int_resentful": {
+          "at": 2.0,
+          "share_above": 0.07896933607880238
+        },
+        "int_sad": {
+          "at": 2.0,
+          "share_above": 0.2050197562468696
+        },
+        "int_success": {
+          "at": 4.0,
+          "share_above": 0.41137514608492404
+        },
+        "int_superior": {
+          "at": 2.0,
+          "share_above": 0.29812454783237796
+        }
+      },
+      "patterns": [
+        {
+          "features": {
+            "status_criticised": 0.5339588386961107,
+            "status_ignored": 0.209263430657789,
+            "status_respected": -0.7550232014926286,
+            "status_sidelined": 0.31388754879070135,
+            "status_upstaged": 0.050113342431134175
+          },
+          "feelings": {
+            "int_angry": 0.49093898582160544,
+            "int_anxious": 0.1390713317290729,
+            "int_ashamed": 0.23235533433240144,
+            "int_enthusiastic": -0.3399894336915891,
+            "int_envious": 0.04354595437790883,
+            "int_insecure": 0.2746463713347703,
+            "int_proud": -0.26998736731079076,
+            "int_relaxed": -0.4458114926334204,
+            "int_resentful": 0.2610468163238656,
+            "int_sad": 0.20761866936425977,
+            "int_success": -0.32839876699062387,
+            "int_superior": 0.044627494138067964
+          }
+        },
+        {
+          "features": {
+            "status_criticised": -0.6402141479791064,
+            "status_ignored": 0.04592321484778115,
+            "status_respected": -0.5461540993885259,
+            "status_sidelined": -0.17392740292744036,
+            "status_upstaged": -0.5093936211786079
+          },
+          "feelings": {
+            "int_angry": -0.35439667612953407,
+            "int_anxious": -0.11791925299886356,
+            "int_ashamed": -0.31146071650019413,
+            "int_enthusiastic": -0.33249132552864247,
+            "int_envious": -0.24281843173116624,
+            "int_insecure": -0.1557377134116538,
+            "int_proud": -0.38351196176203994,
+            "int_relaxed": -0.11520222531224088,
+            "int_resentful": -0.19601667870626757,
+            "int_sad": -0.07833074054206421,
+            "int_success": -0.41199917431262345,
+            "int_superior": -0.44166754427759236
+          }
+        },
+        {
+          "features": {
+            "status_criticised": 0.10358885605227398,
+            "status_ignored": -0.9488169587199478,
+            "status_respected": -0.24342994011973745,
+            "status_sidelined": -0.14429428783501208,
+            "status_upstaged": 0.09453438791623635
+          },
+          "feelings": {
+            "int_angry": 0.25195371786077486,
+            "int_anxious": -0.02761138022025107,
+            "int_ashamed": -0.29040647808075815,
+            "int_enthusiastic": 0.0790974221898448,
+            "int_envious": -0.41751154671570867,
+            "int_insecure": -0.38381293346498097,
+            "int_proud": 0.32413857402356605,
+            "int_relaxed": -0.5947630041462769,
+            "int_resentful": 0.030402974782352418,
+            "int_sad": -0.18832949404097665,
+            "int_success": 0.15590218428680627,
+            "int_superior": 0.06347972082721555
+          }
+        },
+        {
+          "features": {
+            "status_criticised": 0.4755371094389046,
+            "status_ignored": -0.08499283800181497,
+            "status_respected": 0.2362332651693017,
+            "status_sidelined": -0.04967412363590409,
+            "status_upstaged": -0.8416454128095416
+          },
+          "feelings": {
+            "int_angry": 0.19776816213921314,
+            "int_anxious": -0.09078918503635276,
+            "int_ashamed": 0.3125423244243665,
+            "int_enthusiastic": -0.06033260617072689,
+            "int_envious": -0.4871690802754378,
+            "int_insecure": 0.3110697009600004,
+            "int_proud": 0.05165820473219495,
+            "int_relaxed": 0.04883842529814202,
+            "int_resentful": -0.521326857008377,
+            "int_sad": 0.2213938832819095,
+            "int_success": 0.31139618003945424,
+            "int_superior": -0.30725558112265144
+          }
+        }
+      ],
+      "reason": "",
+      "share": {
+        "est": 0.1536862603048602,
+        "hi": 0.19309956733121056,
+        "lo": 0.11427295327850986
+      },
+      "shuffles": {
+        "beyond": 0,
+        "n": 20
+      },
+      "strength": [
+        {
+          "est": 17.36291559806663,
+          "hi": 18.86625213977357,
+          "lo": 15.859579056359685
+        },
+        {
+          "est": 8.0471704479138,
+          "hi": 9.200107159572681,
+          "lo": 6.894233736254918
+        },
+        {
+          "est": 1.3231632908010025,
+          "hi": 1.8145373644394827,
+          "lo": 0.8317892171625223
+        },
+        {
+          "est": 2.567330420558906,
+          "hi": 3.209926164241172,
+          "lo": 1.92473467687664
+        },
+        {
+          "est": 0.7238483644737806,
+          "hi": 1.3046910139995962,
+          "lo": 0.143005714947965
+        }
+      ],
+      "void": false
+    },
+    "unit": "T91-rank-0056"
+  },
+  "source_class": "P"
+}

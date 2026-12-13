@@ -450,6 +450,21 @@ A separate diary measured rated needs directly. The mean paired advantage was 0.
 
 Topic mix previously predicted traits in these writers. Comparing 32 topic shares and 19 tag means on held-out writers, neither feature set added the calibrated gain over the other for any of the five traits. Both came from the same comments, and the intervals admit smaller gains. [Joint prediction report](../exchange/r48/W10-TXT1-research-tags1.md). The proposed ordering of the five needs did not account for that result on the registered tag projections. In the full table its assignment lay inside the shuffled rank band. The direct and topic routes reuse the same writers and tags. [Full assignment table](../exchange/r48/W10-TRN2-research.md). The writing study found a small pause association compatible with planning a new sentence, and bursts showed slightly less single-topic concentration than the sentence-position reference. These measures concern writing behaviour. The essay's claim about a brain region in focus remains open. [Trait pairing](../exchange/r48/W10-TRN1-research.md) · [Sentence boundaries](../exchange/r48/W10-BRS1-boundaries.md) · [Writing bursts](../exchange/r48/W10-BRS1-purity.md).
 
+## Round 43 · Can two dimensions account for interaction feelings?
+
+On December 12, 2026, the sheet registered a test of whether pleasure and activation could account for the links between features of a social interaction and the feelings people reported. The test learned patterns in one group of people and measured their strength in another. It compared the share of strength beyond the first two patterns with a margin set by simulated diaries of the same size. The rank test uses the feature and feeling ratings directly.
+
+Each row is one human interaction diary. The interval describes uncertainty in the share of pattern strength beyond two. The last column counts within-person shuffles that reached the observed excess strength.
+
+| Diary | People | Interactions | Share beyond two patterns [95% interval] | Source margin | Shuffles reaching the excess |
+|---|---:|---:|---:|---:|---:|
+| 0057 | 1,429 | 37,997 | 30.2% [28.3%, 32.1%] | 3.39% | 0 of 20 |
+| 0056 | 296 | 17,969 | 15.4% [11.4%, 19.3%] | 4.46% | 0 of 20 |
+
+Both diaries exceeded their margins. In 0057, the advance guess was that the third pattern would distinguish being criticised from being sidelined, with loneliness and exclusion on one side and anger and resentment on the other. Comfort had the largest feature loading there. In 0056, whose feature list lacked comfort, being ignored had the largest loading on the third pattern. The fourth patterns also differed. The tables give both sets of feature and feeling loadings. [Diary 0057](../exchange/r48/W11-T91-rank-0057.md) · [Diary 0056](../exchange/r48/W11-T91-rank-0056.md).
+
+Two patterns leave repeatable structure unexplained on the tested scale. A third general dimension, such as dominance, or a nonlinear response to two underlying dimensions could produce extra patterns. People rated features and feelings at the same prompt, so these data leave the causal route open. Adding features to the two sliders improved held-out prediction for anger, loneliness and pride in 0057. Measurement error in the simulated sliders produced the same gain, so that second comparison is descriptive. [Slider comparison](../exchange/r48/W11-T91-cond-0057.md) · [0057 calibration](../exchange/r48/W11-T91-cal-0057.md) · [0056 calibration](../exchange/r48/W11-T91-cal-0056.md).
+
 ## Round 41 · Changes in rewards and momentary happiness
 
 Across 14,808 repeat players, adding both the first and second differences of the published reward sums improved held-out prediction across all three baselines. With two fading rates already in the model, the gain was 0.01368 [0.01257, 0.01483]. First differences alone missed the 0.002 margin on the training-selected single rate. The direct comparison against the prediction-error level passed on all three baselines.

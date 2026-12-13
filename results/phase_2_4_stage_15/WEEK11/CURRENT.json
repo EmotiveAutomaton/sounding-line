@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T03:48:42.019830+00:00",
+  "as_of": "2026-12-13T05:01:12.057241+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,13 +37,13 @@
   ],
   "used_sealed_calls": 4,
   "available_sealed_calls": 2,
-  "block": 55,
-  "next_block_deadline": "2026-12-13T09:39:55.733377+00:00",
-  "next_owner_deadline": "2026-12-13T09:39:56.096321+00:00",
-  "settled_cpu_seconds": 97609.27,
-  "idle_slot_hours": 430.89,
-  "roster_dry": false,
-  "roster_dry_at": null,
+  "block": 56,
+  "next_block_deadline": "2026-12-13T10:55:35.072488+00:00",
+  "next_owner_deadline": "2026-12-13T10:55:35.493962+00:00",
+  "settled_cpu_seconds": 98170.77,
+  "idle_slot_hours": 439.26,
+  "roster_dry": true,
+  "roster_dry_at": "2026-12-13T04:55:49.683356+00:00",
   "units": [
     {
       "row": "GEN2",
@@ -850,23 +850,15 @@
   ],
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-13T03:31:16.976973+00:00",
-  "ready_units": [
-    "T91-cal-0056",
-    "T91-cal-0057"
-  ],
+  "ready_state_since": "2026-12-13T04:55:49.683356+00:00",
+  "ready_units": [],
   "admission": {
-    "active_reservations": 2,
-    "limits": {
-      "memory": [
-        "T91-cal-0056",
-        "T91-cal-0057"
-      ]
-    },
+    "active_reservations": 1,
+    "limits": {},
     "resources": {
-      "ram_available_GiB": 49.14899826049805,
-      "commit_headroom_GiB": 24.437259674072266,
-      "disk_free_GiB": 635.7316284179688
+      "ram_available_GiB": 48.40001678466797,
+      "commit_headroom_GiB": 23.675891876220703,
+      "disk_free_GiB": 635.7311096191406
     }
   },
   "topup_units": [
@@ -1323,32 +1315,32 @@
     {
       "row": "T91",
       "unit": "T91-cal-0057",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T91-cal-0057](r48/W11-T91-cal-0057.md)"
     },
     {
       "row": "T91",
       "unit": "T91-cal-0056",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T91-cal-0056](r48/W11-T91-cal-0056.md)"
     },
     {
       "row": "T91",
       "unit": "T91-rank-0057",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T91-cal-0057."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T91-rank-0057](r48/W11-T91-rank-0057.md)"
     },
     {
       "row": "T91",
       "unit": "T91-rank-0056",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T91-cal-0056."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T91-rank-0056](r48/W11-T91-rank-0056.md)"
     },
     {
       "row": "T91",
       "unit": "T91-cond-0057",
       "state": "blocked",
-      "evidence": "Sounding Line. Required native completion: T91-cal-0057."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T91-cond-0057](r48/W11-T91-cond-0057.md)"
     },
     {
       "row": "T22",
@@ -1480,13 +1472,13 @@
       "row": "TAUD · B",
       "unit": "TAUD-SL-S4b-rel",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-S4b-rel](r48/W11-TAUD-SL-S4b-rel.md)"
     },
     {
       "row": "TAUD · D",
       "unit": "TAUD-SL-S6",
       "state": "blocked",
-      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+      "evidence": "Sounding Line filing. Native completion verified. [W11-TAUD-SL-S6](r48/W11-TAUD-SL-S6.md)"
     },
     {
       "row": "TAUD · D",
