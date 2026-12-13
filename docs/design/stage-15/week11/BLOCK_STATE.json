@@ -13781,13 +13781,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-TAUD-S15-W6-LB2-0042-20261120.md",
           "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-LB2-0042-20261120.json",
           "review_sha256": "9a44234ce12b7c2811b64c9eca4ee134d99ef3629a05c31f0a4a6f3d4d28fd9c",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TAUD-S15-W6-LB2-0042-20261120",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LB2-0042-20261120.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LB2-0042-20261120.md",
+          "state_observed_at": "2026-12-13T23:11:07.670128+00:00"
         },
         {
           "cap_cpu_seconds": 7200,
@@ -13818,21 +13819,147 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-TAUD-S15-W6-LB2-0043-20261120.md",
           "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-LB2-0043-20261120.json",
           "review_sha256": "b6a417878cc9ab92148e41f5fc3ef5a8b353fd0d7bde372ff152e4caa811a883",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TAUD-S15-W6-LB2-0043-20261120",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LB2-0043-20261120.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LB2-0043-20261120.md",
+          "state_observed_at": "2026-12-13T23:11:07.670128+00:00"
         }
       ],
       "plan_sha256": "f50f8415f99fd5699d15b606e53a18af8ef5dd384916ca85c57dbb68c43562e9",
       "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-13T23:11:07.670128+00:00",
+      "block_done_sha256": "fb33e3d3beb3a97dc7d04903090c3cbd4aacda8c446f42ec5ff67e4c83223f66"
+    },
+    "73": {
+      "armed": "2026-12-13T23:16:25.060356+00:00",
+      "block": 73,
+      "deadline": "2026-12-14T05:16:25.060356+00:00",
+      "filler_dependency": "See the listed audit reviews.",
+      "named_filler": "TAUD",
+      "units": [
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "TAUD",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "TAUD",
+            "TAUD-S15-W6-LB4-0070-20261120",
+            "dispatch",
+            "--attempt",
+            "TAUD-S15-W6-LB4-0070-20261120"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/TAUD-S15-W6-LB4-0070-20261120",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TAUD-class"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-LB4-0070-20261120.json",
+          "review_sha256": "3ed0a580771040cc4aa849a139a0e61a9e0437c5869ae066891b99f8c5eb35c9",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TAUD-S15-W6-LB4-0070-20261120",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LB4-0070-20261120.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "TAUD",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "TAUD",
+            "TAUD-S15-W6-LB4-0076-20261120",
+            "dispatch",
+            "--attempt",
+            "TAUD-S15-W6-LB4-0076-20261120"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/TAUD-S15-W6-LB4-0076-20261120",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TAUD-class"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-LB4-0076-20261120.json",
+          "review_sha256": "19a6b2d0b8d9dfe277162ded1f21b5d148bd8c7afd749ca9e2481de4faab600b",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TAUD-S15-W6-LB4-0076-20261120",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LB4-0076-20261120.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "TAUD",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "TAUD",
+            "TAUD-S15-W6-LB6-0063-20261120",
+            "dispatch",
+            "--attempt",
+            "TAUD-S15-W6-LB6-0063-20261120"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/TAUD-S15-W6-LB6-0063-20261120",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TAUD-class"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-LB6-0063-20261120.json",
+          "review_sha256": "9c50ff1fffca11f077cf65d0b8f6421ad418b5fe8c2fe99f331c11df561f22b2",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TAUD-S15-W6-LB6-0063-20261120",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LB6-0063-20261120.md"
+        }
+      ],
+      "plan_sha256": "eb3418604a91b0dc35f85c0541ce3bf089a4e56670736d1f3f3115e48ff464dd",
+      "held": {},
       "sealed": []
     }
   },
-  "as_of": "2026-12-13T23:10:46.387306+00:00",
+  "as_of": "2026-12-13T23:16:39.170094+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -13866,7 +13993,7 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 2774.390625,
+    "TAUD": 2788.125,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
@@ -13905,22 +14032,21 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 2774.390625,
+    "TAUD": 2788.125,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
     "WK11T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "TAUD-S15-W6-LB2-0042-20261120": 7200,
-    "TAUD-S15-W6-LB2-0043-20261120": 7200
+    "TAUD-S15-W6-LB6-0063-20261120": 7200
   },
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 39334.33004213333,
-  "week11_slot_minutes_since_open": 5144.253998700002,
+  "nominal_slot_minutes_since_open": 39381.3677472,
+  "week11_slot_minutes_since_open": 5144.624587183335,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
