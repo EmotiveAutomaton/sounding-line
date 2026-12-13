@@ -13474,16 +13474,123 @@
           "review_sha256": "bb544d77d6192f168c8898d39dfd4abee8d5830c520809eec8df8053c0eea953",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TAUD-S15-W6-LD3-0057-20261120",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md"
+          "state": "failed",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120.md",
+          "state_observed_at": "2026-12-13T22:41:17.929178+00:00"
         }
       ],
       "plan_sha256": "50435e8142d0b683b5e25ebaacc8a344bb73be2435f06c9d39ea729000bf67a2",
       "held": {},
-      "sealed": []
+      "sealed": [],
+      "completed_utc": "2026-12-13T22:41:17.929178+00:00",
+      "block_done_sha256": "acfbcc24a1d640df7efa1fa856ebece92a29a775f312ec0565d5636024aaa9df"
+    },
+    "67": {
+      "armed": "2026-12-13T22:46:49.568527+00:00",
+      "block": 67,
+      "deadline": "2026-12-14T04:46:49.568527+00:00",
+      "filler_dependency": "See the listed audit reviews.",
+      "named_filler": "TAUD",
+      "units": [
+        {
+          "cap_cpu_seconds": 6996,
+          "card": "TAUD",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "TAUD",
+            "TAUD-S15-W6-LD3-0057-20261120-repair1",
+            "dispatch",
+            "--attempt",
+            "TAUD-S15-W6-LD3-0057-20261120-repair1"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/TAUD-S15-W6-LD3-0057-20261120-repair1",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TAUD-class"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-LD3-0057-20261120-repair1.json",
+          "review_sha256": "90d7653e37c03cb682072923c287461eafc97bf40542a60a80772a45d5f90d8b",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TAUD-S15-W6-LD3-0057-20261120-repair1",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LD3-0057-20261120-repair1.md",
+          "state_observed_at": "2026-12-13T22:50:22.225126+00:00"
+        }
+      ],
+      "plan_sha256": "6046f9455489c62bcfe930dd85e1d392c6038805a71ff64fda753cdd7c2adadf",
+      "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-13T22:50:22.225126+00:00",
+      "block_done_sha256": "4260941d4787e06c178fe9de0f43773b4ba74f4c4c02088b3d7528adf75cfb7b"
+    },
+    "68": {
+      "armed": "2026-12-13T22:50:43.096994+00:00",
+      "block": 68,
+      "deadline": "2026-12-14T04:50:43.096994+00:00",
+      "filler_dependency": "See the listed audit reviews.",
+      "named_filler": "TAUD",
+      "units": [
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "TAUD",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "TAUD",
+            "TAUD-S15-W6-LD1-0056-20261120",
+            "dispatch",
+            "--attempt",
+            "TAUD-S15-W6-LD1-0056-20261120"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/TAUD-S15-W6-LD1-0056-20261120",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TAUD-class"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W11-TAUD-S15-W6-LD1-0056-20261120.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W6-LD1-0056-20261120.json",
+          "review_sha256": "8f093b739fbc0060ab72bdb0cb4f7c85b20204c34fb9b2bf536512257775b429",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TAUD-S15-W6-LD1-0056-20261120",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W6-LD1-0056-20261120.md",
+          "state_observed_at": "2026-12-13T22:51:26.443218+00:00"
+        }
+      ],
+      "plan_sha256": "7a3daedee3a59506be02f4a241d63d60dd888d455dc89bb161ae49c9974e4ca8",
+      "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-13T22:51:26.443218+00:00",
+      "block_done_sha256": "547d59936bed46938838434c496d7fa9187b46eaf7f60e620af2938d12f15788"
     }
   },
-  "as_of": "2026-12-13T22:40:10.435007+00:00",
+  "as_of": "2026-12-13T22:55:11.292487+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -13517,7 +13624,7 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 2335.875,
+    "TAUD": 2749.375,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
@@ -13556,21 +13663,19 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 2335.875,
+    "TAUD": 2749.375,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
     "WK11T": 0.0
   },
-  "open_reservations_cpu_seconds": {
-    "TAUD-S15-W6-LD3-0057-20261120": 7200
-  },
+  "open_reservations_cpu_seconds": {},
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 39089.53640226667,
-  "week11_slot_minutes_since_open": 5139.127994633335,
+  "nominal_slot_minutes_since_open": 39209.65073293333,
+  "week11_slot_minutes_since_open": 5143.566010016669,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
