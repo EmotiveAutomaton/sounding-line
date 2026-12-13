@@ -13,9 +13,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 17:42 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-13 17:49 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-2 shared reservations were active. Available memory was 57.8 GiB and commit headroom was 45.1 GiB.
+2 shared reservations were active. Available memory was 56.3 GiB and commit headroom was 43.5 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -237,7 +237,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 17:42 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 17:49 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -379,12 +379,12 @@ Snapshot taken at 17:42 UTC. The report link on each landed line carries the est
 | RGE1 / forgiving versus anger | landed | [Filed report](r48/W11-RGE1-forgiving-0060.md) · descriptive daily comparison. |
 | MNP2 / independent sample | landed | [Filed report](r48/W11-MNP2-rochester.md) · Descriptive independent-source comparison. |
 | KIN1 / friendship | blocked | Curator and provider. Provider registration and acceptance of the retained terms. Coverage of standing and closeness on the same pairs remains unverified. |
-| Week 10 lines 2.1, 2.7 and 3.2 | blocked | Archive and curator. The Week 10 source and terms requirements stand, including acceptance for the daily stress release on 3.2. |
-| SHP5, SAD1b, NKY1b, WWR1 and FAD3 | blocked | Archive and provider. The unresolved release, code or source requirements remain those registered in the Week 9 closing record. |
+| Week 10 lines 2.1, 2.7 and 3.2 | blocked | For 2.1, diary 0061 lacks a count of people nearby and a rating of willingness to help. For 2.7, MIDUS pairs household income with self-ranked community standing within respondent (wave 2 B1STINC1/B1SE3, wave 3 C1STINC/C1SE3). A curator addendum must commission the sealed row. For 3.2, an admitted second source must link an earlier trait score to daily stressors for the same people. The restricted route also requires the curator’s acceptance of its terms. |
+| SHP5, SAD1b, NKY1b, WWR1 and FAD3 | blocked | SHP5 awaits the exporter’s missing-value convention for 17 HCP fields. SAD1b and NKY1b await the stored BWR2A response, skip and missing codes. WWR1 and FAD3 await the provider’s rule for repeated platform IDs. |
 
 ## Accounting and next wake
 
-330,702.48 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 530.77 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+330,702.48 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 531.53 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
 The next owner deadline is 2026-12-13 23:33 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 

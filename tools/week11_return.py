@@ -19,8 +19,8 @@ OPEN={
 'RGE1 / forgiving versus anger':'Sounding Line. Beck 0060 supplies dated anger, sadness and forgivingness ratings and the previously bound loneliness item. Its comparison uses adjacent days. The forgivingness item identifies no specific wrong.',
 'MNP2 / independent sample':'Sounding Line. The Rochester OSF v1 export and scoring script are verified. The local comparison uses the three released 2002 scores, one record per person.',
 'KIN1 / friendship':'Curator and provider. Provider registration and acceptance of the retained terms. Coverage of standing and closeness on the same pairs remains unverified.',
-'Week 10 lines 2.1, 2.7 and 3.2':'Archive and curator. The Week 10 source and terms requirements stand, including acceptance for the daily stress release on 3.2.',
-'SHP5, SAD1b, NKY1b, WWR1 and FAD3':'Archive and provider. The unresolved release, code or source requirements remain those registered in the Week 9 closing record.'}
+'Week 10 lines 2.1, 2.7 and 3.2':'For 2.1, diary 0061 lacks a count of people nearby and a rating of willingness to help. For 2.7, MIDUS pairs household income with self-ranked community standing within respondent (wave 2 B1STINC1/B1SE3, wave 3 C1STINC/C1SE3). A curator addendum must commission the sealed row. For 3.2, an admitted second source must link an earlier trait score to daily stressors for the same people. The restricted route also requires the curator’s acceptance of its terms.',
+'SHP5, SAD1b, NKY1b, WWR1 and FAD3':'SHP5 awaits the exporter’s missing-value convention for 17 HCP fields. SAD1b and NKY1b await the stored BWR2A response, skip and missing codes. WWR1 and FAD3 await the provider’s rule for repeated platform IDs.'}
 def reasons(u,row):
     if u=='STR2-ewhvs':return 'Sounding Line. Binding found no separate evening stress item. Closed on this source.'
     if row=='GEN3':return 'Sounding Line. Qualify responder trial-prefix and model adapters on the original UGM1 revision. The kernel requires CAL4-GEN3-ugm for a verdict.'
