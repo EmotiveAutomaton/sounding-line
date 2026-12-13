@@ -202,5 +202,11 @@ def render():
     (ROOT/'docs/exchange/WEEK11_RETURN.md').write_text('\n'.join(output)+'\n',encoding='utf8',newline='\n')
     state_file = 'OPENING.json' if not (PUBLIC/'OPENING.json').exists() else 'CURRENT.json'
     save(PUBLIC/state_file,dict(as_of=asof,opened=g.OPEN.isoformat(),ceiling=g.CEILING,rows=g.ROW_LIMITS,source_sheet=g.PACKET_SHA256,source_bundle=g.BUNDLE_SHA256,selftests=first['lines'],used_sealed_calls=snap['sealed_calls_used'],available_sealed_calls=snap['sealed_calls_available'],block=active,next_block_deadline=plan['deadline'],next_owner_deadline=wake_at,settled_cpu_seconds=charge,idle_slot_hours=rates,roster_dry=dry,roster_dry_at=dry_at,units=[dict(row=f,unit=u,state=st,evidence=ev) for f,u,st,ev in rows],conditional=[dict(unit=u,state=st,evidence=ev) for u,st,ev in extra]))
+    if 'named_filler' in plan:
+        from tools.week11_topup_return import overlay
+        path=ROOT/'docs/exchange/WEEK11_RETURN.md'
+        body,roster=overlay(asof,plan,read(PUBLIC/state_file),pub,path.read_text(encoding='utf8'))
+        path.write_text(body,encoding='utf8',newline='\n')
+        save(PUBLIC/state_file,roster)
     print(len(rows),'unit and rule states;',len(extra),'conditional branches;',len(working),'active;',len(ready),'queued')
 if __name__=='__main__':render()

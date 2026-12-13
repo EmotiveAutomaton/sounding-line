@@ -6,7 +6,7 @@
 
 **Registered quantities.** Compared episodes within the same ATUS respondent, with 1,000 respondent bootstrap draws and 200 shuffles. The released panels identify the held columns and analytical counts.
 
-T31-care-adult / T31-care-adult / full_controls / held / 0 / beta: 0.0217714 [0.0157112, 0.0282002] ( respondents).
+T31-care-adult / T31-care-adult / full_controls / held / 0 / beta: 0.0217714 [0.0157112, 0.0282002] (40871 respondents).
 
 <details><summary>All 41 released quantities</summary>
 
@@ -18,38 +18,38 @@ T31-care-adult / T31-care-adult / full_controls / held / 0 / beta: 0.0217714 [0.
 | T31-care-adult / T31-care-adult / full_controls / counts / people | 40871 | 40871 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / full_controls / counts / q | 1 | 40871 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / full_controls / counts / rows | 120887 | 40871 respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / full_controls / held / 0 / b | 0.360511 [0.25902, 0.469071] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / full_controls / held / 0 / beta | 0.0217714 [0.0157112, 0.0282002] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / full_controls / held / 0 / n_shuffle | 200 |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / full_controls / held / 0 / shuffles | 0 |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / full_controls / plain / 0 / b | 0.339628 [0.234361, 0.444014] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / full_controls / plain / 0 / beta | 0.0205103 [0.0140416, 0.0268763] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / full_controls / plain / 0 / n_shuffle | 200 |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / full_controls / plain / 0 / shuffles | 0 |  respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / full_controls / held / 0 / b | 0.360511 [0.25902, 0.469071] | 40871 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / full_controls / held / 0 / beta | 0.0217714 [0.0157112, 0.0282002] | 40871 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / full_controls / held / 0 / n_shuffle | 200 | 40871 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / full_controls / held / 0 / shuffles | 0 | 40871 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / full_controls / plain / 0 / b | 0.339628 [0.234361, 0.444014] | 40871 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / full_controls / plain / 0 / beta | 0.0205103 [0.0140416, 0.0268763] | 40871 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / full_controls / plain / 0 / n_shuffle | 200 | 40871 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / full_controls / plain / 0 / shuffles | 0 | 40871 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / happiness / counts / B | 1000 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / happiness / counts / held_columns | 0 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / happiness / counts / n_shuffle | 200 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / happiness / counts / people | 40974 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / happiness / counts / q | 1 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / happiness / counts / rows | 121323 | 40974 respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / happiness / plain / 0 / b | -0.057967 [-0.15695, 0.0362141] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / happiness / plain / 0 / beta | -0.00440873 [-0.0118992, 0.00273254] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / happiness / plain / 0 / n_shuffle | 200 |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / happiness / plain / 0 / shuffles | 51 |  respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / happiness / plain / 0 / b | -0.057967 [-0.15695, 0.0362141] | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / happiness / plain / 0 / beta | -0.00440873 [-0.0118992, 0.00273254] | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / happiness / plain / 0 / n_shuffle | 200 | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / happiness / plain / 0 / shuffles | 51 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / meaning / counts / B | 1000 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / meaning / counts / held_columns | 6 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / meaning / counts / n_shuffle | 200 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / meaning / counts / people | 40974 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / meaning / counts / q | 1 | 40974 respondents | — | Descriptive |
 | T31-care-adult / T31-care-adult / meaning / counts / rows | 121323 | 40974 respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / meaning / held / 0 / b | 0.354973 [0.247, 0.466107] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / meaning / held / 0 / beta | 0.0214506 [0.0148699, 0.028161] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / meaning / held / 0 / n_shuffle | 200 |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / meaning / held / 0 / shuffles | 0 |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / meaning / plain / 0 / b | 0.33408 [0.223566, 0.446677] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / meaning / plain / 0 / beta | 0.0201881 [0.0134264, 0.0270904] |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / meaning / plain / 0 / n_shuffle | 200 |  respondents | — | Descriptive |
-| T31-care-adult / T31-care-adult / meaning / plain / 0 / shuffles | 0 |  respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / meaning / held / 0 / b | 0.354973 [0.247, 0.466107] | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / meaning / held / 0 / beta | 0.0214506 [0.0148699, 0.028161] | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / meaning / held / 0 / n_shuffle | 200 | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / meaning / held / 0 / shuffles | 0 | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / meaning / plain / 0 / b | 0.33408 [0.223566, 0.446677] | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / meaning / plain / 0 / beta | 0.0201881 [0.0134264, 0.0270904] | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / meaning / plain / 0 / n_shuffle | 200 | 40974 respondents | — | Descriptive |
+| T31-care-adult / T31-care-adult / meaning / plain / 0 / shuffles | 0 | 40974 respondents | — | Descriptive |
 | m_family | 0.00984 |  calibration | — | Descriptive |
 | m_lift | 0.005958 |  calibration | — | Descriptive |
 | m_plain | 0.006655 |  calibration | — | Descriptive |

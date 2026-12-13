@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12T22:51:31.916377+00:00",
+  "as_of": "2026-12-13T02:03:55.777783+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,11 +37,11 @@
   ],
   "used_sealed_calls": 4,
   "available_sealed_calls": 2,
-  "block": 40,
-  "next_block_deadline": "2026-12-13T04:51:31.494623+00:00",
-  "next_owner_deadline": "2026-12-13T04:51:31.494636+00:00",
-  "settled_cpu_seconds": 86002.56,
-  "idle_slot_hours": 398.15,
+  "block": 46,
+  "next_block_deadline": "2026-12-13T07:49:21.910940+00:00",
+  "next_owner_deadline": "2026-12-13T07:49:21.319981+00:00",
+  "settled_cpu_seconds": 96280.5,
+  "idle_slot_hours": 418.96,
   "roster_dry": false,
   "roster_dry_at": null,
   "units": [
@@ -846,6 +846,1035 @@
       "unit": "SHP5, SAD1b, NKY1b, WWR1 and FAD3",
       "state": "blocked",
       "evidence": "Archive and provider. The unresolved release, code or source requirements remain those registered in the Week 9 closing record."
+    }
+  ],
+  "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
+  "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
+  "ready_state_since": "2026-12-13T01:45:34.738178+00:00",
+  "ready_units": [
+    "T21-feelings-0057"
+  ],
+  "admission": {
+    "active_reservations": 4,
+    "limits": {
+      "memory": [
+        "T21-feelings-0057"
+      ]
+    },
+    "resources": {
+      "ram_available_GiB": 48.43185806274414,
+      "commit_headroom_GiB": 28.525501251220703,
+      "disk_free_GiB": 635.7743911743164
+    }
+  },
+  "topup_units": [
+    {
+      "row": "T20",
+      "unit": "T20-qualify",
+      "state": "landed",
+      "evidence": "[W11-T20-qualify](r48/W11-T20-qualify.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-bind",
+      "state": "landed",
+      "evidence": "[W11-T21-bind](r48/W11-T21-bind.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0057",
+      "state": "landed",
+      "evidence": "[W11-T21-cal-0057](r48/W11-T21-cal-0057.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0056",
+      "state": "landed",
+      "evidence": "[W11-T21-cal-0056](r48/W11-T21-cal-0056.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-0057](r48/W11-T21-0057.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-0056](r48/W11-T21-0056.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-strata-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-strata-0057](r48/W11-T21-strata-0057.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-feelings-list-0057",
+      "state": "landed",
+      "evidence": "[W11-T21-feelings-list-0057](r48/W11-T21-feelings-list-0057.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-feelings-list-0056",
+      "state": "landed",
+      "evidence": "[W11-T21-feelings-list-0056](r48/W11-T21-feelings-list-0056.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-feelings-0057",
+      "state": "runnable",
+      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+    },
+    {
+      "row": "T21",
+      "unit": "T21-feelings-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. Required native completion: T21-cal-0056-int-enthusiastic, T21-cal-0056-int-relaxed."
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0056-int-enthusiastic",
+      "state": "running",
+      "evidence": "Counted local worker in Block 46."
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0056-int-proud",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. Report in preparation."
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0056-int-relaxed",
+      "state": "running",
+      "evidence": "Counted local worker in Block 46."
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0056-int-success",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. Report in preparation."
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0057-int-enthusiastic",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. Report in preparation."
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0057-int-proud",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-cal-0057-int-proud](r48/W11-T21-cal-0057-int-proud.md)"
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0057-int-relaxed",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. Report in preparation."
+    },
+    {
+      "row": "T21",
+      "unit": "T21-cal-0057-int-success",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T21-cal-0057-int-success](r48/W11-T21-cal-0057-int-success.md)"
+    },
+    {
+      "row": "T31",
+      "unit": "T31-bind",
+      "state": "landed",
+      "evidence": "[W11-T31-bind](r48/W11-T31-bind.md)"
+    },
+    {
+      "row": "T31",
+      "unit": "T31-cal",
+      "state": "landed",
+      "evidence": "[W11-T31-cal](r48/W11-T31-cal.md)"
+    },
+    {
+      "row": "T31",
+      "unit": "T31-stress",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T31-stress](r48/W11-T31-stress.md)"
+    },
+    {
+      "row": "T31",
+      "unit": "T31-care-child",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T31-care-child](r48/W11-T31-care-child.md)"
+    },
+    {
+      "row": "T31",
+      "unit": "T31-care-adult",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T31-care-adult](r48/W11-T31-care-adult.md)"
+    },
+    {
+      "row": "T31",
+      "unit": "T31-v2",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T31-v2](r48/W11-T31-v2.md)"
+    },
+    {
+      "row": "T31",
+      "unit": "T31-who",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T31-who](r48/W11-T31-who.md)"
+    },
+    {
+      "row": "T42",
+      "unit": "T42-bind",
+      "state": "landed",
+      "evidence": "[W11-T42-bind](r48/W11-T42-bind.md)"
+    },
+    {
+      "row": "T42",
+      "unit": "T42-cal",
+      "state": "landed",
+      "evidence": "[W11-T42-cal](r48/W11-T42-cal.md)"
+    },
+    {
+      "row": "T42",
+      "unit": "T42-0057",
+      "state": "landed",
+      "evidence": "[W11-T42-0057](r48/W11-T42-0057.md)"
+    },
+    {
+      "row": "T42",
+      "unit": "T42-grain",
+      "state": "landed",
+      "evidence": "[W11-T42-grain](r48/W11-T42-grain.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-lattice-bind",
+      "state": "landed",
+      "evidence": "[W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-facets-bind",
+      "state": "landed",
+      "evidence": "[W11-T23-facets-bind](r48/W11-T23-facets-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-drift-0057",
+      "state": "landed",
+      "evidence": "[W11-T23-drift-0057](r48/W11-T23-drift-0057.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-drift-0056",
+      "state": "landed",
+      "evidence": "[W11-T23-drift-0056](r48/W11-T23-drift-0056.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-dial-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T23",
+      "unit": "T23-cal-0039",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-drift-0039",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-cal-0064",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-drift-0064",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-cal-0072",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-drift-0072",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-cal-0060",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-drift-0060",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-cal-0062",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T23",
+      "unit": "T23-drift-0062",
+      "state": "landed",
+      "evidence": "No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md)"
+    },
+    {
+      "row": "T81",
+      "unit": "T81-bind-0056",
+      "state": "landed",
+      "evidence": "[W11-T81-bind-0056](r48/W11-T81-bind-0056.md)"
+    },
+    {
+      "row": "T81",
+      "unit": "T81-cal-0057",
+      "state": "landed",
+      "evidence": "[W11-T81-cal-0057](r48/W11-T81-cal-0057.md)"
+    },
+    {
+      "row": "T81",
+      "unit": "T81-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line filing. Native completion verified. [W11-T81-0057](r48/W11-T81-0057.md)"
+    },
+    {
+      "row": "T81",
+      "unit": "T81-feelings-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. Required native completion: T21-feelings-0057."
+    },
+    {
+      "row": "T81",
+      "unit": "T81-0056",
+      "state": "landed",
+      "evidence": "The baseline lacks the required Extraversion and Agreeableness pair. [W11-T81-bind-0056](r48/W11-T81-bind-0056.md)"
+    },
+    {
+      "row": "T51",
+      "unit": "T51-bind",
+      "state": "landed",
+      "evidence": "[W11-T51-bind](r48/W11-T51-bind.md)"
+    },
+    {
+      "row": "T51",
+      "unit": "T51-forms-cal",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T51",
+      "unit": "T51-kernel",
+      "state": "blocked",
+      "evidence": "Archive. Only the original first study is verified. A second ordered roster is required."
+    },
+    {
+      "row": "T51",
+      "unit": "T51-forms",
+      "state": "blocked",
+      "evidence": "Sounding Line. Each planted form must be recovered in at least 16 of 20 worlds by T51-forms-cal."
+    },
+    {
+      "row": "T71–T75",
+      "unit": "T71-bind",
+      "state": "landed",
+      "evidence": "[W11-T71-bind](r48/W11-T71-bind.md)"
+    },
+    {
+      "row": "T71–T75",
+      "unit": "T72-cal",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T71–T75",
+      "unit": "T72",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires T72-cal and the reviewed empirical implementation."
+    },
+    {
+      "row": "T71–T75",
+      "unit": "T73-cal",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T71–T75",
+      "unit": "T73",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires T73-cal and the reviewed empirical implementation."
+    },
+    {
+      "row": "T71–T75",
+      "unit": "T74",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T71–T75",
+      "unit": "T75",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires the T72–T74 group fits and the 11-person reporting check."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-list",
+      "state": "landed",
+      "evidence": "[W11-T52-list](r48/W11-T52-list.md)"
+    },
+    {
+      "row": "T52",
+      "unit": "T52-cal-0039",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-0039",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-cal-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-cal-0060",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-0060",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-cal-0062",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-0062",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-cal-0064",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-0064",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-cal-0072",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T52",
+      "unit": "T52-0072",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires its own source-count kernel calibration and reviewed fit."
+    },
+    {
+      "row": "T91",
+      "unit": "T91-bind",
+      "state": "landed",
+      "evidence": "[W11-T91-bind](r48/W11-T91-bind.md)"
+    },
+    {
+      "row": "T91",
+      "unit": "T91-cal-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T91",
+      "unit": "T91-cal-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T91",
+      "unit": "T91-rank-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires a rank calibration and frozen feature/feeling order for this diary."
+    },
+    {
+      "row": "T91",
+      "unit": "T91-rank-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line. Requires a rank calibration and frozen feature/feeling order for this diary."
+    },
+    {
+      "row": "T91",
+      "unit": "T91-cond-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T22",
+      "unit": "T22-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T22",
+      "unit": "T22-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "T43",
+      "unit": "T43-bind",
+      "state": "landed",
+      "evidence": "[W11-T43-bind](r48/W11-T43-bind.md)"
+    },
+    {
+      "row": "T92",
+      "unit": "T92-export",
+      "state": "landed",
+      "evidence": "[W11-T92-export](r48/W11-T92-export.md)"
+    },
+    {
+      "row": "T92",
+      "unit": "T92-meter",
+      "state": "blocked",
+      "evidence": "ToMpathy. The blind 616-event reader input was verified locally. Its keyed eight-field G62 output is due."
+    },
+    {
+      "row": "TAUD",
+      "unit": "TAUD-class",
+      "state": "landed",
+      "evidence": "[W11-TAUD-class](r48/W11-TAUD-class.md)"
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-SL-D11",
+      "state": "landed",
+      "evidence": "[W11-TAUD-SL-D11](r48/W11-TAUD-SL-D11.md)"
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-D12-accept",
+      "state": "landed",
+      "evidence": "[W11-TAUD-SL-D12-accept](r48/W11-TAUD-SL-D12-accept.md)"
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-D17",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · C",
+      "unit": "TAUD-SL-D20",
+      "state": "blocked",
+      "evidence": "ToMpathy. The reader must supply pleasantness for this specific source."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-D29",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-SL-D33",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-SL-D38",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-SL-EV1",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · C",
+      "unit": "TAUD-SL-EV2",
+      "state": "blocked",
+      "evidence": "ToMpathy. The reader must supply pleasantness for this specific source."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-PMAP-rhythm",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-SL-V2",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · C",
+      "unit": "TAUD-SL-WA0-h1",
+      "state": "blocked",
+      "evidence": "ToMpathy. The reader must supply pleasantness for this specific source."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-CA5",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-CA5r",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-DR1-context",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-S4b-rel",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-SL-S6",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-SL-B2",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-IN1",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-SP1",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-SP2",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-SL-MD1",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-SL-MD3",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-IN5",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · C",
+      "unit": "TAUD-SL-IN6-u",
+      "state": "blocked",
+      "evidence": "ToMpathy. The reader must supply pleasantness for this specific source."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-TR1",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-SL-TR1-carry",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-IN11",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-IN12",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-SL-IN13A",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-SL-ES1a-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-SL-ES1c-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-SL-ES1e-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-SL-ES1-table-0057",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-SL-ES1a-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-SL-ES1c-0056",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · C",
+      "unit": "TAUD-S15-W6-LA6-COMPLETE-20261119",
+      "state": "blocked",
+      "evidence": "ToMpathy. The reader must supply pleasantness for this specific source."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LD3-0057-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LD1-0056-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LB1-0060-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LB3-0072-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LB2-0042-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LB2-0043-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-S15-W6-SC2-CANDOR-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line. Verify whether the released group tables supply this control."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LB4-0070-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LB4-0076-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-LB6-0063-20261120",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-S15-W6-KP1-COMPLETE-20261121",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-PRD1-20261121",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-S15-W6-WLG1-20261121",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-S15-W6-PST-0056-MORE-20261121",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W6-PSD1-20261122",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W7-ATL-DIARIES",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-S15-W7-SLD4-ANGER-TRAITS",
+      "state": "landed",
+      "evidence": "sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md)"
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-S15-W7-LGH3-ICSI-CONTEXT",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-CRV1-pitch",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-GAT1",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-CAD2",
+      "state": "blocked",
+      "evidence": "Sounding Line. Verify whether the released group tables supply this control."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-CRV1-timing",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-S15-W8-SLD8-R48",
+      "state": "landed",
+      "evidence": "sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md)"
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-S15-W8-LKG2-R48",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W8-ACC1-R48",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-S15-W8-ADP1-R48",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-S15-W8-GAT3-DN",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-W9-BND1-dating",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · C",
+      "unit": "TAUD-W9-TMP6r-known-roster-hundred-turns",
+      "state": "blocked",
+      "evidence": "ToMpathy. The reader must supply pleasantness for this specific source."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-W9-INV1-own",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-W9-INV4-0057-all-prompts",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-W9-SET2-phone-recovered-FM",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-W9-SPD1-keyed",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · C",
+      "unit": "TAUD-W9-TOP1-registered-writers",
+      "state": "landed",
+      "evidence": "sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md)"
+    },
+    {
+      "row": "TAUD · A",
+      "unit": "TAUD-W10-LEK1-game",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "TAUD · B",
+      "unit": "TAUD-W10-TRD1-levels-routing1",
+      "state": "landed",
+      "evidence": "complete controls; skip. W10-NUL11-TRD1-diagonal repeats the original whole-person deal 2,000 times. Baseline traits and diary ratings use different forms. [W11-TAUD-class](r48/W11-TAUD-class.md)"
+    },
+    {
+      "row": "TAUD · D",
+      "unit": "TAUD-W10-OWN1-all-heldback-b2",
+      "state": "blocked",
+      "evidence": "Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture."
+    },
+    {
+      "row": "Carried",
+      "unit": "T32",
+      "state": "blocked",
+      "evidence": "Archive. A held source must contain both future thinking and meaning for the same respondent."
+    },
+    {
+      "row": "Carried",
+      "unit": "T33",
+      "state": "blocked",
+      "evidence": "Archive. Identify the two diaries carrying a separately scored meaning report."
+    },
+    {
+      "row": "Carried",
+      "unit": "R4 laughter types",
+      "state": "landed",
+      "evidence": "Closed at source binding. The available annotations mark speakers and boundaries, without a laughter-type label."
+    },
+    {
+      "row": "Carried",
+      "unit": "Gated editing corpus (61,504 edits)",
+      "state": "blocked",
+      "evidence": "ToMpathy. The longer local source-specific reader pass follows its listed jobs."
+    },
+    {
+      "row": "Carried",
+      "unit": "Co-writing pause and rejection markers",
+      "state": "blocked",
+      "evidence": "Archive. The marker definitions and a pleasantness word list are missing."
+    },
+    {
+      "row": "Carried",
+      "unit": "Question-site persistence",
+      "state": "blocked",
+      "evidence": "Archive. The held parse lacks reputation, acceptance and view counts."
+    },
+    {
+      "row": "Carried",
+      "unit": "Settling-point simulations",
+      "state": "blocked",
+      "evidence": "Theory and Research / curator. The proposed worlds require a simulation-repository sheet."
+    },
+    {
+      "row": "Carried",
+      "unit": "STR2 second diary, KIN1, 2.1, 2.7, 3.2, SHP5, SAD1b, NKY1b, WWR1 and FAD3",
+      "state": "blocked",
+      "evidence": "The archive, providers and curator retain the individual source and admission dependencies named in the Round 42 roster."
     }
   ]
 }

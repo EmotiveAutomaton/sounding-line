@@ -11,7 +11,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from runners.drive.cards import week11_gear as gear
+from runners.drive.cards import week11_topup_gear as gear
 from runners.stage14.common import atomic, freeze, read, filehash, now
 from runners.stage9.process_identity import native_identity, is_same_live_process
 
@@ -42,10 +42,11 @@ def command(item):
         return ['powershell.exe','-NoProfile','-File','tools/week11_spark.ps1','-Unit',u]
     if item['lane']!='local' or gear.requires_seal(card, u):
         raise ValueError('Wrong local row')
-    entry='tools/week11_run.py'
+    entry='tools/week11_topup_run.py' if card in gear.TOPUP_CARDS else 'tools/week11_run.py'
     if card=='CAL4' and u in ('CAL4-ANG1-0057','CAL4-ANG1-0056','CAL4-RGE1-0057','CAL4-TRC1-0057','CAL4-GEN3-pws'):
         entry='tools/week11_calibration_run.py'
-    return [str(ROOT/'.venv/Scripts/python.exe'),'-B',entry,card,u,'dispatch']
+    cmd=[str(ROOT/'.venv/Scripts/python.exe'),'-B',entry,card,u,'dispatch']
+    return cmd+['--attempt',u] if card=='TAUD' else cmd
 
 
 def validate(plan):
@@ -183,7 +184,11 @@ def step(plan,lane,blockdir):
         return False
     for item in items:
         u=item['unit']
-        if item['lane']!=lane or states[u]!='queued' or (item['filler'] and not finished):
+        # Plans list every primary before any filler. A successful launch
+        # already returned. A smaller audit can use headroom that none of the
+        # preceding qualified studies could use, under the same memory guard.
+        filler_waits = item['filler'] and not finished and item['card']!='TAUD'
+        if item['lane']!=lane or states[u]!='queued' or filler_waits:
             continue
         if not all(states[k]=='complete' for k in item['needs']):
             continue

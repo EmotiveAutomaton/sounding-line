@@ -1,7 +1,7 @@
 # STATE: the agent's operational file
 
 <!-- Round 42 released units -->
-## Current campaign · Round 42
+## Current campaign · Rounds 42–43
 
 Week 10 is closed. [Week 11 return and unit roster](exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.
 <!-- End Round 42 released units -->

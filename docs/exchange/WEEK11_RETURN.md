@@ -1,8 +1,202 @@
-The last listed block finished on 2026-12-12 at 10:42 UTC. The ready list is empty. The workstation continues SET5S-0057 in a spare slot. Spark has no eligible research retry.
+The local ready list has been nonempty since 2026-12-13 01:45 UTC. 1 qualified unit awaits a start.
 
-# Round 42 · Week 11 return, Block 40
+# Week 11 · Round 43, Block 46
 
-Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. GPU use and demographic columns are outside this sheet. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
+The December 12 top-up and December 9 sheet share the existing ceiling of 3,700,000 CPU-seconds and eight local CPU slots. The top-up uses the workstation in Gear 2. The original diary shuffle is running. The closing table is due December 19 at 04:00 UTC.
+
+| Pinned addition | SHA-256 |
+|---|---|
+| [Top-up](../design/stage-15/week11/TOPUP_2026-12-12.md) | `b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63` |
+| [Preflight bundle](../design/stage-15/week11/PREFLIGHT_2026-12-12_SL.zip) | `d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e` |
+
+T20 passed five selftests. The held, rank, sort and weights simulators each reproduced their entire reference table exactly. [Qualification](r48/W11-T20-qualify.md).
+
+## Unit roster
+
+Snapshot 2026-12-13 02:03 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+
+4 shared reservations were active. Available memory was 48.4 GiB and commit headroom was 28.5 GiB. At this snapshot the ready units were memory: 1.
+
+| Row | Unit | State | Evidence or owner |
+|---|---|---|---|
+| T20 | T20-qualify | landed | [W11-T20-qualify](r48/W11-T20-qualify.md) |
+| T21 | T21-bind | landed | [W11-T21-bind](r48/W11-T21-bind.md) |
+| T21 | T21-cal-0057 | landed | [W11-T21-cal-0057](r48/W11-T21-cal-0057.md) |
+| T21 | T21-cal-0056 | landed | [W11-T21-cal-0056](r48/W11-T21-cal-0056.md) |
+| T21 | T21-0057 | blocked | Sounding Line filing. Native completion verified. [W11-T21-0057](r48/W11-T21-0057.md) |
+| T21 | T21-0056 | blocked | Sounding Line filing. Native completion verified. [W11-T21-0056](r48/W11-T21-0056.md) |
+| T21 | T21-strata-0057 | blocked | Sounding Line filing. Native completion verified. [W11-T21-strata-0057](r48/W11-T21-strata-0057.md) |
+| T21 | T21-feelings-list-0057 | landed | [W11-T21-feelings-list-0057](r48/W11-T21-feelings-list-0057.md) |
+| T21 | T21-feelings-list-0056 | landed | [W11-T21-feelings-list-0056](r48/W11-T21-feelings-list-0056.md) |
+| T21 | T21-feelings-0057 | runnable | Reviewed local source and fixture. Awaits dispatch under the shared resource floors. |
+| T21 | T21-feelings-0056 | blocked | Sounding Line. Required native completion: T21-cal-0056-int-enthusiastic, T21-cal-0056-int-relaxed. |
+| T21 | T21-cal-0056-int-enthusiastic | running | Counted local worker in Block 46. |
+| T21 | T21-cal-0056-int-proud | blocked | Sounding Line filing. Native completion verified. Report in preparation. |
+| T21 | T21-cal-0056-int-relaxed | running | Counted local worker in Block 46. |
+| T21 | T21-cal-0056-int-success | blocked | Sounding Line filing. Native completion verified. Report in preparation. |
+| T21 | T21-cal-0057-int-enthusiastic | blocked | Sounding Line filing. Native completion verified. Report in preparation. |
+| T21 | T21-cal-0057-int-proud | blocked | Sounding Line filing. Native completion verified. [W11-T21-cal-0057-int-proud](r48/W11-T21-cal-0057-int-proud.md) |
+| T21 | T21-cal-0057-int-relaxed | blocked | Sounding Line filing. Native completion verified. Report in preparation. |
+| T21 | T21-cal-0057-int-success | blocked | Sounding Line filing. Native completion verified. [W11-T21-cal-0057-int-success](r48/W11-T21-cal-0057-int-success.md) |
+| T31 | T31-bind | landed | [W11-T31-bind](r48/W11-T31-bind.md) |
+| T31 | T31-cal | landed | [W11-T31-cal](r48/W11-T31-cal.md) |
+| T31 | T31-stress | blocked | Sounding Line filing. Native completion verified. [W11-T31-stress](r48/W11-T31-stress.md) |
+| T31 | T31-care-child | blocked | Sounding Line filing. Native completion verified. [W11-T31-care-child](r48/W11-T31-care-child.md) |
+| T31 | T31-care-adult | blocked | Sounding Line filing. Native completion verified. [W11-T31-care-adult](r48/W11-T31-care-adult.md) |
+| T31 | T31-v2 | blocked | Sounding Line filing. Native completion verified. [W11-T31-v2](r48/W11-T31-v2.md) |
+| T31 | T31-who | blocked | Sounding Line filing. Native completion verified. [W11-T31-who](r48/W11-T31-who.md) |
+| T42 | T42-bind | landed | [W11-T42-bind](r48/W11-T42-bind.md) |
+| T42 | T42-cal | landed | [W11-T42-cal](r48/W11-T42-cal.md) |
+| T42 | T42-0057 | landed | [W11-T42-0057](r48/W11-T42-0057.md) |
+| T42 | T42-grain | landed | [W11-T42-grain](r48/W11-T42-grain.md) |
+| T23 | T23-lattice-bind | landed | [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-facets-bind | landed | [W11-T23-facets-bind](r48/W11-T23-facets-bind.md) |
+| T23 | T23-drift-0057 | landed | [W11-T23-drift-0057](r48/W11-T23-drift-0057.md) |
+| T23 | T23-drift-0056 | landed | [W11-T23-drift-0056](r48/W11-T23-drift-0056.md) |
+| T23 | T23-dial-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T23 | T23-cal-0039 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0039 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-cal-0064 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0064 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-cal-0072 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0072 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-cal-0060 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0060 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-cal-0062 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0062 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T81 | T81-bind-0056 | landed | [W11-T81-bind-0056](r48/W11-T81-bind-0056.md) |
+| T81 | T81-cal-0057 | landed | [W11-T81-cal-0057](r48/W11-T81-cal-0057.md) |
+| T81 | T81-0057 | blocked | Sounding Line filing. Native completion verified. [W11-T81-0057](r48/W11-T81-0057.md) |
+| T81 | T81-feelings-0057 | blocked | Sounding Line. Required native completion: T21-feelings-0057. |
+| T81 | T81-0056 | landed | The baseline lacks the required Extraversion and Agreeableness pair. [W11-T81-bind-0056](r48/W11-T81-bind-0056.md) |
+| T51 | T51-bind | landed | [W11-T51-bind](r48/W11-T51-bind.md) |
+| T51 | T51-forms-cal | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T51 | T51-kernel | blocked | Archive. Only the original first study is verified. A second ordered roster is required. |
+| T51 | T51-forms | blocked | Sounding Line. Each planted form must be recovered in at least 16 of 20 worlds by T51-forms-cal. |
+| T71–T75 | T71-bind | landed | [W11-T71-bind](r48/W11-T71-bind.md) |
+| T71–T75 | T72-cal | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T71–T75 | T72 | blocked | Sounding Line. Requires T72-cal and the reviewed empirical implementation. |
+| T71–T75 | T73-cal | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T71–T75 | T73 | blocked | Sounding Line. Requires T73-cal and the reviewed empirical implementation. |
+| T71–T75 | T74 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T71–T75 | T75 | blocked | Sounding Line. Requires the T72–T74 group fits and the 11-person reporting check. |
+| T52 | T52-list | landed | [W11-T52-list](r48/W11-T52-list.md) |
+| T52 | T52-cal-0039 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T52 | T52-0039 | blocked | Sounding Line. Requires its own source-count kernel calibration and reviewed fit. |
+| T52 | T52-cal-0056 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T52 | T52-0056 | blocked | Sounding Line. Requires its own source-count kernel calibration and reviewed fit. |
+| T52 | T52-cal-0060 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T52 | T52-0060 | blocked | Sounding Line. Requires its own source-count kernel calibration and reviewed fit. |
+| T52 | T52-cal-0062 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T52 | T52-0062 | blocked | Sounding Line. Requires its own source-count kernel calibration and reviewed fit. |
+| T52 | T52-cal-0064 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T52 | T52-0064 | blocked | Sounding Line. Requires its own source-count kernel calibration and reviewed fit. |
+| T52 | T52-cal-0072 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T52 | T52-0072 | blocked | Sounding Line. Requires its own source-count kernel calibration and reviewed fit. |
+| T91 | T91-bind | landed | [W11-T91-bind](r48/W11-T91-bind.md) |
+| T91 | T91-cal-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T91 | T91-cal-0056 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T91 | T91-rank-0057 | blocked | Sounding Line. Requires a rank calibration and frozen feature/feeling order for this diary. |
+| T91 | T91-rank-0056 | blocked | Sounding Line. Requires a rank calibration and frozen feature/feeling order for this diary. |
+| T91 | T91-cond-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T22 | T22-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T22 | T22-0056 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| T43 | T43-bind | landed | [W11-T43-bind](r48/W11-T43-bind.md) |
+| T92 | T92-export | landed | [W11-T92-export](r48/W11-T92-export.md) |
+| T92 | T92-meter | blocked | ToMpathy. The blind 616-event reader input was verified locally. Its keyed eight-field G62 output is due. |
+| TAUD | TAUD-class | landed | [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · D | TAUD-SL-D11 | landed | [W11-TAUD-SL-D11](r48/W11-TAUD-SL-D11.md) |
+| TAUD · B | TAUD-SL-D12-accept | landed | [W11-TAUD-SL-D12-accept](r48/W11-TAUD-SL-D12-accept.md) |
+| TAUD · B | TAUD-SL-D17 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · C | TAUD-SL-D20 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · B | TAUD-SL-D29 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-SL-D33 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-SL-D38 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-SL-EV1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · C | TAUD-SL-EV2 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · B | TAUD-SL-PMAP-rhythm | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-SL-V2 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · C | TAUD-SL-WA0-h1 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · B | TAUD-SL-CA5 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-CA5r | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-DR1-context | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-S4b-rel | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-SL-S6 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-SL-B2 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-IN1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-SP1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-SP2 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-SL-MD1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-SL-MD3 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-IN5 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · C | TAUD-SL-IN6-u | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · B | TAUD-SL-TR1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-SL-TR1-carry | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-IN11 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-IN12 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-SL-IN13A | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-SL-ES1a-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-SL-ES1c-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-SL-ES1e-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-SL-ES1-table-0057 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-SL-ES1a-0056 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-SL-ES1c-0056 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · C | TAUD-S15-W6-LA6-COMPLETE-20261119 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · A | TAUD-S15-W6-LD3-0057-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-LD1-0056-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-LB1-0060-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-LB3-0072-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-LB2-0042-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-LB2-0043-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-S15-W6-SC2-CANDOR-20261120 | blocked | Sounding Line. Verify whether the released group tables supply this control. |
+| TAUD · A | TAUD-S15-W6-LB4-0070-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-LB4-0076-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-LB6-0063-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-S15-W6-KP1-COMPLETE-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-PRD1-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-S15-W6-WLG1-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-S15-W6-PST-0056-MORE-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-PSD1-20261122 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W7-ATL-DIARIES | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-S15-W7-SLD4-ANGER-TRAITS | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · D | TAUD-S15-W7-LGH3-ICSI-CONTEXT | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-CRV1-pitch | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-GAT1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-CAD2 | blocked | Sounding Line. Verify whether the released group tables supply this control. |
+| TAUD · D | TAUD-CRV1-timing | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-S15-W8-SLD8-R48 | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · B | TAUD-S15-W8-LKG2-R48 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W8-ACC1-R48 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W8-ADP1-R48 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-S15-W8-GAT3-DN | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-W9-BND1-dating | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · C | TAUD-W9-TMP6r-known-roster-hundred-turns | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · A | TAUD-W9-INV1-own | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-W9-INV4-0057-all-prompts | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-W9-SET2-phone-recovered-FM | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-W9-SPD1-keyed | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · C | TAUD-W9-TOP1-registered-writers | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · A | TAUD-W10-LEK1-game | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-W10-TRD1-levels-routing1 | landed | complete controls; skip. W10-NUL11-TRD1-diagonal repeats the original whole-person deal 2,000 times. Baseline traits and diary ratings use different forms. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · D | TAUD-W10-OWN1-all-heldback-b2 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| Carried | T32 | blocked | Archive. A held source must contain both future thinking and meaning for the same respondent. |
+| Carried | T33 | blocked | Archive. Identify the two diaries carrying a separately scored meaning report. |
+| Carried | R4 laughter types | landed | Closed at source binding. The available annotations mark speakers and boundaries, without a laughter-type label. |
+| Carried | Gated editing corpus (61,504 edits) | blocked | ToMpathy. The longer local source-specific reader pass follows its listed jobs. |
+| Carried | Co-writing pause and rejection markers | blocked | Archive. The marker definitions and a pleasantness word list are missing. |
+| Carried | Question-site persistence | blocked | Archive. The held parse lacks reputation, acceptance and view counts. |
+| Carried | Settling-point simulations | blocked | Theory and Research / curator. The proposed worlds require a simulation-repository sheet. |
+| Carried | STR2 second diary, KIN1, 2.1, 2.7, 3.2, SHP5, SAD1b, NKY1b, WWR1 and FAD3 | blocked | The archive, providers and curator retain the individual source and admission dependencies named in the Round 42 roster. |
+
+The audit ordering, measurements and control decisions for all 74 studies are in the [classification report](r48/W11-TAUD-class.md). The worksheet behind it stays local.
+
+The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-13 07:49 UTC.
+
+## December 9 sheet and carried work
+
+# Round 42 · Week 11 return, Block 46
+
+Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. The Round 42 studies use CPUs. The Round 43 group branch T75 alone may read gender. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
 
 | Pinned input | SHA-256 |
 |---|---|
@@ -11,7 +205,7 @@ Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limi
 
 The current-sheet line in AGENTS.md reads as follows.
 
-**Current sheet: Week 11, `docs/design/stage-15/week11/SHEET_2026-12-09.md` (Round 42). Wake when the listed block finishes, at six hours, or at a registered interrupt.**
+**Current sheet: Week 11, `docs/design/stage-15/week11/SHEET_2026-12-09.md` (Round 42) and `docs/design/stage-15/week11/TOPUP_2026-12-12.md` (Round 43, amendments HJ to HM). Wake when the listed block finishes, at six hours, or at a registered interrupt.**
 
 ## Operator qualification
 
@@ -43,7 +237,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 22:51 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 02:03 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -190,9 +384,9 @@ Snapshot taken at 22:51 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-86,002.56 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 398.15 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+96,280.50 CPU-seconds had settled when this snapshot was taken. Four of six sealed calls were charged. Measured idle capacity since the first block was armed was 418.96 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
-The next owner deadline is 2026-12-13 04:51 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-13 07:49 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 

@@ -1,0 +1,104 @@
+"""Use the frozen D11 model to audit the first recorded-choice result.
+
+DESIGN CHECK (2026-12-12). Lessons read: LESSONS sections 2, 3 and 5.
+Gates, null/alternative/direction: under the null the added session columns
+can absorb the original positive slope. Under the alternative its adjusted
+interval stays above zero. Failure direction: omitted session length can
+increase the slope even when text fit has no effect. Verdict bands per arm,
+exhaustive: wholly nonpositive is gone; a crossing or absent applicable made
+world is could not say. A kept result also needs a matched world.
+"""
+from pathlib import Path
+import numpy as np
+from runners.stage14.common import filehash,freeze,read
+from . import menus_d11 as original, menus_d11_stats as stats
+from . import week11_topup_taud as audit, week11_topup_worlds as worlds
+
+DIRECTORY=audit.ROOT.parent/'drive-wave-20261017-w1'/'D11'
+PUBLIC=audit.STAGE/'DRIVE'/'D11.json'
+UNIT='TAUD-SL-D11'
+
+
+def plain_columns(rows,sessions):
+    values=[]
+    for row in rows:
+        s=sessions[row['session']]
+        starts={r['session_time'] for r in s['rows']}
+        if len(starts)!=1 or s['end_at']<min(starts):raise ValueError('Session clock differs')
+        seconds=(s['end_at']-min(starts))/1000
+        values.append([np.log1p(seconds),np.log1p(len(s['rows']))])
+    a=np.asarray(values,float)
+    sd=a.std(axis=0)
+    if np.any(sd<=0):raise ValueError('Constant recorded session column')
+    return (a-a.mean(axis=0))/sd
+
+
+def design(u):
+    if u=='TAUD-SL-D12-accept':
+        from . import week11_topup_audit_people
+        return week11_topup_audit_people.design(u)
+    if u!=UNIT:raise ValueError(u)
+    plan=read(DIRECTORY/'PLAN.json');report=read(PUBLIC)['verification']
+    expected={DIRECTORY/'COMPLETE.json':report['complete_sha256'],DIRECTORY/'PLAN.json':report['plan_sha256'],
+              DIRECTORY/'output/SUMMARY.json':report['summary_sha256']}
+    f=read(DIRECTORY/'output/SUMMARY.json')
+    expected[DIRECTORY/'output/PROJECTION.json']=f['projection_hash']
+    src=Path(__file__)
+    sample=plain_columns([{'session':'a'},{'session':'b'}],{'a':{'end_at':3000,'rows':[{'session_time':1000}]},
+                       'b':{'end_at':6000,'rows':[{'session_time':1000}]*3}})
+    if not np.allclose(sample,[[-1,-1],[1,1]]):raise ValueError('Length/count fixture failed')
+    return dict(source='CoAuthor original D11 roster and verified historical design',
+                operations=['execute'],peak=3.8,cap=12000,requires=['TAUD-class'],
+                inputs=[src,*expected,PUBLIC,Path(original.__file__),Path(stats.__file__),Path(original.d1.__file__)],
+                expected=expected)
+
+
+def run(unit,d,mode):
+    if unit=='TAUD-SL-D12-accept':
+        from . import week11_topup_audit_people
+        return week11_topup_audit_people.run(unit,d,mode)
+    selected=read(audit.ROOT/'TAUD-class/execute_SUMMARY.json')['rows']
+    first=next(r for r in selected if r['status']=='audit required')
+    if unit!=UNIT or first['study']!='SL-D11' or first['form']!='D':raise ValueError('Wrong audit route')
+    plan=read(DIRECTORY/'PLAN.json')
+    old=read(DIRECTORY/'output/SUMMARY.json');cfg=plan['config']
+    if cfg!=old['config']:raise ValueError('Original configuration differs')
+    if old['input_hashes']!=original.input_hashes(plan['inputs']):raise ValueError('Original source changed')
+    sources=original.source.common.load(plan['inputs'])
+    rows=[]
+    for name,digest in sorted(old['session_hashes'].items()):
+        p=DIRECTORY/'output'/name
+        if filehash(p)!=digest:raise ValueError('Historical session changed')
+        for r in read(p)['rows']:
+            rows.append({k:r[k] for k in ('key','writer','session','own_fit','prompt_fit','history_count','handling')})
+    data=original.design(sources,rows,cfg,read(DIRECTORY/'output/PROJECTION.json'))
+    if [r['key'] for r in data['rows']]!=old['design']['keys']:raise ValueError('Different original support')
+    base=original.fit_one(data,cfg,'primary',start=original.sealed(DIRECTORY/'output/primary-fit.json'))
+    if not np.isclose(base['beta'][1],old['primary']['effect'],rtol=0,atol=1e-7):raise ValueError('Baseline replay differs')
+    more=plain_columns(data['rows'],sources['sessions'])
+    x=np.column_stack((data['x'],more));group=data['group'];n=len(data['writers'])
+    fit=stats.fit(x,data['y'],group,data['own'],data['weights'],cfg)
+    draws=[]
+    for i in range(cfg['bootstrap']):
+        rng=np.random.default_rng(cfg['seed']+10000+i)
+        copies=np.bincount(rng.integers(n,size=n),minlength=n)
+        try:value=stats.fit(x,data['y'],group,data['own'],data['weights'],cfg,copies,fit)['beta'][1]
+        except ValueError:value=None
+        draws.append(value)
+    interval=original.intervals.interval(fit['beta'][1],draws,cfg)
+    ci=interval.get('ci95')
+    reading='gone' if ci and ci[1]<=0 else 'could not say'
+    worlds.summary(d,unit,original=old['primary'],adjusted=interval,people=n,menus=len(x),reading=reading,
+                   controls=['original position and menu size','log full-session duration','log total session decisions'],
+                   world='No matched source-sized made world for this augmented D11 specification.',
+                   limit='Total session duration is known only after a session ends. This is a descriptive comparison.')
+
+
+def check(unit,d):
+    outputs=worlds.check(unit,d)
+    if unit=='TAUD-SL-D12-accept':
+        verified=read(d/'verify_SUMMARY.json')
+        if not verified.get('verified') or verified['summary_sha256']!=outputs['execute_SUMMARY.json']:
+            raise ValueError('The paired-half replay has no matching receipt')
+        outputs['verify_SUMMARY.json']=filehash(d/'verify_SUMMARY.json')
+    return outputs

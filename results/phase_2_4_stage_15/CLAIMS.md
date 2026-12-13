@@ -2829,7 +2829,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | S15-W10-LAT1-0044-utc | LAT1 | source finding, no registered pair | The UTC calendar qualified. Ten feeling items and three fields describing interaction occurrence, dominance and warmth supplied zero independent need–feeling pairs. |
 
 <!-- Round 42 released units -->
-## Round 42 · Week 11
+## Rounds 42–43 · Week 11
 
 | Evidence | Filed outcome |
 |---|---|
@@ -2952,6 +2952,44 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-SOC1-replay](../../docs/exchange/r48/W11-SOC1-replay.md) | constructed comparison filed |
 | [S15-W11-SOC1-rules](../../docs/exchange/r48/W11-SOC1-rules.md) | descriptive model-rule comparison |
 | [S15-W11-STR2-bind](../../docs/exchange/r48/W11-STR2-bind.md) | binding filed |
+| [S15-W11-T20-qualify](../../docs/exchange/r48/W11-T20-qualify.md) | qualification recorded |
+| [S15-W11-T21-0056](../../docs/exchange/r48/W11-T21-0056.md) | personal-weight comparisons filed |
+| [S15-W11-T21-0057](../../docs/exchange/r48/W11-T21-0057.md) | personal-weight comparisons filed |
+| [S15-W11-T21-bind](../../docs/exchange/r48/W11-T21-bind.md) | binding filed |
+| [S15-W11-T21-cal-0056](../../docs/exchange/r48/W11-T21-cal-0056.md) | source calibration filed |
+| [S15-W11-T21-cal-0057](../../docs/exchange/r48/W11-T21-cal-0057.md) | source calibration filed |
+| [S15-W11-T21-cal-0057-int-proud](../../docs/exchange/r48/W11-T21-cal-0057-int-proud.md) | source calibration filed |
+| [S15-W11-T21-cal-0057-int-success](../../docs/exchange/r48/W11-T21-cal-0057-int-success.md) | source calibration filed |
+| [S15-W11-T21-feelings-list-0056](../../docs/exchange/r48/W11-T21-feelings-list-0056.md) | feeling roster filed |
+| [S15-W11-T21-feelings-list-0057](../../docs/exchange/r48/W11-T21-feelings-list-0057.md) | feeling roster filed |
+| [S15-W11-T21-strata-0057](../../docs/exchange/r48/W11-T21-strata-0057.md) | interaction-count strata described |
+| [S15-W11-T23-drift-0056](../../docs/exchange/r48/W11-T23-drift-0056.md) | could not say |
+| [S15-W11-T23-drift-0057](../../docs/exchange/r48/W11-T23-drift-0057.md) | met |
+| [S15-W11-T23-facets-bind](../../docs/exchange/r48/W11-T23-facets-bind.md) | binding filed |
+| [S15-W11-T23-lattice-bind](../../docs/exchange/r48/W11-T23-lattice-bind.md) | binding filed |
+| [S15-W11-T31-bind](../../docs/exchange/r48/W11-T31-bind.md) | binding filed |
+| [S15-W11-T31-cal](../../docs/exchange/r48/W11-T31-cal.md) | source calibration filed |
+| [S15-W11-T31-care-adult](../../docs/exchange/r48/W11-T31-care-adult.md) | met |
+| [S15-W11-T31-care-child](../../docs/exchange/r48/W11-T31-care-child.md) | could not say |
+| [S15-W11-T31-stress](../../docs/exchange/r48/W11-T31-stress.md) | missed |
+| [S15-W11-T31-v2](../../docs/exchange/r48/W11-T31-v2.md) | description |
+| [S15-W11-T31-who](../../docs/exchange/r48/W11-T31-who.md) | description |
+| [S15-W11-T42-0057](../../docs/exchange/r48/W11-T42-0057.md) | could not say |
+| [S15-W11-T42-bind](../../docs/exchange/r48/W11-T42-bind.md) | binding filed |
+| [S15-W11-T42-cal](../../docs/exchange/r48/W11-T42-cal.md) | source calibration filed |
+| [S15-W11-T42-grain](../../docs/exchange/r48/W11-T42-grain.md) | description |
+| [S15-W11-T43-bind](../../docs/exchange/r48/W11-T43-bind.md) | binding filed |
+| [S15-W11-T51-bind](../../docs/exchange/r48/W11-T51-bind.md) | binding filed |
+| [S15-W11-T52-list](../../docs/exchange/r48/W11-T52-list.md) | binding filed |
+| [S15-W11-T71-bind](../../docs/exchange/r48/W11-T71-bind.md) | binding filed |
+| [S15-W11-T81-0057](../../docs/exchange/r48/W11-T81-0057.md) | trait comparisons filed |
+| [S15-W11-T81-bind-0056](../../docs/exchange/r48/W11-T81-bind-0056.md) | binding filed |
+| [S15-W11-T81-cal-0057](../../docs/exchange/r48/W11-T81-cal-0057.md) | source calibration filed |
+| [S15-W11-T91-bind](../../docs/exchange/r48/W11-T91-bind.md) | binding filed |
+| [S15-W11-T92-export](../../docs/exchange/r48/W11-T92-export.md) | roster verified |
+| [S15-W11-TAUD-SL-D11](../../docs/exchange/r48/W11-TAUD-SL-D11.md) | could not say |
+| [S15-W11-TAUD-SL-D12-accept](../../docs/exchange/r48/W11-TAUD-SL-D12-accept.md) | could not say |
+| [S15-W11-TAUD-class](../../docs/exchange/r48/W11-TAUD-class.md) | audit roster classified |
 | [S15-W11-TRC1-bind](../../docs/exchange/r48/W11-TRC1-bind.md) | binding filed |
 | [S15-W11-TRC1-levels](../../docs/exchange/r48/W11-TRC1-levels.md) | descriptive trait comparisons |
 | [S15-W11-TRC1-needs-row](../../docs/exchange/r48/W11-TRC1-needs-row.md) | descriptive trait comparisons |

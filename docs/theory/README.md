@@ -435,10 +435,14 @@ The first row compares each of five traits with its proposed need against that t
 | Mean paired-minus-other topic association using the external atlas | -0.0574 [-0.0964, -0.0307] | 868 writers | Missed the same 0.0582 margin |
 | Mean paired-minus-other association with directly rated needs | 0.0595 [0.0338, 0.0804] | 1,578 diary participants | Met on interaction prompts |
 | Repeatable personal responses to need shortfall | 0 of 4 slopes passed the 0.70 reliability floor | 324 people with estimates in both halves | Trait associations could not be interpreted |
+| Repeat of personal weights on interaction features across odd and even days, diary 0057 | 0.147 [0.103, 0.192] | 1,252 people | Met the source-specific margin |
+| Same reading, diary 0056 | 0.121 [0.034, 0.204] | 288 people | Met the source-specific margin |
 | Rank of the proposed trait–need pairing among 120 assignments | 43 [7, 86] | 868 writers | Descriptive |
 | Added predictive skill from topics or tags, ten tests across five traits | All ten intervals included zero | 868 writers | All ten missed their calibrated gain |
 | Association of a sentence-start pause with topic change | 0.0401 [0.0135, 0.0633] | 52 writers | Descriptive |
 | Excess topic purity between pauses, two-second threshold | −0.00236 [−0.00386, −0.00074] | 61 writers | Descriptive |
+
+On December 12, the interaction diaries answered a narrower question about pleasure. A model learned how each person weighted the reported features of an interaction and tested those weights on held-out days. Relative to using common weights, prediction error fell by 2.41% [1.75%, 3.14%] in diary 0057 and 1.55% [0.26%, 3.08%] in diary 0056. The personal split also repeated after accounting for how strongly a person responded overall. Features and pleasure were reported at the same prompt, so unmeasured features and differences in how people use the response scale remain possible explanations. The separate trait comparison lacked the registered sensitivity to settle the proposed links. [Diary 0057](../exchange/r48/W11-T21-0057.md) · [Diary 0056](../exchange/r48/W11-T21-0056.md) · [Trait comparison](../exchange/r48/W11-T81-0057.md).
 
 Applying the reader-marked atlas to the same writers also missed the proposed ordering. The average association with a designated need fell below the average magnitude of the other four associations. This comparison measures how writing maps onto outside topic profiles. The writers’ own need ratings were unavailable, and stress was represented by predicted worry. [External atlas comparison](../exchange/r48/W10-TRN3-research.md).
 
@@ -522,6 +526,8 @@ In 0040, social contact and affect explained about 1% of within-person stress va
 | Time-use interaction on the standardised meaning scale | Respondents | Estimate [95% interval] | Margin |
 |---|---:|---:|---:|
 | Activity score × company score, held-out respondents | 40,949 | 0.00350 [−0.00153, 0.00862] | 0.016 |
+
+The December 12 comparison asked whether caring episodes felt more meaningful than other episodes in the same respondent’s day after accounting for happiness. The adult-care comparison met its registered rule. The child-care comparison was inconclusive. With activity family held fixed, the predicted positive stress association missed its margin. Duration, activity and company describe these episodes but cannot establish why a respondent found one meaningful. [Adult care](../exchange/r48/W11-T31-care-adult.md) · [Child care](../exchange/r48/W11-T31-care-child.md) · [Stress](../exchange/r48/W11-T31-stress.md).
 
 The activity-by-company interaction missed the time-use margin, and the separate lift-ratio check met in 199 of 200 shuffles. These unweighted episodes use activity and company as proxies. [Time-use study](../exchange/r48/W10-TUS1-product.md).
 

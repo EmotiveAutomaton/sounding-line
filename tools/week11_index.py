@@ -5,6 +5,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from runners.stage14.common import read,filehash
 from tools import r48_reports as rr,record_views
 from tools.week11_reports import PUBLIC,save
+from runners.drive.cards.week11_topup_gear import TOPUP_CARDS
 METHOD=(PUBLIC/'METHODS.md').relative_to(ROOT).as_posix(); ST='results/phase_2_4_stage_15/'
 def records():
     out=[]
@@ -30,6 +31,12 @@ def evidence_rows(units,lines):
         result.append(dict(id=cid,at=r['completed'],card=card,record_kind='run',estimand=s['question'],estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 42 unit'),pursuit='Use the registered comparisons, source-specific calibrations and branches on the Week 11 sheet.',warrant=s['method'],public_wording=note,detail='WEEK11/'+u+'.json',source=dict(file=METHOD,line=lines.index(anchor)+1,anchor=anchor,source_sha256=filehash(ROOT/METHOD)),supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],theory_claims=[],activation=[],by_construction=u.endswith('rehearsal') or card=='CAL4'))
     for row in result:
         unit=row['id'].removeprefix('S15-W11-')
+        if row['card'] in TOPUP_CARDS:
+            row['scope_qualifiers']['role']='registered Round 43 unit'
+            row['by_construction']=row['card']=='T20' or '-cal' in unit
+            if unit in ('T21-0056','T21-0057','T42-0057','T31-stress','T31-care-child','T31-care-adult') or unit.startswith('T23-drift-'):
+                row['record_kind']='claim'
+                row['theory_tags']=['Round 43 '+row['card']]
         if row['card']=='SOC1':
             row['by_construction']=True
         rollup=unit_rollup(unit)
@@ -149,6 +156,11 @@ def transform(name,raw,rows):
                 text+=' The full bundle replay records each table’s agreement with its reference. [Workstation replay](exchange/r48/W11-CAL4-replay.md).'
         elif name=='SCOREBOARD.md':text='## Round 42 released evidence\n\n[Per-unit reports and current roster]('+ptr+'). Counts and controls are carried on each report. A withheld row adds no direction to the model.'
         else:text='## Current campaign · Round 42\n\nWeek 10 is closed. [Week 11 return and unit roster]('+ptr+'). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear.'
+    if any(r['scope_qualifiers']['role']=='registered Round 43 unit' for r in rows):
+        if name=='docs/TOOLS.md':
+            text+='\n\nRound 43 adds four calibrated operators. The carried model comparison also passed its selftest. All four simulator tables reproduced their reference values. [Five selftests and replay](exchange/r48/W11-T20-qualify.md).'
+        else:
+            text=text.replace('Round 42 · Week 11','Rounds 42–43 · Week 11').replace('Current campaign · Round 42','Current campaign · Rounds 42–43').replace('Round 42 released evidence','Rounds 42–43 released evidence')
     section='\n'.join((header,text,end))
     if name in ('docs/STATE.md','TODO.md'):
         old=raw.decode('utf8')

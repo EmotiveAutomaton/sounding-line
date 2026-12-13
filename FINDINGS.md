@@ -95526,7 +95526,7 @@ Does diary 0044 supply dated need and feeling pairs? The UTC calendar qualified.
 Parse each UTC start and finish, check their order, then subtract each person’s first observed UTC date and add one. Review all repeated-form items against the registered item families. UTC midnight can differ from local midnight. Interaction behavior does not establish how satisfied a person felt with a need. [Report and table](docs/exchange/r48/W10-LAT1-0044-utc.md).
 
 <!-- Round 42 released units -->
-## Round 42 · Week 11
+## Rounds 42–43 · Week 11
 
 ### S15-W11-ANG1-0056
 
@@ -96558,6 +96558,310 @@ Does the six-needs diary ask about evening stress?
 **Method.** Compare every documented evening item with the registered stress construct. An item about fear or feeling upset cannot stand in for stress.
 
 No evening stress item. Close the fit on this source and retain the second-diary branch. Documented evening stress items = 0. This finding applies to the evening questionnaire in this edition. A second diary with an explicit stress item remains eligible. [Method and released figures](docs/exchange/r48/W11-STR2-bind.md).
+
+### S15-W11-T20-qualify
+
+Do the supplied operators and reference tables reproduce on this workstation?
+
+**Method.** Ran the five operator selftests, then replayed all four constructed tables from the immutable bundle.
+
+replay of 4 made worlds: 4 tables identical, 0 within one run, 0 differ, 0 scripts failed. Operator selftests passed = 5. These tests check software and invented worlds. Source-shaped sensitivity is established in each study separately. [Method and released figures](docs/exchange/r48/W11-T20-qualify.md).
+
+### S15-W11-T21-0056
+
+Do personal weights on interaction features repeat and forecast pleasure on held-out days?
+
+**Method.** Fitted the supplied shrinkage operator to the reported interactions using odd and even days, 2,000 whole-person draws and 200 shuffles. The net-feature panel and the dial are descriptions.
+
+all-features / split repeat met. all-features / held-out gain met. all-features / dial repeat met. all-features / whole repeat met. all-net / split repeat met. all-net / held-out gain met. all-net / dial repeat met. all-net / whole repeat met. shape 323:56:17 smallest split found SPLIT_0.25. shape 323:56:17 smallest dial found DIAL_0.2. all-features / int_pleasure / repeat_split = 0.1206940207483279 [0.03420445626795288, 0.2039114877192176]. Six or fewer reported features cover part of what moved her. A missing feature can look like a personal weight. Pleasure and features are measured at one prompt, and the dial may reflect slider use. [Method and released figures](docs/exchange/r48/W11-T21-0056.md).
+
+### S15-W11-T21-0057
+
+Do personal weights on interaction features repeat and forecast pleasure on held-out days?
+
+**Method.** Fitted the supplied shrinkage operator to the reported interactions using odd and even days, 2,000 whole-person draws and 200 shuffles. The net-feature panel and the dial are descriptions.
+
+all-features / split repeat met. all-features / held-out gain met. all-features / dial repeat met. all-features / whole repeat met. all-net / split repeat met. all-net / held-out gain met. all-net / dial repeat met. all-net / whole repeat met. shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.2. all-features / int_pleasure / repeat_split = 0.14684784297747147 [0.10253268274455637, 0.1915466702021086]. Six or fewer reported features cover part of what moved her. A missing feature can look like a personal weight. Pleasure and features are measured at one prompt, and the dial may reflect slider use. [Method and released figures](docs/exchange/r48/W11-T21-0057.md).
+
+### S15-W11-T21-bind
+
+Which interaction features and pleasure ratings bind in each diary?
+
+**Method.** Kept interaction-branch reports with an observed day. Counted complete feature panels, respondent days, endpoint piles and feature responses separately by diary.
+
+Reviewed interaction or baseline fields and their observed support. 0056 / all_people = 323. Features and feelings reported at one prompt can share its mood. [Method and released figures](docs/exchange/r48/W11-T21-bind.md).
+
+### S15-W11-T21-cal-0056
+
+What size of effect could the registered procedure distinguish at this source’s observed counts?
+
+**Method.** Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table.
+
+shape 323:56:17 smallest split found SPLIT_0.25. shape 323:56:17 smallest dial found DIAL_0.2. m_dial = 0.403602. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only. [Method and released figures](docs/exchange/r48/W11-T21-cal-0056.md).
+
+### S15-W11-T21-cal-0057
+
+What size of effect could the registered procedure distinguish at this source’s observed counts?
+
+**Method.** Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table.
+
+shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.2. m_dial = 0.222619. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only. [Method and released figures](docs/exchange/r48/W11-T21-cal-0057.md).
+
+### S15-W11-T21-cal-0057-int-proud
+
+What size of effect could the registered procedure distinguish at this source’s observed counts?
+
+**Method.** Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table.
+
+shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.4. m_dial = 0.506325. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only. [Method and released figures](docs/exchange/r48/W11-T21-cal-0057-int-proud.md).
+
+### S15-W11-T21-cal-0057-int-success
+
+What size of effect could the registered procedure distinguish at this source’s observed counts?
+
+**Method.** Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table.
+
+shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.4. m_dial = 0.434349. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only. [Method and released figures](docs/exchange/r48/W11-T21-cal-0057-int-success.md).
+
+### S15-W11-T21-feelings-list-0056
+
+Which interaction feelings have fewer than half their responses at the floor?
+
+**Method.** Repeated the field-level floor selection on the verified source binding, retaining the original response denominator for each item.
+
+The eligible fields are int_proud, int_success, int_enthusiastic, int_relaxed. int_angry / share at one = 0.7886769435510702. The resulting roster covers only questions with fewer than half their observed responses at one. [Method and released figures](docs/exchange/r48/W11-T21-feelings-list-0056.md).
+
+### S15-W11-T21-feelings-list-0057
+
+Which interaction feelings have fewer than half their responses at the floor?
+
+**Method.** Repeated the field-level floor selection on the verified source binding, retaining the original response denominator for each item.
+
+The eligible fields are int_proud, int_success, int_enthusiastic, int_relaxed. int_angry / share at one = 0.775186216236551. The resulting roster covers only questions with fewer than half their observed responses at one. [Method and released figures](docs/exchange/r48/W11-T21-feelings-list-0057.md).
+
+### S15-W11-T21-strata-0057
+
+Do personal weights on interaction features repeat and forecast pleasure on held-out days?
+
+**Method.** Fitted the supplied shrinkage operator to the reported interactions using odd and even days, 2,000 whole-person draws and 200 shuffles. The net-feature panel and the dial are descriptions.
+
+16to24-features / split repeat could not say. 16to24-features / held-out gain could not say. 16to24-features / dial repeat met. 16to24-features / whole repeat met. over24-features / split repeat met. over24-features / held-out gain met. over24-features / dial repeat met. over24-features / whole repeat met. under16-features / split repeat could not say. under16-features / held-out gain could not say. under16-features / dial repeat could not say. under16-features / whole repeat met. shape 2190:18:7 smallest split found SPLIT_0.25. shape 2190:18:7 smallest dial found DIAL_0.2. 16to24-features / int_pleasure / repeat_split = 0.02567988452023852 [-0.05312088764943754, 0.1029231483142917]. Six or fewer reported features cover part of what moved her. A missing feature can look like a personal weight. Pleasure and features are measured at one prompt, and the dial may reflect slider use. [Method and released figures](docs/exchange/r48/W11-T21-strata-0057.md).
+
+### S15-W11-T23-drift-0056
+
+Does the personal split repeat less across early and late days than across interleaved days?
+
+**Method.** Applied the registered drift verdict to the saved T21 early/late and odd/even fits. Both comparisons use the same diary.
+
+est 0.0204 [-0.0559, 0.0919]; 0 of 200 shuffles reach it. At this source size the slow and fast planted drifts were detected in 1 and 20 of 20 simulated diaries. Decline in split repeat across time = 0.0203935480352061 [-0.0559267540423263, 0.09190864664896803]. Day splits use the available observation span. Short diaries have little power for gradual drift. [Method and released figures](docs/exchange/r48/W11-T23-drift-0056.md).
+
+### S15-W11-T23-drift-0057
+
+Does the personal split repeat less across early and late days than across interleaved days?
+
+**Method.** Applied the registered drift verdict to the saved T21 early/late and odd/even fits. Both comparisons use the same diary.
+
+interval above 0; 0 of 200 shuffles reach it. At this source size the slow and fast planted drifts were detected in 8 and 20 of 20 simulated diaries. Decline in split repeat across time = 0.07604165434263643 [0.04034920306525775, 0.11376832274072884]. Day splits use the available observation span. Short diaries have little power for gradual drift. [Method and released figures](docs/exchange/r48/W11-T23-drift-0057.md).
+
+### S15-W11-T23-facets-bind
+
+Can the baseline release score all three Conscientiousness facets?
+
+**Method.** Matched all thirty BFI-2-S baseline columns. Scored the two keyed items of each facet, reversing the keyed negative indicators.
+
+Reviewed interaction or baseline fields and their observed support. 0057 / facets / Organization / complete_people = 1645. The lattice uses a conservative two-ended reading of overall valence. Facet summaries describe a baseline questionnaire. [Method and released figures](docs/exchange/r48/W11-T23-facets-bind.md).
+
+### S15-W11-T23-lattice-bind
+
+Which additional diaries measure general valence and events together?
+
+**Method.** Examined each named dictionary for an overall bad-to-good feeling on at least five levels. A one-sided happy or distressed rating did not qualify as a two-ended rating.
+
+0039 No direct overall good-to-bad item with five levels binds. 0060 No direct overall good-to-bad item with five levels binds. 0062 No direct overall good-to-bad item with five levels binds. 0064 No direct overall good-to-bad item with five levels binds. 0072 No direct overall good-to-bad item with five levels binds. 0039 / median_observed_days = 64.0. The lattice uses a conservative two-ended reading of overall valence. Facet summaries describe a baseline questionnaire. [Method and released figures](docs/exchange/r48/W11-T23-lattice-bind.md).
+
+### S15-W11-T31-bind
+
+Which rated episodes support the stress and caring comparisons?
+
+**Method.** Verified all six response scales and joined rated episodes to one activity and their recorded companions. Kept the earlier activity-selection correction, then counted respondents with both caring and other activities.
+
+Source support and registered field availability recorded. ATUS / caring / adult / episodes = 973. Respondents selected activities before rating them. The available episodes and their companions determine support. [Method and released figures](docs/exchange/r48/W11-T31-bind.md).
+
+### S15-W11-T31-cal
+
+What size of effect could the registered procedure distinguish at this source’s observed counts?
+
+**Method.** Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table.
+
+plain link, smallest feed found below 0 FEED_-0.1 above 0 FEED_0.1. in-family link, smallest feed found below 0 FEED_-0.1 above 0 FEED_0.1. smallest caring feed found CARE_0.1. m_family = 0.00984. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only. [Method and released figures](docs/exchange/r48/W11-T31-cal.md).
+
+### S15-W11-T31-care-adult
+
+Do adult-care episodes carry more meaning after holding happiness fixed?
+
+**Method.** Compared episodes within the same ATUS respondent, with 1,000 respondent bootstrap draws and 200 shuffles. The released panels identify the held columns and analytical counts.
+
+Full and held comparisons, reference margins, return counts and shuffled exceedances are tabulated separately. T31-care-adult / T31-care-adult / full_controls / held / 0 / beta = 0.021771388072437513 [0.01571116717058754, 0.02820016503843056]. Unweighted episodes are observational. Activity family and the people present cannot identify why an episode felt meaningful. [Method and released figures](docs/exchange/r48/W11-T31-care-adult.md).
+
+### S15-W11-T31-care-child
+
+Do child-care episodes carry more meaning after holding happiness fixed?
+
+**Method.** Compared episodes within the same ATUS respondent, with 1,000 respondent bootstrap draws and 200 shuffles. The released panels identify the held columns and analytical counts.
+
+Full and held comparisons, reference margins, return counts and shuffled exceedances are tabulated separately. T31-care-child / T31-care-child / full_controls / held / 0 / beta = 0.10709816445622983 [0.10142767375309313, 0.11308285953068509]. Unweighted episodes are observational. Activity family and the people present cannot identify why an episode felt meaningful. [Method and released figures](docs/exchange/r48/W11-T31-care-child.md).
+
+### S15-W11-T31-stress
+
+Does stress accompany meaning within a respondent when activity family is held fixed?
+
+**Method.** Compared episodes within the same ATUS respondent, with 1,000 respondent bootstrap draws and 200 shuffles. The released panels identify the held columns and analytical counts.
+
+Full and held comparisons, reference margins, return counts and shuffled exceedances are tabulated separately. T31-stress / family / held / 0 / beta = -0.03810304140035232 [-0.04583170904219582, -0.029714667803595687]. Unweighted episodes are observational. Activity family and the people present cannot identify why an episode felt meaningful. [Method and released figures](docs/exchange/r48/W11-T31-stress.md).
+
+### S15-W11-T31-v2
+
+How do happiness and meaning relate with fatigue and stress held fixed?
+
+**Method.** Compared episodes within the same ATUS respondent, with 1,000 respondent bootstrap draws and 200 shuffles. The released panels identify the held columns and analytical counts.
+
+Full and held comparisons, reference margins, return counts and shuffled exceedances are tabulated separately. T31-v2 / v2 / held / 0 / beta = 0.2355176412192515 [0.22684126769250088, 0.2434293659853363]. Unweighted episodes are observational. Activity family and the people present cannot identify why an episode felt meaningful. [Method and released figures](docs/exchange/r48/W11-T31-v2.md).
+
+### S15-W11-T31-who
+
+How does the reported presence of a child or partner relate to meaning and happiness?
+
+**Method.** Compared episodes within the same ATUS respondent, with 1,000 respondent bootstrap draws and 200 shuffles. The released panels identify the held columns and analytical counts.
+
+Full and held comparisons, reference margins, return counts and shuffled exceedances are tabulated separately. T31-who / child_present / full_controls / held / 0 / beta = 0.11042403963701866 [0.10335779308908308, 0.11755165478950448]. Unweighted episodes are observational. Activity family and the people present cannot identify why an episode felt meaningful. [Method and released figures](docs/exchange/r48/W11-T31-who.md).
+
+### S15-W11-T42-0057
+
+Do people who report anger more often distinguish provocations from other unpleasant occasions differently?
+
+**Method.** Used the registered cross-day sort operator and its source-specific moved-bar margin. Both noise cells had to recover a half-unit planted slope in at least 16 of 20 diaries.
+
+the interval reaches into the band a moved bar alone can give. The source calibration recovered a half-unit downward slope in both cells and could not resolve the corresponding upward slope. sort / link_dp = -0.13284099422931273 [-0.36054221680352966, 0.09268631769765553]. One prompt supplies both the reports of provocation and anger. Reporting thresholds and sparse unpleasant occasions limit the comparison. [Method and released figures](docs/exchange/r48/W11-T42-0057.md).
+
+### S15-W11-T42-bind
+
+Which unpleasant interactions have anger and provocation ratings?
+
+**Method.** Split at pleasure below 50, anger above 1 and criticism or sidelining above 1. Counted usable odd- and even-day occasions.
+
+Reviewed interaction or baseline fields and their observed support. 0057 / clock / ambiguous_duplicate = 0. Features and feelings reported at one prompt can share its mood. [Method and released figures](docs/exchange/r48/W11-T42-bind.md).
+
+### S15-W11-T42-cal
+
+What size of effect could the registered procedure distinguish at this source’s observed counts?
+
+**Method.** Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table.
+
+link_dp smallest planted slope found up none in this table down 0.5. link_lor smallest planted slope found up none in this table down none in this table. Downward and upward detection are assessed independently in both noise conditions. m_hi = 0.1611. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only. [Method and released figures](docs/exchange/r48/W11-T42-cal.md).
+
+### S15-W11-T42-grain
+
+Do respondents who distinguish unpleasant feelings more strongly report anger more often?
+
+**Method.** Compared each person’s average pairwise feeling correlation on odd days with her anger frequency on even days. Resampled whole people 2,000 times.
+
+The correlation is descriptive and has no registered direction. Cross-day rank correlation = 0.03403441168626602 [-0.08296138232520556, 0.152004485182316]. One prompt supplies both the reports of provocation and anger. Reporting thresholds and sparse unpleasant occasions limit the comparison. [Method and released figures](docs/exchange/r48/W11-T42-grain.md).
+
+### S15-W11-T43-bind
+
+How many adjacent interactions retain the same reported partner category?
+
+**Method.** Ordered interactions by respondent, day and prompt. Counted adjacent same- or next-day pairs sharing their first reported partner category.
+
+Reviewed interaction or baseline fields and their observed support. 0057 / client, customer or patient / angry_pairs = 0. A shared partner category can include different people. Pairs spanning a gap or an ambiguous clock cannot establish sequence. [Method and released figures](docs/exchange/r48/W11-T43-bind.md).
+
+### S15-W11-T51-bind
+
+Does another held study supply an independent ordered responder roster?
+
+**Method.** Checked the held original study archive and the second release’s field dictionary against the required ordered responder stream.
+
+The held Heffner release has only its first study. The separate lifespan copy lacks a verified offer-to-affect sequence. Source editions inspected = 1. The first roster already supplied GEN3. A similarly named study does not establish that outcome and offer are paired in order. [Method and released figures](docs/exchange/r48/W11-T51-bind.md).
+
+### S15-W11-T52-list
+
+Which diaries supply both ratings across a seven-lag window?
+
+**Method.** Checked coadministration and actual study-day gaps. Each eligible window needs seven consecutive lag days and its distinct target day.
+
+Six diaries have observed consecutive windows. The remaining three named calendars are too short under the sheet. 0039 / median_observed_days = 63.0. Indicators and their direction differ across diaries. A valid window establishes calendar support only. [Method and released figures](docs/exchange/r48/W11-T52-list.md).
+
+### S15-W11-T71-bind
+
+Which partner ratings, self-ratings and preference allocations are present?
+
+**Method.** Checked the projected Columbia fields. Calculated each unambiguous rater-wave allocation and normalized six preferences by their sum.
+
+Source support and registered field availability recorded. Columbia / column_counts / amb = 7666. Six normalized allocations conceal differences in response format between waves. [Method and released figures](docs/exchange/r48/W11-T71-bind.md).
+
+### S15-W11-T81-0057
+
+Do baseline traits track the shares of personal weights assigned to Status and Belonging?
+
+**Method.** Aligned source-keyed baseline traits with fitted weights and drew whole respondents 2,000 times. Each link has 200 dealt-trait comparisons. Corrected links divide by the square root of positive repeat.
+
+int_pleasure — could not say at simulated 0.3-link recovery 0.65. trait links / int_pleasure / belonging vs extraversion plus agreeableness = -0.016334720535600308 [-0.07995515051355069, 0.04837466237359403]. Shares are fitted on reported interaction features. The reliability adjustment is descriptive and unstable when repeat is small. [Method and released figures](docs/exchange/r48/W11-T81-0057.md).
+
+### S15-W11-T81-bind-0056
+
+Which baseline trait domains does the second diary document?
+
+**Method.** Checked the baseline instrument and counted respondents with all sixteen Neuroticism adjective responses.
+
+No direct matched Extraversion and Agreeableness domain pair is documented on this form. 0056 / complete_neuroticism_items = 313. Features and feelings reported at one prompt can share its mood. [Method and released figures](docs/exchange/r48/W11-T81-bind-0056.md).
+
+### S15-W11-T81-cal-0057
+
+What size of effect could the registered procedure distinguish at this source’s observed counts?
+
+**Method.** Replayed the pinned simulator at the source counts with its registered seeds and cell grid. The dated record preserves every numerical row and the recovery table.
+
+shape 1576:19:7 smallest split found SPLIT_0.25. shape 1576:19:7 smallest dial found DIAL_0.4. m_dial = 0.278753. The simulated designs establish sensitivity to the planted forms and effect sizes in this source only. [Method and released figures](docs/exchange/r48/W11-T81-cal-0057.md).
+
+### S15-W11-T91-bind
+
+Which interaction feelings and sliders support the proposed rank analysis?
+
+**Method.** Counted rating floors and correlated respondents’ odd- and even-day mean slider ratings separately for each diary.
+
+Reviewed interaction or baseline fields and their observed support. 0056 / floors / int_angry / at_one = 0.7886769435510702. Features and feelings reported at one prompt can share its mood. [Method and released figures](docs/exchange/r48/W11-T91-bind.md).
+
+### S15-W11-T92-export
+
+Do the blind revision pairs reconstruct the historical balanced roster?
+
+**Method.** Reconstructed the seeded balanced roster, matched every author and purpose to both historical arms, and assigned opaque IDs in a separately randomized order.
+
+All 616 event positions matched both archived arms across 86 authors. Matched revision events = 616. The original author roster was exposed in earlier work. This handoff establishes file integrity only. [Method and released figures](docs/exchange/r48/W11-T92-export.md).
+
+### S15-W11-TAUD-SL-D11
+
+Does the suggestion-acceptance result survive controls for full session duration and decision count?
+
+**Method.** Reconstructed the original design and point result before adding the two session covariates. Refit the same partially pooled logistic model and its 2,000 whole-writer bootstrap replicates.
+
+No matched source-sized made world for this augmented D11 specification. Adjusted coefficient = 1.8310815446758475 [0.6874273040389849, 3.204279850151767]. Total session duration is known only after a session ends. This is a descriptive comparison. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-D11.md).
+
+### S15-W11-TAUD-SL-D12-accept
+
+Does acceptance of suggestions repeat across sessions when writers are correctly paired?
+
+**Method.** Reproduced the original correlation on its exact writer roster, then dealt complete even-session halves across writers 200 times. Both fits used the same acceptance rates.
+
+No matching D12 acceptance-rate world was found in the pinned bundles. Matched half correlation = 0.7802622575370918 [0.5918841277938333, 0.9014921096981804]. This comparison measures repeatability of accepting suggestions across recorded sessions. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-D12-accept.md).
+
+### S15-W11-TAUD-class
+
+Which previously positive Sounding Line results need which controls?
+
+**Method.** Matched the exact December 12 table by repository and the word green, then read each registered quantity. Undated week labels were ordered by the corresponding dated returns. The source order resolves equal dates.
+
+26 within-person effects, 22 between-person comparisons, seven readings of text and 19 acts or choices. Three sealed rows are listed only. The earlier trait-routing control satisfies the registered check. The original measurements and row-by-row decisions are in the dated record. Sounding Line green rows = 74. This is an inventory. Each audit tests its original quantity separately. For the seven text readings one is also sealed. [Method and released figures](docs/exchange/r48/W11-TAUD-class.md).
 
 ### S15-W11-TRC1-bind
 

@@ -22,6 +22,10 @@ The first five attempts and their charges remain in the ledger. Repairs used the
 | 42 | 2026-12-13T00:58:58 | Source-specific calibrations and first empirical fits followed the repaired bindings. |
 | 43 | 2026-12-13T01:19:00 | The supplied audit roster became the named filler. Only the detectable direction of the T42 procedure qualified. |
 | 44 | 2026-12-13T01:27:30 | A smaller audit can occupy an available slot after higher-priority work has been checked against the same memory floor. Reader handover preserved running workers. |
+| 45 | 2026-12-13T01:39:44 | Both feeling rosters, the second drift comparison and the first trait comparison completed. The first recorded-choice audit used the original writer roster. |
+| 46 | 2026-12-13T01:49:21 | Eight source-specific feeling calibrations feed the two joint fits. The oldest remaining audit dealt whole session halves among the original writers. The diary shuffle kept its original reservation. |
+
+The native block markers for blocks 41, 44 and 45 record completion at 00:53, 01:34 and 01:45 UTC respectively. Blocks 42 and 43 handed outstanding workers to their successors. The eight-slot ceiling and memory checks applied at each new start. The [current return](../../../docs/exchange/WEEK11_RETURN.md) distinguishes those workers from qualified units waiting for a slot.
 
 The complete December 12 results table stays in local intake. The verified original has 1,723 records across projects, including 983 Sounding Line records. Its SHA-256 is `cb2d05daf553db0cc94afbfde41ef24f588123403814a6770dabc0c0bcd363a3`. The audit reproduced its 74-row roster in a second process. The [classification](../../../docs/exchange/r48/W11-TAUD-class.md) and its dated record identify each route.
 

@@ -9011,4 +9011,6 @@ Both daily-diary releases stored complete ISO calendar dates. Independent-person
 All eight supplied operators passed their native selftests. The two sealed entries passed their invented-data rehearsals. Each source-specific margin still requires its own calibration. [Opening record](exchange/WEEK11_RETURN.md).
 
 Two native runs of the social model reproduced all 80 supplied rows after normalizing line endings. [Replay and comparison](exchange/r48/W11-SOC1-replay.md). The extended grid covers 92 conditions, including 12- and 96-agent groups and the 24-agent zero-spread check. The ranges describe variation across invented worlds. [Population grid](exchange/r48/W11-SOC1-grid.md). The four single-rule changes use the original 80 model conditions and matched random seeds. The report lists which comparisons reversed. [Social-world rule comparisons](exchange/r48/W11-SOC1-rules.md). The full bundle replay records each table’s agreement with its reference. [Workstation replay](exchange/r48/W11-CAL4-replay.md).
+
+Round 43 adds four calibrated operators. The carried model comparison also passed its selftest. All four simulator tables reproduced their reference values. [Five selftests and replay](exchange/r48/W11-T20-qualify.md).
 <!-- End Round 42 released units -->
