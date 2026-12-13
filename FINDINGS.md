@@ -97161,6 +97161,14 @@ Do the blind revision pairs reconstruct the historical balanced roster?
 
 All 616 event positions matched both archived arms across 86 authors. Matched revision events = 616. The original author roster was exposed in earlier work. This handoff establishes file integrity only. [Method and released figures](docs/exchange/r48/W11-T92-export.md).
 
+### S15-W11-TAUD-S15-W6-LB1-0060-20261120
+
+How do the seven student-diary contrasts compare with shuffling outcomes within students?
+
+**Method.** Replayed each registered contrast and eligible roster. The same joint outcome permutation served every panel, within student and outcome availability. Earlier predictors stayed fixed. Original participant intervals are shown where they were estimable. A shuffle band requires 200 defined fits. The table counts undefined fits separately.
+
+The seven original estimates reproduced. Six contrasts returned 200 defined shuffle fits. Row 17 returned 199, so its shuffle band is withheld. The original bootstrap also withheld its interval after 327 of 2,000 draws were undefined. 0060 / row/11 curious minus content on intellect / observed contrast = 0.19078035177070005 [0.12829325865215813, 0.25639609062359037]. These pointwise references keep the observed lagged predictors fixed. They do not reproduce serial dependence. No matching source-sized null simulation was identified. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-LB1-0060-20261120.md).
+
 ### S15-W11-TAUD-S15-W6-LD1-0056-20261120
 
 Does company change how failure relates to shame compared with sadness?

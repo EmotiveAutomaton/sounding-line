@@ -34,6 +34,12 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-S15-W6-LB3-0072-20261120':
+        from . import week11_topup_audit_lb3 as parent
+        return parent.design(u)
+    if u in ('TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1'):
+        from . import week11_topup_audit_lb1 as student
+        return student.design(u)
     if u=='TAUD-S15-W6-LD1-0056-20261120':
         from . import week11_topup_audit_ld1 as failure
         return failure.design(u)
@@ -114,6 +120,12 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-S15-W6-LB3-0072-20261120':
+        from . import week11_topup_audit_lb3 as parent
+        return parent.run(unit,d)
+    if unit in ('TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1'):
+        from . import week11_topup_audit_lb1 as student
+        return student.run(unit,d)
     if unit=='TAUD-S15-W6-LD1-0056-20261120':
         from . import week11_topup_audit_ld1 as failure
         return failure.run(unit,d)

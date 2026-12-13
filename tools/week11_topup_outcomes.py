@@ -176,11 +176,14 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u.startswith('TAUD-SL-ES1') or u=='TAUD-S15-W6-LD1-0056-20261120' or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
+    elif u.startswith('TAUD-SL-ES1') or u=='TAUD-S15-W6-LB3-0072-20261120' or u in ('TAUD-S15-W6-LD1-0056-20261120','TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1') or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
         public=s;rows=[]
         for panel in s['panels']:
             name=panel['panel']+' / '+panel['contrast']
-            rows.append(base.field(name+' / observed contrast',panel['estimate'],panel['people'],*panel['interval'],obs=panel['occasions']))
+            rows.append(base.field(name+' / observed contrast',panel['estimate'],panel['people'],*(panel['interval'] if panel['interval'] is not None else ('','')),obs=panel['occasions']))
+            if 'defined_deals' in panel:
+                rows.append(base.field(name+' / defined shuffle fits',panel['defined_deals'],s['deals'],kind='control',unit='shuffles'))
+                rows.append(base.field(name+' / undefined shuffle fits',panel['undefined_deals'],s['deals'],kind='control',unit='shuffles'))
             for tail,x in zip(('lower','upper'),panel['null95']):
                 rows.append(base.field(name+' / '+tail+' within-person shuffle reference',x,s['deals'],kind='control',unit='shuffles'))
         source='OpenESM diary '+u[-4:]+', original ES1 interaction items and qualified roster.'
@@ -201,6 +204,18 @@ def file_one(u):
             sample='The registered occurrence contrast uses the same eligible prompts for shame and sadness.'
             q='Does company change how failure relates to shame compared with sadness?'
             method='Replayed the registered difference between two logistic interaction coefficients. Shuffled the paired feelings 200 times within person while keeping failure and company fixed. The original participant bootstrap supplies the interval.'
+        if u in ('TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1'):
+            source='OpenESM 0060 student diary, original LB1 roster and seven registered contrasts.'
+            basis='The seven original estimates reproduced. Six contrasts returned 200 defined shuffle fits. Row 17 returned 199, so its shuffle band is withheld. The original bootstrap also withheld its interval after 327 of 2,000 draws were undefined.'
+            sample='Each contrast includes only prompts and respondents eligible for its original panel.'
+            q='How do the seven student-diary contrasts compare with shuffling outcomes within students?'
+            method='Replayed each registered contrast and eligible roster. The same joint outcome permutation served every panel, within student and outcome availability. Earlier predictors stayed fixed. Original participant intervals are shown where they were estimable. A shuffle band requires 200 defined fits. The table counts undefined fits separately.'
+        if u=='TAUD-S15-W6-LB3-0072-20261120':
+            source='OpenESM 0072 parent diary, original LB3 roster and five registered contrasts.'
+            sample='Each comparison uses its registered complete parent-days.'
+            q='How do the five family-diary contrasts compare with shuffling outcomes within parents?'
+            method='Replayed all five original estimates and rosters. Assigned the joint outcome vector to other eligible days within parent and availability pattern, retaining the original predictors. The table separates participant intervals from pointwise shuffle bands.'
+            basis='Each registered contrast reproduced. The table gives defined and undefined fits for all 200 deals. A reference band requires every fit to be defined.'
     elif u=='TAUD-SL-IN13A':
         public=s
         rows=[]
@@ -588,11 +603,11 @@ def file_one(u):
     spec=dict(question=q,prediction=pred,source=source,sample=sample,method=method,verdict=v,
               basis=basis,limit=limit,withheld='Public group summaries. Source rows and individual fits stay on the workstation.',
               headline=headline,status=status)
-    canonical={'TAUD-S15-W6-LD3-0057-20261120-repair1':'TAUD-S15-W6-LD3-0057-20261120','T81-feelings-0057-order1':'T81-feelings-0057','TAUD-SL-B2-reader1':'TAUD-SL-B2'}
+    canonical={'TAUD-S15-W6-LB1-0060-20261120-repair1':'TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1':'TAUD-S15-W6-LD3-0057-20261120','T81-feelings-0057-order1':'T81-feelings-0057','TAUD-SL-B2-reader1':'TAUD-SL-B2'}
     name=canonical.get(u,u.replace('-calendar1-','-'))
     if name!=u:
         rec['unit']=name
-        if u=='TAUD-S15-W6-LD3-0057-20261120-repair1':
+        if u in ('TAUD-S15-W6-LD3-0057-20261120-repair1','TAUD-S15-W6-LB1-0060-20261120-repair1'):
             predecessor=read(base.RAW/name/'COST.json')['charged_cpu_seconds']
             rec['attempt_costs_cpu_seconds']={name:predecessor,u:rec['cost_cpu_seconds']}
             rec['total_cost_cpu_seconds']=predecessor+rec['cost_cpu_seconds']
