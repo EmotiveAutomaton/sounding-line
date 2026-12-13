@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T23:42:42.895802+00:00",
+  "as_of": "2026-12-13T23:55:18.291447+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,13 +37,13 @@
   ],
   "used_sealed_calls": 6,
   "available_sealed_calls": 2,
-  "block": 74,
-  "next_block_deadline": "2026-12-14T05:26:33.331697+00:00",
-  "next_owner_deadline": "2026-12-14T05:26:33.331707+00:00",
-  "settled_cpu_seconds": 359625.25,
-  "idle_slot_hours": 574.07,
-  "roster_dry": false,
-  "roster_dry_at": null,
+  "block": 75,
+  "next_block_deadline": "2026-12-14T05:48:58.964309+00:00",
+  "next_owner_deadline": null,
+  "settled_cpu_seconds": 359628.36,
+  "idle_slot_hours": 575.75,
+  "roster_dry": true,
+  "roster_dry_at": "2026-12-13T23:49:09.583629+00:00",
   "units": [
     {
       "row": "GEN2",
@@ -863,21 +863,15 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-13T23:42:02.467972+00:00",
-  "ready_units": [
-    "TAUD-S15-W7-ATL-DIARIES"
-  ],
+  "ready_state_since": "2026-12-13T23:49:09.583629+00:00",
+  "ready_units": [],
   "admission": {
-    "active_reservations": 0,
-    "limits": {
-      "awaiting dispatcher": [
-        "TAUD-S15-W7-ATL-DIARIES"
-      ]
-    },
+    "active_reservations": 1,
+    "limits": {},
     "resources": {
-      "ram_available_GiB": 55.568275451660156,
-      "commit_headroom_GiB": 39.74807357788086,
-      "disk_free_GiB": 635.6142311096191
+      "ram_available_GiB": 56.03963088989258,
+      "commit_headroom_GiB": 40.713165283203125,
+      "disk_free_GiB": 635.5878601074219
     }
   },
   "topup_units": [
@@ -1712,8 +1706,8 @@
     {
       "row": "TAUD · A",
       "unit": "TAUD-S15-W7-ATL-DIARIES",
-      "state": "runnable",
-      "evidence": "Reviewed local source and fixture. Awaits dispatch under the shared resource floors."
+      "state": "landed",
+      "evidence": "[W11-TAUD-S15-W7-ATL-DIARIES](r48/W11-TAUD-S15-W7-ATL-DIARIES.md)"
     },
     {
       "row": "TAUD · B",

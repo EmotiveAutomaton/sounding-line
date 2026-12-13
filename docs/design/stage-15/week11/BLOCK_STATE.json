@@ -14052,9 +14052,61 @@
       "sealed": [],
       "completed_utc": "2026-12-13T23:27:29.000622+00:00",
       "block_done_sha256": "cdd24f38ba2b9b5f91c8abe558157c0369414d90f2c99cb7dc9d209eb67a8fe9"
+    },
+    "75": {
+      "armed": "2026-12-13T23:48:58.964309+00:00",
+      "block": 75,
+      "deadline": "2026-12-14T05:48:58.964309+00:00",
+      "filler_dependency": "See the listed audit reviews.",
+      "named_filler": "TAUD",
+      "units": [
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "TAUD",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "TAUD",
+            "TAUD-S15-W7-ATL-DIARIES",
+            "dispatch",
+            "--attempt",
+            "TAUD-S15-W7-ATL-DIARIES"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/TAUD-S15-W7-ATL-DIARIES",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TAUD-class"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W11-TAUD-S15-W7-ATL-DIARIES.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/TAUD-S15-W7-ATL-DIARIES.json",
+          "review_sha256": "16c86c9ff930f63bc325c89b9122fae7a7bdae8fd46a62ebd2a2e57facefdfa6",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TAUD-S15-W7-ATL-DIARIES",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-S15-W7-ATL-DIARIES.md",
+          "state_observed_at": "2026-12-13T23:49:33.426995+00:00"
+        }
+      ],
+      "plan_sha256": "bfd9e28ac57f387aeab56d6e17c96042a920345b434c08211d8977abaa956b23",
+      "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-13T23:49:33.426995+00:00",
+      "block_done_sha256": "c6da672931c0dcc0dd7dd49589237dedbef7e4bbb002393a18d15c9689fa70b0"
     }
   },
-  "as_of": "2026-12-13T23:42:42.895802+00:00",
+  "as_of": "2026-12-13T23:55:18.291447+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -14088,7 +14140,7 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 2837.125,
+    "TAUD": 2840.234375,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
@@ -14127,7 +14179,7 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 2837.125,
+    "TAUD": 2840.234375,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
@@ -14138,8 +14190,8 @@
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 39589.86450826667,
-  "week11_slot_minutes_since_open": 5145.598632216669,
+  "nominal_slot_minutes_since_open": 39690.5839276,
+  "week11_slot_minutes_since_open": 5145.698949550002,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
