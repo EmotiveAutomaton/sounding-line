@@ -1,6 +1,6 @@
-The local ready list has been nonempty since 2026-12-13 22:32 UTC. 6 qualified units await a start.
+The local ready list has been empty since 2026-12-13 22:37 UTC. Running units are counted separately below.
 
-# Week 11 · Round 43, Block 65
+# Week 11 · Round 43, Block 66
 
 The December 12 top-up and December 9 sheet share the existing ceiling of 3,700,000 CPU-seconds and eight local CPU slots. The top-up uses the workstation in Gear 2. The original diary shuffle is complete. The closing table is due December 19 at 04:00 UTC.
 
@@ -14,9 +14,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 22:32 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-13 22:37 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-0 shared reservations were active. Available memory was 46.1 GiB and commit headroom was 22.2 GiB. At this snapshot the ready units were awaiting dispatcher: 6.
+1 shared reservations were active. Available memory was 45.5 GiB and commit headroom was 20.2 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -135,15 +135,15 @@ Snapshot 2026-12-13 22:32 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · A | TAUD-SL-TR1-carry | landed | [W11-TAUD-SL-TR1-carry](r48/W11-TAUD-SL-TR1-carry.md) |
 | TAUD · B | TAUD-SL-IN11 | landed | [W11-TAUD-SL-IN11](r48/W11-TAUD-SL-IN11.md) |
 | TAUD · B | TAUD-SL-IN12 | landed | [W11-TAUD-SL-IN12](r48/W11-TAUD-SL-IN12.md) |
-| TAUD · B | TAUD-SL-IN13A | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-IN13A](r48/W11-TAUD-SL-IN13A.md) |
-| TAUD · A | TAUD-SL-ES1a-0057 | runnable | Reviewed local source and fixture. Awaits dispatch under the shared resource floors. |
-| TAUD · A | TAUD-SL-ES1c-0057 | runnable | Reviewed local source and fixture. Awaits dispatch under the shared resource floors. |
-| TAUD · A | TAUD-SL-ES1e-0057 | runnable | Reviewed local source and fixture. Awaits dispatch under the shared resource floors. |
-| TAUD · A | TAUD-SL-ES1-table-0057 | runnable | Reviewed local source and fixture. Awaits dispatch under the shared resource floors. |
-| TAUD · A | TAUD-SL-ES1a-0056 | runnable | Reviewed local source and fixture. Awaits dispatch under the shared resource floors. |
-| TAUD · A | TAUD-SL-ES1c-0056 | runnable | Reviewed local source and fixture. Awaits dispatch under the shared resource floors. |
+| TAUD · B | TAUD-SL-IN13A | landed | [W11-TAUD-SL-IN13A](r48/W11-TAUD-SL-IN13A.md) |
+| TAUD · A | TAUD-SL-ES1a-0057 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-ES1a-0057](r48/W11-TAUD-SL-ES1a-0057.md) |
+| TAUD · A | TAUD-SL-ES1c-0057 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-ES1c-0057](r48/W11-TAUD-SL-ES1c-0057.md) |
+| TAUD · A | TAUD-SL-ES1e-0057 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-ES1e-0057](r48/W11-TAUD-SL-ES1e-0057.md) |
+| TAUD · A | TAUD-SL-ES1-table-0057 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-ES1-table-0057](r48/W11-TAUD-SL-ES1-table-0057.md) |
+| TAUD · A | TAUD-SL-ES1a-0056 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-ES1a-0056](r48/W11-TAUD-SL-ES1a-0056.md) |
+| TAUD · A | TAUD-SL-ES1c-0056 | blocked | Sounding Line filing. Native completion verified. [W11-TAUD-SL-ES1c-0056](r48/W11-TAUD-SL-ES1c-0056.md) |
 | TAUD · C | TAUD-S15-W6-LA6-COMPLETE-20261119 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
-| TAUD · A | TAUD-S15-W6-LD3-0057-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-S15-W6-LD3-0057-20261120 | running | Counted local worker in Block 66. |
 | TAUD · A | TAUD-S15-W6-LD1-0056-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · A | TAUD-S15-W6-LB1-0060-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · A | TAUD-S15-W6-LB3-0072-20261120 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
@@ -191,11 +191,11 @@ Snapshot 2026-12-13 22:32 UTC. Runnable means a reviewed, unstarted unit with it
 
 The audit ordering, measurements and control decisions for all 74 studies are in the [classification report](r48/W11-TAUD-class.md). The worksheet behind it stays local.
 
-The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-14 04:32 UTC.
+The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-14 04:37 UTC.
 
 ## December 9 sheet and carried work
 
-# Round 42 · Week 11 return, Block 65
+# Round 42 · Week 11 return, Block 66
 
 Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. The Round 42 studies use CPUs. T75 alone may read gender. The December 13 amendment permits baseline age solely for the historical disclosure check. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
 
@@ -238,7 +238,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 22:32 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 22:37 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -365,7 +365,7 @@ Snapshot taken at 22:32 UTC. The report link on each landed line carries the est
 | LAT2 | LAT2-split-0056 | landed | [Filed report](r48/W11-LAT2-split-0056.md) · Registered setting and person readings by feeling. |
 | LAT2 | LAT2-split-0062 | landed | [Filed report](r48/W11-LAT2-split-0062.md) · Registered setting and person readings by feeling. |
 | LAT2 | LAT2-split-0014 | landed | [Filed report](r48/W11-LAT2-split-0014.md) · Descriptive below the support floor. |
-| SET5S | SET5S-0057 | blocked | Sounding Line. [Local report and table](r48/W11-SET5S-0057.md) prepared. Publication and remote verification are pending. |
+| SET5S | SET5S-0057 | landed | [Filed report](r48/W11-SET5S-0057.md) · descriptive shuffle control. |
 | WK11T | WK11T-closing-table | blocked | Sounding Line. Due Saturday December 19 at 04:00 UTC, Friday December 18 at 20:00 Pacific. |
 | IS27 | IS27-rehearsal | landed | [Filed report](r48/W11-IS27-rehearsal.md) · constructed rehearsal passed. |
 | IS27 | IS27-research | landed | [Filed report](r48/W11-IS27-research.md) · withheld. |
@@ -387,9 +387,9 @@ Snapshot taken at 22:32 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-359,023.80 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 564.90 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+359,124.00 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 565.55 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
 
-The next owner deadline is 2026-12-14 04:32 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-14 04:37 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 

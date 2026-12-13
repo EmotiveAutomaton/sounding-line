@@ -97225,6 +97225,54 @@ Does writing style identify authors beyond prompt context when whole profiles ar
 
 No supplied simulation matches this role-preserving whole-profile reassignment. Style minus context identification accuracy = 0.7586206896551724 [0.5862068965517241, 0.896551724137931]. Each writer was tested once in a reduced gallery. Prompt and recording conditions can still contribute to style. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-DR1-context.md).
 
+### S15-W11-TAUD-SL-ES1-table-0057
+
+How does the original interaction-rating contrast compare with a within-person shuffle?
+
+**Method.** Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.
+
+Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band. table_angry / admired / observed contrast = -0.059628258763879144 [-0.07105340598793779, -0.048416741270246234]. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-ES1-table-0057.md).
+
+### S15-W11-TAUD-SL-ES1a-0056
+
+How does the original interaction-rating contrast compare with a within-person shuffle?
+
+**Method.** Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.
+
+Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band. a / a / observed contrast = 0.15249047098129576 [0.11437315449211438, 0.1926364856953819]. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-ES1a-0056.md).
+
+### S15-W11-TAUD-SL-ES1a-0057
+
+How does the original interaction-rating contrast compare with a within-person shuffle?
+
+**Method.** Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.
+
+Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band. primary_ab / a / observed contrast = 0.13980811792815426 [0.10851356425834532, 0.17049399170944066]. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-ES1a-0057.md).
+
+### S15-W11-TAUD-SL-ES1c-0056
+
+How does the original interaction-rating contrast compare with a within-person shuffle?
+
+**Method.** Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.
+
+Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band. c / c / observed contrast = 0.20874334542155865 [0.17127967763353413, 0.24830602402291993]. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-ES1c-0056.md).
+
+### S15-W11-TAUD-SL-ES1c-0057
+
+How does the original interaction-rating contrast compare with a within-person shuffle?
+
+**Method.** Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.
+
+Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band. c / c / observed contrast = 0.2304152745691128 [0.20331199751840007, 0.25797626422196435]. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-ES1c-0057.md).
+
+### S15-W11-TAUD-SL-ES1e-0057
+
+How does the original interaction-rating contrast compare with a within-person shuffle?
+
+**Method.** Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.
+
+Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band. e / e / observed contrast = 0.13944543274378002 [0.09594727724373929, 0.1854476627001587]. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-ES1e-0057.md).
+
 ### S15-W11-TAUD-SL-EV1
 
 Does engine departure predict longer pauses when word position is held fixed?

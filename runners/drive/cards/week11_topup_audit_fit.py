@@ -34,6 +34,9 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-S15-W6-LD3-0057-20261120':
+        from . import week11_topup_audit_ld3 as solitary
+        return solitary.design(u)
     if u.startswith('TAUD-SL-ES1'):
         from . import week11_topup_audit_es1 as diary
         return diary.design(u)
@@ -108,6 +111,9 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-S15-W6-LD3-0057-20261120':
+        from . import week11_topup_audit_ld3 as solitary
+        return solitary.run(unit,d)
     if unit.startswith('TAUD-SL-ES1'):
         from . import week11_topup_audit_es1 as diary
         return diary.run(unit,d)

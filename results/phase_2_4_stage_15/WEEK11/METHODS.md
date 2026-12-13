@@ -1610,6 +1610,54 @@ Rebuilt the three original galleries and their independent context predictions. 
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-DR1-context.md) · [Dated return](TAUD-SL-DR1-context.json)
 
+### S15-W11-TAUD-SL-ES1-table-0057
+
+How does the original interaction-rating contrast compare with a within-person shuffle? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.
+
+Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-ES1-table-0057.md) · [Dated return](TAUD-SL-ES1-table-0057.json)
+
+### S15-W11-TAUD-SL-ES1a-0056
+
+How does the original interaction-rating contrast compare with a within-person shuffle? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.
+
+Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-ES1a-0056.md) · [Dated return](TAUD-SL-ES1a-0056.json)
+
+### S15-W11-TAUD-SL-ES1a-0057
+
+How does the original interaction-rating contrast compare with a within-person shuffle? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.
+
+Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-ES1a-0057.md) · [Dated return](TAUD-SL-ES1a-0057.json)
+
+### S15-W11-TAUD-SL-ES1c-0056
+
+How does the original interaction-rating contrast compare with a within-person shuffle? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.
+
+Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-ES1c-0056.md) · [Dated return](TAUD-SL-ES1c-0056.json)
+
+### S15-W11-TAUD-SL-ES1c-0057
+
+How does the original interaction-rating contrast compare with a within-person shuffle? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.
+
+Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-ES1c-0057.md) · [Dated return](TAUD-SL-ES1c-0057.json)
+
+### S15-W11-TAUD-SL-ES1e-0057
+
+How does the original interaction-rating contrast compare with a within-person shuffle? Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.
+
+Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference. The reference preserves personal ratings and breaks their pairing with occasions. The bands are pointwise. No matching source-sized simulation is registered for the original ES1 contrasts.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-SL-ES1e-0057.md) · [Dated return](TAUD-SL-ES1e-0057.json)
+
 ### S15-W11-TAUD-SL-EV1
 
 Does engine departure predict longer pauses when word position is held fixed? The session fixed effects already absorb full session length and count. No source-sized null world for the position-adjusted fit was verified.

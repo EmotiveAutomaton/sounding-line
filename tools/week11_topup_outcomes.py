@@ -176,7 +176,7 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
-    elif u.startswith('TAUD-SL-ES1'):
+    elif u.startswith('TAUD-SL-ES1') or u=='TAUD-S15-W6-LD3-0057-20261120':
         public=s;rows=[]
         for panel in s['panels']:
             name=panel['panel']+' / '+panel['contrast']
@@ -190,6 +190,11 @@ def file_one(u):
         method='Replayed the original standardized within-person joint regression on each registered panel. Applied 200 shuffles and retained the original participant-level interval and the pointwise shuffle reference.'
         v=s['reading'];basis='Each reported contrast matched the original before shuffling. The table gives its precision and its shuffle band.'
         limit=s['limit'];headline=rows[0]['quantity'];status='within-person timing control'
+        if u=='TAUD-S15-W6-LD3-0057-20261120':
+            source='OpenESM 0057, qualified LD3 solitary-activity prompts.'
+            sample='The original eligible respondent and occasion counts are given for each registered contrast.'
+            q='How do the original solitary activity and feeling contrasts compare with a shuffle inside each person?'
+            method='Refitted the original LD3 operator on each of 200 whole-feeling-vector shuffles within person and missingness pattern. Each table row retains its registered complete-case roster and original interval.'
     elif u=='TAUD-SL-IN13A':
         public=s
         rows=[]
