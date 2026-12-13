@@ -176,6 +176,28 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
+    elif u in ('TAUD-S15-W6-PRD1-20261121','TAUD-S15-W6-PSD1-20261122'):
+        public=s;rows=[]
+        for panel in s['pooled']:
+            name='published combination / '+panel['contrast']
+            rows.append(base.field(name,panel['estimate'],2,*panel['interval'],unit='diaries'))
+            for word,val in zip(('lower','upper'),panel['null95']):
+                rows.append(base.field(name+' / '+word+' fixed-weight shuffle reference',val,s['deals'],kind='control',unit='paired shuffles'))
+            rows.append(base.field(name+' / defined paired shuffles',panel['defined_deals'],s['deals'],kind='control',unit='paired shuffles'))
+        for panel in s['panels']:
+            name=panel['panel']+' / '+panel['contrast']
+            rows.append(base.field(name,panel['estimate'],panel['people'],*panel['interval'],obs=panel['occasions']))
+            for word,val in zip(('lower','upper'),panel['null95']):
+                rows.append(base.field(name+' / '+word+' within-person shuffle reference',val,s['deals'],kind='control',unit='shuffles'))
+            rows.append(base.field(name+' / defined shuffles',panel['defined_deals'],s['deals'],kind='control',unit='shuffles'))
+        is_pride='-PRD1-' in u
+        source='OpenESM 0056 and 0057, original status diaries and archived pooling records.'
+        sample='Respondents and eligible prompts are counted separately in each diary. The combined estimate uses two diaries.'
+        q=('Is perceived admiration more closely associated with pride than enthusiasm?' if is_pride else 'Does criticism raise shame more than admiration lowers it?')
+        pred=('The registered admiration slope for proud occurrence exceeds the one for enthusiastic occurrence.' if is_pride else 'The registered shame contrast is the criticism slope minus the absolute admiration slope.')
+        method=('Replayed the original six-event occurrence model within each diary. Shuffled paired feelings within each respondent.' if is_pride else 'Replayed shame occurrence on the six original status events. Shuffled shame within each respondent and recalculated the joint coefficient contrast.')+' Each diary has 200 draws. The combined reference uses independent diary permutations and the published inverse-variance weights.'
+        basis='The original member and pooled estimates had to reproduce before filing. The table reports original participant intervals and separate pointwise shuffle references.'
+        v=s['reading'];limit=s['limit'];headline=rows[0]['quantity'];status='within-person control and fixed-weight combined reference'
     elif u.startswith('TAUD-SL-ES1') or u in ('TAUD-S15-W6-LB4-0070-20261120','TAUD-S15-W6-LB4-0076-20261120','TAUD-S15-W6-LB6-0063-20261120') or u in ('TAUD-S15-W6-LB2-0042-20261120','TAUD-S15-W6-LB2-0043-20261120') or u=='TAUD-S15-W6-LB3-0072-20261120' or u in ('TAUD-S15-W6-LD1-0056-20261120','TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LB1-0060-20261120-repair1') or u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1'):
         public=s;rows=[]
         for panel in s['panels']:
