@@ -97249,6 +97249,14 @@ Does criticism raise shame more than admiration lowers it?
 
 In both diaries, the positive criticism slope for shame was larger than the absolute negative admiration slope. The pooled contrast exceeded its fixed-weight shuffle reference. Neither comparison establishes which report reflects an earlier event. The audit remains undecided without a matched null simulation. published combination / criticised_minus_abs_admired = 0.2767749713632695 [0.23666618464836803, 0.316883758078171]. Feelings and perceived treatment were reported together. The combined control holds the published diary weights fixed. It does not re-estimate their variances on each shuffle. No matched source-sized null simulation was identified. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W6-PSD1-20261122.md).
 
+### S15-W11-TAUD-S15-W7-ATL-DIARIES
+
+Did conflict predict irritation in the unread diary, and did atlas shuffle coverage reproduce?
+
+**Method.** Replayed the original within-person logistic slope, adjusted for the person mean, per one standard deviation of within-person argument stress. Repeated the original 2,000 whole-person bootstrap draws and 200 shuffles of event ratings within people. For all twelve diaries, checked archived shuffled-item intervals against the corrected inventory, keeping both the planned and the comparable denominators.
+
+The focal slope and its interval reproduced. Irritation was more likely in entries reporting more argument stress than usual. Its slope exceeded the upper pointwise shuffle reference. All twelve diaries matched the corrected counts, including diary 0070 with no comparable cells. The audit remains undecided without a matched null simulation. Argument stress and irritation occurrence / standardized log-odds slope = 0.5590267364692358 [0.44016627404244363, 0.6993044356869411]. One previously unread diary contributed to the conflict and irritation prediction. The within-person reference is pointwise. No matched source-sized null simulation was identified for this atlas. Same-prompt reports do not establish time order. The argument scale combines whether an argument occurred with how stressful it felt. [Method and released figures](docs/exchange/r48/W11-TAUD-S15-W7-ATL-DIARIES.md).
+
 ### S15-W11-TAUD-SL-B2
 
 Does the refusal difference persist at matched scenario positions and visit sizes?

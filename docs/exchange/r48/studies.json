@@ -13643,5 +13643,22 @@
     "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
     "headline": "published combination / criticised_minus_abs_admired",
     "status": "within-person control and fixed-weight combined reference"
+  },
+  "W11-TAUD-S15-W7-ATL-DIARIES": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-S15-W7-ATL-DIARIES.json",
+    "short": "Did conflict predict irritation in the unread diary, and did atlas shuffle coverage reproduce?",
+    "class": "P",
+    "question": "Did conflict predict irritation in the unread diary, and did atlas shuffle coverage reproduce?",
+    "prediction": "Reported argument stress is positively associated with reporting irritation in the same diary entry.",
+    "source": "openESM. The conflict replay uses [Hawks (2023) · 0003](https://zenodo.org/records/17347390), CC BY-NC 4.0. The remaining diary coverage was verified from the corrected Week 7 aggregate records for [Mostajabi (2024) · 0042](https://zenodo.org/records/22809647), [Mostajabi (2024) · 0043](https://zenodo.org/records/22809648), [Mostajabi (2024) · 0044](https://zenodo.org/records/22809652), [Ryvkina (2023) · 0056](https://zenodo.org/records/17386601), [Ryvkina (2023) · 0057](https://zenodo.org/records/17361658), [Beck (2022) · 0060](https://zenodo.org/records/22764751), [van Woerkom (2022) · 0063](https://zenodo.org/records/22953213), [van Halem (2020) · 0070](https://zenodo.org/records/23334150), [Neubauer (2020) · 0072](https://zenodo.org/records/17361779), [Sicorello (2024) · 0073](https://zenodo.org/records/22809936), [Bayer (2026) · 0076](https://zenodo.org/records/22911022). Each record links its source and licence.",
+    "sample": "The focal estimate uses diary 0003. All twelve diary inventories contribute to coverage, including planned cells without a usable reference.",
+    "method": "Replayed the original within-person logistic slope, adjusted for the person mean, per one standard deviation of within-person argument stress. Repeated the original 2,000 whole-person bootstrap draws and 200 shuffles of event ratings within people. For all twelve diaries, checked archived shuffled-item intervals against the corrected inventory, keeping both the planned and the comparable denominators.",
+    "verdict": "could not say",
+    "basis": "The focal slope and its interval reproduced. Irritation was more likely in entries reporting more argument stress than usual. Its slope exceeded the upper pointwise shuffle reference. All twelve diaries matched the corrected counts, including diary 0070 with no comparable cells. The audit remains undecided without a matched null simulation.",
+    "limit": "One previously unread diary contributed to the conflict and irritation prediction. The within-person reference is pointwise. No matched source-sized null simulation was identified for this atlas. Same-prompt reports do not establish time order. The argument scale combines whether an argument occurred with how stressful it felt.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "Argument stress and irritation occurrence / standardized log-odds slope",
+    "status": "historical references verified and focal comparison replayed"
   }
 }

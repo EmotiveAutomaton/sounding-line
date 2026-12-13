@@ -176,6 +176,21 @@ def file_one(u):
             method='Estimated a separate within-rater gap slope in each third with consensus attractiveness held. Excluded the deciding rater from all three consensus scores. Used 1,000 whole-rater draws and 200 within-rater shuffles.'
             v=word(s['cells']['upper']['reading']['verdict']);basis='Only the top third was registered. The other two slopes are descriptions.'
         headline=next((r['quantity'] for r in rows if r['quantity']=='upper / held / gap / beta'),rows[0]['quantity'])
+    elif u=='TAUD-S15-W7-ATL-DIARIES':
+        public=s
+        q='Did conflict predict irritation in the unread diary, and did atlas shuffle coverage reproduce?'
+        pred='Reported argument stress is positively associated with reporting irritation in the same diary entry.'
+        source='openESM. The conflict replay uses [Hawks (2023) · 0003](https://zenodo.org/records/17347390), CC BY-NC 4.0. The remaining diary coverage was verified from the corrected Week 7 aggregate records for [Mostajabi (2024) · 0042](https://zenodo.org/records/22809647), [Mostajabi (2024) · 0043](https://zenodo.org/records/22809648), [Mostajabi (2024) · 0044](https://zenodo.org/records/22809652), [Ryvkina (2023) · 0056](https://zenodo.org/records/17386601), [Ryvkina (2023) · 0057](https://zenodo.org/records/17361658), [Beck (2022) · 0060](https://zenodo.org/records/22764751), [van Woerkom (2022) · 0063](https://zenodo.org/records/22953213), [van Halem (2020) · 0070](https://zenodo.org/records/23334150), [Neubauer (2020) · 0072](https://zenodo.org/records/17361779), [Sicorello (2024) · 0073](https://zenodo.org/records/22809936), [Bayer (2026) · 0076](https://zenodo.org/records/22911022). Each record links its source and licence.'
+        sample='The focal estimate uses diary 0003. All twelve diary inventories contribute to coverage, including planned cells without a usable reference.'
+        method='Replayed the original within-person logistic slope, adjusted for the person mean, per one standard deviation of within-person argument stress. Repeated the original 2,000 whole-person bootstrap draws and 200 shuffles of event ratings within people. For all twelve diaries, checked archived shuffled-item intervals against the corrected inventory, keeping both the planned and the comparable denominators.'
+        rows=[base.field('Argument stress and irritation occurrence / standardized log-odds slope',s['estimate'],s['people'],*s['interval'],obs=s['prompts'])]
+        for label,value in zip(('lower','upper'),s['null95']):
+            rows.append(base.field('Conflict comparison / '+label+' pointwise shuffle reference',value,s['deals'],kind='control',unit='shuffles'))
+        for c in s['coverage']:
+            for k,name in [('planned','planned item pairs'),('comparable','pairs with a complete shuffle band'),('outside','pairs outside the pointwise band')]:
+                rows.append(base.field('Diary '+c['member']+' / '+name,c[k],c['planned'],unit='planned item pairs',kind='descriptive'))
+        basis='The focal slope and its interval reproduced. Irritation was more likely in entries reporting more argument stress than usual. Its slope exceeded the upper pointwise shuffle reference. All twelve diaries matched the corrected counts, including diary 0070 with no comparable cells. The audit remains undecided without a matched null simulation.'
+        limit=s['limit']+' The argument scale combines whether an argument occurred with how stressful it felt.';v=s['reading'];status='historical references verified and focal comparison replayed';headline=rows[0]['quantity']
     elif u in ('TAUD-S15-W6-PRD1-20261121','TAUD-S15-W6-PSD1-20261122'):
         public=s;rows=[]
         for panel in s['pooled']:

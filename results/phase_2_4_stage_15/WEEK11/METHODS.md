@@ -1634,6 +1634,14 @@ Replayed shame occurrence on the six original status events. Shuffled shame with
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-PSD1-20261122.md) · [Dated return](TAUD-S15-W6-PSD1-20261122.json)
 
+### S15-W11-TAUD-S15-W7-ATL-DIARIES
+
+Did conflict predict irritation in the unread diary, and did atlas shuffle coverage reproduce? The focal slope and its interval reproduced. Irritation was more likely in entries reporting more argument stress than usual. Its slope exceeded the upper pointwise shuffle reference. All twelve diaries matched the corrected counts, including diary 0070 with no comparable cells. The audit remains undecided without a matched null simulation.
+
+Replayed the original within-person logistic slope, adjusted for the person mean, per one standard deviation of within-person argument stress. Repeated the original 2,000 whole-person bootstrap draws and 200 shuffles of event ratings within people. For all twelve diaries, checked archived shuffled-item intervals against the corrected inventory, keeping both the planned and the comparable denominators. One previously unread diary contributed to the conflict and irritation prediction. The within-person reference is pointwise. No matched source-sized null simulation was identified for this atlas. Same-prompt reports do not establish time order. The argument scale combines whether an argument occurred with how stressful it felt.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W7-ATL-DIARIES.md) · [Dated return](TAUD-S15-W7-ATL-DIARIES.json)
+
 ### S15-W11-TAUD-SL-B2
 
 Does the refusal difference persist at matched scenario positions and visit sizes? No made world for this position- and visit-size-matched contrast.
