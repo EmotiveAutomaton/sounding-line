@@ -2,7 +2,7 @@ The local ready list has been empty since 2026-12-13 23:49 UTC. Running units ar
 
 # Week 11 · Round 43, Block 75
 
-The December 12 top-up and December 9 sheet share the existing ceiling of 3,700,000 CPU-seconds and eight local CPU slots. The top-up uses the workstation in Gear 2. The original diary shuffle is complete. The closing table is due December 19 at 04:00 UTC.
+The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-seconds and up to eight local CPU slots. The workstation is in Gear 1. The original diary shuffle is complete. The closing table is due December 19 at 04:00 UTC.
 
 | Pinned addition | SHA-256 |
 |---|---|
@@ -14,9 +14,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-13 23:55 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-14 00:49 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-1 shared reservations were active. Available memory was 56.0 GiB and commit headroom was 40.7 GiB.
+0 shared reservations were active. Available memory was 49.8 GiB and commit headroom was 27.9 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -238,7 +238,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 23:55 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 00:49 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -387,7 +387,7 @@ Snapshot taken at 23:55 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-359,628.36 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 575.75 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.
+359,628.36 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 582.98 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 1. Spark remains in Gear 2.
 
 The next owner deadline is under inspection. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 

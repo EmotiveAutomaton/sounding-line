@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T23:55:18.291447+00:00",
+  "as_of": "2026-12-14T00:49:33.049562+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -38,10 +38,14 @@
   "used_sealed_calls": 6,
   "available_sealed_calls": 2,
   "block": 75,
+  "host_gears": {
+    "workstation": 1,
+    "Spark": 2
+  },
   "next_block_deadline": "2026-12-14T05:48:58.964309+00:00",
   "next_owner_deadline": null,
   "settled_cpu_seconds": 359628.36,
-  "idle_slot_hours": 575.75,
+  "idle_slot_hours": 582.98,
   "roster_dry": true,
   "roster_dry_at": "2026-12-13T23:49:09.583629+00:00",
   "units": [
@@ -866,12 +870,12 @@
   "ready_state_since": "2026-12-13T23:49:09.583629+00:00",
   "ready_units": [],
   "admission": {
-    "active_reservations": 1,
+    "active_reservations": 0,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 56.03963088989258,
-      "commit_headroom_GiB": 40.713165283203125,
-      "disk_free_GiB": 635.5878601074219
+      "ram_available_GiB": 49.75448989868164,
+      "commit_headroom_GiB": 27.938941955566406,
+      "disk_free_GiB": 635.5582618713379
     }
   },
   "topup_units": [

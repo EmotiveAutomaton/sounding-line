@@ -175,6 +175,7 @@ def render():
             first_line = (f'The last listed block finished on {ended:%Y-%m-%d} at {ended:%H:%M} UTC. '
                           f'The ready list is empty. The workstation continues {", ".join(working)} in a spare slot.')
     from tools import codex_watch as watcher
+    local_gear = 1 if (STATE/'LOCAL_GEAR1.json').is_file() else 2
     watch_plan=watcher.status().get('wake_plan') or {}
     wake_at=datetime.fromtimestamp(watch_plan['due'],timezone.utc).isoformat() if watch_plan.get('due') else None
     output=[first_line+' Spark has no eligible research retry.','',f'# Round 42 · Week 11 return, Block {active}','',
@@ -196,7 +197,7 @@ def render():
     '## State of every commissioned unit','',f'Snapshot taken at {h} UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.','',
     '| Row | Unit or rule | State | Evidence, dependency or owner |','|---|---|---|---|']+['| '+' | '.join(x)+' |' for x in rows]+['',
     '## Source-dependent branches','','| Unit | State | Input or owner |','|---|---|---|']+['| '+' | '.join(x)+' |' for x in extra]+['',
-    '## Accounting and next wake','',f'{charge:,.2f} CPU-seconds had settled when this snapshot was taken. {snap["sealed_calls_used"]} of {snap["sealed_calls_used"]+snap["sealed_calls_available"]} sealed calls were charged. Measured idle capacity since the first block was armed was {rates:.2f} nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. Both native dispatchers remain assigned to Gear 2.','',
+    '## Accounting and next wake','',f'{charge:,.2f} CPU-seconds had settled when this snapshot was taken. {snap["sealed_calls_used"]} of {snap["sealed_calls_used"]+snap["sealed_calls_available"]} sealed calls were charged. Measured idle capacity since the first block was armed was {rates:.2f} nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear {local_gear}. Spark remains in Gear 2.','',
     f'The next owner deadline is {wake_at[:16].replace("T"," ")+ " UTC" if wake_at else "under inspection"}. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.','',
     '[All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)']
     if (PUBLIC/'BLOCK_13_RECONCILIATION.md').is_file():
@@ -207,7 +208,7 @@ def render():
         output+=['', '[Blocks 16–20 reports, measured costs and verified receipts](../../results/phase_2_4_stage_15/WEEK11/BLOCK_16_20_RECONCILIATION.md)']
     (ROOT/'docs/exchange/WEEK11_RETURN.md').write_text('\n'.join(output)+'\n',encoding='utf8',newline='\n')
     state_file = 'OPENING.json' if not (PUBLIC/'OPENING.json').exists() else 'CURRENT.json'
-    save(PUBLIC/state_file,dict(as_of=asof,opened=g.OPEN.isoformat(),ceiling=g.CEILING,rows=g.ROW_LIMITS,source_sheet=g.PACKET_SHA256,source_bundle=g.BUNDLE_SHA256,selftests=first['lines'],used_sealed_calls=snap['sealed_calls_used'],available_sealed_calls=snap['sealed_calls_available'],block=active,next_block_deadline=plan['deadline'],next_owner_deadline=wake_at,settled_cpu_seconds=charge,idle_slot_hours=rates,roster_dry=dry,roster_dry_at=dry_at,units=[dict(row=f,unit=u,state=st,evidence=ev) for f,u,st,ev in rows],conditional=[dict(unit=u,state=st,evidence=ev) for u,st,ev in extra]))
+    save(PUBLIC/state_file,dict(as_of=asof,opened=g.OPEN.isoformat(),ceiling=g.CEILING,rows=g.ROW_LIMITS,source_sheet=g.PACKET_SHA256,source_bundle=g.BUNDLE_SHA256,selftests=first['lines'],used_sealed_calls=snap['sealed_calls_used'],available_sealed_calls=snap['sealed_calls_available'],block=active,host_gears={'workstation':local_gear,'Spark':2},next_block_deadline=plan['deadline'],next_owner_deadline=wake_at,settled_cpu_seconds=charge,idle_slot_hours=rates,roster_dry=dry,roster_dry_at=dry_at,units=[dict(row=f,unit=u,state=st,evidence=ev) for f,u,st,ev in rows],conditional=[dict(unit=u,state=st,evidence=ev) for u,st,ev in extra]))
     if 'named_filler' in plan or (STATE/'reviews/T20-qualify.json').is_file():
         from tools.week11_topup_return import overlay
         path=ROOT/'docs/exchange/WEEK11_RETURN.md'

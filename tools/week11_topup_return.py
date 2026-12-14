@@ -185,7 +185,7 @@ def overlay(asof,plan,state,published,previous_text):
     admission=(f'{seats} shared reservations were active. Available memory was {room["ram_available_GiB"]:.1f} GiB and commit headroom was {room["commit_headroom_GiB"]:.1f} GiB.'
                +(' At this snapshot the ready units were '+pending+'.' if pending else ''))
     lines=[line,'',f'# Week 11 · Round 43, Block {plan["block"]}','',
-        'The December 12 top-up and December 9 sheet share the existing ceiling of 3,700,000 CPU-seconds and eight local CPU slots. The top-up uses the workstation in Gear 2. The original diary shuffle is '+diary+'. The closing table is due December 19 at 04:00 UTC.','',
+        f'The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-seconds and up to eight local CPU slots. The workstation is in Gear {state["host_gears"]["workstation"]}. The original diary shuffle is '+diary+'. The closing table is due December 19 at 04:00 UTC.','',
         '| Pinned addition | SHA-256 |','|---|---|',
         f'| [Line 2.7 amendment](../design/stage-15/week11/LINE_2_7_2026-12-13.md) | `{gear.INCOME_SHA256}` |',
         f'| [Top-up](../design/stage-15/week11/TOPUP_2026-12-12.md) | `{gear.TOPUP_SHA256}` |',
