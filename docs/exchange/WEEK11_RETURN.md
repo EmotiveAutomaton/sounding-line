@@ -14,9 +14,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-14 00:49 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-14 14:01 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-0 shared reservations were active. Available memory was 49.8 GiB and commit headroom was 27.9 GiB.
+0 shared reservations were active. Available memory was 46.7 GiB and commit headroom was 18.7 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -149,7 +149,7 @@ Snapshot 2026-12-14 00:49 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · A | TAUD-S15-W6-LB3-0072-20261120 | landed | [W11-TAUD-S15-W6-LB3-0072-20261120](r48/W11-TAUD-S15-W6-LB3-0072-20261120.md) |
 | TAUD · A | TAUD-S15-W6-LB2-0042-20261120 | landed | [W11-TAUD-S15-W6-LB2-0042-20261120](r48/W11-TAUD-S15-W6-LB2-0042-20261120.md) |
 | TAUD · A | TAUD-S15-W6-LB2-0043-20261120 | landed | [W11-TAUD-S15-W6-LB2-0043-20261120](r48/W11-TAUD-S15-W6-LB2-0043-20261120.md) |
-| TAUD · B | TAUD-S15-W6-SC2-CANDOR-20261120 | blocked | Sounding Line. Verify whether the released group tables supply this control. |
+| TAUD · B | TAUD-S15-W6-SC2-CANDOR-20261120 | blocked | Archive. The released SC2 tables contain the paired slopes and their bootstrap intervals. The audit needs a release with 200 between-person shuffles. |
 | TAUD · A | TAUD-S15-W6-LB4-0070-20261120 | landed | [W11-TAUD-S15-W6-LB4-0070-20261120](r48/W11-TAUD-S15-W6-LB4-0070-20261120.md) |
 | TAUD · A | TAUD-S15-W6-LB4-0076-20261120 | landed | [W11-TAUD-S15-W6-LB4-0076-20261120](r48/W11-TAUD-S15-W6-LB4-0076-20261120.md) |
 | TAUD · A | TAUD-S15-W6-LB6-0063-20261120 | landed | [W11-TAUD-S15-W6-LB6-0063-20261120](r48/W11-TAUD-S15-W6-LB6-0063-20261120.md) |
@@ -163,7 +163,7 @@ Snapshot 2026-12-14 00:49 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · D | TAUD-S15-W7-LGH3-ICSI-CONTEXT | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · D | TAUD-CRV1-pitch | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · D | TAUD-GAT1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · D | TAUD-CAD2 | blocked | Sounding Line. Verify whether the released group tables supply this control. |
+| TAUD · D | TAUD-CAD2 | blocked | Archive. The CAD2 release contains the original coefficients and two controls. The audit needs a released refit that adds session length, word position and count. |
 | TAUD · D | TAUD-CRV1-timing | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | TAUD · B | TAUD-S15-W8-SLD8-R48 | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
 | TAUD · B | TAUD-S15-W8-LKG2-R48 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
@@ -238,7 +238,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 00:49 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 14:01 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -387,7 +387,7 @@ Snapshot taken at 00:49 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-359,628.36 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 582.98 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 1. Spark remains in Gear 2.
+359,628.36 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 688.51 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 1. Spark remains in Gear 2.
 
 The next owner deadline is under inspection. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 

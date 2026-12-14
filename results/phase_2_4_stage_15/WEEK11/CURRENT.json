@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T00:49:33.049562+00:00",
+  "as_of": "2026-12-14T14:01:01.228425+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -45,7 +45,7 @@
   "next_block_deadline": "2026-12-14T05:48:58.964309+00:00",
   "next_owner_deadline": null,
   "settled_cpu_seconds": 359628.36,
-  "idle_slot_hours": 582.98,
+  "idle_slot_hours": 688.51,
   "roster_dry": true,
   "roster_dry_at": "2026-12-13T23:49:09.583629+00:00",
   "units": [
@@ -873,9 +873,9 @@
     "active_reservations": 0,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 49.75448989868164,
-      "commit_headroom_GiB": 27.938941955566406,
-      "disk_free_GiB": 635.5582618713379
+      "ram_available_GiB": 46.66282272338867,
+      "commit_headroom_GiB": 18.718921661376953,
+      "disk_free_GiB": 635.4368057250977
     }
   },
   "topup_units": [
@@ -1657,7 +1657,7 @@
       "row": "TAUD · B",
       "unit": "TAUD-S15-W6-SC2-CANDOR-20261120",
       "state": "blocked",
-      "evidence": "Sounding Line. Verify whether the released group tables supply this control."
+      "evidence": "Archive. The released SC2 tables contain the paired slopes and their bootstrap intervals. The audit needs a release with 200 between-person shuffles."
     },
     {
       "row": "TAUD · A",
@@ -1741,7 +1741,7 @@
       "row": "TAUD · D",
       "unit": "TAUD-CAD2",
       "state": "blocked",
-      "evidence": "Sounding Line. Verify whether the released group tables supply this control."
+      "evidence": "Archive. The CAD2 release contains the original coefficients and two controls. The audit needs a released refit that adds session length, word position and count."
     },
     {
       "row": "TAUD · D",

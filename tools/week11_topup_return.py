@@ -152,7 +152,12 @@ def roster(asof,plan,published):
                         continue
                 if r in ('sealed; listed only','complete controls; skip'):state,why=closure('TAUD-class',r+'. '+row['control_evidence'])
                 elif r=='reader required':state,why='blocked','ToMpathy. The reader must supply pleasantness for this specific source.'
-                elif r=='existing group tables only':state,why='blocked','Sounding Line. Verify whether the released group tables supply this control.'
+                elif r=='existing group tables only':
+                    state='blocked'
+                    why={
+                        'S15-W6-SC2-CANDOR-20261120':'Archive. The released SC2 tables contain the paired slopes and their bootstrap intervals. The audit needs a release with 200 between-person shuffles.',
+                        'CAD2':'Archive. The CAD2 release contains the original coefficients and two controls. The audit needs a released refit that adds session length, word position and count.'
+                    }.get(row['study'],'Sounding Line. Check the released group tables for the registered control.')
                 else:state,why=status(u)
                 rows.append(('TAUD · '+row['form'],u,state,why))
     for u,why in EXTERNAL.items():
