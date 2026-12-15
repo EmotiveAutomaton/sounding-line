@@ -15359,16 +15359,161 @@
           "review_sha256": "274f170d04967c8708364f60cdb7e8e9c66572dfa557a8806cf601bc7e02b8eb",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TAUD-W10-OWN1-all-heldback-b2",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2.md",
+          "state_observed_at": "2026-12-15T03:20:59.565963+00:00"
         }
       ],
       "plan_sha256": "d4605d0127304d5deca44377546250e637c000cdb3c6a73bcc7c9fa802ccdd4c",
       "held": {},
-      "sealed": []
+      "sealed": [],
+      "completed_utc": "2026-12-15T03:20:59.565963+00:00",
+      "block_done_sha256": "51420385a22f443b563d84dc9c317a13395fe1b71e240af156d8fbcc63aa63c9"
+    },
+    "97": {
+      "armed": "2026-12-15T03:30:20.449694+00:00",
+      "block": 97,
+      "deadline": "2026-12-15T09:30:20.449694+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 1800,
+          "card": "STR2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "STR2",
+            "STR2-second-diary-rehearsal",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/STR2-second-diary-rehearsal",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/STR2-second-diary-rehearsal.json",
+          "review_sha256": "6bb8b10bf4e5642b97da08799ba4410e26c4fd037cc1aeed9cd2eb5712d45474",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "STR2-second-diary-rehearsal",
+          "state": "held",
+          "expected_report": "docs/exchange/r48/W11-STR2-second-diary-rehearsal.md",
+          "state_observed_at": "2026-12-15T03:31:04.122487+00:00"
+        }
+      ],
+      "plan_sha256": "120bec31ccb216e23173d36939d514dc301d2664245f278bdffe214c549da670",
+      "held": {
+        "STR2-second-diary-rehearsal": "Dispatch exited before admission; see local log"
+      },
+      "sealed": [],
+      "completed_utc": "2026-12-15T03:31:04.122487+00:00",
+      "block_done_sha256": "8eca9d938288632b7e415767f18eacddee456a066896121bcae649e7d7eefa75"
+    },
+    "98": {
+      "armed": "2026-12-15T03:33:53.846939+00:00",
+      "block": 98,
+      "deadline": "2026-12-15T09:33:53.846939+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 1800,
+          "card": "STR2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "STR2",
+            "STR2-second-diary-rehearsal-current-gear",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/STR2-second-diary-rehearsal-current-gear",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/STR2-second-diary-rehearsal-current-gear.json",
+          "review_sha256": "6820e47974ccbb22d217e9294181ffb52e8058f5c8a2dd0959ed20b009c7020c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "STR2-second-diary-rehearsal-current-gear",
+          "state": "held",
+          "expected_report": "docs/exchange/r48/W11-STR2-second-diary-rehearsal-current-gear.md",
+          "state_observed_at": "2026-12-15T03:34:28.565371+00:00"
+        }
+      ],
+      "plan_sha256": "bfa67081ae56f8276e26b61cf3a0d105e9cc3ba8394020ae248a56ec505ed1e0",
+      "held": {
+        "STR2-second-diary-rehearsal-current-gear": "Dispatch exited before admission; see local log"
+      },
+      "sealed": [],
+      "completed_utc": "2026-12-15T03:34:28.565371+00:00",
+      "block_done_sha256": "aebd48f44603bc3beb59d78dc58f60a6884f07838c126ab9b2c9974c6cd40ec5"
+    },
+    "99": {
+      "armed": "2026-12-15T03:35:52.536883+00:00",
+      "block": 99,
+      "deadline": "2026-12-15T09:35:52.536883+00:00",
+      "units": [
+        {
+          "cap_cpu_seconds": 1800,
+          "card": "STR2",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_run.py",
+            "STR2",
+            "STR2-second-diary-rehearsal-ledger2",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/STR2-second-diary-rehearsal-ledger2",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W11-STR2-second-diary-rehearsal-ledger2.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/STR2-second-diary-rehearsal-ledger2.json",
+          "review_sha256": "69498e7bb5f540d86840e966f0c03381658e832f22497e64ee18d002f4c2dc8f",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "STR2-second-diary-rehearsal-ledger2",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-STR2-second-diary-rehearsal-ledger2.md",
+          "state_observed_at": "2026-12-15T03:36:32.838432+00:00"
+        }
+      ],
+      "plan_sha256": "a61c8e7222687079ca781c9b1844f62ff62c668880939e8b7d8c969b724322de",
+      "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-15T03:36:32.838432+00:00",
+      "block_done_sha256": "1fe91db473f8eb4b4bd053c51278f045b3d8b224ee8fcb55ac67e442cc74b5a2"
     }
   },
-  "as_of": "2026-12-15T02:55:17.401400+00:00",
+  "as_of": "2026-12-15T03:42:23.732284+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -15384,7 +15529,7 @@
     "SEN3": 3388.34375,
     "SET5S": 256366.984375,
     "SOC1": 1495.90625,
-    "STR2": 0.828125,
+    "STR2": 8.84375,
     "T20": 1898.96875,
     "T21": 5177.734375,
     "T22": 33.328125,
@@ -15402,7 +15547,7 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 28225.6875,
+    "TAUD": 29989.3125,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
@@ -15423,7 +15568,7 @@
     "SEN3": 3388.34375,
     "SET5S": 256366.984375,
     "SOC1": 1495.90625,
-    "STR2": 0.828125,
+    "STR2": 8.84375,
     "T20": 1898.96875,
     "T21": 5177.734375,
     "T22": 33.328125,
@@ -15441,21 +15586,19 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 28225.6875,
+    "TAUD": 29989.3125,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
     "WK11T": 0.0
   },
-  "open_reservations_cpu_seconds": {
-    "TAUD-W10-OWN1-all-heldback-b2": 7000
-  },
+  "open_reservations_cpu_seconds": {},
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 52650.46525466666,
-  "week11_slot_minutes_since_open": 5572.311679933335,
+  "nominal_slot_minutes_since_open": 53027.30937253333,
+  "week11_slot_minutes_since_open": 5597.860771516668,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

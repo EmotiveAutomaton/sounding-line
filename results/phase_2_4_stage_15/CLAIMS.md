@@ -2955,6 +2955,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-SOC1-replay](../../docs/exchange/r48/W11-SOC1-replay.md) | constructed comparison filed |
 | [S15-W11-SOC1-rules](../../docs/exchange/r48/W11-SOC1-rules.md) | descriptive model-rule comparison |
 | [S15-W11-STR2-bind](../../docs/exchange/r48/W11-STR2-bind.md) | binding filed |
+| [S15-W11-STR2-second-diary-rehearsal-ledger2](../../docs/exchange/r48/W11-STR2-second-diary-rehearsal-ledger2.md) | constructed rehearsal completed |
 | [S15-W11-T20-qualify](../../docs/exchange/r48/W11-T20-qualify.md) | qualification recorded |
 | [S15-W11-T21-0056](../../docs/exchange/r48/W11-T21-0056.md) | personal-weight comparisons filed |
 | [S15-W11-T21-0057](../../docs/exchange/r48/W11-T21-0057.md) | personal-weight comparisons filed |
@@ -3080,6 +3081,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-TAUD-SL-TR1-carry](../../docs/exchange/r48/W11-TAUD-SL-TR1-carry.md) | could not say |
 | [S15-W11-TAUD-SL-V2](../../docs/exchange/r48/W11-TAUD-SL-V2.md) | could not say |
 | [S15-W11-TAUD-W10-LEK1-game](../../docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) | kept |
+| [S15-W11-TAUD-W10-OWN1-all-heldback-b2](../../docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2.md) | could not say |
 | [S15-W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions](../../docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md) | binding complete |
 | [S15-W11-TAUD-W9-BND1-dating](../../docs/exchange/r48/W11-TAUD-W9-BND1-dating.md) | could not say |
 | [S15-W11-TAUD-W9-INV1-own](../../docs/exchange/r48/W11-TAUD-W9-INV1-own.md) | kept |

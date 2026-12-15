@@ -1,8 +1,8 @@
-The local ready list has been empty since 2026-12-15 02:50 UTC. Running units are counted separately below.
+The local ready list has been empty since 2026-12-15 03:36 UTC. Running units are counted separately below.
 
-# Week 11 · Round 43, Block 96
+# Week 11 · Round 43, Block 99
 
-Of the 295 main-roster entries on the December 9 sheet and its December 12 top-up, 273 are filed or formally closed (92.5%). The December 9 conditional checklist is tracked separately. Each audit counts once across its attempts.
+Of the 295 main-roster entries on the December 9 sheet and its December 12 top-up, 275 are filed or formally closed (93.2%). The December 9 conditional checklist is tracked separately. Each audit counts once across its attempts.
 
 The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-seconds and up to eight local CPU slots. The workstation is in Gear 2. The original diary shuffle is complete. The closing table is due December 19 at 04:00 UTC.
 
@@ -14,11 +14,13 @@ The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-sec
 
 T20 passed five selftests. The held, rank, sort and weights simulators each reproduced their entire reference table exactly. [Qualification](r48/W11-T20-qualify.md).
 
+The second-diary stress comparison passed its two invented-file checks. The human comparison awaits a diary with stress and at least three needs measured together across twenty or more days. This rehearsal is outside the main-roster count. [Rehearsal report](r48/W11-STR2-second-diary-rehearsal-ledger2.md).
+
 ## Unit roster
 
-Snapshot 2026-12-15 02:55 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-15 03:42 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-1 shared reservations were active. Available memory was 53.1 GiB and commit headroom was 31.1 GiB.
+0 shared reservations were active. Available memory was 55.4 GiB and commit headroom was 41.1 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -181,7 +183,7 @@ Snapshot 2026-12-15 02:55 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · C | TAUD-W9-TOP1-registered-writers | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
 | TAUD · A | TAUD-W10-LEK1-game | landed | [W11-TAUD-W10-LEK1-game](r48/W11-TAUD-W10-LEK1-game.md) |
 | TAUD · B | TAUD-W10-TRD1-levels-routing1 | landed | complete controls; skip. W10-NUL11-TRD1-diagonal repeats the original whole-person deal 2,000 times. Baseline traits and diary ratings use different forms. [W11-TAUD-class](r48/W11-TAUD-class.md) |
-| TAUD · D | TAUD-W10-OWN1-all-heldback-b2 | running | Counted local worker in Block 96. |
+| TAUD · D | TAUD-W10-OWN1-all-heldback-b2 | landed | [W11-TAUD-W10-OWN1-all-heldback-b2](r48/W11-TAUD-W10-OWN1-all-heldback-b2.md) |
 | Carried | T32 | blocked | Archive. A held source must contain both future thinking and meaning for the same respondent. |
 | Carried | T33 | blocked | Archive. Identify the two diaries carrying a separately scored meaning report. |
 | Carried | R4 laughter types | landed | Closed at source binding. The available annotations mark speakers and boundaries, without a laughter-type label. |
@@ -193,11 +195,11 @@ Snapshot 2026-12-15 02:55 UTC. Runnable means a reviewed, unstarted unit with it
 
 The audit ordering, measurements and control decisions for all 74 studies are in the [classification report](r48/W11-TAUD-class.md). The worksheet behind it stays local.
 
-The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-15 08:50 UTC.
+The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-15 09:35 UTC.
 
 ## December 9 sheet and carried work
 
-# Round 42 · Week 11 return, Block 96
+# Round 42 · Week 11 return, Block 99
 
 Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. The Round 42 studies use CPUs. T75 alone may read gender. The December 13 amendment permits baseline age solely for the historical disclosure check. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
 
@@ -240,7 +242,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 02:55 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 03:42 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -254,7 +256,7 @@ Snapshot taken at 02:55 UTC. The report link on each landed line carries the est
 | GEN3 | GEN3-ugm-kernel | landed | [Filed report](r48/W11-GEN3-ugm-kernel.md) · missed. |
 | GEN3 | GEN3-ugm-terms | landed | [Filed report](r48/W11-GEN3-ugm-terms.md) · void due to unpaired plays. |
 | STR2 | STR2-bind | landed | [Filed report](r48/W11-STR2-bind.md) · binding filed. |
-| STR2 | STR2-ewhvs | blocked | Sounding Line. Binding found no separate evening stress item. Closed on this source. |
+| STR2 | STR2-ewhvs | landed | Closed by the [source check](r48/W11-STR2-bind.md). The diary had no separate evening stress item. No fit ran. The second-diary branch remains open. |
 | TRC1 | TRC1-bind | landed | [Filed report](r48/W11-TRC1-bind.md) · binding filed. |
 | TRC1 | TRC1-levels | landed | [Filed report](r48/W11-TRC1-levels.md) · descriptive trait comparisons. |
 | TRC1 | TRC1-needs-row | landed | [Filed report](r48/W11-TRC1-needs-row.md) · descriptive trait comparisons. |
@@ -389,9 +391,9 @@ Snapshot taken at 02:55 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-385,013.81 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 784.64 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 2. Spark remains in Gear 2.
+386,785.45 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 790.49 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 2. Spark remains in Gear 2.
 
-The next owner deadline is 2026-12-15 08:50 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-15 09:35 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 

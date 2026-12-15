@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15T02:55:17.401400+00:00",
+  "as_of": "2026-12-15T03:42:23.732284+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -37,17 +37,17 @@
   ],
   "used_sealed_calls": 6,
   "available_sealed_calls": 2,
-  "block": 96,
+  "block": 99,
   "host_gears": {
     "workstation": 2,
     "Spark": 2
   },
-  "next_block_deadline": "2026-12-15T08:50:43.818118+00:00",
-  "next_owner_deadline": "2026-12-15T08:50:43.818125+00:00",
-  "settled_cpu_seconds": 385013.81,
-  "idle_slot_hours": 784.64,
+  "next_block_deadline": "2026-12-15T09:35:52.536883+00:00",
+  "next_owner_deadline": "2026-12-15T09:35:52.536885+00:00",
+  "settled_cpu_seconds": 386785.45,
+  "idle_slot_hours": 790.49,
   "roster_dry": true,
-  "roster_dry_at": "2026-12-15T02:50:55.749827+00:00",
+  "roster_dry_at": "2026-12-15T03:36:08.958848+00:00",
   "units": [
     {
       "row": "GEN2",
@@ -112,8 +112,8 @@
     {
       "row": "STR2",
       "unit": "STR2-ewhvs",
-      "state": "blocked",
-      "evidence": "Sounding Line. Binding found no separate evening stress item. Closed on this source."
+      "state": "landed",
+      "evidence": "Closed by the [source check](r48/W11-STR2-bind.md). The diary had no separate evening stress item. No fit ran. The second-diary branch remains open."
     },
     {
       "row": "TRC1",
@@ -867,15 +867,15 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-15T02:50:55.749827+00:00",
+  "ready_state_since": "2026-12-15T03:36:08.958848+00:00",
   "ready_units": [],
   "admission": {
-    "active_reservations": 1,
+    "active_reservations": 0,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 53.14124298095703,
-      "commit_headroom_GiB": 31.06515121459961,
-      "disk_free_GiB": 634.8610954284668
+      "ram_available_GiB": 55.405330657958984,
+      "commit_headroom_GiB": 41.110862731933594,
+      "disk_free_GiB": 634.8442230224609
     }
   },
   "topup_units": [
@@ -1836,8 +1836,8 @@
     {
       "row": "TAUD · D",
       "unit": "TAUD-W10-OWN1-all-heldback-b2",
-      "state": "running",
-      "evidence": "Counted local worker in Block 96."
+      "state": "landed",
+      "evidence": "[W11-TAUD-W10-OWN1-all-heldback-b2](r48/W11-TAUD-W10-OWN1-all-heldback-b2.md)"
     },
     {
       "row": "Carried",

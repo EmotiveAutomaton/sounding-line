@@ -96583,6 +96583,14 @@ Does the six-needs diary ask about evening stress?
 
 No evening stress item. Close the fit on this source and retain the second-diary branch. Documented evening stress items = 0. This finding applies to the evening questionnaire in this edition. A second diary with an explicit stress item remains eligible. [Method and released figures](docs/exchange/r48/W11-STR2-bind.md).
 
+### S15-W11-STR2-second-diary-rehearsal-ledger2
+
+Can the waiting stress comparison read both invented long diaries at both registered thresholds?
+
+**Method.** One fixed seed per case. The OWN case gives 25% of stress variance to an autonomous component. Each call uses 2,000 person resamples and 200 shuffles of each kind. Carry is the association of stress across adjacent days. Its ratio compares carry after accounting for needs with carry before adjustment.
+
+OWN gave missed at 0.5 and missed at 0.25. RESIDUAL gave met at 0.5 and met at 0.25. RESIDUAL / ratio = 0.1360044977711555 [0.1008041947079, 0.17084302391767694]. One generated diary per case exercises the input and decision rules. Detection rates and the behavior of human stress remain unknown. [Method and released figures](docs/exchange/r48/W11-STR2-second-diary-rehearsal-ledger2.md).
+
 ### S15-W11-T20-qualify
 
 Do the supplied operators and reference tables reproduce on this workstation?
@@ -97592,6 +97600,14 @@ Does a common fading rate strictly between zero and one predict ratings on other
 **Method.** Reproduced the entire eleven-rate grid with 2,000 whole-player draws. Each panel was checked on 200 shuffles of ratings inside each player, and 100 populations apiece with no signal, immediate responses, or fully persistent responses. The bounds use identifiable replicates only. A kept joint reading requires both play counts to pass independently.
 
 Two-play prefix kept. Four-play prefix kept. 4-play prefix / best common rate = 0.4 [0.30000000000000004, 0.5]. The common rate describes prediction across these game plays. The comparison leaves individual fading rates and their causes unresolved. [Method and released figures](docs/exchange/r48/W11-TAUD-W10-LEK1-game.md).
+
+### S15-W11-TAUD-W10-OWN1-all-heldback-b2
+
+Do own choices predict held-back choices at matched encounter positions and session counts?
+
+**Method.** At each exact position and session count, repeated the original predictive comparison, its 2,000 whole-browser resamples and its 200 exchanges of complete traces. The most widely supported cell is listed first. The margin is 0.000136 nats per choice.
+
+At the most widely supported position and count, the own versus crowd reading was met and the own versus stranger reading was met. Both comparisons met in 70 of 152 assessed groups. In 60 the gain also cleared zero on the closest-to-even dilemma dimension. In the largest group both intervals lay entirely below the practical margin. The registered rule can classify a small positive gain as met. held back, not later / 11 choices, position 12 / own_over_crowd in nats per choice = 7.631831381007436e-05 [5.348003124516284e-05, 9.969495049095818e-05]. The split is not in time. Prediction here concerns other choices by the same browser. It cannot establish that earlier choices predict later ones. Elapsed session time was unavailable, and the full audit remains undecided. [Method and released figures](docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2.md).
 
 ### S15-W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions
 
