@@ -1546,6 +1546,38 @@ Reconstructed the seeded balanced roster, matched every author and purpose to bo
 
 [Report and table](../../../docs/exchange/r48/W11-T92-export.md) · [Dated return](T92-export.json)
 
+### S15-W11-TAUD-CRV1-pitch
+
+Can the paired pitch comparison distinguish listener effects from recording order? Planned order and addressee coincide. The released clips give no actual take order, elapsed session duration or total take count for each speaker.
+
+Checked the protocol, released filenames, timing dictionary and fieldsite companion. Tested the rank of the paired condition and position columns under fixed and counterbalanced orders. The clips were elicited in separate takes. This audit cannot bound an order-adjusted pitch effect. The original descriptive paired comparison stands.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-CRV1-pitch.md) · [Dated return](TAUD-CRV1-pitch.json)
+
+### S15-W11-TAUD-CRV1-timing
+
+Do timing differences between infant and adult readings survive order and exposure adjustment? The recorded controls permit a partial adjustment. Actual session exposure and the audit’s matched simulation are unavailable.
+
+Replayed the original paired estimates and 2,000 whole-parent resamples. For each visit, differenced infant and adult readings and adjusted for block order, log ratios of observation counts and log ratios of annotated passage spans. The adjusted contrast is evaluated at equal exposure with order balanced. Actual full block duration and number of attempts are unavailable. The recorded passage span covers the first to last annotated phrase. The observed count covers timing measurements, and the two blocks were elicited separately. Parents in the same family may be related across bootstrap clusters.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-CRV1-timing.md) · [Dated return](TAUD-CRV1-timing.json)
+
+### S15-W11-TAUD-GAT1
+
+Does shared interest still amplify partner ratings after accounting for date order and count? Independently estimable added controls: date order, logged encounters per rater, nominal minutes at four minutes per round.
+
+Reproduced the original product coefficient and 2,000 whole-rater bootstrap draws. Added date order, the number of logged encounters per rater and nominal minutes at four minutes per round. Counted encounters before applying rating exclusions. Redundant controls enter once. The key gives nominal date length. The actual elapsed session time, including breaks, is unavailable. All ratings came from the same person at one sitting. No matched simulation establishes the sensitivity of the full adjustment.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-GAT1.md) · [Dated return](TAUD-GAT1.json)
+
+### S15-W11-TAUD-S15-W6-KP1-COMPLETE-20261121
+
+Do unexpected pauses predict less predictable continuations after accounting for position and session size? The adjusted interval and the original practical bar are shown for comparison. No matched null world was identified for the augmented KP1 continuation model.
+
+Replayed the original fixed-writer slope and 2,000 whole-writer bootstrap draws. Added log-transformed word position, full-session duration and word count to the same model on the same words. Session length and word count use the whole session. Pauses measure time between actions. The original deletion comparison had no estimate and is outside this audit of the continuation result.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-KP1-COMPLETE-20261121.md) · [Dated return](TAUD-S15-W6-KP1-COMPLETE-20261121.json)
+
 ### S15-W11-TAUD-S15-W6-LB1-0060-20261120
 
 How do the seven student-diary contrasts compare with shuffling outcomes within students? The seven original estimates reproduced. Six contrasts returned 200 defined shuffle fits. Row 17 returned 199, so its shuffle band is withheld. The original bootstrap also withheld its interval after 327 of 2,000 draws were undefined.
@@ -1634,6 +1666,22 @@ Replayed shame occurrence on the six original status events. Shuffled shame with
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-PSD1-20261122.md) · [Dated return](TAUD-S15-W6-PSD1-20261122.json)
 
+### S15-W11-TAUD-S15-W6-PST-0056-MORE-20261121
+
+Do personal event responses repeat across diary halves after accounting for level and spread? 14 of 18 comparable adjusted covariances exceeded their upper pointwise shuffle bound. The historical ranking benchmark concerns identification of people. No source-sized null simulation for these adjusted covariances was verified.
+
+Reproduced the original time and odd/even splits, event counts, weights and adjustment. Dealt the entire second-half profile 200 times on each original support set, recalculating weights and the spread-selection rule after every deal. The two scores come from separate diary halves. Each slope is already an event-versus-other comparison within the same person. Event severity and reporting habits can persist across halves.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-PST-0056-MORE-20261121.md) · [Dated return](TAUD-S15-W6-PST-0056-MORE-20261121.json)
+
+### S15-W11-TAUD-S15-W6-WLG1-20261121
+
+Are sentence-start pauses longer after accounting for position, session duration and word count? No matched null simulation was identified for this adjusted median-ratio estimator.
+
+Within writer, regressed log pause on the three log-transformed controls allowing separate boundary intercepts. Adjusted pauses to the same writer-specific reference, then repeated the original ratio of median seconds and 2,000 whole-writer draws. Full-session measures use information recorded after a pause. Position is the logged event ordinal. The records time document changes and cannot identify what a writer was attending to.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W6-WLG1-20261121.md) · [Dated return](TAUD-S15-W6-WLG1-20261121.json)
+
 ### S15-W11-TAUD-S15-W7-ATL-DIARIES
 
 Did conflict predict irritation in the unread diary, and did atlas shuffle coverage reproduce? The focal slope and its interval reproduced. Irritation was more likely in entries reporting more argument stress than usual. Its slope exceeded the upper pointwise shuffle reference. All twelve diaries matched the corrected counts, including diary 0070 with no comparable cells. The audit remains undecided without a matched null simulation.
@@ -1641,6 +1689,46 @@ Did conflict predict irritation in the unread diary, and did atlas shuffle cover
 Replayed the original within-person logistic slope, adjusted for the person mean, per one standard deviation of within-person argument stress. Repeated the original 2,000 whole-person bootstrap draws and 200 shuffles of event ratings within people. For all twelve diaries, checked archived shuffled-item intervals against the corrected inventory, keeping both the planned and the comparable denominators. One previously unread diary contributed to the conflict and irritation prediction. The within-person reference is pointwise. No matched source-sized null simulation was identified for this atlas. Same-prompt reports do not establish time order. The argument scale combines whether an argument occurred with how stressful it felt.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W7-ATL-DIARIES.md) · [Dated return](TAUD-S15-W7-ATL-DIARIES.json)
+
+### S15-W11-TAUD-S15-W7-LGH3-ICSI-CONTEXT
+
+Do acoustic groups distinguish laughter contexts after accounting for meeting length, position and frequency? No independently estimable adjusted fraction for Laugh began in the last third. Meeting position determines the last-third fact. The original mixture simulations concern acoustic grouping. They do not calibrate the four timing facts after session adjustment.
+
+Reproduced the original seeded split, fitted groups and eight aggregate tables. The adjusted fraction is the share of remaining variance explained by acoustic group after log meeting length, elapsed fraction, final-third status and log laughter count. Intervals use 2,000 whole-meeting draws. The pointwise reference comes from 200 residual shuffles within meetings. Laughter that overlaps speech is not in the sample, and that may be a kind of its own. The same people can recur across meetings. Within-meeting shuffles break local sequences of laughter.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W7-LGH3-ICSI-CONTEXT.md) · [Dated return](TAUD-S15-W7-LGH3-ICSI-CONTEXT.json)
+
+### S15-W11-TAUD-S15-W8-ACC1-R48
+
+Does the held-out acceleration result survive shuffling and five no-acceleration scenarios? 3 of three observed slopes cleared zero and their shuffle thresholds. 1 of five simulated scenarios met the required 5% upper bound on false positives.
+
+Replayed the original 70/30 split and all three held-out fits. Shuffled ratings independently within player 200 times. Simulated 100 populations at the original clocks in each of five no-acceleration scenarios. A positive verdict requires three lower whole-player interval bounds above zero. Each scenario has a one-sided 95% exact upper bound on its false-positive rate. The worlds reproduce rating counts and timings. They simulate rewards and personal variation. A rating covers several trials, and the size of a simulated reward is specific to the generator.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W8-ACC1-R48.md) · [Dated return](TAUD-S15-W8-ACC1-R48.json)
+
+### S15-W11-TAUD-S15-W8-ACC1-R48-bind-shuffles
+
+Does the held-out reward-acceleration slope survive shuffling ratings within each player? The no-acceleration simulations at the original sample size remain a separate part of the audit.
+
+Reproduced the original three estimates, endpoints and whole-player intervals. Shuffled the twelve observed ratings separately within each player 200 times on their original clocks. Refitted development rates and evaluated on held-out players, including the original endpoint restriction. The shuffles preserve each player’s ratings and their times but break temporal dependence between successive values.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W8-ACC1-R48-bind-shuffles.md) · [Dated return](TAUD-S15-W8-ACC1-R48-bind-shuffles.json)
+
+### S15-W11-TAUD-S15-W8-ADP1-R48
+
+Do bad surprises fade more slowly after controlling for shuffled ratings and equal fading rates? Panels clearing zero and their own shuffled upper tail: 0 of 2. Equal-rate scenarios meeting the 5% upper false-positive bound: 3 of 3. Retention requires every check to pass.
+
+Repeated the original player split, rate grid and 2,000 whole-player resamples. Refit both panels on 200 within-player rating permutations. Repeated the same fits on 100 simulated populations per equal-rate scenario using the original rating clocks. The rates use a discrete grid. The observations cover a few minutes of game play, and scale endpoints can change how long a surprise appears to last.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W8-ADP1-R48.md) · [Dated return](TAUD-S15-W8-ADP1-R48.json)
+
+### S15-W11-TAUD-S15-W8-GAT3-DN
+
+Do other raters’ judgments still predict choices after accounting for date order? The original and adjusted coefficients use probability points per rating point. The second model is descriptive.
+
+Excluded each deciding rater’s ratings when forming partner consensus. Reproduced the historical models and their 2,000 whole-rater and whole-partner resamples and 200 within-rater decision shuffles. Refit both models with recorded date order, logged encounter count and nominal minutes. Rater-constant controls are absorbed by the rater intercept. The data key gives nominal four-minute rounds. Actual session length including breaks and a calibrated matched simulation are unavailable.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-S15-W8-GAT3-DN.md) · [Dated return](TAUD-S15-W8-GAT3-DN.json)
 
 ### S15-W11-TAUD-SL-B2
 
@@ -1881,6 +1969,38 @@ Do personal forecasts still outperform population forecasts after accounting for
 Reconstructed the original difference in half-Brier loss. Adjusted both forecasts for the same three session measures using five whole-writer folds. Estimated uncertainty with 2,000 whole-writer bootstrap samples. Full session length and count are known only after the last decision. The adjusted comparison is retrospective.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-V2.md) · [Dated return](TAUD-SL-V2.json)
+
+### S15-W11-TAUD-W9-BND1-dating
+
+Does partner intelligence still predict a yes when date order is included? After adjustment, intelligence was positive across the two cluster intervals. The registered two-sided ambition band was undecided.
+
+Replayed the three registered within-rater models, including their spline and separate ambition-distance arms. Added estimable session controls to each model. Used the original 2,000 whole-rater and whole-partner draws, recentring within rater on each partner draw. Other raters supplied each partner consensus. Separately estimable session controls: date order. Rater intercepts absorb constant encounter counts and nominal session length. Actual elapsed session duration is unavailable.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-W9-BND1-dating.md) · [Dated return](TAUD-W9-BND1-dating.json)
+
+### S15-W11-TAUD-W9-INV1-own
+
+Do personal reward settings predict the last play better than a stranger’s settings? Players with 2 plays: kept. Players with 3 plays: kept. Players with 4+ plays: kept. The intervals give the sizes compatible with each observed advantage.
+
+Reproduced the original fit and intervals. Verified the 200 historical within-player rating shuffles. Simulated 40 common-setting games per cohort with the original play counts and rating clocks. Refit the registered operator with the published reward terms and 2,000 player resamples. Game rewards and moods are simulated. The null matches the play counts and rating clocks, and uses a common reward response. Other kinds of player differences may also improve prediction.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-W9-INV1-own.md) · [Dated return](TAUD-W9-INV1-own.json)
+
+### S15-W11-TAUD-W9-INV4-0057-all-prompts
+
+Does overnight sadness carry beyond the change expected from the hours that passed? Sadness overnight carry: kept. Sadness above ordinary decay: could not say.
+
+Replayed the original estimates and their intervals from 2,000 whole-person resamples, and checked the historical within-person shuffle counts. At each measured clock, simulated resets for the carry criterion and ordinary decay for excess carry, with 100 populations each at four- and ten-hour decay times. The audit requires at least 190 identifiable shuffles and a one-sided 95% upper false-positive bound of at most 5% in each applicable control. The clock records answers. The simulated reset is fixed at seven on that clock. Actual sleep, waking times and their effect on each answer are unknown.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-W9-INV4-0057-all-prompts.md) · [Dated return](TAUD-W9-INV4-0057-all-prompts.json)
+
+### S15-W11-TAUD-W9-SPD1-keyed
+
+Does attraction exceed shared interests in initial choices after accounting for encounter order? Identifiable controls included date order. Follow-up eligibility and outcome counts are given separately.
+
+Reproduced the original within-rater fit and 2,000 whole-rater intervals. Added date order and any identifiable variation in encounter count and nominal duration. Checked follow-up support using only the two documented answer codes. Actual elapsed session time was unavailable. A follow-up sample with one observed outcome cannot estimate the difference.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-W9-SPD1-keyed.md) · [Dated return](TAUD-W9-SPD1-keyed.json)
 
 ### S15-W11-TAUD-class
 

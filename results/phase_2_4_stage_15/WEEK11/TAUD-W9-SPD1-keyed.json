@@ -1,0 +1,78 @@
+{
+  "unit": "TAUD-W9-SPD1-keyed",
+  "attempt": "TAUD-W9-SPD1-keyed-bind-fit",
+  "completed": "2026-12-14T23:58:44.745115+00:00",
+  "terminal_sha256": "df362cdb4dab35c2e4b3cb8e39ac7a90398db6b1e2b72e9d4812e3849d856828",
+  "cost_cpu_seconds": 2.046875,
+  "aggregate": {
+    "actual_duration_available": false,
+    "cells": {
+      "adjusted": {
+        "first_minus_second": {
+          "estimate": 0.0649197362588288,
+          "hi": 0.08440042228019959,
+          "lo": 0.04427138720130893
+        },
+        "occasions": 7188,
+        "people": 534,
+        "requested_draws": 2000,
+        "terms": {
+          "attr": {
+            "estimate": 0.1835712240710702,
+            "hi": 0.19548774300059482,
+            "lo": 0.17011540263372993
+          },
+          "date order": {
+            "estimate": -0.0018026511400877554,
+            "hi": 1.9469207711373698e-05,
+            "lo": -0.003587469674726936
+          },
+          "shar": {
+            "estimate": 0.11865148781224141,
+            "hi": 0.13055353363027145,
+            "lo": 0.10664476286543272
+          }
+        },
+        "valid_draws": 2000
+      },
+      "original": {
+        "first_minus_second": {
+          "estimate": 0.06529219537083544,
+          "hi": 0.08476935883505991,
+          "lo": 0.044699711902021405
+        },
+        "occasions": 7188,
+        "people": 534,
+        "requested_draws": 2000,
+        "terms": {
+          "attr": {
+            "estimate": 0.1837011455074152,
+            "hi": 0.19565144951446034,
+            "lo": 0.170130868234615
+          },
+          "shar": {
+            "estimate": 0.11840895013657976,
+            "hi": 0.13023839474837084,
+            "lo": 0.106452892777124
+          }
+        },
+        "valid_draws": 2000
+      }
+    },
+    "decision": "could not say",
+    "followup": {
+      "eligible_no": 0,
+      "eligible_yes": 71,
+      "source_no": 0,
+      "source_no_single_code": 288,
+      "source_other": 169,
+      "source_yes": 94
+    },
+    "included": [
+      "date order"
+    ],
+    "kind": "source binding and registered refit",
+    "unit": "TAUD-W9-SPD1-keyed-bind-fit"
+  },
+  "source_class": "P"
+}

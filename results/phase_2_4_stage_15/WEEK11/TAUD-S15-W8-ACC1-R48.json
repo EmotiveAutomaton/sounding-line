@@ -1,0 +1,114 @@
+{
+  "unit": "TAUD-S15-W8-ACC1-R48",
+  "attempt": "TAUD-S15-W8-ACC1-R48",
+  "completed": "2026-12-14T22:03:38.644224+00:00",
+  "terminal_sha256": "f7781cafa08213a6e60818622b2d2583b29a85a7e958b49ee89a1fb461ccedf7",
+  "cost_cpu_seconds": 2066.515625,
+  "component_costs_cpu_seconds": {
+    "calibration": 2066.515625,
+    "shuffle": 875.671875
+  },
+  "total_cost_cpu_seconds": 2942.1875,
+  "aggregate": {
+    "people": 42380,
+    "reading": "could not say",
+    "shuffle_terminal_sha256": "c3716bab954707f356f8b03f0c6f8b3c5573d01888264b3d6dfd54e2c8baf392",
+    "shuffled": {
+      "common": {
+        "original": {
+          "estimate": 0.003002205003775854,
+          "lower": 0.0024881803331488037,
+          "se": 0.00026647767249096715,
+          "upper": 0.0035280029095219765
+        },
+        "positive_intervals": 4,
+        "reached": 0,
+        "shuffle_95": 0.0004490307512000962,
+        "valid": 200
+      },
+      "endpoint": {
+        "original": {
+          "estimate": 0.002887018891619968,
+          "lower": 0.002437246359717224,
+          "se": 0.00023400913710973825,
+          "upper": 0.0033441413254079485
+        },
+        "positive_intervals": 4,
+        "reached": 0,
+        "shuffle_95": 0.0004084172158714457,
+        "valid": 200
+      },
+      "two_rates": {
+        "original": {
+          "estimate": 0.002370360179439367,
+          "lower": 0.001865870453115659,
+          "se": 0.00026573472508669994,
+          "upper": 0.0028902332111990776
+        },
+        "positive_intervals": 3,
+        "reached": 0,
+        "shuffle_95": 0.000449054096069195,
+        "valid": 200
+      }
+    },
+    "unit": "TAUD-S15-W8-ACC1-R48",
+    "worlds": {
+      "A0": {
+        "joint_positive": 1,
+        "positive_by_fit": [
+          1,
+          1,
+          1
+        ],
+        "replicates": 100,
+        "upper95": 0.046559811453538914,
+        "valid": 100
+      },
+      "A0b": {
+        "joint_positive": 3,
+        "positive_by_fit": [
+          3,
+          3,
+          3
+        ],
+        "replicates": 100,
+        "upper95": 0.07571079374983006,
+        "valid": 100
+      },
+      "A2": {
+        "joint_positive": 2,
+        "positive_by_fit": [
+          40,
+          2,
+          42
+        ],
+        "replicates": 100,
+        "upper95": 0.06161920039604067,
+        "valid": 100
+      },
+      "A3": {
+        "joint_positive": 7,
+        "positive_by_fit": [
+          30,
+          25,
+          8
+        ],
+        "replicates": 100,
+        "upper95": 0.12745801558297032,
+        "valid": 100
+      },
+      "A4": {
+        "joint_positive": 4,
+        "positive_by_fit": [
+          49,
+          4,
+          28
+        ],
+        "replicates": 100,
+        "upper95": 0.0891962501588798,
+        "valid": 100
+      }
+    }
+  },
+  "source_class": "P"
+}

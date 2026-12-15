@@ -1,0 +1,40 @@
+{
+  "unit": "TAUD-S15-W6-WLG1-20261121",
+  "attempt": "TAUD-S15-W6-WLG1-20261121-repair1",
+  "completed": "2026-12-14T18:47:06.906719+00:00",
+  "terminal_sha256": "4d3954ab0e7dd992600150685b0152bd1033aaf0ff5c04cb687ba9284069c90b",
+  "cost_cpu_seconds": 10.765625,
+  "aggregate": {
+    "adjusted": {
+      "ci95": [
+        2.807871141984772,
+        4.185096057843344
+      ],
+      "effect": 3.2614666066481033
+    },
+    "bootstraps": 2000,
+    "comparisons": 328866,
+    "intervals": 351106,
+    "limit": "Full-session measures use information recorded after a pause. Position is the logged event ordinal. The records time document changes and cannot identify what a writer was attending to.",
+    "original": {
+      "ci95": [
+        2.834254143645654,
+        4.186440677965525
+      ],
+      "effect": 3.256944444445137
+    },
+    "people": 61,
+    "reading": "could not say",
+    "sessions": 1399,
+    "starts": 22240,
+    "unidentified_writers": 0,
+    "unit": "TAUD-S15-W6-WLG1-20261121-repair1",
+    "world": "No matched null simulation was identified for this adjusted median-ratio estimator."
+  },
+  "source_class": "P",
+  "attempt_costs_cpu_seconds": {
+    "TAUD-S15-W6-WLG1-20261121": 10.421875,
+    "TAUD-S15-W6-WLG1-20261121-repair1": 10.765625
+  },
+  "total_cost_cpu_seconds": 21.1875
+}

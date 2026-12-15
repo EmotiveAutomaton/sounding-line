@@ -1,0 +1,44 @@
+{
+  "unit": "TAUD-GAT1",
+  "attempt": "TAUD-GAT1-bind-fit",
+  "completed": "2026-12-14T20:23:35.774103+00:00",
+  "terminal_sha256": "054279b90936ef872b15bfb5402841cf88e1594691feabdf4b6784fcb411bda4",
+  "cost_cpu_seconds": 14.859375,
+  "aggregate": {
+    "cells": {
+      "adjusted": {
+        "estimate": 0.10490862190346245,
+        "interval": [
+          0.03712598945198035,
+          0.17280197597614141
+        ],
+        "valid_draws": 2000
+      },
+      "original": {
+        "estimate": 0.10468365596897038,
+        "interval": [
+          0.03676646579345077,
+          0.17231222580033279
+        ],
+        "valid_draws": 2000
+      }
+    },
+    "controls": [
+      "date order",
+      "logged encounters per rater",
+      "nominal minutes at four minutes per round"
+    ],
+    "decision": "could not say",
+    "encounters": 6999,
+    "independent_controls": [
+      "date order",
+      "logged encounters per rater",
+      "nominal minutes at four minutes per round"
+    ],
+    "kind": "source binding and registered refit",
+    "missing_controls": 0,
+    "raters": 529,
+    "unit": "TAUD-GAT1-bind-fit"
+  },
+  "source_class": "P"
+}

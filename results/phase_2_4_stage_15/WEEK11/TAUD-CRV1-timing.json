@@ -1,0 +1,78 @@
+{
+  "unit": "TAUD-CRV1-timing",
+  "attempt": "TAUD-CRV1-timing-bind-fit",
+  "completed": "2026-12-14T21:04:46.432381+00:00",
+  "terminal_sha256": "d936044ff203825e9fc10518246be8102e98039ea5e9e60f0a42b0c00ea9c298",
+  "cost_cpu_seconds": 1.0625,
+  "aggregate": {
+    "cells": {
+      "syllables_per_phonation_second": {
+        "adjusted": {
+          "estimate": -0.3920280632047058,
+          "interval": [
+            -0.5143255251182213,
+            -0.22236739766365965
+          ],
+          "paired_sessions": 314,
+          "people": 124,
+          "requested_draws": 2000,
+          "valid_draws": 2000
+        },
+        "exclusions": {
+          "missing_order": 0,
+          "missing_span": 0
+        },
+        "original": {
+          "excluded": {},
+          "interval": [
+            -0.48925385005368827,
+            -0.32636061911962866
+          ],
+          "mean": -0.40801318726080504,
+          "paired_sessions": 314,
+          "people": 124,
+          "rows": 22958,
+          "sessions": 317,
+          "unpaired_sessions": 3,
+          "valid_rows": 22958
+        }
+      },
+      "vowel_ms": {
+        "adjusted": {
+          "estimate": 15.901497294562551,
+          "interval": [
+            10.114931434874375,
+            19.724967745220187
+          ],
+          "paired_sessions": 314,
+          "people": 124,
+          "requested_draws": 2000,
+          "valid_draws": 2000
+        },
+        "exclusions": {
+          "missing_order": 0,
+          "missing_span": 0
+        },
+        "original": {
+          "excluded": {},
+          "interval": [
+            19.931953453682517,
+            25.906362544961514
+          ],
+          "mean": 22.950552400562515,
+          "paired_sessions": 314,
+          "people": 124,
+          "rows": 54954,
+          "sessions": 317,
+          "unpaired_sessions": 3,
+          "valid_rows": 54954
+        }
+      }
+    },
+    "decision": "could not say",
+    "kind": "source binding and registered refit",
+    "limit": "Actual full block duration and number of attempts are unavailable. The recorded passage span covers the first to last annotated phrase. The observed count covers timing measurements, and the two blocks were elicited separately.",
+    "unit": "TAUD-CRV1-timing-bind-fit"
+  },
+  "source_class": "P"
+}

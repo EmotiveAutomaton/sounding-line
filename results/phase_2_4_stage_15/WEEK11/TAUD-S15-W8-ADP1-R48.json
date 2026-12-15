@@ -1,0 +1,54 @@
+{
+  "unit": "TAUD-S15-W8-ADP1-R48",
+  "attempt": "TAUD-S15-W8-ADP1-R48",
+  "completed": "2026-12-14T23:25:43.549547+00:00",
+  "terminal_sha256": "3f27fec44b8410aaa2fdc946acb9da0d731453b3e75bef47e98145c8f4b553db",
+  "cost_cpu_seconds": 4443.359375,
+  "aggregate": {
+    "panels": {
+      "all_players": {
+        "original": {
+          "estimate": 0.19999999999999996,
+          "lower": 0.19999999999999996,
+          "se": 0.023524159241809617,
+          "upper": 0.24999999999999994
+        },
+        "people": 12715,
+        "shuffle95": 0.85,
+        "valid": 200
+      },
+      "endpoint_sensitivity": {
+        "original": {
+          "estimate": 0.19999999999999996,
+          "lower": 0.1499999999999999,
+          "se": 0.015083890807114083,
+          "upper": 0.24999999999999994
+        },
+        "people": 11652,
+        "shuffle95": 0.85,
+        "valid": 200
+      }
+    },
+    "people": 42380,
+    "reading": "could not say",
+    "unit": "TAUD-S15-W8-ADP1-R48",
+    "worlds": {
+      "A0": {
+        "joint_positive": 0,
+        "upper95": 0.02951304960703993,
+        "valid": 100
+      },
+      "A0b": {
+        "joint_positive": 0,
+        "upper95": 0.02951304960703993,
+        "valid": 100
+      },
+      "A3": {
+        "joint_positive": 0,
+        "upper95": 0.02951304960703993,
+        "valid": 100
+      }
+    }
+  },
+  "source_class": "P"
+}

@@ -1,0 +1,83 @@
+{
+  "unit": "TAUD-W9-INV1-own",
+  "attempt": "TAUD-W9-INV1-own",
+  "completed": "2026-12-14T19:09:19.659825+00:00",
+  "terminal_sha256": "ff810f51d0cd5c26f9783c7b4a748068d64de36b63ec023245210bd3478d5049",
+  "cost_cpu_seconds": 412.203125,
+  "aggregate": {
+    "limit": "Game rewards and moods are simulated. The null matches the play counts and rating clocks, and uses a common reward response. Other kinds of player differences may also improve prediction.",
+    "panels": [
+      {
+        "band": "2",
+        "null95": [
+          -0.7419466151158044,
+          0.8206546840496223
+        ],
+        "original": {
+          "estimate": 29.302839253949987,
+          "hi": 36.691559687292106,
+          "lo": 22.671045362286847,
+          "verdict": "met"
+        },
+        "people": 8229,
+        "plays": 16458,
+        "reading": "kept",
+        "shuffle_votes": {
+          "met": 3,
+          "missed": 12,
+          "undecided": 185
+        },
+        "valid_worlds": 40
+      },
+      {
+        "band": "3",
+        "null95": [
+          -1.2176830097450628,
+          1.1577298027106937
+        ],
+        "original": {
+          "estimate": 44.44770055709379,
+          "hi": 57.774239239855426,
+          "lo": 31.705775669020614,
+          "verdict": "met"
+        },
+        "people": 2994,
+        "plays": 8982,
+        "reading": "kept",
+        "shuffle_votes": {
+          "met": 5,
+          "missed": 5,
+          "undecided": 190
+        },
+        "valid_worlds": 40
+      },
+      {
+        "band": "4+",
+        "null95": [
+          -0.9043886622851376,
+          0.6736536877525043
+        ],
+        "original": {
+          "estimate": 36.1523526967165,
+          "hi": 44.06322137018521,
+          "lo": 28.27709564508209,
+          "verdict": "met"
+        },
+        "people": 4240,
+        "plays": 33851,
+        "reading": "kept",
+        "shuffle_votes": {
+          "met": 5,
+          "missed": 2,
+          "undecided": 193
+        },
+        "valid_worlds": 40
+      }
+    ],
+    "reading": "kept",
+    "shuffles": 200,
+    "unit": "TAUD-W9-INV1-own",
+    "worlds_per_band": 40
+  },
+  "source_class": "P"
+}

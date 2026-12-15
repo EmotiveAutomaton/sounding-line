@@ -1,0 +1,32 @@
+{
+  "unit": "TAUD-S15-W6-KP1-COMPLETE-20261121",
+  "attempt": "TAUD-S15-W6-KP1-COMPLETE-20261121",
+  "completed": "2026-12-14T18:38:54.761429+00:00",
+  "terminal_sha256": "c8912ba8feb25d7325607ec2e6c945b1cc704a84eaf83dda3e04b5b625c57c30",
+  "cost_cpu_seconds": 4.984375,
+  "aggregate": {
+    "adjusted": {
+      "ci95": [
+        0.010505518108018853,
+        0.040507977130790594
+      ],
+      "effect": 0.027574266304392556
+    },
+    "bootstraps": 2000,
+    "limit": "Session length and word count use the whole session. Pauses measure time between actions. The original deletion comparison had no estimate and is outside this audit of the continuation result.",
+    "original": {
+      "ci95": [
+        0.008699129455190038,
+        0.03857928078005237
+      ],
+      "effect": 0.02545752244412409
+    },
+    "people": 35,
+    "reading": "could not say",
+    "sessions": 192,
+    "unit": "TAUD-S15-W6-KP1-COMPLETE-20261121",
+    "words": 36075,
+    "world": "No matched null world was identified for the augmented KP1 continuation model."
+  },
+  "source_class": "P"
+}

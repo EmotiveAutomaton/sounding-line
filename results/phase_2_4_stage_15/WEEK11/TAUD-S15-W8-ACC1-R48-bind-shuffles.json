@@ -1,0 +1,53 @@
+{
+  "unit": "TAUD-S15-W8-ACC1-R48-bind-shuffles",
+  "attempt": "TAUD-S15-W8-ACC1-R48-bind-shuffles",
+  "completed": "2026-12-14T21:28:55.593857+00:00",
+  "terminal_sha256": "c3716bab954707f356f8b03f0c6f8b3c5573d01888264b3d6dfd54e2c8baf392",
+  "cost_cpu_seconds": 875.671875,
+  "aggregate": {
+    "cells": {
+      "common": {
+        "original": {
+          "estimate": 0.003002205003775854,
+          "lower": 0.0024881803331488037,
+          "se": 0.00026647767249096715,
+          "upper": 0.0035280029095219765
+        },
+        "positive_intervals": 4,
+        "reached": 0,
+        "shuffle_95": 0.0004490307512000962,
+        "valid": 200
+      },
+      "endpoint": {
+        "original": {
+          "estimate": 0.002887018891619968,
+          "lower": 0.002437246359717224,
+          "se": 0.00023400913710973825,
+          "upper": 0.0033441413254079485
+        },
+        "positive_intervals": 4,
+        "reached": 0,
+        "shuffle_95": 0.0004084172158714457,
+        "valid": 200
+      },
+      "two_rates": {
+        "original": {
+          "estimate": 0.002370360179439367,
+          "lower": 0.001865870453115659,
+          "se": 0.00026573472508669994,
+          "upper": 0.0028902332111990776
+        },
+        "positive_intervals": 3,
+        "reached": 0,
+        "shuffle_95": 0.000449054096069195,
+        "valid": 200
+      }
+    },
+    "decision": "shuffle component complete; source-sized made worlds outstanding",
+    "draws": 200,
+    "kind": "source binding",
+    "participants": 42380,
+    "unit": "TAUD-S15-W8-ACC1-R48-bind-shuffles"
+  },
+  "source_class": "P"
+}
