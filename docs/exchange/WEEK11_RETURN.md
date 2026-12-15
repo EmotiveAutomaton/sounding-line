@@ -1,8 +1,8 @@
-The local ready list has been empty since 2026-12-15 03:36 UTC. Running units are counted separately below.
+The local ready list has been empty since 2026-12-15 09:46 UTC. Running units are counted separately below.
 
-# Week 11 · Round 43, Block 99
+# Week 11 · Round 43, Block 101
 
-Of the 295 main-roster entries on the December 9 sheet and its December 12 top-up, 275 are filed or formally closed (93.2%). The December 9 conditional checklist is tracked separately. Each audit counts once across its attempts.
+Of the 295 main-roster entries on the December 9 sheet and its December 12 top-up, 276 are filed or formally closed (93.6%). The December 9 conditional checklist is tracked separately. Each audit counts once across its attempts.
 
 The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-seconds and up to eight local CPU slots. The workstation is in Gear 2. The original diary shuffle is complete. The closing table is due December 19 at 04:00 UTC.
 
@@ -16,11 +16,13 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 The second-diary stress comparison passed its two invented-file checks. The human comparison awaits a diary with stress and at least three needs measured together across twenty or more days. This rehearsal is outside the main-roster count. [Rehearsal report](r48/W11-STR2-second-diary-rehearsal-ledger2.md).
 
+The [length-only T92 follow-up](r48/W11-T92-meter-length-only.md) is filed separately from the 295 commissioned units.
+
 ## Unit roster
 
-Snapshot 2026-12-15 03:42 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-15 09:51 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-0 shared reservations were active. Available memory was 55.4 GiB and commit headroom was 41.1 GiB.
+0 shared reservations were active. Available memory was 46.3 GiB and commit headroom was 24.8 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -108,7 +110,7 @@ Snapshot 2026-12-15 03:42 UTC. Runnable means a reviewed, unstarted unit with it
 | T22 | T22-0056 | landed | [W11-T22-0056](r48/W11-T22-0056.md) |
 | T43 | T43-bind | landed | [W11-T43-bind](r48/W11-T43-bind.md) |
 | T92 | T92-export | landed | [W11-T92-export](r48/W11-T92-export.md) |
-| T92 | T92-meter | blocked | ToMpathy verified the 616-event blind input. G62 awaits an available workstation GPU run. Its keyed eight-field return opens the meter. |
+| T92 | T92-meter | landed | [W11-T92-meter](r48/W11-T92-meter.md) |
 | TAUD | TAUD-class | landed | [W11-TAUD-class](r48/W11-TAUD-class.md) |
 | TAUD · D | TAUD-SL-D11 | landed | [W11-TAUD-SL-D11](r48/W11-TAUD-SL-D11.md) |
 | TAUD · B | TAUD-SL-D12-accept | landed | [W11-TAUD-SL-D12-accept](r48/W11-TAUD-SL-D12-accept.md) |
@@ -195,11 +197,11 @@ Snapshot 2026-12-15 03:42 UTC. Runnable means a reviewed, unstarted unit with it
 
 The audit ordering, measurements and control decisions for all 74 studies are in the [classification report](r48/W11-TAUD-class.md). The worksheet behind it stays local.
 
-The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-15 09:35 UTC.
+The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-15 15:45 UTC.
 
 ## December 9 sheet and carried work
 
-# Round 42 · Week 11 return, Block 99
+# Round 42 · Week 11 return, Block 101
 
 Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. The Round 42 studies use CPUs. T75 alone may read gender. The December 13 amendment permits baseline age solely for the historical disclosure check. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
 
@@ -242,7 +244,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 03:42 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 09:51 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -391,9 +393,9 @@ Snapshot taken at 03:42 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-386,785.45 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 790.49 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 2. Spark remains in Gear 2.
+386,791.47 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 839.65 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 2. Spark remains in Gear 2.
 
-The next owner deadline is 2026-12-15 09:35 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-15 15:45 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 

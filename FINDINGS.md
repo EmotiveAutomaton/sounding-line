@@ -97169,6 +97169,22 @@ Do the blind revision pairs reconstruct the historical balanced roster?
 
 All 616 event positions matched both archived arms across 86 authors. Matched revision events = 616. The original author roster was exposed in earlier work. This handoff establishes file integrity only. [Method and released figures](docs/exchange/r48/W11-T92-export.md).
 
+### S15-W11-T92-meter
+
+Can sentence lengths and pleasantness recover revision purpose as accurately as the reader?
+
+**Method.** Five folds kept each author together. Training folds supplied median pleasantness for empty sides and fitted a standardized multinomial logistic regression. The original pilot retained menu sizes. The meter averages over all 35 uniform sets of three distractors for each recorded purpose, with equal credit for tied leaders. Intervals resample whole authors 2,000 times, conditional on the fitted predictions. The meter used each side’s word count and pleasantness. Each control permuted purpose within author and refitted all five folds.
+
+The meter beat the blind reader. Its estimated deficit against the revision reader has an interval that includes zero. meter minus reader = -0.04930426716141004 [-0.10427137182066765, 0.006417080379615249]. The unrecorded pilot distractor identities prevent an exact same-menu comparison. The interval allows a meaningful reader advantage. Equivalence was not tested. [Method and released figures](docs/exchange/r48/W11-T92-meter.md).
+
+### S15-W11-T92-meter-length-only
+
+Does pleasantness improve purpose prediction beyond sentence length alone?
+
+**Method.** Five folds kept each author together. Training folds supplied median pleasantness for empty sides and fitted a standardized multinomial logistic regression. The original pilot retained menu sizes. The meter averages over all 35 uniform sets of three distractors for each recorded purpose, with equal credit for tied leaders. Intervals resample whole authors 2,000 times, conditional on the fitted predictions. Both models used the same held-out authors, outcomes and menus.
+
+The estimate favored adding pleasantness. The paired interval includes zero. gain from adding pleasantness = 0.02634508348794063 [-0.002999605417471968, 0.05395853579527049]. The contrast concerns incremental prediction in this corpus. One-sided edits and word counts can identify revision patterns independently of a pleasantness reading. [Method and released figures](docs/exchange/r48/W11-T92-meter-length-only.md).
+
 ### S15-W11-TAUD-CRV1-pitch
 
 Can the paired pitch comparison distinguish listener effects from recording order?

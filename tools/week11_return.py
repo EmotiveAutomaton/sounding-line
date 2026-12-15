@@ -220,9 +220,9 @@ def render():
         rehearsal = 'STR2-second-diary-rehearsal-ledger2'
         if rehearsal in pub and filehash(rr.OUT/('W11-'+rehearsal+'.md')) == pub[rehearsal]:
             body = body.replace('## Unit roster', 'The second-diary stress comparison passed its two invented-file checks. The human comparison awaits a diary with stress and at least three needs measured together across twenty or more days. This rehearsal is outside the main-roster count. [Rehearsal report](r48/W11-'+rehearsal+'.md).\n\n## Unit roster', 1)
-        extra = 'T92-meter-length-only'
-        if extra in pub and filehash(rr.OUT/('W11-'+extra+'.md')) == pub[extra]:
-            body = body.replace('## Unit roster', 'The [length-only T92 follow-up](r48/W11-'+extra+'.md) is filed separately from the 295 commissioned units.\n\n## Unit roster', 1)
+        meter_followup = 'T92-meter-length-only'
+        if meter_followup in pub and filehash(rr.OUT/('W11-'+meter_followup+'.md')) == pub[meter_followup]:
+            body = body.replace('## Unit roster', 'The [length-only T92 follow-up](r48/W11-'+meter_followup+'.md) is filed separately from the 295 commissioned units.\n\n## Unit roster', 1)
         path.write_text(body,encoding='utf8',newline='\n')
         save(PUBLIC/state_file,roster)
     print(len(rows),'unit and rule states;',len(extra),'conditional branches;',len(working),'active;',len(ready),'queued')
