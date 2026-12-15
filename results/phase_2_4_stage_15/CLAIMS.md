@@ -3080,6 +3080,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-TAUD-SL-TR1-carry](../../docs/exchange/r48/W11-TAUD-SL-TR1-carry.md) | could not say |
 | [S15-W11-TAUD-SL-V2](../../docs/exchange/r48/W11-TAUD-SL-V2.md) | could not say |
 | [S15-W11-TAUD-W10-LEK1-game](../../docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) | kept |
+| [S15-W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions](../../docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md) | binding complete |
 | [S15-W11-TAUD-W9-BND1-dating](../../docs/exchange/r48/W11-TAUD-W9-BND1-dating.md) | could not say |
 | [S15-W11-TAUD-W9-INV1-own](../../docs/exchange/r48/W11-TAUD-W9-INV1-own.md) | kept |
 | [S15-W11-TAUD-W9-INV4-0057-all-prompts](../../docs/exchange/r48/W11-TAUD-W9-INV4-0057-all-prompts.md) | could not say |

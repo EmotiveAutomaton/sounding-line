@@ -15307,16 +15307,68 @@
           "review_sha256": "83899f44fca1c5e50f2b97a42a75edc4e9bd15c084e9089060818e0a98690f62",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "TAUD-W10-OWN1-all-heldback-b2-bind-positions",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md",
+          "state_observed_at": "2026-12-15T02:48:54.962652+00:00"
         }
       ],
       "plan_sha256": "c9522d6bde4426d5f0dba3c10f948d0509bc434f3e6151d26ba216a5897b7a8e",
       "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-15T02:48:54.962652+00:00",
+      "block_done_sha256": "614f142ae3a36dfa44376d9b01ce8611f39671f1af10dbd90c58a714a299b8f5"
+    },
+    "96": {
+      "armed": "2026-12-15T02:50:43.818118+00:00",
+      "block": 96,
+      "deadline": "2026-12-15T08:50:43.818118+00:00",
+      "filler_dependency": "See the listed audit reviews.",
+      "named_filler": "TAUD",
+      "units": [
+        {
+          "cap_cpu_seconds": 7000,
+          "card": "TAUD",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "TAUD",
+            "TAUD-W10-OWN1-all-heldback-b2",
+            "dispatch",
+            "--attempt",
+            "TAUD-W10-OWN1-all-heldback-b2"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/TAUD-W10-OWN1-all-heldback-b2",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "TAUD-W10-OWN1-all-heldback-b2-bind-positions"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/TAUD-W10-OWN1-all-heldback-b2.json",
+          "review_sha256": "274f170d04967c8708364f60cdb7e8e9c66572dfa557a8806cf601bc7e02b8eb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "TAUD-W10-OWN1-all-heldback-b2",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2.md"
+        }
+      ],
+      "plan_sha256": "d4605d0127304d5deca44377546250e637c000cdb3c6a73bcc7c9fa802ccdd4c",
+      "held": {},
       "sealed": []
     }
   },
-  "as_of": "2026-12-15T02:31:58.237743+00:00",
+  "as_of": "2026-12-15T02:55:17.401400+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -15350,7 +15402,7 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 26993.984375,
+    "TAUD": 28225.6875,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
@@ -15389,21 +15441,21 @@
     "T81": 572.28125,
     "T91": 551.6875,
     "T92": 0.21875,
-    "TAUD": 26993.984375,
+    "TAUD": 28225.6875,
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
     "WK11T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "TAUD-W10-OWN1-all-heldback-b2-bind-positions": 7000
+    "TAUD-W10-OWN1-all-heldback-b2": 7000
   },
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 52463.9101004,
-  "week11_slot_minutes_since_open": 5551.239891650001,
+  "nominal_slot_minutes_since_open": 52650.46525466666,
+  "week11_slot_minutes_since_open": 5572.311679933335,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

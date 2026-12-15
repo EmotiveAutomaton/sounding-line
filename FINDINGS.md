@@ -97593,6 +97593,14 @@ Does a common fading rate strictly between zero and one predict ratings on other
 
 Two-play prefix kept. Four-play prefix kept. 4-play prefix / best common rate = 0.4 [0.30000000000000004, 0.5]. The common rate describes prediction across these game plays. The comparison leaves individual fading rates and their causes unresolved. [Method and released figures](docs/exchange/r48/W11-TAUD-W10-LEK1-game.md).
 
+### S15-W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions
+
+Can the original held-back choices be linked to their session counts and recorded encounter positions?
+
+**Method.** Rebuilt the choice pairs from the original responses, reproduced the seeded split and verified each eligible browser against its original dimension counts. Disagreeing or missing positions were recorded as unavailable.
+
+The choice roster and split passed the source checks. held back, not later / choices with a recorded position = 15431149. The original split held back choices by a seeded hash. Encounter position and session choice count are available, but elapsed time is unknown. This source check establishes which choices the adjusted comparison can use. [Method and released figures](docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md).
+
 ### S15-W11-TAUD-W9-BND1-dating
 
 Does partner intelligence still predict a yes when date order is included?
