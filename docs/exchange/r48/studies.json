@@ -13949,5 +13949,22 @@
     "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
     "headline": "repeat_surprise / held-out slope gain",
     "status": "released aggregates"
+  },
+  "W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-W10-OWN1-all-heldback-b2-bind-positions.json",
+    "short": "Can the original held-back choices be linked to their session counts and recorded encounter positions?",
+    "class": "P",
+    "question": "Can the original held-back choices be linked to their session counts and recorded encounter positions?",
+    "prediction": "The eligible browser roster and its per-browser choice counts reproduce, and each bound choice has a unique original key.",
+    "source": "Awad et al., Moral Machine original choice records.",
+    "sample": "The returning-browser cohort used for the Week 10 comparison.",
+    "method": "Rebuilt the choice pairs from the original responses, reproduced the seeded split and verified each eligible browser against its original dimension counts. Disagreeing or missing positions were recorded as unavailable.",
+    "verdict": "binding complete",
+    "basis": "The choice roster and split passed the source checks.",
+    "limit": "The original split held back choices by a seeded hash. Encounter position and session choice count are available, but elapsed time is unknown. This source check establishes which choices the adjusted comparison can use.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "held back, not later / choices with a recorded position",
+    "status": "released aggregates"
   }
 }

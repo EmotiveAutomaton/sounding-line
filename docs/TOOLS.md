@@ -1,5 +1,7 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+The OWN1 source check recovered a recorded encounter position and session choice count for every eligible choice. It reproduced the original held-back assignment for each browser. The release supplies no elapsed session time. [Verified source counts](exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md).
+
 The TRN3 sealed atlas comparison passed its target-image rehearsal on 96 invented writers, verified the three deployed base-encoder files and released the fine-form table from its research call. The external atlas supplies four reader marks and one model-based worry score. [Field binding](design/stage-15/week10/TRN3_ATLAS_BINDING.md) and [research report](exchange/r48/W10-TRN3-research.md).
 
 <!-- December 7 diary source pass -->

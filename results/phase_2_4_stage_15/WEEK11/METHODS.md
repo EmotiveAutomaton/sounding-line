@@ -1978,6 +1978,14 @@ Reproduced the entire eleven-rate grid with 2,000 whole-player draws. Each panel
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) · [Dated return](TAUD-W10-LEK1-game.json)
 
+### S15-W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions
+
+Can the original held-back choices be linked to their session counts and recorded encounter positions? The choice roster and split passed the source checks.
+
+Rebuilt the choice pairs from the original responses, reproduced the seeded split and verified each eligible browser against its original dimension counts. Disagreeing or missing positions were recorded as unavailable. The original split held back choices by a seeded hash. Encounter position and session choice count are available, but elapsed time is unknown. This source check establishes which choices the adjusted comparison can use.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md) · [Dated return](TAUD-W10-OWN1-all-heldback-b2-bind-positions.json)
+
 ### S15-W11-TAUD-W9-BND1-dating
 
 Does partner intelligence still predict a yes when date order is included? After adjustment, intelligence was positive across the two cluster intervals. The registered two-sided ambition band was undecided.

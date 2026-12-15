@@ -3,12 +3,12 @@
 <!-- Round 42 released units -->
 ## Current campaign · Rounds 42–43
 
-Block 94 closed the [common fading-rate audit](docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) and the [personal surprise-response audit](docs/exchange/r48/W11-TAUD-W9-SET2-phone-recovered-FM.md). Block 95 binds each eligible OWN1 choice to its original held-back assignment, the number of choices in its session and its recorded position. The adjusted prediction comparison depends on that binding.
-
 Week 10 is closed. [Week 11 return and unit roster](docs/exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear. The 200-shuffle diary control is complete. [Result](docs/exchange/r48/W11-SET5S-0057.md).
 
 The two diary rank tests, their source-sized calibrations and the descriptive slider comparison are filed. Continue the older-study audits in sheet order. The blind revision meter opens when the workstation reader returns its keyed scores. [Diary comparison](docs/theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings).
 <!-- End Round 42 released units -->
+
+Block 94 closed the [common fading-rate audit](docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) and the [personal surprise-response audit](docs/exchange/r48/W11-TAUD-W9-SET2-phone-recovered-FM.md). Block 95 verified position, session choice count and the original held-back split for all eligible OWN1 choices. Block 96 runs the predictive comparison within matching position and count. [Source check](docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md).
 
 December 8, Block 63. The UTC day binding passed for 0044. No distinct need item qualified. Both lanes are empty. The Tuesday essay refresh is filed.
 
