@@ -1554,6 +1554,22 @@ Reconstructed the seeded balanced roster, matched every author and purpose to bo
 
 [Report and table](../../../docs/exchange/r48/W11-T92-export.md) · [Dated return](T92-export.json)
 
+### S15-W11-T92-meter
+
+Can sentence lengths and pleasantness recover revision purpose as accurately as the reader? The meter beat the blind reader. Its estimated deficit against the revision reader has an interval that includes zero.
+
+Five folds kept each author together. Training folds supplied median pleasantness for empty sides and fitted a standardized multinomial logistic regression. The original pilot retained menu sizes. The meter averages over all 35 uniform sets of three distractors for each recorded purpose, with equal credit for tied leaders. Intervals resample whole authors 2,000 times, conditional on the fitted predictions. The meter used each side’s word count and pleasantness. Each control permuted purpose within author and refitted all five folds. The unrecorded pilot distractor identities prevent an exact same-menu comparison. The interval allows a meaningful reader advantage. Equivalence was not tested.
+
+[Report and table](../../../docs/exchange/r48/W11-T92-meter.md) · [Dated return](T92-meter.json)
+
+### S15-W11-T92-meter-length-only
+
+Does pleasantness improve purpose prediction beyond sentence length alone? The estimate favored adding pleasantness. The paired interval includes zero.
+
+Five folds kept each author together. Training folds supplied median pleasantness for empty sides and fitted a standardized multinomial logistic regression. The original pilot retained menu sizes. The meter averages over all 35 uniform sets of three distractors for each recorded purpose, with equal credit for tied leaders. Intervals resample whole authors 2,000 times, conditional on the fitted predictions. Both models used the same held-out authors, outcomes and menus. The contrast concerns incremental prediction in this corpus. One-sided edits and word counts can identify revision patterns independently of a pleasantness reading.
+
+[Report and table](../../../docs/exchange/r48/W11-T92-meter-length-only.md) · [Dated return](T92-meter-length-only.json)
+
 ### S15-W11-TAUD-CRV1-pitch
 
 Can the paired pitch comparison distinguish listener effects from recording order? Planned order and addressee coincide. The released clips give no actual take order, elapsed session duration or total take count for each speaker.

@@ -5,8 +5,10 @@
 
 Week 10 is closed. [Week 11 return and unit roster](docs/exchange/WEEK11_RETURN.md). Spark has returned both empirical calls without a releasable table. Local jobs continue under the Week 11 gear. The 200-shuffle diary control is complete. [Result](docs/exchange/r48/W11-SET5S-0057.md).
 
-The two diary rank tests, their source-sized calibrations and the descriptive slider comparison are filed. Continue the older-study audits in sheet order. The blind revision meter opens when the workstation reader returns its keyed scores. [Diary comparison](docs/theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings).
+The two diary rank tests, their source-sized calibrations and the descriptive slider comparison are filed. Continue the older-study audits in sheet order. The [revision purpose meter](docs/exchange/r48/W11-T92-meter.md) is filed. [Diary comparison](docs/theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings).
 <!-- End Round 42 released units -->
+
+Block 100 filed the revision purpose meter. Block 101 filed the paired length-only comparison on the same held-out authors. The larger gated-edit comparison still needs its own reader return. [T92 report](docs/exchange/r48/W11-T92-meter.md).
 
 Block 94 closed the [common fading-rate audit](docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) and the [personal surprise-response audit](docs/exchange/r48/W11-TAUD-W9-SET2-phone-recovered-FM.md). Block 95 verified position, session choice count and the original held-back split for all eligible OWN1 choices. Block 96 completed the [matched comparison](docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2.md). Elapsed time and chronological prediction remain open. [Source check](docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md).
 

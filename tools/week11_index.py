@@ -41,6 +41,9 @@ def evidence_rows(units,lines):
                 row['theory_tags']=['Round 43 '+row['card']]
         if row['card']=='SOC1':
             row['by_construction']=True
+        if unit == 'T92-meter-length-only':
+            row['record_kind'] = 'texture'
+            row['scope_qualifiers']['role'] = 'exploratory paired comparison on the original pilot roster'
         rollup=unit_rollup(unit)
         if rollup:
             row['theory_claims']=[rollup[0]] if rollup[0] else []
@@ -182,6 +185,10 @@ def transform(name,raw,rows):
             text=text.replace('Round 42','Rounds 42–43')+'\n\nThe two diary rank tests, their source-sized calibrations and the descriptive slider comparison are filed. Continue the older-study audits in sheet order. The blind revision meter opens when the workstation reader returns its keyed scores. [Diary comparison](%s).' % ('theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings' if isdocs else 'docs/theory/README.md#round-43--can-two-dimensions-account-for-interaction-feelings')
         else:
             text=text.replace('Round 42 · Week 11','Rounds 42–43 · Week 11').replace('Current campaign · Round 42','Current campaign · Rounds 42–43').replace('Round 42 released evidence','Rounds 42–43 released evidence')
+    if name in ('docs/STATE.md', 'TODO.md') and any(r['id'] == 'S15-W11-T92-meter' for r in rows):
+        prefix = 'exchange/' if isdocs else 'docs/exchange/'
+        text = text.replace('The blind revision meter opens when the workstation reader returns its keyed scores.',
+                            'The [revision purpose meter]('+prefix+'r48/W11-T92-meter.md) is filed.')
     section='\n'.join((header,text,end))
     if name in ('docs/STATE.md','TODO.md'):
         old=raw.decode('utf8')

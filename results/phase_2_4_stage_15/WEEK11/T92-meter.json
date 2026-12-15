@@ -1,0 +1,54 @@
+{
+  "unit": "T92-meter",
+  "attempt": "T92-meter",
+  "completed": "2026-12-15T09:43:44.054647+00:00",
+  "terminal_sha256": "f5a24b48105d2ef12c281c519bb10de7a04f2097b60459f4fb3dae7454611d7e",
+  "cost_cpu_seconds": 4.328125,
+  "aggregate": {
+    "authors": 86,
+    "blank_sides": 261,
+    "events": 616,
+    "fold_counts": [
+      124,
+      123,
+      123,
+      123,
+      123
+    ],
+    "intervals": {
+      "blind": {
+        "est": 0.23214285714285715,
+        "hi": 0.2712159261278452,
+        "lo": 0.19578936260025329
+      },
+      "meter": {
+        "est": 0.4279684601113172,
+        "hi": 0.45669469980400446,
+        "lo": 0.39971976739579684
+      },
+      "meter_minus_blind": {
+        "est": 0.19582560296846013,
+        "hi": 0.2435808949718145,
+        "lo": 0.14465469602340106
+      },
+      "meter_minus_reader": {
+        "est": -0.04930426716141004,
+        "hi": 0.006417080379615249,
+        "lo": -0.10427137182066765
+      },
+      "recovery": {
+        "est": 0.4772727272727273,
+        "hi": 0.5238115553388591,
+        "lo": 0.43246065913063525
+      }
+    },
+    "reading": "could not distinguish",
+    "shuffle_at_least_meter": 0,
+    "shuffle_mean": 0.27084392393320966,
+    "shuffles": 200,
+    "unanswered_nonempty": 0,
+    "unit": "T92-meter",
+    "valid_sides": 971
+  },
+  "source_class": "P"
+}

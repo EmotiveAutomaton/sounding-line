@@ -196,4 +196,51 @@ def opening():
     for u in ('PSL1-run','PSL1-peak','PSL1-ends','SEN3-GEN2-K6','SEN3-GEN2-K10','SEN3-GEN2-lobe2','SEN3-GEN2-lobe4'):
         if (RAW/u/'COMPLETE.json').is_file():game(u)
     rr.build();rr.build(check=True)
+
+
+def revision_meter(unit):
+    from runners.drive.cards import week11_t92_meter as meter, week11_t92_lengths as lengths
+    module = {meter.UNIT: meter, lengths.UNIT: lengths}[unit]
+    directory, record = proof(unit)
+    if module.check(unit, directory) != read(directory/'COMPLETE.json')['results']:
+        raise ValueError('Meter output differs from verified terminal')
+    s = read(directory/'execute_SUMMARY.json')
+    record.update(aggregate=s, source_class='P')
+    n, people = s['events'], s['authors']
+    common = ('Five folds kept each author together. Training folds supplied median pleasantness for empty sides '
+              'and fitted a standardized multinomial logistic regression. The original pilot retained menu sizes. '
+              'The meter averages over all 35 uniform sets of three distractors for each recorded purpose, with equal credit for tied leaders. '
+              'Intervals resample whole authors 2,000 times, conditional on the fitted predictions.')
+    labels = dict(full='length and pleasantness meter', meter='length and pleasantness meter',
+                  recovery='historical reader', blind='historical blind reader', lengths='length alone',
+                  added='gain from adding pleasantness', meter_minus_reader='meter minus reader',
+                  meter_minus_blind='meter minus blind reader')
+    rows = [field(labels[k], v['est'], people, v['lo'], v['hi'], obs=n, unit='authors')
+            for k, v in s['intervals'].items()]
+    source = 'ArgRewrite human revision records, archived pilot choices and ToMpathy G62 sentence appraisals.'
+    sample = '616 revisions from 86 authors, balanced across eight purposes. Each test menu contains four purposes.'
+    withholding = 'Only aggregate scores and counts are released. Sentences, appraisals and author keys stay local.'
+    if unit == meter.UNIT:
+        for k, label in [('valid_sides','appraised sentence sides'), ('blank_sides','empty sentence sides'),
+                         ('unanswered_nonempty','unanswered nonempty sides')]:
+            rows.append(field(label,s[k],2*n,unit='sentence sides',kind='support'))
+        rows.append(field('shuffled fits at least as accurate as the meter',s['shuffle_at_least_meter'],
+                          s['shuffles'],unit='shuffles',kind='control'))
+        rows.append(field('mean shuffled meter accuracy',s['shuffle_mean'],s['shuffles'],unit='shuffles',kind='control'))
+        question='Can sentence lengths and pleasantness recover revision purpose as accurately as the reader?'
+        prediction='The plain meter was expected to fall behind the reader.'
+        method=common+' The meter used each side’s word count and pleasantness. Each control permuted purpose within author and refitted all five folds.'
+        basis='The meter beat the blind reader. Its estimated deficit against the revision reader has an interval that includes zero.'
+        limit='The unrecorded pilot distractor identities prevent an exact same-menu comparison. The interval allows a meaningful reader advantage. Equivalence was not tested.'
+        headline='meter minus reader'
+    else:
+        question='Does pleasantness improve purpose prediction beyond sentence length alone?'
+        prediction='Exploratory follow-up to T92. Compare four features with the two sentence lengths on identical revisions and folds.'
+        method=common+' Both models used the same held-out authors, outcomes and menus.'
+        basis='The estimate favored adding pleasantness. The paired interval includes zero.'
+        limit='The contrast concerns incremental prediction in this corpus. One-sided edits and word counts can identify revision patterns independently of a pleasantness reading.'
+        headline='gain from adding pleasantness'
+    register(unit, rows, record, dict(question=question,prediction=prediction,source=source,sample=sample,
+             method=method,verdict=s['reading'],basis=basis,limit=limit,withheld=withholding,
+             headline=headline,status='author-grouped comparison'))
 if __name__=='__main__':opening()

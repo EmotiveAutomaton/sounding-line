@@ -14000,5 +14000,39 @@
     "limit": "One generated diary per case exercises the input and decision rules. Detection rates and the behavior of human stress remain unknown.",
     "withheld": "Only generated group statistics are reported.",
     "status": "constructed rehearsal"
+  },
+  "W11-T92-meter": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/T92-meter.json",
+    "short": "Can sentence lengths and pleasantness recover revision purpose as accurately as the reader?",
+    "class": "P",
+    "question": "Can sentence lengths and pleasantness recover revision purpose as accurately as the reader?",
+    "prediction": "The plain meter was expected to fall behind the reader.",
+    "source": "ArgRewrite human revision records, archived pilot choices and ToMpathy G62 sentence appraisals.",
+    "sample": "616 revisions from 86 authors, balanced across eight purposes. Each test menu contains four purposes.",
+    "method": "Five folds kept each author together. Training folds supplied median pleasantness for empty sides and fitted a standardized multinomial logistic regression. The original pilot retained menu sizes. The meter averages over all 35 uniform sets of three distractors for each recorded purpose, with equal credit for tied leaders. Intervals resample whole authors 2,000 times, conditional on the fitted predictions. The meter used each side’s word count and pleasantness. Each control permuted purpose within author and refitted all five folds.",
+    "verdict": "could not distinguish",
+    "basis": "The meter beat the blind reader. Its estimated deficit against the revision reader has an interval that includes zero.",
+    "limit": "The unrecorded pilot distractor identities prevent an exact same-menu comparison. The interval allows a meaningful reader advantage. Equivalence was not tested.",
+    "withheld": "Only aggregate scores and counts are released. Sentences, appraisals and author keys stay local.",
+    "headline": "meter minus reader",
+    "status": "author-grouped comparison"
+  },
+  "W11-T92-meter-length-only": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/T92-meter-length-only.json",
+    "short": "Does pleasantness improve purpose prediction beyond sentence length alone?",
+    "class": "P",
+    "question": "Does pleasantness improve purpose prediction beyond sentence length alone?",
+    "prediction": "Exploratory follow-up to T92. Compare four features with the two sentence lengths on identical revisions and folds.",
+    "source": "ArgRewrite human revision records, archived pilot choices and ToMpathy G62 sentence appraisals.",
+    "sample": "616 revisions from 86 authors, balanced across eight purposes. Each test menu contains four purposes.",
+    "method": "Five folds kept each author together. Training folds supplied median pleasantness for empty sides and fitted a standardized multinomial logistic regression. The original pilot retained menu sizes. The meter averages over all 35 uniform sets of three distractors for each recorded purpose, with equal credit for tied leaders. Intervals resample whole authors 2,000 times, conditional on the fitted predictions. Both models used the same held-out authors, outcomes and menus.",
+    "verdict": "could not distinguish",
+    "basis": "The estimate favored adding pleasantness. The paired interval includes zero.",
+    "limit": "The contrast concerns incremental prediction in this corpus. One-sided edits and word counts can identify revision patterns independently of a pleasantness reading.",
+    "withheld": "Only aggregate scores and counts are released. Sentences, appraisals and author keys stay local.",
+    "headline": "gain from adding pleasantness",
+    "status": "author-grouped comparison"
   }
 }

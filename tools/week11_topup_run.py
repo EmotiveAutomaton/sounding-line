@@ -29,6 +29,10 @@ MODULES = {card: 'week11_topup_' + card.lower() for card in gear.TOPUP_CARDS}
 def study(name, unit):
     if name != unit.split('-')[0]:
         raise ValueError('Unit and row differ')
+    if unit == 'T92-meter':
+        return importlib.import_module('runners.drive.cards.week11_t92_meter')
+    if unit == 'T92-meter-length-only':
+        return importlib.import_module('runners.drive.cards.week11_t92_lengths')
     if unit.endswith('-bind') or '-bind-' in unit or unit == 'T52-list':
         module = 'week11_topup_binds'
     else:
