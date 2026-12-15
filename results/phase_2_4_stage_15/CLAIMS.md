@@ -3079,9 +3079,11 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-TAUD-SL-TR1](../../docs/exchange/r48/W11-TAUD-SL-TR1.md) | could not say |
 | [S15-W11-TAUD-SL-TR1-carry](../../docs/exchange/r48/W11-TAUD-SL-TR1-carry.md) | could not say |
 | [S15-W11-TAUD-SL-V2](../../docs/exchange/r48/W11-TAUD-SL-V2.md) | could not say |
+| [S15-W11-TAUD-W10-LEK1-game](../../docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) | kept |
 | [S15-W11-TAUD-W9-BND1-dating](../../docs/exchange/r48/W11-TAUD-W9-BND1-dating.md) | could not say |
 | [S15-W11-TAUD-W9-INV1-own](../../docs/exchange/r48/W11-TAUD-W9-INV1-own.md) | kept |
 | [S15-W11-TAUD-W9-INV4-0057-all-prompts](../../docs/exchange/r48/W11-TAUD-W9-INV4-0057-all-prompts.md) | could not say |
+| [S15-W11-TAUD-W9-SET2-phone-recovered-FM](../../docs/exchange/r48/W11-TAUD-W9-SET2-phone-recovered-FM.md) | could not say |
 | [S15-W11-TAUD-W9-SPD1-keyed](../../docs/exchange/r48/W11-TAUD-W9-SPD1-keyed.md) | could not say |
 | [S15-W11-TAUD-class](../../docs/exchange/r48/W11-TAUD-class.md) | audit roster classified |
 | [S15-W11-TRC1-bind](../../docs/exchange/r48/W11-TRC1-bind.md) | binding filed |

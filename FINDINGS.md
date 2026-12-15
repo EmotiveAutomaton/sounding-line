@@ -97585,6 +97585,14 @@ Do personal forecasts still outperform population forecasts after accounting for
 
 The two forecasts use the same covariates and held-out writers. No matched null world was verified. Adjusted personal forecast gain = 0.013405087464698925 [0.005079512884940502, 0.024842905200494817]. Full session length and count are known only after the last decision. The adjusted comparison is retrospective. [Method and released figures](docs/exchange/r48/W11-TAUD-SL-V2.md).
 
+### S15-W11-TAUD-W10-LEK1-game
+
+Does a common fading rate strictly between zero and one predict ratings on other plays?
+
+**Method.** Reproduced the entire eleven-rate grid with 2,000 whole-player draws. Each panel was checked on 200 shuffles of ratings inside each player, and 100 populations apiece with no signal, immediate responses, or fully persistent responses. The bounds use identifiable replicates only. A kept joint reading requires both play counts to pass independently.
+
+Two-play prefix kept. Four-play prefix kept. 4-play prefix / best common rate = 0.4 [0.30000000000000004, 0.5]. The common rate describes prediction across these game plays. The comparison leaves individual fading rates and their causes unresolved. [Method and released figures](docs/exchange/r48/W11-TAUD-W10-LEK1-game.md).
+
 ### S15-W11-TAUD-W9-BND1-dating
 
 Does partner intelligence still predict a yes when date order is included?
@@ -97608,6 +97616,14 @@ Does overnight sadness carry beyond the change expected from the hours that pass
 **Method.** Replayed the original estimates and their intervals from 2,000 whole-person resamples, and checked the historical within-person shuffle counts. At each measured clock, simulated resets for the carry criterion and ordinary decay for excess carry, with 100 populations each at four- and ten-hour decay times. The audit requires at least 190 identifiable shuffles and a one-sided 95% upper false-positive bound of at most 5% in each applicable control.
 
 Sadness overnight carry: kept. Sadness above ordinary decay: could not say. Sadness / Excess over ordinary decay = 0.10229573655245199 [0.053606073533166876, 0.14277469635048742]. The clock records answers. The simulated reset is fixed at seven on that clock. Actual sleep, waking times and their effect on each answer are unknown. [Method and released figures](docs/exchange/r48/W11-TAUD-W9-INV4-0057-all-prompts.md).
+
+### S15-W11-TAUD-W9-SET2-phone-recovered-FM
+
+Do person-specific surprise slopes improve prediction of held-out mood ratings?
+
+**Method.** Reproduced all nine original estimates and whole-player intervals, then checked their 200 within-player shuffles. Each panel also received 100 simulated populations on its recorded reward histories and rating clocks, with common settings, play offsets, noise, rounding and arbitrary responses. The single-surprise world matches the surprise-only model.
+
+Repeat-player surprise-only primary. four_or_more_gains_losses could not say, four_or_more_standard could not say, four_or_more_surprise kept, heldout_first_gains_losses could not say, heldout_first_standard could not say, heldout_first_surprise could not say, repeat_gains_losses could not say, repeat_standard could not say, repeat_surprise could not say. repeat_surprise / held-out slope gain = 0.21949017221111333 [-0.8581368937874869, 1.034328668887052]. The game lasted minutes. A single common surprise input can test the surprise-only fit. The signed and three-term fits retain descriptive sensitivity checks. [Method and released figures](docs/exchange/r48/W11-TAUD-W9-SET2-phone-recovered-FM.md).
 
 ### S15-W11-TAUD-W9-SPD1-keyed
 
