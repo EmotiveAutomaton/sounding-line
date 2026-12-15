@@ -1,8 +1,10 @@
-The local ready list has been empty since 2026-12-13 23:49 UTC. Running units are counted separately below.
+The local ready list has been empty since 2026-12-15 00:17 UTC. Running units are counted separately below.
 
-# Week 11 · Round 43, Block 75
+# Week 11 · Round 43, Block 94
 
-The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-seconds and up to eight local CPU slots. The workstation is in Gear 1. The original diary shuffle is complete. The closing table is due December 19 at 04:00 UTC.
+Of the 295 main-roster entries on the December 9 sheet and its December 12 top-up, 271 are filed or formally closed (91.9%). The December 9 conditional checklist is tracked separately. Each audit counts once across its attempts.
+
+The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-seconds and up to eight local CPU slots. The workstation is in Gear 2. The original diary shuffle is complete. The closing table is due December 19 at 04:00 UTC.
 
 | Pinned addition | SHA-256 |
 |---|---|
@@ -14,9 +16,9 @@ T20 passed five selftests. The held, rank, sort and weights simulators each repr
 
 ## Unit roster
 
-Snapshot 2026-12-14 14:01 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+Snapshot 2026-12-15 00:32 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
 
-0 shared reservations were active. Available memory was 46.7 GiB and commit headroom was 18.7 GiB.
+2 shared reservations were active. Available memory was 47.6 GiB and commit headroom was 20.9 GiB.
 
 | Row | Unit | State | Evidence or owner |
 |---|---|---|---|
@@ -153,31 +155,31 @@ Snapshot 2026-12-14 14:01 UTC. Runnable means a reviewed, unstarted unit with it
 | TAUD · A | TAUD-S15-W6-LB4-0070-20261120 | landed | [W11-TAUD-S15-W6-LB4-0070-20261120](r48/W11-TAUD-S15-W6-LB4-0070-20261120.md) |
 | TAUD · A | TAUD-S15-W6-LB4-0076-20261120 | landed | [W11-TAUD-S15-W6-LB4-0076-20261120](r48/W11-TAUD-S15-W6-LB4-0076-20261120.md) |
 | TAUD · A | TAUD-S15-W6-LB6-0063-20261120 | landed | [W11-TAUD-S15-W6-LB6-0063-20261120](r48/W11-TAUD-S15-W6-LB6-0063-20261120.md) |
-| TAUD · D | TAUD-S15-W6-KP1-COMPLETE-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-S15-W6-KP1-COMPLETE-20261121 | landed | [W11-TAUD-S15-W6-KP1-COMPLETE-20261121](r48/W11-TAUD-S15-W6-KP1-COMPLETE-20261121.md) |
 | TAUD · A | TAUD-S15-W6-PRD1-20261121 | landed | [W11-TAUD-S15-W6-PRD1-20261121](r48/W11-TAUD-S15-W6-PRD1-20261121.md) |
-| TAUD · D | TAUD-S15-W6-WLG1-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · B | TAUD-S15-W6-PST-0056-MORE-20261121 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-S15-W6-WLG1-20261121 | landed | [W11-TAUD-S15-W6-WLG1-20261121](r48/W11-TAUD-S15-W6-WLG1-20261121.md) |
+| TAUD · B | TAUD-S15-W6-PST-0056-MORE-20261121 | landed | [W11-TAUD-S15-W6-PST-0056-MORE-20261121](r48/W11-TAUD-S15-W6-PST-0056-MORE-20261121.md) |
 | TAUD · A | TAUD-S15-W6-PSD1-20261122 | landed | [W11-TAUD-S15-W6-PSD1-20261122](r48/W11-TAUD-S15-W6-PSD1-20261122.md) |
 | TAUD · A | TAUD-S15-W7-ATL-DIARIES | landed | [W11-TAUD-S15-W7-ATL-DIARIES](r48/W11-TAUD-S15-W7-ATL-DIARIES.md) |
 | TAUD · B | TAUD-S15-W7-SLD4-ANGER-TRAITS | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
-| TAUD · D | TAUD-S15-W7-LGH3-ICSI-CONTEXT | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · D | TAUD-CRV1-pitch | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · D | TAUD-GAT1 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-S15-W7-LGH3-ICSI-CONTEXT | landed | [W11-TAUD-S15-W7-LGH3-ICSI-CONTEXT](r48/W11-TAUD-S15-W7-LGH3-ICSI-CONTEXT.md) |
+| TAUD · D | TAUD-CRV1-pitch | landed | [W11-TAUD-CRV1-pitch](r48/W11-TAUD-CRV1-pitch.md) |
+| TAUD · D | TAUD-GAT1 | landed | [W11-TAUD-GAT1](r48/W11-TAUD-GAT1.md) |
 | TAUD · D | TAUD-CAD2 | blocked | Archive. The CAD2 release contains the original coefficients and two controls. The audit needs a released refit that adds session length, word position and count. |
-| TAUD · D | TAUD-CRV1-timing | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · D | TAUD-CRV1-timing | landed | [W11-TAUD-CRV1-timing](r48/W11-TAUD-CRV1-timing.md) |
 | TAUD · B | TAUD-S15-W8-SLD8-R48 | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
-| TAUD · B | TAUD-S15-W8-LKG2-R48 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · A | TAUD-S15-W8-ACC1-R48 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · A | TAUD-S15-W8-ADP1-R48 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · D | TAUD-S15-W8-GAT3-DN | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · D | TAUD-W9-BND1-dating | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · B | TAUD-S15-W8-LKG2-R48 | blocked | Only the pooled standing gap was released. The archive found neither the score-deal table nor the within-person comparison (DC-20261214-TAUD-LKG2). A newly released aggregate would reopen this row. The top-up has no sealed call. |
+| TAUD · A | TAUD-S15-W8-ACC1-R48 | landed | [W11-TAUD-S15-W8-ACC1-R48](r48/W11-TAUD-S15-W8-ACC1-R48.md) |
+| TAUD · A | TAUD-S15-W8-ADP1-R48 | landed | [W11-TAUD-S15-W8-ADP1-R48](r48/W11-TAUD-S15-W8-ADP1-R48.md) |
+| TAUD · D | TAUD-S15-W8-GAT3-DN | landed | [W11-TAUD-S15-W8-GAT3-DN](r48/W11-TAUD-S15-W8-GAT3-DN.md) |
+| TAUD · D | TAUD-W9-BND1-dating | landed | [W11-TAUD-W9-BND1-dating](r48/W11-TAUD-W9-BND1-dating.md) |
 | TAUD · C | TAUD-W9-TMP6r-known-roster-hundred-turns | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
-| TAUD · A | TAUD-W9-INV1-own | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · A | TAUD-W9-INV4-0057-all-prompts | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · A | TAUD-W9-SET2-phone-recovered-FM | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
-| TAUD · D | TAUD-W9-SPD1-keyed | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-W9-INV1-own | landed | [W11-TAUD-W9-INV1-own](r48/W11-TAUD-W9-INV1-own.md) |
+| TAUD · A | TAUD-W9-INV4-0057-all-prompts | landed | [W11-TAUD-W9-INV4-0057-all-prompts](r48/W11-TAUD-W9-INV4-0057-all-prompts.md) |
+| TAUD · A | TAUD-W9-SET2-phone-recovered-FM | running | Counted local worker in Block 94. |
+| TAUD · D | TAUD-W9-SPD1-keyed | landed | [W11-TAUD-W9-SPD1-keyed](r48/W11-TAUD-W9-SPD1-keyed.md) |
 | TAUD · C | TAUD-W9-TOP1-registered-writers | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
-| TAUD · A | TAUD-W10-LEK1-game | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
+| TAUD · A | TAUD-W10-LEK1-game | running | Counted local worker in Block 94. |
 | TAUD · B | TAUD-W10-TRD1-levels-routing1 | landed | complete controls; skip. W10-NUL11-TRD1-diagonal repeats the original whole-person deal 2,000 times. Baseline traits and diary ratings use different forms. [W11-TAUD-class](r48/W11-TAUD-class.md) |
 | TAUD · D | TAUD-W10-OWN1-all-heldback-b2 | blocked | Sounding Line implementation. Source bindings are available. The unit still needs its registered adapter and fixture. |
 | Carried | T32 | blocked | Archive. A held source must contain both future thinking and meaning for the same respondent. |
@@ -191,11 +193,11 @@ Snapshot 2026-12-14 14:01 UTC. Runnable means a reviewed, unstarted unit with it
 
 The audit ordering, measurements and control decisions for all 74 studies are in the [classification report](r48/W11-TAUD-class.md). The worksheet behind it stays local.
 
-The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-14 05:48 UTC.
+The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-15 06:16 UTC.
 
 ## December 9 sheet and carried work
 
-# Round 42 · Week 11 return, Block 75
+# Round 42 · Week 11 return, Block 94
 
 Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. The Round 42 studies use CPUs. T75 alone may read gender. The December 13 amendment permits baseline age solely for the historical disclosure check. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
 
@@ -238,7 +240,7 @@ Both rehearsals passed on invented data. Both original-roster research calls end
 
 ## State of every commissioned unit
 
-Snapshot taken at 14:01 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+Snapshot taken at 00:32 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
 
 | Row | Unit or rule | State | Evidence, dependency or owner |
 |---|---|---|---|
@@ -387,9 +389,9 @@ Snapshot taken at 14:01 UTC. The report link on each landed line carries the est
 
 ## Accounting and next wake
 
-359,628.36 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 688.51 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 1. Spark remains in Gear 2.
+373,341.64 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 768.00 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 2. Spark remains in Gear 2.
 
-The next owner deadline is under inspection. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+The next owner deadline is 2026-12-15 05:52 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
 
 [All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
 
