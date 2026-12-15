@@ -978,6 +978,14 @@ Compare every documented evening item with the registered stress construct. An i
 
 [Report and table](../../../docs/exchange/r48/W11-STR2-bind.md) · [Dated return](STR2-bind.json)
 
+### S15-W11-STR2-second-diary-rehearsal-ledger2
+
+Can the waiting stress comparison read both invented long diaries at both registered thresholds? OWN gave missed at 0.5 and missed at 0.25. RESIDUAL gave met at 0.5 and met at 0.25.
+
+One fixed seed per case. The OWN case gives 25% of stress variance to an autonomous component. Each call uses 2,000 person resamples and 200 shuffles of each kind. Carry is the association of stress across adjacent days. Its ratio compares carry after accounting for needs with carry before adjustment. One generated diary per case exercises the input and decision rules. Detection rates and the behavior of human stress remain unknown.
+
+[Report and table](../../../docs/exchange/r48/W11-STR2-second-diary-rehearsal-ledger2.md) · [Dated return](STR2-second-diary-rehearsal-ledger2.json)
+
 ### S15-W11-T20-qualify
 
 Do the supplied operators and reference tables reproduce on this workstation? replay of 4 made worlds: 4 tables identical, 0 within one run, 0 differ, 0 scripts failed.
@@ -1977,6 +1985,14 @@ Does a common fading rate strictly between zero and one predict ratings on other
 Reproduced the entire eleven-rate grid with 2,000 whole-player draws. Each panel was checked on 200 shuffles of ratings inside each player, and 100 populations apiece with no signal, immediate responses, or fully persistent responses. The bounds use identifiable replicates only. A kept joint reading requires both play counts to pass independently. The common rate describes prediction across these game plays. The comparison leaves individual fading rates and their causes unresolved.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) · [Dated return](TAUD-W10-LEK1-game.json)
+
+### S15-W11-TAUD-W10-OWN1-all-heldback-b2
+
+Do own choices predict held-back choices at matched encounter positions and session counts? At the most widely supported position and count, the own versus crowd reading was met and the own versus stranger reading was met. Both comparisons met in 70 of 152 assessed groups. In 60 the gain also cleared zero on the closest-to-even dilemma dimension. In the largest group both intervals lay entirely below the practical margin. The registered rule can classify a small positive gain as met.
+
+At each exact position and session count, repeated the original predictive comparison, its 2,000 whole-browser resamples and its 200 exchanges of complete traces. The most widely supported cell is listed first. The margin is 0.000136 nats per choice. The split is not in time. Prediction here concerns other choices by the same browser. It cannot establish that earlier choices predict later ones. Elapsed session time was unavailable, and the full audit remains undecided.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2.md) · [Dated return](TAUD-W10-OWN1-all-heldback-b2.json)
 
 ### S15-W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions
 

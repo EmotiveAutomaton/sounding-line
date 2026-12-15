@@ -153,6 +153,41 @@ def binding(u,attempt=None):
                 if c[name] is not None:rows.append(field(k+' / '+name,c[name],c['both_halves'] if name in ('odd_even','spearman_brown') else v['people'],obs=c['rows']))
         head=rows[0]['quantity']
     register(u,rows,rec,dict(question=q,prediction='File coverage against the source dictionary before a scientific fit.',source=src,sample=sample,method=method,verdict='binding filed',basis=v['decision'],limit=limit,withheld='Only aggregate design and coverage information is reported. No individual ratings or identifying keys appear. The nearest measurement reference is the original source dictionary.',headline=head,status='source binding'))
+def second_diary_rehearsal():
+    from runners.drive.cards import week11_str2 as study
+    unit = study.UNIT
+    directory, record = proof(unit)
+    terminal = read(directory/'COMPLETE.json')
+    if study.check(unit, directory) != terminal['results']:
+        raise ValueError('Second-diary rehearsal output differs from the verified files')
+    cases = read(directory/'execute_SUMMARY.json')['cases']
+    rows = []
+    decisions = []
+    for world, case in cases.items():
+        result = case['result']
+        n = result['counts']['n_people']
+        for measure in ('explained', 'carry_s', 'carry_e', 'ratio'):
+            value = result[measure]
+            rows.append(field(world+' / '+measure, value['est'], n, value['lo'], value['hi'],
+                              obs=result['counts']['n_pairs'], unit='simulated people'))
+        for control in ('shuffles', 'shuffles_link'):
+            counts = result[control][study.KIND]
+            rows.append(field(world+' / '+control+': positive at 0.5', counts['met'], counts['n'],
+                              kind='control', unit='shuffles'))
+        readings = [case['verdicts'][str(bar)]['verdict'] for bar in study.BARS]
+        decisions.append(f'{world} gave {readings[0]} at 0.5 and {readings[1]} at 0.25.')
+    record.update(constructed=True, aggregate=cases)
+    register(unit, rows, record, dict(
+        question='Can the waiting stress comparison read both invented long diaries at both registered thresholds?',
+        prediction='Needs-driven stress and stress with an autonomous component should yield different carry ratios.',
+        source='Round 42 preflight stress generator and original stress operator. Constructed data only.',
+        sample='Two invented diaries of 500 people over 60 days, with six needs and 10% random day loss.',
+        method='One fixed seed per case. The OWN case gives 25% of stress variance to an autonomous component. Each call uses 2,000 person resamples and 200 shuffles of each kind. Carry is the association of stress across adjacent days. Its ratio compares carry after accounting for needs with carry before adjustment.',
+        headline='RESIDUAL / ratio', verdict='constructed rehearsal completed', basis=' '.join(decisions),
+        limit='One generated diary per case exercises the input and decision rules. Detection rates and the behavior of human stress remain unknown.',
+        withheld='Only generated group statistics are reported.', status='constructed rehearsal'))
+
+
 def opening():
     for u in ('MNP2-rehearsal','TRS1-rehearsal','MNP2-research','TRS1-research'):sealed(u)
     for u in ('GEN2-weights','GEN2-kernel','GEN2-free','GEN2-bands'):game(u)

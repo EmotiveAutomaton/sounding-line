@@ -23,7 +23,7 @@ OPEN={
 'Week 10 lines 2.1, 2.7 and 3.2':'For 2.1, diary 0061 lacks a count of people nearby and a rating of willingness to help. For 2.7, MIDUS pairs household income with self-ranked community standing within respondent (wave 2 B1STINC1/B1SE3, wave 3 C1STINC/C1SE3). The [December 13 amendment](../design/stage-15/week11/LINE_2_7_2026-12-13.md) commissioned IS27; its two units are listed above. For 3.2, an admitted second source must link an earlier trait score to daily stressors for the same people. The restricted route also requires the curator’s acceptance of its terms.',
 'SHP5, SAD1b, NKY1b, WWR1 and FAD3':'SHP5 awaits the exporter’s missing-value convention for 17 HCP fields. SAD1b and NKY1b await the stored BWR2A response, skip and missing codes. WWR1 and FAD3 await the provider’s rule for repeated platform IDs.'}
 def reasons(u,row):
-    if u=='STR2-ewhvs':return 'Sounding Line. Binding found no separate evening stress item. Closed on this source.'
+    if u=='STR2-ewhvs':return 'Sounding Line. Awaiting the verified stress-item binding for this diary.'
     if row=='GEN3':return 'Sounding Line. Qualify responder trial-prefix and model adapters on the original UGM1 revision. The kernel requires CAL4-GEN3-ugm for a verdict.'
     if row=='MNP2':return 'Sounding Line. Verify both the seeded one-episode selector and Week 10 cross-fit score adapter. Calibration determines whether a verdict can be read.'
     if row=='RGE1':return 'Sounding Line. The answered-prompt or consecutive-day binding supplies the population, then the corresponding operator adapter must qualify. The 0056 table is descriptive.'
@@ -98,6 +98,10 @@ def render():
     census_units=[v['unit'] for v in read(census_file)['aggregate']['source_order']] if census_file.exists() and 'LAT2-census' in pub else []
     def status(u,row):
         if u in pub and u in specs and filehash(rr.OUT/('W11-'+u+'.md'))==pub[u]:return 'landed','[Filed report](r48/W11-'+u+'.md) · '+specs[u]['verdict']+'.'
+        if u == 'STR2-ewhvs' and 'STR2-bind' in pub:
+            report = rr.OUT/'W11-STR2-bind.md'
+            if filehash(report) == pub['STR2-bind'] and read(PUBLIC/'STR2-bind.json')['aggregate']['admitted_stress_items'] == 0:
+                return 'landed','Closed by the [source check](r48/W11-STR2-bind.md). The diary had no separate evening stress item. No fit ran. The second-diary branch remains open.'
         if census_units and u.startswith('LAT2-remaining-'):
             branch=u.rsplit('-',1)[-1]
             children=[n for n in census_units if n.startswith('LAT2-'+branch+'-')]

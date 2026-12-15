@@ -31,6 +31,8 @@ def evidence_rows(units,lines):
         result.append(dict(id=cid,at=r['completed'],card=card,record_kind='run',estimand=s['question'],estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 42 unit'),pursuit='Use the registered comparisons, source-specific calibrations and branches on the Week 11 sheet.',warrant=s['method'],public_wording=note,detail='WEEK11/'+u+'.json',source=dict(file=METHOD,line=lines.index(anchor)+1,anchor=anchor,source_sha256=filehash(ROOT/METHOD)),supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],theory_claims=[],activation=[],by_construction=u.endswith('rehearsal') or card=='CAL4'))
     for row in result:
         unit=row['id'].removeprefix('S15-W11-')
+        if unit.startswith('STR2-second-diary-rehearsal'):
+            row['by_construction'] = True
         if row['card'] in TOPUP_CARDS:
             row['scope_qualifiers']['role']='registered Round 43 unit'
             row['by_construction']=row['card']=='T20' or '-cal' in unit

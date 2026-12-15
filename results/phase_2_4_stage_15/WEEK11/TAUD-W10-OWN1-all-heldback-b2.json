@@ -1,0 +1,5647 @@
+{
+  "unit": "TAUD-W10-OWN1-all-heldback-b2",
+  "attempt": "TAUD-W10-OWN1-all-heldback-b2",
+  "completed": "2026-12-15T03:20:39.912213+00:00",
+  "terminal_sha256": "7f17252958000372593f41d543a523d48e1f396b453d800e721708c0503f21c1",
+  "cost_cpu_seconds": 1763.625,
+  "aggregate": {
+    "label": "held back, not later",
+    "reading": "could not say",
+    "source_counts": {
+      "elapsed_time_available": false,
+      "eligible_choices": 15431149,
+      "heldback_choices": 7645240,
+      "positions_known": 15431149,
+      "visitors": 301689
+    },
+    "assessed": [
+      {
+        "choices": 722018,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 7.631831381007436e-05,
+            "hi": 9.969495049095818e-05,
+            "lo": 5.348003124516284e-05
+          },
+          "own_over_stranger": {
+            "d": 9.263423172698743e-05,
+            "hi": 0.0001175490387474966,
+            "lo": 6.935941540450088e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 2.321069845073438e-05,
+        "guard_people": 81173,
+        "held": 384351,
+        "people": 81173,
+        "position": 12,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 383844,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 722267,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 8.190110634142975e-05,
+            "hi": 0.0001042596561458821,
+            "lo": 5.9713607280845953e-05
+          },
+          "own_over_stranger": {
+            "d": 9.66426705498769e-05,
+            "hi": 0.00011982433743710199,
+            "lo": 7.311783600221065e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 3.621684266750309e-05,
+        "guard_people": 80903,
+        "held": 382168,
+        "people": 80903,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 384736,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 721421,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.913849233769777e-05,
+            "hi": 9.227959481612385e-05,
+            "lo": 4.763602453022764e-05
+          },
+          "own_over_stranger": {
+            "d": 8.217807241719488e-05,
+            "hi": 0.00010687046258531132,
+            "lo": 5.9226926301118944e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 1.604294051283845e-05,
+        "guard_people": 80863,
+        "held": 381749,
+        "people": 80863,
+        "position": 11,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 383650,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 722002,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.317490615213124e-05,
+            "hi": 8.558579497540013e-05,
+            "lo": 4.018126637656892e-05
+          },
+          "own_over_stranger": {
+            "d": 7.576865489618238e-05,
+            "hi": 9.90418300235885e-05,
+            "lo": 5.195366040373724e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 1.4193861151300975e-05,
+        "guard_people": 80850,
+        "held": 382480,
+        "people": 80850,
+        "position": 10,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 383528,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 722089,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.202021286582713e-05,
+            "hi": 8.352640059992827e-05,
+            "lo": 4.146890600221716e-05
+          },
+          "own_over_stranger": {
+            "d": 7.606786597944229e-05,
+            "hi": 9.979733344277677e-05,
+            "lo": 5.454749984804255e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 1.1959184765072952e-06,
+        "guard_people": 80806,
+        "held": 382118,
+        "people": 80806,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 2,
+            "n": 200
+          }
+        },
+        "trace": 384134,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 721782,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.50081019380105e-05,
+            "hi": 8.759683265305528e-05,
+            "lo": 4.229675466568481e-05
+          },
+          "own_over_stranger": {
+            "d": 7.492168314107947e-05,
+            "hi": 9.809989831953785e-05,
+            "lo": 5.0975698675872175e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 1.3532741346555421e-05,
+        "guard_people": 80636,
+        "held": 382552,
+        "people": 80636,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 383207,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 722245,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 4.00958468753987e-05,
+            "hi": 6.17326909127865e-05,
+            "lo": 1.9417803572536607e-05
+          },
+          "own_over_stranger": {
+            "d": 5.558727968842801e-05,
+            "hi": 7.891669568534127e-05,
+            "lo": 3.3515903574989604e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -9.836330201298698e-06,
+        "guard_people": 80621,
+        "held": 383205,
+        "people": 80621,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 382897,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 721277,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.883088429962133e-05,
+            "hi": 9.17137074219017e-05,
+            "lo": 4.4652509870957126e-05
+          },
+          "own_over_stranger": {
+            "d": 8.477468804113902e-05,
+            "hi": 0.00010915195437541805,
+            "lo": 6.0767260473343425e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 1.3243750415707103e-05,
+        "guard_people": 80554,
+        "held": 382280,
+        "people": 80554,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 382801,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 722256,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.372342373801699e-05,
+            "hi": 8.685920754542081e-05,
+            "lo": 4.173982351221277e-05
+          },
+          "own_over_stranger": {
+            "d": 7.98054515047514e-05,
+            "hi": 0.000104101644580444,
+            "lo": 5.639662321501264e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 7.328052487063627e-06,
+        "guard_people": 80543,
+        "held": 382187,
+        "people": 80543,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 383096,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 722120,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.960374997165341e-05,
+            "hi": 9.263909636082805e-05,
+            "lo": 4.798531264198918e-05
+          },
+          "own_over_stranger": {
+            "d": 8.645942025190457e-05,
+            "hi": 0.00010991842702933815,
+            "lo": 6.312354008390307e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 1.5031865152740993e-05,
+        "guard_people": 80351,
+        "held": 381203,
+        "people": 80351,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 383878,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 721494,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00010121960107461942,
+            "hi": 0.00012397167686749227,
+            "lo": 7.785820265202966e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00011728567462255315,
+            "hi": 0.0001412802981259745,
+            "lo": 9.265921270062439e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 6.947015673450989e-05,
+        "guard_people": 80331,
+        "held": 381985,
+        "people": 80331,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 382758,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 718318,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.787582856229238e-05,
+            "hi": 8.960600711796097e-05,
+            "lo": 4.541523311428222e-05
+          },
+          "own_over_stranger": {
+            "d": 8.158185180560022e-05,
+            "hi": 0.00010394617225028567,
+            "lo": 5.800488043691986e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 6.945086991536674e-06,
+        "guard_people": 80294,
+        "held": 380209,
+        "people": 80294,
+        "position": 13,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 381176,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 721808,
+        "count": 11,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.932246179411801e-05,
+            "hi": 9.111319603146333e-05,
+            "lo": 4.624136395085744e-05
+          },
+          "own_over_stranger": {
+            "d": 7.894698151278084e-05,
+            "hi": 0.00010083201052264353,
+            "lo": 5.509579940484732e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 2.396138662438863e-05,
+        "guard_people": 80256,
+        "held": 382233,
+        "people": 80256,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 10,
+            "n": 200
+          }
+        },
+        "trace": 382493,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285313,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 3.698055325393819e-05,
+            "hi": 7.737629238012863e-05,
+            "lo": -5.47433994419733e-06
+          },
+          "own_over_stranger": {
+            "d": 5.806943596716476e-05,
+            "hi": 9.942202742516365e-05,
+            "lo": 1.5482245359207366e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -4.98704318763701e-05,
+        "guard_people": 23963,
+        "held": 116751,
+        "people": 23963,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 116899,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285492,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 4.1463022825393234e-05,
+            "hi": 8.602047750402686e-05,
+            "lo": -2.8378541492110255e-07
+          },
+          "own_over_stranger": {
+            "d": 5.816715815789954e-05,
+            "hi": 0.00010366676040897139,
+            "lo": 1.441809567365455e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -1.3771065652832626e-05,
+        "guard_people": 23954,
+        "held": 116438,
+        "people": 23954,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 1,
+            "n": 200
+          }
+        },
+        "trace": 117188,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285893,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 5.000152018256061e-05,
+            "hi": 9.189434854077812e-05,
+            "lo": 1.0269296638257135e-05
+          },
+          "own_over_stranger": {
+            "d": 6.652078129814882e-05,
+            "hi": 0.0001112749178235477,
+            "lo": 2.461875519975578e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -1.548864672226008e-05,
+        "guard_people": 23846,
+        "held": 116720,
+        "people": 23846,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 117158,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285211,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.640378600740183e-05,
+            "hi": 0.00010549779055928252,
+            "lo": 2.6712285001470064e-05
+          },
+          "own_over_stranger": {
+            "d": 7.704772310432701e-05,
+            "hi": 0.00011810903890421896,
+            "lo": 3.506888562005352e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -1.0476373729436322e-06,
+        "guard_people": 23820,
+        "held": 116625,
+        "people": 23820,
+        "position": 13,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 116815,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 286186,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 8.279350362361382e-05,
+            "hi": 0.00012358346790887782,
+            "lo": 4.1021962137829314e-05
+          },
+          "own_over_stranger": {
+            "d": 0.0001038559990043823,
+            "hi": 0.00014517883671024312,
+            "lo": 5.972280162703743e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 2.2890845997250755e-05,
+        "guard_people": 23813,
+        "held": 117328,
+        "people": 23813,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 1,
+            "n": 200
+          }
+        },
+        "trace": 117093,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285440,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 1.7740001701117623e-05,
+            "hi": 5.918899806302852e-05,
+            "lo": -2.144319383427123e-05
+          },
+          "own_over_stranger": {
+            "d": 3.5621132343569985e-05,
+            "hi": 7.808166793935035e-05,
+            "lo": -7.023072352876309e-06
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -6.854736037303402e-05,
+        "guard_people": 23794,
+        "held": 117078,
+        "people": 23794,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 116743,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 285527,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 8.536249555032532e-05,
+            "hi": 0.00012894149521146625,
+            "lo": 4.2562336496107207e-05
+          },
+          "own_over_stranger": {
+            "d": 0.0001023002766597684,
+            "hi": 0.00014676942726433813,
+            "lo": 5.947233534055121e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 2.1362771102377558e-05,
+        "guard_people": 23791,
+        "held": 116546,
+        "people": 23791,
+        "position": 11,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 116816,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285583,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 1.60662340795915e-05,
+            "hi": 5.9137657425247115e-05,
+            "lo": -2.4868678362075693e-05
+          },
+          "own_over_stranger": {
+            "d": 3.813298926927128e-05,
+            "hi": 8.075694630135365e-05,
+            "lo": -4.774120101067905e-06
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -7.56889495624417e-05,
+        "guard_people": 23781,
+        "held": 116679,
+        "people": 23781,
+        "position": 10,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 116632,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 285676,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 4.2225153409820176e-05,
+            "hi": 8.259167950639237e-05,
+            "lo": 2.3902118790910823e-07
+          },
+          "own_over_stranger": {
+            "d": 5.918879271648223e-05,
+            "hi": 0.00010310776967466222,
+            "lo": 1.5405857713571224e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -2.3258779474275412e-05,
+        "guard_people": 23774,
+        "held": 116636,
+        "people": 23774,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 2,
+            "n": 200
+          }
+        },
+        "trace": 116919,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285051,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 4.017491037452987e-05,
+            "hi": 8.550485977048702e-05,
+            "lo": -3.0427564920864487e-06
+          },
+          "own_over_stranger": {
+            "d": 5.9388312477526135e-05,
+            "hi": 0.00010574233469107424,
+            "lo": 1.4712001711577783e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -3.179167773797703e-05,
+        "guard_people": 23741,
+        "held": 116719,
+        "people": 23741,
+        "position": 12,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 116012,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285492,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 1.6236699944473345e-05,
+            "hi": 5.932101562313631e-05,
+            "lo": -2.563729127875256e-05
+          },
+          "own_over_stranger": {
+            "d": 2.0962171197472035e-05,
+            "hi": 6.608955913903264e-05,
+            "lo": -2.3701912650962818e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -5.5392847770210675e-05,
+        "guard_people": 23727,
+        "held": 116523,
+        "people": 23727,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 116616,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 285612,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 5.967286970022284e-05,
+            "hi": 0.00010217469080009267,
+            "lo": 1.9750412237711912e-05
+          },
+          "own_over_stranger": {
+            "d": 8.37910949549074e-05,
+            "hi": 0.0001292992863435053,
+            "lo": 4.181750457099703e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -8.914271994478545e-06,
+        "guard_people": 23723,
+        "held": 116921,
+        "people": 23723,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 116295,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 285564,
+        "count": 12,
+        "gains": {
+          "own_over_crowd": {
+            "d": 2.8959009619935184e-05,
+            "hi": 7.286284519288272e-05,
+            "lo": -1.3848940193577593e-05
+          },
+          "own_over_stranger": {
+            "d": 4.573151008692371e-05,
+            "hi": 9.058150663732159e-05,
+            "lo": 1.6451749490043898e-06
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -4.509063348916016e-05,
+        "guard_people": 23720,
+        "held": 116307,
+        "people": 23720,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 117276,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 67690,
+        "count": 1,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0011013756850333568,
+            "hi": 0.0014545578984335994,
+            "lo": 0.0007534985739964939
+          },
+          "own_over_stranger": {
+            "d": 0.001302231658666543,
+            "hi": 0.001673754608136287,
+            "lo": 0.0009668632110855774
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": -0.0004884952025715453,
+        "guard_people": 1764,
+        "held": 25723,
+        "people": 5854,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 25593,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 45550,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0005872019461102081,
+            "hi": 0.000991814611570883,
+            "lo": 0.00019290317768960694
+          },
+          "own_over_stranger": {
+            "d": 0.0007148394035751261,
+            "hi": 0.0011348478101722674,
+            "lo": 0.0003094000678596683
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 5.2111955515344354e-05,
+        "guard_people": 3836,
+        "held": 8600,
+        "people": 3836,
+        "position": 10,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 8704,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 45486,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00012793259322445546,
+            "hi": 0.00032847529417713285,
+            "lo": -7.60896848687835e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00015568962327829462,
+            "hi": 0.0003658824097098204,
+            "lo": -5.120394314371791e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00012585901213868107,
+        "guard_people": 3817,
+        "held": 8553,
+        "people": 3817,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 8794,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 45587,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.000587125817190977,
+            "hi": 0.0013481605597851461,
+            "lo": -0.00021809165233317064
+          },
+          "own_over_stranger": {
+            "d": 0.0009512266596233036,
+            "hi": 0.0017493236535637182,
+            "lo": 0.00011962558999772156
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0007853765413775381,
+        "guard_people": 3798,
+        "held": 8428,
+        "people": 3798,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 8615,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 45578,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": -6.9681896541595e-05,
+            "hi": 0.00033760217143452684,
+            "lo": -0.0004767978600574341
+          },
+          "own_over_stranger": {
+            "d": 7.958575932534383e-05,
+            "hi": 0.0005052848810466109,
+            "lo": -0.00034439816050911576
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0007538359842595784,
+        "guard_people": 3786,
+        "held": 8540,
+        "people": 3786,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 8588,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 45456,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00014924398522148593,
+            "hi": 0.00036128829941040026,
+            "lo": -5.063496726870672e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00021290641253656468,
+            "hi": 0.0004273021279471219,
+            "lo": 9.606030381237244e-06
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00019587727982784837,
+        "guard_people": 3757,
+        "held": 8485,
+        "people": 3757,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 8488,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 45448,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00014702821614857406,
+            "hi": 0.000562791741411806,
+            "lo": -0.00024334752009768783
+          },
+          "own_over_stranger": {
+            "d": 0.00035173023892824294,
+            "hi": 0.000764473050112505,
+            "lo": -5.777041441567157e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0006708385052863483,
+        "guard_people": 3749,
+        "held": 8454,
+        "people": 3749,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 8419,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 45517,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 2.5465157788989415e-05,
+            "hi": 0.0001273537109877179,
+            "lo": -7.688489646661106e-05
+          },
+          "own_over_stranger": {
+            "d": 4.9542215206752905e-05,
+            "hi": 0.00015227667251272673,
+            "lo": -5.5648949452014805e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00011954847781049537,
+        "guard_people": 3741,
+        "held": 8550,
+        "people": 3741,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 2,
+            "n": 200
+          }
+        },
+        "trace": 8472,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 47193,
+        "count": 2,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00019550020238956136,
+            "hi": 0.00029680586168405725,
+            "lo": 8.494622502604497e-05
+          },
+          "own_over_stranger": {
+            "d": 0.000215594808917948,
+            "hi": 0.0003255993064577524,
+            "lo": 0.00010560430348582825
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.0001419185276887319,
+        "guard_people": 1247,
+        "held": 16775,
+        "people": 3730,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 5,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 11,
+            "n": 200
+          }
+        },
+        "trace": 17028,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 45466,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 3.1799882585097716e-05,
+            "hi": 0.0001407086025464556,
+            "lo": -6.474024282643499e-05
+          },
+          "own_over_stranger": {
+            "d": 5.3139314509975904e-05,
+            "hi": 0.00016212972965962738,
+            "lo": -4.1347003405882844e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00014548344954347874,
+        "guard_people": 3728,
+        "held": 8459,
+        "people": 3728,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 2,
+            "n": 200
+          }
+        },
+        "trace": 8385,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 45451,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0005742683579645441,
+            "hi": 0.00023736338990142404,
+            "lo": -0.001348232922728996
+          },
+          "own_over_stranger": {
+            "d": -0.00022040088310897737,
+            "hi": 0.0006275823103140024,
+            "lo": -0.0010263191143040724
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0018252723582850982,
+        "guard_people": 3726,
+        "held": 8397,
+        "people": 3726,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 8413,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 44302,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": -7.991889529828138e-05,
+            "hi": 0.0003322027602504463,
+            "lo": -0.0004933245454715785
+          },
+          "own_over_stranger": {
+            "d": 4.771938440528365e-06,
+            "hi": 0.0004220347800861212,
+            "lo": -0.00043249138319299076
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0006034830686956469,
+        "guard_people": 3716,
+        "held": 8128,
+        "people": 3716,
+        "position": 11,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 8316,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 47019,
+        "count": 2,
+        "gains": {
+          "own_over_crowd": {
+            "d": 3.7751337368451255e-05,
+            "hi": 0.00014243710322086548,
+            "lo": -6.715274887955384e-05
+          },
+          "own_over_stranger": {
+            "d": 2.5396011695983014e-05,
+            "hi": 0.00013796684937028732,
+            "lo": -8.348447578913089e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00010920686851964634,
+        "guard_people": 3655,
+        "held": 16728,
+        "people": 3655,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 16528,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 43964,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0006903959981310252,
+            "hi": 0.001556205359865424,
+            "lo": -9.032647305872304e-05
+          },
+          "own_over_stranger": {
+            "d": 0.0012071338319119848,
+            "hi": 0.0020958084203663257,
+            "lo": 0.0003926739309915089
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00027031975913376267,
+        "guard_people": 3606,
+        "held": 8037,
+        "people": 3606,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 8050,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 40733,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 1.3475659593965425e-05,
+            "hi": 0.00012000669225949989,
+            "lo": -9.648165614414237e-05
+          },
+          "own_over_stranger": {
+            "d": 1.1118091779138723e-05,
+            "hi": 0.0001236706390090537,
+            "lo": -0.00010217033415424303
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00014351266051340183,
+        "guard_people": 3433,
+        "held": 7293,
+        "people": 3433,
+        "position": 12,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 5,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 7157,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 36442,
+        "count": 10,
+        "gains": {
+          "own_over_crowd": {
+            "d": 8.046124432477503e-05,
+            "hi": 0.00019476676951763028,
+            "lo": -3.0012767059762936e-05
+          },
+          "own_over_stranger": {
+            "d": 9.507409057296344e-05,
+            "hi": 0.0002133672176219138,
+            "lo": -1.7086236514670454e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -7.511762566195785e-05,
+        "guard_people": 3201,
+        "held": 6259,
+        "people": 3201,
+        "position": 13,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 1,
+            "n": 200
+          }
+        },
+        "trace": 6325,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 34550,
+        "count": 3,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00013737771691733932,
+            "hi": 0.00026126000082892545,
+            "lo": 1.7935733324966296e-05
+          },
+          "own_over_stranger": {
+            "d": 0.0001818812355544434,
+            "hi": 0.0003041022323208393,
+            "lo": 5.561597486249369e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 2.020737356093487e-05,
+        "guard_people": 2663,
+        "held": 11736,
+        "people": 2663,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 11657,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 34511,
+        "count": 3,
+        "gains": {
+          "own_over_crowd": {
+            "d": -1.3948694811224326e-05,
+            "hi": 0.00011742674218372588,
+            "lo": -0.00014164334303074278
+          },
+          "own_over_stranger": {
+            "d": 1.7266927923933575e-06,
+            "hi": 0.0001385124192203153,
+            "lo": -0.00013174716977744336
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00019671746104060745,
+        "guard_people": 2605,
+        "held": 11468,
+        "people": 2605,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 7,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 11555,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 34434,
+        "count": 3,
+        "gains": {
+          "own_over_crowd": {
+            "d": 3.7870814206801777e-06,
+            "hi": 0.00013894832996990588,
+            "lo": -0.00012389045630532602
+          },
+          "own_over_stranger": {
+            "d": 5.239590774873427e-05,
+            "hi": 0.0001855269780811833,
+            "lo": -7.625279863927003e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00017848006159436146,
+        "guard_people": 2563,
+        "held": 11552,
+        "people": 2563,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 7,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 10,
+            "n": 200
+          }
+        },
+        "trace": 11456,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 27305,
+        "count": 4,
+        "gains": {
+          "own_over_crowd": {
+            "d": 3.351724610136557e-05,
+            "hi": 0.00017066485723885784,
+            "lo": -0.00010465095085274463
+          },
+          "own_over_stranger": {
+            "d": 3.383936158056748e-05,
+            "hi": 0.00017874666352416636,
+            "lo": -0.00010992860201487577
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -2.2237589017621946e-05,
+        "guard_people": 663,
+        "held": 8507,
+        "people": 1978,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 8602,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 27257,
+        "count": 4,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00010752019222413682,
+            "hi": 0.0002586838778103619,
+            "lo": -4.8219092573042846e-05
+          },
+          "own_over_stranger": {
+            "d": 5.8013860296979476e-05,
+            "hi": 0.00021539837862940458,
+            "lo": -9.258970573444985e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -8.254767718288131e-05,
+        "guard_people": 1974,
+        "held": 8435,
+        "people": 1974,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 8449,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 26984,
+        "count": 4,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.601178345364827e-05,
+            "hi": 0.0003699599521353836,
+            "lo": -0.00022095092725844527
+          },
+          "own_over_stranger": {
+            "d": 0.00012959056535919174,
+            "hi": 0.00044715769417905506,
+            "lo": -0.00017209947609078362
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.000278348029893375,
+        "guard_people": 1951,
+        "held": 8299,
+        "people": 1951,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 8245,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 27104,
+        "count": 4,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00015034084412891165,
+            "hi": 0.0003058795979971251,
+            "lo": -1.7001343124279232e-06
+          },
+          "own_over_stranger": {
+            "d": 0.00013543751865259364,
+            "hi": 0.00028901107005741363,
+            "lo": -2.2876961920324067e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -6.142553780947113e-05,
+        "guard_people": 1906,
+        "held": 8197,
+        "people": 1906,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 5,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 8392,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29998,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0010516815332219224,
+            "hi": 0.0016828355513167181,
+            "lo": 0.00042820884602505705
+          },
+          "own_over_stranger": {
+            "d": 0.0013563170865285039,
+            "hi": 0.0019976566888365906,
+            "lo": 0.0007450696085993751
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.00022813453966769585,
+        "guard_people": 1828,
+        "held": 7002,
+        "people": 1828,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 7069,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 29949,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0003139599099120403,
+            "hi": 0.0004709876330730876,
+            "lo": 0.0001502217804951037
+          },
+          "own_over_stranger": {
+            "d": 0.0003312413824169768,
+            "hi": 0.000491765911857611,
+            "lo": 0.000159161757806019
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.00015798381086586176,
+        "guard_people": 483,
+        "held": 6956,
+        "people": 1826,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 6994,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 29686,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00012581601706540646,
+            "hi": 0.00028159360391830714,
+            "lo": -3.268354356964428e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00016703447270432725,
+            "hi": 0.00032951251076137076,
+            "lo": -7.715783785240373e-07
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.00011378188599194332,
+        "guard_people": 549,
+        "held": 6932,
+        "people": 1803,
+        "position": 12,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 6917,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29679,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 3.8905425221535914e-05,
+            "hi": 0.00020150040656557265,
+            "lo": -0.00011782138285651282
+          },
+          "own_over_stranger": {
+            "d": 5.4268294165317033e-05,
+            "hi": 0.00022327541768471604,
+            "lo": -0.00010845670609307217
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00017946539459425147,
+        "guard_people": 1782,
+        "held": 6852,
+        "people": 1782,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 6801,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29789,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0003258346462587733,
+            "hi": 0.0006404761534318295,
+            "lo": -9.086268822340301e-06
+          },
+          "own_over_stranger": {
+            "d": 0.00031198449942686386,
+            "hi": 0.0006455717812808243,
+            "lo": -3.108726732101684e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0001901636596931831,
+        "guard_people": 1780,
+        "held": 6953,
+        "people": 1780,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 6912,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29748,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 9.935417655961171e-05,
+            "hi": 0.0002490070153810245,
+            "lo": -5.441297157381321e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00012959162497686225,
+            "hi": 0.00028338576541429904,
+            "lo": -3.49291074277512e-05
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -9.885324451978007e-05,
+        "guard_people": 504,
+        "held": 6895,
+        "people": 1771,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 6801,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29678,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00017872255604211765,
+            "hi": 0.00034343068743471656,
+            "lo": 1.8033575692098374e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00023192690853348746,
+            "hi": 0.00040305100347270804,
+            "lo": 6.994684216706095e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -1.0362302093728225e-05,
+        "guard_people": 1768,
+        "held": 6788,
+        "people": 1768,
+        "position": 10,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 6807,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 29687,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 7.369336833817401e-05,
+            "hi": 0.00023275590785514947,
+            "lo": -9.209234113807887e-05
+          },
+          "own_over_stranger": {
+            "d": 6.43892892616178e-05,
+            "hi": 0.00023094802954955472,
+            "lo": -9.976264784051734e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00014713518498170233,
+        "guard_people": 1761,
+        "held": 6654,
+        "people": 1761,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 5,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 6947,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29680,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 5.136195881236926e-05,
+            "hi": 0.00021377101117033784,
+            "lo": -0.00010720280490963846
+          },
+          "own_over_stranger": {
+            "d": 6.311300349887536e-05,
+            "hi": 0.00022942531799536393,
+            "lo": -9.594907699557676e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00011937204993176332,
+        "guard_people": 1760,
+        "held": 6792,
+        "people": 1760,
+        "position": 13,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 6848,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29723,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 3.945951304251901e-05,
+            "hi": 0.0003620528457321462,
+            "lo": -0.0002874066263144896
+          },
+          "own_over_stranger": {
+            "d": 9.22379686881493e-05,
+            "hi": 0.0004299190219509035,
+            "lo": -0.00023741598105885535
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.0001705626922536858,
+        "guard_people": 529,
+        "held": 6843,
+        "people": 1758,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 6836,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29794,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0006131882255542646,
+            "hi": 0.001268845653457433,
+            "lo": -1.043365678230987e-05
+          },
+          "own_over_stranger": {
+            "d": 0.0008969452327975172,
+            "hi": 0.0015484652248859533,
+            "lo": 0.0002563589047984252
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -6.501701603464778e-05,
+        "guard_people": 1755,
+        "held": 6909,
+        "people": 1755,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 6765,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 29641,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 8.924461596257229e-05,
+            "hi": 0.0002475652625329294,
+            "lo": -7.032713685469714e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00011227334592066294,
+            "hi": 0.00027453623511630704,
+            "lo": -4.996564810566394e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00015769729615748018,
+        "guard_people": 1741,
+        "held": 6869,
+        "people": 1741,
+        "position": 11,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 6781,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 29710,
+        "count": 13,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00019538956993967146,
+            "hi": 0.0005389422078858032,
+            "lo": -0.00012213709691582132
+          },
+          "own_over_stranger": {
+            "d": 0.00025037346440580875,
+            "hi": 0.0006167387028264347,
+            "lo": -8.59542298224777e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00026091872939989054,
+        "guard_people": 1733,
+        "held": 6588,
+        "people": 1733,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 6958,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 21676,
+        "count": 5,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00020611688081303452,
+            "hi": 0.00038245298545508166,
+            "lo": 4.0387258283519096e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00018391273190566037,
+            "hi": 0.00036993571616489947,
+            "lo": 5.646247848318897e-06
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 3.599991232783613e-05,
+        "guard_people": 1483,
+        "held": 5890,
+        "people": 1483,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 5962,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 21726,
+        "count": 5,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.00018649973373117647,
+            "hi": 0.00045893796791756313,
+            "lo": -0.0008494766476700571
+          },
+          "own_over_stranger": {
+            "d": -9.928825033125062e-05,
+            "hi": 0.0005626164553415462,
+            "lo": -0.0007924983181139583
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.001187052243988881,
+        "guard_people": 1478,
+        "held": 5812,
+        "people": 1478,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 9,
+            "n": 200
+          }
+        },
+        "trace": 5899,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 21640,
+        "count": 5,
+        "gains": {
+          "own_over_crowd": {
+            "d": 4.6265420524609314e-05,
+            "hi": 0.0002094423274529264,
+            "lo": -0.00012270380903220833
+          },
+          "own_over_stranger": {
+            "d": 2.2054628131266516e-05,
+            "hi": 0.00019068189968906148,
+            "lo": -0.00014712758176778986
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00016881834478903342,
+        "guard_people": 1464,
+        "held": 5807,
+        "people": 1464,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 5806,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 21640,
+        "count": 5,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0001385101311442399,
+            "hi": 0.0008156411169898593,
+            "lo": -0.0005384072985219942
+          },
+          "own_over_stranger": {
+            "d": 0.0005634000030651565,
+            "hi": 0.0012331408509003606,
+            "lo": -0.00011818123846865358
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.0004722751224614963,
+        "guard_people": 472,
+        "held": 5724,
+        "people": 1459,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 5870,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 21471,
+        "count": 5,
+        "gains": {
+          "own_over_crowd": {
+            "d": -7.063916329777484e-05,
+            "hi": 0.00010839747881324329,
+            "lo": -0.0002390162595655355
+          },
+          "own_over_stranger": {
+            "d": -5.5866839980085064e-05,
+            "hi": 0.00013152561998118996,
+            "lo": -0.00022584238860889932
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0003165349970282209,
+        "guard_people": 1442,
+        "held": 5712,
+        "people": 1442,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 5,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 5719,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 18062,
+        "count": 6,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0008163604112986741,
+            "hi": 0.0006727255599374199,
+            "lo": -0.0022772807827151267
+          },
+          "own_over_stranger": {
+            "d": -7.401507975402205e-05,
+            "hi": 0.0014294605196123647,
+            "lo": -0.0016284030856189263
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.0035263988451042535,
+        "guard_people": 346,
+        "held": 4278,
+        "people": 1156,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 4449,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 17876,
+        "count": 6,
+        "gains": {
+          "own_over_crowd": {
+            "d": -6.53976790118519e-05,
+            "hi": 0.0007348361427279327,
+            "lo": -0.000813700223086211
+          },
+          "own_over_stranger": {
+            "d": 0.00024360320547956346,
+            "hi": 0.0010275042335148475,
+            "lo": -0.0005244994508665625
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.00026179617545314524,
+        "guard_people": 371,
+        "held": 4260,
+        "people": 1131,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 4363,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 17991,
+        "count": 6,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0005003708764841059,
+            "hi": 0.0009026079240233709,
+            "lo": 8.41857234824664e-05
+          },
+          "own_over_stranger": {
+            "d": 0.0004821740699957964,
+            "hi": 0.0009124765217947656,
+            "lo": 6.403697169737353e-05
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 7.930652735274519e-05,
+        "guard_people": 372,
+        "held": 4338,
+        "people": 1126,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 4427,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 17912,
+        "count": 6,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0007723744572765809,
+            "hi": -0.00036833635286269905,
+            "lo": -0.0011580820653796305
+          },
+          "own_over_stranger": {
+            "d": -0.0007104278921477123,
+            "hi": -0.0002861914341451612,
+            "lo": -0.0011020733027343717
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0013448014564680034,
+        "guard_people": 1121,
+        "held": 4261,
+        "people": 1121,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 4289,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 18026,
+        "count": 6,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0010666155031292168,
+            "hi": -0.00018419109914821758,
+            "lo": -0.0019002191831900286
+          },
+          "own_over_stranger": {
+            "d": -0.0009806264555900245,
+            "hi": -9.810705880487251e-05,
+            "lo": -0.0018259308037064364
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0024309647612720284,
+        "guard_people": 1106,
+        "held": 4308,
+        "people": 1106,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 4238,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 21155,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0001309535513620498,
+            "hi": 0.0003140998873209781,
+            "lo": -5.6764112741070834e-05
+          },
+          "own_over_stranger": {
+            "d": 0.000146280704508287,
+            "hi": 0.00033560990751698843,
+            "lo": -4.850203248279233e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00012453490865114465,
+        "guard_people": 1103,
+        "held": 2716,
+        "people": 1103,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 7,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 9,
+            "n": 200
+          }
+        },
+        "trace": 2833,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 17785,
+        "count": 6,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0001372183055543218,
+            "hi": 0.00021808932613006748,
+            "lo": -0.0005063108517682965
+          },
+          "own_over_stranger": {
+            "d": -3.736240338096231e-05,
+            "hi": 0.0003427812949995702,
+            "lo": -0.00042053726641968467
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0005798458395120805,
+        "guard_people": 1101,
+        "held": 4344,
+        "people": 1101,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 10,
+            "n": 200
+          }
+        },
+        "trace": 4144,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 21122,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": 6.219237787920592e-05,
+            "hi": 0.00043242652257344553,
+            "lo": -0.00030958331051117953
+          },
+          "own_over_stranger": {
+            "d": 0.00019970006080629297,
+            "hi": 0.0005880330513429179,
+            "lo": -0.00017427928778722168
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00044024951908077476,
+        "guard_people": 1093,
+        "held": 2769,
+        "people": 1093,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 2777,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 21098,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": -6.96987860182955e-05,
+            "hi": 0.00013454351839554214,
+            "lo": -0.0002652885213381952
+          },
+          "own_over_stranger": {
+            "d": -7.649930748822836e-05,
+            "hi": 0.0001253666567720646,
+            "lo": -0.0002781260943342772
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.000371421028048997,
+        "guard_people": 248,
+        "held": 2708,
+        "people": 1087,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 6,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 2791,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 21088,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": 2.730447935494209e-06,
+            "hi": 0.0007380751424968097,
+            "lo": -0.0007136879509249
+          },
+          "own_over_stranger": {
+            "d": 0.00028786596025614093,
+            "hi": 0.0010360207914986257,
+            "lo": -0.00046773376410316704
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0011135095823719598,
+        "guard_people": 1083,
+        "held": 2874,
+        "people": 1083,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 2685,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 20929,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0001385882755309247,
+            "hi": 0.001708323611858298,
+            "lo": -0.0014126932888188046
+          },
+          "own_over_stranger": {
+            "d": 0.0008964584330448275,
+            "hi": 0.002485603064245521,
+            "lo": -0.0006528935477932252
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": -7.827880701342544e-06,
+        "guard_people": 246,
+        "held": 2782,
+        "people": 1073,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 2692,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 21253,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0008567944246730188,
+            "hi": 0.0022040391436942207,
+            "lo": -0.00394371089901689
+          },
+          "own_over_stranger": {
+            "d": 0.001899777533900119,
+            "hi": 0.005073379406190441,
+            "lo": -0.001348158879860967
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.004135156347522112,
+        "guard_people": 250,
+        "held": 2651,
+        "people": 1068,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 2745,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 20994,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0024427482041366835,
+            "hi": 0.0004035714829487427,
+            "lo": -0.005328307929633321
+          },
+          "own_over_stranger": {
+            "d": -0.0008863177318999369,
+            "hi": 0.002005727495201119,
+            "lo": -0.0038058716354242225
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.005668532151184377,
+        "guard_people": 1044,
+        "held": 2654,
+        "people": 1044,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 2690,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 20929,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": 9.028052808509289e-05,
+            "hi": 0.0016539753307039603,
+            "lo": -0.0015717054521385665
+          },
+          "own_over_stranger": {
+            "d": 0.000640424044944167,
+            "hi": 0.0022766069392415526,
+            "lo": -0.001008369791042466
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0021942797951011927,
+        "guard_people": 1030,
+        "held": 2592,
+        "people": 1030,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 11,
+            "n": 200
+          }
+        },
+        "trace": 2655,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 21113,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0002389052101431932,
+            "hi": 0.0016861391575723477,
+            "lo": -0.0012816536351340103
+          },
+          "own_over_stranger": {
+            "d": 0.001005883697757741,
+            "hi": 0.0025126988739299304,
+            "lo": -0.0006015952426994701
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0015942546746955985,
+        "guard_people": 1027,
+        "held": 2722,
+        "people": 1027,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 2644,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 19100,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0004842823038547423,
+            "hi": 0.002551727833326996,
+            "lo": -0.0033174740766988525
+          },
+          "own_over_stranger": {
+            "d": 0.0012261713882810122,
+            "hi": 0.004192334523896416,
+            "lo": -0.0017636314699876086
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0039170293413484875,
+        "guard_people": 982,
+        "held": 2387,
+        "people": 982,
+        "position": 10,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 2307,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 15465,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": 5.7962088678475e-05,
+            "hi": 0.00027702906765156895,
+            "lo": -0.00015744894429499574
+          },
+          "own_over_stranger": {
+            "d": 5.290121266362098e-05,
+            "hi": 0.00027348592983378263,
+            "lo": -0.00017493172811246466
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0001775879911753231,
+        "guard_people": 922,
+        "held": 3269,
+        "people": 922,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 6,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 3208,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 15497,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": 4.3190277820074534e-05,
+            "hi": 0.00024540043530902353,
+            "lo": -0.0001621318094486249
+          },
+          "own_over_stranger": {
+            "d": 9.056315059165427e-05,
+            "hi": 0.00030739386623071806,
+            "lo": -0.00012803337404114455
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00015960342020722825,
+        "guard_people": 913,
+        "held": 3295,
+        "people": 913,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 5,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 3159,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 15425,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": 5.422515909984902e-05,
+            "hi": 0.00026488243870884234,
+            "lo": -0.0001492179929372197
+          },
+          "own_over_stranger": {
+            "d": 6.976280009100434e-05,
+            "hi": 0.0002851006129695143,
+            "lo": -0.00014526743168791665
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00013893905125644218,
+        "guard_people": 901,
+        "held": 3136,
+        "people": 901,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 6,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 3222,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 15367,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": 7.01985084328406e-05,
+            "hi": 0.00030651208785950325,
+            "lo": -0.00015384635140945562
+          },
+          "own_over_stranger": {
+            "d": 9.17202449101972e-05,
+            "hi": 0.0003378646154734213,
+            "lo": -0.00014127890413840892
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00024159726716968486,
+        "guard_people": 900,
+        "held": 3136,
+        "people": 900,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 7,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 3132,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 15438,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.00020109227983189495,
+            "hi": 7.822944350069365e-07,
+            "lo": -0.0004154907753485337
+          },
+          "own_over_stranger": {
+            "d": -0.0001988099671515302,
+            "hi": 1.3610124231893332e-05,
+            "lo": -0.0004225374970331597
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0005182006589359374,
+        "guard_people": 898,
+        "held": 3173,
+        "people": 898,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 3166,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 15517,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00017910856120745383,
+            "hi": 0.0006015727523767879,
+            "lo": -0.00023212126145949588
+          },
+          "own_over_stranger": {
+            "d": 0.00019618085236666787,
+            "hi": 0.0006249605772775034,
+            "lo": -0.0002359821176057247
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0005552562940826734,
+        "guard_people": 886,
+        "held": 3251,
+        "people": 886,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 3087,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 15427,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0001245831021300325,
+            "hi": 0.00035412712538283327,
+            "lo": -9.244241542552102e-05
+          },
+          "own_over_stranger": {
+            "d": 0.0001482463276036647,
+            "hi": 0.0003873365413420754,
+            "lo": -7.769795272447478e-05
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": -0.00015234496494973904,
+        "guard_people": 245,
+        "held": 3129,
+        "people": 874,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 2,
+            "n": 200
+          }
+        },
+        "trace": 3167,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 14815,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0027191599390585376,
+            "hi": 0.006553489049049094,
+            "lo": -0.0012277721609048682
+          },
+          "own_over_stranger": {
+            "d": 0.004594742733886425,
+            "hi": 0.00863266640106637,
+            "lo": 0.00043841601194477553
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0038244012645546623,
+        "guard_people": 746,
+        "held": 2489,
+        "people": 746,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 2443,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 10701,
+        "count": 3,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0001315885781827541,
+            "hi": 0.00012041111060025943,
+            "lo": -0.0003781893187038028
+          },
+          "own_over_stranger": {
+            "d": -0.00014809980844686824,
+            "hi": 0.00011685518908333499,
+            "lo": -0.00040338517807504215
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0005109178335948236,
+        "guard_people": 731,
+        "held": 2616,
+        "people": 731,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 2653,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 14906,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0005910717638035796,
+            "hi": 0.0010704780158404487,
+            "lo": 0.0001362093120566181
+          },
+          "own_over_stranger": {
+            "d": 0.0005827099797026808,
+            "hi": 0.0010604904842760367,
+            "lo": 0.00010483659094535855
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -3.104834167003937e-07,
+        "guard_people": 730,
+        "held": 2397,
+        "people": 730,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 2435,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 14798,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 9.886522796181114e-05,
+            "hi": 0.0003461684847492902,
+            "lo": -0.0001416947635101
+          },
+          "own_over_stranger": {
+            "d": 0.00010397426755581216,
+            "hi": 0.00035918303339973616,
+            "lo": -0.00014257608494048734
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00021668876199965205,
+        "guard_people": 726,
+        "held": 2457,
+        "people": 726,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 1,
+            "n": 200
+          }
+        },
+        "trace": 2457,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 14799,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0001345135324637698,
+            "hi": 0.0005791023327531741,
+            "lo": -0.000335609969633214
+          },
+          "own_over_stranger": {
+            "d": 0.00017077100177062454,
+            "hi": 0.0006169231719445112,
+            "lo": -0.00031742378588723485
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.0004729940631391391,
+        "guard_people": 204,
+        "held": 2454,
+        "people": 723,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 2387,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 14867,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0013383013652985291,
+            "hi": 0.0022224674362448637,
+            "lo": 0.0005104770162459719
+          },
+          "own_over_stranger": {
+            "d": 0.0014814950379384401,
+            "hi": 0.0023935006588873516,
+            "lo": 0.0006209484434126931
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.0008732566355463209,
+        "guard_people": 719,
+        "held": 2480,
+        "people": 719,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 9,
+            "n": 200
+          }
+        },
+        "trace": 2318,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 14868,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 9.622825394015497e-06,
+            "hi": 0.0002558230579192472,
+            "lo": -0.00024362348198962662
+          },
+          "own_over_stranger": {
+            "d": 3.138339665665503e-05,
+            "hi": 0.0002734934564000295,
+            "lo": -0.00022367861745931599
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00028727437597216406,
+        "guard_people": 717,
+        "held": 2386,
+        "people": 717,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 2427,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 14622,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 1.1931939031039936e-05,
+            "hi": 0.00023666925968173044,
+            "lo": -0.00022049273272093682
+          },
+          "own_over_stranger": {
+            "d": 1.6647730017840027e-05,
+            "hi": 0.00024949900313783274,
+            "lo": -0.00022936813195521217
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.0001707389326635023,
+        "guard_people": 224,
+        "held": 2347,
+        "people": 703,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 2339,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 10902,
+        "count": 4,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.00024917425545387004,
+            "hi": -1.455017326481158e-05,
+            "lo": -0.00048264792655875236
+          },
+          "own_over_stranger": {
+            "d": -0.00022269341026788912,
+            "hi": 2.1025533749261358e-05,
+            "lo": -0.0004687340601734301
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0005558297716377584,
+        "guard_people": 690,
+        "held": 2492,
+        "people": 690,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 7,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 9,
+            "n": 200
+          }
+        },
+        "trace": 2517,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 14828,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00019623553749336596,
+            "hi": 0.0004579296487222085,
+            "lo": -5.049823120917803e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00023160907195767528,
+            "hi": 0.0004998628351461286,
+            "lo": -2.360799585676829e-05
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00015291439038893836,
+        "guard_people": 659,
+        "held": 2289,
+        "people": 659,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 9,
+            "n": 200
+          }
+        },
+        "trace": 2247,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 14379,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0005887148461369444,
+            "hi": 0.003272754617204173,
+            "lo": -0.004346220552875049
+          },
+          "own_over_stranger": {
+            "d": 0.0004589372128958586,
+            "hi": 0.0044631828517651,
+            "lo": -0.0033755706087359155
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.010695847639775134,
+        "guard_people": 147,
+        "held": 1309,
+        "people": 651,
+        "position": 11,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 1296,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 9604,
+        "count": 2,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.00043716879256723606,
+            "hi": 0.0015220098711217942,
+            "lo": -0.0024462785088617523
+          },
+          "own_over_stranger": {
+            "d": 0.000913381110165113,
+            "hi": 0.0029892959928614045,
+            "lo": -0.0011342040565933127
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.003689944705898153,
+        "guard_people": 640,
+        "held": 2160,
+        "people": 640,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 2129,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 10726,
+        "count": 5,
+        "gains": {
+          "own_over_crowd": {
+            "d": 8.715517596863497e-05,
+            "hi": 0.0003532014019629264,
+            "lo": -0.00016742197571498858
+          },
+          "own_over_stranger": {
+            "d": 0.00010819463726231277,
+            "hi": 0.00038177500483985383,
+            "lo": -0.0001518158126833421
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0001439830278340333,
+        "guard_people": 615,
+        "held": 2168,
+        "people": 615,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 7,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 2135,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 10566,
+        "count": 6,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00023763121358573954,
+            "hi": 0.0004840110135397636,
+            "lo": -2.7797067646816888e-05
+          },
+          "own_over_stranger": {
+            "d": 0.00027248264185014004,
+            "hi": 0.0005310422352636555,
+            "lo": -4.618667362068093e-06
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.000753278930099659,
+        "guard_people": 194,
+        "held": 2058,
+        "people": 612,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 2,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "trace": 2072,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 10511,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": 8.04956902830825e-05,
+            "hi": 0.0003448829092377293,
+            "lo": -0.00018458086147854106
+          },
+          "own_over_stranger": {
+            "d": 9.112908606303559e-05,
+            "hi": 0.0003710655112887344,
+            "lo": -0.00018559061439246078
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00035621045178677393,
+        "guard_people": 572,
+        "held": 1783,
+        "people": 572,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 3,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 1887,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 11396,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": -3.5090536936058635e-05,
+            "hi": 0.00024146698732198108,
+            "lo": -0.0003083911132706698
+          },
+          "own_over_stranger": {
+            "d": -7.112372127572716e-05,
+            "hi": 0.00021507220585315764,
+            "lo": -0.00036094249298072205
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00037783379475910526,
+        "guard_people": 490,
+        "held": 1545,
+        "people": 490,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 1567,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 10625,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.00021086848228739867,
+            "hi": 8.795843242797979e-05,
+            "lo": -0.000505801647072721
+          },
+          "own_over_stranger": {
+            "d": -0.00019572952342928837,
+            "hi": 9.542031093969816e-05,
+            "lo": -0.00048683486925296676
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.0006260196689067413,
+        "guard_people": 470,
+        "held": 811,
+        "people": 470,
+        "position": 12,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 7,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 815,
+        "verdicts": {
+          "own_beats_crowd": "missed",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 10430,
+        "count": 9,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0004760855366248651,
+            "hi": 0.0007050208311614722,
+            "lo": -0.0016645818946926898
+          },
+          "own_over_stranger": {
+            "d": -0.0003548227860103027,
+            "hi": 0.000843839450272125,
+            "lo": -0.001533811708673351
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.0014849271867694207,
+        "guard_people": 85,
+        "held": 784,
+        "people": 470,
+        "position": 13,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 822,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 6856,
+        "count": 1,
+        "gains": {
+          "own_over_crowd": {
+            "d": -4.1222064849901476e-05,
+            "hi": 0.0002250455242141488,
+            "lo": -0.00030696898112948703
+          },
+          "own_over_stranger": {
+            "d": -1.3951763169792212e-06,
+            "hi": 0.00028317733753618944,
+            "lo": -0.00027076446037715133
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00032073204559223827,
+        "guard_people": 436,
+        "held": 1358,
+        "people": 436,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 1269,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 1533,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.24918105786141345,
+            "hi": 0.2645043524253488,
+            "lo": 0.233705746843651
+          },
+          "own_over_stranger": {
+            "d": 0.29746648344313725,
+            "hi": 0.3141869014858565,
+            "lo": 0.28072192329078505
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.24103254060611465,
+        "guard_people": 74,
+        "held": 745,
+        "people": 366,
+        "position": 11,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 746,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1506,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3233624015550829,
+            "hi": 0.3512975504122991,
+            "lo": 0.29399935987252096
+          },
+          "own_over_stranger": {
+            "d": 0.44860402098633556,
+            "hi": 0.48162652938896466,
+            "lo": 0.4166704407272439
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.29997972868547296,
+        "guard_people": 75,
+        "held": 715,
+        "people": 360,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 704,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1508,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.25920980439705177,
+            "hi": 0.2740165866081568,
+            "lo": 0.24316111775846508
+          },
+          "own_over_stranger": {
+            "d": 0.31098227793971234,
+            "hi": 0.3270962546428547,
+            "lo": 0.29357654843627357
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.2501020383317399,
+        "guard_people": 67,
+        "held": 712,
+        "people": 359,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 722,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1505,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.23975269664048965,
+            "hi": 0.25836454301600964,
+            "lo": 0.22091330954913782
+          },
+          "own_over_stranger": {
+            "d": 0.29590835317296904,
+            "hi": 0.31596500323090715,
+            "lo": 0.27603812079405926
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.2279888897517529,
+        "guard_people": 358,
+        "held": 738,
+        "people": 358,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 760,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1480,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.24589092771601526,
+            "hi": 0.2612415344315417,
+            "lo": 0.23001965600411864
+          },
+          "own_over_stranger": {
+            "d": 0.2933118747624059,
+            "hi": 0.31058453184606233,
+            "lo": 0.2756475880945451
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.2334654428972932,
+        "guard_people": 358,
+        "held": 760,
+        "people": 358,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 699,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1541,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.33286200214776596,
+            "hi": 0.357508498513732,
+            "lo": 0.30579630033092037
+          },
+          "own_over_stranger": {
+            "d": 0.4598795455324338,
+            "hi": 0.48730998304113254,
+            "lo": 0.43093026125090017
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.3175219255198945,
+        "guard_people": 76,
+        "held": 721,
+        "people": 350,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 748,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1458,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.15410772538515413,
+            "hi": 0.16590204831368505,
+            "lo": 0.14168866384032605
+          },
+          "own_over_stranger": {
+            "d": 0.17014234911459372,
+            "hi": 0.1829801441452762,
+            "lo": 0.15691773879334084
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.15995911973989907,
+        "guard_people": 77,
+        "held": 718,
+        "people": 347,
+        "position": 13,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 694,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1515,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3497905649287717,
+            "hi": 0.37020312736617467,
+            "lo": 0.32767344711516394
+          },
+          "own_over_stranger": {
+            "d": 0.4602011057484076,
+            "hi": 0.48419871064000564,
+            "lo": 0.4344022769702975
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.3099270594987012,
+        "guard_people": 75,
+        "held": 705,
+        "people": 346,
+        "position": 10,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 708,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1472,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.24241900017557413,
+            "hi": 0.25909513705233983,
+            "lo": 0.22396782700795134
+          },
+          "own_over_stranger": {
+            "d": 0.29287187507953827,
+            "hi": 0.31121865716381425,
+            "lo": 0.27289113620908656
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.21282862990355086,
+        "guard_people": 75,
+        "held": 680,
+        "people": 346,
+        "position": 12,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 690,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1512,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.24608866284854627,
+            "hi": 0.26292371482894705,
+            "lo": 0.22728858293292598
+          },
+          "own_over_stranger": {
+            "d": 0.30134609929417966,
+            "hi": 0.32029687308239724,
+            "lo": 0.28038692900259754
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.2221461127197889,
+        "guard_people": 342,
+        "held": 692,
+        "people": 342,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 2,
+            "n": 200
+          }
+        },
+        "trace": 733,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1508,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.24301019559350515,
+            "hi": 0.26202280846236153,
+            "lo": 0.22373059367104253
+          },
+          "own_over_stranger": {
+            "d": 0.2915591869652743,
+            "hi": 0.31225017155739404,
+            "lo": 0.27115795687773736
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.21236605496718572,
+        "guard_people": 341,
+        "held": 705,
+        "people": 341,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 733,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1457,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.2950014074727991,
+            "hi": 0.3269655921827192,
+            "lo": 0.2600942855100628
+          },
+          "own_over_stranger": {
+            "d": 0.4136100260724812,
+            "hi": 0.4468365470593256,
+            "lo": 0.37710002232379564
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.30738329881164134,
+        "guard_people": 70,
+        "held": 702,
+        "people": 332,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 702,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1497,
+        "count": 22,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3260260309167132,
+            "hi": 0.3531465328804103,
+            "lo": 0.2982027397771678
+          },
+          "own_over_stranger": {
+            "d": 0.4482689187263199,
+            "hi": 0.47844825088425824,
+            "lo": 0.41873388544311896
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.20695825839372442,
+        "guard_people": 57,
+        "held": 646,
+        "people": 320,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 699,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 5980,
+        "count": 8,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.00023016215020361355,
+            "hi": 0.0007393633400548993,
+            "lo": -0.0002780843643708337
+          },
+          "own_over_stranger": {
+            "d": 0.00024204334887669568,
+            "hi": 0.0007565745531026275,
+            "lo": -0.0002698872635361584
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.00032894450503162363,
+        "guard_people": 187,
+        "held": 456,
+        "people": 187,
+        "position": 10,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 5,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 488,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 1186,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3137927233615755,
+            "hi": 0.35557493072556934,
+            "lo": 0.2665102496654046
+          },
+          "own_over_stranger": {
+            "d": 0.42989969536608647,
+            "hi": 0.4758891781843112,
+            "lo": 0.37888929488307377
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.2612006898470684,
+        "guard_people": 169,
+        "held": 303,
+        "people": 169,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 2,
+            "n": 200
+          }
+        },
+        "trace": 307,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 657,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.35117014066344093,
+            "hi": 0.3831638621946304,
+            "lo": 0.3181403013982755
+          },
+          "own_over_stranger": {
+            "d": 0.4600881425783325,
+            "hi": 0.4978883119097177,
+            "lo": 0.4196306009984371
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.3473753132241327,
+        "guard_people": 40,
+        "held": 344,
+        "people": 164,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 9,
+            "n": 200
+          }
+        },
+        "trace": 323,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 644,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3794941865871249,
+            "hi": 0.4081963756677048,
+            "lo": 0.34429442920238224
+          },
+          "own_over_stranger": {
+            "d": 0.4974600109600459,
+            "hi": 0.5355409845297124,
+            "lo": 0.456681424808282
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.3424917360302532,
+        "guard_people": 161,
+        "held": 294,
+        "people": 161,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 9,
+            "n": 200
+          }
+        },
+        "trace": 291,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 624,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.416851436696246,
+            "hi": 0.4672813029577265,
+            "lo": 0.36010765695127284
+          },
+          "own_over_stranger": {
+            "d": 0.6641965368867749,
+            "hi": 0.7220938009690713,
+            "lo": 0.6012232730197951
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.3829981181745189,
+        "guard_people": 157,
+        "held": 266,
+        "people": 157,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 278,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 652,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.41563864220393765,
+            "hi": 0.46950817650905063,
+            "lo": 0.3563090931570588
+          },
+          "own_over_stranger": {
+            "d": 0.636767419488121,
+            "hi": 0.7021713791682445,
+            "lo": 0.5687764012232537
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.33506620182133867,
+        "guard_people": 22,
+        "held": 295,
+        "people": 154,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 284,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 599,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.4379385207961563,
+            "hi": 0.48321432114907475,
+            "lo": 0.38774788022306306
+          },
+          "own_over_stranger": {
+            "d": 0.6681459567278767,
+            "hi": 0.7240892006117332,
+            "lo": 0.6076277966869768
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.4311432852257441,
+        "guard_people": 24,
+        "held": 265,
+        "people": 153,
+        "position": 10,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 9,
+            "n": 200
+          }
+        },
+        "trace": 254,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1118,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.34263116315078906,
+            "hi": 0.38605977666724384,
+            "lo": 0.2943190288488537
+          },
+          "own_over_stranger": {
+            "d": 0.45979192685942394,
+            "hi": 0.5048023756679894,
+            "lo": 0.40992535516787537
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.348648605852209,
+        "guard_people": 28,
+        "held": 262,
+        "people": 150,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 266,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1186,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.40838832325749164,
+            "hi": 0.46894781383539824,
+            "lo": 0.3407611179916611
+          },
+          "own_over_stranger": {
+            "d": 0.6719926487054775,
+            "hi": 0.7416579255498431,
+            "lo": 0.598059505027367
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.31412906190961887,
+        "guard_people": 147,
+        "held": 284,
+        "people": 147,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 295,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 606,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.2706764666417151,
+            "hi": 0.28733150709891087,
+            "lo": 0.25178693911545585
+          },
+          "own_over_stranger": {
+            "d": 0.32549996263964603,
+            "hi": 0.34549092155775346,
+            "lo": 0.3049462101324694
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.25411150692812345,
+        "guard_people": 147,
+        "held": 235,
+        "people": 147,
+        "position": 11,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 10,
+            "n": 200
+          }
+        },
+        "trace": 232,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 594,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.25928307576209886,
+            "hi": 0.2838044354769515,
+            "lo": 0.23529660102725916
+          },
+          "own_over_stranger": {
+            "d": 0.31099177086330215,
+            "hi": 0.3405191950016091,
+            "lo": 0.2832845289766952
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.3053816495511819,
+        "guard_people": 26,
+        "held": 260,
+        "people": 146,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 253,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 592,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.05468212247364696,
+            "hi": 0.0618472248788387,
+            "lo": 0.04845348474717694
+          },
+          "own_over_stranger": {
+            "d": 0.05415835955016153,
+            "hi": 0.06169388198422008,
+            "lo": 0.04780110140170359
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.05357192873519966,
+        "guard_people": 21,
+        "held": 243,
+        "people": 145,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 4,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 237,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 584,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.36489235931585706,
+            "hi": 0.39659123780953326,
+            "lo": 0.3317573261514357
+          },
+          "own_over_stranger": {
+            "d": 0.4797405513501141,
+            "hi": 0.5176159912673778,
+            "lo": 0.4400877811057864
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.3352990808074481,
+        "guard_people": 28,
+        "held": 262,
+        "people": 142,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 3,
+            "n": 200
+          }
+        },
+        "trace": 236,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 3860,
+        "count": 7,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.00029559095036154796,
+            "hi": 0.00019020548192217807,
+            "lo": -0.0007699924165837178
+          },
+          "own_over_stranger": {
+            "d": -0.0003738463271201052,
+            "hi": 0.00011790565098236788,
+            "lo": -0.0008834504238457957
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": -0.00022286501375912588,
+        "guard_people": 42,
+        "held": 412,
+        "people": 141,
+        "position": 9,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 11,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 12,
+            "n": 200
+          }
+        },
+        "trace": 394,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "missed"
+        }
+      },
+      {
+        "choices": 619,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3605875826835749,
+            "hi": 0.39242185571284177,
+            "lo": 0.32724491185017385
+          },
+          "own_over_stranger": {
+            "d": 0.49388423229132405,
+            "hi": 0.5347965556788652,
+            "lo": 0.4523769379453797
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.3364107567184237,
+        "guard_people": 140,
+        "held": 251,
+        "people": 140,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 247,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 589,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.36544268988003104,
+            "hi": 0.4037418230759633,
+            "lo": 0.3246454379844991
+          },
+          "own_over_stranger": {
+            "d": 0.4863101661157326,
+            "hi": 0.5275911506693414,
+            "lo": 0.44160328201843424
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.3197629742089556,
+        "guard_people": 134,
+        "held": 235,
+        "people": 134,
+        "position": 12,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 220,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 612,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.45654312589700774,
+            "hi": 0.5031317873593064,
+            "lo": 0.4022192787554498
+          },
+          "own_over_stranger": {
+            "d": 0.7191392540596186,
+            "hi": 0.7752142479200146,
+            "lo": 0.655706042864702
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.41200694385213416,
+        "guard_people": 133,
+        "held": 236,
+        "people": 133,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 6,
+            "n": 200
+          }
+        },
+        "trace": 263,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 3087,
+        "count": 6,
+        "gains": {
+          "own_over_crowd": {
+            "d": -0.0001710954345296144,
+            "hi": 0.00043444220589265666,
+            "lo": -0.000718731273045209
+          },
+          "own_over_stranger": {
+            "d": -0.00012319659173461395,
+            "hi": 0.0004927238970398029,
+            "lo": -0.000704546619187308
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": -0.000980269590438593,
+        "guard_people": 131,
+        "held": 339,
+        "people": 131,
+        "position": 8,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 5,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 335,
+        "verdicts": {
+          "own_beats_crowd": "undecided",
+          "own_beats_stranger": "undecided"
+        }
+      },
+      {
+        "choices": 1021,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.4009115295094595,
+            "hi": 0.4608889635288713,
+            "lo": 0.3289740371295135
+          },
+          "own_over_stranger": {
+            "d": 0.6451739533749244,
+            "hi": 0.7088639484858603,
+            "lo": 0.5718494227738696
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.3201825514910136,
+        "guard_people": 35,
+        "held": 223,
+        "people": 129,
+        "position": 12,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 244,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 572,
+        "count": 24,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.36543912581772775,
+            "hi": 0.40641806819165716,
+            "lo": 0.31620362025189047
+          },
+          "own_over_stranger": {
+            "d": 0.5018473761345863,
+            "hi": 0.5509723337162111,
+            "lo": 0.44659952288622606
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.38838274991062793,
+        "guard_people": 23,
+        "held": 210,
+        "people": 127,
+        "position": 13,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 10,
+            "n": 200
+          }
+        },
+        "trace": 226,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 745,
+        "count": 15,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.0947296575540905,
+            "hi": 0.10947058205158686,
+            "lo": 0.08091712663659906
+          },
+          "own_over_stranger": {
+            "d": 0.10414721672961172,
+            "hi": 0.12004842777736813,
+            "lo": 0.08944307946190821
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.0811837979104953,
+        "guard_people": 121,
+        "held": 229,
+        "people": 121,
+        "position": 3,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 1,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 11,
+            "n": 200
+          }
+        },
+        "trace": 234,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1042,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.23586802682779773,
+            "hi": 0.269945982089439,
+            "lo": 0.20163255336562907
+          },
+          "own_over_stranger": {
+            "d": 0.2947011852538005,
+            "hi": 0.33215011875281863,
+            "lo": 0.2584346831257896
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.1820928155166936,
+        "guard_people": 20,
+        "held": 218,
+        "people": 120,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 221,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1034,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3163699112186308,
+            "hi": 0.40851111147986235,
+            "lo": 0.22641114622579755
+          },
+          "own_over_stranger": {
+            "d": 0.5500114384586813,
+            "hi": 0.6474258911681154,
+            "lo": 0.4541987469676732
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.33595554037083997,
+        "guard_people": 17,
+        "held": 193,
+        "people": 118,
+        "position": 6,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 10,
+            "n": 200
+          }
+        },
+        "trace": 204,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1020,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.13660915621475342,
+            "hi": 0.1613895433598722,
+            "lo": 0.11128755914221328
+          },
+          "own_over_stranger": {
+            "d": 0.15266813244288976,
+            "hi": 0.17832969752509856,
+            "lo": 0.12546774011831724
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.1063738645131211,
+        "guard_people": 113,
+        "held": 197,
+        "people": 113,
+        "position": 11,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 7,
+            "n": 200
+          }
+        },
+        "trace": 192,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 423,
+        "count": 19,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.48266894044743874,
+            "hi": 0.5328437001442439,
+            "lo": 0.42530787734922765
+          },
+          "own_over_stranger": {
+            "d": 0.7051518632363247,
+            "hi": 0.7656306143068539,
+            "lo": 0.6451875172340089
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": 0.5500463369192718,
+        "guard_people": 20,
+        "held": 166,
+        "people": 109,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 4,
+            "n": 200
+          }
+        },
+        "trace": 175,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1049,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.22021027334314966,
+            "hi": 0.2908845589948099,
+            "lo": 0.14103817709926167
+          },
+          "own_over_stranger": {
+            "d": 0.3467470577340307,
+            "hi": 0.4224439065176222,
+            "lo": 0.26669329741539594
+          }
+        },
+        "guard_dimension": "Gender",
+        "guard_low": -0.0301306429182491,
+        "guard_people": 18,
+        "held": 211,
+        "people": 108,
+        "position": 7,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 208,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 713,
+        "count": 15,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3477861823709176,
+            "hi": 0.3925808352091946,
+            "lo": 0.30426195428172575
+          },
+          "own_over_stranger": {
+            "d": 0.4632217358598765,
+            "hi": 0.522099197580915,
+            "lo": 0.4068565583678484
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.27748757237643074,
+        "guard_people": 13,
+        "held": 211,
+        "people": 107,
+        "position": 1,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 206,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 703,
+        "count": 15,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.31676167090013435,
+            "hi": 0.370612957429074,
+            "lo": 0.2507655184572168
+          },
+          "own_over_stranger": {
+            "d": 0.4183129585462892,
+            "hi": 0.47765982886731456,
+            "lo": 0.35000251776999186
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.23962209330152934,
+        "guard_people": 20,
+        "held": 199,
+        "people": 107,
+        "position": 4,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 10,
+            "n": 200
+          }
+        },
+        "trace": 176,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 1040,
+        "count": 14,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.33389075299565746,
+            "hi": 0.41009453299762894,
+            "lo": 0.25208940452826795
+          },
+          "own_over_stranger": {
+            "d": 0.5675470654233444,
+            "hi": 0.6497188578932754,
+            "lo": 0.4772353536126757
+          }
+        },
+        "guard_dimension": "Fitness",
+        "guard_low": 0.06920855129229954,
+        "guard_people": 15,
+        "held": 179,
+        "people": 102,
+        "position": 5,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 5,
+            "n": 200
+          }
+        },
+        "trace": 174,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      },
+      {
+        "choices": 700,
+        "count": 15,
+        "gains": {
+          "own_over_crowd": {
+            "d": 0.3367984813424042,
+            "hi": 0.38441816084813374,
+            "lo": 0.28393233720235334
+          },
+          "own_over_stranger": {
+            "d": 0.4592953697251928,
+            "hi": 0.5077996509472027,
+            "lo": 0.4015155933777573
+          }
+        },
+        "guard_dimension": "Intervention",
+        "guard_low": 0.26157513653852077,
+        "guard_people": 102,
+        "held": 190,
+        "people": 102,
+        "position": 2,
+        "shuffles": {
+          "own_beats_crowd": {
+            "met": 0,
+            "n": 200
+          },
+          "own_beats_stranger": {
+            "met": 8,
+            "n": 200
+          }
+        },
+        "trace": 198,
+        "verdicts": {
+          "own_beats_crowd": "met",
+          "own_beats_stranger": "met"
+        }
+      }
+    ],
+    "cells": 2046,
+    "below_floor": 1894
+  },
+  "source_class": "P"
+}

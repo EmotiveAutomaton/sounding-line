@@ -13966,5 +13966,39 @@
     "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
     "headline": "held back, not later / choices with a recorded position",
     "status": "released aggregates"
+  },
+  "W11-TAUD-W10-OWN1-all-heldback-b2": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-W10-OWN1-all-heldback-b2.json",
+    "short": "Do own choices predict held-back choices at matched encounter positions and session counts?",
+    "class": "P",
+    "question": "Do own choices predict held-back choices at matched encounter positions and session counts?",
+    "prediction": "The browser’s trace improves on both the crowd and a stranger. The gain against the crowd also clears zero on the dimension closest to an even split in the trace.",
+    "source": "Awad et al., Moral Machine original choices, linked by reviewed record keys.",
+    "sample": "Returning browsers with both trace and held-back choices at the same recorded position and session count. Each fitted cell has at least 100 such browsers. Cells can overlap. Position is the release’s scenario label. A session’s count includes only eligible choices.",
+    "method": "At each exact position and session count, repeated the original predictive comparison, its 2,000 whole-browser resamples and its 200 exchanges of complete traces. The most widely supported cell is listed first. The margin is 0.000136 nats per choice.",
+    "verdict": "could not say",
+    "basis": "At the most widely supported position and count, the own versus crowd reading was met and the own versus stranger reading was met. Both comparisons met in 70 of 152 assessed groups. In 60 the gain also cleared zero on the closest-to-even dilemma dimension. In the largest group both intervals lay entirely below the practical margin. The registered rule can classify a small positive gain as met.",
+    "limit": "The split is not in time. Prediction here concerns other choices by the same browser. It cannot establish that earlier choices predict later ones. Elapsed session time was unavailable, and the full audit remains undecided.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "held back, not later / 11 choices, position 12 / own_over_crowd in nats per choice",
+    "status": "released aggregates"
+  },
+  "W11-STR2-second-diary-rehearsal-ledger2": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/STR2-second-diary-rehearsal-ledger2.json",
+    "short": "Can the waiting stress comparison read both invented long diaries at both registered thresholds?",
+    "class": "P",
+    "question": "Can the waiting stress comparison read both invented long diaries at both registered thresholds?",
+    "prediction": "Needs-driven stress and stress with an autonomous component should yield different carry ratios.",
+    "source": "Round 42 preflight stress generator and original stress operator. Constructed data only.",
+    "sample": "Two invented diaries of 500 people over 60 days, with six needs and 10% random day loss.",
+    "method": "One fixed seed per case. The OWN case gives 25% of stress variance to an autonomous component. Each call uses 2,000 person resamples and 200 shuffles of each kind. Carry is the association of stress across adjacent days. Its ratio compares carry after accounting for needs with carry before adjustment.",
+    "headline": "RESIDUAL / ratio",
+    "verdict": "constructed rehearsal completed",
+    "basis": "OWN gave missed at 0.5 and missed at 0.25. RESIDUAL gave met at 0.5 and met at 0.25.",
+    "limit": "One generated diary per case exercises the input and decision rules. Detection rates and the behavior of human stress remain unknown.",
+    "withheld": "Only generated group statistics are reported.",
+    "status": "constructed rehearsal"
   }
 }

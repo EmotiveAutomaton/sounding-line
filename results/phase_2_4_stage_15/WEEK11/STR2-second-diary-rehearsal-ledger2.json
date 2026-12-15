@@ -1,0 +1,130 @@
+{
+  "unit": "STR2-second-diary-rehearsal-ledger2",
+  "attempt": "STR2-second-diary-rehearsal-ledger2",
+  "completed": "2026-12-15T03:36:19.395758+00:00",
+  "terminal_sha256": "eb89e8d83c044a72f7eb30370b28d642e031a2d4fdd8e538d4acecef6d2347fd",
+  "cost_cpu_seconds": 8.015625,
+  "constructed": true,
+  "aggregate": {
+    "OWN": {
+      "file_sha256": "ea481c1f4cc56e2cc4c2546b12bebffbfd5b0cfaa30f3d331c60aa32867bd329",
+      "own_share": 0.25,
+      "result": {
+        "bands": {
+          "carry_s": -0.005821310470333417,
+          "explained": 0.00011988362552309875
+        },
+        "carry_e": {
+          "est": 0.2374112353225034,
+          "hi": 0.25122472876029234,
+          "lo": 0.22399928143497289
+        },
+        "carry_s": {
+          "est": 0.39430470782641885,
+          "hi": 0.40724301263896,
+          "lo": 0.38149478499685685
+        },
+        "counts": {
+          "B": 2000,
+          "n_pairs": 23931,
+          "n_people": 500,
+          "n_rows_in": 27033,
+          "n_rows_used": 27033,
+          "n_shuffle": 200
+        },
+        "explained": {
+          "est": 0.28747379179872157,
+          "hi": 0.2981359268503013,
+          "lo": 0.2768026507721413
+        },
+        "ratio": {
+          "est": 0.602100940237865,
+          "hi": 0.6265668081119568,
+          "lo": 0.5779287502690081
+        },
+        "shuffles": {
+          "stress_is_residual": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "shuffles_link": {
+          "stress_is_residual": {
+            "met": 0,
+            "n": 200
+          }
+        }
+      },
+      "verdicts": {
+        "0.25": {
+          "reason": "ratio [0.578, 0.627] above 0.25",
+          "verdict": "missed"
+        },
+        "0.5": {
+          "reason": "ratio [0.578, 0.627] above 0.50",
+          "verdict": "missed"
+        }
+      }
+    },
+    "RESIDUAL": {
+      "file_sha256": "812d531407f0f13aa979b58ea7eaf0f867afc87f1d7fef37bab702574157ecf6",
+      "own_share": 0.0,
+      "result": {
+        "bands": {
+          "carry_s": -0.00671262230367856,
+          "explained": 0.00017508890604093778
+        },
+        "carry_e": {
+          "est": 0.04395413229297092,
+          "hi": 0.056594295919738406,
+          "lo": 0.03170111400255221
+        },
+        "carry_s": {
+          "est": 0.3231814610052766,
+          "hi": 0.33671554279870664,
+          "lo": 0.3109907209565362
+        },
+        "counts": {
+          "B": 2000,
+          "n_pairs": 23928,
+          "n_people": 500,
+          "n_rows_in": 27005,
+          "n_rows_used": 27005,
+          "n_shuffle": 200
+        },
+        "explained": {
+          "est": 0.3799824398031111,
+          "hi": 0.39038701656516667,
+          "lo": 0.3695697445507337
+        },
+        "ratio": {
+          "est": 0.1360044977711555,
+          "hi": 0.17084302391767694,
+          "lo": 0.1008041947079
+        },
+        "shuffles": {
+          "stress_is_residual": {
+            "met": 0,
+            "n": 200
+          }
+        },
+        "shuffles_link": {
+          "stress_is_residual": {
+            "met": 0,
+            "n": 200
+          }
+        }
+      },
+      "verdicts": {
+        "0.25": {
+          "reason": "explained lo 0.370 > band 0.000; ratio [0.101, 0.171] < 0.25",
+          "verdict": "met"
+        },
+        "0.5": {
+          "reason": "explained lo 0.370 > band 0.000; ratio [0.101, 0.171] < 0.50",
+          "verdict": "met"
+        }
+      }
+    }
+  }
+}

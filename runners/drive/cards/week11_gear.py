@@ -70,27 +70,9 @@ def shared_slot_limit(at=None, path=resources.SHARED_LOCK):
 
 
 def balance(root=ROOT):
-    total = 0.
-    by_row = {}
-    calls = 0
-    for ref in root.glob('*/RESERVATION.json'):
-        res = read(ref)
-        if res['campaign'] != CAMPAIGN or res['card'] not in CARDS:
-            raise ValueError('Foreign reservation on Week 11 ledger')
-        charge = res['reserved_cpu_seconds']
-        cost = ref.with_name('COST.json')
-        settled = read(cost) if cost.is_file() else {}
-        if settled:
-            if settled['reservation_sha256'] != filehash(ref):
-                raise ValueError('Mismatched cost receipt')
-            charge = settled['charged_cpu_seconds']
-        if not math.isfinite(charge) or not 0 <= charge <= res['reserved_cpu_seconds'] <= ROW_LIMITS[res['card']]:
-            raise ValueError('Invalid Week 11 charge')
-        if res['sealed'] and not settled.get('never_submitted'):
-            calls += 1
-        by_row[res['card']] = by_row.get(res['card'], 0.) + charge
-        total += charge
-    return total, by_row, calls
+    # Later amendments share this ceiling, including charges from their new rows.
+    from .week11_income_gear import balance as campaign_balance
+    return campaign_balance(root)
 
 
 @contextmanager

@@ -97,6 +97,54 @@ def file_one(u):
             method='Reconstructed the original difference in half-Brier loss. Adjusted both forecasts for the same three session measures using five whole-writer folds. Estimated uncertainty with 2,000 whole-writer bootstrap samples.'
             rows[0]['quantity']='Original personal forecast gain'
             rows[1]['quantity']=headline='Adjusted personal forecast gain'
+    elif u=='TAUD-W10-OWN1-all-heldback-b2-bind-positions':
+        c=s['cells'];public={'decision':s['decision'],'cells':c}
+        source='Awad et al., Moral Machine original choice records.'
+        q='Can the original held-back choices be linked to their session counts and recorded encounter positions?'
+        pred='The eligible browser roster and its per-browser choice counts reproduce, and each bound choice has a unique original key.'
+        sample='The returning-browser cohort used for the Week 10 comparison.'
+        method='Rebuilt the choice pairs from the original responses, reproduced the seeded split and verified each eligible browser against its original dimension counts. Disagreeing or missing positions were recorded as unavailable.'
+        prefix='held back, not later / '
+        rows=[base.field(prefix+'returning browsers',c['visitors'],c['visitors'],unit='eligible browsers',kind='support')]
+        for label,key in [('eligible choices','eligible_choices'),('choices with a recorded position','positions_known'),('held-back choices','heldback_choices')]:
+            rows.append(base.field(prefix+label,c[key],c['eligible_choices'],unit='eligible choices',kind='support'))
+        headline=prefix+'choices with a recorded position';v=s['decision']
+        basis='The choice roster and split passed the source checks.'
+        limit='The original split held back choices by a seeded hash. Encounter position and session choice count are available, but elapsed time is unknown. This source check establishes which choices the adjusted comparison can use.'
+    elif u=='TAUD-W10-OWN1-all-heldback-b2':
+        public={k:s[k] for k in ('label','reading','source_counts','assessed','cells','below_floor')}
+        source='Awad et al., Moral Machine original choices, linked by reviewed record keys.'
+        q='Do own choices predict held-back choices at matched encounter positions and session counts?'
+        pred='The browser’s trace improves on both the crowd and a stranger. The gain against the crowd also clears zero on the dimension closest to an even split in the trace.'
+        sample='Returning browsers with both trace and held-back choices at the same recorded position and session count. Each fitted cell has at least 100 such browsers. Cells can overlap.'
+        method='At each exact position and session count, repeated the original predictive comparison, its 2,000 whole-browser resamples and its 200 exchanges of complete traces. The most widely supported cell is listed first. The margin is 0.000136 nats per choice.'
+        prefix='held back, not later / '
+        rows=[base.field(prefix+'exposure cells with enough visitors',len(s['assessed']),s['cells'],unit='exposure cells',kind='support')]
+        joint = [c for c in s['assessed'] if all(v == 'met' for v in c['verdicts'].values())]
+        guarded = sum(c['guard_low'] is not None and c['guard_low'] > 0 for c in joint)
+        for label, count in [('both comparisons met', len(joint)), ('both met and nearest-even check cleared zero', guarded)]:
+            rows.append(base.field(prefix+label, count, len(s['assessed']), unit='assessed exposure cells', kind='support'))
+        sample += ' Position is the release’s scenario label. A session’s count includes only eligible choices.'
+        for c in s['assessed']:
+            tag=prefix+str(c['count'])+' choices, position '+str(c['position'])+' / '
+            for gain,comp in [('own_over_crowd','own_beats_crowd'),('own_over_stranger','own_beats_stranger')]:
+                x=c['gains'][gain];sh=c['shuffles'][comp]
+                rows.append(base.field(tag+gain+' in nats per choice',x['d'],c['people'],x['lo'],x['hi'],unit='browser fingerprints',obs=c['held']))
+                rows.append(base.field(tag+comp+' in shuffled traces',sh['met'],sh['n'],unit='shuffles',kind='control'))
+            if c['guard_low'] is not None:
+                rows.append(base.field(tag+'nearest-even crowd gain, lower interval endpoint',c['guard_low'],c['guard_people'],unit='contributing browsers',kind='control'))
+        headline=rows[0]['quantity'];v=s['reading']
+        if s['assessed']:
+            first=s['assessed'][0]
+            basis=('At the most widely supported position and count, the own versus crowd reading was '+first['verdicts']['own_beats_crowd']
+                   +' and the own versus stranger reading was '+first['verdicts']['own_beats_stranger']+'.')
+            headline=prefix+str(first['count'])+' choices, position '+str(first['position'])+' / own_over_crowd in nats per choice'
+            basis += f' Both comparisons met in {len(joint)} of {len(s["assessed"])} assessed groups. In {guarded} the gain also cleared zero on the closest-to-even dilemma dimension.'
+            if all(x['hi'] < .000136 for x in first['gains'].values()):
+                basis += ' In the largest group both intervals lay entirely below the practical margin. The registered rule can classify a small positive gain as met.'
+        else:
+            basis='No exact position and session count reached the original support floor in both halves.'
+        limit='The split is not in time. Prediction here concerns other choices by the same browser. It cannot establish that earlier choices predict later ones. Elapsed session time was unavailable, and the full audit remains undecided.'
     elif card=='T75':
         q='How do the three dating comparisons read within each recorded gender group?'
         source='Keyed Columbia speed-dating release. The original codebook identifies two rater gender categories.'

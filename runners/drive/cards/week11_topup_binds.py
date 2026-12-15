@@ -5,6 +5,7 @@ from pathlib import Path
 from runners.stage14.common import filehash, freeze, read
 
 GROUPS = {
+    'own1_positions': ('TAUD-W10-OWN1-all-heldback-b2-bind-positions',),
     'diary': ('T21-bind','T42-bind','T43-bind','T91-bind','T81-bind-0056','T23-facets-bind'),
     'survey': ('T31-bind','T51-bind','T71-bind'),
     'lattice': ('T23-lattice-bind','T52-list'),
@@ -20,6 +21,9 @@ def route(unit):
 def design(unit):
     module = route(unit)
     pins = module.pins(unit.removesuffix('-repair1'))
+    if unit == 'TAUD-W10-OWN1-all-heldback-b2-bind-positions':
+        return dict(inputs=[*pins, Path(module.__file__)], expected=pins, operations=['execute'],
+                    peak=3.5, cap=7000, source=module.SOURCE, requires=['TAUD-class'])
     return dict(inputs=[*pins, Path(module.__file__)], expected=pins, operations=['execute'],
                 peak=1.8 if unit=='T31-bind' else .8, cap=1600,
                 source=module.SOURCE, requires=[])
