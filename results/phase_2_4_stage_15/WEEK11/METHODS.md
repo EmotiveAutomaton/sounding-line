@@ -1970,6 +1970,14 @@ Reconstructed the original difference in half-Brier loss. Adjusted both forecast
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-SL-V2.md) · [Dated return](TAUD-SL-V2.json)
 
+### S15-W11-TAUD-W10-LEK1-game
+
+Does a common fading rate strictly between zero and one predict ratings on other plays? Two-play prefix kept. Four-play prefix kept.
+
+Reproduced the entire eleven-rate grid with 2,000 whole-player draws. Each panel was checked on 200 shuffles of ratings inside each player, and 100 populations apiece with no signal, immediate responses, or fully persistent responses. The bounds use identifiable replicates only. A kept joint reading requires both play counts to pass independently. The common rate describes prediction across these game plays. The comparison leaves individual fading rates and their causes unresolved.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-W10-LEK1-game.md) · [Dated return](TAUD-W10-LEK1-game.json)
+
 ### S15-W11-TAUD-W9-BND1-dating
 
 Does partner intelligence still predict a yes when date order is included? After adjustment, intelligence was positive across the two cluster intervals. The registered two-sided ambition band was undecided.
@@ -1993,6 +2001,14 @@ Does overnight sadness carry beyond the change expected from the hours that pass
 Replayed the original estimates and their intervals from 2,000 whole-person resamples, and checked the historical within-person shuffle counts. At each measured clock, simulated resets for the carry criterion and ordinary decay for excess carry, with 100 populations each at four- and ten-hour decay times. The audit requires at least 190 identifiable shuffles and a one-sided 95% upper false-positive bound of at most 5% in each applicable control. The clock records answers. The simulated reset is fixed at seven on that clock. Actual sleep, waking times and their effect on each answer are unknown.
 
 [Report and table](../../../docs/exchange/r48/W11-TAUD-W9-INV4-0057-all-prompts.md) · [Dated return](TAUD-W9-INV4-0057-all-prompts.json)
+
+### S15-W11-TAUD-W9-SET2-phone-recovered-FM
+
+Do person-specific surprise slopes improve prediction of held-out mood ratings? Repeat-player surprise-only primary. four_or_more_gains_losses could not say, four_or_more_standard could not say, four_or_more_surprise kept, heldout_first_gains_losses could not say, heldout_first_standard could not say, heldout_first_surprise could not say, repeat_gains_losses could not say, repeat_standard could not say, repeat_surprise could not say.
+
+Reproduced all nine original estimates and whole-player intervals, then checked their 200 within-player shuffles. Each panel also received 100 simulated populations on its recorded reward histories and rating clocks, with common settings, play offsets, noise, rounding and arbitrary responses. The single-surprise world matches the surprise-only model. The game lasted minutes. A single common surprise input can test the surprise-only fit. The signed and three-term fits retain descriptive sensitivity checks.
+
+[Report and table](../../../docs/exchange/r48/W11-TAUD-W9-SET2-phone-recovered-FM.md) · [Dated return](TAUD-W9-SET2-phone-recovered-FM.json)
 
 ### S15-W11-TAUD-W9-SPD1-keyed
 

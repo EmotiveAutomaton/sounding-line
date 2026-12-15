@@ -658,6 +658,15 @@ The air-conditioned roster recovered fewer than half the planted changes in eith
 
 Does a common fading rate predict a returning player's next set of ratings? With two complete plays, the best rate was 0.3 [0.3, 0.4] among 12,371 contributing players. With four plays, it was 0.4 [0.3, 0.5] among 2,740. The bracketed values are whole-player bootstrap intervals for the grid optimum. Gain and loss shared one rate, and a single play gave no held-out comparison. This establishes an interior predictive optimum. It leaves the distinction between psychological carry and ordinary smoothing open.
 
+The Round 43 audit repeated each fit and tested whether its controls could also select an intermediate rate. Counts below show how often the control met the same criterion as the observed game. [Common-rate audit](../exchange/r48/W11-TAUD-W10-LEK1-game.md).
+
+| Plays per person | Shuffled ratings | Simulated no signal | Simulated immediate response | Simulated fully persistent response |
+|---|---:|---:|---:|---:|
+| First two | 0/200 | 0/100 | 0/100 | 0/100 |
+| First four | 0/200 | 0/100 | 0/100 | 0/100 |
+
+The shared fading rate held up to these controls. A separate question is whether knowing how strongly a particular player responds to surprise improves prediction. Across 15,463 repeat players, the estimated gain was 0.22 with a 95% interval from −0.86 to 1.03. A gain was detectable in the subset who played at least four times. The broader repeat-player comparison remains undecided. [Personal-response audit](../exchange/r48/W11-TAUD-W9-SET2-phone-recovered-FM.md).
+
 With five percent of feeling variance assigned to a carried total, the two-day ordinary-history test recovered it in 10/10 simulations at a 0.5 leak for each diary size. At a 0.8 leak it recovered 4/10 at 2,203 people by eight days and 5/10 at 1,102 people by nine days. With nothing planted it met in 0/10 at both sizes. The source's skipped-day primary uses a different history. Its supplied seven-day simulation cannot fit either calendar. [Reports and sources](../exchange/WEEK10_RETURN.md).
 
 ### Round 41 · Can diary 0039 check the history result at prompt resolution?

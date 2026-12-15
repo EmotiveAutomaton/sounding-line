@@ -13915,5 +13915,39 @@
     "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
     "headline": "adjusted / attraction minus shared interests",
     "status": "released aggregates"
+  },
+  "W11-TAUD-W10-LEK1-game": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-W10-LEK1-game.json",
+    "short": "Does a common fading rate strictly between zero and one predict ratings on other plays?",
+    "class": "P",
+    "question": "Does a common fading rate strictly between zero and one predict ratings on other plays?",
+    "prediction": "The held-out skill profile peaks inside the grid in both the two-play and four-play panels.",
+    "source": "Rutledge repeat-play phone game, held-out changes in happiness after signed reward surprises.",
+    "sample": "The same players and actual consecutive attempts as the original game comparison. A single play has no opposing fold.",
+    "method": "Reproduced the entire eleven-rate grid with 2,000 whole-player draws. Each panel was checked on 200 shuffles of ratings inside each player, and 100 populations apiece with no signal, immediate responses, or fully persistent responses. The bounds use identifiable replicates only. A kept joint reading requires both play counts to pass independently.",
+    "verdict": "kept",
+    "basis": "Two-play prefix kept. Four-play prefix kept.",
+    "limit": "The common rate describes prediction across these game plays. The comparison leaves individual fading rates and their causes unresolved.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "4-play prefix / best common rate",
+    "status": "released aggregates"
+  },
+  "W11-TAUD-W9-SET2-phone-recovered-FM": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/TAUD-W9-SET2-phone-recovered-FM.json",
+    "short": "Do person-specific surprise slopes improve prediction of held-out mood ratings?",
+    "class": "P",
+    "question": "Do person-specific surprise slopes improve prediction of held-out mood ratings?",
+    "prediction": "Personal slopes pulled toward the group improve predictions over group slopes when each model fits the same personal baseline.",
+    "source": "Rutledge repeat-play phone game and the Round 39 game simulator.",
+    "sample": "The original held-out first-play panel, repeat players, and the subset with four or more plays. The two repeat panels overlap.",
+    "method": "Reproduced all nine original estimates and whole-player intervals, then checked their 200 within-player shuffles. Each panel also received 100 simulated populations on its recorded reward histories and rating clocks, with common settings, play offsets, noise, rounding and arbitrary responses. The single-surprise world matches the surprise-only model.",
+    "verdict": "could not say",
+    "basis": "Repeat-player surprise-only primary. four_or_more_gains_losses could not say, four_or_more_standard could not say, four_or_more_surprise kept, heldout_first_gains_losses could not say, heldout_first_standard could not say, heldout_first_surprise could not say, repeat_gains_losses could not say, repeat_standard could not say, repeat_surprise could not say.",
+    "limit": "The game lasted minutes. A single common surprise input can test the surprise-only fit. The signed and three-term fits retain descriptive sensitivity checks.",
+    "withheld": "Public group summaries. Source rows and individual fits stay on the workstation.",
+    "headline": "repeat_surprise / held-out slope gain",
+    "status": "released aggregates"
   }
 }

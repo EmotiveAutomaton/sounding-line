@@ -1,0 +1,256 @@
+{
+  "unit": "TAUD-W9-SET2-phone-recovered-FM",
+  "attempt": "TAUD-W9-SET2-phone-recovered-FM",
+  "completed": "2026-12-15T02:22:29.720287+00:00",
+  "terminal_sha256": "5bb1a9c058592a4a4202da9f05c505690306cfaf3e2668628be908a7b3308b5d",
+  "cost_cpu_seconds": 8860.34375,
+  "aggregate": {
+    "panels": {
+      "four_or_more_gains_losses": {
+        "counts": {
+          "people": 4240,
+          "plays": 33851,
+          "ratings": 406212
+        },
+        "estimate": {
+          "d": 0.23818167935382073,
+          "d_hi": 0.6698333221364036,
+          "d_lo": -0.3557829738435804
+        },
+        "matched": false,
+        "reading": "could not say",
+        "shuffle": {
+          "met": 0,
+          "total": 200,
+          "upper95": 0.014867039231272042,
+          "valid": 200
+        },
+        "verdict": "undecided",
+        "worlds": {
+          "met": 0,
+          "total": 100,
+          "upper95": 0.02951304960715664,
+          "valid": 100
+        }
+      },
+      "four_or_more_standard": {
+        "counts": {
+          "people": 4240,
+          "plays": 33851,
+          "ratings": 406212
+        },
+        "estimate": {
+          "d": 0.40438856231202136,
+          "d_hi": 0.9950031020916994,
+          "d_lo": -0.33082154527078345
+        },
+        "matched": false,
+        "reading": "could not say",
+        "shuffle": {
+          "met": 0,
+          "total": 200,
+          "upper95": 0.014867039231272042,
+          "valid": 200
+        },
+        "verdict": "undecided",
+        "worlds": {
+          "met": 0,
+          "total": 100,
+          "upper95": 0.02951304960715664,
+          "valid": 100
+        }
+      },
+      "four_or_more_surprise": {
+        "counts": {
+          "people": 4240,
+          "plays": 33851,
+          "ratings": 406212
+        },
+        "estimate": {
+          "d": 0.5469900038187179,
+          "d_hi": 0.8890516052901591,
+          "d_lo": 0.26168906048082163
+        },
+        "matched": true,
+        "reading": "kept",
+        "shuffle": {
+          "met": 0,
+          "total": 200,
+          "upper95": 0.014867039231272042,
+          "valid": 200
+        },
+        "verdict": "met",
+        "worlds": {
+          "met": 0,
+          "total": 100,
+          "upper95": 0.02951304960715664,
+          "valid": 100
+        }
+      },
+      "heldout_first_gains_losses": {
+        "counts": {
+          "people": 12715,
+          "plays": 12715,
+          "ratings": 152580
+        },
+        "estimate": {
+          "d": 0.6242384992915706,
+          "d_hi": 0.7479781674755811,
+          "d_lo": 0.4927189969508934
+        },
+        "matched": false,
+        "reading": "could not say",
+        "shuffle": {
+          "met": 0,
+          "total": 200,
+          "upper95": 0.014867039231272042,
+          "valid": 200
+        },
+        "verdict": "met",
+        "worlds": {
+          "met": 0,
+          "total": 100,
+          "upper95": 0.02951304960715664,
+          "valid": 100
+        }
+      },
+      "heldout_first_standard": {
+        "counts": {
+          "people": 12715,
+          "plays": 12715,
+          "ratings": 152580
+        },
+        "estimate": {
+          "d": 0.5201159039045908,
+          "d_hi": 0.6696942213804025,
+          "d_lo": 0.3819589013801343
+        },
+        "matched": false,
+        "reading": "could not say",
+        "shuffle": {
+          "met": 0,
+          "total": 200,
+          "upper95": 0.014867039231272042,
+          "valid": 200
+        },
+        "verdict": "met",
+        "worlds": {
+          "met": 0,
+          "total": 100,
+          "upper95": 0.02951304960715664,
+          "valid": 100
+        }
+      },
+      "heldout_first_surprise": {
+        "counts": {
+          "people": 12715,
+          "plays": 12715,
+          "ratings": 152580
+        },
+        "estimate": {
+          "d": 0.8953650015298913,
+          "d_hi": 1.2803829860474762,
+          "d_lo": 0.3019057288693866
+        },
+        "matched": true,
+        "reading": "could not say",
+        "shuffle": {
+          "met": 1,
+          "total": 200,
+          "upper95": 0.02349847043501776,
+          "valid": 200
+        },
+        "verdict": "met",
+        "worlds": {
+          "met": 2,
+          "total": 100,
+          "upper95": 0.06161920039604144,
+          "valid": 100
+        }
+      },
+      "repeat_gains_losses": {
+        "counts": {
+          "people": 15463,
+          "plays": 59291,
+          "ratings": 711492
+        },
+        "estimate": {
+          "d": -0.03708720877214944,
+          "d_hi": 0.59477523160981,
+          "d_lo": -0.9493798860839695
+        },
+        "matched": false,
+        "reading": "could not say",
+        "shuffle": {
+          "met": 0,
+          "total": 200,
+          "upper95": 0.014867039231272042,
+          "valid": 200
+        },
+        "verdict": "undecided",
+        "worlds": {
+          "met": 1,
+          "total": 100,
+          "upper95": 0.0465598114530451,
+          "valid": 100
+        }
+      },
+      "repeat_standard": {
+        "counts": {
+          "people": 15463,
+          "plays": 59291,
+          "ratings": 711492
+        },
+        "estimate": {
+          "d": 0.33290320168617527,
+          "d_hi": 0.6081158176555863,
+          "d_lo": 0.048531062636643356
+        },
+        "matched": false,
+        "reading": "could not say",
+        "shuffle": {
+          "met": 3,
+          "total": 200,
+          "upper95": 0.038309708498189446,
+          "valid": 200
+        },
+        "verdict": "met",
+        "worlds": {
+          "met": 0,
+          "total": 100,
+          "upper95": 0.02951304960715664,
+          "valid": 100
+        }
+      },
+      "repeat_surprise": {
+        "counts": {
+          "people": 15463,
+          "plays": 59291,
+          "ratings": 711492
+        },
+        "estimate": {
+          "d": 0.21949017221111333,
+          "d_hi": 1.034328668887052,
+          "d_lo": -0.8581368937874869
+        },
+        "matched": true,
+        "reading": "could not say",
+        "shuffle": {
+          "met": 0,
+          "total": 200,
+          "upper95": 0.014867039231272042,
+          "valid": 200
+        },
+        "verdict": "undecided",
+        "worlds": {
+          "met": 0,
+          "total": 100,
+          "upper95": 0.02951304960715664,
+          "valid": 100
+        }
+      }
+    },
+    "reading": "could not say"
+  },
+  "source_class": "P"
+}
