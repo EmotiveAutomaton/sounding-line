@@ -1,0 +1,200 @@
+{
+  "unit": "UNUL-W9-INV4-0057-all-prompts",
+  "attempt": "UNUL-W9-INV4-0057-all-prompts",
+  "completed": "2026-12-16T09:22:25.865154+00:00",
+  "terminal_sha256": "058ceafb686d8760c4504c25298ecd365c0f664a79012c088b6dcdadbd65f8d0",
+  "cost_cpu_seconds": 66.046875,
+  "review_sha256": "00fc3ea16b83e6c5d633e8a130cdd70c0eb9ce9f8c0bef4286f65f0aecf64897",
+  "started": "2026-12-16T09:21:14.659587+00:00",
+  "wall_minutes": 1.18675945,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 20,
+        "estimate": 0.11617049802152471,
+        "interval": [
+          0.07230263563513199,
+          0.1564201184345197
+        ],
+        "margin": 0.0479241887063245,
+        "median": -0.03694542384921793,
+        "name": "int_sad carries 4 hours",
+        "observations": 38458,
+        "people": 2122,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.11617049802152471,
+        "interval": [
+          0.07230263563513199,
+          0.1564201184345197
+        ],
+        "margin": 0.05470217664181313,
+        "median": -0.0403419922312829,
+        "name": "int_sad carries 10 hours",
+        "observations": 38458,
+        "people": 2122,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.10229573655245199,
+        "interval": [
+          0.053606073533166876,
+          0.14277469635048742
+        ],
+        "margin": 0.04803977346467112,
+        "median": -0.033412713901874454,
+        "name": "int_sad above_decay 4 hours",
+        "observations": 38458,
+        "people": 2122,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.10229573655245199,
+        "interval": [
+          0.053606073533166876,
+          0.14277469635048742
+        ],
+        "margin": 0.03461139984739799,
+        "median": -0.017681509483966053,
+        "name": "int_sad above_decay 10 hours",
+        "observations": 38458,
+        "people": 2122,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.06101216624345557,
+        "interval": [
+          0.03255227247856339,
+          0.08959579373347916
+        ],
+        "margin": 0.05610363050569146,
+        "median": -0.04262576563716126,
+        "name": "int_enthusiastic carries 4 hours",
+        "observations": 38458,
+        "people": 2122,
+        "reading": "could not say",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.06101216624345557,
+        "interval": [
+          0.03255227247856339,
+          0.08959579373347916
+        ],
+        "margin": 0.058366721082082025,
+        "median": -0.045285027022990545,
+        "name": "int_enthusiastic carries 10 hours",
+        "observations": 38458,
+        "people": 2122,
+        "reading": "could not say",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.05991063237720569,
+        "interval": [
+          0.027644631039202897,
+          0.08839180428068227
+        ],
+        "margin": 0.050923140101071365,
+        "median": -0.03013758429456032,
+        "name": "int_enthusiastic above_decay 4 hours",
+        "observations": 38458,
+        "people": 2122,
+        "reading": "could not say",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.05991063237720569,
+        "interval": [
+          0.027644631039202897,
+          0.08839180428068227
+        ],
+        "margin": 0.04507717975465876,
+        "median": -0.02514636344961877,
+        "name": "int_enthusiastic above_decay 10 hours",
+        "observations": 38458,
+        "people": 2122,
+        "reading": "could not say",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.004202161222522673,
+        "interval": [
+          -0.03472558902613103,
+          0.04119362378461204
+        ],
+        "margin": 0.07057022606543092,
+        "median": -0.04102237024380283,
+        "name": "fun carries 4 hours",
+        "observations": 24061,
+        "people": 1706,
+        "reading": "gone",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.004202161222522673,
+        "interval": [
+          -0.03472558902613103,
+          0.04119362378461204
+        ],
+        "margin": 0.06180254596344883,
+        "median": -0.039445514974793656,
+        "name": "fun carries 10 hours",
+        "observations": 24061,
+        "people": 1706,
+        "reading": "gone",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.004126326603475733,
+        "interval": [
+          -0.03493585104589596,
+          0.04083136218707906
+        ],
+        "margin": 0.05913486420671704,
+        "median": -0.04217452277754641,
+        "name": "fun above_decay 4 hours",
+        "observations": 24061,
+        "people": 1706,
+        "reading": "gone",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.004126326603475733,
+        "interval": [
+          -0.03493585104589596,
+          0.04083136218707906
+        ],
+        "margin": 0.047350360353662226,
+        "median": -0.02787364931277481,
+        "name": "fun above_decay 10 hours",
+        "observations": 24061,
+        "people": 1706,
+        "reading": "gone",
+        "unit": "people"
+      }
+    ],
+    "copies": 20,
+    "decision": "could not say",
+    "historical_reference": "Ryvkina (2023), openESM diary 0057, CC BY 4.0. Original clocks and per-item gaps.",
+    "limit": "Sadness was primary. Enthusiasm and fun are descriptive. Missing overnight ratings can select different nights.",
+    "method": "Used the morning reset for carry and ordinary decay for excess carry. Simulated each original decay time separately and refit each overnight comparison on its own observations. Each margin uses the 95th percentile of 20 absolute estimates.",
+    "unit": "UNUL-W9-INV4-0057-all-prompts"
+  }
+}

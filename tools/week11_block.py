@@ -140,7 +140,9 @@ def snapshot():
         if program.is_absolute() and program.is_relative_to(ROOT):
             i['command'][0]=program.relative_to(ROOT).as_posix()
         out=queue.gear.ROOT/i['unit']
-        report_unit='U11-replay' if i['unit']=='U11-replay-repair1' else i['unit']
+        report_unit=i['unit']
+        if report_unit.startswith('U'):
+            report_unit=report_unit.removesuffix('-repair1').removesuffix('-stream')
         report=ROOT/'docs/exchange/r48'/('W11-'+report_unit+'.md')
         i['expected_report']=report.relative_to(ROOT).as_posix()
         if report.is_file():
@@ -165,11 +167,37 @@ def snapshot():
         if marker.is_file() and filehash(marker)==filehash(done):
             closed=read(done)
             listed={i['unit']:i['state'] for i in plan['units'] if not i['filler']}
-            if closed.get('block')!=plan['block'] or closed.get('states')!=listed:
-                raise ValueError('Completed block states differ from the listed terminal receipts')
+            original=closed.get('states',{})
+            if closed.get('block')!=plan['block'] or original.keys()!=listed.keys():
+                raise ValueError('Completed block roster differs from the listed units')
+            for unit,state in listed.items():
+                if original[unit]==state:
+                    continue
+                # Retain the original marker. A successful job can be settled
+                # after its owner times out acquiring the shared ledger lock.
+                proof=folder/(unit+'.reconciled.json')
+                out=queue.gear.ROOT/unit
+                if (original[unit],state)!=('held','complete') or not proof.is_file():
+                    raise ValueError('Completed block states differ from the listed terminal receipts')
+                audit=read(proof)
+                terminal=read(out/'COMPLETE.json')
+                review=next(i['review_sha256'] for i in plan['units'] if i['unit']==unit)
+                if not (closed['at']<=audit['at']<=terminal['at'] and terminal['verified']
+                        and read(folder/(unit+'.hold.json'))['at']<=closed['at']
+                        and audit['log_sha256']==filehash(folder/(unit+'.log'))
+                        and audit['job_sha256']==filehash(out/'EXECUTE_JOB_USAGE.json')
+                        and audit['cost_sha256']==filehash(out/'COST.json')
+                        and audit['review_sha256']==review==terminal['review_sha256']
+                        and audit['result']==terminal['results']
+                        and all(filehash(out/k)==v for k,v in terminal['results'].items())):
+                    raise ValueError('Reconciliation proof differs from the completed job')
+                entry.setdefault('reconciled_after_close',{})[unit]=dict(
+                    state_at_close=original[unit],proof_sha256=filehash(proof),
+                    terminal_sha256=filehash(out/'COMPLETE.json'),at=terminal['at'])
             entry.update(completed_utc=closed['at'],block_done_sha256=filehash(marker))
             for i in plan['units']:
-                i['state_observed_at']=observed.isoformat() if i['filler'] else closed['at']
+                recovery=entry.get('reconciled_after_close',{}).get(i['unit'])
+                i['state_observed_at']=recovery['at'] if recovery else (observed.isoformat() if i['filler'] else closed['at'])
     data['blocks'][str(plan['block'])]=entry
     _,_,calls=queue.gear.balance()
     data.update(as_of=observed.isoformat(),charged_cpu_seconds_by_row=settlement,

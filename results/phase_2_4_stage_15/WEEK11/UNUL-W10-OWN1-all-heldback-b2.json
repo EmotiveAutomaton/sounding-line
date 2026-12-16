@@ -1,0 +1,59 @@
+{
+  "unit": "UNUL-W10-OWN1-all-heldback-b2",
+  "attempt": "UNUL-W10-OWN1-all-heldback-b2-stream",
+  "completed": "2026-12-16T09:31:12.175170+00:00",
+  "terminal_sha256": "cd44dfda55cc038df2159a7591797ea94ac5d788ab91ae3c9ffe640e4a6bbb58",
+  "cost_cpu_seconds": 154.375,
+  "superseded_review_sha256": "5004e7903fc11510c05400d8cafb26a8480e65f68b4e1f6c9d2ae69f4c17aa61",
+  "prior_pass": {
+    "unit": "UNUL-W10-OWN1-all-heldback-b2",
+    "attempt": "UNUL-W10-OWN1-all-heldback-b2",
+    "completed": "2026-12-16T09:18:44.462970+00:00",
+    "terminal_sha256": "abb72a50b634c87a963207b4a01aa7360c8da309a3f45342c512bfacc90dae4a",
+    "cost_cpu_seconds": 147.390625
+  },
+  "adapter_sha256": "37f7801bd9d7eb40398f7377bdaf50e4042947b767506ed56f2eda7f76b4c3c6",
+  "review_sha256": "60249227e80c30727d4ad9e11e2569791abcb8a35bff07062be1a2ed42366d25",
+  "started": "2026-12-16T09:28:28.512716+00:00",
+  "wall_minutes": 2.7277075666666666,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 20,
+        "estimate": 0.0036903265038529627,
+        "interval": [
+          0.0036120928299934432,
+          0.003764569325452822
+        ],
+        "margin": 8.664209812455643e-05,
+        "median": -8.240323611850129e-05,
+        "name": "held back, not later / own_over_crowd",
+        "observations": 11580288,
+        "people": 301689,
+        "reading": "kept",
+        "unit": "fingerprints"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.006914654081486314,
+        "interval": [
+          0.006836050899372843,
+          0.006989774244777994
+        ],
+        "margin": 8.031878753070839e-06,
+        "median": 4.7067676709829966e-07,
+        "name": "held back, not later / own_over_stranger",
+        "observations": 11580288,
+        "people": 301689,
+        "reading": "kept",
+        "unit": "fingerprints"
+      }
+    ],
+    "copies": 20,
+    "decision": "kept",
+    "historical_reference": "Awad et al., Moral Machine. Returning browser fingerprints, held back, not later.",
+    "limit": "The split is not in time. A fingerprint can represent more than one visitor. Associations between choices cannot establish prediction of later choices.",
+    "method": "Reconstructed the size of each original hashed split. Drew binomial counts under the four fixed crowd rates of the NONE simulation. Refit shrinkage and the two original loss differences in each world. Each margin uses the 95th percentile of 20 absolute estimates.",
+    "unit": "UNUL-W10-OWN1-all-heldback-b2-stream"
+  }
+}

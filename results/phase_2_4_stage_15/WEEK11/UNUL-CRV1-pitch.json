@@ -1,0 +1,50 @@
+{
+  "unit": "UNUL-CRV1-pitch",
+  "attempt": "UNUL-CRV1-pitch",
+  "completed": "2026-12-16T09:18:09.033368+00:00",
+  "terminal_sha256": "ca7e897d68f7c13929d505495792d8e2103453c405c35faf04af1ca7398c271e",
+  "cost_cpu_seconds": 116.328125,
+  "review_sha256": "1e365cbdb7b9641bfa1cbe65599244f86b8deecee7f3baccc8c2b72a2eb75d8a",
+  "started": "2026-12-16T09:15:14.637147+00:00",
+  "wall_minutes": 2.906603683333333,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 200,
+        "estimate": 3.553877607665244,
+        "interval": [
+          3.21189725267299,
+          3.9147701905426584
+        ],
+        "margin": 0.7021427310962134,
+        "median": 0.01993648573302161,
+        "name": "pitch_height in semitones",
+        "observations": 796,
+        "people": 398,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 200,
+        "estimate": 1.1262226769242814,
+        "interval": [
+          0.7763155935865624,
+          1.4879512781164002
+        ],
+        "margin": 0.48379242744195994,
+        "median": 0.018859297020375962,
+        "name": "pitch_spread in semitones",
+        "observations": 796,
+        "people": 398,
+        "reading": "kept",
+        "unit": "people"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "historical_reference": "Hilton, Moser and Mehr, recordings v1. Original paired speech clips.",
+    "limit": "The planned order coincides with the addressee. No independent adjustment for order is possible.",
+    "method": "Reconstructed pitch height and spread from the annotated clips. Dealt the two measures jointly across speaker and register positions, retaining a pair for each speaker. Margins use the 95th percentile of 200 absolute refits.",
+    "unit": "UNUL-CRV1-pitch"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "unit": "UNUL-S15-W6-WLG1-20261121",
+  "attempt": "UNUL-S15-W6-WLG1-20261121-stream",
+  "completed": "2026-12-16T09:19:36.331682+00:00",
+  "terminal_sha256": "c359f534486d262150acd1d97d4c55751207da922fb898ea257a99488ca6a487",
+  "cost_cpu_seconds": 19.140625,
+  "superseded_review_sha256": "7358764732c18549caedd4f07dc11442d856792b2e8ac1dd0b17681202f9b16a",
+  "review_sha256": "213006ad3066d1a4788dd1c7621bb16d0080e8093d70955ad8c1a40c636796dd",
+  "started": "2026-12-16T09:15:10.403299+00:00",
+  "wall_minutes": 4.432139716666667,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 2.256944444445137,
+        "interval": [
+          1.834254143645654,
+          3.1864406779655248
+        ],
+        "margin": 0.01868637771343911,
+        "median": 0.0,
+        "name": "Median pause ratio minus one",
+        "observations": 351106,
+        "people": 61,
+        "reading": "kept",
+        "unit": "people"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "historical_reference": "Lee, Liang and Yang (2022), CoAuthor. WLG1 single-character insertions.",
+    "limit": "The reference mixes writers with different typing speeds. Pauses cannot identify a mental operation.",
+    "method": "Dealt pause durations across the pooled writer positions, keeping the boundary counts for every writer. Refit the median of writer ratios 200 times and subtracted one from each ratio and both original endpoints. The margin is the 95th percentile of absolute departures from one.",
+    "unit": "UNUL-S15-W6-WLG1-20261121-stream"
+  }
+}

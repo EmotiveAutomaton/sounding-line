@@ -201,6 +201,17 @@ def render():
         looks[str(size)]=crossed
         lines[-2:-2]=[f'The first {size} historical controls '+('crossed' if crossed else 'did not cross')+
                      ' the threshold for moving the remaining controls ahead of unstarted rows. This check sets queue priority only.', '']
+    if active>=126:
+        lines[-2:-2]=['**Historical checks.** All 56 have passed qualification. The LB1 retry keeps the '
+                      'original sample and records missing intervals as inconclusive. WLG1 reads the same '
+                      'input in smaller pieces. In Block 125 the shared lock timed out after both workers '
+                      'exited successfully. We checked the source hashes, receipts, outputs and measured '
+                      'CPU charges before settling them. Nine other jobs reached the lock before reserving '
+                      'a slot. Block 126 retained their original reviews.','']
+    if active>=127:
+        lines[-2:-2]=['Block 127 retained the SET2 worker and repeated OWN1 with the visitor adapter '
+                      'included in its code hashes. Both OWN1 passes share the original allowance and '
+                      'count once. The ready list briefly reopened for the replay.','']
     if active>=119:
         lines[-2:-2]=['**Scheduling correction.** IN11 was ready at 04:28 UTC on December 16. '
                       'Block 119 opened at 08:42 UTC and IN11 reserved a slot at 08:43 UTC. '
@@ -240,7 +251,8 @@ def render():
     text='\n'.join(lines)
     q.RETURN.write_text(text,encoding='utf8',newline='\n')
     old.update(as_of=now.isoformat(),block=active,rows=g.ROW_LIMITS,host_gears={'workstation':2,'Spark':2},
-               settled_cpu_seconds=sum(snap['charged_cpu_seconds_by_row'].values()),ready_units=ready,
+               settled_cpu_seconds=sum(snap['charged_cpu_seconds_by_row'].values()),ready_attempts=ready,
+               ready_units=[u.removesuffix('-stream').removesuffix('-repair1') for u in ready],
                ready_state_since=since.isoformat(),roster_dry=not ready,roster_dry_at=None if ready else since.isoformat(),
                admission=dict(active_reservations=leases,limits=admission,resources={k:v for k,v in room.items() if 'GiB' in k}),
                idle_slot_hours=round((snap['nominal_slot_minutes_since_open']-snap['week11_slot_minutes_since_open'])/60,2),

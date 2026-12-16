@@ -1,0 +1,65 @@
+{
+  "unit": "UNUL-S15-W8-ACC1-R48",
+  "attempt": "UNUL-S15-W8-ACC1-R48",
+  "completed": "2026-12-16T09:22:55.682920+00:00",
+  "terminal_sha256": "37509a2530344abb7f76d4dd7090a1365215420eb4497bf22c8c5d027553f547",
+  "cost_cpu_seconds": 112.703125,
+  "review_sha256": "a8db2a3d47e4d80b26f9972352d7bfb5a543152eff19016d70836a957aee539c",
+  "started": "2026-12-16T09:20:56.734855+00:00",
+  "wall_minutes": 1.98246775,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 20,
+        "estimate": 0.003002205003775854,
+        "interval": [
+          0.0024881803331488037,
+          0.0035280029095219765
+        ],
+        "margin": 0.034654168391669835,
+        "median": 0.0043503597542791355,
+        "name": "common",
+        "observations": 152580,
+        "people": 12715,
+        "reading": "gone",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.002370360179439367,
+        "interval": [
+          0.001865870453115659,
+          0.0028902332111990776
+        ],
+        "margin": 0.034654168391669835,
+        "median": 0.0043503597542791355,
+        "name": "two_rates",
+        "observations": 152580,
+        "people": 12715,
+        "reading": "gone",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.002887018891619968,
+        "interval": [
+          0.002437246359717224,
+          0.0033441413254079485
+        ],
+        "margin": 0.034654168391669835,
+        "median": 0.0043503597542791355,
+        "name": "endpoint",
+        "observations": 139824,
+        "people": 11652,
+        "reading": "gone",
+        "unit": "people"
+      }
+    ],
+    "copies": 20,
+    "decision": "gone",
+    "historical_reference": "Rutledge et al., Great Brain Experiment. Held-out players and first-play ratings.",
+    "limit": "The A0 reference covers equal rates and no acceleration. It leaves other possible response mechanisms open.",
+    "method": "Used the registered A0 generator with zero acceleration and the 42,380 original first-play clocks. Re-estimated all three acceleration fits in each simulated population. Each margin uses the 95th percentile of 20 absolute estimates.",
+    "unit": "UNUL-S15-W8-ACC1-R48"
+  }
+}

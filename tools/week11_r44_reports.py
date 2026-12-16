@@ -96,9 +96,27 @@ def release(u):
     if t['unit']!=attempt or t['review_sha256']!=h or filehash(d/'LOCAL_REVIEW.json')!=h:
         raise ValueError('Review mismatch '+u)
     if attempt.endswith('-stream'):
-        if (r.RAW/u/'RESERVATION.json').exists():
+        earlier=r.STATE/'reviews'/(u+'.json')
+        rec['superseded_review_sha256']=filehash(earlier)
+        if u=='UNUL-W10-OWN1-all-heldback-b2':
+            prior,first=r.proof(u)
+            before,after=read(earlier),read(d/'LOCAL_REVIEW.json')
+            adapter=ROOT/'runners/drive/cards/week11_r44_visitor_nulls.py'
+            if (str(adapter) in before['pins'] or after['pins'].get(str(adapter))!=filehash(adapter)
+                    or not before['pins'].items()<=after['pins'].items()
+                    or filehash(prior/'LOCAL_REVIEW.json')!=filehash(earlier)
+                    or read(prior/'COMPLETE.json')['review_sha256']!=filehash(earlier)
+                    or first['cost_cpu_seconds']+after['cap']>before['cap']):
+                raise ValueError('Visitor replay review differs')
+            original=read(prior/'execute_SUMMARY.json')
+            replay=read(d/'execute_SUMMARY.json')
+            if (original['unit']!=u or replay['unit']!=attempt or
+                    any(original[k]!=replay[k] for k in ('cells','copies','decision','method','limit','historical_reference'))):
+                raise ValueError('Visitor replay differs from first pass')
+            rec['prior_pass']=first
+            rec['adapter_sha256']=filehash(adapter)
+        elif (r.RAW/u/'RESERVATION.json').exists():
             raise ValueError('Unexpected prior launch')
-        rec['superseded_review_sha256']=filehash(r.STATE/'reviews'/(u+'.json'))
     elif u!=attempt:
         failed=r.RAW/u
         cost=read(failed/'COST.json')
@@ -154,11 +172,15 @@ def release(u):
                 if cell.get('median') is not None:
                     rows.append(r.field(label+'signed null median',cell['median'],count,kind='control',unit=unit))
             if 'defined' in cell:
-                rows.append(r.field(label+'defined refits',cell['defined'],a['copies'],kind='control',unit='deals'))
+                trials=cell.get('copies',a['copies'])
+                rows.append(r.field(label+'defined refits',cell['defined'],trials,kind='control',
+                                    unit='worlds' if trials==20 else 'deals'))
         if 'reason' in a:
             basis=a['reason']
         if attempt.endswith('-repair1'):
             basis+=' A previous attempt stopped during validation. Its CPU charge is included in the ledger.'
+        if 'prior_pass' in rec:
+            method+=' The first review omitted the visitor adapter hash. The repeated run included it and reproduced every control and contrast. Both passes count as one check.'
         if not rows:
             rows=[r.field('Eligible historical contrasts',0,1,kind='control',unit='checks')]
     elif u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):
@@ -620,7 +642,7 @@ def release(u):
 
 def build():
     for d in sorted(r.RAW.glob('U*')):
-        if (d/'COMPLETE.json').is_file():
+        if (d/'COMPLETE.json').is_file() and not (r.STATE/'reviews'/(d.name+'-stream.json')).exists():
             release(d.name)
     rr.build()
     rr.build(check=True)

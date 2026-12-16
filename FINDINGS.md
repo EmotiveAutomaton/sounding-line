@@ -98583,6 +98583,30 @@ Can the first experiment replay and the others begin?
 
 No Experiment 2 or 3 stimulus figures in the checked holdings. cells / all / correlations / H = 0.9661. Experiment 1 fixes its stimulus set, judgment points and at most one subgoal. Scatter plots alone do not recover paths. [Method and released figures](docs/exchange/r48/W11-UBST-bind.md).
 
+### S15-W11-UNUL-CRV1-pitch
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Reconstructed pitch height and spread from the annotated clips. Dealt the two measures jointly across speaker and register positions, retaining a pair for each speaker. Margins use the 95th percentile of 200 absolute refits.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. pitch_height in semitones / kept = 3.553877607665244 [3.21189725267299, 3.9147701905426584]. The planned order coincides with the addressee. No independent adjustment for order is possible. [Method and released figures](docs/exchange/r48/W11-UNUL-CRV1-pitch.md).
+
+### S15-W11-UNUL-CRV1-timing
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Averaged each register over paired visits for each parent. Dealt these means across parent and register positions. Refit the equally weighted infant-directed minus adult-directed contrast. Margins use the 95th percentile of 200 absolute refits.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. vowel_ms / kept = 22.950552400562515 [19.931953453682517, 25.906362544961514]. Registers were recorded in separate blocks. Timing may also reflect block order or familiarity. [Method and released figures](docs/exchange/r48/W11-UNUL-CRV1-timing.md).
+
+### S15-W11-UNUL-GAT1
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the registered coefficients on the same encounters and reassigned decisions across all eligible dates across raters. Each refit recomputes any decision-based controls. Rater and partner intervals, when present, are assessed separately. Margins use the 95th percentile of 200 absolute refits.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. Rating product / could not say = 0.10468365596897038 [0.03676646579345077, 0.17231222580033279]. The control mixes raters with different willingness to meet again. It cannot establish why people chose a date. [Method and released figures](docs/exchange/r48/W11-UNUL-GAT1.md).
+
 ### S15-W11-UNUL-S15-W6-KP1-COMPLETE-20261121
 
 Does the original interval clear its source-sized chance margin?
@@ -98590,6 +98614,14 @@ Does the original interval clear its source-sized chance margin?
 **Method.** Reassigned residual pauses across all eligible word positions across writers. Refit the original within-writer model with its covariates 200 times. The margin is the 95th percentile of absolute slopes.
 
 Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. Continuation slope / could not say = 0.025457522444123793 [0.008699129455190045, 0.03857928078005296]. The control breaks the alignment of pauses and words. It cannot distinguish attention from typing difficulty. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-KP1-COMPLETE-20261121.md).
+
+### S15-W11-UNUL-S15-W6-LB1-0060-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. A previous attempt stopped during validation. Its CPU charge is included in the ledger. row/11 curious minus content on intellect / kept = 0.19078035177070005 [0.12829325865215813, 0.25639609062359037]. Shared prompts may affect both ratings. A missing original interval or fewer than 200 defined refits leaves that contrast inconclusive. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LB1-0060-20261120.md).
 
 ### S15-W11-UNUL-S15-W6-LB2-0042-20261120
 
@@ -98679,6 +98711,14 @@ Does the original interval clear its source-sized chance margin?
 
 Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. odd_even admired_proud / could not say = 0.13375213460069105 [0.07781184204518436, 0.18326317655102659]. The comparison covers pairs with estimable slopes in both halves. Reporting style may persist across halves. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-PST-0056-MORE-20261121.md).
 
+### S15-W11-UNUL-S15-W6-WLG1-20261121
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Dealt pause durations across the pooled writer positions, keeping the boundary counts for every writer. Refit the median of writer ratios 200 times and subtracted one from each ratio and both original endpoints. The margin is the 95th percentile of absolute departures from one.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. Median pause ratio minus one / kept = 2.256944444445137 [1.834254143645654, 3.1864406779655248]. The reference mixes writers with different typing speeds. Pauses cannot identify a mental operation. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-WLG1-20261121.md).
+
 ### S15-W11-UNUL-S15-W7-ATL-DIARIES
 
 Does the original interval clear its source-sized chance margin?
@@ -98694,6 +98734,30 @@ Does the original interval clear its source-sized chance margin?
 **Method.** Reconciled all four archived fractions and thresholds against the independent replay. The original operator reassigned the context across the held-out events 200 times. Explained fractions are nonnegative, so the archived 95th percentile is the absolute margin.
 
 The historical table gives points and margins only. The interval rule cannot classify these points. Timing fact 1 / could not say = 0.015496679606660367. Later intervals describe session-adjusted fractions. Applying them to the unadjusted historical fractions would change the quantity. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT.md).
+
+### S15-W11-UNUL-S15-W8-ACC1-R48
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Used the registered A0 generator with zero acceleration and the 42,380 original first-play clocks. Re-estimated all three acceleration fits in each simulated population. Each margin uses the 95th percentile of 20 absolute estimates.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. common / gone = 0.003002205003775854 [0.0024881803331488037, 0.0035280029095219765]. The A0 reference covers equal rates and no acceleration. It leaves other possible response mechanisms open. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W8-ACC1-R48.md).
+
+### S15-W11-UNUL-S15-W8-ADP1-R48
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Reused the first 20 authenticated A0 simulations in generation order. The source clocks and fading rates under gains and losses match by design in the generator. Used both original fitted rate differences in each simulated population. Each margin uses the 95th percentile of 20 absolute estimates.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. all_players / kept = 0.19999999999999996 [0.19999999999999996, 0.24999999999999994]. The A0 reference covers equal rates and no acceleration. It leaves other possible response mechanisms open. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W8-ADP1-R48.md).
+
+### S15-W11-UNUL-S15-W8-GAT3-DN
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the registered coefficients on the same encounters and reassigned decisions across all eligible dates across raters. Each refit recomputes any decision-based controls. Rater and partner intervals, when present, are assessed separately. Margins use the 95th percentile of 200 absolute refits.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. B rater amb / could not say = 0.026042593067686946 [0.00754598627662249, 0.04477964521491773]. The control mixes raters with different willingness to meet again. It cannot establish why people chose a date. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W8-GAT3-DN.md).
 
 ### S15-W11-UNUL-SL-B2
 
@@ -98926,4 +98990,36 @@ Does the original interval clear the chance margin?
 **Method.** Reproduced the original gain in half-Brier loss across 16855 decisions. Reassigned the observed action across records, keeping the two predictions for each record together. Used the 95th percentile of 200 absolute gains, seed zero.
 
 The original interval was compared with both signed boundaries. Historical estimate = 0.016947817788086152 [0.008204475937649072, 0.025631223809021948]. Reassigning recorded actions also breaks session and position effects. This checks the original frozen forecasts only. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-V2.md).
+
+### S15-W11-UNUL-W10-OWN1-all-heldback-b2
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Reconstructed the size of each original hashed split. Drew binomial counts under the four fixed crowd rates of the NONE simulation. Refit shrinkage and the two original loss differences in each world. Each margin uses the 95th percentile of 20 absolute estimates. The first review omitted the visitor adapter hash. The repeated run included it and reproduced every control and contrast. Both passes count as one check.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. held back, not later / own_over_crowd / kept = 0.0036903265038529627 [0.0036120928299934432, 0.003764569325452822]. The split is not in time. A fingerprint can represent more than one visitor. Associations between choices cannot establish prediction of later choices. [Method and released figures](docs/exchange/r48/W11-UNUL-W10-OWN1-all-heldback-b2.md).
+
+### S15-W11-UNUL-W9-BND1-dating
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the registered coefficients on the same encounters and reassigned decisions across all eligible dates across raters. Each refit recomputes any decision-based controls. Rater and partner intervals, when present, are assessed separately. Margins use the 95th percentile of 200 absolute refits.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. c_int rater / could not say = 0.033869824024541965 [0.012590385323318142, 0.05663635304931147]. The control mixes raters with different willingness to meet again. It cannot establish why people chose a date. [Method and released figures](docs/exchange/r48/W11-UNUL-W9-BND1-dating.md).
+
+### S15-W11-UNUL-W9-INV4-0057-all-prompts
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Used the morning reset for carry and ordinary decay for excess carry. Simulated each original decay time separately and refit each overnight comparison on its own observations. Each margin uses the 95th percentile of 20 absolute estimates.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. int_sad carries 4 hours / kept = 0.11617049802152471 [0.07230263563513199, 0.1564201184345197]. Sadness was primary. Enthusiasm and fun are descriptive. Missing overnight ratings can select different nights. [Method and released figures](docs/exchange/r48/W11-UNUL-W9-INV4-0057-all-prompts.md).
+
+### S15-W11-UNUL-W9-SPD1-keyed
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the registered coefficients on the same encounters and reassigned decisions across all eligible dates across raters. Each refit recomputes any decision-based controls. Rater and partner intervals, when present, are assessed separately. Margins use the 95th percentile of 200 absolute refits.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. attr / kept = 0.1837011455074152 [0.170130868234615, 0.19565144951446034]. The control mixes raters with different willingness to meet again. It cannot establish why people chose a date. [Method and released figures](docs/exchange/r48/W11-UNUL-W9-SPD1-keyed.md).
 <!-- End Round 42 released units -->

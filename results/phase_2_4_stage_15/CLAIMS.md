@@ -3203,7 +3203,11 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U31-year-2021](../../docs/exchange/r48/W11-U31-year-2021.md) | year description |
 | [S15-W11-U32-bind](../../docs/exchange/r48/W11-U32-bind.md) | source check |
 | [S15-W11-UBST-bind](../../docs/exchange/r48/W11-UBST-bind.md) | source check |
+| [S15-W11-UNUL-CRV1-pitch](../../docs/exchange/r48/W11-UNUL-CRV1-pitch.md) | kept |
+| [S15-W11-UNUL-CRV1-timing](../../docs/exchange/r48/W11-UNUL-CRV1-timing.md) | kept |
+| [S15-W11-UNUL-GAT1](../../docs/exchange/r48/W11-UNUL-GAT1.md) | could not say |
 | [S15-W11-UNUL-S15-W6-KP1-COMPLETE-20261121](../../docs/exchange/r48/W11-UNUL-S15-W6-KP1-COMPLETE-20261121.md) | could not say |
+| [S15-W11-UNUL-S15-W6-LB1-0060-20261120](../../docs/exchange/r48/W11-UNUL-S15-W6-LB1-0060-20261120.md) | could not say |
 | [S15-W11-UNUL-S15-W6-LB2-0042-20261120](../../docs/exchange/r48/W11-UNUL-S15-W6-LB2-0042-20261120.md) | could not say |
 | [S15-W11-UNUL-S15-W6-LB2-0043-20261120](../../docs/exchange/r48/W11-UNUL-S15-W6-LB2-0043-20261120.md) | could not say |
 | [S15-W11-UNUL-S15-W6-LB3-0072-20261120](../../docs/exchange/r48/W11-UNUL-S15-W6-LB3-0072-20261120.md) | could not say |
@@ -3215,8 +3219,12 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-UNUL-S15-W6-PRD1-20261121](../../docs/exchange/r48/W11-UNUL-S15-W6-PRD1-20261121.md) | kept |
 | [S15-W11-UNUL-S15-W6-PSD1-20261122](../../docs/exchange/r48/W11-UNUL-S15-W6-PSD1-20261122.md) | could not say |
 | [S15-W11-UNUL-S15-W6-PST-0056-MORE-20261121](../../docs/exchange/r48/W11-UNUL-S15-W6-PST-0056-MORE-20261121.md) | could not say |
+| [S15-W11-UNUL-S15-W6-WLG1-20261121](../../docs/exchange/r48/W11-UNUL-S15-W6-WLG1-20261121.md) | kept |
 | [S15-W11-UNUL-S15-W7-ATL-DIARIES](../../docs/exchange/r48/W11-UNUL-S15-W7-ATL-DIARIES.md) | kept |
 | [S15-W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT](../../docs/exchange/r48/W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT.md) | could not say |
+| [S15-W11-UNUL-S15-W8-ACC1-R48](../../docs/exchange/r48/W11-UNUL-S15-W8-ACC1-R48.md) | gone |
+| [S15-W11-UNUL-S15-W8-ADP1-R48](../../docs/exchange/r48/W11-UNUL-S15-W8-ADP1-R48.md) | kept |
+| [S15-W11-UNUL-S15-W8-GAT3-DN](../../docs/exchange/r48/W11-UNUL-S15-W8-GAT3-DN.md) | could not say |
 | [S15-W11-UNUL-SL-B2](../../docs/exchange/r48/W11-UNUL-SL-B2.md) | could not say |
 | [S15-W11-UNUL-SL-CA5r](../../docs/exchange/r48/W11-UNUL-SL-CA5r.md) | kept |
 | [S15-W11-UNUL-SL-D11](../../docs/exchange/r48/W11-UNUL-SL-D11.md) | could not say |
@@ -3246,4 +3254,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-UNUL-SL-TR1](../../docs/exchange/r48/W11-UNUL-SL-TR1.md) | kept |
 | [S15-W11-UNUL-SL-TR1-carry](../../docs/exchange/r48/W11-UNUL-SL-TR1-carry.md) | kept |
 | [S15-W11-UNUL-SL-V2](../../docs/exchange/r48/W11-UNUL-SL-V2.md) | could not say |
+| [S15-W11-UNUL-W10-OWN1-all-heldback-b2](../../docs/exchange/r48/W11-UNUL-W10-OWN1-all-heldback-b2.md) | kept |
+| [S15-W11-UNUL-W9-BND1-dating](../../docs/exchange/r48/W11-UNUL-W9-BND1-dating.md) | could not say |
+| [S15-W11-UNUL-W9-INV4-0057-all-prompts](../../docs/exchange/r48/W11-UNUL-W9-INV4-0057-all-prompts.md) | could not say |
+| [S15-W11-UNUL-W9-SPD1-keyed](../../docs/exchange/r48/W11-UNUL-W9-SPD1-keyed.md) | kept |
 <!-- End Round 42 released units -->

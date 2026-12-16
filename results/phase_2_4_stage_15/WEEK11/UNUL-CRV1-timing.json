@@ -1,0 +1,50 @@
+{
+  "unit": "UNUL-CRV1-timing",
+  "attempt": "UNUL-CRV1-timing",
+  "completed": "2026-12-16T09:20:59.203442+00:00",
+  "terminal_sha256": "799d20ad736101e12f4aee3279f85ed59c2c431ea1669fb13fde100c3b3d239d",
+  "cost_cpu_seconds": 2.59375,
+  "review_sha256": "1fef78d8bfad18e7415e62c4f20a16699aa04172b7e588094e96010e2c53ca3d",
+  "started": "2026-12-16T09:20:52.265678+00:00",
+  "wall_minutes": 0.1156294,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 200,
+        "estimate": 22.950552400562515,
+        "interval": [
+          19.931953453682517,
+          25.906362544961514
+        ],
+        "margin": 5.10389574632794,
+        "median": -0.00942154224415704,
+        "name": "vowel_ms",
+        "observations": 314,
+        "people": 124,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 200,
+        "estimate": -0.40801318726080504,
+        "interval": [
+          -0.48925385005368827,
+          -0.32636061911962866
+        ],
+        "margin": 0.11788695129748886,
+        "median": 0.0015572244028099114,
+        "name": "syllables_per_phonation_second",
+        "observations": 314,
+        "people": 124,
+        "reading": "kept",
+        "unit": "people"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "historical_reference": "Rosslund et al. (2024), original vowel and phrase tables. Counts refer to parents and paired visits.",
+    "limit": "Registers were recorded in separate blocks. Timing may also reflect block order or familiarity.",
+    "method": "Averaged each register over paired visits for each parent. Dealt these means across parent and register positions. Refit the equally weighted infant-directed minus adult-directed contrast. Margins use the 95th percentile of 200 absolute refits.",
+    "unit": "UNUL-CRV1-timing"
+  }
+}

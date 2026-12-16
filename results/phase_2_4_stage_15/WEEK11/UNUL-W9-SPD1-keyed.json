@@ -1,0 +1,65 @@
+{
+  "unit": "UNUL-W9-SPD1-keyed",
+  "attempt": "UNUL-W9-SPD1-keyed",
+  "completed": "2026-12-16T09:21:30.714474+00:00",
+  "terminal_sha256": "90f884417d48b5c7c8dbd4c4390eaa32521ed3c133bf47b85bb481238e89429c",
+  "cost_cpu_seconds": 2.078125,
+  "review_sha256": "8b4ea1483819f506ccb1e7f34babafc5c38a6e4eb6f462174fc03626b1923679",
+  "started": "2026-12-16T09:21:23.802262+00:00",
+  "wall_minutes": 0.11520353333333334,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 200,
+        "estimate": 0.1837011455074152,
+        "interval": [
+          0.170130868234615,
+          0.19565144951446034
+        ],
+        "margin": 0.014249003887605782,
+        "median": -0.0006185855989025794,
+        "name": "attr",
+        "observations": 7188,
+        "people": 534,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.11840895013657976,
+        "interval": [
+          0.106452892777124,
+          0.13023839474837084
+        ],
+        "margin": 0.013486651062891954,
+        "median": 0.001621116513369208,
+        "name": "shar",
+        "observations": 7188,
+        "people": 534,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.06529219537083544,
+        "interval": [
+          0.044699711902021405,
+          0.08476935883505991
+        ],
+        "margin": 0.022428122436707096,
+        "median": -0.0009055392467843628,
+        "name": "attr minus shar",
+        "observations": 7188,
+        "people": 534,
+        "reading": "kept",
+        "unit": "people"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "historical_reference": "Fisman et al., Columbia Speed Dating Experiment. Original keyed encounters.",
+    "limit": "The control mixes raters with different willingness to meet again. It cannot establish why people chose a date.",
+    "method": "Replayed the registered coefficients on the same encounters and reassigned decisions across all eligible dates across raters. Each refit recomputes any decision-based controls. Rater and partner intervals, when present, are assessed separately. Margins use the 95th percentile of 200 absolute refits.",
+    "unit": "UNUL-W9-SPD1-keyed"
+  }
+}

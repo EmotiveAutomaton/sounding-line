@@ -1,0 +1,35 @@
+{
+  "unit": "UNUL-GAT1",
+  "attempt": "UNUL-GAT1",
+  "completed": "2026-12-16T09:20:54.516396+00:00",
+  "terminal_sha256": "39278850abe1359c9ddf8bd2de48ddaf782edd9ef6274a63a8022a4fb35c6199",
+  "cost_cpu_seconds": 2.25,
+  "review_sha256": "d89c31c3b08e30e04bc28ae1a8858362cf126896ec4f0b3c754ea22f36e1416e",
+  "started": "2026-12-16T09:20:47.825412+00:00",
+  "wall_minutes": 0.1115164,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 200,
+        "estimate": 0.10468365596897038,
+        "interval": [
+          0.03676646579345077,
+          0.17231222580033279
+        ],
+        "margin": 0.03874924766632699,
+        "median": -0.0009518088321542157,
+        "name": "Rating product",
+        "observations": 6999,
+        "people": 529,
+        "reading": "could not say",
+        "unit": "people"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "historical_reference": "Fisman et al., Columbia Speed Dating Experiment. Original keyed encounters.",
+    "limit": "The control mixes raters with different willingness to meet again. It cannot establish why people chose a date.",
+    "method": "Replayed the registered coefficients on the same encounters and reassigned decisions across all eligible dates across raters. Each refit recomputes any decision-based controls. Rater and partner intervals, when present, are assessed separately. Margins use the 95th percentile of 200 absolute refits.",
+    "unit": "UNUL-GAT1"
+  }
+}

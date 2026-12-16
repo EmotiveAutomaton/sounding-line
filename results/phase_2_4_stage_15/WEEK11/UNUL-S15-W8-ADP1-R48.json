@@ -1,0 +1,50 @@
+{
+  "unit": "UNUL-S15-W8-ADP1-R48",
+  "attempt": "UNUL-S15-W8-ADP1-R48",
+  "completed": "2026-12-16T09:21:07.840942+00:00",
+  "terminal_sha256": "fb2ed842379f2223a10c7b311e7c31374afcf4bf50553141dc3792d881f3897f",
+  "cost_cpu_seconds": 1.90625,
+  "review_sha256": "592329074a7ae95c0134db79e2bb4773151ad3e8ce94f57c20d7168d68e2e7f0",
+  "started": "2026-12-16T09:21:01.181632+00:00",
+  "wall_minutes": 0.11098849999999999,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 20,
+        "estimate": 0.19999999999999996,
+        "interval": [
+          0.19999999999999996,
+          0.24999999999999994
+        ],
+        "margin": 0.0,
+        "median": 0.0,
+        "name": "all_players",
+        "observations": 152580,
+        "people": 12715,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.19999999999999996,
+        "interval": [
+          0.1499999999999999,
+          0.24999999999999994
+        ],
+        "margin": 0.0,
+        "median": 0.0,
+        "name": "endpoint_sensitivity",
+        "observations": 139824,
+        "people": 11652,
+        "reading": "kept",
+        "unit": "people"
+      }
+    ],
+    "copies": 20,
+    "decision": "kept",
+    "historical_reference": "Rutledge et al., Great Brain Experiment. Held-out players and first-play ratings.",
+    "limit": "The A0 reference covers equal rates and no acceleration. It leaves other possible response mechanisms open.",
+    "method": "Reused the first 20 authenticated A0 simulations in generation order. The source clocks and fading rates under gains and losses match by design in the generator. Used both original fitted rate differences in each simulated population. Each margin uses the 95th percentile of 20 absolute estimates.",
+    "unit": "UNUL-S15-W8-ADP1-R48"
+  }
+}

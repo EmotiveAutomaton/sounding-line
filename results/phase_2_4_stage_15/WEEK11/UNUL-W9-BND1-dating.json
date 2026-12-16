@@ -1,0 +1,200 @@
+{
+  "unit": "UNUL-W9-BND1-dating",
+  "attempt": "UNUL-W9-BND1-dating",
+  "completed": "2026-12-16T09:21:16.966156+00:00",
+  "terminal_sha256": "d4151c3445ad7f37391e83e3a0bd81843743f2b31739704fe649a42ec99dedec",
+  "cost_cpu_seconds": 2.265625,
+  "review_sha256": "70fc25bab4d34d9e98924442313ae22f418ef929ba00d307196eb4899071529e",
+  "started": "2026-12-16T09:21:10.141188+00:00",
+  "wall_minutes": 0.11374946666666667,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 200,
+        "estimate": 0.033869824024541965,
+        "interval": [
+          0.012590385323318142,
+          0.05663635304931147
+        ],
+        "margin": 0.024539611801341454,
+        "median": -0.00036534431289918175,
+        "name": "c_int rater",
+        "observations": 8263,
+        "people": 542,
+        "reading": "could not say",
+        "unit": "raters"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.1419421402694802,
+        "interval": [
+          0.13120787105140824,
+          0.15239340734569717
+        ],
+        "margin": 0.011035764088214507,
+        "median": -7.199043399486241e-05,
+        "name": "c_attr rater",
+        "observations": 8263,
+        "people": 542,
+        "reading": "kept",
+        "unit": "raters"
+      },
+      {
+        "defined": 200,
+        "estimate": -0.016767675510414904,
+        "interval": [
+          -0.03473458903298617,
+          0.0027064316860895927
+        ],
+        "margin": 0.0218301829424664,
+        "median": 0.00040517296028349934,
+        "name": "dist rater",
+        "observations": 8263,
+        "people": 542,
+        "reading": "could not say",
+        "unit": "raters"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.004507856308850025,
+        "interval": [
+          -0.019226170871562833,
+          0.027717161619773268
+        ],
+        "margin": 0.028008496715330546,
+        "median": 0.0004444649551648173,
+        "name": "above rater",
+        "observations": 8263,
+        "people": 542,
+        "reading": "gone",
+        "unit": "raters"
+      },
+      {
+        "defined": 200,
+        "estimate": -0.03518997049623924,
+        "interval": [
+          -0.05444174443928532,
+          -0.01576073650000723
+        ],
+        "margin": 0.025408821613736504,
+        "median": -0.0014278642004128073,
+        "name": "below rater",
+        "observations": 8263,
+        "people": 542,
+        "reading": "could not say",
+        "unit": "raters"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.027266136618550558,
+        "interval": [
+          0.007764921754619635,
+          0.046292990133444734
+        ],
+        "margin": 0.02539654381150276,
+        "median": 0.0017856572151808269,
+        "name": "amb_linear rater",
+        "observations": 8263,
+        "people": 542,
+        "reading": "could not say",
+        "unit": "raters"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.033869824024541965,
+        "interval": [
+          0.010376949939780363,
+          0.05831024812306826
+        ],
+        "margin": 0.024539611801341454,
+        "median": -0.00036534431289918175,
+        "name": "c_int partner",
+        "observations": 8263,
+        "people": 551,
+        "reading": "could not say",
+        "unit": "partners"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.1419421402694802,
+        "interval": [
+          0.13035477657619784,
+          0.15306124947924424
+        ],
+        "margin": 0.011035764088214507,
+        "median": -7.199043399486241e-05,
+        "name": "c_attr partner",
+        "observations": 8263,
+        "people": 551,
+        "reading": "kept",
+        "unit": "partners"
+      },
+      {
+        "defined": 200,
+        "estimate": -0.016767675510414904,
+        "interval": [
+          -0.03562033573787816,
+          0.001097272754051029
+        ],
+        "margin": 0.0218301829424664,
+        "median": 0.00040517296028349934,
+        "name": "dist partner",
+        "observations": 8263,
+        "people": 551,
+        "reading": "could not say",
+        "unit": "partners"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.004507856308850025,
+        "interval": [
+          -0.020330397225942945,
+          0.030072385681907565
+        ],
+        "margin": 0.028008496715330546,
+        "median": 0.0004444649551648173,
+        "name": "above partner",
+        "observations": 8263,
+        "people": 551,
+        "reading": "could not say",
+        "unit": "partners"
+      },
+      {
+        "defined": 200,
+        "estimate": -0.03518997049623924,
+        "interval": [
+          -0.05756898570985007,
+          -0.011660353601133364
+        ],
+        "margin": 0.025408821613736504,
+        "median": -0.0014278642004128073,
+        "name": "below partner",
+        "observations": 8263,
+        "people": 551,
+        "reading": "could not say",
+        "unit": "partners"
+      },
+      {
+        "defined": 200,
+        "estimate": 0.027266136618550558,
+        "interval": [
+          0.0036573914169283463,
+          0.0503474390982048
+        ],
+        "margin": 0.02539654381150276,
+        "median": 0.0017856572151808269,
+        "name": "amb_linear partner",
+        "observations": 8263,
+        "people": 551,
+        "reading": "could not say",
+        "unit": "partners"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "historical_reference": "Fisman et al., Columbia Speed Dating Experiment. Original keyed encounters.",
+    "limit": "The control mixes raters with different willingness to meet again. It cannot establish why people chose a date.",
+    "method": "Replayed the registered coefficients on the same encounters and reassigned decisions across all eligible dates across raters. Each refit recomputes any decision-based controls. Rater and partner intervals, when present, are assessed separately. Margins use the 95th percentile of 200 absolute refits.",
+    "unit": "UNUL-W9-BND1-dating"
+  }
+}
