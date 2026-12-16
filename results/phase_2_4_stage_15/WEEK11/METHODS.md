@@ -50,6 +50,14 @@ Form consecutive pairs within each person and day before removing any missing ra
 
 [Report and table](../../../docs/exchange/r48/W11-AQ2-bind.md) · [Dated return](AQ2-bind.json)
 
+### S15-W11-AQ3-bind
+
+How many equally happy episode pairs have readable neighboring activities? Companions were known for both following activities in 1,140 pairs from 1,028 people and for both preceding activities in 1,026 pairs from 930 people. Both forms can run.
+
+Within a person and year, join only the immediately adjacent activity numbers. Match two episodes when happiness is equal and sadness and stress move in opposite directions. Keep conflicting and missing companions unknown. The source clock is TUSTARTTIM. The family rows count available neighbors in each two-digit activity family. Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.
+
+[Report and table](../../../docs/exchange/r48/W11-AQ3-bind.md) · [Dated return](AQ3-bind.json)
+
 ### S15-W11-CAL4-ANG1-0056
 
 Can the diary separate stable anger differences from setting-specific differences? At an even split, each direction passed in at most one of twenty worlds. The setting bound direction recovered 12 of 20 worlds at share 0.6. The person bound direction recovered 0 of 20 worlds at share 0.4.

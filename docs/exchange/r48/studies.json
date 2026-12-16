@@ -16834,5 +16834,28 @@
     "withheld": "Only aggregate evidence is released. Individual records stay private.",
     "headline": "anger / criticised less ignored / ordered / forward less mirror",
     "status": "aggregate report"
+  },
+  "W11-AQ3-bind": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/AQ3-bind.json",
+    "short": "How many equally happy episode pairs have readable neighboring activities?",
+    "class": "P",
+    "question": "How many equally happy episode pairs have readable neighboring activities?",
+    "prediction": "The matched comparison requires at least 500 pairs with known companions on the following activities. The adjusted fit requires the activity codes, companions and clock.",
+    "sample": "121,644 episodes from 41,295 people gave 1,463 pairs from 1,296 people before checking companions.",
+    "source": "American Time Use Survey, Well-Being Module and Basic Activity and Who files, 2010, 2012, 2013 and 2021.",
+    "method": "Within a person and year, join only the immediately adjacent activity numbers. Match two episodes when happiness is equal and sadness and stress move in opposite directions. Keep conflicting and missing companions unknown. The source clock is TUSTARTTIM. The family rows count available neighbors in each two-digit activity family.",
+    "basis": "Companions were known for both following activities in 1,140 pairs from 1,028 people and for both preceding activities in 1,026 pairs from 930 people. Both forms can run.",
+    "limit": "Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.",
+    "verdict": "descriptive",
+    "reader_block": [
+      "121,644 episodes from 41,295 people gave 1,463 pairs from 1,296 people before checking companions.",
+      "Companions were known for both following activities in 1,140 pairs from 1,028 people and for both preceding activities in 1,026 pairs from 930 people. Both forms can run.",
+      "This step counts usable pairs. It makes no comparison of what people chose.",
+      "Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted."
+    ],
+    "withheld": "Only aggregate evidence is released. Individual records stay private.",
+    "headline": "Next / readable matched pairs",
+    "status": "aggregate report"
   }
 }

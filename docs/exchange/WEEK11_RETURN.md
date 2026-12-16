@@ -2,19 +2,19 @@ The ready list has been empty since 2026-12-16 10:57 UTC.
 
 # Week 11 · Round 44 · Block 132
 
-Measured 2026-12-16 11:02 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 11:05 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 
 ## December 16 · Next interactions and activities
 
-Interrupt package · 1/6 verified (16.7%). 5 finished locally. Exploratory follow-ups count separately.
+Interrupt package · 2/6 verified (33.3%). 5 finished locally. Exploratory follow-ups count separately.
 
 The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and AQ3 as the report IDs. The existing U28 diary and U31 time-use queues meter them separately under the Week 11 ceiling. The [handoff](../design/stage-15/week11/THEORY_HANDOFF_2026-12-16_ADDENDUM.md) assigns the simulation to a different project.
 
 | Unit | State | Report or owner |
 |---|---|---|
 | AQ2-bind | landed | [Verified report](r48/W11-AQ2-bind.md) |
-| AQ2-all | blocked | Sounding Line · finished locally, publication check pending |
+| AQ2-all | landed | [Verified report](r48/W11-AQ2-all.md) |
 | AQ3-bind | blocked | Sounding Line · finished locally, publication check pending |
 | AQ2-clean | blocked | Sounding Line · finished locally, publication check pending |
 | AQ2-other | blocked | Sounding Line · finished locally, publication check pending |
@@ -33,6 +33,13 @@ Anger, criticism minus being ignored, forward less reverse. Ordered -0.1299 [-0.
 Exclusion, criticism minus being ignored, forward less reverse. Ordered 0.0069 [-0.1464, 0.1159]. Linear 0.0143 [-0.0162, 0.0407].
 The registered reading was “neither”.
 Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.
+
+### [W11-AQ3-bind](r48/W11-AQ3-bind.md)
+
+121,644 episodes from 41,295 people gave 1,463 pairs from 1,296 people before checking companions.
+Companions were known for both following activities in 1,140 pairs from 1,028 people and for both preceding activities in 1,026 pairs from 930 people. Both forms can run.
+This step counts usable pairs. It makes no comparison of what people chose.
+Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 

@@ -204,6 +204,80 @@ def binding3(b,rows):
     return question,prediction,sample,method,body,[sample,body,'This step counts usable pairs. It makes no comparison of what people chose.']
 
 
+def timeuse(u,a,rows):
+    extra='-extra-' in u
+    names={'company':'company','alone':'alone','skilled':'skilled activity','television':'television','body':'bodily activity'}
+    samples=[]
+    readings=[]
+    rank=[]
+    details=[]
+    for form,bank in a['forms'].items():
+        matched=form!='B'
+        counts='pairs' if matched else 'episodes'
+        title={'A':'Matched pairs','B':'Adjusted fit','Shared':'Same pairs in both directions',
+               'Balanced':'Same happiness and total sadness plus stress'}[form]
+        first=bank['cells']['company']
+        f,m=first['forward'],first['mirror']
+        samples.append(f"{title} used {f[counts]:,} {counts} from {f['people']:,} people going forward "
+                       f"and {m[counts]:,} {counts} from {m['people']:,} people looking back for company.")
+        d=first['difference']
+        readings.append(f"{title}, company after less company before, {fmt(d,'estimate')}, {d['reading']}.")
+        for kind,word in names.items():
+            item=bank['cells'][kind]
+            name=title+' / '+word
+            for key,direction in [('difference','forward less mirror'),('forward','forward'),('mirror','mirror')]:
+                z=item[key]
+                label_text=name+' / '+direction
+                size=z.get('people','')
+                unit='people'
+                if key=='difference':
+                    if extra:size=item['forward']['people']
+                    else:size=item['completed'];unit='paired shuffles'
+                val=z.get('estimate')
+                rows.append(r.field(label_text+' / '+z['reading'],'' if val is None else val,size,
+                                    z.get('lo',''),z.get('hi',''),obs=z.get(counts,''),unit=unit))
+                if 'linear' in z:
+                    rows.append(r.field(label_text+' / linear scale only',z['linear'],size,obs=z.get(counts,''),unit=unit))
+                if key=='difference':continue
+                for field in ('sadder','stressed'):
+                    if field in z:put(rows,label_text+' / share for '+field,z,size,z[counts],field)
+                if 'counts' in z:
+                    for measure,lbl in [('pairs','different-outcome comparisons'),('strata_in_pairs','people with comparisons')]:
+                        rows.append(r.field(label_text+' / '+lbl,z['counts'][measure],size,kind='support',obs=z[counts]))
+                if z.get('dropped'):rank.append(word+' '+direction+' dropped '+', '.join(z['dropped']))
+                if z.get('reason'):details.append(label_text+' '+z['reason'])
+            rows.append(r.field(name+' / complete paired shuffles',item['completed'],bank['shuffles'],kind='control',unit='requested shuffles'))
+        if bank['void']:details.append(title+' unavailable draws '+str(bank['void']))
+        if bank['changed_rank']:details.append(title+' changes in rank '+str(bank['changed_rank']))
+    caution='With five kinds, one outside its band by chance alone is expected in about one run in four.'
+    method=('Compare the activity immediately after a rated episode with the activity immediately before it. '
+            'Company uses companion codes 20, 21, 24, 25, 51, 53 and 54. Alone uses only 18 or 19. '
+            'The other kinds use [the original activity codes](W11-U31-bind.md). '
+            'In matched pairs, happiness ties and the sadder episode has less stress. '
+            'Subtract the more stressful episode’s share from the sadder episode’s share. '
+            'Rebuild the pairs after each of 1,000 shuffles of intact six-rating rows within each person. ')
+    if extra:
+        question='Does matching total distress on the same pairs change the company comparison?'
+        method+=('Both directions must have known companions for both episodes. The tighter comparison additionally '
+                 'matches the sum of sadness and stress. Both cuts use the same shuffles. The sum weights the two scales equally. ')
+    else:
+        question='At equal happiness, do sadder and more stressful episodes precede different activities?'
+        meta=a['families']
+        method+=('The adjusted ordered fit contrasts sadness with stress while holding the six current ratings jointly, '
+                 'current company and solitude, activity family and four-hour start bands. The first time band and family '
+                 +meta['reference']+' are the references. Families with fewer than 500 observations were pooled ('+
+                 (', '.join(meta['pooled']) or 'none')+'). Check within-person rank for each fit. '
+                 +('Rank exclusions were '+', '.join(rank)+'. ' if rank else 'No columns were dropped. ')+
+                 'Its 200 shuffles move only the six ratings. The linear scale is descriptive. ')
+    method+=('Use the same shuffle in each direction. Brackets give the central 95% of shuffled estimates for that quantity, '
+             'including the forward difference less its reverse. These are reference bands, not confidence intervals.')
+    body=' '.join(readings+[caution]+details)
+    prefix='Exploratory. ' if extra else ''
+    return question,prefix+'No direction was specified. Company comes first.',' '.join(samples),method,body,[
+        'Compare the sadder episode with the more stressful one at equal happiness. Brackets show the middle 95% of within-person shuffles.',
+        *samples,*readings,caution,'The comparison cannot distinguish the theory from a tracker of five needs.']
+
+
 def release(u):
     ident=actual(u)
     d,rec=r.proof(u,ident)

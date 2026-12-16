@@ -95604,6 +95604,25 @@ Selected quantities from the linked full table. Brackets show the interval when 
 
 Interaction features and feelings · Infrastructure. The source check fixes the eligible pairs and people. Keep the direction-specific samples separate. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ2-bind.md).
 
+### S15-W11-AQ3-bind
+
+How many equally happy episode pairs have readable neighboring activities?
+
+**Method.** Within a person and year, join only the immediately adjacent activity numbers. Match two episodes when happiness is equal and sadness and stress move in opposite directions. Keep conflicting and missing companions unknown. The source clock is TUSTARTTIM. The family rows count available neighbors in each two-digit activity family.
+
+Companions were known for both following activities in 1,140 pairs from 1,028 people and for both preceding activities in 1,026 pairs from 930 people. Both forms can run. Next / readable matched pairs = 1140. Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.
+
+Selected quantities from the linked full table. Brackets show the interval when available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Next / readable matched pairs | 1140 | 1028 people |
+| Next / activities present | 121453 | 41295 people |
+| Next / known companions | 108288 | 41132 people |
+| Next / start times recorded | 121453 | 41295 people |
+
+Interaction features and feelings · Infrastructure. The source check fixes the eligible pairs and people. Keep the direction-specific samples separate. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ3-bind.md).
+
 ### S15-W11-CAL4-ANG1-0056
 
 Can the diary separate stable anger differences from setting-specific differences?
