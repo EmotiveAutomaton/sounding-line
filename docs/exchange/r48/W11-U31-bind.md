@@ -48,7 +48,7 @@ cells / episodes: 121644 (41295 people).
 
 **Verdict — source check.** five kinds bound.
 
-**Limit.** Unknown or conflicting companions are missing. Code 26 lacks adult status. The earlier corrected activity weights select eligible episodes. Contrasts describe the rated sample.
+**Limit.** Unknown or conflicting companions are missing. Code 26 lacks adult status. The earlier corrected activity weights select eligible episodes. Contrasts describe the rated sample. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it.
 
 **Withholding and release condition.** Only aggregate evidence is released. Individual records and scores stay local.
 

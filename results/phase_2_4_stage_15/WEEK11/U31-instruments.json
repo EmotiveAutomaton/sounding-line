@@ -1,0 +1,93 @@
+{
+  "unit": "U31-instruments",
+  "attempt": "U31-instruments",
+  "completed": "2026-12-16T02:04:10.477552+00:00",
+  "terminal_sha256": "6dae673a0065b0305aac35ccac85658063df5ceb50c9a8f26e67d45c1829bb77",
+  "cost_cpu_seconds": 24.0,
+  "review_sha256": "99238131a1261d10c01335c76b14f320fc5208716cd653f02d084c6ffc6681b7",
+  "started": "2026-12-16T02:03:42.495481+00:00",
+  "wall_minutes": 0.46636785000000003,
+  "aggregate": {
+    "cells": {
+      "belonging": {
+        "correlations": {
+          "pain": -0.07377809572366527,
+          "sad": -0.19658520076820057,
+          "stressed": -0.2274577341682705,
+          "tired": -0.07909922802182945
+        },
+        "retained": [
+          "sad",
+          "stressed"
+        ],
+        "slopes": {
+          "ols": 0.290553779191687,
+          "pain": -0.10514863312389344,
+          "sad": 0.29332167280186827,
+          "stressed": 0.1781203459561329,
+          "tired": 0.7318466852671014
+        }
+      },
+      "body": {
+        "correlations": {
+          "pain": -0.07655783548010456,
+          "sad": -0.19711587710572237,
+          "stressed": -0.22665676217104366,
+          "tired": -0.078012876953007
+        },
+        "retained": [
+          "sad",
+          "stressed"
+        ],
+        "slopes": {
+          "ols": 0.3031727396784587,
+          "pain": -0.04736019007535302,
+          "sad": 0.30030698065481265,
+          "stressed": 0.1541560821359959,
+          "tired": 0.7554765280938374
+        }
+      },
+      "competence": {
+        "correlations": {
+          "pain": -0.07180474019092543,
+          "sad": -0.19554705638997744,
+          "stressed": -0.2187195977229056,
+          "tired": -0.07798653853117721
+        },
+        "retained": [
+          "sad",
+          "stressed"
+        ],
+        "slopes": {
+          "ols": 0.3121541609980251,
+          "pain": 0.0019673090760927115,
+          "sad": 0.31983646621998757,
+          "stressed": 0.2700041446727058,
+          "tired": 0.6176282413379311
+        }
+      },
+      "doubt": {
+        "correlations": {
+          "pain": -0.06996541385471729,
+          "sad": -0.19300365812568593,
+          "stressed": -0.21557566752320084,
+          "tired": -0.07652134528171955
+        },
+        "retained": [
+          "sad",
+          "stressed"
+        ],
+        "slopes": {
+          "ols": 0.2909116309921125,
+          "pain": -0.06332498629567417,
+          "sad": 0.2928588231610195,
+          "stressed": 0.24380960263869667,
+          "tired": 0.5868321183037135
+        }
+      }
+    },
+    "decision": "descriptive",
+    "limit": "The instruments can share an episode-specific mood.",
+    "unit": "U31-instruments"
+  }
+}

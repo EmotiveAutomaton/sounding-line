@@ -21,6 +21,12 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u=='UNUL-SL-D33':
+        from . import week11_topup_audit_words as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        return design_for(ref['source'],['TAUD-SL-D33','UNUL-SL-D17'],pins,cap=12000,peak=2.8)
     if u=='UNUL-SL-D17':
         from . import week11_topup_audit_pauses as a
         ref=a.design()
@@ -56,16 +62,82 @@ def deal(x,rng):
     return z
 
 
+def within_writer(x,groups,rng):
+    z=x.copy()
+    for index in groups:
+        z[index,0]=rng.permutation(x[index,0])
+    return z
+
+
+def word_null(u,directory):
+    """Rebuild the adjusted audit matrix and change just one column in each writer."""
+    import gzip
+    import json
+    from collections import defaultdict
+    from . import week11_topup_audit_words as a
+    index=Path(read(a.SOURCE/'PLAN.json')['inputs']['p6_index'])
+    with gzip.open(a.SOURCE/'output/D33_INTERMEDIATES.json.gz','rt',encoding='utf8') as stream:
+        rows=json.load(stream)['rows']
+    needed={r['session'] for r in rows}
+    clocks={}
+    for file in read(index):
+        k=file['session']
+        if k not in needed:
+            continue
+        path=(index.parent/file['file']).resolve()
+        path.relative_to(index.parent.resolve())
+        if k in clocks or filehash(path)!=file['sha256']:
+            raise ValueError('Duplicate or changed word session')
+        record=a.original.gzread(path)
+        seconds=(record['end_at']-record['timestamp'])/1000
+        if seconds<0:
+            raise ValueError('Negative session duration')
+        clocks[k]=(seconds,sum(bool(w['is_word']) for w in record['words']))
+    if clocks.keys()!=needed:
+        raise ValueError('Missing clocks')
+    extra=a.standardize([(r['index'],*clocks[r['session']]) for r in rows])
+    x=np.column_stack((np.asarray([[r['personal_surprise'],1.,r['population_surprisal'],r['length'],
+                    r['log_frequency'],r['sentence_start'],r['after_punctuation']] for r in rows]),extra))
+    y=np.asarray([r['log_pause'] for r in rows])
+    writers=np.asarray([r['writer'] for r in rows])
+    groups=defaultdict(list)
+    for j,k in enumerate(writers):
+        groups[k].append(j)
+    groups=[np.asarray(groups[k]) for k in sorted(groups)]
+    ref=result('TAUD-SL-D33')
+    def estimate(z):
+        return a.timing_stats.fit(a.timing_stats.sufficient(z,y,writers),True)[0]
+    if len(groups)!=ref['people'] or len(rows)!=ref['words'] or not np.isclose(
+            estimate(x),ref['adjusted']['effect'],atol=1e-8,rtol=0):
+        raise ValueError('Adjusted historical word fit did not reproduce')
+    rng=np.random.default_rng(0)
+    null=np.array([estimate(within_writer(x,groups,rng)) for _ in range(200)])
+    if not np.isfinite(null).all():
+        raise ValueError('Unusable null fit')
+    m=float(np.quantile(abs(null),.95))
+    parent=ref['adjusted']
+    summary(directory,u,decision=verdict(*parent['ci95'],m),
+            cells=dict(people=len(groups),words=len(rows),copies=len(null),estimate=parent['effect'],
+                       interval=parent['ci95'],margin=m,median=np.median(null)),
+            limit='Reassigning personal surprise within writers checks chance with observed session controls. It cannot identify the activity during a pause.')
+
+
 def fixture():
     x=np.arange(120.).reshape(30,4)
     z=deal(x,np.random.default_rng(0))
     assert np.array_equal(z[:,[0,2,3]],x[:,[0,2,3]]) and not np.array_equal(x,z)
     assert sorted(x[:,1])==sorted(z[:,1])
     assert [verdict(a,b,1) for a,b in [(2,3),(-3,-2),(0,1),(.2,2)]]==['kept','kept','gone','could not say']
-    return dict(untouched_controls=3,permutation=True,bands=4)
+    groups=[np.arange(0,30,2),np.arange(1,30,2)]
+    z=within_writer(x,groups,np.random.default_rng(0))
+    assert not np.array_equal(z,x) and np.array_equal(z[:,1:],x[:,1:])
+    assert all(np.array_equal(np.sort(z[k,0]),np.sort(x[k,0])) for k in groups)
+    return dict(untouched_controls=3,permutation=True,bands=4,within_writer=True)
 
 
 def run(u,directory,mode):
+    if u=='UNUL-SL-D33':
+        return word_null(u,directory)
     if u=='UNUL-SL-D17':
         from collections import defaultdict
         from . import week11_topup_audit_pauses as a

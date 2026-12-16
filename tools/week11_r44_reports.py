@@ -31,6 +31,9 @@ SOURCES={'U10-qualify':'Supplied Round 44 preflight and examples.','U14b-bind':'
 
 def quantities(a,path='',n='',kind='people'):
     if isinstance(a,dict):
+        fit_counts=a.get('counts',{})
+        if isinstance(fit_counts,dict) and isinstance(fit_counts.get('people'),int):
+            n,kind=fit_counts['people'],'people'
         for label,den in [('people','people'),('raters','raters'),('respondents','people'),('worlds','worlds'),('stimuli','stimuli')]:
             if isinstance(a.get(label),int):
                 n,kind=a[label],den
@@ -94,11 +97,13 @@ def release(u):
         z=a['cells']
         if u=='UNUL-SL-D17':
             method='Reproduced the slowest pause component intraclass correlation and reassigned session weights across writers while preserving session counts. Compared the interval with the 95th percentile of 200 absolute null values, seed zero.'
+        if u=='UNUL-SL-D33':
+            method='Reproduced the adjusted pause slope. Reassigned personal surprise within each writer on 200 copies, preserving the remaining word and session controls. Compared the original interval with the 95th percentile of the absolute refitted slopes, seed zero.'
         rows=[r.field('Historical estimate',z['estimate'],z['people'],*z['interval']),r.field('Absolute chance margin',z['margin'],z['people'],obs=z['copies']),r.field('Signed null median',z['median'],z['people'],obs=z['copies'])]
         word=a['decision']
         basis='The original interval was compared with both signed boundaries.'
         limit=a['limit']
-    elif u.startswith(('U11-cal-','U31-cal-')):
+    elif u.startswith(('U11-cal-','U31-cal-','U21-cal-')):
         question='What steepening can '+u[8:]+' detect in a constructed diary?'
         method='Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.'
         word='void' if a['decision']=='void' else 'calibrated'
@@ -114,6 +119,9 @@ def release(u):
             question='What separate contribution is detectable for '+u[8:]+'?'
             source=SOURCES['U31-bind']
             method='The equal-happiness simulation used three episodes per person, the complete-case count and the smaller share for paired kinds. The table gives the null margin and smallest recoverable contribution with a better episode.\n\n'+method[method.index('<details>'):]
+        if u.startswith('U21-'):
+            question='What difference in reactions to criticism could the '+u[8:]+' comparison detect?'
+            method='Used the observed interaction counts, role shares and unmoderated slopes in twenty constructed diaries per cell. Fit B supplies the margin and smallest difference recovered in at least sixteen diaries.\n\n'+method[method.index('<details>'):]
     elif u.startswith('U11-'):
         question='Is the target proportionally steeper in '+u[4:]+'?'
         prediction='The target steepens more than eligible comparisons after accounting for a common shift.'
@@ -130,16 +138,107 @@ def release(u):
             if word=='missed':
                 basis='The interval excludes a proportional steepening of '+str(ref['smallest'])+' per trait standard deviation on this roster.'
         limit=a['limit']
+    elif u.startswith('U21-'):
+        setting=u.rsplit('-',1)[1]
+        question='Does the role of the other person change the reaction to criticism at '+setting+'?'
+        method='Compared roles with a peer in the same setting. Each person and feeling has a separate baseline. Anger has its own slopes. Sadness and shame share theirs. The table also gives the unpooled fit.'
+        limit=a['limit']
+        word='descriptive'
+        basis='This description carries no calibrated decision.'
+        prediction='Report the estimates and their uncertainty.'
+        if '-rank-' in u:
+            question='Do respect and comfort predict pride and success differently by role at '+setting+'?'
+            method='Stacked pride and success with shared slopes. Compared the proportional changes in the two slopes for a higher-ranked partner against a peer. No simulated world calibrated this comparison.'
+        elif '-table-' in u:
+            question='How do the six feature slopes vary with partner role at '+setting+'?'
+            method='For each feature and rating, fit the peer slope and the proportional changes above and below it. A weak denominator makes a ratio unreliable.'
+        else:
+            key=a['fit']
+            est=key['ratio_contrast'].get('share_ratio',{})
+            if est.get('est') is not None:
+                rows.insert(0,r.field('Anger minus sadness and shame, difference of shares',est['est'],a['people'],est['lo'],est['hi'],obs=a['reports']))
+            if 'margin' in a:
+                word={'undecided':'could not say'}.get(a['decision'],a['decision'])
+                prediction='With a higher-ranked partner, the criticism slope falls proportionally more for anger than for sadness and shame.'
+                method+=' [Setting-specific simulation](W11-U21-cal-'+setting+'.md).'
+                basis='The rule compares the difference of shares with zero and the margin from fit B.'
+                if word=='void':
+                    basis=key.get('reason') or 'A weak or unavailable denominator prevents a ratio decision.'
+                elif est['lo']>0:
+                    basis='The interval is above zero, against the predicted direction.'
+                if word=='missed':
+                    basis+=' The interval rules out a decrease of '+str(a['smallest'])+' in the difference of shares.'
+    elif u.startswith('U28-'):
+        source='OpenESM Wave 1, diary 0057. Adjacent same-day interaction reports ordered by answer time.'
+        question={'U28-before':'Does reported distress precede comfort?',
+                  'U28-after':'How does comfort relate to the next sadness and anxiety ratings?',
+                  'U28-mirror':'How much does the comfort slope change when the two reports trade places?'}[u]
+        prediction='Descriptive comparison only.'
+        method='Fit ordered and linear within-person slopes on consecutive interaction reports from the same day, without bridging missing answers. '
+        method+=('Model later comfort from earlier sadness, anxiety and comfort.' if u.endswith('before') else
+                 'Model each feeling from comfort and that feeling at the other report.')
+        if u.endswith('mirror'):
+            method+=' Reproduce [the forward fit](W11-U28-after.md), reverse time and subtract the reverse slope from the forward slope. Both calls use the same 200 draws of whole people, with separate strata for repeated copies.'
+        word='descriptive'
+        basis='Selection, daily drift and late comfort can also produce the observed pattern. No test of repair is registered.'
+        limit=a['limit']
     elif u.startswith('U31-'):
         source=SOURCES['U31-bind']
-        question='What remains of the meaning contrast for '+u[4:]+'?'
-        prediction='Body with all other columns held is tested for near-zero lift. Other registered comparisons test for positive lift.'
-        method='Compared meaning at equal happiness inside people, using sadness, stress, pain and tiredness as separate instruments. Retained correlations must reach 0.10. Report the extrema over qualifying instruments. Year and permutation checks are descriptive.'
+        labels={'belonging':'time with a friend or family adult compared with time alone',
+                'competence':'work, study or skilled household tasks compared with television',
+                'body':'eating, exercise and personal health care compared with other activities',
+                'doubt':'body activities after accounting for company, solitude, skilled activity and television'}
+        key=u[4:]
+        question={'belonging':'At equal happiness, does company predict more meaning than solitude?',
+                  'competence':'At equal happiness, do skilled activities predict more meaning than television?',
+                  'body':'At equal happiness, do body activities predict more meaning?',
+                  'doubt':'Is the body contrast near zero after accounting for company and skilled activity?'}.get(key)
+        prediction='The registered lift is positive.' if key in labels else 'This check is descriptive.'
+        method='Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments.'
+        if key in labels:
+            method+=' The comparison covers '+labels[key]+'.'
+        if key=='doubt':
+            prediction='Both extreme intervals lie inside the calibrated band around zero, with no positive lift meeting the margin.'
+        elif key=='instruments':
+            question='Which ratings qualified as instruments in each comparison?'
+            method+=' Reported each within-person correlation, slope and retained set.'
+        elif key.startswith('year-'):
+            question='How do the four meaning contrasts compare in '+key[-4:]+'?'
+            method+=' Restricted the four fits to the named survey year.'
+        elif key.startswith('null-'):
+            question='Where does the '+key[5:]+' lift fall among 100 within-person reassignments?'
+            method+=' The comparison covers '+labels[key[5:]]+'.'
+            method+=' Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.'
         word={'undecided':'could not say'}.get(a['decision'],a['decision'])
         basis='The margin and recoverable size belong to the source-specific simulated table.' if 'margin' in a else 'This is a check on the registered contrast.'
+        if 'margin' in a:
+            key=u[4:]
+            method+=' [Source-sized simulation](W11-U31-cal-'+('body' if key=='doubt' else key)+'.md).'
+            est=a['fit']['contrast'].get(key,{}).get('L_min',{})
+            if est.get('est') is not None:
+                rows.insert(0,r.field('Smallest retained lift',est['est'],a['fit'].get('counts',{}).get('people',''),est['lo'],est['hi']))
+            if word=='missed':
+                if key=='doubt':
+                    basis+=' A lift crossed the registered positive margin. The near-zero rule therefore fails. The comparison band extends '+str(a['smallest'])+' points either side of zero.'
+                else:
+                    basis+=' The upper interval excludes a lift of '+str(a['smallest'])+' points.'
+            if word=='void':
+                basis=a['fit'].get('reason') or 'The operator found no usable comparison.'
         limit=a['limit']
     else:
         raise ValueError('Report description required for '+u)
+    if u.startswith('U31-'):
+        if 'fit' in a:
+            counts=a['fit']['counts']
+            for row in rows:
+                row['size']=counts['people']
+                row['observations']=counts['rows']
+        if u=='U31-instruments' or u.startswith('U31-null-'):
+            for row in rows:
+                key=row['quantity'].split(' / ')[1] if u=='U31-instruments' else u[9:]
+                counts=read(r.RAW/('U31-'+key)/'execute_SUMMARY.json')['fit']['counts']
+                row.update(size=counts['people'],observations=counts['rows'])
+        limit=(limit or a['limit']).split(' A mood shared')[0]+' A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it.'
     spec=dict(question=question,prediction=prediction,source=source,sample='Counts refer to the listed projection. Repeated observations and people are counted separately.',
               method=method,verdict=word,basis=basis,limit=limit or a['limit'],
               withheld='Only aggregate evidence is released. Individual records and scores stay local.',
