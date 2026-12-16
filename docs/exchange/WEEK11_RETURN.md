@@ -2,7 +2,7 @@ The ready list has been nonempty since 2026-12-16 03:55 UTC.
 
 # Week 11 · Round 44 · Block 116
 
-Measured 2026-12-16 04:07 UTC. 116 of 162 units filed (71.6%). 117 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 04:09 UTC. 117 of 162 units filed (72.2%). 117 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 
@@ -96,7 +96,7 @@ calls ok
 | U11-table-0056-int-success | landed | — | [Verified report](r48/W11-U11-table-0056-int-success.md) |
 | U11-table-0056-int-superior | landed | — | [Verified report](r48/W11-U11-table-0056-int-superior.md) |
 | U11-facets-Extraversion | landed | — | [Verified report](r48/W11-U11-facets-Extraversion.md) |
-| U11-facets-Agreeableness | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U11-facets-Agreeableness | landed | — | [Verified report](r48/W11-U11-facets-Agreeableness.md) |
 | U11-facets-Conscientiousness | landed | — | [Verified report](r48/W11-U11-facets-Conscientiousness.md) |
 | U11-facets-Neuroticism | running | — | Workstation CPU, Block 116 |
 | U11-facets-Openness | runnable | — | Workstation · qualified, awaiting admission |
