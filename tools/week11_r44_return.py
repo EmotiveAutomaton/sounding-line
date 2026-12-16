@@ -176,6 +176,18 @@ def render():
            '', ('[U12 calibration](r48/W11-U12-cal.md) tested both forms against the bad patch and the other controls. Neither form qualified. The repair test also stayed closed. The separate one-step forecast is descriptive.' if {'U12-a','U12-b'} <= closed.keys() else 'The U12 pilot includes the fifth cell. The learning comparison requires twenty diaries per cell and the ordered two-form rule.'),
            '', 'The ready list counts reviewed work with completed prerequisites, excluding running studies. '+str(len(ready))+' ready, including '+str(len(admission.get('memory',[])))+' held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.',
            '', '## Source pins','']
+    if all((q.PUBLIC/(u+'.json')).exists() for u in ('U31-grid','UNUL-SL-SP1','UNUL-SL-SP2')):
+        lines[-2:-2]=['The [time-use grid](r48/W11-U31-grid.md) covers 18 instrument checks. The four-year release lacks a documented diary day for the weekday comparison. Missing or ambiguous respondent codes prevented full-sample controls for [SP1](r48/W11-UNUL-SL-SP1.md) and [SP2](r48/W11-UNUL-SL-SP2.md). The SP2 subset is descriptive.', '']
+    audit_order=[u for u in main if u.startswith('UNUL-')]
+    looks={}
+    for size in (20,50):
+        group=audit_order[:size]
+        if len(group)!=size or not all((q.PUBLIC/(u+'.json')).exists() for u in group):
+            break
+        crossed=3*sum(read(q.PUBLIC/(u+'.json'))['aggregate']['decision']=='gone' for u in group)>size
+        looks[str(size)]=crossed
+        lines[-2:-2]=[f'The first {size} historical controls '+('crossed' if crossed else 'did not cross')+
+                     ' the threshold for moving the remaining controls ahead of unstarted rows. This check sets queue priority only.', '']
     for path,sha in g.ROUND44_PINS.items():
         if filehash(path)!=sha:
             raise ValueError(path)
@@ -212,7 +224,7 @@ def render():
                idle_slot_hours=round((snap['nominal_slot_minutes_since_open']-snap['week11_slot_minutes_since_open'])/60,2),
                next_block_deadline=plan['deadline'],next_owner_deadline=datetime.fromtimestamp(watch.status()['wake_plan']['due'],timezone.utc).isoformat(),
                round44_pins={p.name:h for p,h in g.ROUND44_PINS.items()},round44_units=rows,
-               round44_progress=dict(filed=filed,completed=done,eligible=len(included)))
+               round44_priority_checks=looks,round44_progress=dict(filed=filed,completed=done,eligible=len(included)))
     r.save(q.PUBLIC/'CURRENT.json',old)
     print(first,old['round44_progress'],Counter(e['state'] for e in rows),old['next_owner_deadline'])
 

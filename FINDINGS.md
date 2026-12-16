@@ -97895,6 +97895,22 @@ How do the interaction patterns vary across the three facets of Extraversion?
 
 The comparison requires eligible slopes. The two-item scores have no calibrated decision rule. cells / E joint / fit / ratio_contrast / difference = -0.2826377028273082 [-0.7061454150810681, 0.14087000942645167]. The item meanings and reverse flags support a reconstructed facet key. The held codebook does not list the named pairs separately. Two-item scores lack a reliability calibration. Simultaneous ratings can reflect a shared mood. [Method and released figures](docs/exchange/r48/W11-U11-facets-Extraversion.md).
 
+### S15-W11-U11-facets-Neuroticism
+
+How do the interaction patterns vary across the three facets of Neuroticism?
+
+**Method.** Averaged the two keyed baseline answers when both were present. Standardized the scores across people with interactions. Screened feature slopes at five standard errors before including the facet. Used within-person ordered comparisons with person-level uncertainty. Compared criticism, sidelining and being ignored with the other eligible features for anxiety and for nine negative feelings together. The latter fit keeps a separate stratum per person and feeling. Used 200 whole-person deals for each separate fit, seed zero.
+
+The comparison requires eligible slopes. The two-item scores have no calibrated decision rule. cells / N-anxious Anxiety / first / coef / comfort = 0.11610085560793926 [0.07526153257028642, 0.1569401786455921]. The item meanings and reverse flags support a reconstructed facet key. The held codebook does not list the named pairs separately. Two-item scores lack a reliability calibration. Simultaneous ratings can reflect a shared mood. [Method and released figures](docs/exchange/r48/W11-U11-facets-Neuroticism.md).
+
+### S15-W11-U11-facets-Openness
+
+How do the interaction patterns vary across the three facets of Openness?
+
+**Method.** Averaged the two keyed baseline answers when both were present. Standardized the scores across people with interactions. Screened feature slopes at five standard errors before including the facet. Used within-person ordered comparisons with person-level uncertainty. Compared each eligible feature with the other eligible features for success and six-level pleasure separately. Used 50 whole-person deals for each separate fit, seed zero.
+
+The comparison requires eligible slopes. The two-item scores have no calibrated decision rule. cells / table-int-success Aesthetic Sensitivity / first / coef / comfort = 0.037017684483128505 [0.005825094126830157, 0.06821027483942685]. The item meanings and reverse flags support a reconstructed facet key. The held codebook does not list the named pairs separately. Two-item scores lack a reliability calibration. Simultaneous ratings can reflect a shared mood. [Method and released figures](docs/exchange/r48/W11-U11-facets-Openness.md).
+
 ### S15-W11-U11-halves
 
 How stable are the five trait contrasts across odd and even study days?
@@ -98447,6 +98463,14 @@ Is the body contrast near zero after accounting for company and skilled activity
 
 The margin and recoverable size belong to the source-specific simulated table. A lift crossed the registered positive margin. The near-zero rule therefore fails. The comparison band extends 0.1 points either side of zero. Smallest retained lift = 0.11804878725871859 [0.090251161116719, 0.14254378766931902]. Activities are not randomized. Each person rates episodes on one day. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-doubt.md).
 
+### S15-W11-U31-grid
+
+How sensitive are the three meaning comparisons to the choice of instruments?
+
+**Method.** Kept the complete episodes and people in each original comparison. Repeated the meaning fits at minimum absolute correlations of 0.05 and 0.20, then omitted sadness, stress, pain and tiredness one at a time at the original 0.10 threshold. Each fit used 2,000 whole-person resamples with seed zero. The minimum includes the estimate holding reported happiness fixed and each qualifying instrument. The maximum uses qualifying instruments only. The retained flags identify them.
+
+The table covers 18 instrument checks. The separate weekday comparison lacks a documented day key. cells / belonging / threshold 0.05 / c / ols = 0.290553779191687. The held four-year release lacks the documented diary day. Weekdays and weekends could not be compared. The 18 fits describe the same respondents under different instrument rules and carry no new verdict. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-grid.md).
+
 ### S15-W11-U31-instruments
 
 Which ratings qualified as instruments in each comparison?
@@ -98639,6 +98663,22 @@ Does the link between trigger fit and intensity clear the chance margin?
 
 The original interval was compared with both signed boundaries. Historical estimate = 0.17125158844245553 [0.13251685791039908, 0.20884080670160873]. Writers reported both appraisals and intensity on the same form. A writer without a matched donor keeps the original scores. The comparison concerns the pooled association across writers. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-IN1.md).
 
+### S15-W11-UNUL-SL-IN5
+
+Does unresolved threat predict fear intensity beyond the chance margin?
+
+**Method.** Reproduced the standardized slope controlling for unpleasantness, confidence and response style. Exchanged whole intensity profiles between writers with equal numbers of reports. The chance margin is the 95th percentile of 200 absolute refits with seed zero.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.1034489145649867 [0.0185477123289299, 0.18678871583411863]. Threat and intensity are ratings in the same report. Their association cannot establish cause. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-IN5.md).
+
+### S15-W11-UNUL-SL-MD1
+
+Does the held-out gain from accumulated reward clear the zero-dose margin?
+
+**Method.** Reproduced the original gain and zero-dose check. Removed the accumulated reward term from the fitted response. Gave each person’s full residual history one random sign per world. Reselected decay from the training ratings and scored the final two ratings in 20 worlds, seed zero. Used the 95th percentile of absolute gains.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.009281981064152428 [0.007016712755905432, 0.011942342002685426]. The residual signs preserve the observed histories and assume symmetric errors. Clearing chance does not establish a one-percent gain or change the original threshold. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-MD1.md).
+
 ### S15-W11-UNUL-SL-PMAP-rhythm
 
 Does the original interval clear the chance margin?
@@ -98662,6 +98702,38 @@ Does the original interval clear the chance margin?
 **Method.** Reproduced the original personal surprise coefficient on 34706 word onsets. Reassigned personal surprise within each writer while preserving donor surprise, crowd conflict and the other controls. Used the 95th percentile of 200 absolute refits, seed zero.
 
 The original interval was compared with both signed boundaries. Historical estimate = 0.033211962508244444 [0.018396090763996075, 0.049741793680813634]. The control breaks timing within each writer. A surviving association cannot isolate the cause of a pause. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-S6.md).
+
+### S15-W11-UNUL-SL-SP1
+
+Can whole respondents be exchanged for the original neutral-temperature comparison?
+
+**Method.** Rebuilt the original building statistic. Excluded missing respondent codes and codes spanning buildings. Required 30 reports and varying temperatures per building. Donors must share a building and report count. Each profile moves together in record order. The eligible buildings cannot identify the contrast even before reassignment.
+
+The full sample lacks unambiguous respondent keys. No source-sized margin is available. Historical estimate = 0.30496884470607777 [0.24107110697501058, 0.3708500662415716]. The original respondent roster cannot be reconstructed from missing and ambiguous codes. Restricted comparisons do not supply a chance margin for the original buildings. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-SP1.md).
+
+### S15-W11-UNUL-SL-SP2
+
+Can whole respondents be exchanged for the original temperature sensitivity comparison?
+
+**Method.** Rebuilt the original building statistic. Excluded missing respondent codes and codes spanning buildings. Required 30 reports and varying temperatures per building. Donors must share a building and report count. Each profile moves together in record order. The restricted sample permits 200 respondent deals with seed zero. Its margin is the 95th percentile of absolute estimates.
+
+The full sample lacks unambiguous respondent keys. No source-sized margin is available. Historical estimate = 0.15204718004135803 [0.06874469613450146, 0.2115100913857242]. The original respondent roster cannot be reconstructed from missing and ambiguous codes. Restricted comparisons do not supply a chance margin for the original buildings. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-SP2.md).
+
+### S15-W11-UNUL-SL-TR1
+
+Does response sensitivity recur across plays beyond the chance margin?
+
+**Method.** Reproduced the noise-corrected sensitivity correlation on adjacent plays. Reassigned complete later-play profiles across players with equal pair counts, keeping sampling errors attached. The chance margin is the 95th percentile of 200 absolute refits with seed zero.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.7276013112672604 [0.6473412760398726, 0.9142351637255954]. The two sensitivities are estimates from different plays. Their stability depends on the assumed noise correction. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-TR1.md).
+
+### S15-W11-UNUL-SL-TR1-carry
+
+Does prior luck predict the next opening rating beyond the chance margin?
+
+**Method.** Reproduced the slope of the next opening rating on previous luck. Reassigned later plays within each player while preserving the eligible pairs and earlier plays. The chance margin is the 95th percentile of 200 absolute refits with seed zero.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.007660848511984893 [0.006348380135461775, 0.008829463520740512]. Only repeated pairs can move within a player. Plays that were never recorded cannot be recovered. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-TR1-carry.md).
 
 ### S15-W11-UNUL-SL-V2
 

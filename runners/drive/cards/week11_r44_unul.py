@@ -21,6 +21,9 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u in ('UNUL-SL-IN5','UNUL-SL-TR1','UNUL-SL-TR1-carry'):
+        from . import week11_r44_links as links
+        return links.design(u)
     if u in ('UNUL-SL-SP1','UNUL-SL-SP2','UNUL-SL-MD1'):
         from . import week11_r44_controls as controls
         return controls.design(u)
@@ -207,6 +210,9 @@ def forecast_gain(stats,common,personal,y):
 
 
 def run(u,directory,mode):
+    if u in ('UNUL-SL-IN5','UNUL-SL-TR1','UNUL-SL-TR1-carry'):
+        from . import week11_r44_links as links
+        return links.run(u,directory,verdict)
     if u in ('UNUL-SL-SP1','UNUL-SL-SP2','UNUL-SL-MD1'):
         from . import week11_r44_controls as controls
         return controls.run(u,directory,verdict)

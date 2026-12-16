@@ -165,6 +165,24 @@ def release(u):
                   r.field('Signed null median',z['median'],z['people'],obs=z['copies'],unit='fingerprints')]
         word=a['decision']
         basis='The original interval was compared with both signed boundaries.'
+        if u in ('UNUL-SL-IN5','UNUL-SL-TR1','UNUL-SL-TR1-carry'):
+            rows[0]['observations']=z['observations']
+            if u=='UNUL-SL-IN5':
+                source='Troiano et al., Crowd-enVENT. Numeric appraisal ratings from fear reports.'
+                question='Does unresolved threat predict fear intensity beyond the chance margin?'
+                method=('Reproduced the standardized slope controlling for unpleasantness, confidence and response style. '
+                        'Exchanged whole intensity profiles between writers with equal numbers of reports.')
+            else:
+                source='Rutledge et al., phone-game release, CC0. Dryad doi:10.5061/dryad.prr4xgxkk. Observations count eligible pairs.'
+                if u.endswith('-carry'):
+                    question='Does prior luck predict the next opening rating beyond the chance margin?'
+                    method=('Reproduced the slope of the next opening rating on previous luck. Reassigned later '
+                            'plays within each player while preserving the eligible pairs and earlier plays.')
+                else:
+                    question='Does response sensitivity recur across plays beyond the chance margin?'
+                    method=('Reproduced the noise-corrected sensitivity correlation on adjacent plays. Reassigned complete '
+                            'later-play profiles across players with equal pair counts, keeping sampling errors attached.')
+            method+=' The chance margin is the 95th percentile of 200 absolute refits with seed zero.'
         if u=='UNUL-SL-IN1':
             source='Crowd-enVENT. Numeric appraisal and intensity ratings from the four original prompts.'
             question='Does the link between trigger fit and intensity clear the chance margin?'

@@ -3117,6 +3117,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U11-facets-Agreeableness](../../docs/exchange/r48/W11-U11-facets-Agreeableness.md) | descriptive |
 | [S15-W11-U11-facets-Conscientiousness](../../docs/exchange/r48/W11-U11-facets-Conscientiousness.md) | descriptive |
 | [S15-W11-U11-facets-Extraversion](../../docs/exchange/r48/W11-U11-facets-Extraversion.md) | descriptive |
+| [S15-W11-U11-facets-Neuroticism](../../docs/exchange/r48/W11-U11-facets-Neuroticism.md) | descriptive |
+| [S15-W11-U11-facets-Openness](../../docs/exchange/r48/W11-U11-facets-Openness.md) | descriptive |
 | [S15-W11-U11-halves](../../docs/exchange/r48/W11-U11-halves.md) | descriptive |
 | [S15-W11-U11-levels](../../docs/exchange/r48/W11-U11-levels.md) | descriptive |
 | [S15-W11-U11-replay](../../docs/exchange/r48/W11-U11-replay.md) | descriptive |
@@ -3186,6 +3188,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U31-cal-competence](../../docs/exchange/r48/W11-U31-cal-competence.md) | calibrated |
 | [S15-W11-U31-competence](../../docs/exchange/r48/W11-U31-competence.md) | met |
 | [S15-W11-U31-doubt](../../docs/exchange/r48/W11-U31-doubt.md) | missed |
+| [S15-W11-U31-grid](../../docs/exchange/r48/W11-U31-grid.md) | descriptive |
 | [S15-W11-U31-instruments](../../docs/exchange/r48/W11-U31-instruments.md) | descriptive |
 | [S15-W11-U31-null-belonging](../../docs/exchange/r48/W11-U31-null-belonging.md) | within-person null |
 | [S15-W11-U31-null-body](../../docs/exchange/r48/W11-U31-null-body.md) | within-person null |
@@ -3210,8 +3213,14 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-UNUL-SL-DR1-context](../../docs/exchange/r48/W11-UNUL-SL-DR1-context.md) | kept |
 | [S15-W11-UNUL-SL-EV1](../../docs/exchange/r48/W11-UNUL-SL-EV1.md) | kept |
 | [S15-W11-UNUL-SL-IN1](../../docs/exchange/r48/W11-UNUL-SL-IN1.md) | kept |
+| [S15-W11-UNUL-SL-IN5](../../docs/exchange/r48/W11-UNUL-SL-IN5.md) | could not say |
+| [S15-W11-UNUL-SL-MD1](../../docs/exchange/r48/W11-UNUL-SL-MD1.md) | kept |
 | [S15-W11-UNUL-SL-PMAP-rhythm](../../docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md) | kept |
 | [S15-W11-UNUL-SL-S4b-rel](../../docs/exchange/r48/W11-UNUL-SL-S4b-rel.md) | kept |
 | [S15-W11-UNUL-SL-S6](../../docs/exchange/r48/W11-UNUL-SL-S6.md) | kept |
+| [S15-W11-UNUL-SL-SP1](../../docs/exchange/r48/W11-UNUL-SL-SP1.md) | void |
+| [S15-W11-UNUL-SL-SP2](../../docs/exchange/r48/W11-UNUL-SL-SP2.md) | void |
+| [S15-W11-UNUL-SL-TR1](../../docs/exchange/r48/W11-UNUL-SL-TR1.md) | kept |
+| [S15-W11-UNUL-SL-TR1-carry](../../docs/exchange/r48/W11-UNUL-SL-TR1-carry.md) | kept |
 | [S15-W11-UNUL-SL-V2](../../docs/exchange/r48/W11-UNUL-SL-V2.md) | could not say |
 <!-- End Round 42 released units -->

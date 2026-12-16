@@ -1,0 +1,35 @@
+{
+  "unit": "UNUL-SL-SP2",
+  "attempt": "UNUL-SL-SP2",
+  "completed": "2026-12-16T04:12:56.901113+00:00",
+  "terminal_sha256": "3bd8510bfecf56ddf6afd475d5cfcfb5a04e37c7e76cbc1a27816261d44b6988",
+  "cost_cpu_seconds": 2.3125,
+  "review_sha256": "f913de5c061008be3d109f9a9eef4d3600b7dbc3eee873038d1d35814eb5a479",
+  "started": "2026-12-16T04:12:50.480073+00:00",
+  "wall_minutes": 0.10701733333333333,
+  "aggregate": {
+    "cells": {
+      "ambiguous_id": 18391,
+      "buildings": 213,
+      "copies": 200,
+      "estimate": 0.15204718004135803,
+      "full_support": false,
+      "interval": [
+        0.06874469613450146,
+        0.2115100913857242
+      ],
+      "missing_id": 15033,
+      "movable": 199,
+      "people": 202,
+      "restricted_buildings": 4,
+      "restricted_rows": 285,
+      "rows": 38982,
+      "subset_estimate": -0.007810911081252314,
+      "subset_margin": 0.2422530861732551,
+      "target_rows": 33712
+    },
+    "decision": "void",
+    "limit": "The original respondent roster cannot be reconstructed from missing and ambiguous codes. Restricted comparisons do not supply a chance margin for the original buildings.",
+    "unit": "UNUL-SL-SP2"
+  }
+}
