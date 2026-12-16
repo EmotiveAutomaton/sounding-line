@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T09:31:25.237693+00:00",
+  "as_of": "2026-12-16T09:37:26.439968+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -21,38 +21,38 @@
     "LAT2": 400000,
     "SET5S": 300000,
     "WK11T": 5000,
-    "T74": 3700000,
+    "T23": 3700000,
+    "T92": 3700000,
+    "T31": 3700000,
     "TAUD": 3700000,
     "T22": 3700000,
-    "T72": 3700000,
-    "T42": 3700000,
-    "T31": 3700000,
-    "T52": 3700000,
-    "T81": 3700000,
-    "T23": 3700000,
-    "T51": 3700000,
-    "T92": 3700000,
-    "T75": 3700000,
-    "T43": 3700000,
-    "T21": 3700000,
-    "T20": 3700000,
     "T91": 3700000,
-    "T71": 3700000,
+    "T21": 3700000,
+    "T52": 3700000,
+    "T75": 3700000,
+    "T74": 3700000,
+    "T72": 3700000,
     "T73": 3700000,
+    "T81": 3700000,
+    "T51": 3700000,
+    "T43": 3700000,
+    "T71": 3700000,
+    "T20": 3700000,
+    "T42": 3700000,
     "IS27": 2600,
-    "U28": 3700000,
-    "U32": 3700000,
-    "U21": 3700000,
-    "U11": 3700000,
-    "U27": 3700000,
-    "UBST": 3700000,
-    "U14b": 3700000,
-    "U24c": 3700000,
-    "U13": 3700000,
-    "UNUL": 3700000,
     "U12": 3700000,
+    "U13": 3700000,
+    "U24c": 3700000,
     "U31": 3700000,
-    "U10": 3700000
+    "U10": 3700000,
+    "U11": 3700000,
+    "U14b": 3700000,
+    "U32": 3700000,
+    "UBST": 3700000,
+    "U27": 3700000,
+    "U21": 3700000,
+    "U28": 3700000,
+    "UNUL": 3700000
   },
   "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
   "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
@@ -77,7 +77,7 @@
   "next_block_deadline": "2026-12-16T15:28:20.220633+00:00",
   "next_owner_deadline": "2026-12-16T14:42:47.191405+00:00",
   "settled_cpu_seconds": 398531.359375,
-  "idle_slot_hours": 1025.22,
+  "idle_slot_hours": 1025.93,
   "roster_dry": true,
   "roster_dry_at": "2026-12-16T09:28:28.512716+00:00",
   "units": [
@@ -905,9 +905,9 @@
     "active_reservations": 2,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 50.441871643066406,
-      "commit_headroom_GiB": 32.21036911010742,
-      "disk_free_GiB": 634.5399971008301
+      "ram_available_GiB": 50.02555847167969,
+      "commit_headroom_GiB": 31.738712310791016,
+      "disk_free_GiB": 634.5330009460449
     }
   },
   "topup_units": [
@@ -2866,8 +2866,8 @@
     },
     {
       "unit": "UNUL-S15-W6-LB1-0060-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-S15-W6-LB1-0060-20261120.md)",
       "minutes": "—",
       "included": true
     },
@@ -2929,8 +2929,8 @@
     },
     {
       "unit": "UNUL-S15-W6-WLG1-20261121",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-S15-W6-WLG1-20261121.md)",
       "minutes": "—",
       "included": true
     },
@@ -2964,57 +2964,57 @@
     },
     {
       "unit": "UNUL-CRV1-pitch",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-CRV1-pitch.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-GAT1",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-GAT1.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-CRV1-timing",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-CRV1-timing.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W8-ACC1-R48",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-S15-W8-ACC1-R48.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W8-ADP1-R48",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-S15-W8-ADP1-R48.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W8-GAT3-DN",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-S15-W8-GAT3-DN.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-W9-BND1-dating",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-W9-BND1-dating.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-W9-INV4-0057-all-prompts",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-W9-INV4-0057-all-prompts.md)",
       "minutes": "—",
       "included": true
     },
@@ -3027,15 +3027,15 @@
     },
     {
       "unit": "UNUL-W9-SPD1-keyed",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-W9-SPD1-keyed.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-W10-OWN1-all-heldback-b2",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-W10-OWN1-all-heldback-b2.md)",
       "minutes": "—",
       "included": true
     },
@@ -3153,7 +3153,7 @@
     }
   ],
   "round44_progress": {
-    "filed": 149,
+    "filed": 161,
     "completed": 161,
     "eligible": 162
   },

@@ -2,7 +2,7 @@ The ready list has been empty since 2026-12-16 09:28 UTC.
 
 # Week 11 · Round 44 · Block 127
 
-Measured 2026-12-16 09:31 UTC. 149 of 162 units filed (92.0%). 161 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 09:37 UTC. 161 of 162 units filed (99.4%). 161 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 
@@ -198,7 +198,7 @@ calls ok
 | UNUL-SL-ES1c-0056 | landed | — | [Verified report](r48/W11-UNUL-SL-ES1c-0056.md) |
 | UNUL-S15-W6-LD3-0057-20261120 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-LD3-0057-20261120.md) |
 | UNUL-S15-W6-LD1-0056-20261120 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-LD1-0056-20261120.md) |
-| UNUL-S15-W6-LB1-0060-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-LB1-0060-20261120 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-LB1-0060-20261120.md) |
 | UNUL-S15-W6-LB3-0072-20261120 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-LB3-0072-20261120.md) |
 | UNUL-S15-W6-LB2-0042-20261120 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-LB2-0042-20261120.md) |
 | UNUL-S15-W6-LB2-0043-20261120 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-LB2-0043-20261120.md) |
@@ -207,22 +207,22 @@ calls ok
 | UNUL-S15-W6-LB6-0063-20261120 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-LB6-0063-20261120.md) |
 | UNUL-S15-W6-KP1-COMPLETE-20261121 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-KP1-COMPLETE-20261121.md) |
 | UNUL-S15-W6-PRD1-20261121 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-PRD1-20261121.md) |
-| UNUL-S15-W6-WLG1-20261121 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-WLG1-20261121 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-WLG1-20261121.md) |
 | UNUL-S15-W6-PST-0056-MORE-20261121 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-PST-0056-MORE-20261121.md) |
 | UNUL-S15-W6-PSD1-20261122 | landed | — | [Verified report](r48/W11-UNUL-S15-W6-PSD1-20261122.md) |
 | UNUL-S15-W7-ATL-DIARIES | landed | — | [Verified report](r48/W11-UNUL-S15-W7-ATL-DIARIES.md) |
 | UNUL-S15-W7-LGH3-ICSI-CONTEXT | landed | — | [Verified report](r48/W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT.md) |
-| UNUL-CRV1-pitch | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-GAT1 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-CRV1-timing | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-S15-W8-ACC1-R48 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-S15-W8-ADP1-R48 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-S15-W8-GAT3-DN | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-W9-BND1-dating | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-W9-INV4-0057-all-prompts | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-CRV1-pitch | landed | — | [Verified report](r48/W11-UNUL-CRV1-pitch.md) |
+| UNUL-GAT1 | landed | — | [Verified report](r48/W11-UNUL-GAT1.md) |
+| UNUL-CRV1-timing | landed | — | [Verified report](r48/W11-UNUL-CRV1-timing.md) |
+| UNUL-S15-W8-ACC1-R48 | landed | — | [Verified report](r48/W11-UNUL-S15-W8-ACC1-R48.md) |
+| UNUL-S15-W8-ADP1-R48 | landed | — | [Verified report](r48/W11-UNUL-S15-W8-ADP1-R48.md) |
+| UNUL-S15-W8-GAT3-DN | landed | — | [Verified report](r48/W11-UNUL-S15-W8-GAT3-DN.md) |
+| UNUL-W9-BND1-dating | landed | — | [Verified report](r48/W11-UNUL-W9-BND1-dating.md) |
+| UNUL-W9-INV4-0057-all-prompts | landed | — | [Verified report](r48/W11-UNUL-W9-INV4-0057-all-prompts.md) |
 | UNUL-W9-SET2-phone-recovered-FM | running | — | Workstation CPU, Block 127 |
-| UNUL-W9-SPD1-keyed | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-W10-OWN1-all-heldback-b2 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-W9-SPD1-keyed | landed | — | [Verified report](r48/W11-UNUL-W9-SPD1-keyed.md) |
+| UNUL-W10-OWN1-all-heldback-b2 | landed | — | [Verified report](r48/W11-UNUL-W10-OWN1-all-heldback-b2.md) |
 
 ## Conditional units
 
