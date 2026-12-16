@@ -40,6 +40,16 @@ ROW_LIMITS.update(dict.fromkeys(TOPUP_CARDS, CEILING))
 INCOME_SHEET = AUTHORITY.with_name('LINE_2_7_2026-12-13.md')
 INCOME_SHA256 = 'f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120'
 ROW_LIMITS['IS27'] = 2600
+ROUND44 = AUTHORITY.with_name('SHEET_2026-12-15.md')
+ROUND44_BUNDLE = AUTHORITY.with_name('PREFLIGHT_2026-12-15_SL.zip')
+ROUND44_ADDENDUM = AUTHORITY.with_name('ADDENDUM_2026-12-15_B.md')
+ROUND44_PINS = {
+    ROUND44: 'c964a866a29deb67eef032b72ba32ba0a5aaf54ccc70b216fcc7a44b4768513f',
+    ROUND44_BUNDLE: '4baa0652888f613e0763bee0eb400604cecb82fd61c416300fa8b261f5f457fd',
+    ROUND44_ADDENDUM: '92dc5452a4ebee808c7e4c0da3e1ed43a46c43720780f163d6e89e5e58ba9d18',
+}
+ROUND44_CARDS = frozenset('U10 U11 U12 U13 U14b U21 U24c U27 U28 U31 U32 UNUL UBST'.split())
+ROW_LIMITS.update(dict.fromkeys(ROUND44_CARDS, CEILING))
 CARDS = frozenset(ROW_LIMITS)
 SEALED_CALLS = dict(MNP2=3, TRS1=3, IS27=2)
 
@@ -107,6 +117,10 @@ def admit(directory, *, card, source, requested, peak, sealed, pins, invocation_
         if not sealed or cap is None or requested!=cap or source!=alias or directory.name!='IS27-'+invocation_kind:
             raise ValueError('Unregistered IS27 invocation')
         pins = {**pins, str(INCOME_SHEET): INCOME_SHA256}
+    elif card in ROUND44_CARDS:
+        if sealed or invocation_kind is not None or not directory.name.startswith(card + '-'):
+            raise ValueError('Round 44 is workstation-only')
+        pins = {**pins, **{str(p): digest for p, digest in ROUND44_PINS.items()}}
     elif card not in TOPUP_CARDS or sealed or invocation_kind is not None:
         raise ValueError('Unregistered local top-up work')
     pins = {**pins, str(TOPUP): TOPUP_SHA256, str(TOPUP_BUNDLE): TOPUP_BUNDLE_SHA256}

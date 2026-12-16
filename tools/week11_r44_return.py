@@ -1,0 +1,184 @@
+"""Week 11 first and current Round 44 inventories. Count each distinct unit once."""
+from collections import Counter,defaultdict
+from datetime import datetime,timezone
+from pathlib import Path
+import sys
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'tools'))
+sys.path.insert(0,str(ROOT))
+from runners.stage14.common import read,filehash
+from runners.drive.cards import week11_income_gear as g
+from tools import week11_reports as r, week11_queue as q, week11_block as b, r48_reports as rr
+import codex_watch as watch
+
+
+def summary(unit):
+    return read(g.ROOT/unit/'execute_SUMMARY.json')
+
+
+def names():
+    main=[]
+    def add(prefix,line):
+        main.extend(prefix+'-'+suffix for suffix in line.split())
+    add('U10','qualify clock')
+    add('U11','bind bind-0056 cal-E cal-N-anxious cal-A cal-C cal-N-anxious-0056 E N-anxious N-bad A C N-anxious-0056 N-bad-0056')
+    for suffix in ['','-0056']:
+        for name in summary('U11-bind'+suffix)['cells']['outcomes']:
+            main.append('U11-table'+suffix+'-'+name.replace('_','-'))
+    add('U11-facets','Extraversion Agreeableness Conscientiousness Neuroticism Openness')
+    add('U11','levels replay halves band')
+    add('U31','bind cal-belonging cal-competence cal-body belonging competence body doubt instruments table-activity table-company table-cross year-2010 year-2012 year-2013 year-2021 null-belonging null-competence null-body grid replay')
+    add('U21','bind cal-work cal-home work home rank-work rank-home 0056-work 0056-home table-work table-home replay')
+    add('U13','build cal table')
+    add('U24c','0057 0056')
+    add('U12','clock build cal c')
+    add('U27','bind build cal')
+    add('U32','bind')
+    add('U14b','bind')
+    add('U28','before after mirror')
+    add('UBST','bind')
+    for item in sorted(summary('TAUD-class')['rows'],key=lambda x:x['day']):
+        path=rr.OUT/('W11-TAUD-'+item['study']+'.md')
+        if path.exists() and '**Verdict — could not say.' in path.read_text(encoding='utf8'):
+            main.append('UNUL-'+item['study'])
+    conditional={'U12-a':'U12-cal','U12-b':'U12-cal','U13-0057':'U13-cal','U13-0056':'U13-cal',
+                 'U14b-cal':'U14b-bind','U27-0057':'U27-cal','U27-0056':'U27-cal',
+                 'U27-prompts':'U27-cal','U32-needs':'U32-bind'}
+    conditional.update({'UBST-'+k:'UBST-bind' for k in 'stim2 stim3 run2 run3 match2 match3 log'.split()})
+    if len(set(main))!=159 or len(conditional)!=16 or set(main)&set(conditional):
+        raise ValueError(Counter(u.split('-')[0] for u in main))
+    return main,conditional
+
+
+def ready_history(now,folder):
+    changes=defaultdict(list)
+    for review in (q.STATE/'reviews').glob('U*.json'):
+        m=read(review)
+        dates=[datetime.fromtimestamp(review.stat().st_mtime,timezone.utc)]
+        deps=[g.ROOT/k/'COMPLETE.json' for k in m['requires']]
+        if not all(d.exists() for d in deps):
+            continue
+        dates.extend(datetime.fromisoformat(read(p)['at']) for p in deps)
+        u=m['unit']
+        stop=next((datetime.fromisoformat(read(p)['at']) for p in
+                   [g.ROOT/u/'RESERVATION.json',folder/(u+'.hold.json')] if p.exists()),None)
+        start=max(dates)
+        changes[min(start,stop) if stop else start].append((u,True))
+        if stop:
+            changes[stop].append((u,False))
+    ready=set()
+    since=now
+    for moment,events in sorted(changes.items()):
+        if moment>now:
+            continue
+        had=bool(ready)
+        for name,opening in events:
+            (ready.add if opening else ready.discard)(name)
+        if had!=bool(ready):
+            since=moment
+    return sorted(ready),since
+
+
+def render():
+    main,branches=names()
+    snap=b.snapshot()
+    active=read(q.STATE/'active.json')['block']
+    folder=q.STATE/('block-'+str(active))
+    plan=read(folder/'plan.json')
+    now=datetime.now(timezone.utc)
+    ready,since=ready_history(now,folder)
+    admission=defaultdict(list)
+    for unit in ready:
+        admission[q.headroom(read(q.STATE/'reviews'/(unit+'.json'))) or 'awaiting dispatcher'].append(unit)
+    room=g.resource_snapshot()
+    leases=len(g.resources.lease_paths())
+    published=read(q.STATE/'PUBLISHED.json')['reports']
+    old=read(q.PUBLIC/'CURRENT.json')
+    state=read(folder/'local-status.json')['states']
+    opened=['U14b-cal'] if summary('U14b-bind')['decision']=='fields bound' else []
+    included=set(main+opened)
+    rows=[]
+    for u in main+list(branches):
+        f=rr.OUT/('W11-'+u+'.md')
+        raw=g.ROOT/u
+        cal='-cal' in u
+        minutes='unmeasured' if cal else '—'
+        if (raw/'COMPLETE.json').exists():
+            if f.is_file() and published.get(u)==filehash(f):
+                st,why='landed','[Verified report](r48/'+f.name+')'
+            else:
+                st,why='blocked','Sounding Line · complete locally, awaiting publication verification'
+            if cal:
+                z=summary(u)
+                minutes=('%.2f'%z['minutes'] if 'minutes' in z else
+                         'void' if z['decision']=='void' else '%.2f'%((datetime.fromisoformat(read(raw/'COMPLETE.json')['at'])-datetime.fromisoformat(read(raw/'RESERVATION.json')['at'])).total_seconds()/60))
+        elif (raw/'FAILED.json').exists() or (raw/'PAUSED.json').exists():
+            st,why='blocked','Sounding Line · reconcile the stopped attempt'
+        elif state.get(u) in ('running','starting') and (raw/'RESERVATION.json').exists() and q.is_same_live_process(read(raw/'RESERVATION.json')['native']):
+            st,why='running','Workstation CPU, Block '+str(active)
+        elif u in ready:
+            st,why='runnable','Workstation · qualified, awaiting admission'
+        elif u in branches and u not in opened:
+            st='blocked'
+            if u.startswith('UBST-'):
+                why='Archive · closed at binding, figures 2 and 3 unavailable'
+            elif u=='U32-needs':
+                why='Archive · closed at binding, no joint public roster'
+            else:
+                why='Sounding Line · conditional on '+branches[u]
+        else:
+            st='blocked'
+            review=q.STATE/'reviews'/(u+'.json')
+            why='Sounding Line · '
+            if review.is_file():
+                needs=[k for k in read(review)['requires'] if not q.successful(k)]
+                why+=('awaiting '+', '.join(needs)) if needs else 'admission check'
+            elif u.startswith('UNUL-'):
+                why+='source-specific null in oldest-first order'
+            else:
+                why+='implementation and native qualification in sheet order'
+        rows.append(dict(unit=u,state=st,evidence=why,minutes=minutes,included=u in included))
+    filed=sum(e['state']=='landed' and e['included'] for e in rows)
+    done=sum((g.ROOT/u/'COMPLETE.json').is_file() for u in included)
+    first='The ready list has been '+('nonempty' if ready else 'empty')+' since '+since.strftime('%Y-%m-%d %H:%M UTC')+'.'
+    transcript=read(q.PUBLIC/'U10-qualify.json')['aggregate']['transcript']
+    lines=[first,'','# Week 11 · Round 44 · Block '+str(active),'',now.strftime('Measured %Y-%m-%d %H:%M UTC.')+
+           ' '+str(filed)+' of '+str(len(included))+' units filed ('+f'{100*filed/len(included):.1f}%). '+
+           str(done)+' have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, the interest calibration opened. The 15 others are shown separately below.',
+           '', 'The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).',
+           '', 'The numbered clock cannot order this diary. The answered clock reproduced the previous unrestricted adjacent-pair count, and is used for every sequence. The public-panel search and the 2009 replication closed at binding. Both missing inputs were referred to the archive.',
+           '', 'Block 102 includes the 14 verified opening starts and its first null. The metered opening studies started as each review cleared, before the combined plan was pinned. The queue readers recognized the receipts without rerunning them. The U12 pilot includes the fifth cell. Its real comparison waits for twenty diaries per cell and the ordered two-form rule.',
+           '', 'The ready list counts eligible reviewed work awaiting admission, excluding running studies. '+str(len(ready))+' ready. Shared memory limits can hold locally free slots. Calibration times below are measured minutes. A dash indicates a different kind of unit.',
+           '', '## Source pins','']
+    for path,sha in g.ROUND44_PINS.items():
+        if filehash(path)!=sha:
+            raise ValueError(path)
+        lines.append('- ['+path.name+'](../design/stage-15/week11/'+path.name+') · '+sha)
+    lines+=['','## Qualification on constructed data','', '~~~text']
+    for k in ('selftests','all','calls'):
+        lines+=transcript[k]
+    lines+=['~~~','','## Unit inventory','','| Unit | State | Calibration minutes | Evidence or owner |','|---|---|---:|---|']
+    for item in rows:
+        if item['unit']=='U12-a':
+            lines+=['','## Conditional units','','| Unit | State | Calibration minutes | Evidence or owner |','|---|---|---:|---|']
+        lines.append('| {unit} | {state} | {minutes} | {evidence} |'.format(**item))
+    lines+=['','[Carryovers and external owners](../design/stage-15/week11/SHEET_2026-12-15.md#4-opens-when). The closing table remains due December 19 at 04:00 UTC.','']
+    prior=q.RETURN.with_name('WEEK11_R43_AT_R44_OPEN.md')
+    if not prior.exists():
+        prior.write_bytes(q.RETURN.read_bytes())
+    text='\n'.join(lines)
+    q.RETURN.write_text(text,encoding='utf8',newline='\n')
+    old.update(as_of=now.isoformat(),block=active,rows=g.ROW_LIMITS,host_gears={'workstation':2,'Spark':2},
+               settled_cpu_seconds=sum(snap['charged_cpu_seconds_by_row'].values()),ready_units=ready,
+               ready_state_since=since.isoformat(),roster_dry=not ready,roster_dry_at=None if ready else since.isoformat(),
+               admission=dict(active_reservations=leases,limits=admission,resources={k:v for k,v in room.items() if 'GiB' in k}),
+               idle_slot_hours=round((snap['nominal_slot_minutes_since_open']-snap['week11_slot_minutes_since_open'])/60,2),
+               next_block_deadline=plan['deadline'],next_owner_deadline=datetime.fromtimestamp(watch.status()['wake_plan']['due'],timezone.utc).isoformat(),
+               round44_pins={p.name:h for p,h in g.ROUND44_PINS.items()},round44_units=rows,
+               round44_progress=dict(filed=filed,completed=done,eligible=len(included)))
+    r.save(q.PUBLIC/'CURRENT.json',old)
+    print(first,old['round44_progress'],Counter(e['state'] for e in rows),old['next_owner_deadline'])
+
+
+if __name__=='__main__':
+    render()

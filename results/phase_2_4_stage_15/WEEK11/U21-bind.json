@@ -1,0 +1,140 @@
+{
+  "unit": "U21-bind",
+  "attempt": "U21-bind",
+  "completed": "2026-12-16T01:05:50.624713+00:00",
+  "terminal_sha256": "98879ed89f3646164379809cfa189536a1b890f3719c7af14ba4dcfc42f7d9a3",
+  "cost_cpu_seconds": 1.515625,
+  "review_sha256": "038ea1eb0492ec3cf7a4656ff8139c49977afd7b7560f2095b850c483119ef55",
+  "started": "2026-12-16T01:05:47.728684+00:00",
+  "wall_minutes": 0.04826715,
+  "aggregate": {
+    "cells": {
+      "0056": {
+        "home": {
+          "above": {
+            "floors": {
+              "int_angry": 0.4585858585858586,
+              "int_ashamed": 0.7084175084175084,
+              "int_sad": 0.6107744107744107
+            },
+            "people": 195,
+            "rows": 1485
+          },
+          "below": {
+            "floors": {
+              "int_angry": 0.5517241379310345,
+              "int_ashamed": 0.896551724137931,
+              "int_sad": 0.6896551724137931
+            },
+            "people": 12,
+            "rows": 29
+          },
+          "both": 83,
+          "level": {
+            "floors": {
+              "int_angry": 0.5538057742782152,
+              "int_ashamed": 0.7296587926509186,
+              "int_sad": 0.7217847769028871
+            },
+            "people": 97,
+            "rows": 381
+          }
+        },
+        "work": {
+          "above": {
+            "floors": {
+              "int_angry": 0.6329113924050633,
+              "int_ashamed": 0.5506329113924051,
+              "int_sad": 0.7721518987341772
+            },
+            "people": 76,
+            "rows": 158
+          },
+          "below": {
+            "floors": {
+              "int_angry": 0.625,
+              "int_ashamed": 0.7857142857142857,
+              "int_sad": 0.7857142857142857
+            },
+            "people": 29,
+            "rows": 56
+          },
+          "both": 36,
+          "level": {
+            "floors": {
+              "int_angry": 0.5353982300884956,
+              "int_ashamed": 0.6991150442477876,
+              "int_sad": 0.7610619469026548
+            },
+            "people": 95,
+            "rows": 226
+          }
+        }
+      },
+      "0057": {
+        "home": {
+          "above": {
+            "floors": {
+              "int_angry": 0.4228855721393035,
+              "int_ashamed": 0.7277896233120114,
+              "int_sad": 0.4989339019189765
+            },
+            "people": 482,
+            "rows": 1407
+          },
+          "below": {
+            "floors": {
+              "int_angry": 0.425513698630137,
+              "int_ashamed": 0.803082191780822,
+              "int_sad": 0.5873287671232876
+            },
+            "people": 310,
+            "rows": 1168
+          },
+          "both": 99,
+          "level": {
+            "floors": {
+              "int_angry": 0.5565217391304348,
+              "int_ashamed": 0.7420289855072464,
+              "int_sad": 0.5826086956521739
+            },
+            "people": 169,
+            "rows": 345
+          }
+        },
+        "work": {
+          "above": {
+            "floors": {
+              "int_angry": 0.3638676844783715,
+              "int_ashamed": 0.6539440203562341,
+              "int_sad": 0.6005089058524173
+            },
+            "people": 236,
+            "rows": 393
+          },
+          "below": {
+            "floors": {
+              "int_angry": 0.4564459930313589,
+              "int_ashamed": 0.8153310104529616,
+              "int_sad": 0.6968641114982579
+            },
+            "people": 161,
+            "rows": 287
+          },
+          "both": 94,
+          "level": {
+            "floors": {
+              "int_angry": 0.4180451127819549,
+              "int_ashamed": 0.7548872180451128,
+              "int_sad": 0.6541353383458647
+            },
+            "people": 328,
+            "rows": 665
+          }
+        }
+      }
+    },
+    "decision": "First listed partner, separate work and home ranks.",
+    "unit": "U21-bind"
+  }
+}

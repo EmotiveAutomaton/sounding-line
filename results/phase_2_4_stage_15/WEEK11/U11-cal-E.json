@@ -1,0 +1,140 @@
+{
+  "unit": "U11-cal-E",
+  "attempt": "U11-cal-E",
+  "completed": "2026-12-16T01:29:33.805393+00:00",
+  "terminal_sha256": "56de3b1de581e2d3b37a559d2a17234677eaee37462665e903debf48fc1e3288",
+  "cost_cpu_seconds": 218.5625,
+  "review_sha256": "9ef0a6d2dca7f47ef69011809a24a859571354c9735bd1a92054a1680848cadb",
+  "started": "2026-12-16T01:25:48.057921+00:00",
+  "wall_minutes": 3.7624578666666664,
+  "aggregate": {
+    "cells": {
+      "Extraversion": {
+        "comparisons": [
+          "status_sidelined",
+          "status_upstaged"
+        ],
+        "first": {
+          "coef": {
+            "comfort": {
+              "est": 0.037017684483128505,
+              "hi": 0.06821027483942685,
+              "lo": 0.005825094126830157,
+              "se": 0.015914879356121604
+            },
+            "status_criticised": {
+              "est": -0.02222528551464646,
+              "hi": 0.013399888283447427,
+              "lo": -0.05785045931274034,
+              "se": 0.018176443077067086
+            },
+            "status_ignored": {
+              "est": -0.09859700964890009,
+              "hi": -0.052110590407823315,
+              "lo": -0.14508342888997686,
+              "se": 0.023717996661038528
+            },
+            "status_respected": {
+              "est": 0.5038429480214577,
+              "hi": 0.5467055219520464,
+              "lo": 0.460980374090869,
+              "se": 0.02186906201781421
+            },
+            "status_sidelined": {
+              "est": -0.18590658115268952,
+              "hi": -0.12785567768794748,
+              "lo": -0.24395748461743155,
+              "se": 0.02961835213434541
+            },
+            "status_upstaged": {
+              "est": 0.2239341526420637,
+              "hi": 0.2885818926045776,
+              "lo": 0.1592864126795498,
+              "se": 0.03298414688864031
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 1306,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 404513,
+            "q": 6,
+            "rows": 30586,
+            "strata": 1576,
+            "strata_in_pairs": 1306
+          },
+          "deal": {},
+          "linear": null,
+          "n_shuffle": 0,
+          "names": [
+            "status_respected",
+            "comfort",
+            "status_criticised",
+            "status_sidelined",
+            "status_ignored",
+            "status_upstaged"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "people": 1576,
+        "rows": 30586,
+        "weak": []
+      }
+    },
+    "decision": "calibration",
+    "limit": "The three-feature constructed calibration omits the empirical deal band.",
+    "margin": 0.096082,
+    "minutes": 3.684498471665817,
+    "ordered_features": [
+      "status_respected",
+      "status_sidelined",
+      "status_upstaged"
+    ],
+    "settings": {
+      "BA": 0.5038429480214577,
+      "BB": -0.18590658115268952,
+      "BC": 0.2239341526420637,
+      "NMAX": 149,
+      "P": 2190,
+      "QUART": "1.0,3.0,11.0,27.0",
+      "SHAPES": "open",
+      "TRAIT": 0.719634703196347,
+      "XSHARES": "0.04858431962335709,0.027986660563656576,0.10145164454325509,0.2272935329889492,0.290165435166416,0.30451840711436606;0.8915189956189106,0.057836918851762245,0.025109527234682533,0.0131759628588243,0.006310076505590794,0.006048518930229517;0.9093376054403975,0.050742169620087624,0.019224481789053817,0.010723860589812333,0.005885045445628719,0.0040868371150199435"
+    },
+    "smallest": 0.2,
+    "table": "pf_arrow.txt",
+    "table_sha256": "02d56bcac616eb7abed2ea2363f358563e857f4949a32fa24a0b60eecbf47416",
+    "unit": "U11-cal-E"
+  },
+  "table_lines": [
+    "# pf_arrow.py (round 44): P=2190 NMAX=149 TRAIT=0.719635 REP=20 SHAPES=open BETAS=0.503843,-0.185907,0.223934; seeds default_rng([44,6,2,shape,cell,rep]); ratio contrast own = a:mod/a minus mean of b:mod/b and c:mod/c",
+    "shape\tcell\tc\tgen\town\txlev\tspread\tlaw\tN_REP\tpeople_med\tpairs_med\ta_med\tb_med\tc_med\tgmod_med\tgmod_above\tgmod_below\town_true\town_med\town_p05\town_p95\town_above\town_below\tweak",
+    "open\tNOTHING\t0.0\t0.0\t0.0\t0.0\t0.0\tlogistic\t20\t1359.5\t938910.0\t0.502615\t-0.194947\t0.216738\t0.004366\t0.1000\t0.0000\t0.000000\t-0.021205\t-0.110007\t0.078033\t0.0000\t0.0500\t0.0000",
+    "open\tLEVEL_1\t1.0\t0.0\t0.0\t0.0\t0.0\tlogistic\t20\t1342.5\t927497.5\t0.506579\t-0.186557\t0.207422\t-0.012762\t0.0000\t0.2000\t0.000000\t-0.028018\t-0.110781\t0.051557\t0.0000\t0.0000\t0.0000",
+    "open\tLEVEL_1_NORMAL\t1.0\t0.0\t0.0\t0.0\t0.0\tnormal\t20\t1338.5\t918793.0\t0.478549\t-0.179469\t0.217269\t-0.016744\t0.0000\t0.1000\t0.000000\t-0.036928\t-0.140572\t0.062340\t0.0000\t0.0500\t0.0000",
+    "open\tLEVEL_1_SKEW\t1.0\t0.0\t0.0\t0.0\t0.0\tskew\t20\t1339.0\t888624.5\t0.488370\t-0.186306\t0.229488\t0.021358\t0.3000\t0.0000\t0.000000\t0.007124\t-0.105959\t0.067638\t0.0000\t0.0000\t0.0000",
+    "open\tXLEVEL_0.3\t0.5\t0.0\t0.0\t0.3\t0.0\tlogistic\t20\t1346.5\t914209.5\t0.507691\t-0.188601\t0.218726\t-0.004445\t0.0000\t0.0500\t0.000000\t0.007136\t-0.099563\t0.096082\t0.0000\t0.0000\t0.0000",
+    "open\tSPREAD_0.3\t0.5\t0.0\t0.0\t0.0\t0.3\tlogistic\t20\t1349.0\t918705.5\t0.525560\t-0.184461\t0.231698\t-0.150106\t0.0000\t1.0000\t0.000000\t-0.004823\t-0.107905\t0.078855\t0.0500\t0.0500\t0.0000",
+    "open\tSPREAD_M0.3\t0.5\t0.0\t0.0\t0.0\t-0.3\tlogistic\t20\t1346.5\t907884.0\t0.520083\t-0.194656\t0.227188\t0.136203\t1.0000\t0.0000\t0.000000\t-0.008081\t-0.077214\t0.048737\t0.0000\t0.0000\t0.0000",
+    "open\tGENERAL_0.3\t0.5\t0.3\t0.0\t0.0\t0.0\tlogistic\t20\t1329.0\t882471.5\t0.504127\t-0.178448\t0.215028\t0.135255\t1.0000\t0.0000\t0.000000\t-0.033208\t-0.157590\t0.028225\t0.0000\t0.0500\t0.0000",
+    "open\tOWN_0.1\t0.5\t0.0\t0.1\t0.0\t0.0\tlogistic\t20\t1342.0\t931604.0\t0.502751\t-0.180671\t0.214647\t0.041772\t0.9500\t0.0000\t0.100000\t0.088948\t0.007351\t0.228313\t0.4000\t0.0000\t0.0000",
+    "open\tOWN_0.2\t0.5\t0.0\t0.2\t0.0\t0.0\tlogistic\t20\t1342.0\t887937.5\t0.505833\t-0.187148\t0.230248\t0.090436\t1.0000\t0.0000\t0.200000\t0.181959\t0.120437\t0.252801\t0.8000\t0.0000\t0.0000",
+    "open\tOWN_0.3\t0.5\t0.0\t0.3\t0.0\t0.0\tlogistic\t20\t1335.0\t918199.0\t0.504146\t-0.193614\t0.218903\t0.141868\t1.0000\t0.0000\t0.300000\t0.276466\t0.179754\t0.392215\t1.0000\t0.0000\t0.0000",
+    "open\tOWN_0.5\t0.5\t0.0\t0.5\t0.0\t0.0\tlogistic\t20\t1308.5\t870513.5\t0.501722\t-0.185949\t0.225385\t0.229909\t1.0000\t0.0000\t0.500000\t0.409075\t0.333484\t0.599238\t1.0000\t0.0000\t0.0000",
+    "open\tOWN_0.3_SPREAD\t0.5\t0.0\t0.3\t0.0\t0.3\tlogistic\t20\t1317.5\t897603.5\t0.491561\t-0.192260\t0.224978\t-0.006413\t0.0500\t0.1000\t0.300000\t0.241991\t0.139537\t0.404099\t0.8500\t0.0000\t0.0000",
+    "open\tOWN_0.3_GENERAL\t0.5\t0.3\t0.3\t0.0\t0.0\tlogistic\t20\t1302.5\t844083.0\t0.504266\t-0.189330\t0.221065\t0.285355\t1.0000\t0.0000\t0.300000\t0.249917\t0.197619\t0.376928\t0.9500\t0.0000\t0.0000",
+    "open\tOWN_0.3_SKEW\t1.0\t0.0\t0.3\t0.0\t0.0\tskew\t20\t1307.5\t816130.5\t0.489207\t-0.171014\t0.216492\t0.173539\t1.0000\t0.0000\t0.300000\t0.264232\t0.177090\t0.401669\t0.9500\t0.0000\t0.0000",
+    "# open\tm_own\t0.096082\tset by cell\tXLEVEL_0.3",
+    "# open\tlargest share above where the arrow has no steepening of its own, ratio contrast\t0.0500\tin cell\tSPREAD_0.3",
+    "# open\tlargest share above or below where the arrow has no steepening of its own, single moderation\t1.0000\tin cell\tSPREAD_0.3",
+    "# open\tsmallest own steepening met at the margin in at least four worlds of five\tOWN_0.2\tas a share of the slope for one SD of the trait\t0.2",
+    "# open\tshare met at the margin with a spread change beside it\t0.8500",
+    "# open\tshare met at the margin with a general steepening beside it\t0.9500",
+    "# open\tshare met at the margin with a skewed spread and a level shift beside it\t0.9500"
+  ]
+}

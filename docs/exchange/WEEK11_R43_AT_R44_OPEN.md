@@ -1,0 +1,406 @@
+The local ready list has been empty since 2026-12-15 09:46 UTC. Running units are counted separately below.
+
+# Week 11 · Round 43, Block 101
+
+Of the 295 main-roster entries on the December 9 sheet and its December 12 top-up, 276 are filed or formally closed (93.6%). The December 9 conditional checklist is tracked separately. Each audit counts once across its attempts.
+
+The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-seconds and up to eight local CPU slots. The workstation is in Gear 2. The original diary shuffle is complete. The closing table is due December 19 at 04:00 UTC.
+
+| Pinned addition | SHA-256 |
+|---|---|
+| [Line 2.7 amendment](../design/stage-15/week11/LINE_2_7_2026-12-13.md) | `f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120` |
+| [Top-up](../design/stage-15/week11/TOPUP_2026-12-12.md) | `b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63` |
+| [Preflight bundle](../design/stage-15/week11/PREFLIGHT_2026-12-12_SL.zip) | `d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e` |
+
+T20 passed five selftests. The held, rank, sort and weights simulators each reproduced their entire reference table exactly. [Qualification](r48/W11-T20-qualify.md).
+
+The second-diary stress comparison passed its two invented-file checks. The human comparison awaits a diary with stress and at least three needs measured together across twenty or more days. This rehearsal is outside the main-roster count. [Rehearsal report](r48/W11-STR2-second-diary-rehearsal-ledger2.md).
+
+The [length-only T92 follow-up](r48/W11-T92-meter-length-only.md) is filed separately from the 295 commissioned units.
+
+## Unit roster
+
+Snapshot 2026-12-15 09:51 UTC. Runnable means a reviewed, unstarted unit with its prerequisites met. Landed denotes a verified report or a branch closed by its cited report. Owners and outstanding checks appear on blocked lines.
+
+0 shared reservations were active. Available memory was 46.3 GiB and commit headroom was 24.8 GiB.
+
+| Row | Unit | State | Evidence or owner |
+|---|---|---|---|
+| T20 | T20-qualify | landed | [W11-T20-qualify](r48/W11-T20-qualify.md) |
+| T21 | T21-bind | landed | [W11-T21-bind](r48/W11-T21-bind.md) |
+| T21 | T21-cal-0057 | landed | [W11-T21-cal-0057](r48/W11-T21-cal-0057.md) |
+| T21 | T21-cal-0056 | landed | [W11-T21-cal-0056](r48/W11-T21-cal-0056.md) |
+| T21 | T21-0057 | landed | [W11-T21-0057](r48/W11-T21-0057.md) |
+| T21 | T21-0056 | landed | [W11-T21-0056](r48/W11-T21-0056.md) |
+| T21 | T21-strata-0057 | landed | [W11-T21-strata-0057](r48/W11-T21-strata-0057.md) |
+| T21 | T21-feelings-list-0057 | landed | [W11-T21-feelings-list-0057](r48/W11-T21-feelings-list-0057.md) |
+| T21 | T21-feelings-list-0056 | landed | [W11-T21-feelings-list-0056](r48/W11-T21-feelings-list-0056.md) |
+| T21 | T21-feelings-0057 | landed | [W11-T21-feelings-0057](r48/W11-T21-feelings-0057.md) |
+| T21 | T21-feelings-0056 | landed | [W11-T21-feelings-0056](r48/W11-T21-feelings-0056.md) |
+| T21 | T21-cal-0056-int-enthusiastic | landed | [W11-T21-cal-0056-int-enthusiastic](r48/W11-T21-cal-0056-int-enthusiastic.md) |
+| T21 | T21-cal-0056-int-proud | landed | [W11-T21-cal-0056-int-proud](r48/W11-T21-cal-0056-int-proud.md) |
+| T21 | T21-cal-0056-int-relaxed | landed | [W11-T21-cal-0056-int-relaxed](r48/W11-T21-cal-0056-int-relaxed.md) |
+| T21 | T21-cal-0056-int-success | landed | [W11-T21-cal-0056-int-success](r48/W11-T21-cal-0056-int-success.md) |
+| T21 | T21-cal-0057-int-enthusiastic | landed | [W11-T21-cal-0057-int-enthusiastic](r48/W11-T21-cal-0057-int-enthusiastic.md) |
+| T21 | T21-cal-0057-int-proud | landed | [W11-T21-cal-0057-int-proud](r48/W11-T21-cal-0057-int-proud.md) |
+| T21 | T21-cal-0057-int-relaxed | landed | [W11-T21-cal-0057-int-relaxed](r48/W11-T21-cal-0057-int-relaxed.md) |
+| T21 | T21-cal-0057-int-success | landed | [W11-T21-cal-0057-int-success](r48/W11-T21-cal-0057-int-success.md) |
+| T31 | T31-bind | landed | [W11-T31-bind](r48/W11-T31-bind.md) |
+| T31 | T31-cal | landed | [W11-T31-cal](r48/W11-T31-cal.md) |
+| T31 | T31-stress | landed | [W11-T31-stress](r48/W11-T31-stress.md) |
+| T31 | T31-care-child | landed | [W11-T31-care-child](r48/W11-T31-care-child.md) |
+| T31 | T31-care-adult | landed | [W11-T31-care-adult](r48/W11-T31-care-adult.md) |
+| T31 | T31-v2 | landed | [W11-T31-v2](r48/W11-T31-v2.md) |
+| T31 | T31-who | landed | [W11-T31-who](r48/W11-T31-who.md) |
+| T42 | T42-bind | landed | [W11-T42-bind](r48/W11-T42-bind.md) |
+| T42 | T42-cal | landed | [W11-T42-cal](r48/W11-T42-cal.md) |
+| T42 | T42-0057 | landed | [W11-T42-0057](r48/W11-T42-0057.md) |
+| T42 | T42-grain | landed | [W11-T42-grain](r48/W11-T42-grain.md) |
+| T23 | T23-lattice-bind | landed | [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-facets-bind | landed | [W11-T23-facets-bind](r48/W11-T23-facets-bind.md) |
+| T23 | T23-drift-0057 | landed | [W11-T23-drift-0057](r48/W11-T23-drift-0057.md) |
+| T23 | T23-drift-0056 | landed | [W11-T23-drift-0056](r48/W11-T23-drift-0056.md) |
+| T23 | T23-dial-0057 | landed | [W11-T23-dial-0057](r48/W11-T23-dial-0057.md) |
+| T23 | T23-cal-0039 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0039 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-cal-0064 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0064 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-cal-0072 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0072 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-cal-0060 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0060 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-cal-0062 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T23 | T23-drift-0062 | landed | No direct overall good-to-bad item with five levels binds. [W11-T23-lattice-bind](r48/W11-T23-lattice-bind.md) |
+| T81 | T81-bind-0056 | landed | [W11-T81-bind-0056](r48/W11-T81-bind-0056.md) |
+| T81 | T81-cal-0057 | landed | [W11-T81-cal-0057](r48/W11-T81-cal-0057.md) |
+| T81 | T81-0057 | landed | [W11-T81-0057](r48/W11-T81-0057.md) |
+| T81 | T81-feelings-0057 | landed | [W11-T81-feelings-0057](r48/W11-T81-feelings-0057.md) |
+| T81 | T81-0056 | landed | The baseline lacks the required Extraversion and Agreeableness pair. [W11-T81-bind-0056](r48/W11-T81-bind-0056.md) |
+| T51 | T51-bind | landed | [W11-T51-bind](r48/W11-T51-bind.md) |
+| T51 | T51-forms-cal | landed | [W11-T51-forms-cal](r48/W11-T51-forms-cal.md) |
+| T51 | T51-kernel | blocked | Archive. Only the original first study is verified. A second ordered roster is required. |
+| T51 | T51-forms | landed | Both sets of twenty planted worlds lacked paired plays. [W11-T51-forms-cal](r48/W11-T51-forms-cal.md) |
+| T71–T75 | T71-bind | landed | [W11-T71-bind](r48/W11-T71-bind.md) |
+| T71–T75 | T72-cal | landed | [W11-T72-cal](r48/W11-T72-cal.md) |
+| T71–T75 | T72 | landed | [W11-T72](r48/W11-T72.md) |
+| T71–T75 | T73-cal | landed | [W11-T73-cal](r48/W11-T73-cal.md) |
+| T71–T75 | T73 | landed | [W11-T73](r48/W11-T73.md) |
+| T71–T75 | T74 | landed | [W11-T74](r48/W11-T74.md) |
+| T71–T75 | T75 | landed | [W11-T75](r48/W11-T75.md) |
+| T52 | T52-list | landed | [W11-T52-list](r48/W11-T52-list.md) |
+| T52 | T52-cal-0039 | landed | [W11-T52-cal-0039](r48/W11-T52-cal-0039.md) |
+| T52 | T52-0039 | landed | [W11-T52-0039](r48/W11-T52-0039.md) |
+| T52 | T52-cal-0056 | landed | [W11-T52-cal-0056](r48/W11-T52-cal-0056.md) |
+| T52 | T52-0056 | landed | [W11-T52-0056](r48/W11-T52-0056.md) |
+| T52 | T52-cal-0060 | landed | [W11-T52-cal-0060](r48/W11-T52-cal-0060.md) |
+| T52 | T52-0060 | landed | [W11-T52-0060](r48/W11-T52-0060.md) |
+| T52 | T52-cal-0062 | landed | [W11-T52-cal-0062](r48/W11-T52-cal-0062.md) |
+| T52 | T52-0062 | landed | [W11-T52-0062](r48/W11-T52-0062.md) |
+| T52 | T52-cal-0064 | landed | [W11-T52-cal-0064](r48/W11-T52-cal-0064.md) |
+| T52 | T52-0064 | landed | [W11-T52-0064](r48/W11-T52-0064.md) |
+| T52 | T52-cal-0072 | landed | [W11-T52-cal-0072](r48/W11-T52-cal-0072.md) |
+| T52 | T52-0072 | landed | [W11-T52-0072](r48/W11-T52-0072.md) |
+| T91 | T91-bind | landed | [W11-T91-bind](r48/W11-T91-bind.md) |
+| T91 | T91-cal-0057 | landed | [W11-T91-cal-0057](r48/W11-T91-cal-0057.md) |
+| T91 | T91-cal-0056 | landed | [W11-T91-cal-0056](r48/W11-T91-cal-0056.md) |
+| T91 | T91-rank-0057 | landed | [W11-T91-rank-0057](r48/W11-T91-rank-0057.md) |
+| T91 | T91-rank-0056 | landed | [W11-T91-rank-0056](r48/W11-T91-rank-0056.md) |
+| T91 | T91-cond-0057 | landed | [W11-T91-cond-0057](r48/W11-T91-cond-0057.md) |
+| T22 | T22-0057 | landed | [W11-T22-0057](r48/W11-T22-0057.md) |
+| T22 | T22-0056 | landed | [W11-T22-0056](r48/W11-T22-0056.md) |
+| T43 | T43-bind | landed | [W11-T43-bind](r48/W11-T43-bind.md) |
+| T92 | T92-export | landed | [W11-T92-export](r48/W11-T92-export.md) |
+| T92 | T92-meter | landed | [W11-T92-meter](r48/W11-T92-meter.md) |
+| TAUD | TAUD-class | landed | [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · D | TAUD-SL-D11 | landed | [W11-TAUD-SL-D11](r48/W11-TAUD-SL-D11.md) |
+| TAUD · B | TAUD-SL-D12-accept | landed | [W11-TAUD-SL-D12-accept](r48/W11-TAUD-SL-D12-accept.md) |
+| TAUD · B | TAUD-SL-D17 | landed | [W11-TAUD-SL-D17](r48/W11-TAUD-SL-D17.md) |
+| TAUD · C | TAUD-SL-D20 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · B | TAUD-SL-D29 | landed | The original D29 stopped-word count analysis already dealt even-session means across the 53 writers 2,000 times. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · D | TAUD-SL-D33 | landed | [W11-TAUD-SL-D33](r48/W11-TAUD-SL-D33.md) |
+| TAUD · D | TAUD-SL-D38 | landed | [W11-TAUD-SL-D38](r48/W11-TAUD-SL-D38.md) |
+| TAUD · D | TAUD-SL-EV1 | landed | [W11-TAUD-SL-EV1](r48/W11-TAUD-SL-EV1.md) |
+| TAUD · C | TAUD-SL-EV2 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · B | TAUD-SL-PMAP-rhythm | landed | [W11-TAUD-SL-PMAP-rhythm](r48/W11-TAUD-SL-PMAP-rhythm.md) |
+| TAUD · D | TAUD-SL-V2 | landed | [W11-TAUD-SL-V2](r48/W11-TAUD-SL-V2.md) |
+| TAUD · C | TAUD-SL-WA0-h1 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · B | TAUD-SL-CA5 | blocked | Sounding Line source intake. The original local run retained group summaries and item-wise deals. The whole-profile audit needs already-adjusted, paired half-profiles. The top-up permits gender data only in T75. |
+| TAUD · B | TAUD-SL-CA5r | landed | [W11-TAUD-SL-CA5r](r48/W11-TAUD-SL-CA5r.md) |
+| TAUD · B | TAUD-SL-DR1-context | landed | [W11-TAUD-SL-DR1-context](r48/W11-TAUD-SL-DR1-context.md) |
+| TAUD · B | TAUD-SL-S4b-rel | landed | [W11-TAUD-SL-S4b-rel](r48/W11-TAUD-SL-S4b-rel.md) |
+| TAUD · D | TAUD-SL-S6 | landed | [W11-TAUD-SL-S6](r48/W11-TAUD-SL-S6.md) |
+| TAUD · D | TAUD-SL-B2 | landed | [W11-TAUD-SL-B2](r48/W11-TAUD-SL-B2.md) |
+| TAUD · B | TAUD-SL-IN1 | landed | [W11-TAUD-SL-IN1](r48/W11-TAUD-SL-IN1.md) |
+| TAUD · B | TAUD-SL-SP1 | landed | [W11-TAUD-SL-SP1](r48/W11-TAUD-SL-SP1.md) |
+| TAUD · B | TAUD-SL-SP2 | landed | [W11-TAUD-SL-SP2](r48/W11-TAUD-SL-SP2.md) |
+| TAUD · A | TAUD-SL-MD1 | landed | [W11-TAUD-SL-MD1](r48/W11-TAUD-SL-MD1.md) |
+| TAUD · D | TAUD-SL-MD3 | landed | [W11-TAUD-SL-MD3](r48/W11-TAUD-SL-MD3.md) |
+| TAUD · B | TAUD-SL-IN5 | landed | [W11-TAUD-SL-IN5](r48/W11-TAUD-SL-IN5.md) |
+| TAUD · C | TAUD-SL-IN6-u | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · B | TAUD-SL-TR1 | landed | [W11-TAUD-SL-TR1](r48/W11-TAUD-SL-TR1.md) |
+| TAUD · A | TAUD-SL-TR1-carry | landed | [W11-TAUD-SL-TR1-carry](r48/W11-TAUD-SL-TR1-carry.md) |
+| TAUD · B | TAUD-SL-IN11 | landed | [W11-TAUD-SL-IN11](r48/W11-TAUD-SL-IN11.md) |
+| TAUD · B | TAUD-SL-IN12 | landed | [W11-TAUD-SL-IN12](r48/W11-TAUD-SL-IN12.md) |
+| TAUD · B | TAUD-SL-IN13A | landed | [W11-TAUD-SL-IN13A](r48/W11-TAUD-SL-IN13A.md) |
+| TAUD · A | TAUD-SL-ES1a-0057 | landed | [W11-TAUD-SL-ES1a-0057](r48/W11-TAUD-SL-ES1a-0057.md) |
+| TAUD · A | TAUD-SL-ES1c-0057 | landed | [W11-TAUD-SL-ES1c-0057](r48/W11-TAUD-SL-ES1c-0057.md) |
+| TAUD · A | TAUD-SL-ES1e-0057 | landed | [W11-TAUD-SL-ES1e-0057](r48/W11-TAUD-SL-ES1e-0057.md) |
+| TAUD · A | TAUD-SL-ES1-table-0057 | landed | [W11-TAUD-SL-ES1-table-0057](r48/W11-TAUD-SL-ES1-table-0057.md) |
+| TAUD · A | TAUD-SL-ES1a-0056 | landed | [W11-TAUD-SL-ES1a-0056](r48/W11-TAUD-SL-ES1a-0056.md) |
+| TAUD · A | TAUD-SL-ES1c-0056 | landed | [W11-TAUD-SL-ES1c-0056](r48/W11-TAUD-SL-ES1c-0056.md) |
+| TAUD · C | TAUD-S15-W6-LA6-COMPLETE-20261119 | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · A | TAUD-S15-W6-LD3-0057-20261120 | landed | [W11-TAUD-S15-W6-LD3-0057-20261120](r48/W11-TAUD-S15-W6-LD3-0057-20261120.md) |
+| TAUD · A | TAUD-S15-W6-LD1-0056-20261120 | landed | [W11-TAUD-S15-W6-LD1-0056-20261120](r48/W11-TAUD-S15-W6-LD1-0056-20261120.md) |
+| TAUD · A | TAUD-S15-W6-LB1-0060-20261120 | landed | [W11-TAUD-S15-W6-LB1-0060-20261120](r48/W11-TAUD-S15-W6-LB1-0060-20261120.md) |
+| TAUD · A | TAUD-S15-W6-LB3-0072-20261120 | landed | [W11-TAUD-S15-W6-LB3-0072-20261120](r48/W11-TAUD-S15-W6-LB3-0072-20261120.md) |
+| TAUD · A | TAUD-S15-W6-LB2-0042-20261120 | landed | [W11-TAUD-S15-W6-LB2-0042-20261120](r48/W11-TAUD-S15-W6-LB2-0042-20261120.md) |
+| TAUD · A | TAUD-S15-W6-LB2-0043-20261120 | landed | [W11-TAUD-S15-W6-LB2-0043-20261120](r48/W11-TAUD-S15-W6-LB2-0043-20261120.md) |
+| TAUD · B | TAUD-S15-W6-SC2-CANDOR-20261120 | blocked | Archive. The released SC2 tables contain the paired slopes and their bootstrap intervals. The audit needs a release with 200 between-person shuffles. |
+| TAUD · A | TAUD-S15-W6-LB4-0070-20261120 | landed | [W11-TAUD-S15-W6-LB4-0070-20261120](r48/W11-TAUD-S15-W6-LB4-0070-20261120.md) |
+| TAUD · A | TAUD-S15-W6-LB4-0076-20261120 | landed | [W11-TAUD-S15-W6-LB4-0076-20261120](r48/W11-TAUD-S15-W6-LB4-0076-20261120.md) |
+| TAUD · A | TAUD-S15-W6-LB6-0063-20261120 | landed | [W11-TAUD-S15-W6-LB6-0063-20261120](r48/W11-TAUD-S15-W6-LB6-0063-20261120.md) |
+| TAUD · D | TAUD-S15-W6-KP1-COMPLETE-20261121 | landed | [W11-TAUD-S15-W6-KP1-COMPLETE-20261121](r48/W11-TAUD-S15-W6-KP1-COMPLETE-20261121.md) |
+| TAUD · A | TAUD-S15-W6-PRD1-20261121 | landed | [W11-TAUD-S15-W6-PRD1-20261121](r48/W11-TAUD-S15-W6-PRD1-20261121.md) |
+| TAUD · D | TAUD-S15-W6-WLG1-20261121 | landed | [W11-TAUD-S15-W6-WLG1-20261121](r48/W11-TAUD-S15-W6-WLG1-20261121.md) |
+| TAUD · B | TAUD-S15-W6-PST-0056-MORE-20261121 | landed | [W11-TAUD-S15-W6-PST-0056-MORE-20261121](r48/W11-TAUD-S15-W6-PST-0056-MORE-20261121.md) |
+| TAUD · A | TAUD-S15-W6-PSD1-20261122 | landed | [W11-TAUD-S15-W6-PSD1-20261122](r48/W11-TAUD-S15-W6-PSD1-20261122.md) |
+| TAUD · A | TAUD-S15-W7-ATL-DIARIES | landed | [W11-TAUD-S15-W7-ATL-DIARIES](r48/W11-TAUD-S15-W7-ATL-DIARIES.md) |
+| TAUD · B | TAUD-S15-W7-SLD4-ANGER-TRAITS | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · D | TAUD-S15-W7-LGH3-ICSI-CONTEXT | landed | [W11-TAUD-S15-W7-LGH3-ICSI-CONTEXT](r48/W11-TAUD-S15-W7-LGH3-ICSI-CONTEXT.md) |
+| TAUD · D | TAUD-CRV1-pitch | landed | [W11-TAUD-CRV1-pitch](r48/W11-TAUD-CRV1-pitch.md) |
+| TAUD · D | TAUD-GAT1 | landed | [W11-TAUD-GAT1](r48/W11-TAUD-GAT1.md) |
+| TAUD · D | TAUD-CAD2 | blocked | Archive. The CAD2 release contains the original coefficients and two controls. The audit needs a released refit that adds session length, word position and count. |
+| TAUD · D | TAUD-CRV1-timing | landed | [W11-TAUD-CRV1-timing](r48/W11-TAUD-CRV1-timing.md) |
+| TAUD · B | TAUD-S15-W8-SLD8-R48 | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · B | TAUD-S15-W8-LKG2-R48 | blocked | Only the pooled standing gap was released. The archive found neither the score-deal table nor the within-person comparison (DC-20261214-TAUD-LKG2). A newly released aggregate would reopen this row. The top-up has no sealed call. |
+| TAUD · A | TAUD-S15-W8-ACC1-R48 | landed | [W11-TAUD-S15-W8-ACC1-R48](r48/W11-TAUD-S15-W8-ACC1-R48.md) |
+| TAUD · A | TAUD-S15-W8-ADP1-R48 | landed | [W11-TAUD-S15-W8-ADP1-R48](r48/W11-TAUD-S15-W8-ADP1-R48.md) |
+| TAUD · D | TAUD-S15-W8-GAT3-DN | landed | [W11-TAUD-S15-W8-GAT3-DN](r48/W11-TAUD-S15-W8-GAT3-DN.md) |
+| TAUD · D | TAUD-W9-BND1-dating | landed | [W11-TAUD-W9-BND1-dating](r48/W11-TAUD-W9-BND1-dating.md) |
+| TAUD · C | TAUD-W9-TMP6r-known-roster-hundred-turns | blocked | ToMpathy. The reader must supply pleasantness for this specific source. |
+| TAUD · A | TAUD-W9-INV1-own | landed | [W11-TAUD-W9-INV1-own](r48/W11-TAUD-W9-INV1-own.md) |
+| TAUD · A | TAUD-W9-INV4-0057-all-prompts | landed | [W11-TAUD-W9-INV4-0057-all-prompts](r48/W11-TAUD-W9-INV4-0057-all-prompts.md) |
+| TAUD · A | TAUD-W9-SET2-phone-recovered-FM | landed | [W11-TAUD-W9-SET2-phone-recovered-FM](r48/W11-TAUD-W9-SET2-phone-recovered-FM.md) |
+| TAUD · D | TAUD-W9-SPD1-keyed | landed | [W11-TAUD-W9-SPD1-keyed](r48/W11-TAUD-W9-SPD1-keyed.md) |
+| TAUD · C | TAUD-W9-TOP1-registered-writers | landed | sealed; listed only. No complete control record verified for this exact quantity. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · A | TAUD-W10-LEK1-game | landed | [W11-TAUD-W10-LEK1-game](r48/W11-TAUD-W10-LEK1-game.md) |
+| TAUD · B | TAUD-W10-TRD1-levels-routing1 | landed | complete controls; skip. W10-NUL11-TRD1-diagonal repeats the original whole-person deal 2,000 times. Baseline traits and diary ratings use different forms. [W11-TAUD-class](r48/W11-TAUD-class.md) |
+| TAUD · D | TAUD-W10-OWN1-all-heldback-b2 | landed | [W11-TAUD-W10-OWN1-all-heldback-b2](r48/W11-TAUD-W10-OWN1-all-heldback-b2.md) |
+| Carried | T32 | blocked | Archive. A held source must contain both future thinking and meaning for the same respondent. |
+| Carried | T33 | blocked | Archive. Identify the two diaries carrying a separately scored meaning report. |
+| Carried | R4 laughter types | landed | Closed at source binding. The available annotations mark speakers and boundaries, without a laughter-type label. |
+| Carried | Gated editing corpus (61,504 edits) | blocked | ToMpathy. The longer local source-specific reader pass follows its listed jobs. |
+| Carried | Co-writing pause and rejection markers | blocked | Archive. The marker definitions and a pleasantness word list are missing. |
+| Carried | Question-site persistence | blocked | Archive. The held parse lacks reputation, acceptance and view counts. |
+| Carried | Settling-point simulations | blocked | Theory and Research / curator. The proposed worlds require a simulation-repository sheet. |
+| Carried | STR2 second diary, KIN1, 2.1, 3.2, SHP5, SAD1b, NKY1b, WWR1 and FAD3 | blocked | The archive, providers and curator retain the individual source and admission dependencies named in the Round 42 roster. |
+
+The audit ordering, measurements and control decisions for all 74 studies are in the [classification report](r48/W11-TAUD-class.md). The worksheet behind it stays local.
+
+The watcher returns at block completion, a registered interrupt, or the six-hour deadline. Next block deadline 2026-12-15 15:45 UTC.
+
+## December 9 sheet and carried work
+
+# Round 42 · Week 11 return, Block 101
+
+Week 11 opened with its own gear on December 10 at 13:09:47 UTC. The shared limit is eight CPU slots and 3,700,000 CPU-seconds. The row limits sum to 2,905,000. MNP2 and TRS1 each have three sealed calls at up to 20,000 CPU-seconds per call. Four calls were used. The Round 42 studies use CPUs. T75 alone may read gender. The December 13 amendment permits baseline age solely for the historical disclosure check. SET5S may use up to 300,000 CPU-seconds in a spare slot. The [Week 10 closing table](WEEK10_CLOSING_TABLE.md) accounts for 165 reports, 166 settled reservations and the withdrawal of the old CAL1 short-diary simulators.
+
+| Pinned input | SHA-256 |
+|---|---|
+| [Round 42 sheet](../design/stage-15/week11/SHEET_2026-12-09.md) | `5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4` |
+| [Round 42 preflight bundle](../design/stage-15/week11/PREFLIGHT_2026-12-09_SL.zip) | `00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f` |
+
+The current-sheet line in AGENTS.md reads as follows.
+
+**Current sheet: Week 11, `docs/design/stage-15/week11/SHEET_2026-12-09.md` (Round 42) and `docs/design/stage-15/week11/TOPUP_2026-12-12.md` (Round 43, amendments HJ to HM), with the [December 13 line 2.7 amendment](docs/design/stage-15/week11/LINE_2_7_2026-12-13.md). Wake when the listed block finishes, at six hours, or at a registered interrupt.**
+
+## Operator qualification
+
+replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1.
+
+| Supplied operator | Result |
+|---|---|
+| op_carry_forms.py | Passed |
+| op_cells.py | Passed |
+| op_closes.py | Passed |
+| op_kernel.py | Passed |
+| op_model_compare.py | Passed |
+| op_pid.py | Passed |
+| op_split.py | Passed |
+| op_thirds.py | Passed |
+
+The [workstation replay](r48/W11-CAL4-replay.md) records the comparison for every table.
+
+## What the four bindings found
+
+- **TRC1-bind**. The original codebook and corrected date binding support nine primary marks and fourteen additional feeling marks. The report tabulates branch coverage, four-answer support and odd/even-day reliability. Helping is a reported act. [Coverage table](r48/W11-TRC1-bind.md).
+- **RGE1-bind**. Interactions are ordered by the previously verified answered-prompt clock. The 0056 source supports only its partial descriptive table. Exact pair and episode counts appear in the report. [Coverage table](r48/W11-RGE1-bind.md).
+- **ANG1-bind**. The original activity field qualified separately on 0057 and 0056. Both have three common categories. The report gives counts and labels for both candidates. [Coverage table](r48/W11-ANG1-bind.md).
+- **STR2-bind**. The evening dictionary lists no separate stress rating. The five coded negative items were verified against Thompson’s Table 2. The fit closes on Neubauer Study 2. [Coverage table](r48/W11-STR2-bind.md).
+
+## Sealed lane
+
+Both rehearsals passed on invented data. Both original-roster research calls ended with native code 12 and no releasable form. No estimate, interval, count or shuffle rate was released from either research job. No further call in either form is scheduled. These outcomes do not decide a scientific claim.
+
+## State of every commissioned unit
+
+Snapshot taken at 09:51 UTC. The report link on each landed line carries the estimate, interval, analytical count, applicable margin and calibration, shuffle count and limit. A completed execution with an outstanding report is shown as blocked on filing. Parameterized rows identify the condition that creates each unit.
+
+| Row | Unit or rule | State | Evidence, dependency or owner |
+|---|---|---|---|
+| GEN2 | GEN2-weights | landed | [Filed report](r48/W11-GEN2-weights.md) · descriptive weights. |
+| GEN2 | GEN2-kernel | landed | [Filed report](r48/W11-GEN2-kernel.md) · outcome-stream comparisons filed. |
+| GEN2 | GEN2-free | landed | [Filed report](r48/W11-GEN2-free.md) · held-out prediction comparison. |
+| GEN2 | GEN2-bands | landed | [Filed report](r48/W11-GEN2-bands.md) · outcome-stream comparisons filed. |
+| PSL1 | PSL1-run | landed | [Filed report](r48/W11-PSL1-run.md) · held-out prediction comparison. |
+| PSL1 | PSL1-peak | landed | [Filed report](r48/W11-PSL1-peak.md) · held-out prediction comparison. |
+| PSL1 | PSL1-ends | landed | [Filed report](r48/W11-PSL1-ends.md) · held-out prediction comparison. |
+| GEN3 | GEN3-ugm-kernel | landed | [Filed report](r48/W11-GEN3-ugm-kernel.md) · missed. |
+| GEN3 | GEN3-ugm-terms | landed | [Filed report](r48/W11-GEN3-ugm-terms.md) · void due to unpaired plays. |
+| STR2 | STR2-bind | landed | [Filed report](r48/W11-STR2-bind.md) · binding filed. |
+| STR2 | STR2-ewhvs | landed | Closed by the [source check](r48/W11-STR2-bind.md). The diary had no separate evening stress item. No fit ran. The second-diary branch remains open. |
+| TRC1 | TRC1-bind | landed | [Filed report](r48/W11-TRC1-bind.md) · binding filed. |
+| TRC1 | TRC1-levels | landed | [Filed report](r48/W11-TRC1-levels.md) · descriptive trait comparisons. |
+| TRC1 | TRC1-needs-row | landed | [Filed report](r48/W11-TRC1-needs-row.md) · descriptive trait comparisons. |
+| TRC2 | TRC2-general | landed | [Filed report](r48/W11-TRC2-general.md) · descriptive trait comparisons. |
+| TRS1 | TRS1-rehearsal | landed | [Filed report](r48/W11-TRS1-rehearsal.md) · constructed rehearsal passed. |
+| TRS1 | TRS1-research | landed | [Filed report](r48/W11-TRS1-research.md) · withheld. |
+| MNP2 | MNP2-rehearsal | landed | [Filed report](r48/W11-MNP2-rehearsal.md) · constructed rehearsal passed. |
+| MNP2 | MNP2-research | landed | [Filed report](r48/W11-MNP2-research.md) · withheld. |
+| MNP2 | MNP2-tus | landed | [Filed report](r48/W11-MNP2-tus.md) · descriptive rank increase; equivalence void on shuffles. |
+| RGE1 | RGE1-bind | landed | [Filed report](r48/W11-RGE1-bind.md) · binding filed. |
+| RGE1 | RGE1-0057 | landed | [Filed report](r48/W11-RGE1-0057.md) · source-calibrated comparisons filed. |
+| RGE1 | RGE1-table-0057 | landed | [Filed report](r48/W11-RGE1-table-0057.md) · descriptive matrices filed. |
+| RGE1 | RGE1-table-0056 | landed | [Filed report](r48/W11-RGE1-table-0056.md) · descriptive matrices filed. |
+| RGE1 | RGE1-0062 | landed | [Filed report](r48/W11-RGE1-0062.md) · source-calibrated comparisons filed. |
+| RGE1 | RGE1-0072 | landed | [Filed report](r48/W11-RGE1-0072.md) · source-calibrated comparisons filed. |
+| ANG1 | ANG1-bind | landed | [Filed report](r48/W11-ANG1-bind.md) · binding filed. |
+| ANG1 | ANG1-0057 | landed | [Filed report](r48/W11-ANG1-0057.md) · setting and person comparisons filed. |
+| ANG1 | ANG1-feelings | landed | [Filed report](r48/W11-ANG1-feelings.md) · descriptive setting shares filed. |
+| ANG1 | ANG1-0056 | landed | [Filed report](r48/W11-ANG1-0056.md) · setting and person comparisons filed. |
+| SOC1 | SOC1-replay | landed | [Filed report](r48/W11-SOC1-replay.md) · constructed comparison filed. |
+| SOC1 | SOC1-grid | landed | [Filed report](r48/W11-SOC1-grid.md) · constructed comparison filed. |
+| SOC1 | SOC1-rules | landed | [Filed report](r48/W11-SOC1-rules.md) · descriptive model-rule comparison. |
+| CAL4 | CAL4-GEN3-ugm | landed | [Filed report](r48/W11-CAL4-GEN3-ugm.md) · source calibration filed. |
+| CAL4 | CAL4-TRC1-0057 | landed | [Filed report](r48/W11-CAL4-TRC1-0057.md) · source calibration filed. |
+| CAL4 | CAL4-RGE1-0057 | landed | [Filed report](r48/W11-CAL4-RGE1-0057.md) · source calibration filed. |
+| CAL4 | CAL4-RGE1-0062 | landed | [Filed report](r48/W11-CAL4-RGE1-0062.md) · source calibration filed. |
+| CAL4 | CAL4-RGE1-0072 | landed | [Filed report](r48/W11-CAL4-RGE1-0072.md) · source calibration filed. |
+| CAL4 | CAL4-ANG1-0057 | landed | [Filed report](r48/W11-CAL4-ANG1-0057.md) · source calibration filed. |
+| CAL4 | CAL4-ANG1-0056 | landed | [Filed report](r48/W11-CAL4-ANG1-0056.md) · source calibration filed. |
+| CAL4 | CAL4-MNP2-tus | landed | [Filed report](r48/W11-CAL4-MNP2-tus.md) · source calibration filed. |
+| CAL4 | CAL4-replay | landed | [Filed report](r48/W11-CAL4-replay.md) · registered replay completed. |
+| CAL4 | CAL4-TRC1-0056 | landed | [Filed report](r48/W11-CAL4-TRC1-0056.md) · FEAR minus Stress descriptive. Stress minus FEAR descriptive. SADNESS minus Stress descriptive. Stress minus SADNESS descriptive. |
+| SEN3 | SEN3-GEN2-K6 | landed | [Filed report](r48/W11-SEN3-GEN2-K6.md) · outcome-stream comparisons filed. |
+| SEN3 | SEN3-GEN2-K10 | landed | [Filed report](r48/W11-SEN3-GEN2-K10.md) · outcome-stream comparisons filed. |
+| SEN3 | SEN3-GEN2-lobe2 | landed | [Filed report](r48/W11-SEN3-GEN2-lobe2.md) · outcome-stream comparisons filed. |
+| SEN3 | SEN3-GEN2-lobe4 | landed | [Filed report](r48/W11-SEN3-GEN2-lobe4.md) · outcome-stream comparisons filed. |
+| SEN3 | SEN3-TRC1-stress | landed | [Filed report](r48/W11-SEN3-TRC1-stress.md) · descriptive trait comparisons. |
+| SEN3 | SEN3-TRC1-interactions | landed | [Filed report](r48/W11-SEN3-TRC1-interactions.md) · descriptive trait comparisons. |
+| SEN3 | SEN3-TRC1-other | landed | [Filed report](r48/W11-SEN3-TRC1-other.md) · descriptive trait comparisons. |
+| SEN3 | SEN3-RGE1-same-day | landed | [Filed report](r48/W11-SEN3-RGE1-same-day.md) · registered sensitivity filed. |
+| SEN3 | SEN3-RGE1-upper-half-anger | landed | [Filed report](r48/W11-SEN3-RGE1-upper-half-anger.md) · registered sensitivity filed. |
+| SEN3 | SEN3-RGE1-respected | landed | [Filed report](r48/W11-SEN3-RGE1-respected.md) · registered sensitivity filed. |
+| SEN3 | SEN3-RGE1-other-connection | landed | [Filed report](r48/W11-SEN3-RGE1-other-connection.md) · registered sensitivity filed. |
+| SEN3 | SEN3-ANG1-min-cell2 | landed | [Filed report](r48/W11-SEN3-ANG1-min-cell2.md) · setting and person comparisons filed. |
+| SEN3 | SEN3-ANG1-other-kind | landed | [Filed report](r48/W11-SEN3-ANG1-other-kind.md) · setting and person comparisons filed. |
+| SEN3 | SEN3-ANG1-first-last-days | landed | [Filed report](r48/W11-SEN3-ANG1-first-last-days.md) · setting and person comparisons filed. |
+| SEN3 | SEN3-MNP2-second-episode | landed | [Filed report](r48/W11-SEN3-MNP2-second-episode.md) · Product comparison descriptive, equivalence comparison void. |
+| HLF3 | HLF3-GEN2-K6-shorter-memory | landed | [Filed report](r48/W11-HLF3-GEN2-K6-shorter-memory.md) · met · met. |
+| HLF3 | HLF3-LAT2-0056-int-anxious-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-anxious-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-ashamed-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-ashamed-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-enthusiastic-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-enthusiastic-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-envious-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-envious-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-insecure-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-insecure-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-pleasure-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-pleasure-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-proud-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-proud-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-relaxed-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-relaxed-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-sad-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-sad-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-success-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-success-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0056-int-superior-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0056-int-superior-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0062-afraid-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-afraid-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0062-angry-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-angry-person-bound.md) · 0 undecided. 1 met. |
+| HLF3 | HLF3-LAT2-0062-balanced-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-balanced-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0062-cheerful-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-cheerful-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0062-exhausted-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-exhausted-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0062-happy-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-happy-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0062-lively-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-lively-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0062-relaxed-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-relaxed-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0062-sad-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-sad-person-bound.md) · 0 undecided. 1 met. |
+| HLF3 | HLF3-LAT2-0062-worried-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0062-worried-person-bound.md) · 0 met. 1 met. |
+| HLF3 | HLF3-LAT2-0076-energy-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0076-energy-person-bound.md) · 0 descriptive below support floor. 1 descriptive below support floor. |
+| HLF3 | HLF3-LAT2-0076-fidgety-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0076-fidgety-person-bound.md) · 0 descriptive below support floor. 1 descriptive below support floor. |
+| HLF3 | HLF3-LAT2-0076-pa-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0076-pa-person-bound.md) · 0 descriptive below support floor. 1 descriptive below support floor. |
+| HLF3 | HLF3-LAT2-0076-want-other-people-person-bound | landed | [Filed report](r48/W11-HLF3-LAT2-0076-want-other-people-person-bound.md) · 0 descriptive below support floor. 1 descriptive below support floor. |
+| NUL12 | NUL12-GEN2-K6-shorter-memory | landed | [Filed report](r48/W11-NUL12-GEN2-K6-shorter-memory.md) · met. |
+| NUL12 | NUL12-LAT2-0056-int-anxious-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-anxious-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-ashamed-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-ashamed-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-enthusiastic-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-enthusiastic-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-envious-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-envious-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-insecure-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-insecure-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-pleasure-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-pleasure-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-proud-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-proud-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-relaxed-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-relaxed-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-sad-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-sad-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-success-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-success-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0056-int-superior-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0056-int-superior-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-afraid-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-afraid-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-angry-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-angry-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-balanced-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-balanced-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-cheerful-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-cheerful-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-exhausted-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-exhausted-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-happy-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-happy-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-lively-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-lively-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-relaxed-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-relaxed-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-sad-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-sad-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0062-worried-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0062-worried-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0076-energy-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0076-energy-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0076-fidgety-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0076-fidgety-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0076-pa-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0076-pa-person-bound.md) · full met. |
+| NUL12 | NUL12-LAT2-0076-want-other-people-person-bound | landed | [Filed report](r48/W11-NUL12-LAT2-0076-want-other-people-person-bound.md) · full met. |
+| LAT2 | LAT2-census | landed | [Filed report](r48/W11-LAT2-census.md) · Source census. |
+| LAT2 | LAT2-cells-0056 | landed | [Filed report](r48/W11-LAT2-cells-0056.md) · Descriptive trait table. |
+| LAT2 | LAT2-cells-0010 | landed | [Filed report](r48/W11-LAT2-cells-0010.md) · Descriptive trait table. |
+| LAT2 | LAT2-remaining-split | landed | All 4 census-named comparisons are filed on their individual lines below. |
+| LAT2 | LAT2-remaining-closes | landed | [Source census](r48/W11-LAT2-census.md). No additional diary bound this comparison. |
+| LAT2 | LAT2-remaining-cells | landed | All 2 census-named comparisons are filed on their individual lines below. |
+| LAT2 | LAT2-pooled-setting | landed | [Filed report](r48/W11-LAT2-pooled-setting.md) · Descriptive table across diaries. |
+| LAT2 | LAT2-pooled-closing | landed | [Filed report](r48/W11-LAT2-pooled-closing.md) · Descriptive table across diaries. |
+| LAT2 | LAT2-pooled-trait | landed | [Filed report](r48/W11-LAT2-pooled-trait.md) · Descriptive table across diaries. |
+| LAT2 | LAT2-split-0076 | landed | [Filed report](r48/W11-LAT2-split-0076.md) · Registered setting and person readings by feeling. |
+| LAT2 | LAT2-split-0056 | landed | [Filed report](r48/W11-LAT2-split-0056.md) · Registered setting and person readings by feeling. |
+| LAT2 | LAT2-split-0062 | landed | [Filed report](r48/W11-LAT2-split-0062.md) · Registered setting and person readings by feeling. |
+| LAT2 | LAT2-split-0014 | landed | [Filed report](r48/W11-LAT2-split-0014.md) · Descriptive below the support floor. |
+| SET5S | SET5S-0057 | landed | [Filed report](r48/W11-SET5S-0057.md) · descriptive shuffle control. |
+| WK11T | WK11T-closing-table | blocked | Sounding Line. Due Saturday December 19 at 04:00 UTC, Friday December 18 at 20:00 Pacific. |
+| IS27 | IS27-rehearsal | landed | [Filed report](r48/W11-IS27-rehearsal.md) · constructed rehearsal passed. |
+| IS27 | IS27-research | landed | [Filed report](r48/W11-IS27-research.md) · withheld. |
+
+## Source-dependent branches
+
+| Unit | State | Input or owner |
+|---|---|---|
+| GEN3-pws-bind | landed | [Filed report](r48/W11-GEN3-pws-bind.md) · source binding filed. |
+| GEN3-pws-kernel | landed | [Filed report](r48/W11-GEN3-pws-kernel.md) · descriptive. |
+| PSL1 / cleaning-game running and peaked forms | landed | [Filed report](r48/W11-PSL1-pws-pairs.md) · Descriptive held-out comparison. |
+| CAL4 / cleaning-game calibration | landed | [Filed report](r48/W11-CAL4-GEN3-pws.md) · source calibration filed. |
+| STR2 / second diary | blocked | Archive. The Open Play 0075 codebook, Daily rows 29–43, leaves days without a reported event unscored. The Round 42 census has no confirmed second diary with three needs, same-occasion stress and at least twenty days. Resume when a source documents all three. |
+| RGE1 / forgiving versus anger | landed | [Filed report](r48/W11-RGE1-forgiving-0060.md) · descriptive daily comparison. |
+| MNP2 / independent sample | landed | [Filed report](r48/W11-MNP2-rochester.md) · Descriptive independent-source comparison. |
+| KIN1 / friendship | blocked | Curator and provider. Provider registration and acceptance of the retained terms. Coverage of standing and closeness on the same pairs remains unverified. |
+| Week 10 lines 2.1, 2.7 and 3.2 | blocked | For 2.1, diary 0061 lacks a count of people nearby and a rating of willingness to help. For 2.7, MIDUS pairs household income with self-ranked community standing within respondent (wave 2 B1STINC1/B1SE3, wave 3 C1STINC/C1SE3). The [December 13 amendment](../design/stage-15/week11/LINE_2_7_2026-12-13.md) commissioned IS27; its two units are listed above. For 3.2, an admitted second source must link an earlier trait score to daily stressors for the same people. The restricted route also requires the curator’s acceptance of its terms. |
+| SHP5, SAD1b, NKY1b, WWR1 and FAD3 | blocked | SHP5 awaits the exporter’s missing-value convention for 17 HCP fields. SAD1b and NKY1b await the stored BWR2A response, skip and missing codes. WWR1 and FAD3 await the provider’s rule for repeated platform IDs. |
+
+## Accounting and next wake
+
+386,791.47 CPU-seconds had settled when this snapshot was taken. 6 of 8 sealed calls were charged. Measured idle capacity since the first block was armed was 839.65 nominal slot-hours. This includes qualification time and periods when memory admission protected other workloads. A free nominal slot can still lack enough operating-system commit headroom. The workstation is in Gear 2. Spark remains in Gear 2.
+
+The next owner deadline is 2026-12-15 15:45 UTC. Block completion or a genuine interrupt triggers an earlier inspection. The closing table is due December 19 at 04:00 UTC. The start freeze, drain and final filing are December 21 at 16:00, 18:00 and 19:00 UTC.
+
+[All released reports and numerical tables](HELD_RESULTS_DIGEST.md) · [Week 11 method index](../../results/phase_2_4_stage_15/WEEK11/METHODS.md)
+
+[Block 13 receipt and report reconciliation](../../results/phase_2_4_stage_15/WEEK11/BLOCK_13_RECONCILIATION.md) · [Current machine-readable roster](../../results/phase_2_4_stage_15/WEEK11/CURRENT.json)
+
+[Block 14 and 15 reports, measured costs and receipt reconciliation](../../results/phase_2_4_stage_15/WEEK11/BLOCK_14_15_RECONCILIATION.md)
+
+[Blocks 16–20 reports, measured costs and verified receipts](../../results/phase_2_4_stage_15/WEEK11/BLOCK_16_20_RECONCILIATION.md)

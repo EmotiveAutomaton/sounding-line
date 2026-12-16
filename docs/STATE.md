@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## Round 44 · December 15
+
+The [current Week 11 return](exchange/WEEK11_RETURN.md) tracks the new sheet and addendum B, measured calibration times and conditional openings. Work runs on the workstation. The [previous roster](exchange/WEEK11_R43_AT_R44_OPEN.md) preserves the December 9 and 12 dispositions. The closing table remains due December 19 at 04:00 UTC.
+
 <!-- Round 42 released units -->
 ## Current campaign · Rounds 42–43
 

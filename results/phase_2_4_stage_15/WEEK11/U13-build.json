@@ -1,0 +1,67 @@
+{
+  "unit": "U13-build",
+  "attempt": "U13-build",
+  "completed": "2026-12-16T01:17:49.410918+00:00",
+  "terminal_sha256": "e046167db97aa6959362bde5f15c4b4544ccc684543cc1785701acafaa2e463a",
+  "cost_cpu_seconds": 0.28125,
+  "review_sha256": "3a6be8d0212df668653f615c8ca68df03f33feea134d432388b029998811ed49",
+  "started": "2026-12-16T01:17:46.954375+00:00",
+  "wall_minutes": 0.04094238333333333,
+  "aggregate": {
+    "cells": {
+      "0056": {
+        "across_pairs": 6,
+        "features": [
+          "status_respected",
+          "status_criticised",
+          "status_sidelined",
+          "status_ignored",
+          "status_upstaged"
+        ],
+        "people": 288,
+        "pilot_shape": [
+          2,
+          288,
+          5
+        ],
+        "repeat": [
+          0.33334200554611604,
+          0.2808588516711607,
+          0.19060831460838532,
+          0.2844830450689341,
+          0.1977734200929233
+        ],
+        "within_pairs": 4
+      },
+      "0057": {
+        "across_pairs": 9,
+        "features": [
+          "status_respected",
+          "comfort",
+          "status_criticised",
+          "status_sidelined",
+          "status_ignored",
+          "status_upstaged"
+        ],
+        "people": 1252,
+        "pilot_shape": [
+          2,
+          1252,
+          6
+        ],
+        "repeat": [
+          0.28240193140332154,
+          0.35393324474958976,
+          0.27825946217898495,
+          0.15193803831081448,
+          0.10673662442286305,
+          0.1588376825714301
+        ],
+        "within_pairs": 6
+      }
+    },
+    "decision": "cross-half operator",
+    "limit": "Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.",
+    "unit": "U13-build"
+  }
+}

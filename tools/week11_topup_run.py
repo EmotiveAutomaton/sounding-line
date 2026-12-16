@@ -23,12 +23,20 @@ from runners.stage9.process_identity import native_identity
 
 STATE = ROOT/'.agent-state/drive-20261209/week11'
 SPEC = ROOT/'docs/design/stage-15/week11'
-MODULES = {card: 'week11_topup_' + card.lower() for card in gear.TOPUP_CARDS}
+MODULES = {card: 'week11_topup_' + card.lower() for card in gear.TOPUP_CARDS | gear.ROUND44_CARDS}
 
 
 def study(name, unit):
     if name != unit.split('-')[0]:
         raise ValueError('Unit and row differ')
+    if name in gear.ROUND44_CARDS:
+        if unit == 'U10-qualify':
+            module = 'qualify'
+        elif '-bind' in unit or unit in ('U10-clock', 'U12-clock'):
+            module = 'bind'
+        else:
+            module = name.lower()
+        return importlib.import_module('runners.drive.cards.week11_r44_' + module)
     if unit == 'T92-meter':
         return importlib.import_module('runners.drive.cards.week11_t92_meter')
     if unit == 'T92-meter-length-only':
@@ -51,6 +59,11 @@ def qualify(card, unit):
     info = mod.design(unit)
     pins = {str(p):filehash(p) for p in [*info['inputs'], Path(mod.__file__), Path(__file__).resolve(),
             Path(gear.__file__), gear.AUTHORITY, gear.BUNDLE, gear.TOPUP, gear.TOPUP_BUNDLE]}
+    if card in gear.ROUND44_CARDS:
+        for path, digest in gear.ROUND44_PINS.items():
+            if filehash(path) != digest:
+                raise ValueError('Round 44 source pin differs')
+            pins[str(path)] = digest
     for path, expected in info.get('expected',{}).items():
         if pins.get(str(path)) != expected:
             raise ValueError('Existing reviewed input changed: '+str(path))

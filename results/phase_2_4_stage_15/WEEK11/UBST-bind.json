@@ -1,0 +1,65 @@
+{
+  "unit": "UBST-bind",
+  "attempt": "UBST-bind",
+  "completed": "2026-12-16T01:10:18.530097+00:00",
+  "terminal_sha256": "5498ca996c62fbf0c897b64b7462ca2d0d27ec2895ca36c72c2d990f701a6e75",
+  "cost_cpu_seconds": 7.953125,
+  "review_sha256": "98ab5a0edbae44db73bec4f4663b306141e779b4d60174c165c0cea0ecf12d98",
+  "started": "2026-12-16T01:10:08.175552+00:00",
+  "wall_minutes": 0.17257575,
+  "aggregate": {
+    "cells": {
+      "all": {
+        "correlations": {
+          "H": 0.9661,
+          "M1": 0.8281,
+          "M2": 0.9774,
+          "M3": 0.944
+        },
+        "same_output": true,
+        "stimuli": 99
+      },
+      "candidate_files": [],
+      "experiment_1": {
+        "columns": {
+          "H_b2.5": 300,
+          "M1_b0.5": 300,
+          "M2_b2.0_g0.25": 300,
+          "M3_b2.5_k0.5": 300,
+          "human_mean": 300
+        },
+        "rows": 300
+      },
+      "experiment_2": {
+        "columns": {
+          "H_b2.5": 285,
+          "M1_b0.5": 285,
+          "M2_b0.5_g0.65": 285,
+          "M3_b1.0_k0.95": 285,
+          "human_mean": 285
+        },
+        "rows": 285
+      },
+      "experiment_3": {
+        "columns": {
+          "M3_b5_k0.6_P_path2": 20,
+          "human_P_path2": 32
+        },
+        "rows": 32
+      },
+      "marked": {
+        "correlations": {
+          "H": 0.9661,
+          "M1": 0.8281,
+          "M2": 0.978,
+          "M3": 0.944
+        },
+        "same_output": true,
+        "stimuli": 99
+      }
+    },
+    "decision": "No Experiment 2 or 3 stimulus figures in the checked holdings",
+    "limit": "Experiment 1 fixes its stimulus set, judgment points and at most one subgoal. Scatter plots alone do not recover paths.",
+    "unit": "UBST-bind"
+  }
+}

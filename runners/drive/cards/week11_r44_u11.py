@@ -1,0 +1,157 @@
+"""U11. Ratio contrasts for the preregistered trait arrows.
+
+DESIGN CHECK (2026-12-15)
+Lessons read: LESSONS on known answers, silent bands L73 and gate direction L132.
+Gates, null/alternative/direction: under the null a level or common scale shift
+can increase a single moderation but should cancel in a proportional contrast.
+Under the alternative the target steepens more than strong comparison slopes.
+Weak denominators can inflate the ratio upward, so screen without the trait.
+Verdict bands per arm, exhaustive: missing strong features or an unstable
+denominator void the comparison. A positive interval clearing margin and
+deal band meets it. A null-compatible result below a recoverable size misses.
+Other results cannot say. Descriptions have no directional verdict.
+"""
+from pathlib import Path
+import os
+import subprocess
+import sys
+import time
+import numpy as np
+import pandas as pd
+from runners.stage14.common import filehash
+from . import week11_r44_diary as diary
+from .week11_r44_common import design_for,summary,check,result,op,bundle_file,BUNDLE
+
+BAD='angry anxious ashamed envious excluded insecure lonely resentful sad'.split()
+ARROWS={'E':('Extraversion','int_success',['status_respected']),
+        'A':('Agreeableness','pleasure6',['comfort']),
+        'C':('Conscientiousness','pleasure6',['int_success']),
+        'N':('Neuroticism','int_anxious',['status_criticised','status_sidelined','status_ignored'])}
+
+
+def design(u):
+    k='0056' if '0056' in u else '0057'
+    bind='U11-bind'+('-0056' if k=='0056' else '')
+    deps=[bind]
+    if not u.startswith(('U11-cal-','U11-table-')):
+        if u[4:] not in ['N-anxious','N-bad','N-anxious-0056','N-bad-0056','E','A','C']:
+            raise ValueError('Separate secondary operator required')
+        deps.append('U11-cal-'+u[4:].replace('-bad','-anxious'))
+    pins=diary.pins(bind)
+    for path in [Path(diary.__file__),bundle_file('pf_arrow.py'),bundle_file('ops/op_pairs.py')]:
+        pins[path]=filehash(path)
+    return design_for('OpenESM '+k+' complete interaction traits and source-sized registered arrow worlds',deps,pins,
+                      cap=25000,peak=4.0 if '-bad' in u else 2.5)
+
+
+def contrast(own,others):
+    return [[1/len(own),f+':mod',f] for f in own]+[[-1/len(others),f+':mod',f] for f in others]
+
+
+def fixture():
+    c=contrast(['a'],['b','c'])
+    b=np.array([x[0] for x in c])
+    assert b.sum()==0 and np.isclose(b@[.5,.2,.2],.3)
+    assert op('pairs').verdict(dict(void=True),'own','above')=='void'
+    return dict(common_scale_cancels=True,own_difference=.3,void_preserved=True)
+
+
+def world(d,u,params):
+    table=d/'pf_arrow.txt'
+    if table.exists():
+        raise FileExistsError(table)
+    env={k:v for k,v in os.environ.items() if not k.startswith('PF_')}
+    env.update({'PF_'+k:str(v) for k,v in params.items()},PF_OUT=str(table.resolve()),PF_REP='20')
+    t=time.monotonic()
+    with (d/'calibration.log').open('xb') as log:
+        subprocess.run([sys.executable,'-B',str(bundle_file('pf_arrow.py'))],cwd=BUNDLE,
+                       env=env,stdout=log,stderr=subprocess.STDOUT,check=True)
+    seconds=time.monotonic()-t
+    lines=table.read_text().splitlines()
+    margin,=[float(line.split('\t')[2]) for line in lines if '\tm_own\t' in line]
+    size,=[line.split('\t')[-1] for line in lines if '\tsmallest own steepening' in line]
+    return dict(settings=params,margin=margin,smallest=None if size=='none' else float(size),
+                minutes=seconds/60,table=table.name,table_sha256=filehash(table),decision='calibration',
+                limit='The three-feature constructed calibration omits the empirical deal band.')
+
+
+def initial(operator,f,features,trait,outcomes,own):
+    f=f.dropna(subset=features)
+    scored=trait.loc[trait.index.isin(f.id)].dropna()
+    joined=f[f.id.isin(scored.index)].copy()
+    x=joined.melt(id_vars=['id',*features],value_vars=outcomes,var_name='feeling',value_name='answer').dropna()
+    x['person']=pd.factorize(x.id)[0]
+    x['stratum']=pd.factorize(pd.MultiIndex.from_frame(x[['id','feeling']]))[0]
+    x['mod']=x.id.map((scored-scored.mean())/scored.std())
+    first=operator.run(x.answer,x[features],x.stratum,cluster=x.person,x_names=features,linear=False)
+    strong=[] if first['void'] else [c for c in features if abs(first['coef'][c]['est'])>=5*first['coef'][c]['se']]
+    return x,first,strong
+
+
+def calibrate(d,u,f,x,own,comparison,first):
+    by=f.groupby('id').size()
+    quants=by.quantile([0,.25,.5,.75]).tolist()
+    rank=lambda s:abs(first['coef'][s]['est'])
+    near=sorted(comparison,key=rank)
+    names=[min(own,key=rank),near[0],near[min(1,len(near)-1)]]
+    shares=[x[c].value_counts(normalize=True).reindex(range(1,7),fill_value=0).tolist() for c in names]
+    settings=dict(P=len(by),TRAIT=x.person.nunique()/len(by),QUART=','.join(map(str,quants)),
+                  NMAX=int(by.max()),SHAPES='pile' if x.answer.eq(1).mean()>.5 else 'open',
+                  XSHARES=';'.join(','.join(map(str,row)) for row in shares))
+    for c,name in zip('ABC',names):
+        settings['B'+c]=first['coef'][name]['est']
+    return dict(ordered_features=names,**world(d,u,settings))
+
+
+def run(u,directory,mode):
+    k='0056' if '0056' in u else '0057'
+    table=u.startswith('U11-table-')
+    cal=u.startswith('U11-cal-')
+    f=diary.interactions(k)
+    features=[c for c in diary.diary.FEATURES if c in f]
+    scores=diary.scores(k)
+    operator=op('pairs')
+    if table:
+        outcome=u.split('table-')[-1].removeprefix('0056-').replace('-','_')
+        names=list(scores.columns)
+        own=[]
+    else:
+        key=u.removeprefix('U11-').removeprefix('cal-')[0]
+        trait,outcome,own=ARROWS[key]
+        names=[trait]
+        if key=='C':
+            features.append('int_success')
+    outcomes=['int_'+q for q in BAD if 'int_'+q in f] if '-bad' in u else [outcome]
+    cells={}
+    for name in names:
+        x,first,strong=initial(operator,f,features,scores[name],outcomes,own)
+        comparison=[v for v in strong if v not in own]
+        weak=[c for c in own if c not in strong]
+        cells[name]=dict(first=first,weak=weak,comparisons=comparison,people=x.person.nunique(),rows=len(x))
+        if weak or not comparison or (table and len(strong)<2):
+            cells[name]['word']='void'
+            continue
+        if cal:
+            info=calibrate(directory,u,f.dropna(subset=[outcome,*features]),x,own,comparison,first)
+            summary(directory,u,cells=cells,**info)
+            return
+        if table:
+            rc={c:contrast([c],[v for v in strong if v!=c]) for c in strong}
+        else:
+            rc={'own':contrast(own,comparison)}
+            if len(own)>1:
+                rc.update({c:contrast([c],comparison) for c in own})
+        if not table:
+            reference='U11-cal-'+u[4:].replace('-bad','-anxious')
+            caldata=result(reference)
+            if caldata['decision']=='void':
+                cells[name]['word']='void'
+                continue
+        fit=operator.run(x.answer,x[features],x.stratum,cluster=x.person,mod=x['mod'],x_names=features,
+                         n_deal=50 if table else 200,seed=0,linear=True,ratio_contrasts=rc)
+        cells[name].update(fit=fit,word='description' if table else operator.verdict(fit,'own','above',
+                           m=caldata['margin'],s_min=caldata['smallest'],which='ratio_contrast'))
+        if not table:
+            cells[name].update(calibration=reference,margin=caldata['margin'],smallest=caldata['smallest'])
+    summary(directory,u,cells=cells,decision='description' if table else cells[names[0]]['word'],
+            limit='Same-prompt ratings can share mood. '+('The anxious calibration is a stand-in for the stack.' if '-bad' in u else 'Features are limited to those asked.'))

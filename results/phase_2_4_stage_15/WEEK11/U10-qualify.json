@@ -1,0 +1,44 @@
+{
+  "unit": "U10-qualify",
+  "attempt": "U10-qualify",
+  "completed": "2026-12-16T01:07:56.883498+00:00",
+  "terminal_sha256": "f269826dc22673b85b0e1273eac91314f17f53f4e2018293c5e3ecdf24d730b6",
+  "cost_cpu_seconds": 457.6875,
+  "review_sha256": "15ef6297c3af9b8c996bbadcc4b178f3529be5d2e395d7b5ace639f0a573a7cd",
+  "started": "2026-12-16T01:00:02.228301+00:00",
+  "wall_minutes": 7.910919949999999,
+  "aggregate": {
+    "transcript": {
+      "selftests": [
+        "replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1",
+        "op_equal.py: selftest ok",
+        "op_held.py: selftest ok",
+        "op_pairs.py: selftest ok",
+        "op_weights.py: selftest ok"
+      ],
+      "all": [
+        "replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1",
+        "pf_arrow.txt: identical (171 s)",
+        "pf_equal.txt: identical (157 s)",
+        "pf_items.txt: identical (56 s)",
+        "pf_moderate.txt: identical (75 s)",
+        "replay of 4 made worlds: 4 tables identical, 0 within one run, 0 differ, 0 scripts failed"
+      ],
+      "calls": [
+        "U11 call               met",
+        "U11-N-bad stacked      missed",
+        "U11-table call         six ratio contrasts returned",
+        "U21 call               missed",
+        "U27 call               missed",
+        "U28 call               three slopes returned, both forms",
+        "U31-belonging call     met",
+        "U31-doubt call         met",
+        "U31-body call          missed",
+        "U31-table call         the mirror (op_held) returned ['counts', 'held', 'plain', 'x_names']",
+        "U12 build call         op_weights with keep_people returned keys ['people']",
+        "calls ok"
+      ]
+    },
+    "decision": "The reference tables reproduced exactly"
+  }
+}

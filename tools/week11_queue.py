@@ -42,7 +42,7 @@ def command(item):
         return ['powershell.exe','-NoProfile','-File','tools/week11_spark.ps1','-Unit',u]
     if item['lane']!='local' or gear.requires_seal(card, u):
         raise ValueError('Wrong local row')
-    entry='tools/week11_topup_run.py' if card in gear.TOPUP_CARDS else 'tools/week11_run.py'
+    entry='tools/week11_topup_run.py' if card in gear.TOPUP_CARDS | gear.ROUND44_CARDS else 'tools/week11_run.py'
     if card=='CAL4' and u in ('CAL4-ANG1-0057','CAL4-ANG1-0056','CAL4-RGE1-0057','CAL4-TRC1-0057','CAL4-GEN3-pws'):
         entry='tools/week11_calibration_run.py'
     cmd=[str(ROOT/'.venv/Scripts/python.exe'),'-B',entry,card,u,'dispatch']
@@ -187,7 +187,7 @@ def step(plan,lane,blockdir):
         # Plans list every primary before any filler. A successful launch
         # already returned. A smaller audit can use headroom that none of the
         # preceding qualified studies could use, under the same memory guard.
-        filler_waits = item['filler'] and not finished and item['card']!='TAUD'
+        filler_waits = item['filler'] and not finished and item['card'] not in ('TAUD', 'UNUL')
         if item['lane']!=lane or states[u]!='queued' or filler_waits:
             continue
         if not all(states[k]=='complete' for k in item['needs']):

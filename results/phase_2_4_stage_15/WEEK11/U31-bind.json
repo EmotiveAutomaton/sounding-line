@@ -1,0 +1,95 @@
+{
+  "unit": "U31-bind",
+  "attempt": "U31-bind",
+  "completed": "2026-12-16T01:15:38.779038+00:00",
+  "terminal_sha256": "9ff05f6aefdaa79b7c386c7df6bfe5ab7100b6de21422ee594698e754ae5f060",
+  "cost_cpu_seconds": 24.15625,
+  "review_sha256": "846111d75db4e7655ef6eae8b9278029e8e4e3fe2e2fb59ba03bea20aa8538b4",
+  "started": "2026-12-16T01:15:12.385367+00:00",
+  "wall_minutes": 0.4398945166666667,
+  "aggregate": {
+    "cells": {
+      "codes": {
+        "alone": [
+          18,
+          19
+        ],
+        "body": [
+          "11",
+          "1301",
+          "010301",
+          "0804"
+        ],
+        "company": [
+          20,
+          21,
+          24,
+          25,
+          51,
+          53,
+          54
+        ],
+        "skilled": [
+          "05",
+          "06",
+          "0203",
+          "0204",
+          "0205",
+          "0207",
+          "0208"
+        ],
+        "television": [
+          "120303"
+        ]
+      },
+      "episodes": 121644,
+      "kinds": {
+        "alone": {
+          "contrast": 20372,
+          "eligible": 121406,
+          "episodes": 57519,
+          "people": 30012,
+          "share": 0.47377394856926347
+        },
+        "body": {
+          "contrast": 18420,
+          "eligible": 121644,
+          "episodes": 22188,
+          "people": 18759,
+          "share": 0.1824011048633718
+        },
+        "company": {
+          "contrast": 16672,
+          "eligible": 121406,
+          "episodes": 40407,
+          "people": 22448,
+          "share": 0.33282539577945075
+        },
+        "skilled": {
+          "contrast": 9551,
+          "eligible": 121644,
+          "episodes": 11403,
+          "people": 9693,
+          "share": 0.09374075170168689
+        },
+        "television": {
+          "contrast": 10338,
+          "eligible": 121644,
+          "episodes": 11770,
+          "people": 10465,
+          "share": 0.0967577521291638
+        }
+      },
+      "people": 41295,
+      "within": {
+        "WUPAIN": -0.07616830815483938,
+        "WUSAD": -0.19872816604247792,
+        "WUSTRESS": -0.23005748137761178,
+        "WUTIRED": -0.07937978353696487
+      }
+    },
+    "decision": "five kinds bound",
+    "limit": "Unknown or conflicting companions are missing. Code 26 lacks adult status. The earlier corrected activity weights select eligible episodes. Contrasts describe the rated sample.",
+    "unit": "U31-bind"
+  }
+}

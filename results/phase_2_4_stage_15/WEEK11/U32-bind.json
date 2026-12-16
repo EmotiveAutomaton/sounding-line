@@ -1,0 +1,77 @@
+{
+  "unit": "U32-bind",
+  "attempt": "U32-bind",
+  "completed": "2026-12-16T01:10:07.942694+00:00",
+  "terminal_sha256": "69d15816fd77bca89a13b4c6a3df93333f846947d8ac2a0d0d7b87da650fc83e",
+  "cost_cpu_seconds": 6.421875,
+  "review_sha256": "047992e725a00ebf8d20126b42c051314f3e1be35981d76d28af23b46d9aa59c",
+  "started": "2026-12-16T01:09:57.574194+00:00",
+  "wall_minutes": 0.1728083333333333,
+  "aggregate": {
+    "cells": {
+      "ESS": {
+        "dictionary_fields": [
+          "happy",
+          "stflife",
+          "health",
+          "sclmeet",
+          "inprdsc",
+          "dngval",
+          "flrms"
+        ],
+        "receipt_required": true
+      },
+      "GSS": {
+        "available": {
+          "disrspct": 8694,
+          "happy": 70869,
+          "health": 58448,
+          "health1": 10300,
+          "mygoals": 1167,
+          "rank": 22622,
+          "rank1": 1812,
+          "rclose1": 1065,
+          "rclose2": 1065,
+          "rclose3": 893,
+          "rclose4": 322,
+          "rclose5": 202,
+          "satlife": 1169
+        },
+        "candidates": {
+          "closeness": [
+            "rclose1",
+            "rclose2",
+            "rclose3",
+            "rclose4",
+            "rclose5"
+          ],
+          "health": [
+            "health",
+            "health1"
+          ],
+          "mastery": [
+            "mygoals"
+          ],
+          "standing": [
+            "rank",
+            "rank1",
+            "disrspct"
+          ],
+          "wellbeing": [
+            "happy",
+            "satlife"
+          ]
+        },
+        "complete": 0,
+        "respondents": 75699
+      },
+      "RALS": {
+        "constructs": [],
+        "released_columns": 364
+      }
+    },
+    "decision": "No complete public roster verified",
+    "limit": "A present item is insufficient without concurrent coverage. The ESS export lacks a release receipt. RALS covers generativity and wellbeing only.",
+    "unit": "U32-bind"
+  }
+}

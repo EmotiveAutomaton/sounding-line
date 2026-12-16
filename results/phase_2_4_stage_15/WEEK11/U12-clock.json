@@ -1,0 +1,99 @@
+{
+  "unit": "U12-clock",
+  "attempt": "U12-clock",
+  "completed": "2026-12-16T01:05:53.196747+00:00",
+  "terminal_sha256": "719be506a4cb16b08d75465976911706995bfbf13995e7b51e60e7ef4cca58d2",
+  "cost_cpu_seconds": 1.5625,
+  "review_sha256": "1816a0dc45c7b146f0c7ae53ba1acac7be0a72ec6cb25215a4e7359d311c1db7",
+  "started": "2026-12-16T01:05:50.815494+00:00",
+  "wall_minutes": 0.03968755,
+  "aggregate": {
+    "cells": {
+      "client, customer or patient": {
+        "later": 61,
+        "next": 42,
+        "pairs": 128,
+        "people": 64,
+        "same": 25
+      },
+      "co-worker": {
+        "later": 156,
+        "next": 169,
+        "pairs": 490,
+        "people": 220,
+        "same": 165
+      },
+      "employee": {
+        "later": 14,
+        "next": 17,
+        "pairs": 48,
+        "people": 24,
+        "same": 17
+      },
+      "friend or acquaintance": {
+        "later": 301,
+        "next": 274,
+        "pairs": 811,
+        "people": 350,
+        "same": 236
+      },
+      "other person": {
+        "later": 135,
+        "next": 75,
+        "pairs": 263,
+        "people": 141,
+        "same": 53
+      },
+      "other relative": {
+        "later": 24,
+        "next": 10,
+        "pairs": 44,
+        "people": 33,
+        "same": 10
+      },
+      "own child": {
+        "later": 213,
+        "next": 374,
+        "pairs": 993,
+        "people": 240,
+        "same": 406
+      },
+      "parent": {
+        "later": 288,
+        "next": 374,
+        "pairs": 1074,
+        "people": 327,
+        "same": 412
+      },
+      "partner": {
+        "later": 455,
+        "next": 984,
+        "pairs": 2578,
+        "people": 633,
+        "same": 1139
+      },
+      "sibling": {
+        "later": 84,
+        "next": 58,
+        "pairs": 224,
+        "people": 90,
+        "same": 82
+      },
+      "supervisor": {
+        "later": 117,
+        "next": 74,
+        "pairs": 240,
+        "people": 137,
+        "same": 49
+      }
+    },
+    "decision": "answered",
+    "gap_quartiles": [
+      4.0,
+      6.5,
+      7.5
+    ],
+    "people_with_both_halves": 1722,
+    "unit": "U12-clock"
+  }
+}
