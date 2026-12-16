@@ -86,14 +86,20 @@ def reassignment_report(u, a):
 
 def release(u):
     attempt=u
-    if u=='U11-replay-repair1':
-        u='U11-replay'
+    if u=='U11-replay-repair1' or (u.startswith('UNUL-') and u.endswith('-repair1')):
+        u=u.removesuffix('-repair1')
+    if u.endswith('-stream') and u.startswith('UNUL-'):
+        u=u.removesuffix('-stream')
     d,rec=r.proof(u,attempt)
     t=read(d/'COMPLETE.json')
     h=filehash(r.STATE/'reviews'/(attempt+'.json'))
     if t['unit']!=attempt or t['review_sha256']!=h or filehash(d/'LOCAL_REVIEW.json')!=h:
         raise ValueError('Review mismatch '+u)
-    if u!=attempt:
+    if attempt.endswith('-stream'):
+        if (r.RAW/u/'RESERVATION.json').exists():
+            raise ValueError('Unexpected prior launch')
+        rec['superseded_review_sha256']=filehash(r.STATE/'reviews'/(u+'.json'))
+    elif u!=attempt:
         failed=r.RAW/u
         cost=read(failed/'COST.json')
         if (read(failed/'FAILED.json')['unit']!=u or cost['reservation_sha256']!=filehash(failed/'RESERVATION.json')
@@ -145,9 +151,14 @@ def release(u):
                 count=cell.get('copies',a['copies'])
                 unit='worlds' if count==20 else 'deals'
                 rows.append(r.field(label+'absolute chance margin',cell['margin'],count,kind='control',unit=unit))
-                rows.append(r.field(label+'signed null median',cell['median'],count,kind='control',unit=unit))
+                if cell.get('median') is not None:
+                    rows.append(r.field(label+'signed null median',cell['median'],count,kind='control',unit=unit))
+            if 'defined' in cell:
+                rows.append(r.field(label+'defined refits',cell['defined'],a['copies'],kind='control',unit='deals'))
         if 'reason' in a:
             basis=a['reason']
+        if attempt.endswith('-repair1'):
+            basis+=' A previous attempt stopped during validation. Its CPU charge is included in the ledger.'
         if not rows:
             rows=[r.field('Eligible historical contrasts',0,1,kind='control',unit='checks')]
     elif u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):

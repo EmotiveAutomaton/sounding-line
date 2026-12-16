@@ -1,0 +1,69 @@
+{
+  "unit": "UNUL-S15-W7-LGH3-ICSI-CONTEXT",
+  "attempt": "UNUL-S15-W7-LGH3-ICSI-CONTEXT",
+  "completed": "2026-12-16T09:01:04.311664+00:00",
+  "terminal_sha256": "a00e5febf016acec10695c75fbe2d742f1d4f1894142f4054d700690857a3bbf",
+  "cost_cpu_seconds": 1.75,
+  "review_sha256": "89143c4f853c02366d7852b164389c1cfe538b58abd6ff07c2759ec6cee2c2fd",
+  "started": "2026-12-16T09:00:57.704081+00:00",
+  "wall_minutes": 0.11012638333333333,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.015496679606660367,
+        "interval": [
+          null,
+          null
+        ],
+        "margin": 0.002407378871057789,
+        "name": "Timing fact 1",
+        "observations": 4137,
+        "people": 52,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.055389290501068736,
+        "interval": [
+          null,
+          null
+        ],
+        "margin": 0.002670205284171456,
+        "name": "Timing fact 2",
+        "observations": 4137,
+        "people": 52,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.009573690208120909,
+        "interval": [
+          null,
+          null
+        ],
+        "margin": 0.002883493343316933,
+        "name": "Timing fact 3",
+        "observations": 4137,
+        "people": 52,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.001407028036265034,
+        "interval": [
+          null,
+          null
+        ],
+        "margin": 0.002567193522661242,
+        "name": "Timing fact 4",
+        "observations": 4137,
+        "people": 52,
+        "reading": "could not say"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "historical_reference": "ICSI Meeting Corpus, CC BY 4.0. Original held-out LGH3 laughter groups.",
+    "limit": "Later intervals describe session-adjusted fractions. Applying them to the unadjusted historical fractions would change the quantity.",
+    "method": "Reconciled all four archived fractions and thresholds against the independent replay. The original operator reassigned the context across the held-out events 200 times. Explained fractions are nonnegative, so the archived 95th percentile is the absolute margin.",
+    "reason": "The historical table gives points and margins only. The interval rule cannot classify these points.",
+    "unit": "UNUL-S15-W7-LGH3-ICSI-CONTEXT"
+  }
+}

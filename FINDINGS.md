@@ -98583,6 +98583,118 @@ Can the first experiment replay and the others begin?
 
 No Experiment 2 or 3 stimulus figures in the checked holdings. cells / all / correlations / H = 0.9661. Experiment 1 fixes its stimulus set, judgment points and at most one subgoal. Scatter plots alone do not recover paths. [Method and released figures](docs/exchange/r48/W11-UBST-bind.md).
 
+### S15-W11-UNUL-S15-W6-KP1-COMPLETE-20261121
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Reassigned residual pauses across all eligible word positions across writers. Refit the original within-writer model with its covariates 200 times. The margin is the 95th percentile of absolute slopes.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. Continuation slope / could not say = 0.025457522444123793 [0.008699129455190045, 0.03857928078005296]. The control breaks the alignment of pauses and words. It cannot distinguish attention from typing difficulty. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-KP1-COMPLETE-20261121.md).
+
+### S15-W11-UNUL-S15-W6-LB2-0042-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. row/18 / could not say = 0.05769122488127765 [0.019457364567224644, 0.09959904693938666]. Shared prompts can affect both ratings. Chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LB2-0042-20261120.md).
+
+### S15-W11-UNUL-S15-W6-LB2-0043-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. row/19 / could not say = 0.08725410214777565 [0.045829573234639445, 0.13205835170672775]. Shared prompts can affect both ratings. Chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LB2-0043-20261120.md).
+
+### S15-W11-UNUL-S15-W6-LB3-0072-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. row/21 blocked contrast / could not say = 0.04119683983610781 [-0.002948004671654464, 0.08230273782675322]. Shared prompts can affect both ratings. Chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LB3-0072-20261120.md).
+
+### S15-W11-UNUL-S15-W6-LB4-0070-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. row/26 expected / kept = -0.1511845486345218 [-0.204195434602234, -0.09907984230976088]. Shared prompts can affect both ratings. Chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LB4-0070-20261120.md).
+
+### S15-W11-UNUL-S15-W6-LB4-0076-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. row/29 stressed / kept = -0.13972317276934326 [-0.18742144446498687, -0.09064435413125047]. Shared prompts can affect both ratings. Chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LB4-0076-20261120.md).
+
+### S15-W11-UNUL-S15-W6-LB6-0063-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. row/32 good_at_this / kept = 0.13449587328125528 [0.09016279128683324, 0.17691698702965608]. Shared prompts can affect both ratings. Chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LB6-0063-20261120.md).
+
+### S15-W11-UNUL-S15-W6-LD1-0056-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. company.O.ashamed_minus_sad / kept = -0.17015795073795706 [-0.27690938697186934, -0.07106320333586418]. Shared prompts can affect both ratings. Chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LD1-0056-20261120.md).
+
+### S15-W11-UNUL-S15-W6-LD3-0057-20261120
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. contrast/intellectual_enthusiastic_minus_relaxed / kept = 0.05394276159568011 [0.029456528407169842, 0.07751863170414375]. Shared prompts can affect both ratings. Chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-LD3-0057-20261120.md).
+
+### S15-W11-UNUL-S15-W6-PRD1-20261121
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Reassigned the responses within each person in each diary and refit the original models. Combined corresponding draws with the original fixed weights. Each margin is the 95th percentile of 200 absolute refits.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. 0056 a/contrast / kept = 0.26691377507119185 [0.1553209206634177, 0.3894767386476863]. Common prompts can influence both ratings. Holding the pooling weights fixed omits their sampling variability. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-PRD1-20261121.md).
+
+### S15-W11-UNUL-S15-W6-PSD1-20261122
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Reassigned the responses within each person in each diary and refit the original models. Combined corresponding draws with the original fixed weights. Each margin is the 95th percentile of 200 absolute refits.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. 0056 criticised_minus_abs_admired / kept = 0.2606719272500636 [0.19012451774494768, 0.3353295060437087]. Common prompts can influence both ratings. Holding the pooling weights fixed omits their sampling variability. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-PSD1-20261122.md).
+
+### S15-W11-UNUL-S15-W6-PST-0056-MORE-20261121
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Reassigned the second set of slopes across people with both estimates, retaining support for each pair. Refit the adjusted covariance 200 times and used the 95th percentile of its absolute values.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. odd_even admired_proud / could not say = 0.13375213460069105 [0.07781184204518436, 0.18326317655102659]. The comparison covers pairs with estimable slopes in both halves. Reporting style may persist across halves. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W6-PST-0056-MORE-20261121.md).
+
+### S15-W11-UNUL-S15-W7-ATL-DIARIES
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Refit the original occurrence model after reassigning argument stress within each person. Used the 95th percentile of 200 absolute coefficients.
+
+Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. Conflict and irritation / kept = 0.5590267364692358 [0.44016627404244363, 0.6993044356869411]. One diary contributed the unread contrast. Ratings at one prompt cannot establish temporal order. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W7-ATL-DIARIES.md).
+
+### S15-W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT
+
+Does the original interval clear its source-sized chance margin?
+
+**Method.** Reconciled all four archived fractions and thresholds against the independent replay. The original operator reassigned the context across the held-out events 200 times. Explained fractions are nonnegative, so the archived 95th percentile is the absolute margin.
+
+The historical table gives points and margins only. The interval rule cannot classify these points. Timing fact 1 / could not say = 0.015496679606660367. Later intervals describe session-adjusted fractions. Applying them to the unadjusted historical fractions would change the quantity. [Method and released figures](docs/exchange/r48/W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT.md).
+
 ### S15-W11-UNUL-SL-B2
 
 Does the matched choice difference exceed chance across browser fingerprints?

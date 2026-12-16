@@ -1,0 +1,62 @@
+{
+  "unit": "UNUL-S15-W6-PRD1-20261121",
+  "attempt": "UNUL-S15-W6-PRD1-20261121",
+  "completed": "2026-12-16T08:59:14.094211+00:00",
+  "terminal_sha256": "76e3bc23bd3b49abea96f81718978b57f30a9056dd0a1eddd7e6e30ca0a7bd9d",
+  "cost_cpu_seconds": 29.296875,
+  "review_sha256": "847753ac527289bfabbca33dc1ca86ccf3590e7a3fa20e278662a77695aa8945",
+  "started": "2026-12-16T08:58:39.149175+00:00",
+  "wall_minutes": 0.5824172666666667,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.26691377507119185,
+        "interval": [
+          0.1553209206634177,
+          0.3894767386476863
+        ],
+        "margin": 0.041250565348495735,
+        "median": 0.0021986243779076216,
+        "name": "0056 a/contrast",
+        "observations": 18034,
+        "people": 323,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "estimate": 0.20602643731607762,
+        "interval": [
+          0.15786443842973505,
+          0.255564894031179
+        ],
+        "margin": 0.026046726347275062,
+        "median": -0.002122208831287151,
+        "name": "0057 a/contrast",
+        "observations": 39873,
+        "people": 2190,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "estimate": 0.21465665428281608,
+        "interval": [
+          0.17048750561990056,
+          0.2588258029457316
+        ],
+        "margin": 0.023579091779774054,
+        "median": -0.0019298569745253668,
+        "name": "Combined a/contrast",
+        "observations": null,
+        "people": 2,
+        "reading": "kept",
+        "unit": "diaries"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "historical_reference": "Ryvkina (2023), openESM 0056 and 0057, CC BY 4.0. Week 6 PRD1.",
+    "limit": "Common prompts can influence both ratings. Holding the pooling weights fixed omits their sampling variability.",
+    "method": "Reassigned the responses within each person in each diary and refit the original models. Combined corresponding draws with the original fixed weights. Each margin is the 95th percentile of 200 absolute refits.",
+    "unit": "UNUL-S15-W6-PRD1-20261121"
+  }
+}

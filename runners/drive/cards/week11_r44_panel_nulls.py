@@ -34,6 +34,46 @@ def cell(name, estimate, interval, draws, people, observations, verdict, unit='p
                 margin=margin, reading=verdict(*interval, margin))
 
 
+def sessions(stream, size=65536):
+    """Read one session at a time from an authenticated JSON array."""
+    import json
+    decoder=json.JSONDecoder()
+    buf=''
+    state='open'
+    while True:
+        chunk=stream.read(size)
+        buf=(buf+chunk).lstrip()
+        while buf:
+            if state=='open':
+                if buf[0]!='[':raise ValueError('Expected an array')
+                buf=buf[1:].lstrip()
+                state='first'
+            elif state in ('first','comma') and buf[0]==']':
+                if buf[1:].strip() or stream.read().strip():raise ValueError('Trailing payload')
+                return
+            elif state=='comma':
+                if buf[0]!=',':raise ValueError('Missing separator')
+                buf=buf[1:].lstrip()
+                state='value'
+            else:
+                try:
+                    record,end=decoder.raw_decode(buf)
+                except json.JSONDecodeError:
+                    if not chunk or len(buf)>16*1024**2:raise
+                    break
+                if not isinstance(record,dict):raise ValueError('Malformed session')
+                yield record
+                buf=buf[end:].lstrip()
+                state='comma'
+        if not chunk:raise ValueError('Incomplete array')
+
+
+def streamed(path):
+    import gzip
+    with gzip.open(path,'rt',encoding='utf8') as f:
+        yield from sessions(f)
+
+
 def design(u, parent, verdict):
     module = OPERATORS[u.split('-')[3]]
     assert cell('negative',-3,[-4,-2],np.ones(200),40,100,verdict)['reading']=='kept'
@@ -44,6 +84,15 @@ def design(u, parent, verdict):
     groups=np.repeat(np.arange(3),20)
     assert np.isclose(ratio(x.ravel(),labels,groups),np.median([10/11,30/31,50/51])-1)
     ref=module.design(parent)
+    if module is wlg:
+        import io, json
+        from .week11_r44_common import ROOT
+        test=[dict(writer=i,intervals=[dict(value='a, ]')]) for i in range(10)]
+        assert list(sessions(io.StringIO(json.dumps(test)),7))==test
+        assert not (ROOT/u/'RESERVATION.json').exists()
+        # One session, at most 16 MiB serialized, plus 351,106 numeric pairs.
+        # No decompressed corpus or corpus-wide Python dictionary tree.
+        ref['peak']=2.
     ref['inputs'].extend(Path(m.__file__) for m in OPERATORS.values())
     return ref
 
@@ -95,10 +144,10 @@ def boundary(u, unit, directory, verdict):
     from .week11_topup_audit_wlg1 import PUBLIC, inputs, original
     _,intervals,_,_=inputs()
     pieces=defaultdict(list)
-    for s in original.gzread(intervals):
+    for s in streamed(intervals):
         for r in s['intervals']:
             if r['target']=='single_character_insert' and r['location'] in ('before_sentence','before_word'):
-                pieces[s['writer']].append((r['location']=='before_sentence',r['interval_seconds']))
+                pieces[s['writer']].append((r['location']=='before_sentence',float(r['interval_seconds'])))
     arrays=[np.asarray(v,float) for v in pieces.values() if 0<sum(x[0] for x in v)<len(v)]
     labels,seconds=np.vstack(arrays).T
     if not np.isfinite(seconds).all() or np.any(seconds<=0):

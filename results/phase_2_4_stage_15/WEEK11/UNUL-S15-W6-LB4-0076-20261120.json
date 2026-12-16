@@ -1,0 +1,33 @@
+{
+  "unit": "UNUL-S15-W6-LB4-0076-20261120",
+  "attempt": "UNUL-S15-W6-LB4-0076-20261120",
+  "completed": "2026-12-16T08:57:32.197122+00:00",
+  "terminal_sha256": "0750ff431d77be8e6515ddd329a326a54ffd6e50050d408939bb69f46c556385",
+  "cost_cpu_seconds": 2.96875,
+  "review_sha256": "c275b3ba724cb9c1a2463df298b0093bbd5f289c94b32d1debdcd11756ec8760",
+  "started": "2026-12-16T08:57:25.599694+00:00",
+  "wall_minutes": 0.10995713333333333,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": -0.13972317276934326,
+        "interval": [
+          -0.18742144446498687,
+          -0.09064435413125047
+        ],
+        "margin": 0.044438777462903145,
+        "median": -0.0008944005423999364,
+        "name": "row/29 stressed",
+        "observations": 1878,
+        "people": 173,
+        "reading": "kept"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "historical_reference": "OpenESM diary 0076. Original Week 6 LB4 panels.",
+    "limit": "Shared prompts can affect both ratings. Chance margins apply separately to each contrast.",
+    "method": "Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.",
+    "unit": "UNUL-S15-W6-LB4-0076-20261120"
+  }
+}

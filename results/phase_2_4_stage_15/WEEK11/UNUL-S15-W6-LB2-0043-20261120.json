@@ -1,0 +1,46 @@
+{
+  "unit": "UNUL-S15-W6-LB2-0043-20261120",
+  "attempt": "UNUL-S15-W6-LB2-0043-20261120",
+  "completed": "2026-12-16T08:56:45.039105+00:00",
+  "terminal_sha256": "9439a2bb15f7d0787357721eb397d7ba4ec98ea273a3e708970ffbfdf12ad84d",
+  "cost_cpu_seconds": 4.125,
+  "review_sha256": "f9678c09bf7d7abf26c97806b3353112eec515212f7968e817b1c4df64dcc0c3",
+  "started": "2026-12-16T08:56:36.488165+00:00",
+  "wall_minutes": 0.14251566666666668,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.08725410214777565,
+        "interval": [
+          0.045829573234639445,
+          0.13205835170672775
+        ],
+        "margin": 0.05287025159225954,
+        "median": 0.02743617475375554,
+        "name": "row/19",
+        "observations": 7769,
+        "people": 328,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.09218437075841404,
+        "interval": [
+          0.05599615198854233,
+          0.12920486638315212
+        ],
+        "margin": 0.025964775466868942,
+        "median": 6.273956496663361e-05,
+        "name": "linear_sensitivity/19",
+        "observations": 7769,
+        "people": 328,
+        "reading": "kept"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "historical_reference": "OpenESM diary 0043. Original Week 6 LB2 panels.",
+    "limit": "Shared prompts can affect both ratings. Chance margins apply separately to each contrast.",
+    "method": "Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.",
+    "unit": "UNUL-S15-W6-LB2-0043-20261120"
+  }
+}

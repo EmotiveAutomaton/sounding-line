@@ -54,7 +54,13 @@ def family(u):
     return import_module('.week11_r44_'+name+'_nulls', __package__)
 
 
+def logical(u):
+    return u.removesuffix('-repair1').removesuffix('-stream')
+
+
 def design(u, verdict):
+    actual=u
+    u=logical(u)
     parent = PARENTS[u]
     mod = family(u)
     if u in DIARY:
@@ -68,6 +74,16 @@ def design(u, verdict):
         ref = mod.design(u, parent, verdict)
     pins = {Path(p):filehash(Path(p)) for p in [*ref['inputs'], __file__, mod.__file__, controls.__file__]}
     pins.update(ref.get('expected', {}))
+    if actual.endswith('-repair1'):
+        from .week11_r44_common import ROOT
+        from runners.stage14.common import read
+        failed=ROOT/u
+        for name in ('RESERVATION.json','FAILED.json','COST.json'):
+            pins[failed/name]=filehash(failed/name)
+        cost=read(failed/'COST.json')
+        if cost['reservation_sha256']!=pins[failed/'RESERVATION.json']:
+            raise ValueError('Failed attempt has no matching reservation')
+        ref['cap']=min(ref['cap'],int(7200-cost['charged_cpu_seconds']))
     return design_for(ref['source'], [parent], pins, cap=min(7200,ref['cap']), peak=ref['peak'])
 
 
@@ -81,21 +97,32 @@ def finish(d, u, cells, source, method, limit, copies=200, **more):
 
 
 def run(u, d, verdict):
+    actual=u
+    u=logical(actual)
     parent = PARENTS[u]
     mod = family(u)
     if u not in DIARY:
-        return mod.run(u, parent, d, verdict)
+        return mod.run(actual, parent, d, verdict)
     panels, bank = mod.draw(parent, d)
     previous = result(parent)['panels']
     cells = []
     for p, old, draws in zip(panels, previous, bank.T, strict=True):
-        if (p['panel'],p['contrast']) != (old['panel'],old['contrast']) or not np.allclose(
-                p['interval'], old['interval'], rtol=0, atol=1e-10):
+        if (p['panel'],p['contrast']) != (old['panel'],old['contrast']) or p['interval']!=old['interval']:
             raise ValueError('Historical contrast or interval changed')
-        cells.append(controls.measured(p['contrast'], old, p['estimate'], draws,
-                                      p['people'], p['occasions'], verdict))
-    finish(d, u, cells, 'OpenESM diary '+panels[0]['panel']+'. Original Week 6 '+u.split('-')[3]+' panels.',
+        if (p['people'],p['occasions'])!=(old['people'],old['occasions']) or not np.isclose(
+                p['estimate'],old['estimate'],rtol=0,atol=1e-9):
+            raise ValueError('Historical point or support changed')
+        defined=int(np.isfinite(draws).sum())
+        if p['interval'] is None or defined!=200:
+            cells.append(dict(name=p['contrast'],people=p['people'],observations=p['occasions'],
+                              estimate=p['estimate'],interval=p['interval'] or [None,None],defined=defined,
+                              margin=float(np.quantile(np.abs(draws),.95)) if defined==200 else None,
+                              median=float(np.median(draws)) if defined==200 else None, reading='could not say'))
+        else:
+            cells.append(controls.measured(p['contrast'], old, p['estimate'], draws,
+                                          p['people'], p['occasions'], verdict))
+    finish(d, actual, cells, 'OpenESM diary '+panels[0]['panel']+'. Original Week 6 '+u.split('-')[3]+' panels.',
            'Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions '
            'within each person, keeping the original missingness restrictions. Refit every contrast 200 times '
            'with seed zero and took the 95th percentile of its absolute values.',
-           'Shared prompts can affect both ratings. Chance margins apply separately to each contrast.')
+           'Shared prompts may affect both ratings. A missing original interval or fewer than 200 defined refits leaves that contrast inconclusive.')

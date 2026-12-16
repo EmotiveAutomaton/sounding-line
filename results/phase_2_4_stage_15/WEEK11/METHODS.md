@@ -3326,6 +3326,118 @@ Compared two Experiment 1 reruns to the saved outputs. Counted digitized referen
 
 [Report and table](../../../docs/exchange/r48/W11-UBST-bind.md) · [Dated return](UBST-bind.json)
 
+### S15-W11-UNUL-S15-W6-KP1-COMPLETE-20261121
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Reassigned residual pauses across all eligible word positions across writers. Refit the original within-writer model with its covariates 200 times. The margin is the 95th percentile of absolute slopes. The control breaks the alignment of pauses and words. It cannot distinguish attention from typing difficulty.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-KP1-COMPLETE-20261121.md) · [Dated return](UNUL-S15-W6-KP1-COMPLETE-20261121.json)
+
+### S15-W11-UNUL-S15-W6-LB2-0042-20261120
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values. Shared prompts can affect both ratings. Chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-LB2-0042-20261120.md) · [Dated return](UNUL-S15-W6-LB2-0042-20261120.json)
+
+### S15-W11-UNUL-S15-W6-LB2-0043-20261120
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values. Shared prompts can affect both ratings. Chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-LB2-0043-20261120.md) · [Dated return](UNUL-S15-W6-LB2-0043-20261120.json)
+
+### S15-W11-UNUL-S15-W6-LB3-0072-20261120
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values. Shared prompts can affect both ratings. Chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-LB3-0072-20261120.md) · [Dated return](UNUL-S15-W6-LB3-0072-20261120.json)
+
+### S15-W11-UNUL-S15-W6-LB4-0070-20261120
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values. Shared prompts can affect both ratings. Chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-LB4-0070-20261120.md) · [Dated return](UNUL-S15-W6-LB4-0070-20261120.json)
+
+### S15-W11-UNUL-S15-W6-LB4-0076-20261120
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values. Shared prompts can affect both ratings. Chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-LB4-0076-20261120.md) · [Dated return](UNUL-S15-W6-LB4-0076-20261120.json)
+
+### S15-W11-UNUL-S15-W6-LB6-0063-20261120
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values. Shared prompts can affect both ratings. Chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-LB6-0063-20261120.md) · [Dated return](UNUL-S15-W6-LB6-0063-20261120.json)
+
+### S15-W11-UNUL-S15-W6-LD1-0056-20261120
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values. Shared prompts can affect both ratings. Chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-LD1-0056-20261120.md) · [Dated return](UNUL-S15-W6-LD1-0056-20261120.json)
+
+### S15-W11-UNUL-S15-W6-LD3-0057-20261120
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values. Shared prompts can affect both ratings. Chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-LD3-0057-20261120.md) · [Dated return](UNUL-S15-W6-LD3-0057-20261120.json)
+
+### S15-W11-UNUL-S15-W6-PRD1-20261121
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Reassigned the responses within each person in each diary and refit the original models. Combined corresponding draws with the original fixed weights. Each margin is the 95th percentile of 200 absolute refits. Common prompts can influence both ratings. Holding the pooling weights fixed omits their sampling variability.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-PRD1-20261121.md) · [Dated return](UNUL-S15-W6-PRD1-20261121.json)
+
+### S15-W11-UNUL-S15-W6-PSD1-20261122
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Reassigned the responses within each person in each diary and refit the original models. Combined corresponding draws with the original fixed weights. Each margin is the 95th percentile of 200 absolute refits. Common prompts can influence both ratings. Holding the pooling weights fixed omits their sampling variability.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-PSD1-20261122.md) · [Dated return](UNUL-S15-W6-PSD1-20261122.json)
+
+### S15-W11-UNUL-S15-W6-PST-0056-MORE-20261121
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Reassigned the second set of slopes across people with both estimates, retaining support for each pair. Refit the adjusted covariance 200 times and used the 95th percentile of its absolute values. The comparison covers pairs with estimable slopes in both halves. Reporting style may persist across halves.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W6-PST-0056-MORE-20261121.md) · [Dated return](UNUL-S15-W6-PST-0056-MORE-20261121.json)
+
+### S15-W11-UNUL-S15-W7-ATL-DIARIES
+
+Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.
+
+Refit the original occurrence model after reassigning argument stress within each person. Used the 95th percentile of 200 absolute coefficients. One diary contributed the unread contrast. Ratings at one prompt cannot establish temporal order.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W7-ATL-DIARIES.md) · [Dated return](UNUL-S15-W7-ATL-DIARIES.json)
+
+### S15-W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT
+
+Does the original interval clear its source-sized chance margin? The historical table gives points and margins only. The interval rule cannot classify these points.
+
+Reconciled all four archived fractions and thresholds against the independent replay. The original operator reassigned the context across the held-out events 200 times. Explained fractions are nonnegative, so the archived 95th percentile is the absolute margin. Later intervals describe session-adjusted fractions. Applying them to the unadjusted historical fractions would change the quantity.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT.md) · [Dated return](UNUL-S15-W7-LGH3-ICSI-CONTEXT.json)
+
 ### S15-W11-UNUL-SL-B2
 
 Does the matched choice difference exceed chance across browser fingerprints? The original interval was compared with both signed boundaries.

@@ -1,8 +1,8 @@
-The ready list has been nonempty since 2026-12-16 08:49 UTC.
+The ready list has been nonempty since 2026-12-16 09:04 UTC.
 
-# Week 11 · Round 44 · Block 120
+# Week 11 · Round 44 · Block 123
 
-Measured 2026-12-16 08:51 UTC. 126 of 162 units filed (77.8%). 135 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 09:05 UTC. 135 of 162 units filed (83.3%). 149 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 
@@ -12,7 +12,7 @@ Block 102 includes the 14 verified opening starts and its first null. The metere
 
 [U12 calibration](r48/W11-U12-cal.md) tested both forms against the bad patch and the other controls. Neither form qualified. The repair test also stayed closed. The separate one-step forecast is descriptive.
 
-The ready list counts reviewed work with completed prerequisites, excluding running studies. 8 ready, including 8 held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.
+The ready list counts reviewed work with completed prerequisites, excluding running studies. 2 ready, including 2 held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.
 
 The [time-use grid](r48/W11-U31-grid.md) covers 18 instrument checks. The four-year release lacks a documented diary day for the weekday comparison. Missing or ambiguous respondent codes prevented full-sample controls for [SP1](r48/W11-UNUL-SL-SP1.md) and [SP2](r48/W11-UNUL-SL-SP2.md). The SP2 subset is descriptive.
 
@@ -181,31 +181,31 @@ calls ok
 | UNUL-SL-IN5 | landed | — | [Verified report](r48/W11-UNUL-SL-IN5.md) |
 | UNUL-SL-TR1 | landed | — | [Verified report](r48/W11-UNUL-SL-TR1.md) |
 | UNUL-SL-TR1-carry | landed | — | [Verified report](r48/W11-UNUL-SL-TR1-carry.md) |
-| UNUL-SL-IN11 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-IN12 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-IN13A | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-ES1a-0057 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-ES1c-0057 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-ES1e-0057 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-ES1-table-0057 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-ES1a-0056 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-ES1c-0056 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-S15-W6-LD3-0057-20261120 | running | — | Workstation CPU, Block 120 |
-| UNUL-S15-W6-LD1-0056-20261120 | runnable | — | Workstation · qualified, awaiting admission |
+| UNUL-SL-IN11 | landed | — | [Verified report](r48/W11-UNUL-SL-IN11.md) |
+| UNUL-SL-IN12 | landed | — | [Verified report](r48/W11-UNUL-SL-IN12.md) |
+| UNUL-SL-IN13A | landed | — | [Verified report](r48/W11-UNUL-SL-IN13A.md) |
+| UNUL-SL-ES1a-0057 | landed | — | [Verified report](r48/W11-UNUL-SL-ES1a-0057.md) |
+| UNUL-SL-ES1c-0057 | landed | — | [Verified report](r48/W11-UNUL-SL-ES1c-0057.md) |
+| UNUL-SL-ES1e-0057 | landed | — | [Verified report](r48/W11-UNUL-SL-ES1e-0057.md) |
+| UNUL-SL-ES1-table-0057 | landed | — | [Verified report](r48/W11-UNUL-SL-ES1-table-0057.md) |
+| UNUL-SL-ES1a-0056 | landed | — | [Verified report](r48/W11-UNUL-SL-ES1a-0056.md) |
+| UNUL-SL-ES1c-0056 | landed | — | [Verified report](r48/W11-UNUL-SL-ES1c-0056.md) |
+| UNUL-S15-W6-LD3-0057-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-LD1-0056-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
 | UNUL-S15-W6-LB1-0060-20261120 | runnable | — | Workstation · qualified, awaiting admission |
-| UNUL-S15-W6-LB3-0072-20261120 | runnable | — | Workstation · qualified, awaiting admission |
-| UNUL-S15-W6-LB2-0042-20261120 | runnable | — | Workstation · qualified, awaiting admission |
-| UNUL-S15-W6-LB2-0043-20261120 | runnable | — | Workstation · qualified, awaiting admission |
-| UNUL-S15-W6-LB4-0070-20261120 | runnable | — | Workstation · qualified, awaiting admission |
-| UNUL-S15-W6-LB4-0076-20261120 | runnable | — | Workstation · qualified, awaiting admission |
-| UNUL-S15-W6-LB6-0063-20261120 | runnable | — | Workstation · qualified, awaiting admission |
-| UNUL-S15-W6-KP1-COMPLETE-20261121 | blocked | — | Sounding Line · source-specific null in oldest-first order |
-| UNUL-S15-W6-PRD1-20261121 | blocked | — | Sounding Line · source-specific null in oldest-first order |
-| UNUL-S15-W6-WLG1-20261121 | blocked | — | Sounding Line · source-specific null in oldest-first order |
-| UNUL-S15-W6-PST-0056-MORE-20261121 | blocked | — | Sounding Line · source-specific null in oldest-first order |
-| UNUL-S15-W6-PSD1-20261122 | blocked | — | Sounding Line · source-specific null in oldest-first order |
-| UNUL-S15-W7-ATL-DIARIES | blocked | — | Sounding Line · source-specific null in oldest-first order |
-| UNUL-S15-W7-LGH3-ICSI-CONTEXT | blocked | — | Sounding Line · source-specific null in oldest-first order |
+| UNUL-S15-W6-LB3-0072-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-LB2-0042-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-LB2-0043-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-LB4-0070-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-LB4-0076-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-LB6-0063-20261120 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-KP1-COMPLETE-20261121 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-PRD1-20261121 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-WLG1-20261121 | runnable | — | Workstation · qualified, awaiting admission |
+| UNUL-S15-W6-PST-0056-MORE-20261121 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W6-PSD1-20261122 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W7-ATL-DIARIES | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| UNUL-S15-W7-LGH3-ICSI-CONTEXT | blocked | — | Sounding Line · complete locally, awaiting publication verification |
 | UNUL-CRV1-pitch | blocked | — | Sounding Line · source-specific null in oldest-first order |
 | UNUL-GAT1 | blocked | — | Sounding Line · source-specific null in oldest-first order |
 | UNUL-CRV1-timing | blocked | — | Sounding Line · source-specific null in oldest-first order |

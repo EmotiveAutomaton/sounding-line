@@ -1,0 +1,146 @@
+{
+  "unit": "UNUL-S15-W6-PSD1-20261122",
+  "attempt": "UNUL-S15-W6-PSD1-20261122",
+  "completed": "2026-12-16T09:00:16.119596+00:00",
+  "terminal_sha256": "3fada6072a78bb4957a57f0e909e510f935938c78450c8f4cbf30866ae2e2445",
+  "cost_cpu_seconds": 19.09375,
+  "review_sha256": "bb7ca73f612398721dd220674a4804a4f4bbc1631cd1ed082318d1e98b3b9e60",
+  "started": "2026-12-16T08:59:53.130100+00:00",
+  "wall_minutes": 0.38315826666666664,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.2606719272500636,
+        "interval": [
+          0.19012451774494768,
+          0.3353295060437087
+        ],
+        "margin": 0.05534897271956336,
+        "median": -0.015131207229410266,
+        "name": "0056 criticised_minus_abs_admired",
+        "observations": 18034,
+        "people": 323,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "estimate": -0.09586599903262308,
+        "interval": [
+          -0.15221295144238528,
+          -0.04513577557768704
+        ],
+        "margin": 0.03844600489366782,
+        "median": -0.0012114413815275688,
+        "name": "0056 status_admired",
+        "observations": 18034,
+        "people": 323,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "estimate": 0.3565379262826867,
+        "interval": [
+          0.307800391195443,
+          0.41165616828207796
+        ],
+        "margin": 0.03506157706735217,
+        "median": -0.00029098063616873383,
+        "name": "0056 status_criticised",
+        "observations": 18034,
+        "people": 323,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "estimate": 0.28375595443980284,
+        "interval": [
+          0.2366805107486399,
+          0.33125868311074597
+        ],
+        "margin": 0.043467586139889054,
+        "median": -0.01004846240990968,
+        "name": "0057 criticised_minus_abs_admired",
+        "observations": 39873,
+        "people": 2190,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "estimate": -0.041840198016594166,
+        "interval": [
+          -0.08248104314819964,
+          -0.003767169803477678
+        ],
+        "margin": 0.029761910370015215,
+        "median": -0.002422136309556869,
+        "name": "0057 status_admired",
+        "observations": 39873,
+        "people": 2190,
+        "reading": "could not say",
+        "unit": "people"
+      },
+      {
+        "estimate": 0.325596152456397,
+        "interval": [
+          0.29344308883079323,
+          0.3618782663194948
+        ],
+        "margin": 0.033867192722675424,
+        "median": 0.00016578368939779647,
+        "name": "0057 status_criticised",
+        "observations": 39873,
+        "people": 2190,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "estimate": 0.2767749713632695,
+        "interval": [
+          0.23666618464836803,
+          0.316883758078171
+        ],
+        "margin": 0.03901043429931965,
+        "median": -0.012290415997931377,
+        "name": "Combined criticised_minus_abs_admired",
+        "observations": null,
+        "people": 2,
+        "reading": "kept",
+        "unit": "diaries"
+      },
+      {
+        "estimate": -0.06015037738550664,
+        "interval": [
+          -0.09193081364305777,
+          -0.028369941127955503
+        ],
+        "margin": 0.024739077498985646,
+        "median": -0.0017127169444341652,
+        "name": "Combined status_admired",
+        "observations": null,
+        "people": 2,
+        "reading": "kept",
+        "unit": "diaries"
+      },
+      {
+        "estimate": 0.3350350563090363,
+        "interval": [
+          0.3062716539262044,
+          0.36379845869186817
+        ],
+        "margin": 0.024502149117850407,
+        "median": 0.00038956649084400676,
+        "name": "Combined status_criticised",
+        "observations": null,
+        "people": 2,
+        "reading": "kept",
+        "unit": "diaries"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "historical_reference": "Ryvkina (2023), openESM 0056 and 0057, CC BY 4.0. Week 6 PSD1.",
+    "limit": "Common prompts can influence both ratings. Holding the pooling weights fixed omits their sampling variability.",
+    "method": "Reassigned the responses within each person in each diary and refit the original models. Combined corresponding draws with the original fixed weights. Each margin is the 95th percentile of 200 absolute refits.",
+    "unit": "UNUL-S15-W6-PSD1-20261122"
+  }
+}

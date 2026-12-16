@@ -1,0 +1,59 @@
+{
+  "unit": "UNUL-S15-W6-LB4-0070-20261120",
+  "attempt": "UNUL-S15-W6-LB4-0070-20261120",
+  "completed": "2026-12-16T08:57:07.620890+00:00",
+  "terminal_sha256": "92603c9148a7a8195f25eaac5fd1be3a7e001d7fc6325ff9c9c41d8bd6283390",
+  "cost_cpu_seconds": 2.0625,
+  "review_sha256": "1c535d3c6a37a9fb17b17d4ec9afc735e71545213888b939185db4893012744b",
+  "started": "2026-12-16T08:57:01.098006+00:00",
+  "wall_minutes": 0.10871473333333334,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": -0.1511845486345218,
+        "interval": [
+          -0.204195434602234,
+          -0.09907984230976088
+        ],
+        "margin": 0.0416451583746019,
+        "median": -0.00041335477586407167,
+        "name": "row/26 expected",
+        "observations": 3432,
+        "people": 82,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.00918020529643978,
+        "interval": [
+          -0.04813718167184786,
+          0.026997824841218498
+        ],
+        "margin": 0.0354731878863523,
+        "median": -0.00016311418843247054,
+        "name": "row/27 important",
+        "observations": 3432,
+        "people": 82,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.07989617068887397,
+        "interval": [
+          -0.041988456527863594,
+          0.19917835550143922
+        ],
+        "margin": 0.07320595108385783,
+        "median": -0.005203807277339218,
+        "name": "row/28 fearful minus sad",
+        "observations": 3432,
+        "people": 82,
+        "reading": "could not say"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "historical_reference": "OpenESM diary 0070. Original Week 6 LB4 panels.",
+    "limit": "Shared prompts can affect both ratings. Chance margins apply separately to each contrast.",
+    "method": "Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.",
+    "unit": "UNUL-S15-W6-LB4-0070-20261120"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "unit": "UNUL-S15-W6-LB3-0072-20261120",
+  "attempt": "UNUL-S15-W6-LB3-0072-20261120",
+  "completed": "2026-12-16T08:56:05.871020+00:00",
+  "terminal_sha256": "9d0ee407b8287ec7ce95d5b3480ec1080558be5e72f0d8e14e1cf8cb3ccea0d1",
+  "cost_cpu_seconds": 13.875,
+  "review_sha256": "ecddc2f4fec7a09b9a2540f2f27bb5d94ebc269da2cf32ba69d637aae378012d",
+  "started": "2026-12-16T08:55:47.199477+00:00",
+  "wall_minutes": 0.3111923833333333,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.04119683983610781,
+        "interval": [
+          -0.002948004671654464,
+          0.08230273782675322
+        ],
+        "margin": 0.03902610640479052,
+        "median": 0.0005902633882574056,
+        "name": "row/21 blocked contrast",
+        "observations": 7590,
+        "people": 552,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.09710392219717778,
+        "interval": [
+          0.06311307634031975,
+          0.13068198316764612
+        ],
+        "margin": 0.028417786653002815,
+        "median": -0.001374806574143476,
+        "name": "row/22 threat contrast",
+        "observations": 7590,
+        "people": 552,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.016203074331915895,
+        "interval": [
+          -0.05333391934166309,
+          0.02026877179597109
+        ],
+        "margin": 0.02928128490935226,
+        "median": -0.002560632364414978,
+        "name": "row/23 exclusion contrast",
+        "observations": 7592,
+        "people": 552,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.05330219515468798,
+        "interval": [
+          0.018209257288339473,
+          0.08831603081432166
+        ],
+        "margin": 0.02972063674839546,
+        "median": 7.79637674763827e-05,
+        "name": "row/24 matched care contrast",
+        "observations": 7556,
+        "people": 552,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.045433592930083505,
+        "interval": [
+          -0.00030893963277495997,
+          0.09174593544119071
+        ],
+        "margin": 0.04415711431774731,
+        "median": -0.000663229345138649,
+        "name": "row/25 play contrast",
+        "observations": 7553,
+        "people": 552,
+        "reading": "could not say"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "historical_reference": "OpenESM diary 0072. Original Week 6 LB3 panels.",
+    "limit": "Shared prompts can affect both ratings. Chance margins apply separately to each contrast.",
+    "method": "Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.",
+    "unit": "UNUL-S15-W6-LB3-0072-20261120"
+  }
+}

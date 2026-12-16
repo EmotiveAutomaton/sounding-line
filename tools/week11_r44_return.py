@@ -60,6 +60,8 @@ def ready_history(now,folder):
             continue
         dates.extend(datetime.fromisoformat(read(p)['at']) for p in deps)
         u=m['unit']
+        if (q.STATE/'reviews'/(u+'-stream.json')).is_file():
+            continue
         stop=next((datetime.fromisoformat(read(p)['at']) for p in
                    [g.ROOT/u/'RESERVATION.json',folder/(u+'.hold.json')] if p.exists()),None)
         start=max(dates)
@@ -122,7 +124,8 @@ def render():
             else:
                 closed[name]=parent
     included=set(main+opened)
-    attempts={}
+    attempts={u:u+suffix for u in main for suffix in ('-repair1','-stream')
+              if u.startswith('UNUL-') and (q.STATE/'reviews'/(u+suffix+'.json')).is_file()}
     if (q.STATE/'reviews/U11-replay-repair1.json').is_file():
         attempts['U11-replay']='U11-replay-repair1'
     rows=[]
@@ -219,7 +222,7 @@ def render():
         if item['unit']=='U12-a':
             lines+=['','## Conditional units','','| Unit | State | Calibration minutes | Evidence or owner |','|---|---|---:|---|']
         lines.append('| {unit} | {state} | {minutes} | {evidence} |'.format(**item))
-    if attempts:
+    if 'U11-replay' in attempts:
         lines+=['','The first U11 replay stopped during indexing before fitting. It used 2.15625 CPU-seconds. The corrected attempt uses positional indices and the same rows and model. Both attempts count once.']
     lines+=['','## External dependencies and scope','','These seven lines carry no execution time in the current package.','',
             '| Line | State | Owner and condition |','|---|---|---|',

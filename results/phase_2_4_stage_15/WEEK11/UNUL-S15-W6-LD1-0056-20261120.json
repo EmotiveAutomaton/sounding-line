@@ -1,0 +1,33 @@
+{
+  "unit": "UNUL-S15-W6-LD1-0056-20261120",
+  "attempt": "UNUL-S15-W6-LD1-0056-20261120",
+  "completed": "2026-12-16T08:55:14.178870+00:00",
+  "terminal_sha256": "5ca3e66e4e6e57c5706feb6622bbb2c391005182e5edccab666fab4037924161",
+  "cost_cpu_seconds": 12.71875,
+  "review_sha256": "544aa96e0ff0211069e3a0d8d0edfc1e9b1a71486c1dc2b161cd6172fb11cec2",
+  "started": "2026-12-16T08:54:57.513273+00:00",
+  "wall_minutes": 0.27775995000000003,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": -0.17015795073795706,
+        "interval": [
+          -0.27690938697186934,
+          -0.07106320333586418
+        ],
+        "margin": 0.06295257166768513,
+        "median": -0.006001459979524048,
+        "name": "company.O.ashamed_minus_sad",
+        "observations": 29512,
+        "people": 327,
+        "reading": "kept"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "historical_reference": "OpenESM diary 0056. Original Week 6 LD1 panels.",
+    "limit": "Shared prompts can affect both ratings. Chance margins apply separately to each contrast.",
+    "method": "Replayed the frozen estimates and eligible counts. Reassigned paired responses across occasions within each person, keeping the original missingness restrictions. Refit every contrast 200 times with seed zero and took the 95th percentile of its absolute values.",
+    "unit": "UNUL-S15-W6-LD1-0056-20261120"
+  }
+}

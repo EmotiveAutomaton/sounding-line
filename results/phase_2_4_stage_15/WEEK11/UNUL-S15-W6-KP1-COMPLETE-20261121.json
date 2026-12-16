@@ -1,0 +1,34 @@
+{
+  "unit": "UNUL-S15-W6-KP1-COMPLETE-20261121",
+  "attempt": "UNUL-S15-W6-KP1-COMPLETE-20261121",
+  "completed": "2026-12-16T08:58:23.084002+00:00",
+  "terminal_sha256": "b614dfaaae5bfc4f4f617e6a69282dc17a8c6b9ac8145167445180b8c2d93508",
+  "cost_cpu_seconds": 4.5,
+  "review_sha256": "8ca623acb43c563e809e85969ca1b1170ab51cabc99fb5214f42d5420e78ba1b",
+  "started": "2026-12-16T08:58:14.503720+00:00",
+  "wall_minutes": 0.1430047,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.025457522444123793,
+        "interval": [
+          0.008699129455190045,
+          0.03857928078005296
+        ],
+        "margin": 0.01747854231586466,
+        "median": -0.0006421892567028138,
+        "name": "Continuation slope",
+        "observations": 36075,
+        "people": 35,
+        "reading": "could not say",
+        "unit": "people"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "historical_reference": "Lee, Liang and Yang (2022), CoAuthor. KP1 continuation roster.",
+    "limit": "The control breaks the alignment of pauses and words. It cannot distinguish attention from typing difficulty.",
+    "method": "Reassigned residual pauses across all eligible word positions across writers. Refit the original within-writer model with its covariates 200 times. The margin is the 95th percentile of absolute slopes.",
+    "unit": "UNUL-S15-W6-KP1-COMPLETE-20261121"
+  }
+}

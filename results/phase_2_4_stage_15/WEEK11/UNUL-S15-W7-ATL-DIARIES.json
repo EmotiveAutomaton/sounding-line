@@ -1,0 +1,34 @@
+{
+  "unit": "UNUL-S15-W7-ATL-DIARIES",
+  "attempt": "UNUL-S15-W7-ATL-DIARIES",
+  "completed": "2026-12-16T08:58:50.545523+00:00",
+  "terminal_sha256": "c1650b55d8405942061e4deac26ddfeea7581fdee618ca6a99bd03f51de27190",
+  "cost_cpu_seconds": 2.28125,
+  "review_sha256": "a4627ac6e9acc0ac0f4f13db275fa10c11e4cf9a9e8f1a64a38d4fbc7208725d",
+  "started": "2026-12-16T08:58:43.769966+00:00",
+  "wall_minutes": 0.11292595,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.5590267364692358,
+        "interval": [
+          0.44016627404244363,
+          0.6993044356869411
+        ],
+        "margin": 0.06882165601323026,
+        "median": -0.0009189015408026876,
+        "name": "Conflict and irritation",
+        "observations": 3062,
+        "people": 122,
+        "reading": "kept",
+        "unit": "people"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "historical_reference": "openESM diary 0003, the previously unread conflict cell of the Week 7 atlas.",
+    "limit": "One diary contributed the unread contrast. Ratings at one prompt cannot establish temporal order.",
+    "method": "Refit the original occurrence model after reassigning argument stress within each person. Used the 95th percentile of 200 absolute coefficients.",
+    "unit": "UNUL-S15-W7-ATL-DIARIES"
+  }
+}

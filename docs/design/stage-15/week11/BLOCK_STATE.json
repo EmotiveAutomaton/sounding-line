@@ -20981,7 +20981,7 @@
           "review_sha256": "b2fc6e61b54c2c7bda13bf7540b4209f367e5eb5697bceeaa7a16532c64c46e5",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LD3-0057-20261120",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LD3-0057-20261120.md"
         },
         {
@@ -21016,7 +21016,7 @@
           "review_sha256": "544aa96e0ff0211069e3a0d8d0edfc1e9b1a71486c1dc2b161cd6172fb11cec2",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LD1-0056-20261120",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LD1-0056-20261120.md"
         },
         {
@@ -21051,7 +21051,7 @@
           "review_sha256": "543b199050102e3bece43874a898ed821260ef8f93b117b9126c842dc9ea9d19",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LB1-0060-20261120",
-          "state": "queued",
+          "state": "failed",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LB1-0060-20261120.md"
         },
         {
@@ -21086,7 +21086,7 @@
           "review_sha256": "ecddc2f4fec7a09b9a2540f2f27bb5d94ebc269da2cf32ba69d637aae378012d",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LB3-0072-20261120",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LB3-0072-20261120.md"
         },
         {
@@ -21121,7 +21121,7 @@
           "review_sha256": "82b7f05da2fb0ac52b9972162c52a5a7a4ca501bb479852fe139d425bf828476",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LB2-0042-20261120",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LB2-0042-20261120.md"
         },
         {
@@ -21156,7 +21156,7 @@
           "review_sha256": "f9678c09bf7d7abf26c97806b3353112eec515212f7968e817b1c4df64dcc0c3",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LB2-0043-20261120",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LB2-0043-20261120.md"
         },
         {
@@ -21191,7 +21191,7 @@
           "review_sha256": "1c535d3c6a37a9fb17b17d4ec9afc735e71545213888b939185db4893012744b",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LB4-0070-20261120",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LB4-0070-20261120.md"
         },
         {
@@ -21226,7 +21226,7 @@
           "review_sha256": "c275b3ba724cb9c1a2463df298b0093bbd5f289c94b32d1debdcd11756ec8760",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LB4-0076-20261120",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LB4-0076-20261120.md"
         },
         {
@@ -21261,16 +21261,404 @@
           "review_sha256": "b1ed95a4e477077166a20e323adff9792410387c824c81228d05caaed0e4255f",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-S15-W6-LB6-0063-20261120",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LB6-0063-20261120.md"
         }
       ],
       "plan_sha256": "6dae5ffb67cd0669c576e6c217fe3a2588f4fa42847162af8d23e0e660c5f1cc",
       "held": {},
       "sealed": []
+    },
+    "121": {
+      "armed": "2026-12-16T08:58:07.386449+00:00",
+      "block": 121,
+      "deadline": "2026-12-16T14:58:07.386449+00:00",
+      "filler_dependency": "Oldest eligible audit first, at original source size.",
+      "named_filler": "UNUL",
+      "units": [
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W6-KP1-COMPLETE-20261121",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W6-KP1-COMPLETE-20261121",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W6-KP1-COMPLETE-20261121"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W6-KP1-COMPLETE-20261121.json",
+          "review_sha256": "8ca623acb43c563e809e85969ca1b1170ab51cabc99fb5214f42d5420e78ba1b",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W6-KP1-COMPLETE-20261121",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-KP1-COMPLETE-20261121.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W6-PRD1-20261121",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W6-PRD1-20261121",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W6-PRD1-20261121"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W6-PRD1-20261121.json",
+          "review_sha256": "847753ac527289bfabbca33dc1ca86ccf3590e7a3fa20e278662a77695aa8945",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W6-PRD1-20261121",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-PRD1-20261121.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W6-WLG1-20261121",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W6-WLG1-20261121",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W6-WLG1-20261121-repair1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W6-WLG1-20261121.json",
+          "review_sha256": "7358764732c18549caedd4f07dc11442d856792b2e8ac1dd0b17681202f9b16a",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W6-WLG1-20261121",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-WLG1-20261121.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W6-PST-0056-MORE-20261121",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W6-PST-0056-MORE-20261121",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W6-PST-0056-MORE-20261121"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W6-PST-0056-MORE-20261121.json",
+          "review_sha256": "4faaf38a4b29367d4a5a587eeee4ff311af5ca245d8ae1d95325db27d44cc45e",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W6-PST-0056-MORE-20261121",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-PST-0056-MORE-20261121.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W6-PSD1-20261122",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W6-PSD1-20261122",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W6-PSD1-20261122"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W6-PSD1-20261122.json",
+          "review_sha256": "bb7ca73f612398721dd220674a4804a4f4bbc1631cd1ed082318d1e98b3b9e60",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W6-PSD1-20261122",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-PSD1-20261122.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W7-ATL-DIARIES",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W7-ATL-DIARIES",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W7-ATL-DIARIES"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W7-ATL-DIARIES.json",
+          "review_sha256": "a4627ac6e9acc0ac0f4f13db275fa10c11e4cf9a9e8f1a64a38d4fbc7208725d",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W7-ATL-DIARIES",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W7-ATL-DIARIES.md"
+        }
+      ],
+      "plan_sha256": "2687bc0d9f7fee93553eb80c9eeb386c90d1e8656e7bb475d697d22928499ea4",
+      "held": {},
+      "sealed": []
+    },
+    "122": {
+      "armed": "2026-12-16T09:00:41.422722+00:00",
+      "block": 122,
+      "deadline": "2026-12-16T15:00:41.422722+00:00",
+      "filler_dependency": "Oldest eligible audit first, at original source size.",
+      "named_filler": "UNUL",
+      "units": [
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W6-WLG1-20261121",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W6-WLG1-20261121",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W6-WLG1-20261121-repair1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W6-WLG1-20261121.json",
+          "review_sha256": "7358764732c18549caedd4f07dc11442d856792b2e8ac1dd0b17681202f9b16a",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W6-WLG1-20261121",
+          "state": "held",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-WLG1-20261121.md"
+        },
+        {
+          "cap_cpu_seconds": 180,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W7-LGH3-ICSI-CONTEXT",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W7-LGH3-ICSI-CONTEXT",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W7-LGH3-ICSI-CONTEXT-repair1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W7-LGH3-ICSI-CONTEXT.json",
+          "review_sha256": "89143c4f853c02366d7852b164389c1cfe538b58abd6ff07c2759ec6cee2c2fd",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W7-LGH3-ICSI-CONTEXT",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W7-LGH3-ICSI-CONTEXT.md"
+        }
+      ],
+      "plan_sha256": "bac6feeb7c20d1d3a2f223b7f2b762256c2f34c4d6cf67ec6553c76469c19ee9",
+      "held": {
+        "UNUL-S15-W6-WLG1-20261121": "Before reservation, replace the 6 GiB whole-file decoder with the reviewed incremental WLG1 decoder. Same source, cohort and refits."
+      },
+      "sealed": []
+    },
+    "123": {
+      "armed": "2026-12-16T09:04:03.218167+00:00",
+      "block": 123,
+      "deadline": "2026-12-16T15:04:03.218167+00:00",
+      "filler_dependency": "Oldest eligible audit first, at original source size.",
+      "named_filler": "UNUL",
+      "units": [
+        {
+          "cap_cpu_seconds": 7190,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W6-LB1-0060-20261120-repair1",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W6-LB1-0060-20261120-repair1",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W6-LB1-0060-20261120-repair1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W6-LB1-0060-20261120-repair1.json",
+          "review_sha256": "6978451f610cdfbf650cb50673fded2a23683a55a97efa15cb831fb7f938eb55",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W6-LB1-0060-20261120-repair1",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-LB1-0060-20261120-repair1.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-S15-W6-WLG1-20261121-stream",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-S15-W6-WLG1-20261121-stream",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-S15-W6-WLG1-20261121-repair1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-S15-W6-WLG1-20261121-stream.json",
+          "review_sha256": "213006ad3066d1a4788dd1c7621bb16d0080e8093d70955ad8c1a40c636796dd",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-S15-W6-WLG1-20261121-stream",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W11-UNUL-S15-W6-WLG1-20261121-stream.md"
+        }
+      ],
+      "plan_sha256": "38031fc708393866aa61360c9cfa27df3c03b7d9c60629940e2ca0626d7c4aec",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-16T08:51:10.449490+00:00",
+  "as_of": "2026-12-16T09:05:31.900542+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -21320,7 +21708,7 @@
     "U31": 4253.765625,
     "U32": 6.421875,
     "UBST": 7.953125,
-    "UNUL": 2103.96875,
+    "UNUL": 2493.828125,
     "WK11T": 0.0
   },
   "measured_local_cpu_seconds_by_row": {
@@ -21372,18 +21760,16 @@
     "U31": 4253.765625,
     "U32": 6.421875,
     "UBST": 7.953125,
-    "UNUL": 2103.96875,
+    "UNUL": 2493.828125,
     "WK11T": 0.0
   },
-  "open_reservations_cpu_seconds": {
-    "UNUL-S15-W6-LD3-0057-20261120": 6996
-  },
+  "open_reservations_cpu_seconds": {},
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 67017.53833333333,
-  "week11_slot_minutes_since_open": 5788.719637449996,
+  "nominal_slot_minutes_since_open": 67132.3984736,
+  "week11_slot_minutes_since_open": 5794.889450933331,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
