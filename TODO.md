@@ -2,7 +2,7 @@
 
 ## Round 44 · December 15
 
-Follow the [current roster](docs/exchange/WEEK11_RETURN.md) and [dispatch order](docs/design/stage-15/week11/SHEET_2026-12-15.md#5-order-blocks-and-what-to-drop). Use the answered clock. Apply the [bad-patch control](docs/design/stage-15/week11/ADDENDUM_2026-12-15_B.md) before reading U12-a. Keep U28-mirror descriptive and run the older null checks in date order.
+All 162 eligible units in the [current roster](docs/exchange/WEEK11_RETURN.md) finished locally. The ready list emptied on December 16 at 09:28 UTC. Keep U12-a and its repair closed under the [bad-patch control](docs/design/stage-15/week11/ADDENDUM_2026-12-15_B.md). Keep U28-mirror descriptive. Review outstanding source deliveries on the standing schedule and file the Week 11 closing table by December 19 at 04:00 UTC.
 
 <!-- Round 42 released units -->
 ## Current campaign · Rounds 42–43

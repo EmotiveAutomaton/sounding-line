@@ -2,7 +2,7 @@ The ready list has been empty since 2026-12-16 09:28 UTC.
 
 # Week 11 · Round 44 · Block 127
 
-Measured 2026-12-16 09:37 UTC. 161 of 162 units filed (99.4%). 161 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 10:00 UTC. 161 of 162 units filed (99.4%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 
@@ -23,6 +23,8 @@ The first 50 historical controls did not cross the threshold for moving the rema
 **Historical checks.** All 56 have passed qualification. The LB1 retry keeps the original sample and records missing intervals as inconclusive. WLG1 reads the same input in smaller pieces. In Block 125 the shared lock timed out after both workers exited successfully. We checked the source hashes, receipts, outputs and measured CPU charges before settling them. Nine other jobs reached the lock before reserving a slot. Block 126 retained their original reviews.
 
 Block 127 retained the SET2 worker and repeated OWN1 with the visitor adapter included in its code hashes. Both OWN1 passes share the original allowance and count once. The ready list briefly reopened for the replay.
+
+All 56 historical checks and 106 other eligible units have finished locally. The [last phone-game check](r48/W11-UNUL-W9-SET2-phone-recovered-FM.md) uses the original returning players. Those with at least four plays are a subset. The Week 11 closing table remains due December 19 at 04:00 UTC.
 
 **Scheduling correction.** IN11 was ready at 04:28 UTC on December 16. Block 119 opened at 08:42 UTC and IN11 reserved a slot at 08:43 UTC. The 4.25-hour delay came from treating a wake deadline as a start gate. Successors now advance as soon as admission permits.
 
@@ -220,7 +222,7 @@ calls ok
 | UNUL-S15-W8-GAT3-DN | landed | — | [Verified report](r48/W11-UNUL-S15-W8-GAT3-DN.md) |
 | UNUL-W9-BND1-dating | landed | — | [Verified report](r48/W11-UNUL-W9-BND1-dating.md) |
 | UNUL-W9-INV4-0057-all-prompts | landed | — | [Verified report](r48/W11-UNUL-W9-INV4-0057-all-prompts.md) |
-| UNUL-W9-SET2-phone-recovered-FM | running | — | Workstation CPU, Block 127 |
+| UNUL-W9-SET2-phone-recovered-FM | blocked | — | Sounding Line · complete locally, awaiting publication verification |
 | UNUL-W9-SPD1-keyed | landed | — | [Verified report](r48/W11-UNUL-W9-SPD1-keyed.md) |
 | UNUL-W10-OWN1-all-heldback-b2 | landed | — | [Verified report](r48/W11-UNUL-W10-OWN1-all-heldback-b2.md) |
 

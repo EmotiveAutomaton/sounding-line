@@ -1,0 +1,155 @@
+{
+  "unit": "UNUL-W9-SET2-phone-recovered-FM",
+  "attempt": "UNUL-W9-SET2-phone-recovered-FM",
+  "completed": "2026-12-16T09:52:15.675145+00:00",
+  "terminal_sha256": "a2f9565ed4664f7ca0eb0a3d61fcee6843f3a697e4056d543dc18f62677f5121",
+  "cost_cpu_seconds": 1832.546875,
+  "review_sha256": "97d0c3f81d4b94e9fcbac9a6e9e16f2a910c1ee975241493b701ff883dab4782",
+  "started": "2026-12-16T09:21:19.231476+00:00",
+  "wall_minutes": 30.940727816666666,
+  "aggregate": {
+    "cells": [
+      {
+        "defined": 20,
+        "estimate": 0.8953650015298913,
+        "interval": [
+          0.3019057288693866,
+          1.2803829860474762
+        ],
+        "margin": 0.006817979005016197,
+        "median": 0.0,
+        "name": "heldout_first_surprise",
+        "observations": 152580,
+        "people": 12715,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.5201159039045908,
+        "interval": [
+          0.3819589013801343,
+          0.6696942213804025
+        ],
+        "margin": 1.328414490664395,
+        "median": -0.7955238044626127,
+        "name": "heldout_first_standard",
+        "observations": 152580,
+        "people": 12715,
+        "reading": "gone",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.6242384992915706,
+        "interval": [
+          0.4927189969508934,
+          0.7479781674755811
+        ],
+        "margin": 0.2075161839820157,
+        "median": -0.016259247185351267,
+        "name": "heldout_first_gains_losses",
+        "observations": 152580,
+        "people": 12715,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.21949017221111333,
+        "interval": [
+          -0.8581368937874869,
+          1.034328668887052
+        ],
+        "margin": 0.00016695816504759198,
+        "median": 0.0,
+        "name": "repeat_surprise",
+        "observations": 711492,
+        "people": 15463,
+        "reading": "could not say",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.33290320168617527,
+        "interval": [
+          0.048531062636643356,
+          0.6081158176555863
+        ],
+        "margin": 0.04171749310647257,
+        "median": -0.0015396416664820688,
+        "name": "repeat_standard",
+        "observations": 711492,
+        "people": 15463,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": -0.03708720877214944,
+        "interval": [
+          -0.9493798860839695,
+          0.59477523160981
+        ],
+        "margin": 0.00022092747574943715,
+        "median": -3.469446951953614e-18,
+        "name": "repeat_gains_losses",
+        "observations": 711492,
+        "people": 15463,
+        "reading": "could not say",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.5469900038187179,
+        "interval": [
+          0.26168906048082163,
+          0.8890516052901591
+        ],
+        "margin": 0.00012832756038745204,
+        "median": -3.712482683362883e-05,
+        "name": "four_or_more_surprise",
+        "observations": 406212,
+        "people": 4240,
+        "reading": "kept",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.40438856231202136,
+        "interval": [
+          -0.33082154527078345,
+          0.9950031020916994
+        ],
+        "margin": 0.011578339831497973,
+        "median": -0.0016093218093403416,
+        "name": "four_or_more_standard",
+        "observations": 406212,
+        "people": 4240,
+        "reading": "could not say",
+        "unit": "people"
+      },
+      {
+        "defined": 20,
+        "estimate": 0.23818167935382073,
+        "interval": [
+          -0.3557829738435804,
+          0.6698333221364036
+        ],
+        "margin": 0.0005314848290959925,
+        "median": -0.00013094644651885645,
+        "name": "four_or_more_gains_losses",
+        "observations": 406212,
+        "people": 4240,
+        "reading": "could not say",
+        "unit": "people"
+      }
+    ],
+    "copies": 20,
+    "decision": "could not say",
+    "historical_reference": "Rutledge et al., Great Brain Experiment. Repeat, first-play and frequent-player panels.",
+    "limit": "Only the surprise model matches the generator directly. Extra predictor fits are sensitivity checks.",
+    "method": "Kept the recorded reward histories, clocks and train/test split. Simulated a common response to surprise with no personal slope. Refit every held-out comparison on each population. Each margin uses the 95th percentile of 20 absolute estimates.",
+    "unit": "UNUL-W9-SET2-phone-recovered-FM"
+  }
+}

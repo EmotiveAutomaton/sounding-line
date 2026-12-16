@@ -22711,13 +22711,14 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-UNUL-W9-SET2-phone-recovered-FM.md",
           "review": ".agent-state/drive-20261209/week11/reviews/UNUL-W9-SET2-phone-recovered-FM.json",
           "review_sha256": "97d0c3f81d4b94e9fcbac9a6e9e16f2a910c1ee975241493b701ff883dab4782",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-W9-SET2-phone-recovered-FM",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-UNUL-W9-SET2-phone-recovered-FM.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-W9-SET2-phone-recovered-FM.md",
+          "state_observed_at": "2026-12-16T09:52:32.735303+00:00"
         },
         {
           "cap_cpu_seconds": 6252,
@@ -22752,15 +22753,18 @@
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-W10-OWN1-all-heldback-b2-stream",
           "state": "complete",
-          "expected_report": "docs/exchange/r48/W11-UNUL-W10-OWN1-all-heldback-b2.md"
+          "expected_report": "docs/exchange/r48/W11-UNUL-W10-OWN1-all-heldback-b2.md",
+          "state_observed_at": "2026-12-16T09:52:32.735303+00:00"
         }
       ],
       "plan_sha256": "742c809349ba12212db43d21a2ffd7013352c55970666044229956a6eafc1f68",
       "held": {},
-      "sealed": []
+      "sealed": [],
+      "completed_utc": "2026-12-16T09:52:32.735303+00:00",
+      "block_done_sha256": "f96144b1fc2b63dd96f67a2ec5cd0a02adc7308eba863cb014d819f53ce145cd"
     }
   },
-  "as_of": "2026-12-16T09:37:25.683851+00:00",
+  "as_of": "2026-12-16T10:00:10.133272+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -22810,7 +22814,7 @@
     "U31": 4253.765625,
     "U32": 6.421875,
     "UBST": 7.953125,
-    "UNUL": 3132.5,
+    "UNUL": 4965.046875,
     "WK11T": 0.0
   },
   "measured_local_cpu_seconds_by_row": {
@@ -22862,18 +22866,16 @@
     "U31": 4253.765625,
     "U32": 6.421875,
     "UBST": 7.953125,
-    "UNUL": 3132.5,
+    "UNUL": 4965.046875,
     "WK11T": 0.0
   },
-  "open_reservations_cpu_seconds": {
-    "UNUL-W9-SET2-phone-recovered-FM": 7200
-  },
+  "open_reservations_cpu_seconds": {},
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 67387.56958146667,
-  "week11_slot_minutes_since_open": 5832.00533583333,
+  "nominal_slot_minutes_since_open": 67569.49617093333,
+  "week11_slot_minutes_since_open": 5846.838498966664,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

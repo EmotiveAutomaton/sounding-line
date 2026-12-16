@@ -65,6 +65,9 @@ def evidence_rows(units,lines):
 
 
 def unit_rollup(unit):
+    if unit=='UNUL-W9-SET2-phone-recovered-FM':
+        return (None,'Narrows','The gain for returning players remains inconclusive.',
+                'Keep the frequent-player subset separate from the primary comparison.','unchanged')
     if unit.startswith('T91-rank-'):
         return (None,'Narrows','More than two patterns recurred in held-out diary respondents.',
                 'Carry the measured feature and feeling loadings. The comparison leaves the underlying needs and possible nonlinear readouts open.',
@@ -152,6 +155,15 @@ def transform(name,raw,rows):
         entries=[]
         for r in rows:
             body=r['estimand']+'\n\n**Method.** '+r['warrant']+'\n\n'+r['public_wording']+' '+r['strongest_rival']
+            if r['id']=='S15-W11-UNUL-W9-SET2-phone-recovered-FM':
+                panel=read(PUBLIC/(r['id'][8:]+'.json'))['aggregate']['cells']
+                fits={c['name']:c for c in panel}
+                body+='\n\nThe surprise-only model matches the simulation. Positive gain means less error on withheld ratings. The repeat and frequent groups overlap.\n\n'
+                body+='| Players | People | Gain [95% interval] | Simulated margin | Reading |\n|---|---:|---:|---:|---|'
+                for key,label in [('repeat','Returning'),('four_or_more','At least four plays'),('heldout_first','First play')]:
+                    c=fits[key+'_surprise']
+                    lo,hi=c['interval']
+                    body+=f"\n| {label} | {c['people']:,} | {c['estimate']:.3f} [{lo:.3f}, {hi:.3f}] | {c['margin']:.6f} | {c['reading']} |"
             if r['id']=='S15-W11-PSL1-pws-pairs':
                 with (rr.OUT/'W11-PSL1-pws-pairs.csv').open(encoding='utf8',newline='') as f:
                     gains=[x for x in csv.DictReader(f) if x['quantity'].endswith(' / held-out gain')]

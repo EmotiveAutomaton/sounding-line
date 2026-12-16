@@ -16771,5 +16771,22 @@
     "withheld": "Only aggregate evidence is released. Individual records and scores stay local.",
     "headline": "common / gone",
     "status": "aggregate report"
+  },
+  "W11-UNUL-W9-SET2-phone-recovered-FM": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/UNUL-W9-SET2-phone-recovered-FM.json",
+    "short": "Does fitting each returning player’s response to surprise improve prediction of withheld mood ratings?",
+    "class": "P",
+    "question": "Does fitting each returning player’s response to surprise improve prediction of withheld mood ratings?",
+    "prediction": "A personal response should reduce prediction error beyond a shared response. The original interval must lie above the simulated margin to support that prediction.",
+    "source": "Rutledge et al., Great Brain Experiment. Repeat, first-play and frequent-player panels.",
+    "sample": "The main comparison covers 15,463 returning players, including 4,240 who played at least four times. The first-play comparison covers 12,715 players.",
+    "method": "Kept the recorded reward histories, clocks and train/test split. Simulated a common response to surprise with no personal slope. Refit every held-out comparison on each population. Each margin uses the 95th percentile of 20 absolute estimates. Both fits include a personal baseline. A positive gain means less prediction error when the response to surprise can vary by player. Each panel uses the same 20 simulated populations for all three models.",
+    "verdict": "could not say",
+    "basis": "The repeat-player interval includes both gains and losses beyond the simulated margin. The subset with at least four plays cleared its margin. The main comparison remains inconclusive.",
+    "limit": "Only the surprise model matches the generator directly. Extra predictor fits are sensitivity checks. The subset overlaps the main sample. This comparison cannot tell us whether playing more helped.",
+    "withheld": "Only aggregate evidence is released. Individual records and scores stay local.",
+    "headline": "repeat_surprise / could not say",
+    "status": "aggregate report"
   }
 }

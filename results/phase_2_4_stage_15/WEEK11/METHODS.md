@@ -3758,6 +3758,14 @@ Used the morning reset for carry and ordinary decay for excess carry. Simulated 
 
 [Report and table](../../../docs/exchange/r48/W11-UNUL-W9-INV4-0057-all-prompts.md) · [Dated return](UNUL-W9-INV4-0057-all-prompts.json)
 
+### S15-W11-UNUL-W9-SET2-phone-recovered-FM
+
+Does fitting each returning player’s response to surprise improve prediction of withheld mood ratings? The repeat-player interval includes both gains and losses beyond the simulated margin. The subset with at least four plays cleared its margin. The main comparison remains inconclusive.
+
+Kept the recorded reward histories, clocks and train/test split. Simulated a common response to surprise with no personal slope. Refit every held-out comparison on each population. Each margin uses the 95th percentile of 20 absolute estimates. Both fits include a personal baseline. A positive gain means less prediction error when the response to surprise can vary by player. Each panel uses the same 20 simulated populations for all three models. Only the surprise model matches the generator directly. Extra predictor fits are sensitivity checks. The subset overlaps the main sample. This comparison cannot tell us whether playing more helped.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-W9-SET2-phone-recovered-FM.md) · [Dated return](UNUL-W9-SET2-phone-recovered-FM.json)
+
 ### S15-W11-UNUL-W9-SPD1-keyed
 
 Does the original interval clear its source-sized chance margin? Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.

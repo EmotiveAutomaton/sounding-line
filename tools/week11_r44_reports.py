@@ -181,6 +181,17 @@ def release(u):
             basis+=' A previous attempt stopped during validation. Its CPU charge is included in the ledger.'
         if 'prior_pass' in rec:
             method+=' The first review omitted the visitor adapter hash. The repeated run included it and reproduced every control and contrast. Both passes count as one check.'
+        if u=='UNUL-W9-SET2-phone-recovered-FM':
+            question='Does fitting each returning player’s response to surprise improve prediction of withheld mood ratings?'
+            prediction=('A personal response should reduce prediction error beyond a shared response. '
+                        'The original interval must lie above the simulated margin to support that prediction.')
+            rows.sort(key=lambda row:row['quantity'].split(' / ',1)[0]!='repeat_surprise')
+            method+=(' Both fits include a personal baseline. A positive gain means less prediction error '
+                     'when the response to surprise can vary by player. Each panel uses the same 20 '
+                     'simulated populations for all three models.')
+            basis=('The repeat-player interval includes both gains and losses beyond the simulated margin. '
+                   'The subset with at least four plays cleared its margin. The main comparison remains inconclusive.')
+            limit+=' The subset overlaps the main sample. This comparison cannot tell us whether playing more helped.'
         if not rows:
             rows=[r.field('Eligible historical contrasts',0,1,kind='control',unit='checks')]
     elif u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):
@@ -633,6 +644,11 @@ def release(u):
         rows.sort(key=lambda row: row['quantity']!=target)
     sample=('Each matched fingerprint contributes to the pooled comparison.' if u=='UNUL-SL-B2' else
             'Counts refer to the listed projection. Repeated observations and people are counted separately.')
+    if u=='UNUL-W9-SET2-phone-recovered-FM':
+        people={c['name']:c['people'] for c in a['cells']}
+        sample=(f"The main comparison covers {people['repeat_surprise']:,} returning players, "
+                f"including {people['four_or_more_surprise']:,} who played at least four times. "
+                f"The first-play comparison covers {people['heldout_first_surprise']:,} players.")
     spec=dict(question=question,prediction=prediction,source=source,sample=sample,
               method=method,verdict=word,basis=basis,limit=limit or a['limit'],
               withheld='Only aggregate evidence is released. Individual records and scores stay local.',

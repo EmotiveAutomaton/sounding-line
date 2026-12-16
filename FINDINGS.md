@@ -99015,6 +99015,24 @@ Does the original interval clear its source-sized chance margin?
 
 Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. int_sad carries 4 hours / kept = 0.11617049802152471 [0.07230263563513199, 0.1564201184345197]. Sadness was primary. Enthusiasm and fun are descriptive. Missing overnight ratings can select different nights. [Method and released figures](docs/exchange/r48/W11-UNUL-W9-INV4-0057-all-prompts.md).
 
+### S15-W11-UNUL-W9-SET2-phone-recovered-FM
+
+Does fitting each returning player’s response to surprise improve prediction of withheld mood ratings?
+
+**Method.** Kept the recorded reward histories, clocks and train/test split. Simulated a common response to surprise with no personal slope. Refit every held-out comparison on each population. Each margin uses the 95th percentile of 20 absolute estimates. Both fits include a personal baseline. A positive gain means less prediction error when the response to surprise can vary by player. Each panel uses the same 20 simulated populations for all three models.
+
+The repeat-player interval includes both gains and losses beyond the simulated margin. The subset with at least four plays cleared its margin. The main comparison remains inconclusive. repeat_surprise / could not say = 0.21949017221111333 [-0.8581368937874869, 1.034328668887052]. Only the surprise model matches the generator directly. Extra predictor fits are sensitivity checks. The subset overlaps the main sample. This comparison cannot tell us whether playing more helped.
+
+The surprise-only model matches the simulation. Positive gain means less error on withheld ratings. The repeat and frequent groups overlap.
+
+| Players | People | Gain [95% interval] | Simulated margin | Reading |
+|---|---:|---:|---:|---|
+| Returning | 15,463 | 0.219 [-0.858, 1.034] | 0.000167 | could not say |
+| At least four plays | 4,240 | 0.547 [0.262, 0.889] | 0.000128 | kept |
+| First play | 12,715 | 0.895 [0.302, 1.280] | 0.006818 | kept |
+
+Interaction features and feelings · Narrows. The gain for returning players remains inconclusive. Keep the frequent-player subset separate from the primary comparison. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-UNUL-W9-SET2-phone-recovered-FM.md).
+
 ### S15-W11-UNUL-W9-SPD1-keyed
 
 Does the original interval clear its source-sized chance margin?

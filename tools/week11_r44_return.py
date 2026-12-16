@@ -212,6 +212,11 @@ def render():
         lines[-2:-2]=['Block 127 retained the SET2 worker and repeated OWN1 with the visitor adapter '
                       'included in its code hashes. Both OWN1 passes share the original allowance and '
                       'count once. The ready list briefly reopened for the replay.','']
+    if done==len(included) and not ready:
+        lines[-2:-2]=[f'All {len(audit_order)} historical checks and {done-len(audit_order)} other eligible units '
+                      'have finished locally. The [last phone-game check](r48/W11-UNUL-W9-SET2-phone-recovered-FM.md) '
+                      'uses the original returning players. Those with at least four plays are a subset. '
+                      'The Week 11 closing table remains due December 19 at 04:00 UTC.','']
     if active>=119:
         lines[-2:-2]=['**Scheduling correction.** IN11 was ready at 04:28 UTC on December 16. '
                       'Block 119 opened at 08:42 UTC and IN11 reserved a slot at 08:43 UTC. '

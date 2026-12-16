@@ -2,7 +2,7 @@
 
 ## Round 44 · December 15
 
-The [current Week 11 return](exchange/WEEK11_RETURN.md) tracks the new sheet and addendum B, measured calibration times and conditional openings. Work runs on the workstation. The [previous roster](exchange/WEEK11_R43_AT_R44_OPEN.md) preserves the December 9 and 12 dispositions. The closing table remains due December 19 at 04:00 UTC.
+The ready list emptied on December 16 at 09:28 UTC. Block 127 finished at 09:52 UTC, completing the 106 other eligible units and all 56 historical checks on the workstation. The [current Week 11 return](exchange/WEEK11_RETURN.md) distinguishes local completion from verified publication and lists the 13 conditions that stayed closed. The [previous roster](exchange/WEEK11_R43_AT_R44_OPEN.md) preserves the December 9 and 12 dispositions. The closing table remains due December 19 at 04:00 UTC.
 
 <!-- Round 42 released units -->
 ## Current campaign · Rounds 42–43
