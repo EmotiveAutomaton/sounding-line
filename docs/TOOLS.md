@@ -4,6 +4,8 @@
 
 The [time-use check](exchange/r48/W11-AQ3-bind.md) joins the immediately previous and following activity numbers within year and person. A missing number stays missing, and a conflicting companion record stays unknown. The known-answer fit drops the deliberately constant happiness rating along with a duplicate indicator and a constant control. Both directions retain the sadness and stress contrast.
 
+The [December 16 replay check](../results/phase_2_4_stage_15/WEEK11/OPS_LOG.md#exploratory-checks-after-the-interrupt) requires a complete match of every result field except the attempt name. Its rehearsal rejects a changed value and an unchanged attempt name. It keeps each failed receipt and combines its cost with the new calculation.
+
 The [interaction binding](exchange/r48/W11-AQ2-bind.md) forms consecutive reports before checking the answers. A missing answer cannot turn its neighbors into a pair. It reproduces the earlier comfort and sadness sample. The three invented diaries gave the required scalar and typed patterns and avoided a double reversal when persistent features carried no feeling. This checks the rule's implementation. Its error rate in the real diary remains unknown.
 
 The OWN1 source check recovered a recorded encounter position and session choice count for every eligible choice. It reproduced the original held-back assignment for each browser. The release supplies no elapsed session time. [Verified source counts](exchange/r48/W11-TAUD-W10-OWN1-all-heldback-b2-bind-positions.md).

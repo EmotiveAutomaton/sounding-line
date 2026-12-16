@@ -476,8 +476,9 @@ The rows use the same diary. Each linked report gives the forward and reverse fi
 | [All complete pairs](../exchange/r48/W11-AQ2-all.md) (test, S15-W11-AQ2-all) | −0.130 [−0.278, 0.006] | 0.007 [−0.146, 0.116] | Neither leg |
 | [Minimal unpleasant features at the rated interaction](../exchange/r48/W11-AQ2-clean.md) (test, S15-W11-AQ2-clean) | −0.219 [−0.425, −0.022] | 0.038 [−0.186, 0.313] | Neither leg |
 | [Different kinds of partners](../exchange/r48/W11-AQ2-other.md) (test, S15-W11-AQ2-other) | −0.066 [−0.229, 0.108] | −0.091 [−0.295, 0.117] | Neither leg |
+| [Same middle report, exploratory](../exchange/r48/W11-AQ2-extra-middle.md) (test, S15-W11-AQ2-extra-middle) | −0.125 [−0.416, 0.169] | 0.097 [−0.328, 0.563] | Unresolved |
 
-None of the three comparisons reached the predicted pattern, including when the reported kind of partner changed. The one anger interval that excluded zero pointed the other way, in the subset with minimal unpleasant features at the rated interaction. Different reports can enter the two directions there, and order of reporting can differ from order of events. The diary records kinds of partners, so it cannot tell whether two friends were the same person. Confidence: one bad test away.
+None of the three original comparisons showed the predicted pair of differences. When all four unpleasant ratings at the target interaction were at their minimum, anger pointed the other way. That cut allowed different reports in each direction. Using the same 6,979 middle reports from 1,088 people kept the negative estimate, but its interval spanned both directions. Only 333 people varied in anger in this subset. The smaller comparison cannot establish why the estimates differ. The diary records kinds of partners and the order of answers, leaving identity and event order uncertain. Confidence: one bad test away.
 
 ## Round 44 · Who was there before and after a sadder episode?
 

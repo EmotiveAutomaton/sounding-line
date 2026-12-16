@@ -1,15 +1,15 @@
-The ready list has been empty since 2026-12-16 11:18 UTC.
+The ready list has been empty since 2026-12-16 11:21 UTC.
 
-# Week 11 · Round 44 · Block 133
+# Week 11 · Round 44 · Block 134
 
-Measured 2026-12-16 11:19 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 11:23 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 
 ## December 16 · Next interactions and activities
 
-Interrupt package · 5/6 verified (83.3%). 6 finished locally. Exploratory follow-ups count separately.
+Interrupt package · 6/6 verified (100.0%). 6 finished locally. Exploratory follow-ups count separately.
 
-Exploratory work · 0/2 verified (0.0%). 0 finished locally. The [two registrations](../design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) use the existing limits. AQ2-extra-middle follows AQ2-clean. AQ3-extra-balance follows AQ3-next.
+Exploratory work · 0/2 verified (0.0%). 2 finished locally. The [two registrations](../design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) use the existing limits. AQ2-extra-middle follows AQ2-clean. AQ3-extra-balance follows AQ3-next.
 
 The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and AQ3 as the report IDs. The existing U28 diary and U31 time-use queues meter them separately under the Week 11 ceiling. The [handoff](../design/stage-15/week11/THEORY_HANDOFF_2026-12-16_ADDENDUM.md) assigns the simulation to a different project.
 
@@ -20,9 +20,9 @@ The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and 
 | AQ3-bind | landed | [Verified report](r48/W11-AQ3-bind.md) · 31.53 CPU-seconds |
 | AQ2-clean | landed | [Verified report](r48/W11-AQ2-clean.md) · 42.45 CPU-seconds |
 | AQ2-other | landed | [Verified report](r48/W11-AQ2-other.md) · 51.62 CPU-seconds |
-| AQ3-next | blocked | Sounding Line · finished locally, publication check pending · 1230.66 CPU-seconds |
-| AQ2-extra-middle | blocked | Sounding Line · inspect stopped attempt · 13.91 CPU-seconds |
-| AQ3-extra-balance | running | Sounding Line · metered local CPU |
+| AQ3-next | landed | [Verified report](r48/W11-AQ3-next.md) · 1230.66 CPU-seconds |
+| AQ2-extra-middle | blocked | Sounding Line · finished locally, publication check pending · includes original check failure · 27.84 CPU-seconds |
+| AQ3-extra-balance | blocked | Sounding Line · finished locally, publication check pending · includes original check failure · 123.89 CPU-seconds |
 
 ### [W11-AQ2-bind](r48/W11-AQ2-bind.md)
 
@@ -72,6 +72,15 @@ The adjusted difference came from the preceding activity. Following company stay
 With five kinds, one outside its band by chance alone is expected in about one run in four.
 The comparison cannot distinguish the theory from a tracker of five needs.
 Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.
+
+### [W11-AQ2-extra-middle](r48/W11-AQ2-extra-middle.md)
+
+Exploratory. The same middle report supplies the feeling for both estimates. Compare criticism with being ignored on the earlier report, then subtract that comparison on the later report.
+Anger used 6,979 middle interactions from 1,088 people. 333 people contributed comparisons with different ratings.
+Exclusion used 6,979 middle interactions from 1,088 people. 183 people contributed comparisons with different ratings.
+For anger, the result was unresolved. Ordered -0.1252 [-0.4158, 0.1689]. Linear -0.0367 [-0.1021, 0.0211].
+For exclusion, the result was unresolved. Ordered 0.0970 [-0.3275, 0.5633]. Linear 0.0243 [-0.0393, 0.0809].
+Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran. Requiring reports on both sides selects people and days with frequent interactions. This exploratory comparison does not revise the original rule.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 

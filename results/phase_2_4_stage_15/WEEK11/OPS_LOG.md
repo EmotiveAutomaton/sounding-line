@@ -8,6 +8,12 @@ Block 128 counted usable diary pairs. Block 129 started the all-pairs fit. Block
 
 **Instrument repair before admission.** The invented time-use table holds happiness constant inside each person to make matched pairs. The first assertion expected only the duplicate and constant indicators to drop. The rank check correctly dropped happiness too. The corrected rehearsal requires those three exact exclusions in both directions and checks that they remain unchanged across shuffles. Neither the real fit nor the shuffle rule changed. A later digest check caught an overlong question. Shortening the headings required no new analysis.
 
+## Exploratory checks after the interrupt
+
+The six requested checks finished first. Block 133 then admitted the [two exploratory comparisons](../../../docs/design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) under existing U28 and U31 limits. The original calculations exited normally and wrote their aggregate files. Both dispatches failed because their new modules omitted the final verification function. The failures and their charges remain recorded.
+
+Block 134 required a separate review and a second full calculation for each, with the original source files, analysis code, seeds and comparisons. The repair checks every original result field against the replay after accounting for the new attempt name. It rejects any different value. The diary reservation fell from 900 to 886 CPU-seconds and the activity reservation from 1,200 to 1,138. Both original charges count against those original limits. Each study counts once in the return. No additional allowance was used.
+
 ## Opening
 
 The independent Week 11 gear opened at 13:09:47 UTC on December 10. Week 10 was closed after its two identified dispatchers had no active children and its last 166 reservations had settled. The new local and sealed dispatchers are owned by this campaign. The R48 gate, target image and launcher are unchanged.

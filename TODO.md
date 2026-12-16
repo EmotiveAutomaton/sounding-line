@@ -2,7 +2,7 @@
 
 ## December 16 · What carries into the next report or activity?
 
-The six original checks are complete. The [next-activity report](docs/exchange/r48/W11-AQ3-next.md) compares what followed with what came before. The [two exploratory checks](docs/design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) ask whether aligning the middle report or matching combined distress changes the interpretation. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
+The [same-middle-report comparison](docs/exchange/r48/W11-AQ2-extra-middle.md) left the anger difference unresolved. The smaller sample requires three consecutive reports on a day. A fresh diary with the same questions and independently dated events would help. For the [activity comparison](docs/exchange/r48/W11-AQ3-next.md), check the same episode pairs and then match the total of sadness and stress. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
 
 ## Round 44 · December 15
 

@@ -16933,5 +16933,30 @@
     "withheld": "Only aggregate evidence is released. Individual records stay private.",
     "headline": "Matched pairs / company / forward less mirror / inside the band",
     "status": "aggregate report"
+  },
+  "W11-AQ2-extra-middle": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/AQ2-extra-middle.json",
+    "short": "Does the anger difference persist when both directions use the same middle interaction?",
+    "class": "P",
+    "question": "Does the anger difference persist when both directions use the same middle interaction?",
+    "prediction": "Exploratory follow-up to [the reflected comparison](W11-AQ2-clean.md). The negative direction recurs only if the entire ordered anger interval is below zero. Exclusion is secondary.",
+    "sample": "Anger used 6,979 middle interactions from 1,088 people. 333 people contributed comparisons with different ratings. Exclusion used 6,979 middle interactions from 1,088 people. 183 people contributed comparisons with different ratings.",
+    "source": "OpenESM 0057, first wave.",
+    "method": "Within a person and day, take consecutive triplets before filtering. Require all six features and the feeling at each report. All four unpleasant features of the middle interaction must be at their floors. Hold respect and comfort there. Compare criticism minus being ignored on the preceding report with the same contrast on the following report. Use the middle feeling both times. Subtract the latter fit from the former on 200 paired draws of people. Fewer than 20 people with comparisons or an incomplete interval leaves the direction open.",
+    "basis": "For anger, the result was unresolved. Ordered -0.1252 [-0.4158, 0.1689]. Linear -0.0367 [-0.1021, 0.0211]. For exclusion, the result was unresolved. Ordered 0.0970 [-0.3275, 0.5633]. Linear 0.0243 [-0.0393, 0.0809]. The matched comparison changes which days and people qualify. Differences in interval overlap cannot establish a difference between samples.",
+    "limit": "Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran. Requiring reports on both sides selects people and days with frequent interactions. This exploratory comparison does not revise the original rule.",
+    "verdict": "descriptive",
+    "reader_block": [
+      "Exploratory. The same middle report supplies the feeling for both estimates. Compare criticism with being ignored on the earlier report, then subtract that comparison on the later report.",
+      "Anger used 6,979 middle interactions from 1,088 people. 333 people contributed comparisons with different ratings.",
+      "Exclusion used 6,979 middle interactions from 1,088 people. 183 people contributed comparisons with different ratings.",
+      "For anger, the result was unresolved. Ordered -0.1252 [-0.4158, 0.1689]. Linear -0.0367 [-0.1021, 0.0211].",
+      "For exclusion, the result was unresolved. Ordered 0.0970 [-0.3275, 0.5633]. Linear 0.0243 [-0.0393, 0.0809].",
+      "Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran. Requiring reports on both sides selects people and days with frequent interactions. This exploratory comparison does not revise the original rule."
+    ],
+    "withheld": "Only aggregate evidence is released. Individual records stay private.",
+    "headline": "Anger / ordered / earlier less later",
+    "status": "aggregate report"
   }
 }

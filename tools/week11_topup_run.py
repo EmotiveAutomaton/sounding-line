@@ -31,6 +31,8 @@ def study(name, unit):
         raise ValueError('Unit and row differ')
     # The two additions reuse their already running local dispatcher routes.
     # Keep original U28 and U31 reviews and module selection unchanged.
+    if unit in ('U28-AQ2-extra-middle-repair1','U31-AQ3-extra-balance-repair1'):
+        return importlib.import_module('runners.drive.cards.week11_r44_aq_repair')
     if unit.startswith(('U28-AQ2-', 'U31-AQ3-')):
         tag=unit.split('-')[1].lower()
         suffix='_bind' if unit.endswith('-bind') else '_extra' if '-extra-' in unit else ''

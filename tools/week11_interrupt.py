@@ -10,7 +10,9 @@ OTHER='criticised_less_sidelined'
 
 
 def actual(u):
-    return ('U28-' if u.startswith('AQ2-') else 'U31-')+u
+    ident=('U28-' if u.startswith('AQ2-') else 'U31-')+u
+    if u in EXTRAS and (q.STATE/'reviews'/(ident+'-repair1.json')).is_file():return ident+'-repair1'
+    return ident
 
 
 def label(s):
@@ -48,6 +50,9 @@ def inventory(ready,published):
             elif not read(binding/'execute_SUMMARY.json')['cells']['other_opens' if u=='AQ2-other' else 'bound']:
                 reason='Sounding Line · closed at binding'
         charge=read(d/'COST.json')['charged_cpu_seconds'] if (d/'COST.json').is_file() else None
+        if ident.endswith('-repair1'):
+            charge=(charge or 0)+read(q.gear.ROOT/ident.removesuffix('-repair1')/'COST.json')['charged_cpu_seconds']
+            reason+=' · includes original check failure'
         if charge is not None:reason+=f' · {charge:.2f} CPU-seconds'
         rows.append(dict(unit=u,attempt=ident,state=state,evidence=reason,finished=(d/'COMPLETE.json').exists(),
                          cpu_seconds=charge))
@@ -359,6 +364,25 @@ def release(u):
     a=read(d/'execute_SUMMARY.json')
     if a['unit']!=ident:raise ValueError('Wrong unit')
     rec.update(aggregate=a,review_sha256=filehash(rev))
+    if ident.endswith('-repair1'):
+        original=ident.removesuffix('-repair1')
+        old=q.gear.ROOT/original
+        review=q.STATE/'reviews'/(original+'.json')
+        failed=read(old/'FAILED.json')
+        cost=read(old/'COST.json')
+        first=read(old/'EXECUTE_JOB_USAGE.json')
+        if not (failed['unit']==original and failed['reason'].endswith("has no attribute 'check'")
+                and filehash(review)==filehash(old/'LOCAL_REVIEW.json')
+                and first['exit_code']==0 and first['includes_all_descendants_and_exited_processes']
+                and first['cpu_seconds']==cost['charged_cpu_seconds']
+                and cost['reservation_sha256']==filehash(old/'RESERVATION.json')
+                and read(old/'execute_SUMMARY.json')==dict(a,unit=original)):
+            raise ValueError('Unmatched prior attempt')
+        rec['prior_attempt']=dict(unit=original,failed_sha256=filehash(old/'FAILED.json'),
+                                  review_sha256=filehash(review),aggregate_sha256=filehash(old/'execute_SUMMARY.json'),
+                                  cpu_seconds=first['cpu_seconds'],reason=failed['reason'],exact_replay=True)
+        rec['combined_cpu_seconds']=rec['cost_cpu_seconds']+first['cpu_seconds']
+        if rec['combined_cpu_seconds']>read(review)['cap']:raise ValueError('Excess combined charge')
     rows=[]
     source=('OpenESM 0057, first wave.' if u.startswith('AQ2') else 'American Time Use Survey, Well-Being Module and Basic Activity and Who files, 2010, 2012, 2013 and 2021.')
     if u=='AQ2-bind':fields=binding2(a['cells'],rows)

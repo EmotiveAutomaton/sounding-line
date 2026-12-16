@@ -95623,6 +95623,25 @@ Selected quantities from the linked full table. Brackets show the interval when 
 
 Interaction features and feelings · Narrows. The comparison describes the observed reports. Retain the reverse-time estimate beside the forward one. Public claim descriptive only. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ2-clean.md).
 
+### S15-W11-AQ2-extra-middle
+
+Does the anger difference persist when both directions use the same middle interaction?
+
+**Method.** Within a person and day, take consecutive triplets before filtering. Require all six features and the feeling at each report. All four unpleasant features of the middle interaction must be at their floors. Hold respect and comfort there. Compare criticism minus being ignored on the preceding report with the same contrast on the following report. Use the middle feeling both times. Subtract the latter fit from the former on 200 paired draws of people. Fewer than 20 people with comparisons or an incomplete interval leaves the direction open.
+
+For anger, the result was unresolved. Ordered -0.1252 [-0.4158, 0.1689]. Linear -0.0367 [-0.1021, 0.0211]. For exclusion, the result was unresolved. Ordered 0.0970 [-0.3275, 0.5633]. Linear 0.0243 [-0.0393, 0.0809]. The matched comparison changes which days and people qualify. Differences in interval overlap cannot establish a difference between samples. Anger / ordered / earlier less later = -0.1252302755301377 [-0.415820995464622, 0.1689494986346608]. Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran. Requiring reports on both sides selects people and days with frequent interactions. This exploratory comparison does not revise the original rule.
+
+Selected quantities from the linked full table. Brackets show the interval when available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Anger / ordered / earlier less later | -0.12523 [-0.415821, 0.168949] | 1088 people |
+| Anger / ordered / earlier source | -0.0936172 [-0.282401, 0.0951667] | 1088 people |
+| Anger / ordered / later source | 0.0316131 [-0.205843, 0.26907] | 1088 people |
+| Anger / ordered / paired draws | 200 | 1088 people |
+
+Interaction features and feelings · Narrows. The comparison describes the observed reports. Retain the reverse-time estimate beside the forward one. Public claim descriptive only. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ2-extra-middle.md).
+
 ### S15-W11-AQ2-other
 
 Does the pattern persist when the reported kind of partner changes?
