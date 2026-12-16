@@ -3097,4 +3097,33 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-TRC2-general](../../docs/exchange/r48/W11-TRC2-general.md) | descriptive trait comparisons |
 | [S15-W11-TRS1-rehearsal](../../docs/exchange/r48/W11-TRS1-rehearsal.md) | constructed rehearsal passed |
 | [S15-W11-TRS1-research](../../docs/exchange/r48/W11-TRS1-research.md) | withheld |
+| [S15-W11-U10-clock](../../docs/exchange/r48/W11-U10-clock.md) | source check |
+| [S15-W11-U10-qualify](../../docs/exchange/r48/W11-U10-qualify.md) | reproduced |
+| [S15-W11-U11-A](../../docs/exchange/r48/W11-U11-A.md) | missed |
+| [S15-W11-U11-C](../../docs/exchange/r48/W11-U11-C.md) | missed |
+| [S15-W11-U11-E](../../docs/exchange/r48/W11-U11-E.md) | could not say |
+| [S15-W11-U11-N-anxious](../../docs/exchange/r48/W11-U11-N-anxious.md) | missed |
+| [S15-W11-U11-N-anxious-0056](../../docs/exchange/r48/W11-U11-N-anxious-0056.md) | void |
+| [S15-W11-U11-N-bad](../../docs/exchange/r48/W11-U11-N-bad.md) | missed |
+| [S15-W11-U11-N-bad-0056](../../docs/exchange/r48/W11-U11-N-bad-0056.md) | void |
+| [S15-W11-U11-bind](../../docs/exchange/r48/W11-U11-bind.md) | source check |
+| [S15-W11-U11-bind-0056](../../docs/exchange/r48/W11-U11-bind-0056.md) | source check |
+| [S15-W11-U11-cal-A](../../docs/exchange/r48/W11-U11-cal-A.md) | calibrated |
+| [S15-W11-U11-cal-C](../../docs/exchange/r48/W11-U11-cal-C.md) | calibrated |
+| [S15-W11-U11-cal-E](../../docs/exchange/r48/W11-U11-cal-E.md) | calibrated |
+| [S15-W11-U11-cal-N-anxious](../../docs/exchange/r48/W11-U11-cal-N-anxious.md) | calibrated |
+| [S15-W11-U11-cal-N-anxious-0056](../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) | void |
+| [S15-W11-U12-build](../../docs/exchange/r48/W11-U12-build.md) | constructed check |
+| [S15-W11-U12-clock](../../docs/exchange/r48/W11-U12-clock.md) | source check |
+| [S15-W11-U13-build](../../docs/exchange/r48/W11-U13-build.md) | constructed check |
+| [S15-W11-U14b-bind](../../docs/exchange/r48/W11-U14b-bind.md) | source check |
+| [S15-W11-U21-bind](../../docs/exchange/r48/W11-U21-bind.md) | source check |
+| [S15-W11-U27-bind](../../docs/exchange/r48/W11-U27-bind.md) | source check |
+| [S15-W11-U27-build](../../docs/exchange/r48/W11-U27-build.md) | constructed check |
+| [S15-W11-U31-bind](../../docs/exchange/r48/W11-U31-bind.md) | source check |
+| [S15-W11-U32-bind](../../docs/exchange/r48/W11-U32-bind.md) | source check |
+| [S15-W11-UBST-bind](../../docs/exchange/r48/W11-UBST-bind.md) | source check |
+| [S15-W11-UNUL-SL-D11](../../docs/exchange/r48/W11-UNUL-SL-D11.md) | could not say |
+| [S15-W11-UNUL-SL-D12-accept](../../docs/exchange/r48/W11-UNUL-SL-D12-accept.md) | kept |
+| [S15-W11-UNUL-SL-D17](../../docs/exchange/r48/W11-UNUL-SL-D17.md) | kept |
 <!-- End Round 42 released units -->

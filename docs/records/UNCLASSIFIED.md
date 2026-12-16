@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3013 legacy records retained; 12 reviewed annotations; 3001 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3042 legacy records retained; 12 reviewed annotations; 3030 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2014,6 +2014,35 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W11-TRC2-general](../../results/phase_2_4_stage_15/WEEK11/TRC2-general.json) | unknown / unreviewed | unknown | descriptive trait comparisons / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2093) |
 | [S15-W11-TRS1-rehearsal](../../results/phase_2_4_stage_15/WEEK11/TRS1-rehearsal.json) | unknown / unreviewed | unknown | constructed rehearsal passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2101) |
 | [S15-W11-TRS1-research](../../results/phase_2_4_stage_15/WEEK11/TRS1-research.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2109) |
+| [S15-W11-U10-clock](../../results/phase_2_4_stage_15/WEEK11/U10-clock.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2117) |
+| [S15-W11-U10-qualify](../../results/phase_2_4_stage_15/WEEK11/U10-qualify.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2125) |
+| [S15-W11-U11-A](../../results/phase_2_4_stage_15/WEEK11/U11-A.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2165) |
+| [S15-W11-U11-C](../../results/phase_2_4_stage_15/WEEK11/U11-C.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2173) |
+| [S15-W11-U11-E](../../results/phase_2_4_stage_15/WEEK11/U11-E.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2181) |
+| [S15-W11-U11-N-anxious](../../results/phase_2_4_stage_15/WEEK11/U11-N-anxious.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2189) |
+| [S15-W11-U11-N-anxious-0056](../../results/phase_2_4_stage_15/WEEK11/U11-N-anxious-0056.json) | unknown / unreviewed | unknown | void / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2197) |
+| [S15-W11-U11-N-bad](../../results/phase_2_4_stage_15/WEEK11/U11-N-bad.json) | unknown / unreviewed | unknown | missed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2205) |
+| [S15-W11-U11-N-bad-0056](../../results/phase_2_4_stage_15/WEEK11/U11-N-bad-0056.json) | unknown / unreviewed | unknown | void / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2213) |
+| [S15-W11-U11-bind](../../results/phase_2_4_stage_15/WEEK11/U11-bind.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2221) |
+| [S15-W11-U11-bind-0056](../../results/phase_2_4_stage_15/WEEK11/U11-bind-0056.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2229) |
+| [S15-W11-U11-cal-A](../../results/phase_2_4_stage_15/WEEK11/U11-cal-A.json) | unknown / unreviewed | unknown | calibrated / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2237) |
+| [S15-W11-U11-cal-C](../../results/phase_2_4_stage_15/WEEK11/U11-cal-C.json) | unknown / unreviewed | unknown | calibrated / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2276) |
+| [S15-W11-U11-cal-E](../../results/phase_2_4_stage_15/WEEK11/U11-cal-E.json) | unknown / unreviewed | unknown | calibrated / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2315) |
+| [S15-W11-U11-cal-N-anxious](../../results/phase_2_4_stage_15/WEEK11/U11-cal-N-anxious.json) | unknown / unreviewed | unknown | calibrated / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2354) |
+| [S15-W11-U11-cal-N-anxious-0056](../../results/phase_2_4_stage_15/WEEK11/U11-cal-N-anxious-0056.json) | unknown / unreviewed | unknown | void / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2393) |
+| [S15-W11-U12-build](../../results/phase_2_4_stage_15/WEEK11/U12-build.json) | unknown / unreviewed | unknown | constructed check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2401) |
+| [S15-W11-U12-clock](../../results/phase_2_4_stage_15/WEEK11/U12-clock.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2409) |
+| [S15-W11-U13-build](../../results/phase_2_4_stage_15/WEEK11/U13-build.json) | unknown / unreviewed | unknown | constructed check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2417) |
+| [S15-W11-U14b-bind](../../results/phase_2_4_stage_15/WEEK11/U14b-bind.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2425) |
+| [S15-W11-U21-bind](../../results/phase_2_4_stage_15/WEEK11/U21-bind.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2433) |
+| [S15-W11-U27-bind](../../results/phase_2_4_stage_15/WEEK11/U27-bind.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2441) |
+| [S15-W11-U27-build](../../results/phase_2_4_stage_15/WEEK11/U27-build.json) | unknown / unreviewed | unknown | constructed check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2449) |
+| [S15-W11-U31-bind](../../results/phase_2_4_stage_15/WEEK11/U31-bind.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2457) |
+| [S15-W11-U32-bind](../../results/phase_2_4_stage_15/WEEK11/U32-bind.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2465) |
+| [S15-W11-UBST-bind](../../results/phase_2_4_stage_15/WEEK11/UBST-bind.json) | unknown / unreviewed | unknown | source check / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2473) |
+| [S15-W11-UNUL-SL-D11](../../results/phase_2_4_stage_15/WEEK11/UNUL-SL-D11.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2481) |
+| [S15-W11-UNUL-SL-D12-accept](../../results/phase_2_4_stage_15/WEEK11/UNUL-SL-D12-accept.json) | unknown / unreviewed | unknown | kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2489) |
+| [S15-W11-UNUL-SL-D17](../../results/phase_2_4_stage_15/WEEK11/UNUL-SL-D17.json) | unknown / unreviewed | unknown | kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK11/METHODS.md#L2497) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |
 | [S15-W4-PP1-FULL-20261103](../../results/phase_2_4_stage_15/DRIVE/WEEK4_PP1_FULL_20261103.md) | unknown / unreviewed | unknown | not detected; sensitivity untested / none recorded | [original](../../FINDINGS.md#L33519) |

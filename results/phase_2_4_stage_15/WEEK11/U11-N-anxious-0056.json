@@ -1,0 +1,87 @@
+{
+  "unit": "U11-N-anxious-0056",
+  "attempt": "U11-N-anxious-0056",
+  "completed": "2026-12-16T01:39:23.380177+00:00",
+  "terminal_sha256": "30ccf3672bdd357814d6bbac4372f1f267af98242b0c5fac0e9f531c346ca2d6",
+  "cost_cpu_seconds": 1.328125,
+  "review_sha256": "f1276cdfaabe2000c9c3d562ba44cade3921e1b342d2b33195f87e5acbd9baf9",
+  "started": "2026-12-16T01:39:19.898912+00:00",
+  "wall_minutes": 0.058021083333333334,
+  "aggregate": {
+    "cells": {
+      "Neuroticism": {
+        "comparisons": [],
+        "first": {
+          "coef": {
+            "status_criticised": {
+              "est": 0.2031634326939067,
+              "hi": 0.26263038230393154,
+              "lo": 0.14369648308388183,
+              "se": 0.03034083793329498
+            },
+            "status_ignored": {
+              "est": 0.06327099295234591,
+              "hi": 0.1523678434197029,
+              "lo": -0.025825857515011083,
+              "se": 0.04545841207804918
+            },
+            "status_respected": {
+              "est": -0.10469057138114214,
+              "hi": -0.029305487596349933,
+              "lo": -0.18007565516593435,
+              "se": 0.03846248419839351
+            },
+            "status_sidelined": {
+              "est": 0.11946499902666821,
+              "hi": 0.2046236402593153,
+              "lo": 0.03430635779402115,
+              "se": 0.04344908473031523
+            },
+            "status_upstaged": {
+              "est": 0.07680966613265511,
+              "hi": 0.17507898111700526,
+              "lo": -0.021459648851695046,
+              "se": 0.05013832690778299
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 254,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 181880,
+            "q": 5,
+            "rows": 17470,
+            "strata": 309,
+            "strata_in_pairs": 254
+          },
+          "deal": {},
+          "linear": null,
+          "n_shuffle": 0,
+          "names": [
+            "status_respected",
+            "status_criticised",
+            "status_sidelined",
+            "status_ignored",
+            "status_upstaged"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "people": 309,
+        "rows": 17470,
+        "weak": [
+          "status_sidelined",
+          "status_ignored"
+        ],
+        "word": "void"
+      }
+    },
+    "decision": "void",
+    "limit": "Same-prompt ratings can share mood. Features are limited to those asked.",
+    "unit": "U11-N-anxious-0056"
+  }
+}

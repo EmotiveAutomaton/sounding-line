@@ -4,14 +4,15 @@
 
 **Source and sample.** Class P. OpenESM Wave 1, interaction diaries 0057 and 0056 as identified by the unit. Counts refer to the listed projection. Repeated observations and people are counted separately.
 
-**Registered quantities.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling.
+**Registered quantities.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-N-anxious](W11-U11-cal-N-anxious.md).
 
-cells / Neuroticism / first / coef / comfort: 0.116101 [0.0752615, 0.15694] (1576 people).
+Target minus comparison steepening: 0.100862 [-0.165355, 0.36708] (1576 people).
 
-<details><summary>All 152 released quantities</summary>
+<details><summary>All 153 released quantities</summary>
 
 | Quantity | Estimate [interval] | Size and unit | Observations | Reading |
 |---|---:|---|---:|---|
+| Target minus comparison steepening | 0.100862 [-0.165355, 0.36708] | 1576 people | 30586 | Descriptive |
 | cells / Neuroticism / first / coef / comfort | 0.116101 [0.0752615, 0.15694] | 1576 people | — | Descriptive |
 | cells / Neuroticism / first / coef / comfort / se | 0.0208368 | 1576 people | — | Descriptive |
 | cells / Neuroticism / first / coef / status_criticised | 0.227205 [0.180122, 0.274289] | 1576 people | — | Descriptive |
@@ -167,7 +168,7 @@ cells / Neuroticism / first / coef / comfort: 0.116101 [0.0752615, 0.15694] (157
 
 </details>
 
-**Verdict — missed.** The table gives the screen and eligible slopes. A miss excludes the reported calibrated size.
+**Verdict — missed.** The interval excludes a proportional steepening of 0.5 per trait standard deviation on this roster.
 
 **Limit.** Same-prompt ratings can share mood. Features are limited to those asked.
 

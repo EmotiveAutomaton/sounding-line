@@ -21,7 +21,9 @@ def details():
     for k,s,r,h in units:
         lines+=['### S15-'+k,'',s['question']+' '+s['basis'],'',s['method']+' '+s['limit'], '',f'[Report and table](../../../docs/exchange/r48/{k}.md) · [Dated return]({k[4:]}.json)','']
     p=ROOT/METHOD;p.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
-    return units,lines
+    # Registrations may contain multiline preflight transcripts. Bind source
+    # references to physical Markdown lines in the actual generated file.
+    return units,p.read_text(encoding='utf8').splitlines()
 def evidence_rows(units,lines):
     result=[]
     for k,s,r,h in units:
@@ -31,6 +33,16 @@ def evidence_rows(units,lines):
         result.append(dict(id=cid,at=r['completed'],card=card,record_kind='run',estimand=s['question'],estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 42 unit'),pursuit='Use the registered comparisons, source-specific calibrations and branches on the Week 11 sheet.',warrant=s['method'],public_wording=note,detail='WEEK11/'+u+'.json',source=dict(file=METHOD,line=lines.index(anchor)+1,anchor=anchor,source_sha256=filehash(ROOT/METHOD)),supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],theory_claims=[],activation=[],by_construction=u.endswith('rehearsal') or card=='CAL4'))
     for row in result:
         unit=row['id'].removeprefix('S15-W11-')
+        if unit.startswith('U'):
+            row['scope_qualifiers']['role']='registered Round 44 unit'
+            row['by_construction']=unit=='U10-qualify' or '-cal' in unit or unit.endswith('-build')
+            if unit.startswith('U11-') and row['outcome'] in ('met','missed','could not say'):
+                row['record_kind']='claim'
+                row['theory_tags']=['Round 44 U11']
+            if '<details>' in row['warrant']:
+                row['warrant']=row['warrant'].split('<details>',1)[0].rstrip()
+            if '~~~text' in row['warrant']:
+                row['warrant']=row['warrant'].split('~~~text',1)[0].rstrip()
         if unit.startswith('STR2-second-diary-rehearsal'):
             row['by_construction'] = True
         if row['card'] in TOPUP_CARDS:

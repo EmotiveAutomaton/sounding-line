@@ -1,0 +1,88 @@
+{
+  "unit": "U11-N-bad-0056",
+  "attempt": "U11-N-bad-0056",
+  "completed": "2026-12-16T01:39:49.678522+00:00",
+  "terminal_sha256": "2fe384468a1eda7133a8a91986829b4b680f0ee790aa23e1322e7d3e989e2d9a",
+  "cost_cpu_seconds": 2.328125,
+  "review_sha256": "79abae5a6cd4360237951a02796bcea0a64acf8df1cbd5562def84269b5b9b74",
+  "started": "2026-12-16T01:39:44.312158+00:00",
+  "wall_minutes": 0.0894394,
+  "aggregate": {
+    "cells": {
+      "Neuroticism": {
+        "comparisons": [
+          "status_respected"
+        ],
+        "first": {
+          "coef": {
+            "status_criticised": {
+              "est": 0.3575297472725944,
+              "hi": 0.4057953361707404,
+              "lo": 0.30926415837444843,
+              "se": 0.024625752962227243
+            },
+            "status_ignored": {
+              "est": 0.12531238078815557,
+              "hi": 0.18587308842238967,
+              "lo": 0.06475167315392147,
+              "se": 0.030898887995865862
+            },
+            "status_respected": {
+              "est": -0.24322333844880717,
+              "hi": -0.19649954060449115,
+              "lo": -0.2899471362931232,
+              "se": 0.023839110418797167
+            },
+            "status_sidelined": {
+              "est": 0.26758543444496175,
+              "hi": 0.32201676709274707,
+              "lo": 0.21315410179717642,
+              "se": 0.027771598395242337
+            },
+            "status_upstaged": {
+              "est": 0.11185039407676325,
+              "hi": 0.17885489303095234,
+              "lo": 0.04484589512257417,
+              "se": 0.034186597040921175
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 294,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 1217726,
+            "q": 5,
+            "rows": 122290,
+            "strata": 2163,
+            "strata_in_pairs": 1724
+          },
+          "deal": {},
+          "linear": null,
+          "n_shuffle": 0,
+          "names": [
+            "status_respected",
+            "status_criticised",
+            "status_sidelined",
+            "status_ignored",
+            "status_upstaged"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "people": 309,
+        "rows": 122290,
+        "weak": [
+          "status_ignored"
+        ],
+        "word": "void"
+      }
+    },
+    "decision": "void",
+    "limit": "Same-prompt ratings can share mood. The anxious calibration is a stand-in for the stack.",
+    "unit": "U11-N-bad-0056"
+  }
+}

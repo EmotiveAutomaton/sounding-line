@@ -2114,3 +2114,391 @@ Register fine, coarse and summary forms before launch. The CPU-only sealed job c
 
 [Report and table](../../../docs/exchange/r48/W11-TRS1-research.md) · [Dated return](TRS1-research.json)
 
+### S15-W11-U10-clock
+
+Which clock orders the reports? Use the answered clock. Missing numbers explain the discrepancy.
+
+Compared literal numbers and answer times with and without a first-partner requirement. No interaction carried a usable prompt number. The answered clock reproduced the prior unrestricted count and governs sequences. Answers date reports, not the underlying events.
+
+[Report and table](../../../docs/exchange/r48/W11-U10-clock.md) · [Dated return](U10-clock.json)
+
+### S15-W11-U10-qualify
+
+Do the reference tables reproduce? The reference tables reproduced exactly.
+
+Four selftests, four byte comparisons and the example calls.
+
+~~~text
+replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1
+op_equal.py: selftest ok
+op_held.py: selftest ok
+op_pairs.py: selftest ok
+op_weights.py: selftest ok
+~~~
+
+~~~text
+replay on python 3.13.2, numpy 2.4.6, scipy 1.17.1
+pf_arrow.txt: identical (171 s)
+pf_equal.txt: identical (157 s)
+pf_items.txt: identical (56 s)
+pf_moderate.txt: identical (75 s)
+replay of 4 made worlds: 4 tables identical, 0 within one run, 0 differ, 0 scripts failed
+~~~
+
+~~~text
+U11 call               met
+U11-N-bad stacked      missed
+U11-table call         six ratio contrasts returned
+U21 call               missed
+U27 call               missed
+U28 call               three slopes returned, both forms
+U31-belonging call     met
+U31-doubt call         met
+U31-body call          missed
+U31-table call         the mirror (op_held) returned ['counts', 'held', 'plain', 'x_names']
+U12 build call         op_weights with keep_people returned keys ['people']
+calls ok
+~~~ Constructed checks establish reproducibility only.
+
+[Report and table](../../../docs/exchange/r48/W11-U10-qualify.md) · [Dated return](U10-qualify.json)
+
+### S15-W11-U11-A
+
+Is the target proportionally steeper in A? The interval excludes a proportional steepening of 0.2 per trait standard deviation on this roster.
+
+Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-A](W11-U11-cal-A.md). Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-A.md) · [Dated return](U11-A.json)
+
+### S15-W11-U11-C
+
+Is the target proportionally steeper in C? The interval excludes a proportional steepening of 0.1 per trait standard deviation on this roster.
+
+Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-C](W11-U11-cal-C.md). Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-C.md) · [Dated return](U11-C.json)
+
+### S15-W11-U11-E
+
+Is the target proportionally steeper in E? The table gives the screen and eligible slopes.
+
+Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-E](W11-U11-cal-E.md). Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-E.md) · [Dated return](U11-E.json)
+
+### S15-W11-U11-N-anxious
+
+Is the target proportionally steeper in N-anxious? The interval excludes a proportional steepening of 0.5 per trait standard deviation on this roster.
+
+Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-N-anxious](W11-U11-cal-N-anxious.md). Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-N-anxious.md) · [Dated return](U11-N-anxious.json)
+
+### S15-W11-U11-N-anxious-0056
+
+Is the target proportionally steeper in N-anxious-0056? The base slope screen or calibration did not qualify this contrast. Weak target features were status_sidelined, status_ignored.
+
+Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-N-anxious-0056.md) · [Dated return](U11-N-anxious-0056.json)
+
+### S15-W11-U11-N-bad
+
+Is the target proportionally steeper in N-bad? The interval excludes a proportional steepening of 0.5 per trait standard deviation on this roster.
+
+Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-N-anxious](W11-U11-cal-N-anxious.md). Same-prompt ratings can share mood. The anxious calibration is a stand-in for the stack.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-N-bad.md) · [Dated return](U11-N-bad.json)
+
+### S15-W11-U11-N-bad-0056
+
+Is the target proportionally steeper in N-bad-0056? The base slope screen or calibration did not qualify this contrast. Weak target features were status_ignored.
+
+Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Same-prompt ratings can share mood. The anxious calibration is a stand-in for the stack.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-N-bad-0056.md) · [Dated return](U11-N-bad-0056.json)
+
+### S15-W11-U11-bind
+
+Which traits and outcomes bind in diary 0057? Scores keyed on complete items. Standardize within each interaction roster.
+
+Scored complete items and checked the three earlier facets. Shares run from level one to six. A floor above half defines a pile. Coverage differs by trait. Simultaneous ratings may share a mood.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-bind.md) · [Dated return](U11-bind.json)
+
+### S15-W11-U11-bind-0056
+
+Which ratings support the second Neuroticism comparison? Scores keyed on complete items. Standardize within each interaction roster.
+
+Reversed the keyed items and scored all sixteen adjectives on complete responses. Shares run from level one to six. The two diaries use different trait forms.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-bind-0056.md) · [Dated return](U11-bind-0056.json)
+
+### S15-W11-U11-cal-A
+
+What steepening can A detect in a constructed diary? The source-shaped table provides a recoverable size and margin.
+
+Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+<details><summary>Worlds and measured margin</summary>
+
+~~~text
+# pf_arrow.py (round 44): P=2190 NMAX=149 TRAIT=0.719635 REP=20 SHAPES=open BETAS=0.220835,-0.286018,-0.302966; seeds default_rng([44,6,2,shape,cell,rep]); ratio contrast own = a:mod/a minus mean of b:mod/b and c:mod/c
+shape	cell	c	gen	own	xlev	spread	law	N_REP	people_med	pairs_med	a_med	b_med	c_med	gmod_med	gmod_above	gmod_below	own_true	own_med	own_p05	own_p95	own_above	own_below	weak
+open	NOTHING	0.0	0.0	0.0	0.0	0.0	logistic	20	1360.0	947046.0	0.220177	-0.284321	-0.298323	0.001020	0.0000	0.0000	0.000000	0.001507	-0.029181	0.076883	0.0500	0.0000	0.0000
+open	LEVEL_1	1.0	0.0	0.0	0.0	0.0	logistic	20	1345.0	927911.0	0.219929	-0.281533	-0.303669	-0.006615	0.0000	0.0000	0.000000	-0.045098	-0.107173	0.021733	0.0000	0.1500	0.0000
+open	LEVEL_1_NORMAL	1.0	0.0	0.0	0.0	0.0	normal	20	1340.0	923267.5	0.208800	-0.273967	-0.282638	-0.004689	0.0000	0.0000	0.000000	-0.034371	-0.070607	0.076816	0.0000	0.0500	0.0000
+open	LEVEL_1_SKEW	1.0	0.0	0.0	0.0	0.0	skew	20	1340.0	891485.5	0.218077	-0.279980	-0.284461	0.013148	0.3000	0.0000	0.000000	-0.023356	-0.082629	0.015155	0.0000	0.0000	0.0000
+open	XLEVEL_0.3	0.5	0.0	0.0	0.3	0.0	logistic	20	1352.0	923094.5	0.223570	-0.286134	-0.301365	0.001891	0.0000	0.0500	0.000000	-0.007578	-0.085182	0.096167	0.1000	0.0500	0.0000
+open	SPREAD_0.3	0.5	0.0	0.0	0.0	0.3	logistic	20	1350.5	928465.0	0.230720	-0.293765	-0.308878	-0.065528	0.0000	1.0000	0.000000	-0.006829	-0.078625	0.074913	0.0000	0.0000	0.0000
+open	SPREAD_M0.3	0.5	0.0	0.0	0.0	-0.3	logistic	20	1348.0	916085.5	0.231417	-0.301103	-0.307496	0.061338	1.0000	0.0000	0.000000	0.004378	-0.043640	0.081012	0.0000	0.0000	0.0000
+open	GENERAL_0.3	0.5	0.3	0.0	0.0	0.0	logistic	20	1344.0	915333.5	0.223033	-0.276840	-0.306893	0.066560	1.0000	0.0000	0.000000	-0.027838	-0.097415	0.043568	0.0000	0.1000	0.0000
+open	OWN_0.1	0.5	0.0	0.1	0.0	0.0	logistic	20	1347.5	947566.5	0.219627	-0.274884	-0.298470	0.020003	0.6500	0.0000	0.100000	0.097240	0.045360	0.158315	0.5000	0.0000	0.0000
+open	OWN_0.2	0.5	0.0	0.2	0.0	0.0	logistic	20	1354.5	913414.0	0.223817	-0.283576	-0.292897	0.045861	1.0000	0.0000	0.200000	0.177416	0.133977	0.263491	1.0000	0.0000	0.0000
+open	OWN_0.3	0.5	0.0	0.3	0.0	0.0	logistic	20	1353.0	951293.0	0.217371	-0.287845	-0.297678	0.066849	1.0000	0.0000	0.300000	0.288851	0.206335	0.377017	1.0000	0.0000	0.0000
+open	OWN_0.5	0.5	0.0	0.5	0.0	0.0	logistic	20	1340.5	925275.0	0.215673	-0.286595	-0.299108	0.107259	1.0000	0.0000	0.500000	0.468088	0.407429	0.565733	1.0000	0.0000	0.0000
+open	OWN_0.3_SPREAD	0.5	0.0	0.3	0.0	0.3	logistic	20	1345.5	934537.0	0.211182	-0.292437	-0.306407	0.002987	0.1000	0.0000	0.300000	0.264780	0.223980	0.349889	1.0000	0.0000	0.0000
+open	OWN_0.3_GENERAL	0.5	0.3	0.3	0.0	0.0	logistic	20	1351.0	932945.5	0.220552	-0.287405	-0.298940	0.131809	1.0000	0.0000	0.300000	0.301820	0.199324	0.356952	1.0000	0.0000	0.0000
+open	OWN_0.3_SKEW	1.0	0.0	0.3	0.0	0.0	skew	20	1332.0	849069.0	0.219352	-0.265959	-0.294356	0.080856	1.0000	0.0000	0.300000	0.275123	0.197590	0.324993	1.0000	0.0000	0.0000
+# open	m_own	0.096167	set by cell	XLEVEL_0.3
+# open	largest share above where the arrow has no steepening of its own, ratio contrast	0.1000	in cell	XLEVEL_0.3
+# open	largest share above or below where the arrow has no steepening of its own, single moderation	1.0000	in cell	SPREAD_0.3
+# open	smallest own steepening met at the margin in at least four worlds of five	OWN_0.2	as a share of the slope for one SD of the trait	0.2
+# open	share met at the margin with a spread change beside it	1.0000
+# open	share met at the margin with a general steepening beside it	1.0000
+# open	share met at the margin with a skewed spread and a level shift beside it	1.0000
+~~~
+
+</details> The three-feature constructed calibration omits the empirical deal band.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-cal-A.md) · [Dated return](U11-cal-A.json)
+
+### S15-W11-U11-cal-C
+
+What steepening can C detect in a constructed diary? The source-shaped table provides a recoverable size and margin.
+
+Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+<details><summary>Worlds and measured margin</summary>
+
+~~~text
+# pf_arrow.py (round 44): P=2190 NMAX=149 TRAIT=0.719635 REP=20 SHAPES=open BETAS=0.407946,0.194576,0.21738; seeds default_rng([44,6,2,shape,cell,rep]); ratio contrast own = a:mod/a minus mean of b:mod/b and c:mod/c
+shape	cell	c	gen	own	xlev	spread	law	N_REP	people_med	pairs_med	a_med	b_med	c_med	gmod_med	gmod_above	gmod_below	own_true	own_med	own_p05	own_p95	own_above	own_below	weak
+open	NOTHING	0.0	0.0	0.0	0.0	0.0	logistic	20	1363.0	951888.0	0.402827	0.195073	0.215193	-0.002700	0.0000	0.0000	0.000000	-0.009141	-0.071040	0.038676	0.0000	0.0500	0.0000
+open	LEVEL_1	1.0	0.0	0.0	0.0	0.0	logistic	20	1339.5	941984.0	0.405920	0.197500	0.213552	-0.006466	0.0000	0.1500	0.000000	-0.018031	-0.097624	0.066943	0.0500	0.1000	0.0000
+open	LEVEL_1_NORMAL	1.0	0.0	0.0	0.0	0.0	normal	20	1344.0	930330.5	0.382831	0.190681	0.206457	-0.004182	0.0000	0.0000	0.000000	0.021829	-0.070829	0.082166	0.0500	0.0000	0.0000
+open	LEVEL_1_SKEW	1.0	0.0	0.0	0.0	0.0	skew	20	1342.0	902489.5	0.404798	0.184230	0.215142	0.024890	0.6500	0.0000	0.000000	0.016877	-0.061550	0.050332	0.0000	0.0500	0.0000
+open	XLEVEL_0.3	0.5	0.0	0.0	0.3	0.0	logistic	20	1350.0	926527.5	0.402868	0.195771	0.218497	-0.003836	0.0000	0.0500	0.000000	0.002300	-0.076836	0.073890	0.0000	0.1000	0.0000
+open	SPREAD_0.3	0.5	0.0	0.0	0.0	0.3	logistic	20	1356.0	931233.0	0.420853	0.201294	0.223191	-0.111267	0.0000	1.0000	0.000000	0.003562	-0.067654	0.039373	0.0500	0.0000	0.0000
+open	SPREAD_M0.3	0.5	0.0	0.0	0.0	-0.3	logistic	20	1353.0	921899.5	0.416423	0.201865	0.220652	0.110570	1.0000	0.0000	0.000000	0.003700	-0.042847	0.049377	0.0000	0.0000	0.0000
+open	GENERAL_0.3	0.5	0.3	0.0	0.0	0.0	logistic	20	1332.5	889445.0	0.403587	0.194464	0.217170	0.114926	1.0000	0.0000	0.000000	-0.007118	-0.074387	0.060246	0.0000	0.0500	0.0000
+open	OWN_0.1	0.5	0.0	0.1	0.0	0.0	logistic	20	1351.0	945506.0	0.403858	0.198206	0.217059	0.038893	1.0000	0.0000	0.100000	0.106271	0.073844	0.134421	0.9000	0.0000	0.0000
+open	OWN_0.2	0.5	0.0	0.2	0.0	0.0	logistic	20	1354.0	914232.5	0.405418	0.190940	0.218631	0.078617	1.0000	0.0000	0.200000	0.193690	0.127508	0.256751	1.0000	0.0000	0.0000
+open	OWN_0.3	0.5	0.0	0.3	0.0	0.0	logistic	20	1347.0	957723.5	0.402237	0.189469	0.216169	0.118341	1.0000	0.0000	0.300000	0.302925	0.235076	0.383098	1.0000	0.0000	0.0000
+open	OWN_0.5	0.5	0.0	0.5	0.0	0.0	logistic	20	1340.5	931481.0	0.399675	0.197929	0.214262	0.196651	1.0000	0.0000	0.500000	0.497921	0.438966	0.548772	1.0000	0.0000	0.0000
+open	OWN_0.3_SPREAD	0.5	0.0	0.3	0.0	0.3	logistic	20	1345.0	932430.5	0.386862	0.200174	0.225469	0.006883	0.1500	0.0500	0.300000	0.293069	0.238657	0.365309	1.0000	0.0000	0.0000
+open	OWN_0.3_GENERAL	0.5	0.3	0.3	0.0	0.0	logistic	20	1325.0	885167.0	0.403038	0.195291	0.214948	0.239942	1.0000	0.0000	0.300000	0.327937	0.268614	0.376912	1.0000	0.0000	0.0000
+open	OWN_0.3_SKEW	1.0	0.0	0.3	0.0	0.0	skew	20	1332.5	853141.5	0.404166	0.192018	0.210877	0.144641	1.0000	0.0000	0.300000	0.285124	0.181628	0.360432	1.0000	0.0000	0.0000
+# open	m_own	0.082166	set by cell	LEVEL_1_NORMAL
+# open	largest share above where the arrow has no steepening of its own, ratio contrast	0.0500	in cell	LEVEL_1
+# open	largest share above or below where the arrow has no steepening of its own, single moderation	1.0000	in cell	SPREAD_0.3
+# open	smallest own steepening met at the margin in at least four worlds of five	OWN_0.1	as a share of the slope for one SD of the trait	0.1
+# open	share met at the margin with a spread change beside it	1.0000
+# open	share met at the margin with a general steepening beside it	1.0000
+# open	share met at the margin with a skewed spread and a level shift beside it	1.0000
+~~~
+
+</details> The three-feature constructed calibration omits the empirical deal band.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-cal-C.md) · [Dated return](U11-cal-C.json)
+
+### S15-W11-U11-cal-E
+
+What steepening can E detect in a constructed diary? The source-shaped table provides a recoverable size and margin.
+
+Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+<details><summary>Worlds and measured margin</summary>
+
+~~~text
+# pf_arrow.py (round 44): P=2190 NMAX=149 TRAIT=0.719635 REP=20 SHAPES=open BETAS=0.503843,-0.185907,0.223934; seeds default_rng([44,6,2,shape,cell,rep]); ratio contrast own = a:mod/a minus mean of b:mod/b and c:mod/c
+shape	cell	c	gen	own	xlev	spread	law	N_REP	people_med	pairs_med	a_med	b_med	c_med	gmod_med	gmod_above	gmod_below	own_true	own_med	own_p05	own_p95	own_above	own_below	weak
+open	NOTHING	0.0	0.0	0.0	0.0	0.0	logistic	20	1359.5	938910.0	0.502615	-0.194947	0.216738	0.004366	0.1000	0.0000	0.000000	-0.021205	-0.110007	0.078033	0.0000	0.0500	0.0000
+open	LEVEL_1	1.0	0.0	0.0	0.0	0.0	logistic	20	1342.5	927497.5	0.506579	-0.186557	0.207422	-0.012762	0.0000	0.2000	0.000000	-0.028018	-0.110781	0.051557	0.0000	0.0000	0.0000
+open	LEVEL_1_NORMAL	1.0	0.0	0.0	0.0	0.0	normal	20	1338.5	918793.0	0.478549	-0.179469	0.217269	-0.016744	0.0000	0.1000	0.000000	-0.036928	-0.140572	0.062340	0.0000	0.0500	0.0000
+open	LEVEL_1_SKEW	1.0	0.0	0.0	0.0	0.0	skew	20	1339.0	888624.5	0.488370	-0.186306	0.229488	0.021358	0.3000	0.0000	0.000000	0.007124	-0.105959	0.067638	0.0000	0.0000	0.0000
+open	XLEVEL_0.3	0.5	0.0	0.0	0.3	0.0	logistic	20	1346.5	914209.5	0.507691	-0.188601	0.218726	-0.004445	0.0000	0.0500	0.000000	0.007136	-0.099563	0.096082	0.0000	0.0000	0.0000
+open	SPREAD_0.3	0.5	0.0	0.0	0.0	0.3	logistic	20	1349.0	918705.5	0.525560	-0.184461	0.231698	-0.150106	0.0000	1.0000	0.000000	-0.004823	-0.107905	0.078855	0.0500	0.0500	0.0000
+open	SPREAD_M0.3	0.5	0.0	0.0	0.0	-0.3	logistic	20	1346.5	907884.0	0.520083	-0.194656	0.227188	0.136203	1.0000	0.0000	0.000000	-0.008081	-0.077214	0.048737	0.0000	0.0000	0.0000
+open	GENERAL_0.3	0.5	0.3	0.0	0.0	0.0	logistic	20	1329.0	882471.5	0.504127	-0.178448	0.215028	0.135255	1.0000	0.0000	0.000000	-0.033208	-0.157590	0.028225	0.0000	0.0500	0.0000
+open	OWN_0.1	0.5	0.0	0.1	0.0	0.0	logistic	20	1342.0	931604.0	0.502751	-0.180671	0.214647	0.041772	0.9500	0.0000	0.100000	0.088948	0.007351	0.228313	0.4000	0.0000	0.0000
+open	OWN_0.2	0.5	0.0	0.2	0.0	0.0	logistic	20	1342.0	887937.5	0.505833	-0.187148	0.230248	0.090436	1.0000	0.0000	0.200000	0.181959	0.120437	0.252801	0.8000	0.0000	0.0000
+open	OWN_0.3	0.5	0.0	0.3	0.0	0.0	logistic	20	1335.0	918199.0	0.504146	-0.193614	0.218903	0.141868	1.0000	0.0000	0.300000	0.276466	0.179754	0.392215	1.0000	0.0000	0.0000
+open	OWN_0.5	0.5	0.0	0.5	0.0	0.0	logistic	20	1308.5	870513.5	0.501722	-0.185949	0.225385	0.229909	1.0000	0.0000	0.500000	0.409075	0.333484	0.599238	1.0000	0.0000	0.0000
+open	OWN_0.3_SPREAD	0.5	0.0	0.3	0.0	0.3	logistic	20	1317.5	897603.5	0.491561	-0.192260	0.224978	-0.006413	0.0500	0.1000	0.300000	0.241991	0.139537	0.404099	0.8500	0.0000	0.0000
+open	OWN_0.3_GENERAL	0.5	0.3	0.3	0.0	0.0	logistic	20	1302.5	844083.0	0.504266	-0.189330	0.221065	0.285355	1.0000	0.0000	0.300000	0.249917	0.197619	0.376928	0.9500	0.0000	0.0000
+open	OWN_0.3_SKEW	1.0	0.0	0.3	0.0	0.0	skew	20	1307.5	816130.5	0.489207	-0.171014	0.216492	0.173539	1.0000	0.0000	0.300000	0.264232	0.177090	0.401669	0.9500	0.0000	0.0000
+# open	m_own	0.096082	set by cell	XLEVEL_0.3
+# open	largest share above where the arrow has no steepening of its own, ratio contrast	0.0500	in cell	SPREAD_0.3
+# open	largest share above or below where the arrow has no steepening of its own, single moderation	1.0000	in cell	SPREAD_0.3
+# open	smallest own steepening met at the margin in at least four worlds of five	OWN_0.2	as a share of the slope for one SD of the trait	0.2
+# open	share met at the margin with a spread change beside it	0.8500
+# open	share met at the margin with a general steepening beside it	0.9500
+# open	share met at the margin with a skewed spread and a level shift beside it	0.9500
+~~~
+
+</details> The three-feature constructed calibration omits the empirical deal band.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-cal-E.md) · [Dated return](U11-cal-E.json)
+
+### S15-W11-U11-cal-N-anxious
+
+What steepening can N-anxious detect in a constructed diary? The source-shaped table provides a recoverable size and margin.
+
+Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+<details><summary>Worlds and measured margin</summary>
+
+~~~text
+# pf_arrow.py (round 44): P=2190 NMAX=149 TRAIT=0.719635 REP=20 SHAPES=pile BETAS=0.139736,0.116101,0.116101; seeds default_rng([44,6,2,shape,cell,rep]); ratio contrast own = a:mod/a minus mean of b:mod/b and c:mod/c
+shape	cell	c	gen	own	xlev	spread	law	N_REP	people_med	pairs_med	a_med	b_med	c_med	gmod_med	gmod_above	gmod_below	own_true	own_med	own_p05	own_p95	own_above	own_below	weak
+pile	NOTHING	0.0	0.0	0.0	0.0	0.0	logistic	20	1044.0	452111.5	0.140267	0.116928	0.115729	0.007363	0.0500	0.0500	0.000000	0.028469	-0.210640	0.283297	0.0500	0.0000	0.0000
+pile	LEVEL_1	1.0	0.0	0.0	0.0	0.0	logistic	20	1016.0	453483.0	0.144902	0.113718	0.119149	-0.004513	0.0500	0.0500	0.000000	-0.052239	-0.213412	0.250281	0.0000	0.0500	0.0000
+pile	LEVEL_1_NORMAL	1.0	0.0	0.0	0.0	0.0	normal	20	995.0	435163.5	0.139586	0.124412	0.116574	-0.008362	0.0000	0.0500	0.000000	0.007089	-0.242415	0.264164	0.0000	0.0500	0.0000
+pile	LEVEL_1_SKEW	1.0	0.0	0.0	0.0	0.0	skew	20	1065.5	459865.5	0.114063	0.095618	0.091158	0.010769	0.0000	0.0000	0.000000	0.022616	-0.260642	0.173124	0.0000	0.0500	0.0000
+pile	XLEVEL_0.3	0.5	0.0	0.0	0.3	0.0	logistic	20	1034.5	446379.0	0.142146	0.116145	0.112862	0.001464	0.0000	0.0000	0.000000	-0.022092	-0.211542	0.219448	0.0000	0.0500	0.0000
+pile	SPREAD_0.3	0.5	0.0	0.0	0.0	0.3	logistic	20	987.5	413475.5	0.140533	0.121667	0.119350	-0.047805	0.0000	0.6500	0.000000	-0.071975	-0.304481	0.209832	0.0000	0.0500	0.0000
+pile	SPREAD_M0.3	0.5	0.0	0.0	0.0	-0.3	logistic	20	1052.5	425114.5	0.143167	0.125671	0.119606	0.033933	0.5000	0.0000	0.000000	-0.037781	-0.275829	0.321512	0.0500	0.1000	0.0000
+pile	GENERAL_0.3	0.5	0.3	0.0	0.0	0.0	logistic	20	1024.0	448272.0	0.138782	0.119348	0.118566	0.047118	0.6500	0.0000	0.000000	0.027595	-0.308708	0.374218	0.0000	0.0500	0.0000
+pile	OWN_0.1	0.5	0.0	0.1	0.0	0.0	logistic	20	1043.5	424930.0	0.139652	0.114700	0.113450	0.003297	0.1000	0.0000	0.100000	0.004163	-0.157008	0.329968	0.1000	0.0000	0.0000
+pile	OWN_0.2	0.5	0.0	0.2	0.0	0.0	logistic	20	1037.0	432153.0	0.142212	0.119989	0.115080	0.024881	0.3500	0.0000	0.200000	0.181926	-0.009036	0.455833	0.3000	0.0000	0.0000
+pile	OWN_0.3	0.5	0.0	0.3	0.0	0.0	logistic	20	1033.5	438108.5	0.146971	0.117125	0.122840	0.041888	0.6500	0.0000	0.300000	0.250078	0.104361	0.509126	0.3000	0.0000	0.0000
+pile	OWN_0.5	0.5	0.0	0.5	0.0	0.0	logistic	20	1039.0	433588.0	0.139372	0.114761	0.117139	0.070812	1.0000	0.0000	0.500000	0.500411	0.261502	0.599535	0.9000	0.0000	0.0000
+pile	OWN_0.3_SPREAD	0.5	0.0	0.3	0.0	0.3	logistic	20	988.0	448374.0	0.138461	0.124076	0.116640	-0.004715	0.0000	0.1500	0.300000	0.190510	-0.003929	0.432173	0.3000	0.0000	0.0000
+pile	OWN_0.3_GENERAL	0.5	0.3	0.3	0.0	0.0	logistic	20	1031.0	435768.0	0.154140	0.114599	0.119879	0.081797	0.9500	0.0000	0.300000	0.220938	0.001833	0.546171	0.1500	0.0000	0.0000
+pile	OWN_0.3_SKEW	1.0	0.0	0.3	0.0	0.0	skew	20	1064.5	468884.5	0.112247	0.092420	0.095447	0.041821	0.6500	0.0000	0.300000	0.259576	0.082032	0.762596	0.1000	0.0000	0.0000
+# pile	m_own	0.374218	set by cell	GENERAL_0.3
+# pile	largest share above where the arrow has no steepening of its own, ratio contrast	0.0500	in cell	NOTHING
+# pile	largest share above or below where the arrow has no steepening of its own, single moderation	0.6500	in cell	SPREAD_0.3
+# pile	smallest own steepening met at the margin in at least four worlds of five	OWN_0.5	as a share of the slope for one SD of the trait	0.5
+# pile	share met at the margin with a spread change beside it	0.3000
+# pile	share met at the margin with a general steepening beside it	0.1500
+# pile	share met at the margin with a skewed spread and a level shift beside it	0.1000
+~~~
+
+</details> The three-feature constructed calibration omits the empirical deal band.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-cal-N-anxious.md) · [Dated return](U11-cal-N-anxious.json)
+
+### S15-W11-U11-cal-N-anxious-0056
+
+What steepening can N-anxious-0056 detect in a constructed diary? The unmoderated screen did not supply a strong comparison set. Weak target features were status_sidelined, status_ignored. No world was timed or substituted.
+
+Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) · [Dated return](U11-cal-N-anxious-0056.json)
+
+### S15-W11-U12-build
+
+Does the exposure and repair operator run in all five worlds? constructed pilot.
+
+One pilot per world and rate, with distinct-day halves and people resampled intact. In the patch, half the roster faces twice the criticism frequency and 1.5 times the severity from a random day. Pilot counts cannot open either arm. Whole people are resampled. Exposure uses log of one plus count. Stable traits, jumps and an unobserved severity shift compete with learning. Same kind does not establish the same partner.
+
+[Report and table](../../../docs/exchange/r48/W11-U12-build.md) · [Dated return](U12-build.json)
+
+### S15-W11-U12-clock
+
+When does criticism precede another interaction with the same partner kind? answered.
+
+Found the next same-kind interaction after criticism above one. The three gap quartiles compare medians of distinct days in the two halves. A category need not identify one partner.
+
+[Report and table](../../../docs/exchange/r48/W11-U12-clock.md) · [Dated return](U12-clock.json)
+
+### S15-W11-U13-build
+
+Can we compare cross-half feature links? cross-half operator.
+
+Oriented departures by the common sign. Crossed odd and even halves both ways and counted within-need and across-need pairs. 0056 repeat order is status_respected, status_criticised, status_sidelined, status_ignored, status_upstaged. 0057 repeat order is status_respected, comfort, status_criticised, status_sidelined, status_ignored, status_upstaged. Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.
+
+[Report and table](../../../docs/exchange/r48/W11-U13-build.md) · [Dated return](U13-build.json)
+
+### S15-W11-U14b-bind
+
+Are activity interests recorded at sign-up? fields bound.
+
+Counted raters with each interest, changes across dates and distinct keyed dates. In order, the five counts give the minimum, three quartiles and maximum. Counts use distinct keyed partners. Interest ratings are proxies. No real trait contrast was read.
+
+[Report and table](../../../docs/exchange/r48/W11-U14b-bind.md) · [Dated return](U14b-bind.json)
+
+### S15-W11-U21-bind
+
+Which partner roles support within-person comparisons? First listed partner, separate work and home ranks.
+
+Counted first-listed rank groups by setting, people in both groups and minimum answer shares. Partner role is a proxy for rank.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-bind.md) · [Dated return](U21-bind.json)
+
+### S15-W11-U27-bind
+
+Can same-day pairs separate current standing from change? answered.
+
+Counted adjacent answers within person and day. Computed within-person correlations at successive reports. Reports can be hours apart. A single rating is noisy.
+
+[Report and table](../../../docs/exchange/r48/W11-U27-bind.md) · [Dated return](U27-bind.json)
+
+### S15-W11-U27-build
+
+Can the change operator match diary support? standing level and change.
+
+Constructed pairs at each observed repeat and floor. One level-only pilot checks the interface before the full calibration. Pairs use two reports on one day. The simulation matches support, repeat and floors in expectation. Pairs are simulated separately, with adjacent latent correlation 0.8 and a level slope of minus 0.5.
+
+[Report and table](../../../docs/exchange/r48/W11-U27-build.md) · [Dated return](U27-build.json)
+
+### S15-W11-U31-bind
+
+Which episodes support comparisons inside one person? five kinds bound.
+
+Joined by year, case and activity, reducing companions to one episode. Company codes are 20, 21, 24, 25, 51, 53 and 54. Alone requires only 18 or 19. Skilled prefixes are 05, 06, 0203, 0204, 0205, 0207 and 0208. Television is 120303. Body prefixes are 11, 1301, 010301 and 0804. Correlations subtract person means on complete pairs. Unknown or conflicting companions are missing. Code 26 lacks adult status. The earlier corrected activity weights select eligible episodes. Contrasts describe the rated sample.
+
+[Report and table](../../../docs/exchange/r48/W11-U31-bind.md) · [Dated return](U31-bind.json)
+
+### S15-W11-U32-bind
+
+Does a public file cover the measures together? No complete public roster verified.
+
+Counted concurrent GSS coverage and checked the ESS dictionary and RALS schema. No complete public roster was verified. The branch closes at binding and the archive has the request. GSS groups are closeness = rclose1, rclose2, rclose3, rclose4, rclose5. health = health, health1. mastery = mygoals. standing = rank, rank1, disrspct. wellbeing = happy, satlife. ESS dictionary matches include happy, stflife, health, sclmeet, inprdsc, dngval, flrms. A present item is insufficient without concurrent coverage. The ESS export lacks a release receipt. RALS covers generativity and wellbeing only.
+
+[Report and table](../../../docs/exchange/r48/W11-U32-bind.md) · [Dated return](U32-bind.json)
+
+### S15-W11-UBST-bind
+
+Can the first experiment replay and the others begin? No Experiment 2 or 3 stimulus figures in the checked holdings.
+
+Compared two Experiment 1 reruns to the saved outputs. Counted digitized reference rows. The archive has the request for the missing Experiment 2 and 3 figures. Experiment 1 fixes its stimulus set, judgment points and at most one subgoal. Scatter plots alone do not recover paths.
+
+[Report and table](../../../docs/exchange/r48/W11-UBST-bind.md) · [Dated return](UBST-bind.json)
+
+### S15-W11-UNUL-SL-D11
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Refitted the duration-adjusted log-odds slope with own-fit reassigned across decision records in both fixed and random slopes. Used seed zero and 200 copies. The margin is the 95th percentile of absolute estimates. The cross-writer deal reassigns own-fit across pooled decision records. It checks chance at the observed size, not the causal design or unmeasured confounding.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-D11.md) · [Dated return](UNUL-SL-D11.json)
+
+### S15-W11-UNUL-SL-D12-accept
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reassigned complete second halves across writers and recomputed the correlation. Used seed zero and 200 copies. The margin is the 95th percentile of absolute estimates. Reassigning the second half across people measures chance repeatability on this roster only.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-D12-accept.md) · [Dated return](UNUL-SL-D12-accept.json)
+
+### S15-W11-UNUL-SL-D17
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the slowest pause component intraclass correlation and reassigned session weights across writers while preserving session counts. Compared the interval with the 95th percentile of 200 absolute null values, seed zero. The slowest fitted pause component can reflect several writing activities.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-D17.md) · [Dated return](UNUL-SL-D17.json)
+

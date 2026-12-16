@@ -97734,4 +97734,236 @@ Is conscientiousness closest to purpose among the traits and scales?
 **Method.** Register fine, coarse and summary forms before launch. The CPU-only sealed job counts distinct contributors and linked groups inside the boundary, with a floor of eleven.
 
 The research job returned native code 12. It released no table, estimate, interval, analytical count or shuffle rate. The same form is not retried. Short scales from the same sitting share response tendencies. This roster overlaps the earlier purpose studies. [Method and released figures](docs/exchange/r48/W11-TRS1-research.md).
+
+### S15-W11-U10-clock
+
+Which clock orders the reports?
+
+**Method.** Compared literal numbers and answer times with and without a first-partner requirement. No interaction carried a usable prompt number. The answered clock reproduced the prior unrestricted count and governs sequences.
+
+Use the answered clock. Missing numbers explain the discrepancy. numbered_rows = 0. Answers date reports, not the underlying events. [Method and released figures](docs/exchange/r48/W11-U10-clock.md).
+
+### S15-W11-U10-qualify
+
+Do the reference tables reproduce?
+
+**Method.** Four selftests, four byte comparisons and the example calls.
+
+The reference tables reproduced exactly. Identical replay tables = 4. Constructed checks establish reproducibility only. [Method and released figures](docs/exchange/r48/W11-U10-qualify.md).
+
+### S15-W11-U11-A
+
+Is the target proportionally steeper in A?
+
+**Method.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-A](W11-U11-cal-A.md).
+
+The interval excludes a proportional steepening of 0.2 per trait standard deviation on this roster. Target minus comparison steepening = -0.13233793932298 [-0.3079230198026414, 0.043247141156681435]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-A.md).
+
+### S15-W11-U11-C
+
+Is the target proportionally steeper in C?
+
+**Method.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-C](W11-U11-cal-C.md).
+
+The interval excludes a proportional steepening of 0.1 per trait standard deviation on this roster. Target minus comparison steepening = -0.11496749768861791 [-0.22048253495071832, -0.009452460426517512]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-C.md).
+
+### S15-W11-U11-E
+
+Is the target proportionally steeper in E?
+
+**Method.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-E](W11-U11-cal-E.md).
+
+The table gives the screen and eligible slopes. Target minus comparison steepening = 0.0694169489346421 [-0.2001342986590624, 0.33896819652834664]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-E.md).
+
+### S15-W11-U11-N-anxious
+
+Is the target proportionally steeper in N-anxious?
+
+**Method.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-N-anxious](W11-U11-cal-N-anxious.md).
+
+The interval excludes a proportional steepening of 0.5 per trait standard deviation on this roster. Target minus comparison steepening = 0.10086220346260236 [-0.16535541424248515, 0.3670798211676899]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-N-anxious.md).
+
+### S15-W11-U11-N-anxious-0056
+
+Is the target proportionally steeper in N-anxious-0056?
+
+**Method.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling.
+
+The base slope screen or calibration did not qualify this contrast. Weak target features were status_sidelined, status_ignored. cells / Neuroticism / first / coef / status_criticised = 0.2031634326939067 [0.14369648308388183, 0.26263038230393154]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-N-anxious-0056.md).
+
+### S15-W11-U11-N-bad
+
+Is the target proportionally steeper in N-bad?
+
+**Method.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling. Reference table [U11-cal-N-anxious](W11-U11-cal-N-anxious.md).
+
+The interval excludes a proportional steepening of 0.5 per trait standard deviation on this roster. Target minus comparison steepening = -0.30949162809111064 [-0.5411616948718669, -0.07782156131035439]. Same-prompt ratings can share mood. The anxious calibration is a stand-in for the stack. [Method and released figures](docs/exchange/r48/W11-U11-N-bad.md).
+
+### S15-W11-U11-N-bad-0056
+
+Is the target proportionally steeper in N-bad-0056?
+
+**Method.** Screened slopes at five standard errors before moderation. Compared proportional steepening against other strong arrows, keeping people intact for the deal band. The stacked form groups by person and feeling.
+
+The base slope screen or calibration did not qualify this contrast. Weak target features were status_ignored. cells / Neuroticism / first / coef / status_criticised = 0.3575297472725944 [0.30926415837444843, 0.4057953361707404]. Same-prompt ratings can share mood. The anxious calibration is a stand-in for the stack. [Method and released figures](docs/exchange/r48/W11-U11-N-bad-0056.md).
+
+### S15-W11-U11-bind
+
+Which traits and outcomes bind in diary 0057?
+
+**Method.** Scored complete items and checked the three earlier facets. Shares run from level one to six. A floor above half defines a pile.
+
+Scores keyed on complete items. Standardize within each interaction roster. cells / facet_match = 3. Coverage differs by trait. Simultaneous ratings may share a mood. [Method and released figures](docs/exchange/r48/W11-U11-bind.md).
+
+### S15-W11-U11-bind-0056
+
+Which ratings support the second Neuroticism comparison?
+
+**Method.** Reversed the keyed items and scored all sixteen adjectives on complete responses. Shares run from level one to six.
+
+Scores keyed on complete items. Standardize within each interaction roster. cells / facet_match = 0. The two diaries use different trait forms. [Method and released figures](docs/exchange/r48/W11-U11-bind-0056.md).
+
+### S15-W11-U11-cal-A
+
+What steepening can A detect in a constructed diary?
+
+**Method.** Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+The source-shaped table provides a recoverable size and margin. cells / Agreeableness / first / coef / comfort = 0.2208351515658126 [0.1903514204706634, 0.2513188826609618]. The three-feature constructed calibration omits the empirical deal band. [Method and released figures](docs/exchange/r48/W11-U11-cal-A.md).
+
+### S15-W11-U11-cal-C
+
+What steepening can C detect in a constructed diary?
+
+**Method.** Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+The source-shaped table provides a recoverable size and margin. cells / Conscientiousness / first / coef / comfort = 0.21738006713811456 [0.18606387846463723, 0.24869625581159188]. The three-feature constructed calibration omits the empirical deal band. [Method and released figures](docs/exchange/r48/W11-U11-cal-C.md).
+
+### S15-W11-U11-cal-E
+
+What steepening can E detect in a constructed diary?
+
+**Method.** Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+The source-shaped table provides a recoverable size and margin. cells / Extraversion / first / coef / comfort = 0.037017684483128505 [0.005825094126830157, 0.06821027483942685]. The three-feature constructed calibration omits the empirical deal band. [Method and released figures](docs/exchange/r48/W11-U11-cal-E.md).
+
+### S15-W11-U11-cal-N-anxious
+
+What steepening can N-anxious detect in a constructed diary?
+
+**Method.** Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+The source-shaped table provides a recoverable size and margin. cells / Neuroticism / first / coef / comfort = 0.11610085560793926 [0.07526153257028642, 0.1569401786455921]. The three-feature constructed calibration omits the empirical deal band. [Method and released figures](docs/exchange/r48/W11-U11-cal-N-anxious.md).
+
+### S15-W11-U11-cal-N-anxious-0056
+
+What steepening can N-anxious-0056 detect in a constructed diary?
+
+**Method.** Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
+
+The unmoderated screen did not supply a strong comparison set. Weak target features were status_sidelined, status_ignored. No world was timed or substituted. cells / Neuroticism / first / coef / status_criticised = 0.2031634326939067 [0.14369648308388183, 0.26263038230393154]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-cal-N-anxious-0056.md).
+
+### S15-W11-U12-build
+
+Does the exposure and repair operator run in all five worlds?
+
+**Method.** One pilot per world and rate, with distinct-day halves and people resampled intact. In the patch, half the roster faces twice the criticism frequency and 1.5 times the severity from a random day. Pilot counts cannot open either arm.
+
+constructed pilot. cells / 0.02 / exposure / margin = 0.19573503694582683. Whole people are resampled. Exposure uses log of one plus count. Stable traits, jumps and an unobserved severity shift compete with learning. Same kind does not establish the same partner. [Method and released figures](docs/exchange/r48/W11-U12-build.md).
+
+### S15-W11-U12-clock
+
+When does criticism precede another interaction with the same partner kind?
+
+**Method.** Found the next same-kind interaction after criticism above one. The three gap quartiles compare medians of distinct days in the two halves.
+
+answered. cells / client, customer or patient / later = 61. A category need not identify one partner. [Method and released figures](docs/exchange/r48/W11-U12-clock.md).
+
+### S15-W11-U13-build
+
+Can we compare cross-half feature links?
+
+**Method.** Oriented departures by the common sign. Crossed odd and even halves both ways and counted within-need and across-need pairs. 0056 repeat order is status_respected, status_criticised, status_sidelined, status_ignored, status_upstaged. 0057 repeat order is status_respected, comfort, status_criticised, status_sidelined, status_ignored, status_upstaged.
+
+cross-half operator. cells / 0056 / across_pairs = 6. Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial. [Method and released figures](docs/exchange/r48/W11-U13-build.md).
+
+### S15-W11-U14b-bind
+
+Are activity interests recorded at sign-up?
+
+**Method.** Counted raters with each interest, changes across dates and distinct keyed dates. In order, the five counts give the minimum, three quartiles and maximum.
+
+fields bound. cells / dates / 1 = 5.0. Counts use distinct keyed partners. Interest ratings are proxies. No real trait contrast was read. [Method and released figures](docs/exchange/r48/W11-U14b-bind.md).
+
+### S15-W11-U21-bind
+
+Which partner roles support within-person comparisons?
+
+**Method.** Counted first-listed rank groups by setting, people in both groups and minimum answer shares.
+
+First listed partner, separate work and home ranks. cells / 0056 / home / above / floors / int_angry = 0.4585858585858586. Partner role is a proxy for rank. [Method and released figures](docs/exchange/r48/W11-U21-bind.md).
+
+### S15-W11-U27-bind
+
+Can same-day pairs separate current standing from change?
+
+**Method.** Counted adjacent answers within person and day. Computed within-person correlations at successive reports.
+
+answered. cells / 0056 / all / pairs = 22559. Reports can be hours apart. A single rating is noisy. [Method and released figures](docs/exchange/r48/W11-U27-bind.md).
+
+### S15-W11-U27-build
+
+Can the change operator match diary support?
+
+**Method.** Constructed pairs at each observed repeat and floor. One level-only pilot checks the interface before the full calibration.
+
+standing level and change. cells / 0056 / angry / floors / 1 = 0.7989791578051892. Pairs use two reports on one day. The simulation matches support, repeat and floors in expectation. Pairs are simulated separately, with adjacent latent correlation 0.8 and a level slope of minus 0.5. [Method and released figures](docs/exchange/r48/W11-U27-build.md).
+
+### S15-W11-U31-bind
+
+Which episodes support comparisons inside one person?
+
+**Method.** Joined by year, case and activity, reducing companions to one episode. Company codes are 20, 21, 24, 25, 51, 53 and 54. Alone requires only 18 or 19. Skilled prefixes are 05, 06, 0203, 0204, 0205, 0207 and 0208. Television is 120303. Body prefixes are 11, 1301, 010301 and 0804. Correlations subtract person means on complete pairs.
+
+five kinds bound. cells / episodes = 121644. Unknown or conflicting companions are missing. Code 26 lacks adult status. The earlier corrected activity weights select eligible episodes. Contrasts describe the rated sample. [Method and released figures](docs/exchange/r48/W11-U31-bind.md).
+
+### S15-W11-U32-bind
+
+Does a public file cover the measures together?
+
+**Method.** Counted concurrent GSS coverage and checked the ESS dictionary and RALS schema. No complete public roster was verified. The branch closes at binding and the archive has the request. GSS groups are closeness = rclose1, rclose2, rclose3, rclose4, rclose5. health = health, health1. mastery = mygoals. standing = rank, rank1, disrspct. wellbeing = happy, satlife. ESS dictionary matches include happy, stflife, health, sclmeet, inprdsc, dngval, flrms.
+
+No complete public roster verified. cells / ESS / receipt_required = 1. A present item is insufficient without concurrent coverage. The ESS export lacks a release receipt. RALS covers generativity and wellbeing only. [Method and released figures](docs/exchange/r48/W11-U32-bind.md).
+
+### S15-W11-UBST-bind
+
+Can the first experiment replay and the others begin?
+
+**Method.** Compared two Experiment 1 reruns to the saved outputs. Counted digitized reference rows. The archive has the request for the missing Experiment 2 and 3 figures.
+
+No Experiment 2 or 3 stimulus figures in the checked holdings. cells / all / correlations / H = 0.9661. Experiment 1 fixes its stimulus set, judgment points and at most one subgoal. Scatter plots alone do not recover paths. [Method and released figures](docs/exchange/r48/W11-UBST-bind.md).
+
+### S15-W11-UNUL-SL-D11
+
+Does the original interval clear the chance margin?
+
+**Method.** Refitted the duration-adjusted log-odds slope with own-fit reassigned across decision records in both fixed and random slopes. Used seed zero and 200 copies. The margin is the 95th percentile of absolute estimates.
+
+The original interval was compared with both signed boundaries. Historical estimate = 1.8310815446758475 [0.6874273040389849, 3.204279850151767]. The cross-writer deal reassigns own-fit across pooled decision records. It checks chance at the observed size, not the causal design or unmeasured confounding. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-D11.md).
+
+### S15-W11-UNUL-SL-D12-accept
+
+Does the original interval clear the chance margin?
+
+**Method.** Reassigned complete second halves across writers and recomputed the correlation. Used seed zero and 200 copies. The margin is the 95th percentile of absolute estimates.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.7802622575370918 [0.5918841277938333, 0.9014921096981804]. Reassigning the second half across people measures chance repeatability on this roster only. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-D12-accept.md).
+
+### S15-W11-UNUL-SL-D17
+
+Does the original interval clear the chance margin?
+
+**Method.** Reproduced the slowest pause component intraclass correlation and reassigned session weights across writers while preserving session counts. Compared the interval with the 95th percentile of 200 absolute null values, seed zero.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.7240861500490923 [0.5386715265887597, 0.7989506283738639]. The slowest fitted pause component can reflect several writing activities. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-D17.md).
 <!-- End Round 42 released units -->

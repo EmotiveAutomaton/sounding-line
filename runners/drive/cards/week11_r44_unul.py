@@ -21,6 +21,12 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u=='UNUL-SL-D17':
+        from . import week11_topup_audit_pauses as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        return design_for(ref['source'],['TAUD-SL-D17','UNUL-SL-D12-accept'],pins,cap=300,peak=.5)
     if u=='UNUL-SL-D12-accept':
         from . import week11_topup_audit_people as a
         ref=a.design('TAUD-SL-D12-accept')
@@ -60,6 +66,28 @@ def fixture():
 
 
 def run(u,directory,mode):
+    if u=='UNUL-SL-D17':
+        from collections import defaultdict
+        from . import week11_topup_audit_pauses as a
+        by=defaultdict(list)
+        for row in read(a.SOURCE/'output/D17_WEIGHTS.json'):
+            by[row['writer']].append(row['slowest_weight'])
+        groups=[by[k] for k in sorted(by) if len(by[k])>=2]
+        ref=result('TAUD-SL-D17')['original']
+        if not np.isclose(a.original.icc(groups),ref['effect'],rtol=0,atol=1e-12):
+            raise ValueError('Different session roster')
+        values=np.concatenate(groups)
+        cuts=np.cumsum(list(map(len,groups)))[:-1]
+        rng=np.random.default_rng(0)
+        null=np.array([a.original.icc(np.split(rng.permutation(values),cuts)) for _ in range(200)])
+        if not np.isfinite(null).all():
+            raise ValueError('Undefined null reference')
+        margin=np.quantile(abs(null),.95)
+        summary(directory,u,decision=verdict(*ref['ci95'],margin),
+                cells=dict(people=len(groups),sessions=len(values),copies=200,interval=ref['ci95'],
+                           estimate=ref['effect'],margin=margin,median=np.median(null)),
+                limit='The slowest fitted pause component can reflect several writing activities.')
+        return
     if u=='UNUL-SL-D12-accept':
         from . import week11_topup_audit_people as a
         original=read(a.FOLDER/'output/SUMMARY.json')

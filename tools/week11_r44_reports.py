@@ -87,16 +87,18 @@ def release(u):
             rows.sort(key=lambda row:row['quantity']!='numbered_rows')
             basis='Use the answered clock. Missing numbers explain the discrepancy.'
     elif u.startswith('UNUL-'):
-        source='CoAuthor, original '+u[5:]+' acceptance roster.'
+        source='CoAuthor, original '+u[5:]+' study roster.'
         question='Does the original interval clear the chance margin?'
         prediction='Kept requires an interval beyond the absolute null margin. Gone requires full inclusion. Overlap is inconclusive.'
         method=('Refitted the duration-adjusted log-odds slope with own-fit reassigned across decision records in both fixed and random slopes.' if u.endswith('11') else 'Reassigned complete second halves across writers and recomputed the correlation.')+' Used seed zero and 200 copies. The margin is the 95th percentile of absolute estimates.'
         z=a['cells']
+        if u=='UNUL-SL-D17':
+            method='Reproduced the slowest pause component intraclass correlation and reassigned session weights across writers while preserving session counts. Compared the interval with the 95th percentile of 200 absolute null values, seed zero.'
         rows=[r.field('Historical estimate',z['estimate'],z['people'],*z['interval']),r.field('Absolute chance margin',z['margin'],z['people'],obs=z['copies']),r.field('Signed null median',z['median'],z['people'],obs=z['copies'])]
         word=a['decision']
         basis='The original interval was compared with both signed boundaries.'
         limit=a['limit']
-    elif u.startswith('U11-cal-'):
+    elif u.startswith(('U11-cal-','U31-cal-')):
         question='What steepening can '+u[8:]+' detect in a constructed diary?'
         method='Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.'
         word='void' if a['decision']=='void' else 'calibrated'
@@ -108,6 +110,10 @@ def release(u):
             method+='\n\n<details><summary>Worlds and measured margin</summary>\n\n~~~text\n'+'\n'.join(rec['table_lines'])+'\n~~~\n\n</details>'
             basis='The source-shaped table '+('does not establish a recoverable size.' if a['smallest'] is None else 'provides a recoverable size and margin.')
         limit=a['limit']
+        if u.startswith('U31-'):
+            question='What separate contribution is detectable for '+u[8:]+'?'
+            source=SOURCES['U31-bind']
+            method='The equal-happiness simulation used three episodes per person, the complete-case count and the smaller share for paired kinds. The table gives the null margin and smallest recoverable contribution with a better episode.\n\n'+method[method.index('<details>'):]
     elif u.startswith('U11-'):
         question='Is the target proportionally steeper in '+u[4:]+'?'
         prediction='The target steepens more than eligible comparisons after accounting for a common shift.'
@@ -116,6 +122,21 @@ def release(u):
         basis='The table gives the screen and eligible slopes.'+(' A miss excludes the reported calibrated size.' if word=='missed' else '')
         if word=='void':
             basis='The base slope screen or calibration did not qualify this contrast. Weak target features were '+(', '.join(next(iter(a['cells'].values()))['weak']) or 'none')+'.'
+        else:
+            ref=next(iter(a['cells'].values()))
+            own=ref['fit']['ratio_contrast']['own']
+            rows.insert(0,r.field('Target minus comparison steepening',own['est'],ref['people'],own['lo'],own['hi'],obs=ref['rows']))
+            method+=' Reference table ['+ref['calibration']+'](W11-'+ref['calibration']+'.md).'
+            if word=='missed':
+                basis='The interval excludes a proportional steepening of '+str(ref['smallest'])+' per trait standard deviation on this roster.'
+        limit=a['limit']
+    elif u.startswith('U31-'):
+        source=SOURCES['U31-bind']
+        question='What remains of the meaning contrast for '+u[4:]+'?'
+        prediction='Body with all other columns held is tested for near-zero lift. Other registered comparisons test for positive lift.'
+        method='Compared meaning at equal happiness inside people, using sadness, stress, pain and tiredness as separate instruments. Retained correlations must reach 0.10. Report the extrema over qualifying instruments. Year and permutation checks are descriptive.'
+        word={'undecided':'could not say'}.get(a['decision'],a['decision'])
+        basis='The margin and recoverable size belong to the source-specific simulated table.' if 'margin' in a else 'This is a check on the registered contrast.'
         limit=a['limit']
     else:
         raise ValueError('Report description required for '+u)
