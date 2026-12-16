@@ -33,6 +33,10 @@ def design(u):
     pins=clock.pins('U12-clock')
     for path in (Path(clock.__file__),bundle_file('ops/op_weights.py')):
         pins[path]=filehash(path)
+    if u=='U12-c':
+        from . import week11_r44_learning_read as forecasts
+        path=Path(forecasts.__file__)
+        pins[path]=filehash(path)
     return design_for('OpenESM 0057 day and partner structure, six feature marginals and made diaries',requires,pins,cap=40000)
 
 
@@ -170,6 +174,8 @@ def choose(rows,part):
 
 
 def fixture():
+    from . import week11_r44_learning_read as forecasts
+    forecasts.fixture()
     a=np.arange(30.)
     fit=slope(2*a+1,a,np.cos(a),np.arange(30),np.random.default_rng(1),40)
     assert np.isclose(fit['est'],2.)

@@ -1,0 +1,350 @@
+{
+  "unit": "U24c-0056",
+  "attempt": "U24c-0056",
+  "completed": "2026-12-16T02:19:20.995597+00:00",
+  "terminal_sha256": "ddd059d797b420bcf5cdde2281a0aece2c12954ce542afa1581d91afc0c11841",
+  "cost_cpu_seconds": 0.90625,
+  "review_sha256": "d7cac69ce5bc51e8167d817fed45f18f89e7eaa0066ec3956e965638acbdbc9b",
+  "started": "2026-12-16T02:19:17.613624+00:00",
+  "wall_minutes": 0.05636621666666666,
+  "aggregate": {
+    "cells": {
+      "int_angry": {
+        "accompanied": {
+          "feature_counts": {
+            "status_criticised": 2631,
+            "status_ignored": 2631,
+            "status_respected": 2631,
+            "status_sidelined": 2631,
+            "status_upstaged": 2631
+          },
+          "means": {
+            "status_criticised": 2.3618396047130368,
+            "status_ignored": 1.7476244773850247,
+            "status_respected": 4.365640440896997,
+            "status_sidelined": 1.700494108703915,
+            "status_upstaged": 1.4986697073356139
+          },
+          "partner_shares": {
+            "1": 0.031546940326871914,
+            "10": 0.02888635499809958,
+            "11": 0.05169137210186241,
+            "2": 0.003040668947168377,
+            "3": 0.04865070315469403,
+            "4": 0.008741923223109084,
+            "5": 0.2949448878753326,
+            "6": 0.233751425313569,
+            "7": 0.00798175598631699,
+            "8": 0.34739642721398706,
+            "9": 0.11250475104522994
+          },
+          "people": 264,
+          "reports": 2631,
+          "reports_with_partner": 2631
+        },
+        "alone": {
+          "feature_counts": {
+            "status_criticised": 1180,
+            "status_ignored": 1180,
+            "status_respected": 1180,
+            "status_sidelined": 1180,
+            "status_upstaged": 1180
+          },
+          "means": {
+            "status_criticised": 1.993220338983051,
+            "status_ignored": 1.366949152542373,
+            "status_respected": 4.620338983050847,
+            "status_sidelined": 1.3796610169491526,
+            "status_upstaged": 1.240677966101695
+          },
+          "partner_shares": {
+            "1": 0.020338983050847456,
+            "10": 0.02711864406779661,
+            "11": 0.06186440677966102,
+            "2": 0.005932203389830509,
+            "3": 0.059322033898305086,
+            "4": 0.022033898305084745,
+            "5": 0.2669491525423729,
+            "6": 0.1788135593220339,
+            "7": 0.015254237288135594,
+            "8": 0.3822033898305085,
+            "9": 0.16101694915254236
+          },
+          "people": 247,
+          "reports": 1180,
+          "reports_with_partner": 1180
+        }
+      },
+      "int_anxious": {
+        "accompanied": {
+          "feature_counts": {
+            "status_criticised": 2787,
+            "status_ignored": 2787,
+            "status_respected": 2787,
+            "status_sidelined": 2787,
+            "status_upstaged": 2787
+          },
+          "means": {
+            "status_criticised": 2.0308575529242914,
+            "status_ignored": 1.6074632221026193,
+            "status_respected": 4.631144599928239,
+            "status_sidelined": 1.5256548259777538,
+            "status_upstaged": 1.4061715105848582
+          },
+          "partner_shares": {
+            "1": 0.03911015428776462,
+            "10": 0.030498744169357734,
+            "11": 0.06745604592752064,
+            "2": 0.0032292787944025836,
+            "3": 0.05238607822030857,
+            "4": 0.007534983853606028,
+            "5": 0.3304628632938644,
+            "6": 0.20667384284176535,
+            "7": 0.0032292787944025836,
+            "8": 0.3179045568711877,
+            "9": 0.09759598134194475
+          },
+          "people": 246,
+          "reports": 2787,
+          "reports_with_partner": 2787
+        },
+        "alone": {
+          "feature_counts": {
+            "status_criticised": 682,
+            "status_ignored": 682,
+            "status_respected": 682,
+            "status_sidelined": 682,
+            "status_upstaged": 682
+          },
+          "means": {
+            "status_criticised": 1.3577712609970674,
+            "status_ignored": 1.215542521994135,
+            "status_respected": 5.217008797653959,
+            "status_sidelined": 1.1187683284457477,
+            "status_upstaged": 1.1099706744868034
+          },
+          "partner_shares": {
+            "1": 0.0689149560117302,
+            "10": 0.030791788856304986,
+            "11": 0.0689149560117302,
+            "2": 0.004398826979472141,
+            "3": 0.060117302052785926,
+            "4": 0.016129032258064516,
+            "5": 0.40762463343108507,
+            "6": 0.15102639296187684,
+            "7": 0.001466275659824047,
+            "8": 0.2434017595307918,
+            "9": 0.0967741935483871
+          },
+          "people": 192,
+          "reports": 682,
+          "reports_with_partner": 682
+        }
+      },
+      "int_ashamed": {
+        "accompanied": {
+          "feature_counts": {
+            "status_criticised": 2189,
+            "status_ignored": 2189,
+            "status_respected": 2189,
+            "status_sidelined": 2189,
+            "status_upstaged": 2189
+          },
+          "means": {
+            "status_criticised": 2.2878026496116948,
+            "status_ignored": 1.726815897670169,
+            "status_respected": 4.471904979442668,
+            "status_sidelined": 1.6701690269529466,
+            "status_upstaged": 1.4892645043398813
+          },
+          "partner_shares": {
+            "1": 0.03928734582000914,
+            "10": 0.02923709456372773,
+            "11": 0.06852444038373687,
+            "2": 0.0022841480127912287,
+            "3": 0.052535404294198264,
+            "4": 0.0077661032434901784,
+            "5": 0.3439926907263591,
+            "6": 0.22293284604842395,
+            "7": 0.0031978072179077205,
+            "8": 0.2887163088168113,
+            "9": 0.10963910461397898
+          },
+          "people": 242,
+          "reports": 2189,
+          "reports_with_partner": 2189
+        },
+        "alone": {
+          "feature_counts": {
+            "status_criticised": 495,
+            "status_ignored": 495,
+            "status_respected": 495,
+            "status_sidelined": 495,
+            "status_upstaged": 495
+          },
+          "means": {
+            "status_criticised": 1.6202020202020202,
+            "status_ignored": 1.3212121212121213,
+            "status_respected": 4.955555555555556,
+            "status_sidelined": 1.2101010101010101,
+            "status_upstaged": 1.1272727272727272
+          },
+          "partner_shares": {
+            "1": 0.07272727272727272,
+            "10": 0.028282828282828285,
+            "11": 0.08282828282828283,
+            "2": 0.00404040404040404,
+            "3": 0.06060606060606061,
+            "4": 0.022222222222222223,
+            "5": 0.40606060606060607,
+            "6": 0.16161616161616163,
+            "7": 0.0,
+            "8": 0.2202020202020202,
+            "9": 0.12121212121212122
+          },
+          "people": 171,
+          "reports": 495,
+          "reports_with_partner": 495
+        }
+      },
+      "int_envious": {
+        "accompanied": {
+          "feature_counts": {
+            "status_criticised": 1422,
+            "status_ignored": 1422,
+            "status_respected": 1422,
+            "status_sidelined": 1422,
+            "status_upstaged": 1422
+          },
+          "means": {
+            "status_criticised": 2.1779184247538677,
+            "status_ignored": 1.7960618846694796,
+            "status_respected": 4.4789029535864975,
+            "status_sidelined": 1.7257383966244726,
+            "status_upstaged": 1.6983122362869199
+          },
+          "partner_shares": {
+            "1": 0.03727144866385373,
+            "10": 0.02180028129395218,
+            "11": 0.05063291139240506,
+            "2": 0.0028129395218002813,
+            "3": 0.05485232067510549,
+            "4": 0.005625879043600563,
+            "5": 0.4578059071729958,
+            "6": 0.1631504922644163,
+            "7": 0.0035161744022503515,
+            "8": 0.2489451476793249,
+            "9": 0.11462728551336146
+          },
+          "people": 195,
+          "reports": 1422,
+          "reports_with_partner": 1422
+        },
+        "alone": {
+          "feature_counts": {
+            "status_criticised": 312,
+            "status_ignored": 312,
+            "status_respected": 312,
+            "status_sidelined": 312,
+            "status_upstaged": 312
+          },
+          "means": {
+            "status_criticised": 1.4006410256410255,
+            "status_ignored": 1.294871794871795,
+            "status_respected": 5.214743589743589,
+            "status_sidelined": 1.1730769230769231,
+            "status_upstaged": 1.2628205128205128
+          },
+          "partner_shares": {
+            "1": 0.02564102564102564,
+            "10": 0.035256410256410256,
+            "11": 0.04487179487179487,
+            "2": 0.003205128205128205,
+            "3": 0.05448717948717949,
+            "4": 0.00641025641025641,
+            "5": 0.6314102564102564,
+            "6": 0.09615384615384616,
+            "7": 0.009615384615384616,
+            "8": 0.1282051282051282,
+            "9": 0.11858974358974358
+          },
+          "people": 124,
+          "reports": 312,
+          "reports_with_partner": 312
+        }
+      },
+      "int_sad": {
+        "accompanied": {
+          "feature_counts": {
+            "status_criticised": 2974,
+            "status_ignored": 2974,
+            "status_respected": 2974,
+            "status_sidelined": 2974,
+            "status_upstaged": 2974
+          },
+          "means": {
+            "status_criticised": 2.066577000672495,
+            "status_ignored": 1.6277740416946873,
+            "status_respected": 4.55581708137189,
+            "status_sidelined": 1.566240753194351,
+            "status_upstaged": 1.387020847343645
+          },
+          "partner_shares": {
+            "1": 0.022864828513786146,
+            "10": 0.027236045729657026,
+            "11": 0.05581708137188971,
+            "2": 0.0026899798251513113,
+            "3": 0.03799596503026227,
+            "4": 0.00773369199731002,
+            "5": 0.312373907195696,
+            "6": 0.23032952252858105,
+            "7": 0.00605245460659045,
+            "8": 0.33927370544720914,
+            "9": 0.10692669804976462
+          },
+          "people": 269,
+          "reports": 2974,
+          "reports_with_partner": 2974
+        },
+        "alone": {
+          "feature_counts": {
+            "status_criticised": 725,
+            "status_ignored": 725,
+            "status_respected": 725,
+            "status_sidelined": 725,
+            "status_upstaged": 725
+          },
+          "means": {
+            "status_criticised": 1.3351724137931034,
+            "status_ignored": 1.2758620689655173,
+            "status_respected": 5.100689655172414,
+            "status_sidelined": 1.12,
+            "status_upstaged": 1.0689655172413792
+          },
+          "partner_shares": {
+            "1": 0.01793103448275862,
+            "10": 0.04275862068965517,
+            "11": 0.05655172413793103,
+            "2": 0.005517241379310344,
+            "3": 0.02620689655172414,
+            "4": 0.015172413793103448,
+            "5": 0.3779310344827586,
+            "6": 0.20551724137931035,
+            "7": 0.012413793103448275,
+            "8": 0.296551724137931,
+            "9": 0.1006896551724138
+          },
+          "people": 192,
+          "reports": 725,
+          "reports_with_partner": 725
+        }
+      }
+    },
+    "decision": "descriptive",
+    "limit": "The ratings share a reporting occasion. Multiple partner kinds may occur in one report. Feature means use available answers. No causal reading is assigned.",
+    "unavailable": [
+      "comfort"
+    ],
+    "unit": "U24c-0056"
+  }
+}

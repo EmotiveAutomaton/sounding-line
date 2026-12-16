@@ -96,6 +96,23 @@ def render():
     old=read(q.PUBLIC/'CURRENT.json')
     state=read(folder/'local-status.json')['states']
     opened=['U14b-cal'] if summary('U14b-bind')['decision']=='fields bound' else []
+    closed={}
+    for parent in ('U13-cal','U12-cal','U27-cal'):
+        if not (g.ROOT/parent/'COMPLETE.json').exists():
+            continue
+        response=summary(parent)
+        if parent=='U13-cal':
+            decisions={'U13-'+k:z['eligible'] for k,z in response['cells'].items()}
+        elif parent=='U12-cal':
+            decisions={'U12-a':bool(response['selected']),'U12-b':response['gates']['repair']['eligible']}
+        else:
+            decisions={'U27-'+k:any(v['eligible'] for v in z.values()) for k,z in response['cells'].items()}
+            decisions['U27-prompts']=decisions['U27-0057']
+        for name,passed in decisions.items():
+            if passed:
+                opened.append(name)
+            else:
+                closed[name]=parent
     included=set(main+opened)
     rows=[]
     for u in main+list(branches):
@@ -120,7 +137,9 @@ def render():
             st,why='runnable','Workstation · qualified, awaiting admission'
         elif u in branches and u not in opened:
             st='blocked'
-            if u.startswith('UBST-'):
+            if u in closed:
+                why='Sounding Line · closed at '+closed[u]+', control or sensitivity requirement unmet'
+            elif u.startswith('UBST-'):
                 why='Archive · closed at binding, figures 2 and 3 unavailable'
             elif u=='U32-needs':
                 why='Archive · closed at binding, no joint public roster'
@@ -144,11 +163,12 @@ def render():
     transcript=read(q.PUBLIC/'U10-qualify.json')['aggregate']['transcript']
     lines=[first,'','# Week 11 · Round 44 · Block '+str(active),'',now.strftime('Measured %Y-%m-%d %H:%M UTC.')+
            ' '+str(filed)+' of '+str(len(included))+' units filed ('+f'{100*filed/len(included):.1f}%). '+
-           str(done)+' have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, the interest calibration opened. The 15 others are shown separately below.',
+           str(done)+' have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, '+str(len(opened))+' opened ('+', '.join(opened)+'). The others stay outside the denominator.',
            '', 'The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).',
            '', 'The numbered clock cannot order this diary. The answered clock reproduced the previous unrestricted adjacent-pair count, and is used for every sequence. The public-panel search and the 2009 replication closed at binding. Both missing inputs were referred to the archive.',
-           '', 'Block 102 includes the 14 verified opening starts and its first null. The metered opening studies started as each review cleared, before the combined plan was pinned. The queue readers recognized the receipts without rerunning them. The U12 pilot includes the fifth cell. Its real comparison waits for twenty diaries per cell and the ordered two-form rule.',
-           '', 'The ready list counts eligible reviewed work awaiting admission, excluding running studies. '+str(len(ready))+' ready. Shared memory limits can hold locally free slots. Calibration times below are measured minutes. A dash indicates a different kind of unit.',
+           '', 'Block 102 includes the 14 verified opening starts and its first null. The metered opening studies started as each review cleared, before the combined plan was pinned. The queue readers recognized the receipts without rerunning them.',
+           '', ('[U12 calibration](r48/W11-U12-cal.md) tested both forms against the bad patch and the other controls. Neither form qualified. The repair test also stayed closed. The separate one-step forecast is descriptive.' if {'U12-a','U12-b'} <= closed.keys() else 'The U12 pilot includes the fifth cell. The learning comparison requires twenty diaries per cell and the ordered two-form rule.'),
+           '', 'The ready list counts reviewed work with completed prerequisites, excluding running studies. '+str(len(ready))+' ready, including '+str(len(admission.get('memory',[])))+' held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash indicates a different kind of unit.',
            '', '## Source pins','']
     for path,sha in g.ROUND44_PINS.items():
         if filehash(path)!=sha:

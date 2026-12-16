@@ -1,0 +1,34 @@
+{
+  "unit": "U12-c",
+  "attempt": "U12-c",
+  "completed": "2026-12-16T02:27:31.217862+00:00",
+  "terminal_sha256": "6b26153ce24c2b6dcd1f159ba2cb292ca1ad72665a601e4d6cfc37ad13670e95",
+  "cost_cpu_seconds": 4.515625,
+  "review_sha256": "10e4b15847731d801b7f2b60859ca53b7fdf2278f7180235531fc65e9ea4c159",
+  "started": "2026-12-16T02:27:23.585856+00:00",
+  "wall_minutes": 0.12720009999999998,
+  "aggregate": {
+    "cells": {
+      "fade": {
+        "est": 18.593297310096347,
+        "hi": 19.094879628627737,
+        "lo": 18.08960596416783
+      },
+      "fixed": {
+        "est": 18.589741034589103,
+        "hi": 19.099239923354386,
+        "lo": 18.0837979502924
+      },
+      "update": {
+        "est": 18.40512860507598,
+        "hi": 18.906676321177194,
+        "lo": 17.900994264670306
+      }
+    },
+    "decision": "descriptive",
+    "limit": "The forecast uses the prior interaction. The fixed 0.05 update and decay rates are descriptive choices. Accuracy does not identify learning.",
+    "pairs": 15627,
+    "people": 1266,
+    "unit": "U12-c"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "unit": "U12-cal",
+  "attempt": "U12-cal",
+  "completed": "2026-12-16T02:19:51.230294+00:00",
+  "terminal_sha256": "d290a5b7e82fff87de6fe9092c3b7b18f4df745dc14e595c7a7bdd12ae786de4",
+  "cost_cpu_seconds": 27.140625,
+  "review_sha256": "ec92d05ff969774136fed16f76f12c0c318414aeffbf62a8d1c18b98c3423c79",
+  "started": "2026-12-16T02:19:21.884108+00:00",
+  "wall_minutes": 0.4891031,
+  "aggregate": {
+    "cells": {
+      "0.02": {
+        "exposure": {
+          "margin": 0.2207408670677284,
+          "median": 0.19216844175132403,
+          "passes": 20,
+          "worlds": 20
+        },
+        "repair": {
+          "margin": 0.12138253626537181,
+          "median": -0.01924519212367095,
+          "passes": 0,
+          "worlds": 20
+        },
+        "rise": {
+          "margin": 0.22555797421985513,
+          "median": 0.19499705654365956,
+          "passes": 20,
+          "worlds": 20
+        }
+      },
+      "0.05": {
+        "exposure": {
+          "margin": 0.35536275868355255,
+          "median": 0.3279258129662612,
+          "passes": 20,
+          "worlds": 20
+        },
+        "repair": {
+          "margin": 0.24730488528579964,
+          "median": -0.10436977752258572,
+          "passes": 2,
+          "worlds": 20
+        },
+        "rise": {
+          "margin": 0.3654143098183923,
+          "median": 0.3306643527759919,
+          "passes": 20,
+          "worlds": 20
+        }
+      },
+      "0.1": {
+        "exposure": {
+          "margin": 0.42364215264209304,
+          "median": 0.37119409100349876,
+          "passes": 20,
+          "worlds": 20
+        },
+        "repair": {
+          "margin": 0.2631890891005523,
+          "median": -0.10921298003862365,
+          "passes": 4,
+          "worlds": 20
+        },
+        "rise": {
+          "margin": 0.4319765077240616,
+          "median": 0.38495590181504946,
+          "passes": 20,
+          "worlds": 20
+        }
+      },
+      "fixed": {
+        "exposure": {
+          "margin": 0.08675383920637009,
+          "median": 0.07866704849863158,
+          "passes": 20,
+          "worlds": 20
+        },
+        "repair": {
+          "margin": 0.04931684083153918,
+          "median": 0.01027734689755018,
+          "passes": 0,
+          "worlds": 20
+        },
+        "rise": {
+          "margin": 0.09606132672393711,
+          "median": 0.08735635457736345,
+          "passes": 20,
+          "worlds": 20
+        }
+      },
+      "jump": {
+        "exposure": {
+          "margin": 0.1668199497779202,
+          "median": 0.15140472686243955,
+          "passes": 20,
+          "worlds": 20
+        },
+        "repair": {
+          "margin": 0.14337851350629344,
+          "median": -0.006094336473881053,
+          "passes": 1,
+          "worlds": 20
+        },
+        "rise": {
+          "margin": 0.1724504064173364,
+          "median": 0.15578018205495683,
+          "passes": 20,
+          "worlds": 20
+        }
+      },
+      "patch": {
+        "exposure": {
+          "margin": 0.11157374291990946,
+          "median": 0.10231608830634997,
+          "passes": 20,
+          "worlds": 20
+        },
+        "repair": {
+          "margin": 0.1096884587827886,
+          "median": -0.06214995618127506,
+          "passes": 2,
+          "worlds": 20
+        },
+        "rise": {
+          "margin": 0.12221616076644477,
+          "median": 0.10933402488457622,
+          "passes": 20,
+          "worlds": 20
+        }
+      },
+      "trait": {
+        "exposure": {
+          "margin": 0.08974494784601907,
+          "median": 0.07581482138162723,
+          "passes": 20,
+          "worlds": 20
+        },
+        "repair": {
+          "margin": 0.21051521164287884,
+          "median": -0.13466678318820757,
+          "passes": 14,
+          "worlds": 20
+        },
+        "rise": {
+          "margin": 0.10253817558614838,
+          "median": 0.08337461184248349,
+          "passes": 20,
+          "worlds": 20
+        }
+      }
+    },
+    "decision": "calibrated gates",
+    "gates": {
+      "exposure": {
+        "control": false,
+        "eligible": false,
+        "margin": 0.1668199497779202,
+        "rate": 0.02
+      },
+      "repair": {
+        "control": false,
+        "eligible": false,
+        "margin": 0.21051521164287884,
+        "rate": null
+      },
+      "rise": {
+        "control": false,
+        "eligible": false,
+        "margin": 0.1724504064173364,
+        "rate": 0.02
+      }
+    },
+    "limit": "Whole people are resampled. Exposure uses log of one plus count. Stable traits, jumps and an unobserved severity shift compete with learning. Same kind does not establish the same partner.",
+    "people": 2122,
+    "reports": 38458,
+    "selected": null,
+    "unit": "U12-cal"
+  }
+}

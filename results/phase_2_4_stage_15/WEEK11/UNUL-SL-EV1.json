@@ -1,0 +1,27 @@
+{
+  "unit": "UNUL-SL-EV1",
+  "attempt": "UNUL-SL-EV1",
+  "completed": "2026-12-16T02:23:19.489163+00:00",
+  "terminal_sha256": "3dc3aa9b7056fe8aeb167bf0038c7cbe8636054c6feac345da55a3a322d8ece1",
+  "cost_cpu_seconds": 15.734375,
+  "review_sha256": "026218b25068820d1dbd6a1547aef906d401aed62424dacac04f6b4ba8eb8186",
+  "started": "2026-12-16T02:22:59.212134+00:00",
+  "wall_minutes": 0.33795048333333333,
+  "aggregate": {
+    "cells": {
+      "copies": 200,
+      "estimate": 0.0722750710407921,
+      "interval": [
+        0.05920692661153351,
+        0.08601944251123536
+      ],
+      "margin": 0.008484826878160769,
+      "median": -3.5116635993232736e-05,
+      "people": 41,
+      "words": 44494
+    },
+    "decision": "kept",
+    "limit": "The shuffle keeps words within the writer and session used to centre the original fit. Pauses may include more than one activity.",
+    "unit": "UNUL-SL-EV1"
+  }
+}

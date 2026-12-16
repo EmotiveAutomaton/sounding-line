@@ -36,7 +36,7 @@ def evidence_rows(units,lines):
         if unit.startswith('U'):
             row['scope_qualifiers']['role']='registered Round 44 unit'
             row['by_construction']=unit=='U10-qualify' or '-cal' in unit or unit.endswith('-build')
-            if unit.startswith(('U11-','U31-','U21-')) and row['outcome'] in ('met','missed','could not say'):
+            if unit.startswith(('U11-','U31-','U21-','U13-')) and row['outcome'] in ('met','missed','could not say'):
                 row['record_kind']='claim'
                 row['theory_tags']=['Round 44 '+row['card']]
             if '<details>' in row['warrant']:

@@ -1,0 +1,262 @@
+{
+  "unit": "U28-mirror",
+  "attempt": "U28-mirror",
+  "completed": "2026-12-16T02:28:25.250494+00:00",
+  "terminal_sha256": "2719852206127bba7b62dddf60ef4a081f8f499b0f472ba5f8eb0c0c5169be55",
+  "cost_cpu_seconds": 35.640625,
+  "review_sha256": "a7bb520c53b9df45bb96d125aab4b258f295dd6eb54027e0ad772822f8b63108",
+  "started": "2026-12-16T02:27:45.444386+00:00",
+  "wall_minutes": 0.6634351333333334,
+  "aggregate": {
+    "adjacent_pairs": 20905,
+    "cells": {
+      "int_anxious": {
+        "adjacent_pairs": 20905,
+        "draws_requested": 200,
+        "forward": {
+          "coef": {
+            "comfort": {
+              "est": 0.03625667606365505,
+              "hi": 0.07600022333555181,
+              "lo": -0.003486871208241718,
+              "se": 0.02027769264404285
+            },
+            "feeling": {
+              "est": 0.3700367986695584,
+              "hi": 0.4292159308489001,
+              "lo": 0.31085766649021673,
+              "se": 0.030193989607022957
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 822,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 69361,
+            "q": 2,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 822
+          },
+          "deal": {},
+          "linear": {
+            "comfort": {
+              "est": 0.00537563676475413,
+              "hi": 0.014007240545567103,
+              "lo": -0.003255967016058841,
+              "se": 0.004403960403812499
+            },
+            "feeling": {
+              "est": 0.2003186359916864,
+              "hi": 0.23376121984756792,
+              "lo": 0.16687605213580486,
+              "se": 0.01706285631760194
+            }
+          },
+          "n_shuffle": 0,
+          "names": [
+            "comfort",
+            "feeling"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "forward_minus_mirror": {
+          "linear": {
+            "est": -0.0003830076649871507,
+            "hi": 0.009722441629915979,
+            "lo": -0.010804542240089707
+          },
+          "ordered": {
+            "est": 0.00270683473801539,
+            "hi": 0.052110839179447775,
+            "lo": -0.041257952190202
+          }
+        },
+        "mirror": {
+          "coef": {
+            "comfort": {
+              "est": 0.03354984132563966,
+              "hi": 0.07188328715648154,
+              "lo": -0.004783604505202231,
+              "se": 0.019558239913187805
+            },
+            "feeling": {
+              "est": 0.3696531394547459,
+              "hi": 0.4292157358456772,
+              "lo": 0.31009054306381467,
+              "se": 0.03038963820802495
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 876,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 74013,
+            "q": 2,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 876
+          },
+          "deal": {},
+          "linear": {
+            "comfort": {
+              "est": 0.005758644429741281,
+              "hi": 0.015091103710250587,
+              "lo": -0.0035738148507680253,
+              "se": 0.004761546311117222
+            },
+            "feeling": {
+              "est": 0.21191054366241568,
+              "hi": 0.24658488960646532,
+              "lo": 0.17723619771836605,
+              "se": 0.017691317910714918
+            }
+          },
+          "n_shuffle": 0,
+          "names": [
+            "comfort",
+            "feeling"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "paired_draws": 200,
+        "people": 1678
+      },
+      "int_sad": {
+        "adjacent_pairs": 20905,
+        "draws_requested": 200,
+        "forward": {
+          "coef": {
+            "comfort": {
+              "est": 0.00040057405640664395,
+              "hi": 0.03600039030975704,
+              "lo": -0.03519924219694375,
+              "se": 0.01816350531650439
+            },
+            "feeling": {
+              "est": 0.3123884702432982,
+              "hi": 0.359068712207579,
+              "lo": 0.26570822827901736,
+              "se": 0.02381688762267503
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 919,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 83630,
+            "q": 2,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 919
+          },
+          "deal": {},
+          "linear": {
+            "comfort": {
+              "est": 0.0003523335521767315,
+              "hi": 0.011191207928503453,
+              "lo": -0.01048654082414999,
+              "se": 0.005530139564717709
+            },
+            "feeling": {
+              "est": 0.20215770107856637,
+              "hi": 0.23535921907704013,
+              "lo": 0.1689561830800926,
+              "se": 0.01693986127314741
+            }
+          },
+          "n_shuffle": 0,
+          "names": [
+            "comfort",
+            "feeling"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "forward_minus_mirror": {
+          "linear": {
+            "est": -0.018850279626249657,
+            "hi": -0.005847605646755203,
+            "lo": -0.031805018647565124
+          },
+          "ordered": {
+            "est": -0.053688282876541954,
+            "hi": -0.012077958111134317,
+            "lo": -0.09748027238705904
+          }
+        },
+        "mirror": {
+          "coef": {
+            "comfort": {
+              "est": 0.0540888569329486,
+              "hi": 0.0890055079116141,
+              "lo": 0.019172205954283095,
+              "se": 0.01781494520005653
+            },
+            "feeling": {
+              "est": 0.3254793229783375,
+              "hi": 0.3732849904476145,
+              "lo": 0.2776736555090605,
+              "se": 0.024391094860090303
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 949,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 85082,
+            "q": 2,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 949
+          },
+          "deal": {},
+          "linear": {
+            "comfort": {
+              "est": 0.01920261317842639,
+              "hi": 0.03045111029475399,
+              "lo": 0.007954116062098789,
+              "se": 0.0057391345989285065
+            },
+            "feeling": {
+              "est": 0.2102476040281007,
+              "hi": 0.24459521841308873,
+              "lo": 0.17589998964311265,
+              "se": 0.017524615072479714
+            }
+          },
+          "n_shuffle": 0,
+          "names": [
+            "comfort",
+            "feeling"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "paired_draws": 200,
+        "people": 1678
+      }
+    },
+    "decision": "descriptive",
+    "limit": "Earlier answers measure distress with error. Daily drift and the timing of comfort can produce a gap without repair. No simulated study calibrated these descriptions.",
+    "unit": "U28-mirror"
+  }
+}

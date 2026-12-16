@@ -3113,15 +3113,38 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U11-cal-E](../../docs/exchange/r48/W11-U11-cal-E.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious](../../docs/exchange/r48/W11-U11-cal-N-anxious.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious-0056](../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) | void |
+| [S15-W11-U11-table-int-angry](../../docs/exchange/r48/W11-U11-table-int-angry.md) | descriptive |
+| [S15-W11-U11-table-int-success](../../docs/exchange/r48/W11-U11-table-int-success.md) | descriptive |
 | [S15-W11-U12-build](../../docs/exchange/r48/W11-U12-build.md) | constructed check |
+| [S15-W11-U12-c](../../docs/exchange/r48/W11-U12-c.md) | descriptive |
+| [S15-W11-U12-cal](../../docs/exchange/r48/W11-U12-cal.md) | calibrated |
 | [S15-W11-U12-clock](../../docs/exchange/r48/W11-U12-clock.md) | source check |
+| [S15-W11-U13-0056](../../docs/exchange/r48/W11-U13-0056.md) | missed |
+| [S15-W11-U13-0057](../../docs/exchange/r48/W11-U13-0057.md) | missed |
 | [S15-W11-U13-build](../../docs/exchange/r48/W11-U13-build.md) | constructed check |
+| [S15-W11-U13-cal](../../docs/exchange/r48/W11-U13-cal.md) | calibration |
+| [S15-W11-U13-table](../../docs/exchange/r48/W11-U13-table.md) | descriptive |
 | [S15-W11-U14b-bind](../../docs/exchange/r48/W11-U14b-bind.md) | source check |
+| [S15-W11-U14b-cal](../../docs/exchange/r48/W11-U14b-cal.md) | calibrated |
+| [S15-W11-U21-0056-home](../../docs/exchange/r48/W11-U21-0056-home.md) | descriptive |
+| [S15-W11-U21-0056-work](../../docs/exchange/r48/W11-U21-0056-work.md) | descriptive |
 | [S15-W11-U21-bind](../../docs/exchange/r48/W11-U21-bind.md) | source check |
+| [S15-W11-U21-cal-home](../../docs/exchange/r48/W11-U21-cal-home.md) | calibrated |
 | [S15-W11-U21-cal-work](../../docs/exchange/r48/W11-U21-cal-work.md) | calibrated |
+| [S15-W11-U21-home](../../docs/exchange/r48/W11-U21-home.md) | missed |
+| [S15-W11-U21-rank-home](../../docs/exchange/r48/W11-U21-rank-home.md) | descriptive |
+| [S15-W11-U21-rank-work](../../docs/exchange/r48/W11-U21-rank-work.md) | descriptive |
+| [S15-W11-U21-table-home](../../docs/exchange/r48/W11-U21-table-home.md) | descriptive |
+| [S15-W11-U21-table-work](../../docs/exchange/r48/W11-U21-table-work.md) | descriptive |
 | [S15-W11-U21-work](../../docs/exchange/r48/W11-U21-work.md) | missed |
+| [S15-W11-U24c-0056](../../docs/exchange/r48/W11-U24c-0056.md) | descriptive |
+| [S15-W11-U24c-0057](../../docs/exchange/r48/W11-U24c-0057.md) | descriptive |
 | [S15-W11-U27-bind](../../docs/exchange/r48/W11-U27-bind.md) | source check |
 | [S15-W11-U27-build](../../docs/exchange/r48/W11-U27-build.md) | constructed check |
+| [S15-W11-U27-cal](../../docs/exchange/r48/W11-U27-cal.md) | calibrated |
+| [S15-W11-U28-after](../../docs/exchange/r48/W11-U28-after.md) | descriptive |
+| [S15-W11-U28-before](../../docs/exchange/r48/W11-U28-before.md) | descriptive |
+| [S15-W11-U28-mirror](../../docs/exchange/r48/W11-U28-mirror.md) | descriptive |
 | [S15-W11-U31-belonging](../../docs/exchange/r48/W11-U31-belonging.md) | met |
 | [S15-W11-U31-bind](../../docs/exchange/r48/W11-U31-bind.md) | source check |
 | [S15-W11-U31-body](../../docs/exchange/r48/W11-U31-body.md) | met |
@@ -3143,4 +3166,9 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-UNUL-SL-D11](../../docs/exchange/r48/W11-UNUL-SL-D11.md) | could not say |
 | [S15-W11-UNUL-SL-D12-accept](../../docs/exchange/r48/W11-UNUL-SL-D12-accept.md) | kept |
 | [S15-W11-UNUL-SL-D17](../../docs/exchange/r48/W11-UNUL-SL-D17.md) | kept |
+| [S15-W11-UNUL-SL-D33](../../docs/exchange/r48/W11-UNUL-SL-D33.md) | kept |
+| [S15-W11-UNUL-SL-D38](../../docs/exchange/r48/W11-UNUL-SL-D38.md) | could not say |
+| [S15-W11-UNUL-SL-EV1](../../docs/exchange/r48/W11-UNUL-SL-EV1.md) | kept |
+| [S15-W11-UNUL-SL-PMAP-rhythm](../../docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md) | kept |
+| [S15-W11-UNUL-SL-V2](../../docs/exchange/r48/W11-UNUL-SL-V2.md) | could not say |
 <!-- End Round 42 released units -->

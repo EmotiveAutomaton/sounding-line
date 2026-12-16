@@ -99,11 +99,19 @@ def release(u):
             method='Reproduced the slowest pause component intraclass correlation and reassigned session weights across writers while preserving session counts. Compared the interval with the 95th percentile of 200 absolute null values, seed zero.'
         if u=='UNUL-SL-D33':
             method='Reproduced the adjusted pause slope. Reassigned personal surprise within each writer on 200 copies, preserving the remaining word and session controls. Compared the original interval with the 95th percentile of the absolute refitted slopes, seed zero.'
+        if u=='UNUL-SL-D38':
+            method='Reproduced the adjusted later-minus-earlier gradient. Shuffled phase labels across whole sessions within each writer, preserving phase counts, original event weights and controls. Used the 95th percentile of 200 absolute refits, seed zero.'
+        if u=='UNUL-SL-EV1':
+            method='Reproduced the position-adjusted pause slope. Reassigned the centred departure column within each writing session, keeping every writer and session together. Used the 95th percentile of 200 absolute refits, seed zero.'
+        if u=='UNUL-SL-PMAP-rhythm':
+            method='Reproduced the difference in writer identification accuracy between rhythm and lean profiles. Each of 200 draws reassigned whole second halves across writers, with the same permutation for both profiles. The margin is the 95th percentile of absolute differences, seed zero.'
+        if u=='UNUL-SL-V2':
+            method='Reproduced the original gain in half-Brier loss across '+str(z['records'])+' decisions. Reassigned the observed action across records, keeping the two predictions for each record together. Used the 95th percentile of 200 absolute gains, seed zero.'
         rows=[r.field('Historical estimate',z['estimate'],z['people'],*z['interval']),r.field('Absolute chance margin',z['margin'],z['people'],obs=z['copies']),r.field('Signed null median',z['median'],z['people'],obs=z['copies'])]
         word=a['decision']
         basis='The original interval was compared with both signed boundaries.'
         limit=a['limit']
-    elif u.startswith(('U11-cal-','U31-cal-','U21-cal-')):
+    elif u.startswith(('U11-cal-','U31-cal-','U21-cal-','U14b-cal')):
         question='What steepening can '+u[8:]+' detect in a constructed diary?'
         method='Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.'
         word='void' if a['decision']=='void' else 'calibrated'
@@ -122,6 +130,18 @@ def release(u):
         if u.startswith('U21-'):
             question='What difference in reactions to criticism could the '+u[8:]+' comparison detect?'
             method='Used the observed interaction counts, role shares and unmoderated slopes in twenty constructed diaries per cell. Fit B supplies the margin and smallest difference recovered in at least sixteen diaries.\n\n'+method[method.index('<details>'):]
+        if u=='U14b-cal':
+            question='What steepening could a noisy interest proxy detect at the observed date counts?'
+            source='Constructed data at the shape of the Columbia Speed Dating sign-up roster.'
+            method='Simulated one noisy trait proxy at reliability 0.5 using the 551-rater date distribution and the open response shape.\n\n'+method[method.index('<details>'):]
+    elif u.startswith('U11-table-'):
+        question='Which interaction features have steeper slopes across trait scores?'
+        prediction='Descriptive table only.'
+        source='OpenESM Wave 1, diary '+('0056' if '-0056-' in u else '0057')+'.'
+        method='For '+u.split('table-')[1].removeprefix('0056-').replace('-','_')+', screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.'
+        word='descriptive'
+        basis='Contrasts require at least two eligible slopes. An omitted comparison has no estimate.'
+        limit=a['limit']
     elif u.startswith('U11-'):
         question='Is the target proportionally steeper in '+u[4:]+'?'
         prediction='The target steepens more than eligible comparisons after accounting for a common shift.'
@@ -168,6 +188,32 @@ def release(u):
                     basis='The interval is above zero, against the predicted direction.'
                 if word=='missed':
                     basis+=' The interval rules out a decrease of '+str(a['smallest'])+' in the difference of shares.'
+    elif u=='U12-c':
+        question='Which weighting rule forecasts the next pleasure rating most accurately?'
+        source='OpenESM Wave 1, diary 0057. Same-person interaction reports in answer order.'
+        prediction='Compare three forecast errors without a learning verdict.'
+        method='Required three complete reports per half. Estimated the scale and weights from the early half alone. Predicted each late rating using the preceding interaction before updating. Compared fixed personal weights, an error update and decay towards common weights. The latter two use a step of 0.05. Averaged absolute errors within person, then across people, with 2,000 whole-person resamples, seed zero.'
+        word='descriptive'
+        basis='Lower mean absolute error indicates more accurate forecasts under that rule.'
+        limit=a['limit']
+    elif u in ('U12-cal','U27-cal'):
+        source=('Constructed diaries matching OpenESM Wave 1, diary 0057.' if u=='U12-cal' else
+                'Constructed diaries matching OpenESM Wave 1, diaries 0056 and 0057.')
+        question='Can a constructed diary distinguish changing weights from a patch of harsher events?' if u=='U12-cal' else 'Can change in standing be distinguished from a noisy level?'
+        prediction='Recover the planted signal in at least sixteen of twenty diaries while passing fewer than two of each required negative control.'
+        word='calibrated'
+        if u=='U12-cal':
+            method='Simulated twenty diaries per condition. Checked fixed weights, stable traits, jumps and a bad patch, then tested increasing rates. Checked the exposure form before the form adjusting for the rise in exposure. The repair arm has its own control.'
+            basis='Selected form for part (a) is '+(a['selected'] or 'none')+'.'
+            for form in ('exposure','rise'):
+                failed=[k for k in ('fixed','trait','jump','patch') if a['cells'][k][form]['passes']>=2]
+                if a['cells']['fixed'][form]['median']>0:
+                    failed.append('positive fixed median')
+                basis+=' '+form.capitalize()+' failed controls include '+(', '.join(failed) if failed else 'none')+'.'
+        else:
+            method='For each feeling and diary, used twenty constructed diaries per setting, with two level-only noise conditions and three planted changes. Negative interval counts measure detection.'
+            basis='Only a feeling that clears both controls and recovers a planted size can proceed.'
+        limit=a['limit']
     elif u.startswith('U24c-'):
         question='When does each of five unpleasant feelings stand alone in diary '+u[-4:]+'?'
         prediction='Count isolated ratings and compare them with ratings accompanied by another raised feeling.'
@@ -177,6 +223,33 @@ def release(u):
         if a.get('unavailable'):
             basis+=' Unavailable features were '+', '.join(a['unavailable'])+'.'
         limit=a['limit']
+    elif u in ('U13-0057','U13-0056'):
+        k=u[-4:]
+        a1=a['cells'][k]
+        cal=read(r.RAW/'U13-cal/execute_SUMMARY.json')['cells'][k]
+        if not cal['eligible']:
+            raise ValueError('No calibrated grouping for '+k)
+        z=a1['grouping']
+        question='Do links within a need exceed links across needs in diary '+k+'?'
+        prediction='Within-need links are stronger than cross-need links.'
+        method='Compared cross-half links within and across feature groups on 2,000 whole-person draws. [Calibration and control table](W11-U13-cal.md).'
+        rows=[r.field('Within minus across',z['est'],a1['people'],z['lo'],z['hi']),
+              r.field('Null margin',cal['margin'],a1['people']),r.field('Smallest recovered grouping',cal['smallest'],a1['people'])]
+        meets=z['lo']>0 and z['est']>=cal['margin']
+        misses=z['hi']<cal['smallest']
+        word='could not say' if meets==misses else ('met' if meets else 'missed')
+        basis='The interval is compared with zero and the calibrated size. The estimate must also clear the margin.'
+        if meets and misses:
+            basis+=' The two rules overlap, so the more cautious reading is retained.'
+        if word=='missed':
+            basis+=' The interval rules out a grouping of '+str(cal['smallest'])+'.'
+            if all((r.RAW/('U13-'+key)/'COMPLETE.json').exists() for key in ('0056','0057')):
+                controls=read(r.RAW/'U13-cal/execute_SUMMARY.json')['cells']
+                if all(controls[key]['eligible'] and
+                       read(r.RAW/('U13-'+key)/'execute_SUMMARY.json')['cells'][key]['grouping']['hi'] < controls[key]['smallest']
+                       for key in ('0056','0057')):
+                    basis+=' Both diaries excluded their calibrated grouping sizes. The person model keeps one number until a richer source can test separate needs.'
+        limit=a['limit']
     elif u in ('U13-table','U13-cal'):
         question='Do features of the same need repeat together across halves?'
         prediction='Compare within-need links against cross-need links while preserving the two halves of each person.'
@@ -185,10 +258,14 @@ def release(u):
         word='calibration' if u=='U13-cal' else 'descriptive'
         basis='The table shows the complete cross-half matrix.'
         if u=='U13-cal':
+            source='Constructed fits using the repeatability of features in OpenESM Wave 1 diaries 0056 and 0057.'
             method+=' Twenty simulations per setting used whole-person draws. Cell labels give the common dial flag and the planted grouping size.'
             basis='Each diary must recover a planted size in sixteen of twenty simulations and pass fewer than two common-dial controls.'
         limit=a['limit']
     elif u.startswith('U28-'):
+        for row in rows:
+            if row['quantity']=='adjacent_pairs':
+                row.update(size=a['adjacent_pairs'],unit='adjacent pairs')
         source='OpenESM Wave 1, diary 0057. Adjacent same-day interaction reports ordered by answer time.'
         question={'U28-before':'Does reported distress precede comfort?',
                   'U28-after':'How does comfort relate to the next sadness and anxiety ratings?',

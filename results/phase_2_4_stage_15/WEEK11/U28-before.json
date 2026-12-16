@@ -1,0 +1,87 @@
+{
+  "unit": "U28-before",
+  "attempt": "U28-before",
+  "completed": "2026-12-16T02:27:36.005864+00:00",
+  "terminal_sha256": "bd3f4749ec3d44b1b1c6833499530093cd0687df69623e0f09db0cc833982aed",
+  "cost_cpu_seconds": 1.640625,
+  "review_sha256": "b625c3575d650d4a0e91e3d736dcc4efb40d2b326254e5ba7d16c53275f0cae3",
+  "started": "2026-12-16T02:27:32.278473+00:00",
+  "wall_minutes": 0.06212318333333333,
+  "aggregate": {
+    "adjacent_pairs": 20905,
+    "cells": {
+      "selection": {
+        "adjacent_pairs": 20905,
+        "fit": {
+          "coef": {
+            "comfort": {
+              "est": 0.15580729488155137,
+              "hi": 0.18063878429905209,
+              "lo": 0.13097580546405066,
+              "se": 0.012669360056291002
+            },
+            "int_anxious": {
+              "est": 0.006398119966213847,
+              "hi": 0.05210208105160868,
+              "lo": -0.039305841119180986,
+              "se": 0.023318775980529158
+            },
+            "int_sad": {
+              "est": 0.03498300339357335,
+              "hi": 0.07019537949339993,
+              "lo": -0.00022937270625323497,
+              "se": 0.017965828136423587
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 1341,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 193181,
+            "q": 3,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 1341
+          },
+          "deal": {},
+          "linear": {
+            "comfort": {
+              "est": 0.12253160401221466,
+              "hi": 0.14094971003673729,
+              "lo": 0.10411349798769204,
+              "se": 0.009397165544776485
+            },
+            "int_anxious": {
+              "est": 0.005107473119103536,
+              "hi": 0.036079915038774626,
+              "lo": -0.025864968800567552,
+              "se": 0.015802556661233452
+            },
+            "int_sad": {
+              "est": 0.025495138103336066,
+              "hi": 0.04960899324736195,
+              "lo": 0.0013812829593101844,
+              "se": 0.012303213392813794
+            }
+          },
+          "n_shuffle": 0,
+          "names": [
+            "int_sad",
+            "int_anxious",
+            "comfort"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "people": 1678
+      }
+    },
+    "decision": "descriptive",
+    "limit": "Earlier answers measure distress with error. Daily drift and the timing of comfort can produce a gap without repair. No simulated study calibrated these descriptions.",
+    "unit": "U28-before"
+  }
+}

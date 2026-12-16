@@ -21,6 +21,33 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u=='UNUL-SL-V2':
+        from . import week11_topup_audit_forecasts as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        # Confirm that the same label order is used for both frozen models.
+        truth=np.array([0,1,0,1])
+        personal=np.eye(2)[truth]
+        common=np.full_like(personal,.5)
+        assert np.isclose(forecast_gain(a.statistics,common,personal,truth),.25)
+        assert np.isclose(forecast_gain(a.statistics,common,personal,truth[::-1]),-.75)
+        return design_for(ref['source'],['TAUD-SL-V2','UNUL-SL-PMAP-rhythm'],pins,cap=480,peak=1.1)
+    if u=='UNUL-SL-PMAP-rhythm':
+        from . import week11_topup_audit_profiles as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        return design_for(ref['source'],['TAUD-SL-PMAP-rhythm','UNUL-SL-EV1'],pins,cap=480,peak=.6)
+    if u=='UNUL-SL-EV1':
+        from . import week11_topup_audit_departure as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        return design_for(ref['source'],['TAUD-SL-EV1','UNUL-SL-D38'],pins,cap=7200,peak=2.5)
+    if u=='UNUL-SL-D38':
+        from . import week11_r44_d38
+        return week11_r44_d38.design()
     if u=='UNUL-SL-D33':
         from . import week11_topup_audit_words as a
         ref=a.design()
@@ -123,6 +150,8 @@ def word_null(u,directory):
 
 
 def fixture():
+    from . import week11_r44_d38
+    assert week11_r44_d38.fixture()
     x=np.arange(120.).reshape(30,4)
     z=deal(x,np.random.default_rng(0))
     assert np.array_equal(z[:,[0,2,3]],x[:,[0,2,3]]) and not np.array_equal(x,z)
@@ -132,10 +161,85 @@ def fixture():
     z=within_writer(x,groups,np.random.default_rng(0))
     assert not np.array_equal(z,x) and np.array_equal(z[:,1:],x[:,1:])
     assert all(np.array_equal(np.sort(z[k,0]),np.sort(x[k,0])) for k in groups)
-    return dict(untouched_controls=3,permutation=True,bands=4,within_writer=True)
+    return dict(untouched_controls=3,permutation=True,bands=4,within_writer=True,whole_sessions=True)
+
+
+def forecast_gain(stats,common,personal,y):
+    return float(np.mean(stats.half_brier(common,y)-stats.half_brier(personal,y)))
 
 
 def run(u,directory,mode):
+    if u=='UNUL-SL-V2':
+        from . import week11_topup_audit_forecasts as a
+        records=read(a.v2.PHASE/'PREDICTIONS.json')
+        truth=np.asarray([a.v2.ACTIONS.index(row['truth']) for row in records])
+        common,personal=[np.asarray([row['probabilities'][k] for row in records]) for k in ('B-pop','B-writer')]
+        n=len({row['writer'] for row in records})
+        ref=result('TAUD-SL-V2')
+        base=ref['original']
+        if n!=ref['people'] or len(truth)!=ref['decisions'] or not np.isclose(
+                forecast_gain(a.statistics,common,personal,truth),base['effect'],rtol=0,atol=1e-12):
+            raise ValueError('Frozen forecast comparison did not reproduce')
+        rng=np.random.default_rng(0)
+        values=np.array([forecast_gain(a.statistics,common,personal,rng.permutation(truth)) for _ in range(200)])
+        if not np.isfinite(values).all():
+            raise ValueError('Nonfinite decision losses')
+        m=np.quantile(np.abs(values),.95)
+        summary(directory,u,decision=verdict(*base['ci95'],m),
+                cells=dict(people=n,records=len(truth),copies=200,estimate=base['effect'],interval=base['ci95'],
+                           margin=m,median=np.median(values)),
+                limit='Reassigning recorded actions also breaks session and position effects. This checks the original frozen forecasts only.')
+        return
+    if u=='UNUL-SL-PMAP-rhythm':
+        from . import week11_topup_audit_profiles as a
+        root=Path(read(a.BASE/'PLAN.json')['inputs']['pmap_completion']).parent
+        roster=read(a.BASE/'output/ROSTER.json')['writers']
+        profiles=a.timing_p6.gzread(root/'output/PROFILES.json.gz')['profiles']
+        panels=[[np.asarray([profiles[w][h][c] for w in roster],float) for h in (0,1)]
+                for c in ('rhythm','lean')]
+        def advantage(order):
+            first,second=[a.stats.identify(x,y[order])['accuracy'] for x,y in panels]
+            return first-second
+        n=len(roster)
+        ref=result('TAUD-SL-PMAP-rhythm')
+        base=ref['original']
+        if n!=ref['people'] or not np.isclose(advantage(np.arange(n)),base['effect'],atol=1e-12,rtol=0):
+            raise ValueError('Rhythm gallery did not reproduce')
+        rng=np.random.default_rng(0)
+        values=np.asarray([advantage(rng.permutation(n)) for _ in range(200)])
+        if not np.isfinite(values).all():
+            raise ValueError('Nonfinite identification rate')
+        m=np.quantile(np.abs(values),.95)
+        summary(directory,u,decision=verdict(*base['ci95'],m),
+                cells=dict(people=n,copies=200,estimate=base['effect'],interval=base['ci95'],
+                           margin=m,median=np.median(values)),
+                limit='Both profile channels can reflect equipment and setting. The gallery comes from one corpus.')
+        return
+    if u=='UNUL-SL-EV1':
+        from . import week11_topup_audit_departure as a
+        rows=a.original.gzread(a.BASE/'output/DETAIL.json.gz')['rows']
+        x,y,writers,cells=a.original.arrays(rows)
+        x=np.column_stack([x,a.centre_position([r['index'] for r in rows],cells)])
+        ref=result('TAUD-SL-EV1')
+        def fit(z):
+            return a.stats.fit(a.stats.sufficient(z,y,writers))[0]
+        if len(rows)!=ref['words'] or len(set(writers))!=ref['people'] or not np.isclose(
+                fit(x),ref['adjusted']['effect'],rtol=0,atol=1e-10):
+            raise ValueError('Position-adjusted historical fit did not reproduce')
+        rng=np.random.default_rng(0)
+        null=np.array([fit(within_writer(x,cells,rng)) for _ in range(200)])
+        if not np.isfinite(null).all():
+            raise ValueError('Nonfinite session shuffle')
+        base=ref['adjusted']
+        m=float(np.quantile(abs(null),.95))
+        summary(directory,u,decision=verdict(*base['ci95'],m),
+                cells=dict(people=ref['people'],words=len(rows),copies=len(null),
+                           estimate=base['effect'],interval=base['ci95'],margin=m,median=np.median(null)),
+                limit='The shuffle keeps words within the writer and session used to centre the original fit. Pauses may include more than one activity.')
+        return
+    if u=='UNUL-SL-D38':
+        from . import week11_r44_d38
+        return week11_r44_d38.run(u,directory,verdict)
     if u=='UNUL-SL-D33':
         return word_null(u,directory)
     if u=='UNUL-SL-D17':

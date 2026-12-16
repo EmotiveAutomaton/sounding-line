@@ -1,0 +1,33 @@
+{
+  "unit": "U13-0057",
+  "attempt": "U13-0057",
+  "completed": "2026-12-16T02:22:53.159386+00:00",
+  "terminal_sha256": "c72733debc0673b425d1579dd045ea6bee43f6e5c2903dea66954bd1ce8d2e0f",
+  "cost_cpu_seconds": 0.53125,
+  "review_sha256": "4b32d50984a7791d6a11334e133c3202c31395d64b69e7a8aa2d19d7a76bdc27",
+  "started": "2026-12-16T02:22:50.655748+00:00",
+  "wall_minutes": 0.0417273,
+  "aggregate": {
+    "cells": {
+      "0057": {
+        "features": [
+          "status_respected",
+          "comfort",
+          "status_criticised",
+          "status_sidelined",
+          "status_ignored",
+          "status_upstaged"
+        ],
+        "grouping": {
+          "est": -0.011980694750232175,
+          "hi": 0.011289006376465002,
+          "lo": -0.03437036086691212
+        },
+        "people": 1252
+      }
+    },
+    "decision": "cross-half operator",
+    "limit": "Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.",
+    "unit": "U13-0057"
+  }
+}

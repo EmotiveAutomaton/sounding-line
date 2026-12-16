@@ -2398,6 +2398,22 @@ Used measured report counts, rating shares, coverage and the two eligible compar
 
 [Report and table](../../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) · [Dated return](U11-cal-N-anxious-0056.json)
 
+### S15-W11-U11-table-int-angry
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_angry, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-angry.md) · [Dated return](U11-table-int-angry.json)
+
+### S15-W11-U11-table-int-success
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_success, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-success.md) · [Dated return](U11-table-int-success.json)
+
 ### S15-W11-U12-build
 
 Does the exposure and repair operator run in all five worlds? constructed pilot.
@@ -2405,6 +2421,22 @@ Does the exposure and repair operator run in all five worlds? constructed pilot.
 One pilot per world and rate, with distinct-day halves and people resampled intact. In the patch, half the roster faces twice the criticism frequency and 1.5 times the severity from a random day. Pilot counts cannot open either arm. Whole people are resampled. Exposure uses log of one plus count. Stable traits, jumps and an unobserved severity shift compete with learning. Same kind does not establish the same partner.
 
 [Report and table](../../../docs/exchange/r48/W11-U12-build.md) · [Dated return](U12-build.json)
+
+### S15-W11-U12-c
+
+Which weighting rule forecasts the next pleasure rating most accurately? Lower mean absolute error indicates more accurate forecasts under that rule.
+
+Required three complete reports per half. Estimated the scale and weights from the early half alone. Predicted each late rating using the preceding interaction before updating. Compared fixed personal weights, an error update and decay towards common weights. The latter two use a step of 0.05. Averaged absolute errors within person, then across people, with 2,000 whole-person resamples, seed zero. The forecast uses the prior interaction. The fixed 0.05 update and decay rates are descriptive choices. Accuracy does not identify learning.
+
+[Report and table](../../../docs/exchange/r48/W11-U12-c.md) · [Dated return](U12-c.json)
+
+### S15-W11-U12-cal
+
+Can a constructed diary distinguish changing weights from a patch of harsher events? Selected form for part (a) is none. Exposure failed controls include fixed, trait, jump, patch, positive fixed median. Rise failed controls include fixed, trait, jump, patch, positive fixed median.
+
+Simulated twenty diaries per condition. Checked fixed weights, stable traits, jumps and a bad patch, then tested increasing rates. Checked the exposure form before the form adjusting for the rise in exposure. The repair arm has its own control. Whole people are resampled. Exposure uses log of one plus count. Stable traits, jumps and an unobserved severity shift compete with learning. Same kind does not establish the same partner.
+
+[Report and table](../../../docs/exchange/r48/W11-U12-cal.md) · [Dated return](U12-cal.json)
 
 ### S15-W11-U12-clock
 
@@ -2414,6 +2446,22 @@ Found the next same-kind interaction after criticism above one. The three gap qu
 
 [Report and table](../../../docs/exchange/r48/W11-U12-clock.md) · [Dated return](U12-clock.json)
 
+### S15-W11-U13-0056
+
+Do links within a need exceed links across needs in diary 0056? The interval is compared with zero and the calibrated size. The estimate must also clear the margin. The interval rules out a grouping of 0.1. Both diaries excluded their calibrated grouping sizes. The person model keeps one number until a richer source can test separate needs.
+
+Compared cross-half links within and across feature groups on 2,000 whole-person draws. [Calibration and control table](W11-U13-cal.md). Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.
+
+[Report and table](../../../docs/exchange/r48/W11-U13-0056.md) · [Dated return](U13-0056.json)
+
+### S15-W11-U13-0057
+
+Do links within a need exceed links across needs in diary 0057? The interval is compared with zero and the calibrated size. The estimate must also clear the margin. The interval rules out a grouping of 0.05. Both diaries excluded their calibrated grouping sizes. The person model keeps one number until a richer source can test separate needs.
+
+Compared cross-half links within and across feature groups on 2,000 whole-person draws. [Calibration and control table](W11-U13-cal.md). Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.
+
+[Report and table](../../../docs/exchange/r48/W11-U13-0057.md) · [Dated return](U13-0057.json)
+
 ### S15-W11-U13-build
 
 Can we compare cross-half feature links? cross-half operator.
@@ -2421,6 +2469,22 @@ Can we compare cross-half feature links? cross-half operator.
 Oriented departures by the common sign. Crossed odd and even halves both ways and counted within-need and across-need pairs. 0056 repeat order is status_respected, status_criticised, status_sidelined, status_ignored, status_upstaged. 0057 repeat order is status_respected, comfort, status_criticised, status_sidelined, status_ignored, status_upstaged. Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.
 
 [Report and table](../../../docs/exchange/r48/W11-U13-build.md) · [Dated return](U13-build.json)
+
+### S15-W11-U13-cal
+
+Do features of the same need repeat together across halves? Each diary must recover a planted size in sixteen of twenty simulations and pass fewer than two common-dial controls.
+
+Average each cross-half correlation with its transpose. Compare pairs inside and across the standing and closeness groups.  Feature order by diary is 0056 = status_respected, status_criticised, status_sidelined, status_ignored, status_upstaged. 0057 = status_respected, comfort, status_criticised, status_sidelined, status_ignored, status_upstaged. Twenty simulations per setting used whole-person draws. Cell labels give the common dial flag and the planted grouping size. Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.
+
+[Report and table](../../../docs/exchange/r48/W11-U13-cal.md) · [Dated return](U13-cal.json)
+
+### S15-W11-U13-table
+
+Do features of the same need repeat together across halves? The table shows the complete cross-half matrix.
+
+Average each cross-half correlation with its transpose. Compare pairs inside and across the standing and closeness groups.  Feature order by diary is 0056 = status_respected, status_criticised, status_sidelined, status_ignored, status_upstaged. 0057 = status_respected, comfort, status_criticised, status_sidelined, status_ignored, status_upstaged. Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.
+
+[Report and table](../../../docs/exchange/r48/W11-U13-table.md) · [Dated return](U13-table.json)
 
 ### S15-W11-U14b-bind
 
@@ -2430,6 +2494,61 @@ Counted raters with each interest, changes across dates and distinct keyed dates
 
 [Report and table](../../../docs/exchange/r48/W11-U14b-bind.md) · [Dated return](U14b-bind.json)
 
+### S15-W11-U14b-cal
+
+What steepening could a noisy interest proxy detect at the observed date counts? The source-shaped table provides a recoverable size and margin.
+
+Simulated one noisy trait proxy at reliability 0.5 using the 551-rater date distribution and the open response shape.
+
+<details><summary>Worlds and measured margin</summary>
+
+~~~text
+# pf_arrow.py (round 44): P=551 NMAX=22 TRAIT=1 REP=20 SHAPES=open BETAS=0.5,-0.3,0.3; seeds default_rng([44,6,2,shape,cell,rep]); ratio contrast own = a:mod/a minus mean of b:mod/b and c:mod/c
+shape	cell	c	gen	own	xlev	spread	law	N_REP	people_med	pairs_med	a_med	b_med	c_med	gmod_med	gmod_above	gmod_below	own_true	own_med	own_p05	own_p95	own_above	own_below	weak
+open	NOTHING	0.0	0.0	0.0	0.0	0.0	logistic	20	546.0	46961.0	0.499594	-0.306168	0.288598	0.006227	0.0000	0.0000	0.000000	0.021640	-0.038563	0.129494	0.0000	0.0000	0.0000
+open	LEVEL_1	1.0	0.0	0.0	0.0	0.0	logistic	20	540.5	44169.0	0.485500	-0.286058	0.295159	0.006728	0.0500	0.1000	0.000000	-0.006278	-0.088791	0.123960	0.0000	0.0000	0.0000
+open	LEVEL_1_NORMAL	1.0	0.0	0.0	0.0	0.0	normal	20	542.0	45179.5	0.472604	-0.275945	0.279352	0.013848	0.1000	0.0000	0.000000	0.049893	-0.136695	0.103218	0.0000	0.0000	0.0000
+open	LEVEL_1_SKEW	1.0	0.0	0.0	0.0	0.0	skew	20	543.0	43956.5	0.493955	-0.290893	0.291003	0.033862	0.2000	0.0000	0.000000	-0.009933	-0.100390	0.084767	0.0500	0.0000	0.0000
+open	XLEVEL_0.3	0.5	0.0	0.0	0.3	0.0	logistic	20	546.0	45033.5	0.489941	-0.299076	0.292386	-0.001574	0.0000	0.0500	0.000000	-0.008081	-0.128005	0.061359	0.0000	0.0500	0.0000
+open	SPREAD_0.3	0.5	0.0	0.0	0.0	0.3	logistic	20	543.0	46002.0	0.490898	-0.290965	0.295151	-0.099590	0.0000	0.9500	0.000000	-0.015169	-0.178524	0.154184	0.0000	0.1000	0.0000
+open	SPREAD_M0.3	0.5	0.0	0.0	0.0	-0.3	logistic	20	546.0	45368.5	0.487653	-0.298093	0.304887	0.099021	0.9000	0.0000	0.000000	0.023206	-0.122138	0.122830	0.0000	0.0000	0.0000
+open	GENERAL_0.3	0.5	0.3	0.0	0.0	0.0	logistic	20	546.0	46914.0	0.478572	-0.297183	0.277632	0.107829	0.9500	0.0000	0.000000	0.013551	-0.102503	0.094611	0.0500	0.0500	0.0000
+open	OWN_0.1	0.5	0.0	0.1	0.0	0.0	logistic	20	545.5	46235.0	0.509354	-0.303830	0.302509	0.033163	0.2000	0.0000	0.100000	0.081248	-0.035812	0.202872	0.1000	0.0000	0.0000
+open	OWN_0.2	0.5	0.0	0.2	0.0	0.0	logistic	20	546.0	45746.5	0.489591	-0.300397	0.298337	0.082454	0.7000	0.0000	0.200000	0.173927	0.064628	0.284326	0.4500	0.0000	0.0000
+open	OWN_0.3	0.5	0.0	0.3	0.0	0.0	logistic	20	545.0	45826.0	0.475391	-0.294719	0.297028	0.087149	0.9500	0.0000	0.300000	0.205685	0.062716	0.342471	0.6500	0.0000	0.0000
+open	OWN_0.5	0.5	0.0	0.5	0.0	0.0	logistic	20	545.5	45428.0	0.480847	-0.297207	0.310593	0.174121	1.0000	0.0000	0.500000	0.358026	0.179442	0.500739	0.9500	0.0000	0.0000
+open	OWN_0.3_SPREAD	0.5	0.0	0.3	0.0	0.3	logistic	20	541.5	45093.5	0.457625	-0.298111	0.292543	0.019830	0.0000	0.0000	0.300000	0.193993	0.141007	0.315355	0.6000	0.0000	0.0000
+open	OWN_0.3_GENERAL	0.5	0.3	0.3	0.0	0.0	logistic	20	547.0	46236.5	0.479582	-0.291881	0.291826	0.198535	1.0000	0.0000	0.300000	0.226604	0.072579	0.374830	0.7000	0.0000	0.0000
+open	OWN_0.3_SKEW	1.0	0.0	0.3	0.0	0.0	skew	20	542.0	43753.0	0.505117	-0.305184	0.319267	0.116108	0.9500	0.0000	0.300000	0.205284	0.106124	0.277291	0.7000	0.0000	0.0000
+# open	m_own	0.154184	set by cell	SPREAD_0.3
+# open	largest share above where the arrow has no steepening of its own, ratio contrast	0.0500	in cell	LEVEL_1_SKEW
+# open	largest share above or below where the arrow has no steepening of its own, single moderation	0.9500	in cell	SPREAD_0.3
+# open	smallest own steepening met at the margin in at least four worlds of five	OWN_0.5	as a share of the slope for one SD of the trait	0.5
+# open	share met at the margin with a spread change beside it	0.6000
+# open	share met at the margin with a general steepening beside it	0.7000
+# open	share met at the margin with a skewed spread and a level shift beside it	0.7000
+~~~
+
+</details> Proxy reliability of one half is assumed. No measured preference or choice contrast enters the simulation.
+
+[Report and table](../../../docs/exchange/r48/W11-U14b-cal.md) · [Dated return](U14b-cal.json)
+
+### S15-W11-U21-0056-home
+
+Does the role of the other person change the reaction to criticism at home? This description carries no calibrated decision.
+
+Compared roles with a peer in the same setting. Each person and feeling has a separate baseline. Anger has its own slopes. Sadness and shame share theirs. The table also gives the unpooled fit. Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-0056-home.md) · [Dated return](U21-0056-home.json)
+
+### S15-W11-U21-0056-work
+
+Does the role of the other person change the reaction to criticism at work? This description carries no calibrated decision.
+
+Compared roles with a peer in the same setting. Each person and feeling has a separate baseline. Anger has its own slopes. Sadness and shame share theirs. The table also gives the unpooled fit. Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-0056-work.md) · [Dated return](U21-0056-work.json)
+
 ### S15-W11-U21-bind
 
 Which partner roles support within-person comparisons? First listed partner, separate work and home ranks.
@@ -2437,6 +2556,44 @@ Which partner roles support within-person comparisons? First listed partner, sep
 Counted first-listed rank groups by setting, people in both groups and minimum answer shares. Partner role is a proxy for rank.
 
 [Report and table](../../../docs/exchange/r48/W11-U21-bind.md) · [Dated return](U21-bind.json)
+
+### S15-W11-U21-cal-home
+
+What difference in reactions to criticism could the home comparison detect? The source-shaped table provides a recoverable size and margin.
+
+Used the observed interaction counts, role shares and unmoderated slopes in twenty constructed diaries per cell. Fit B supplies the margin and smallest difference recovered in at least sixteen diaries.
+
+<details><summary>Worlds and measured margin</summary>
+
+~~~text
+# pf_items.py (round 44): PF_P=1453 PF_NMAX=139.0 PF_KAPPA_ANGRY=0.9265985595244349 PF_KAPPA_ASHAMED=0.49755249268972107 PF_KAPPA_SAD=0.4829960874677216 PF_REP=20
+cell	theta	phi_angry	phi_soft	clev	spread_role	law	N_REP	people_med	pairs_med	share_med	share_below	share_above	ratioA_true	ratioA_med	ratioA_p05	ratioA_p95	ratioA_below	ratioA_above	ratioA_weak	ratioB_med	ratioB_p05	ratioB_p95	ratioB_below	ratioB_above	ratioB_weak
+NOTHING	0.000000	0.000000	0.000000	0.000000	0.000000	logistic	20	820.500000	583869.500000	-0.028527	0.0000	0.0000	0.000000	-0.025807	-0.247229	0.112093	0.0000	0.0000	0.0000	-0.001512	-0.238925	0.125760	0.0000	0.0000	0.0000
+LEVEL_ROLE	-0.500000	0.000000	0.000000	0.000000	0.000000	logistic	20	785.000000	518088.500000	0.007089	0.0000	0.0500	0.000000	-0.005399	-0.173683	0.140238	0.0000	0.0000	0.0000	0.002508	-0.166574	0.153541	0.0000	0.0000	0.0000
+LEVEL_ROLE_NORMAL	-0.500000	0.000000	0.000000	0.000000	0.000000	normal	20	782.500000	517808.000000	0.001019	0.0000	0.0500	0.000000	0.012195	-0.198393	0.222423	0.0500	0.0000	0.0000	0.035048	-0.215347	0.223170	0.0500	0.0500	0.0000
+CRIT_ROLE	0.000000	0.000000	0.000000	0.500000	0.000000	logistic	20	826.500000	632922.500000	0.025430	0.0000	0.0500	0.000000	0.020223	-0.199554	0.159000	0.0000	0.0000	0.0000	0.055241	-0.111086	0.148840	0.0000	0.0000	0.0000
+UNIFORM_0.4	0.000000	-0.400000	-0.400000	0.000000	0.000000	logistic	20	812.000000	531246.000000	-0.143873	0.5000	0.0000	0.000000	0.028400	-0.065847	0.135998	0.0000	0.1000	0.0000	0.039274	-0.046060	0.126776	0.0000	0.0500	0.0000
+SPREAD_ROLE_0.3	0.000000	0.000000	0.000000	0.000000	0.300000	logistic	20	849.500000	650349.500000	-0.101645	0.2500	0.0000	0.000000	-0.006059	-0.093710	0.107689	0.0000	0.0000	0.0000	-0.001119	-0.054908	0.091236	0.0000	0.0000	0.0000
+SPREAD_ROLE_M0.3	0.000000	0.000000	0.000000	0.000000	-0.300000	logistic	20	780.500000	503865.500000	0.075130	0.0000	0.1000	0.000000	-0.079727	-0.443117	0.113542	0.0000	0.0000	0.0000	-0.037263	-0.394138	0.142444	0.0000	0.0000	0.0000
+HIS_0.2	0.000000	-0.200000	0.200000	0.000000	0.000000	logistic	20	817.000000	575914.500000	-0.270335	1.0000	0.0000	-0.400000	-0.355932	-0.610899	-0.225066	0.8500	0.0000	0.0000	-0.363613	-0.539758	-0.239899	0.9500	0.0000	0.0000
+HIS_0.4	0.000000	-0.400000	0.400000	0.000000	0.000000	logistic	20	813.000000	583857.000000	-0.589423	1.0000	0.0000	-0.800000	-0.813889	-1.115782	-0.600364	1.0000	0.0000	0.0000	-0.839154	-1.080115	-0.596104	1.0000	0.0000	0.0000
+HIS_0.6	0.000000	-0.600000	0.600000	0.000000	0.000000	logistic	20	818.500000	586048.500000	-0.849422	1.0000	0.0000	-1.200000	-1.190578	-1.429609	-1.039754	1.0000	0.0000	0.0000	-1.197259	-1.386294	-1.044801	1.0000	0.0000	0.0000
+ANGER_ONLY_0.4	0.000000	-0.400000	0.000000	0.000000	0.000000	logistic	20	809.500000	551390.000000	-0.386950	1.0000	0.0000	-0.400000	-0.427430	-0.547074	-0.267231	1.0000	0.0000	0.0000	-0.395473	-0.573085	-0.257613	1.0000	0.0000	0.0000
+HIS_0.4_LEVEL	-0.500000	-0.400000	0.400000	0.500000	0.000000	logistic	20	803.500000	542889.000000	-0.600129	1.0000	0.0000	-0.800000	-0.861062	-1.092588	-0.592720	1.0000	0.0000	0.0000	-0.855119	-0.987109	-0.606352	1.0000	0.0000	0.0000
+# A	m_ratio	0.443117	set by cell	SPREAD_ROLE_M0.3
+# A	largest share read below where the claim is absent, ratio contrast	0.0500	in cell	LEVEL_ROLE_NORMAL
+# A	smallest planted size met at the margin in at least four worlds of five	HIS_0.4	as a difference of shares	0.800000
+# A	largest share weak	0.0000	in cell	NOTHING
+# B	m_ratio	0.394138	set by cell	SPREAD_ROLE_M0.3
+# B	largest share read below where the claim is absent, ratio contrast	0.0500	in cell	LEVEL_ROLE_NORMAL
+# B	smallest planted size met at the margin in at least four worlds of five	HIS_0.4	as a difference of shares	0.800000
+# B	largest share weak	0.0000	in cell	NOTHING
+# plain	largest share read below where the claim is absent, plain contrast	0.5000	in cell	UNIFORM_0.4
+~~~
+
+</details> Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-cal-home.md) · [Dated return](U21-cal-home.json)
 
 ### S15-W11-U21-cal-work
 
@@ -2476,6 +2633,46 @@ HIS_0.4_LEVEL	-0.500000	-0.400000	0.400000	0.500000	0.000000	logistic	20	695.000
 
 [Report and table](../../../docs/exchange/r48/W11-U21-cal-work.md) · [Dated return](U21-cal-work.json)
 
+### S15-W11-U21-home
+
+Does the role of the other person change the reaction to criticism at home? The rule compares the difference of shares with zero and the margin from fit B. The interval rules out a decrease of 0.8 in the difference of shares.
+
+Compared roles with a peer in the same setting. Each person and feeling has a separate baseline. Anger has its own slopes. Sadness and shame share theirs. The table also gives the unpooled fit. [Setting-specific simulation](W11-U21-cal-home.md). Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-home.md) · [Dated return](U21-home.json)
+
+### S15-W11-U21-rank-home
+
+Do respect and comfort predict pride and success differently by role at home? This description carries no calibrated decision.
+
+Stacked pride and success with shared slopes. Compared the proportional changes in the two slopes for a higher-ranked partner against a peer. No simulated world calibrated this comparison. Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-rank-home.md) · [Dated return](U21-rank-home.json)
+
+### S15-W11-U21-rank-work
+
+Do respect and comfort predict pride and success differently by role at work? This description carries no calibrated decision.
+
+Stacked pride and success with shared slopes. Compared the proportional changes in the two slopes for a higher-ranked partner against a peer. No simulated world calibrated this comparison. Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-rank-work.md) · [Dated return](U21-rank-work.json)
+
+### S15-W11-U21-table-home
+
+How do the six feature slopes vary with partner role at home? This description carries no calibrated decision.
+
+For each feature and rating, fit the peer slope and the proportional changes above and below it. A weak denominator makes a ratio unreliable. Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-table-home.md) · [Dated return](U21-table-home.json)
+
+### S15-W11-U21-table-work
+
+How do the six feature slopes vary with partner role at work? This description carries no calibrated decision.
+
+For each feature and rating, fit the peer slope and the proportional changes above and below it. A weak denominator makes a ratio unreliable. Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-table-work.md) · [Dated return](U21-table-work.json)
+
 ### S15-W11-U21-work
 
 Does the role of the other person change the reaction to criticism at work? The rule compares the difference of shares with zero and the margin from fit B. The interval rules out a decrease of 0.4 in the difference of shares.
@@ -2483,6 +2680,22 @@ Does the role of the other person change the reaction to criticism at work? The 
 Compared roles with a peer in the same setting. Each person and feeling has a separate baseline. Anger has its own slopes. Sadness and shame share theirs. The table also gives the unpooled fit. [Setting-specific simulation](W11-U21-cal-work.md). Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
 
 [Report and table](../../../docs/exchange/r48/W11-U21-work.md) · [Dated return](U21-work.json)
+
+### S15-W11-U24c-0056
+
+When does each of five unpleasant feelings stand alone in diary 0056? The same report may occur in the accompanied group of several feelings. Unavailable features were comfort.
+
+Used interaction reports with five valid answers. Exactly one response above the floor marks isolation. For each raised feeling, report the feature means and the share naming each partner kind at least once among reports naming any partner. The ratings share a reporting occasion. Multiple partner kinds may occur in one report. Feature means use available answers. No causal reading is assigned.
+
+[Report and table](../../../docs/exchange/r48/W11-U24c-0056.md) · [Dated return](U24c-0056.json)
+
+### S15-W11-U24c-0057
+
+When does each of five unpleasant feelings stand alone in diary 0057? The same report may occur in the accompanied group of several feelings.
+
+Used interaction reports with five valid answers. Exactly one response above the floor marks isolation. For each raised feeling, report the feature means and the share naming each partner kind at least once among reports naming any partner. The ratings share a reporting occasion. Multiple partner kinds may occur in one report. Feature means use available answers. No causal reading is assigned.
+
+[Report and table](../../../docs/exchange/r48/W11-U24c-0057.md) · [Dated return](U24c-0057.json)
 
 ### S15-W11-U27-bind
 
@@ -2499,6 +2712,38 @@ Can the change operator match diary support? standing level and change.
 Constructed pairs at each observed repeat and floor. One level-only pilot checks the interface before the full calibration. Pairs use two reports on one day. The simulation matches support, repeat and floors in expectation. Pairs are simulated separately, with adjacent latent correlation 0.8 and a level slope of minus 0.5.
 
 [Report and table](../../../docs/exchange/r48/W11-U27-build.md) · [Dated return](U27-build.json)
+
+### S15-W11-U27-cal
+
+Can change in standing be distinguished from a noisy level? Only a feeling that clears both controls and recovers a planted size can proceed.
+
+For each feeling and diary, used twenty constructed diaries per setting, with two level-only noise conditions and three planted changes. Negative interval counts measure detection. Pairs use two reports on one day. The simulation matches support, repeat and floors in expectation. Pairs are simulated separately, with adjacent latent correlation 0.8 and a level slope of minus 0.5.
+
+[Report and table](../../../docs/exchange/r48/W11-U27-cal.md) · [Dated return](U27-cal.json)
+
+### S15-W11-U28-after
+
+How does comfort relate to the next sadness and anxiety ratings? Selection, daily drift and late comfort can also produce the observed pattern. No test of repair is registered.
+
+Fit ordered and linear within-person slopes on consecutive interaction reports from the same day, without bridging missing answers. Model each feeling from comfort and that feeling at the other report. Earlier answers measure distress with error. Daily drift and the timing of comfort can produce a gap without repair. No simulated study calibrated these descriptions.
+
+[Report and table](../../../docs/exchange/r48/W11-U28-after.md) · [Dated return](U28-after.json)
+
+### S15-W11-U28-before
+
+Does reported distress precede comfort? Selection, daily drift and late comfort can also produce the observed pattern. No test of repair is registered.
+
+Fit ordered and linear within-person slopes on consecutive interaction reports from the same day, without bridging missing answers. Model later comfort from earlier sadness, anxiety and comfort. Earlier answers measure distress with error. Daily drift and the timing of comfort can produce a gap without repair. No simulated study calibrated these descriptions.
+
+[Report and table](../../../docs/exchange/r48/W11-U28-before.md) · [Dated return](U28-before.json)
+
+### S15-W11-U28-mirror
+
+How much does the comfort slope change when the two reports trade places? Selection, daily drift and late comfort can also produce the observed pattern. No test of repair is registered.
+
+Fit ordered and linear within-person slopes on consecutive interaction reports from the same day, without bridging missing answers. Model each feeling from comfort and that feeling at the other report. Reproduce [the forward fit](W11-U28-after.md), reverse time and subtract the reverse slope from the forward slope. Both calls use the same 200 draws of whole people, with separate strata for repeated copies. Earlier answers measure distress with error. Daily drift and the timing of comfort can produce a gap without repair. No simulated study calibrated these descriptions.
+
+[Report and table](../../../docs/exchange/r48/W11-U28-mirror.md) · [Dated return](U28-mirror.json)
 
 ### S15-W11-U31-belonging
 
@@ -2784,4 +3029,44 @@ Does the original interval clear the chance margin? The original interval was co
 Reproduced the slowest pause component intraclass correlation and reassigned session weights across writers while preserving session counts. Compared the interval with the 95th percentile of 200 absolute null values, seed zero. The slowest fitted pause component can reflect several writing activities.
 
 [Report and table](../../../docs/exchange/r48/W11-UNUL-SL-D17.md) · [Dated return](UNUL-SL-D17.json)
+
+### S15-W11-UNUL-SL-D33
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the adjusted pause slope. Reassigned personal surprise within each writer on 200 copies, preserving the remaining word and session controls. Compared the original interval with the 95th percentile of the absolute refitted slopes, seed zero. Reassigning personal surprise within writers checks chance with observed session controls. It cannot identify the activity during a pause.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-D33.md) · [Dated return](UNUL-SL-D33.json)
+
+### S15-W11-UNUL-SL-D38
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the adjusted later-minus-earlier gradient. Shuffled phase labels across whole sessions within each writer, preserving phase counts, original event weights and controls. Used the 95th percentile of 200 absolute refits, seed zero. Reassigning phase inside writers keeps each session intact. Session length and count remain end-of-session controls.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-D38.md) · [Dated return](UNUL-SL-D38.json)
+
+### S15-W11-UNUL-SL-EV1
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the position-adjusted pause slope. Reassigned the centred departure column within each writing session, keeping every writer and session together. Used the 95th percentile of 200 absolute refits, seed zero. The shuffle keeps words within the writer and session used to centre the original fit. Pauses may include more than one activity.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-EV1.md) · [Dated return](UNUL-SL-EV1.json)
+
+### S15-W11-UNUL-SL-PMAP-rhythm
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the difference in writer identification accuracy between rhythm and lean profiles. Each of 200 draws reassigned whole second halves across writers, with the same permutation for both profiles. The margin is the 95th percentile of absolute differences, seed zero. Both profile channels can reflect equipment and setting. The gallery comes from one corpus.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md) · [Dated return](UNUL-SL-PMAP-rhythm.json)
+
+### S15-W11-UNUL-SL-V2
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the original gain in half-Brier loss across 16855 decisions. Reassigned the observed action across records, keeping the two predictions for each record together. Used the 95th percentile of 200 absolute gains, seed zero. Reassigning recorded actions also breaks session and position effects. This checks the original frozen forecasts only.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-V2.md) · [Dated return](UNUL-SL-V2.json)
 

@@ -1,0 +1,106 @@
+{
+  "unit": "U21-rank-home",
+  "attempt": "U21-rank-home",
+  "completed": "2026-12-16T02:15:28.360525+00:00",
+  "terminal_sha256": "4143d2abc0b1d248cf51f5a4ba881881a61a869a3831eb83c6c429a067f3c69b",
+  "cost_cpu_seconds": 1.203125,
+  "review_sha256": "3dd6c7112b822221dc0cf52a85fd1880b24ca54ac7db002d0465ab689b228aae",
+  "started": "2026-12-16T02:15:24.354604+00:00",
+  "wall_minutes": 0.06676535,
+  "aggregate": {
+    "decision": "descriptive",
+    "fit": {
+      "coef": {
+        "above": {
+          "est": -0.5071174249468965,
+          "hi": -0.0011513968619947246,
+          "lo": -1.0130834530317983,
+          "se": 0.25815067627563426
+        },
+        "below": {
+          "est": 0.3765431611384495,
+          "hi": 1.0187953625542636,
+          "lo": -0.2657090402773647,
+          "se": 0.3276857159018317
+        },
+        "comf": {
+          "est": 0.12722985615518234,
+          "hi": 0.2325303372124063,
+          "lo": 0.021929375097958406,
+          "se": 0.05372572245603526
+        },
+        "comfabove": {
+          "est": 0.11045795726890388,
+          "hi": 0.22693204071980017,
+          "lo": -0.006016126181992404,
+          "se": 0.05942664475961242
+        },
+        "comfbelow": {
+          "est": 0.1073906490176818,
+          "hi": 0.23168151637370576,
+          "lo": -0.01690021833834217,
+          "se": 0.06341487309788062
+        },
+        "resp": {
+          "est": 0.5698628422228234,
+          "hi": 0.7215527019506718,
+          "lo": 0.4181729824949749,
+          "se": 0.07739420771216138
+        },
+        "respabove": {
+          "est": -0.06400580692271521,
+          "hi": 0.09331231457659417,
+          "lo": -0.22132392842202459,
+          "se": 0.08026582260705536
+        },
+        "respbelow": {
+          "est": -0.1226058085838842,
+          "hi": 0.05345713336601629,
+          "lo": -0.2986687505337847,
+          "se": 0.08982968224858341
+        }
+      },
+      "contrast": {},
+      "counts": {
+        "clusters_in_pairs": 969,
+        "converged": true,
+        "moderated": 0,
+        "pairs": 130111,
+        "q": 8,
+        "rows": 21264,
+        "strata": 2906,
+        "strata_in_pairs": 1792
+      },
+      "deal": {},
+      "linear": null,
+      "n_shuffle": 0,
+      "names": [
+        "resp",
+        "comf",
+        "above",
+        "below",
+        "respabove",
+        "respbelow",
+        "comfabove",
+        "comfbelow"
+      ],
+      "ratio": {},
+      "ratio_contrast": {
+        "rank": {
+          "est": -0.9804943065453493,
+          "hi": 0.711356365255104,
+          "lo": -2.6723449783458024,
+          "se": 0.8632049798596074,
+          "weak": true
+        }
+      },
+      "reason": "",
+      "shuffle": {},
+      "void": false
+    },
+    "limit": "Roles stand in for rank. People choose whom to meet and the setting can change the criticism.",
+    "people": 1453,
+    "reports": 10632,
+    "unit": "U21-rank-home"
+  }
+}

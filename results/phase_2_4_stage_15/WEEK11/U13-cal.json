@@ -1,0 +1,118 @@
+{
+  "unit": "U13-cal",
+  "attempt": "U13-cal",
+  "completed": "2026-12-16T02:18:48.269166+00:00",
+  "terminal_sha256": "2207e85b37e727cb6b5dd127c1606ef3eab288bc4c5b730517d15deb11161e21",
+  "cost_cpu_seconds": 7.03125,
+  "review_sha256": "cb9ede289ad1987b8f1c38502aad0015ad3a5106c49cf1d4c63c35342716c8ac",
+  "started": "2026-12-16T02:18:39.735295+00:00",
+  "wall_minutes": 0.14223118333333332,
+  "aggregate": {
+    "cells": {
+      "0056": {
+        "cells": {
+          "0-0.05": {
+            "margin": 0.08860581378335654,
+            "passes": 14,
+            "worlds": 20
+          },
+          "0-0.1": {
+            "margin": 0.14801827890558666,
+            "passes": 18,
+            "worlds": 20
+          },
+          "0-0.2": {
+            "margin": 0.28653215929662995,
+            "passes": 20,
+            "worlds": 20
+          },
+          "1-0": {
+            "margin": 0.023482417682288873,
+            "passes": 0,
+            "worlds": 20
+          },
+          "1-0.05": {
+            "margin": 0.1067711618507576,
+            "passes": 15,
+            "worlds": 20
+          },
+          "1-0.1": {
+            "margin": 0.17927724796124672,
+            "passes": 20,
+            "worlds": 20
+          },
+          "1-0.2": {
+            "margin": 0.2721022026404645,
+            "passes": 20,
+            "worlds": 20
+          }
+        },
+        "eligible": true,
+        "features": [
+          "status_respected",
+          "status_criticised",
+          "status_sidelined",
+          "status_ignored",
+          "status_upstaged"
+        ],
+        "margin": 0.023482417682288873,
+        "people": 288,
+        "smallest": 0.1
+      },
+      "0057": {
+        "cells": {
+          "0-0.05": {
+            "margin": 0.07439713135738298,
+            "passes": 20,
+            "worlds": 20
+          },
+          "0-0.1": {
+            "margin": 0.1130641493472868,
+            "passes": 20,
+            "worlds": 20
+          },
+          "0-0.2": {
+            "margin": 0.22523332125531367,
+            "passes": 20,
+            "worlds": 20
+          },
+          "1-0": {
+            "margin": 0.009757225790900334,
+            "passes": 1,
+            "worlds": 20
+          },
+          "1-0.05": {
+            "margin": 0.058737447955694445,
+            "passes": 20,
+            "worlds": 20
+          },
+          "1-0.1": {
+            "margin": 0.10957262121752692,
+            "passes": 20,
+            "worlds": 20
+          },
+          "1-0.2": {
+            "margin": 0.21007964887083477,
+            "passes": 20,
+            "worlds": 20
+          }
+        },
+        "eligible": true,
+        "features": [
+          "status_respected",
+          "comfort",
+          "status_criticised",
+          "status_sidelined",
+          "status_ignored",
+          "status_upstaged"
+        ],
+        "margin": 0.009757225790900334,
+        "people": 1252,
+        "smallest": 0.05
+      }
+    },
+    "decision": "cross-half operator",
+    "limit": "Features stand in for needs. Shrinkage attenuates links. Simulated repeat variances have a zero floor. Pure profiles have independent errors and no dial.",
+    "unit": "U13-cal"
+  }
+}
