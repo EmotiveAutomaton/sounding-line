@@ -2,7 +2,7 @@
 
 ## December 16 · What carries into the next report or activity?
 
-The [count of adjacent reports](docs/exchange/r48/W11-AQ2-bind.md) opened the comparison across different kinds of partners. The [all-pairs analysis](docs/exchange/r48/W11-AQ2-all.md) found neither part of the proposed reversal. Keep the reflected and partner comparisons distinct, and compare the preceding with the following activity in the time-use diary. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
+The [reflected comparison](docs/exchange/r48/W11-AQ2-clean.md) left a selection question open. The two directions can use different pairs. Check the same middle interaction with an answer on each side. The [time-use binding](docs/exchange/r48/W11-AQ3-bind.md) qualified both forms of the next-activity comparison. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
 
 ## Round 44 · December 15
 

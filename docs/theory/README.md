@@ -474,8 +474,9 @@ The rows use the same diary. Each linked report gives the forward and reverse fi
 | Interaction pairs in diary 0057 | Anger | Exclusion | Reading |
 |---|---:|---:|---|
 | [All complete pairs](../exchange/r48/W11-AQ2-all.md) (test, S15-W11-AQ2-all) | −0.130 [−0.278, 0.006] | 0.007 [−0.146, 0.116] | Neither leg |
+| [Minimal unpleasant features at the rated interaction](../exchange/r48/W11-AQ2-clean.md) (test, S15-W11-AQ2-clean) | −0.219 [−0.425, −0.022] | 0.038 [−0.186, 0.313] | Neither leg |
 
-The differences among feelings at a single interaction did not yield the predicted pattern at the next report. Both intervals include zero. The order of answers may differ from the order of events, and people rated their own experiences and feelings. The test leaves open whether a more detailed state carries between encounters. Confidence: one bad test away.
+The feelings that distinguish two experiences in the moment did not show the predicted pattern at the next interaction. Both intervals for all eligible pairs include zero. When the rated interaction had minimal unpleasant features, the anger difference pointed the other way. That comparison uses different pairs in each direction, so selection could account for the difference. The order of reports can also differ from the order of events. Confidence: one bad test away.
 
 ## Round 41 · Changes in rewards and momentary happiness
 

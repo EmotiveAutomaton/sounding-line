@@ -50,6 +50,14 @@ Form consecutive pairs within each person and day before removing any missing ra
 
 [Report and table](../../../docs/exchange/r48/W11-AQ2-bind.md) · [Dated return](AQ2-bind.json)
 
+### S15-W11-AQ2-clean
+
+Does the pattern persist when the rated interaction has minimal unpleasant features? The registered reading was “neither”. Anger, criticism minus being ignored, forward less reverse. Ordered -0.2190 [-0.4245, -0.0222]. Linear -0.0510 [-0.0975, -0.0076]. Exclusion, criticism minus being ignored, forward less reverse. Ordered 0.0382 [-0.1863, 0.3127]. Linear 0.0108 [-0.0216, 0.0490]. The three secondary ordered differences were loneliness after criticism versus being ignored -0.0622 [-0.2844, 0.1519], exclusion after criticism versus being sidelined 0.1522 [-0.1053, 0.4173], loneliness after criticism versus being sidelined -0.1243 [-0.3735, 0.1340]. The anger difference ran in the opposite direction to the prediction.
+
+Pair consecutive interaction reports from each person on the same day. The outcome report had all four unpleasant features at their lowest level. The eligible pairs change when time reverses. Only respect and comfort vary among the held features. Read each feeling from six features of the other interaction while holding the features of its own interaction. Leave the earlier feeling out. Subtract the reverse estimate from the forward estimate. Use 200 shared whole-person draws for anger, exclusion and loneliness, treating repeated copies as separate people. Intervals for the differences use the paired draws. Other feelings have point comparisons only. Single-direction coefficient intervals are the operator’s own uncertainty estimates. The linear form gives scale only. In each difference row, people count the union across directions. Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.
+
+[Report and table](../../../docs/exchange/r48/W11-AQ2-clean.md) · [Dated return](AQ2-clean.json)
+
 ### S15-W11-AQ3-bind
 
 How many equally happy episode pairs have readable neighboring activities? Companions were known for both following activities in 1,140 pairs from 1,028 people and for both preceding activities in 1,026 pairs from 930 people. Both forms can run.

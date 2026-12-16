@@ -1,5 +1,15 @@
 # Week 11 operational record
 
+## December 16 interrupt
+
+The six studies and source checks used the local U28 and U31 CPU allowances. The public identifiers start with AQ2 and AQ3. The [source sheet](../../../docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) and [theory addendum](../../../docs/design/stage-15/week11/THEORY_HANDOFF_2026-12-16_ADDENDUM.md) are pinned in each review. The December 15 roster had 162 verified reports before admission. No reader slot, new data source or increase in the ceiling was needed.
+
+Block 128 counted usable diary pairs. Block 129 started the all-pairs fit. Block 130 kept that same process and added the independent activity binding. Block 131 ran the two restricted diary fits. Block 132 started the activity comparison after both source gates opened. The diary rehearsal gave anger only with one carried number, both legs with two different inputs and no double reversal with persistence alone. Those three constructed examples test the wiring. They give no estimate of the false-positive rate in this diary.
+
+**Instrument repair before admission.** The invented time-use table holds happiness constant inside each person to make matched pairs. The first assertion expected only the duplicate and constant indicators to drop. The rank check correctly dropped happiness too. The corrected rehearsal requires those three exact exclusions in both directions and checks that they remain unchanged across shuffles. Neither the real fit nor the shuffle rule changed. A later digest check caught an overlong question. Shortening the headings required no new analysis.
+
+## Opening
+
 The independent Week 11 gear opened at 13:09:47 UTC on December 10. Week 10 was closed after its two identified dispatchers had no active children and its last 166 reservations had settled. The new local and sealed dispatchers are owned by this campaign. The R48 gate, target image and launcher are unchanged.
 
 All eight operator selftests passed. Both invented-data rehearsals passed, including a separate constructed check that a linked ten-person group fails. Both original-roster research calls returned native code 12. No group figure was released and no retry of the same form was armed.
