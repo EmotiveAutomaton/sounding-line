@@ -1,8 +1,8 @@
 The ready list has been nonempty since 2026-12-16 02:53 UTC.
 
-# Week 11 · Round 44 · Block 112
+# Week 11 · Round 44 · Block 113
 
-Measured 2026-12-16 02:55 UTC. 93 of 162 units filed (57.4%). 107 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 03:02 UTC. 107 of 162 units filed (66.0%). 108 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 
@@ -12,7 +12,7 @@ Block 102 includes the 14 verified opening starts and its first null. The metere
 
 [U12 calibration](r48/W11-U12-cal.md) tested both forms against the bad patch and the other controls. Neither form qualified. The repair test also stayed closed. The separate one-step forecast is descriptive.
 
-The ready list counts reviewed work with completed prerequisites, excluding running studies. 1 ready, including 1 held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.
+The ready list counts reviewed work with completed prerequisites, excluding running studies. 2 ready, including 2 held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.
 
 ## Source pins
 
@@ -102,27 +102,27 @@ calls ok
 | U11-facets-Openness | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U11-levels | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U11-replay | landed | — | [Verified report](r48/W11-U11-replay.md) |
-| U11-halves | blocked | — | Sounding Line · implementation and native qualification in sheet order |
-| U11-band | blocked | — | Sounding Line · implementation and native qualification in sheet order |
+| U11-halves | running | — | Workstation CPU, Block 113 |
+| U11-band | runnable | — | Workstation · qualified, awaiting admission |
 | U31-bind | landed | — | [Verified report](r48/W11-U31-bind.md) |
 | U31-cal-belonging | landed | 17.94 | [Verified report](r48/W11-U31-cal-belonging.md) |
 | U31-cal-competence | landed | 18.10 | [Verified report](r48/W11-U31-cal-competence.md) |
 | U31-cal-body | landed | 18.05 | [Verified report](r48/W11-U31-cal-body.md) |
-| U31-belonging | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-competence | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-body | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-doubt | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-instruments | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-table-activity | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-table-company | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-table-cross | running | — | Workstation CPU, Block 112 |
-| U31-year-2010 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-year-2012 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-year-2013 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-year-2021 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-null-belonging | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-null-competence | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U31-null-body | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-belonging | landed | — | [Verified report](r48/W11-U31-belonging.md) |
+| U31-competence | landed | — | [Verified report](r48/W11-U31-competence.md) |
+| U31-body | landed | — | [Verified report](r48/W11-U31-body.md) |
+| U31-doubt | landed | — | [Verified report](r48/W11-U31-doubt.md) |
+| U31-instruments | landed | — | [Verified report](r48/W11-U31-instruments.md) |
+| U31-table-activity | landed | — | [Verified report](r48/W11-U31-table-activity.md) |
+| U31-table-company | landed | — | [Verified report](r48/W11-U31-table-company.md) |
+| U31-table-cross | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-year-2010 | landed | — | [Verified report](r48/W11-U31-year-2010.md) |
+| U31-year-2012 | landed | — | [Verified report](r48/W11-U31-year-2012.md) |
+| U31-year-2013 | landed | — | [Verified report](r48/W11-U31-year-2013.md) |
+| U31-year-2021 | landed | — | [Verified report](r48/W11-U31-year-2021.md) |
+| U31-null-belonging | landed | — | [Verified report](r48/W11-U31-null-belonging.md) |
+| U31-null-competence | landed | — | [Verified report](r48/W11-U31-null-competence.md) |
+| U31-null-body | landed | — | [Verified report](r48/W11-U31-null-body.md) |
 | U31-grid | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U31-replay | landed | — | [Verified report](r48/W11-U31-replay.md) |
 | U21-bind | landed | — | [Verified report](r48/W11-U21-bind.md) |

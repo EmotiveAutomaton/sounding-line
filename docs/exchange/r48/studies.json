@@ -15853,5 +15853,22 @@
     "withheld": "Only aggregate evidence is released. Individual records and scores stay local.",
     "headline": "cells / alone / episodes",
     "status": "aggregate report"
+  },
+  "W11-U31-table-cross": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/U31-table-cross.json",
+    "short": "How do meaning and happiness vary with activity and company together?",
+    "class": "P",
+    "question": "How do meaning and happiness vary with activity and company together?",
+    "prediction": "This check is descriptive.",
+    "source": "BLS American Time Use Survey Activity, Who and Well-Being, 2010, 2012, 2013 and 2021.",
+    "sample": "Counts refer to the listed projection. Repeated observations and people are counted separately.",
+    "method": "Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Compared each category with the same person’s other episodes. Used 2,000 whole-person resamples. The reverse fit holds meaning at its observed levels and uses 200 within-person shuffles. The two fits report their own support. Activity codes are the first two digits of TRCODE, as in [the source inventory](W11-T31-bind.md). Used the six earlier MNG1 companion groups. A single episode may have several companions. Omitted unknown and conflicting company records. Required at least 500 rated episodes per combination before fitting.",
+    "verdict": "descriptive",
+    "basis": "This is a check on the registered contrast.",
+    "limit": "The mirror has no measurement-error model. No rating here can stand as an instrument for meaning. Company categories can overlap. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it.",
+    "withheld": "Only aggregate evidence is released. Individual records and scores stay local.",
+    "headline": "cells / 01 / alone / episodes",
+    "status": "aggregate report"
   }
 }

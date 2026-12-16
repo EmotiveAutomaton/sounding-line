@@ -44,6 +44,16 @@ def design(u):
     k='0056' if '0056' in u else '0057'
     bind='U11-bind'+('-0056' if k=='0056' else '')
     deps=[bind]
+    if u in ('U11-halves','U11-band'):
+        deps+=['U11-A','U11-C']
+        if u=='U11-halves':
+            deps+=['U10-clock','U11-E','U11-N-anxious','U11-N-bad']
+        pins=diary.pins(bind)
+        for path in [Path(diary.__file__),bundle_file('ops/op_pairs.py')]:
+            pins[path]=filehash(path)
+        label='odd and even study days' if u=='U11-halves' else 'ten bands and uncut pleasure'
+        return design_for('OpenESM 0057 descriptive stability on '+label,deps,pins,
+                          cap=25000,peak=4.0 if u=='U11-halves' else 2.5)
     if not u.startswith(('U11-cal-','U11-table-')):
         if u[4:] not in ['N-anxious','N-bad','N-anxious-0056','N-bad-0056','E','A','C']:
             raise ValueError('Separate secondary operator required')
@@ -59,12 +69,35 @@ def contrast(own,others):
     return [[1/len(own),f+':mod',f] for f in own]+[[-1/len(others),f+':mod',f] for f in others]
 
 
+def stability_inputs(u,f):
+    if u=='U11-band':
+        if not f.int_pleasure.dropna().between(0,100).all():
+            raise ValueError('Invalid pleasure slider')
+        ten=(1+np.floor(f.int_pleasure/10)).clip(upper=10)
+        for label,scale in [('ten',ten),('uncut',f.int_pleasure)]:
+            yield label,f.assign(pleasure6=scale),('A','C')
+    elif u=='U11-halves':
+        if f.day.isna().any() or not f.day.mod(1).eq(0).all():
+            raise ValueError('Missing or non-integral study day')
+        for label,parity in [('odd',1),('even',0)]:
+            yield label,f.loc[f.day.mod(2).eq(parity)],('E','N-anxious','N-bad','A','C')
+    else:
+        raise ValueError(u)
+
+
 def fixture():
     c=contrast(['a'],['b','c'])
     b=np.array([x[0] for x in c])
     assert b.sum()==0 and np.isclose(b@[.5,.2,.2],.3)
     assert op('pairs').verdict(dict(void=True),'own','above')=='void'
-    return dict(common_scale_cancels=True,own_difference=.3,void_preserved=True)
+    f=pd.DataFrame(dict(day=[1,2,4,7,8,8],int_pleasure=[0.,9.9,10.,90.,100.,np.nan]))
+    (_,ten,_),(_,uncut,_)=stability_inputs('U11-band',f)
+    np.testing.assert_allclose(ten.pleasure6,[1,1,2,10,10,np.nan],equal_nan=True)
+    np.testing.assert_allclose(uncut.pleasure6,f.int_pleasure,equal_nan=True)
+    (_,odd,_),(_,even,_)=stability_inputs('U11-halves',f)
+    assert odd.index.tolist()==[0,3] and even.index.tolist()==[1,2,4,5]
+    return dict(common_scale_cancels=True,own_difference=.3,void_preserved=True,
+                day_gaps_preserved=True,slider_endpoints_and_missing=True)
 
 
 def world(d,u,params):
@@ -114,6 +147,29 @@ def calibrate(d,u,f,x,own,comparison,first):
     return dict(ordered_features=names,**world(d,u,settings))
 
 
+def stability(u,f,features,scores,operator):
+    cells={}
+    for group,frame,keys in stability_inputs(u,f):
+        for key in keys:
+            trait,outcome,own=ARROWS[key[0]]
+            ys=['int_'+v for v in BAD] if key=='N-bad' else [outcome]
+            cols=features+(['int_success'] if key=='C' else [])
+            x,first,strong=initial(operator,frame,cols,scores[trait],ys,own)
+            comparison=[v for v in strong if v not in own]
+            weak=[v for v in own if v not in strong]
+            cell=dict(first=first,people=x.person.nunique(),rows=len(x),weak=weak,
+                      comparisons=comparison,screen_passed=bool(comparison and not weak))
+            cells[group+'-'+key]=cell
+            if not cell['screen_passed']:
+                continue
+            contrasts={'own':contrast(own,comparison)}
+            if len(own)>1:
+                contrasts.update({v:contrast([v],comparison) for v in own})
+            cell['fit']=operator.run(x.answer,x[cols],x.stratum,cluster=x.person,mod=x['mod'],
+                                     x_names=cols,n_deal=200,seed=0,linear=True,ratio_contrasts=contrasts)
+    return cells
+
+
 def run(u,directory,mode):
     k='0056' if '0056' in u else '0057'
     table=u.startswith('U11-table-')
@@ -122,6 +178,13 @@ def run(u,directory,mode):
     features=[c for c in diary.diary.FEATURES if c in f]
     scores=diary.scores(k)
     operator=op('pairs')
+    if u in ('U11-halves','U11-band'):
+        cells=stability(u,f,features,scores,operator)
+        summary(directory,u,cells=cells,decision='description',
+                limit='The same people can contribute to both fits. A short questionnaire measures each trait. '
+                      'Mood can influence both ratings at a prompt. Related traits and the available comparison '
+                      'features can change the contrast. These stability checks have no calibrated verdict.')
+        return
     if u in ('U11-replay','U11-replay-repair1'):
         from . import week11_r44_conditional as replay
         trait,outcome,own=ARROWS['N']

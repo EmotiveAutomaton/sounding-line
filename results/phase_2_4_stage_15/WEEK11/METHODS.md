@@ -3198,6 +3198,14 @@ Compared meaning at equal happiness within each person, using sadness, stress, p
 
 [Report and table](../../../docs/exchange/r48/W11-U31-table-company.md) · [Dated return](U31-table-company.json)
 
+### S15-W11-U31-table-cross
+
+How do meaning and happiness vary with activity and company together? This is a check on the registered contrast.
+
+Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Compared each category with the same person’s other episodes. Used 2,000 whole-person resamples. The reverse fit holds meaning at its observed levels and uses 200 within-person shuffles. The two fits report their own support. Activity codes are the first two digits of TRCODE, as in [the source inventory](W11-T31-bind.md). Used the six earlier MNG1 companion groups. A single episode may have several companions. Omitted unknown and conflicting company records. Required at least 500 rated episodes per combination before fitting. The mirror has no measurement-error model. No rating here can stand as an instrument for meaning. Company categories can overlap. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it.
+
+[Report and table](../../../docs/exchange/r48/W11-U31-table-cross.md) · [Dated return](U31-table-cross.json)
+
 ### S15-W11-U31-year-2010
 
 How do the four meaning contrasts compare in 2010? This is a check on the registered contrast.

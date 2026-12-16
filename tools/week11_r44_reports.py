@@ -162,6 +162,23 @@ def release(u):
         word='descriptive'
         basis='Reported both directions for each of '+str(len(a['cells']))+' shared coefficients.'
         limit=a['limit']
+    elif u in ('U11-halves','U11-band'):
+        halves=u=='U11-halves'
+        question=('How stable are the five trait contrasts across odd and even study days?' if halves else
+                  'Do the two pleasure contrasts change when the slider scale changes?')
+        prediction='Compare the two estimates descriptively without choosing a preferred fit.'
+        source='OpenESM Wave 1, diary 0057.'
+        method=('Split by original study day, preserving gaps. Refit all five contrasts on each half. '
+                'For the nine negative feelings, kept each person and feeling in a separate stratum. '
+                if halves else 'Refit the comfort and success contrasts on the raw slider and ten bands. '
+                'Bands start at zero in steps of ten, with 100 in the last band. The success comparison '
+                'includes the success rating among the features. ')
+        method+=('Screened baseline slopes at five standard errors within each fit. Compared proportional '
+                 'slope changes against the other eligible features, with ordered and linear estimates '
+                 'and 200 whole-person deals using seed zero.')
+        word='descriptive'
+        basis='Only contrasts with all target slopes and a comparison passing the screen receive a fit.'
+        limit=a['limit']
     elif u.startswith('U11-table-'):
         question='Which interaction features have steeper slopes across trait scores?'
         prediction='Descriptive table only.'
