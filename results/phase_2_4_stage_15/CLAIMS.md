@@ -3211,8 +3211,17 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-UNUL-SL-D33](../../docs/exchange/r48/W11-UNUL-SL-D33.md) | kept |
 | [S15-W11-UNUL-SL-D38](../../docs/exchange/r48/W11-UNUL-SL-D38.md) | could not say |
 | [S15-W11-UNUL-SL-DR1-context](../../docs/exchange/r48/W11-UNUL-SL-DR1-context.md) | kept |
+| [S15-W11-UNUL-SL-ES1-table-0057](../../docs/exchange/r48/W11-UNUL-SL-ES1-table-0057.md) | could not say |
+| [S15-W11-UNUL-SL-ES1a-0056](../../docs/exchange/r48/W11-UNUL-SL-ES1a-0056.md) | kept |
+| [S15-W11-UNUL-SL-ES1a-0057](../../docs/exchange/r48/W11-UNUL-SL-ES1a-0057.md) | kept |
+| [S15-W11-UNUL-SL-ES1c-0056](../../docs/exchange/r48/W11-UNUL-SL-ES1c-0056.md) | kept |
+| [S15-W11-UNUL-SL-ES1c-0057](../../docs/exchange/r48/W11-UNUL-SL-ES1c-0057.md) | kept |
+| [S15-W11-UNUL-SL-ES1e-0057](../../docs/exchange/r48/W11-UNUL-SL-ES1e-0057.md) | kept |
 | [S15-W11-UNUL-SL-EV1](../../docs/exchange/r48/W11-UNUL-SL-EV1.md) | kept |
 | [S15-W11-UNUL-SL-IN1](../../docs/exchange/r48/W11-UNUL-SL-IN1.md) | kept |
+| [S15-W11-UNUL-SL-IN11](../../docs/exchange/r48/W11-UNUL-SL-IN11.md) | could not say |
+| [S15-W11-UNUL-SL-IN12](../../docs/exchange/r48/W11-UNUL-SL-IN12.md) | could not say |
+| [S15-W11-UNUL-SL-IN13A](../../docs/exchange/r48/W11-UNUL-SL-IN13A.md) | could not say |
 | [S15-W11-UNUL-SL-IN5](../../docs/exchange/r48/W11-UNUL-SL-IN5.md) | could not say |
 | [S15-W11-UNUL-SL-MD1](../../docs/exchange/r48/W11-UNUL-SL-MD1.md) | kept |
 | [S15-W11-UNUL-SL-PMAP-rhythm](../../docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md) | kept |

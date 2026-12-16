@@ -1,0 +1,31 @@
+{
+  "unit": "UNUL-SL-ES1a-0057",
+  "attempt": "UNUL-SL-ES1a-0057",
+  "completed": "2026-12-16T08:44:32.467419+00:00",
+  "terminal_sha256": "d7e30c9083b5de9e838add51bfc940d7e56983cd8729dc9fde4584c0c53295e6",
+  "cost_cpu_seconds": 9.40625,
+  "review_sha256": "c0069c4bb4b8d0b0a1fa4c65b6ae9a2e12e1ebd2b31966ffd1d8905d0400e7cc",
+  "started": "2026-12-16T08:44:19.921928+00:00",
+  "wall_minutes": 0.20909151666666667,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.13980811792815426,
+        "interval": [
+          0.10851356425834532,
+          0.17049399170944066
+        ],
+        "margin": 0.019443491540610917,
+        "median": -0.00017024887957036577,
+        "name": "primary_ab / a",
+        "observations": 36103,
+        "people": 1171,
+        "reading": "kept"
+      }
+    ],
+    "copies": 200,
+    "decision": "kept",
+    "limit": "A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast.",
+    "unit": "UNUL-SL-ES1a-0057"
+  }
+}

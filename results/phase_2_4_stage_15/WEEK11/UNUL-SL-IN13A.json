@@ -1,0 +1,3567 @@
+{
+  "unit": "UNUL-SL-IN13A",
+  "attempt": "UNUL-SL-IN13A",
+  "completed": "2026-12-16T08:44:02.092895+00:00",
+  "terminal_sha256": "02120546bf036356bad1c1eb6f630a943a1c4953fea5986176fcf3feffe194a2",
+  "cost_cpu_seconds": 2.078125,
+  "review_sha256": "40775f9d45d0cb39933983e598e8190782428a8b71985520453740668d9eb603",
+  "started": "2026-12-16T08:43:55.452948+00:00",
+  "wall_minutes": 0.11066578333333334,
+  "aggregate": {
+    "cells": [
+      {
+        "estimate": 0.4457309202950875,
+        "interval": [
+          0.2475814983490021,
+          0.6438803422411729
+        ],
+        "margin": 0.11292207295507159,
+        "median": -0.010838233589263405,
+        "name": "anger / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.11429796434564173,
+        "interval": [
+          -0.11713748715292967,
+          0.34573341584421313
+        ],
+        "margin": 0.17350461140474932,
+        "median": 0.07968326956391639,
+        "name": "anger / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.09127899956553702,
+        "interval": [
+          -0.13402994812919045,
+          0.3165879472602645
+        ],
+        "margin": 0.12014043468177651,
+        "median": -0.02515513111802447,
+        "name": "anger / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.9240385476643049,
+        "interval": [
+          0.8180708068138116,
+          1.0300062885147983
+        ],
+        "margin": 0.3385787156076168,
+        "median": 0.24808049819629613,
+        "name": "anger / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.8630562638968955,
+        "interval": [
+          0.7142100767468504,
+          1.0119024510469405
+        ],
+        "margin": 0.30834548430395486,
+        "median": 0.21998345211897835,
+        "name": "anger / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.0453345248480258,
+        "interval": [
+          -0.28899851711980384,
+          0.19832946742375224
+        ],
+        "margin": 0.212870583901788,
+        "median": -0.12451766250653315,
+        "name": "anger / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.21116610398239422,
+        "interval": [
+          -0.009974257660761682,
+          0.4323064656255501
+        ],
+        "margin": 0.1694342423638205,
+        "median": 0.0869305299261531,
+        "name": "anger / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6420862295031597,
+        "interval": [
+          0.47222895982959734,
+          0.8119434991767221
+        ],
+        "margin": 0.2660664836399899,
+        "median": 0.17336134449524349,
+        "name": "anger / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.720929510939266,
+        "interval": [
+          0.5254688729093188,
+          0.9163901489692133
+        ],
+        "margin": 0.18113946011372897,
+        "median": 0.09108857919383223,
+        "name": "anger / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.06514168218757042,
+        "interval": [
+          -0.162199575449205,
+          0.29248293982434587
+        ],
+        "margin": 0.10814849761414155,
+        "median": -0.007379041242833257,
+        "name": "anger / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6661451418269574,
+        "interval": [
+          0.4801878487491004,
+          0.8521024349048143
+        ],
+        "margin": 0.2525498781027953,
+        "median": 0.15126525889441134,
+        "name": "anger / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.2769131310640355,
+        "interval": [
+          0.0756022977219997,
+          0.4782239644060713
+        ],
+        "margin": 0.1221310975236794,
+        "median": 0.03942505094029379,
+        "name": "anger / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.23446541343903865,
+        "interval": [
+          0.0357584789313366,
+          0.4331723479467407
+        ],
+        "margin": 0.14228204234330052,
+        "median": 0.06054806003634023,
+        "name": "anger / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.48323842981337445,
+        "interval": [
+          0.28099585616629336,
+          0.6854810034604555
+        ],
+        "margin": 0.1680947220709677,
+        "median": 0.08579952851581639,
+        "name": "anger / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.21938935632773476,
+        "interval": [
+          0.013247889539005409,
+          0.4255308231164641
+        ],
+        "margin": 0.14309504818812022,
+        "median": 0.050343318616869095,
+        "name": "anger / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.19041958517801624,
+        "interval": [
+          -0.04001769822572987,
+          0.42085686858176236
+        ],
+        "margin": 0.11289321707182932,
+        "median": 0.024531027693049635,
+        "name": "anger / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 1.1308273743516015,
+        "interval": [
+          0.9107388430728971,
+          1.350915905630306
+        ],
+        "margin": 0.373812623949894,
+        "median": 0.2707621603824881,
+        "name": "anger / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.8569693566949704,
+        "interval": [
+          0.5663625631016884,
+          1.1475761502882524
+        ],
+        "margin": 0.3442343358730823,
+        "median": 0.22679047154966053,
+        "name": "anger / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.19361967049859094,
+        "interval": [
+          0.0029779686944512163,
+          0.38426137230273066
+        ],
+        "margin": 0.10857539677536208,
+        "median": 0.017005945642634336,
+        "name": "anger / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.49245312642115335,
+        "interval": [
+          0.27785171184661883,
+          0.7070545409956879
+        ],
+        "margin": 0.22320453223520917,
+        "median": 0.1292313106703518,
+        "name": "anger / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.6249611073742598,
+        "interval": [
+          0.4184459381756015,
+          0.8314762765729181
+        ],
+        "margin": 0.18019238191452697,
+        "median": 0.09464016097515429,
+        "name": "anger / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.7203415763691766,
+        "interval": [
+          0.5001209001267497,
+          0.9405622526116035
+        ],
+        "margin": 0.13701612484681194,
+        "median": 0.04146478936519689,
+        "name": "boredom / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.6865656041285623,
+        "interval": [
+          0.47335721244788576,
+          0.8997739958092388
+        ],
+        "margin": 0.22391700523438107,
+        "median": 0.1443135499024773,
+        "name": "boredom / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5660072613297668,
+        "interval": [
+          0.35576955537788485,
+          0.7762449672816487
+        ],
+        "margin": 0.1683305594286468,
+        "median": 0.08403385036977222,
+        "name": "boredom / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.564457234269151,
+        "interval": [
+          0.4227244368458678,
+          0.7061900316924341
+        ],
+        "margin": 0.3409937114121812,
+        "median": 0.2504540352599264,
+        "name": "boredom / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.4912259648214227,
+        "interval": [
+          0.3424718926783922,
+          0.6399800369644533
+        ],
+        "margin": 0.33341550444954193,
+        "median": 0.23742229599259573,
+        "name": "boredom / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.6667654178857928,
+        "interval": [
+          0.4763369778729801,
+          0.8571938578986055
+        ],
+        "margin": 0.2688966859844245,
+        "median": 0.178390015590635,
+        "name": "boredom / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.051615248163926764,
+        "interval": [
+          -0.19934160621535635,
+          0.3025721025432099
+        ],
+        "margin": 0.11229993523572163,
+        "median": 0.013016790412803118,
+        "name": "boredom / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.19548318509693297,
+        "interval": [
+          -0.005883864597568428,
+          0.39685023479143433
+        ],
+        "margin": 0.2208615276123914,
+        "median": 0.12228903714835433,
+        "name": "boredom / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.38287546278028606,
+        "interval": [
+          0.17020351251110402,
+          0.5955474130494681
+        ],
+        "margin": 0.11480716436205445,
+        "median": -0.011461656697186014,
+        "name": "boredom / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.3478197350910863,
+        "interval": [
+          0.12639453151247232,
+          0.5692449386697003
+        ],
+        "margin": 0.1316037340737683,
+        "median": 0.032543766918285894,
+        "name": "boredom / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2637814089726369,
+        "interval": [
+          0.08144050573410955,
+          0.4461223122111643
+        ],
+        "margin": 0.2458444498630779,
+        "median": 0.1464616629908983,
+        "name": "boredom / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.40267525876239896,
+        "interval": [
+          0.18844464726196908,
+          0.6169058702628288
+        ],
+        "margin": 0.12081765255767231,
+        "median": 0.029306435770999388,
+        "name": "boredom / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.09168935558902418,
+        "interval": [
+          -0.30309238159323304,
+          0.1197136704151847
+        ],
+        "margin": 0.15070672014979453,
+        "median": -0.0542333234464374,
+        "name": "boredom / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.17344921045975123,
+        "interval": [
+          -0.05739893401818236,
+          0.4042973549376848
+        ],
+        "margin": 0.1176701411434895,
+        "median": 0.007488556623215776,
+        "name": "boredom / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.13977808548932474,
+        "interval": [
+          -0.09846299009414547,
+          0.378019161072795
+        ],
+        "margin": 0.11321442700439946,
+        "median": 0.012568850353000214,
+        "name": "boredom / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.24968901872402383,
+        "interval": [
+          0.020268601066550068,
+          0.4791094363814976
+        ],
+        "margin": 0.12002725270124749,
+        "median": 0.01610913991507399,
+        "name": "boredom / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.06335623925122975,
+        "interval": [
+          -0.28236819915938893,
+          0.15565572065692945
+        ],
+        "margin": 0.25794190354641267,
+        "median": 0.15828358788407387,
+        "name": "boredom / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.24274855995890876,
+        "interval": [
+          0.04501638556417123,
+          0.4404807343536463
+        ],
+        "margin": 0.21108386689496222,
+        "median": -0.11278778827637113,
+        "name": "boredom / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.4914805118126014,
+        "interval": [
+          0.2289854302880321,
+          0.7539755933371707
+        ],
+        "margin": 0.18201867468557348,
+        "median": 0.082603030013034,
+        "name": "boredom / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.2863384148604531,
+        "interval": [
+          0.07541240820782485,
+          0.4972644215130813
+        ],
+        "margin": 0.22354643259106813,
+        "median": 0.14335969070378948,
+        "name": "boredom / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.25975784188409523,
+        "interval": [
+          0.036405085770128964,
+          0.4831105979980615
+        ],
+        "margin": 0.12015499823292655,
+        "median": -0.006040376309622276,
+        "name": "boredom / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.40869708488296774,
+        "interval": [
+          0.1997317343925472,
+          0.6176624353733883
+        ],
+        "margin": 0.11317129773077345,
+        "median": 0.019509786918531644,
+        "name": "disgust / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.2493626932840613,
+        "interval": [
+          0.018799051578175935,
+          0.47992633498994663
+        ],
+        "margin": 0.12519543966517718,
+        "median": -0.02719952620227229,
+        "name": "disgust / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2894857973060287,
+        "interval": [
+          0.04543795755466462,
+          0.5335336370573928
+        ],
+        "margin": 0.12459113888146978,
+        "median": -0.024082429718740514,
+        "name": "disgust / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.9411114957036267,
+        "interval": [
+          0.8200157008826556,
+          1.0622072905245978
+        ],
+        "margin": 0.31790531131803146,
+        "median": 0.22868274803846883,
+        "name": "disgust / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 1.0270013336193018,
+        "interval": [
+          0.900287201353129,
+          1.1537154658854745
+        ],
+        "margin": 0.3121138931920808,
+        "median": 0.22199546056430275,
+        "name": "disgust / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5127071622389412,
+        "interval": [
+          0.3061151666117816,
+          0.7192991578661008
+        ],
+        "margin": 0.2569012696753878,
+        "median": 0.15986553629385433,
+        "name": "disgust / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.1179497615264909,
+        "interval": [
+          -0.14063636611605096,
+          0.37653588916903274
+        ],
+        "margin": 0.12328116695400511,
+        "median": -0.02192619009555189,
+        "name": "disgust / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.710681105416769,
+        "interval": [
+          0.5114260797552941,
+          0.9099361310782439
+        ],
+        "margin": 0.20789050566003042,
+        "median": 0.10150171973983749,
+        "name": "disgust / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.42023482267627443,
+        "interval": [
+          0.19814683994248602,
+          0.6423228054100628
+        ],
+        "margin": 0.13131125401184926,
+        "median": 0.039180947768124946,
+        "name": "disgust / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.12410819776541519,
+        "interval": [
+          -0.11909331156607879,
+          0.3673097070969092
+        ],
+        "margin": 0.13983447429691773,
+        "median": -0.02736676666196294,
+        "name": "disgust / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.7723236550372959,
+        "interval": [
+          0.5934822840276074,
+          0.9511650260469845
+        ],
+        "margin": 0.27409861568061844,
+        "median": 0.17534293997871098,
+        "name": "disgust / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.2899689507947086,
+        "interval": [
+          0.05595994335905394,
+          0.5239779582303632
+        ],
+        "margin": 0.12065986469087243,
+        "median": 0.01999651891610208,
+        "name": "disgust / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.25176417404155554,
+        "interval": [
+          0.016565905020041988,
+          0.48696244306306913
+        ],
+        "margin": 0.12289150531114187,
+        "median": 0.027805394584682373,
+        "name": "disgust / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.09940658576554061,
+        "interval": [
+          -0.1484518738130126,
+          0.3472650453440938
+        ],
+        "margin": 0.13375755173721385,
+        "median": -0.018044224476052684,
+        "name": "disgust / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.0894970513703743,
+        "interval": [
+          -0.16686058256114644,
+          0.345854685301895
+        ],
+        "margin": 0.1181892033534632,
+        "median": 0.0002451443344261542,
+        "name": "disgust / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.06590002594093793,
+        "interval": [
+          -0.31140308553345086,
+          0.17960303365157498
+        ],
+        "margin": 0.1201156397279197,
+        "median": -0.0001592528091323564,
+        "name": "disgust / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 1.1706611650923497,
+        "interval": [
+          0.9434060874601091,
+          1.3979162427245904
+        ],
+        "margin": 0.3756740203057186,
+        "median": 0.26414979502118463,
+        "name": "disgust / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 1.1292700844536494,
+        "interval": [
+          0.8041584953102447,
+          1.454381673597054
+        ],
+        "margin": 0.29659932190584604,
+        "median": 0.18583809491696834,
+        "name": "disgust / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.09349873871875858,
+        "interval": [
+          -0.1555900737989231,
+          0.34258755123644025
+        ],
+        "margin": 0.14175918678347335,
+        "median": 0.039899720069333,
+        "name": "disgust / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.8086564833977232,
+        "interval": [
+          0.5864222761493495,
+          1.030890690646097
+        ],
+        "margin": 0.26533990732601836,
+        "median": 0.15605688021545505,
+        "name": "disgust / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.15579957324338362,
+        "interval": [
+          -0.07931779995777588,
+          0.3909169464445431
+        ],
+        "margin": 0.1334182850571634,
+        "median": 0.036970795374953125,
+        "name": "disgust / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5949845903928077,
+        "interval": [
+          0.3784493531178142,
+          0.8115198276678013
+        ],
+        "margin": 0.18142741069042698,
+        "median": 0.08822392868567573,
+        "name": "fear / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.355925940266754,
+        "interval": [
+          0.12056010930570982,
+          0.5912917712277982
+        ],
+        "margin": 0.11107150190585616,
+        "median": 0.01745709837587173,
+        "name": "fear / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.43863379601818453,
+        "interval": [
+          0.21938977569826953,
+          0.6578778163380995
+        ],
+        "margin": 0.1326732334020418,
+        "median": 0.03445756298155804,
+        "name": "fear / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.8272854840883425,
+        "interval": [
+          0.6940505206481746,
+          0.9605204475285103
+        ],
+        "margin": 0.2702012011367418,
+        "median": 0.17234543863541502,
+        "name": "fear / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.8166274343152775,
+        "interval": [
+          0.6668901384500256,
+          0.9663647301805294
+        ],
+        "margin": 0.24815426794347492,
+        "median": 0.16512752329375718,
+        "name": "fear / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.2021268876533795,
+        "interval": [
+          -0.026619885769035956,
+          0.43087366107579494
+        ],
+        "margin": 0.14262527194354413,
+        "median": -0.037680674630540215,
+        "name": "fear / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.394084654548993,
+        "interval": [
+          0.1275742231959191,
+          0.6605950859020668
+        ],
+        "margin": 0.16086782820035725,
+        "median": 0.04976443357471749,
+        "name": "fear / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3192509313230952,
+        "interval": [
+          0.07972194015845407,
+          0.5587799224877363
+        ],
+        "margin": 0.11614193931933471,
+        "median": 0.012097509203221973,
+        "name": "fear / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.11800956708307855,
+        "interval": [
+          -0.1360721157254827,
+          0.3720912498916398
+        ],
+        "margin": 0.14081396681688454,
+        "median": 0.03463767154336547,
+        "name": "fear / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3709631720766909,
+        "interval": [
+          0.13446175690706327,
+          0.6074645872463185
+        ],
+        "margin": 0.11532391522965829,
+        "median": 0.012579282823151126,
+        "name": "fear / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.7349391367259661,
+        "interval": [
+          0.5632758485138577,
+          0.9066024249380745
+        ],
+        "margin": 0.25365096978822277,
+        "median": 0.14931017323682794,
+        "name": "fear / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.35718355004948266,
+        "interval": [
+          0.14738849385658764,
+          0.5669786062423776
+        ],
+        "margin": 0.10943827491095627,
+        "median": 0.018584858861289962,
+        "name": "fear / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.44208151572140764,
+        "interval": [
+          0.22167168522395939,
+          0.6624913462188559
+        ],
+        "margin": 0.12379192012615983,
+        "median": 0.02433378055443462,
+        "name": "fear / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.06543126188067153,
+        "interval": [
+          -0.31249161504742984,
+          0.18162909128608676
+        ],
+        "margin": 0.15479000947697832,
+        "median": -0.06028180358440846,
+        "name": "fear / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.35570453301065175,
+        "interval": [
+          0.08059105518479165,
+          0.6308180108365118
+        ],
+        "margin": 0.1715657532848583,
+        "median": 0.0631998783177334,
+        "name": "fear / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.542380426456118,
+        "interval": [
+          0.32622093861824164,
+          0.7585399142939943
+        ],
+        "margin": 0.14304689460349948,
+        "median": 0.04174478342743751,
+        "name": "fear / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.3152514713594561,
+        "interval": [
+          0.04954699166618676,
+          0.5809559510527254
+        ],
+        "margin": 0.18653417004675799,
+        "median": 0.11112342373698939,
+        "name": "fear / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3458242285244569,
+        "interval": [
+          0.04037585754409784,
+          0.6512725995048159
+        ],
+        "margin": 0.19765392462104098,
+        "median": 0.08765022964333707,
+        "name": "fear / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.36608778206520143,
+        "interval": [
+          0.1753699731732674,
+          0.5568055909571354
+        ],
+        "margin": 0.11108394946338981,
+        "median": 0.017986071614721107,
+        "name": "fear / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.3993468851601855,
+        "interval": [
+          0.1609358931275189,
+          0.6377578771928522
+        ],
+        "margin": 0.1774484544026663,
+        "median": 0.09178390983729667,
+        "name": "fear / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5807587969734334,
+        "interval": [
+          0.3888094681658104,
+          0.7727081257810563
+        ],
+        "margin": 0.16087953062463223,
+        "median": 0.07127326873456347,
+        "name": "fear / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.04354773632551014,
+        "interval": [
+          -0.36666461697534825,
+          0.279569144324328
+        ],
+        "margin": 0.15632759278214,
+        "median": -0.016728105877921076,
+        "name": "guilt / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.15927388541294252,
+        "interval": [
+          -0.47667649277488056,
+          0.15812872194899552
+        ],
+        "margin": 0.1700641827542792,
+        "median": -0.04059758716976529,
+        "name": "guilt / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.07347782592110563,
+        "interval": [
+          -0.40077763520530413,
+          0.25382198336309286
+        ],
+        "margin": 0.16528335010710146,
+        "median": 0.0015828931318303953,
+        "name": "guilt / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6263162773784975,
+        "interval": [
+          0.4030963701599809,
+          0.8495361845970141
+        ],
+        "margin": 0.19566869062910533,
+        "median": 0.042829030619109816,
+        "name": "guilt / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5305624399310402,
+        "interval": [
+          0.2971104903088303,
+          0.7640143895532502
+        ],
+        "margin": 0.19082034638240053,
+        "median": 0.049575886143997244,
+        "name": "guilt / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.1345034104712437,
+        "interval": [
+          -0.16290413926006653,
+          0.43191096020255393
+        ],
+        "margin": 0.13832134873558596,
+        "median": 0.018209200180672153,
+        "name": "guilt / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.042742307228028666,
+        "interval": [
+          -0.42931785792703897,
+          0.3438332434709816
+        ],
+        "margin": 0.18186891028739052,
+        "median": -0.03502054667028968,
+        "name": "guilt / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.7830372993716365,
+        "interval": [
+          0.4982040331929309,
+          1.067870565550342
+        ],
+        "margin": 0.26603432990800013,
+        "median": 0.13123745372524043,
+        "name": "guilt / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5050530629438345,
+        "interval": [
+          0.20098422572837843,
+          0.8091219001592904
+        ],
+        "margin": 0.1705992013601432,
+        "median": 0.03547341717320591,
+        "name": "guilt / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.0400050949893603,
+        "interval": [
+          -0.40183688241074283,
+          0.3218266924320223
+        ],
+        "margin": 0.1729387731635064,
+        "median": -0.007767201449960639,
+        "name": "guilt / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6756179798198845,
+        "interval": [
+          0.4362750813324303,
+          0.9149608783073386
+        ],
+        "margin": 0.20258431869373372,
+        "median": 0.07436583758815915,
+        "name": "guilt / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.10498740697185892,
+        "interval": [
+          -0.2002546374425868,
+          0.4102294513863047
+        ],
+        "margin": 0.1486824853270357,
+        "median": 0.014522465120853572,
+        "name": "guilt / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.4305911205152265,
+        "interval": [
+          0.08557602239764062,
+          0.7756062186328124
+        ],
+        "margin": 0.25461382326088194,
+        "median": 0.09821997385294592,
+        "name": "guilt / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.4085324208350572,
+        "interval": [
+          0.08071062970493809,
+          0.7363542119651763
+        ],
+        "margin": 0.17036152996206108,
+        "median": 0.026125761791205585,
+        "name": "guilt / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2401909660515997,
+        "interval": [
+          -0.09159235016769687,
+          0.5719742822708963
+        ],
+        "margin": 0.1737440128891226,
+        "median": -0.03269793202227953,
+        "name": "guilt / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3376821317146837,
+        "interval": [
+          0.029499873402781596,
+          0.6458643900265858
+        ],
+        "margin": 0.16873217091193554,
+        "median": 0.01886673310825606,
+        "name": "guilt / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.7860920943187454,
+        "interval": [
+          0.4845162344388892,
+          1.0876679541986016
+        ],
+        "margin": 0.21403208718417832,
+        "median": 0.08730838333467555,
+        "name": "guilt / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.3758894371392753,
+        "interval": [
+          0.022760953187701216,
+          0.7290179210908494
+        ],
+        "margin": 0.20129409691271938,
+        "median": 0.06168755937354306,
+        "name": "guilt / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.26669881869731643,
+        "interval": [
+          -0.07259361062443959,
+          0.6059912480190724
+        ],
+        "margin": 0.1495830001768506,
+        "median": 0.013196464170901999,
+        "name": "guilt / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5317189176112468,
+        "interval": [
+          0.22329729375256746,
+          0.8401405414699261
+        ],
+        "margin": 0.20155564997310937,
+        "median": 0.08115098582490729,
+        "name": "guilt / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.010004474588411026,
+        "interval": [
+          -0.3064151991284946,
+          0.32642414830531663
+        ],
+        "margin": 0.16121969822096413,
+        "median": 0.012326331046599229,
+        "name": "guilt / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5493217974066197,
+        "interval": [
+          0.32729785394020494,
+          0.7713457408730344
+        ],
+        "margin": 0.18186879118098492,
+        "median": 0.07820912457876544,
+        "name": "joy / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.05320148811115832,
+        "interval": [
+          -0.1799106433439073,
+          0.2863136195662239
+        ],
+        "margin": 0.11672544927510196,
+        "median": 0.03473818341798854,
+        "name": "joy / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3164270879875864,
+        "interval": [
+          0.07675753288622841,
+          0.5560966430889444
+        ],
+        "margin": 0.13515017666013193,
+        "median": 0.04016189852223365,
+        "name": "joy / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 1.3510920657903418,
+        "interval": [
+          1.2288505350951626,
+          1.473333596485521
+        ],
+        "margin": 0.16487777898831904,
+        "median": 0.07449342792669732,
+        "name": "joy / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 1.195202217090083,
+        "interval": [
+          1.0746853746346359,
+          1.31571905954553
+        ],
+        "margin": 0.1704543314000503,
+        "median": 0.07105040137088896,
+        "name": "joy / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.11618242912282543,
+        "interval": [
+          -0.12989306458556943,
+          0.3622579228312203
+        ],
+        "margin": 0.11015944717310401,
+        "median": 0.00606822177379082,
+        "name": "joy / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2537614680260124,
+        "interval": [
+          0.011802613971791165,
+          0.49572032208023364
+        ],
+        "margin": 0.15085730226984592,
+        "median": 0.05182721113126412,
+        "name": "joy / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5877498392917732,
+        "interval": [
+          0.38264315291294393,
+          0.7928565256706024
+        ],
+        "margin": 0.13998542665114247,
+        "median": 0.059582712973988775,
+        "name": "joy / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.004968367728157595,
+        "interval": [
+          -0.2249990654271984,
+          0.21506232997088323
+        ],
+        "margin": 0.13132884361531688,
+        "median": -0.025938496713541623,
+        "name": "joy / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.30764309446653476,
+        "interval": [
+          0.09713475495273088,
+          0.5181514339803386
+        ],
+        "margin": 0.1179547705964977,
+        "median": 0.03646968475673794,
+        "name": "joy / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 1.070272204315942,
+        "interval": [
+          0.891504076982126,
+          1.2490403316497583
+        ],
+        "margin": 0.1779339863003147,
+        "median": 0.06346932917693648,
+        "name": "joy / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.10656622697393103,
+        "interval": [
+          -0.3310113632817759,
+          0.11787890933391382
+        ],
+        "margin": 0.13377492186536677,
+        "median": -0.04104239655172571,
+        "name": "joy / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.49006831898051384,
+        "interval": [
+          0.263915444753481,
+          0.7162211932075466
+        ],
+        "margin": 0.12186544275655596,
+        "median": 0.03488903611524234,
+        "name": "joy / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.03960209742649796,
+        "interval": [
+          -0.1842188970756242,
+          0.2634230919286201
+        ],
+        "margin": 0.127397810185215,
+        "median": -0.020079816624787576,
+        "name": "joy / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2179270883021344,
+        "interval": [
+          -0.00099012131614723,
+          0.436844297920416
+        ],
+        "margin": 0.12703781891669783,
+        "median": 0.025782893143699137,
+        "name": "joy / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.33632611718179045,
+        "interval": [
+          0.08804322915641594,
+          0.584609005207165
+        ],
+        "margin": 0.1465071796624258,
+        "median": 0.0396089091473645,
+        "name": "joy / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.7741467811489653,
+        "interval": [
+          0.6413955630056214,
+          0.9068979992923092
+        ],
+        "margin": 0.1314079696101003,
+        "median": 0.04205097422001823,
+        "name": "joy / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.511522789686357,
+        "interval": [
+          0.37603402466047753,
+          0.6470115547122365
+        ],
+        "margin": 0.1267729761859915,
+        "median": 0.005598879262433408,
+        "name": "joy / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.006421432890803847,
+        "interval": [
+          -0.22567493308126974,
+          0.21283206729966203
+        ],
+        "margin": 0.10404365100796081,
+        "median": -0.0023106555693914663,
+        "name": "joy / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.8884530992874895,
+        "interval": [
+          0.7571821102601923,
+          1.0197240883147867
+        ],
+        "margin": 0.1712956992685851,
+        "median": 0.08105950138775145,
+        "name": "joy / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.26131101101485904,
+        "interval": [
+          0.025391253128127983,
+          0.4972307689015901
+        ],
+        "margin": 0.12108377244170154,
+        "median": 0.028512311857075277,
+        "name": "joy / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6411361496605096,
+        "interval": [
+          0.4114945223265124,
+          0.8707777769945068
+        ],
+        "margin": 0.20740007278710307,
+        "median": 0.10483262038235946,
+        "name": "no-emotion / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.6567926344684889,
+        "interval": [
+          0.40136510422091054,
+          0.9122201647160673
+        ],
+        "margin": 0.15903986213576504,
+        "median": 0.06334575043642801,
+        "name": "no-emotion / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5835732420503967,
+        "interval": [
+          0.3406194060568193,
+          0.8265270780439742
+        ],
+        "margin": 0.1724749033024639,
+        "median": 0.0825063979730415,
+        "name": "no-emotion / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.0597111016983048,
+        "interval": [
+          -0.24972591742835298,
+          0.1303037140317434
+        ],
+        "margin": 0.1148306138100571,
+        "median": -0.007068243971610389,
+        "name": "no-emotion / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.46632136035949595,
+        "interval": [
+          0.2680526032585453,
+          0.6645901174604466
+        ],
+        "margin": 0.1511217156408433,
+        "median": 0.05430756504315637,
+        "name": "no-emotion / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.6014378229288048,
+        "interval": [
+          0.3810055462333862,
+          0.8218700996242233
+        ],
+        "margin": 0.1316925701113802,
+        "median": 0.03840287997028549,
+        "name": "no-emotion / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.23668218172908095,
+        "interval": [
+          0.004320234619739016,
+          0.4690441288384229
+        ],
+        "margin": 0.12940133416789448,
+        "median": 0.02954314640872589,
+        "name": "no-emotion / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.18197589585954108,
+        "interval": [
+          -0.06451556960141419,
+          0.42846736132049634
+        ],
+        "margin": 0.1070131860169672,
+        "median": 0.011654772306334797,
+        "name": "no-emotion / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.4393456713610159,
+        "interval": [
+          0.19340644282028144,
+          0.6852848999017503
+        ],
+        "margin": 0.14933807565230356,
+        "median": 0.048220532255989434,
+        "name": "no-emotion / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.4460573152102438,
+        "interval": [
+          0.1948805867717528,
+          0.6972340436487348
+        ],
+        "margin": 0.17210428452865595,
+        "median": 0.07461018300784428,
+        "name": "no-emotion / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.16405578875483534,
+        "interval": [
+          -0.06297761247918818,
+          0.3910891899888589
+        ],
+        "margin": 0.13619754602775191,
+        "median": 0.031415787974203774,
+        "name": "no-emotion / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3967087471902579,
+        "interval": [
+          0.17123013714660845,
+          0.6221873572339074
+        ],
+        "margin": 0.16628911032153487,
+        "median": 0.072754483769781,
+        "name": "no-emotion / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.40407064787193386,
+        "interval": [
+          0.16219543721026322,
+          0.6459458585336045
+        ],
+        "margin": 0.12860814364651288,
+        "median": 0.023304632597197533,
+        "name": "no-emotion / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.43648455801823177,
+        "interval": [
+          0.1862791349733739,
+          0.6866899810630896
+        ],
+        "margin": 0.12443897546194278,
+        "median": 0.02432382801040861,
+        "name": "no-emotion / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.029658969633262016,
+        "interval": [
+          -0.26217695179581324,
+          0.2028590125292892
+        ],
+        "margin": 0.11829964669361684,
+        "median": -0.013349825602798019,
+        "name": "no-emotion / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.30064346871830044,
+        "interval": [
+          0.05744407522464692,
+          0.543842862211954
+        ],
+        "margin": 0.16914486092872857,
+        "median": 0.07033980788619058,
+        "name": "no-emotion / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.4400947025198472,
+        "interval": [
+          0.2565348450721817,
+          0.6236545599675127
+        ],
+        "margin": 0.1487242446241436,
+        "median": 0.060032646144115055,
+        "name": "no-emotion / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.28072367769937845,
+        "interval": [
+          0.08180591815541596,
+          0.47964143724334096
+        ],
+        "margin": 0.12109818693316235,
+        "median": 0.02194528189127443,
+        "name": "no-emotion / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3868573282946556,
+        "interval": [
+          0.14326439823839246,
+          0.6304502583509187
+        ],
+        "margin": 0.18481751705449392,
+        "median": 0.07610403445504721,
+        "name": "no-emotion / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.27888442200858526,
+        "interval": [
+          0.0736980479765332,
+          0.4840707960406373
+        ],
+        "margin": 0.165580769788439,
+        "median": 0.06499290983191079,
+        "name": "no-emotion / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.8259740408900165,
+        "interval": [
+          0.6127155619029326,
+          1.0392325198771002
+        ],
+        "margin": 0.18998882851770502,
+        "median": 0.08471924331566774,
+        "name": "no-emotion / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.35971373238615867,
+        "interval": [
+          0.13507443177856437,
+          0.584353032993753
+        ],
+        "margin": 0.15561806151989868,
+        "median": 0.06098422224159103,
+        "name": "pride / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.13659735814577653,
+        "interval": [
+          -0.08897337957975246,
+          0.3621680958713055
+        ],
+        "margin": 0.13638188275842886,
+        "median": 0.03670228737822108,
+        "name": "pride / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.17963943466592738,
+        "interval": [
+          -0.03990740157152989,
+          0.39918627090338465
+        ],
+        "margin": 0.12605089232785094,
+        "median": 0.022095016578831075,
+        "name": "pride / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 1.2008764529841114,
+        "interval": [
+          1.0545128297468391,
+          1.3472400762213836
+        ],
+        "margin": 0.24159348400983283,
+        "median": 0.15448309751507366,
+        "name": "pride / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 1.051448970621504,
+        "interval": [
+          0.9067756131391556,
+          1.1961223281038524
+        ],
+        "margin": 0.2108084206678098,
+        "median": 0.11766668911304717,
+        "name": "pride / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.2485246796303206,
+        "interval": [
+          0.02898754810752424,
+          0.46806181115311696
+        ],
+        "margin": 0.13124396839644625,
+        "median": 0.04365049163821051,
+        "name": "pride / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3021024125494978,
+        "interval": [
+          0.08657654833205558,
+          0.51762827676694
+        ],
+        "margin": 0.13654123298579093,
+        "median": 0.03176989131098335,
+        "name": "pride / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5459057900512821,
+        "interval": [
+          0.30703078837471187,
+          0.7847807917278524
+        ],
+        "margin": 0.15611696271711714,
+        "median": 0.06571635312324431,
+        "name": "pride / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.07197737077565317,
+        "interval": [
+          -0.16215135891444435,
+          0.3061061004657507
+        ],
+        "margin": 0.11549341109693814,
+        "median": 0.013965363578315213,
+        "name": "pride / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.16949775766846387,
+        "interval": [
+          -0.04946898074891637,
+          0.3884644960858441
+        ],
+        "margin": 0.09815352024935722,
+        "median": 0.01201348529470581,
+        "name": "pride / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.8225345608315905,
+        "interval": [
+          0.6264333624890155,
+          1.0186357591741655
+        ],
+        "margin": 0.17328020797783705,
+        "median": 0.08664367149494225,
+        "name": "pride / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.192179389385577,
+        "interval": [
+          -0.009982768770441963,
+          0.39434154754159595
+        ],
+        "margin": 0.1020328835276029,
+        "median": 0.007864873943797627,
+        "name": "pride / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3009078039616022,
+        "interval": [
+          0.07888585663372422,
+          0.5229297512894802
+        ],
+        "margin": 0.14187655219408274,
+        "median": 0.043906991226716374,
+        "name": "pride / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.009379783101543216,
+        "interval": [
+          -0.23817419838083745,
+          0.219414632177751
+        ],
+        "margin": 0.1059927331547278,
+        "median": 0.00761216709331438,
+        "name": "pride / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3374268555072729,
+        "interval": [
+          0.14406852912273385,
+          0.530785181891812
+        ],
+        "margin": 0.11141243076203831,
+        "median": 0.03067800918467027,
+        "name": "pride / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.35931867411799967,
+        "interval": [
+          0.1311777221893099,
+          0.5874596260466894
+        ],
+        "margin": 0.14640585798893466,
+        "median": 0.06359275022089764,
+        "name": "pride / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.7414091120380594,
+        "interval": [
+          0.6002823869392407,
+          0.882535837136878
+        ],
+        "margin": 0.18086244142652722,
+        "median": 0.10503561392985383,
+        "name": "pride / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.46992250966538357,
+        "interval": [
+          0.3274270425647764,
+          0.6124179767659907
+        ],
+        "margin": 0.16811626850983455,
+        "median": 0.08041782788198863,
+        "name": "pride / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.12733634062846075,
+        "interval": [
+          -0.07878539324036007,
+          0.3334580744972816
+        ],
+        "margin": 0.10033281186166444,
+        "median": 0.002372009920689107,
+        "name": "pride / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.8425187316224513,
+        "interval": [
+          0.7073377775064023,
+          0.9776996857385003
+        ],
+        "margin": 0.21066656684849008,
+        "median": 0.13326766550445024,
+        "name": "pride / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.2937817880245593,
+        "interval": [
+          0.06403503534814414,
+          0.5235285407009744
+        ],
+        "margin": 0.1405669263608144,
+        "median": 0.0513580793744613,
+        "name": "pride / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.008360157508510168,
+        "interval": [
+          -0.24956146232356455,
+          0.23284114730654423
+        ],
+        "margin": 0.1529570707603606,
+        "median": -0.06354714051954052,
+        "name": "relief / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.07679965399520035,
+        "interval": [
+          -0.15265216547191673,
+          0.3062514734623174
+        ],
+        "margin": 0.15988612307310285,
+        "median": 0.055877867481513674,
+        "name": "relief / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.00806435184656451,
+        "interval": [
+          -0.20365293325366507,
+          0.2197816369467941
+        ],
+        "margin": 0.11342600803817314,
+        "median": -0.004808977048164296,
+        "name": "relief / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5335817311236153,
+        "interval": [
+          0.30958163124046595,
+          0.7575818310067646
+        ],
+        "margin": 0.2073610166530568,
+        "median": 0.10779572310560515,
+        "name": "relief / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.4574555907263613,
+        "interval": [
+          0.2379619652126855,
+          0.6769492162400371
+        ],
+        "margin": 0.19234885464442336,
+        "median": 0.09306770908112935,
+        "name": "relief / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5117700599390145,
+        "interval": [
+          0.3001401923042303,
+          0.7233999275737987
+        ],
+        "margin": 0.17483311077037827,
+        "median": 0.08576377340267849,
+        "name": "relief / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.07346080711060678,
+        "interval": [
+          -0.16131415291276874,
+          0.3082357671339823
+        ],
+        "margin": 0.14504308957259507,
+        "median": 0.0416041617074865,
+        "name": "relief / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.15654626998609641,
+        "interval": [
+          -0.05902879283961973,
+          0.3721213328118126
+        ],
+        "margin": 0.13946090310474646,
+        "median": 0.054240067202118415,
+        "name": "relief / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.12055110750433448,
+        "interval": [
+          -0.10693007197634491,
+          0.3480322869850139
+        ],
+        "margin": 0.14421477143453346,
+        "median": 0.049020353126578535,
+        "name": "relief / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.007030945872551479,
+        "interval": [
+          -0.2249132564010531,
+          0.21085136465595014
+        ],
+        "margin": 0.1324183375149905,
+        "median": -0.02843648195867171,
+        "name": "relief / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3177952910705863,
+        "interval": [
+          0.10318140373386253,
+          0.5324091784073101
+        ],
+        "margin": 0.16584091668384926,
+        "median": 0.073115461246373,
+        "name": "relief / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.05276066573805161,
+        "interval": [
+          -0.15298898558053814,
+          0.25851031705664135
+        ],
+        "margin": 0.10346718761173768,
+        "median": -0.01002583177854386,
+        "name": "relief / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.13561265884619914,
+        "interval": [
+          -0.08466587623753918,
+          0.35589119392993745
+        ],
+        "margin": 0.11525296959001244,
+        "median": 0.02735803792073968,
+        "name": "relief / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.06454845435377154,
+        "interval": [
+          -0.15573646849911515,
+          0.28483337720665824
+        ],
+        "margin": 0.12727180266185492,
+        "median": 0.020663061944965574,
+        "name": "relief / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.19485218312667518,
+        "interval": [
+          -0.05667562769663076,
+          0.4463799939499811
+        ],
+        "margin": 0.152007318610657,
+        "median": 0.052931092404783685,
+        "name": "relief / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.06278159792143277,
+        "interval": [
+          -0.15116453001108082,
+          0.27672772585394634
+        ],
+        "margin": 0.1160524276292436,
+        "median": 0.0126048575463602,
+        "name": "relief / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.4394873451953123,
+        "interval": [
+          0.25796484777399786,
+          0.6210098426166267
+        ],
+        "margin": 0.21616390344591319,
+        "median": 0.1288709582521635,
+        "name": "relief / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.3782566663341789,
+        "interval": [
+          0.20736552869429323,
+          0.5491478039740646
+        ],
+        "margin": 0.20661880675636804,
+        "median": 0.11250284724068116,
+        "name": "relief / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.1916763250851772,
+        "interval": [
+          -0.0013648448855916318,
+          0.38471749505594605
+        ],
+        "margin": 0.1238843929754873,
+        "median": 0.008593096467131696,
+        "name": "relief / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.28529451999708655,
+        "interval": [
+          0.07260556294747345,
+          0.49798347704669965
+        ],
+        "margin": 0.1539264891038393,
+        "median": 0.06701442509844338,
+        "name": "relief / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.06587228008585477,
+        "interval": [
+          -0.15122923000193716,
+          0.2829737901736467
+        ],
+        "margin": 0.1217332400230628,
+        "median": -0.0009038676484753761,
+        "name": "relief / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.38047587410012945,
+        "interval": [
+          0.15925738287739363,
+          0.6016943653228652
+        ],
+        "margin": 0.18189892890780868,
+        "median": 0.08108833408167586,
+        "name": "sadness / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.22048660848580537,
+        "interval": [
+          -0.0030518056074197164,
+          0.4440250225790304
+        ],
+        "margin": 0.1682352170215206,
+        "median": 0.09017282567573043,
+        "name": "sadness / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.10879664411733966,
+        "interval": [
+          -0.12033526463764593,
+          0.33792855287232526
+        ],
+        "margin": 0.13396645738511337,
+        "median": 0.06716084616037088,
+        "name": "sadness / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.8858217443288773,
+        "interval": [
+          0.7654009152072919,
+          1.0062425734504628
+        ],
+        "margin": 0.11457542419614766,
+        "median": -0.011409658037785094,
+        "name": "sadness / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.8689932611903748,
+        "interval": [
+          0.7353652684384099,
+          1.0026212539423396
+        ],
+        "margin": 0.10769690034307683,
+        "median": -0.011019474327971363,
+        "name": "sadness / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.1608670928073007,
+        "interval": [
+          -0.06318750604164294,
+          0.38492169165624435
+        ],
+        "margin": 0.1653562877582321,
+        "median": 0.06998303541770169,
+        "name": "sadness / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3790243535893486,
+        "interval": [
+          0.11921204731481966,
+          0.6388366598638775
+        ],
+        "margin": 0.17395278621453505,
+        "median": 0.06959482536833955,
+        "name": "sadness / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.44385007165858587,
+        "interval": [
+          0.24159787020804135,
+          0.6461022731091304
+        ],
+        "margin": 0.11478340807905388,
+        "median": 0.004417026704974746,
+        "name": "sadness / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.20871160429574084,
+        "interval": [
+          -0.019633165234909572,
+          0.4370563738263913
+        ],
+        "margin": 0.14246316550694704,
+        "median": 0.06372886845604364,
+        "name": "sadness / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2772450869487446,
+        "interval": [
+          0.04876212308174929,
+          0.5057280508157399
+        ],
+        "margin": 0.17046774400376294,
+        "median": 0.07393651356143027,
+        "name": "sadness / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.699409334908741,
+        "interval": [
+          0.5054396794556183,
+          0.8933789903618637
+        ],
+        "margin": 0.1288677447988704,
+        "median": 0.04020307778079299,
+        "name": "sadness / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.06454035109397727,
+        "interval": [
+          -0.1480127449930216,
+          0.27709344718097617
+        ],
+        "margin": 0.10720542068572132,
+        "median": -0.005158790515620326,
+        "name": "sadness / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5583981622222712,
+        "interval": [
+          0.3478282078842533,
+          0.7689681165602892
+        ],
+        "margin": 0.13673980578268188,
+        "median": 0.03801546670914535,
+        "name": "sadness / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.1550092958993347,
+        "interval": [
+          -0.0838048864170472,
+          0.3938234782157166
+        ],
+        "margin": 0.14498712738580155,
+        "median": 0.0609628173441627,
+        "name": "sadness / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.5821688457200042,
+        "interval": [
+          0.3142693751332951,
+          0.8500683163067132
+        ],
+        "margin": 0.19288298844212687,
+        "median": 0.09609630531236468,
+        "name": "sadness / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5304077061747869,
+        "interval": [
+          0.3163732456121848,
+          0.744442166737389
+        ],
+        "margin": 0.16936264851371877,
+        "median": 0.07745216560615692,
+        "name": "sadness / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.17400389438468844,
+        "interval": [
+          -0.06014979256774594,
+          0.4081575813371228
+        ],
+        "margin": 0.17401831123170705,
+        "median": -0.0817184328567597,
+        "name": "sadness / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.18303056329950293,
+        "interval": [
+          -0.04501159687789119,
+          0.41107272347689705
+        ],
+        "margin": 0.1711428132405057,
+        "median": 0.08304714541088482,
+        "name": "sadness / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.042435920573443864,
+        "interval": [
+          -0.1533648328315705,
+          0.23823667397845824
+        ],
+        "margin": 0.12255494999450053,
+        "median": -0.036058277406389505,
+        "name": "sadness / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.7026994624547478,
+        "interval": [
+          0.49557663123220763,
+          0.909822293677288
+        ],
+        "margin": 0.11944451268694968,
+        "median": 0.010872140235253024,
+        "name": "sadness / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5266611021640982,
+        "interval": [
+          0.33233018483274085,
+          0.7209920194954555
+        ],
+        "margin": 0.1214732064537317,
+        "median": 0.02916485004420905,
+        "name": "sadness / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.10970962445120759,
+        "interval": [
+          -0.19166399850405924,
+          0.4110832474064744
+        ],
+        "margin": 0.15335890933711563,
+        "median": -0.016912001421512106,
+        "name": "shame / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.02676714947258851,
+        "interval": [
+          -0.28300013912658784,
+          0.33653443807176486
+        ],
+        "margin": 0.17205134905809574,
+        "median": 0.01984646690165651,
+        "name": "shame / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.06556252284522125,
+        "interval": [
+          -0.37427939320663545,
+          0.24315434751619297
+        ],
+        "margin": 0.1496795501866321,
+        "median": 0.0022506802508867104,
+        "name": "shame / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.750436932551809,
+        "interval": [
+          0.5706512809227986,
+          0.9302225841808194
+        ],
+        "margin": 0.20303520606549053,
+        "median": -0.08546556300263289,
+        "name": "shame / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.7929252831288992,
+        "interval": [
+          0.635647955662093,
+          0.9502026105957054
+        ],
+        "margin": 0.18657394549070022,
+        "median": -0.07136901353183087,
+        "name": "shame / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": -0.017600851165418162,
+        "interval": [
+          -0.31224465463289713,
+          0.27704295230206083
+        ],
+        "margin": 0.22144635428973633,
+        "median": 0.0953574879384301,
+        "name": "shame / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.1461728356566522,
+        "interval": [
+          -0.1656916848213463,
+          0.4580373561346507
+        ],
+        "margin": 0.19561837369384413,
+        "median": 0.05861131697454969,
+        "name": "shame / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.8211391533728952,
+        "interval": [
+          0.5611809558913164,
+          1.0810973508544741
+        ],
+        "margin": 0.3064071644707794,
+        "median": 0.15105975673099237,
+        "name": "shame / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.3613355810718123,
+        "interval": [
+          0.032999241291779724,
+          0.6896719208518449
+        ],
+        "margin": 0.1499576265886168,
+        "median": 0.021029170005958345,
+        "name": "shame / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.012311357400240898,
+        "interval": [
+          -0.3143126930702379,
+          0.28968997826975607
+        ],
+        "margin": 0.18053738840549827,
+        "median": -0.04546848163010818,
+        "name": "shame / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6238360891545299,
+        "interval": [
+          0.38902376464612887,
+          0.858648413662931
+        ],
+        "margin": 0.20117018377626786,
+        "median": -0.06249372832989093,
+        "name": "shame / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.05863246570273508,
+        "interval": [
+          -0.24043437749474642,
+          0.35769930890021656
+        ],
+        "margin": 0.1399899555345482,
+        "median": -0.0160736980761721,
+        "name": "shame / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.19851820867970263,
+        "interval": [
+          -0.12510202504993947,
+          0.5221384424093447
+        ],
+        "margin": 0.19898729816655295,
+        "median": 0.06313725813229074,
+        "name": "shame / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.27211682063926707,
+        "interval": [
+          -0.05273749425943958,
+          0.5969711355379737
+        ],
+        "margin": 0.14615487616386968,
+        "median": -0.002085165670068799,
+        "name": "shame / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2718097337072205,
+        "interval": [
+          0.001434482973218354,
+          0.5421849844412227
+        ],
+        "margin": 0.17778637974336722,
+        "median": 0.026803647740278977,
+        "name": "shame / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.1323529369125048,
+        "interval": [
+          -0.13149152854946441,
+          0.396197402374474
+        ],
+        "margin": 0.2147060880854646,
+        "median": 0.05972514841304843,
+        "name": "shame / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.7007118997519062,
+        "interval": [
+          0.4111772402658778,
+          0.9902465592379346
+        ],
+        "margin": 0.1733869600257643,
+        "median": -0.05137767049732936,
+        "name": "shame / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.49401442408102886,
+        "interval": [
+          0.1418831340507128,
+          0.8461457141113449
+        ],
+        "margin": 0.17259810223513147,
+        "median": -0.05944411782146791,
+        "name": "shame / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.10281471604122501,
+        "interval": [
+          -0.16559997611447413,
+          0.3712294081969241
+        ],
+        "margin": 0.1310209699173075,
+        "median": 0.007619839928196131,
+        "name": "shame / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.7924607663665952,
+        "interval": [
+          0.5261653776528492,
+          1.0587561550803413
+        ],
+        "margin": 0.17786120978268524,
+        "median": 0.041314348592812127,
+        "name": "shame / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.16274444620272557,
+        "interval": [
+          -0.09599042015809642,
+          0.42147931256354754
+        ],
+        "margin": 0.1529345353634293,
+        "median": -0.024954240772103176,
+        "name": "shame / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6405885368730261,
+        "interval": [
+          0.450575739728426,
+          0.8306013340176261
+        ],
+        "margin": 0.1908835176686132,
+        "median": 0.09868325137174946,
+        "name": "surprise / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.34349439213489824,
+        "interval": [
+          0.1290239828293535,
+          0.557964801440443
+        ],
+        "margin": 0.15498180018787847,
+        "median": 0.07053596909824908,
+        "name": "surprise / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.686390417713948,
+        "interval": [
+          0.49767770728292915,
+          0.8751031281449669
+        ],
+        "margin": 0.2205220902076244,
+        "median": 0.1253571781469682,
+        "name": "surprise / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.9377774998939209,
+        "interval": [
+          0.7406573821407502,
+          1.1348976176470917
+        ],
+        "margin": 0.32036827160889636,
+        "median": 0.2299630254079984,
+        "name": "surprise / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.8593464388937866,
+        "interval": [
+          0.6724813465445129,
+          1.0462115312430602
+        ],
+        "margin": 0.3051932201901378,
+        "median": 0.2182363686063457,
+        "name": "surprise / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.21410395396234863,
+        "interval": [
+          -0.002442219127004791,
+          0.430650127051702
+        ],
+        "margin": 0.19147678463818013,
+        "median": 0.09740947539311598,
+        "name": "surprise / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.17540102770995505,
+        "interval": [
+          -0.07633736022850682,
+          0.42713941564841695
+        ],
+        "margin": 0.14814721638064288,
+        "median": 0.05893377202301111,
+        "name": "surprise / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.282408368595925,
+        "interval": [
+          0.039867389039126844,
+          0.5249493481527232
+        ],
+        "margin": 0.10673927911879387,
+        "median": 0.012715401176831601,
+        "name": "surprise / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3913769535574084,
+        "interval": [
+          0.17925156807944748,
+          0.6035023390353693
+        ],
+        "margin": 0.1385614600939051,
+        "median": 0.04991394219264823,
+        "name": "surprise / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.3685114795407939,
+        "interval": [
+          0.14650044058815162,
+          0.5905225184934362
+        ],
+        "margin": 0.15901965320772204,
+        "median": 0.05934537375471388,
+        "name": "surprise / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6974978331167468,
+        "interval": [
+          0.48686394587951587,
+          0.9081317203539778
+        ],
+        "margin": 0.259268989414171,
+        "median": 0.15966764142488427,
+        "name": "surprise / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.26240241755452265,
+        "interval": [
+          0.02041644992120578,
+          0.5043883851878395
+        ],
+        "margin": 0.10936072649787801,
+        "median": 0.02338271554529006,
+        "name": "surprise / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.1376658696992925,
+        "interval": [
+          -0.07907425939289747,
+          0.3544059987914825
+        ],
+        "margin": 0.11784542106570821,
+        "median": 0.023500429467298113,
+        "name": "surprise / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.29087493536315984,
+        "interval": [
+          0.08983080294359222,
+          0.4919190677827274
+        ],
+        "margin": 0.14084272764741979,
+        "median": 0.048525261014283894,
+        "name": "surprise / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.0690081128867994,
+        "interval": [
+          -0.15706574673635346,
+          0.2950819725099523
+        ],
+        "margin": 0.10874567420487694,
+        "median": 0.0036849844656368933,
+        "name": "surprise / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2576843948640014,
+        "interval": [
+          0.03633287564452223,
+          0.47903591408348056
+        ],
+        "margin": 0.10334569875201557,
+        "median": -0.009475019885673078,
+        "name": "surprise / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.4971606914076527,
+        "interval": [
+          0.3175160899465367,
+          0.6768052928687687
+        ],
+        "margin": 0.2650351921342879,
+        "median": 0.18695823172745318,
+        "name": "surprise / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.38216515765129094,
+        "interval": [
+          0.2223225628692149,
+          0.542007752433367
+        ],
+        "margin": 0.2372828701835499,
+        "median": 0.15480926833306075,
+        "name": "surprise / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.0660536333987499,
+        "interval": [
+          -0.1401754599302037,
+          0.2722827267277035
+        ],
+        "margin": 0.11470762226432794,
+        "median": 0.02895698307876369,
+        "name": "surprise / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6390822449821947,
+        "interval": [
+          0.4685093835884641,
+          0.8096551063759252
+        ],
+        "margin": 0.19563697934352414,
+        "median": 0.1190617361676008,
+        "name": "surprise / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.3375639753612899,
+        "interval": [
+          0.11852348105331714,
+          0.5566044696692627
+        ],
+        "margin": 0.13775822800855347,
+        "median": 0.045561720600274164,
+        "name": "surprise / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.2916817084277253,
+        "interval": [
+          0.07360235718260152,
+          0.509761059672849
+        ],
+        "margin": 0.1347412909856424,
+        "median": 0.05453757196877341,
+        "name": "trust / suddenness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.005887349382652763,
+        "interval": [
+          -0.2223842586769797,
+          0.2341589574422852
+        ],
+        "margin": 0.12214386738580112,
+        "median": -0.03239745185889395,
+        "name": "trust / familiarity",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.021864570823974142,
+        "interval": [
+          -0.21229761484078466,
+          0.25602675648873296
+        ],
+        "margin": 0.11700693452574852,
+        "median": -0.04926651991744614,
+        "name": "trust / predict_event",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6095566196008702,
+        "interval": [
+          0.3844149331085802,
+          0.8346983060931601
+        ],
+        "margin": 0.359738552208114,
+        "median": 0.2755822662328501,
+        "name": "trust / pleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.5790233559929786,
+        "interval": [
+          0.36735509038424363,
+          0.7906916216017136
+        ],
+        "margin": 0.3329726486210242,
+        "median": 0.254034184137346,
+        "name": "trust / unpleasantness",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.2243235308457238,
+        "interval": [
+          0.012043096702337053,
+          0.4366039649891105
+        ],
+        "margin": 0.22678302316072393,
+        "median": 0.14407249249709536,
+        "name": "trust / goal_relevance",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": -0.039953417080208116,
+        "interval": [
+          -0.2679959771632518,
+          0.18808914300283555
+        ],
+        "margin": 0.10234572660082751,
+        "median": 0.015118304632730294,
+        "name": "trust / chance_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.29364538013596275,
+        "interval": [
+          0.07231049972660433,
+          0.5149802605453212
+        ],
+        "margin": 0.1829587818522771,
+        "median": 0.09967466143236153,
+        "name": "trust / self_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.22142173591887682,
+        "interval": [
+          -0.0019462619069945952,
+          0.44478973374474823
+        ],
+        "margin": 0.1611635628089308,
+        "median": 0.07965937994808345,
+        "name": "trust / other_responsblt",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.018615660423647002,
+        "interval": [
+          -0.20311230116543422,
+          0.24034362201272824
+        ],
+        "margin": 0.10211088359095993,
+        "median": -0.00387235205010432,
+        "name": "trust / predict_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.6043867943249122,
+        "interval": [
+          0.38446850160444,
+          0.8243050870453843
+        ],
+        "margin": 0.3332637191776784,
+        "median": 0.24873516720994143,
+        "name": "trust / goal_support",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.10468609908702316,
+        "interval": [
+          -0.08145756410790049,
+          0.2908297622819468
+        ],
+        "margin": 0.10549600127319028,
+        "median": 0.026198287655594538,
+        "name": "trust / urgency",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.35341447919146013,
+        "interval": [
+          0.11781958926908775,
+          0.5890093691138325
+        ],
+        "margin": 0.1678288761594086,
+        "median": 0.07049993171910683,
+        "name": "trust / self_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.27151452323729525,
+        "interval": [
+          0.06646078191126753,
+          0.47656826456332296
+        ],
+        "margin": 0.18024133875479476,
+        "median": 0.10042382283404022,
+        "name": "trust / other_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.23677757260688118,
+        "interval": [
+          0.03016764273965658,
+          0.44338750247410574
+        ],
+        "margin": 0.20580250853962379,
+        "median": 0.11263943086761721,
+        "name": "trust / chance_control",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.11990469478030938,
+        "interval": [
+          -0.10753196322889935,
+          0.3473413527895181
+        ],
+        "margin": 0.10004599033278545,
+        "median": 0.014534398220235757,
+        "name": "trust / accept_conseq",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.4647745776912279,
+        "interval": [
+          0.27438662508280554,
+          0.6551625302996502
+        ],
+        "margin": 0.2700437561546362,
+        "median": 0.18687144094563746,
+        "name": "trust / standards",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "kept"
+      },
+      {
+        "estimate": 0.20951142054657812,
+        "interval": [
+          -0.005645126519512461,
+          0.4246679676126687
+        ],
+        "margin": 0.22185217560576556,
+        "median": 0.1426364565533697,
+        "name": "trust / social_norms",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.22114333460272673,
+        "interval": [
+          0.003487896456019074,
+          0.43879877274943435
+        ],
+        "margin": 0.16467305270073798,
+        "median": 0.09154908727559757,
+        "name": "trust / attention",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.3311105996571709,
+        "interval": [
+          0.13086447214577804,
+          0.5313567271685637
+        ],
+        "margin": 0.20912936839796642,
+        "median": 0.12439271488381089,
+        "name": "trust / not_consider",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      },
+      {
+        "estimate": 0.08153383831416942,
+        "interval": [
+          -0.150181237387215,
+          0.3132489140155539
+        ],
+        "margin": 0.08888484908903743,
+        "median": 0.0039034952085926374,
+        "name": "trust / effort",
+        "observations": 3188,
+        "people": 1170,
+        "reading": "could not say"
+      }
+    ],
+    "copies": 200,
+    "decision": "could not say",
+    "limit": "The original intervals are simultaneous. The chance margins are pointwise. No overall contrast was registered.",
+    "unit": "UNUL-SL-IN13A"
+  }
+}

@@ -21,6 +21,9 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if not u.startswith('UNUL-SL-'):
+        from . import week11_r44_history
+        return week11_r44_history.design(u, verdict)
     if u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):
         from . import week11_r44_reassign as reassign
         if not reassign.fixture(verdict):
@@ -215,6 +218,9 @@ def forecast_gain(stats,common,personal,y):
 
 
 def run(u,directory,mode):
+    if not u.startswith('UNUL-SL-'):
+        from . import week11_r44_history
+        return week11_r44_history.run(u, directory, verdict)
     if u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):
         from . import week11_r44_reassign as reassign
         return reassign.run(u,directory,verdict)

@@ -131,6 +131,25 @@ def release(u):
         if u=='U10-clock':
             rows.sort(key=lambda row:row['quantity']!='numbered_rows')
             basis='Use the answered clock. Missing numbers explain the discrepancy.'
+    elif u.startswith('UNUL-') and 'historical_reference' in a:
+        source,method,word,limit=a['historical_reference'],a['method'],a['decision'],a['limit']
+        question='Does the original interval clear its source-sized chance margin?'
+        prediction='An interval wholly beyond either boundary is kept. Full inclusion is gone. Overlap is inconclusive.'
+        basis='Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive.'
+        rows=[]
+        for cell in a['cells']:
+            label=cell['name']+' / '
+            rows.append(r.field(label+cell['reading'],cell['estimate'],cell['people'],*cell['interval'],
+                                obs=cell.get('observations'),unit=cell.get('unit','people')))
+            if cell.get('margin') is not None:
+                count=cell.get('copies',a['copies'])
+                unit='worlds' if count==20 else 'deals'
+                rows.append(r.field(label+'absolute chance margin',cell['margin'],count,kind='control',unit=unit))
+                rows.append(r.field(label+'signed null median',cell['median'],count,kind='control',unit=unit))
+        if 'reason' in a:
+            basis=a['reason']
+        if not rows:
+            rows=[r.field('Eligible historical contrasts',0,1,kind='control',unit='checks')]
     elif u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):
         source,question,method,rows=reassignment_report(u,a)
         word=a['decision']

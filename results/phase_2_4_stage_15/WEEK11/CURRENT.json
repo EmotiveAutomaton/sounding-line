@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T04:29:34.455287+00:00",
+  "as_of": "2026-12-16T08:51:11.344729+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -21,38 +21,38 @@
     "LAT2": 400000,
     "SET5S": 300000,
     "WK11T": 5000,
-    "T81": 3700000,
-    "T52": 3700000,
     "T20": 3700000,
-    "T72": 3700000,
-    "T73": 3700000,
-    "T43": 3700000,
-    "T74": 3700000,
-    "T75": 3700000,
-    "T42": 3700000,
-    "TAUD": 3700000,
+    "T23": 3700000,
     "T91": 3700000,
-    "T51": 3700000,
     "T92": 3700000,
     "T31": 3700000,
-    "T21": 3700000,
-    "T71": 3700000,
-    "T23": 3700000,
     "T22": 3700000,
+    "TAUD": 3700000,
+    "T73": 3700000,
+    "T42": 3700000,
+    "T75": 3700000,
+    "T71": 3700000,
+    "T81": 3700000,
+    "T21": 3700000,
+    "T74": 3700000,
+    "T51": 3700000,
+    "T43": 3700000,
+    "T52": 3700000,
+    "T72": 3700000,
     "IS27": 2600,
-    "U24c": 3700000,
-    "U28": 3700000,
-    "U10": 3700000,
+    "U32": 3700000,
+    "U27": 3700000,
+    "UBST": 3700000,
     "U14b": 3700000,
+    "U21": 3700000,
+    "U11": 3700000,
+    "U28": 3700000,
+    "U12": 3700000,
     "U31": 3700000,
     "UNUL": 3700000,
-    "U27": 3700000,
-    "U11": 3700000,
-    "U32": 3700000,
-    "U21": 3700000,
-    "U13": 3700000,
-    "UBST": 3700000,
-    "U12": 3700000
+    "U24c": 3700000,
+    "U10": 3700000,
+    "U13": 3700000
   },
   "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
   "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
@@ -69,15 +69,15 @@
   ],
   "used_sealed_calls": 6,
   "available_sealed_calls": 2,
-  "block": 118,
+  "block": 120,
   "host_gears": {
     "workstation": 2,
     "Spark": 2
   },
-  "next_block_deadline": "2026-12-16T10:17:17.861717+00:00",
-  "next_owner_deadline": "2026-12-16T10:17:17.296432+00:00",
-  "settled_cpu_seconds": 397351.984375,
-  "idle_slot_hours": 985.68,
+  "next_block_deadline": "2026-12-16T14:49:39.612308+00:00",
+  "next_owner_deadline": "2026-12-16T14:42:48.615349+00:00",
+  "settled_cpu_seconds": 397502.828125,
+  "idle_slot_hours": 1020.48,
   "roster_dry": false,
   "roster_dry_at": null,
   "units": [
@@ -899,21 +899,35 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-16T04:28:04.007852+00:00",
+  "ready_state_since": "2026-12-16T08:49:34.267916+00:00",
   "ready_units": [
-    "UNUL-SL-IN11"
+    "UNUL-S15-W6-LB1-0060-20261120",
+    "UNUL-S15-W6-LB2-0042-20261120",
+    "UNUL-S15-W6-LB2-0043-20261120",
+    "UNUL-S15-W6-LB3-0072-20261120",
+    "UNUL-S15-W6-LB4-0070-20261120",
+    "UNUL-S15-W6-LB4-0076-20261120",
+    "UNUL-S15-W6-LB6-0063-20261120",
+    "UNUL-S15-W6-LD1-0056-20261120"
   ],
   "admission": {
-    "active_reservations": 1,
+    "active_reservations": 2,
     "limits": {
-      "awaiting dispatcher": [
-        "UNUL-SL-IN11"
+      "memory": [
+        "UNUL-S15-W6-LB1-0060-20261120",
+        "UNUL-S15-W6-LB2-0042-20261120",
+        "UNUL-S15-W6-LB2-0043-20261120",
+        "UNUL-S15-W6-LB3-0072-20261120",
+        "UNUL-S15-W6-LB4-0070-20261120",
+        "UNUL-S15-W6-LB4-0076-20261120",
+        "UNUL-S15-W6-LB6-0063-20261120",
+        "UNUL-S15-W6-LD1-0056-20261120"
       ]
     },
     "resources": {
-      "ram_available_GiB": 48.26026153564453,
-      "commit_headroom_GiB": 24.413799285888672,
-      "disk_free_GiB": 634.563159942627
+      "ram_available_GiB": 43.874671936035156,
+      "commit_headroom_GiB": 22.84066390991211,
+      "disk_free_GiB": 634.556095123291
     }
   },
   "topup_units": [
@@ -2795,127 +2809,127 @@
     },
     {
       "unit": "UNUL-SL-IN11",
-      "state": "runnable",
-      "evidence": "Workstation · qualified for Block 119 at the six-hour handoff",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-IN12",
       "state": "blocked",
-      "evidence": "Sounding Line · awaiting UNUL-SL-IN11",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-IN13A",
       "state": "blocked",
-      "evidence": "Sounding Line · awaiting UNUL-SL-IN12",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1a-0057",
       "state": "blocked",
-      "evidence": "Sounding Line · awaiting UNUL-SL-IN13A",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1c-0057",
       "state": "blocked",
-      "evidence": "Sounding Line · awaiting UNUL-SL-ES1a-0057",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1e-0057",
       "state": "blocked",
-      "evidence": "Sounding Line · awaiting UNUL-SL-ES1c-0057",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1-table-0057",
       "state": "blocked",
-      "evidence": "Sounding Line · awaiting UNUL-SL-ES1e-0057",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1a-0056",
       "state": "blocked",
-      "evidence": "Sounding Line · awaiting UNUL-SL-ES1-table-0057",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1c-0056",
       "state": "blocked",
-      "evidence": "Sounding Line · awaiting UNUL-SL-ES1a-0056",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LD3-0057-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "running",
+      "evidence": "Workstation CPU, Block 120",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LD1-0056-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LB1-0060-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LB3-0072-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LB2-0042-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LB2-0043-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LB4-0070-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LB4-0076-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-S15-W6-LB6-0063-20261120",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
@@ -3160,7 +3174,7 @@
   ],
   "round44_progress": {
     "filed": 126,
-    "completed": 126,
+    "completed": 135,
     "eligible": 162
   },
   "round44_priority_checks": {

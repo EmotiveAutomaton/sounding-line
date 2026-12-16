@@ -98647,6 +98647,54 @@ Does the original interval clear the chance margin?
 
 The original interval was compared with both signed boundaries. Historical estimate = 0.7586206896551724 [0.5862068965517241, 0.896551724137931]. The same recording circumstances can affect both profile halves. Each writer was tested in a reduced gallery. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-DR1-context.md).
 
+### S15-W11-UNUL-SL-ES1-table-0057
+
+Do the recorded interaction and feeling links clear their within-person chance margins?
+
+**Method.** Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. Each contrast has its own reading. Mixed readings leave the unit inconclusive. table_angry / admired / kept = -0.059628258763879144 [-0.07105340598793779, -0.048416741270246234]. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-ES1-table-0057.md).
+
+### S15-W11-UNUL-SL-ES1a-0056
+
+Do the recorded interaction and feeling links clear their within-person chance margins?
+
+**Method.** Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. a / a / kept = 0.15249047098129576 [0.11437315449211438, 0.1926364856953819]. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-ES1a-0056.md).
+
+### S15-W11-UNUL-SL-ES1a-0057
+
+Do the recorded interaction and feeling links clear their within-person chance margins?
+
+**Method.** Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. primary_ab / a / kept = 0.13980811792815426 [0.10851356425834532, 0.17049399170944066]. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-ES1a-0057.md).
+
+### S15-W11-UNUL-SL-ES1c-0056
+
+Do the recorded interaction and feeling links clear their within-person chance margins?
+
+**Method.** Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. c / c / kept = 0.20874334542155865 [0.17127967763353413, 0.24830602402291993]. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-ES1c-0056.md).
+
+### S15-W11-UNUL-SL-ES1c-0057
+
+Do the recorded interaction and feeling links clear their within-person chance margins?
+
+**Method.** Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. c / c / kept = 0.2304152745691128 [0.20331199751840007, 0.25797626422196435]. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-ES1c-0057.md).
+
+### S15-W11-UNUL-SL-ES1e-0057
+
+Do the recorded interaction and feeling links clear their within-person chance margins?
+
+**Method.** Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. e / e / kept = 0.13944543274378002 [0.09594727724373929, 0.1854476627001587]. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-ES1e-0057.md).
+
 ### S15-W11-UNUL-SL-EV1
 
 Does the original interval clear the chance margin?
@@ -98662,6 +98710,30 @@ Does the link between trigger fit and intensity clear the chance margin?
 **Method.** Reproduced the pooled standardized slope with prompt, unpleasantness, confidence and response style held fixed. Reassigned whole intensity profiles across writers with identical prompt rosters. Compared the original interval with the 95th percentile of 200 absolute refitted slopes, seed zero.
 
 The original interval was compared with both signed boundaries. Historical estimate = 0.17125158844245553 [0.13251685791039908, 0.20884080670160873]. Writers reported both appraisals and intensity on the same form. A writer without a matched donor keeps the original scores. The comparison concerns the pooled association across writers. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-IN1.md).
+
+### S15-W11-UNUL-SL-IN11
+
+Does the suddenness and remedy crossover clear the chance margin?
+
+**Method.** Reassigned intensity and ordinal duration together between writers with identical prompt rosters. Refitted both outcomes with event duration, unpleasantness and response style held fixed. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. Suddenness and remedy crossover / could not say = 0.11295406137188657 [0.049534681061659994, 0.1786827742886082]. The reassignment checks chance at this sample size. The original design can still confound the association. Duration uses ordered categories. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-IN11.md).
+
+### S15-W11-UNUL-SL-IN12
+
+Does instability predict negative feeling intensity beyond the chance margin?
+
+**Method.** Reassigned one two-item instability score per writer. Retained all reports together and held prompt, confidence and response style fixed. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. Intensity per instability point / could not say = 0.04060650838660529 [0.008987815217148004, 0.0710605115279041]. The two-item score varies between writers only. It does not measure duration. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-IN12.md).
+
+### S15-W11-UNUL-SL-IN13A
+
+Which held-out emotion and appraisal contrasts clear their individual chance margins?
+
+**Method.** Kept the original writer split, scales and signs. Exchanged whole rating and response-style profiles across writers with equal report counts. Refit the 273 held-out contrasts separately. Each margin is the 95th percentile of 200 absolute refits with seed zero.
+
+Compared each original interval with both signed boundaries. Each contrast has its own reading. Mixed readings leave the unit inconclusive. anger / suddenness / kept = 0.4457309202950875 [0.2475814983490021, 0.6438803422411729]. The original intervals are simultaneous. The chance margins are pointwise. No overall contrast was registered. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-IN13A.md).
 
 ### S15-W11-UNUL-SL-IN5
 

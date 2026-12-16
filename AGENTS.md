@@ -77,7 +77,9 @@ transition before those families launch; never edit a live worker's pinned code.
 Every new result row includes `activation` beside the existing three tags.
 This packet does not change the completion-first, single-pending wake policy below.
 
-**Current wake and block build policy, updated November 29 under R52.**
+**Current wake and block build policy, updated December 16 under R52.**
+
+The six-hour clock governs owner wakes only. As soon as a block exhausts its work, advance to its reviewed successor if admission permits, including after a filler-only block. Keep one owner wake and record any time a ready unit waited beside an eligible free slot.
 
 While a study runs, prepare the authorized work that can reasonably follow it overnight. Build the runner, source mapping, restart path, cost and known-answer checks, admission command, expected terminal files and filing steps. Record which successors are qualified and which still depend on a result or source. Start each qualified independent successor as capacity opens. Recheck the actual admission limits at launch.
 

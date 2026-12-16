@@ -3390,6 +3390,54 @@ Rebuilt the three independent galleries. Reassigned whole second halves across w
 
 [Report and table](../../../docs/exchange/r48/W11-UNUL-SL-DR1-context.md) · [Dated return](UNUL-SL-DR1-context.json)
 
+### S15-W11-UNUL-SL-ES1-table-0057
+
+Do the recorded interaction and feeling links clear their within-person chance margins? Compared each original interval with both signed boundaries. Each contrast has its own reading. Mixed readings leave the unit inconclusive.
+
+Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-ES1-table-0057.md) · [Dated return](UNUL-SL-ES1-table-0057.json)
+
+### S15-W11-UNUL-SL-ES1a-0056
+
+Do the recorded interaction and feeling links clear their within-person chance margins? Compared each original interval with both signed boundaries.
+
+Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-ES1a-0056.md) · [Dated return](UNUL-SL-ES1a-0056.json)
+
+### S15-W11-UNUL-SL-ES1a-0057
+
+Do the recorded interaction and feeling links clear their within-person chance margins? Compared each original interval with both signed boundaries.
+
+Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-ES1a-0057.md) · [Dated return](UNUL-SL-ES1a-0057.json)
+
+### S15-W11-UNUL-SL-ES1c-0056
+
+Do the recorded interaction and feeling links clear their within-person chance margins? Compared each original interval with both signed boundaries.
+
+Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-ES1c-0056.md) · [Dated return](UNUL-SL-ES1c-0056.json)
+
+### S15-W11-UNUL-SL-ES1c-0057
+
+Do the recorded interaction and feeling links clear their within-person chance margins? Compared each original interval with both signed boundaries.
+
+Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-ES1c-0057.md) · [Dated return](UNUL-SL-ES1c-0057.json)
+
+### S15-W11-UNUL-SL-ES1e-0057
+
+Do the recorded interaction and feeling links clear their within-person chance margins? Compared each original interval with both signed boundaries.
+
+Preserved each original regression panel. Reassigned entire feeling vectors across occasions within each person and refitted the standardized slopes and their registered differences. Each margin is the 95th percentile of 200 absolute refits with seed zero. A shared mood can influence both sides of a rating. The chance margins apply separately to each contrast.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-ES1e-0057.md) · [Dated return](UNUL-SL-ES1e-0057.json)
+
 ### S15-W11-UNUL-SL-EV1
 
 Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
@@ -3405,6 +3453,30 @@ Does the link between trigger fit and intensity clear the chance margin? The ori
 Reproduced the pooled standardized slope with prompt, unpleasantness, confidence and response style held fixed. Reassigned whole intensity profiles across writers with identical prompt rosters. Compared the original interval with the 95th percentile of 200 absolute refitted slopes, seed zero. Writers reported both appraisals and intensity on the same form. A writer without a matched donor keeps the original scores. The comparison concerns the pooled association across writers.
 
 [Report and table](../../../docs/exchange/r48/W11-UNUL-SL-IN1.md) · [Dated return](UNUL-SL-IN1.json)
+
+### S15-W11-UNUL-SL-IN11
+
+Does the suddenness and remedy crossover clear the chance margin? Compared each original interval with both signed boundaries.
+
+Reassigned intensity and ordinal duration together between writers with identical prompt rosters. Refitted both outcomes with event duration, unpleasantness and response style held fixed. Each margin is the 95th percentile of 200 absolute refits with seed zero. The reassignment checks chance at this sample size. The original design can still confound the association. Duration uses ordered categories.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-IN11.md) · [Dated return](UNUL-SL-IN11.json)
+
+### S15-W11-UNUL-SL-IN12
+
+Does instability predict negative feeling intensity beyond the chance margin? Compared each original interval with both signed boundaries.
+
+Reassigned one two-item instability score per writer. Retained all reports together and held prompt, confidence and response style fixed. Each margin is the 95th percentile of 200 absolute refits with seed zero. The two-item score varies between writers only. It does not measure duration.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-IN12.md) · [Dated return](UNUL-SL-IN12.json)
+
+### S15-W11-UNUL-SL-IN13A
+
+Which held-out emotion and appraisal contrasts clear their individual chance margins? Compared each original interval with both signed boundaries. Each contrast has its own reading. Mixed readings leave the unit inconclusive.
+
+Kept the original writer split, scales and signs. Exchanged whole rating and response-style profiles across writers with equal report counts. Refit the 273 held-out contrasts separately. Each margin is the 95th percentile of 200 absolute refits with seed zero. The original intervals are simultaneous. The chance margins are pointwise. No overall contrast was registered.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-IN13A.md) · [Dated return](UNUL-SL-IN13A.json)
 
 ### S15-W11-UNUL-SL-IN5
 

@@ -148,7 +148,7 @@ def render():
         elif actual in ready:
             st,why='runnable','Workstation · qualified, awaiting admission'
             if actual in waiting:
-                why=f'Workstation · qualified for Block {active+1} at the six-hour handoff'
+                why=f'Workstation · qualified for Block {active+1}, start at first eligible slot'
         elif u in branches and u not in opened:
             st='blocked'
             if u in closed:
@@ -198,14 +198,15 @@ def render():
         looks[str(size)]=crossed
         lines[-2:-2]=[f'The first {size} historical controls '+('crossed' if crossed else 'did not cross')+
                      ' the threshold for moving the remaining controls ahead of unstarted rows. This check sets queue priority only.', '']
-    if waiting and len(ready)==1 and ready[0] in waiting and all(q.successful(i['unit']) for i in plan['units']):
-        deadline=datetime.fromisoformat(plan['deadline']).strftime('%Y-%m-%d %H:%M UTC')
+    if active>=119:
+        lines[-2:-2]=['**Scheduling correction.** IN11 was ready at 04:28 UTC on December 16. '
+                      'Block 119 opened at 08:42 UTC and IN11 reserved a slot at 08:43 UTC. '
+                      'The 4.25-hour delay came from treating a wake deadline as a start gate. '
+                      'Successors now advance as soon as admission permits.','']
+    if waiting and any(u in waiting for u in ready) and all(q.successful(i['unit']) for i in plan['units']):
         delay=(now-since).total_seconds()/3600
-        lines[-2:-2]=[f'Block {active} finished its filler work. The workstation has no active Sounding Line study. '
-                      f'Block {active+1} has {len(waiting)} qualified units. {ready[0]} can start first. '
-                      f'The remaining units follow in report order. The filler-only block has no completion wake. '
-                      f'The scheduled handoff is {deadline}. One ready unit has waited beside a free slot for '
-                      f'{delay:.3f} hours at this snapshot. This is a scheduling fault under HW.','']
+        lines[-2:-2]=[f'Block {active} is exhausted. Open the qualified Block {active+1} immediately '
+                      f'if admission permits. A unit has been ready for {delay:.3f} hours.','']
     for path,sha in g.ROUND44_PINS.items():
         if filehash(path)!=sha:
             raise ValueError(path)
