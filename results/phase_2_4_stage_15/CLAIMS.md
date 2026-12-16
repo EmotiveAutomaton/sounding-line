@@ -3118,6 +3118,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U13-build](../../docs/exchange/r48/W11-U13-build.md) | constructed check |
 | [S15-W11-U14b-bind](../../docs/exchange/r48/W11-U14b-bind.md) | source check |
 | [S15-W11-U21-bind](../../docs/exchange/r48/W11-U21-bind.md) | source check |
+| [S15-W11-U21-cal-work](../../docs/exchange/r48/W11-U21-cal-work.md) | calibrated |
+| [S15-W11-U21-work](../../docs/exchange/r48/W11-U21-work.md) | missed |
 | [S15-W11-U27-bind](../../docs/exchange/r48/W11-U27-bind.md) | source check |
 | [S15-W11-U27-build](../../docs/exchange/r48/W11-U27-build.md) | constructed check |
 | [S15-W11-U31-belonging](../../docs/exchange/r48/W11-U31-belonging.md) | met |
@@ -3129,7 +3131,13 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U31-competence](../../docs/exchange/r48/W11-U31-competence.md) | met |
 | [S15-W11-U31-doubt](../../docs/exchange/r48/W11-U31-doubt.md) | missed |
 | [S15-W11-U31-instruments](../../docs/exchange/r48/W11-U31-instruments.md) | descriptive |
+| [S15-W11-U31-null-belonging](../../docs/exchange/r48/W11-U31-null-belonging.md) | within-person null |
+| [S15-W11-U31-null-body](../../docs/exchange/r48/W11-U31-null-body.md) | within-person null |
+| [S15-W11-U31-null-competence](../../docs/exchange/r48/W11-U31-null-competence.md) | within-person null |
 | [S15-W11-U31-year-2010](../../docs/exchange/r48/W11-U31-year-2010.md) | year description |
+| [S15-W11-U31-year-2012](../../docs/exchange/r48/W11-U31-year-2012.md) | year description |
+| [S15-W11-U31-year-2013](../../docs/exchange/r48/W11-U31-year-2013.md) | year description |
+| [S15-W11-U31-year-2021](../../docs/exchange/r48/W11-U31-year-2021.md) | year description |
 | [S15-W11-U32-bind](../../docs/exchange/r48/W11-U32-bind.md) | source check |
 | [S15-W11-UBST-bind](../../docs/exchange/r48/W11-UBST-bind.md) | source check |
 | [S15-W11-UNUL-SL-D11](../../docs/exchange/r48/W11-UNUL-SL-D11.md) | could not say |

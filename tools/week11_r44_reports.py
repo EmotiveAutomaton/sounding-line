@@ -168,6 +168,26 @@ def release(u):
                     basis='The interval is above zero, against the predicted direction.'
                 if word=='missed':
                     basis+=' The interval rules out a decrease of '+str(a['smallest'])+' in the difference of shares.'
+    elif u.startswith('U24c-'):
+        question='When does each of five unpleasant feelings stand alone in diary '+u[-4:]+'?'
+        prediction='Count isolated ratings and compare them with ratings accompanied by another raised feeling.'
+        method='Used interaction reports with five valid answers. Exactly one response above the floor marks isolation. For each raised feeling, report the feature means and the share naming each partner kind at least once among reports naming any partner.'
+        word='descriptive'
+        basis='The same report may occur in the accompanied group of several feelings.'
+        if a.get('unavailable'):
+            basis+=' Unavailable features were '+', '.join(a['unavailable'])+'.'
+        limit=a['limit']
+    elif u in ('U13-table','U13-cal'):
+        question='Do features of the same need repeat together across halves?'
+        prediction='Compare within-need links against cross-need links while preserving the two halves of each person.'
+        method='Average each cross-half correlation with its transpose. Compare pairs inside and across the standing and closeness groups. '
+        method+=' Feature order by diary is '+'. '.join(k+' = '+', '.join(z['features']) for k,z in a['cells'].items())+'.'
+        word='calibration' if u=='U13-cal' else 'descriptive'
+        basis='The table shows the complete cross-half matrix.'
+        if u=='U13-cal':
+            method+=' Twenty simulations per setting used whole-person draws. Cell labels give the common dial flag and the planted grouping size.'
+            basis='Each diary must recover a planted size in sixteen of twenty simulations and pass fewer than two common-dial controls.'
+        limit=a['limit']
     elif u.startswith('U28-'):
         source='OpenESM Wave 1, diary 0057. Adjacent same-day interaction reports ordered by answer time.'
         question={'U28-before':'Does reported distress precede comfort?',

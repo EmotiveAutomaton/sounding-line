@@ -97903,6 +97903,22 @@ Which partner roles support within-person comparisons?
 
 First listed partner, separate work and home ranks. cells / 0056 / home / above / floors / int_angry = 0.4585858585858586. Partner role is a proxy for rank. [Method and released figures](docs/exchange/r48/W11-U21-bind.md).
 
+### S15-W11-U21-cal-work
+
+What difference in reactions to criticism could the work comparison detect?
+
+**Method.** Used the observed interaction counts, role shares and unmoderated slopes in twenty constructed diaries per cell. Fit B supplies the margin and smallest difference recovered in at least sixteen diaries.
+
+The source-shaped table provides a recoverable size and margin. margin = 0.353559. Roles stand in for rank. People choose whom to meet and the setting can change the criticism. [Method and released figures](docs/exchange/r48/W11-U21-cal-work.md).
+
+### S15-W11-U21-work
+
+Does the role of the other person change the reaction to criticism at work?
+
+**Method.** Compared roles with a peer in the same setting. Each person and feeling has a separate baseline. Anger has its own slopes. Sadness and shame share theirs. The table also gives the unpooled fit. [Setting-specific simulation](W11-U21-cal-work.md).
+
+The rule compares the difference of shares with zero and the margin from fit B. The interval rules out a decrease of 0.4 in the difference of shares. Anger minus sadness and shame, difference of shares = 0.08788850730542551 [-0.2871718414869773, 0.4629488560978283]. Roles stand in for rank. People choose whom to meet and the setting can change the criticism. [Method and released figures](docs/exchange/r48/W11-U21-work.md).
+
 ### S15-W11-U27-bind
 
 Can same-day pairs separate current standing from change?
@@ -97991,6 +98007,30 @@ Which ratings qualified as instruments in each comparison?
 
 This is a check on the registered contrast. cells / belonging / correlations / pain = -0.07377809572366527. The instruments can share an episode-specific mood. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-instruments.md).
 
+### S15-W11-U31-null-belonging
+
+Where does the belonging lift fall among 100 within-person reassignments?
+
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers time with a friend or family adult compared with time alone. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
+
+This is a check on the registered contrast. cells / below = 100. The deal preserves companion and activity combinations within a person. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-null-belonging.md).
+
+### S15-W11-U31-null-body
+
+Where does the body lift fall among 100 within-person reassignments?
+
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers eating, exercise and personal health care compared with other activities. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
+
+This is a check on the registered contrast. cells / below = 100. The deal preserves companion and activity combinations within a person. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-null-body.md).
+
+### S15-W11-U31-null-competence
+
+Where does the competence lift fall among 100 within-person reassignments?
+
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers work, study or skilled household tasks compared with television. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
+
+This is a check on the registered contrast. cells / below = 100. The deal preserves companion and activity combinations within a person. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-null-competence.md).
+
 ### S15-W11-U31-year-2010
 
 How do the four meaning contrasts compare in 2010?
@@ -97998,6 +98038,30 @@ How do the four meaning contrasts compare in 2010?
 **Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Restricted the four fits to the named survey year.
 
 This is a check on the registered contrast. cells / belonging / c / ols = 0.27824414089778415. Differences across years have no calibrated decision. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-year-2010.md).
+
+### S15-W11-U31-year-2012
+
+How do the four meaning contrasts compare in 2012?
+
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Restricted the four fits to the named survey year.
+
+This is a check on the registered contrast. cells / belonging / c / ols = 0.2764699974006975. Differences across years have no calibrated decision. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-year-2012.md).
+
+### S15-W11-U31-year-2013
+
+How do the four meaning contrasts compare in 2013?
+
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Restricted the four fits to the named survey year.
+
+This is a check on the registered contrast. cells / belonging / c / ols = 0.2821901770192651. Differences across years have no calibrated decision. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-year-2013.md).
+
+### S15-W11-U31-year-2021
+
+How do the four meaning contrasts compare in 2021?
+
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Restricted the four fits to the named survey year.
+
+This is a check on the registered contrast. cells / belonging / c / ols = 0.3531043917250423. Differences across years have no calibrated decision. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-year-2021.md).
 
 ### S15-W11-U32-bind
 

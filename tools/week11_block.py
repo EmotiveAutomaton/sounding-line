@@ -74,7 +74,17 @@ def pin(number,names,fillers):
         signal=queue.STATE/(name+'.json')
         if signal.is_file() and read(signal)['block']<number:
             old=read(signal)
-            freeze(queue.STATE/('block-'+str(int(old['block'])))/(name+'.json'),old)
+            archive=queue.STATE/('block-'+str(int(old['block'])))/(name+'.json')
+            freeze(archive,old)
+            if name=='BLOCK_DONE':
+                # A handoff can beat the watcher's next scan. Register the
+                # original, verified marker under its normal path before
+                # moving on. The watcher deduplicates by path and digest.
+                if old!=read(archive) or read(signal)!=old:
+                    raise ValueError('Outgoing marker changed during handoff')
+                key=signal.relative_to(ROOT).as_posix()
+                with watch.database(watch.STATE) as db:
+                    watch.add_event(db,key,watch.digest(signal),datetime.now(timezone.utc).timestamp())
             signal.unlink()
     cfg=read(watch.STATE/'watch.json')
     if not cfg.get('block_mode'):
