@@ -16788,5 +16788,27 @@
     "withheld": "Only aggregate evidence is released. Individual records and scores stay local.",
     "headline": "repeat_surprise / could not say",
     "status": "aggregate report"
+  },
+  "W11-AQ2-bind": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/AQ2-bind.json",
+    "short": "How often can we compare two consecutive interactions reported on the same day?",
+    "class": "P",
+    "question": "How often can we compare two consecutive interactions reported on the same day?",
+    "prediction": "The different-kind comparison requires at least 3,000 complete pairs with two distinct reported partner kinds.",
+    "sample": "20,905 pairs from 1,678 people had all six features on both reports.",
+    "source": "OpenESM 0057, first wave.",
+    "method": "Form consecutive pairs within each person and day before removing any missing ratings. Count levels over answered interaction reports once per item, including reports without a neighbor. Use the first answered partner kind.",
+    "basis": "The later report had all four unpleasant features at their lowest level in 14,406 pairs. The earlier report did so in 14,221. Partner kinds differed in 11,080 pairs. The different-kind comparison opens.",
+    "limit": "Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.",
+    "verdict": "descriptive",
+    "reader_block": [
+      "20,905 pairs from 1,678 people had all six features on both reports.",
+      "The later report had all four unpleasant features at their lowest level in 14,406 pairs. The earlier report did so in 14,221. Partner kinds differed in 11,080 pairs. The different-kind comparison opens.",
+      "Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran."
+    ],
+    "withheld": "Only aggregate evidence is released. Individual records stay private.",
+    "headline": "Pairs with all twelve answers",
+    "status": "aggregate report"
   }
 }

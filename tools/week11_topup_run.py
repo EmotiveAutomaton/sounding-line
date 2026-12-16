@@ -29,6 +29,12 @@ MODULES = {card: 'week11_topup_' + card.lower() for card in gear.TOPUP_CARDS | g
 def study(name, unit):
     if name != unit.split('-')[0]:
         raise ValueError('Unit and row differ')
+    # The two additions reuse their already running local dispatcher routes.
+    # Keep original U28 and U31 reviews and module selection unchanged.
+    if unit.startswith(('U28-AQ2-', 'U31-AQ3-')):
+        tag=unit.split('-')[1].lower()
+        suffix='_bind' if unit.endswith('-bind') else '_extra' if '-extra-' in unit else ''
+        return importlib.import_module('runners.drive.cards.week11_r44_'+tag+suffix)
     if name in gear.ROUND44_CARDS:
         if unit == 'U10-qualify':
             module = 'qualify'

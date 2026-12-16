@@ -95566,6 +95566,25 @@ Anger ranked 1 among 16 interpretable point estimates. The paired difference and
 
 G309 · Narrows. The share attributable to activity was larger for anger than sadness in this interaction diary. Keep the estimate with its paired person interval and observed-scale limitation. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-ANG1-feelings.md).
 
+### S15-W11-AQ2-bind
+
+How often can we compare two consecutive interactions reported on the same day?
+
+**Method.** Form consecutive pairs within each person and day before removing any missing ratings. Count levels over answered interaction reports once per item, including reports without a neighbor. Use the first answered partner kind.
+
+The later report had all four unpleasant features at their lowest level in 14,406 pairs. The earlier report did so in 14,221. Partner kinds differed in 11,080 pairs. The different-kind comparison opens. Pairs with all twelve answers = 20905. Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.
+
+Selected quantities from the linked full table. Brackets show the interval when available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Pairs with all twelve answers | 20905 | 1678 people |
+| Adjacent pairs before filtering | 20905 | 1678 people |
+| Both angry ratings | 20905 | 1678 people |
+| Both anxious ratings | 20905 | 1678 people |
+
+Interaction features and feelings · Infrastructure. The source check fixes the eligible pairs and people. Keep the direction-specific samples separate. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ2-bind.md).
+
 ### S15-W11-CAL4-ANG1-0056
 
 Can the diary separate stable anger differences from setting-specific differences?

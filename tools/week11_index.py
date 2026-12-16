@@ -33,6 +33,10 @@ def evidence_rows(units,lines):
         result.append(dict(id=cid,at=r['completed'],card=card,record_kind='run',estimand=s['question'],estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 42 unit'),pursuit='Use the registered comparisons, source-specific calibrations and branches on the Week 11 sheet.',warrant=s['method'],public_wording=note,detail='WEEK11/'+u+'.json',source=dict(file=METHOD,line=lines.index(anchor)+1,anchor=anchor,source_sha256=filehash(ROOT/METHOD)),supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],theory_claims=[],activation=[],by_construction=u.endswith('rehearsal') or card=='CAL4'))
     for row in result:
         unit=row['id'].removeprefix('S15-W11-')
+        if unit.startswith(('AQ2-', 'AQ3-')):
+            row['scope_qualifiers']['role']='Exploratory follow-up' if '-extra-' in unit else 'December 16 interrupt'
+            row['pursuit']='Compare earlier and later reports while preserving the direction and the original pairing.'
+            row['record_kind']='texture'
         if unit.startswith('U'):
             row['scope_qualifiers']['role']='registered Round 44 unit'
             row['by_construction']=unit=='U10-qualify' or '-cal' in unit or unit.endswith('-build')
@@ -65,6 +69,12 @@ def evidence_rows(units,lines):
 
 
 def unit_rollup(unit):
+    if unit.startswith(('AQ2-', 'AQ3-')):
+        if unit.endswith('-bind'):
+            return (None,'Infrastructure','The source check fixes the eligible pairs and people.',
+                    'Keep the direction-specific samples separate.','unchanged')
+        return (None,'Narrows','The comparison describes the observed reports.',
+                'Retain the reverse-time estimate beside the forward one.','descriptive only')
     if unit=='UNUL-W9-SET2-phone-recovered-FM':
         return (None,'Narrows','The gain for returning players remains inconclusive.',
                 'Keep the frequent-player subset separate from the primary comparison.','unchanged')
@@ -155,6 +165,12 @@ def transform(name,raw,rows):
         entries=[]
         for r in rows:
             body=r['estimand']+'\n\n**Method.** '+r['warrant']+'\n\n'+r['public_wording']+' '+r['strongest_rival']
+            if r['card'] in ('AQ2','AQ3'):
+                with (rr.OUT/(r['id'][4:]+'.csv')).open(encoding='utf8',newline='') as f:
+                    selected=list(csv.DictReader(f))[:4]
+                body+='\n\nSelected quantities from the linked full table. Brackets show the interval when available.\n\n| Quantity | Estimate | Size |\n|---|---:|---:|'
+                for x in selected:
+                    body+=f"\n| {x['quantity']} | {rr.effect(x)} | {x['size']} {x['unit']} |"
             if r['id']=='S15-W11-UNUL-W9-SET2-phone-recovered-FM':
                 panel=read(PUBLIC/(r['id'][8:]+'.json'))['aggregate']['cells']
                 fits={c['name']:c for c in panel}

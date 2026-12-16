@@ -253,6 +253,11 @@ def render():
     prior=q.RETURN.with_name('WEEK11_R43_AT_R44_OPEN.md')
     if not prior.exists():
         prior.write_bytes(q.RETURN.read_bytes())
+    supplement={}
+    if active>=128:
+        from tools.week11_interrupt import inventory
+        extra,supplement=inventory(ready,published)
+        lines[6:6]=['',*extra]
     text='\n'.join(lines)
     q.RETURN.write_text(text,encoding='utf8',newline='\n')
     old.update(as_of=now.isoformat(),block=active,rows=g.ROW_LIMITS,host_gears={'workstation':2,'Spark':2},
@@ -264,6 +269,7 @@ def render():
                next_block_deadline=plan['deadline'],next_owner_deadline=datetime.fromtimestamp(watch.status()['wake_plan']['due'],timezone.utc).isoformat(),
                round44_pins={p.name:h for p,h in g.ROUND44_PINS.items()},round44_units=rows,
                round44_priority_checks=looks,round44_progress=dict(filed=filed,completed=done,eligible=len(included)))
+    old.update(supplement)
     r.save(q.PUBLIC/'CURRENT.json',old)
     print(first,old['round44_progress'],Counter(e['state'] for e in rows),old['next_owner_deadline'])
 

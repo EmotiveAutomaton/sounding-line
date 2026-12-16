@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T10:03:24.936948+00:00",
+  "as_of": "2026-12-16T10:58:27.463014+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -21,38 +21,38 @@
     "LAT2": 400000,
     "SET5S": 300000,
     "WK11T": 5000,
+    "T73": 3700000,
+    "T51": 3700000,
+    "T72": 3700000,
+    "T23": 3700000,
+    "T81": 3700000,
+    "T21": 3700000,
+    "T43": 3700000,
+    "T75": 3700000,
+    "T91": 3700000,
+    "T92": 3700000,
+    "T52": 3700000,
+    "T71": 3700000,
     "T74": 3700000,
     "TAUD": 3700000,
     "T31": 3700000,
-    "T92": 3700000,
-    "T23": 3700000,
-    "T71": 3700000,
-    "T51": 3700000,
-    "T52": 3700000,
-    "T73": 3700000,
-    "T43": 3700000,
-    "T81": 3700000,
-    "T75": 3700000,
-    "T20": 3700000,
-    "T91": 3700000,
     "T22": 3700000,
     "T42": 3700000,
-    "T21": 3700000,
-    "T72": 3700000,
+    "T20": 3700000,
     "IS27": 2600,
+    "U14b": 3700000,
+    "U10": 3700000,
+    "U12": 3700000,
+    "UBST": 3700000,
+    "U24c": 3700000,
+    "UNUL": 3700000,
+    "U21": 3700000,
     "U27": 3700000,
+    "U31": 3700000,
+    "U11": 3700000,
     "U32": 3700000,
     "U13": 3700000,
-    "U14b": 3700000,
-    "U24c": 3700000,
-    "U21": 3700000,
-    "U28": 3700000,
-    "U12": 3700000,
-    "UNUL": 3700000,
-    "U10": 3700000,
-    "U11": 3700000,
-    "UBST": 3700000,
-    "U31": 3700000
+    "U28": 3700000
   },
   "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
   "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
@@ -69,17 +69,17 @@
   ],
   "used_sealed_calls": 6,
   "available_sealed_calls": 2,
-  "block": 127,
+  "block": 132,
   "host_gears": {
     "workstation": 2,
     "Spark": 2
   },
-  "next_block_deadline": "2026-12-16T15:28:20.220633+00:00",
+  "next_block_deadline": "2026-12-16T16:57:09.067600+00:00",
   "next_owner_deadline": "2026-12-16T14:42:47.191405+00:00",
-  "settled_cpu_seconds": 400363.90625,
-  "idle_slot_hours": 1029.14,
+  "settled_cpu_seconds": 400617.953125,
+  "idle_slot_hours": 1036.39,
   "roster_dry": true,
-  "roster_dry_at": "2026-12-16T09:28:28.512716+00:00",
+  "roster_dry_at": "2026-12-16T10:57:16.653410+00:00",
   "units": [
     {
       "row": "GEN2",
@@ -899,15 +899,15 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-16T09:28:28.512716+00:00",
+  "ready_state_since": "2026-12-16T10:57:16.653410+00:00",
   "ready_units": [],
   "admission": {
-    "active_reservations": 1,
+    "active_reservations": 2,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 51.52593994140625,
-      "commit_headroom_GiB": 32.70856475830078,
-      "disk_free_GiB": 634.5256996154785
+      "ram_available_GiB": 49.9924430847168,
+      "commit_headroom_GiB": 30.070606231689453,
+      "disk_free_GiB": 634.5111694335938
     }
   },
   "topup_units": [
@@ -3161,5 +3161,54 @@
     "20": false,
     "50": false
   },
-  "ready_attempts": []
+  "ready_attempts": [],
+  "interrupt_units": [
+    {
+      "unit": "AQ2-bind",
+      "attempt": "U28-AQ2-bind",
+      "state": "blocked",
+      "evidence": "Sounding Line · finished locally, publication check pending",
+      "finished": true
+    },
+    {
+      "unit": "AQ2-all",
+      "attempt": "U28-AQ2-all",
+      "state": "blocked",
+      "evidence": "Sounding Line · finished locally, publication check pending",
+      "finished": true
+    },
+    {
+      "unit": "AQ3-bind",
+      "attempt": "U31-AQ3-bind",
+      "state": "blocked",
+      "evidence": "Sounding Line · finished locally, publication check pending",
+      "finished": true
+    },
+    {
+      "unit": "AQ2-clean",
+      "attempt": "U28-AQ2-clean",
+      "state": "blocked",
+      "evidence": "Sounding Line · finished locally, publication check pending",
+      "finished": true
+    },
+    {
+      "unit": "AQ2-other",
+      "attempt": "U28-AQ2-other",
+      "state": "blocked",
+      "evidence": "Sounding Line · finished locally, publication check pending",
+      "finished": true
+    },
+    {
+      "unit": "AQ3-next",
+      "attempt": "U31-AQ3-next",
+      "state": "running",
+      "evidence": "Sounding Line · metered local CPU",
+      "finished": false
+    }
+  ],
+  "interrupt_progress": {
+    "eligible": 6,
+    "completed": 5,
+    "filed": 0
+  }
 }

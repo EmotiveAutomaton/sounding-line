@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 16 · What carries into the next report or activity?
+
+Use the [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) before exploratory work. AQ2 asks whether the earlier interaction predicts a distinct pattern of later anger and exclusion when the order of reports is reversed. AQ3 compares activities before and after sadder and more stressful episodes. Bind each source first. The [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
+
 ## Round 44 · December 15
 
 All 162 eligible units in the [current roster](docs/exchange/WEEK11_RETURN.md) finished locally. The ready list emptied on December 16 at 09:28 UTC. Keep U12-a and its repair closed under the [bad-patch control](docs/design/stage-15/week11/ADDENDUM_2026-12-15_B.md). Keep U28-mirror descriptive. Review outstanding source deliveries on the standing schedule and file the Week 11 closing table by December 19 at 04:00 UTC.

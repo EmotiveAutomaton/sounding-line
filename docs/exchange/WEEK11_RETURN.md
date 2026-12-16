@@ -1,8 +1,30 @@
-The ready list has been empty since 2026-12-16 09:28 UTC.
+The ready list has been empty since 2026-12-16 10:57 UTC.
 
-# Week 11 · Round 44 · Block 127
+# Week 11 · Round 44 · Block 132
 
-Measured 2026-12-16 10:03 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 10:58 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+
+
+## December 16 · Next interactions and activities
+
+Interrupt package · 0/6 verified (0.0%). 5 finished locally. Exploratory follow-ups count separately.
+
+The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and AQ3 as the report IDs. The existing U28 diary and U31 time-use queues meter them separately under the Week 11 ceiling. The [handoff](../design/stage-15/week11/THEORY_HANDOFF_2026-12-16_ADDENDUM.md) assigns the simulation to a different project.
+
+| Unit | State | Report or owner |
+|---|---|---|
+| AQ2-bind | blocked | Sounding Line · finished locally, publication check pending |
+| AQ2-all | blocked | Sounding Line · finished locally, publication check pending |
+| AQ3-bind | blocked | Sounding Line · finished locally, publication check pending |
+| AQ2-clean | blocked | Sounding Line · finished locally, publication check pending |
+| AQ2-other | blocked | Sounding Line · finished locally, publication check pending |
+| AQ3-next | running | Sounding Line · metered local CPU |
+
+### [W11-AQ2-bind](r48/W11-AQ2-bind.md)
+
+20,905 pairs from 1,678 people had all six features on both reports.
+The later report had all four unpleasant features at their lowest level in 14,406 pairs. The earlier report did so in 14,221. Partner kinds differed in 11,080 pairs. The different-kind comparison opens.
+Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 

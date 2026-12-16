@@ -34,6 +34,14 @@ Split occasions by odd and even study day and fit the original activity categori
 
 [Report and table](../../../docs/exchange/r48/W11-ANG1-feelings.md) · [Dated return](ANG1-feelings.json)
 
+### S15-W11-AQ2-bind
+
+How often can we compare two consecutive interactions reported on the same day? The later report had all four unpleasant features at their lowest level in 14,406 pairs. The earlier report did so in 14,221. Partner kinds differed in 11,080 pairs. The different-kind comparison opens.
+
+Form consecutive pairs within each person and day before removing any missing ratings. Count levels over answered interaction reports once per item, including reports without a neighbor. Use the first answered partner kind. Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.
+
+[Report and table](../../../docs/exchange/r48/W11-AQ2-bind.md) · [Dated return](AQ2-bind.json)
+
 ### S15-W11-CAL4-ANG1-0056
 
 Can the diary separate stable anger differences from setting-specific differences? At an even split, each direction passed in at most one of twenty worlds. The setting bound direction recovered 12 of 20 worlds at share 0.6. The person bound direction recovered 0 of 20 worlds at share 0.4.

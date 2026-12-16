@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 16 · What happens next?
+
+The [interrupt](design/stage-15/week11/INTERRUPT_2026-12-16.md) adds six units to the completed December 15 list. The [current return](exchange/WEEK11_RETURN.md) separates these units and any later exploratory work. Both studies use the original local CPU routes. No reader job or new source is required.
+
 ## Round 44 · December 15
 
 The ready list emptied on December 16 at 09:28 UTC. Block 127 finished at 09:52 UTC, completing the 106 other eligible units and all 56 historical checks on the workstation. The [current Week 11 return](exchange/WEEK11_RETURN.md) distinguishes local completion from verified publication and lists the 13 conditions that stayed closed. The [previous roster](exchange/WEEK11_R43_AT_R44_OPEN.md) preserves the December 9 and 12 dispositions. The closing table remains due December 19 at 04:00 UTC.

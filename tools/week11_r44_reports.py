@@ -85,6 +85,9 @@ def reassignment_report(u, a):
 
 
 def release(u):
+    if u.startswith(('U28-AQ2-', 'U31-AQ3-')):
+        from tools import week11_interrupt
+        return week11_interrupt.release(u.split('-',1)[1])
     attempt=u
     if u=='U11-replay-repair1' or (u.startswith('UNUL-') and u.endswith('-repair1')):
         u=u.removesuffix('-repair1')
