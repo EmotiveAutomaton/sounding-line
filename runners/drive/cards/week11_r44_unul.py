@@ -21,6 +21,9 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u=='UNUL-SL-B2':
+        from . import week11_r44_b2 as b2
+        return b2.design()
     if u=='UNUL-SL-S6':
         from . import week11_topup_audit_conflict as a
         ref=a.design()
@@ -195,6 +198,9 @@ def forecast_gain(stats,common,personal,y):
 
 
 def run(u,directory,mode):
+    if u=='UNUL-SL-B2':
+        from . import week11_r44_b2 as b2
+        return b2.run(u,directory,verdict)
     if u=='UNUL-SL-S6':
         from . import week11_topup_audit_conflict as a
         with a.gzip.open(a.SOURCE/'output/PRIVATE_DESIGN.json.gz','rt',encoding='utf8') as stream:

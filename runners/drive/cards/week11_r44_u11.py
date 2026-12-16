@@ -30,6 +30,9 @@ ARROWS={'E':('Extraversion','int_success',['status_respected']),
 
 
 def design(u):
+    if u=='U11-levels':
+        from . import week11_r44_levels as levels
+        return levels.design()
     if u in ('U11-replay','U11-replay-repair1'):
         from . import week11_r44_conditional as replay
         case=pd.DataFrame(dict(answer=[1,6,2,5],person=[0,0,1,1]),index=[1,3,8,10])
@@ -171,6 +174,9 @@ def stability(u,f,features,scores,operator):
 
 
 def run(u,directory,mode):
+    if u=='U11-levels':
+        from . import week11_r44_levels as levels
+        return levels.run(u,directory)
     k='0056' if '0056' in u else '0057'
     table=u.startswith('U11-table-')
     cal=u.startswith('U11-cal-')

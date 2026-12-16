@@ -97807,6 +97807,14 @@ Is the target proportionally steeper in N-bad-0056?
 
 The base slope screen or calibration did not qualify this contrast. Weak target features were status_ignored. cells / Neuroticism / first / coef / status_criticised = 0.3575297472725944 [0.30926415837444843, 0.4057953361707404]. Same-prompt ratings can share mood. The anxious calibration is a stand-in for the stack. [Method and released figures](docs/exchange/r48/W11-U11-N-bad-0056.md).
 
+### S15-W11-U11-band
+
+Do the two pleasure contrasts change when the slider scale changes?
+
+**Method.** Refit the comfort and success contrasts on the raw slider and ten bands. Bands start at zero in steps of ten, with 100 in the last band. The success comparison includes the success rating among the features. Screened baseline slopes at five standard errors within each fit. Compared proportional slope changes against the other eligible features, with ordered and linear estimates and 200 whole-person deals using seed zero.
+
+Only contrasts with all target slopes and a comparison passing the screen receive a fit. cells / ten-A / first / coef / comfort = 0.22069829068932137 [0.18925250591086, 0.2521440754677827]. The same people can contribute to both fits. A short questionnaire measures each trait. Mood can influence both ratings at a prompt. Related traits and the available comparison features can change the contrast. These stability checks have no calibrated verdict. [Method and released figures](docs/exchange/r48/W11-U11-band.md).
+
 ### S15-W11-U11-bind
 
 Which traits and outcomes bind in diary 0057?
@@ -97862,6 +97870,22 @@ What steepening can N-anxious-0056 detect in a constructed diary?
 **Method.** Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds.
 
 The unmoderated screen did not supply a strong comparison set. Weak target features were status_sidelined, status_ignored. No world was timed or substituted. cells / Neuroticism / first / coef / status_criticised = 0.2031634326939067 [0.14369648308388183, 0.26263038230393154]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-cal-N-anxious-0056.md).
+
+### S15-W11-U11-halves
+
+How stable are the five trait contrasts across odd and even study days?
+
+**Method.** Split by original study day, preserving gaps. Refit all five contrasts on each half. For the nine negative feelings, kept each person and feeling in a separate stratum. Screened baseline slopes at five standard errors within each fit. Compared proportional slope changes against the other eligible features, with ordered and linear estimates and 200 whole-person deals using seed zero.
+
+Only contrasts with all target slopes and a comparison passing the screen receive a fit. cells / even-A / first / coef / comfort = 0.2390916188503982 [0.19872969513923555, 0.27945354256156085]. The same people can contribute to both fits. A short questionnaire measures each trait. Mood can influence both ratings at a prompt. Related traits and the available comparison features can change the contrast. These stability checks have no calibrated verdict. [Method and released figures](docs/exchange/r48/W11-U11-halves.md).
+
+### S15-W11-U11-levels
+
+How much do personal response patterns add to trait forecasts from average ratings?
+
+**Method.** Compared ten-fold ridge forecasts for the same people using 15 outcome means and six feature means, then adding the average dial and six split components over both halves. Used training-fold standardization, a unit penalty and an unpenalized intercept. Refit both models in 200 whole-person draws with each person assigned to a fixed fold. Seed zero.
+
+Gain is the second held-out share of variance explained less the first. cells / Agreeableness / gain = -0.012932162591045016 [-0.03764980666439688, 0.002864984579787584]. This describes people with a saved fit and a completed trait scale. Diary means and personal weights can both reflect which situations they encountered. The saved weight estimates share a common reference fit. [Method and released figures](docs/exchange/r48/W11-U11-levels.md).
 
 ### S15-W11-U11-replay
 
@@ -98590,6 +98614,14 @@ Does the original interval clear the chance margin?
 **Method.** Reproduced the correlation of exclusive pointer shares across whole-session halves. Dealt second halves across writers and used the 95th percentile of 200 absolute correlations, seed zero.
 
 The original interval was compared with both signed boundaries. Historical estimate = 0.9674307971098538 [0.9305047969270704, 0.9965488044249349]. The menu logs capture observable actions. Pointer hovers cannot establish attention. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-S4b-rel.md).
+
+### S15-W11-UNUL-SL-S6
+
+Does the original interval clear the chance margin?
+
+**Method.** Reproduced the original personal surprise coefficient on 34706 word onsets. Reassigned personal surprise within each writer while preserving donor surprise, crowd conflict and the other controls. Used the 95th percentile of 200 absolute refits, seed zero.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.033211962508244444 [0.018396090763996075, 0.049741793680813634]. The control breaks timing within each writer. A surviving association cannot isolate the cause of a pause. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-S6.md).
 
 ### S15-W11-UNUL-SL-V2
 

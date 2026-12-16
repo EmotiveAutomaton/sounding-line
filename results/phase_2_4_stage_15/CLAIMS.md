@@ -3106,6 +3106,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U11-N-anxious-0056](../../docs/exchange/r48/W11-U11-N-anxious-0056.md) | void |
 | [S15-W11-U11-N-bad](../../docs/exchange/r48/W11-U11-N-bad.md) | missed |
 | [S15-W11-U11-N-bad-0056](../../docs/exchange/r48/W11-U11-N-bad-0056.md) | void |
+| [S15-W11-U11-band](../../docs/exchange/r48/W11-U11-band.md) | descriptive |
 | [S15-W11-U11-bind](../../docs/exchange/r48/W11-U11-bind.md) | source check |
 | [S15-W11-U11-bind-0056](../../docs/exchange/r48/W11-U11-bind-0056.md) | source check |
 | [S15-W11-U11-cal-A](../../docs/exchange/r48/W11-U11-cal-A.md) | calibrated |
@@ -3113,6 +3114,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U11-cal-E](../../docs/exchange/r48/W11-U11-cal-E.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious](../../docs/exchange/r48/W11-U11-cal-N-anxious.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious-0056](../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) | void |
+| [S15-W11-U11-halves](../../docs/exchange/r48/W11-U11-halves.md) | descriptive |
+| [S15-W11-U11-levels](../../docs/exchange/r48/W11-U11-levels.md) | descriptive |
 | [S15-W11-U11-replay](../../docs/exchange/r48/W11-U11-replay.md) | descriptive |
 | [S15-W11-U11-table-0056-int-angry](../../docs/exchange/r48/W11-U11-table-0056-int-angry.md) | descriptive |
 | [S15-W11-U11-table-0056-int-anxious](../../docs/exchange/r48/W11-U11-table-0056-int-anxious.md) | descriptive |
@@ -3204,5 +3207,6 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-UNUL-SL-EV1](../../docs/exchange/r48/W11-UNUL-SL-EV1.md) | kept |
 | [S15-W11-UNUL-SL-PMAP-rhythm](../../docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md) | kept |
 | [S15-W11-UNUL-SL-S4b-rel](../../docs/exchange/r48/W11-UNUL-SL-S4b-rel.md) | kept |
+| [S15-W11-UNUL-SL-S6](../../docs/exchange/r48/W11-UNUL-SL-S6.md) | kept |
 | [S15-W11-UNUL-SL-V2](../../docs/exchange/r48/W11-UNUL-SL-V2.md) | could not say |
 <!-- End Round 42 released units -->

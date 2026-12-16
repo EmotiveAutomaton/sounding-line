@@ -126,7 +126,18 @@ def release(u):
             method='Reproduced the correlation of exclusive pointer shares across whole-session halves. Dealt second halves across writers and used the 95th percentile of 200 absolute correlations, seed zero.'
         if u=='UNUL-SL-S6':
             method='Reproduced the original personal surprise coefficient on '+str(z['words'])+' word onsets. Reassigned personal surprise within each writer while preserving donor surprise, crowd conflict and the other controls. Used the 95th percentile of 200 absolute refits, seed zero.'
+        if u=='UNUL-SL-B2':
+            source='Awad et al. (2018), Moral Machine, original all-session choices, CC BY. Counts are browser fingerprints.'
+            method=('Matched the original four scenario measures within fingerprint by visit size and position. '
+                    'Reproduced the matched interval with seed 20261106. Dealt individual choices across '
+                    'matched slots in each column, preserving every column total and each fingerprint’s '
+                    'exposure. Used the 95th percentile of 200 absolute contrasts, seed zero. '
+                    'The result pools fingerprints without demographic comparisons.')
         rows=[r.field('Historical estimate',z['estimate'],z['people'],*z['interval']),r.field('Absolute chance margin',z['margin'],z['people'],obs=z['copies']),r.field('Signed null median',z['median'],z['people'],obs=z['copies'])]
+        if u=='UNUL-SL-B2':
+            rows=[r.field('Historical estimate',z['estimate'],z['people'],*z['interval'],unit='fingerprints'),
+                  r.field('Absolute chance margin',z['margin'],z['people'],obs=z['copies'],unit='fingerprints'),
+                  r.field('Signed null median',z['median'],z['people'],obs=z['copies'],unit='fingerprints')]
         word=a['decision']
         basis='The original interval was compared with both signed boundaries.'
         limit=a['limit']
@@ -161,6 +172,17 @@ def release(u):
         method='Fit ConditionalLogit to five threshold indicators stacked within '+('person, feeling and cut point.' if work else 'person and cut point.')+' Combined score vectors by person for 95% sandwich intervals. Compared each estimate against the interval from the other model. The counts refer to people who contributed a varying response.'
         word='descriptive'
         basis='Reported both directions for each of '+str(len(a['cells']))+' shared coefficients.'
+        limit=a['limit']
+    elif u=='U11-levels':
+        question='How much do personal response patterns add to trait forecasts from average ratings?'
+        source='OpenESM Wave 1, diary 0057. Participants with a saved T21 fit and the relevant trait score.'
+        prediction='Measure the change in held-out variance explained for each trait.'
+        method=('Compared ten-fold ridge forecasts for the same people using 15 outcome means and six feature '
+                'means, then adding the average dial and six split components over both halves. Used '
+                'training-fold standardization, a unit penalty and an unpenalized intercept. Refit both '
+                'models in 200 whole-person draws with each person assigned to a fixed fold. Seed zero.')
+        word='descriptive'
+        basis='Gain is the second held-out share of variance explained less the first.'
         limit=a['limit']
     elif u in ('U11-halves','U11-band'):
         halves=u=='U11-halves'

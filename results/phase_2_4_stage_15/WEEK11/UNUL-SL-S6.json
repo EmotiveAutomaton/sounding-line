@@ -1,0 +1,27 @@
+{
+  "unit": "UNUL-SL-S6",
+  "attempt": "UNUL-SL-S6",
+  "completed": "2026-12-16T03:04:27.456999+00:00",
+  "terminal_sha256": "555c07eb267abdfdb258d717094f8a2afbf3f7ea88138b11208151760c5b0e68",
+  "cost_cpu_seconds": 10.265625,
+  "review_sha256": "2ee6bfe704a997686badf5cd57d4bf689a6ce4f384072a9415df81ca0060335a",
+  "started": "2026-12-16T03:04:12.718945+00:00",
+  "wall_minutes": 0.24563423333333334,
+  "aggregate": {
+    "cells": {
+      "copies": 200,
+      "estimate": 0.033211962508244444,
+      "interval": [
+        0.018396090763996075,
+        0.049741793680813634
+      ],
+      "margin": 0.01679179599278056,
+      "median": -0.0016010232580712608,
+      "people": 20,
+      "words": 34706
+    },
+    "decision": "kept",
+    "limit": "The control breaks timing within each writer. A surviving association cannot isolate the cause of a pause.",
+    "unit": "UNUL-SL-S6"
+  }
+}

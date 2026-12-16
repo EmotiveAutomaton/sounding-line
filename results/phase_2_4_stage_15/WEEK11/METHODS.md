@@ -2218,6 +2218,14 @@ Screened slopes at five standard errors before moderation. Compared proportional
 
 [Report and table](../../../docs/exchange/r48/W11-U11-N-bad-0056.md) · [Dated return](U11-N-bad-0056.json)
 
+### S15-W11-U11-band
+
+Do the two pleasure contrasts change when the slider scale changes? Only contrasts with all target slopes and a comparison passing the screen receive a fit.
+
+Refit the comfort and success contrasts on the raw slider and ten bands. Bands start at zero in steps of ten, with 100 in the last band. The success comparison includes the success rating among the features. Screened baseline slopes at five standard errors within each fit. Compared proportional slope changes against the other eligible features, with ordered and linear estimates and 200 whole-person deals using seed zero. The same people can contribute to both fits. A short questionnaire measures each trait. Mood can influence both ratings at a prompt. Related traits and the available comparison features can change the contrast. These stability checks have no calibrated verdict.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-band.md) · [Dated return](U11-band.json)
+
 ### S15-W11-U11-bind
 
 Which traits and outcomes bind in diary 0057? Scores keyed on complete items. Standardize within each interaction roster.
@@ -2397,6 +2405,22 @@ What steepening can N-anxious-0056 detect in a constructed diary? The unmoderate
 Used measured report counts, rating shares, coverage and the two eligible comparison slopes closest to zero. The margin is the largest null 95th percentile. Recovery requires sixteen of twenty worlds. Same-prompt ratings can share mood. Features are limited to those asked.
 
 [Report and table](../../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) · [Dated return](U11-cal-N-anxious-0056.json)
+
+### S15-W11-U11-halves
+
+How stable are the five trait contrasts across odd and even study days? Only contrasts with all target slopes and a comparison passing the screen receive a fit.
+
+Split by original study day, preserving gaps. Refit all five contrasts on each half. For the nine negative feelings, kept each person and feeling in a separate stratum. Screened baseline slopes at five standard errors within each fit. Compared proportional slope changes against the other eligible features, with ordered and linear estimates and 200 whole-person deals using seed zero. The same people can contribute to both fits. A short questionnaire measures each trait. Mood can influence both ratings at a prompt. Related traits and the available comparison features can change the contrast. These stability checks have no calibrated verdict.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-halves.md) · [Dated return](U11-halves.json)
+
+### S15-W11-U11-levels
+
+How much do personal response patterns add to trait forecasts from average ratings? Gain is the second held-out share of variance explained less the first.
+
+Compared ten-fold ridge forecasts for the same people using 15 outcome means and six feature means, then adding the average dial and six split components over both halves. Used training-fold standardization, a unit penalty and an unpenalized intercept. Refit both models in 200 whole-person draws with each person assigned to a fixed fold. Seed zero. This describes people with a saved fit and a completed trait scale. Diary means and personal weights can both reflect which situations they encountered. The saved weight estimates share a common reference fit.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-levels.md) · [Dated return](U11-levels.json)
 
 ### S15-W11-U11-replay
 
@@ -3333,6 +3357,14 @@ Does the original interval clear the chance margin? The original interval was co
 Reproduced the correlation of exclusive pointer shares across whole-session halves. Dealt second halves across writers and used the 95th percentile of 200 absolute correlations, seed zero. The menu logs capture observable actions. Pointer hovers cannot establish attention.
 
 [Report and table](../../../docs/exchange/r48/W11-UNUL-SL-S4b-rel.md) · [Dated return](UNUL-SL-S4b-rel.json)
+
+### S15-W11-UNUL-SL-S6
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the original personal surprise coefficient on 34706 word onsets. Reassigned personal surprise within each writer while preserving donor surprise, crowd conflict and the other controls. Used the 95th percentile of 200 absolute refits, seed zero. The control breaks timing within each writer. A surviving association cannot isolate the cause of a pause.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-S6.md) · [Dated return](UNUL-SL-S6.json)
 
 ### S15-W11-UNUL-SL-V2
 
