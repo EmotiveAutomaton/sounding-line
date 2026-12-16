@@ -2398,6 +2398,110 @@ Used measured report counts, rating shares, coverage and the two eligible compar
 
 [Report and table](../../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) · [Dated return](U11-cal-N-anxious-0056.json)
 
+### S15-W11-U11-replay
+
+Do the anxiety coefficients agree across the two ordinal fits? Reported both directions for each of 12 shared coefficients.
+
+Fit ConditionalLogit to five threshold indicators stacked within person and cut point. Combined score vectors by person for 95% sandwich intervals. Compared each estimate against the interval from the other model. The counts refer to people who contributed a varying response. The likelihoods weight repeated answers differently. Agreement does not validate either model.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-replay.md) · [Dated return](U11-replay.json)
+
+### S15-W11-U11-table-0056-int-angry
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_angry, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-angry.md) · [Dated return](U11-table-0056-int-angry.json)
+
+### S15-W11-U11-table-0056-int-anxious
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_anxious, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-anxious.md) · [Dated return](U11-table-0056-int-anxious.json)
+
+### S15-W11-U11-table-0056-int-ashamed
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_ashamed, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-ashamed.md) · [Dated return](U11-table-0056-int-ashamed.json)
+
+### S15-W11-U11-table-0056-int-enthusiastic
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_enthusiastic, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-enthusiastic.md) · [Dated return](U11-table-0056-int-enthusiastic.json)
+
+### S15-W11-U11-table-0056-int-envious
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_envious, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-envious.md) · [Dated return](U11-table-0056-int-envious.json)
+
+### S15-W11-U11-table-0056-int-insecure
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_insecure, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-insecure.md) · [Dated return](U11-table-0056-int-insecure.json)
+
+### S15-W11-U11-table-0056-int-proud
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_proud, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-proud.md) · [Dated return](U11-table-0056-int-proud.json)
+
+### S15-W11-U11-table-0056-int-relaxed
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_relaxed, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-relaxed.md) · [Dated return](U11-table-0056-int-relaxed.json)
+
+### S15-W11-U11-table-0056-int-resentful
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_resentful, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-resentful.md) · [Dated return](U11-table-0056-int-resentful.json)
+
+### S15-W11-U11-table-0056-int-sad
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_sad, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-sad.md) · [Dated return](U11-table-0056-int-sad.json)
+
+### S15-W11-U11-table-0056-int-success
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_success, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-success.md) · [Dated return](U11-table-0056-int-success.json)
+
+### S15-W11-U11-table-0056-int-superior
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_superior, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-0056-int-superior.md) · [Dated return](U11-table-0056-int-superior.json)
+
 ### S15-W11-U11-table-int-angry
 
 Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
@@ -2406,6 +2510,94 @@ For int_angry, screened each feature at five standard errors. Compared each qual
 
 [Report and table](../../../docs/exchange/r48/W11-U11-table-int-angry.md) · [Dated return](U11-table-int-angry.json)
 
+### S15-W11-U11-table-int-anxious
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_anxious, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-anxious.md) · [Dated return](U11-table-int-anxious.json)
+
+### S15-W11-U11-table-int-ashamed
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_ashamed, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-ashamed.md) · [Dated return](U11-table-int-ashamed.json)
+
+### S15-W11-U11-table-int-enthusiastic
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_enthusiastic, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-enthusiastic.md) · [Dated return](U11-table-int-enthusiastic.json)
+
+### S15-W11-U11-table-int-envious
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_envious, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-envious.md) · [Dated return](U11-table-int-envious.json)
+
+### S15-W11-U11-table-int-excluded
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_excluded, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-excluded.md) · [Dated return](U11-table-int-excluded.json)
+
+### S15-W11-U11-table-int-insecure
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_insecure, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-insecure.md) · [Dated return](U11-table-int-insecure.json)
+
+### S15-W11-U11-table-int-lonely
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_lonely, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-lonely.md) · [Dated return](U11-table-int-lonely.json)
+
+### S15-W11-U11-table-int-proud
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_proud, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-proud.md) · [Dated return](U11-table-int-proud.json)
+
+### S15-W11-U11-table-int-relaxed
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_relaxed, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-relaxed.md) · [Dated return](U11-table-int-relaxed.json)
+
+### S15-W11-U11-table-int-resentful
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_resentful, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-resentful.md) · [Dated return](U11-table-int-resentful.json)
+
+### S15-W11-U11-table-int-sad
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_sad, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-sad.md) · [Dated return](U11-table-int-sad.json)
+
 ### S15-W11-U11-table-int-success
 
 Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
@@ -2413,6 +2605,22 @@ Which interaction features have steeper slopes across trait scores? Contrasts re
 For int_success, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
 
 [Report and table](../../../docs/exchange/r48/W11-U11-table-int-success.md) · [Dated return](U11-table-int-success.json)
+
+### S15-W11-U11-table-int-superior
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For int_superior, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-int-superior.md) · [Dated return](U11-table-int-superior.json)
+
+### S15-W11-U11-table-pleasure6
+
+Which interaction features have steeper slopes across trait scores? Contrasts require at least two eligible slopes. An omitted comparison has no estimate.
+
+For pleasure6, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero. Same-prompt ratings can share mood. Features are limited to those asked.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-table-pleasure6.md) · [Dated return](U11-table-pleasure6.json)
 
 ### S15-W11-U12-build
 
@@ -2656,6 +2864,14 @@ Do respect and comfort predict pride and success differently by role at work? Th
 Stacked pride and success with shared slopes. Compared the proportional changes in the two slopes for a higher-ranked partner against a peer. No simulated world calibrated this comparison. Roles stand in for rank. People choose whom to meet and the setting can change the criticism.
 
 [Report and table](../../../docs/exchange/r48/W11-U21-rank-work.md) · [Dated return](U21-rank-work.json)
+
+### S15-W11-U21-replay
+
+Do the work-role coefficients agree across the two ordinal fits? Reported both directions for each of 10 shared coefficients.
+
+Fit ConditionalLogit to five threshold indicators stacked within person, feeling and cut point. Combined score vectors by person for 95% sandwich intervals. Compared each estimate against the interval from the other model. The counts refer to people who contributed a varying response. The likelihoods weight repeated answers differently. Agreement does not validate either model.
+
+[Report and table](../../../docs/exchange/r48/W11-U21-replay.md) · [Dated return](U21-replay.json)
 
 ### S15-W11-U21-table-home
 
@@ -2958,6 +3174,14 @@ Compared meaning at equal happiness within each person, using sadness, stress, p
 
 [Report and table](../../../docs/exchange/r48/W11-U31-null-competence.md) · [Dated return](U31-null-competence.json)
 
+### S15-W11-U31-replay
+
+Does two-stage least squares reproduce the four company contrasts? 4 of four point estimates agree to three decimal places.
+
+Centred all columns within person. Regressed meaning on company, solitude and happiness by two-stage least squares. Each fit used both flags as their own instruments and one other rating for happiness. Subtracted the solitude coefficient from the company coefficient and compared it with [the registered fit](W11-U31-belonging.md). The replay checks the four point estimates. It cannot establish instrument validity. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it.
+
+[Report and table](../../../docs/exchange/r48/W11-U31-replay.md) · [Dated return](U31-replay.json)
+
 ### S15-W11-U31-year-2010
 
 How do the four meaning contrasts compare in 2010? This is a check on the registered contrast.
@@ -3006,6 +3230,14 @@ Compared two Experiment 1 reruns to the saved outputs. Counted digitized referen
 
 [Report and table](../../../docs/exchange/r48/W11-UBST-bind.md) · [Dated return](UBST-bind.json)
 
+### S15-W11-UNUL-SL-CA5r
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the mean correlation between paired topic profiles. Reassigned whole second halves across raters, preserving relationships among topics. Used the 95th percentile of 200 absolute mean correlations, seed zero. The lexical topic weights and the collection of rated jokes limit the comparison to this roster.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-CA5r.md) · [Dated return](UNUL-SL-CA5r.json)
+
 ### S15-W11-UNUL-SL-D11
 
 Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
@@ -3046,6 +3278,14 @@ Reproduced the adjusted later-minus-earlier gradient. Shuffled phase labels acro
 
 [Report and table](../../../docs/exchange/r48/W11-UNUL-SL-D38.md) · [Dated return](UNUL-SL-D38.json)
 
+### S15-W11-UNUL-SL-DR1-context
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Rebuilt the three independent galleries. Reassigned whole second halves across writers within their original roles using identical matches for writing style and prompt context. Used the 95th percentile of 200 absolute accuracy differences, seed zero. The same recording circumstances can affect both profile halves. Each writer was tested in a reduced gallery.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-DR1-context.md) · [Dated return](UNUL-SL-DR1-context.json)
+
 ### S15-W11-UNUL-SL-EV1
 
 Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
@@ -3061,6 +3301,14 @@ Does the original interval clear the chance margin? The original interval was co
 Reproduced the difference in writer identification accuracy between rhythm and lean profiles. Each of 200 draws reassigned whole second halves across writers, with the same permutation for both profiles. The margin is the 95th percentile of absolute differences, seed zero. Both profile channels can reflect equipment and setting. The gallery comes from one corpus.
 
 [Report and table](../../../docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md) · [Dated return](UNUL-SL-PMAP-rhythm.json)
+
+### S15-W11-UNUL-SL-S4b-rel
+
+Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the correlation of exclusive pointer shares across whole-session halves. Dealt second halves across writers and used the 95th percentile of 200 absolute correlations, seed zero. The menu logs capture observable actions. Pointer hovers cannot establish attention.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-S4b-rel.md) · [Dated return](UNUL-SL-S4b-rel.json)
 
 ### S15-W11-UNUL-SL-V2
 

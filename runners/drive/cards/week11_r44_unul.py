@@ -21,6 +21,24 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u=='UNUL-SL-S4b-rel':
+        from . import week11_topup_audit_menu_repeat as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        return design_for(ref['source'],['TAUD-SL-S4b-rel','UNUL-SL-DR1-context'],pins,cap=180,peak=.3)
+    if u=='UNUL-SL-DR1-context':
+        from . import week11_topup_audit_context as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        return design_for(ref['source'],['TAUD-SL-DR1-context','UNUL-SL-CA5r'],pins,cap=1200,peak=2.4)
+    if u=='UNUL-SL-CA5r':
+        from . import week11_topup_audit_tastes as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        return design_for(ref['source'],['TAUD-SL-CA5r','UNUL-SL-V2'],pins,cap=900,peak=1.6)
     if u=='UNUL-SL-V2':
         from . import week11_topup_audit_forecasts as a
         ref=a.design()
@@ -169,6 +187,71 @@ def forecast_gain(stats,common,personal,y):
 
 
 def run(u,directory,mode):
+    if u=='UNUL-SL-S4b-rel':
+        from . import week11_topup_audit_menu_repeat as a
+        with a.gzip.open(a.SOURCE/a.BANK,'rt',encoding='utf8') as stream:
+            profiles=a.json.load(stream)['writers']
+        pairs=np.array([row['half_shares'] for row in profiles if None not in row['half_shares']],dtype=float)
+        ref=result('TAUD-SL-S4b-rel')
+        base=ref['original']
+        obs=a.original.correlation(*pairs.T)
+        if len(pairs)!=ref['people'] or not np.isclose(obs,base['effect'],rtol=0,atol=1e-12):
+            raise ValueError('Menu navigation support changed')
+        values=a.people.deal(pairs,0)
+        if len(values)!=200 or not np.isfinite(values).all():
+            raise ValueError('Invalid dealt navigation shares')
+        m=np.quantile(np.abs(values),.95)
+        summary(directory,u,decision=verdict(*base['ci95'],m),
+                cells=dict(people=len(pairs),copies=200,estimate=obs,interval=base['ci95'],
+                           margin=m,median=np.median(values)),
+                limit='The menu logs capture observable actions. Pointer hovers cannot establish attention.')
+        return
+    if u=='UNUL-SL-DR1-context':
+        from . import week11_topup_audit_context as a
+        plan=read(a.DIRECTORY/'PLAN.json')
+        rows,writers=a.old.load(plan['inputs'],plan['config'])
+        folds,arms=a.galleries(rows,writers,plan['config']['seed'])
+        ref=result('TAUD-SL-DR1-context')
+        base=ref['original']
+        score=a.advantage(arms,{w:w for w in writers})
+        if len(writers)!=ref['people'] or not np.isclose(score,base['effect'],rtol=0,atol=1e-12):
+            raise ValueError('Original style and prompt galleries did not reproduce')
+        rng=np.random.default_rng(0)
+        groups=[[w for w in writers if folds[w]==role] for role in range(3)]
+        values=[]
+        for _ in range(200):
+            mapping={w:v for group in groups for w,v in zip(group,rng.permutation(group))}
+            values.append(a.advantage(arms,mapping))
+        if not np.isfinite(values).all():
+            raise ValueError('Invalid comparison')
+        m=np.quantile(np.abs(values),.95)
+        summary(directory,u,decision=verdict(*base['ci95'],m),
+                cells=dict(people=len(writers),copies=200,estimate=score,interval=base['ci95'],
+                           margin=m,median=np.median(values)),
+                limit='The same recording circumstances can affect both profile halves. Each writer was tested in a reduced gallery.')
+        return
+    if u=='UNUL-SL-CA5r':
+        from . import week11_topup_audit_tastes as a
+        _,files,topics=a.sources()
+        ratings=np.concatenate([np.load(p,allow_pickle=False) for p in files])
+        halves,residuals=a.original.prepare(ratings,np.asarray(read(topics)['weights']))
+        left,right=[h.profiles(e) for h,e in zip(halves,residuals)]
+        n=len(left)
+        ref=result('TAUD-SL-CA5r')
+        base=ref['original']
+        observed=a.original.correlations(left,right)[0].mean()
+        if n!=ref['people'] or len(right)!=n or not np.isclose(observed,base['effect'],atol=1e-10,rtol=0):
+            raise ValueError('Original split-half preference correlation did not reproduce')
+        rng=np.random.default_rng(0)
+        values=np.asarray([a.original.correlations(left,right[rng.permutation(n)])[0].mean() for _ in range(200)])
+        if not np.isfinite(values).all():
+            raise ValueError('Nonfinite preference correlation')
+        m=np.quantile(np.abs(values),.95)
+        summary(directory,u,decision=verdict(*base['ci95'],m),
+                cells=dict(people=n,copies=200,estimate=base['effect'],interval=base['ci95'],
+                           margin=m,median=np.median(values)),
+                limit='The lexical topic weights and the collection of rated jokes limit the comparison to this roster.')
+        return
     if u=='UNUL-SL-V2':
         from . import week11_topup_audit_forecasts as a
         records=read(a.v2.PHASE/'PREDICTIONS.json')

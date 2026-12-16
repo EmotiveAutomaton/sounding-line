@@ -1,0 +1,170 @@
+{
+  "unit": "U21-replay",
+  "attempt": "U21-replay",
+  "completed": "2026-12-16T02:43:32.481753+00:00",
+  "terminal_sha256": "a476b42104781404a351e93956d2639cf66f8716d1163b68be0999634b9e4c29",
+  "cost_cpu_seconds": 21.453125,
+  "review_sha256": "bc61e07a472319e9a47e878bc4e4d47b7eecd762352a8330383e0dc6f2a268a3",
+  "started": "2026-12-16T02:43:06.639235+00:00",
+  "wall_minutes": 0.4307086333333333,
+  "aggregate": {
+    "cells": {
+      "above_angry": {
+        "conditional": {
+          "est": 0.2799749149369028,
+          "hi": 0.5206595160668849,
+          "lo": 0.03929031380692072
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.30172826355790855,
+          "hi": 0.5493219003345589,
+          "lo": 0.05413462678125827,
+          "se": 0.12632560533236187
+        },
+        "pairs_inside_conditional": true
+      },
+      "above_soft": {
+        "conditional": {
+          "est": 0.20007608430473453,
+          "hi": 0.45571579257647465,
+          "lo": -0.05556362396700562
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.22545326960472753,
+          "hi": 0.4752453526161181,
+          "lo": -0.02433881340666305,
+          "se": 0.1274472821856517
+        },
+        "pairs_inside_conditional": true
+      },
+      "below_angry": {
+        "conditional": {
+          "est": -0.6083795591882482,
+          "hi": -0.324859402400688,
+          "lo": -0.8918997159758083
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.5976085763479863,
+          "hi": -0.3058833363707949,
+          "lo": -0.8893338163251776,
+          "se": 0.14884214316093705
+        },
+        "pairs_inside_conditional": true
+      },
+      "below_soft": {
+        "conditional": {
+          "est": -0.42236919257930433,
+          "hi": -0.09152019430580399,
+          "lo": -0.7532181908528046
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.4325095438662884,
+          "hi": -0.10614620999143393,
+          "lo": -0.7588728777411429,
+          "se": 0.16651496478974454
+        },
+        "pairs_inside_conditional": true
+      },
+      "crit_angry": {
+        "conditional": {
+          "est": 0.8429549158137492,
+          "hi": 0.9757962219885069,
+          "lo": 0.7101136096389914
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.7807161002384183,
+          "hi": 0.9102273394470032,
+          "lo": 0.6512048610298334,
+          "se": 0.06607837706720789
+        },
+        "pairs_inside_conditional": true
+      },
+      "crit_soft": {
+        "conditional": {
+          "est": 0.6348501569016233,
+          "hi": 0.7662912229812335,
+          "lo": 0.503409090822013
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.551102746308593,
+          "hi": 0.6877720911112402,
+          "lo": 0.4144334015059459,
+          "se": 0.06973053886738607
+        },
+        "pairs_inside_conditional": true
+      },
+      "critabove_angry": {
+        "conditional": {
+          "est": -0.025770769432176075,
+          "hi": 0.16384636044374118,
+          "lo": -0.21538789930809332
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.06078176172963264,
+          "hi": 0.2687447975029844,
+          "lo": -0.1471812740437191,
+          "se": 0.10610553939446728
+        },
+        "pairs_inside_conditional": true
+      },
+      "critabove_soft": {
+        "conditional": {
+          "est": 0.019493981723713735,
+          "hi": 0.22633239328058524,
+          "lo": -0.1873444298331578
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.0055301218563139215,
+          "hi": 0.18439335939923085,
+          "lo": -0.19545360311185866,
+          "se": 0.0969015159225562
+        },
+        "pairs_inside_conditional": true
+      },
+      "critbelow_angry": {
+        "conditional": {
+          "est": 0.1618209599836938,
+          "hi": 0.38166654934643074,
+          "lo": -0.058024629379043124
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.14785788694036323,
+          "hi": 0.39772228901241474,
+          "lo": -0.10200651513168829,
+          "se": 0.12748418034359307
+        },
+        "pairs_inside_conditional": true
+      },
+      "critbelow_soft": {
+        "conditional": {
+          "est": -0.054781158904604985,
+          "hi": 0.16319808884010673,
+          "lo": -0.2727604066493167
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.06495230603894926,
+          "hi": 0.3646486264162279,
+          "lo": -0.23474401433832942,
+          "se": 0.15290909564728997
+        },
+        "pairs_inside_conditional": true
+      }
+    },
+    "decision": "descriptive",
+    "informative_threshold_groups": 2924,
+    "limit": "The likelihoods weight repeated answers differently. Agreement does not validate either model.",
+    "people": 646,
+    "reports": 7554,
+    "unit": "U21-replay"
+  }
+}

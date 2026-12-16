@@ -114,10 +114,14 @@ def render():
             else:
                 closed[name]=parent
     included=set(main+opened)
+    attempts={}
+    if (q.STATE/'reviews/U11-replay-repair1.json').is_file():
+        attempts['U11-replay']='U11-replay-repair1'
     rows=[]
     for u in main+list(branches):
         f=rr.OUT/('W11-'+u+'.md')
-        raw=g.ROOT/u
+        actual=attempts.get(u,u)
+        raw=g.ROOT/actual
         cal='-cal' in u
         minutes='unmeasured' if cal else '—'
         if (raw/'COMPLETE.json').exists():
@@ -131,9 +135,9 @@ def render():
                          'void' if z['decision']=='void' else '%.2f'%((datetime.fromisoformat(read(raw/'COMPLETE.json')['at'])-datetime.fromisoformat(read(raw/'RESERVATION.json')['at'])).total_seconds()/60))
         elif (raw/'FAILED.json').exists() or (raw/'PAUSED.json').exists():
             st,why='blocked','Sounding Line · reconcile the stopped attempt'
-        elif state.get(u) in ('running','starting') and (raw/'RESERVATION.json').exists() and q.is_same_live_process(read(raw/'RESERVATION.json')['native']):
+        elif state.get(actual) in ('running','starting') and (raw/'RESERVATION.json').exists() and q.is_same_live_process(read(raw/'RESERVATION.json')['native']):
             st,why='running','Workstation CPU, Block '+str(active)
-        elif u in ready:
+        elif actual in ready:
             st,why='runnable','Workstation · qualified, awaiting admission'
         elif u in branches and u not in opened:
             st='blocked'
@@ -147,7 +151,7 @@ def render():
                 why='Sounding Line · conditional on '+branches[u]
         else:
             st='blocked'
-            review=q.STATE/'reviews'/(u+'.json')
+            review=q.STATE/'reviews'/(actual+'.json')
             why='Sounding Line · '
             if review.is_file():
                 needs=[k for k in read(review)['requires'] if not q.successful(k)]
@@ -158,17 +162,17 @@ def render():
                 why+='implementation and native qualification in sheet order'
         rows.append(dict(unit=u,state=st,evidence=why,minutes=minutes,included=u in included))
     filed=sum(e['state']=='landed' and e['included'] for e in rows)
-    done=sum((g.ROOT/u/'COMPLETE.json').is_file() for u in included)
+    done=sum((g.ROOT/attempts.get(u,u)/'COMPLETE.json').is_file() for u in included)
     first='The ready list has been '+('nonempty' if ready else 'empty')+' since '+since.strftime('%Y-%m-%d %H:%M UTC')+'.'
     transcript=read(q.PUBLIC/'U10-qualify.json')['aggregate']['transcript']
     lines=[first,'','# Week 11 · Round 44 · Block '+str(active),'',now.strftime('Measured %Y-%m-%d %H:%M UTC.')+
            ' '+str(filed)+' of '+str(len(included))+' units filed ('+f'{100*filed/len(included):.1f}%). '+
            str(done)+' have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, '+str(len(opened))+' opened ('+', '.join(opened)+'). The others stay outside the denominator.',
            '', 'The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).',
-           '', 'The numbered clock cannot order this diary. The answered clock reproduced the previous unrestricted adjacent-pair count, and is used for every sequence. The public-panel search and the 2009 replication closed at binding. Both missing inputs were referred to the archive.',
+           '', 'The prompt numbers cannot order this diary. Ordering by answer time reproduced the previous unrestricted adjacent-pair count. Every sequence uses that clock. The archive confirmed that the held materials lack the two experiment figures and proof that one survey asked all required questions in the same interview.',
            '', 'Block 102 includes the 14 verified opening starts and its first null. The metered opening studies started as each review cleared, before the combined plan was pinned. The queue readers recognized the receipts without rerunning them.',
            '', ('[U12 calibration](r48/W11-U12-cal.md) tested both forms against the bad patch and the other controls. Neither form qualified. The repair test also stayed closed. The separate one-step forecast is descriptive.' if {'U12-a','U12-b'} <= closed.keys() else 'The U12 pilot includes the fifth cell. The learning comparison requires twenty diaries per cell and the ordered two-form rule.'),
-           '', 'The ready list counts reviewed work with completed prerequisites, excluding running studies. '+str(len(ready))+' ready, including '+str(len(admission.get('memory',[])))+' held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash indicates a different kind of unit.',
+           '', 'The ready list counts reviewed work with completed prerequisites, excluding running studies. '+str(len(ready))+' ready, including '+str(len(admission.get('memory',[])))+' held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.',
            '', '## Source pins','']
     for path,sha in g.ROUND44_PINS.items():
         if filehash(path)!=sha:
@@ -182,7 +186,18 @@ def render():
         if item['unit']=='U12-a':
             lines+=['','## Conditional units','','| Unit | State | Calibration minutes | Evidence or owner |','|---|---|---:|---|']
         lines.append('| {unit} | {state} | {minutes} | {evidence} |'.format(**item))
-    lines+=['','[Carryovers and external owners](../design/stage-15/week11/SHEET_2026-12-15.md#4-opens-when). The closing table remains due December 19 at 04:00 UTC.','']
+    if attempts:
+        lines+=['','The first U11 replay stopped during indexing before fitting. It used 2.15625 CPU-seconds. The corrected attempt uses positional indices and the same rows and model. Both attempts count once.']
+    lines+=['','## External dependencies and scope','','These seven lines carry no execution time in the current package.','',
+            '| Line | State | Owner and condition |','|---|---|---|',
+            '| Public needs panel | Blocked | Archive · documentation that all required measures came from one interview |',
+            '| Learning beyond the diary | Blocked | Archive · a source with the expected cost and the realized outcome |',
+            '| Co-writing comparison | Blocked | Curator and engine reader · authorization for both projects and a reading of the sessions |',
+            '| Recreation beyond the binding | Blocked | Archive · original figures or decoded stimuli for Experiments 2 and 3 |',
+            '| First meetings, empirical comparison | Blocked | Outside the commission, which covers only the binding and simulation |',
+            '| December 9 and 12 carryovers | Blocked where unresolved | [Prior inventory and owners](WEEK11_R43_AT_R44_OPEN.md) |',
+            '| Friendship form, daily-stress agreement and hormone data | Blocked | Curator · outside this repository’s authority |',
+            '', '[Scope and conditions](../design/stage-15/week11/SHEET_2026-12-15.md#4-opens-when). The closing table remains due December 19 at 04:00 UTC.','']
     prior=q.RETURN.with_name('WEEK11_R43_AT_R44_OPEN.md')
     if not prior.exists():
         prior.write_bytes(q.RETURN.read_bytes())

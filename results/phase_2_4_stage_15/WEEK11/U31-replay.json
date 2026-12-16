@@ -1,0 +1,43 @@
+{
+  "unit": "U31-replay",
+  "attempt": "U31-replay",
+  "completed": "2026-12-16T02:44:12.950416+00:00",
+  "terminal_sha256": "73498372553ed76f5f4fa72d01ec835b9dec23c76bcfd70229eaee3dcd000185",
+  "cost_cpu_seconds": 18.453125,
+  "review_sha256": "d0800478f5381bc8da02a24579c41bb22ca89ff28c1891eae69aa51182c08256",
+  "started": "2026-12-16T02:43:51.090454+00:00",
+  "wall_minutes": 0.3643327,
+  "aggregate": {
+    "cells": {
+      "pain": {
+        "agrees": true,
+        "difference": 7.216449660063518e-15,
+        "independent": 0.592813917771329,
+        "registered": 0.5928139177713218
+      },
+      "sad": {
+        "agrees": true,
+        "difference": -9.325873406851315e-15,
+        "independent": 0.4431127215570424,
+        "registered": 0.4431127215570517
+      },
+      "stressed": {
+        "agrees": true,
+        "difference": -8.43769498715119e-15,
+        "independent": 0.4863926753649206,
+        "registered": 0.48639267536492903
+      },
+      "tired": {
+        "agrees": true,
+        "difference": 1.2434497875801753e-14,
+        "independent": 0.2783633840037818,
+        "registered": 0.27836338400376937
+      }
+    },
+    "decision": "reproduced",
+    "episodes": 120626,
+    "limit": "The replay checks the four point estimates. It cannot establish instrument validity.",
+    "people": 40846,
+    "unit": "U31-replay"
+  }
+}

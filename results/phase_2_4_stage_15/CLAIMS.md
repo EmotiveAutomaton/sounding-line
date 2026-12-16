@@ -3113,8 +3113,34 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U11-cal-E](../../docs/exchange/r48/W11-U11-cal-E.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious](../../docs/exchange/r48/W11-U11-cal-N-anxious.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious-0056](../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) | void |
+| [S15-W11-U11-replay](../../docs/exchange/r48/W11-U11-replay.md) | descriptive |
+| [S15-W11-U11-table-0056-int-angry](../../docs/exchange/r48/W11-U11-table-0056-int-angry.md) | descriptive |
+| [S15-W11-U11-table-0056-int-anxious](../../docs/exchange/r48/W11-U11-table-0056-int-anxious.md) | descriptive |
+| [S15-W11-U11-table-0056-int-ashamed](../../docs/exchange/r48/W11-U11-table-0056-int-ashamed.md) | descriptive |
+| [S15-W11-U11-table-0056-int-enthusiastic](../../docs/exchange/r48/W11-U11-table-0056-int-enthusiastic.md) | descriptive |
+| [S15-W11-U11-table-0056-int-envious](../../docs/exchange/r48/W11-U11-table-0056-int-envious.md) | descriptive |
+| [S15-W11-U11-table-0056-int-insecure](../../docs/exchange/r48/W11-U11-table-0056-int-insecure.md) | descriptive |
+| [S15-W11-U11-table-0056-int-proud](../../docs/exchange/r48/W11-U11-table-0056-int-proud.md) | descriptive |
+| [S15-W11-U11-table-0056-int-relaxed](../../docs/exchange/r48/W11-U11-table-0056-int-relaxed.md) | descriptive |
+| [S15-W11-U11-table-0056-int-resentful](../../docs/exchange/r48/W11-U11-table-0056-int-resentful.md) | descriptive |
+| [S15-W11-U11-table-0056-int-sad](../../docs/exchange/r48/W11-U11-table-0056-int-sad.md) | descriptive |
+| [S15-W11-U11-table-0056-int-success](../../docs/exchange/r48/W11-U11-table-0056-int-success.md) | descriptive |
+| [S15-W11-U11-table-0056-int-superior](../../docs/exchange/r48/W11-U11-table-0056-int-superior.md) | descriptive |
 | [S15-W11-U11-table-int-angry](../../docs/exchange/r48/W11-U11-table-int-angry.md) | descriptive |
+| [S15-W11-U11-table-int-anxious](../../docs/exchange/r48/W11-U11-table-int-anxious.md) | descriptive |
+| [S15-W11-U11-table-int-ashamed](../../docs/exchange/r48/W11-U11-table-int-ashamed.md) | descriptive |
+| [S15-W11-U11-table-int-enthusiastic](../../docs/exchange/r48/W11-U11-table-int-enthusiastic.md) | descriptive |
+| [S15-W11-U11-table-int-envious](../../docs/exchange/r48/W11-U11-table-int-envious.md) | descriptive |
+| [S15-W11-U11-table-int-excluded](../../docs/exchange/r48/W11-U11-table-int-excluded.md) | descriptive |
+| [S15-W11-U11-table-int-insecure](../../docs/exchange/r48/W11-U11-table-int-insecure.md) | descriptive |
+| [S15-W11-U11-table-int-lonely](../../docs/exchange/r48/W11-U11-table-int-lonely.md) | descriptive |
+| [S15-W11-U11-table-int-proud](../../docs/exchange/r48/W11-U11-table-int-proud.md) | descriptive |
+| [S15-W11-U11-table-int-relaxed](../../docs/exchange/r48/W11-U11-table-int-relaxed.md) | descriptive |
+| [S15-W11-U11-table-int-resentful](../../docs/exchange/r48/W11-U11-table-int-resentful.md) | descriptive |
+| [S15-W11-U11-table-int-sad](../../docs/exchange/r48/W11-U11-table-int-sad.md) | descriptive |
 | [S15-W11-U11-table-int-success](../../docs/exchange/r48/W11-U11-table-int-success.md) | descriptive |
+| [S15-W11-U11-table-int-superior](../../docs/exchange/r48/W11-U11-table-int-superior.md) | descriptive |
+| [S15-W11-U11-table-pleasure6](../../docs/exchange/r48/W11-U11-table-pleasure6.md) | descriptive |
 | [S15-W11-U12-build](../../docs/exchange/r48/W11-U12-build.md) | constructed check |
 | [S15-W11-U12-c](../../docs/exchange/r48/W11-U12-c.md) | descriptive |
 | [S15-W11-U12-cal](../../docs/exchange/r48/W11-U12-cal.md) | calibrated |
@@ -3134,6 +3160,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U21-home](../../docs/exchange/r48/W11-U21-home.md) | missed |
 | [S15-W11-U21-rank-home](../../docs/exchange/r48/W11-U21-rank-home.md) | descriptive |
 | [S15-W11-U21-rank-work](../../docs/exchange/r48/W11-U21-rank-work.md) | descriptive |
+| [S15-W11-U21-replay](../../docs/exchange/r48/W11-U21-replay.md) | descriptive |
 | [S15-W11-U21-table-home](../../docs/exchange/r48/W11-U21-table-home.md) | descriptive |
 | [S15-W11-U21-table-work](../../docs/exchange/r48/W11-U21-table-work.md) | descriptive |
 | [S15-W11-U21-work](../../docs/exchange/r48/W11-U21-work.md) | missed |
@@ -3157,18 +3184,22 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U31-null-belonging](../../docs/exchange/r48/W11-U31-null-belonging.md) | within-person null |
 | [S15-W11-U31-null-body](../../docs/exchange/r48/W11-U31-null-body.md) | within-person null |
 | [S15-W11-U31-null-competence](../../docs/exchange/r48/W11-U31-null-competence.md) | within-person null |
+| [S15-W11-U31-replay](../../docs/exchange/r48/W11-U31-replay.md) | reproduced |
 | [S15-W11-U31-year-2010](../../docs/exchange/r48/W11-U31-year-2010.md) | year description |
 | [S15-W11-U31-year-2012](../../docs/exchange/r48/W11-U31-year-2012.md) | year description |
 | [S15-W11-U31-year-2013](../../docs/exchange/r48/W11-U31-year-2013.md) | year description |
 | [S15-W11-U31-year-2021](../../docs/exchange/r48/W11-U31-year-2021.md) | year description |
 | [S15-W11-U32-bind](../../docs/exchange/r48/W11-U32-bind.md) | source check |
 | [S15-W11-UBST-bind](../../docs/exchange/r48/W11-UBST-bind.md) | source check |
+| [S15-W11-UNUL-SL-CA5r](../../docs/exchange/r48/W11-UNUL-SL-CA5r.md) | kept |
 | [S15-W11-UNUL-SL-D11](../../docs/exchange/r48/W11-UNUL-SL-D11.md) | could not say |
 | [S15-W11-UNUL-SL-D12-accept](../../docs/exchange/r48/W11-UNUL-SL-D12-accept.md) | kept |
 | [S15-W11-UNUL-SL-D17](../../docs/exchange/r48/W11-UNUL-SL-D17.md) | kept |
 | [S15-W11-UNUL-SL-D33](../../docs/exchange/r48/W11-UNUL-SL-D33.md) | kept |
 | [S15-W11-UNUL-SL-D38](../../docs/exchange/r48/W11-UNUL-SL-D38.md) | could not say |
+| [S15-W11-UNUL-SL-DR1-context](../../docs/exchange/r48/W11-UNUL-SL-DR1-context.md) | kept |
 | [S15-W11-UNUL-SL-EV1](../../docs/exchange/r48/W11-UNUL-SL-EV1.md) | kept |
 | [S15-W11-UNUL-SL-PMAP-rhythm](../../docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md) | kept |
+| [S15-W11-UNUL-SL-S4b-rel](../../docs/exchange/r48/W11-UNUL-SL-S4b-rel.md) | kept |
 | [S15-W11-UNUL-SL-V2](../../docs/exchange/r48/W11-UNUL-SL-V2.md) | could not say |
 <!-- End Round 42 released units -->

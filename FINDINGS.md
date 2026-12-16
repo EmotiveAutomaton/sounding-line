@@ -97863,6 +97863,110 @@ What steepening can N-anxious-0056 detect in a constructed diary?
 
 The unmoderated screen did not supply a strong comparison set. Weak target features were status_sidelined, status_ignored. No world was timed or substituted. cells / Neuroticism / first / coef / status_criticised = 0.2031634326939067 [0.14369648308388183, 0.26263038230393154]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-cal-N-anxious-0056.md).
 
+### S15-W11-U11-replay
+
+Do the anxiety coefficients agree across the two ordinal fits?
+
+**Method.** Fit ConditionalLogit to five threshold indicators stacked within person and cut point. Combined score vectors by person for 95% sandwich intervals. Compared each estimate against the interval from the other model. The counts refer to people who contributed a varying response.
+
+Reported both directions for each of 12 shared coefficients. cells / comfort / conditional = 0.1256032331098684 [0.08066300423728762, 0.17054346198244918]. The likelihoods weight repeated answers differently. Agreement does not validate either model. [Method and released figures](docs/exchange/r48/W11-U11-replay.md).
+
+### S15-W11-U11-table-0056-int-angry
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_angry, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = 0.6320483378786681 [0.5569994958310815, 0.7070971799262546]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-angry.md).
+
+### S15-W11-U11-table-0056-int-anxious
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_anxious, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = 0.2031634326939067 [0.14369648308388183, 0.26263038230393154]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-anxious.md).
+
+### S15-W11-U11-table-0056-int-ashamed
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_ashamed, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = 0.4807490169537816 [0.40713322138970515, 0.554364812517858]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-ashamed.md).
+
+### S15-W11-U11-table-0056-int-enthusiastic
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_enthusiastic, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = -0.189492620493939 [-0.24171619500924874, -0.13726904597862927]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-enthusiastic.md).
+
+### S15-W11-U11-table-0056-int-envious
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_envious, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = 0.1534002520844713 [0.07932795307847085, 0.22747255109047176]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-envious.md).
+
+### S15-W11-U11-table-0056-int-insecure
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_insecure, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = 0.34571206876577193 [0.2911013124650295, 0.40032282506651434]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-insecure.md).
+
+### S15-W11-U11-table-0056-int-proud
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_proud, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = -0.027166428521274284 [-0.08329903836813196, 0.02896618132558339]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-proud.md).
+
+### S15-W11-U11-table-0056-int-relaxed
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_relaxed, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = -0.32213357931133985 [-0.3773641578025284, -0.2669030008201513]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-relaxed.md).
+
+### S15-W11-U11-table-0056-int-resentful
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_resentful, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = 0.3767306188339277 [0.2699052886255225, 0.48355594904233296]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-resentful.md).
+
+### S15-W11-U11-table-0056-int-sad
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_sad, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = 0.27396642901540413 [0.20474166190508059, 0.3431911961257277]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-sad.md).
+
+### S15-W11-U11-table-0056-int-success
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_success, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = -0.0457303774013994 [-0.099253982646241, 0.007793227843442191]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-success.md).
+
+### S15-W11-U11-table-0056-int-superior
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_superior, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Neuroticism / first / coef / status_criticised = 0.23391323602049122 [0.18194252020164625, 0.2858839518393362]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-0056-int-superior.md).
+
 ### S15-W11-U11-table-int-angry
 
 Which interaction features have steeper slopes across trait scores?
@@ -97871,6 +97975,94 @@ Which interaction features have steeper slopes across trait scores?
 
 Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = -0.21318269681553226 [-0.2570264220194902, -0.1693389716115743]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-angry.md).
 
+### S15-W11-U11-table-int-anxious
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_anxious, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.11610085560793926 [0.07526153257028642, 0.1569401786455921]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-anxious.md).
+
+### S15-W11-U11-table-int-ashamed
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_ashamed, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.005468877625583139 [-0.04570778133621491, 0.05664553658738119]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-ashamed.md).
+
+### S15-W11-U11-table-int-enthusiastic
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_enthusiastic, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.2932805289324496 [0.2634089789938539, 0.3231520788710453]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-enthusiastic.md).
+
+### S15-W11-U11-table-int-envious
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_envious, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.06524760057712253 [0.0003001065071549236, 0.13019509464709014]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-envious.md).
+
+### S15-W11-U11-table-int-excluded
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_excluded, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = -0.0633521668477219 [-0.11815528077693385, -0.008549052918509936]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-excluded.md).
+
+### S15-W11-U11-table-int-insecure
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_insecure, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = -0.04083302639826778 [-0.07717996814071668, -0.004486084655818887]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-insecure.md).
+
+### S15-W11-U11-table-int-lonely
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_lonely, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = -0.03712197827695605 [-0.08546946222851319, 0.011225505674601094]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-lonely.md).
+
+### S15-W11-U11-table-int-proud
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_proud, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.19467796440533977 [0.1625050475163588, 0.22685088129432074]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-proud.md).
+
+### S15-W11-U11-table-int-relaxed
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_relaxed, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.16538591407766154 [0.13502540352060285, 0.19574642463472022]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-relaxed.md).
+
+### S15-W11-U11-table-int-resentful
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_resentful, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = -0.14550863034497644 [-0.22167144100954178, -0.06934581968041108]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-resentful.md).
+
+### S15-W11-U11-table-int-sad
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_sad, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.08584052187169584 [0.04590580491798414, 0.12577523882540753]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-sad.md).
+
 ### S15-W11-U11-table-int-success
 
 Which interaction features have steeper slopes across trait scores?
@@ -97878,6 +98070,22 @@ Which interaction features have steeper slopes across trait scores?
 **Method.** For int_success, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
 
 Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.037017684483128505 [0.005825094126830157, 0.06821027483942685]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-success.md).
+
+### S15-W11-U11-table-int-superior
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For int_superior, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = -0.12811874439146817 [-0.16501830447216081, -0.09121918431077553]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-int-superior.md).
+
+### S15-W11-U11-table-pleasure6
+
+Which interaction features have steeper slopes across trait scores?
+
+**Method.** For pleasure6, screened each feature at five standard errors. Compared each qualifying proportional slope change with the mean of the others. The ordered and linear fits keep reports within person. Used 50 whole-person deals, seed zero.
+
+Contrasts require at least two eligible slopes. An omitted comparison has no estimate. cells / Agreeableness / first / coef / comfort = 0.2208351515658126 [0.1903514204706634, 0.2513188826609618]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-table-pleasure6.md).
 
 ### S15-W11-U12-build
 
@@ -98030,6 +98238,14 @@ Do respect and comfort predict pride and success differently by role at work?
 **Method.** Stacked pride and success with shared slopes. Compared the proportional changes in the two slopes for a higher-ranked partner against a peer. No simulated world calibrated this comparison.
 
 This description carries no calibrated decision. fit / coef / above = 0.05250579574395338 [-0.43160972005424303, 0.5366213115421498]. Roles stand in for rank. People choose whom to meet and the setting can change the criticism. [Method and released figures](docs/exchange/r48/W11-U21-rank-work.md).
+
+### S15-W11-U21-replay
+
+Do the work-role coefficients agree across the two ordinal fits?
+
+**Method.** Fit ConditionalLogit to five threshold indicators stacked within person, feeling and cut point. Combined score vectors by person for 95% sandwich intervals. Compared each estimate against the interval from the other model. The counts refer to people who contributed a varying response.
+
+Reported both directions for each of 10 shared coefficients. cells / above_angry / conditional = 0.2799749149369028 [0.03929031380692072, 0.5206595160668849]. The likelihoods weight repeated answers differently. Agreement does not validate either model. [Method and released figures](docs/exchange/r48/W11-U21-replay.md).
 
 ### S15-W11-U21-table-home
 
@@ -98215,6 +98431,14 @@ Where does the competence lift fall among 100 within-person reassignments?
 
 This is a check on the registered contrast. cells / below = 100. The deal preserves companion and activity combinations within a person. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-null-competence.md).
 
+### S15-W11-U31-replay
+
+Does two-stage least squares reproduce the four company contrasts?
+
+**Method.** Centred all columns within person. Regressed meaning on company, solitude and happiness by two-stage least squares. Each fit used both flags as their own instruments and one other rating for happiness. Subtracted the solitude coefficient from the company coefficient and compared it with [the registered fit](W11-U31-belonging.md).
+
+4 of four point estimates agree to three decimal places. cells / pain / agrees = 1. The replay checks the four point estimates. It cannot establish instrument validity. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-replay.md).
+
 ### S15-W11-U31-year-2010
 
 How do the four meaning contrasts compare in 2010?
@@ -98263,6 +98487,14 @@ Can the first experiment replay and the others begin?
 
 No Experiment 2 or 3 stimulus figures in the checked holdings. cells / all / correlations / H = 0.9661. Experiment 1 fixes its stimulus set, judgment points and at most one subgoal. Scatter plots alone do not recover paths. [Method and released figures](docs/exchange/r48/W11-UBST-bind.md).
 
+### S15-W11-UNUL-SL-CA5r
+
+Does the original interval clear the chance margin?
+
+**Method.** Reproduced the mean correlation between paired topic profiles. Reassigned whole second halves across raters, preserving relationships among topics. Used the 95th percentile of 200 absolute mean correlations, seed zero.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.02466947448086336 [0.020884456416965978, 0.02847963823165322]. The lexical topic weights and the collection of rated jokes limit the comparison to this roster. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-CA5r.md).
+
 ### S15-W11-UNUL-SL-D11
 
 Does the original interval clear the chance margin?
@@ -98303,6 +98535,14 @@ Does the original interval clear the chance margin?
 
 The original interval was compared with both signed boundaries. Historical estimate = 0.1995855951699458 [0.011228140177630696, 0.36610258597664674]. Reassigning phase inside writers keeps each session intact. Session length and count remain end-of-session controls. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-D38.md).
 
+### S15-W11-UNUL-SL-DR1-context
+
+Does the original interval clear the chance margin?
+
+**Method.** Rebuilt the three independent galleries. Reassigned whole second halves across writers within their original roles using identical matches for writing style and prompt context. Used the 95th percentile of 200 absolute accuracy differences, seed zero.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.7586206896551724 [0.5862068965517241, 0.896551724137931]. The same recording circumstances can affect both profile halves. Each writer was tested in a reduced gallery. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-DR1-context.md).
+
 ### S15-W11-UNUL-SL-EV1
 
 Does the original interval clear the chance margin?
@@ -98318,6 +98558,14 @@ Does the original interval clear the chance margin?
 **Method.** Reproduced the difference in writer identification accuracy between rhythm and lean profiles. Each of 200 draws reassigned whole second halves across writers, with the same permutation for both profiles. The margin is the 95th percentile of absolute differences, seed zero.
 
 The original interval was compared with both signed boundaries. Historical estimate = 0.8222222222222222 [0.7111111111111111, 0.9333333333333333]. Both profile channels can reflect equipment and setting. The gallery comes from one corpus. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md).
+
+### S15-W11-UNUL-SL-S4b-rel
+
+Does the original interval clear the chance margin?
+
+**Method.** Reproduced the correlation of exclusive pointer shares across whole-session halves. Dealt second halves across writers and used the 95th percentile of 200 absolute correlations, seed zero.
+
+The original interval was compared with both signed boundaries. Historical estimate = 0.9674307971098538 [0.9305047969270704, 0.9965488044249349]. The menu logs capture observable actions. Pointer hovers cannot establish attention. [Method and released figures](docs/exchange/r48/W11-UNUL-SL-S4b-rel.md).
 
 ### S15-W11-UNUL-SL-V2
 

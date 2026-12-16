@@ -27,6 +27,13 @@ LIMIT='Roles stand in for rank. People choose whom to meet and the setting can c
 
 
 def design(unit):
+    if unit=='U21-replay':
+        from . import week11_r44_conditional as replay
+        pins=sources.pins('U21-bind')
+        pins.update(replay.pins())
+        pins[Path(sources.__file__)]=filehash(Path(sources.__file__))
+        return design_for('OpenESM 0057 work role stack, independent conditional logit at five thresholds',
+                          ['U21-bind','U21-work'],pins,cap=7200,peak=2.5)
     location=unit.split('-')[-1]
     if location not in sources.RANK or unit not in {'U21-'+s+location for s in ['cal-','','rank-','0056-','table-']}:
         raise ValueError('Separate operator needed')
@@ -98,6 +105,14 @@ def calibration(u,d,f,operator):
 
 
 def run(unit,directory,mode):
+    if unit=='U21-replay':
+        from . import week11_r44_conditional as replay
+        f=source('0057','work',[])
+        prior=result('U21-work')
+        if len(f)!=prior['reports'] or f.id.nunique()!=prior['people']:
+            raise ValueError('Different work roster')
+        summary(directory,unit,reports=len(f),**replay.compare(*stack(f),prior['fit']))
+        return
     location=unit.split('-')[-1]
     operator=op('pairs')
     k='0056' if '-0056-' in unit else '0057'

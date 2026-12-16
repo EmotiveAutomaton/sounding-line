@@ -30,6 +30,17 @@ ARROWS={'E':('Extraversion','int_success',['status_respected']),
 
 
 def design(u):
+    if u in ('U11-replay','U11-replay-repair1'):
+        from . import week11_r44_conditional as replay
+        case=pd.DataFrame(dict(answer=[1,6,2,5],person=[0,0,1,1]),index=[1,3,8,10])
+        test=replay.expand(case.answer,np.ones((4,1)),case.person,case.person.to_numpy())
+        assert list(test[-1])==[0]*5+[1]*3
+        pins=diary.pins('U11-bind')
+        pins.update(replay.pins())
+        pins[Path(diary.__file__)]=filehash(Path(diary.__file__))
+        pins[bundle_file('ops/op_pairs.py')]=filehash(bundle_file('ops/op_pairs.py'))
+        return design_for('OpenESM 0057 interaction anxiety, independent conditional logit at five thresholds',
+                          ['U11-bind','U11-N-anxious'],pins,cap=7197 if u.endswith('repair1') else 7200,peak=3.0)
     k='0056' if '0056' in u else '0057'
     bind='U11-bind'+('-0056' if k=='0056' else '')
     deps=[bind]
@@ -111,6 +122,18 @@ def run(u,directory,mode):
     features=[c for c in diary.diary.FEATURES if c in f]
     scores=diary.scores(k)
     operator=op('pairs')
+    if u in ('U11-replay','U11-replay-repair1'):
+        from . import week11_r44_conditional as replay
+        trait,outcome,own=ARROWS['N']
+        x,first,_=initial(operator,f,features,scores[trait],[outcome],own)
+        prior=result('U11-N-anxious')['cells'][trait]
+        if len(x)!=prior['rows'] or x.person.nunique()!=prior['people'] or first['counts']!=prior['first']['counts']:
+            raise ValueError('Changed anxiety roster')
+        z=x[features].to_numpy(float)
+        xy=np.column_stack([z,z*x['mod'].to_numpy(float)[:,None]])
+        names=features+[v+':mod' for v in features]
+        summary(directory,u,reports=len(x),**replay.compare(x.answer,xy,x.stratum,x.person.to_numpy(),names,prior['fit']))
+        return
     if table:
         outcome=u.split('table-')[-1].removeprefix('0056-').replace('-','_')
         names=list(scores.columns)

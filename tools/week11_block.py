@@ -140,7 +140,8 @@ def snapshot():
         if program.is_absolute() and program.is_relative_to(ROOT):
             i['command'][0]=program.relative_to(ROOT).as_posix()
         out=queue.gear.ROOT/i['unit']
-        report=ROOT/'docs/exchange/r48'/('W11-'+i['unit']+'.md')
+        report_unit='U11-replay' if i['unit']=='U11-replay-repair1' else i['unit']
+        report=ROOT/'docs/exchange/r48'/('W11-'+report_unit+'.md')
         i['expected_report']=report.relative_to(ROOT).as_posix()
         if report.is_file():
             i['report']=report.relative_to(ROOT).as_posix()

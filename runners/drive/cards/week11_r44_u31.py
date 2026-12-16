@@ -31,12 +31,35 @@ LABELS=['sad','stressed','pain','tired']
 def design(u):
     name=u.split('-')[-1]
     cal=u.startswith('U31-cal-')
-    if name not in GROUPS and not (name.isdigit() or name in ('instruments','replay')):
+    table=u in ('U31-table-activity','U31-table-company','U31-table-cross')
+    if name not in GROUPS and not (name.isdigit() or name in ('instruments','replay') or table):
         raise ValueError('Separate projection required')
     deps=['U31-bind']
     if not cal:
         deps+=['U31-cal-'+('body' if name=='doubt' else name)] if name in GROUPS else ['U31-belonging','U31-competence','U31-body','U31-doubt']
     pins=survey.pins('U31-bind')
+    if table:
+        source=survey.s.atus
+        pins[Path(source.__file__)]=filehash(Path(source.__file__))
+        assert source.company([20,22,20])==frozenset([1,2])
+        assert not source.company([18,22]) and source.company([18])==frozenset([0])
+        x=np.tile([0,1,0,1],60)
+        p=np.repeat(np.arange(60),4)
+        m=np.tile([1,1,2,2],60)
+        reverse=op('held').run(x+2*m,x,p,covars=m,within=True,B=20,n_shuffle=2,x_names=['flag'])
+        assert np.isclose(reverse['held']['flag']['b']['est'],1.)
+    if u=='U31-replay':
+        from statsmodels.sandbox.regression import gmm
+        deps=['U31-bind','U31-belonging']
+        pins[Path(gmm.__file__)]=filehash(Path(gmm.__file__))
+        # A planted contrast must survive arbitrary shifts of each person's baseline.
+        rng=np.random.default_rng(13)
+        p=np.repeat(np.arange(40),5)
+        flags=np.eye(3)[rng.integers(0,3,len(p)),:2]
+        z=rng.normal(size=len(p))
+        h=z+rng.normal(size=len(p))
+        m=flags@np.array([.3,-.1])+h*.75+2*p
+        assert np.isclose(replay(p,flags,m,h,z),.4,atol=1e-10,rtol=0)
     for p in [Path(survey.__file__),bundle_file('ops/op_equal.py'),bundle_file('ops/op_held.py'),bundle_file('pf_equal.py')]:
         pins[p]=filehash(p)
     return design_for('Four corrected BLS ATUS activity projections and registered equal-pleasantness worlds',
@@ -68,6 +91,15 @@ def fit(f,name,B=2000,seed=0):
                   kind_names=cols,other_names=LABELS,contrasts={name:contrast},rmin=.1,B=B,seed=seed)
 
 
+def replay(person,flags,m,h,z):
+    import pandas as pd
+    from statsmodels.sandbox.regression.gmm import IV2SLS
+    x=pd.DataFrame(np.column_stack([flags,m,h,z]),dtype=float)
+    x=(x-x.groupby(np.asarray(person),sort=False).transform('mean')).to_numpy()
+    fit_iv=IV2SLS(x[:,2],x[:,[0,1,3]],x[:,[0,1,4]]).fit()
+    return float(fit_iv.params[0]-fit_iv.params[1])
+
+
 def calibration(u,directory,f,name):
     d=projection(f,name)
     n=int(d.person.nunique())
@@ -90,9 +122,68 @@ def calibration(u,directory,f,name):
             limit='A momentary mood shared by the feeling answers but absent from meaning can imitate a separate contribution.')
 
 
+def tables(u,directory,f):
+    import pandas as pd
+    source=survey.s.atus
+    groups=source.COMPANY
+    mode=u.split('-')[-1]
+    if mode!='activity':
+        years=[]
+        for year,spec in source.sources()[0].items():
+            who=source.read_source(spec['who'],[*source.KEYS,'TUWHO_CODE'])
+            co=who.groupby(source.KEYS).TUWHO_CODE.agg(source.company).rename('group_set')
+            years.append(co.reset_index().assign(year=year))
+        f=f.merge(pd.concat(years),on=['year',*source.KEYS],how='left',validate='one_to_one')
+        f=f[f.group_set.map(lambda a:isinstance(a,frozenset) and bool(a))].copy()
+    codes=[f'{k:02}' for k in range(1,17)]+['18','50']
+    if not set(f.family.unique()).issubset(set(codes)):
+        raise ValueError('Unregistered activity family')
+    activities={k:f.family.eq(k).to_numpy() for k in codes}
+    company={name:f.group_set.map(lambda a:j in a).to_numpy() for j,name in enumerate(groups)} if mode!='activity' else {}
+    if mode=='cross':
+        flags={k+' / '+name:a&c for k,a in activities.items() for name,c in company.items()
+               if np.count_nonzero(a&c)>=500}
+    else:
+        flags=activities if mode=='activity' else company
+    equal,held=op('equal'),op('held')
+    cells={}
+    for label,flag in flags.items():
+        meaning=equal.run(f.WUMEANING,f.WUHAPPY,flag,f.person,f[Z].to_numpy(),
+                          kind_names=['flag'],other_names=LABELS,rmin=.1,B=2000,seed=0)
+        mirror=held.run(f.WUHAPPY,flag,f.person,covars=f.WUMEANING,within=True,
+                        B=2000,n_shuffle=200,seed=0,x_names=['flag'])
+        cells[label]=dict(episodes=int(flag.sum()),people=int(f.loc[flag,'person'].nunique()),
+            meaning=dict(counts=meaning['counts'],void=meaning['void'],reason=meaning['reason'],
+                         **{k:v for k,v in meaning['contrast'].get('flag',{}).items()
+                            if k in ('plain','held','L_min','L_max')}),
+            mirror=dict(counts=mirror['counts'],void=mirror['void'],reason=mirror['reason'],
+                        **{k:mirror[k]['flag'] for k in ('plain','held') if mirror[k]}))
+    summary(directory,u,decision='descriptive',cells=cells,
+            limit='The mirror has no measurement-error model. No rating here can stand as an instrument for meaning. Company categories can overlap.')
+
+
 def run(u,directory,mode):
     f=survey.episodes()
     name=u.split('-')[-1]
+    if u.startswith('U31-table-'):
+        return tables(u,directory,f)
+    if u=='U31-replay':
+        prior=result('U31-belonging')['fit']
+        d=projection(f,'belonging')
+        if len(d)!=prior['counts']['rows'] or d.person.nunique()!=prior['counts']['people']:
+            raise ValueError('Different episode roster')
+        cells={}
+        for label,col in zip(LABELS,Z):
+            original=prior['contrast']['belonging']['L'][label]['est']
+            independent=replay(d.person,d[GROUPS['belonging']],d.WUMEANING,d.WUHAPPY,d[col])
+            if not np.isfinite(independent):
+                raise ValueError('Instrument yields no finite contrast')
+            cells[label]=dict(registered=original,independent=independent,
+                              difference=independent-original,agrees=round(independent,3)==round(original,3))
+        summary(directory,u,decision='reproduced' if all(x['agrees'] for x in cells.values()) else 'discrepancy',
+                cells=cells,people=d.person.nunique(),episodes=len(d),
+                limit='The replay checks the four point estimates. It cannot establish instrument validity.')
+        return
     if u.startswith('U31-cal-'):
         return calibration(u,directory,f,name)
     if name=='instruments':

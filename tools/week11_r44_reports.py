@@ -53,11 +53,21 @@ def quantities(a,path='',n='',kind='people'):
 
 
 def release(u):
-    d,rec=r.proof(u)
+    attempt=u
+    if u=='U11-replay-repair1':
+        u='U11-replay'
+    d,rec=r.proof(u,attempt)
     t=read(d/'COMPLETE.json')
-    h=filehash(r.STATE/'reviews'/(u+'.json'))
-    if t['unit']!=u or t['review_sha256']!=h or filehash(d/'LOCAL_REVIEW.json')!=h:
+    h=filehash(r.STATE/'reviews'/(attempt+'.json'))
+    if t['unit']!=attempt or t['review_sha256']!=h or filehash(d/'LOCAL_REVIEW.json')!=h:
         raise ValueError('Review mismatch '+u)
+    if u!=attempt:
+        failed=r.RAW/u
+        cost=read(failed/'COST.json')
+        if (read(failed/'FAILED.json')['unit']!=u or cost['reservation_sha256']!=filehash(failed/'RESERVATION.json')
+                or cost['charged_cpu_seconds']+rec['cost_cpu_seconds']>7200):
+            raise ValueError('Retry settlement mismatch')
+        rec['prior_attempt']=dict(unit=u,failed_sha256=filehash(failed/'FAILED.json'),cpu_seconds=cost['charged_cpu_seconds'])
     rec.update(review_sha256=h,started=read(d/'RESERVATION.json')['at'])
     rec['wall_minutes']=(datetime.fromisoformat(rec['completed'])-datetime.fromisoformat(rec['started'])).total_seconds()/60
     source=SOURCES.get(u,'OpenESM Wave 1, interaction diaries 0057 and 0056 as identified by the unit.')
@@ -107,6 +117,13 @@ def release(u):
             method='Reproduced the difference in writer identification accuracy between rhythm and lean profiles. Each of 200 draws reassigned whole second halves across writers, with the same permutation for both profiles. The margin is the 95th percentile of absolute differences, seed zero.'
         if u=='UNUL-SL-V2':
             method='Reproduced the original gain in half-Brier loss across '+str(z['records'])+' decisions. Reassigned the observed action across records, keeping the two predictions for each record together. Used the 95th percentile of 200 absolute gains, seed zero.'
+        if u=='UNUL-SL-CA5r':
+            source='Jester numeric ratings and frozen lexical topic weights on the original split-half roster.'
+            method='Reproduced the mean correlation between paired topic profiles. Reassigned whole second halves across raters, preserving relationships among topics. Used the 95th percentile of 200 absolute mean correlations, seed zero.'
+        if u=='UNUL-SL-DR1-context':
+            method='Rebuilt the three independent galleries. Reassigned whole second halves across writers within their original roles using identical matches for writing style and prompt context. Used the 95th percentile of 200 absolute accuracy differences, seed zero.'
+        if u=='UNUL-SL-S4b-rel':
+            method='Reproduced the correlation of exclusive pointer shares across whole-session halves. Dealt second halves across writers and used the 95th percentile of 200 absolute correlations, seed zero.'
         rows=[r.field('Historical estimate',z['estimate'],z['people'],*z['interval']),r.field('Absolute chance margin',z['margin'],z['people'],obs=z['copies']),r.field('Signed null median',z['median'],z['people'],obs=z['copies'])]
         word=a['decision']
         basis='The original interval was compared with both signed boundaries.'
@@ -134,6 +151,15 @@ def release(u):
             question='What steepening could a noisy interest proxy detect at the observed date counts?'
             source='Constructed data at the shape of the Columbia Speed Dating sign-up roster.'
             method='Simulated one noisy trait proxy at reliability 0.5 using the 551-rater date distribution and the open response shape.\n\n'+method[method.index('<details>'):]
+    elif u in ('U21-replay','U11-replay'):
+        work=u.startswith('U21-')
+        question='Do the work-role coefficients agree across the two ordinal fits?' if work else 'Do the anxiety coefficients agree across the two ordinal fits?'
+        source='OpenESM Wave 1, diary 0057.'
+        prediction='Compare interval membership in each direction. The points need not coincide.'
+        method='Fit ConditionalLogit to five threshold indicators stacked within '+('person, feeling and cut point.' if work else 'person and cut point.')+' Combined score vectors by person for 95% sandwich intervals. Compared each estimate against the interval from the other model. The counts refer to people who contributed a varying response.'
+        word='descriptive'
+        basis='Reported both directions for each of '+str(len(a['cells']))+' shared coefficients.'
+        limit=a['limit']
     elif u.startswith('U11-table-'):
         question='Which interaction features have steeper slopes across trait scores?'
         prediction='Descriptive table only.'
@@ -299,6 +325,21 @@ def release(u):
         elif key=='instruments':
             question='Which ratings qualified as instruments in each comparison?'
             method+=' Reported each within-person correlation, slope and retained set.'
+        elif key=='replay':
+            question='Does two-stage least squares reproduce the four company contrasts?'
+            prediction='The estimates agree to three decimal places for each instrument.'
+            method='Centred all columns within person. Regressed meaning on company, solitude and happiness by two-stage least squares. Each fit used both flags as their own instruments and one other rating for happiness. Subtracted the solitude coefficient from the company coefficient and compared it with [the registered fit](W11-U31-belonging.md).'
+        elif key.startswith('table-'):
+            question={'table-activity':'How do meaning and happiness differ across activity families?',
+                      'table-company':'How do meaning and happiness differ with each kind of company?',
+                      'table-cross':'How do meaning and happiness vary with activity and company together?'}[key]
+            method+=' Compared each category with the same person’s other episodes. Used 2,000 whole-person resamples. The reverse fit holds meaning at its observed levels and uses 200 within-person shuffles. The two fits report their own support.'
+            if key!='table-company':
+                method+=' Activity codes are the first two digits of TRCODE, as in [the source inventory](W11-T31-bind.md).'
+            if key!='table-activity':
+                method+=' Used the six earlier MNG1 companion groups. A single episode may have several companions. Omitted unknown and conflicting company records.'
+            if key=='table-cross':
+                method+=' Required at least 500 rated episodes per combination before fitting.'
         elif key.startswith('year-'):
             question='How do the four meaning contrasts compare in '+key[-4:]+'?'
             method+=' Restricted the four fits to the named survey year.'
@@ -308,6 +349,8 @@ def release(u):
             method+=' Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.'
         word={'undecided':'could not say'}.get(a['decision'],a['decision'])
         basis='The margin and recoverable size belong to the source-specific simulated table.' if 'margin' in a else 'This is a check on the registered contrast.'
+        if key=='replay':
+            basis=str(sum(int(v['agrees']) for v in a['cells'].values()))+' of four point estimates agree to three decimal places.'
         if 'margin' in a:
             key=u[4:]
             method+=' [Source-sized simulation](W11-U31-cal-'+('body' if key=='doubt' else key)+'.md).'

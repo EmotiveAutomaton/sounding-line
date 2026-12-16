@@ -1,0 +1,205 @@
+{
+  "unit": "U11-replay",
+  "attempt": "U11-replay-repair1",
+  "completed": "2026-12-16T02:46:07.037439+00:00",
+  "terminal_sha256": "6a2509abbfe7961cdb6ebe616df48897453f4c16d0493f1166928eb62710f3d8",
+  "cost_cpu_seconds": 68.28125,
+  "prior_attempt": {
+    "unit": "U11-replay",
+    "failed_sha256": "82758f4070fad9e27888076e73f6158e87f404bd28eed15350bd6f2f6987c815",
+    "cpu_seconds": 2.15625
+  },
+  "review_sha256": "a104011777e28b922bf1c9c2b68171543b76b5df3a99c06f7c19116a53db7de8",
+  "started": "2026-12-16T02:44:55.492209+00:00",
+  "wall_minutes": 1.1924205,
+  "aggregate": {
+    "cells": {
+      "comfort": {
+        "conditional": {
+          "est": 0.1256032331098684,
+          "hi": 0.17054346198244918,
+          "lo": 0.08066300423728762
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.12451796193050967,
+          "hi": 0.1666599271129617,
+          "lo": 0.08237599674805762,
+          "se": 0.021501397737337266
+        },
+        "pairs_inside_conditional": true
+      },
+      "comfort:mod": {
+        "conditional": {
+          "est": -0.023846697364367137,
+          "hi": 0.01434021882368287,
+          "lo": -0.06203361355241714
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.025381508533961386,
+          "hi": 0.01171403134706709,
+          "lo": -0.06247704841498986,
+          "se": 0.018926643639185906
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_criticised": {
+        "conditional": {
+          "est": 0.24413674817298187,
+          "hi": 0.2951296141353087,
+          "lo": 0.19314388221065504
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.23667455023953218,
+          "hi": 0.28543260665146436,
+          "lo": 0.18791649382759998,
+          "se": 0.024877016514859216
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_criticised:mod": {
+        "conditional": {
+          "est": -0.012736154139819322,
+          "hi": 0.031478378174397234,
+          "lo": -0.05695068645403588
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.01837722598543093,
+          "hi": 0.023980228783959223,
+          "lo": -0.06073468075482108,
+          "se": 0.02161134342442022
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_ignored": {
+        "conditional": {
+          "est": 0.15630263561401292,
+          "hi": 0.20874916338949248,
+          "lo": 0.10385610783853336
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.14474623359933683,
+          "hi": 0.1972751384228995,
+          "lo": 0.09221732877577417,
+          "se": 0.026800954118496038
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_ignored:mod": {
+        "conditional": {
+          "est": -0.019841413850637212,
+          "hi": 0.028357791254498343,
+          "lo": -0.06804061895577276
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.01313627881383421,
+          "hi": 0.03735134238268423,
+          "lo": -0.06362390001035265,
+          "se": 0.025759463742578106
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_respected": {
+        "conditional": {
+          "est": -0.06750886904973696,
+          "hi": -0.012198418241174208,
+          "lo": -0.12281931985829972
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.06576694290897601,
+          "hi": -0.012165923171215634,
+          "lo": -0.1193679626467364,
+          "se": 0.02734796157508933
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_respected:mod": {
+        "conditional": {
+          "est": -0.055353149108071056,
+          "hi": -0.010042765921446511,
+          "lo": -0.1006635322946956
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.04898419504242099,
+          "hi": -0.00481084374650749,
+          "lo": -0.0931575463383345,
+          "se": 0.02253783826863517
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_sidelined": {
+        "conditional": {
+          "est": 0.2229555529131356,
+          "hi": 0.2997045070279747,
+          "lo": 0.1462065987982965
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": 0.24368117485181576,
+          "hi": 0.31852802134804764,
+          "lo": 0.16883432835558387,
+          "se": 0.038187868290751395
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_sidelined:mod": {
+        "conditional": {
+          "est": -0.014856476301529557,
+          "hi": 0.0436144169066189,
+          "lo": -0.07332736950967801
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.034243604185808435,
+          "hi": 0.023880686746649865,
+          "lo": -0.09236789511826674,
+          "se": 0.02965579540794387
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_upstaged": {
+        "conditional": {
+          "est": 0.0037179525253166184,
+          "hi": 0.0850445068253145,
+          "lo": -0.07760860177468126
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.02975310399673731,
+          "hi": 0.046107898620128665,
+          "lo": -0.10561410661360328,
+          "se": 0.03870530439092141
+        },
+        "pairs_inside_conditional": true
+      },
+      "status_upstaged:mod": {
+        "conditional": {
+          "est": -0.05316616082032028,
+          "hi": 0.009948993414818273,
+          "lo": -0.11628131505545883
+        },
+        "conditional_inside_pairs": true,
+        "pairs": {
+          "est": -0.04477175581644263,
+          "hi": 0.01639686792091108,
+          "lo": -0.10594037955379634,
+          "se": 0.031209054972358683
+        },
+        "pairs_inside_conditional": true
+      }
+    },
+    "decision": "descriptive",
+    "informative_threshold_groups": 2498,
+    "limit": "The likelihoods weight repeated answers differently. Agreement does not validate either model.",
+    "people": 969,
+    "reports": 30586,
+    "unit": "U11-replay-repair1"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "unit": "U11-table-0056-int-envious",
+  "attempt": "U11-table-0056-int-envious",
+  "completed": "2026-12-16T02:39:49.477035+00:00",
+  "terminal_sha256": "b3cb057244d7a015068bd398ba25c0cac3643124816820f290cbc98d8b96ca5c",
+  "cost_cpu_seconds": 1.3125,
+  "review_sha256": "5826c0f82a23e7090ecdc54a8ef69f0a2ae142aed5a7aab005ebac0ec9c1443f",
+  "started": "2026-12-16T02:39:46.200279+00:00",
+  "wall_minutes": 0.0546126,
+  "aggregate": {
+    "cells": {
+      "Neuroticism": {
+        "comparisons": [
+          "status_upstaged"
+        ],
+        "first": {
+          "coef": {
+            "status_criticised": {
+              "est": 0.1534002520844713,
+              "hi": 0.22747255109047176,
+              "lo": 0.07932795307847085,
+              "se": 0.037792683738208106
+            },
+            "status_ignored": {
+              "est": 0.18631670671701267,
+              "hi": 0.303113999960704,
+              "lo": 0.06951941347332133,
+              "se": 0.05959155074530629
+            },
+            "status_respected": {
+              "est": -0.012918161003332325,
+              "hi": 0.09159491973851167,
+              "lo": -0.1174312417451763,
+              "se": 0.0533239802191417
+            },
+            "status_sidelined": {
+              "est": 0.16049084683561946,
+              "hi": 0.27326783441627717,
+              "lo": 0.047713859254961744,
+              "se": 0.05754033669507614
+            },
+            "status_upstaged": {
+              "est": 0.4043916751342491,
+              "hi": 0.535231506132887,
+              "lo": 0.27355184413561134,
+              "se": 0.06675624247725248
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 214,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 95649,
+            "q": 5,
+            "rows": 17470,
+            "strata": 309,
+            "strata_in_pairs": 214
+          },
+          "deal": {},
+          "linear": null,
+          "n_shuffle": 0,
+          "names": [
+            "status_respected",
+            "status_criticised",
+            "status_sidelined",
+            "status_ignored",
+            "status_upstaged"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "people": 309,
+        "rows": 17470,
+        "weak": [],
+        "word": "void"
+      }
+    },
+    "decision": "description",
+    "limit": "Same-prompt ratings can share mood. Features are limited to those asked.",
+    "unit": "U11-table-0056-int-envious"
+  }
+}

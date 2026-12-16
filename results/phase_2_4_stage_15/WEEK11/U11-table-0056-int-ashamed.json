@@ -1,0 +1,86 @@
+{
+  "unit": "U11-table-0056-int-ashamed",
+  "attempt": "U11-table-0056-int-ashamed",
+  "completed": "2026-12-16T02:39:40.489011+00:00",
+  "terminal_sha256": "6dc144d440a12ade01e28f3ef0b3cbe9a648ae63f1b8c7277373d9225aea676d",
+  "cost_cpu_seconds": 1.09375,
+  "review_sha256": "c2f02582906128902ce8ccbe7b812bd732ab12f5fa9e6f07e52e3ea36dea87a3",
+  "started": "2026-12-16T02:39:37.435847+00:00",
+  "wall_minutes": 0.05088606666666667,
+  "aggregate": {
+    "cells": {
+      "Neuroticism": {
+        "comparisons": [
+          "status_criticised"
+        ],
+        "first": {
+          "coef": {
+            "status_criticised": {
+              "est": 0.4807490169537816,
+              "hi": 0.554364812517858,
+              "lo": 0.40713322138970515,
+              "se": 0.03755976953900604
+            },
+            "status_ignored": {
+              "est": 0.1611884479903115,
+              "hi": 0.23954262502514712,
+              "lo": 0.0828342709554759,
+              "se": 0.03997735552942981
+            },
+            "status_respected": {
+              "est": -0.17915735627013502,
+              "hi": -0.10120574296627004,
+              "lo": -0.257108969574,
+              "se": 0.0397719620966188
+            },
+            "status_sidelined": {
+              "est": 0.1947800983684512,
+              "hi": 0.27559190594423566,
+              "lo": 0.11396829079266672,
+              "se": 0.04123127170357094
+            },
+            "status_upstaged": {
+              "est": 0.09760064486239918,
+              "hi": 0.20828335251430463,
+              "lo": -0.013082062789506257,
+              "se": 0.05647180689285952
+            }
+          },
+          "contrast": {},
+          "counts": {
+            "clusters_in_pairs": 247,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 148309,
+            "q": 5,
+            "rows": 17470,
+            "strata": 309,
+            "strata_in_pairs": 247
+          },
+          "deal": {},
+          "linear": null,
+          "n_shuffle": 0,
+          "names": [
+            "status_respected",
+            "status_criticised",
+            "status_sidelined",
+            "status_ignored",
+            "status_upstaged"
+          ],
+          "ratio": {},
+          "ratio_contrast": {},
+          "reason": "",
+          "shuffle": {},
+          "void": false
+        },
+        "people": 309,
+        "rows": 17470,
+        "weak": [],
+        "word": "void"
+      }
+    },
+    "decision": "description",
+    "limit": "Same-prompt ratings can share mood. Features are limited to those asked.",
+    "unit": "U11-table-0056-int-ashamed"
+  }
+}
