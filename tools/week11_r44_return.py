@@ -87,6 +87,14 @@ def render():
     plan=read(folder/'plan.json')
     now=datetime.now(timezone.utc)
     ready,since=ready_history(now,folder)
+    prepared=q.STATE/f'prepared-block-{active+1}.json'
+    waiting=[]
+    if prepared.is_file() and not any(not i['filler'] for i in plan['units']):
+        following=read(prepared)
+        if following['block']!=active+1:
+            raise ValueError('Wrong successor')
+        q.validate(following)
+        waiting=[item['unit'] for item in following['units']]
     admission=defaultdict(list)
     for unit in ready:
         admission[q.headroom(read(q.STATE/'reviews'/(unit+'.json'))) or 'awaiting dispatcher'].append(unit)
@@ -139,6 +147,8 @@ def render():
             st,why='running','Workstation CPU, Block '+str(active)
         elif actual in ready:
             st,why='runnable','Workstation · qualified, awaiting admission'
+            if actual in waiting:
+                why=f'Workstation · qualified for Block {active+1} at the six-hour handoff'
         elif u in branches and u not in opened:
             st='blocked'
             if u in closed:
@@ -188,6 +198,14 @@ def render():
         looks[str(size)]=crossed
         lines[-2:-2]=[f'The first {size} historical controls '+('crossed' if crossed else 'did not cross')+
                      ' the threshold for moving the remaining controls ahead of unstarted rows. This check sets queue priority only.', '']
+    if waiting and len(ready)==1 and ready[0] in waiting and all(q.successful(i['unit']) for i in plan['units']):
+        deadline=datetime.fromisoformat(plan['deadline']).strftime('%Y-%m-%d %H:%M UTC')
+        delay=(now-since).total_seconds()/3600
+        lines[-2:-2]=[f'Block {active} finished its filler work. The workstation has no active Sounding Line study. '
+                      f'Block {active+1} has {len(waiting)} qualified units. {ready[0]} can start first. '
+                      f'The remaining units follow in report order. The filler-only block has no completion wake. '
+                      f'The scheduled handoff is {deadline}. One ready unit has waited beside a free slot for '
+                      f'{delay:.3f} hours at this snapshot. This is a scheduling fault under HW.','']
     for path,sha in g.ROUND44_PINS.items():
         if filehash(path)!=sha:
             raise ValueError(path)

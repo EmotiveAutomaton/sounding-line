@@ -52,6 +52,38 @@ def quantities(a,path='',n='',kind='people'):
         yield r.field(path,int(a) if isinstance(a,bool) else a,n,unit=kind)
 
 
+def reassignment_report(u, a):
+    key = u.removeprefix('UNUL-SL-')
+    source = 'Troiano et al., Crowd-enVENT. Qualified numeric ratings on elicited emotion reports.'
+    if key == 'IN11':
+        question = 'Does the suddenness and remedy crossover clear the chance margin?'
+        method = ('Reassigned intensity and ordinal duration together between writers with identical prompt rosters. '
+                  'Refitted both outcomes with event duration, unpleasantness and response style held fixed.')
+    elif key == 'IN12':
+        question = 'Does instability predict negative feeling intensity beyond the chance margin?'
+        method = ('Reassigned one two-item instability score per writer. Retained all reports together and '
+                  'held prompt, confidence and response style fixed.')
+    elif key == 'IN13A':
+        question = 'Which held-out emotion and appraisal contrasts clear their individual chance margins?'
+        method = ('Kept the original writer split, scales and signs. Exchanged whole rating and response-style '
+                  'profiles across writers with equal report counts. Refit the 273 held-out contrasts separately.')
+    else:
+        source = 'OpenESM interaction diary '+key[-4:]+'. Each person has at least ten complete occasions per fit.'
+        question = 'Do the recorded interaction and feeling links clear their within-person chance margins?'
+        method = ('Preserved each original regression panel. Reassigned entire feeling vectors across occasions '
+                  'within each person and refitted the standardized slopes and their registered differences.')
+    method += ' Each margin is the 95th percentile of 200 absolute refits with seed zero.'
+    rows = []
+    if a['copies'] != 200 or not a['cells']:
+        raise ValueError('Missing full reassignment sample')
+    for c in a['cells']:
+        label = c['name']+' / '
+        rows.append(r.field(label+c['reading'], c['estimate'], c['people'], *c['interval'], obs=c['observations']))
+        rows.append(r.field(label+'absolute chance margin', c['margin'], a['copies'], kind='control', unit='deals'))
+        rows.append(r.field(label+'signed null median', c['median'], a['copies'], kind='control', unit='deals'))
+    return source, question, method, rows
+
+
 def release(u):
     attempt=u
     if u=='U11-replay-repair1':
@@ -99,6 +131,14 @@ def release(u):
         if u=='U10-clock':
             rows.sort(key=lambda row:row['quantity']!='numbered_rows')
             basis='Use the answered clock. Missing numbers explain the discrepancy.'
+    elif u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):
+        source,question,method,rows=reassignment_report(u,a)
+        word=a['decision']
+        prediction='Kept requires the original interval to clear either boundary. Gone requires full inclusion. Overlap is inconclusive.'
+        basis='Compared each original interval with both signed boundaries.'
+        if len(a['cells'])>1:
+            basis+=' Each contrast has its own reading. Mixed readings leave the unit inconclusive.'
+        limit=a['limit']
     elif u in ('UNUL-SL-SP1','UNUL-SL-SP2'):
         z=a['cells']
         question=('Can whole respondents be exchanged for the original neutral-temperature comparison?' if u.endswith('SP1')

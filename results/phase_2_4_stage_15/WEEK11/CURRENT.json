@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T04:21:28.450329+00:00",
+  "as_of": "2026-12-16T04:29:34.455287+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -21,38 +21,38 @@
     "LAT2": 400000,
     "SET5S": 300000,
     "WK11T": 5000,
-    "T22": 3700000,
-    "T52": 3700000,
-    "T73": 3700000,
-    "T42": 3700000,
     "T81": 3700000,
-    "T21": 3700000,
-    "T51": 3700000,
-    "T91": 3700000,
-    "T75": 3700000,
-    "T31": 3700000,
-    "T74": 3700000,
-    "T23": 3700000,
-    "T72": 3700000,
-    "T43": 3700000,
-    "T71": 3700000,
-    "T92": 3700000,
+    "T52": 3700000,
     "T20": 3700000,
+    "T72": 3700000,
+    "T73": 3700000,
+    "T43": 3700000,
+    "T74": 3700000,
+    "T75": 3700000,
+    "T42": 3700000,
     "TAUD": 3700000,
+    "T91": 3700000,
+    "T51": 3700000,
+    "T92": 3700000,
+    "T31": 3700000,
+    "T21": 3700000,
+    "T71": 3700000,
+    "T23": 3700000,
+    "T22": 3700000,
     "IS27": 2600,
-    "UBST": 3700000,
-    "U31": 3700000,
-    "U10": 3700000,
-    "U27": 3700000,
-    "UNUL": 3700000,
-    "U13": 3700000,
-    "U11": 3700000,
-    "U12": 3700000,
-    "U28": 3700000,
     "U24c": 3700000,
-    "U21": 3700000,
+    "U28": 3700000,
+    "U10": 3700000,
+    "U14b": 3700000,
+    "U31": 3700000,
+    "UNUL": 3700000,
+    "U27": 3700000,
+    "U11": 3700000,
     "U32": 3700000,
-    "U14b": 3700000
+    "U21": 3700000,
+    "U13": 3700000,
+    "UBST": 3700000,
+    "U12": 3700000
   },
   "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
   "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
@@ -77,9 +77,9 @@
   "next_block_deadline": "2026-12-16T10:17:17.861717+00:00",
   "next_owner_deadline": "2026-12-16T10:17:17.296432+00:00",
   "settled_cpu_seconds": 397351.984375,
-  "idle_slot_hours": 984.6,
-  "roster_dry": true,
-  "roster_dry_at": "2026-12-16T04:18:37.246943+00:00",
+  "idle_slot_hours": 985.68,
+  "roster_dry": false,
+  "roster_dry_at": null,
   "units": [
     {
       "row": "GEN2",
@@ -899,15 +899,21 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-16T04:18:37.246943+00:00",
-  "ready_units": [],
+  "ready_state_since": "2026-12-16T04:28:04.007852+00:00",
+  "ready_units": [
+    "UNUL-SL-IN11"
+  ],
   "admission": {
     "active_reservations": 1,
-    "limits": {},
+    "limits": {
+      "awaiting dispatcher": [
+        "UNUL-SL-IN11"
+      ]
+    },
     "resources": {
-      "ram_available_GiB": 47.87361526489258,
-      "commit_headroom_GiB": 24.605106353759766,
-      "disk_free_GiB": 634.5700531005859
+      "ram_available_GiB": 48.26026153564453,
+      "commit_headroom_GiB": 24.413799285888672,
+      "disk_free_GiB": 634.563159942627
     }
   },
   "topup_units": [
@@ -2250,15 +2256,15 @@
     },
     {
       "unit": "U11-facets-Neuroticism",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-facets-Neuroticism.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-facets-Openness",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-facets-Openness.md)",
       "minutes": "—",
       "included": true
     },
@@ -2425,8 +2431,8 @@
     },
     {
       "unit": "U31-grid",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U31-grid.md)",
       "minutes": "—",
       "included": true
     },
@@ -2747,106 +2753,106 @@
     },
     {
       "unit": "UNUL-SL-SP1",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-SP1.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-SP2",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-SP2.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-MD1",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-MD1.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-IN5",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-IN5.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-TR1",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-TR1.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-TR1-carry",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-TR1-carry.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-IN11",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified for Block 119 at the six-hour handoff",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-IN12",
       "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "evidence": "Sounding Line · awaiting UNUL-SL-IN11",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-IN13A",
       "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "evidence": "Sounding Line · awaiting UNUL-SL-IN12",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1a-0057",
       "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "evidence": "Sounding Line · awaiting UNUL-SL-IN13A",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1c-0057",
       "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "evidence": "Sounding Line · awaiting UNUL-SL-ES1a-0057",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1e-0057",
       "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "evidence": "Sounding Line · awaiting UNUL-SL-ES1c-0057",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1-table-0057",
       "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "evidence": "Sounding Line · awaiting UNUL-SL-ES1e-0057",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1a-0056",
       "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "evidence": "Sounding Line · awaiting UNUL-SL-ES1-table-0057",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-ES1c-0056",
       "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "evidence": "Sounding Line · awaiting UNUL-SL-ES1a-0056",
       "minutes": "—",
       "included": true
     },
@@ -3153,7 +3159,7 @@
     }
   ],
   "round44_progress": {
-    "filed": 117,
+    "filed": 126,
     "completed": 126,
     "eligible": 162
   },

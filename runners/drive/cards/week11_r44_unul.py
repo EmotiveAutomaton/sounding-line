@@ -21,6 +21,11 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):
+        from . import week11_r44_reassign as reassign
+        if not reassign.fixture(verdict):
+            raise ValueError('Source-size comparison fixture failed')
+        return reassign.design(u)
     if u in ('UNUL-SL-IN5','UNUL-SL-TR1','UNUL-SL-TR1-carry'):
         from . import week11_r44_links as links
         return links.design(u)
@@ -210,6 +215,9 @@ def forecast_gain(stats,common,personal,y):
 
 
 def run(u,directory,mode):
+    if u in ('UNUL-SL-IN11','UNUL-SL-IN12','UNUL-SL-IN13A') or u.startswith('UNUL-SL-ES1'):
+        from . import week11_r44_reassign as reassign
+        return reassign.run(u,directory,verdict)
     if u in ('UNUL-SL-IN5','UNUL-SL-TR1','UNUL-SL-TR1-carry'):
         from . import week11_r44_links as links
         return links.run(u,directory,verdict)
