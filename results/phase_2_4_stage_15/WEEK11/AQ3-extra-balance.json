@@ -1,0 +1,366 @@
+{
+  "unit": "AQ3-extra-balance",
+  "attempt": "U31-AQ3-extra-balance-repair1",
+  "completed": "2026-12-16T11:22:41.011226+00:00",
+  "terminal_sha256": "86742c4c7f97c74d08b061e7cd7823fe86a5dda1e912ec7ff837e03b4f08d7a8",
+  "cost_cpu_seconds": 62.03125,
+  "aggregate": {
+    "change": {
+      "alone": {
+        "completed": 1000,
+        "estimate": 0.03737908002873147,
+        "hi": 0.056315450456254836,
+        "lo": -0.05497863741206695,
+        "reading": "inside the band"
+      },
+      "body": {
+        "completed": 1000,
+        "estimate": 0.0009515014132595034,
+        "hi": 0.057035087443864076,
+        "lo": -0.0536936192589431,
+        "reading": "inside the band"
+      },
+      "company": {
+        "completed": 1000,
+        "estimate": -0.015009468371906476,
+        "hi": 0.05041461323249108,
+        "lo": -0.046977329721585755,
+        "reading": "inside the band"
+      },
+      "skilled": {
+        "completed": 1000,
+        "estimate": 0.00035448091866528697,
+        "hi": 0.03770354601362842,
+        "lo": -0.03674332223362784,
+        "reading": "inside the band"
+      },
+      "television": {
+        "completed": 1000,
+        "estimate": -0.021166242222408774,
+        "hi": 0.04087440988115291,
+        "lo": -0.041275062668153506,
+        "reading": "inside the band"
+      }
+    },
+    "decision": "descriptive",
+    "forms": {
+      "Balanced": {
+        "cells": {
+          "alone": {
+            "completed": 1000,
+            "difference": {
+              "estimate": 0.036175710594315125,
+              "hi": 0.071988734115834,
+              "lo": -0.0811678915304811,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": 0.028423772609819098,
+              "hi": 0.05584468558997203,
+              "lo": -0.0567738691694305,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.5167958656330749,
+              "stressed": 0.4883720930232558
+            },
+            "mirror": {
+              "estimate": -0.007751937984496027,
+              "hi": 0.054691069680156655,
+              "lo": -0.05556615776081422,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.5090439276485789,
+              "stressed": 0.5167958656330749
+            }
+          },
+          "body": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.03875968992248058,
+              "hi": 0.07533072720730152,
+              "lo": -0.07615150744009751,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": -0.01291989664082685,
+              "hi": 0.051823617743746525,
+              "lo": -0.049741483558010745,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.13178294573643412,
+              "stressed": 0.14470284237726097
+            },
+            "mirror": {
+              "estimate": 0.025839793281653728,
+              "hi": 0.055562605752961076,
+              "lo": -0.04712694703032994,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.17571059431524547,
+              "stressed": 0.14987080103359174
+            }
+          },
+          "company": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.025839793281653756,
+              "hi": 0.06510841628590079,
+              "lo": -0.06445944454543098,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": -0.00516795865633074,
+              "hi": 0.0483522383397435,
+              "lo": -0.05602118863049095,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.2971576227390181,
+              "stressed": 0.3023255813953488
+            },
+            "mirror": {
+              "estimate": 0.020671834625323016,
+              "hi": 0.05002226463104323,
+              "lo": -0.04988199419369659,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.2997416020671835,
+              "stressed": 0.27906976744186046
+            }
+          },
+          "skilled": {
+            "completed": 1000,
+            "difference": {
+              "estimate": 0.005167958656330754,
+              "hi": 0.04896907216494846,
+              "lo": -0.05267589310062721,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": -0.023255813953488372,
+              "hi": 0.03867497436174231,
+              "lo": -0.035992036148729235,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.082687338501292,
+              "stressed": 0.10594315245478036
+            },
+            "mirror": {
+              "estimate": -0.028423772609819126,
+              "hi": 0.04245747746073054,
+              "lo": -0.03646792763157894,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.06976744186046512,
+              "stressed": 0.09819121447028424
+            }
+          },
+          "television": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.010335917312661494,
+              "hi": 0.05759540201453878,
+              "lo": -0.057899388623072846,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": -0.00516795865633074,
+              "hi": 0.04489032157416009,
+              "lo": -0.046096645179811054,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.11369509043927649,
+              "stressed": 0.11886304909560723
+            },
+            "mirror": {
+              "estimate": 0.005167958656330754,
+              "hi": 0.03778337531486146,
+              "lo": -0.0381703731110765,
+              "pairs": 387,
+              "people": 369,
+              "reading": "inside the band",
+              "sadder": 0.07751937984496124,
+              "stressed": 0.07235142118863049
+            }
+          }
+        },
+        "changed_rank": {},
+        "shuffles": 1000,
+        "void": {}
+      },
+      "Shared": {
+        "cells": {
+          "alone": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.001203369434416346,
+              "hi": 0.049884443096032634,
+              "lo": -0.05549365363255263,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": 0.014440433212996373,
+              "hi": 0.044473832831325305,
+              "lo": -0.04186602870813394,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.5030084235860409,
+              "stressed": 0.48856799037304455
+            },
+            "mirror": {
+              "estimate": 0.01564380264741272,
+              "hi": 0.0429117792369819,
+              "lo": -0.03950654247061429,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.5258724428399518,
+              "stressed": 0.5102286401925391
+            }
+          },
+          "body": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.03971119133574008,
+              "hi": 0.0539315541031227,
+              "lo": -0.05416811408118129,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": -0.0036101083032490933,
+              "hi": 0.03735082474536549,
+              "lo": -0.03528087964650549,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.14921780986762936,
+              "stressed": 0.15282791817087846
+            },
+            "mirror": {
+              "estimate": 0.03610108303249099,
+              "hi": 0.03776048640445976,
+              "lo": -0.035203890940496765,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.19614921780986763,
+              "stressed": 0.16004813477737664
+            }
+          },
+          "company": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.01083032490974728,
+              "hi": 0.047857180634047564,
+              "lo": -0.04657911055988661,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": 0.004813477737665495,
+              "hi": 0.03636953955135769,
+              "lo": -0.03762364762714666,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.3008423586040915,
+              "stressed": 0.296028880866426
+            },
+            "mirror": {
+              "estimate": 0.015643802647412774,
+              "hi": 0.034615597767100124,
+              "lo": -0.03610764686576962,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.2888086642599278,
+              "stressed": 0.273164861612515
+            }
+          },
+          "skilled": {
+            "completed": 1000,
+            "difference": {
+              "estimate": 0.004813477737665467,
+              "hi": 0.0322976176832937,
+              "lo": -0.03596933405915442,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": -0.018050541516245494,
+              "hi": 0.02794738701504495,
+              "lo": -0.027882183589857158,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.0914560770156438,
+              "stressed": 0.1095066185318893
+            },
+            "mirror": {
+              "estimate": -0.02286401925391096,
+              "hi": 0.028517366123549933,
+              "lo": -0.027648409159613058,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.07340553549939831,
+              "stressed": 0.09626955475330927
+            }
+          },
+          "television": {
+            "completed": 1000,
+            "difference": {
+              "estimate": 0.01083032490974728,
+              "hi": 0.0413120311432235,
+              "lo": -0.042121745234482644,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": 0.012033694344163653,
+              "hi": 0.031994329722410286,
+              "lo": -0.03268864186660796,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.12755716004813478,
+              "stressed": 0.11552346570397112
+            },
+            "mirror": {
+              "estimate": 0.0012033694344163737,
+              "hi": 0.024610984786844283,
+              "lo": -0.0242160206901021,
+              "pairs": 831,
+              "people": 761,
+              "reading": "inside the band",
+              "sadder": 0.07460890493381468,
+              "stressed": 0.07340553549939831
+            }
+          }
+        },
+        "changed_rank": {},
+        "shuffles": 1000,
+        "void": {}
+      }
+    },
+    "limit": "Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted. Equal sums assign the same weight to sadness and stress and need not mean equally bad experiences.",
+    "unit": "U31-AQ3-extra-balance-repair1"
+  },
+  "review_sha256": "682de1f9f9c1bb2b2ee624d2a43e63a464463d5c52805a4beac422d6859526c3",
+  "prior_attempt": {
+    "unit": "U31-AQ3-extra-balance",
+    "failed_sha256": "53a7cad7a759f8839b3fc169c2eaf4568c5f2dc7f4b877db974f033fc636a9aa",
+    "review_sha256": "9989196da1b0703664424862ba7abf7bdf0ad5d3ec1e235c6b53e753e3032b2b",
+    "aggregate_sha256": "976a4c16d5e35a8bc7a0da2a6d4fd8b35f2052c460dc817e0e4fcad0869a2d01",
+    "cpu_seconds": 61.859375,
+    "reason": "module 'runners.drive.cards.week11_r44_aq3_extra' has no attribute 'check'",
+    "exact_replay": true
+  },
+  "combined_cpu_seconds": 123.890625
+}

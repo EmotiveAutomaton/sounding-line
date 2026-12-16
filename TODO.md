@@ -2,7 +2,7 @@
 
 ## December 16 · What carries into the next report or activity?
 
-The [same-middle-report comparison](docs/exchange/r48/W11-AQ2-extra-middle.md) left the anger difference unresolved. The smaller sample requires three consecutive reports on a day. A fresh diary with the same questions and independently dated events would help. For the [activity comparison](docs/exchange/r48/W11-AQ3-next.md), check the same episode pairs and then match the total of sadness and stress. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
+The [six interrupt units](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) and [two exploratory checks](docs/design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) are complete. Using the same middle interaction in both directions left the anger result unresolved. Matching both happiness and the combined rating left the change in company inside its shuffle band. For a sharper comparison, look for independently timed encounters or an unrelated choice with alternatives known to be available. The [Week 11 return](docs/exchange/WEEK11_RETURN.md) links each report. Keep the closing table due December 19 at 04:00 UTC.
 
 ## Round 44 · December 15
 

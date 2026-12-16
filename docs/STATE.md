@@ -2,7 +2,7 @@
 
 ## December 16 · What happens next?
 
-All six [interrupt units](design/stage-15/week11/INTERRUPT_2026-12-16.md) completed before the two [exploratory comparisons](design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) started. The [current return](exchange/WEEK11_RETURN.md) tracks report verification separately for each set. The comparisons reuse the existing diary and time-use sources. Neither adds a claim verdict or changes the December 15 roster.
+All six [interrupt units](design/stage-15/week11/INTERRUPT_2026-12-16.md) and two [exploratory comparisons](design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) finished under the existing limits. The two exploratory calculations reproduced every aggregate field after a final verification error. Both attempts count in CPU use. The [current return](exchange/WEEK11_RETURN.md) tracks the six and the two separately. No claim verdict or change to the December 15 roster follows.
 
 ## Round 44 · December 15
 

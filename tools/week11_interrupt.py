@@ -299,7 +299,9 @@ def timeuse(u,a,rows):
                     rows.append(r.field(label_text+' / linear scale only',z['linear'],size,obs=z.get(counts,''),unit=unit))
                 if key=='difference':continue
                 for field in ('sadder','stressed'):
-                    if field in z:put(rows,label_text+' / share for '+field,z,size,z[counts],field)
+                    # The shuffle band belongs to the difference. Its two components are point estimates.
+                    if field in z:
+                        rows.append(r.field(label_text+' / share for '+field,z[field],size,obs=z[counts]))
                 if 'counts' in z:
                     for measure,lbl in [('pairs','different-outcome comparisons'),('strata_in_pairs','people with comparisons')]:
                         rows.append(r.field(label_text+' / '+lbl,z['counts'][measure],size,kind='support',obs=z[counts]))
@@ -316,7 +318,7 @@ def timeuse(u,a,rows):
             'Subtract the more stressful episode’s share from the sadder episode’s share. '
             'Rebuild the pairs after each of 1,000 shuffles of intact six-rating rows within each person. ')
     if extra:
-        question='Does matching total distress on the same pairs change the company comparison?'
+        question='Does matching the sum of sadness and stress change the comparison of company?'
         method+=('Both directions must have known companions for both episodes. The tighter comparison additionally '
                  'matches the sum of sadness and stress. Both cuts use the same shuffles. The sum weights the two scales equally. ')
         for key,word in names.items():
@@ -327,7 +329,9 @@ def timeuse(u,a,rows):
         delta=a['change']['company']
         readings.append(f"With the total matched, the after-minus-before difference in company changed by {fmt(delta,'estimate')}, {delta['reading']}.")
         method+=('The last comparison subtracts the common-set difference from the tighter one within each shuffle. '
-                 'It needs 20 people in the tighter set and every draw. No direction was predicted. ')
+                 'This separate exploratory check requires at least 20 people and all 1,000 draws. '
+                 'The tighter set falls below the 500 pairs required to open the original matched comparison. '
+                 'The original test stands on its own sample. No direction was predicted. ')
     else:
         question='At equal happiness, do sadder and more stressful episodes precede different activities?'
         meta=a['families']
@@ -338,7 +342,10 @@ def timeuse(u,a,rows):
                  +('Rank exclusions were '+', '.join(rank)+'. ' if rank else 'No columns were dropped. ')+
                  'Its 200 shuffles move only the six ratings. The linear scale is descriptive. ')
     method+=('Use the same shuffle in each direction. Brackets give the central 95% of shuffled estimates for that quantity, '
-             'including the forward difference less its reverse. These are reference bands, not confidence intervals.')
+             'including the forward difference less its reverse. The individual shares have no bands. '
+             'These reference bands describe shuffles. They do not estimate sampling uncertainty.')
+    if any(v['lower'] != '' or v['upper'] != '' for v in rows if ' / share for ' in v['quantity']):
+        raise ValueError('A component share inherited a contrast band')
     if not extra:
         v=a['forms']['B']['cells']['company']
         if (v['forward']['reading'],v['mirror']['reading'],v['difference']['reading'])==('inside the band','outside the band','outside the band'):

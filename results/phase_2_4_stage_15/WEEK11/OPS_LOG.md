@@ -14,6 +14,12 @@ The six requested checks finished first. Block 133 then admitted the [two explor
 
 Block 134 required a separate review and a second full calculation for each, with the original source files, analysis code, seeds and comparisons. The repair checks every original result field against the replay after accounting for the new attempt name. It rejects any different value. The diary reservation fell from 900 to 886 CPU-seconds and the activity reservation from 1,200 to 1,138. Both original charges count against those original limits. Each study counts once in the return. No additional allowance was used.
 
+The six commissioned units used 1,484.703125 CPU-seconds. Including both attempts, the [diary comparison](../../../docs/exchange/r48/W11-AQ2-extra-middle.md) used 27.84375 and the [time-use comparison](../../../docs/exchange/r48/W11-AQ3-extra-balance.md) used 123.890625. The combined charge was 1,636.4375 CPU-seconds. Every aggregate matched on the second calculation.
+
+The last commissioned calculation finished at 11:18:07 UTC. Both exploratory reservations opened by 11:18:46. The dispatcher reserved both retries within 19 seconds of the repair plan. Across Blocks 128 to 134 the longest interval from a new block plan to a first reservation for any newly listed unit was under 25 seconds. The ready list emptied with the last reservation at 11:21:34 UTC. The last calculation finished at 11:22:41 and the block closed at 11:22:58.
+
+**Display correction.** In the first [time-use report](../../../docs/exchange/r48/W11-AQ3-next.md) the table also printed each shuffle band for a difference beside its two component shares. Only the difference has that band. The corrected tables leave both limits empty on individual shares. The estimates, sample sizes, contrasts, shuffle results and readings are unchanged.
+
 ## Opening
 
 The independent Week 11 gear opened at 13:09:47 UTC on December 10. Week 10 was closed after its two identified dispatchers had no active children and its last 166 reservations had settled. The new local and sealed dispatchers are owned by this campaign. The R48 gate, target image and launcher are unchanged.

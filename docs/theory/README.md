@@ -490,8 +490,10 @@ Each row compares sadness with stress for the following activity, then for the p
 |---|---:|---:|---:|
 | [Matched on happiness](../exchange/r48/W11-AQ3-next.md), percentage points (test, S15-W11-AQ3-next) | +0.44 | +0.78 | −0.34 [−3.98, 4.16] |
 | [Adjusted for ratings, current activity and time](../exchange/r48/W11-AQ3-next.md), log odds (test, S15-W11-AQ3-next) | 0.014 | 0.110 | −0.096 [−0.062, 0.052] |
+| [Same pairs on both sides](../exchange/r48/W11-AQ3-extra-balance.md), percentage points (test, S15-W11-AQ3-extra-balance) | +0.48 | +1.56 | −1.08 [−4.66, 4.79] |
+| [Same pairs and equal sadness plus stress](../exchange/r48/W11-AQ3-extra-balance.md), percentage points (test, S15-W11-AQ3-extra-balance) | −0.52 | +2.07 | −2.58 [−6.45, 6.51] |
 
-The clearest difference for company lay in what came before. The following activity fell inside its shuffle band in both comparisons. The adjusted difference between directions fell outside its band because the association was larger for preceding company. That result gives no basis for saying that feeling sad led people to seek company. Five kinds of activity were checked, and a day's schedule can link the surrounding activities. Confidence: one bad test away.
+The clearest association with company was in what came before. For the following activity, the difference in company stayed within its shuffle band in every comparison. The last two rows are exploratory. Requiring the same pairs on both sides left 831 pairs from 761 people. Matching the total of sadness and stress reduced that to 387 pairs from 369 people. This tighter match changed the difference between directions by −1.50 percentage points, inside the paired shuffle band of −4.70 to 5.04 points. A simple sum may miss differences in distress, and daily schedules constrain the next activity. These reports cannot show that sadness made people seek company. Confidence: one bad test away.
 
 ## Round 41 · Changes in rewards and momentary happiness
 
