@@ -2,7 +2,7 @@
 
 ## December 16 · What happens next?
 
-The [interrupt](design/stage-15/week11/INTERRUPT_2026-12-16.md) adds six units to the completed December 15 list. The [current return](exchange/WEEK11_RETURN.md) separates these units and any later exploratory work. Both studies use the original local CPU routes. No reader job or new source is required.
+All six [interrupt units](design/stage-15/week11/INTERRUPT_2026-12-16.md) completed before the two [exploratory comparisons](design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) started. The [current return](exchange/WEEK11_RETURN.md) tracks report verification separately for each set. The comparisons reuse the existing diary and time-use sources. Neither adds a claim verdict or changes the December 15 roster.
 
 ## Round 44 · December 15
 

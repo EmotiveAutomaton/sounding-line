@@ -479,6 +479,19 @@ The rows use the same diary. Each linked report gives the forward and reverse fi
 
 None of the three comparisons reached the predicted pattern, including when the reported kind of partner changed. The one anger interval that excluded zero pointed the other way, in the subset with minimal unpleasant features at the rated interaction. Different reports can enter the two directions there, and order of reporting can differ from order of events. The diary records kinds of partners, so it cannot tell whether two friends were the same person. Confidence: one bad test away.
 
+## Round 44 · Who was there before and after a sadder episode?
+
+The December 16 time-use study asks whether two equally happy episodes in one person's day lead to different company when one episode was sadder and the other more stressful. The survey distinguishes specified companions from being alone. Some companions count in neither group. People rated feelings the following day.
+
+Each row compares sadness with stress for the following activity, then for the preceding activity. The last column subtracts the second comparison from the first. The bracketed range is the middle 95% of within-person shuffles. Share differences and ordered model estimates have different units.
+
+| Human diary comparison of company | Following activity | Preceding activity | Following less preceding [shuffle band] |
+|---|---:|---:|---:|
+| [Matched on happiness](../exchange/r48/W11-AQ3-next.md), percentage points (test, S15-W11-AQ3-next) | +0.44 | +0.78 | −0.34 [−3.98, 4.16] |
+| [Adjusted for ratings, current activity and time](../exchange/r48/W11-AQ3-next.md), log odds (test, S15-W11-AQ3-next) | 0.014 | 0.110 | −0.096 [−0.062, 0.052] |
+
+The clearest difference for company lay in what came before. The following activity fell inside its shuffle band in both comparisons. The adjusted difference between directions fell outside its band because the association was larger for preceding company. That result gives no basis for saying that feeling sad led people to seek company. Five kinds of activity were checked, and a day's schedule can link the surrounding activities. Confidence: one bad test away.
+
 ## Round 41 · Changes in rewards and momentary happiness
 
 Across 14,808 repeat players, adding both the first and second differences of the published reward sums improved held-out prediction across all three baselines. With two fading rates already in the model, the gain was 0.01368 [0.01257, 0.01483]. First differences alone missed the 0.002 margin on the training-selected single rate. The direct comparison against the prediction-error level passed on all three baselines.

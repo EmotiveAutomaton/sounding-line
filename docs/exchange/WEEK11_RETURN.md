@@ -1,24 +1,28 @@
-The ready list has been empty since 2026-12-16 10:57 UTC.
+The ready list has been empty since 2026-12-16 11:18 UTC.
 
-# Week 11 · Round 44 · Block 132
+# Week 11 · Round 44 · Block 133
 
-Measured 2026-12-16 11:10 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 11:19 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 
 ## December 16 · Next interactions and activities
 
-Interrupt package · 4/6 verified (66.7%). 5 finished locally. Exploratory follow-ups count separately.
+Interrupt package · 5/6 verified (83.3%). 6 finished locally. Exploratory follow-ups count separately.
+
+Exploratory work · 0/2 verified (0.0%). 0 finished locally. The [two registrations](../design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) use the existing limits. AQ2-extra-middle follows AQ2-clean. AQ3-extra-balance follows AQ3-next.
 
 The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and AQ3 as the report IDs. The existing U28 diary and U31 time-use queues meter them separately under the Week 11 ceiling. The [handoff](../design/stage-15/week11/THEORY_HANDOFF_2026-12-16_ADDENDUM.md) assigns the simulation to a different project.
 
 | Unit | State | Report or owner |
 |---|---|---|
-| AQ2-bind | landed | [Verified report](r48/W11-AQ2-bind.md) |
-| AQ2-all | landed | [Verified report](r48/W11-AQ2-all.md) |
-| AQ3-bind | landed | [Verified report](r48/W11-AQ3-bind.md) |
-| AQ2-clean | landed | [Verified report](r48/W11-AQ2-clean.md) |
-| AQ2-other | blocked | Sounding Line · finished locally, publication check pending |
-| AQ3-next | running | Sounding Line · metered local CPU |
+| AQ2-bind | landed | [Verified report](r48/W11-AQ2-bind.md) · 1.77 CPU-seconds |
+| AQ2-all | landed | [Verified report](r48/W11-AQ2-all.md) · 126.67 CPU-seconds |
+| AQ3-bind | landed | [Verified report](r48/W11-AQ3-bind.md) · 31.53 CPU-seconds |
+| AQ2-clean | landed | [Verified report](r48/W11-AQ2-clean.md) · 42.45 CPU-seconds |
+| AQ2-other | landed | [Verified report](r48/W11-AQ2-other.md) · 51.62 CPU-seconds |
+| AQ3-next | blocked | Sounding Line · finished locally, publication check pending · 1230.66 CPU-seconds |
+| AQ2-extra-middle | blocked | Sounding Line · inspect stopped attempt · 13.91 CPU-seconds |
+| AQ3-extra-balance | running | Sounding Line · metered local CPU |
 
 ### [W11-AQ2-bind](r48/W11-AQ2-bind.md)
 
@@ -56,6 +60,18 @@ Anger, criticism minus being ignored, forward less reverse. Ordered -0.0665 [-0.
 Exclusion, criticism minus being ignored, forward less reverse. Ordered -0.0910 [-0.2954, 0.1170]. Linear -0.0078 [-0.0590, 0.0439].
 The registered reading was “neither”.
 Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran. The diary records the kind of partner and not who, so two different friends count as the same partner.
+
+### [W11-AQ3-next](r48/W11-AQ3-next.md)
+
+Compare the sadder episode with the more stressful one at equal happiness. Company follows the survey code list and excludes some types of companions. Brackets show the middle 95% of within-person shuffles.
+Matched pairs for company used 1,140 pairs from 1,028 people for the following activity and 1,026 pairs from 930 people for the preceding activity.
+Adjusted fit for company used 107,735 episodes from 41,043 people for the following activity and 102,335 episodes from 40,939 people for the preceding activity.
+Matched pairs, company. The share difference after the episode minus the one before was -0.0034 [-0.0398, 0.0416], inside the band.
+Adjusted fit, company. The ordered log-odds contrast after the episode minus the one before was -0.0956 [-0.0621, 0.0518], outside the band.
+The adjusted difference came from the preceding activity. Following company stayed within its band.
+With five kinds, one outside its band by chance alone is expected in about one run in four.
+The comparison cannot distinguish the theory from a tracker of five needs.
+Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 

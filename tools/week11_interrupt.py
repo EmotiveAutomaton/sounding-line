@@ -4,6 +4,7 @@ from runners.stage14.common import filehash,read
 from tools import week11_reports as r, week11_queue as q, r48_reports as rr
 
 UNITS=['AQ2-bind','AQ2-all','AQ3-bind','AQ2-clean','AQ2-other','AQ3-next']
+EXTRAS=['AQ2-extra-middle','AQ3-extra-balance']
 FIRST='criticised_less_ignored'
 OTHER='criticised_less_sidelined'
 
@@ -23,7 +24,7 @@ def inventory(ready,published):
            'The [handoff](../design/stage-15/week11/THEORY_HANDOFF_2026-12-16_ADDENDUM.md) assigns the simulation to a different project.',
            '', '| Unit | State | Report or owner |','|---|---|---|']
     rows=[]
-    for u in UNITS:
+    for u in UNITS+EXTRAS:
         ident=actual(u)
         d=q.gear.ROOT/ident
         f=rr.OUT/('W11-'+u+'.md')
@@ -46,18 +47,27 @@ def inventory(ready,published):
             if not (binding/'COMPLETE.json').exists():reason='Sounding Line · awaiting source counts'
             elif not read(binding/'execute_SUMMARY.json')['cells']['other_opens' if u=='AQ2-other' else 'bound']:
                 reason='Sounding Line · closed at binding'
-        rows.append(dict(unit=u,attempt=ident,state=state,evidence=reason,finished=(d/'COMPLETE.json').exists()))
+        charge=read(d/'COST.json')['charged_cpu_seconds'] if (d/'COST.json').is_file() else None
+        if charge is not None:reason+=f' · {charge:.2f} CPU-seconds'
+        rows.append(dict(unit=u,attempt=ident,state=state,evidence=reason,finished=(d/'COMPLETE.json').exists(),
+                         cpu_seconds=charge))
         lines.append(f'| {u} | {state} | {reason} |')
     base=[x for x in rows if x['unit'].count('-')==1]
     progress=dict(eligible=len(base),completed=sum(x['finished'] for x in base),filed=sum(x['state']=='landed' for x in base))
     lines[2:2]=[f"Interrupt package · {progress['filed']}/{len(base)} verified ({100*progress['filed']/len(base):.1f}%). "
                 f"{progress['completed']} finished locally. Exploratory follow-ups count separately.",'']
+    follow=[v for v in rows if v['unit'] in EXTRAS]
+    opened=dict(eligible=len(follow),completed=sum(v['finished'] for v in follow),
+                filed=sum(v['state']=='landed' for v in follow))
+    lines[4:4]=[f"Exploratory work · {opened['filed']}/{len(follow)} verified ({100*opened['filed']/len(follow):.1f}%). "
+                f"{opened['completed']} finished locally. The [two registrations](../design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) "
+                "use the existing limits. AQ2-extra-middle follows AQ2-clean. AQ3-extra-balance follows AQ3-next.",'']
     specs=read(rr.SPECS)
     for v in rows:
         k='W11-'+v['unit']
         if k in specs:
             lines+=['','### ['+k+'](r48/'+k+'.md)','',*specs[k]['reader_block']]
-    return lines+[''],dict(interrupt_units=rows,interrupt_progress=progress)
+    return lines+[''],dict(interrupt_units=rows,interrupt_progress=progress,exploratory_progress=opened)
 
 
 def binding2(b,rows):
@@ -204,6 +214,47 @@ def binding3(b,rows):
     return question,prediction,sample,method,body,[sample,body,'This step counts usable pairs. It makes no comparison of what people chose.']
 
 
+def middle(a,rows):
+    question='Does the anger difference persist when both directions use the same middle interaction?'
+    prediction=('Exploratory follow-up to [the reflected comparison](W11-AQ2-clean.md). The negative direction recurs only '
+                'if the entire ordered anger interval is below zero. Exclusion is secondary.')
+    method=('Within a person and day, take consecutive triplets before filtering. Require all six features and the '
+            'feeling at each report. All four unpleasant features of the middle interaction must be at their floors. '
+            'Hold respect and comfort there. Compare criticism minus being ignored on the preceding report with the same '
+            'contrast on the following report. Use the middle feeling both times. Subtract the latter fit from the former '
+            'on 200 paired draws of people. Fewer than 20 people with comparisons or an incomplete interval leaves the direction open.')
+    short=[]
+    samples=[]
+    for k,name in [('int_angry','Anger'),('int_excluded','Exclusion')]:
+        cell=a['cells'][k]
+        if not cell['people_union']:
+            rows.append(r.field(name+' / no complete triplets',0,0,kind='support',obs=0))
+            samples.append('No triplets qualified for '+name.lower()+'.')
+            continue
+        n=cell['people_union']
+        f=cell['forward']['counts']
+        m=cell['mirror']['counts']
+        if any(f[key]!=m[key] for key in ('rows','strata','strata_in_pairs','pairs')):raise ValueError('Unequal samples')
+        if n!=f['strata']:raise ValueError('Unequal person sets')
+        samples.append(f"{name} used {f['rows']:,} middle interactions from {n:,} people. "
+                       f"{f['strata_in_pairs']:,} people contributed comparisons with different ratings.")
+        short.append('For '+name.lower()+', the result was '+cell['description']+'. '+
+                     ' '.join(v.capitalize()+' '+fmt(cell['contrasts'][FIRST][v].get('difference',{}))+'.'
+                              for v in ('ordered','linear')))
+        for form in ('ordered','linear'):
+            entry=cell['contrasts'][FIRST][form]
+            for d,title in [('difference','earlier less later'),('forward','earlier source'),('mirror','later source')]:
+                put(rows,name+' / '+form+' / '+title,entry.get(d,{}),n,f['rows'])
+            rows.append(r.field(name+' / '+form+' / paired draws',entry['completed'],n,kind='control',obs=cell['requested']))
+            if 'unavailable' in entry:short.append(name+' '+entry['unavailable'])
+        for label_text,key in [('middle interactions','rows'),('people with comparisons','strata_in_pairs'),('comparisons','pairs')]:
+            rows.append(r.field(name+' / '+label_text,f[key],n,kind='support',obs=f['rows']))
+    body=' '.join(short+['The matched comparison changes which days and people qualify. Differences in interval overlap cannot establish a difference between samples.'])
+    return question,prediction,' '.join(samples),method,body,[
+        'Exploratory. The same middle report supplies the feeling for both estimates. Compare criticism with being ignored on the earlier report, then subtract that comparison on the later report.',
+        *samples,*short]
+
+
 def timeuse(u,a,rows):
     extra='-extra-' in u
     names={'company':'company','alone':'alone','skilled':'skilled activity','television':'television','body':'bodily activity'}
@@ -211,17 +262,20 @@ def timeuse(u,a,rows):
     readings=[]
     rank=[]
     details=[]
-    for form,bank in a['forms'].items():
+    for form in ('A','B','Shared','Balanced'):
+        if form not in a['forms']:continue
+        bank=a['forms'][form]
         matched=form!='B'
         counts='pairs' if matched else 'episodes'
         title={'A':'Matched pairs','B':'Adjusted fit','Shared':'Same pairs in both directions',
                'Balanced':'Same happiness and total sadness plus stress'}[form]
         first=bank['cells']['company']
         f,m=first['forward'],first['mirror']
-        samples.append(f"{title} used {f[counts]:,} {counts} from {f['people']:,} people going forward "
-                       f"and {m[counts]:,} {counts} from {m['people']:,} people looking back for company.")
+        samples.append(f"{title} for company used {f[counts]:,} {counts} from {f['people']:,} people for the following activity "
+                       f"and {m[counts]:,} {counts} from {m['people']:,} people for the preceding activity.")
         d=first['difference']
-        readings.append(f"{title}, company after less company before, {fmt(d,'estimate')}, {d['reading']}.")
+        scale='share difference' if matched else 'ordered log-odds contrast'
+        readings.append(f"{title}, company. The {scale} after the episode minus the one before was {fmt(d,'estimate')}, {d['reading']}.")
         for kind,word in names.items():
             item=bank['cells'][kind]
             name=title+' / '+word
@@ -251,7 +305,7 @@ def timeuse(u,a,rows):
         if bank['changed_rank']:details.append(title+' changes in rank '+str(bank['changed_rank']))
     caution='With five kinds, one outside its band by chance alone is expected in about one run in four.'
     method=('Compare the activity immediately after a rated episode with the activity immediately before it. '
-            'Company uses companion codes 20, 21, 24, 25, 51, 53 and 54. Alone uses only 18 or 19. '
+            'Company uses companion codes 20, 21, 24, 25, 51, 53 and 54. Alone uses only 18 or 19. Other known company can fall outside both categories. '
             'The other kinds use [the original activity codes](W11-U31-bind.md). '
             'In matched pairs, happiness ties and the sadder episode has less stress. '
             'Subtract the more stressful episode’s share from the sadder episode’s share. '
@@ -260,10 +314,19 @@ def timeuse(u,a,rows):
         question='Does matching total distress on the same pairs change the company comparison?'
         method+=('Both directions must have known companions for both episodes. The tighter comparison additionally '
                  'matches the sum of sadness and stress. Both cuts use the same shuffles. The sum weights the two scales equally. ')
+        for key,word in names.items():
+            z=a['change'][key]
+            n=a['forms']['Balanced']['cells'][key]['forward']['people']
+            put(rows,'Tighter less common / '+word+' / '+z['reading'],z,n,key='estimate')
+            rows.append(r.field('Tighter less common / '+word+' / paired changes',z['completed'],1000,kind='control',unit='requested shuffles'))
+        delta=a['change']['company']
+        readings.append(f"With the total matched, the after-minus-before difference in company changed by {fmt(delta,'estimate')}, {delta['reading']}.")
+        method+=('The last comparison subtracts the common-set difference from the tighter one within each shuffle. '
+                 'It needs 20 people in the tighter set and every draw. No direction was predicted. ')
     else:
         question='At equal happiness, do sadder and more stressful episodes precede different activities?'
         meta=a['families']
-        method+=('The adjusted ordered fit contrasts sadness with stress while holding the six current ratings jointly, '
+        method+=('The adjusted ordered fit compares the sadness and stress coefficients in a model containing all six ratings, '
                  'current company and solitude, activity family and four-hour start bands. The first time band and family '
                  +meta['reference']+' are the references. Families with fewer than 500 observations were pooled ('+
                  (', '.join(meta['pooled']) or 'none')+'). Check within-person rank for each fit. '
@@ -271,10 +334,14 @@ def timeuse(u,a,rows):
                  'Its 200 shuffles move only the six ratings. The linear scale is descriptive. ')
     method+=('Use the same shuffle in each direction. Brackets give the central 95% of shuffled estimates for that quantity, '
              'including the forward difference less its reverse. These are reference bands, not confidence intervals.')
+    if not extra:
+        v=a['forms']['B']['cells']['company']
+        if (v['forward']['reading'],v['mirror']['reading'],v['difference']['reading'])==('inside the band','outside the band','outside the band'):
+            readings.append("The adjusted difference came from the preceding activity. Following company stayed within its band.")
     body=' '.join(readings+[caution]+details)
     prefix='Exploratory. ' if extra else ''
     return question,prefix+'No direction was specified. Company comes first.',' '.join(samples),method,body,[
-        'Compare the sadder episode with the more stressful one at equal happiness. Brackets show the middle 95% of within-person shuffles.',
+        'Compare the sadder episode with the more stressful one at equal happiness. Company follows the survey code list and excludes some types of companions. Brackets show the middle 95% of within-person shuffles.',
         *samples,*readings,caution,'The comparison cannot distinguish the theory from a tracker of five needs.']
 
 
@@ -296,6 +363,7 @@ def release(u):
     source=('OpenESM 0057, first wave.' if u.startswith('AQ2') else 'American Time Use Survey, Well-Being Module and Basic Activity and Who files, 2010, 2012, 2013 and 2021.')
     if u=='AQ2-bind':fields=binding2(a['cells'],rows)
     elif u=='AQ3-bind':fields=binding3(a['cells'],rows)
+    elif u=='AQ2-extra-middle':fields=middle(a,rows)
     elif u.startswith('AQ2-'):fields=diary(u,a,rows)
     else:fields=timeuse(u,a,rows)
     question,prediction,sample,method,basis,paragraph=fields

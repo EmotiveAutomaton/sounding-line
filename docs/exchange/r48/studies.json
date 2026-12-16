@@ -16905,5 +16905,33 @@
     "withheld": "Only aggregate evidence is released. Individual records stay private.",
     "headline": "anger / criticised less ignored / ordered / forward less mirror",
     "status": "aggregate report"
+  },
+  "W11-AQ3-next": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/AQ3-next.json",
+    "short": "At equal happiness, do sadder and more stressful episodes precede different activities?",
+    "class": "P",
+    "question": "At equal happiness, do sadder and more stressful episodes precede different activities?",
+    "prediction": "No direction was specified. Company comes first.",
+    "sample": "Matched pairs for company used 1,140 pairs from 1,028 people for the following activity and 1,026 pairs from 930 people for the preceding activity. Adjusted fit for company used 107,735 episodes from 41,043 people for the following activity and 102,335 episodes from 40,939 people for the preceding activity.",
+    "source": "American Time Use Survey, Well-Being Module and Basic Activity and Who files, 2010, 2012, 2013 and 2021.",
+    "method": "Compare the activity immediately after a rated episode with the activity immediately before it. Company uses companion codes 20, 21, 24, 25, 51, 53 and 54. Alone uses only 18 or 19. Other known company can fall outside both categories. The other kinds use [the original activity codes](W11-U31-bind.md). In matched pairs, happiness ties and the sadder episode has less stress. Subtract the more stressful episode’s share from the sadder episode’s share. Rebuild the pairs after each of 1,000 shuffles of intact six-rating rows within each person. The adjusted ordered fit compares the sadness and stress coefficients in a model containing all six ratings, current company and solitude, activity family and four-hour start bands. The first time band and family 18 are the references. Families with fewer than 500 observations were pooled (09, 10). Check within-person rank for each fit. No columns were dropped. Its 200 shuffles move only the six ratings. The linear scale is descriptive. Use the same shuffle in each direction. Brackets give the central 95% of shuffled estimates for that quantity, including the forward difference less its reverse. These are reference bands, not confidence intervals.",
+    "basis": "Matched pairs, company. The share difference after the episode minus the one before was -0.0034 [-0.0398, 0.0416], inside the band. Adjusted fit, company. The ordered log-odds contrast after the episode minus the one before was -0.0956 [-0.0621, 0.0518], outside the band. The adjusted difference came from the preceding activity. Following company stayed within its band. With five kinds, one outside its band by chance alone is expected in about one run in four.",
+    "limit": "Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.",
+    "verdict": "descriptive",
+    "reader_block": [
+      "Compare the sadder episode with the more stressful one at equal happiness. Company follows the survey code list and excludes some types of companions. Brackets show the middle 95% of within-person shuffles.",
+      "Matched pairs for company used 1,140 pairs from 1,028 people for the following activity and 1,026 pairs from 930 people for the preceding activity.",
+      "Adjusted fit for company used 107,735 episodes from 41,043 people for the following activity and 102,335 episodes from 40,939 people for the preceding activity.",
+      "Matched pairs, company. The share difference after the episode minus the one before was -0.0034 [-0.0398, 0.0416], inside the band.",
+      "Adjusted fit, company. The ordered log-odds contrast after the episode minus the one before was -0.0956 [-0.0621, 0.0518], outside the band.",
+      "The adjusted difference came from the preceding activity. Following company stayed within its band.",
+      "With five kinds, one outside its band by chance alone is expected in about one run in four.",
+      "The comparison cannot distinguish the theory from a tracker of five needs.",
+      "Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted."
+    ],
+    "withheld": "Only aggregate evidence is released. Individual records stay private.",
+    "headline": "Matched pairs / company / forward less mirror / inside the band",
+    "status": "aggregate report"
   }
 }

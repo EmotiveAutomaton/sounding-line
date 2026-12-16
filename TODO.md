@@ -2,7 +2,7 @@
 
 ## December 16 · What carries into the next report or activity?
 
-All three [diary comparisons](docs/theory/README.md#round-44--what-carries-into-the-next-interaction) are complete. The [different-partner-kind check](docs/exchange/r48/W11-AQ2-other.md) found neither leg. The reflected comparison raised a separate question about whether the same target interaction can be used in both directions. Finish the surrounding-activity analysis first. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
+The six original checks are complete. The [next-activity report](docs/exchange/r48/W11-AQ3-next.md) compares what followed with what came before. The [two exploratory checks](docs/design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) ask whether aligning the middle report or matching combined distress changes the interpretation. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
 
 ## Round 44 · December 15
 

@@ -23072,16 +23072,104 @@
           "review_sha256": "04a1f8447d07edf954aaef8c139fcce06cbb457e70b649f47caba90cbf794d28",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "U31-AQ3-next",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-AQ3-next.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-AQ3-next.md",
+          "state_observed_at": "2026-12-16T11:18:20.755210+00:00"
         }
       ],
       "plan_sha256": "e29eb45e8f14794457128a1c59fcd74a3ce5447a855eb3712bffd88d04d98ab9",
       "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-16T11:18:20.755210+00:00",
+      "block_done_sha256": "b8967373e434bdd9430c10044d376921f30f2ed3022b9dc9dc26fbb29830d068"
+    },
+    "133": {
+      "armed": "2026-12-16T11:18:21.289723+00:00",
+      "block": 133,
+      "deadline": "2026-12-16T17:18:21.289723+00:00",
+      "filler_dependency": "Oldest eligible audit first, at original source size.",
+      "named_filler": "UNUL",
+      "units": [
+        {
+          "cap_cpu_seconds": 900,
+          "card": "U28",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U28",
+            "U28-AQ2-extra-middle",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U28-AQ2-extra-middle",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U28-AQ2-clean",
+            "U28-AQ2-other",
+            "U31-AQ3-next"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/U28-AQ2-extra-middle.json",
+          "review_sha256": "fe16e62c6df588fb4bad7b537a2d9f17fcdfb6d78cf2ac301b2384c3aee5a9cb",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U28-AQ2-extra-middle",
+          "state": "failed",
+          "expected_report": "docs/exchange/r48/W11-AQ2-extra-middle.md"
+        },
+        {
+          "cap_cpu_seconds": 1200,
+          "card": "U31",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U31",
+            "U31-AQ3-extra-balance",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U31-AQ3-extra-balance",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U31-AQ3-next",
+            "U28-AQ2-other"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/U31-AQ3-extra-balance.json",
+          "review_sha256": "9989196da1b0703664424862ba7abf7bdf0ad5d3ec1e235c6b53e753e3032b2b",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U31-AQ3-extra-balance",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-AQ3-extra-balance.md"
+        }
+      ],
+      "plan_sha256": "1c8f47be7bcb4e8ee78a321b55111c2e980742d353e51d3883176df93f090834",
+      "held": {},
       "sealed": []
     }
   },
-  "as_of": "2026-12-16T11:10:26.718255+00:00",
+  "as_of": "2026-12-16T11:19:41.096934+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -23127,8 +23215,8 @@
     "U21": 447.515625,
     "U24c": 2.09375,
     "U27": 22.96875,
-    "U28": 261.484375,
-    "U31": 4285.296875,
+    "U28": 275.390625,
+    "U31": 5515.953125,
     "U32": 6.421875,
     "UBST": 7.953125,
     "UNUL": 4965.046875,
@@ -23179,22 +23267,22 @@
     "U21": 447.515625,
     "U24c": 2.09375,
     "U27": 22.96875,
-    "U28": 261.484375,
-    "U31": 4285.296875,
+    "U28": 275.390625,
+    "U31": 5515.953125,
     "U32": 6.421875,
     "UBST": 7.953125,
     "UNUL": 4965.046875,
     "WK11T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "U31-AQ3-next": 7200
+    "U31-AQ3-extra-balance": 1200
   },
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 68131.707502,
-  "week11_slot_minutes_since_open": 5864.596377483331,
+  "nominal_slot_minutes_since_open": 68205.6246592,
+  "week11_slot_minutes_since_open": 5873.49139323333,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

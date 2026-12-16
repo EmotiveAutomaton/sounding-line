@@ -1,0 +1,491 @@
+{
+  "unit": "AQ3-next",
+  "attempt": "U31-AQ3-next",
+  "completed": "2026-12-16T11:18:07.233801+00:00",
+  "terminal_sha256": "ec774d711856f4cdfb11e7156f6bd87db078f0d12fe8e113b94d7c1fd9eba191",
+  "cost_cpu_seconds": 1230.65625,
+  "aggregate": {
+    "decision": "descriptive",
+    "families": {
+      "pooled": [
+        "09",
+        "10"
+      ],
+      "reference": "18"
+    },
+    "forms": {
+      "A": {
+        "cells": {
+          "alone": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.007894736842105263,
+              "hi": 0.04235059533273505,
+              "lo": -0.047655887859652094,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": 0.0008771929824561404,
+              "hi": 0.03791403931006818,
+              "lo": -0.034190391500550095,
+              "pairs": 1140,
+              "people": 1028,
+              "reading": "inside the band",
+              "sadder": 0.5017543859649123,
+              "stressed": 0.5008771929824561
+            },
+            "mirror": {
+              "estimate": 0.008771929824561403,
+              "hi": 0.038286757737558644,
+              "lo": -0.036543762088974856,
+              "pairs": 1026,
+              "people": 930,
+              "reading": "inside the band",
+              "sadder": 0.5224171539961013,
+              "stressed": 0.51364522417154
+            }
+          },
+          "body": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.029629629629629627,
+              "hi": 0.04720118829119851,
+              "lo": -0.05055760524483391,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": 0.012280701754385965,
+              "hi": 0.034303818987580545,
+              "lo": -0.029246252745052673,
+              "pairs": 1140,
+              "people": 1028,
+              "reading": "inside the band",
+              "sadder": 0.1692982456140351,
+              "stressed": 0.1570175438596491
+            },
+            "mirror": {
+              "estimate": 0.04191033138401559,
+              "hi": 0.03471973043887779,
+              "lo": -0.03441995688677105,
+              "pairs": 1026,
+              "people": 930,
+              "reading": "outside the band",
+              "sadder": 0.21052631578947367,
+              "stressed": 0.16861598440545808
+            }
+          },
+          "company": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.00341130604288499,
+              "hi": 0.041594943807792883,
+              "lo": -0.03978247727171027,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": 0.0043859649122807015,
+              "hi": 0.03161296588375146,
+              "lo": -0.028898504977626693,
+              "pairs": 1140,
+              "people": 1028,
+              "reading": "inside the band",
+              "sadder": 0.29736842105263156,
+              "stressed": 0.2929824561403509
+            },
+            "mirror": {
+              "estimate": 0.007797270955165692,
+              "hi": 0.031762073915002756,
+              "lo": -0.03210666947411746,
+              "pairs": 1026,
+              "people": 930,
+              "reading": "inside the band",
+              "sadder": 0.2884990253411306,
+              "stressed": 0.2807017543859649
+            }
+          },
+          "skilled": {
+            "completed": 1000,
+            "difference": {
+              "estimate": 0.012670565302144249,
+              "hi": 0.030921123647240582,
+              "lo": -0.03494881072122022,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": -0.008771929824561403,
+              "hi": 0.02598706317204301,
+              "lo": -0.024714791180123253,
+              "pairs": 1140,
+              "people": 1028,
+              "reading": "inside the band",
+              "sadder": 0.10087719298245613,
+              "stressed": 0.10964912280701754
+            },
+            "mirror": {
+              "estimate": -0.021442495126705652,
+              "hi": 0.024415855893425563,
+              "lo": -0.0234375,
+              "pairs": 1026,
+              "people": 930,
+              "reading": "inside the band",
+              "sadder": 0.07212475633528265,
+              "stressed": 0.0935672514619883
+            }
+          },
+          "television": {
+            "completed": 1000,
+            "difference": {
+              "estimate": -0.002144249512670565,
+              "hi": 0.036547777119423384,
+              "lo": -0.035982662705352,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "estimate": 0.0017543859649122807,
+              "hi": 0.02829542675470775,
+              "lo": -0.027198998602701446,
+              "pairs": 1140,
+              "people": 1028,
+              "reading": "inside the band",
+              "sadder": 0.12192982456140351,
+              "stressed": 0.12017543859649123
+            },
+            "mirror": {
+              "estimate": 0.003898635477582846,
+              "hi": 0.022708786766076784,
+              "lo": -0.022206728505508994,
+              "pairs": 1026,
+              "people": 930,
+              "reading": "inside the band",
+              "sadder": 0.07894736842105263,
+              "stressed": 0.07504873294346978
+            }
+          }
+        },
+        "changed_rank": {},
+        "shuffles": 1000,
+        "void": {}
+      },
+      "B": {
+        "cells": {
+          "alone": {
+            "completed": 200,
+            "difference": {
+              "estimate": 0.052374549867874876,
+              "hi": 0.04321331105003525,
+              "linear": 0.007571873637448162,
+              "lo": -0.04220328357950645,
+              "reading": "outside the band"
+            },
+            "forward": {
+              "counts": {
+                "clusters_in_pairs": 17687,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 31450,
+                "q": 29,
+                "rows": 107735,
+                "strata": 41043,
+                "strata_in_pairs": 17687
+              },
+              "dropped": [],
+              "episodes": 107735,
+              "estimate": 0.03142540499107136,
+              "hi": 0.030953777147483572,
+              "linear": 0.005017418727037305,
+              "lo": -0.026208544742283617,
+              "ordered": {
+                "est": 0.03142540499107136,
+                "hi": 0.06573212803846396,
+                "lo": -0.00288131805632124,
+                "se": 0.017503751761766877
+              },
+              "people": 41043,
+              "reading": "outside the band"
+            },
+            "mirror": {
+              "counts": {
+                "clusters_in_pairs": 16597,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 28281,
+                "q": 29,
+                "rows": 102335,
+                "strata": 40939,
+                "strata_in_pairs": 16597
+              },
+              "dropped": [],
+              "episodes": 102335,
+              "estimate": -0.02094914487680351,
+              "hi": 0.037650083908473755,
+              "linear": -0.002554454910410856,
+              "lo": -0.028164458230469702,
+              "ordered": {
+                "est": -0.02094914487680351,
+                "hi": 0.015221311649587264,
+                "lo": -0.05711960140319429,
+                "se": 0.018454653662872748
+              },
+              "people": 40939,
+              "reading": "inside the band"
+            }
+          },
+          "body": {
+            "completed": 200,
+            "difference": {
+              "estimate": 0.029311158102250538,
+              "hi": 0.06389283217837399,
+              "linear": 0.002462837318301515,
+              "lo": -0.047536998244175635,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "counts": {
+                "clusters_in_pairs": 15603,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 30677,
+                "q": 29,
+                "rows": 120830,
+                "strata": 41239,
+                "strata_in_pairs": 15603
+              },
+              "dropped": [],
+              "episodes": 120830,
+              "estimate": 0.01448235602829119,
+              "hi": 0.0346621149925175,
+              "linear": 0.0009600199319730027,
+              "lo": -0.03404976817156903,
+              "ordered": {
+                "est": 0.01448235602829119,
+                "hi": 0.05405210262502287,
+                "lo": -0.02508739056844049,
+                "se": 0.02018901720075103
+              },
+              "people": 41239,
+              "reading": "inside the band"
+            },
+            "mirror": {
+              "counts": {
+                "clusters_in_pairs": 15702,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 30710,
+                "q": 29,
+                "rows": 120350,
+                "strata": 41235,
+                "strata_in_pairs": 15702
+              },
+              "dropped": [],
+              "episodes": 120350,
+              "estimate": -0.01482880207395935,
+              "hi": 0.038826878927988424,
+              "linear": -0.0015028173863285124,
+              "lo": -0.040267419458663294,
+              "ordered": {
+                "est": -0.01482880207395935,
+                "hi": 0.022723264303036256,
+                "lo": -0.05238086845095495,
+                "se": 0.019159569600870993
+              },
+              "people": 41235,
+              "reading": "inside the band"
+            }
+          },
+          "company": {
+            "completed": 200,
+            "difference": {
+              "estimate": -0.09562131790492233,
+              "hi": 0.051839253284256544,
+              "linear": -0.006872019848358314,
+              "lo": -0.06212099711749498,
+              "reading": "outside the band"
+            },
+            "forward": {
+              "counts": {
+                "clusters_in_pairs": 14690,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 26214,
+                "q": 29,
+                "rows": 107735,
+                "strata": 41043,
+                "strata_in_pairs": 14690
+              },
+              "dropped": [],
+              "episodes": 107735,
+              "estimate": 0.01434319339918326,
+              "hi": 0.03617053737790623,
+              "linear": 0.0033642720542534157,
+              "lo": -0.040928788299247364,
+              "ordered": {
+                "est": 0.01434319339918326,
+                "hi": 0.05632542072866756,
+                "lo": -0.027639033930301038,
+                "se": 0.021419897335172865
+              },
+              "people": 41043,
+              "reading": "inside the band"
+            },
+            "mirror": {
+              "counts": {
+                "clusters_in_pairs": 13258,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 22642,
+                "q": 29,
+                "rows": 102335,
+                "strata": 40939,
+                "strata_in_pairs": 13258
+              },
+              "dropped": [],
+              "episodes": 102335,
+              "estimate": 0.10996451130410559,
+              "hi": 0.037124166406532266,
+              "linear": 0.01023629190261173,
+              "lo": -0.04037437246550971,
+              "ordered": {
+                "est": 0.10996451130410559,
+                "hi": 0.1537341860942836,
+                "lo": 0.06619483651392757,
+                "se": 0.022331877083164604
+              },
+              "people": 40939,
+              "reading": "outside the band"
+            }
+          },
+          "skilled": {
+            "completed": 200,
+            "difference": {
+              "estimate": 0.05997624670227558,
+              "hi": 0.08030175727438267,
+              "linear": 0.004802039414294792,
+              "lo": -0.07723858547870813,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "counts": {
+                "clusters_in_pairs": 8690,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 17072,
+                "q": 29,
+                "rows": 120830,
+                "strata": 41239,
+                "strata_in_pairs": 8690
+              },
+              "dropped": [],
+              "episodes": 120830,
+              "estimate": -0.13975460351561658,
+              "hi": 0.05863299314143528,
+              "linear": -0.01151292659054032,
+              "lo": -0.05947656737333805,
+              "ordered": {
+                "est": -0.13975460351561658,
+                "hi": -0.08275900330557431,
+                "lo": -0.19675020372565885,
+                "se": 0.0290799222126612
+              },
+              "people": 41239,
+              "reading": "outside the band"
+            },
+            "mirror": {
+              "counts": {
+                "clusters_in_pairs": 8429,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 16456,
+                "q": 29,
+                "rows": 120350,
+                "strata": 41235,
+                "strata_in_pairs": 8429
+              },
+              "dropped": [],
+              "episodes": 120350,
+              "estimate": -0.19973085021789216,
+              "hi": 0.047284890086195776,
+              "linear": -0.01631496600483511,
+              "lo": -0.05163502013276258,
+              "ordered": {
+                "est": -0.19973085021789216,
+                "hi": -0.14153101749788893,
+                "lo": -0.2579306829378954,
+                "se": 0.029694337844509432
+              },
+              "people": 41235,
+              "reading": "outside the band"
+            }
+          },
+          "television": {
+            "completed": 200,
+            "difference": {
+              "estimate": 0.014235579067478278,
+              "hi": 0.07768020360041425,
+              "linear": 0.0021028742671987135,
+              "lo": -0.07472592894001266,
+              "reading": "inside the band"
+            },
+            "forward": {
+              "counts": {
+                "clusters_in_pairs": 11182,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 21968,
+                "q": 29,
+                "rows": 120830,
+                "strata": 41239,
+                "strata_in_pairs": 11182
+              },
+              "dropped": [],
+              "episodes": 120830,
+              "estimate": 0.03133617877496287,
+              "hi": 0.04336184231210559,
+              "linear": 0.0026183674766387536,
+              "lo": -0.05002373840578765,
+              "ordered": {
+                "est": 0.03133617877496287,
+                "hi": 0.07988654977682375,
+                "lo": -0.017214192226897997,
+                "se": 0.02477105262383391
+              },
+              "people": 41239,
+              "reading": "inside the band"
+            },
+            "mirror": {
+              "counts": {
+                "clusters_in_pairs": 6646,
+                "converged": true,
+                "moderated": 0,
+                "pairs": 12987,
+                "q": 29,
+                "rows": 120350,
+                "strata": 41235,
+                "strata_in_pairs": 6646
+              },
+              "dropped": [],
+              "episodes": 120350,
+              "estimate": 0.017100599707484593,
+              "hi": 0.06245951719590476,
+              "linear": 0.0005154932094400402,
+              "lo": -0.05878727402653553,
+              "ordered": {
+                "est": 0.017100599707484593,
+                "hi": 0.08108118953705845,
+                "lo": -0.046879990122089266,
+                "se": 0.032643757913025234
+              },
+              "people": 41235,
+              "reading": "inside the band"
+            }
+          }
+        },
+        "changed_rank": {},
+        "shuffles": 200,
+        "void": {}
+      }
+    },
+    "limit": "Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.",
+    "unit": "U31-AQ3-next"
+  },
+  "review_sha256": "04a1f8447d07edf954aaef8c139fcce06cbb457e70b649f47caba90cbf794d28"
+}

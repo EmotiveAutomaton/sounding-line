@@ -95661,6 +95661,25 @@ Selected quantities from the linked full table. Brackets show the interval when 
 
 Interaction features and feelings · Infrastructure. The source check fixes the eligible pairs and people. Keep the direction-specific samples separate. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ3-bind.md).
 
+### S15-W11-AQ3-next
+
+At equal happiness, do sadder and more stressful episodes precede different activities?
+
+**Method.** Compare the activity immediately after a rated episode with the activity immediately before it. Company uses companion codes 20, 21, 24, 25, 51, 53 and 54. Alone uses only 18 or 19. Other known company can fall outside both categories. The other kinds use [the original activity codes](W11-U31-bind.md). In matched pairs, happiness ties and the sadder episode has less stress. Subtract the more stressful episode’s share from the sadder episode’s share. Rebuild the pairs after each of 1,000 shuffles of intact six-rating rows within each person. The adjusted ordered fit compares the sadness and stress coefficients in a model containing all six ratings, current company and solitude, activity family and four-hour start bands. The first time band and family 18 are the references. Families with fewer than 500 observations were pooled (09, 10). Check within-person rank for each fit. No columns were dropped. Its 200 shuffles move only the six ratings. The linear scale is descriptive. Use the same shuffle in each direction. Brackets give the central 95% of shuffled estimates for that quantity, including the forward difference less its reverse. These are reference bands, not confidence intervals.
+
+Matched pairs, company. The share difference after the episode minus the one before was -0.0034 [-0.0398, 0.0416], inside the band. Adjusted fit, company. The ordered log-odds contrast after the episode minus the one before was -0.0956 [-0.0621, 0.0518], outside the band. The adjusted difference came from the preceding activity. Following company stayed within its band. With five kinds, one outside its band by chance alone is expected in about one run in four. Matched pairs / company / forward less mirror / inside the band = -0.00341130604288499 [-0.03978247727171027, 0.041594943807792883]. Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted.
+
+Selected quantities from the linked full table. Brackets show the interval when available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Matched pairs / company / forward less mirror / inside the band | -0.00341131 [-0.0397825, 0.0415949] | 1000 paired shuffles |
+| Matched pairs / company / forward / inside the band | 0.00438596 [-0.0288985, 0.031613] | 1028 people |
+| Matched pairs / company / forward / share for sadder | 0.297368 [-0.0288985, 0.031613] | 1028 people |
+| Matched pairs / company / forward / share for stressed | 0.292982 [-0.0288985, 0.031613] | 1028 people |
+
+Interaction features and feelings · Narrows. The comparison describes the observed reports. Retain the reverse-time estimate beside the forward one. Public claim descriptive only. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ3-next.md).
+
 ### S15-W11-CAL4-ANG1-0056
 
 Can the diary separate stable anger differences from setting-specific differences?
