@@ -30,6 +30,9 @@ ARROWS={'E':('Extraversion','int_success',['status_respected']),
 
 
 def design(u):
+    if u.startswith('U11-facets-') and u!='U11-facets-Conscientiousness':
+        from . import week11_r44_facets as facets
+        return facets.design(u)
     if u=='U11-facets-Conscientiousness':
         pins=diary.pins('U11-bind')
         for path in [Path(diary.__file__),bundle_file('ops/op_pairs.py')]:
@@ -247,6 +250,9 @@ def stability(u,f,features,scores,operator):
 
 
 def run(u,directory,mode):
+    if u.startswith('U11-facets-') and u!='U11-facets-Conscientiousness':
+        from . import week11_r44_facets as facets
+        return facets.run(u,directory)
     if u=='U11-levels':
         from . import week11_r44_levels as levels
         return levels.run(u,directory)

@@ -21,6 +21,12 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u=='UNUL-SL-IN1':
+        from . import week11_topup_audit_appraisals as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        return design_for(ref['source'],['TAUD-SL-IN1','UNUL-SL-B2'],pins,cap=600,peak=.8)
     if u=='UNUL-SL-B2':
         from . import week11_r44_b2 as b2
         return b2.design()
@@ -198,6 +204,42 @@ def forecast_gain(stats,common,personal,y):
 
 
 def run(u,directory,mode):
+    if u=='UNUL-SL-IN1':
+        from . import week11_topup_audit_appraisals as a
+        path=read(a.DIRECTORY/'PLAN.json')['inputs']['generation']
+        columns={'emotion','text_id','prolific_id','intensity','confidence','unpleasantness',*a.original.STYLE}
+        for label in a.original.PRIMARY:
+            columns.update(a.original.PROFILES[label])
+        frame=a.pd.read_parquet(path,columns=sorted(columns))
+        if frame.text_id.duplicated().any() or frame.prolific_id.isna().any():
+            raise ValueError('Unbound response or writer')
+        x,y,w=a.arrays(frame)
+        ref=result('TAUD-SL-IN1')
+        base=ref['original']
+        weights=np.linalg.pinv(x)[a.FOCAL]
+        if (len(set(w))!=ref['people'] or len(y)!=ref['reports'] or
+                np.linalg.matrix_rank(x)!=x.shape[1] or
+                not np.isclose(weights@y,base['effect'],rtol=0,atol=1e-10)):
+            raise ValueError('Original intensity slope or roster changed')
+        groups=a.roster_matrices(w,np.argmax(x[:,:a.FOCAL],axis=1))
+        movable=sum(len(v) for v in groups if len(v)>1)
+        if not movable or movable!=ref['movable'] or len(groups)!=ref['strata']:
+            raise ValueError('Whole-writer exchangeability changed')
+        rng=np.random.default_rng(0)
+        # The design is fixed. Its pseudoinverse row refits the adjusted
+        # coefficient exactly for each reassigned response vector.
+        values=np.array([weights@a.deal(y,groups,rng) for _ in range(200)])
+        if not np.isfinite(values).all():
+            raise ValueError('Undefined reassignment')
+        m=np.quantile(np.abs(values),.95)
+        summary(directory,u,decision=verdict(*base['ci95'],m),
+                cells=dict(people=ref['people'],reports=len(y),movable=movable,strata=len(groups),
+                           copies=len(values),estimate=base['effect'],interval=base['ci95'],
+                           margin=m,median=np.median(values)),
+                limit='Writers reported both appraisals and intensity on the same form. '
+                      'A writer without a matched donor keeps the original scores. '
+                      'The comparison concerns the pooled association across writers.')
+        return
     if u=='UNUL-SL-B2':
         from . import week11_r44_b2 as b2
         return b2.run(u,directory,verdict)

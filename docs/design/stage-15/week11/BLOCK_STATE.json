@@ -20072,8 +20072,9 @@
           "review_sha256": "cdb4c28e0e57f55808333908721b4444c184fdd9c2cd1aa3fcf220c52aa64a75",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "U11-facets-Conscientiousness",
-          "state": "queued",
-          "expected_report": "docs/exchange/r48/W11-U11-facets-Conscientiousness.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-U11-facets-Conscientiousness.md",
+          "state_observed_at": "2026-12-16T03:45:33.758381+00:00"
         },
         {
           "cap_cpu_seconds": 7000,
@@ -20108,16 +20109,213 @@
           "review_sha256": "6b16344057e4c70469206bb0dec158b738f5b940ed381f3cec314d9bc73906ec",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "UNUL-SL-B2",
-          "state": "running",
-          "expected_report": "docs/exchange/r48/W11-UNUL-SL-B2.md"
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-SL-B2.md",
+          "state_observed_at": "2026-12-16T03:55:17.384584+00:00"
         }
       ],
       "plan_sha256": "0eed46a187d8c7ce5dc97b758be99ebc9e688c8d6338e6e7b248ca78c847c643",
       "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-16T03:45:33.758381+00:00",
+      "block_done_sha256": "a1359668ff663b596a509662cc3001c71c91a32e8b671220ca6f5b87aa16f50a"
+    },
+    "116": {
+      "armed": "2026-12-16T03:55:17.354769+00:00",
+      "block": 116,
+      "deadline": "2026-12-16T09:55:17.354769+00:00",
+      "filler_dependency": "Oldest eligible audit first, at original source size.",
+      "named_filler": "UNUL",
+      "units": [
+        {
+          "cap_cpu_seconds": 25000,
+          "card": "U11",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U11",
+            "U11-facets-Extraversion",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U11-facets-Extraversion",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U11-bind",
+            "U11-E"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W11-U11-facets-Extraversion.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/U11-facets-Extraversion.json",
+          "review_sha256": "b1488e420bee6d7efa547b14a3bd4bc7fe378863391feba2a376a20071e2a0ff",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U11-facets-Extraversion",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-U11-facets-Extraversion.md"
+        },
+        {
+          "cap_cpu_seconds": 25000,
+          "card": "U11",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U11",
+            "U11-facets-Agreeableness",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U11-facets-Agreeableness",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U11-bind",
+            "U11-A"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/U11-facets-Agreeableness.json",
+          "review_sha256": "86e8a94a3e2ab5589f8336f54954e1f1e561389e9804fb3d4a8048ace27d6736",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U11-facets-Agreeableness",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W11-U11-facets-Agreeableness.md"
+        },
+        {
+          "cap_cpu_seconds": 25000,
+          "card": "U11",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U11",
+            "U11-facets-Neuroticism",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U11-facets-Neuroticism",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U11-bind",
+            "U11-N-anxious",
+            "U11-N-bad"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/U11-facets-Neuroticism.json",
+          "review_sha256": "6cd577674cacf149203c157dd564c809b0c7797f1c0590fda632ad4eff90a50f",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U11-facets-Neuroticism",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W11-U11-facets-Neuroticism.md"
+        },
+        {
+          "cap_cpu_seconds": 25000,
+          "card": "U11",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U11",
+            "U11-facets-Openness",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U11-facets-Openness",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U11-bind",
+            "U11-table-int-success",
+            "U11-table-pleasure6"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/U11-facets-Openness.json",
+          "review_sha256": "c406b649986d0d70208a7a626ca965c3f797dcdb9477616361b3485d2310c45d",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U11-facets-Openness",
+          "state": "queued",
+          "expected_report": "docs/exchange/r48/W11-U11-facets-Openness.md"
+        },
+        {
+          "cap_cpu_seconds": 600,
+          "card": "UNUL",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "UNUL",
+            "UNUL-SL-IN1",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/UNUL-SL-IN1",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": true,
+          "lane": "local",
+          "needs": [
+            "TAUD-SL-IN1",
+            "UNUL-SL-B2"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W11-UNUL-SL-IN1.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/UNUL-SL-IN1.json",
+          "review_sha256": "59a01773deeac7350509b7cc68243a79733e83b93903f1f030991ca9ddb019d6",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "UNUL-SL-IN1",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W11-UNUL-SL-IN1.md"
+        }
+      ],
+      "plan_sha256": "32cf5398d71ddeaf39955b81319e5bb9d7a96fdeead9c9fa594c6d81c5af31ca",
+      "held": {},
       "sealed": []
     }
   },
-  "as_of": "2026-12-16T03:22:46.748828+00:00",
+  "as_of": "2026-12-16T03:59:26.923728+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -20156,7 +20354,7 @@
     "TRC2": 129.015625,
     "TRS1": 22000.0,
     "U10": 459.40625,
-    "U11": 2239.25,
+    "U11": 2558.09375,
     "U12": 36.546875,
     "U13": 8.609375,
     "U14b": 13.046875,
@@ -20167,7 +20365,7 @@
     "U31": 4213.65625,
     "U32": 6.421875,
     "UBST": 7.953125,
-    "UNUL": 143.4375,
+    "UNUL": 1926.3125,
     "WK11T": 0.0
   },
   "measured_local_cpu_seconds_by_row": {
@@ -20208,7 +20406,7 @@
     "TRC2": 129.015625,
     "TRS1": 0.0,
     "U10": 459.40625,
-    "U11": 2239.25,
+    "U11": 2558.09375,
     "U12": 36.546875,
     "U13": 8.609375,
     "U14b": 13.046875,
@@ -20219,18 +20417,18 @@
     "U31": 4213.65625,
     "U32": 6.421875,
     "UBST": 7.953125,
-    "UNUL": 143.4375,
+    "UNUL": 1926.3125,
     "WK11T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "UNUL-SL-B2": 7000
+    "U11-facets-Agreeableness": 25000
   },
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 64390.37824506666,
-  "week11_slot_minutes_since_open": 5744.4129151499965,
+  "nominal_slot_minutes_since_open": 64683.7348984,
+  "week11_slot_minutes_since_open": 5770.869450349997,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

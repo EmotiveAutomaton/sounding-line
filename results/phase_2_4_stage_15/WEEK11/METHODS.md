@@ -2406,6 +2406,22 @@ Used measured report counts, rating shares, coverage and the two eligible compar
 
 [Report and table](../../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) · [Dated return](U11-cal-N-anxious-0056.json)
 
+### S15-W11-U11-facets-Conscientiousness
+
+How does the success contrast vary across the three Conscientiousness facets? No reliability calibration was available for a two-item facet. Each fit requires a supported target and comparison.
+
+Used the six-level pleasure rating and the seven predictors of U11-C. Screened baseline slopes at five standard errors. For each facet, compared proportional steepening on success with the eligible comparison slopes. Used 200 whole-person deals with seed zero. The joint model includes both sets of feature products and computes Productiveness minus Organization using the covariance of the joint fit. Each facet rests on two items with no calibration at that reliability. The same mood can affect features and feelings at one prompt. The joint comparison only covers people with both facet scores.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-facets-Conscientiousness.md) · [Dated return](U11-facets-Conscientiousness.json)
+
+### S15-W11-U11-facets-Extraversion
+
+How do the interaction patterns vary across the three facets of Extraversion? The comparison requires eligible slopes. The two-item scores have no calibrated decision rule.
+
+Averaged the two keyed baseline answers when both were present. Standardized the scores across people with interactions. Screened feature slopes at five standard errors before including the facet. Used within-person ordered comparisons with person-level uncertainty. Compared respect with the other eligible predictors of success. The joint fit estimates Assertiveness minus Sociability including their covariance. Used 200 whole-person deals for each separate fit, seed zero. The item meanings and reverse flags support a reconstructed facet key. The held codebook does not list the named pairs separately. Two-item scores lack a reliability calibration. Simultaneous ratings can reflect a shared mood.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-facets-Extraversion.md) · [Dated return](U11-facets-Extraversion.json)
+
 ### S15-W11-U11-halves
 
 How stable are the five trait contrasts across odd and even study days? Only contrasts with all target slopes and a comparison passing the screen receive a fit.
@@ -3278,6 +3294,14 @@ Compared two Experiment 1 reruns to the saved outputs. Counted digitized referen
 
 [Report and table](../../../docs/exchange/r48/W11-UBST-bind.md) · [Dated return](UBST-bind.json)
 
+### S15-W11-UNUL-SL-B2
+
+Does the matched choice difference exceed chance across browser fingerprints? The original interval was compared with both signed boundaries.
+
+Matched the original four scenario measures within fingerprint by visit size and position. Reproduced the matched interval with seed 20261106. Dealt individual choices across matched slots in each column, preserving every column total and each fingerprint’s exposure. Used the 95th percentile of 200 absolute contrasts, seed zero. The result pools fingerprints without demographic comparisons. A browser fingerprint can represent several people. This control conditions on the original exposure sample and response totals. It cannot recover elapsed time or preserve associations among the four responses to a scenario.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-B2.md) · [Dated return](UNUL-SL-B2.json)
+
 ### S15-W11-UNUL-SL-CA5r
 
 Does the original interval clear the chance margin? The original interval was compared with both signed boundaries.
@@ -3341,6 +3365,14 @@ Does the original interval clear the chance margin? The original interval was co
 Reproduced the position-adjusted pause slope. Reassigned the centred departure column within each writing session, keeping every writer and session together. Used the 95th percentile of 200 absolute refits, seed zero. The shuffle keeps words within the writer and session used to centre the original fit. Pauses may include more than one activity.
 
 [Report and table](../../../docs/exchange/r48/W11-UNUL-SL-EV1.md) · [Dated return](UNUL-SL-EV1.json)
+
+### S15-W11-UNUL-SL-IN1
+
+Does the link between trigger fit and intensity clear the chance margin? The original interval was compared with both signed boundaries.
+
+Reproduced the pooled standardized slope with prompt, unpleasantness, confidence and response style held fixed. Reassigned whole intensity profiles across writers with identical prompt rosters. Compared the original interval with the 95th percentile of 200 absolute refitted slopes, seed zero. Writers reported both appraisals and intensity on the same form. A writer without a matched donor keeps the original scores. The comparison concerns the pooled association across writers.
+
+[Report and table](../../../docs/exchange/r48/W11-UNUL-SL-IN1.md) · [Dated return](UNUL-SL-IN1.json)
 
 ### S15-W11-UNUL-SL-PMAP-rhythm
 

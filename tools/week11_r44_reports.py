@@ -127,6 +127,7 @@ def release(u):
         if u=='UNUL-SL-S6':
             method='Reproduced the original personal surprise coefficient on '+str(z['words'])+' word onsets. Reassigned personal surprise within each writer while preserving donor surprise, crowd conflict and the other controls. Used the 95th percentile of 200 absolute refits, seed zero.'
         if u=='UNUL-SL-B2':
+            question='Does the matched choice difference exceed chance across browser fingerprints?'
             source='Awad et al. (2018), Moral Machine, original all-session choices, CC BY. Counts are browser fingerprints.'
             method=('Matched the original four scenario measures within fingerprint by visit size and position. '
                     'Reproduced the matched interval with seed 20261106. Dealt individual choices across '
@@ -140,6 +141,16 @@ def release(u):
                   r.field('Signed null median',z['median'],z['people'],obs=z['copies'],unit='fingerprints')]
         word=a['decision']
         basis='The original interval was compared with both signed boundaries.'
+        if u=='UNUL-SL-IN1':
+            source='Crowd-enVENT. Numeric appraisal and intensity ratings from the four original prompts.'
+            question='Does the link between trigger fit and intensity clear the chance margin?'
+            method=('Reproduced the pooled standardized slope with prompt, unpleasantness, confidence and '
+                    'response style held fixed. Reassigned whole intensity profiles across writers with '
+                    'identical prompt rosters. Compared the original interval with the 95th percentile '
+                    'of 200 absolute refitted slopes, seed zero.')
+            rows[0]['observations']=z['reports']
+            rows.extend([r.field('Writers with an exchangeable profile',z['movable'],z['people']),
+                         r.field('Distinct prompt rosters',z['strata'],z['people'])])
         limit=a['limit']
     elif u.startswith(('U11-cal-','U31-cal-','U21-cal-','U14b-cal')):
         question='What steepening can '+u[8:]+' detect in a constructed diary?'
@@ -184,6 +195,24 @@ def release(u):
                 'Organization using the covariance of the joint fit.')
         word='descriptive'
         basis='No reliability calibration was available for a two-item facet. Each fit requires a supported target and comparison.'
+        limit=a['limit']
+    elif u.startswith('U11-facets-'):
+        domain=u.removeprefix('U11-facets-')
+        question='How do the interaction patterns vary across the three facets of '+domain+'?'
+        source='OpenESM 0057, EMOTIONS Study 2 Wave 1. The codebook on pages 6 and 7 gives the item meanings and reverse flags.'
+        prediction='Describe each two-item score separately. Only the Extraversion comparison also fits two facets together.'
+        method=('Averaged the two keyed baseline answers when both were present. Standardized the scores '
+                'across people with interactions. Screened feature slopes at five standard errors before '
+                'including the facet. Used within-person ordered comparisons with person-level uncertainty. ')
+        method+={
+            'Extraversion':'Compared respect with the other eligible predictors of success. The joint fit estimates Assertiveness minus Sociability including their covariance.',
+            'Agreeableness':'Compared comfort with other eligible predictors of six-level pleasure.',
+            'Neuroticism':'Compared criticism, sidelining and being ignored with the other eligible features for anxiety and for nine negative feelings together. The latter fit keeps a separate stratum per person and feeling.',
+            'Openness':'Compared each eligible feature with the other eligible features for success and six-level pleasure separately.'
+        }[domain]
+        method+=' Used '+('50' if domain=='Openness' else '200')+' whole-person deals for each separate fit, seed zero.'
+        word='descriptive'
+        basis='The comparison requires eligible slopes. The two-item scores have no calibrated decision rule.'
         limit=a['limit']
     elif u=='U11-levels':
         question='How much do personal response patterns add to trait forecasts from average ratings?'
@@ -441,7 +470,13 @@ def release(u):
                 counts=read(r.RAW/('U31-'+key)/'execute_SUMMARY.json')['fit']['counts']
                 row.update(size=counts['people'],observations=counts['rows'])
         limit=(limit or a['limit']).split(' A mood shared')[0]+' A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it.'
-    spec=dict(question=question,prediction=prediction,source=source,sample='Counts refer to the listed projection. Repeated observations and people are counted separately.',
+    if u in ('U11-facets-Conscientiousness','U11-facets-Extraversion'):
+        joint='joint' if u.endswith('Conscientiousness') else 'E joint'
+        target='cells / '+joint+' / fit / ratio_contrast / difference'
+        rows.sort(key=lambda row: row['quantity']!=target)
+    sample=('Each matched fingerprint contributes to the pooled comparison.' if u=='UNUL-SL-B2' else
+            'Counts refer to the listed projection. Repeated observations and people are counted separately.')
+    spec=dict(question=question,prediction=prediction,source=source,sample=sample,
               method=method,verdict=word,basis=basis,limit=limit or a['limit'],
               withheld='Only aggregate evidence is released. Individual records and scores stay local.',
               headline=rows[0]['quantity'],status='aggregate report')

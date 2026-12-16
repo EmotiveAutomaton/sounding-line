@@ -158,10 +158,8 @@ def render():
                 why+=('awaiting '+', '.join(needs)) if needs else 'admission check'
             elif u.startswith('UNUL-'):
                 why+='source-specific null in oldest-first order'
-            elif u.startswith('U11-facets-') and not u.endswith('Conscientiousness'):
-                why='Archive and Sounding Line · verify the signed two-item facet key before admission'
             elif u=='U31-grid':
-                why='Archive and Sounding Line · verify the same-year diary weekday key for all four years'
+                why='Sounding Line · prepare threshold and omission checks. Archive lacks documented diary days for the weekend split.'
             else:
                 why+='implementation and native qualification in sheet order'
         rows.append(dict(unit=u,state=st,evidence=why,minutes=minutes,included=u in included))

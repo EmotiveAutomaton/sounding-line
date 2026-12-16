@@ -3114,6 +3114,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U11-cal-E](../../docs/exchange/r48/W11-U11-cal-E.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious](../../docs/exchange/r48/W11-U11-cal-N-anxious.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious-0056](../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) | void |
+| [S15-W11-U11-facets-Conscientiousness](../../docs/exchange/r48/W11-U11-facets-Conscientiousness.md) | descriptive |
+| [S15-W11-U11-facets-Extraversion](../../docs/exchange/r48/W11-U11-facets-Extraversion.md) | descriptive |
 | [S15-W11-U11-halves](../../docs/exchange/r48/W11-U11-halves.md) | descriptive |
 | [S15-W11-U11-levels](../../docs/exchange/r48/W11-U11-levels.md) | descriptive |
 | [S15-W11-U11-replay](../../docs/exchange/r48/W11-U11-replay.md) | descriptive |
@@ -3197,6 +3199,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U31-year-2021](../../docs/exchange/r48/W11-U31-year-2021.md) | year description |
 | [S15-W11-U32-bind](../../docs/exchange/r48/W11-U32-bind.md) | source check |
 | [S15-W11-UBST-bind](../../docs/exchange/r48/W11-UBST-bind.md) | source check |
+| [S15-W11-UNUL-SL-B2](../../docs/exchange/r48/W11-UNUL-SL-B2.md) | could not say |
 | [S15-W11-UNUL-SL-CA5r](../../docs/exchange/r48/W11-UNUL-SL-CA5r.md) | kept |
 | [S15-W11-UNUL-SL-D11](../../docs/exchange/r48/W11-UNUL-SL-D11.md) | could not say |
 | [S15-W11-UNUL-SL-D12-accept](../../docs/exchange/r48/W11-UNUL-SL-D12-accept.md) | kept |
@@ -3205,6 +3208,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-UNUL-SL-D38](../../docs/exchange/r48/W11-UNUL-SL-D38.md) | could not say |
 | [S15-W11-UNUL-SL-DR1-context](../../docs/exchange/r48/W11-UNUL-SL-DR1-context.md) | kept |
 | [S15-W11-UNUL-SL-EV1](../../docs/exchange/r48/W11-UNUL-SL-EV1.md) | kept |
+| [S15-W11-UNUL-SL-IN1](../../docs/exchange/r48/W11-UNUL-SL-IN1.md) | kept |
 | [S15-W11-UNUL-SL-PMAP-rhythm](../../docs/exchange/r48/W11-UNUL-SL-PMAP-rhythm.md) | kept |
 | [S15-W11-UNUL-SL-S4b-rel](../../docs/exchange/r48/W11-UNUL-SL-S4b-rel.md) | kept |
 | [S15-W11-UNUL-SL-S6](../../docs/exchange/r48/W11-UNUL-SL-S6.md) | kept |
