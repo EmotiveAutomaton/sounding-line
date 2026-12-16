@@ -58,6 +58,14 @@ Pair consecutive interaction reports from each person on the same day. The outco
 
 [Report and table](../../../docs/exchange/r48/W11-AQ2-clean.md) · [Dated return](AQ2-clean.json)
 
+### S15-W11-AQ2-other
+
+Does the pattern persist when the reported kind of partner changes? The registered reading was “neither”. Anger, criticism minus being ignored, forward less reverse. Ordered -0.0665 [-0.2291, 0.1076]. Linear -0.0172 [-0.0779, 0.0347]. Exclusion, criticism minus being ignored, forward less reverse. Ordered -0.0910 [-0.2954, 0.1170]. Linear -0.0078 [-0.0590, 0.0439]. The three secondary ordered differences were loneliness after criticism versus being ignored -0.1124 [-0.2581, 0.0549], exclusion after criticism versus being sidelined -0.0648 [-0.3167, 0.2108], loneliness after criticism versus being sidelined -0.0138 [-0.2240, 0.1942].
+
+Pair consecutive interaction reports from each person on the same day. Both reports named a partner kind and the first answered kinds differed. Read each feeling from six features of the other interaction while holding the features of its own interaction. Leave the earlier feeling out. Subtract the reverse estimate from the forward estimate. Use 200 shared whole-person draws for anger, exclusion and loneliness, treating repeated copies as separate people. Intervals for the differences use the paired draws. Other feelings have point comparisons only. Single-direction coefficient intervals are the operator’s own uncertainty estimates. The linear form gives scale only. In each difference row, people count the union across directions. Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran. The diary records the kind of partner and not who, so two different friends count as the same partner.
+
+[Report and table](../../../docs/exchange/r48/W11-AQ2-other.md) · [Dated return](AQ2-other.json)
+
 ### S15-W11-AQ3-bind
 
 How many equally happy episode pairs have readable neighboring activities? Companions were known for both following activities in 1,140 pairs from 1,028 people and for both preceding activities in 1,026 pairs from 930 people. Both forms can run.

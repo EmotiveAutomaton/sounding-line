@@ -95623,6 +95623,25 @@ Selected quantities from the linked full table. Brackets show the interval when 
 
 Interaction features and feelings · Narrows. The comparison describes the observed reports. Retain the reverse-time estimate beside the forward one. Public claim descriptive only. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ2-clean.md).
 
+### S15-W11-AQ2-other
+
+Does the pattern persist when the reported kind of partner changes?
+
+**Method.** Pair consecutive interaction reports from each person on the same day. Both reports named a partner kind and the first answered kinds differed. Read each feeling from six features of the other interaction while holding the features of its own interaction. Leave the earlier feeling out. Subtract the reverse estimate from the forward estimate. Use 200 shared whole-person draws for anger, exclusion and loneliness, treating repeated copies as separate people. Intervals for the differences use the paired draws. Other feelings have point comparisons only. Single-direction coefficient intervals are the operator’s own uncertainty estimates. The linear form gives scale only. In each difference row, people count the union across directions.
+
+The registered reading was “neither”. Anger, criticism minus being ignored, forward less reverse. Ordered -0.0665 [-0.2291, 0.1076]. Linear -0.0172 [-0.0779, 0.0347]. Exclusion, criticism minus being ignored, forward less reverse. Ordered -0.0910 [-0.2954, 0.1170]. Linear -0.0078 [-0.0590, 0.0439]. The three secondary ordered differences were loneliness after criticism versus being ignored -0.1124 [-0.2581, 0.0549], exclusion after criticism versus being sidelined -0.0648 [-0.3167, 0.2108], loneliness after criticism versus being sidelined -0.0138 [-0.2240, 0.1942]. anger / criticised less ignored / ordered / forward less mirror = -0.06646781003360071 [-0.2291370272389133, 0.1075518092810831]. Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran. The diary records the kind of partner and not who, so two different friends count as the same partner.
+
+Selected quantities from the linked full table. Brackets show the interval when available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| anger / criticised less ignored / ordered / forward less mirror | -0.0664678 [-0.229137, 0.107552] | 1490 people |
+| anger / criticised less ignored / linear / forward less mirror | -0.0171798 [-0.0778823, 0.0346518] | 1490 people |
+| exclusion / criticised less ignored / ordered / forward less mirror | -0.0909732 [-0.295417, 0.116951] | 1490 people |
+| exclusion / criticised less ignored / linear / forward less mirror | -0.00780662 [-0.0590185, 0.0438507] | 1490 people |
+
+Interaction features and feelings · Narrows. The comparison describes the observed reports. Retain the reverse-time estimate beside the forward one. Public claim descriptive only. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ2-other.md).
+
 ### S15-W11-AQ3-bind
 
 How many equally happy episode pairs have readable neighboring activities?

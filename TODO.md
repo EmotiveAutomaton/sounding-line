@@ -2,7 +2,7 @@
 
 ## December 16 · What carries into the next report or activity?
 
-The [reflected comparison](docs/exchange/r48/W11-AQ2-clean.md) left a selection question open. The two directions can use different pairs. Check the same middle interaction with an answer on each side. The [time-use binding](docs/exchange/r48/W11-AQ3-bind.md) qualified both forms of the next-activity comparison. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
+All three [diary comparisons](docs/theory/README.md#round-44--what-carries-into-the-next-interaction) are complete. The [different-partner-kind check](docs/exchange/r48/W11-AQ2-other.md) found neither leg. The reflected comparison raised a separate question about whether the same target interaction can be used in both directions. Finish the surrounding-activity analysis first. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
 
 ## Round 44 · December 15
 

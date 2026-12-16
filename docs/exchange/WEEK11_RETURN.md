@@ -2,12 +2,12 @@ The ready list has been empty since 2026-12-16 10:57 UTC.
 
 # Week 11 · Round 44 · Block 132
 
-Measured 2026-12-16 11:08 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 11:10 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 
 ## December 16 · Next interactions and activities
 
-Interrupt package · 3/6 verified (50.0%). 5 finished locally. Exploratory follow-ups count separately.
+Interrupt package · 4/6 verified (66.7%). 5 finished locally. Exploratory follow-ups count separately.
 
 The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and AQ3 as the report IDs. The existing U28 diary and U31 time-use queues meter them separately under the Week 11 ceiling. The [handoff](../design/stage-15/week11/THEORY_HANDOFF_2026-12-16_ADDENDUM.md) assigns the simulation to a different project.
 
@@ -16,7 +16,7 @@ The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and 
 | AQ2-bind | landed | [Verified report](r48/W11-AQ2-bind.md) |
 | AQ2-all | landed | [Verified report](r48/W11-AQ2-all.md) |
 | AQ3-bind | landed | [Verified report](r48/W11-AQ3-bind.md) |
-| AQ2-clean | blocked | Sounding Line · finished locally, publication check pending |
+| AQ2-clean | landed | [Verified report](r48/W11-AQ2-clean.md) |
 | AQ2-other | blocked | Sounding Line · finished locally, publication check pending |
 | AQ3-next | running | Sounding Line · metered local CPU |
 
@@ -48,6 +48,14 @@ Anger, criticism minus being ignored, forward less reverse. Ordered -0.2190 [-0.
 Exclusion, criticism minus being ignored, forward less reverse. Ordered 0.0382 [-0.1863, 0.3127]. Linear 0.0108 [-0.0216, 0.0490].
 The registered reading was “neither”. The anger difference ran in the opposite direction to the prediction.
 Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.
+
+### [W11-AQ2-other](r48/W11-AQ2-other.md)
+
+Both reports named a partner kind and the first answered kinds differed. Forward fits used 11,080 report pairs from 1,490 people. Reverse fits used 11,080 report pairs from 1,490 people.
+Anger, criticism minus being ignored, forward less reverse. Ordered -0.0665 [-0.2291, 0.1076]. Linear -0.0172 [-0.0779, 0.0347].
+Exclusion, criticism minus being ignored, forward less reverse. Ordered -0.0910 [-0.2954, 0.1170]. Linear -0.0078 [-0.0590, 0.0439].
+The registered reading was “neither”.
+Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran. The diary records the kind of partner and not who, so two different friends count as the same partner.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 

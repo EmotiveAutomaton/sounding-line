@@ -2840,6 +2840,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-AQ2-all](../../docs/exchange/r48/W11-AQ2-all.md) | descriptive |
 | [S15-W11-AQ2-bind](../../docs/exchange/r48/W11-AQ2-bind.md) | descriptive |
 | [S15-W11-AQ2-clean](../../docs/exchange/r48/W11-AQ2-clean.md) | descriptive |
+| [S15-W11-AQ2-other](../../docs/exchange/r48/W11-AQ2-other.md) | descriptive |
 | [S15-W11-AQ3-bind](../../docs/exchange/r48/W11-AQ3-bind.md) | descriptive |
 | [S15-W11-CAL4-ANG1-0056](../../docs/exchange/r48/W11-CAL4-ANG1-0056.md) | source calibration filed |
 | [S15-W11-CAL4-ANG1-0057](../../docs/exchange/r48/W11-CAL4-ANG1-0057.md) | source calibration filed |
