@@ -4,11 +4,11 @@
 
 **Source and sample.** Class P. BLS American Time Use Survey Activity, Who and Well-Being, 2010, 2012, 2013 and 2021. Counts refer to the listed projection. Repeated observations and people are counted separately.
 
-**Registered quantities.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Reported each within-person correlation, slope and retained set.
+**Registered quantities.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Divided the ordinary slope by each instrumented slope. The retained flag equals one for a qualifying instrument. Weak instruments can produce extreme ratios, including values outside zero to one.
 
 cells / belonging / correlations / pain: -0.0737781 (40846 people).
 
-<details><summary>All 36 released quantities</summary>
+<details><summary>All 68 released quantities</summary>
 
 | Quantity | Estimate [interval] | Size and unit | Observations | Reading |
 |---|---:|---|---:|---|
@@ -48,6 +48,38 @@ cells / belonging / correlations / pain: -0.0737781 (40846 people).
 | cells / doubt / slopes / sad | 0.292859 | 40846 people | 120626 | Descriptive |
 | cells / doubt / slopes / stressed | 0.24381 | 40846 people | 120626 | Descriptive |
 | cells / doubt / slopes / tired | 0.586832 | 40846 people | 120626 | Descriptive |
+| cells / belonging / retained / pain | 0 | 40846 people | 120626 | Descriptive |
+| cells / belonging / ordinary over instrumented / pain | -2.76327 | 40846 people | 120626 | Descriptive |
+| cells / belonging / retained / sad | 1 | 40846 people | 120626 | Descriptive |
+| cells / belonging / ordinary over instrumented / sad | 0.990564 | 40846 people | 120626 | Descriptive |
+| cells / belonging / retained / stressed | 1 | 40846 people | 120626 | Descriptive |
+| cells / belonging / ordinary over instrumented / stressed | 1.63122 | 40846 people | 120626 | Descriptive |
+| cells / belonging / retained / tired | 0 | 40846 people | 120626 | Descriptive |
+| cells / belonging / ordinary over instrumented / tired | 0.397015 | 40846 people | 120626 | Descriptive |
+| cells / body / retained / pain | 0 | 40871 people | 120887 | Descriptive |
+| cells / body / ordinary over instrumented / pain | -6.40143 | 40871 people | 120887 | Descriptive |
+| cells / body / retained / sad | 1 | 40871 people | 120887 | Descriptive |
+| cells / body / ordinary over instrumented / sad | 1.00954 | 40871 people | 120887 | Descriptive |
+| cells / body / retained / stressed | 1 | 40871 people | 120887 | Descriptive |
+| cells / body / ordinary over instrumented / stressed | 1.96666 | 40871 people | 120887 | Descriptive |
+| cells / body / retained / tired | 0 | 40871 people | 120887 | Descriptive |
+| cells / body / ordinary over instrumented / tired | 0.4013 | 40871 people | 120887 | Descriptive |
+| cells / competence / retained / pain | 0 | 40871 people | 120887 | Descriptive |
+| cells / competence / ordinary over instrumented / pain | 158.671 | 40871 people | 120887 | Descriptive |
+| cells / competence / retained / sad | 1 | 40871 people | 120887 | Descriptive |
+| cells / competence / ordinary over instrumented / sad | 0.975981 | 40871 people | 120887 | Descriptive |
+| cells / competence / retained / stressed | 1 | 40871 people | 120887 | Descriptive |
+| cells / competence / ordinary over instrumented / stressed | 1.15611 | 40871 people | 120887 | Descriptive |
+| cells / competence / retained / tired | 0 | 40871 people | 120887 | Descriptive |
+| cells / competence / ordinary over instrumented / tired | 0.505408 | 40871 people | 120887 | Descriptive |
+| cells / doubt / retained / pain | 0 | 40846 people | 120626 | Descriptive |
+| cells / doubt / ordinary over instrumented / pain | -4.59395 | 40846 people | 120626 | Descriptive |
+| cells / doubt / retained / sad | 1 | 40846 people | 120626 | Descriptive |
+| cells / doubt / ordinary over instrumented / sad | 0.993351 | 40846 people | 120626 | Descriptive |
+| cells / doubt / retained / stressed | 1 | 40846 people | 120626 | Descriptive |
+| cells / doubt / ordinary over instrumented / stressed | 1.19319 | 40846 people | 120626 | Descriptive |
+| cells / doubt / retained / tired | 0 | 40846 people | 120626 | Descriptive |
+| cells / doubt / ordinary over instrumented / tired | 0.495732 | 40846 people | 120626 | Descriptive |
 
 </details>
 

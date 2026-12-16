@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T02:49:26.495502+00:00",
+  "as_of": "2026-12-16T02:55:30.420909+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -21,38 +21,38 @@
     "LAT2": 400000,
     "SET5S": 300000,
     "WK11T": 5000,
-    "T51": 3700000,
-    "T42": 3700000,
-    "T74": 3700000,
-    "T22": 3700000,
-    "T21": 3700000,
-    "T75": 3700000,
-    "T91": 3700000,
-    "T92": 3700000,
-    "T81": 3700000,
-    "T71": 3700000,
     "T43": 3700000,
-    "T52": 3700000,
+    "T22": 3700000,
+    "T81": 3700000,
+    "T75": 3700000,
     "T73": 3700000,
-    "T31": 3700000,
+    "T71": 3700000,
+    "T92": 3700000,
     "T72": 3700000,
+    "T51": 3700000,
+    "T52": 3700000,
+    "T21": 3700000,
+    "T74": 3700000,
+    "T42": 3700000,
     "T20": 3700000,
-    "TAUD": 3700000,
+    "T31": 3700000,
+    "T91": 3700000,
     "T23": 3700000,
+    "TAUD": 3700000,
     "IS27": 2600,
-    "U11": 3700000,
-    "U21": 3700000,
-    "U12": 3700000,
     "U24c": 3700000,
+    "U13": 3700000,
+    "U12": 3700000,
+    "U14b": 3700000,
     "U27": 3700000,
     "U28": 3700000,
-    "UNUL": 3700000,
     "UBST": 3700000,
-    "U13": 3700000,
-    "U10": 3700000,
+    "U21": 3700000,
+    "U32": 3700000,
     "U31": 3700000,
-    "U14b": 3700000,
-    "U32": 3700000
+    "U11": 3700000,
+    "U10": 3700000,
+    "UNUL": 3700000
   },
   "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
   "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
@@ -76,8 +76,8 @@
   },
   "next_block_deadline": "2026-12-16T08:48:28.493968+00:00",
   "next_owner_deadline": "2026-12-16T08:48:28.216889+00:00",
-  "settled_cpu_seconds": 393468.71875,
-  "idle_slot_hours": 973.43,
+  "settled_cpu_seconds": 393711.96875,
+  "idle_slot_hours": 974.15,
   "roster_dry": false,
   "roster_dry_at": null,
   "units": [
@@ -899,23 +899,21 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-16T02:48:26.027422+00:00",
+  "ready_state_since": "2026-12-16T02:53:53.389303+00:00",
   "ready_units": [
-    "U31-table-company",
-    "U31-table-cross"
+    "UNUL-SL-S6"
   ],
   "admission": {
     "active_reservations": 2,
     "limits": {
       "memory": [
-        "U31-table-company",
-        "U31-table-cross"
+        "UNUL-SL-S6"
       ]
     },
     "resources": {
-      "ram_available_GiB": 47.4826774597168,
-      "commit_headroom_GiB": 24.164554595947266,
-      "disk_free_GiB": 634.6164932250977
+      "ram_available_GiB": 48.216529846191406,
+      "commit_headroom_GiB": 24.08702850341797,
+      "disk_free_GiB": 634.6086463928223
     }
   },
   "topup_units": [
@@ -2055,78 +2053,78 @@
     },
     {
       "unit": "U11-table-int-anxious",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-anxious.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-ashamed",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-ashamed.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-enthusiastic",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-enthusiastic.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-envious",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-envious.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-excluded",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-excluded.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-insecure",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-insecure.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-lonely",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-lonely.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-proud",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-proud.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-relaxed",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-relaxed.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-resentful",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-resentful.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-int-sad",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-sad.md)",
       "minutes": "—",
       "included": true
     },
@@ -2139,99 +2137,99 @@
     },
     {
       "unit": "U11-table-int-superior",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-int-superior.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-pleasure6",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-pleasure6.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-angry",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-angry.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-anxious",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-anxious.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-ashamed",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-ashamed.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-enthusiastic",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-enthusiastic.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-envious",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-envious.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-insecure",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-insecure.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-proud",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-proud.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-relaxed",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-relaxed.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-resentful",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-resentful.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-sad",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-sad.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-success",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-success.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U11-table-0056-int-superior",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-table-0056-int-superior.md)",
       "minutes": "—",
       "included": true
     },
@@ -2279,8 +2277,8 @@
     },
     {
       "unit": "U11-replay",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U11-replay.md)",
       "minutes": "—",
       "included": true
     },
@@ -2328,106 +2326,106 @@
     },
     {
       "unit": "U31-belonging",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-belonging.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-competence",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-competence.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-body",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-body.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-doubt",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-doubt.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-instruments",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-instruments.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-table-activity",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "minutes": "—",
+      "included": true
+    },
+    {
+      "unit": "U31-table-company",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "minutes": "—",
+      "included": true
+    },
+    {
+      "unit": "U31-table-cross",
       "state": "running",
       "evidence": "Workstation CPU, Block 112",
       "minutes": "—",
       "included": true
     },
     {
-      "unit": "U31-table-company",
-      "state": "runnable",
-      "evidence": "Workstation · qualified, awaiting admission",
-      "minutes": "—",
-      "included": true
-    },
-    {
-      "unit": "U31-table-cross",
-      "state": "runnable",
-      "evidence": "Workstation · qualified, awaiting admission",
-      "minutes": "—",
-      "included": true
-    },
-    {
       "unit": "U31-year-2010",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-year-2010.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-year-2012",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-year-2012.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-year-2013",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-year-2013.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-year-2021",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-year-2021.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-null-belonging",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-null-belonging.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-null-competence",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-null-competence.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "U31-null-body",
-      "state": "landed",
-      "evidence": "[Verified report](r48/W11-U31-null-body.md)",
+      "state": "blocked",
+      "evidence": "Sounding Line · complete locally, awaiting publication verification",
       "minutes": "—",
       "included": true
     },
@@ -2440,8 +2438,8 @@
     },
     {
       "unit": "U31-replay",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U31-replay.md)",
       "minutes": "—",
       "included": true
     },
@@ -2524,8 +2522,8 @@
     },
     {
       "unit": "U21-replay",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-U21-replay.md)",
       "minutes": "—",
       "included": true
     },
@@ -2713,29 +2711,29 @@
     },
     {
       "unit": "UNUL-SL-CA5r",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-CA5r.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-DR1-context",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-DR1-context.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-S4b-rel",
-      "state": "blocked",
-      "evidence": "Sounding Line · complete locally, awaiting publication verification",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-UNUL-SL-S4b-rel.md)",
       "minutes": "—",
       "included": true
     },
     {
       "unit": "UNUL-SL-S6",
-      "state": "blocked",
-      "evidence": "Sounding Line · source-specific null in oldest-first order",
+      "state": "runnable",
+      "evidence": "Workstation · qualified, awaiting admission",
       "minutes": "—",
       "included": true
     },
@@ -3161,8 +3159,8 @@
     }
   ],
   "round44_progress": {
-    "filed": 74,
-    "completed": 105,
+    "filed": 93,
+    "completed": 107,
     "eligible": 162
   }
 }

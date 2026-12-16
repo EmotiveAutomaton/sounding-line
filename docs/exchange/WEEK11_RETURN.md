@@ -1,8 +1,8 @@
-The ready list has been nonempty since 2026-12-16 02:48 UTC.
+The ready list has been nonempty since 2026-12-16 02:53 UTC.
 
 # Week 11 · Round 44 · Block 112
 
-Measured 2026-12-16 02:49 UTC. 74 of 162 units filed (45.7%). 105 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 02:55 UTC. 93 of 162 units filed (57.4%). 107 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 
@@ -12,7 +12,7 @@ Block 102 includes the 14 verified opening starts and its first null. The metere
 
 [U12 calibration](r48/W11-U12-cal.md) tested both forms against the bad patch and the other controls. Neither form qualified. The repair test also stayed closed. The separate one-step forecast is descriptive.
 
-The ready list counts reviewed work with completed prerequisites, excluding running studies. 2 ready, including 2 held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.
+The ready list counts reviewed work with completed prerequisites, excluding running studies. 1 ready, including 1 held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.
 
 ## Source pins
 
@@ -69,62 +69,62 @@ calls ok
 | U11-N-anxious-0056 | landed | — | [Verified report](r48/W11-U11-N-anxious-0056.md) |
 | U11-N-bad-0056 | landed | — | [Verified report](r48/W11-U11-N-bad-0056.md) |
 | U11-table-int-angry | landed | — | [Verified report](r48/W11-U11-table-int-angry.md) |
-| U11-table-int-anxious | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-ashamed | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-enthusiastic | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-envious | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-excluded | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-insecure | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-lonely | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-proud | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-relaxed | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-resentful | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-int-sad | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U11-table-int-anxious | landed | — | [Verified report](r48/W11-U11-table-int-anxious.md) |
+| U11-table-int-ashamed | landed | — | [Verified report](r48/W11-U11-table-int-ashamed.md) |
+| U11-table-int-enthusiastic | landed | — | [Verified report](r48/W11-U11-table-int-enthusiastic.md) |
+| U11-table-int-envious | landed | — | [Verified report](r48/W11-U11-table-int-envious.md) |
+| U11-table-int-excluded | landed | — | [Verified report](r48/W11-U11-table-int-excluded.md) |
+| U11-table-int-insecure | landed | — | [Verified report](r48/W11-U11-table-int-insecure.md) |
+| U11-table-int-lonely | landed | — | [Verified report](r48/W11-U11-table-int-lonely.md) |
+| U11-table-int-proud | landed | — | [Verified report](r48/W11-U11-table-int-proud.md) |
+| U11-table-int-relaxed | landed | — | [Verified report](r48/W11-U11-table-int-relaxed.md) |
+| U11-table-int-resentful | landed | — | [Verified report](r48/W11-U11-table-int-resentful.md) |
+| U11-table-int-sad | landed | — | [Verified report](r48/W11-U11-table-int-sad.md) |
 | U11-table-int-success | landed | — | [Verified report](r48/W11-U11-table-int-success.md) |
-| U11-table-int-superior | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-pleasure6 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-angry | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-anxious | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-ashamed | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-enthusiastic | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-envious | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-insecure | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-proud | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-relaxed | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-resentful | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-sad | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-success | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-table-0056-int-superior | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U11-table-int-superior | landed | — | [Verified report](r48/W11-U11-table-int-superior.md) |
+| U11-table-pleasure6 | landed | — | [Verified report](r48/W11-U11-table-pleasure6.md) |
+| U11-table-0056-int-angry | landed | — | [Verified report](r48/W11-U11-table-0056-int-angry.md) |
+| U11-table-0056-int-anxious | landed | — | [Verified report](r48/W11-U11-table-0056-int-anxious.md) |
+| U11-table-0056-int-ashamed | landed | — | [Verified report](r48/W11-U11-table-0056-int-ashamed.md) |
+| U11-table-0056-int-enthusiastic | landed | — | [Verified report](r48/W11-U11-table-0056-int-enthusiastic.md) |
+| U11-table-0056-int-envious | landed | — | [Verified report](r48/W11-U11-table-0056-int-envious.md) |
+| U11-table-0056-int-insecure | landed | — | [Verified report](r48/W11-U11-table-0056-int-insecure.md) |
+| U11-table-0056-int-proud | landed | — | [Verified report](r48/W11-U11-table-0056-int-proud.md) |
+| U11-table-0056-int-relaxed | landed | — | [Verified report](r48/W11-U11-table-0056-int-relaxed.md) |
+| U11-table-0056-int-resentful | landed | — | [Verified report](r48/W11-U11-table-0056-int-resentful.md) |
+| U11-table-0056-int-sad | landed | — | [Verified report](r48/W11-U11-table-0056-int-sad.md) |
+| U11-table-0056-int-success | landed | — | [Verified report](r48/W11-U11-table-0056-int-success.md) |
+| U11-table-0056-int-superior | landed | — | [Verified report](r48/W11-U11-table-0056-int-superior.md) |
 | U11-facets-Extraversion | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U11-facets-Agreeableness | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U11-facets-Conscientiousness | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U11-facets-Neuroticism | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U11-facets-Openness | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U11-levels | blocked | — | Sounding Line · implementation and native qualification in sheet order |
-| U11-replay | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U11-replay | landed | — | [Verified report](r48/W11-U11-replay.md) |
 | U11-halves | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U11-band | blocked | — | Sounding Line · implementation and native qualification in sheet order |
 | U31-bind | landed | — | [Verified report](r48/W11-U31-bind.md) |
 | U31-cal-belonging | landed | 17.94 | [Verified report](r48/W11-U31-cal-belonging.md) |
 | U31-cal-competence | landed | 18.10 | [Verified report](r48/W11-U31-cal-competence.md) |
 | U31-cal-body | landed | 18.05 | [Verified report](r48/W11-U31-cal-body.md) |
-| U31-belonging | landed | — | [Verified report](r48/W11-U31-belonging.md) |
-| U31-competence | landed | — | [Verified report](r48/W11-U31-competence.md) |
-| U31-body | landed | — | [Verified report](r48/W11-U31-body.md) |
-| U31-doubt | landed | — | [Verified report](r48/W11-U31-doubt.md) |
-| U31-instruments | landed | — | [Verified report](r48/W11-U31-instruments.md) |
-| U31-table-activity | running | — | Workstation CPU, Block 112 |
-| U31-table-company | runnable | — | Workstation · qualified, awaiting admission |
-| U31-table-cross | runnable | — | Workstation · qualified, awaiting admission |
-| U31-year-2010 | landed | — | [Verified report](r48/W11-U31-year-2010.md) |
-| U31-year-2012 | landed | — | [Verified report](r48/W11-U31-year-2012.md) |
-| U31-year-2013 | landed | — | [Verified report](r48/W11-U31-year-2013.md) |
-| U31-year-2021 | landed | — | [Verified report](r48/W11-U31-year-2021.md) |
-| U31-null-belonging | landed | — | [Verified report](r48/W11-U31-null-belonging.md) |
-| U31-null-competence | landed | — | [Verified report](r48/W11-U31-null-competence.md) |
-| U31-null-body | landed | — | [Verified report](r48/W11-U31-null-body.md) |
+| U31-belonging | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-competence | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-body | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-doubt | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-instruments | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-table-activity | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-table-company | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-table-cross | running | — | Workstation CPU, Block 112 |
+| U31-year-2010 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-year-2012 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-year-2013 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-year-2021 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-null-belonging | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-null-competence | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-null-body | blocked | — | Sounding Line · complete locally, awaiting publication verification |
 | U31-grid | blocked | — | Sounding Line · implementation and native qualification in sheet order |
-| U31-replay | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U31-replay | landed | — | [Verified report](r48/W11-U31-replay.md) |
 | U21-bind | landed | — | [Verified report](r48/W11-U21-bind.md) |
 | U21-cal-work | landed | 1.08 | [Verified report](r48/W11-U21-cal-work.md) |
 | U21-cal-home | landed | 5.82 | [Verified report](r48/W11-U21-cal-home.md) |
@@ -136,7 +136,7 @@ calls ok
 | U21-0056-home | landed | — | [Verified report](r48/W11-U21-0056-home.md) |
 | U21-table-work | landed | — | [Verified report](r48/W11-U21-table-work.md) |
 | U21-table-home | landed | — | [Verified report](r48/W11-U21-table-home.md) |
-| U21-replay | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U21-replay | landed | — | [Verified report](r48/W11-U21-replay.md) |
 | U13-build | landed | — | [Verified report](r48/W11-U13-build.md) |
 | U13-cal | landed | 0.14 | [Verified report](r48/W11-U13-cal.md) |
 | U13-table | landed | — | [Verified report](r48/W11-U13-table.md) |
@@ -163,10 +163,10 @@ calls ok
 | UNUL-SL-EV1 | landed | — | [Verified report](r48/W11-UNUL-SL-EV1.md) |
 | UNUL-SL-PMAP-rhythm | landed | — | [Verified report](r48/W11-UNUL-SL-PMAP-rhythm.md) |
 | UNUL-SL-V2 | landed | — | [Verified report](r48/W11-UNUL-SL-V2.md) |
-| UNUL-SL-CA5r | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-DR1-context | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-S4b-rel | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-S6 | blocked | — | Sounding Line · source-specific null in oldest-first order |
+| UNUL-SL-CA5r | landed | — | [Verified report](r48/W11-UNUL-SL-CA5r.md) |
+| UNUL-SL-DR1-context | landed | — | [Verified report](r48/W11-UNUL-SL-DR1-context.md) |
+| UNUL-SL-S4b-rel | landed | — | [Verified report](r48/W11-UNUL-SL-S4b-rel.md) |
+| UNUL-SL-S6 | runnable | — | Workstation · qualified, awaiting admission |
 | UNUL-SL-B2 | blocked | — | Sounding Line · source-specific null in oldest-first order |
 | UNUL-SL-IN1 | blocked | — | Sounding Line · source-specific null in oldest-first order |
 | UNUL-SL-SP1 | blocked | — | Sounding Line · source-specific null in oldest-first order |

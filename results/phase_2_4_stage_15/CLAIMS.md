@@ -3185,6 +3185,8 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U31-null-body](../../docs/exchange/r48/W11-U31-null-body.md) | within-person null |
 | [S15-W11-U31-null-competence](../../docs/exchange/r48/W11-U31-null-competence.md) | within-person null |
 | [S15-W11-U31-replay](../../docs/exchange/r48/W11-U31-replay.md) | reproduced |
+| [S15-W11-U31-table-activity](../../docs/exchange/r48/W11-U31-table-activity.md) | descriptive |
+| [S15-W11-U31-table-company](../../docs/exchange/r48/W11-U31-table-company.md) | descriptive |
 | [S15-W11-U31-year-2010](../../docs/exchange/r48/W11-U31-year-2010.md) | year description |
 | [S15-W11-U31-year-2012](../../docs/exchange/r48/W11-U31-year-2012.md) | year description |
 | [S15-W11-U31-year-2013](../../docs/exchange/r48/W11-U31-year-2013.md) | year description |

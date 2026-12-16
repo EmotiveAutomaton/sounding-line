@@ -4,7 +4,7 @@
 
 **Source and sample.** Class P. BLS American Time Use Survey Activity, Who and Well-Being, 2010, 2012, 2013 and 2021. Counts refer to the listed projection. Repeated observations and people are counted separately.
 
-**Registered quantities.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers eating, exercise and personal health care compared with other activities. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
+**Registered quantities.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. The comparison covers eating, exercise and personal health care compared with other activities. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
 
 | Quantity | Estimate [interval] | Size and unit | Observations | Reading |
 |---|---:|---|---:|---|

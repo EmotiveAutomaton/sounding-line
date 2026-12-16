@@ -21,6 +21,14 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u=='UNUL-SL-S6':
+        from . import week11_topup_audit_conflict as a
+        ref=a.design()
+        pins={p:filehash(p) for p in ref['inputs']}
+        pins.update(ref['expected'])
+        if a.original.NAMES[0]!='own_surprise':
+            raise ValueError('Original personal surprise column changed')
+        return design_for(ref['source'],['TAUD-SL-S6','UNUL-SL-S4b-rel'],pins,cap=2400,peak=1.8)
     if u=='UNUL-SL-S4b-rel':
         from . import week11_topup_audit_menu_repeat as a
         ref=a.design()
@@ -187,6 +195,29 @@ def forecast_gain(stats,common,personal,y):
 
 
 def run(u,directory,mode):
+    if u=='UNUL-SL-S6':
+        from . import week11_topup_audit_conflict as a
+        with a.gzip.open(a.SOURCE/'output/PRIVATE_DESIGN.json.gz','rt',encoding='utf8') as stream:
+            rows=a.json.load(stream)
+        x,y,w=a.original.design(rows)
+        groups=[np.flatnonzero(w==k) for k in sorted(set(w))]
+        ref=result('TAUD-SL-S6')
+        base=ref['original']
+        def slope(z):
+            return a.original.adjusted_fit(a.original.sufficient(z,y,w))['own']
+        if (len(groups)!=ref['people'] or len(y)!=ref['words'] or
+                not np.isclose(slope(x),base['effect'],rtol=0,atol=1e-9)):
+            raise ValueError('Original personal surprise slope did not reproduce')
+        rng=np.random.default_rng(0)
+        values=np.asarray([slope(within_writer(x,groups,rng)) for _ in range(200)])
+        if not np.isfinite(values).all():
+            raise ValueError('Undefined within-writer comparison')
+        m=np.quantile(np.abs(values),.95)
+        summary(directory,u,decision=verdict(*base['ci95'],m),
+                cells=dict(people=len(groups),copies=200,estimate=base['effect'],interval=base['ci95'],
+                           margin=m,median=np.median(values),words=len(rows)),
+                limit='The control breaks timing within each writer. A surviving association cannot isolate the cause of a pause.')
+        return
     if u=='UNUL-SL-S4b-rel':
         from . import week11_topup_audit_menu_repeat as a
         with a.gzip.open(a.SOURCE/a.BANK,'rt',encoding='utf8') as stream:

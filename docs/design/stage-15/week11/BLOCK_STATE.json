@@ -19679,12 +19679,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-U31-table-activity.md",
           "review": ".agent-state/drive-20261209/week11/reviews/U31-table-activity.json",
           "review_sha256": "4d1339b03093a989d03f79f91dd8fc1d65a4cfba4c16c575f87c56b5f0aa2aa9",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "U31-table-activity",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-U31-table-activity.md"
         },
         {
@@ -19718,12 +19718,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-U31-table-company.md",
           "review": ".agent-state/drive-20261209/week11/reviews/U31-table-company.json",
           "review_sha256": "325e7da0b50adee1c91b363a977e925c23d083f3659f90e986c3b26519fec1c1",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "U31-table-company",
-          "state": "queued",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-U31-table-company.md"
         },
         {
@@ -19762,7 +19762,7 @@
           "review_sha256": "35e53eec911fd82001c5b27032ab308fdc503381a06191a7cedd0b01f3faca0a",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "U31-table-cross",
-          "state": "queued",
+          "state": "running",
           "expected_report": "docs/exchange/r48/W11-U31-table-cross.md"
         },
         {
@@ -19807,7 +19807,7 @@
       "sealed": []
     }
   },
-  "as_of": "2026-12-16T02:49:25.930624+00:00",
+  "as_of": "2026-12-16T02:55:29.777196+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -19854,7 +19854,7 @@
     "U24c": 2.09375,
     "U27": 22.96875,
     "U28": 38.96875,
-    "U31": 3627.078125,
+    "U31": 3870.328125,
     "U32": 6.421875,
     "UBST": 7.953125,
     "UNUL": 133.171875,
@@ -19906,21 +19906,21 @@
     "U24c": 2.09375,
     "U27": 22.96875,
     "U28": 38.96875,
-    "U31": 3627.078125,
+    "U31": 3870.328125,
     "U32": 6.421875,
     "UBST": 7.953125,
     "UNUL": 133.171875,
     "WK11T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "U31-table-activity": 45000
+    "U31-table-cross": 45000
   },
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 64123.60248453333,
-  "week11_slot_minutes_since_open": 5717.669218233331,
+  "nominal_slot_minutes_since_open": 64172.115360799995,
+  "week11_slot_minutes_since_open": 5723.392485799997,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

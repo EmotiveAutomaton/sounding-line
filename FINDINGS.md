@@ -98339,7 +98339,7 @@ Selection, daily drift and late comfort can also produce the observed pattern. N
 
 At equal happiness, does company predict more meaning than solitude?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers time with a friend or family adult compared with time alone. [Source-sized simulation](W11-U31-cal-belonging.md).
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. The comparison covers time with a friend or family adult compared with time alone. [Source-sized simulation](W11-U31-cal-belonging.md).
 
 The margin and recoverable size belong to the source-specific simulated table. Smallest retained lift = 0.4431127215570517 [0.4087964611693932, 0.46992112194140717]. Activities are not randomized. Each person rates episodes on one day. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-belonging.md).
 
@@ -98355,7 +98355,7 @@ five kinds bound. cells / episodes = 121644. Unknown or conflicting companions a
 
 At equal happiness, do body activities predict more meaning?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers eating, exercise and personal health care compared with other activities. [Source-sized simulation](W11-U31-cal-body.md).
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. The comparison covers eating, exercise and personal health care compared with other activities. [Source-sized simulation](W11-U31-cal-body.md).
 
 The margin and recoverable size belong to the source-specific simulated table. Smallest retained lift = 0.2081153781903159 [0.18161240067891152, 0.2301554910307674]. Activities are not randomized. Each person rates episodes on one day. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-body.md).
 
@@ -98387,7 +98387,7 @@ The source-shaped table provides a recoverable size and margin. episodes = 12088
 
 At equal happiness, do skilled activities predict more meaning than television?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers work, study or skilled household tasks compared with television. [Source-sized simulation](W11-U31-cal-competence.md).
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. The comparison covers work, study or skilled household tasks compared with television. [Source-sized simulation](W11-U31-cal-competence.md).
 
 The margin and recoverable size belong to the source-specific simulated table. Smallest retained lift = 0.8538525932813676 [0.804773724829965, 0.9023613387490624]. Activities are not randomized. Each person rates episodes on one day. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-competence.md).
 
@@ -98395,7 +98395,7 @@ The margin and recoverable size belong to the source-specific simulated table. S
 
 Is the body contrast near zero after accounting for company and skilled activity?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers body activities after accounting for company, solitude, skilled activity and television. [Source-sized simulation](W11-U31-cal-body.md).
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. The comparison covers body activities after accounting for company, solitude, skilled activity and television. [Source-sized simulation](W11-U31-cal-body.md).
 
 The margin and recoverable size belong to the source-specific simulated table. A lift crossed the registered positive margin. The near-zero rule therefore fails. The comparison band extends 0.1 points either side of zero. Smallest retained lift = 0.11804878725871859 [0.090251161116719, 0.14254378766931902]. Activities are not randomized. Each person rates episodes on one day. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-doubt.md).
 
@@ -98403,7 +98403,7 @@ The margin and recoverable size belong to the source-specific simulated table. A
 
 Which ratings qualified as instruments in each comparison?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Reported each within-person correlation, slope and retained set.
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Divided the ordinary slope by each instrumented slope. The retained flag equals one for a qualifying instrument. Weak instruments can produce extreme ratios, including values outside zero to one.
 
 This is a check on the registered contrast. cells / belonging / correlations / pain = -0.07377809572366527. The instruments can share an episode-specific mood. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-instruments.md).
 
@@ -98411,7 +98411,7 @@ This is a check on the registered contrast. cells / belonging / correlations / p
 
 Where does the belonging lift fall among 100 within-person reassignments?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers time with a friend or family adult compared with time alone. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. The comparison covers time with a friend or family adult compared with time alone. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
 
 This is a check on the registered contrast. cells / below = 100. The deal preserves companion and activity combinations within a person. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-null-belonging.md).
 
@@ -98419,7 +98419,7 @@ This is a check on the registered contrast. cells / below = 100. The deal preser
 
 Where does the body lift fall among 100 within-person reassignments?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers eating, exercise and personal health care compared with other activities. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. The comparison covers eating, exercise and personal health care compared with other activities. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
 
 This is a check on the registered contrast. cells / below = 100. The deal preserves companion and activity combinations within a person. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-null-body.md).
 
@@ -98427,7 +98427,7 @@ This is a check on the registered contrast. cells / below = 100. The deal preser
 
 Where does the competence lift fall among 100 within-person reassignments?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. The comparison covers work, study or skilled household tasks compared with television. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. The comparison covers work, study or skilled household tasks compared with television. Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.
 
 This is a check on the registered contrast. cells / below = 100. The deal preserves companion and activity combinations within a person. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-null-competence.md).
 
@@ -98439,11 +98439,27 @@ Does two-stage least squares reproduce the four company contrasts?
 
 4 of four point estimates agree to three decimal places. cells / pain / agrees = 1. The replay checks the four point estimates. It cannot establish instrument validity. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-replay.md).
 
+### S15-W11-U31-table-activity
+
+How do meaning and happiness differ across activity families?
+
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Compared each category with the same person’s other episodes. Used 2,000 whole-person resamples. The reverse fit holds meaning at its observed levels and uses 200 within-person shuffles. The two fits report their own support. Activity codes are the first two digits of TRCODE, as in [the source inventory](W11-T31-bind.md).
+
+This is a check on the registered contrast. cells / 01 / episodes = 696. The mirror has no measurement-error model. No rating here can stand as an instrument for meaning. Company categories can overlap. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-table-activity.md).
+
+### S15-W11-U31-table-company
+
+How do meaning and happiness differ with each kind of company?
+
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Compared each category with the same person’s other episodes. Used 2,000 whole-person resamples. The reverse fit holds meaning at its observed levels and uses 200 within-person shuffles. The two fits report their own support. Used the six earlier MNG1 companion groups. A single episode may have several companions. Omitted unknown and conflicting company records.
+
+This is a check on the registered contrast. cells / alone / episodes = 57519. The mirror has no measurement-error model. No rating here can stand as an instrument for meaning. Company categories can overlap. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-table-company.md).
+
 ### S15-W11-U31-year-2010
 
 How do the four meaning contrasts compare in 2010?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Restricted the four fits to the named survey year.
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Restricted the four fits to the named survey year.
 
 This is a check on the registered contrast. cells / belonging / c / ols = 0.27824414089778415. Differences across years have no calibrated decision. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-year-2010.md).
 
@@ -98451,7 +98467,7 @@ This is a check on the registered contrast. cells / belonging / c / ols = 0.2782
 
 How do the four meaning contrasts compare in 2012?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Restricted the four fits to the named survey year.
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Restricted the four fits to the named survey year.
 
 This is a check on the registered contrast. cells / belonging / c / ols = 0.2764699974006975. Differences across years have no calibrated decision. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-year-2012.md).
 
@@ -98459,7 +98475,7 @@ This is a check on the registered contrast. cells / belonging / c / ols = 0.2764
 
 How do the four meaning contrasts compare in 2013?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Restricted the four fits to the named survey year.
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Restricted the four fits to the named survey year.
 
 This is a check on the registered contrast. cells / belonging / c / ols = 0.2821901770192651. Differences across years have no calibrated decision. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-year-2013.md).
 
@@ -98467,7 +98483,7 @@ This is a check on the registered contrast. cells / belonging / c / ols = 0.2821
 
 How do the four meaning contrasts compare in 2021?
 
-**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments. Restricted the four fits to the named survey year.
+**Method.** Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments. Restricted the four fits to the named survey year.
 
 This is a check on the registered contrast. cells / belonging / c / ols = 0.3531043917250423. Differences across years have no calibrated decision. A mood of the moment could colour every feeling answer while leaving the judgement of meaning unchanged. No rule on these six ratings can exclude it. [Method and released figures](docs/exchange/r48/W11-U31-year-2021.md).
 

@@ -124,6 +124,8 @@ def release(u):
             method='Rebuilt the three independent galleries. Reassigned whole second halves across writers within their original roles using identical matches for writing style and prompt context. Used the 95th percentile of 200 absolute accuracy differences, seed zero.'
         if u=='UNUL-SL-S4b-rel':
             method='Reproduced the correlation of exclusive pointer shares across whole-session halves. Dealt second halves across writers and used the 95th percentile of 200 absolute correlations, seed zero.'
+        if u=='UNUL-SL-S6':
+            method='Reproduced the original personal surprise coefficient on '+str(z['words'])+' word onsets. Reassigned personal surprise within each writer while preserving donor surprise, crowd conflict and the other controls. Used the 95th percentile of 200 absolute refits, seed zero.'
         rows=[r.field('Historical estimate',z['estimate'],z['people'],*z['interval']),r.field('Absolute chance margin',z['margin'],z['people'],obs=z['copies']),r.field('Signed null median',z['median'],z['people'],obs=z['copies'])]
         word=a['decision']
         basis='The original interval was compared with both signed boundaries.'
@@ -317,14 +319,23 @@ def release(u):
                   'body':'At equal happiness, do body activities predict more meaning?',
                   'doubt':'Is the body contrast near zero after accounting for company and skilled activity?'}.get(key)
         prediction='The registered lift is positive.' if key in labels else 'This check is descriptive.'
-        method='Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The lower estimate includes the plain contrast as well as the retained instruments.'
+        method='Compared meaning at equal happiness within each person, using sadness, stress, pain and tiredness as separate instruments. Absolute correlations must reach 0.10. The minimum includes the contrast holding observed happiness fixed and each qualifying instrument estimate. The maximum uses only qualifying instruments.'
         if key in labels:
             method+=' The comparison covers '+labels[key]+'.'
         if key=='doubt':
             prediction='Both extreme intervals lie inside the calibrated band around zero, with no positive lift meeting the margin.'
         elif key=='instruments':
             question='Which ratings qualified as instruments in each comparison?'
-            method+=' Reported each within-person correlation, slope and retained set.'
+            method+=' Divided the ordinary slope by each instrumented slope. The retained flag equals one for a qualifying instrument. Weak instruments can produce extreme ratios, including values outside zero to one.'
+            for name,cell in a['cells'].items():
+                slopes=cell['slopes']
+                for label,slope in slopes.items():
+                    if label=='ols':
+                        continue
+                    prefix='cells / '+name+' / '
+                    rows.append(r.field(prefix+'retained / '+label,int(label in cell['retained']),0))
+                    if slope is not None and slope!=0:
+                        rows.append(r.field(prefix+'ordinary over instrumented / '+label,slopes['ols']/slope,0))
         elif key=='replay':
             question='Does two-stage least squares reproduce the four company contrasts?'
             prediction='The estimates agree to three decimal places for each instrument.'
