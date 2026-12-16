@@ -34,6 +34,14 @@ Split occasions by odd and even study day and fit the original activity categori
 
 [Report and table](../../../docs/exchange/r48/W11-ANG1-feelings.md) · [Dated return](ANG1-feelings.json)
 
+### S15-W11-AQ2-all
+
+Do criticism and being ignored predict different feelings at the next interaction? The registered reading was “neither”. Anger, criticism minus being ignored, forward less reverse. Ordered -0.1299 [-0.2781, 0.0064]. Linear -0.0367 [-0.0880, 0.0074]. Exclusion, criticism minus being ignored, forward less reverse. Ordered 0.0069 [-0.1464, 0.1159]. Linear 0.0143 [-0.0162, 0.0407]. The three secondary ordered differences were loneliness after criticism versus being ignored -0.0445 [-0.1551, 0.0538], exclusion after criticism versus being sidelined 0.0695 [-0.0846, 0.2211], loneliness after criticism versus being sidelined -0.0293 [-0.1815, 0.1094].
+
+Pair consecutive interaction reports from each person on the same day. All complete pairs were eligible. Read each feeling from six features of the other interaction while holding the features of its own interaction. Leave the earlier feeling out. Subtract the reverse estimate from the forward estimate. Use 200 shared whole-person draws for anger, exclusion and loneliness, treating repeated copies as separate people. Intervals for the differences use the paired draws. Other feelings have point comparisons only. Single-direction coefficient intervals are the operator’s own uncertainty estimates. The linear form gives scale only. In each difference row, people count the union across directions. Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.
+
+[Report and table](../../../docs/exchange/r48/W11-AQ2-all.md) · [Dated return](AQ2-all.json)
+
 ### S15-W11-AQ2-bind
 
 How often can we compare two consecutive interactions reported on the same day? The later report had all four unpleasant features at their lowest level in 14,406 pairs. The earlier report did so in 14,221. Partner kinds differed in 11,080 pairs. The different-kind comparison opens.

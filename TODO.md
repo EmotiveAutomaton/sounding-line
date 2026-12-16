@@ -2,7 +2,7 @@
 
 ## December 16 · What carries into the next report or activity?
 
-Use the [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) before exploratory work. AQ2 asks whether the earlier interaction predicts a distinct pattern of later anger and exclusion when the order of reports is reversed. AQ3 compares activities before and after sadder and more stressful episodes. Bind each source first. The [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
+The [count of adjacent reports](docs/exchange/r48/W11-AQ2-bind.md) opened the comparison across different kinds of partners. The [all-pairs analysis](docs/exchange/r48/W11-AQ2-all.md) found neither part of the proposed reversal. Keep the reflected and partner comparisons distinct, and compare the preceding with the following activity in the time-use diary. The [interrupt sheet](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) sets the order and the [Week 11 return](docs/exchange/WEEK11_RETURN.md) lists each unit and its evidence.
 
 ## Round 44 · December 15
 

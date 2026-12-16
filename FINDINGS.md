@@ -95566,6 +95566,25 @@ Anger ranked 1 among 16 interpretable point estimates. The paired difference and
 
 G309 · Narrows. The share attributable to activity was larger for anger than sadness in this interaction diary. Keep the estimate with its paired person interval and observed-scale limitation. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-ANG1-feelings.md).
 
+### S15-W11-AQ2-all
+
+Do criticism and being ignored predict different feelings at the next interaction?
+
+**Method.** Pair consecutive interaction reports from each person on the same day. All complete pairs were eligible. Read each feeling from six features of the other interaction while holding the features of its own interaction. Leave the earlier feeling out. Subtract the reverse estimate from the forward estimate. Use 200 shared whole-person draws for anger, exclusion and loneliness, treating repeated copies as separate people. Intervals for the differences use the paired draws. Other feelings have point comparisons only. Single-direction coefficient intervals are the operator’s own uncertainty estimates. The linear form gives scale only. In each difference row, people count the union across directions.
+
+The registered reading was “neither”. Anger, criticism minus being ignored, forward less reverse. Ordered -0.1299 [-0.2781, 0.0064]. Linear -0.0367 [-0.0880, 0.0074]. Exclusion, criticism minus being ignored, forward less reverse. Ordered 0.0069 [-0.1464, 0.1159]. Linear 0.0143 [-0.0162, 0.0407]. The three secondary ordered differences were loneliness after criticism versus being ignored -0.0445 [-0.1551, 0.0538], exclusion after criticism versus being sidelined 0.0695 [-0.0846, 0.2211], loneliness after criticism versus being sidelined -0.0293 [-0.1815, 0.1094]. anger / criticised less ignored / ordered / forward less mirror = -0.12985655839241322 [-0.278127251040251, 0.0063686451888488585]. Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.
+
+Selected quantities from the linked full table. Brackets show the interval when available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| anger / criticised less ignored / ordered / forward less mirror | -0.129857 [-0.278127, 0.00636865] | 1678 people |
+| anger / criticised less ignored / linear / forward less mirror | -0.0366644 [-0.0879705, 0.00743541] | 1678 people |
+| exclusion / criticised less ignored / ordered / forward less mirror | 0.00685089 [-0.146448, 0.115916] | 1678 people |
+| exclusion / criticised less ignored / linear / forward less mirror | 0.0142803 [-0.0162476, 0.0407145] | 1678 people |
+
+Interaction features and feelings · Narrows. The comparison describes the observed reports. Retain the reverse-time estimate beside the forward one. Public claim descriptive only. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ2-all.md).
+
 ### S15-W11-AQ2-bind
 
 How often can we compare two consecutive interactions reported on the same day?

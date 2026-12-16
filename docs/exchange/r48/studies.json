@@ -16810,5 +16810,29 @@
     "withheld": "Only aggregate evidence is released. Individual records stay private.",
     "headline": "Pairs with all twelve answers",
     "status": "aggregate report"
+  },
+  "W11-AQ2-all": {
+    "week": 11,
+    "record": "results/phase_2_4_stage_15/WEEK11/AQ2-all.json",
+    "short": "Do criticism and being ignored predict different feelings at the next interaction?",
+    "class": "P",
+    "question": "Do criticism and being ignored predict different feelings at the next interaction?",
+    "prediction": "Criticism minus being ignored must be positive for anger and negative for exclusion after subtracting the reverse fit. Both ordered intervals must clear zero. The advance guess was anger alone.",
+    "sample": "Forward fits used 20,905 report pairs from 1,678 people. Reverse fits used 20,905 report pairs from 1,678 people.",
+    "source": "OpenESM 0057, first wave.",
+    "method": "Pair consecutive interaction reports from each person on the same day. All complete pairs were eligible. Read each feeling from six features of the other interaction while holding the features of its own interaction. Leave the earlier feeling out. Subtract the reverse estimate from the forward estimate. Use 200 shared whole-person draws for anger, exclusion and loneliness, treating repeated copies as separate people. Intervals for the differences use the paired draws. Other feelings have point comparisons only. Single-direction coefficient intervals are the operator’s own uncertainty estimates. The linear form gives scale only. In each difference row, people count the union across directions.",
+    "basis": "The registered reading was “neither”. Anger, criticism minus being ignored, forward less reverse. Ordered -0.1299 [-0.2781, 0.0064]. Linear -0.0367 [-0.0880, 0.0074]. Exclusion, criticism minus being ignored, forward less reverse. Ordered 0.0069 [-0.1464, 0.1159]. Linear 0.0143 [-0.0162, 0.0407]. The three secondary ordered differences were loneliness after criticism versus being ignored -0.0445 [-0.1551, 0.0538], exclusion after criticism versus being sidelined 0.0695 [-0.0846, 0.2211], loneliness after criticism versus being sidelined -0.0293 [-0.1815, 0.1094].",
+    "limit": "Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran.",
+    "verdict": "descriptive",
+    "reader_block": [
+      "All complete pairs were eligible. Forward fits used 20,905 report pairs from 1,678 people. Reverse fits used 20,905 report pairs from 1,678 people.",
+      "Anger, criticism minus being ignored, forward less reverse. Ordered -0.1299 [-0.2781, 0.0064]. Linear -0.0367 [-0.0880, 0.0074].",
+      "Exclusion, criticism minus being ignored, forward less reverse. Ordered 0.0069 [-0.1464, 0.1159]. Linear 0.0143 [-0.0162, 0.0407].",
+      "The registered reading was “neither”.",
+      "Both occasions are self-reported, and answers date reports, not the underlying events. A double reversal would say that something typed carries from one interaction to the next. It would not part the theory from an account that tracks five needs, since that account predicts a typed leftover too. One leg is what one carried number gives. No made world calibrated this description when it ran."
+    ],
+    "withheld": "Only aggregate evidence is released. Individual records stay private.",
+    "headline": "anger / criticised less ignored / ordered / forward less mirror",
+    "status": "aggregate report"
   }
 }

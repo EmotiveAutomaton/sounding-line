@@ -88,6 +88,122 @@ def binding2(b,rows):
     return question,prediction,sample,method,body,[sample,body]
 
 
+def fmt(v,key='est'):
+    if v.get(key) is None:return 'not estimable'
+    point=f"{v[key]:.4f}"
+    return point+(f" [{v['lo']:.4f}, {v['hi']:.4f}]" if 'lo' in v else '')
+
+
+def put(rows,name,v,n,obs='',key='est',kind='descriptive'):
+    val=v.get(key)
+    rows.append(r.field(name,'' if val is None else val,n,v.get('lo',''),v.get('hi',''),kind,obs))
+
+
+def diary(u,a,rows):
+    cut=u.split('-')[-1]
+    cells=a['cells']
+    interpretation=a['reading']
+    focal=['int_angry','int_excluded']
+    questions={'all':'Do criticism and being ignored predict different feelings at the next interaction?',
+               'clean':'Does the pattern persist when the rated interaction has minimal unpleasant features?',
+               'other':'Does the pattern persist when the reported kind of partner changes?'}
+    prediction=('Criticism minus being ignored must be positive for anger and negative for exclusion after subtracting the reverse fit. '
+                'Both ordered intervals must clear zero. The advance guess was anger alone.')
+    names={'int_angry':'anger','int_excluded':'exclusion','int_lonely':'loneliness'}
+    names.update({k:label(k) for k in cells if k not in names})
+    def support(z):
+        return z['counts']['strata'],z['counts']['rows']
+    def pair_text(k,d):
+        n,o=support(cells[k][d])
+        return f'{o:,} report pairs from {n:,} people'
+    sample=f"Forward fits used {pair_text(focal[0],'forward')}. Reverse fits used {pair_text(focal[0],'mirror')}."
+    if any(support(cells[k][d])!=support(cells[focal[0]][d]) for k in cells for d in ('forward','mirror')):
+        sample='For anger, '+sample[0].lower()+sample[1:]+' Counts for the other feelings appear separately.'
+    choice={'all':'All complete pairs were eligible.',
+            'clean':'The outcome report had all four unpleasant features at their lowest level. The eligible pairs change when time reverses. Only respect and comfort vary among the held features.',
+            'other':'Both reports named a partner kind and the first answered kinds differed.'}[cut]
+    method=('Pair consecutive interaction reports from each person on the same day. '+choice+
+            ' Read each feeling from six features of the other interaction while holding the features of its own interaction. '
+            'Leave the earlier feeling out. Subtract the reverse estimate from the forward estimate. '
+            'Use 200 shared whole-person draws for anger, exclusion and loneliness, treating repeated copies as separate people. '
+            'Intervals for the differences use the paired draws. Other feelings have point comparisons only. '
+            'Single-direction coefficient intervals are the operator’s own uncertainty estimates. '
+            'The linear form gives scale only. In each difference row, people count the union across directions.')
+    short=[]
+    for k in focal:
+        item=cells[k]
+        primary=item['contrasts'][FIRST]
+        for form in ('ordered','linear'):
+            z=primary[form]
+            put(rows,names[k]+' / criticised less ignored / '+form+' / forward less mirror',z.get('difference',{}),
+                item['people_union'],kind=('positive' if k==focal[0] else 'negative') if form=='ordered' else 'descriptive')
+        short.append(f"{names[k].capitalize()}, criticism minus being ignored, forward less reverse. "
+                     f"Ordered {fmt(primary['ordered'].get('difference',{}))}. Linear {fmt(primary['linear'].get('difference',{}))}.")
+    issues=[]
+    for k,item in cells.items():
+        for side in ('forward','mirror'):
+            z=item[side]
+            n,o=support(z)
+            title=names[k]+' / '+side
+            if z['void']:issues.append(title+' '+z['reason'])
+            for c in ('rows','strata_in_pairs','pairs'):
+                if c in z['counts']:
+                    desc={'rows':'report pairs','strata_in_pairs':'people with comparisons','pairs':'within-person comparisons'}[c]
+                    rows.append(r.field(title+' / '+desc,z['counts'][c],n,kind='support',obs=o))
+            for form,column in (('ordered','coef'),('linear','linear')):
+                for name,v in (z.get(column) or {}).items():
+                    put(rows,title+' / '+form+' / '+label(name).replace('src ','source '),v,n,o)
+        for contrast,forms in item['contrasts'].items():
+            for form,entry in forms.items():
+                title=names[k]+' / '+label(contrast)+' / '+form
+                if k in focal and contrast==FIRST:directions=('forward','mirror')
+                else:directions=('forward','mirror','difference')
+                for side in directions:
+                    n,o=support(item[side]) if side!='difference' else (item['people_union'],'')
+                    put(rows,title+' / '+('forward less mirror' if side=='difference' else side),entry.get(side,{}),n,o)
+                if item['requested']:
+                    rows.append(r.field(title+' / complete paired draws',entry['completed'],item['people_union'],kind='control',obs=item['requested']))
+                    if 'unavailable' in entry:issues.append(title+' '+entry['unavailable'])
+    reading=interpretation['primary']
+    conclusion='The registered reading was “'+reading+'”.'
+    if interpretation['secondary_only']:conclusion+=' Only a secondary form holds.'
+    secondary=[]
+    for k,key in (('int_lonely',FIRST),('int_excluded',OTHER),('int_lonely',OTHER)):
+        val=cells[k]['contrasts'][key]['ordered']
+        secondary.append(names[k]+' after criticism versus being '+key.split('_')[-1]+' '+fmt(val.get('difference',{})))
+    body=conclusion+' '+' '.join(short)+' The three secondary ordered differences were '+', '.join(secondary)+'.'
+    if issues:body+=' Unavailable fits or draws were '+', '.join(issues)+'. The linear figures never decide a leg.'
+    if cut=='clean' and cells[focal[0]]['contrasts'][FIRST]['ordered'].get('difference',{}).get('hi',1)<0:
+        conclusion+=' The anger difference ran in the opposite direction to the prediction.'
+        body+=' The anger difference ran in the opposite direction to the prediction.'
+    return questions[cut],prediction,sample,method,body,[choice+' '+sample,*short,conclusion]
+
+
+def binding3(b,rows):
+    a=b['after']
+    p=b['before']
+    for title,k in [('Next','after'),('Previous','before')]:
+        v=b[k]
+        for name,col,size in [('readable matched pairs','matched','matched_people'),('activities present','held','people'),
+                              ('known companions','readable','readable_people'),('start times recorded','valid_start','people')]:
+            rows.append(r.field(title+' / '+name,v[col],v[size],kind='support',obs=v[col]))
+        rows.append(r.field(title+' / people with two or more neighbors',v['two_or_more'],v['people'],kind='support'))
+        for fam,ct in v['by_family'].items():
+            rows.append(r.field(title+' / family '+fam+' / readable companions',ct['readable'],ct['held'],
+                                unit='neighboring activities',kind='support',obs=ct['held']))
+    rows.append(r.field('Pairs matched before requiring readable companions',b['matched'],b['matched_people'],kind='support',obs=b['matched']))
+    rows.append(r.field('Rated episodes with start clock '+b['clock'],b['valid_start'],b['people'],kind='support',obs=b['episodes']))
+    question='How many equally happy episode pairs have readable neighboring activities?'
+    prediction='The matched comparison requires at least 500 pairs with known companions on the following activities. The adjusted fit requires the activity codes, companions and clock.'
+    sample=f"{b['episodes']:,} episodes from {b['people']:,} people gave {b['matched']:,} pairs from {b['matched_people']:,} people before checking companions."
+    method=('Within a person and year, join only the immediately adjacent activity numbers. Match two episodes when happiness is equal and sadness and stress move in opposite directions. '
+            'Keep conflicting and missing companions unknown. The source clock is '+b['clock']+'. The family rows count available neighbors in each two-digit activity family.')
+    conclusion='Both forms can run.' if b['form_a'] else 'Only the adjusted form can run.' if b['bound'] else 'The source does not bind.'
+    body=(f"Companions were known for both following activities in {a['matched']:,} pairs from {a['matched_people']:,} people "
+          f"and for both preceding activities in {p['matched']:,} pairs from {p['matched_people']:,} people. "+conclusion)
+    return question,prediction,sample,method,body,[sample,body,'This step counts usable pairs. It makes no comparison of what people chose.']
+
+
 def release(u):
     ident=actual(u)
     d,rec=r.proof(u,ident)

@@ -2837,6 +2837,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-ANG1-0057](../../docs/exchange/r48/W11-ANG1-0057.md) | setting and person comparisons filed |
 | [S15-W11-ANG1-bind](../../docs/exchange/r48/W11-ANG1-bind.md) | binding filed |
 | [S15-W11-ANG1-feelings](../../docs/exchange/r48/W11-ANG1-feelings.md) | descriptive setting shares filed |
+| [S15-W11-AQ2-all](../../docs/exchange/r48/W11-AQ2-all.md) | descriptive |
 | [S15-W11-AQ2-bind](../../docs/exchange/r48/W11-AQ2-bind.md) | descriptive |
 | [S15-W11-CAL4-ANG1-0056](../../docs/exchange/r48/W11-CAL4-ANG1-0056.md) | source calibration filed |
 | [S15-W11-CAL4-ANG1-0057](../../docs/exchange/r48/W11-CAL4-ANG1-0057.md) | source calibration filed |

@@ -465,6 +465,18 @@ Both diaries exceeded their margins. In 0057, the advance guess was that the thi
 
 Two patterns leave repeatable structure unexplained on the tested scale. A third general dimension, such as dominance, or a nonlinear response to two underlying dimensions could produce extra patterns. People rated features and feelings at the same prompt, so these data leave the causal route open. Adding features to the two sliders improved held-out prediction for anger, loneliness and pride in 0057. Measurement error in the simulated sliders produced the same gain, so that second comparison is descriptive. [Slider comparison](../exchange/r48/W11-T91-cond-0057.md) · [0057 calibration](../exchange/r48/W11-T91-cal-0057.md) · [0056 calibration](../exchange/r48/W11-T91-cal-0056.md).
 
+## Round 44 · What carries into the next interaction?
+
+The December 16 question asks whether two different social experiences leave distinguishable traces at the next interaction. In a human diary, do people report more anger after criticism and more exclusion after being ignored? Each estimate compares criticism with being ignored, then subtracts the same comparison with report order reversed. The proposed pattern requires the anger interval to lie above zero and the exclusion interval below zero.
+
+The rows use the same diary. Each linked report gives the forward and reverse fits, the linear check and the secondary comparisons. The ordered differences below use 95% intervals from 200 paired draws of people.
+
+| Interaction pairs in diary 0057 | Anger | Exclusion | Reading |
+|---|---:|---:|---|
+| [All complete pairs](../exchange/r48/W11-AQ2-all.md) (test, S15-W11-AQ2-all) | −0.130 [−0.278, 0.006] | 0.007 [−0.146, 0.116] | Neither leg |
+
+The differences among feelings at a single interaction did not yield the predicted pattern at the next report. Both intervals include zero. The order of answers may differ from the order of events, and people rated their own experiences and feelings. The test leaves open whether a more detailed state carries between encounters. Confidence: one bad test away.
+
 ## Round 41 · Changes in rewards and momentary happiness
 
 Across 14,808 repeat players, adding both the first and second differences of the published reward sums improved held-out prediction across all three baselines. With two fading rates already in the model, the gain was 0.01368 [0.01257, 0.01483]. First differences alone missed the 0.002 margin on the training-selected single rate. The direct comparison against the prediction-error level passed on all three baselines.
