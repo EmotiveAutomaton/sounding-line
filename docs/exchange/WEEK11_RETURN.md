@@ -2,14 +2,14 @@ The ready list has been empty since 2026-12-16 11:21 UTC.
 
 # Week 11 · Round 44 · Block 134
 
-Measured 2026-12-16 11:30 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 11:32 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 
 ## December 16 · Next interactions and activities
 
-Interrupt package · 5/6 verified (83.3%). 6 finished locally. Exploratory follow-ups count separately.
+Interrupt package · 6/6 verified (100.0%). 6 finished locally. Exploratory follow-ups count separately.
 
-Exploratory work · 1/2 verified (50.0%). 2 finished locally. The [two registrations](../design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) use the existing limits. AQ2-extra-middle follows AQ2-clean. AQ3-extra-balance follows AQ3-next.
+Exploratory work · 2/2 verified (100.0%). 2 finished locally. The [two registrations](../design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) use the existing limits. AQ2-extra-middle follows AQ2-clean. AQ3-extra-balance follows AQ3-next.
 
 The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and AQ3 as the report IDs. The existing U28 diary and U31 time-use queues meter them separately under the Week 11 ceiling. The [handoff](../design/stage-15/week11/THEORY_HANDOFF_2026-12-16_ADDENDUM.md) assigns the simulation to a different project.
 
@@ -20,9 +20,9 @@ The [interrupt](../design/stage-15/week11/INTERRUPT_2026-12-16.md) uses AQ2 and 
 | AQ3-bind | landed | [Verified report](r48/W11-AQ3-bind.md) · 31.53 CPU-seconds |
 | AQ2-clean | landed | [Verified report](r48/W11-AQ2-clean.md) · 42.45 CPU-seconds |
 | AQ2-other | landed | [Verified report](r48/W11-AQ2-other.md) · 51.62 CPU-seconds |
-| AQ3-next | blocked | Sounding Line · finished locally, publication check pending · 1230.66 CPU-seconds |
+| AQ3-next | landed | [Verified report](r48/W11-AQ3-next.md) · 1230.66 CPU-seconds |
 | AQ2-extra-middle | landed | [Verified report](r48/W11-AQ2-extra-middle.md) · includes original check failure · 27.84 CPU-seconds |
-| AQ3-extra-balance | blocked | Sounding Line · finished locally, publication check pending · includes original check failure · 123.89 CPU-seconds |
+| AQ3-extra-balance | landed | [Verified report](r48/W11-AQ3-extra-balance.md) · includes original check failure · 123.89 CPU-seconds |
 
 ### [W11-AQ2-bind](r48/W11-AQ2-bind.md)
 

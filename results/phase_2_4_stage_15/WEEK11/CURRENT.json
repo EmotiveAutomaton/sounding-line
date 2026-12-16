@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T11:30:14.413230+00:00",
+  "as_of": "2026-12-16T11:32:21.365827+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -21,38 +21,38 @@
     "LAT2": 400000,
     "SET5S": 300000,
     "WK11T": 5000,
-    "T92": 3700000,
-    "T72": 3700000,
-    "T21": 3700000,
-    "T42": 3700000,
-    "T51": 3700000,
-    "T31": 3700000,
-    "T23": 3700000,
-    "T74": 3700000,
+    "T71": 3700000,
+    "T75": 3700000,
+    "T20": 3700000,
     "TAUD": 3700000,
-    "T43": 3700000,
-    "T52": 3700000,
     "T91": 3700000,
     "T22": 3700000,
-    "T81": 3700000,
-    "T75": 3700000,
-    "T71": 3700000,
-    "T20": 3700000,
+    "T21": 3700000,
+    "T42": 3700000,
+    "T43": 3700000,
+    "T92": 3700000,
+    "T52": 3700000,
+    "T51": 3700000,
     "T73": 3700000,
+    "T74": 3700000,
+    "T23": 3700000,
+    "T31": 3700000,
+    "T72": 3700000,
+    "T81": 3700000,
     "IS27": 2600,
-    "U28": 3700000,
-    "U12": 3700000,
-    "U24c": 3700000,
-    "U14b": 3700000,
-    "U27": 3700000,
-    "U13": 3700000,
-    "U10": 3700000,
-    "UNUL": 3700000,
-    "U31": 3700000,
     "U11": 3700000,
+    "U13": 3700000,
     "UBST": 3700000,
+    "U31": 3700000,
+    "U10": 3700000,
+    "U12": 3700000,
     "U32": 3700000,
-    "U21": 3700000
+    "UNUL": 3700000,
+    "U28": 3700000,
+    "U21": 3700000,
+    "U27": 3700000,
+    "U24c": 3700000,
+    "U14b": 3700000
   },
   "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
   "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
@@ -77,7 +77,7 @@
   "next_block_deadline": "2026-12-16T17:21:16.479222+00:00",
   "next_owner_deadline": "2026-12-16T14:42:47.191405+00:00",
   "settled_cpu_seconds": 402000.34375,
-  "idle_slot_hours": 1040.25,
+  "idle_slot_hours": 1040.53,
   "roster_dry": true,
   "roster_dry_at": "2026-12-16T11:21:34.859810+00:00",
   "units": [
@@ -905,9 +905,9 @@
     "active_reservations": 1,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 50.92155838012695,
-      "commit_headroom_GiB": 30.023895263671875,
-      "disk_free_GiB": 634.4582023620605
+      "ram_available_GiB": 50.83476638793945,
+      "commit_headroom_GiB": 30.05208969116211,
+      "disk_free_GiB": 634.4510803222656
     }
   },
   "topup_units": [
@@ -3206,8 +3206,8 @@
     {
       "unit": "AQ3-next",
       "attempt": "U31-AQ3-next",
-      "state": "blocked",
-      "evidence": "Sounding Line · finished locally, publication check pending · 1230.66 CPU-seconds",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ3-next.md) · 1230.66 CPU-seconds",
       "finished": true,
       "cpu_seconds": 1230.65625
     },
@@ -3222,8 +3222,8 @@
     {
       "unit": "AQ3-extra-balance",
       "attempt": "U31-AQ3-extra-balance-repair1",
-      "state": "blocked",
-      "evidence": "Sounding Line · finished locally, publication check pending · includes original check failure · 123.89 CPU-seconds",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ3-extra-balance.md) · includes original check failure · 123.89 CPU-seconds",
       "finished": true,
       "cpu_seconds": 123.890625
     }
@@ -3231,11 +3231,11 @@
   "interrupt_progress": {
     "eligible": 6,
     "completed": 6,
-    "filed": 5
+    "filed": 6
   },
   "exploratory_progress": {
     "eligible": 2,
     "completed": 2,
-    "filed": 1
+    "filed": 2
   }
 }
