@@ -3114,6 +3114,7 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-U11-cal-E](../../docs/exchange/r48/W11-U11-cal-E.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious](../../docs/exchange/r48/W11-U11-cal-N-anxious.md) | calibrated |
 | [S15-W11-U11-cal-N-anxious-0056](../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) | void |
+| [S15-W11-U11-facets-Agreeableness](../../docs/exchange/r48/W11-U11-facets-Agreeableness.md) | descriptive |
 | [S15-W11-U11-facets-Conscientiousness](../../docs/exchange/r48/W11-U11-facets-Conscientiousness.md) | descriptive |
 | [S15-W11-U11-facets-Extraversion](../../docs/exchange/r48/W11-U11-facets-Extraversion.md) | descriptive |
 | [S15-W11-U11-halves](../../docs/exchange/r48/W11-U11-halves.md) | descriptive |

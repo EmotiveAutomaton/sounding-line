@@ -20191,12 +20191,12 @@
             "FAILED.json or PAUSED.json",
             "COST.json"
           ],
-          "report": null,
+          "report": "docs/exchange/r48/W11-U11-facets-Agreeableness.md",
           "review": ".agent-state/drive-20261209/week11/reviews/U11-facets-Agreeableness.json",
           "review_sha256": "86e8a94a3e2ab5589f8336f54954e1f1e561389e9804fb3d4a8048ace27d6736",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "U11-facets-Agreeableness",
-          "state": "running",
+          "state": "complete",
           "expected_report": "docs/exchange/r48/W11-U11-facets-Agreeableness.md"
         },
         {
@@ -20233,7 +20233,7 @@
           "review_sha256": "6cd577674cacf149203c157dd564c809b0c7797f1c0590fda632ad4eff90a50f",
           "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
           "unit": "U11-facets-Neuroticism",
-          "state": "queued",
+          "state": "running",
           "expected_report": "docs/exchange/r48/W11-U11-facets-Neuroticism.md"
         },
         {
@@ -20315,7 +20315,7 @@
       "sealed": []
     }
   },
-  "as_of": "2026-12-16T03:59:26.923728+00:00",
+  "as_of": "2026-12-16T04:07:30.737041+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -20354,7 +20354,7 @@
     "TRC2": 129.015625,
     "TRS1": 22000.0,
     "U10": 459.40625,
-    "U11": 2558.09375,
+    "U11": 2704.21875,
     "U12": 36.546875,
     "U13": 8.609375,
     "U14b": 13.046875,
@@ -20406,7 +20406,7 @@
     "TRC2": 129.015625,
     "TRS1": 0.0,
     "U10": 459.40625,
-    "U11": 2558.09375,
+    "U11": 2704.21875,
     "U12": 36.546875,
     "U13": 8.609375,
     "U14b": 13.046875,
@@ -20421,14 +20421,14 @@
     "WK11T": 0.0
   },
   "open_reservations_cpu_seconds": {
-    "U11-facets-Agreeableness": 25000
+    "U11-facets-Neuroticism": 25000
   },
   "ceiling": 3700000,
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 64683.7348984,
-  "week11_slot_minutes_since_open": 5770.869450349997,
+  "nominal_slot_minutes_since_open": 64748.24334013333,
+  "week11_slot_minutes_since_open": 5778.704973199998,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

@@ -21,6 +21,9 @@ from .week11_r44_common import design_for,summary,check,result
 
 
 def design(u):
+    if u in ('UNUL-SL-SP1','UNUL-SL-SP2','UNUL-SL-MD1'):
+        from . import week11_r44_controls as controls
+        return controls.design(u)
     if u=='UNUL-SL-IN1':
         from . import week11_topup_audit_appraisals as a
         ref=a.design()
@@ -204,6 +207,9 @@ def forecast_gain(stats,common,personal,y):
 
 
 def run(u,directory,mode):
+    if u in ('UNUL-SL-SP1','UNUL-SL-SP2','UNUL-SL-MD1'):
+        from . import week11_r44_controls as controls
+        return controls.run(u,directory,verdict)
     if u=='UNUL-SL-IN1':
         from . import week11_topup_audit_appraisals as a
         path=read(a.DIRECTORY/'PLAN.json')['inputs']['generation']

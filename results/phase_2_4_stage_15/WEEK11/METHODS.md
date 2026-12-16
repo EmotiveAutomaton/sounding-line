@@ -2406,6 +2406,14 @@ Used measured report counts, rating shares, coverage and the two eligible compar
 
 [Report and table](../../../docs/exchange/r48/W11-U11-cal-N-anxious-0056.md) · [Dated return](U11-cal-N-anxious-0056.json)
 
+### S15-W11-U11-facets-Agreeableness
+
+How do the interaction patterns vary across the three facets of Agreeableness? The comparison requires eligible slopes. The two-item scores have no calibrated decision rule.
+
+Averaged the two keyed baseline answers when both were present. Standardized the scores across people with interactions. Screened feature slopes at five standard errors before including the facet. Used within-person ordered comparisons with person-level uncertainty. Compared comfort with other eligible predictors of six-level pleasure. Used 200 whole-person deals for each separate fit, seed zero. The item meanings and reverse flags support a reconstructed facet key. The held codebook does not list the named pairs separately. Two-item scores lack a reliability calibration. Simultaneous ratings can reflect a shared mood.
+
+[Report and table](../../../docs/exchange/r48/W11-U11-facets-Agreeableness.md) · [Dated return](U11-facets-Agreeableness.json)
+
 ### S15-W11-U11-facets-Conscientiousness
 
 How does the success contrast vary across the three Conscientiousness facets? No reliability calibration was available for a two-item facet. Each fit requires a supported target and comparison.

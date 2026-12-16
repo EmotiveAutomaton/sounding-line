@@ -97871,6 +97871,14 @@ What steepening can N-anxious-0056 detect in a constructed diary?
 
 The unmoderated screen did not supply a strong comparison set. Weak target features were status_sidelined, status_ignored. No world was timed or substituted. cells / Neuroticism / first / coef / status_criticised = 0.2031634326939067 [0.14369648308388183, 0.26263038230393154]. Same-prompt ratings can share mood. Features are limited to those asked. [Method and released figures](docs/exchange/r48/W11-U11-cal-N-anxious-0056.md).
 
+### S15-W11-U11-facets-Agreeableness
+
+How do the interaction patterns vary across the three facets of Agreeableness?
+
+**Method.** Averaged the two keyed baseline answers when both were present. Standardized the scores across people with interactions. Screened feature slopes at five standard errors before including the facet. Used within-person ordered comparisons with person-level uncertainty. Compared comfort with other eligible predictors of six-level pleasure. Used 200 whole-person deals for each separate fit, seed zero.
+
+The comparison requires eligible slopes. The two-item scores have no calibrated decision rule. cells / A Compassion / first / coef / comfort = 0.2208351515658126 [0.1903514204706634, 0.2513188826609618]. The item meanings and reverse flags support a reconstructed facet key. The held codebook does not list the named pairs separately. Two-item scores lack a reliability calibration. Simultaneous ratings can reflect a shared mood. [Method and released figures](docs/exchange/r48/W11-U11-facets-Agreeableness.md).
+
 ### S15-W11-U11-facets-Conscientiousness
 
 How does the success contrast vary across the three Conscientiousness facets?

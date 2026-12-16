@@ -99,6 +99,30 @@ def release(u):
         if u=='U10-clock':
             rows.sort(key=lambda row:row['quantity']!='numbered_rows')
             basis='Use the answered clock. Missing numbers explain the discrepancy.'
+    elif u in ('UNUL-SL-SP1','UNUL-SL-SP2'):
+        z=a['cells']
+        question=('Can whole respondents be exchanged for the original neutral-temperature comparison?' if u.endswith('SP1')
+                  else 'Can whole respondents be exchanged for the original temperature sensitivity comparison?')
+        source='Földváry Ličina et al. (2018), ASHRAE Global Thermal Comfort Database II v2.1, CC BY 4.0.'
+        prediction='Test the historical interval against a chance margin only when the original measurement roster can be reassigned.'
+        method=('Rebuilt the original building statistic. Excluded missing respondent codes and codes '
+                'spanning buildings. Required 30 reports and varying temperatures per building. '
+                'Donors must share a building and report count. Each profile moves together in record order.')
+        target=z['target_rows']
+        rows=[r.field('Historical estimate',z['estimate'],z['buildings'],*z['interval'],unit='buildings',obs=z['rows'])]
+        for name,k in [('Target measurements','target_rows'),('Missing respondent code','missing_id'),
+                       ('Code spans buildings','ambiguous_id'),('Measurements retained','restricted_rows')]:
+            rows.append(r.field(name,z[k],target,unit='measurements'))
+        rows.append(r.field('Respondents with an exchangeable profile',z['movable'],z['people'],unit='respondents'))
+        if z['copies']:
+            method+=' The restricted sample permits 200 respondent deals with seed zero. Its margin is the 95th percentile of absolute estimates.'
+            rows.append(r.field('Restricted estimate',z['subset_estimate'],z['restricted_buildings'],unit='buildings',obs=z['restricted_rows']))
+            rows.append(r.field('Restricted chance margin',z['subset_margin'],z['restricted_buildings'],unit='buildings',obs=z['copies']))
+        else:
+            method+=' The eligible buildings cannot identify the contrast even before reassignment.'
+        word=a['decision']
+        basis='The full sample lacks unambiguous respondent keys. No source-sized margin is available.'
+        limit=a['limit']
     elif u.startswith('UNUL-'):
         source='CoAuthor, original '+u[5:]+' study roster.'
         question='Does the original interval clear the chance margin?'
@@ -151,6 +175,13 @@ def release(u):
             rows[0]['observations']=z['reports']
             rows.extend([r.field('Writers with an exchangeable profile',z['movable'],z['people']),
                          r.field('Distinct prompt rosters',z['strata'],z['people'])])
+        if u=='UNUL-SL-MD1':
+            question='Does the held-out gain from accumulated reward clear the zero-dose margin?'
+            source='Rutledge et al., CC0 phone-game release, Dryad doi:10.5061/dryad.prr4xgxkk. One first play per person.'
+            method=('Reproduced the original gain and zero-dose check. Removed the accumulated reward '
+                    'term from the fitted response. Gave each person’s full residual history one random '
+                    'sign per world. Reselected decay from the training ratings and scored the final two '
+                    'ratings in 20 worlds, seed zero. Used the 95th percentile of absolute gains.')
         limit=a['limit']
     elif u.startswith(('U11-cal-','U31-cal-','U21-cal-','U14b-cal')):
         question='What steepening can '+u[8:]+' detect in a constructed diary?'
@@ -404,6 +435,20 @@ def release(u):
             method+=' The comparison covers '+labels[key]+'.'
         if key=='doubt':
             prediction='Both extreme intervals lie inside the calibrated band around zero, with no positive lift meeting the margin.'
+        elif key=='grid':
+            question='How sensitive are the three meaning comparisons to the choice of instruments?'
+            method=('Kept the complete episodes and people in each original comparison. Repeated the '
+                    'meaning fits at minimum absolute correlations of 0.05 and 0.20, then omitted '
+                    'sadness, stress, pain and tiredness one at a time at the original 0.10 threshold. '
+                    'Each fit used 2,000 whole-person resamples with seed zero. The minimum includes '
+                    'the estimate holding reported happiness fixed and each qualifying instrument. '
+                    'The maximum uses qualifying instruments only. The retained flags identify them.')
+            if a['weekday_split']!='unavailable' or len(a['cells'])!=3 or any(len(v)!=6 for v in a['cells'].values()):
+                raise ValueError('Unexpected time-use grid coverage')
+            for row in rows:
+                _,name,condition,*rest=row['quantity'].split(' / ')
+                counts=a['cells'][name][condition]['counts']
+                row.update(size=counts['people'],observations=counts['rows'])
         elif key=='instruments':
             question='Which ratings qualified as instruments in each comparison?'
             method+=' Divided the ordinary slope by each instrumented slope. The retained flag equals one for a qualifying instrument. Weak instruments can produce extreme ratios, including values outside zero to one.'
@@ -440,6 +485,8 @@ def release(u):
             method+=' Kept each episode’s flags together. Reassigned them among the same person’s episodes on 100 copies and used 300 draws per fit.'
         word={'undecided':'could not say'}.get(a['decision'],a['decision'])
         basis='The margin and recoverable size belong to the source-specific simulated table.' if 'margin' in a else 'This is a check on the registered contrast.'
+        if key=='grid':
+            basis='The table covers 18 instrument checks. The separate weekday comparison lacks a documented day key.'
         if key=='replay':
             basis=str(sum(int(v['agrees']) for v in a['cells'].values()))+' of four point estimates agree to three decimal places.'
         if 'margin' in a:

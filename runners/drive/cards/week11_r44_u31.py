@@ -32,12 +32,19 @@ def design(u):
     name=u.split('-')[-1]
     cal=u.startswith('U31-cal-')
     table=u in ('U31-table-activity','U31-table-company','U31-table-cross')
-    if name not in GROUPS and not (name.isdigit() or name in ('instruments','replay') or table):
+    if name not in GROUPS and not (name.isdigit() or name in ('instruments','replay','grid') or table):
         raise ValueError('Separate projection required')
     deps=['U31-bind']
     if not cal:
         deps+=['U31-cal-'+('body' if name=='doubt' else name)] if name in GROUPS else ['U31-belonging','U31-competence','U31-body','U31-doubt']
     pins=survey.pins('U31-bind')
+    if u=='U31-grid':
+        from runners.stage14.common import read
+        folder=Path(read(survey.s.atus.SOURCE)['root'])/'_handoffs/repo-requests/DC-20261215-R44-GRID-KEYS'
+        pins[folder/'RETURN.md']='c994cf6a907860129a5d5c15290cea1ee82820a8292058da9d7cda7677b95387'
+        pins[folder/'DELIVERY.json']='3d3da48937da619fbe1159e694be276b46db74f3d64272ee726ffca5bd6fc7ba'
+        deps=['U31-bind','U31-belonging','U31-competence','U31-body','U31-instruments']
+        grid_fixture()
     if table:
         source=survey.s.atus
         pins[Path(source.__file__)]=filehash(Path(source.__file__))
@@ -89,6 +96,49 @@ def fit(f,name,B=2000,seed=0):
     d=projection(f,name)
     return op('equal').run(d.WUMEANING,d.WUHAPPY,d[cols].to_numpy(),d.person,d[Z].to_numpy(),
                   kind_names=cols,other_names=LABELS,contrasts={name:contrast},rmin=.1,B=B,seed=seed)
+
+
+def variants():
+    for threshold in (.05,.20):
+        yield 'threshold %.2f'%threshold, threshold, list(range(len(Z)))
+    for omitted, label in enumerate(LABELS):
+        yield 'without '+label, .10, [j for j in range(len(Z)) if j!=omitted]
+
+
+def grid_fit(d, name, operator, draws):
+    # Keep the original complete-case roster fixed when omitting a column.
+    cols=GROUPS[name]
+    contrast=dict(zip(cols,[1,-1]))
+    cells={}
+    for label, threshold, keep in variants():
+        arm=operator.run(d.WUMEANING,d.WUHAPPY,d[cols].to_numpy(),d.person,
+                         d[[Z[j] for j in keep]].to_numpy(),kind_names=cols,
+                         other_names=[LABELS[j] for j in keep],contrasts={name:contrast},
+                         rmin=threshold,B=draws,seed=0)
+        if arm['counts']['rows']!=len(d) or arm['counts']['people']!=d.person.nunique():
+            raise ValueError('Changed complete-case sample in sensitivity fit')
+        arm['threshold']=threshold
+        arm['retained']={k:k in arm['qualifying'] for k in arm['r_h']}
+        cells[label]=arm
+    return cells
+
+
+def grid_fixture():
+    import pandas as pd
+    rng=np.random.default_rng(0)
+    p=np.repeat(np.arange(80),4)
+    x=np.tile([0.,1.,0.,1.],80)
+    h=rng.normal(size=len(p))
+    d=pd.DataFrame(dict(person=p,body=x,WUMEANING=2*x+.75*h+p,WUHAPPY=h))
+    for k in Z:
+        d[k]=h+rng.normal(size=len(h))
+    cases=grid_fit(d,'body',op('equal'),30)
+    assert len(cases)==6 and len({tuple(k) for _,_,k in variants()})==5
+    for label,threshold,keep in variants():
+        a=cases[label]
+        assert set(a['r_h'])=={LABELS[j] for j in keep}
+        assert a['threshold']==threshold and a['counts']['instruments']==len(keep)
+        assert np.isclose(a['contrast']['body']['L_min']['est'],2.,atol=1e-10)
 
 
 def replay(person,flags,m,h,z):
@@ -165,6 +215,20 @@ def tables(u,directory,f):
 def run(u,directory,mode):
     f=survey.episodes()
     name=u.split('-')[-1]
+    if u=='U31-grid':
+        cells={}
+        for key in ('belonging','competence','body'):
+            d=projection(f,key)
+            prior=result('U31-'+key)['fit']['counts']
+            if len(d)!=prior['rows'] or d.person.nunique()!=prior['people']:
+                raise ValueError('Historical episode roster changed')
+            cells[key]=grid_fit(d,key,op('equal'),2000)
+        summary(directory,u,cells=cells,decision='descriptive',
+                weekday_split='unavailable',
+                limit='The held four-year release lacks the documented diary day. '
+                      'Weekdays and weekends could not be compared. The 18 fits describe the '
+                      'same respondents under different instrument rules and carry no new verdict.')
+        return
     if u.startswith('U31-table-'):
         return tables(u,directory,f)
     if u=='U31-replay':
