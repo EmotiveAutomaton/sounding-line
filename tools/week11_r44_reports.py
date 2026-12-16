@@ -173,6 +173,18 @@ def release(u):
         word='descriptive'
         basis='Reported both directions for each of '+str(len(a['cells']))+' shared coefficients.'
         limit=a['limit']
+    elif u=='U11-facets-Conscientiousness':
+        question='How does the success contrast vary across the three Conscientiousness facets?'
+        source='OpenESM Wave 1, diary 0057 and the three previously checked T23 facet scores.'
+        prediction='Describe the facets separately and compare Productiveness with Organization in a joint fit.'
+        method=('Used the six-level pleasure rating and the seven predictors of U11-C. Screened baseline '
+                'slopes at five standard errors. For each facet, compared proportional steepening on success '
+                'with the eligible comparison slopes. Used 200 whole-person deals with seed zero. '
+                'The joint model includes both sets of feature products and computes Productiveness minus '
+                'Organization using the covariance of the joint fit.')
+        word='descriptive'
+        basis='No reliability calibration was available for a two-item facet. Each fit requires a supported target and comparison.'
+        limit=a['limit']
     elif u=='U11-levels':
         question='How much do personal response patterns add to trait forecasts from average ratings?'
         source='OpenESM Wave 1, diary 0057. Participants with a saved T21 fit and the relevant trait score.'

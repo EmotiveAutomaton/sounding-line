@@ -158,6 +158,10 @@ def render():
                 why+=('awaiting '+', '.join(needs)) if needs else 'admission check'
             elif u.startswith('UNUL-'):
                 why+='source-specific null in oldest-first order'
+            elif u.startswith('U11-facets-') and not u.endswith('Conscientiousness'):
+                why='Archive and Sounding Line · verify the signed two-item facet key before admission'
+            elif u=='U31-grid':
+                why='Archive and Sounding Line · verify the same-year diary weekday key for all four years'
             else:
                 why+='implementation and native qualification in sheet order'
         rows.append(dict(unit=u,state=st,evidence=why,minutes=minutes,included=u in included))
@@ -191,7 +195,7 @@ def render():
     lines+=['','## External dependencies and scope','','These seven lines carry no execution time in the current package.','',
             '| Line | State | Owner and condition |','|---|---|---|',
             '| Public needs panel | Blocked | Archive · documentation that all required measures came from one interview |',
-            '| Learning beyond the diary | Blocked | Archive · a source with the expected cost and the realized outcome |',
+            '| Learning beyond the diary | Blocked | Archive · a personal forecast paired with the eventual outcome. The held game gives the displayed loss and its realization only. |',
             '| Co-writing comparison | Blocked | Curator and engine reader · authorization for both projects and a reading of the sessions |',
             '| Recreation beyond the binding | Blocked | Archive · original figures or decoded stimuli for Experiments 2 and 3 |',
             '| First meetings, empirical comparison | Blocked | Outside the commission, which covers only the binding and simulation |',

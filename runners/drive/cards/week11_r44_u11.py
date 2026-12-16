@@ -30,6 +30,15 @@ ARROWS={'E':('Extraversion','int_success',['status_respected']),
 
 
 def design(u):
+    if u=='U11-facets-Conscientiousness':
+        pins=diary.pins('U11-bind')
+        for path in [Path(diary.__file__),bundle_file('ops/op_pairs.py')]:
+            pins[path]=filehash(path)
+        if diary.diary.FACETS!={'Organization':(-3,18),'Productiveness':(-8,23),'Responsibility':(13,-28)}:
+            raise ValueError('Signed pairs differ from T23')
+        check_joint()
+        return design_for('OpenESM 0057, T23 three two-item scores and the U11-C outcome',
+                          ['T23-facets-bind','U11-bind','U11-C'],pins,cap=25000,peak=3.)
     if u=='U11-levels':
         from . import week11_r44_levels as levels
         return levels.design()
@@ -70,6 +79,70 @@ def design(u):
 
 def contrast(own,others):
     return [[1/len(own),f+':mod',f] for f in own]+[[-1/len(others),f+':mod',f] for f in others]
+
+
+def joint_form(base,mods,cols,own,others):
+    # Expand both product blocks at once. The slope denominators and the
+    # covariance for the difference must all come from this one joint fit.
+    labels=list(mods)
+    if len(labels)!=2 or base.shape[1]!=len(cols):
+        raise ValueError('Expected two facet axes')
+    blocks=[base]
+    names=list(cols)
+    ratios={}
+    for label in labels:
+        blocks.append(base*mods[label].to_numpy()[:,None])
+        names.extend([label+'.'+col for col in cols])
+        ratios[label]=[[weight,label+'.'+col,col] for weight,_,col in contrast(own,others)]
+    ratios['difference']=ratios[labels[0]]+[[-w,num,den] for w,num,den in ratios[labels[1]]]
+    return np.column_stack(blocks),names,ratios
+
+
+def check_joint():
+    operator=op('pairs')
+    x=np.array([[1.,4.],[2.,3.]])
+    d,names,ratios=joint_form(x,pd.DataFrame({'left':[2.,-1.],'right':[0.,3.]}),['a','b'],['a'],['b'])
+    np.testing.assert_equal(d,[[1,4,2,8,0,0],[2,3,-2,-3,6,9]])
+    # Left: .8/2 - .4/4 = .3. Right: .2/2 - .8/4 = -.1.
+    coeff=np.array([2.,4.,.8,.4,.2,.8])
+    val,grad,weak=operator._ratio_contrast(ratios['difference'],coeff,np.eye(6)*.01,
+                                          {v:k for k,v in enumerate(names)})
+    assert not weak and np.isclose(val,.4)
+    np.testing.assert_allclose(grad,[.15*-1,-.025,.5,-.25,-.5,.25])
+
+
+def facet_c(f,features,operator):
+    # U11-bind already checks these against the signed source pairs.
+    scores=pd.read_csv(diary.FACETS,sep='\t',dtype={'id':str}).set_index('id')
+    if not scores.index.is_unique or scores.index.hasnans:
+        raise ValueError('Invalid T23 roster')
+    cols=features+['int_success']
+    _,out,own=ARROWS['C']
+    both=['Productiveness','Organization']
+    cells={}
+    for label in [*diary.diary.FACETS,'joint']:
+        joint=label=='joint'
+        usable=scores[both].dropna() if joint else scores[[label]].dropna()
+        x,first,strong=initial(operator,f,cols,usable.iloc[:,0],[out],own)
+        comparisons=[c for c in strong if c not in own]
+        valid=bool(comparisons and set(own)<=set(strong))
+        cell=dict(first=first,people=x.person.nunique(),rows=len(x),comparisons=comparisons,
+                  screen_passed=valid)
+        cells[label]=cell
+        if not valid:
+            continue
+        if joint:
+            common=usable.loc[usable.index.isin(f.dropna(subset=cols).id)]
+            mods=((common-common.mean())/common.std()).reindex(x.id)
+            np.testing.assert_allclose(mods.iloc[:,0],x['mod'])
+            data,names,rc=joint_form(x[cols].to_numpy(float),mods,cols,own,comparisons)
+            cell['fit']=operator.run(x.answer,data,x.stratum,cluster=x.person,x_names=names,
+                                     ratio_contrasts=rc,linear=True,seed=0)
+        else:
+            cell['fit']=operator.run(x.answer,x[cols],x.stratum,cluster=x.person,mod=x['mod'],
+                            x_names=cols,n_deal=200,seed=0,ratio_contrasts={'own':contrast(own,comparisons)},
+                            linear=True)
+    return cells
 
 
 def stability_inputs(u,f):
@@ -184,6 +257,12 @@ def run(u,directory,mode):
     features=[c for c in diary.diary.FEATURES if c in f]
     scores=diary.scores(k)
     operator=op('pairs')
+    if u=='U11-facets-Conscientiousness':
+        summary(directory,u,cells=facet_c(f,features,operator),decision='description',
+                limit='Each facet rests on two items with no calibration at that reliability. '
+                      'The same mood can affect features and feelings at one prompt. '
+                      'The joint comparison only covers people with both facet scores.')
+        return
     if u in ('U11-halves','U11-band'):
         cells=stability(u,f,features,scores,operator)
         summary(directory,u,cells=cells,decision='description',

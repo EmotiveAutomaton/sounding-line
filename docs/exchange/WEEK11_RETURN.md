@@ -1,8 +1,8 @@
-The ready list has been empty since 2026-12-16 03:12 UTC.
+The ready list has been nonempty since 2026-12-16 03:21 UTC.
 
-# Week 11 · Round 44 · Block 114
+# Week 11 · Round 44 · Block 115
 
-Measured 2026-12-16 03:12 UTC. 108 of 162 units filed (66.7%). 112 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-16 03:22 UTC. 112 of 162 units filed (69.1%). 112 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 
@@ -12,7 +12,7 @@ Block 102 includes the 14 verified opening starts and its first null. The metere
 
 [U12 calibration](r48/W11-U12-cal.md) tested both forms against the bad patch and the other controls. Neither form qualified. The repair test also stayed closed. The separate one-step forecast is descriptive.
 
-The ready list counts reviewed work with completed prerequisites, excluding running studies. 0 ready, including 0 held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.
+The ready list counts reviewed work with completed prerequisites, excluding running studies. 1 ready, including 1 held by the shared memory reserve. Later rows enter in sheet order. Calibration times below are measured minutes. A dash marks other units. A void calibration stopped at the baseline screen before a simulation could be timed.
 
 ## Source pins
 
@@ -95,15 +95,15 @@ calls ok
 | U11-table-0056-int-sad | landed | — | [Verified report](r48/W11-U11-table-0056-int-sad.md) |
 | U11-table-0056-int-success | landed | — | [Verified report](r48/W11-U11-table-0056-int-success.md) |
 | U11-table-0056-int-superior | landed | — | [Verified report](r48/W11-U11-table-0056-int-superior.md) |
-| U11-facets-Extraversion | blocked | — | Sounding Line · implementation and native qualification in sheet order |
-| U11-facets-Agreeableness | blocked | — | Sounding Line · implementation and native qualification in sheet order |
-| U11-facets-Conscientiousness | blocked | — | Sounding Line · implementation and native qualification in sheet order |
-| U11-facets-Neuroticism | blocked | — | Sounding Line · implementation and native qualification in sheet order |
-| U11-facets-Openness | blocked | — | Sounding Line · implementation and native qualification in sheet order |
-| U11-levels | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U11-facets-Extraversion | blocked | — | Archive and Sounding Line · verify the signed two-item facet key before admission |
+| U11-facets-Agreeableness | blocked | — | Archive and Sounding Line · verify the signed two-item facet key before admission |
+| U11-facets-Conscientiousness | runnable | — | Workstation · qualified, awaiting admission |
+| U11-facets-Neuroticism | blocked | — | Archive and Sounding Line · verify the signed two-item facet key before admission |
+| U11-facets-Openness | blocked | — | Archive and Sounding Line · verify the signed two-item facet key before admission |
+| U11-levels | landed | — | [Verified report](r48/W11-U11-levels.md) |
 | U11-replay | landed | — | [Verified report](r48/W11-U11-replay.md) |
-| U11-halves | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| U11-band | blocked | — | Sounding Line · complete locally, awaiting publication verification |
+| U11-halves | landed | — | [Verified report](r48/W11-U11-halves.md) |
+| U11-band | landed | — | [Verified report](r48/W11-U11-band.md) |
 | U31-bind | landed | — | [Verified report](r48/W11-U31-bind.md) |
 | U31-cal-belonging | landed | 17.94 | [Verified report](r48/W11-U31-cal-belonging.md) |
 | U31-cal-competence | landed | 18.10 | [Verified report](r48/W11-U31-cal-competence.md) |
@@ -123,7 +123,7 @@ calls ok
 | U31-null-belonging | landed | — | [Verified report](r48/W11-U31-null-belonging.md) |
 | U31-null-competence | landed | — | [Verified report](r48/W11-U31-null-competence.md) |
 | U31-null-body | landed | — | [Verified report](r48/W11-U31-null-body.md) |
-| U31-grid | blocked | — | Sounding Line · implementation and native qualification in sheet order |
+| U31-grid | blocked | — | Archive and Sounding Line · verify the same-year diary weekday key for all four years |
 | U31-replay | landed | — | [Verified report](r48/W11-U31-replay.md) |
 | U21-bind | landed | — | [Verified report](r48/W11-U21-bind.md) |
 | U21-cal-work | landed | 1.08 | [Verified report](r48/W11-U21-cal-work.md) |
@@ -166,8 +166,8 @@ calls ok
 | UNUL-SL-CA5r | landed | — | [Verified report](r48/W11-UNUL-SL-CA5r.md) |
 | UNUL-SL-DR1-context | landed | — | [Verified report](r48/W11-UNUL-SL-DR1-context.md) |
 | UNUL-SL-S4b-rel | landed | — | [Verified report](r48/W11-UNUL-SL-S4b-rel.md) |
-| UNUL-SL-S6 | blocked | — | Sounding Line · complete locally, awaiting publication verification |
-| UNUL-SL-B2 | running | — | Workstation CPU, Block 114 |
+| UNUL-SL-S6 | landed | — | [Verified report](r48/W11-UNUL-SL-S6.md) |
+| UNUL-SL-B2 | running | — | Workstation CPU, Block 115 |
 | UNUL-SL-IN1 | blocked | — | Sounding Line · source-specific null in oldest-first order |
 | UNUL-SL-SP1 | blocked | — | Sounding Line · source-specific null in oldest-first order |
 | UNUL-SL-SP2 | blocked | — | Sounding Line · source-specific null in oldest-first order |
@@ -242,7 +242,7 @@ These seven lines carry no execution time in the current package.
 | Line | State | Owner and condition |
 |---|---|---|
 | Public needs panel | Blocked | Archive · documentation that all required measures came from one interview |
-| Learning beyond the diary | Blocked | Archive · a source with the expected cost and the realized outcome |
+| Learning beyond the diary | Blocked | Archive · a personal forecast paired with the eventual outcome. The held game gives the displayed loss and its realization only. |
 | Co-writing comparison | Blocked | Curator and engine reader · authorization for both projects and a reading of the sessions |
 | Recreation beyond the binding | Blocked | Archive · original figures or decoded stimuli for Experiments 2 and 3 |
 | First meetings, empirical comparison | Blocked | Outside the commission, which covers only the binding and simulation |
