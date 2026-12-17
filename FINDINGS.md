@@ -95566,6 +95566,260 @@ Anger ranked 1 among 16 interpretable point estimates. The paired difference and
 
 G309 · Narrows. The share attributable to activity was larger for anger than sadness in this interaction diary. Keep the estimate with its paired person interval and observed-scale limitation. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-ANG1-feelings.md).
 
+### S15-W11-AQ10-bind
+
+How much time separates interaction reports and what follows each one?
+
+**Method.** Use answer order within person and day. For interaction pairs measure minutes from the earlier answer to the next creation and answer. Strict creation-time cuts include overlaps in the signed series. The nonnegative series removes them. For next prompts retain both branches of the form. Use the first named partner category. Compute each item share over its own answered reports.
+
+8,440 non-interaction reports immediately followed interactions. The helping item has 38,458 answers. Its first-wave codebook, page 17, describes helping others during that interaction. All adjacent interactions = 20905. Creation and answer times date reports. Unanswered prompts and the true times of encounters are outside this sequence.
+
+Interaction features and feelings · Infrastructure. The source inventory records coverage and available fields. Wait for the registered comparison before reading outcomes. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ10-bind.md).
+
+### S15-W11-AQ10-cal-company
+
+How often do made diaries give opposing signs for reports of company?
+
+**Method.** Use the actual day lengths, company share, two floors and pooled clock-band shares. Draw the two categorical controls independently at their marginal proportions. Use 22 cells of 20 diaries, seeds 1000 through 1439. Fit each feeling separately within days and reverse time. The calibration precedes the shuffle check.
+
+The first attempt stopped on a nonconvergent fit. The repeat retained all seeds. 9 diaries lack a complete pair of fits and contribute no estimate. For admission, count each unavailable null diary as a possible alarm and each unavailable plant as unrecovered. Cells failing that conservative check include skips, skips_less. null alarms = 0. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-cal-company.md).
+
+### S15-W11-AQ10-company-0056
+
+What follows shame alone in diary 0056?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature.
+
+This is a diagnostic comparison. It supplies no separate directional decision. int ashamed / backward = 0.07784849493128987 [-0.06546606768605334, 0.22116305754863308]. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-company-0056.md).
+
+### S15-W11-AQ10-company-0057
+
+Does company follow loneliness and shame in opposite directions?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature.
+
+Unresolved false alarms in skips, skips_less int lonely / forward = -0.03562311835067315 [-0.17589509527188335, 0.10464885857053703]. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-company-0057.md).
+
+### S15-W11-AQ10-company-all
+
+How do the interaction and no-interaction forms compare?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature. Record both forms separately and together. Include an indicator for the form in the combined fit.
+
+This is a diagnostic comparison. It supplies no separate directional decision. both / int ashamed / backward = 0.005366403992631216 [-0.08949641260302398, 0.10022922058828641]. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-company-all.md).
+
+### S15-W11-AQ10-company-check
+
+Do both feelings go with lower pleasure for the same person?
+
+**Method.** Fit pleasure fifths on each feeling separately inside a person, using average ranks for ties and the ordered slope. The table also gives mean levels by interaction and partner category.
+
+This is a diagnostic comparison. It supplies no separate directional decision. int ashamed / counts / clusters in pairs = 1122. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-company-check.md).
+
+### S15-W11-AQ10-company-halves
+
+Do comparable signs occur in two halves of people?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature.
+
+This is a diagnostic comparison. It supplies no separate directional decision. 0 / int ashamed / backward = 0.3617058238034327 [0.11472753870270408, 0.6086841089041612]. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-company-halves.md).
+
+### S15-W11-AQ10-company-near
+
+What changes when both gaps are at most three hours?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature.
+
+This is a diagnostic comparison. It supplies no separate directional decision. int ashamed / backward = 0.30917563006231996 [0.09732376321706679, 0.5210274969075731]. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-company-near.md).
+
+### S15-W11-AQ10-company-person
+
+What changes when comparisons span the whole person?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature. Compare within people instead of days.
+
+This is a diagnostic comparison. It supplies no separate directional decision. int ashamed / forward = -0.014346522586494409 [-0.0860190120637924, 0.057325966890803576]. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-company-person.md).
+
+### S15-W11-AQ10-company-table
+
+What follows the remaining feelings and pleasure?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature.
+
+This is a diagnostic comparison. It supplies no separate directional decision. int angry / forward = -0.029571394723624498 [-0.11721626203852414, 0.058073472591275155]. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-company-table.md).
+
+### S15-W11-AQ10-count
+
+How many days allow a comparison of company at the following prompt?
+
+**Method.** Keep interaction reports with both adjacent prompts answered on the same day. Count days separately within people. Pool two-hour creation bands under 5% into the next band, or backward at the end.
+
+1,977 days from 686 people qualify. The company test opens. entering days = 1977. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-count.md).
+
+### S15-W11-AQ10-help
+
+What goes with reported help at the next interaction?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature. Use the next reported interaction on the same day for the helping rating.
+
+This is a diagnostic comparison. It supplies no separate directional decision. int angry / counts / clusters in pairs = 788. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-help.md).
+
+### S15-W11-AQ10-same
+
+Does the next interaction have the same kind of partner?
+
+**Method.** Use consecutive answered prompts on a single day. Compare each feeling separately, with pooled clock bands and interaction and partner categories held. Cluster by person. For company, hold the earlier prompt and interchange the two neighbors for the reverse comparison. The difference interval combines the two standard errors in quadrature. Restrict the next prompt to interactions with known partner categories.
+
+This is a diagnostic comparison. It supplies no separate directional decision. int angry / counts / clusters in pairs = 569. Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does. [Method and released figures](docs/exchange/r48/W11-AQ10-same.md).
+
+### S15-W11-AQ11-bind
+
+Which fields identify offers, predictions and responses across successive rounds?
+
+**Method.** Order each responder by `trial` and require a difference of one. Read `reward` as the offer and `choice` as the decision. The 500 by 500 grid uses centered coordinates around zero, with higher X for pleasantness and higher Y for activation. The table gives observed endpoints separately for the four axes. Count refusals over recorded responder decisions only.
+
+All 201 responders had distinct displayed partner labels throughout their trials. The method describes pseudorandom splits for Experiment 1. Its explicit statement about a unique proposer per round concerns a different game. Adjacent consecutive trial pairs = 3819. A label cannot establish a new human proposer. The pre-offer rating is a forecast about the offer.
+
+Interaction features and feelings · Infrastructure. The source inventory records coverage and available fields. Wait for the registered comparison before reading outcomes. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ11-bind.md).
+
+### S15-W11-AQ11-first
+
+Does the source meet the registered minimum for AQ11-first?
+
+**Method.** Use the prior source counts. No additional fit was run.
+
+78 responders made both decisions. Requires 100. people = 78. She chose whether to refuse, so trials she refused are trials on which she was angrier. A difference after refusing against after accepting mixes what the act did with what led to it. [Method and released figures](docs/exchange/r48/W11-AQ11-first.md).
+
+### S15-W11-AQ11-next
+
+Did enough people both refuse and accept low offers?
+
+**Method.** Use the responder’s own trials. Include every tie at the lower third of offer amounts. Count each responder once.
+
+Of 201 responders, 78 made both choices. Holding ties together puts 40.0% of offers in the lower group. Neither the consecutive-trial comparison nor the first-six check opens. both = 78. She chose whether to refuse, so trials she refused are trials on which she was angrier. A difference after refusing against after accepting mixes what the act did with what led to it. [Method and released figures](docs/exchange/r48/W11-AQ11-next.md).
+
+### S15-W11-AQ12-bind
+
+Which diaries have six simultaneous feeling items and enough repeated prompts?
+
+**Method.** Use the LAT2 fields and the documented reference period. Count complete rows, then people with at least 20 such prompts in the same set. Require at least six items and at least 100 qualifying people. Record dictionary levels separately from observed endpoints.
+
+The qualifying editions are 0003, 0040, 0042, 0043, 0044, 0053, 0056, 0057, 0062, 0063, 0064, 0072, 0073. Diary editions meeting both thresholds = 13. Entry establishes joint coverage only. Form choices and recall periods are explicit, and the two axes on diary 0073 remain unnamed.
+
+Interaction features and feelings · Infrastructure. The source inventory records coverage and available fields. Wait for the registered comparison before reading outcomes. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ12-bind.md).
+
+### S15-W11-AQ12-cal-0062
+
+Are enough settings common in diary 0062 to test for a third pattern?
+
+**Method.** Count every nonmissing location on the momentary form before fitting or simulating any outcomes. Treat the location codes as separate categories.
+
+Only 1 of 8 settings reached the minimum. The count excludes 2,319 prompts with no recorded location. No simulated or observed rank was fitted. eligible codes = 1. A setting code is coarser than six rated features, so fewer patterns can show. [Method and released figures](docs/exchange/r48/W11-AQ12-cal-0062.md).
+
+### S15-W11-AQ12-rank-0062
+
+Does the source meet the registered minimum for AQ12-rank-0062?
+
+**Method.** Use the prior source counts. No additional fit was run.
+
+1 setting codes reach 5%. Requires four. codes = 1. A setting code is coarser than six rated features, so fewer patterns can show. [Method and released figures](docs/exchange/r48/W11-AQ12-rank-0062.md).
+
+### S15-W11-AQ13-anger-0056
+
+Does anger in 0056 repeat the direction for criticism versus ignoring?
+
+**Method.** Use adjacent reports with five features held on each side. On the quiet cut four features are constant on the answer side and drop out. Share 200 draws of people across time directions and across the two feelings in the joint contrast. Retain each direction separately.
+
+The rule compares the paired estimate with the calibrated extremes. A missed reading also requires a recovered plant. anger / anger / results / int angry / criticised less ignored / difference = 0.01851283112523036 [-0.09609143976910244, 0.14434676257021423]. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-anger-0056.md).
+
+### S15-W11-AQ13-bind-0056
+
+Which pairs in diary 0056 can enter the two time directions?
+
+**Method.** Form adjacent same-day interaction pairs first. Require five features on both reports and both answers for the named feeling. Quiet means four adverse features at their minimum on the answer side.
+
+The joint analysis can use 11,755 pairs from 303 people. The two time directions use the same complete records before any quiet cut. joint / pairs = 11755. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-bind-0056.md).
+
+### S15-W11-AQ13-cal-0056
+
+How far can the forward and reverse fits separate without typed friction?
+
+**Method.** Use 260 made diaries, seeds 1000 to 1259. The first maker uses the held AQ2 weights and tunes entry counts on plain diaries. The second includes asymmetric onsets and a shared quarrel. Read point estimates only. Q1 compares criticism with ignoring for anger. Q2 compares sidelining with ignoring for anger and shame, then subtracts the two.
+
+The table gives the extremes and the recovered plant, if any, for each registered comparison. An unrecovered size cannot license a missed reading. bounds / Q1 / floor = -0.3143674948967319. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-cal-0056.md).
+
+### S15-W11-AQ13-clean-0056
+
+Do the estimates change with a quiet answer report?
+
+**Method.** Use adjacent reports with five features held on each side. On the quiet cut four features are constant on the answer side and drop out. Share 200 draws of people across time directions and across the two feelings in the joint contrast. Retain each direction separately.
+
+This restriction checks stability only. The quiet cut selects on the answer report. clean / anger / draws = 200. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-clean-0056.md).
+
+### S15-W11-AQ13-cross-0056
+
+Do anger and shame separate on sidelining versus ignoring in 0056?
+
+**Method.** Use adjacent reports with five features held on each side. On the quiet cut four features are constant on the answer side and drop out. Share 200 draws of people across time directions and across the two feelings in the joint contrast. Retain each direction separately.
+
+The rule compares the paired estimate with the calibrated extremes. A missed reading also requires a recovered plant. cross / cross / joint / sidelined less ignored = 0.06954784715309159 [-0.1262278718883449, 0.34735358106475706]. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-cross-0056.md).
+
+### S15-W11-AQ13-extra-nulls
+
+Exploratory. How often do new diaries cross either original cutoff?
+
+**Method.** Simulate 20 diaries in each of eight conditions without the target effect. Keep diary 0056’s sample sizes, weights, spread and both cutoffs fixed. Use new seeds 20000 through 20159. Q1 measures the anger contrast and Q2d measures the joint contrast.
+
+Of 160 diaries, 0 crossed the anger cutoff and 0 crossed the joint cutoff. These counts bound possible passes of the full rule in these draws only. anger = 0. Fresh draws reuse the original simulation assumptions. They do not independently replicate a human result. [Method and released figures](docs/exchange/r48/W11-AQ13-extra-nulls.md).
+
+### S15-W11-AQ13-gap-0057
+
+Does the source meet the registered minimum for AQ13-gap-0057?
+
+**Method.** Use the prior source counts. No additional fit was run.
+
+2,847 pairs under 90 minutes. Requires 3,000. pairs = 2847. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-gap-0057.md).
+
+### S15-W11-AQ13-halves-0056
+
+Do the estimates recur in two halves of people?
+
+**Method.** Use adjacent reports with five features held on each side. On the quiet cut four features are constant on the answer side and drop out. Share 200 draws of people across time directions and across the two feelings in the joint contrast. Retain each direction separately.
+
+This restriction checks stability only. The quiet cut selects on the answer report. half0 / anger / draws = 200. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-halves-0056.md).
+
+### S15-W11-AQ13-other-0056
+
+Do the estimates change across different partner categories?
+
+**Method.** Use adjacent reports with five features held on each side. On the quiet cut four features are constant on the answer side and drop out. Share 200 draws of people across time directions and across the two feelings in the joint contrast. Retain each direction separately.
+
+This restriction checks stability only. The quiet cut selects on the answer report. other / anger / draws = 200. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-other-0056.md).
+
+### S15-W11-AQ13-replay-0057
+
+Does the new paired runner reproduce the earlier diary comparison?
+
+**Method.** For anger, exclusion and loneliness compare criticism with being ignored. Reverse the two reports and repeat. Cluster each ordered fit by person and use 200 shared draws of people for the difference.
+
+All 27 estimates and interval endpoints reproduce W11-AQ2-all exactly. This checks the runner on known data. int angry / draws = 200. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-replay-0057.md).
+
+### S15-W11-AQ13-table-0057
+
+Exploratory. What follows each of fourteen feelings in diary 0057?
+
+**Method.** Read the six individual features and two contrasts in both directions. Keep all six features on the answer side. For six prespecified feelings compare directions in 200 joint draws of people. The other eight have point estimates only.
+
+The directions were selected with this diary in view. Each contrast and each floor share is shown for comparison with the second source. int angry / results / int angry / criticised less ignored / difference = -0.12985655839241322 [-0.278127251040251, 0.0063686451888488585]. Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act. [Method and released figures](docs/exchange/r48/W11-AQ13-table-0057.md).
+
+### S15-W11-AQ14-tally
+
+Which recorded comparisons met their rules, and which could not decide?
+
+**Method.** Read each comparison from its original released table. Count the two registered personal-weight questions separately in each diary. Keep descriptions and failed screens separate. Add false-alarm rates only where the calibration gives the matching rule.
+
+Of 21 registered comparisons, 6 met their rules, 10 missed, 3 could not decide and 2 were void. The 21 descriptions have no vote. Across 8 comparisons with matching calibration rates, the sum of the selected null rates is 0.417 favourable readings. For 6 others, the less restrictive checks sum to 0.450 before the margin. The other 7 have no directly applicable rate. The full expectation is unknown. [Questions, estimates, intervals, sensitivity and limits](../WEEK11_AQ14.md). registered = 21. The readings in the tally share diaries and people, so its lines are not independent tests, and a count of met against missed tests nothing. [Method and released figures](docs/exchange/r48/W11-AQ14-tally.md).
+
 ### S15-W11-AQ2-all
 
 Do criticism and being ignored predict different feelings at the next interaction?
@@ -95717,6 +95971,142 @@ Selected quantities from the linked full table. Brackets show the interval when 
 | Matched pairs / company / forward / share for stressed | 0.292982 | 1028 people |
 
 Interaction features and feelings · Narrows. The comparison describes the observed reports. Retain the reverse-time estimate beside the forward one. Public claim descriptive only. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ3-next.md).
+
+### S15-W11-AQ4-bind
+
+Which transitions from adverse to clean interactions have support?
+
+**Method.** Order interactions by answer within person and day. A status hit uses criticism or being upstaged above 1. A belonging hit uses being ignored or sidelined above 1. Clean requires all four at 1. Split clean interactions at 5 for respect and, on 0057, comfort. Count each person once per cell. The first table requires the fields used to classify each side. The second requires all features on both sides. The bare hit-to-clean count requires just a known hit and four later floor ratings.
+
+Diary 0057 has 98 people with pairs in at least two different single-hit, single-relief cells. The table retains empty cells. 0057 / required fields / all adjacent = 20905. Diary 0056 has no comfort item. The four-cell overlap is defined only on 0057. No feeling enters these counts.
+
+Interaction features and feelings · Infrastructure. The source inventory records coverage and available fields. Wait for the registered comparison before reading outcomes. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ4-bind.md).
+
+### S15-W11-AQ4-domain
+
+Does the source meet the registered minimum for AQ4-domain?
+
+**Method.** Use the prior source counts. No additional fit was run.
+
+A subset of the 38-pair cell cannot reach 150. status only then respect only / pairs = 476. A quiet later report was not dealt at random: who gets respect after criticism differs from who gets comfort. Every answer is a rating. [Method and released figures](docs/exchange/r48/W11-AQ4-domain.md).
+
+### S15-W11-AQ4-table
+
+Does the source meet the registered minimum for AQ4-table?
+
+**Method.** Use the prior source counts. No additional fit was run.
+
+Pairs / people, respect then comfort after each hit. Status 476 / 320 and 81 / 68. Belonging 256 / 191 and 38 / 36. Each needs 150 / 80. status only then respect only / pairs = 476. A quiet later report was not dealt at random: who gets respect after criticism differs from who gets comfort. Every answer is a rating. [Method and released figures](docs/exchange/r48/W11-AQ4-table.md).
+
+### S15-W11-AQ5-bind
+
+Which diaries measure desired company, social actions and feelings together?
+
+**Method.** Require five interaction features and twelve feelings for the joint count. Use all answers to each item separately for shares. The three other diaries have separate counts for each item set and each form. The search counts people and prompts with a recorded answer.
+
+285 people have at least ten complete reports. Diary 0076 asks about desired company. Diary 0063 records current company. Diary 0060 records interactions and arguments. 0056 / all seventeen answers = 18034. A preference, a situation and a reported action are different measurements. The wording search alone cannot link them.
+
+Interaction features and feelings · Infrastructure. The source inventory records coverage and available fields. Wait for the registered comparison before reading outcomes. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ5-bind.md).
+
+### S15-W11-AQ5-check
+
+Does the source meet the registered minimum for AQ5-check?
+
+**Method.** Use the prior source counts. No additional fit was run.
+
+Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. people = 0. A wish is not an act. Wanting company when alone may only say that she is alone. [Method and released figures](docs/exchange/r48/W11-AQ5-check.md).
+
+### S15-W11-AQ5-want-0076
+
+Does the source meet the registered minimum for AQ5-want-0076?
+
+**Method.** Use the prior source counts. No additional fit was run.
+
+Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. people = 0. A wish is not an act. Wanting company when alone may only say that she is alone. [Method and released figures](docs/exchange/r48/W11-AQ5-want-0076.md).
+
+### S15-W11-AQ5-want-next
+
+Does the source meet the registered minimum for AQ5-want-next?
+
+**Method.** Use the prior source counts. No additional fit was run.
+
+Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. people = 0. A wish is not an act. Wanting company when alone may only say that she is alone. [Method and released figures](docs/exchange/r48/W11-AQ5-want-next.md).
+
+### S15-W11-AQ7-all
+
+How stable is the estimate across five groups of players?
+
+**Method.** Compare choices inside each play, grouping uncertainty by player. Hold the options, gamble type, trial, three fading sums of past outcomes, balance relative to the start and its square. The estimate is the additional log odds of gambling below the start. Split returning players once using seed zero. Report the five estimates and their unweighted mean.
+
+This is a sensitivity check on the same returning players. It cannot independently confirm the primary estimate. mean = 0.008108975485962282. A loss of points is a loose analogy to an insult. The break-even effect is already known. Even a jump here could arise from a single value with a reference point. A smooth fading sum is the narrower comparison. [Method and released figures](docs/exchange/r48/W11-AQ7-all.md).
+
+### S15-W11-AQ7-bind
+
+Which game trials have earlier ratings, choice times and reconstructible totals?
+
+**Method.** Apply the original seeded first-play split and the repeat eligibility rule separately. Count a previous-row rating only within a play. Also show that count after removing the initial baseline. Add each outcome to the play opening value, requiring every increment through the trial. Gain permits a zero lower endpoint, loss a zero upper endpoint and mixed requires opposite signs. Report one risky share per panel.
+
+First plays with a finite running total throughout the play numbered 12,715. Returning plays with a finite running total throughout the play numbered 59,291. first / players = 12715. The first stored rating precedes trial one. The returning and first-play panels can overlap. A reconstructed total need not be the displayed balance.
+
+Interaction features and feelings · Infrastructure. The source inventory records coverage and available fields. Wait for the registered comparison before reading outcomes. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ7-bind.md).
+
+### S15-W11-AQ7-cal
+
+Can a smooth response to losses look like a jump at the starting total?
+
+**Method.** Compare choices inside each play, grouping uncertainty by player. Hold the options, gamble type, trial, three fading sums of past outcomes, balance relative to the start and its square. The estimate is the additional log odds of gambling below the start. Use the first seeded fifth of players. Simulate ten games for each condition on the observed options. Center predictors on each observed play, then rebuild balances and histories before each simulated choice.
+
+The highest estimate without a step was 0.0338. The smallest recovered step was 0.05. highest = 0.033805255647554. A loss of points is a loose analogy to an insult. The break-even effect is already known. Even a jump here could arise from a single value with a reference point. A smooth fading sum is the narrower comparison. [Method and released figures](docs/exchange/r48/W11-AQ7-cal.md).
+
+### S15-W11-AQ7-even
+
+Do players gamble more when just below their starting total?
+
+**Method.** Compare choices inside each play, grouping uncertainty by player. Hold the options, gamble type, trial, three fading sums of past outcomes, balance relative to the start and its square. The estimate is the additional log odds of gambling below the start.
+
+The largest smooth-game estimate was 0.0338. The smallest recovered step was 0.05. Compare both with the interval for the first seeded fifth. fifths / 1 / behind = 0.02947861723651415 [-0.0028969179838592325, 0.06185415245688754]. A loss of points is a loose analogy to an insult. The break-even effect is already known. Even a jump here could arise from a single value with a reference point. A smooth fading sum is the narrower comparison. [Method and released figures](docs/exchange/r48/W11-AQ7-even.md).
+
+### S15-W11-AQ7-extra-nulls
+
+Exploratory. How often do new games falsely suggest a jump at break-even?
+
+**Method.** Keep the original fifth of players, options, play averages and win share. Simulate 20 games with no total effect and 20 with a smooth effect, using seeds 30000 through 30039. Apply both parts of the original rule to every game.
+
+The rule passed in 0 of 20 games with no effect and 0 of 20 with a smooth effect. With only 20 draws per condition, rare false alarms remain possible. hits = 0. Fresh draws reuse the original simulation assumptions. They do not independently replicate a human result. [Method and released figures](docs/exchange/r48/W11-AQ7-extra-nulls.md).
+
+### S15-W11-AQ7-rating
+
+Does the estimate persist when the last happiness rating is held fixed?
+
+**Method.** Compare choices inside each play, grouping uncertainty by player. Hold the options, gamble type, trial, three fading sums of past outcomes, balance relative to the start and its square. The estimate is the additional log odds of gambling below the start. Use only the baseline and trials immediately following a reported rating. Include that preceding rating.
+
+This is a sensitivity check on the same returning players. It cannot independently confirm the primary estimate. fifths / 1 / behind = -0.010962870750616988 [-0.06303159187415576, 0.04110585037292179]. A loss of points is a loose analogy to an insult. The break-even effect is already known. Even a jump here could arise from a single value with a reference point. A smooth fading sum is the narrower comparison. [Method and released figures](docs/exchange/r48/W11-AQ7-rating.md).
+
+### S15-W11-AQ7-since
+
+Does the estimate change after accounting for time since a loss?
+
+**Method.** Compare choices inside each play, grouping uncertainty by player. Hold the options, gamble type, trial, three fading sums of past outcomes, balance relative to the start and its square. The estimate is the additional log odds of gambling below the start. Include elapsed trials since a negative outcome, counting from the start until the first loss.
+
+This is a sensitivity check on the same returning players. It cannot independently confirm the primary estimate. fifths / 1 / behind = 0.027318159558832295 [-0.004970095019508819, 0.05960641413717341]. A loss of points is a loose analogy to an insult. The break-even effect is already known. Even a jump here could arise from a single value with a reference point. A smooth fading sum is the narrower comparison. [Method and released figures](docs/exchange/r48/W11-AQ7-since.md).
+
+### S15-W11-AQ8-bind
+
+Which meeting ratings and time-use clocks are available?
+
+**Method.** The keyed fields are attr, sinc, intel, fun, amb, shar, like, prob, dec. Order fields include order, round, wave, position. Within each rater and wave require consecutive, unique order numbers with every held rating present at both meetings. The overall yes fraction uses all answered decisions.
+
+516 raters have at least one complete pair. The key defines order as the sequence that evening and position as the station. The activity headers carry both duration and stop time. Adjacent complete meetings = 6040. The key does not document how the order was assigned. An order number cannot establish random assignment.
+
+Interaction features and feelings · Infrastructure. The source inventory records coverage and available fields. Wait for the registered comparison before reading outcomes. Public claim unchanged. No curator decision is needed. [Method and released figures](docs/exchange/r48/W11-AQ8-bind.md).
+
+### S15-W11-AQ8-carry
+
+Do ratings of the preceding date predict a yes to the next person?
+
+**Method.** Within each rater, compare consecutive meetings in the same wave. Hold the current six ratings, overall liking and position in the evening. First add the earlier overall liking, then the six earlier ratings. Coefficients are in log odds per rating point.
+
+The binding counted 6,040 adjacent pairs with every field present. Omitting guesses about the other person’s decision as specified leaves 6,109 pairs. The theory makes no prediction about which attributes might carry over. fit1 / earlier like = -0.026325713506801338 [-0.09757891046742766, 0.04492748345382498]. Nobody learns the other's answer during the evening, so nothing here hits a need. The order of tables was set by the organisers. Every predictor is a rating. [Method and released figures](docs/exchange/r48/W11-AQ8-carry.md).
 
 ### S15-W11-CAL4-ANG1-0056
 

@@ -2837,6 +2837,37 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-ANG1-0057](../../docs/exchange/r48/W11-ANG1-0057.md) | setting and person comparisons filed |
 | [S15-W11-ANG1-bind](../../docs/exchange/r48/W11-ANG1-bind.md) | binding filed |
 | [S15-W11-ANG1-feelings](../../docs/exchange/r48/W11-ANG1-feelings.md) | descriptive setting shares filed |
+| [S15-W11-AQ10-bind](../../docs/exchange/r48/W11-AQ10-bind.md) | binding filed |
+| [S15-W11-AQ10-cal-company](../../docs/exchange/r48/W11-AQ10-cal-company.md) | calibration |
+| [S15-W11-AQ10-company-0056](../../docs/exchange/r48/W11-AQ10-company-0056.md) | description |
+| [S15-W11-AQ10-company-0057](../../docs/exchange/r48/W11-AQ10-company-0057.md) | could not say |
+| [S15-W11-AQ10-company-all](../../docs/exchange/r48/W11-AQ10-company-all.md) | description |
+| [S15-W11-AQ10-company-check](../../docs/exchange/r48/W11-AQ10-company-check.md) | description |
+| [S15-W11-AQ10-company-halves](../../docs/exchange/r48/W11-AQ10-company-halves.md) | description |
+| [S15-W11-AQ10-company-near](../../docs/exchange/r48/W11-AQ10-company-near.md) | description |
+| [S15-W11-AQ10-company-person](../../docs/exchange/r48/W11-AQ10-company-person.md) | description |
+| [S15-W11-AQ10-company-table](../../docs/exchange/r48/W11-AQ10-company-table.md) | description |
+| [S15-W11-AQ10-count](../../docs/exchange/r48/W11-AQ10-count.md) | binding filed |
+| [S15-W11-AQ10-help](../../docs/exchange/r48/W11-AQ10-help.md) | description |
+| [S15-W11-AQ10-same](../../docs/exchange/r48/W11-AQ10-same.md) | description |
+| [S15-W11-AQ11-bind](../../docs/exchange/r48/W11-AQ11-bind.md) | binding filed |
+| [S15-W11-AQ11-first](../../docs/exchange/r48/W11-AQ11-first.md) | closed by support |
+| [S15-W11-AQ11-next](../../docs/exchange/r48/W11-AQ11-next.md) | closed by support |
+| [S15-W11-AQ12-bind](../../docs/exchange/r48/W11-AQ12-bind.md) | binding filed |
+| [S15-W11-AQ12-cal-0062](../../docs/exchange/r48/W11-AQ12-cal-0062.md) | closed by support |
+| [S15-W11-AQ12-rank-0062](../../docs/exchange/r48/W11-AQ12-rank-0062.md) | closed by support |
+| [S15-W11-AQ13-anger-0056](../../docs/exchange/r48/W11-AQ13-anger-0056.md) | missed |
+| [S15-W11-AQ13-bind-0056](../../docs/exchange/r48/W11-AQ13-bind-0056.md) | binding filed |
+| [S15-W11-AQ13-cal-0056](../../docs/exchange/r48/W11-AQ13-cal-0056.md) | calibration |
+| [S15-W11-AQ13-clean-0056](../../docs/exchange/r48/W11-AQ13-clean-0056.md) | description |
+| [S15-W11-AQ13-cross-0056](../../docs/exchange/r48/W11-AQ13-cross-0056.md) | missed |
+| [S15-W11-AQ13-extra-nulls](../../docs/exchange/r48/W11-AQ13-extra-nulls.md) | description |
+| [S15-W11-AQ13-gap-0057](../../docs/exchange/r48/W11-AQ13-gap-0057.md) | closed by support |
+| [S15-W11-AQ13-halves-0056](../../docs/exchange/r48/W11-AQ13-halves-0056.md) | description |
+| [S15-W11-AQ13-other-0056](../../docs/exchange/r48/W11-AQ13-other-0056.md) | description |
+| [S15-W11-AQ13-replay-0057](../../docs/exchange/r48/W11-AQ13-replay-0057.md) | exact replay |
+| [S15-W11-AQ13-table-0057](../../docs/exchange/r48/W11-AQ13-table-0057.md) | exploratory |
+| [S15-W11-AQ14-tally](../../docs/exchange/r48/W11-AQ14-tally.md) | description |
 | [S15-W11-AQ2-all](../../docs/exchange/r48/W11-AQ2-all.md) | descriptive |
 | [S15-W11-AQ2-bind](../../docs/exchange/r48/W11-AQ2-bind.md) | descriptive |
 | [S15-W11-AQ2-clean](../../docs/exchange/r48/W11-AQ2-clean.md) | descriptive |
@@ -2845,6 +2876,22 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-AQ3-bind](../../docs/exchange/r48/W11-AQ3-bind.md) | descriptive |
 | [S15-W11-AQ3-extra-balance](../../docs/exchange/r48/W11-AQ3-extra-balance.md) | descriptive |
 | [S15-W11-AQ3-next](../../docs/exchange/r48/W11-AQ3-next.md) | descriptive |
+| [S15-W11-AQ4-bind](../../docs/exchange/r48/W11-AQ4-bind.md) | binding filed |
+| [S15-W11-AQ4-domain](../../docs/exchange/r48/W11-AQ4-domain.md) | closed by support |
+| [S15-W11-AQ4-table](../../docs/exchange/r48/W11-AQ4-table.md) | closed by support |
+| [S15-W11-AQ5-bind](../../docs/exchange/r48/W11-AQ5-bind.md) | binding filed |
+| [S15-W11-AQ5-check](../../docs/exchange/r48/W11-AQ5-check.md) | closed by support |
+| [S15-W11-AQ5-want-0076](../../docs/exchange/r48/W11-AQ5-want-0076.md) | closed by support |
+| [S15-W11-AQ5-want-next](../../docs/exchange/r48/W11-AQ5-want-next.md) | closed by support |
+| [S15-W11-AQ7-all](../../docs/exchange/r48/W11-AQ7-all.md) | description |
+| [S15-W11-AQ7-bind](../../docs/exchange/r48/W11-AQ7-bind.md) | binding filed |
+| [S15-W11-AQ7-cal](../../docs/exchange/r48/W11-AQ7-cal.md) | calibration |
+| [S15-W11-AQ7-even](../../docs/exchange/r48/W11-AQ7-even.md) | could not say |
+| [S15-W11-AQ7-extra-nulls](../../docs/exchange/r48/W11-AQ7-extra-nulls.md) | description |
+| [S15-W11-AQ7-rating](../../docs/exchange/r48/W11-AQ7-rating.md) | description |
+| [S15-W11-AQ7-since](../../docs/exchange/r48/W11-AQ7-since.md) | description |
+| [S15-W11-AQ8-bind](../../docs/exchange/r48/W11-AQ8-bind.md) | binding filed |
+| [S15-W11-AQ8-carry](../../docs/exchange/r48/W11-AQ8-carry.md) | description |
 | [S15-W11-CAL4-ANG1-0056](../../docs/exchange/r48/W11-CAL4-ANG1-0056.md) | source calibration filed |
 | [S15-W11-CAL4-ANG1-0057](../../docs/exchange/r48/W11-CAL4-ANG1-0057.md) | source calibration filed |
 | [S15-W11-CAL4-GEN3-pws](../../docs/exchange/r48/W11-CAL4-GEN3-pws.md) | source calibration filed |

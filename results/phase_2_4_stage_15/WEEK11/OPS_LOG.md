@@ -397,3 +397,15 @@ The ready list has been empty since 09:28 UTC. At 09:36 UTC SET2 had finished th
 At 09:52 UTC on December 16 the workstation finished SET2 and both queue readers closed Block 127. The final historical check used 1,832.546875 of its 7,200 CPU-seconds. All 47 source and code hashes matched. Both workers exited, the reservations reconciled and neither reader had work to dispatch. Week 11 had charged 400,363.90625 CPU-seconds against 3,700,000, including 4,965.046875 for UNUL. The ready list has been empty since 09:28 UTC. All 162 eligible units finished locally, including the 56 historical controls. No allowance changed.
 
 [SET2](../../../docs/exchange/r48/W11-UNUL-W9-SET2-phone-recovered-FM.md) checked the same returning players as the [earlier audit](../../../docs/exchange/r48/W11-TAUD-W9-SET2-phone-recovered-FM.md). Another draw on these histories would leave the overlap between returning and frequent players unchanged. This branch ends here. A separate sample with repeated plays could address generalization. The standing check remains in place for source deliveries and the closing table stays on its original date.
+
+## December 16 · Bindings and comparisons
+
+Blocks 135 through 138 completed the seven [source checks](../../../docs/exchange/WEEK11_IH_FIRST.md). AQ8 needed a header repair on the original file. The eight attempts used 46.03 CPU seconds. The bindings report counts, names and level shares only.
+
+Blocks 139 through 150 covered the [December 16 sheet](../../../docs/design/stage-15/week11/SHEET_2026-12-16.md). The replay matched 27 reference values. One conditional AQ12 unit entered the roster. Of the 37 eligible units, seven closed on earlier counts and two stopped at their own support checks. The first AQ10 company calibration failed to converge. Its retry kept all seeds, counted incomplete fits against qualification and retained both costs. The [current inventory](../../../docs/exchange/WEEK11_RETURN.md) gives each disposition. The [joint table](../../../docs/exchange/WEEK11_AQ14.md) preserves the registered readings and descriptions separately.
+
+## December 16 · Block 151
+
+The two [additional calibration checks](../../../docs/design/stage-15/week11/AQ14_FRESH_NULLS.md) had 1,200 CPU seconds each. [AQ13-extra-nulls](../../../docs/exchange/r48/W11-AQ13-extra-nulls.md) used 105.921875 and [AQ7-extra-nulls](../../../docs/exchange/r48/W11-AQ7-extra-nulls.md) used 125.984375. The original cutoffs stayed fixed. Neither check changed the parent results. Further tests would need a different mechanism, a new source or evidence of a defect.
+
+The last reservation emptied the ready list at 20:47 UTC. The block closed at 20:49 UTC. Both readers held their own locks and reported fresh status. The two workers had exited, with matching review and cost receipts. Week 11 had charged 403,391.078125 of 3,700,000 CPU seconds. No allocation changed. The source review found no updated handoff that would open a waiting row. Individual publication checks remain separate from these local completions.
