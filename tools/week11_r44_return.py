@@ -85,6 +85,7 @@ def render():
     main,branches=names()
     snap=b.snapshot()
     active=read(q.STATE/'active.json')['block']
+    local_gear=1 if (q.STATE/'LOCAL_GEAR1.json').is_file() else 2
     folder=q.STATE/('block-'+str(active))
     plan=read(folder/'plan.json')
     now=datetime.now(timezone.utc)
@@ -181,9 +182,9 @@ def render():
     first='The ready list has been '+('nonempty' if ready else 'empty')+' since '+since.strftime('%Y-%m-%d %H:%M UTC')+'.'
     transcript=read(q.PUBLIC/'U10-qualify.json')['aggregate']['transcript']
     lines=[first,'','# Week 11 · Round 44 · Block '+str(active),'',now.strftime('Measured %Y-%m-%d %H:%M UTC.')+
-           ' '+str(filed)+' of '+str(len(included))+' units filed ('+f'{100*filed/len(included):.1f}%). '+
+           ' December 15 sheet and addendum only. '+str(filed)+' of '+str(len(included))+' units filed ('+f'{100*filed/len(included):.1f}%). '+
            str(done)+' have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, '+str(len(opened))+' opened ('+', '.join(opened)+'). The others stay outside the denominator.',
-           '', 'The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).',
+           '', f'The workstation runs in Gear {local_gear}. Spark stays in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).',
            '', 'The prompt numbers cannot order this diary. Ordering by answer time reproduced the previous unrestricted adjacent-pair count. Every sequence uses that clock. The archive confirmed that the held materials lack the two experiment figures and proof that one survey asked all required questions in the same interview.',
            '', 'Block 102 includes the 14 verified opening starts and its first null. The metered opening studies started as each review cleared, before the combined plan was pinned. The queue readers recognized the receipts without rerunning them.',
            '', ('[U12 calibration](r48/W11-U12-cal.md) tested both forms against the bad patch and the other controls. Neither form qualified. The repair test also stayed closed. The separate one-step forecast is descriptive.' if {'U12-a','U12-b'} <= closed.keys() else 'The U12 pilot includes the fifth cell. The learning comparison requires twenty diaries per cell and the ordered two-form rule.'),
@@ -258,9 +259,52 @@ def render():
         from tools.week11_interrupt import inventory
         extra,supplement=inventory(ready,published)
         lines[6:6]=['',*extra]
+    if active>=135:
+        from tools.week11_ih_reports import inventory as ih_inventory
+        ih_lines,ih_state=ih_inventory(ready,published)
+        lines[6:6]=['',*ih_lines]
+        supplement.update(ih_state)
+    if active>=139:
+        from tools.week11_ij_inventory import inventory as current_inventory
+        current_lines,current_state=current_inventory(ready,published)
+        lines[6:6]=['',*current_lines]
+        supplement.update(current_state)
+        if active>=151:
+            from tools.week11_ij_reports import EXTRA
+            fresh=[]
+            detail=['## Additional checks of the AQ14 cutoffs','',
+                    'These simulations use new draws and keep the original cutoffs. Neither changes the sheet denominator or a study reading. [Design](../design/stage-15/week11/AQ14_FRESH_NULLS.md).','',
+                    '| Unit | Parent | State | CPU seconds |','|---|---|---|---:|']
+            for tag in EXTRA:
+                report=q.RETURN.parent/'r48'/('W11-'+tag+'.md')
+                item=q.PUBLIC/(tag+'.json')
+                done_here=q.successful('U10-'+tag) and item.exists() and report.exists()
+                state='landed' if done_here and published.get(tag)==filehash(report) else 'complete locally' if done_here else 'awaiting report'
+                cost=read(item)['cost_cpu_seconds'] if done_here else None
+                parent='AQ13-cal-0056' if tag.startswith('AQ13-') else 'AQ7-cal'
+                link=f'[{tag}](r48/{report.name})' if done_here else tag
+                detail.append(f'| {link} | {parent} | {state} | '+(f'{cost:.2f}' if done_here else 'Pending')+' |')
+                fresh.append(dict(unit=tag,parent=parent,state=state,cpu_seconds=cost))
+            supplement['ij_fresh']=fresh
+            if all(item['cpu_seconds'] is not None for item in fresh):
+                checks={item['unit']:read(q.PUBLIC/(item['unit']+'.json'))['aggregate']['cells'] for item in fresh}
+                diary,game=checks['AQ13-extra-nulls'],checks['AQ7-extra-nulls']
+                detail+=['', f"Of {diary['draws']} simulated diaries, {diary['anger']} crossed the anger cutoff and {diary['joint']} crossed the joint cutoff before interval checks. Of {game['draws']} simulated games, {game['hits']} passed the full rule. Each condition had 20 draws, so these checks cannot rule out rare errors. Neither control required a higher allowance. Reopen this branch if a new mechanism or an independent source changes the calibration question."]
+            position=7+len(current_lines)
+            lines[position:position]=['',*detail,'']
+        lines+=['','## AQ14 · Tally','']
+        if (q.PUBLIC/'AQ14-tally.json').exists():
+            from tools.week11_ij_reports import tally_text
+            data=read(q.PUBLIC/'AQ14-tally.json')
+            assert filehash(q.RETURN.with_name('WEEK11_AQ14.md'))==data['table_sha256']
+            supplement['ij_tally']={k:v for k,v in data['aggregate']['cells'].items() if k!='readings'}
+            lines+=['[All readings and calibration limits](WEEK11_AQ14.md) · [Tally report](r48/W11-AQ14-tally.md)','',
+                    tally_text(supplement['ij_tally']),'','The studies share people and diaries. Comparing the totals does not test either account.','']
+        else:
+            lines+=['The tally waits for all preceding readings and support decisions. No comparison of accounts is available yet.','']
     text='\n'.join(lines)
     q.RETURN.write_text(text,encoding='utf8',newline='\n')
-    old.update(as_of=now.isoformat(),block=active,rows=g.ROW_LIMITS,host_gears={'workstation':2,'Spark':2},
+    old.update(as_of=now.isoformat(),block=active,rows=g.ROW_LIMITS,host_gears={'workstation':local_gear,'Spark':2},
                settled_cpu_seconds=sum(snap['charged_cpu_seconds_by_row'].values()),ready_attempts=ready,
                ready_units=[u.removesuffix('-stream').removesuffix('-repair1') for u in ready],
                ready_state_since=since.isoformat(),roster_dry=not ready,roster_dry_at=None if ready else since.isoformat(),

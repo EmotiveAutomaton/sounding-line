@@ -29,6 +29,15 @@ MODULES = {card: 'week11_topup_' + card.lower() for card in gear.TOPUP_CARDS | g
 def study(name, unit):
     if name != unit.split('-')[0]:
         raise ValueError('Unit and row differ')
+    if name == 'U10' and unit.startswith('U10-AQ'):
+        if unit.split('-retry')[0] in ('U10-AQ7-extra-nulls','U10-AQ13-extra-nulls'):
+            from runners.drive.cards import week11_ij_fresh
+            return week11_ij_fresh
+        from runners.drive.cards import week11_ih as bindings
+        if unit.split('-retry')[0] in bindings.UNITS:
+            return bindings.module(unit)
+        from runners.drive.cards import week11_ij
+        return week11_ij.module(unit)
     # The two additions reuse their already running local dispatcher routes.
     # Keep original U28 and U31 reviews and module selection unchanged.
     if unit in ('U28-AQ2-extra-middle-repair1','U31-AQ3-extra-balance-repair1'):

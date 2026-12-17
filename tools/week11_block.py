@@ -145,6 +145,8 @@ def snapshot():
             report_unit=report_unit.removesuffix('-repair1').removesuffix('-stream')
         if report_unit.startswith(('U28-AQ2-', 'U31-AQ3-')):
             report_unit=report_unit.split('-',1)[1]
+        if report_unit.startswith('U10-AQ'):
+            report_unit=report_unit.split('-',1)[1].split('-retry')[0]
         report=ROOT/'docs/exchange/r48'/('W11-'+report_unit+'.md')
         i['expected_report']=report.relative_to(ROOT).as_posix()
         if report.is_file():

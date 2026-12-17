@@ -19,7 +19,8 @@ def records():
 def details():
     units=records();lines=['# Week 11 methods and released evidence','','The figures, limits and controls for each registration are in its seven-part report. A gate refusal releases no scientific estimate.','']
     for k,s,r,h in units:
-        lines+=['### S15-'+k,'',s['question']+' '+s['basis'],'',s['method']+' '+s['limit'], '',f'[Report and table](../../../docs/exchange/r48/{k}.md) · [Dated return]({k[4:]}.json)','']
+        method=s['method'].replace(f']({k}-fields.md)',f'](../../../docs/exchange/r48/{k}-fields.md)')
+        lines+=['### S15-'+k,'',s['question']+' '+s['basis'],'',method+' '+s['limit'], '',f'[Report and table](../../../docs/exchange/r48/{k}.md) · [Dated return]({k[4:]}.json)','']
     p=ROOT/METHOD;p.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
     # Registrations may contain multiline preflight transcripts. Bind source
     # references to physical Markdown lines in the actual generated file.
@@ -33,6 +34,22 @@ def evidence_rows(units,lines):
         result.append(dict(id=cid,at=r['completed'],card=card,record_kind='run',estimand=s['question'],estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='registered Round 42 unit'),pursuit='Use the registered comparisons, source-specific calibrations and branches on the Week 11 sheet.',warrant=s['method'],public_wording=note,detail='WEEK11/'+u+'.json',source=dict(file=METHOD,line=lines.index(anchor)+1,anchor=anchor,source_sha256=filehash(ROOT/METHOD)),supersedes=[],superseded_by=[],correction_class=None,theory_tags=[],theory_claims=[],activation=[],by_construction=u.endswith('rehearsal') or card=='CAL4'))
     for row in result:
         unit=row['id'].removeprefix('S15-W11-')
+        from runners.drive.cards.week11_ij import UNITS
+        if unit in ('AQ7-extra-nulls','AQ13-extra-nulls'):
+            row['scope_qualifiers']['role']='Exploratory follow-up to AQ14, simulated controls only'
+            row['by_construction']=True
+            row['pursuit']='Use fresh simulations to check the fixed cutoffs. Keep the original AQ14 tally unchanged.'
+            row['theory_tags']=['Round 44 '+row['card']]
+        if unit in UNITS:
+            row['scope_qualifiers']['role']='December 16 sheet, amendments IJ to IM'
+            row['by_construction']='-cal' in unit
+            row['pursuit']='Read alongside the matching calibration and the AQ14 tally. Preserve the limits on retrospective direction selection.'
+            row['record_kind']='claim' if unit in ('AQ13-anger-0056','AQ13-cross-0056','AQ10-company-0057','AQ7-even','AQ12-rank-0062') and row['outcome']!='closed by support' else 'run'
+            row['theory_tags']=['Round 44 '+row['card']]
+        if unit in {f'AQ{number}-bind' for number in (11,8,10,4,12,7,5)}:
+            row['scope_qualifiers']['role']='Round 44 amendment IH, source binding only'
+            row['warrant']=row['warrant'].split(' See the [field inventory]',1)[0]
+            row['pursuit']='Await the later comparison sheet. No outcome comparison is registered here.'
         if unit.startswith(('AQ2-', 'AQ3-')):
             row['scope_qualifiers']['role']='Exploratory follow-up' if '-extra-' in unit else 'December 16 interrupt'
             row['pursuit']='Compare earlier and later reports while preserving the direction and the original pairing.'
@@ -69,6 +86,9 @@ def evidence_rows(units,lines):
 
 
 def unit_rollup(unit):
+    if unit in {f'AQ{number}-bind' for number in (11,8,10,4,12,7,5)}:
+        return (None,'Infrastructure','The source inventory records coverage and available fields.',
+                'Wait for the registered comparison before reading outcomes.','unchanged')
     if unit.startswith(('AQ2-', 'AQ3-')):
         if unit.endswith('-bind'):
             return (None,'Infrastructure','The source check fixes the eligible pairs and people.',
@@ -230,14 +250,7 @@ def transform(name,raw,rows):
         text = text.replace('The blind revision meter opens when the workstation reader returns its keyed scores.',
                             'The [revision purpose meter]('+prefix+'r48/W11-T92-meter.md) is filed.')
     section='\n'.join((header,text,end))
-    if name in ('docs/STATE.md','TODO.md'):
-        old=raw.decode('utf8')
-        if header in old:
-            before, rest=old.split(header,1)
-            _, after=rest.split(end,1)
-            old=before.rstrip('\r\n')+'\n\n'+after.lstrip('\r\n') if after.strip() else before.rstrip('\r\n')+'\n'
-        title, sep, history=old.partition('\n')
-        return (title+sep+'\n'+section+'\n\n'+history.lstrip('\r\n')).encode('utf8')
+    # Keep later dated updates above the earlier generated section.
     return replace_section(raw,section,header,end)
 NAMES=['FINDINGS.md',ST+'CLAIMS.md',ST+'CLAIM_LEDGER.json','results/EVIDENCE_LEDGER.jsonl','docs/TOOLS.md','SCOREBOARD.md','docs/STATE.md','TODO.md']
 def run():
