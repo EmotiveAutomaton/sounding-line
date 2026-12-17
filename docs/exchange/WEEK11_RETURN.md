@@ -1,8 +1,95 @@
-The ready list has been empty since 2026-12-16 11:21 UTC.
+The ready list has been empty since 2026-12-16 20:47 UTC.
 
-# Week 11 · Round 44 · Block 134
+# Week 11 · Round 44 · Block 151
 
-Measured 2026-12-16 11:32 UTC. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+Measured 2026-12-17 02:28 UTC. December 15 sheet and addendum only. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
+
+
+## December 16 · What happens next at the same level of distress?
+
+Of 37 units, 30 finished locally and 7 closed on existing counts. Together that accounts for 37/37 (100.0%). Verified reports cover 37/37 (100.0%).
+
+The [current sheet](../design/stage-15/week11/SHEET_2026-12-16.md) lists 36 units and four conditional entries. Each AQ12 unit enters the denominator when admitted. A support closure makes no claim about an effect. Publication is checked separately for each report.
+
+Of the 30 completed jobs, 2 stopped at their own count checks. That leaves 28 other completed jobs and 9 support decisions in the eligible roster. [First inventory](WEEK11_IJ_FIRST.md).
+
+| Unit | State | Evidence or next step | CPU seconds |
+|---|---|---|---:|
+| AQ13-replay-0057 | landed | [Report](r48/W11-AQ13-replay-0057.md) | 114.59 |
+| AQ13-bind-0056 | landed | [Report](r48/W11-AQ13-bind-0056.md) | 1.50 |
+| AQ13-table-0057 | landed | [Report](r48/W11-AQ13-table-0057.md) | 197.52 |
+| AQ13-cal-0056 | landed | [Report](r48/W11-AQ13-cal-0056.md) | 158.73 |
+| AQ13-anger-0056 | landed | [Report](r48/W11-AQ13-anger-0056.md) | 49.83 |
+| AQ13-cross-0056 | landed | [Report](r48/W11-AQ13-cross-0056.md) | 77.08 |
+| AQ13-clean-0056 | landed | [Report](r48/W11-AQ13-clean-0056.md) | 14.98 |
+| AQ13-other-0056 | landed | [Report](r48/W11-AQ13-other-0056.md) | 24.30 |
+| AQ13-halves-0056 | landed | [Report](r48/W11-AQ13-halves-0056.md) | 101.09 |
+| AQ13-gap-0057 | closed by support | 2,847 pairs under 90 minutes. Requires 3,000. [Counts](r48/W11-AQ13-gap-0057.md) | 0.00 |
+| AQ10-count | landed | [Report](r48/W11-AQ10-count.md) | 1.83 |
+| AQ10-cal-company | landed | [Report](r48/W11-AQ10-cal-company.md) | 169.84 |
+| AQ10-company-0057 | landed | [Report](r48/W11-AQ10-company-0057.md) | 10.02 |
+| AQ10-company-check | landed | [Report](r48/W11-AQ10-company-check.md) | 1.59 |
+| AQ10-company-person | landed | [Report](r48/W11-AQ10-company-person.md) | 1.75 |
+| AQ10-company-all | landed | [Report](r48/W11-AQ10-company-all.md) | 2.16 |
+| AQ10-company-0056 | landed | [Report](r48/W11-AQ10-company-0056.md) | 1.19 |
+| AQ10-company-table | landed | [Report](r48/W11-AQ10-company-table.md) | 2.72 |
+| AQ10-company-halves | landed | [Report](r48/W11-AQ10-company-halves.md) | 1.59 |
+| AQ10-company-near | landed | [Report](r48/W11-AQ10-company-near.md) | 1.62 |
+| AQ10-same | landed | [Report](r48/W11-AQ10-same.md) | 1.58 |
+| AQ10-help | landed | [Report](r48/W11-AQ10-help.md) | 1.55 |
+| AQ7-cal | landed | [Report](r48/W11-AQ7-cal.md) | 146.94 |
+| AQ7-even | landed | [Report](r48/W11-AQ7-even.md) | 4.30 |
+| AQ7-all | landed | [Report](r48/W11-AQ7-all.md) | 14.98 |
+| AQ7-rating | landed | [Report](r48/W11-AQ7-rating.md) | 2.09 |
+| AQ7-since | landed | [Report](r48/W11-AQ7-since.md) | 4.81 |
+| AQ5-want-0076 | closed by support | Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. [Counts](r48/W11-AQ5-want-0076.md) | 0.00 |
+| AQ5-want-next | closed by support | Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. [Counts](r48/W11-AQ5-want-next.md) | 0.00 |
+| AQ5-check | closed by support | Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. [Counts](r48/W11-AQ5-check.md) | 0.00 |
+| AQ11-next | landed | [Report](r48/W11-AQ11-next.md) · closed by support | 0.55 |
+| AQ11-first | closed by support | 78 responders made both decisions. Requires 100. [Counts](r48/W11-AQ11-first.md) | 0.00 |
+| AQ4-table | closed by support | Pairs / people, respect then comfort after each hit. Status 476 / 320 and 81 / 68. Belonging 256 / 191 and 38 / 36. Each needs 150 / 80. [Counts](r48/W11-AQ4-table.md) | 0.00 |
+| AQ4-domain | closed by support | A subset of the 38-pair cell cannot reach 150. [Counts](r48/W11-AQ4-domain.md) | 0.00 |
+| AQ8-carry | landed | [Report](r48/W11-AQ8-carry.md) | 0.91 |
+| AQ14-tally | landed | [Report](r48/W11-AQ14-tally.md) | 0.20 |
+| AQ12-cal-0062 | landed | [Report](r48/W11-AQ12-cal-0062.md) · closed by support | 0.95 |
+| AQ12-rank-0062 | closed by support | One setting code reaches 5%. Requires four. [Counts](r48/W11-AQ12-rank-0062.md) | 0.00 |
+| AQ12-cal-0076 | closed by support | Outside the AQ12 entrant list. | 0.00 |
+| AQ12-rank-0076 | closed by support | Outside the AQ12 entrant list. | 0.00 |
+
+The original replay compares 27 estimates and interval endpoints. Diary 0057 supplies exploratory directions for AQ13. Diary 0056 tests the registered directions. Only AQ14 compares the accounts.
+
+
+## Additional checks of the AQ14 cutoffs
+
+These simulations use new draws and keep the original cutoffs. Neither changes the sheet denominator or a study reading. [Design](../design/stage-15/week11/AQ14_FRESH_NULLS.md).
+
+| Unit | Parent | State | CPU seconds |
+|---|---|---|---:|
+| [AQ13-extra-nulls](r48/W11-AQ13-extra-nulls.md) | AQ13-cal-0056 | landed | 105.92 |
+| [AQ7-extra-nulls](r48/W11-AQ7-extra-nulls.md) | AQ7-cal | landed | 125.98 |
+
+Of 160 simulated diaries, 0 crossed the anger cutoff and 0 crossed the joint cutoff before interval checks. Of 40 simulated games, 0 passed the full rule. Each condition had 20 draws, so these checks cannot rule out rare errors. Neither control required a higher allowance. Reopen this branch if a new mechanism or an independent source changes the calibration question.
+
+
+## December 16 · Second interrupt · IH
+
+Local work on the [seven bindings](../design/stage-15/week11/INTERRUPT_2026-12-16_B.md) is 7/7 complete (100%). Publication is verified for 7/7 (100%). These counts are separate from the main sheet and the first interrupt.
+
+| Unit | State | Evidence or next step | CPU seconds |
+|---|---|---|---:|
+| AQ11-bind | landed | [Verified report](r48/W11-AQ11-bind.md) | 0.58 |
+| AQ8-bind | landed | [Verified report](r48/W11-AQ8-bind.md) | 6.80 |
+| AQ10-bind | landed | [Verified report](r48/W11-AQ10-bind.md) | 5.62 |
+| AQ4-bind | landed | [Verified report](r48/W11-AQ4-bind.md) | 5.84 |
+| AQ12-bind | landed | [Verified report](r48/W11-AQ12-bind.md) | 9.14 |
+| AQ7-bind | landed | [Verified report](r48/W11-AQ7-bind.md) | 8.44 |
+| AQ5-bind | landed | [Verified report](r48/W11-AQ5-bind.md) | 9.61 |
+
+The seven bindings used 46.03 CPU seconds across eight attempts. AQ8 includes the original CSV header failure and its successful retry on the same source. The corrected reader accepts carriage returns, line feeds and paired line endings.
+
+Block 137 listed the six remaining bindings in sheet order. The dispatcher tried AQ7 before AQ5. Its memory check deferred AQ7 before a reservation was made. AQ5 obtained a slot first and AQ7 followed. Block 138 repeated only AQ8. All historical fillers were already exhausted.
+
+The first filing includes the [initial seven-unit table](WEEK11_IH_FIRST.md). The historical shuffles and description tables are complete. The December 16 sheet sets the conditions for comparisons.
 
 
 ## December 16 · Next interactions and activities
@@ -94,7 +181,7 @@ With five kinds, one outside its band by chance alone is expected in about one r
 The comparison cannot distinguish the theory from a tracker of five needs.
 Feelings were rated the next day. A feeling can be about what is coming, which the mirror answers only in part. Sad and stressed are kinds of feeling, not needs. A day’s schedule scripts much of what follows. Unknown or conflicting companions are missing, and the figures describe the rated sample, unweighted. Equal sums assign the same weight to sadness and stress and need not mean equally bad experiences.
 
-The workstation runs in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
+The workstation runs in Gear 1. Spark stays in Gear 2. The December 15 work is local CPU only. No sealed or paid call was made. The December 9 and 12 work remains under its prior terms. [Prior inventory](WEEK11_R43_AT_R44_OPEN.md).
 
 The prompt numbers cannot order this diary. Ordering by answer time reproduced the previous unrestricted adjacent-pair count. Every sequence uses that clock. The archive confirmed that the held materials lack the two experiment figures and proof that one survey asked all required questions in the same interview.
 
@@ -354,3 +441,12 @@ These seven lines carry no execution time in the current package.
 | Friendship form, daily-stress agreement and hormone data | Blocked | Curator · outside this repository’s authority |
 
 [Scope and conditions](../design/stage-15/week11/SHEET_2026-12-15.md#4-opens-when). The closing table remains due December 19 at 04:00 UTC.
+
+
+## AQ14 · Tally
+
+[All readings and calibration limits](WEEK11_AQ14.md) · [Tally report](r48/W11-AQ14-tally.md)
+
+Of 21 registered comparisons, 6 met their rules, 10 missed, 3 could not decide and 2 were void. The 21 descriptions have no vote. Across 8 comparisons with matching calibration rates, the sum of the selected null rates is 0.417 favourable readings. For 6 others, the less restrictive checks sum to 0.450 before the margin. The other 7 have no directly applicable rate. The full expectation is unknown.
+
+The studies share people and diaries. Comparing the totals does not test either account.

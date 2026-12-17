@@ -1,5 +1,13 @@
 # TODO: the study queue
 
+## December 16 · Compare acts and ratings
+
+The [December 16 sheet](docs/design/stage-15/week11/SHEET_2026-12-16.md) has verified reports for all 37 eligible units. Keep the two [additional controls](docs/design/stage-15/week11/AQ14_FRESH_NULLS.md) separate from [AQ14](docs/exchange/WEEK11_AQ14.md). Reconcile the [current inventory](docs/exchange/WEEK11_RETURN.md) for the December 19 closing table.
+
+## December 16 · Prepare the next comparisons
+
+All [seven source checks](docs/design/stage-15/week11/INTERRUPT_2026-12-16_B.md) and the [first inventory](docs/exchange/WEEK11_IH_FIRST.md) are published and verified. The December 16 comparisons used these checks.
+
 ## December 16 · What carries into the next report or activity?
 
 The [six interrupt units](docs/design/stage-15/week11/INTERRUPT_2026-12-16.md) and [two exploratory checks](docs/design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) are complete. Using the same middle interaction in both directions left the anger result unresolved. Matching both happiness and the combined rating left the change in company inside its shuffle band. For a sharper comparison, look for independently timed encounters or an unrelated choice with alternatives known to be available. The [Week 11 return](docs/exchange/WEEK11_RETURN.md) links each report. Keep the closing table due December 19 at 04:00 UTC.

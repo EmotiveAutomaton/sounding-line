@@ -1,5 +1,11 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## December 16 · Rechecking fixed thresholds
+
+The [diary replay](exchange/r48/W11-AQ13-replay-0057.md) reproduced all 27 reference numbers. The [company calibration](exchange/r48/W11-AQ10-cal-company.md) retained the original seeds after a fit failed. Nine incomplete fits counted against qualification. Both attempts remain in the cost record.
+
+The [additional checks](design/stage-15/week11/AQ14_FRESH_NULLS.md) compare fresh simulations with the original cutoffs. The [diary check](exchange/r48/W11-AQ13-extra-nulls.md) tests the point estimate before the extra interval condition. The [game check](exchange/r48/W11-AQ7-extra-nulls.md) applies the complete decision rule. A check on twenty simulations in each condition can miss rare errors.
+
 ## December 16 · Adjacency and activity checks
 
 The [time-use check](exchange/r48/W11-AQ3-bind.md) joins the immediately previous and following activity numbers within year and person. A missing number stays missing, and a conflicting companion record stays unknown. The known-answer fit drops the deliberately constant happiness rating along with a duplicate indicator and a constant control. Both directions retain the sadness and stress contrast.

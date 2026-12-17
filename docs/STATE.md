@@ -1,5 +1,15 @@
 # STATE: the agent's operational file
 
+## December 16 · Comparing what follows different feelings
+
+The [December 16 sheet](design/stage-15/week11/SHEET_2026-12-16.md) has a local disposition for all 37 eligible units. The [first inventory](exchange/WEEK11_IJ_FIRST.md) preserves opening status. The [current inventory](exchange/WEEK11_RETURN.md) tracks every unit, including three conditional entries that did not open. The [joint table](exchange/WEEK11_AQ14.md) keeps registered readings separate from descriptions.
+
+The last waiting job took its slot at 20:47 UTC. Both additional simulation checks finished by 20:49 UTC in Block 151. [All 47 report sets](https://github.com/EmotiveAutomaton/sounding-line/tree/5352e9602fdd63831d1ad9f58d48c4a60cfb43fc/docs/exchange/r48) were verified on December 17 UTC. They comprise 37 eligible units, the separate AQ12 rank closure, seven source checks and two additional simulations. The closing table remains due December 19 at 04:00 UTC.
+
+## December 16 · Second interrupt
+
+All [seven source checks](design/stage-15/week11/INTERRUPT_2026-12-16_B.md) finished locally. AQ8 completed on the same source after the header reader was corrected. Block 138 closed at 17:12 UTC. The [first table](exchange/WEEK11_IH_FIRST.md) records the first local completion. The [current return](exchange/WEEK11_RETURN.md) tracks subsequent counts, costs and publication separately. No comparison of outcomes is open under this amendment.
+
 ## December 16 · What happens next?
 
 All six [interrupt units](design/stage-15/week11/INTERRUPT_2026-12-16.md) and two [exploratory comparisons](design/stage-15/week11/AQ_FOLLOWUPS_2026-12-16.md) finished under the existing limits. The two exploratory calculations reproduced every aggregate field after a final verification error. Both attempts count in CPU use. The [current return](exchange/WEEK11_RETURN.md) tracks the six and the two separately. No claim verdict or change to the December 15 roster follows.

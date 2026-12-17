@@ -96,7 +96,7 @@ def inventory(ready,published):
     progress=dict(eligible=n,completed=complete,closed=shut,verified=filed)
     lines=['## December 16 · What happens next at the same level of distress?','',
            f"Of {n} units, {complete} finished locally and {shut} closed on existing counts. Together that accounts for {complete+shut}/{n} ({(complete+shut)/n:.1%}). Verified reports cover {filed}/{n} ({filed/n:.1%}).",
-           '', 'The [current sheet](../design/stage-15/week11/SHEET_2026-12-16.md) lists 36 units and four conditional entries. Each AQ12 unit enters the denominator when admitted. A support closure makes no claim about an effect. A completed local report awaits separate publication verification.',
+           '', 'The [current sheet](../design/stage-15/week11/SHEET_2026-12-16.md) lists 36 units and four conditional entries. Each AQ12 unit enters the denominator when admitted. A support closure makes no claim about an effect. Publication is checked separately for each report.',
            '', f"Of the {complete} completed jobs, {gated} stopped at their own count checks. That leaves {complete-gated} other completed jobs and {shut+gated} support decisions in the eligible roster. [First inventory](WEEK11_IJ_FIRST.md).",
            '', '| Unit | State | Evidence or next step | CPU seconds |','|---|---|---|---:|']
     for z in rows:

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T11:32:21.365827+00:00",
+  "as_of": "2026-12-17T02:28:30.267600+00:00",
   "opened": "2026-12-10T13:09:47+00:00",
   "ceiling": 3700000,
   "rows": {
@@ -21,38 +21,38 @@
     "LAT2": 400000,
     "SET5S": 300000,
     "WK11T": 5000,
-    "T71": 3700000,
-    "T75": 3700000,
-    "T20": 3700000,
-    "TAUD": 3700000,
-    "T91": 3700000,
-    "T22": 3700000,
-    "T21": 3700000,
-    "T42": 3700000,
-    "T43": 3700000,
-    "T92": 3700000,
-    "T52": 3700000,
-    "T51": 3700000,
-    "T73": 3700000,
     "T74": 3700000,
-    "T23": 3700000,
-    "T31": 3700000,
+    "T43": 3700000,
+    "T91": 3700000,
+    "T42": 3700000,
+    "T22": 3700000,
+    "T51": 3700000,
     "T72": 3700000,
+    "T92": 3700000,
+    "T73": 3700000,
+    "T31": 3700000,
+    "T52": 3700000,
     "T81": 3700000,
+    "T75": 3700000,
+    "T21": 3700000,
+    "T20": 3700000,
+    "T23": 3700000,
+    "TAUD": 3700000,
+    "T71": 3700000,
     "IS27": 2600,
     "U11": 3700000,
-    "U13": 3700000,
-    "UBST": 3700000,
-    "U31": 3700000,
-    "U10": 3700000,
     "U12": 3700000,
-    "U32": 3700000,
+    "U31": 3700000,
     "UNUL": 3700000,
-    "U28": 3700000,
-    "U21": 3700000,
-    "U27": 3700000,
+    "U14b": 3700000,
     "U24c": 3700000,
-    "U14b": 3700000
+    "U13": 3700000,
+    "U10": 3700000,
+    "U27": 3700000,
+    "UBST": 3700000,
+    "U32": 3700000,
+    "U21": 3700000,
+    "U28": 3700000
   },
   "source_sheet": "5efa2b99b7cf70d2fdcab69024eea111b21295e350d923ebd27919a0df3ef3b4",
   "source_bundle": "00dba74c62c2795369c0ddedaa37d45e97855f92ad9655bf1abb5afb1429fc1f",
@@ -69,17 +69,17 @@
   ],
   "used_sealed_calls": 6,
   "available_sealed_calls": 2,
-  "block": 134,
+  "block": 151,
   "host_gears": {
-    "workstation": 2,
+    "workstation": 1,
     "Spark": 2
   },
-  "next_block_deadline": "2026-12-16T17:21:16.479222+00:00",
-  "next_owner_deadline": "2026-12-16T14:42:47.191405+00:00",
-  "settled_cpu_seconds": 402000.34375,
-  "idle_slot_hours": 1040.53,
+  "next_block_deadline": "2026-12-17T02:46:55.942844+00:00",
+  "next_owner_deadline": "2026-12-17T02:53:51.213223+00:00",
+  "settled_cpu_seconds": 403391.078125,
+  "idle_slot_hours": 1159.58,
   "roster_dry": true,
-  "roster_dry_at": "2026-12-16T11:21:34.859810+00:00",
+  "roster_dry_at": "2026-12-16T20:47:05.124363+00:00",
   "units": [
     {
       "row": "GEN2",
@@ -899,15 +899,15 @@
   "income_amendment": "f9eb0e11993f34d417a1a9a06eeb90edc7041933630e041db7c2b66fbb9e6120",
   "topup_sheet": "b5e03e6a26f1d3e0ab9a29869c49f8ac6ff145414f9d92fad897a376b09ffd63",
   "topup_bundle": "d76a920ae0dd7bf585f2704f7a7135a3e4e5dea72d4931d12be3eb670667055e",
-  "ready_state_since": "2026-12-16T11:21:34.859810+00:00",
+  "ready_state_since": "2026-12-16T20:47:05.124363+00:00",
   "ready_units": [],
   "admission": {
-    "active_reservations": 1,
+    "active_reservations": 0,
     "limits": {},
     "resources": {
-      "ram_available_GiB": 50.83476638793945,
-      "commit_headroom_GiB": 30.05208969116211,
-      "disk_free_GiB": 634.4510803222656
+      "ram_available_GiB": 55.85139846801758,
+      "commit_headroom_GiB": 42.75838851928711,
+      "disk_free_GiB": 634.2897682189941
     }
   },
   "topup_units": [
@@ -3237,5 +3237,507 @@
     "eligible": 2,
     "completed": 2,
     "filed": 2
-  }
+  },
+  "ih_units": [
+    {
+      "unit": "AQ11-bind",
+      "attempt": "U10-AQ11-bind",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ11-bind.md)",
+      "finished": true,
+      "cpu_seconds": 0.578125
+    },
+    {
+      "unit": "AQ8-bind",
+      "attempt": "U10-AQ8-bind-retry1",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ8-bind.md)",
+      "finished": true,
+      "cpu_seconds": 6.796875
+    },
+    {
+      "unit": "AQ10-bind",
+      "attempt": "U10-AQ10-bind",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ10-bind.md)",
+      "finished": true,
+      "cpu_seconds": 5.625
+    },
+    {
+      "unit": "AQ4-bind",
+      "attempt": "U10-AQ4-bind",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ4-bind.md)",
+      "finished": true,
+      "cpu_seconds": 5.84375
+    },
+    {
+      "unit": "AQ12-bind",
+      "attempt": "U10-AQ12-bind",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ12-bind.md)",
+      "finished": true,
+      "cpu_seconds": 9.140625
+    },
+    {
+      "unit": "AQ7-bind",
+      "attempt": "U10-AQ7-bind",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ7-bind.md)",
+      "finished": true,
+      "cpu_seconds": 8.4375
+    },
+    {
+      "unit": "AQ5-bind",
+      "attempt": "U10-AQ5-bind",
+      "state": "landed",
+      "evidence": "[Verified report](r48/W11-AQ5-bind.md)",
+      "finished": true,
+      "cpu_seconds": 9.609375
+    }
+  ],
+  "ih_progress": {
+    "eligible": 7,
+    "completed": 7,
+    "filed": 7
+  },
+  "ih_sheet_sha256": "1ae4be224bfcb0b4f675c20fac5209811e613686a89c3fe08f2132e593658322",
+  "ij_units": [
+    {
+      "unit": "AQ13-replay-0057",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-replay-0057.md)",
+      "finished": true,
+      "cpu_seconds": 114.59375,
+      "attempt": "U10-AQ13-replay-0057",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-bind-0056",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-bind-0056.md)",
+      "finished": true,
+      "cpu_seconds": 1.5,
+      "attempt": "U10-AQ13-bind-0056",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-table-0057",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-table-0057.md)",
+      "finished": true,
+      "cpu_seconds": 197.515625,
+      "attempt": "U10-AQ13-table-0057",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-cal-0056",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-cal-0056.md)",
+      "finished": true,
+      "cpu_seconds": 158.734375,
+      "attempt": "U10-AQ13-cal-0056",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-anger-0056",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-anger-0056.md)",
+      "finished": true,
+      "cpu_seconds": 49.828125,
+      "attempt": "U10-AQ13-anger-0056",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-cross-0056",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-cross-0056.md)",
+      "finished": true,
+      "cpu_seconds": 77.078125,
+      "attempt": "U10-AQ13-cross-0056",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-clean-0056",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-clean-0056.md)",
+      "finished": true,
+      "cpu_seconds": 14.984375,
+      "attempt": "U10-AQ13-clean-0056",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-other-0056",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-other-0056.md)",
+      "finished": true,
+      "cpu_seconds": 24.296875,
+      "attempt": "U10-AQ13-other-0056",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-halves-0056",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ13-halves-0056.md)",
+      "finished": true,
+      "cpu_seconds": 101.09375,
+      "attempt": "U10-AQ13-halves-0056",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ13-gap-0057",
+      "state": "closed by support",
+      "evidence": "2,847 pairs under 90 minutes. Requires 3,000. [Counts](r48/W11-AQ13-gap-0057.md)",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ13-gap-0057",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-count",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-count.md)",
+      "finished": true,
+      "cpu_seconds": 1.828125,
+      "attempt": "U10-AQ10-count",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-cal-company",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-cal-company.md)",
+      "finished": true,
+      "cpu_seconds": 169.84375,
+      "attempt": "U10-AQ10-cal-company-retry1",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-company-0057",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-company-0057.md)",
+      "finished": true,
+      "cpu_seconds": 10.015625,
+      "attempt": "U10-AQ10-company-0057",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-company-check",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-company-check.md)",
+      "finished": true,
+      "cpu_seconds": 1.59375,
+      "attempt": "U10-AQ10-company-check",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-company-person",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-company-person.md)",
+      "finished": true,
+      "cpu_seconds": 1.75,
+      "attempt": "U10-AQ10-company-person",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-company-all",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-company-all.md)",
+      "finished": true,
+      "cpu_seconds": 2.15625,
+      "attempt": "U10-AQ10-company-all",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-company-0056",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-company-0056.md)",
+      "finished": true,
+      "cpu_seconds": 1.1875,
+      "attempt": "U10-AQ10-company-0056",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-company-table",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-company-table.md)",
+      "finished": true,
+      "cpu_seconds": 2.71875,
+      "attempt": "U10-AQ10-company-table",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-company-halves",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-company-halves.md)",
+      "finished": true,
+      "cpu_seconds": 1.59375,
+      "attempt": "U10-AQ10-company-halves",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-company-near",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-company-near.md)",
+      "finished": true,
+      "cpu_seconds": 1.625,
+      "attempt": "U10-AQ10-company-near",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-same",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-same.md)",
+      "finished": true,
+      "cpu_seconds": 1.578125,
+      "attempt": "U10-AQ10-same",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ10-help",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ10-help.md)",
+      "finished": true,
+      "cpu_seconds": 1.546875,
+      "attempt": "U10-AQ10-help",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ7-cal",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ7-cal.md)",
+      "finished": true,
+      "cpu_seconds": 146.9375,
+      "attempt": "U10-AQ7-cal",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ7-even",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ7-even.md)",
+      "finished": true,
+      "cpu_seconds": 4.296875,
+      "attempt": "U10-AQ7-even",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ7-all",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ7-all.md)",
+      "finished": true,
+      "cpu_seconds": 14.984375,
+      "attempt": "U10-AQ7-all",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ7-rating",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ7-rating.md)",
+      "finished": true,
+      "cpu_seconds": 2.09375,
+      "attempt": "U10-AQ7-rating",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ7-since",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ7-since.md)",
+      "finished": true,
+      "cpu_seconds": 4.8125,
+      "attempt": "U10-AQ7-since",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ5-want-0076",
+      "state": "closed by support",
+      "evidence": "Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. [Counts](r48/W11-AQ5-want-0076.md)",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ5-want-0076",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ5-want-next",
+      "state": "closed by support",
+      "evidence": "Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. [Counts](r48/W11-AQ5-want-next.md)",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ5-want-next",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ5-check",
+      "state": "closed by support",
+      "evidence": "Self-esteem is daily. Zero people have 20 prompt-level answers. Requires 100. [Counts](r48/W11-AQ5-check.md)",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ5-check",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ11-next",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ11-next.md) · closed by support",
+      "finished": true,
+      "cpu_seconds": 0.546875,
+      "attempt": "U10-AQ11-next",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ11-first",
+      "state": "closed by support",
+      "evidence": "78 responders made both decisions. Requires 100. [Counts](r48/W11-AQ11-first.md)",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ11-first",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ4-table",
+      "state": "closed by support",
+      "evidence": "Pairs / people, respect then comfort after each hit. Status 476 / 320 and 81 / 68. Belonging 256 / 191 and 38 / 36. Each needs 150 / 80. [Counts](r48/W11-AQ4-table.md)",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ4-table",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ4-domain",
+      "state": "closed by support",
+      "evidence": "A subset of the 38-pair cell cannot reach 150. [Counts](r48/W11-AQ4-domain.md)",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ4-domain",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ8-carry",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ8-carry.md)",
+      "finished": true,
+      "cpu_seconds": 0.90625,
+      "attempt": "U10-AQ8-carry",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ14-tally",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ14-tally.md)",
+      "finished": true,
+      "cpu_seconds": 0.203125,
+      "attempt": "U10-AQ14-tally",
+      "base": true,
+      "included": true
+    },
+    {
+      "unit": "AQ12-cal-0062",
+      "state": "landed",
+      "evidence": "[Report](r48/W11-AQ12-cal-0062.md) · closed by support",
+      "finished": true,
+      "cpu_seconds": 0.953125,
+      "attempt": "U10-AQ12-cal-0062",
+      "base": false,
+      "included": true
+    },
+    {
+      "unit": "AQ12-rank-0062",
+      "state": "closed by support",
+      "evidence": "One setting code reaches 5%. Requires four. [Counts](r48/W11-AQ12-rank-0062.md)",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ12-rank-0062",
+      "base": false,
+      "included": false
+    },
+    {
+      "unit": "AQ12-cal-0076",
+      "state": "closed by support",
+      "evidence": "Outside the AQ12 entrant list.",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ12-cal-0076",
+      "base": false,
+      "included": false
+    },
+    {
+      "unit": "AQ12-rank-0076",
+      "state": "closed by support",
+      "evidence": "Outside the AQ12 entrant list.",
+      "finished": false,
+      "cpu_seconds": 0,
+      "attempt": "U10-AQ12-rank-0076",
+      "base": false,
+      "included": false
+    }
+  ],
+  "ij_progress": {
+    "eligible": 37,
+    "completed": 30,
+    "closed": 7,
+    "verified": 37
+  },
+  "ij_sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "ij_tally": {
+    "descriptions": 21,
+    "expected": 0.4166666666666667,
+    "measured": 8,
+    "no_rate": 7,
+    "registered": 21,
+    "upper_count": 6,
+    "upper_sum": 0.45,
+    "words": {
+      "could not say": 3,
+      "met": 6,
+      "missed": 10,
+      "void": 2
+    }
+  },
+  "ij_fresh": [
+    {
+      "unit": "AQ13-extra-nulls",
+      "parent": "AQ13-cal-0056",
+      "state": "landed",
+      "cpu_seconds": 105.921875
+    },
+    {
+      "unit": "AQ7-extra-nulls",
+      "parent": "AQ7-cal",
+      "state": "landed",
+      "cpu_seconds": 125.984375
+    }
+  ]
 }
