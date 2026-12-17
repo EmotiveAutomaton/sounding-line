@@ -1,0 +1,918 @@
+{
+  "unit": "AQ14-tally",
+  "attempt": "U10-AQ14-tally",
+  "completed": "2026-12-16T20:41:38.525134+00:00",
+  "terminal_sha256": "c7babbb7271b35e33ae4dd3f758d89ffe165728c3a4768798d6e6ee35471613f",
+  "cost_cpu_seconds": 0.203125,
+  "review_sha256": "6e5bf3b9655e8a7f4d091dd968f22d073ca97a45c90ca6e31df866c4cea031bf",
+  "sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "aggregate": {
+    "cells": {
+      "descriptions": 21,
+      "expected": 0.4166666666666667,
+      "measured": 8,
+      "no_rate": 7,
+      "readings": [
+        {
+          "alarm": 0.08333333333333333,
+          "figures": {
+            "Excess share": {
+              "est": 0.3018085065298817,
+              "hi": 0.3208442104821565,
+              "lo": 0.28277280257760695
+            }
+          },
+          "limit": "A third pattern could be a general dimension such as dominance.",
+          "note": "",
+          "question": "Do more than two patterns connect reported events to feelings?",
+          "registered": true,
+          "scope": "largest recorded null rate",
+          "size": "0.4",
+          "unit": "T91-rank-0057",
+          "word": "met"
+        },
+        {
+          "alarm": 0.08333333333333333,
+          "figures": {
+            "Excess share": {
+              "est": 0.1536862603048602,
+              "hi": 0.19309956733121056,
+              "lo": 0.11427295327850986
+            }
+          },
+          "limit": "A third pattern could be a general dimension such as dominance.",
+          "note": "",
+          "question": "Do more than two patterns connect reported events to feelings?",
+          "registered": true,
+          "scope": "largest recorded null rate",
+          "size": "0.4",
+          "unit": "T91-rank-0056",
+          "word": "met"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "split": {
+              "est": 0.14684784297747147,
+              "hi": 0.1915466702021086,
+              "lo": 0.10253268274455637
+            }
+          },
+          "limit": "Six or fewer reported features cover part of what moved her.",
+          "note": "",
+          "question": "Do personal feature weights repeat across days?",
+          "registered": true,
+          "scope": "largest recorded null rate",
+          "size": "0.25 split",
+          "unit": "T21-0057",
+          "word": "met"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "gain": {
+              "est": 0.02409532698661243,
+              "hi": 0.03138920041293257,
+              "lo": 0.017457293169428158
+            }
+          },
+          "limit": "Six or fewer reported features cover part of what moved her.",
+          "note": "",
+          "question": "Do personal weights predict pleasure better than common weights?",
+          "registered": true,
+          "scope": "largest recorded null rate",
+          "size": "No separate gain threshold",
+          "unit": "T21-0057",
+          "word": "met"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "split": {
+              "est": 0.1206940207483279,
+              "hi": 0.2039114877192176,
+              "lo": 0.03420445626795288
+            }
+          },
+          "limit": "Six or fewer reported features cover part of what moved her.",
+          "note": "",
+          "question": "Do personal feature weights repeat across days?",
+          "registered": true,
+          "scope": "largest recorded null rate",
+          "size": "0.25 split",
+          "unit": "T21-0056",
+          "word": "met"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "gain": {
+              "est": 0.015509991774483756,
+              "hi": 0.03082134885955165,
+              "lo": 0.002637499531607346
+            }
+          },
+          "limit": "Six or fewer reported features cover part of what moved her.",
+          "note": "",
+          "question": "Do personal weights predict pleasure better than common weights?",
+          "registered": true,
+          "scope": "largest recorded null rate",
+          "size": "No separate gain threshold",
+          "unit": "T21-0056",
+          "word": "met"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "Within less across": {
+              "est": -0.011980694750232175,
+              "hi": 0.011289006376465002,
+              "lo": -0.03437036086691212
+            }
+          },
+          "limit": "Features stand in for needs.",
+          "note": "",
+          "question": "Are links within the same need stronger than links across needs?",
+          "registered": true,
+          "scope": "common weight control",
+          "size": "0.05",
+          "unit": "U13-0057",
+          "word": "missed"
+        },
+        {
+          "alarm": 0.0,
+          "figures": {
+            "Within less across": {
+              "est": -0.01276568517383389,
+              "hi": 0.04915764089204454,
+              "lo": -0.07160639472440906
+            }
+          },
+          "limit": "Features stand in for needs.",
+          "note": "",
+          "question": "Are links within the same need stronger than links across needs?",
+          "registered": true,
+          "scope": "common weight control",
+          "size": "0.1",
+          "unit": "U13-0056",
+          "word": "missed"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "Relative slope": {
+              "est": 0.10086220346260236,
+              "hi": 0.3670798211676899,
+              "lo": -0.16535541424248515
+            }
+          },
+          "limit": "Same-prompt ratings can share mood.",
+          "note": "",
+          "question": "Does negative emotionality amplify anxiety after adverse interactions?",
+          "registered": true,
+          "scope": "upper bound before margin",
+          "size": "0.5",
+          "unit": "U11-N-anxious",
+          "word": "missed"
+        },
+        {
+          "alarm": null,
+          "figures": {},
+          "limit": "Same-prompt ratings can share mood.",
+          "note": "Weak underlying slopes",
+          "question": "Does negative emotionality amplify anxiety after adverse interactions?",
+          "registered": true,
+          "scope": "unavailable",
+          "size": "Screen failed",
+          "unit": "U11-N-anxious-0056",
+          "word": "void"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "Relative slope": {
+              "est": 0.0694169489346421,
+              "hi": 0.33896819652834664,
+              "lo": -0.2001342986590624
+            }
+          },
+          "limit": "Same-prompt ratings can share mood.",
+          "note": "",
+          "question": "Does extraversion strengthen the link between respect and success?",
+          "registered": true,
+          "scope": "upper bound before margin",
+          "size": "0.2",
+          "unit": "U11-E",
+          "word": "could not say"
+        },
+        {
+          "alarm": 0.1,
+          "figures": {
+            "Relative slope": {
+              "est": -0.13233793932298,
+              "hi": 0.043247141156681435,
+              "lo": -0.3079230198026414
+            }
+          },
+          "limit": "Same-prompt ratings can share mood.",
+          "note": "",
+          "question": "Does agreeableness strengthen the link between comfort and pleasure?",
+          "registered": true,
+          "scope": "upper bound before margin",
+          "size": "0.2",
+          "unit": "U11-A",
+          "word": "missed"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "Relative slope": {
+              "est": -0.11496749768861791,
+              "hi": -0.009452460426517512,
+              "lo": -0.22048253495071832
+            }
+          },
+          "limit": "Same-prompt ratings can share mood.",
+          "note": "",
+          "question": "Does conscientiousness strengthen the link between success and pleasure?",
+          "registered": true,
+          "scope": "upper bound before margin",
+          "size": "0.1",
+          "unit": "U11-C",
+          "word": "missed"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Relative slope": {
+              "est": -0.30949162809111064,
+              "hi": -0.07782156131035439,
+              "lo": -0.5411616948718669
+            }
+          },
+          "limit": "Same-prompt ratings can share mood.",
+          "note": "",
+          "question": "Does negative emotionality amplify unpleasant feelings after adverse interactions?",
+          "registered": true,
+          "scope": "proxy only",
+          "size": "0.5 proxy",
+          "unit": "U11-N-bad",
+          "word": "missed"
+        },
+        {
+          "alarm": null,
+          "figures": {},
+          "limit": "Same-prompt ratings can share mood.",
+          "note": "Weak underlying slopes",
+          "question": "Does negative emotionality amplify unpleasant feelings after adverse interactions?",
+          "registered": true,
+          "scope": "unavailable",
+          "size": "Screen failed",
+          "unit": "U11-N-bad-0056",
+          "word": "void"
+        },
+        {
+          "alarm": 0.15,
+          "figures": {
+            "Share contrast": {
+              "est": 0.08788850730542551,
+              "hi": 0.4629488560978283,
+              "lo": -0.2871718414869773
+            }
+          },
+          "limit": "Roles stand in for rank.",
+          "note": "",
+          "question": "Does higher partner standing at work weaken anger after criticism more than sadness and shame?",
+          "registered": true,
+          "scope": "upper bound before margin",
+          "size": "0.4",
+          "unit": "U21-work",
+          "word": "missed"
+        },
+        {
+          "alarm": 0.05,
+          "figures": {
+            "Share contrast": {
+              "est": 0.1829761501750137,
+              "hi": 0.5551973847386118,
+              "lo": -0.18924508438858437
+            }
+          },
+          "limit": "Roles stand in for rank.",
+          "note": "",
+          "question": "Does higher partner standing at home weaken anger after criticism more than sadness and shame?",
+          "registered": true,
+          "scope": "upper bound before margin",
+          "size": "0.8",
+          "unit": "U21-home",
+          "word": "missed"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Share contrast": {
+              "est": -0.4517703989411016,
+              "hi": 0.3653021286404584,
+              "lo": -1.2688429265226615
+            }
+          },
+          "limit": "Roles stand in for rank.",
+          "note": "",
+          "question": "Does higher partner standing at work weaken anger after criticism more than sadness and shame?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "U21-0056-work",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Share contrast": {
+              "est": -0.24468584089867323,
+              "hi": 0.3858888827662916,
+              "lo": -0.875260564563638
+            }
+          },
+          "limit": "Roles stand in for rank.",
+          "note": "",
+          "question": "Does higher partner standing at home weaken anger after criticism more than sadness and shame?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "U21-0056-home",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Anxiety": {
+              "est": 0.006398119966213847,
+              "hi": 0.05210208105160868,
+              "lo": -0.039305841119180986
+            },
+            "Sadness": {
+              "est": 0.03498300339357335,
+              "hi": 0.07019537949339993,
+              "lo": -0.00022937270625323497
+            }
+          },
+          "limit": "Earlier answers measure distress with error.",
+          "note": "",
+          "question": "Does distress predict later comfort?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "U28-before",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Anxiety": {
+              "est": 0.03625667606365505,
+              "hi": 0.07600022333555181,
+              "lo": -0.003486871208241718
+            },
+            "Sadness": {
+              "est": 0.00040057405640664395,
+              "hi": 0.03600039030975704,
+              "lo": -0.03519924219694375
+            }
+          },
+          "limit": "Earlier answers measure distress with error.",
+          "note": "",
+          "question": "Does comfort predict later distress?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "U28-after",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Anxiety": {
+              "est": 0.00270683473801539,
+              "hi": 0.052110839179447775,
+              "lo": -0.041257952190202
+            },
+            "Sadness": {
+              "est": -0.053688282876541954,
+              "hi": -0.012077958111134317,
+              "lo": -0.09748027238705904
+            }
+          },
+          "limit": "Earlier answers measure distress with error.",
+          "note": "",
+          "question": "How does the comfort slope change if reports trade places?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "U28-mirror",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "All": {
+              "est": -0.5131586238812305,
+              "hi": -0.41561569077014876,
+              "lo": -0.6027934097565624
+            },
+            "Carry": {
+              "est": 0.5688431808384693,
+              "hi": 0.9945383949682566,
+              "lo": -0.9633646514865132
+            },
+            "Episode": {
+              "est": -0.45572078749393846,
+              "hi": -0.24800067250683103,
+              "lo": -0.6279534646392557
+            }
+          },
+          "limit": "The person reports both the feeling and the feature.",
+          "note": "",
+          "question": "Is the fall in anger specific to respect on this diary?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Insufficient recovery",
+          "unit": "RGE1-0057",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "All": {
+              "est": -0.07921818528318758,
+              "hi": 0.3256298908067061,
+              "lo": -0.5243249041276542
+            },
+            "Carry": {
+              "est": 0.8335204994290201,
+              "hi": 0.9990011290083115,
+              "lo": -0.8468215078926222
+            }
+          },
+          "limit": "The person reports both the feeling and the feature.",
+          "note": "",
+          "question": "Is the fall in anger specific to respect on this diary?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Insufficient recovery",
+          "unit": "RGE1-0062",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "All": {
+              "est": 0.17552441624863763,
+              "hi": 0.2787211563925644,
+              "lo": 0.07585576298689732
+            },
+            "Carry": {
+              "est": -0.8216580296493353,
+              "hi": 0.9964410502595136,
+              "lo": -0.9984612477550959
+            }
+          },
+          "limit": "The person reports both the feeling and the feature.",
+          "note": "",
+          "question": "Is the fall in anger specific to respect on this diary?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Insufficient recovery",
+          "unit": "RGE1-0072",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "respect": {
+              "est": -0.17306266277430915,
+              "hi": -0.14993487837803035,
+              "lo": -0.1962209729247513
+            },
+            "status_criticised": {
+              "est": 0.3245929614288028,
+              "hi": 0.36175645428129166,
+              "lo": 0.291003188984757
+            },
+            "status_ignored": {
+              "est": 0.02680247334787451,
+              "hi": 0.05637291118404764,
+              "lo": -0.0007820732379776251
+            }
+          },
+          "limit": "Both occasions are self-reported.",
+          "note": "Anger row shown. Full matrix in source.",
+          "question": "Which social ratings accompany a change in anger?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "RGE1-table-0056",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "connection": {
+              "est": -0.09447577880446556,
+              "hi": -0.07969424399583927,
+              "lo": -0.10957563431809864
+            },
+            "respect": {
+              "est": -0.11866851503590055,
+              "hi": -0.1035376902054329,
+              "lo": -0.13285840018973266
+            },
+            "status_criticised": {
+              "est": 0.35299996053920807,
+              "hi": 0.3735946075697426,
+              "lo": 0.3319806057466471
+            },
+            "status_ignored": {
+              "est": 0.04194316070144203,
+              "hi": 0.05707306266110556,
+              "lo": 0.027407951132934833
+            }
+          },
+          "limit": "Both occasions are self-reported.",
+          "note": "Anger row shown. Full matrix in source.",
+          "question": "Which social ratings accompany a change in anger?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "RGE1-table-0057",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Carry": {
+              "est": -0.054726778758911965,
+              "hi": 0.04215342586796853,
+              "lo": -0.16342098186562676
+            },
+            "Level": {
+              "est": -0.13817270869690787,
+              "hi": -0.00100040790321227,
+              "lo": -0.2745375992387094
+            }
+          },
+          "limit": "The forgivingness rating identifies neither a wrong nor its recipient.",
+          "note": "",
+          "question": "Does forgivingness accompany less anger the next day?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "RGE1-forgiving-0060",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "All": {
+              "est": 0.41910658771540077,
+              "hi": 0.47744507853387197,
+              "lo": 0.36082590838266465
+            },
+            "Carry": {
+              "est": -0.36389539606667,
+              "hi": 0.8435714437584487,
+              "lo": -0.9119477299930944
+            },
+            "Episode": {
+              "est": 0.3252412039782006,
+              "hi": 0.4436458596535903,
+              "lo": 0.20901418307880648
+            }
+          },
+          "limit": "The person reports both the feeling and the feature.",
+          "note": "",
+          "question": "Is the fall in anger specific to respect with another connection item?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Insufficient recovery",
+          "unit": "SEN3-RGE1-other-connection",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "All": {
+              "est": -0.41826302025941997,
+              "hi": -0.31996631273079773,
+              "lo": -0.5134511236551681
+            },
+            "Carry": {
+              "est": 0.6320794536608404,
+              "hi": 0.9923774864496818,
+              "lo": -0.7759547492639678
+            },
+            "Episode": {
+              "est": -0.2525739693693614,
+              "hi": -0.05531815539717232,
+              "lo": -0.43792590276144483
+            }
+          },
+          "limit": "The person reports both the feeling and the feature.",
+          "note": "",
+          "question": "Is the fall in anger specific to respect with another respect item?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Insufficient recovery",
+          "unit": "SEN3-RGE1-respected",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "All": {
+              "est": -0.4885227170406477,
+              "hi": -0.36981382839479754,
+              "lo": -0.5981428523456105
+            },
+            "Carry": {
+              "est": -0.613121124668497,
+              "hi": 0.9962651824948634,
+              "lo": -0.997856652791307
+            },
+            "Episode": {
+              "est": -0.37191013940231843,
+              "hi": -0.06804934841886967,
+              "lo": -0.6260946766812654
+            }
+          },
+          "limit": "The person reports both the feeling and the feature.",
+          "note": "",
+          "question": "Is the fall in anger specific to respect on same-day pairs?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Insufficient recovery",
+          "unit": "SEN3-RGE1-same-day",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "All": {
+              "est": -0.5131586238812305,
+              "hi": -0.41561569077014876,
+              "lo": -0.6027934097565624
+            },
+            "Carry": {
+              "est": 0.5688431808384693,
+              "hi": 0.9945383949682566,
+              "lo": -0.9633646514865132
+            },
+            "Episode": {
+              "est": -0.3859019049042459,
+              "hi": -0.17614864415952425,
+              "lo": -0.5684180068323406
+            }
+          },
+          "limit": "The person reports both the feeling and the feature.",
+          "note": "",
+          "question": "Is the fall in anger specific to respect after higher initial anger?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Insufficient recovery",
+          "unit": "SEN3-RGE1-upper-half-anger",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "anger": {
+              "est": -0.12985655839241322,
+              "hi": 0.0063686451888488585,
+              "lo": -0.278127251040251
+            },
+            "exclusion": {
+              "est": 0.006850891372838903,
+              "hi": 0.11591630139344686,
+              "lo": -0.14644811811165576
+            }
+          },
+          "limit": "Both occasions are self-reported, and answers date reports, not the underlying events.",
+          "note": "Neither leg",
+          "question": "Do criticism and ignoring reverse their order for anger and exclusion on all pairs?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "AQ2-all",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "anger": {
+              "est": -0.21899912883500444,
+              "hi": -0.022215822941066114,
+              "lo": -0.42453030449395207
+            },
+            "exclusion": {
+              "est": 0.03822865421360142,
+              "hi": 0.31269329665188494,
+              "lo": -0.1862952027303845
+            }
+          },
+          "limit": "Both occasions are self-reported, and answers date reports, not the underlying events.",
+          "note": "Neither leg",
+          "question": "Do criticism and ignoring reverse their order for anger and exclusion on quiet follow-ups?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "AQ2-clean",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "anger": {
+              "est": -0.06646781003360071,
+              "hi": 0.1075518092810831,
+              "lo": -0.2291370272389133
+            },
+            "exclusion": {
+              "est": -0.09097318134255179,
+              "hi": 0.116950805524754,
+              "lo": -0.29541694430186166
+            }
+          },
+          "limit": "Both occasions are self-reported, and answers date reports, not the underlying events.",
+          "note": "Neither leg",
+          "question": "Do criticism and ignoring reverse their order for anger and exclusion on different partner groups?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "AQ2-other",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Anger": {
+              "est": -0.1252302755301377,
+              "hi": 0.1689494986346608,
+              "lo": -0.415820995464622
+            },
+            "Exclusion": {
+              "est": 0.0969774141322813,
+              "hi": 0.5633136610098224,
+              "lo": -0.32750033443396126
+            }
+          },
+          "limit": "Both occasions are self-reported, and answers date reports, not the underlying events.",
+          "note": "",
+          "question": "Do the time contrasts persist at a shared middle report?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "AQ2-extra-middle",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Adjusted fit": {
+              "est": -0.09562131790492233,
+              "hi": 0.051839253284256544,
+              "lo": -0.06212099711749498
+            },
+            "Matched pairs": {
+              "est": -0.00341130604288499,
+              "hi": 0.041594943807792883,
+              "lo": -0.03978247727171027
+            }
+          },
+          "limit": "Feelings were rated the next day.",
+          "note": "Shuffle bands. Adjusted fit uses log odds, matching uses share differences.",
+          "question": "At equal happiness, does the kind of distress predict company next?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "AQ3-next",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Same happiness and total sadness plus stress": {
+              "est": -0.025839793281653756,
+              "hi": 0.06510841628590079,
+              "lo": -0.06445944454543098
+            },
+            "Same pairs in both directions": {
+              "est": -0.01083032490974728,
+              "hi": 0.047857180634047564,
+              "lo": -0.04657911055988661
+            }
+          },
+          "limit": "Feelings were rated the next day.",
+          "note": "Shuffle bands. Adjusted fit uses log odds, matching uses share differences.",
+          "question": "Does the company contrast survive tighter matching?",
+          "registered": false,
+          "scope": "unavailable",
+          "size": "Not calibrated",
+          "unit": "AQ3-extra-balance",
+          "word": "description"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Time contrast": {
+              "est": 0.01851283112523036,
+              "hi": 0.14434676257021423,
+              "lo": -0.09609143976910244
+            }
+          },
+          "limit": "Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act.",
+          "note": "",
+          "question": "Does anger repeat the criticism versus ignoring asymmetry?",
+          "registered": true,
+          "scope": "same simulations set the floor",
+          "size": "0.25",
+          "unit": "AQ13-anger-0056",
+          "word": "missed"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Joint contrast": {
+              "est": 0.06954784715309159,
+              "hi": 0.34735358106475706,
+              "lo": -0.1262278718883449
+            }
+          },
+          "limit": "Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act.",
+          "note": "",
+          "question": "Do anger and shame differ on sidelining versus ignoring?",
+          "registered": true,
+          "scope": "same simulations set the floor",
+          "size": "0.15",
+          "unit": "AQ13-cross-0056",
+          "word": "missed"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "ashamed": {
+              "est": -0.09282188479548358,
+              "hi": 0.06488592539609302,
+              "lo": -0.2505296949870602
+            },
+            "lonely": {
+              "est": -0.03562311835067315,
+              "hi": 0.10464885857053703,
+              "lo": -0.17589509527188335
+            }
+          },
+          "limit": "Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed.",
+          "note": "Calibration held on skipped prompts",
+          "question": "Does company follow loneliness and shame in opposite directions?",
+          "registered": true,
+          "scope": "incomplete null fits",
+          "size": "No recovery threshold",
+          "unit": "AQ10-company-0057",
+          "word": "could not say"
+        },
+        {
+          "alarm": null,
+          "figures": {
+            "Step": {
+              "est": 0.02947861723651415,
+              "hi": 0.06185415245688754,
+              "lo": -0.0028969179838592325
+            }
+          },
+          "limit": "A loss of points is a loose analogy to an insult.",
+          "note": "",
+          "question": "Is gambling more likely below the starting total after allowing for recent outcomes?",
+          "registered": true,
+          "scope": "same simulations set the ceiling",
+          "size": "0.05",
+          "unit": "AQ7-even",
+          "word": "could not say"
+        }
+      ],
+      "registered": 21,
+      "upper_count": 6,
+      "upper_sum": 0.45,
+      "words": {
+        "could not say": 3,
+        "met": 6,
+        "missed": 10,
+        "void": 2
+      }
+    },
+    "decision": "description",
+    "limit": "The readings in the tally share diaries and people, so its lines are not independent tests, and a count of met against missed tests nothing.",
+    "unit": "U10-AQ14-tally"
+  },
+  "table_sha256": "c9bc2ed02020fe625c5a6ba51ca5665d1ad505b3eec13b400fb212692a656316",
+  "decision": "description",
+  "table_rows": 93
+}
