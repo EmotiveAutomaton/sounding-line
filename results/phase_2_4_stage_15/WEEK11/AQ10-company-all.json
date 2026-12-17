@@ -1,0 +1,267 @@
+{
+  "unit": "AQ10-company-all",
+  "attempt": "U10-AQ10-company-all",
+  "completed": "2026-12-16T20:25:13.707212+00:00",
+  "terminal_sha256": "bf14e72940fec08b4956ed5ed120ed3fb0f24740b067d31d15e5617d590f28b0",
+  "cost_cpu_seconds": 2.15625,
+  "review_sha256": "5d32e6875323af6257bc380af18fb7b8641bc4bc07a440e19f34a50ede61efaf",
+  "sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "aggregate": {
+    "cells": {
+      "both": {
+        "int_ashamed": {
+          "backward": {
+            "counts": {
+              "clusters_in_pairs": 1008,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 10458,
+              "q": 17,
+              "rows": 27507,
+              "strata": 11541,
+              "strata_in_pairs": 4671
+            },
+            "est": 0.005366403992631216,
+            "hi": 0.10022922058828641,
+            "lo": -0.08949641260302398,
+            "se": 0.04840028558887867
+          },
+          "difference": {
+            "est": -0.050707036483344285,
+            "hi": 0.0749908940127745,
+            "lo": -0.1764049669794631,
+            "se": 0.06413159719189734
+          },
+          "forward": {
+            "counts": {
+              "clusters_in_pairs": 994,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 10341,
+              "q": 17,
+              "rows": 27507,
+              "strata": 11541,
+              "strata_in_pairs": 4604
+            },
+            "est": -0.045340632490713066,
+            "hi": 0.03712411820664845,
+            "lo": -0.12780538318807458,
+            "se": 0.042074625527730586
+          }
+        },
+        "int_lonely": {
+          "backward": {
+            "counts": {
+              "clusters_in_pairs": 1008,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 10458,
+              "q": 17,
+              "rows": 27507,
+              "strata": 11541,
+              "strata_in_pairs": 4671
+            },
+            "est": -0.055745952477460656,
+            "hi": 0.002874357911814167,
+            "lo": -0.11436626286673549,
+            "se": 0.029908871209708116
+          },
+          "difference": {
+            "est": 0.005273601739133854,
+            "hi": 0.09190797335554982,
+            "lo": -0.08136076987728211,
+            "se": 0.04420121000837549
+          },
+          "forward": {
+            "counts": {
+              "clusters_in_pairs": 994,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 10341,
+              "q": 17,
+              "rows": 27507,
+              "strata": 11541,
+              "strata_in_pairs": 4604
+            },
+            "est": -0.0504723507383268,
+            "hi": 0.013315561334383316,
+            "lo": -0.11426026281103692,
+            "se": 0.032545451128623296
+          }
+        }
+      },
+      "interaction": {
+        "int_ashamed": {
+          "backward": {
+            "counts": {
+              "clusters_in_pairs": 705,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 2851,
+              "q": 16,
+              "rows": 15523,
+              "strata": 8948,
+              "strata_in_pairs": 2022
+            },
+            "est": 0.18257660655663732,
+            "hi": 0.3383984162561834,
+            "lo": 0.026754796857091284,
+            "se": 0.07950238419106095
+          },
+          "difference": {
+            "est": -0.2753984913521209,
+            "hi": -0.05369148607421678,
+            "lo": -0.497105496630025,
+            "se": 0.11311581901933884
+          },
+          "forward": {
+            "counts": {
+              "clusters_in_pairs": 686,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 2820,
+              "q": 16,
+              "rows": 15523,
+              "strata": 8948,
+              "strata_in_pairs": 1977
+            },
+            "est": -0.09282188479548358,
+            "hi": 0.06488592539609302,
+            "lo": -0.2505296949870602,
+            "se": 0.08046464702186147
+          }
+        },
+        "int_lonely": {
+          "backward": {
+            "counts": {
+              "clusters_in_pairs": 705,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 2851,
+              "q": 16,
+              "rows": 15523,
+              "strata": 8948,
+              "strata_in_pairs": 2022
+            },
+            "est": 0.006006848237590483,
+            "hi": 0.1312797009882532,
+            "lo": -0.11926600451307223,
+            "se": 0.06391589526072877
+          },
+          "difference": {
+            "est": -0.04162996658826364,
+            "hi": 0.14644133645338536,
+            "lo": -0.2297012696299126,
+            "se": 0.09595474644982091
+          },
+          "forward": {
+            "counts": {
+              "clusters_in_pairs": 686,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 2820,
+              "q": 16,
+              "rows": 15523,
+              "strata": 8948,
+              "strata_in_pairs": 1977
+            },
+            "est": -0.03562311835067315,
+            "hi": 0.10464885857053703,
+            "lo": -0.17589509527188335,
+            "se": 0.07156865025462593
+          }
+        }
+      },
+      "no_interaction": {
+        "int_ashamed": {
+          "backward": {
+            "counts": {
+              "clusters_in_pairs": 687,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 2818,
+              "q": 6,
+              "rows": 11984,
+              "strata": 7097,
+              "strata_in_pairs": 1990
+            },
+            "est": -0.11063419193947883,
+            "hi": 0.06955346548288104,
+            "lo": -0.2908218493618387,
+            "se": 0.09193416758861751
+          },
+          "difference": {
+            "est": -0.0033948197215263737,
+            "hi": 0.2540258426290194,
+            "lo": -0.26081548207207217,
+            "se": 0.13133707262782948
+          },
+          "forward": {
+            "counts": {
+              "clusters_in_pairs": 665,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 2733,
+              "q": 6,
+              "rows": 11984,
+              "strata": 7097,
+              "strata_in_pairs": 1958
+            },
+            "est": -0.11402901166100521,
+            "hi": 0.06980615977132787,
+            "lo": -0.2978641830933383,
+            "se": 0.09379517832082705
+          }
+        },
+        "int_lonely": {
+          "backward": {
+            "counts": {
+              "clusters_in_pairs": 687,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 2818,
+              "q": 6,
+              "rows": 11984,
+              "strata": 7097,
+              "strata_in_pairs": 1990
+            },
+            "est": 0.010280601127198415,
+            "hi": 0.1368072575173188,
+            "lo": -0.11624605526292195,
+            "se": 0.06455560274992117
+          },
+          "difference": {
+            "est": -0.1133021486340637,
+            "hi": 0.08572267664294143,
+            "lo": -0.31232697391106884,
+            "se": 0.10154327820255364
+          },
+          "forward": {
+            "counts": {
+              "clusters_in_pairs": 665,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 2733,
+              "q": 6,
+              "rows": 11984,
+              "strata": 7097,
+              "strata_in_pairs": 1958
+            },
+            "est": -0.10302154750686528,
+            "hi": 0.05060276890880892,
+            "lo": -0.25664586392253946,
+            "se": 0.07838119354612799
+          }
+        }
+      }
+    },
+    "decision": "description",
+    "limit": "Whether a prompt is an interaction is her report of the last stretch of time, not a choice observed. Company can find her as well as be sought. A stretch inside the day that no column codes can print either word, and the backward fit catches it only in part. Two general states print the word as typed channels do. A need tracker prints the lonely leg as readily as the theory does.",
+    "note": "",
+    "people": 1567,
+    "rows": 27507,
+    "unit": "U10-AQ10-company-all"
+  },
+  "decision": "description",
+  "table_rows": 108
+}
