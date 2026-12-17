@@ -1,0 +1,131 @@
+{
+  "unit": "AQ13-cross-0056",
+  "attempt": "U10-AQ13-cross-0056",
+  "completed": "2026-12-16T20:19:58.594107+00:00",
+  "terminal_sha256": "ed6f5f9f44f682ee79d73bd8630ff2102dd475e7e9d35914ac1f1c09988690c9",
+  "cost_cpu_seconds": 77.078125,
+  "review_sha256": "b58c73863e61a260fdefd771506c0a71dde4fa6ba8a3d8662ba21aa31b67ae12",
+  "sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "aggregate": {
+    "bounds": {
+      "Q1": {
+        "below_floor": {
+          "0.05": 0,
+          "0.1": 2,
+          "0.15": 10,
+          "0.25": 20
+        },
+        "ceiling": 0.22756209693633486,
+        "floor": -0.3143674948967319,
+        "m": -0.5001252977191409,
+        "size": "0.25"
+      },
+      "Q2a": {
+        "ceiling": 0.2774951585427427,
+        "floor": -0.27155968944836906
+      },
+      "Q2d": {
+        "below_floor": {
+          "0.05": 3,
+          "0.1": 15,
+          "0.15": 20,
+          "0.25": 20
+        },
+        "ceiling": 0.375842820017779,
+        "floor": -0.347172737589996,
+        "m": -0.668064417528695,
+        "size": "0.15"
+      },
+      "Q2s": {
+        "ceiling": 0.3439099919655616,
+        "floor": -0.3099232821572794
+      }
+    },
+    "cells": {
+      "cross": {
+        "cross": {
+          "draws": 200,
+          "joint": {
+            "sidelined_less_ignored": {
+              "est": 0.06954784715309159,
+              "hi": 0.34735358106475706,
+              "lo": -0.1262278718883449
+            }
+          },
+          "people": 303,
+          "results": {
+            "int_angry": {
+              "sidelined_less_ignored": {
+                "difference": {
+                  "est": 0.15752700034552658,
+                  "hi": 0.35731511179683256,
+                  "lo": 0.012470437814407064
+                },
+                "forward": {
+                  "est": 0.04322957112715736,
+                  "hi": 0.19553888751940657,
+                  "lo": -0.10907974526509184,
+                  "se": 0.07771026283832033
+                },
+                "mirror": {
+                  "est": -0.11429742921836922,
+                  "hi": 0.026132758412405394,
+                  "lo": -0.2547276168491438,
+                  "se": 0.07164937148767529
+                }
+              }
+            },
+            "int_ashamed": {
+              "sidelined_less_ignored": {
+                "difference": {
+                  "est": 0.08797915319243499,
+                  "hi": 0.2869598773038842,
+                  "lo": -0.1435073449703432
+                },
+                "forward": {
+                  "est": 0.14460203590645906,
+                  "hi": 0.2985598244802485,
+                  "lo": -0.009355752667330353,
+                  "se": 0.07855133552870809
+                },
+                "mirror": {
+                  "est": 0.05662288271402407,
+                  "hi": 0.23496219781442065,
+                  "lo": -0.1217164323863725,
+                  "se": 0.09099111846294848
+                }
+              }
+            }
+          },
+          "support": {
+            "forward": {
+              "clusters_in_pairs": 261,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 96934,
+              "q": 10,
+              "rows": 11755,
+              "strata": 303,
+              "strata_in_pairs": 261
+            },
+            "mirror": {
+              "clusters_in_pairs": 259,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 100635,
+              "q": 10,
+              "rows": 11755,
+              "strata": 303,
+              "strata_in_pairs": 259
+            }
+          }
+        }
+      }
+    },
+    "decision": "missed",
+    "limit": "Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act.",
+    "unit": "U10-AQ13-cross-0056"
+  },
+  "decision": "missed",
+  "table_rows": 43
+}
