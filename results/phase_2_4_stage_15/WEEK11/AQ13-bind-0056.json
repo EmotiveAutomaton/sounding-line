@@ -1,0 +1,734 @@
+{
+  "unit": "AQ13-bind-0056",
+  "attempt": "U10-AQ13-bind-0056",
+  "completed": "2026-12-16T20:09:54.374625+00:00",
+  "terminal_sha256": "e9f005c91b898ded9a865dd39413e14f583b7b6bc36d3cdd513fc9e818297440",
+  "cost_cpu_seconds": 1.5,
+  "review_sha256": "a9c5f840f89a426b0c1c0975e91181fbba47b9f8859ac52db964aa0a1e01d5d0",
+  "sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "aggregate": {
+    "cells": {
+      "adjacent": {
+        "pairs": 11755,
+        "people": 303
+      },
+      "cuts": {
+        "all": {
+          "int_angry": {
+            "forward": {
+              "entering_people": 261,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 259,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_anxious": {
+            "forward": {
+              "entering_people": 219,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 232,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_ashamed": {
+            "forward": {
+              "entering_people": 216,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 228,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_enthusiastic": {
+            "forward": {
+              "entering_people": 286,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 288,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_envious": {
+            "forward": {
+              "entering_people": 190,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 184,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_insecure": {
+            "forward": {
+              "entering_people": 269,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 268,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_proud": {
+            "forward": {
+              "entering_people": 287,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 285,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_relaxed": {
+            "forward": {
+              "entering_people": 288,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 288,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_resentful": {
+            "forward": {
+              "entering_people": 153,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 157,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_sad": {
+            "forward": {
+              "entering_people": 236,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 244,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_success": {
+            "forward": {
+              "entering_people": 287,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 289,
+              "pairs": 11755,
+              "people": 303
+            }
+          },
+          "int_superior": {
+            "forward": {
+              "entering_people": 258,
+              "pairs": 11755,
+              "people": 303
+            },
+            "mirror": {
+              "entering_people": 257,
+              "pairs": 11755,
+              "people": 303
+            }
+          }
+        },
+        "clean": {
+          "int_angry": {
+            "forward": {
+              "entering_people": 187,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 185,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_anxious": {
+            "forward": {
+              "entering_people": 168,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 177,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_ashamed": {
+            "forward": {
+              "entering_people": 152,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 149,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_enthusiastic": {
+            "forward": {
+              "entering_people": 273,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 269,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_envious": {
+            "forward": {
+              "entering_people": 123,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 109,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_insecure": {
+            "forward": {
+              "entering_people": 230,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 229,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_proud": {
+            "forward": {
+              "entering_people": 264,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 264,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_relaxed": {
+            "forward": {
+              "entering_people": 272,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 271,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_resentful": {
+            "forward": {
+              "entering_people": 74,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 69,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_sad": {
+            "forward": {
+              "entering_people": 183,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 186,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_success": {
+            "forward": {
+              "entering_people": 269,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 270,
+              "pairs": 7138,
+              "people": 291
+            }
+          },
+          "int_superior": {
+            "forward": {
+              "entering_people": 221,
+              "pairs": 7236,
+              "people": 294
+            },
+            "mirror": {
+              "entering_people": 222,
+              "pairs": 7138,
+              "people": 291
+            }
+          }
+        },
+        "other": {
+          "int_angry": {
+            "forward": {
+              "entering_people": 223,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 232,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_anxious": {
+            "forward": {
+              "entering_people": 184,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 189,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_ashamed": {
+            "forward": {
+              "entering_people": 186,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 186,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_enthusiastic": {
+            "forward": {
+              "entering_people": 274,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 274,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_envious": {
+            "forward": {
+              "entering_people": 139,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 144,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_insecure": {
+            "forward": {
+              "entering_people": 247,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 246,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_proud": {
+            "forward": {
+              "entering_people": 268,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 270,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_relaxed": {
+            "forward": {
+              "entering_people": 268,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 273,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_resentful": {
+            "forward": {
+              "entering_people": 109,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 114,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_sad": {
+            "forward": {
+              "entering_people": 201,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 205,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_success": {
+            "forward": {
+              "entering_people": 275,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 278,
+              "pairs": 5192,
+              "people": 298
+            }
+          },
+          "int_superior": {
+            "forward": {
+              "entering_people": 227,
+              "pairs": 5192,
+              "people": 298
+            },
+            "mirror": {
+              "entering_people": 238,
+              "pairs": 5192,
+              "people": 298
+            }
+          }
+        }
+      },
+      "joint": {
+        "pairs": 11755,
+        "people": 303
+      },
+      "levels": {
+        "int_angry": {
+          "answers": 17538,
+          "held": true,
+          "levels": [
+            {
+              "count": 13876,
+              "level": 1,
+              "share": 0.79119625955069
+            },
+            {
+              "count": 1790,
+              "level": 2,
+              "share": 0.10206408940586156
+            },
+            {
+              "count": 927,
+              "level": 3,
+              "share": 0.05285665412247691
+            },
+            {
+              "count": 595,
+              "level": 4,
+              "share": 0.03392633139468582
+            },
+            {
+              "count": 225,
+              "level": 5,
+              "share": 0.012829284981183716
+            },
+            {
+              "count": 125,
+              "level": 6,
+              "share": 0.007127380545102064
+            }
+          ],
+          "missing": 0,
+          "people": 316
+        },
+        "int_ashamed": {
+          "answers": 17538,
+          "held": true,
+          "levels": [
+            {
+              "count": 14962,
+              "level": 1,
+              "share": 0.8531189417265367
+            },
+            {
+              "count": 1381,
+              "level": 2,
+              "share": 0.07874330026228761
+            },
+            {
+              "count": 678,
+              "level": 3,
+              "share": 0.0386589120766336
+            },
+            {
+              "count": 372,
+              "level": 4,
+              "share": 0.021211084502223743
+            },
+            {
+              "count": 103,
+              "level": 5,
+              "share": 0.005872961569164101
+            },
+            {
+              "count": 42,
+              "level": 6,
+              "share": 0.0023947998631542937
+            }
+          ],
+          "missing": 0,
+          "people": 316
+        },
+        "status_criticised": {
+          "answers": 17538,
+          "held": true,
+          "levels": [
+            {
+              "count": 12706,
+              "level": 1,
+              "share": 0.7244839776485346
+            },
+            {
+              "count": 2538,
+              "level": 2,
+              "share": 0.14471433458775232
+            },
+            {
+              "count": 1197,
+              "level": 3,
+              "share": 0.06825179609989737
+            },
+            {
+              "count": 752,
+              "level": 4,
+              "share": 0.04287832135933402
+            },
+            {
+              "count": 234,
+              "level": 5,
+              "share": 0.013342456380431064
+            },
+            {
+              "count": 111,
+              "level": 6,
+              "share": 0.006329113924050633
+            }
+          ],
+          "missing": 0,
+          "people": 316
+        },
+        "status_ignored": {
+          "answers": 17538,
+          "held": true,
+          "levels": [
+            {
+              "count": 14736,
+              "level": 1,
+              "share": 0.8402326377009921
+            },
+            {
+              "count": 1646,
+              "level": 2,
+              "share": 0.09385334701790397
+            },
+            {
+              "count": 648,
+              "level": 3,
+              "share": 0.0369483407458091
+            },
+            {
+              "count": 352,
+              "level": 4,
+              "share": 0.020070703615007412
+            },
+            {
+              "count": 103,
+              "level": 5,
+              "share": 0.005872961569164101
+            },
+            {
+              "count": 53,
+              "level": 6,
+              "share": 0.003022009351123275
+            }
+          ],
+          "missing": 0,
+          "people": 316
+        },
+        "status_respected": {
+          "answers": 17538,
+          "held": true,
+          "levels": [
+            {
+              "count": 251,
+              "level": 1,
+              "share": 0.014311780134564944
+            },
+            {
+              "count": 313,
+              "level": 2,
+              "share": 0.017846960884935568
+            },
+            {
+              "count": 1013,
+              "level": 3,
+              "share": 0.057760291937507126
+            },
+            {
+              "count": 2898,
+              "level": 4,
+              "share": 0.16524119055764624
+            },
+            {
+              "count": 5596,
+              "level": 5,
+              "share": 0.3190785722431292
+            },
+            {
+              "count": 7467,
+              "level": 6,
+              "share": 0.4257612042422169
+            }
+          ],
+          "missing": 0,
+          "people": 316
+        },
+        "status_sidelined": {
+          "answers": 17538,
+          "held": true,
+          "levels": [
+            {
+              "count": 15300,
+              "level": 1,
+              "share": 0.8723913787204927
+            },
+            {
+              "count": 1376,
+              "level": 2,
+              "share": 0.07845820504048352
+            },
+            {
+              "count": 514,
+              "level": 3,
+              "share": 0.029307788801459688
+            },
+            {
+              "count": 268,
+              "level": 4,
+              "share": 0.015281103888698825
+            },
+            {
+              "count": 51,
+              "level": 5,
+              "share": 0.002907971262401642
+            },
+            {
+              "count": 29,
+              "level": 6,
+              "share": 0.001653552286463679
+            }
+          ],
+          "missing": 0,
+          "people": 316
+        },
+        "status_upstaged": {
+          "answers": 17538,
+          "held": true,
+          "levels": [
+            {
+              "count": 15799,
+              "level": 1,
+              "share": 0.9008438818565401
+            },
+            {
+              "count": 1145,
+              "level": 2,
+              "share": 0.06528680579313491
+            },
+            {
+              "count": 376,
+              "level": 3,
+              "share": 0.02143916067966701
+            },
+            {
+              "count": 163,
+              "level": 4,
+              "share": 0.009294104230813092
+            },
+            {
+              "count": 33,
+              "level": 5,
+              "share": 0.001881628463906945
+            },
+            {
+              "count": 22,
+              "level": 6,
+              "share": 0.0012544189759379632
+            }
+          ],
+          "missing": 0,
+          "people": 316
+        }
+      }
+    },
+    "decision": "binding filed",
+    "limit": "Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act.",
+    "unit": "U10-AQ13-bind-0056"
+  },
+  "decision": "binding filed",
+  "table_rows": 367
+}
