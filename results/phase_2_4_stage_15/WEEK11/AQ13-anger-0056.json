@@ -1,0 +1,103 @@
+{
+  "unit": "AQ13-anger-0056",
+  "attempt": "U10-AQ13-anger-0056",
+  "completed": "2026-12-16T20:19:26.280722+00:00",
+  "terminal_sha256": "1899b7aac838f65c7f18523988cfbc220e1ab2af996013de1d1a83e4c645dc7e",
+  "cost_cpu_seconds": 49.828125,
+  "review_sha256": "87fa3c374b9dfacf409bcef84fa65e1ee15a94cf52b8b2d67f32cd8cfb38a134",
+  "sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "aggregate": {
+    "bounds": {
+      "Q1": {
+        "below_floor": {
+          "0.05": 0,
+          "0.1": 2,
+          "0.15": 10,
+          "0.25": 20
+        },
+        "ceiling": 0.22756209693633486,
+        "floor": -0.3143674948967319,
+        "m": -0.5001252977191409,
+        "size": "0.25"
+      },
+      "Q2a": {
+        "ceiling": 0.2774951585427427,
+        "floor": -0.27155968944836906
+      },
+      "Q2d": {
+        "below_floor": {
+          "0.05": 3,
+          "0.1": 15,
+          "0.15": 20,
+          "0.25": 20
+        },
+        "ceiling": 0.375842820017779,
+        "floor": -0.347172737589996,
+        "m": -0.668064417528695,
+        "size": "0.15"
+      },
+      "Q2s": {
+        "ceiling": 0.3439099919655616,
+        "floor": -0.3099232821572794
+      }
+    },
+    "cells": {
+      "anger": {
+        "anger": {
+          "draws": 200,
+          "people": 303,
+          "results": {
+            "int_angry": {
+              "criticised_less_ignored": {
+                "difference": {
+                  "est": 0.01851283112523036,
+                  "hi": 0.14434676257021423,
+                  "lo": -0.09609143976910244
+                },
+                "forward": {
+                  "est": 0.01884225685153272,
+                  "hi": 0.11593206038287727,
+                  "lo": -0.07824754667981183,
+                  "se": 0.04953652429186278
+                },
+                "mirror": {
+                  "est": 0.0003294257263023598,
+                  "hi": 0.10590610127249159,
+                  "lo": -0.10524724981988687,
+                  "se": 0.053866640601033786
+                }
+              }
+            }
+          },
+          "support": {
+            "forward": {
+              "clusters_in_pairs": 261,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 96934,
+              "q": 10,
+              "rows": 11755,
+              "strata": 303,
+              "strata_in_pairs": 261
+            },
+            "mirror": {
+              "clusters_in_pairs": 259,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 100635,
+              "q": 10,
+              "rows": 11755,
+              "strata": 303,
+              "strata_in_pairs": 259
+            }
+          }
+        }
+      }
+    },
+    "decision": "missed",
+    "limit": "Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act.",
+    "unit": "U10-AQ13-anger-0056"
+  },
+  "decision": "missed",
+  "table_rows": 37
+}
