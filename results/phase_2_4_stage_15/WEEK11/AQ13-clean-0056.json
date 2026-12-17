@@ -1,0 +1,180 @@
+{
+  "unit": "AQ13-clean-0056",
+  "attempt": "U10-AQ13-clean-0056",
+  "completed": "2026-12-16T20:22:30.340319+00:00",
+  "terminal_sha256": "5505c638d5cc112954b85a1bc753e0bb1b51b1f86c232be22e2dc3589f375a18",
+  "cost_cpu_seconds": 14.984375,
+  "review_sha256": "cd9a555b47a84e3dba35bf5bdcd15264181446e3d6821ad0623bdd725f52489f",
+  "sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "aggregate": {
+    "bounds": {
+      "Q1": {
+        "below_floor": {
+          "0.05": 0,
+          "0.1": 2,
+          "0.15": 10,
+          "0.25": 20
+        },
+        "ceiling": 0.22756209693633486,
+        "floor": -0.3143674948967319,
+        "m": -0.5001252977191409,
+        "size": "0.25"
+      },
+      "Q2a": {
+        "ceiling": 0.2774951585427427,
+        "floor": -0.27155968944836906
+      },
+      "Q2d": {
+        "below_floor": {
+          "0.05": 3,
+          "0.1": 15,
+          "0.15": 20,
+          "0.25": 20
+        },
+        "ceiling": 0.375842820017779,
+        "floor": -0.347172737589996,
+        "m": -0.668064417528695,
+        "size": "0.15"
+      },
+      "Q2s": {
+        "ceiling": 0.3439099919655616,
+        "floor": -0.3099232821572794
+      }
+    },
+    "cells": {
+      "clean": {
+        "anger": {
+          "draws": 200,
+          "people": 296,
+          "results": {
+            "int_angry": {
+              "criticised_less_ignored": {
+                "difference": {
+                  "est": -0.024824938585422944,
+                  "hi": 0.2311751412302428,
+                  "lo": -0.30481918616942016
+                },
+                "forward": {
+                  "est": 0.044359298755270817,
+                  "hi": 0.26754123190368695,
+                  "lo": -0.17882263439314533,
+                  "se": 0.11387042563478042
+                },
+                "mirror": {
+                  "est": 0.06918423734069376,
+                  "hi": 0.27300463716358014,
+                  "lo": -0.1346361624821926,
+                  "se": 0.10399191078539997
+                }
+              }
+            }
+          },
+          "support": {
+            "forward": {
+              "clusters_in_pairs": 187,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 17256,
+              "q": 6,
+              "rows": 7236,
+              "strata": 294,
+              "strata_in_pairs": 187
+            },
+            "mirror": {
+              "clusters_in_pairs": 185,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 17196,
+              "q": 6,
+              "rows": 7138,
+              "strata": 291,
+              "strata_in_pairs": 185
+            }
+          }
+        },
+        "cross": {
+          "draws": 200,
+          "joint": {
+            "sidelined_less_ignored": {
+              "est": 0.6169549037906749,
+              "hi": 1.2288528665316611,
+              "lo": 0.10273240839457971
+            }
+          },
+          "people": 296,
+          "results": {
+            "int_angry": {
+              "sidelined_less_ignored": {
+                "difference": {
+                  "est": 0.5924101796085144,
+                  "hi": 1.0520558420114945,
+                  "lo": 0.18696012244587007
+                },
+                "forward": {
+                  "est": 0.3981816515507435,
+                  "hi": 0.7040486603406213,
+                  "lo": 0.09231464276086565,
+                  "se": 0.15605746391388708
+                },
+                "mirror": {
+                  "est": -0.19422852805777088,
+                  "hi": 0.1448240424645976,
+                  "lo": -0.5332810985801394,
+                  "se": 0.17298918408540764
+                }
+              }
+            },
+            "int_ashamed": {
+              "sidelined_less_ignored": {
+                "difference": {
+                  "est": -0.02454472418216047,
+                  "hi": 0.633001104768464,
+                  "lo": -0.5676524407254236
+                },
+                "forward": {
+                  "est": 0.13301914470750786,
+                  "hi": 0.47146659222172677,
+                  "lo": -0.20542830280671104,
+                  "se": 0.172680442183555
+                },
+                "mirror": {
+                  "est": 0.15756386888966833,
+                  "hi": 0.5619661656002799,
+                  "lo": -0.24683842782094328,
+                  "se": 0.20633149379299076
+                }
+              }
+            }
+          },
+          "support": {
+            "forward": {
+              "clusters_in_pairs": 187,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 17256,
+              "q": 6,
+              "rows": 7236,
+              "strata": 294,
+              "strata_in_pairs": 187
+            },
+            "mirror": {
+              "clusters_in_pairs": 185,
+              "converged": true,
+              "moderated": 0,
+              "pairs": 17196,
+              "q": 6,
+              "rows": 7138,
+              "strata": 291,
+              "strata_in_pairs": 185
+            }
+          }
+        }
+      }
+    },
+    "decision": "description",
+    "limit": "Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act.",
+    "unit": "U10-AQ13-clean-0056"
+  },
+  "decision": "description",
+  "table_rows": 62
+}
