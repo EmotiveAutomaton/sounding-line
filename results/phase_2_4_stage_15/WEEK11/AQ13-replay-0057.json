@@ -1,0 +1,166 @@
+{
+  "unit": "AQ13-replay-0057",
+  "attempt": "U10-AQ13-replay-0057",
+  "completed": "2026-12-16T20:09:19.197171+00:00",
+  "terminal_sha256": "06aa68606062a60194a346dfde321ebf671c7a8d105e45ef7442b4e32ea5298e",
+  "cost_cpu_seconds": 114.59375,
+  "review_sha256": "25f310610ac3905a7e43814e58cf1e2885f3c0f0bbac0ad3772ed9e39db30886",
+  "sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "aggregate": {
+    "cells": {
+      "int_angry": {
+        "draws": 200,
+        "people": 1678,
+        "results": {
+          "int_angry": {
+            "criticised_less_ignored": {
+              "difference": {
+                "est": -0.12985655839241322,
+                "hi": 0.0063686451888488585,
+                "lo": -0.278127251040251
+              },
+              "forward": {
+                "est": -0.06738335796375736,
+                "hi": 0.023858294663639312,
+                "lo": -0.15862501059115403,
+                "se": 0.046552719002542486
+              },
+              "mirror": {
+                "est": 0.06247320042865587,
+                "hi": 0.14551633368916161,
+                "lo": -0.020569932831849894,
+                "se": 0.04236972409469735
+              }
+            }
+          }
+        },
+        "support": {
+          "forward": {
+            "clusters_in_pairs": 998,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 91685,
+            "q": 12,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 998
+          },
+          "mirror": {
+            "clusters_in_pairs": 1028,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 94393,
+            "q": 12,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 1028
+          }
+        }
+      },
+      "int_excluded": {
+        "draws": 200,
+        "people": 1678,
+        "results": {
+          "int_excluded": {
+            "criticised_less_ignored": {
+              "difference": {
+                "est": 0.006850891372838903,
+                "hi": 0.11591630139344686,
+                "lo": -0.14644811811165576
+              },
+              "forward": {
+                "est": -0.027420761154932027,
+                "hi": 0.06515499435909435,
+                "lo": -0.1199965166689584,
+                "se": 0.04723339624822299
+              },
+              "mirror": {
+                "est": -0.03427165252777093,
+                "hi": 0.06776942738856284,
+                "lo": -0.1363127324441047,
+                "se": 0.05206273213243753
+              }
+            }
+          }
+        },
+        "support": {
+          "forward": {
+            "clusters_in_pairs": 622,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 48557,
+            "q": 12,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 622
+          },
+          "mirror": {
+            "clusters_in_pairs": 651,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 49944,
+            "q": 12,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 651
+          }
+        }
+      },
+      "int_lonely": {
+        "draws": 200,
+        "people": 1678,
+        "results": {
+          "int_lonely": {
+            "criticised_less_ignored": {
+              "difference": {
+                "est": -0.04449720570708054,
+                "hi": 0.0538443014182593,
+                "lo": -0.15509437377572474
+              },
+              "forward": {
+                "est": -0.03303793305614671,
+                "hi": 0.05407912687145678,
+                "lo": -0.12015499298375021,
+                "se": 0.044448296302774824
+              },
+              "mirror": {
+                "est": 0.011459272650933827,
+                "hi": 0.09513771259798245,
+                "lo": -0.0722191672961148,
+                "se": 0.04269386611544574
+              }
+            }
+          }
+        },
+        "support": {
+          "forward": {
+            "clusters_in_pairs": 735,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 65031,
+            "q": 12,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 735
+          },
+          "mirror": {
+            "clusters_in_pairs": 779,
+            "converged": true,
+            "moderated": 0,
+            "pairs": 65801,
+            "q": 12,
+            "rows": 20905,
+            "strata": 1678,
+            "strata_in_pairs": 779
+          }
+        }
+      }
+    },
+    "coordinates": 27,
+    "decision": "exact replay",
+    "limit": "Both reports are her own ratings, so this row's words stand on its calibration alone and are weaker ground than a crossing on an act. Answers date reports, not the underlying events. A quarrel that runs across two reports looks like anger before criticism. The features say what she noticed, so a feeling that colours what she notices next would read the same as one that changes what others do. A five need account could print this too if a need that stays unmet makes her act.",
+    "unit": "U10-AQ13-replay-0057"
+  },
+  "decision": "exact replay",
+  "table_rows": 57
+}
