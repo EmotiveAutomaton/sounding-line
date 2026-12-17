@@ -1,0 +1,93 @@
+{
+  "unit": "AQ8-carry",
+  "attempt": "U10-AQ8-carry",
+  "completed": "2026-12-16T20:30:56.308010+00:00",
+  "terminal_sha256": "63bf1e2bdc0c37464c4eda6ebf709a7c770f4aa9d24d242192d6b159b2a442f0",
+  "cost_cpu_seconds": 0.90625,
+  "review_sha256": "ebdef260a5695899b62cf32b474aa6260bc0890d6a169361a4f8edd4c1f7ef86",
+  "sheet_sha256": "bdbe7527fab31202ba243f975ba985fcde3d32dd48688be5b961b2cefcdead05",
+  "aggregate": {
+    "cells": {
+      "bound_pairs": 6040,
+      "fit1": {
+        "counts": {
+          "clusters_in_pairs": 424,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 15586,
+          "q": 9,
+          "rows": 6109,
+          "strata": 518,
+          "strata_in_pairs": 424
+        },
+        "earlier_like": {
+          "est": -0.026325713506801338,
+          "hi": 0.04492748345382498,
+          "lo": -0.09757891046742766,
+          "se": 0.0363543399382144
+        }
+      },
+      "fit2": {
+        "counts": {
+          "clusters_in_pairs": 424,
+          "converged": true,
+          "moderated": 0,
+          "pairs": 15586,
+          "q": 15,
+          "rows": 6109,
+          "strata": 518,
+          "strata_in_pairs": 424
+        },
+        "earlier_amb": {
+          "est": -0.11149259765464717,
+          "hi": -0.023899542563327547,
+          "lo": -0.1990856527459668,
+          "se": 0.04469115544073384
+        },
+        "earlier_attr": {
+          "est": -0.07135102651552351,
+          "hi": 0.012102682518392527,
+          "lo": -0.15480473554943955,
+          "se": 0.042579205379378524
+        },
+        "earlier_fun": {
+          "est": 0.12564070159656449,
+          "hi": 0.21114741358209244,
+          "lo": 0.04013398961103655,
+          "se": 0.04362667511239695
+        },
+        "earlier_intel": {
+          "est": 0.013365607580151168,
+          "hi": 0.12924172893345737,
+          "lo": -0.10251051377315502,
+          "se": 0.05912155645069106
+        },
+        "earlier_like": {
+          "est": 0.02787197708934286,
+          "hi": 0.1424024331436045,
+          "lo": -0.0866584789649188,
+          "se": 0.058434979906602
+        },
+        "earlier_shar": {
+          "est": -0.04889477334025002,
+          "hi": 0.023455769847156506,
+          "lo": -0.12124531652765655,
+          "se": 0.03691422075002315
+        },
+        "earlier_sinc": {
+          "est": -0.08887778077363957,
+          "hi": 0.012657496412253041,
+          "lo": -0.19041305795953217,
+          "se": 0.05180466477281722
+        }
+      },
+      "pairs": 6109,
+      "people": 518
+    },
+    "decision": "description",
+    "limit": "Nobody learns the other's answer during the evening, so nothing here hits a need. The order of tables was set by the organisers. Every predictor is a rating.",
+    "unit": "U10-AQ8-carry"
+  },
+  "decision": "description",
+  "table_rows": 31
+}
