@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-SL-ES1c-0056-replay",
+  "attempt": "U10-W12-HARD-SL-ES1c-0056-replay",
+  "completed": "2026-12-18T15:59:51.440432+00:00",
+  "terminal_sha256": "76077a70d9c3f3d4419ec77e6f61c910a26b94d1fc94d063121dde636794df0a",
+  "cost_cpu_seconds": 0.75,
+  "aggregate": {
+    "basis": "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+    "decision": "reproduces",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.",
+    "quantities": [
+      {
+        "iv": [
+          0.17127967763353413,
+          0.24830602402291993
+        ],
+        "label": "Filed estimate",
+        "n": 285,
+        "obs": 17890,
+        "val": 0.20874334542155865
+      },
+      {
+        "iv": [
+          0.17081866283523073,
+          0.24599192758908908
+        ],
+        "label": "Independent replay",
+        "n": 285,
+        "obs": 17890,
+        "val": 0.2087433454215587
+      }
+    ],
+    "sample": "OpenESM 0056, at least ten complete interaction reports per person.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "unit": "U10-W12-HARD-SL-ES1c-0056-replay"
+  },
+  "review_sha256": "2a60f5ee7a3547fdba18a49b85921b19e2db77d153ab643f20570e6d83a2f5b0",
+  "started": "2026-12-18T15:59:48.496665+00:00"
+}
