@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-SL-PMAP-rhythm-halves",
+  "attempt": "U10-W12-HARD-SL-PMAP-rhythm-halves",
+  "completed": "2026-12-18T22:08:37.983822+00:00",
+  "terminal_sha256": "84d6f577e9a5feab76ec3c9c7a78b93eb0542b47b9edca41fe79ac1b9827fb6c",
+  "cost_cpu_seconds": 1.09375,
+  "aggregate": {
+    "basis": "Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign.",
+    "decision": "sign kept",
+    "limit": "Device and setting may help identify writers. The same profiles are used again.",
+    "method": "Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy.",
+    "quantities": [
+      {
+        "iv": [
+          0.7111111111111111,
+          0.9333333333333333
+        ],
+        "label": "Filed estimate",
+        "n": 45,
+        "obs": "",
+        "unit": "writers",
+        "val": 0.8222222222222222
+      },
+      {
+        "label": "Person half zero",
+        "n": 19,
+        "obs": "",
+        "unit": "writers",
+        "val": 0.8421052631578947
+      },
+      {
+        "label": "Person half one",
+        "n": 26,
+        "obs": "",
+        "unit": "writers",
+        "val": 0.7307692307692307
+      }
+    ],
+    "sample": "CoAuthor writers with both session profiles in the original gallery.",
+    "source": "Original complete 45-writer PMAP rhythm and handling gallery",
+    "unit": "U10-W12-HARD-SL-PMAP-rhythm-halves"
+  },
+  "review_sha256": "cbd8f5dcfc08f6e4ed4ccd69b6c3d301c72d391bbdf7e65a9d451bb187ba38a1",
+  "started": "2026-12-18T22:08:35.422256+00:00"
+}
