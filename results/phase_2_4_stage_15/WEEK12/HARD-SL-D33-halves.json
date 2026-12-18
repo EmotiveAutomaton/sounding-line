@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-SL-D33-halves",
+  "attempt": "U10-W12-HARD-SL-D33-halves",
+  "completed": "2026-12-18T22:07:35.247176+00:00",
+  "terminal_sha256": "e3bffb3b8630298317bceb1334cf91233aa69dce6939fb43ad2691ad0758abde",
+  "cost_cpu_seconds": 3.96875,
+  "aggregate": {
+    "basis": "Use the first SHA-256 byte of the writer key. Only direction is compared.",
+    "decision": "sign kept",
+    "limit": "Pause duration includes activities outside the measured writing decision.",
+    "method": "Refit the log pause slope for personal surprise with a random writer intercept and controls for log position, word count and session duration. Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation.",
+    "quantities": [
+      {
+        "iv": [
+          0.03402354558038621,
+          0.05990028212465945
+        ],
+        "label": "Filed estimate",
+        "n": 41,
+        "obs": 78602,
+        "unit": "writers",
+        "val": 0.047643965339885644
+      },
+      {
+        "label": "Writer half 0",
+        "n": 15,
+        "obs": 32409,
+        "unit": "writers",
+        "val": 0.03343871990960339
+      },
+      {
+        "label": "Writer half 1",
+        "n": 26,
+        "obs": 46193,
+        "unit": "writers",
+        "val": 0.05977957632492691
+      }
+    ],
+    "sample": "Original scored words, with all sessions of each writer together.",
+    "source": "CoAuthor D33 original evaluation words and P6 verified session clocks.",
+    "unit": "U10-W12-HARD-SL-D33-halves"
+  },
+  "review_sha256": "12deb00bd090b891586fa266c72d3927bca33d99b242ded14550a5ed08727234",
+  "started": "2026-12-18T22:07:28.668933+00:00"
+}
