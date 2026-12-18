@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-S15-W7-ATL-DIARIES-early",
+  "attempt": "U10-W12-HARD-S15-W7-ATL-DIARIES-early",
+  "completed": "2026-12-18T22:08:29.149563+00:00",
+  "terminal_sha256": "b4ea870e16bcdca5879541e0eb65b4cfa51923165a33d9aee90ef4ffb3349c4f",
+  "cost_cpu_seconds": 1.125,
+  "aggregate": {
+    "basis": "Divide each person’s distinct report days in order. Require at least two days and keep the middle day in the earlier part. Compare only the sign.",
+    "decision": "sign kept",
+    "limit": "The ratings were simultaneous. This check cannot determine which came first.",
+    "method": "Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation.",
+    "quantities": [
+      {
+        "iv": [
+          0.44016627404244363,
+          0.6993044356869411
+        ],
+        "label": "Filed estimate",
+        "n": 122,
+        "obs": 3062,
+        "unit": "people",
+        "val": 0.5590267364692358
+      },
+      {
+        "label": "Earlier days",
+        "n": 122,
+        "obs": 1521,
+        "unit": "people",
+        "val": 0.5926963832312813
+      },
+      {
+        "label": "Later days",
+        "n": 122,
+        "obs": 1541,
+        "unit": "people",
+        "val": 0.4927208042571213
+      }
+    ],
+    "sample": "OpenESM 0003, complete paired reports of argument stress and irritation.",
+    "source": "Corrected Week 7 twelve-diary atlas, source-pinned 0003 conflict and irritation replay",
+    "unit": "U10-W12-HARD-S15-W7-ATL-DIARIES-early"
+  },
+  "review_sha256": "60d79c50d536f6aec224a1f6deb5c50eb1466563d64305cac00fcfed9524f20b",
+  "started": "2026-12-18T22:08:26.569864+00:00"
+}
