@@ -1,0 +1,66 @@
+{
+  "unit": "X21-table",
+  "attempt": "U10-W12-X21-table",
+  "completed": "2026-12-18T14:52:51.139116+00:00",
+  "terminal_sha256": "81767b89ded787e5a5ebfdc7978ab131fa6a10be63f9d7bd45603a4e8d0190b8",
+  "cost_cpu_seconds": 2.5625,
+  "aggregate": {
+    "decision": "description",
+    "draws": 2000,
+    "fits": {
+      "comfort/all": {
+        "forward": {
+          "estimate": -0.039555943093755715,
+          "interval": [
+            -0.17897613550755975,
+            0.09096659651898646
+          ],
+          "pairs": 731,
+          "people": 439
+        },
+        "reverse": {
+          "estimate": -0.09060196712131638,
+          "interval": [
+            -0.23013087871372145,
+            0.06162986318904534
+          ],
+          "pairs": 731,
+          "people": 439
+        }
+      },
+      "comfort/partner": {
+        "held": true,
+        "paired_people": 27
+      },
+      "status_respected/all": {
+        "forward": {
+          "estimate": 0.013116082891464648,
+          "interval": [
+            -0.11270651777212562,
+            0.13735776744875544
+          ],
+          "pairs": 1043,
+          "people": 584
+        },
+        "reverse": {
+          "estimate": -0.011188346760232462,
+          "interval": [
+            -0.1312057205185985,
+            0.1158257483730874
+          ],
+          "pairs": 1043,
+          "people": 584
+        }
+      },
+      "status_respected/partner": {
+        "held": true,
+        "paired_people": 41
+      }
+    },
+    "limit": "Role does not identify a person outside the partner group. Anger and respect are rated together.",
+    "seen": "Earlier reports compared respect with anger, counted role returns and fitted the selection of the next role. Diary 0057 is exploratory. Roles usually do not identify a person.",
+    "unit": "U10-W12-X21-table"
+  },
+  "review_sha256": "d8581177dd978dae557daf41c3a7502bf3246f7a080087a205ec510fbc7b8920",
+  "started": "2026-12-18T14:52:44.088207+00:00"
+}
