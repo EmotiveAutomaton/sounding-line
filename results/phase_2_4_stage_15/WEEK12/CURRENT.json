@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T22:08:31.751490+00:00",
-  "block": 180,
+  "as_of": "2026-12-18T22:13:56.868756+00:00",
+  "block": 182,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
-  "roster_dry": false,
-  "roster_dry_at": null,
-  "ready_state_since": "2026-12-18T22:08:19.737020+00:00",
+  "roster_dry": true,
+  "roster_dry_at": "2026-12-18T22:12:02.583401+00:00",
+  "ready_state_since": "2026-12-18T22:12:02.583401+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -97,10 +97,18 @@
     [
       "2026-12-18T22:07:37.680729+00:00",
       "2026-12-18T22:08:19.737020+00:00"
+    ],
+    [
+      "2026-12-18T22:08:35.422256+00:00",
+      "2026-12-18T22:09:10.828801+00:00"
+    ],
+    [
+      "2026-12-18T22:09:24.532993+00:00",
+      "2026-12-18T22:11:38.531238+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 5.272978334166666,
-  "settled_cpu_seconds": 39277.984375,
+  "idle_fault_hours_upper_bound": 5.298107458055556,
+  "settled_cpu_seconds": 39292.375,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -383,8 +391,8 @@
       "note": "[Report and figures](r48/W12-HARD-S15-W6-WLG1-20261121-halves.md)"
     },
     "HARD-S15-W7-ATL-DIARIES-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W7-ATL-DIARIES-halves.md)"
     },
     "HARD-S15-W8-ADP1-R48-c1-halves": {
       "status": "landed",
@@ -395,8 +403,8 @@
       "note": "[Report and figures](r48/W12-HARD-S15-W8-ADP1-R48-c2-halves.md)"
     },
     "HARD-SL-CA5r-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-CA5r-halves.md)"
     },
     "HARD-SL-D12-accept-halves": {
       "status": "landed",
@@ -407,12 +415,12 @@
       "note": "[Report and figures](r48/W12-HARD-SL-D17-halves.md)"
     },
     "HARD-SL-D33-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-D33-halves.md)"
     },
     "HARD-SL-DR1-context-halves": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-DR1-context-halves.md)"
     },
     "HARD-SL-ES1a-0056-halves": {
       "status": "landed",
@@ -435,36 +443,36 @@
       "note": "[Report and figures](r48/W12-HARD-SL-ES1e-0057-halves.md)"
     },
     "HARD-SL-EV1-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-EV1-halves.md)"
     },
     "HARD-SL-IN1-halves": {
-      "status": "runnable",
-      "note": "The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-IN1-halves.md)"
     },
     "HARD-SL-MD1-halves": {
       "status": "landed",
       "note": "[Report and figures](r48/W12-HARD-SL-MD1-halves.md)"
     },
     "HARD-SL-PMAP-rhythm-halves": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-PMAP-rhythm-halves.md)"
     },
     "HARD-SL-S4b-rel-halves": {
       "status": "landed",
       "note": "[Report and figures](r48/W12-HARD-SL-S4b-rel-halves.md)"
     },
     "HARD-SL-S6-halves": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-S6-halves.md)"
     },
     "HARD-SL-TR1-carry-halves": {
       "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "note": "Sounding Line is verifying the terminal and preparing its report."
     },
     "HARD-SL-TR1-halves": {
       "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "note": "Sounding Line is verifying the terminal and preparing its report."
     },
     "HARD-W10-OWN1-all-heldback-b2-c1-halves": {
       "status": "landed",
@@ -531,8 +539,8 @@
       "note": "[Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c3-early.md)"
     },
     "HARD-S15-W7-ATL-DIARIES-early": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W7-ATL-DIARIES-early.md)"
     },
     "HARD-SL-ES1a-0056-early": {
       "status": "landed",
@@ -556,11 +564,11 @@
     },
     "HARD-SL-TR1-carry-early": {
       "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "note": "Sounding Line is verifying the terminal and preparing its report."
     },
     "HARD-SL-TR1-early": {
       "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "note": "Sounding Line is verifying the terminal and preparing its report."
     },
     "HARD-T21-0057-c1-early": {
       "status": "landed",
@@ -596,8 +604,7 @@
     }
   },
   "counts": {
-    "landed": 109,
-    "blocked": 12,
-    "runnable": 2
+    "landed": 118,
+    "blocked": 5
   }
 }

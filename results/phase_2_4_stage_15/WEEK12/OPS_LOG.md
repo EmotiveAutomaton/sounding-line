@@ -89,3 +89,7 @@ Both choice checks from Block 176 kept their native workers while the three firs
 ## December 18 · Block 178
 
 All ten historical diary checks are on file. The time comparisons keep ties on a single side and restrict to repeated days. Both pooled comparison arms use the original fixed weights. The next checks divide the writer, anonymous rater and event-diary panels.
+
+## December 18 · Block 181
+
+Blocks 179 to 181 refitted the writer, rater and event diary comparisons in their own groups. All nine totals and sign decisions checked. The first preflight for the returning players correctly refused an additional file in the projection manifest. The corrected design verifies the unchanged projection and pins the original player key crosswalk separately. No research call or charge preceded the repair.

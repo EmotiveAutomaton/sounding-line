@@ -1,4 +1,4 @@
-The ready list has been nonempty since 18 December at 22:08:19 UTC. 109 of 123 units landed (88.6%) as of 18 December 22:08 UTC.
+The ready list has been empty since 18 December at 22:12:02 UTC. 118 of 123 units landed (95.9%) as of 18 December 22:13 UTC.
 
 # Week 12 · Round 45
 
@@ -8,7 +8,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 5.2730 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,277.98 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 5.2981 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,292.38 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -84,27 +84,27 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-S15-W6-PRD1-20261121-c2-halves | landed | [Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c2-halves.md) |
 | W12-HARD-S15-W6-PRD1-20261121-c3-halves | landed | [Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c3-halves.md) |
 | W12-HARD-S15-W6-WLG1-20261121-halves | landed | [Report and figures](r48/W12-HARD-S15-W6-WLG1-20261121-halves.md) |
-| W12-HARD-S15-W7-ATL-DIARIES-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-S15-W7-ATL-DIARIES-halves | landed | [Report and figures](r48/W12-HARD-S15-W7-ATL-DIARIES-halves.md) |
 | W12-HARD-S15-W8-ADP1-R48-c1-halves | landed | [Report and figures](r48/W12-HARD-S15-W8-ADP1-R48-c1-halves.md) |
 | W12-HARD-S15-W8-ADP1-R48-c2-halves | landed | [Report and figures](r48/W12-HARD-S15-W8-ADP1-R48-c2-halves.md) |
-| W12-HARD-SL-CA5r-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-CA5r-halves | landed | [Report and figures](r48/W12-HARD-SL-CA5r-halves.md) |
 | W12-HARD-SL-D12-accept-halves | landed | [Report and figures](r48/W12-HARD-SL-D12-accept-halves.md) |
 | W12-HARD-SL-D17-halves | landed | [Report and figures](r48/W12-HARD-SL-D17-halves.md) |
-| W12-HARD-SL-D33-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
-| W12-HARD-SL-DR1-context-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-SL-D33-halves | landed | [Report and figures](r48/W12-HARD-SL-D33-halves.md) |
+| W12-HARD-SL-DR1-context-halves | landed | [Report and figures](r48/W12-HARD-SL-DR1-context-halves.md) |
 | W12-HARD-SL-ES1a-0056-halves | landed | [Report and figures](r48/W12-HARD-SL-ES1a-0056-halves.md) |
 | W12-HARD-SL-ES1a-0057-halves | landed | [Report and figures](r48/W12-HARD-SL-ES1a-0057-halves.md) |
 | W12-HARD-SL-ES1c-0056-halves | landed | [Report and figures](r48/W12-HARD-SL-ES1c-0056-halves.md) |
 | W12-HARD-SL-ES1c-0057-halves | landed | [Report and figures](r48/W12-HARD-SL-ES1c-0057-halves.md) |
 | W12-HARD-SL-ES1e-0057-halves | landed | [Report and figures](r48/W12-HARD-SL-ES1e-0057-halves.md) |
-| W12-HARD-SL-EV1-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
-| W12-HARD-SL-IN1-halves | runnable | The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet. |
+| W12-HARD-SL-EV1-halves | landed | [Report and figures](r48/W12-HARD-SL-EV1-halves.md) |
+| W12-HARD-SL-IN1-halves | landed | [Report and figures](r48/W12-HARD-SL-IN1-halves.md) |
 | W12-HARD-SL-MD1-halves | landed | [Report and figures](r48/W12-HARD-SL-MD1-halves.md) |
-| W12-HARD-SL-PMAP-rhythm-halves | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
+| W12-HARD-SL-PMAP-rhythm-halves | landed | [Report and figures](r48/W12-HARD-SL-PMAP-rhythm-halves.md) |
 | W12-HARD-SL-S4b-rel-halves | landed | [Report and figures](r48/W12-HARD-SL-S4b-rel-halves.md) |
-| W12-HARD-SL-S6-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-TR1-carry-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-TR1-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-SL-S6-halves | landed | [Report and figures](r48/W12-HARD-SL-S6-halves.md) |
+| W12-HARD-SL-TR1-carry-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-TR1-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
 | W12-HARD-W10-OWN1-all-heldback-b2-c1-halves | landed | [Report and figures](r48/W12-HARD-W10-OWN1-all-heldback-b2-c1-halves.md) |
 | W12-HARD-W10-OWN1-all-heldback-b2-c2-halves | landed | [Report and figures](r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-halves.md) |
 | W12-HARD-W9-SPD1-keyed-c1-halves | landed | [Report and figures](r48/W12-HARD-W9-SPD1-keyed-c1-halves.md) |
@@ -121,14 +121,14 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-S15-W6-PRD1-20261121-c1-early | landed | [Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c1-early.md) |
 | W12-HARD-S15-W6-PRD1-20261121-c2-early | landed | [Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c2-early.md) |
 | W12-HARD-S15-W6-PRD1-20261121-c3-early | landed | [Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c3-early.md) |
-| W12-HARD-S15-W7-ATL-DIARIES-early | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-S15-W7-ATL-DIARIES-early | landed | [Report and figures](r48/W12-HARD-S15-W7-ATL-DIARIES-early.md) |
 | W12-HARD-SL-ES1a-0056-early | landed | [Report and figures](r48/W12-HARD-SL-ES1a-0056-early.md) |
 | W12-HARD-SL-ES1a-0057-early | landed | [Report and figures](r48/W12-HARD-SL-ES1a-0057-early.md) |
 | W12-HARD-SL-ES1c-0056-early | landed | [Report and figures](r48/W12-HARD-SL-ES1c-0056-early.md) |
 | W12-HARD-SL-ES1c-0057-early | landed | [Report and figures](r48/W12-HARD-SL-ES1c-0057-early.md) |
 | W12-HARD-SL-ES1e-0057-early | landed | [Report and figures](r48/W12-HARD-SL-ES1e-0057-early.md) |
-| W12-HARD-SL-TR1-carry-early | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-TR1-early | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-SL-TR1-carry-early | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-TR1-early | blocked | Sounding Line is verifying the terminal and preparing its report. |
 | W12-HARD-T21-0057-c1-early | landed | [Report and figures](r48/W12-HARD-T21-0057-c1-early.md) |
 | W12-HARD-T21-0057-c2-early | landed | [Report and figures](r48/W12-HARD-T21-0057-c2-early.md) |
 | W12-HARD-T91-rank-0057-early | landed | [Report and figures](r48/W12-HARD-T91-rank-0057-early.md) |
@@ -167,5 +167,7 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 22:02:19 | 2026-12-18 22:04:34 |
 | 2026-12-18 22:05:24 | 2026-12-18 22:07:09 |
 | 2026-12-18 22:07:37 | 2026-12-18 22:08:19 |
+| 2026-12-18 22:08:35 | 2026-12-18 22:09:10 |
+| 2026-12-18 22:09:24 | 2026-12-18 22:11:38 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.
