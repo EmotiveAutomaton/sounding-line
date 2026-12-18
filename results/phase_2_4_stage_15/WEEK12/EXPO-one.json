@@ -1,0 +1,44 @@
+{
+  "unit": "EXPO-one",
+  "attempt": "U10-W12-EXPO-one",
+  "completed": "2026-12-18T14:51:08.615509+00:00",
+  "terminal_sha256": "ee69143a3f5f06abbbc2f59ff6376edf63f8fd8e5960d4c9553dea5e27aa5890",
+  "cost_cpu_seconds": 2.140625,
+  "aggregate": {
+    "decision": "met",
+    "detectable": 0.1,
+    "draws": 2000,
+    "limit": "One wave of self-reports. Rating shares can reflect interpretation as well as exposure.",
+    "rows": [
+      {
+        "band": 0.061358831434869816,
+        "interval": [
+          0.13001599697824295,
+          0.256167442857056
+        ],
+        "measure": "e1",
+        "outside": true,
+        "people": 920,
+        "slope": 0.19530854424429905,
+        "trait": "Extraversion"
+      },
+      {
+        "band": 0.06314388352921681,
+        "interval": [
+          0.1484889729157794,
+          0.2717518542982385
+        ],
+        "measure": "e1all",
+        "outside": true,
+        "people": 952,
+        "slope": 0.21041725906878875,
+        "trait": "Extraversion"
+      }
+    ],
+    "seen": "Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.",
+    "shuffles": 200,
+    "unit": "U10-W12-EXPO-one"
+  },
+  "review_sha256": "07ca9e7beae8b83128005a1dbe96c9cf4d3a8d89f3ca87f65d81d9d7ac0f4a6a",
+  "started": "2026-12-18T14:51:01.856068+00:00"
+}
