@@ -18988,5 +18988,27 @@
       "The same short game and bounded rating scale are used again. Agreement checks the calculation only."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-CA5r-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-CA5r-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Jester full-population rating matrix and frozen lexical-topic weights.",
+    "sample": "All original raters with both item halves.",
+    "method": "Split jokes by odd and even positions. Remove rater and joke effects separately in each half by alternating mean subtraction on observed ratings. Average residuals using the eight fixed topic weights. Take each person’s correlation across topics and average over raters, retaining constant profiles as zero.",
+    "basis": "Agreement uses the mean rounded to three decimal places. The independent 95% interval draws whole raters 2,000 times from the fitted profiles.",
+    "limit": "Both fits use the same jokes and lexical weights. They cannot establish whether preferences transfer to new material.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "All original raters with both item halves.",
+      "Agreement uses the mean rounded to three decimal places. The independent 95% interval draws whole raters 2,000 times from the fitted profiles.",
+      "Both fits use the same jokes and lexical weights. They cannot establish whether preferences transfer to new material."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }

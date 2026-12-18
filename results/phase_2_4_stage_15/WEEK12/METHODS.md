@@ -351,3 +351,11 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Select a fading rate on each player’s first ten ratings pooled across players. Compare squared error on the last two ratings with and without accumulated reward. Report the reduction divided by baseline error. Refit the rate on every draw. The same short game and bounded rating scale are used again. Agreement checks the calculation only.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-SL-MD1-replay.md) · [Receipt](HARD-SL-MD1-replay.json)
+
+### S15-W12-HARD-SL-CA5r-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Split jokes by odd and even positions. Remove rater and joke effects separately in each half by alternating mean subtraction on observed ratings. Average residuals using the eight fixed topic weights. Take each person’s correlation across topics and average over raters, retaining constant profiles as zero. Both fits use the same jokes and lexical weights. They cannot establish whether preferences transfer to new material.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-CA5r-replay.md) · [Receipt](HARD-SL-CA5r-replay.json)

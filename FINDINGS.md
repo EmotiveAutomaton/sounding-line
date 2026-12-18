@@ -100367,4 +100367,21 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. The original split was fixed by seed. Agreement uses three decimal places. The new 95% interval draws whole players 2,000 times. The same short game and bounded rating scale are used again. Agreement checks the calculation only.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-MD1-replay.md).
+
+### S15-W12-HARD-SL-CA5r-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Split jokes by odd and even positions. Remove rater and joke effects separately in each half by alternating mean subtraction on observed ratings. Average residuals using the eight fixed topic weights. Take each person’s correlation across topics and average over raters, retaining constant profiles as zero.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0246695 [0.0208845, 0.0284796] | 50691 raters |
+| Independent replay | 0.0246695 [0.0208471, 0.0281875] | 50691 raters |
+
+Reproduces. Agreement uses the mean rounded to three decimal places. The independent 95% interval draws whole raters 2,000 times from the fitted profiles. Both fits use the same jokes and lexical weights. They cannot establish whether preferences transfer to new material.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-CA5r-replay.md).
 <!-- End Week 12 evidence -->
