@@ -1,0 +1,510 @@
+{
+  "as_of": "2026-12-18T15:05:42.188323+00:00",
+  "block": 158,
+  "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
+  "roster_dry": false,
+  "roster_dry_at": null,
+  "ready_state_since": "2026-12-18T14:47:04.156010+00:00",
+  "idle_fault_hours_upper_bound": 0.8596436455555556,
+  "settled_cpu_seconds": 105.34375,
+  "units": {
+    "X23-time": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X23-time.md)"
+    },
+    "EXPO-bind": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-bind.md)"
+    },
+    "HARD-list": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-list.md)"
+    },
+    "X21-bind": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X21-bind.md)"
+    },
+    "CW-bind": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-CW-bind.md)"
+    },
+    "X23-anchor": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X23-anchor.md)"
+    },
+    "X23-grid-14": {
+      "status": "running",
+      "note": "Workstation in Gear 2."
+    },
+    "X23-grid-30": {
+      "status": "running",
+      "note": "Workstation in Gear 2."
+    },
+    "X23-grid-56": {
+      "status": "running",
+      "note": "Workstation in Gear 2."
+    },
+    "X23-grid-120": {
+      "status": "running",
+      "note": "Workstation in Gear 2."
+    },
+    "X23-grid-365": {
+      "status": "runnable",
+      "note": "Reviewed and queued under the shared workstation admission checks."
+    },
+    "EXPO-cal": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-cal.md)"
+    },
+    "EXPO-one": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-one.md)"
+    },
+    "EXPO-any": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-any.md)"
+    },
+    "EXPO-table": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-table.md)"
+    },
+    "EXPO-0056": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-0056.md)"
+    },
+    "X21-table": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X21-table.md)"
+    },
+    "X21-0056": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X21-0056.md)"
+    },
+    "HARD-CRV1-pitch-c1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-CRV1-pitch-c2-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-CRV1-timing-c1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-CRV1-timing-c2-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W6-LB4-0076-20261120-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W6-LD1-0056-20261120-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W6-PRD1-20261121-c1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W6-PRD1-20261121-c2-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W6-PRD1-20261121-c3-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W6-WLG1-20261121-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W7-ATL-DIARIES-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W8-ADP1-R48-c1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-S15-W8-ADP1-R48-c2-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-CA5r-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-D12-accept-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is verifying the terminal and preparing its report."
+    },
+    "HARD-SL-D17-replay": {
+      "status": "runnable",
+      "note": "Reviewed and queued under the shared workstation admission checks."
+    },
+    "HARD-SL-D33-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-DR1-context-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-ES1a-0056-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-ES1a-0057-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-ES1c-0056-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-ES1c-0057-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-ES1e-0057-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-EV1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-IN1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-MD1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-PMAP-rhythm-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-S4b-rel-replay": {
+      "status": "runnable",
+      "note": "Reviewed and queued under the shared workstation admission checks."
+    },
+    "HARD-SL-S6-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-TR1-carry-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-SL-TR1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-W10-OWN1-all-heldback-b2-c1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-W10-OWN1-all-heldback-b2-c2-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-W9-SPD1-keyed-c1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-W9-SPD1-keyed-c2-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-W9-SPD1-keyed-c3-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-T21-0057-c1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-T21-0057-c2-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-T91-rank-0057-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-T21-0056-c1-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-T21-0056-c2-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-T91-rank-0056-replay": {
+      "status": "blocked",
+      "note": "Sounding Line is building the independent replay from the original inputs."
+    },
+    "HARD-CRV1-pitch-c1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-CRV1-pitch-c2-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-CRV1-timing-c1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-CRV1-timing-c2-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-LB4-0076-20261120-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-LD1-0056-20261120-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-PRD1-20261121-c1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-PRD1-20261121-c2-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-PRD1-20261121-c3-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-WLG1-20261121-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W7-ATL-DIARIES-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W8-ADP1-R48-c1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W8-ADP1-R48-c2-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-CA5r-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-D12-accept-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-D17-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-D33-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-DR1-context-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1a-0056-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1a-0057-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1c-0056-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1c-0057-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1e-0057-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-EV1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-IN1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-MD1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-PMAP-rhythm-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-S4b-rel-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-S6-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-TR1-carry-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-TR1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-W10-OWN1-all-heldback-b2-c1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-W10-OWN1-all-heldback-b2-c2-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-W9-SPD1-keyed-c1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-W9-SPD1-keyed-c2-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-W9-SPD1-keyed-c3-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T21-0057-c1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T21-0057-c2-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T91-rank-0057-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T21-0056-c1-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T21-0056-c2-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T91-rank-0056-halves": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-LB4-0076-20261120-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-LD1-0056-20261120-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-PRD1-20261121-c1-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-PRD1-20261121-c2-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W6-PRD1-20261121-c3-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-S15-W7-ATL-DIARIES-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1a-0056-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1a-0057-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1c-0056-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1c-0057-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-ES1e-0057-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-TR1-carry-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-SL-TR1-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T21-0057-c1-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T21-0057-c2-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T91-rank-0057-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T21-0056-c1-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T21-0056-c2-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-T91-rank-0056-early": {
+      "status": "blocked",
+      "note": "Sounding Line will run this after the replay queue."
+    },
+    "HARD-table": {
+      "status": "blocked",
+      "note": "Sounding Line awaits the replay and split dispositions."
+    },
+    "X23-map": {
+      "status": "blocked",
+      "note": "Sounding Line awaits the five complete lengths."
+    }
+  },
+  "counts": {
+    "landed": 13,
+    "running": 4,
+    "runnable": 3,
+    "blocked": 103
+  }
+}
