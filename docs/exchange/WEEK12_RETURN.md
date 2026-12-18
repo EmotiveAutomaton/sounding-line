@@ -1,4 +1,4 @@
-The ready list has been nonempty since 18 December at 15:41:07 UTC. 24 of 123 units landed (19.5%) as of 18 December 15:43 UTC.
+The ready list has been empty since 18 December at 16:02:36 UTC. 33 of 123 units landed (26.8%) as of 18 December 18:42 UTC.
 
 # Week 12 · Round 45
 
@@ -8,7 +8,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 2.3353 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 4,259.25 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 4.0299 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 16,657.00 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -22,8 +22,8 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-X23-anchor | landed | [Report and figures](r48/W12-X23-anchor.md) |
 | W12-X23-grid-14 | landed | [Report and figures](r48/W12-X23-grid-14.md) |
 | W12-X23-grid-30 | landed | [Report and figures](r48/W12-X23-grid-30.md) |
-| W12-X23-grid-56 | running | Workstation in Gear 2. |
-| W12-X23-grid-120 | running | Workstation in Gear 2. |
+| W12-X23-grid-56 | landed | [Report and figures](r48/W12-X23-grid-56.md) |
+| W12-X23-grid-120 | landed | [Report and figures](r48/W12-X23-grid-120.md) |
 | W12-X23-grid-365 | running | Workstation in Gear 2. |
 | W12-EXPO-cal | landed | [Report and figures](r48/W12-EXPO-cal.md) |
 | W12-EXPO-one | landed | [Report and figures](r48/W12-EXPO-one.md) |
@@ -32,8 +32,8 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-EXPO-0056 | landed | [Report and figures](r48/W12-EXPO-0056.md) |
 | W12-X21-table | landed | [Report and figures](r48/W12-X21-table.md) |
 | W12-X21-0056 | landed | [Report and figures](r48/W12-X21-0056.md) |
-| W12-HARD-CRV1-pitch-c1-replay | runnable | Reviewed and queued. The workstation admission check is waiting on memory. |
-| W12-HARD-CRV1-pitch-c2-replay | blocked | Sounding Line is serializing the archive check behind HARD-CRV1-pitch-c1-replay. |
+| W12-HARD-CRV1-pitch-c1-replay | landed | [Report and figures](r48/W12-HARD-CRV1-pitch-c1-replay.md) |
+| W12-HARD-CRV1-pitch-c2-replay | landed | [Report and figures](r48/W12-HARD-CRV1-pitch-c2-replay.md) |
 | W12-HARD-CRV1-timing-c1-replay | landed | [Report and figures](r48/W12-HARD-CRV1-timing-c1-replay.md) |
 | W12-HARD-CRV1-timing-c2-replay | landed | [Report and figures](r48/W12-HARD-CRV1-timing-c2-replay.md) |
 | W12-HARD-S15-W6-LB4-0076-20261120-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
@@ -50,11 +50,11 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-SL-D17-replay | landed | [Report and figures](r48/W12-HARD-SL-D17-replay.md) |
 | W12-HARD-SL-D33-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-SL-DR1-context-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-SL-ES1a-0056-replay | runnable | Reviewed and queued. The workstation admission check is waiting on memory. |
-| W12-HARD-SL-ES1a-0057-replay | runnable | Reviewed and queued. The workstation admission check is waiting on memory. |
-| W12-HARD-SL-ES1c-0056-replay | runnable | Reviewed and queued. The workstation admission check is waiting on memory. |
-| W12-HARD-SL-ES1c-0057-replay | runnable | Reviewed and queued. The workstation admission check is waiting on memory. |
-| W12-HARD-SL-ES1e-0057-replay | runnable | Reviewed and queued. The workstation admission check is waiting on memory. |
+| W12-HARD-SL-ES1a-0056-replay | landed | [Report and figures](r48/W12-HARD-SL-ES1a-0056-replay.md) |
+| W12-HARD-SL-ES1a-0057-replay | landed | [Report and figures](r48/W12-HARD-SL-ES1a-0057-replay.md) |
+| W12-HARD-SL-ES1c-0056-replay | landed | [Report and figures](r48/W12-HARD-SL-ES1c-0056-replay.md) |
+| W12-HARD-SL-ES1c-0057-replay | landed | [Report and figures](r48/W12-HARD-SL-ES1c-0057-replay.md) |
+| W12-HARD-SL-ES1e-0057-replay | landed | [Report and figures](r48/W12-HARD-SL-ES1e-0057-replay.md) |
 | W12-HARD-SL-EV1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-SL-IN1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-SL-MD1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
@@ -149,5 +149,6 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 14:46:32 | 2026-12-18 14:47:04 |
 | 2026-12-18 15:18:32 | 2026-12-18 15:21:15 |
 | 2026-12-18 15:39:45 | 2026-12-18 15:41:07 |
+| 2026-12-18 16:00:31 | 2026-12-18 16:02:26 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.
