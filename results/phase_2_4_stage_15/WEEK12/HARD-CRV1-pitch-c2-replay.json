@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-CRV1-pitch-c2-replay",
+  "attempt": "U10-W12-HARD-CRV1-pitch-c2-replay-retry1",
+  "completed": "2026-12-18T16:04:32.987286+00:00",
+  "terminal_sha256": "5c89bd7b2ec10b4e7f5aab9f72401a99a3015037306d3b66bc73d279d9fc0e26",
+  "cost_cpu_seconds": 61.078125,
+  "aggregate": {
+    "basis": "Compare the rounded points at three decimal places. The 95% interval comes from 2,000 new draws of speakers.",
+    "decision": "reproduces",
+    "limit": "The recordings share the original order and annotation. A replay cannot separate addressee from order.",
+    "method": "Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_spread in semitones for infant-directed minus adult-directed speech.",
+    "quantities": [
+      {
+        "iv": [
+          0.7763155935865624,
+          1.4879512781164002
+        ],
+        "label": "Filed estimate",
+        "n": 398,
+        "obs": 796,
+        "val": 1.1262226769242814
+      },
+      {
+        "iv": [
+          0.7949638329245738,
+          1.4586469852009663
+        ],
+        "label": "Independent replay",
+        "n": 398,
+        "obs": 796,
+        "val": 1.126222676924281
+      }
+    ],
+    "sample": "Speakers with both valid recordings and at least ten voiced frames per recording.",
+    "source": "Hilton, Moser and Mehr v1 paired speech clips and annotations",
+    "unit": "U10-W12-HARD-CRV1-pitch-c2-replay-retry1"
+  },
+  "review_sha256": "786497a4be3d238a581ec3d1c9bc874137ba5ef6a8a219b014b0c4ed35b7a085",
+  "started": "2026-12-18T16:02:36.356783+00:00"
+}
