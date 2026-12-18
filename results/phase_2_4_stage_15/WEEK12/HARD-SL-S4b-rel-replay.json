@@ -1,0 +1,38 @@
+{
+  "unit": "HARD-SL-S4b-rel-replay",
+  "attempt": "U10-W12-HARD-SL-S4b-rel-replay",
+  "completed": "2026-12-18T15:15:19.520152+00:00",
+  "terminal_sha256": "e10fde4cc061132069b306475018bb44ad703fda6f5c1a13ae86fef2a6a750d4",
+  "cost_cpu_seconds": 0.34375,
+  "aggregate": {
+    "basis": "Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement.",
+    "decision": "reproduces",
+    "limit": "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.",
+    "method": "Correlate observed exclusive-navigation shares in both session halves across writers with two available shares.",
+    "quantities": [
+      {
+        "iv": [
+          0.9305047969270704,
+          0.9965488044249349
+        ],
+        "label": "Filed estimate",
+        "n": 53,
+        "val": 0.9674307971098538
+      },
+      {
+        "iv": [
+          0.9288330923828659,
+          0.9954983260346619
+        ],
+        "label": "Independent replay",
+        "n": 53,
+        "val": 0.967430797109853
+      }
+    ],
+    "sample": "The original eligible CoAuthor writers.",
+    "source": "CoAuthor S4(b) verified exclusive-navigation shares by whole-session half",
+    "unit": "U10-W12-HARD-SL-S4b-rel-replay"
+  },
+  "review_sha256": "5a46673b14d52fe41b2e69559aabf0dbbea538d361da6869224a0ec662aa1073",
+  "started": "2026-12-18T15:15:16.626885+00:00"
+}
