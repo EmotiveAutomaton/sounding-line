@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-SL-IN1-halves",
+  "attempt": "U10-W12-HARD-SL-IN1-halves",
+  "completed": "2026-12-18T22:08:33.597707+00:00",
+  "terminal_sha256": "c7601c9aeba9e823e9fe1364f243835eaf70811eedfab732d098b909cf2ce9cf",
+  "cost_cpu_seconds": 1.421875,
+  "aggregate": {
+    "basis": "Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign.",
+    "decision": "sign kept",
+    "limit": "Each writer rated both the situation and its intensity. A shared reporting habit can affect both.",
+    "method": "Standardize ratings within prompt. Predict intensity from the signed appraisal score, adjusting for prompt, unpleasantness, confidence and response style.",
+    "quantities": [
+      {
+        "iv": [
+          0.13251685791039908,
+          0.20884080670160873
+        ],
+        "label": "Filed estimate",
+        "n": 1322,
+        "obs": 2190,
+        "unit": "writers",
+        "val": 0.17125158844245553
+      },
+      {
+        "label": "Person half zero",
+        "n": 644,
+        "obs": 1054,
+        "unit": "writers",
+        "val": 0.19550101033279113
+      },
+      {
+        "label": "Person half one",
+        "n": 678,
+        "obs": 1136,
+        "unit": "writers",
+        "val": 0.1418413968623443
+      }
+    ],
+    "sample": "Crowd-enVENT writers who reported fear, anger, sadness or disgust.",
+    "source": "Crowd-enVENT original numeric appraisal and intensity projection",
+    "unit": "U10-W12-HARD-SL-IN1-halves"
+  },
+  "review_sha256": "9769e86242f72ffe4e062ae731e4f6612a62e08540d49fdb39238bfbfce4a2ba",
+  "started": "2026-12-18T22:08:31.006966+00:00"
+}
