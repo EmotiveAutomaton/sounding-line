@@ -1015,3 +1015,11 @@ Exploratory. Does anger differ when the same respondent reports both kinds of re
 Within each person subtract the different-role mean from the same-role mean. Regress the next-anger difference on differences in earlier anger, next respect and log minutes. The adjusted contrast is the intercept. Intervals resample people 2,000 times. A role can include several people. Requiring both kinds of pair selects repeat reporters. This comparison cannot identify repair by the same individual.
 
 [Report and table](../../../docs/exchange/r48/W12-X21-extra-within.md) · [Receipt](X21-extra-within.json)
+
+### S15-W12-EXPO-extra-mix
+
+Exploratory. Does the role association persist across broader groups? Exploratory. The slope for role variety was smaller at ten reports than across all reports. The grouping was chosen after that comparison.
+
+Combine roles 1–4 as work and 7–10 as family. Keep friend or acquaintance, partner and other separate. Draw without replacement. Estimate slopes per standard deviation of Extraversion holding log answers and log interactions fixed. Intervals resample people together 2,000 times. The categories reflect the questionnaire. The reports cannot distinguish the number of individuals encountered or the effect of deciding when to answer.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-extra-mix.md) · [Receipt](EXPO-extra-mix.json)

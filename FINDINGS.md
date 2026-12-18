@@ -101795,7 +101795,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 
 Description. The exposure detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The rise detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The repair detector reached 80% detection in 0 of 40 layouts and exceeded the false-call limit for a single jump in 0. Removing any one requirement alone admitted no additional layout. These counts describe one simulated learning rule. Omitting a requirement illustrates a failure mode and does not qualify a design.
 
-X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-extra-gates.md).
+X23 · Infrastructure. No new theoretical claim. A new detector would need to distinguish gradual learning from one jump before another duration comparison. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-extra-gates.md).
 
 ### S15-W12-EXPO-extra-days
 
@@ -101814,7 +101814,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 
 Description. The first two slopes give percentage points per standard deviation of Extraversion. Their paired difference measures how much days with more reports influence the slope. The diary contains no independent record of encounters or of contact on unanswered days. Equal day weighting cannot separate encounter choice from reporting choice.
 
-EXPO · Infrastructure. No new theoretical claim. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-extra-days.md).
+EXPO · Narrows. Exploratory description of human diary reports. Separate encounter selection from reporting with an independent record of contact. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-extra-days.md).
 
 ### S15-W12-EXPO-extra-roles
 
@@ -101833,7 +101833,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 
 Description. The first two slopes are in roles per standard deviation of Extraversion. Their paired difference measures the effect of equalizing opportunities to record distinct roles. A role is a category. The same role may represent several people. A fixed number of reports does not remove selective reporting.
 
-EXPO · Infrastructure. No new theoretical claim. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-extra-roles.md).
+EXPO · Narrows. Exploratory description of human diary reports. Separate encounter selection from reporting with an independent record of contact. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-extra-roles.md).
 
 ### S15-W12-X21-extra-within
 
@@ -101852,5 +101852,24 @@ Selected quantities from the full report. Brackets give the interval where avail
 
 Description. Below the 80-person floor, counts only for 0056 respected. Negative differences mean less anger with the same role. Warmth requires minimum criticism and at least four on the named cue. A role can include several people. Requiring both kinds of pair selects repeat reporters. This comparison cannot identify repair by the same individual.
 
-X21 · Infrastructure. No new theoretical claim. Partner identity requires a source with person-level partner keys. No curator decision is needed. [Report](docs/exchange/r48/W12-X21-extra-within.md).
+X21 · Narrows. Exploratory description of human diary reports. Partner identities are needed to distinguish a return to the same person from a return to the same role. No curator decision is needed. [Report](docs/exchange/r48/W12-X21-extra-within.md).
+
+### S15-W12-EXPO-extra-mix
+
+Exploratory. Does the role association persist across broader groups? Exploratory. The slope for role variety was smaller at ten reports than across all reports. The grouping was chosen after that comparison.
+
+**Method.** Combine roles 1–4 as work and 7–10 as family. Keep friend or acquaintance, partner and other separate. Draw without replacement. Estimate slopes per standard deviation of Extraversion holding log answers and log interactions fixed. Intervals resample people together 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Expected roles in ten reports / Eleven categories | 0.138438 [0.0693815, 0.205323] | 817 people |
+| Expected roles in ten reports / Five groups | 0.105419 [0.0548644, 0.150195] | 817 people |
+| Expected roles in ten reports / Grouped minus original | -0.0330188 [-0.0724901, 0.00819614] | 817 people |
+| Two different categories, percentage points / Eleven categories | 2.27174 [0.997261, 3.57] | 817 people |
+
+Description. The first comparison counts expected categories in ten reports. The second is the probability that two reports from one respondent name different categories. The last line of each comparison measures the change from grouping. The categories reflect the questionnaire. The reports cannot distinguish the number of individuals encountered or the effect of deciding when to answer.
+
+EXPO · Narrows. Exploratory description of human diary reports. Separate encounter selection from reporting with an independent record of contact. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-extra-mix.md).
 <!-- End Week 12 evidence -->

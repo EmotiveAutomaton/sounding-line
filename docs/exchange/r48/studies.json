@@ -20814,5 +20814,27 @@
       "A role can include several people. Requiring both kinds of pair selects repeat reporters. This comparison cannot identify repair by the same individual."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-EXPO-extra-mix": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/EXPO-extra-mix.json",
+    "short": "Exploratory. Does the role association persist across broader groups?",
+    "class": "P",
+    "question": "Exploratory. Does the role association persist across broader groups?",
+    "prediction": "Exploratory. The slope for role variety was smaller at ten reports than across all reports. The grouping was chosen after that comparison.",
+    "source": "OpenESM 0057 Wave 1. First recorded role in each interaction. See the [role codes](W11-AQ10-bind.md).",
+    "sample": "The same people and eligible reports as in the [ten-report comparison](W12-EXPO-extra-roles.md).",
+    "method": "Combine roles 1–4 as work and 7–10 as family. Keep friend or acquaintance, partner and other separate. Draw without replacement. Estimate slopes per standard deviation of Extraversion holding log answers and log interactions fixed. Intervals resample people together 2,000 times.",
+    "basis": "The first comparison counts expected categories in ten reports. The second is the probability that two reports from one respondent name different categories. The last line of each comparison measures the change from grouping.",
+    "limit": "The categories reflect the questionnaire. The reports cannot distinguish the number of individuals encountered or the effect of deciding when to answer.",
+    "verdict": "description",
+    "status": "aggregate report",
+    "headline": "Expected roles in ten reports / Eleven categories",
+    "reader_block": [
+      "The same people and eligible reports as in the [ten-report comparison](W12-EXPO-extra-roles.md).",
+      "The first comparison counts expected categories in ten reports. The second is the probability that two reports from one respondent name different categories. The last line of each comparison measures the change from grouping.",
+      "The categories reflect the questionnaire. The reports cannot distinguish the number of individuals encountered or the effect of deciding when to answer."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }

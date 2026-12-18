@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3357 legacy records retained; 12 reviewed annotations; 3345 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3358 legacy records retained; 12 reviewed annotations; 3346 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2237,6 +2237,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-EXPO-bind](../../results/phase_2_4_stage_15/WEEK12/EXPO-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L27) |
 | [S15-W12-EXPO-cal](../../results/phase_2_4_stage_15/WEEK12/EXPO-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L35) |
 | [S15-W12-EXPO-extra-days](../../results/phase_2_4_stage_15/WEEK12/EXPO-extra-days.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L995) |
+| [S15-W12-EXPO-extra-mix](../../results/phase_2_4_stage_15/WEEK12/EXPO-extra-mix.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L1019) |
 | [S15-W12-EXPO-extra-roles](../../results/phase_2_4_stage_15/WEEK12/EXPO-extra-roles.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L1003) |
 | [S15-W12-EXPO-one](../../results/phase_2_4_stage_15/WEEK12/EXPO-one.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L43) |
 | [S15-W12-EXPO-table](../../results/phase_2_4_stage_15/WEEK12/EXPO-table.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L51) |

@@ -3450,4 +3450,5 @@ One line per released estimate, check or inventory.
 | [S15-W12-EXPO-extra-days](../../docs/exchange/r48/W12-EXPO-extra-days.md) | description |
 | [S15-W12-EXPO-extra-roles](../../docs/exchange/r48/W12-EXPO-extra-roles.md) | description |
 | [S15-W12-X21-extra-within](../../docs/exchange/r48/W12-X21-extra-within.md) | description |
+| [S15-W12-EXPO-extra-mix](../../docs/exchange/r48/W12-EXPO-extra-mix.md) | description |
 <!-- End Week 12 evidence -->
