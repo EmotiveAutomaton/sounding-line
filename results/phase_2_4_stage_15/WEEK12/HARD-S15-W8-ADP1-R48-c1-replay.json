@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-S15-W8-ADP1-R48-c1-replay",
+  "attempt": "U10-W12-HARD-S15-W8-ADP1-R48-c1-replay",
+  "completed": "2026-12-18T20:45:29.223543+00:00",
+  "terminal_sha256": "9417e80b7ee3daa8d9f716d49142dc6ea06db03bbe141ad6631b953e7cf1967e",
+  "cost_cpu_seconds": 5.3125,
+  "aggregate": {
+    "basis": "The original split was fixed by seed. Agreement uses three decimal places. The new 95% interval draws whole players 2,000 times.",
+    "decision": "reproduces",
+    "limit": "The same short game and bounded rating scale are used again. Agreement checks the calculation only.",
+    "method": "Fix the reward and expected value rate from development. On the held-out players, remove both histories and select the two surprise rates with one shared slope. Report the negative rate less the positive rate. Refit both rates on every draw.",
+    "quantities": [
+      {
+        "iv": [
+          0.19999999999999996,
+          0.24999999999999994
+        ],
+        "label": "Filed estimate",
+        "n": 12715,
+        "obs": 152580,
+        "unit": "players",
+        "val": 0.19999999999999996
+      },
+      {
+        "iv": [
+          0.19999999999999996,
+          0.24999999999999994
+        ],
+        "label": "Independent replay",
+        "n": 12715,
+        "obs": 152580,
+        "unit": "players",
+        "val": 0.19999999999999996
+      }
+    ],
+    "sample": "Use the original 70 percent development split and score the remaining players.",
+    "source": "Rutledge et al., Great Brain Experiment. CC0. Dryad doi:10.5061/dryad.prr4xgxkk.",
+    "unit": "U10-W12-HARD-S15-W8-ADP1-R48-c1-replay"
+  },
+  "review_sha256": "d6b65d6a47c93c230c7518db05b3a28145b7f374e36fca08b40430c4f58c0ee5",
+  "started": "2026-12-18T20:45:22.535952+00:00"
+}
