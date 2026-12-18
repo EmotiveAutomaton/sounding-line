@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-SL-S6-halves",
+  "attempt": "U10-W12-HARD-SL-S6-halves",
+  "completed": "2026-12-18T22:09:27.161017+00:00",
+  "terminal_sha256": "57203d3cb28320358c6cd48f1446da9aeadee85bda0a8b72445ea05d55e2eb26",
+  "cost_cpu_seconds": 1.359375,
+  "aggregate": {
+    "basis": "Group by the first SHA-256 byte of the writer key and compare signs only.",
+    "decision": "sign kept",
+    "limit": "Both halves use the original writing conditions. Pauses can include other activities.",
+    "method": "Refit the log pause slope for own surprise with a random writer intercept. Include donor, population and session surprise, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin.",
+    "quantities": [
+      {
+        "iv": [
+          0.018396090763996075,
+          0.049741793680813634
+        ],
+        "label": "Filed estimate",
+        "n": 20,
+        "obs": 34706,
+        "unit": "writers",
+        "val": 0.033211962508244444
+      },
+      {
+        "label": "Writer half 0",
+        "n": 9,
+        "obs": 20915,
+        "unit": "writers",
+        "val": 0.029935887953494087
+      },
+      {
+        "label": "Writer half 1",
+        "n": 11,
+        "obs": 13791,
+        "unit": "writers",
+        "val": 0.040785084705190065
+      }
+    ],
+    "sample": "The original writers and all their eligible sessions.",
+    "source": "CoAuthor S6 verified conflict and pause design, and P6 recorded session clocks.",
+    "unit": "U10-W12-HARD-SL-S6-halves"
+  },
+  "review_sha256": "b0b61f72e93ed56e9cfe6487814b06c6bb53d55e85b7a936d54b3b5dba4a6c41",
+  "started": "2026-12-18T22:09:24.532993+00:00"
+}
