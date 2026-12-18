@@ -214,7 +214,7 @@ def watch_paths(folder,items):
     cfg=read(watch.STATE/'watch.json')
     w.require(cfg.get('block_mode'),'Missing block policy')
     mark=(folder/'BLOCK_DONE.json').relative_to(REPO).as_posix()
-    paths={mark}|{(RAW[i['attempt']]/(t+'.json')).relative_to(REPO).as_posix()
+    paths={mark}|{(RAW/i['attempt']/(t+'.json')).relative_to(REPO).as_posix()
                   for i in items for t in ('COMPLETE','FAILED')}
     cfg['paths']=sorted(set(cfg['paths'])|paths)
     cfg['urgent_paths']=sorted(set(cfg.get('urgent_paths',()))|{mark})
