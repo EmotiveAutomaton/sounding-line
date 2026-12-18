@@ -327,3 +327,27 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy. Keep the gallery fixed when drawing writers. Device and setting may help identify writers. The same profiles are used again.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-replay.md) · [Receipt](HARD-SL-PMAP-rhythm-replay.json)
+
+### S15-W12-HARD-S15-W8-ADP1-R48-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fix the reward and expected value rate from development. On the held-out players, remove both histories and select the two surprise rates with one shared slope. Report the negative rate less the positive rate. Refit both rates on every draw. The same short game and bounded rating scale are used again. Agreement checks the calculation only.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c1-replay.md) · [Receipt](HARD-S15-W8-ADP1-R48-c1-replay.json)
+
+### S15-W12-HARD-S15-W8-ADP1-R48-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fix the reward and expected value rate from development. On the held-out players, remove both histories and select the two surprise rates with one shared slope. Report the negative rate less the positive rate. Refit both rates on every draw. The same short game and bounded rating scale are used again. Agreement checks the calculation only.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c2-replay.md) · [Receipt](HARD-S15-W8-ADP1-R48-c2-replay.json)
+
+### S15-W12-HARD-SL-MD1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Select a fading rate on each player’s first ten ratings pooled across players. Compare squared error on the last two ratings with and without accumulated reward. Report the reduction divided by baseline error. Refit the rate on every draw. The same short game and bounded rating scale are used again. Agreement checks the calculation only.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-MD1-replay.md) · [Receipt](HARD-SL-MD1-replay.json)

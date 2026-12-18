@@ -100316,4 +100316,55 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times. Device and setting may help identify writers. The same profiles are used again.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-replay.md).
+
+### S15-W12-HARD-S15-W8-ADP1-R48-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fix the reward and expected value rate from development. On the held-out players, remove both histories and select the two surprise rates with one shared slope. Report the negative rate less the positive rate. Refit both rates on every draw.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.2 [0.2, 0.25] | 12715 players |
+| Independent replay | 0.2 [0.2, 0.25] | 12715 players |
+
+Reproduces. The original split was fixed by seed. Agreement uses three decimal places. The new 95% interval draws whole players 2,000 times. The same short game and bounded rating scale are used again. Agreement checks the calculation only.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c1-replay.md).
+
+### S15-W12-HARD-S15-W8-ADP1-R48-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fix the reward and expected value rate from development. On the held-out players, remove both histories and select the two surprise rates with one shared slope. Report the negative rate less the positive rate. Refit both rates on every draw.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.2 [0.15, 0.25] | 11652 players |
+| Independent replay | 0.2 [0.15, 0.25] | 11652 players |
+
+Reproduces. The original split was fixed by seed. Agreement uses three decimal places. The new 95% interval draws whole players 2,000 times. The same short game and bounded rating scale are used again. Agreement checks the calculation only.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c2-replay.md).
+
+### S15-W12-HARD-SL-MD1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Select a fading rate on each player’s first ten ratings pooled across players. Compare squared error on the last two ratings with and without accumulated reward. Report the reduction divided by baseline error. Refit the rate on every draw.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.00928198 [0.00701671, 0.0119423] | 36685 players |
+| Independent replay | 0.00928198 [0.00704054, 0.0119692] | 36685 players |
+
+Reproduces. The original split was fixed by seed. Agreement uses three decimal places. The new 95% interval draws whole players 2,000 times. The same short game and bounded rating scale are used again. Agreement checks the calculation only.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-MD1-replay.md).
 <!-- End Week 12 evidence -->
