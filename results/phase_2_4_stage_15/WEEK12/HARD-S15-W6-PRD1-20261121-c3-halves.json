@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-S15-W6-PRD1-20261121-c3-halves",
+  "attempt": "U10-W12-HARD-S15-W6-PRD1-20261121-c3-halves",
+  "completed": "2026-12-18T22:05:04.101075+00:00",
+  "terminal_sha256": "297e79ae2d15e257d59c66d619184480644a5917a9b4dd6a772948be83c740c5",
+  "cost_cpu_seconds": 1.328125,
+  "aggregate": {
+    "basis": "Use the first SHA-256 byte of each original person key. Compare the two signs with the filed sign without a size threshold.",
+    "decision": "sign kept",
+    "limit": "These subsets share the original measures and selection. They cannot establish replication on another source.",
+    "method": "Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights.",
+    "quantities": [
+      {
+        "iv": [
+          0.17048750561990056,
+          0.2588258029457316
+        ],
+        "label": "Filed estimate",
+        "n": 2,
+        "obs": "",
+        "unit": "diaries",
+        "val": 0.21465665428281608
+      },
+      {
+        "label": "Person half zero",
+        "n": 1281,
+        "obs": 28201,
+        "unit": "diarist memberships",
+        "val": 0.23273268162496735
+      },
+      {
+        "label": "Person half one",
+        "n": 1232,
+        "obs": 29706,
+        "unit": "diarist memberships",
+        "val": 0.19847054399957234
+      }
+    ],
+    "sample": "Original complete reports for Combined a/contrast.",
+    "source": "Original openESM 0056 and 0057 status-diary tables and published PRD1 pooling record",
+    "unit": "U10-W12-HARD-S15-W6-PRD1-20261121-c3-halves"
+  },
+  "review_sha256": "15b51e9553b7b9e32b9d010f12751bba08c403ed88ec496679bee2175cefee07",
+  "started": "2026-12-18T22:05:01.509987+00:00"
+}
