@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-CRV1-pitch-c1-halves",
+  "attempt": "U10-W12-HARD-CRV1-pitch-c1-halves",
+  "completed": "2026-12-18T21:57:22.984843+00:00",
+  "terminal_sha256": "65a8ff83f94b5447bfe017613ce75cbec9be3c5de6d69d8259d74985cb1b71bb",
+  "cost_cpu_seconds": 56.59375,
+  "aggregate": {
+    "basis": "Only the sign in each hash-defined half is compared.",
+    "decision": "sign kept",
+    "limit": "The recordings share the original order and annotation. A replay cannot separate addressee from order.",
+    "method": "Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_height in semitones for infant-directed minus adult-directed speech.",
+    "quantities": [
+      {
+        "iv": [
+          3.21189725267299,
+          3.9147701905426584
+        ],
+        "label": "Filed estimate",
+        "n": 398,
+        "obs": 796,
+        "val": 3.553877607665244
+      },
+      {
+        "label": "Speaker half 0",
+        "n": 194,
+        "obs": 388,
+        "val": 3.775033917446883
+      },
+      {
+        "label": "Speaker half 1",
+        "n": 204,
+        "obs": 408,
+        "val": 3.3435622934611327
+      }
+    ],
+    "sample": "Speakers with both valid recordings and at least ten voiced frames per recording.",
+    "source": "Hilton, Moser and Mehr v1 paired speech clips and annotations",
+    "unit": "U10-W12-HARD-CRV1-pitch-c1-halves"
+  },
+  "review_sha256": "0d8e96be7336ecb3fe4d90f144ad8de3f15e7f58533548c4588349b8fa495cbf",
+  "started": "2026-12-18T21:55:33.422502+00:00"
+}
