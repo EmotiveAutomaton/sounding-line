@@ -1,0 +1,108 @@
+{
+  "unit": "X21-extra-within",
+  "attempt": "U10-W12-X21-extra-within",
+  "completed": "2026-12-18T23:02:40.952093+00:00",
+  "terminal_sha256": "0c80453701209e27f9fe894f61c739753bb5aabbaa7ec6e97d3cadb7cab8cbf9",
+  "cost_cpu_seconds": 1.4375,
+  "aggregate": {
+    "basis": "Below the 80-person floor, counts only for 0056 respected. Negative differences mean less anger with the same role. Warmth requires minimum criticism and at least four on the named cue.",
+    "decision": "description",
+    "limit": "A role can include several people. Requiring both kinds of pair selects repeat reporters. This comparison cannot identify repair by the same individual.",
+    "method": "Within each person subtract the different-role mean from the same-role mean. Regress the next-anger difference on differences in earlier anger, next respect and log minutes. The adjusted contrast is the intercept. Intervals resample people 2,000 times.",
+    "quantities": [
+      {
+        "label": "0057 respected / people with both conditions",
+        "n": 584,
+        "obs": 444,
+        "unit": "people",
+        "val": 133
+      },
+      {
+        "iv": [
+          -0.23286654135338344,
+          0.11367167919799492
+        ],
+        "label": "0057 respected / Raw difference",
+        "n": 133,
+        "obs": 444,
+        "unit": "people",
+        "val": -0.0537593984962406
+      },
+      {
+        "iv": [
+          -0.29799407039169956,
+          0.08203430385382549
+        ],
+        "label": "0057 respected / Adjusted difference",
+        "n": 133,
+        "obs": 444,
+        "unit": "people",
+        "val": -0.10207164089388943
+      },
+      {
+        "iv": [
+          -0.12094577784861334,
+          0.016776913149521608
+        ],
+        "label": "0057 respected / Adjusted less raw",
+        "n": 133,
+        "obs": 444,
+        "unit": "people",
+        "val": -0.04831224239764883
+      },
+      {
+        "label": "0057 comfort / people with both conditions",
+        "n": 439,
+        "obs": 278,
+        "unit": "people",
+        "val": 90
+      },
+      {
+        "iv": [
+          -0.28148148148148144,
+          0.05740740740740742
+        ],
+        "label": "0057 comfort / Raw difference",
+        "n": 90,
+        "obs": 278,
+        "unit": "people",
+        "val": -0.10740740740740738
+      },
+      {
+        "iv": [
+          -0.3445149522683557,
+          0.0743449355472347
+        ],
+        "label": "0057 comfort / Adjusted difference",
+        "n": 90,
+        "obs": 278,
+        "unit": "people",
+        "val": -0.13855929133443376
+      },
+      {
+        "iv": [
+          -0.10308654936396969,
+          0.06328073459606366
+        ],
+        "label": "0057 comfort / Adjusted less raw",
+        "n": 90,
+        "obs": 278,
+        "unit": "people",
+        "val": -0.031151883927026378
+      },
+      {
+        "label": "0056 respected / people with both conditions",
+        "n": 176,
+        "obs": 277,
+        "unit": "people",
+        "val": 72
+      }
+    ],
+    "sample": "People who reported warm returns to the same role and switches to a different role after anger and criticism. The support denominator counts people with at least one eligible warm pair. Observations count complete pairs among people with both kinds.",
+    "seen": "Exploratory. The three original pooled intervals spanned zero. These contrasts give each eligible person one vote.",
+    "source": "OpenESM Wave 1 diaries 0057 and 0056. First role slot, adjacent answered interactions within 24 hours.",
+    "unit": "U10-W12-X21-extra-within"
+  },
+  "review_sha256": "ce03463d15ad620552e250def35e31ec61efdd5f98f0af46cd422c9cf11326ba",
+  "started": "2026-12-18T23:02:37.723200+00:00"
+}
