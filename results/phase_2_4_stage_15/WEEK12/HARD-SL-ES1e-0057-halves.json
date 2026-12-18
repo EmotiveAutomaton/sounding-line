@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-ES1e-0057-halves",
+  "attempt": "U10-W12-HARD-SL-ES1e-0057-halves",
+  "completed": "2026-12-18T21:52:31.457680+00:00",
+  "terminal_sha256": "dfa014fdb1a5c09e0fc116eb80442b2b3ec0645d1b845f991d92db230c3a878f",
+  "cost_cpu_seconds": 1.328125,
+  "aggregate": {
+    "basis": "Hash the original person key, then compare each sign with the original.",
+    "decision": "sign kept",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings.",
+    "quantities": [
+      {
+        "iv": [
+          0.09594727724373929,
+          0.1854476627001587
+        ],
+        "label": "Filed estimate",
+        "n": 1171,
+        "obs": 36103,
+        "val": 0.13944543274378002
+      },
+      {
+        "label": "Person half zero",
+        "n": 585,
+        "obs": 17351,
+        "val": 0.16834506068269012
+      },
+      {
+        "label": "Person half one",
+        "n": 586,
+        "obs": 18752,
+        "val": 0.10602355344419986
+      }
+    ],
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "unit": "U10-W12-HARD-SL-ES1e-0057-halves"
+  },
+  "review_sha256": "1ee07c75a09c4c528dffb6b6a493ccb596753f4b52ea2c059d44072ddf08f8e0",
+  "started": "2026-12-18T21:52:28.725333+00:00"
+}
