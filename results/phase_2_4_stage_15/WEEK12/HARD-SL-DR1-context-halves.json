@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-SL-DR1-context-halves",
+  "attempt": "U10-W12-HARD-SL-DR1-context-halves",
+  "completed": "2026-12-18T22:09:26.660387+00:00",
+  "terminal_sha256": "98f4d0222ef303ea417a6ce9671a99fbd3f6c00d12c28fe0c44dd4b96862e0e0",
+  "cost_cpu_seconds": 4.515625,
+  "aggregate": {
+    "basis": "Group by the first SHA-256 byte of the writer key and compare signs only.",
+    "decision": "sign kept",
+    "limit": "Smaller galleries and fewer prompt donors can change the comparison.",
+    "method": "Refit style matching less separate-donor prompt matching. Alternate entire prompts and rotate the three writer roles within each half. Split ties equally.",
+    "quantities": [
+      {
+        "iv": [
+          0.5862068965517241,
+          0.896551724137931
+        ],
+        "label": "Filed estimate",
+        "n": 29,
+        "obs": 1265,
+        "unit": "writers",
+        "val": 0.7586206896551724
+      },
+      {
+        "label": "Writer half 0",
+        "n": 12,
+        "obs": 630,
+        "unit": "writers",
+        "val": 0.8333333333333334
+      },
+      {
+        "label": "Writer half 1",
+        "n": 17,
+        "obs": 635,
+        "unit": "writers",
+        "val": 0.5882352941176471
+      }
+    ],
+    "sample": "The original writers and all their eligible sessions.",
+    "source": "CoAuthor. Original independent prompt-context and session-style profiles.",
+    "unit": "U10-W12-HARD-SL-DR1-context-halves"
+  },
+  "review_sha256": "c7be954c820be01e00af3ad224f6416eddab7e9a6a2e1d59bca313077f653cb1",
+  "started": "2026-12-18T22:09:20.003821+00:00"
+}
