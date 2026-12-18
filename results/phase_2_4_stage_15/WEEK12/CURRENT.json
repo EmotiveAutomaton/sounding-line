@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T23:01:19.577323+00:00",
-  "block": 185,
+  "as_of": "2026-12-18T23:04:23.500415+00:00",
+  "block": 186,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": true,
-  "roster_dry_at": "2026-12-18T22:58:44.465219+00:00",
-  "ready_state_since": "2026-12-18T22:58:44.465219+00:00",
+  "roster_dry_at": "2026-12-18T23:02:37.723200+00:00",
+  "ready_state_since": "2026-12-18T23:02:37.723200+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -117,10 +117,14 @@
     [
       "2026-12-18T22:17:52.013558+00:00",
       "2026-12-18T22:58:39.618756+00:00"
+    ],
+    [
+      "2026-12-18T22:58:44.465219+00:00",
+      "2026-12-18T23:02:15.932975+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 5.303182216944444,
-  "settled_cpu_seconds": 39293.0625,
+  "idle_fault_hours_upper_bound": 5.317530700833333,
+  "settled_cpu_seconds": 39297.609375,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -619,24 +623,23 @@
       "note": "[Report and figures](r48/W12-X23-extra-gates.md)"
     },
     "EXPO-extra-days": {
-      "status": "blocked",
-      "note": "Sounding Line is building and validating this follow-up."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-extra-days.md)"
     },
     "EXPO-extra-roles": {
-      "status": "blocked",
-      "note": "Sounding Line is building and validating this follow-up."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-extra-roles.md)"
     },
     "X21-extra-within": {
-      "status": "blocked",
-      "note": "Sounding Line is building and validating this follow-up."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X21-extra-within.md)"
     }
   },
   "counts": {
-    "landed": 124,
-    "blocked": 3
+    "landed": 127
   },
   "local_gear": 1,
   "original_landed": 123,
-  "followups_landed": 1,
+  "followups_landed": 4,
   "followups_total": 4
 }

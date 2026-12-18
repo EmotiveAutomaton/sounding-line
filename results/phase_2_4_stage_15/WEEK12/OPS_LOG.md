@@ -105,3 +105,7 @@ Block 183 failed at output validation because the table runner omitted the insta
 ## December 18 · Block 185
 
 The workstation moved to Gear 1 with a single CPU job, below-normal priority and a two-logical-processor mask. Spark remained in Gear 2 with no work assigned. The [follow-up design](../../../docs/design/stage-15/week12/FOLLOWUPS_2026-12-18.md) keeps all four comparisons exploratory and retains the ceiling. X23-extra-gates reproduced the map and checked overlapping failure reasons. Neither detector that frequently detected learning could reject the single-jump alternative consistently. The remaining three comparisons use the original diary bindings.
+
+## December 18 · Block 186
+
+The three diary comparisons ran serially in Gear 1. Their reservation periods did not overlap. Paired estimates retain the parent rosters and exclusions. Equal day weights changed the interaction slope little. Estimating role variety at ten reports reduced the slope. Both 0057 within-person anger intervals include zero and 0056 supplies counts only. The next useful distinction is breadth across work and family groups versus distinctions within them. No partner identity can be inferred.
