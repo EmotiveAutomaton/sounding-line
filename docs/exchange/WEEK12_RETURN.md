@@ -1,4 +1,4 @@
-The ready list has been nonempty since 18 December at 14:47:04 UTC. 13 of 123 units landed (10.6%) as of 18 December 15:05 UTC.
+The ready list has been nonempty since 18 December at 14:47:04 UTC. 14 of 123 units landed (11.4%) as of 18 December 15:11 UTC.
 
 # Week 12 · Round 45
 
@@ -8,7 +8,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 0.8596 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 105.34 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 1.1292 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 105.34 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -46,7 +46,7 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-S15-W8-ADP1-R48-c1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-S15-W8-ADP1-R48-c2-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-SL-CA5r-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-SL-D12-accept-replay | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-D12-accept-replay | landed | [Report and figures](r48/W12-HARD-SL-D12-accept-replay.md) |
 | W12-HARD-SL-D17-replay | runnable | Reviewed and queued under the shared workstation admission checks. |
 | W12-HARD-SL-D33-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-SL-DR1-context-replay | blocked | Sounding Line is building the independent replay from the original inputs. |

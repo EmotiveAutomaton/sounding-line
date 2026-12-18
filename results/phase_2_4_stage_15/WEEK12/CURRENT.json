@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-18T15:05:42.188323+00:00",
+  "as_of": "2026-12-18T15:11:05.710635+00:00",
   "block": 158,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": false,
   "roster_dry_at": null,
   "ready_state_since": "2026-12-18T14:47:04.156010+00:00",
-  "idle_fault_hours_upper_bound": 0.8596436455555556,
+  "idle_fault_hours_upper_bound": 1.129245572222222,
   "settled_cpu_seconds": 105.34375,
   "units": {
     "X23-time": {
@@ -137,8 +137,8 @@
       "note": "Sounding Line is building the independent replay from the original inputs."
     },
     "HARD-SL-D12-accept-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-D12-accept-replay.md)"
     },
     "HARD-SL-D17-replay": {
       "status": "runnable",
@@ -502,9 +502,9 @@
     }
   },
   "counts": {
-    "landed": 13,
+    "landed": 14,
     "running": 4,
     "runnable": 3,
-    "blocked": 103
+    "blocked": 102
   }
 }
