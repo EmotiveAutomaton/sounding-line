@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-S15-W7-ATL-DIARIES-replay",
+  "attempt": "U10-W12-HARD-S15-W7-ATL-DIARIES-replay",
+  "completed": "2026-12-18T20:39:14.428460+00:00",
+  "terminal_sha256": "e20c45d3ac345b2feb37a29c3e7f5142f18b9e2283adcd9c279cb50cf59c0f27",
+  "cost_cpu_seconds": 3.015625,
+  "aggregate": {
+    "basis": "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+    "decision": "reproduces",
+    "limit": "The ratings were simultaneous. This check cannot determine which came first.",
+    "method": "Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation.",
+    "quantities": [
+      {
+        "iv": [
+          0.44016627404244363,
+          0.6993044356869411
+        ],
+        "label": "Filed estimate",
+        "n": 122,
+        "obs": 3062,
+        "unit": "people",
+        "val": 0.5590267364692358
+      },
+      {
+        "iv": [
+          0.439656624102442,
+          0.7004020057120671
+        ],
+        "label": "Independent replay",
+        "n": 122,
+        "obs": 3062,
+        "unit": "people",
+        "val": 0.5590267364711354
+      }
+    ],
+    "sample": "OpenESM 0003, complete paired reports of argument stress and irritation.",
+    "source": "Corrected Week 7 twelve-diary atlas, source-pinned 0003 conflict and irritation replay",
+    "unit": "U10-W12-HARD-S15-W7-ATL-DIARIES-replay"
+  },
+  "review_sha256": "4d4bdb301a69a895ac984b00efeae451349099f91f0437e8664d5318059a1a48",
+  "started": "2026-12-18T20:39:08.745103+00:00"
+}
