@@ -1,0 +1,20 @@
+# W12-HARD-SL-ES1a-0056-replay · Does the independent check preserve the earlier estimate or sign?
+
+**Registered prediction.** A check of coverage or implementation. No claim about people is tested.
+
+**Source and sample.** Class P. OpenESM original ES1 interaction diary and verified named panel OpenESM 0056, at least ten complete interaction reports per person.
+
+**Registered quantities.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring.
+
+| Quantity | Estimate [interval] | Size and unit | Observations | Reading |
+|---|---:|---|---:|---|
+| Filed estimate | 0.15249 [0.114373, 0.192636] | 285 people | 17890 | Descriptive |
+| Independent replay | 0.15249 [0.113462, 0.19049] | 285 people | 17890 | Descriptive |
+
+**Verdict — reproduces.** Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.
+
+**Limit.** The same people rated the event and the feeling in the same report. The replay shares that design.
+
+**Withholding and release condition.** All registered aggregate results are reported. Individual records remain private.
+
+[Released table](W12-HARD-SL-ES1a-0056-replay.csv) · [Report generator](../../../tools/r48_reports.py) · [Original record](../../../results/phase_2_4_stage_15/WEEK12/HARD-SL-ES1a-0056-replay.json)
