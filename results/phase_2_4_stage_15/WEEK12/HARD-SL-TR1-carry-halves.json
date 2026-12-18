@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-SL-TR1-carry-halves",
+  "attempt": "U10-W12-HARD-SL-TR1-carry-halves",
+  "completed": "2026-12-18T22:11:51.808927+00:00",
+  "terminal_sha256": "f65fbbd90b19d370f47d4388e777c4f41ca67b4cc85a5844f6edc41325d8f369",
+  "cost_cpu_seconds": 1.375,
+  "aggregate": {
+    "basis": "Group by the first SHA-256 byte of the player ordinal before repeat-player filtering. Compare signs only.",
+    "decision": "sign kept",
+    "limit": "These are observed plays. Missing attempts and changes in play conditions can affect both estimates.",
+    "method": "Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope.",
+    "quantities": [
+      {
+        "iv": [
+          0.006348380135461775,
+          0.008829463520740512
+        ],
+        "label": "Filed estimate",
+        "n": 15344,
+        "obs": 42847,
+        "unit": "players",
+        "val": 0.007660848511984893
+      },
+      {
+        "label": "Player half zero",
+        "n": 7709,
+        "obs": 21496,
+        "unit": "players",
+        "val": 0.00760472445255211
+      },
+      {
+        "label": "Player half one",
+        "n": 7635,
+        "obs": 21351,
+        "unit": "players",
+        "val": 0.007719521692985856
+      }
+    ],
+    "sample": "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+    "source": "Rutledge verified repeat-play projection",
+    "unit": "U10-W12-HARD-SL-TR1-carry-halves"
+  },
+  "review_sha256": "99d7a1bc3e61e366098ac2a60c9272fd7b79ab35cc5ebe890443d6860375bf1f",
+  "started": "2026-12-18T22:11:48.980624+00:00"
+}
