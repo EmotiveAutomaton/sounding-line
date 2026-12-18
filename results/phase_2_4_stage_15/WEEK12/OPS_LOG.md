@@ -61,3 +61,7 @@ For the collection team, neither adding days nor adding people produced a qualif
 ## December 18 · Block 169
 
 The two writer replays completed with the original 29 and 20 writers. The prompt comparison used three separate donor roles. The pause comparison retained all 34,706 supported words and both conflict terms. Their independent point estimates agree at three decimals. The two whole-writer intervals are descriptive. Constructed checks covered tied profiles, absent donor prompts, a planted personal slope and redundant conflict columns. Published reports, released tables and receipts were verified against the remote. Next are the two repeat-play checks, retaining the original noise correction.
+
+## December 18 · Block 170
+
+Both returning-player replays used 42,847 adjacent observed pairs from 15,344 players. All 232 original projection blocks and their bindings were checked for each fit. The constructed tests rejected bridging a failed play, retained gaps in attempts and recovered both a negative slope and the full-matrix sampling error. The replay refit the lagged error correlation in all 2,000 player draws. Both point estimates agreed to three decimals. Both reports, tables and receipts matched the remote. The two held-back choice checks and six diary estimates remain before the split queue.
