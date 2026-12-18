@@ -2,6 +2,8 @@
 
 ## December 18 · Week 12
 
+Track the [four exploratory follow-ups](docs/design/stage-15/week12/FOLLOWUPS_2026-12-18.md) separately from the original 123 units. Check the simulation criteria, unequal day weights, role counts at equal opportunity and within-person anger contrasts. The earlier closing time still takes priority.
+
 The [current roster](docs/exchange/WEEK12_RETURN.md) follows the [December 18 sheet](docs/design/stage-15/week12/SHEET_2026-12-18.md). Give the Week 11 closing table priority at 04:00 UTC on December 19. The diary bindings and timing checks opened the full simulation grid and the exposure comparisons. The role comparison is descriptive. The co-writing count ends without a model call. Work through the [HARD replays](docs/exchange/WEEK12_HARD.md) before the splits. A new measurement of exposure must distinguish the encounters people choose from the reports they choose to file.
 
 ## December 16 · Compare acts and ratings

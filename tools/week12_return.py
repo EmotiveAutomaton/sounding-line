@@ -25,10 +25,12 @@ def roster():
                 yield 'HARD-'+fit['key']+'-'+branch
     yield 'HARD-table'
     yield 'X23-map'
+    yield from w.EXPLORATORY
 
 
 def collect(verified):
     snap=block.snapshot()
+    gear=1 if (STATE/'LOCAL_GEAR1.json').is_file() else 2
     now=DT.now(timezone.utc)
     actual={}
     armed={}
@@ -77,7 +79,8 @@ def collect(verified):
         a=actual.get(k)
         status='blocked'
         note='Sounding Line is building the independent replay from the original inputs.'
-        if k=='HARD-table':note='Sounding Line awaits the replay and split dispositions.'
+        if k in w.EXPLORATORY:note='Sounding Line is building and validating this follow-up.'
+        elif k=='HARD-table':note='Sounding Line awaits the replay and split dispositions.'
         elif k=='X23-map':note='Sounding Line awaits the five complete lengths.'
         elif k.endswith(('-halves','-early')):note='Sounding Line will run this after the replay queue.'
         if a:
@@ -92,7 +95,7 @@ def collect(verified):
                     note='[Report and figures](r48/W12-'+k+'.md)'
             elif phase=='running':
                 status='running'
-                note='Workstation in Gear 2.'
+                note=f'Workstation in Gear {gear}.'
             elif phase=='starting':
                 status='runnable'
                 note='The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet.'
@@ -110,17 +113,21 @@ def collect(verified):
     count=Counter(v['status'] for v in terminal.values())
     nowtext=now.strftime('%d %B %H:%M UTC')
     first='The ready list has been '+('empty' if dry else 'nonempty')+' since '+since.strftime('%d %B at %H:%M:%S UTC')+'.'
-    first+=f" {count['landed']} of {len(terminal)} units landed ({100*count['landed']/len(terminal):.1f}%) as of {nowtext}."
+    extra=sum(terminal[k]['status']=='landed' for k in w.EXPLORATORY)
+    total=len(w.EXPLORATORY)
+    first+=f" {count['landed']-extra} of {len(terminal)-total} original units and {extra} of {total} exploratory follow-ups ({100*extra/total:.1f}%) landed as of {nowtext}."
     lines=[first,'','# Week 12 · Round 45','',
            'The Week 11 closing table takes priority at 04:00 UTC on December 19. The earlier reports remain [on file](WEEK11_RETURN.md). All earlier inventoried studies have reports.','',
-           'The five starters entered Block 152 together. The workstation uses Gear 2 on the existing shared CPU budget. Spark has no assigned job on this sheet. No sealed or paid call was made. [Decisions before the first draw](../design/stage-15/week12/DESIGN.md).','',
+           f'The original sheet opened in Gear 2. The workstation now uses Gear {gear} on the existing shared CPU budget. Spark has no assigned job on this sheet. No sealed or paid call was made. [Original design](../design/stage-15/week12/DESIGN.md) · [Exploratory follow-ups](../design/stage-15/week12/FOLLOWUPS_2026-12-18.md).','',
            'The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.','',
            f"**Dispatch fault accounting.** {fault:.4f} slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals {charges:,.2f} CPU-seconds. Open reservations are separate.",'',
            'Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.','',
            '| Unit | State | Evidence or next action |','|---|---|---|']
     if 'HARD-table' in verified:
         lines[4:4]=['[Independent checks for all 42 estimates](WEEK12_HARD_TABLE.md) · [Diary simulation map](r48/W12-X23-map.md)','']
-    lines.extend(f"| W12-{k} | {v['status']} | {v['note']} |" for k,v in terminal.items())
+    lines.extend(f"| W12-{k} | {v['status']} | {v['note']} |" for k,v in terminal.items() if k not in w.EXPLORATORY)
+    lines+=['','## Exploratory follow-ups','','| Unit | State | Evidence or next action |','|---|---|---|']
+    lines.extend(f"| W12-{k} | {terminal[k]['status']} | {terminal[k]['note']} |" for k in w.EXPLORATORY)
     if gaps:
         lines+=['','## Earlier gaps in the ready list','',
                 'A gap begins when the last waiting job takes its reservation. Running jobs continue. It ends at the next completed admission review.','',
@@ -130,7 +137,8 @@ def collect(verified):
     state=dict(as_of=now.isoformat(),block=read(STATE/'active.json')['block'],sheet_sha256=filehash(w.SHEET),
                roster_dry=dry,roster_dry_at=since.isoformat() if dry else None,ready_state_since=since.isoformat(),
                ready_gaps=[[a.isoformat(),b.isoformat()] for a,b in gaps],
-               idle_fault_hours_upper_bound=fault,settled_cpu_seconds=charges,units=terminal,counts=dict(count))
+               idle_fault_hours_upper_bound=fault,settled_cpu_seconds=charges,units=terminal,counts=dict(count),
+               local_gear=gear,original_landed=count['landed']-extra,followups_landed=extra,followups_total=total)
     save(PUBLIC/'CURRENT.json',state)
     for label in ('RETURN','FIRST'):
         out=rr.EXCHANGE/('WEEK12_'+label+'.md')

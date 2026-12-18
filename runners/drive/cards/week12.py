@@ -8,6 +8,7 @@ PREFIX = 'U10-W12-'
 SHEET = REPO/'docs/design/stage-15/week12/SHEET_2026-12-18.md'
 START = ('X23-time','EXPO-bind','HARD-list','X21-bind','CW-bind')
 FOLLOW = ('EXPO-cal','EXPO-one','EXPO-any','EXPO-table','EXPO-0056','X21-table','X21-0056')
+EXPLORATORY = ('X23-extra-gates','EXPO-extra-days','EXPO-extra-roles','X21-extra-within')
 
 
 def name(u):
@@ -18,7 +19,9 @@ def name(u):
 
 def module(u):
     key = name(u)
-    if key in ('X23-time','X23-anchor'):
+    if key in EXPLORATORY:
+        leaf = 'gates' if key == 'X23-extra-gates' else 'within'
+    elif key in ('X23-time','X23-anchor'):
         leaf = 'stretch'
     elif key == 'X23-map':
         leaf = 'map'

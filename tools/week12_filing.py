@@ -24,7 +24,22 @@ def descriptions(key,a,rows):
     pred = a.get('seen','') or 'A check of coverage or implementation. No claim about people is tested.'
     source = 'OpenESM interaction diaries, first wave. See the prior [field inventory](W11-AQ10-bind.md).'
     sample = 'Respondents contribute their own answers. Each line gives its eligible sample.'
-    if key=='X23-time':
+    if key in w.EXPLORATORY:
+        question={'X23-extra-gates':'Exploratory. Which requirements prevent the simulated detectors from qualifying?',
+                  'EXPO-extra-days':'Exploratory. Does giving each day equal weight change the interaction association?',
+                  'EXPO-extra-roles':'Exploratory. Does role variety still differ after equalizing opportunities?',
+                  'X21-extra-within':'Exploratory. Does anger differ when the same respondent reports both kinds of return?'}[key]
+        sample,source,method=a['sample'],a['source'],a['method']
+        if key=='X23-extra-gates':
+            counts={v['label']:v['val'] for v in a['quantities']}
+            basis=' '.join(f"The {k} detector reached 80% detection in {counts[k+' / Detected learning at 0.1']} of 40 layouts and exceeded the false-call limit for a single jump in {counts[k+' / Fail jump']}." for k in ('exposure','rise','repair'))
+            if not any(v for k,v in counts.items() if 'Additional passes' in k):
+                basis+=' Removing any one requirement alone admitted no additional layout.'
+        else:
+            basis=a['basis']
+        for item in a['quantities']:
+            add(**item)
+    elif key=='X23-time':
         question='How much CPU time does the diary grid need?'
         sample='One simulated diary per length at full density and the original population.'
         method='Timed the middle learning rate, including layout generation and all three detectors. Scale linearly in people and reports.'
