@@ -34,6 +34,9 @@ def bind(u):
 
 def design(u):
     name,leg,fit,ref,pins,public,review = bind(u)
+    from . import week12_visitors
+    if name in week12_visitors.KEYS:
+        return week12_visitors.design((name,leg,fit,ref,pins,public,review))
     from . import week12_repeat_play
     if name in week12_repeat_play.KEYS:
         return week12_repeat_play.design((name,leg,fit,ref,pins,public,review))
@@ -76,6 +79,7 @@ def half(key):
 
 
 def fixture():
+    from . import week12_visitors
     from . import week12_repeat_play
     from . import week12_writer_checks
     from . import week12_preferences, week12_pauses
@@ -88,6 +92,7 @@ def fixture():
     assert np.isclose(statistic('SL-D17',np.array([[2,0,0],[2,2,2],[2,4,8]])),1)
     assert classify(.1022,.1024,False) and not classify(.1022,.1026,False)
     return dict(hash=True,correlation=True,unequal_sessions_formula=True,decimal_boundary=True,
+                visitors=week12_visitors.fixture(),
                 repeat_play=week12_repeat_play.fixture(),
                 writers=week12_writer_checks.fixture(),
                 pairs=pairs,audio=audio,diary=week12_es.fixture(),historical=week12_diary_replay.fixture(),
@@ -130,6 +135,9 @@ def statistic(name,x):
 def run(u,d,mode):
     bound=bind(u)
     name,leg,fit,ref,pins,_,_ = bound
+    from . import week12_visitors
+    if name in week12_visitors.KEYS:
+        return week12_visitors.run(bound,u,d,classify)
     from . import week12_repeat_play
     if name in week12_repeat_play.KEYS:
         return week12_repeat_play.run(bound,u,d,classify)
