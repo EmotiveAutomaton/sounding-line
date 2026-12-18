@@ -20704,5 +20704,27 @@
       "These are observed plays. Missing attempts and changes in play conditions can affect both estimates."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-table": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-table.json",
+    "short": "Which estimates differ on replay or change sign in a split?",
+    "class": "P",
+    "question": "Which estimates differ on replay or change sign in a split?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "The Week 12 inventory and the released replay and split tables.",
+    "sample": "42 estimates from 32 reports. Only 19 estimates support a within-person split by day.",
+    "method": "Match the original estimate to three decimals or within 0.005 for randomized fits. Compare each half with the original sign without a magnitude threshold.",
+    "basis": "0 of 42 estimates had a replay difference or a change of sign. [All estimates and checks](../WEEK12_HARD_TABLE.md).",
+    "limit": "These checks reuse the original sources. A matching sign can accompany a smaller estimate and does not establish replication in a new population.",
+    "verdict": "description",
+    "status": "aggregate report",
+    "headline": "Sign kept in both person halves",
+    "reader_block": [
+      "42 estimates from 32 reports. Only 19 estimates support a within-person split by day.",
+      "0 of 42 estimates had a replay difference or a change of sign. [All estimates and checks](../WEEK12_HARD_TABLE.md).",
+      "These checks reuse the original sources. A matching sign can accompany a smaller estimate and does not establish replication in a new population."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }

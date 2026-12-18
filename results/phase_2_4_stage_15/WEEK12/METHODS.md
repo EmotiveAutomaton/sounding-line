@@ -975,3 +975,11 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Estimate recent-luck slopes per play. Refit the pooled residual autocorrelation in each subset and remove estimated sampling noise from adjacent-play slope variances. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-SL-TR1-halves.md) · [Receipt](HARD-SL-TR1-halves.json)
+
+### S15-W12-HARD-table
+
+Which estimates differ on replay or change sign in a split? A check of coverage or implementation. No claim about people is tested.
+
+Match the original estimate to three decimals or within 0.005 for randomized fits. Compare each half with the original sign without a magnitude threshold. These checks reuse the original sources. A matching sign can accompany a smaller estimate and does not establish replication in a new population.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-table.md) · [Receipt](HARD-table.json)

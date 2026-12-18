@@ -101758,4 +101758,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Sign kept. Group by the first SHA-256 byte of the player ordinal before repeat-player filtering. Compare signs only. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-TR1-halves.md).
+
+### S15-W12-HARD-table
+
+Which estimates differ on replay or change sign in a split? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Match the original estimate to three decimals or within 0.005 for randomized fits. Compare each half with the original sign without a magnitude threshold.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Estimates reproduced | 42 | 42 estimates |
+| Sign kept in both person halves | 42 | 42 estimates |
+| Sign kept on earlier and later days | 19 | 19 estimates |
+| Estimates with any disagreement | 0 | 42 estimates |
+
+Description. 0 of 42 estimates had a replay difference or a change of sign. [All estimates and checks](../WEEK12_HARD_TABLE.md). These checks reuse the original sources. A matching sign can accompany a smaller estimate and does not establish replication in a new population.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-table.md).
 <!-- End Week 12 evidence -->
