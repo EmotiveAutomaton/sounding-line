@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-W10-OWN1-all-heldback-b2-c2-replay",
+  "attempt": "U10-W12-HARD-W10-OWN1-all-heldback-b2-c2-replay",
+  "completed": "2026-12-18T21:44:52.773755+00:00",
+  "terminal_sha256": "0ac9dd867c339759b2fe8b8d5425beb4ec0f1ec700d536a225d3c9f423fda6ba",
+  "cost_cpu_seconds": 130.578125,
+  "aggregate": {
+    "basis": "Random stranger agreement uses a tolerance of 0.005. The independent 95% interval resamples whole fingerprints 2,000 times.",
+    "decision": "reproduces",
+    "limit": "The split is not in time. A browser’s own choices predict other choices, without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.",
+    "method": "Hold back the lowest half of seeded response hashes inside each browser. Estimate crowd rates without the target browser and choose shrinkage by leaving out one trace choice at a time. Compare log loss in nats per choice against 20 randomly selected other traces per fingerprint.",
+    "quantities": [
+      {
+        "iv": [
+          0.006836050899372843,
+          0.006989774244777994
+        ],
+        "label": "held back, not later / stranger / filed gain",
+        "n": 301689,
+        "obs": 11580288,
+        "unit": "browser fingerprints",
+        "val": 0.006914654081486314
+      },
+      {
+        "iv": [
+          0.006834713906412903,
+          0.006990987647692764
+        ],
+        "label": "held back, not later / stranger / independent gain",
+        "n": 301689,
+        "obs": 11580288,
+        "unit": "browser fingerprints",
+        "val": 0.00691465342409924
+      }
+    ],
+    "sample": "Returning browser fingerprints, held back, not later. Each browser has equal weight.",
+    "source": "Awad et al. (2018), Moral Machine. [Source archive](https://osf.io/3hvt2/).",
+    "unit": "U10-W12-HARD-W10-OWN1-all-heldback-b2-c2-replay"
+  },
+  "review_sha256": "58991817430ee4e9a62e83c93b98b68c30a4dd7f69639d841a2477036e521e50",
+  "started": "2026-12-18T21:42:37.505161+00:00"
+}
