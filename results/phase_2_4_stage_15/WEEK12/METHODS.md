@@ -407,3 +407,19 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Fit log pause duration with a writer intercept of random size. Include own and donor surprise, population and session surprisal, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin. These are the same pauses. Other activities can contribute to their duration.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-SL-S6-replay.md) · [Receipt](HARD-SL-S6-replay.json)
+
+### S15-W12-HARD-SL-TR1-carry-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Predict the next play’s first rating from total luck in the preceding play after removing each player’s mean. 7,097 players have repeated pairs and varying preceding luck. Missing attempts may separate the completed plays. Co-occurring changes are uncontrolled.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-TR1-carry-replay.md) · [Receipt](HARD-SL-TR1-carry-replay.json)
+
+### S15-W12-HARD-SL-TR1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit the response to recent luck within each play. Correlate the slopes of adjacent completed plays, subtracting estimated sampling noise from both variances. Refit the lag-one error correlation on each draw. The correction assumes a common residual correlation. The replay shares the original task and projection.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-TR1-replay.md) · [Receipt](HARD-SL-TR1-replay.json)

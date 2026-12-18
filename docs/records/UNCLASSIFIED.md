@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3281 legacy records retained; 12 reviewed annotations; 3269 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3283 legacy records retained; 12 reviewed annotations; 3271 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2267,6 +2267,8 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-HARD-SL-PMAP-rhythm-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-PMAP-rhythm-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L323) |
 | [S15-W12-HARD-SL-S4b-rel-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-S4b-rel-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L123) |
 | [S15-W12-HARD-SL-S6-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-S6-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L403) |
+| [S15-W12-HARD-SL-TR1-carry-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-carry-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L411) |
+| [S15-W12-HARD-SL-TR1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L419) |
 | [S15-W12-HARD-W9-SPD1-keyed-c1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-W9-SPD1-keyed-c1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L163) |
 | [S15-W12-HARD-W9-SPD1-keyed-c2-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-W9-SPD1-keyed-c2-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L171) |
 | [S15-W12-HARD-W9-SPD1-keyed-c3-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-W9-SPD1-keyed-c3-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L179) |

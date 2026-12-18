@@ -100490,4 +100490,38 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with the joint model refitted each time. These are the same pauses. Other activities can contribute to their duration.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-S6-replay.md).
+
+### S15-W12-HARD-SL-TR1-carry-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Predict the next play’s first rating from total luck in the preceding play after removing each player’s mean. 7,097 players have repeated pairs and varying preceding luck.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.00766085 [0.00634838, 0.00882946] | 15344 players |
+| Independent replay | 0.00766085 [0.00649322, 0.00882863] | 15344 players |
+
+Reproduces. Compare point estimates to three decimal places. The independent 95% interval resamples whole players 2,000 times. Missing attempts may separate the completed plays. Co-occurring changes are uncontrolled.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-TR1-carry-replay.md).
+
+### S15-W12-HARD-SL-TR1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit the response to recent luck within each play. Correlate the slopes of adjacent completed plays, subtracting estimated sampling noise from both variances. Refit the lag-one error correlation on each draw.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.727601 [0.647341, 0.914235] | 15344 players |
+| Independent replay | 0.727601 [0.648567, 0.933997] | 15344 players |
+
+Reproduces. Compare point estimates to three decimal places. The independent 95% interval resamples whole players 2,000 times. The correction assumes a common residual correlation. The replay shares the original task and projection.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-TR1-replay.md).
 <!-- End Week 12 evidence -->
