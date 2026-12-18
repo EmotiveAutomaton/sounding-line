@@ -126,7 +126,8 @@ def collect(verified):
     if 'HARD-table' in verified:
         lines[4:4]=['[Independent checks for all 42 estimates](WEEK12_HARD_TABLE.md) · [Diary simulation map](r48/W12-X23-map.md)','']
     lines.extend(f"| W12-{k} | {v['status']} | {v['note']} |" for k,v in terminal.items() if k not in w.EXPLORATORY)
-    lines+=['','## Exploratory follow-ups','','| Unit | State | Evidence or next action |','|---|---|---|']
+    lines+=['','## Exploratory follow-ups','','The ten-report comparison prompted a [fifth check of role categories](../design/stage-15/week12/ROLE_MIX_2026-12-18.md).','',
+            '| Unit | State | Evidence or next action |','|---|---|---|']
     lines.extend(f"| W12-{k} | {terminal[k]['status']} | {terminal[k]['note']} |" for k in w.EXPLORATORY)
     if gaps:
         lines+=['','## Earlier gaps in the ready list','',

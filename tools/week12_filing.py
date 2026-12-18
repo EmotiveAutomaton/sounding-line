@@ -26,6 +26,7 @@ def descriptions(key,a,rows):
     sample = 'Respondents contribute their own answers. Each line gives its eligible sample.'
     if key in w.EXPLORATORY:
         question={'X23-extra-gates':'Exploratory. Which requirements prevent the simulated detectors from qualifying?',
+                  'EXPO-extra-mix':'Exploratory. Does the role association persist across broader groups?',
                   'EXPO-extra-days':'Exploratory. Does giving each day equal weight change the interaction association?',
                   'EXPO-extra-roles':'Exploratory. Does role variety still differ after equalizing opportunities?',
                   'X21-extra-within':'Exploratory. Does anger differ when the same respondent reports both kinds of return?'}[key]

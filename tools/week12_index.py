@@ -49,6 +49,14 @@ def build():
                 'CW':'A forecast rerun would need separate authorization.'}[card]
         change='Strengthens' if kind=='claim' and s['verdict']=='met' else 'Narrows' if kind=='claim' else 'Infrastructure'
         status='Association within this diary' if kind=='claim' else 'No new theoretical claim'
+        if '-extra-' in k and card in ('EXPO','X21','X23'):
+            if card=='X23':
+                action='A new detector would need to distinguish gradual learning from one jump before another duration comparison.'
+            else:
+                change='Narrows'
+                status='Exploratory description of human diary reports'
+                action=('Separate encounter selection from reporting with an independent record of contact.' if card=='EXPO'
+                        else 'Partner identities are needed to distinguish a return to the same person from a return to the same role.')
         row=dict(id=cid,at=rec['completed'],card=card,record_kind=kind,estimand=s['question'],
                  estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],
                  scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='Round 45 '+s['verdict']),
