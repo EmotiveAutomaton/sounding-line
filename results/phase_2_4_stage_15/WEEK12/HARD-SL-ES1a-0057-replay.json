@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-SL-ES1a-0057-replay",
+  "attempt": "U10-W12-HARD-SL-ES1a-0057-replay",
+  "completed": "2026-12-18T15:59:46.955418+00:00",
+  "terminal_sha256": "404e0c76801399d0e29be1d3e2efeea36ead6c4c262dc588287cbd780d9c0526",
+  "cost_cpu_seconds": 1.140625,
+  "aggregate": {
+    "basis": "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+    "decision": "reproduces",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel.",
+    "quantities": [
+      {
+        "iv": [
+          0.10851356425834532,
+          0.17049399170944066
+        ],
+        "label": "Filed estimate",
+        "n": 1171,
+        "obs": 36103,
+        "val": 0.13980811792815426
+      },
+      {
+        "iv": [
+          0.10956584600594975,
+          0.16923095740767258
+        ],
+        "label": "Independent replay",
+        "n": 1171,
+        "obs": 36103,
+        "val": 0.1398081179281542
+      }
+    ],
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "unit": "U10-W12-HARD-SL-ES1a-0057-replay"
+  },
+  "review_sha256": "1fe8247693b26e021ce2f630280e4c8f9dbbc8eef1e7bcd1426def6e6fa7cc36",
+  "started": "2026-12-18T15:59:43.862290+00:00"
+}
