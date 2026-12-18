@@ -1,4 +1,4 @@
-The ready list has been empty since 18 December at 21:42:37 UTC. 55 of 123 units landed (44.7%) as of 18 December 21:47 UTC.
+The ready list has been nonempty since 18 December at 21:51:26 UTC. 61 of 123 units landed (49.6%) as of 18 December 21:52 UTC.
 
 # Week 12 · Round 45
 
@@ -8,7 +8,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 4.1381 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 38,830.44 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 4.4874 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 38,863.41 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -68,48 +68,48 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-W9-SPD1-keyed-c1-replay | landed | [Report and figures](r48/W12-HARD-W9-SPD1-keyed-c1-replay.md) |
 | W12-HARD-W9-SPD1-keyed-c2-replay | landed | [Report and figures](r48/W12-HARD-W9-SPD1-keyed-c2-replay.md) |
 | W12-HARD-W9-SPD1-keyed-c3-replay | landed | [Report and figures](r48/W12-HARD-W9-SPD1-keyed-c3-replay.md) |
-| W12-HARD-T21-0057-c1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-T21-0057-c2-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-T91-rank-0057-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-T21-0056-c1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-T21-0056-c2-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-T91-rank-0056-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
+| W12-HARD-T21-0057-c1-replay | landed | [Report and figures](r48/W12-HARD-T21-0057-c1-replay.md) |
+| W12-HARD-T21-0057-c2-replay | landed | [Report and figures](r48/W12-HARD-T21-0057-c2-replay.md) |
+| W12-HARD-T91-rank-0057-replay | landed | [Report and figures](r48/W12-HARD-T91-rank-0057-replay.md) |
+| W12-HARD-T21-0056-c1-replay | landed | [Report and figures](r48/W12-HARD-T21-0056-c1-replay.md) |
+| W12-HARD-T21-0056-c2-replay | landed | [Report and figures](r48/W12-HARD-T21-0056-c2-replay.md) |
+| W12-HARD-T91-rank-0056-replay | landed | [Report and figures](r48/W12-HARD-T91-rank-0056-replay.md) |
 | W12-HARD-CRV1-pitch-c1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-CRV1-pitch-c2-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-CRV1-timing-c1-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-CRV1-timing-c2-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-CRV1-timing-c1-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-CRV1-timing-c2-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
 | W12-HARD-S15-W6-LB4-0076-20261120-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W6-LD1-0056-20261120-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W6-PRD1-20261121-c1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W6-PRD1-20261121-c2-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W6-PRD1-20261121-c3-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-S15-W6-WLG1-20261121-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-S15-W6-WLG1-20261121-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
 | W12-HARD-S15-W7-ATL-DIARIES-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W8-ADP1-R48-c1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W8-ADP1-R48-c2-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-CA5r-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-D12-accept-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-D17-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-SL-D12-accept-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-D17-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
 | W12-HARD-SL-D33-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-DR1-context-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1a-0056-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1a-0057-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1c-0056-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1c-0057-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1e-0057-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-SL-ES1a-0056-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-ES1a-0057-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-ES1c-0056-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-ES1c-0057-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-SL-ES1e-0057-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
 | W12-HARD-SL-EV1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-IN1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-MD1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-PMAP-rhythm-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-S4b-rel-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-SL-S4b-rel-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
 | W12-HARD-SL-S6-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-TR1-carry-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-TR1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-W10-OWN1-all-heldback-b2-c1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-W10-OWN1-all-heldback-b2-c2-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-W9-SPD1-keyed-c1-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-W9-SPD1-keyed-c2-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-W9-SPD1-keyed-c3-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-W9-SPD1-keyed-c1-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-W9-SPD1-keyed-c2-halves | blocked | Sounding Line is verifying the terminal and preparing its report. |
+| W12-HARD-W9-SPD1-keyed-c3-halves | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
 | W12-HARD-T21-0057-c1-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-T21-0057-c2-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-T91-rank-0057-halves | blocked | Sounding Line will run this after the replay queue. |
@@ -122,11 +122,11 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-S15-W6-PRD1-20261121-c2-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W6-PRD1-20261121-c3-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W7-ATL-DIARIES-early | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1a-0056-early | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1a-0057-early | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1c-0056-early | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1c-0057-early | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-SL-ES1e-0057-early | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-SL-ES1a-0056-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
+| W12-HARD-SL-ES1a-0057-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
+| W12-HARD-SL-ES1c-0056-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
+| W12-HARD-SL-ES1c-0057-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
+| W12-HARD-SL-ES1e-0057-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
 | W12-HARD-SL-TR1-carry-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-TR1-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-T21-0057-c1-early | blocked | Sounding Line will run this after the replay queue. |
@@ -159,5 +159,7 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 21:29:30 | 2026-12-18 21:34:28 |
 | 2026-12-18 21:34:39 | 2026-12-18 21:37:52 |
 | 2026-12-18 21:38:08 | 2026-12-18 21:42:17 |
+| 2026-12-18 21:42:37 | 2026-12-18 21:49:22 |
+| 2026-12-18 21:50:04 | 2026-12-18 21:51:26 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.

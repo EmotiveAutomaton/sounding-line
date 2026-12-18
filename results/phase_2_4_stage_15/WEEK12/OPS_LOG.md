@@ -69,3 +69,7 @@ Both returning-player replays used 42,847 adjacent observed pairs from 15,344 pl
 ## December 18 · Block 171
 
 Both choice replays reproduced on the original 301,689 browser fingerprints. The crowd comparison excludes that browser. The other comparison redraws strangers. Both choice dimensions use the same partition, held back, not later. The fingerprints may combine visitors. No order in time follows. The next six replays cover diary weights and held-out rank.
+
+## December 18 · Block 172
+
+The six final replays ran on the two original interaction diaries. Checked source hashes, person and report totals, crossed day support, planted weights and held-out pattern rank. The whole replay roster is now on file. After all six terminals the workstation took Block 173, fourteen person splits and five day splits. No additional source, model call or rental.
