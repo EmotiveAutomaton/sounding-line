@@ -1,0 +1,2577 @@
+{
+  "unit": "X23-map",
+  "attempt": "U10-W12-X23-map",
+  "completed": "2026-12-18T21:29:33.055366+00:00",
+  "terminal_sha256": "98e664497f9ab26feecfcf17201847ff7bfaf56213e4bb9ebf5205d44191735e",
+  "cost_cpu_seconds": 0.203125,
+  "aggregate": {
+    "collection": {
+      "change_add": {
+        "qualified": [
+          0,
+          0,
+          0
+        ],
+        "total": 54
+      },
+      "change_cut": {
+        "qualified": [
+          0,
+          0,
+          0
+        ],
+        "total": 108
+      },
+      "learning_add": {
+        "qualified": [
+          0,
+          0,
+          0
+        ],
+        "total": 54
+      },
+      "learning_cut": {
+        "qualified": [
+          0,
+          0,
+          0
+        ],
+        "total": 108
+      }
+    },
+    "decision": "made diaries",
+    "lengths": [
+      14,
+      30,
+      56,
+      120,
+      365
+    ],
+    "limit": "The simulated learners use one update rule on resampled days. Seasons and unrelated drift are absent.",
+    "rows": [
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 150,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unclean",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 300,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unsound",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unsound",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 1000,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 1.0,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "exposure",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound",
+          "unsound"
+        ],
+        "detector": "rise",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.02",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.05",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "change",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "learning",
+        "shortest": "none"
+      },
+      {
+        "checks": [
+          "unclean",
+          "unclean",
+          "unclean",
+          "unclean",
+          "unsound"
+        ],
+        "detector": "repair",
+        "learning": "0.1",
+        "people": 2122,
+        "rate": 0.5,
+        "rule": "trait_only",
+        "shortest": "none"
+      }
+    ],
+    "unit": "U10-W12-X23-map"
+  },
+  "review_sha256": "e74d45239ba17e27c6bc886c5a2d2000ae9783d64828199c4a547fadc093bf66",
+  "started": "2026-12-18T21:29:30.540585+00:00"
+}
