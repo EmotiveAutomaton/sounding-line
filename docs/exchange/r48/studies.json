@@ -18548,5 +18548,203 @@
       "Generated responses on repeated days of the same source. No seasonal change or population inference."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-CRV1-pitch-c1-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-CRV1-pitch-c1-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Hilton, Moser and Mehr v1 paired speech clips and annotations",
+    "sample": "Speakers with both valid recordings and at least ten voiced frames per recording.",
+    "method": "Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_height in semitones for infant-directed minus adult-directed speech.",
+    "basis": "Compare the rounded points at three decimal places. The 95% interval comes from 2,000 new draws of speakers.",
+    "limit": "The recordings share the original order and annotation. A replay cannot separate addressee from order.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "Speakers with both valid recordings and at least ten voiced frames per recording.",
+      "Compare the rounded points at three decimal places. The 95% interval comes from 2,000 new draws of speakers.",
+      "The recordings share the original order and annotation. A replay cannot separate addressee from order."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-CRV1-pitch-c2-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-CRV1-pitch-c2-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Hilton, Moser and Mehr v1 paired speech clips and annotations",
+    "sample": "Speakers with both valid recordings and at least ten voiced frames per recording.",
+    "method": "Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_spread in semitones for infant-directed minus adult-directed speech.",
+    "basis": "Compare the rounded points at three decimal places. The 95% interval comes from 2,000 new draws of speakers.",
+    "limit": "The recordings share the original order and annotation. A replay cannot separate addressee from order.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "Speakers with both valid recordings and at least ten voiced frames per recording.",
+      "Compare the rounded points at three decimal places. The 95% interval comes from 2,000 new draws of speakers.",
+      "The recordings share the original order and annotation. A replay cannot separate addressee from order."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-ES1a-0056-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-ES1a-0056-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "sample": "OpenESM 0056, at least ten complete interaction reports per person.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring.",
+    "basis": "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "OpenESM 0056, at least ten complete interaction reports per person.",
+      "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+      "The same people rated the event and the feeling in the same report. The replay shares that design."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-ES1a-0057-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-ES1a-0057-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel.",
+    "basis": "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "OpenESM 0057, at least ten complete interaction reports per person.",
+      "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+      "The same people rated the event and the feeling in the same report. The replay shares that design."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-ES1c-0056-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-ES1c-0056-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "sample": "OpenESM 0056, at least ten complete interaction reports per person.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.",
+    "basis": "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "OpenESM 0056, at least ten complete interaction reports per person.",
+      "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+      "The same people rated the event and the feeling in the same report. The replay shares that design."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-ES1c-0057-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-ES1c-0057-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.",
+    "basis": "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "OpenESM 0057, at least ten complete interaction reports per person.",
+      "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+      "The same people rated the event and the feeling in the same report. The replay shares that design."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-ES1e-0057-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-ES1e-0057-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings.",
+    "basis": "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "OpenESM 0057, at least ten complete interaction reports per person.",
+      "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+      "The same people rated the event and the feeling in the same report. The replay shares that design."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-X23-grid-120": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/X23-grid-120.json",
+    "short": "How often does each detector fire at 120 days?",
+    "class": "P",
+    "question": "How often does each detector fire at 120 days?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "OpenESM interaction diaries, first wave. See the prior [field inventory](W11-AQ10-bind.md).",
+    "sample": "Made diaries only. Each estimate counts detections among the stated number of independent generated diaries.",
+    "method": "Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.",
+    "basis": "Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell.",
+    "limit": "Generated responses on repeated days of the same source. No seasonal change or population inference.",
+    "verdict": "made diaries",
+    "status": "aggregate report",
+    "headline": "150 people, rate 1.0, fixed, exposure",
+    "reader_block": [
+      "Made diaries only. Each estimate counts detections among the stated number of independent generated diaries.",
+      "Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell.",
+      "Generated responses on repeated days of the same source. No seasonal change or population inference."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-X23-grid-56": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/X23-grid-56.json",
+    "short": "How often does each detector fire at 56 days?",
+    "class": "P",
+    "question": "How often does each detector fire at 56 days?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "OpenESM interaction diaries, first wave. See the prior [field inventory](W11-AQ10-bind.md).",
+    "sample": "Made diaries only. Each estimate counts detections among the stated number of independent generated diaries.",
+    "method": "Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.",
+    "basis": "Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell.",
+    "limit": "Generated responses on repeated days of the same source. No seasonal change or population inference.",
+    "verdict": "made diaries",
+    "status": "aggregate report",
+    "headline": "150 people, rate 1.0, fixed, exposure",
+    "reader_block": [
+      "Made diaries only. Each estimate counts detections among the stated number of independent generated diaries.",
+      "Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell.",
+      "Generated responses on repeated days of the same source. No seasonal change or population inference."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }

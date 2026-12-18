@@ -100023,4 +100023,161 @@ Selected quantities from the full report. Brackets give the interval where avail
 Made diaries. Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
 
 X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-30.md).
+
+### S15-W12-HARD-CRV1-pitch-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_height in semitones for infant-directed minus adult-directed speech.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 3.55388 [3.2119, 3.91477] | 398 people |
+| Independent replay | 3.55388 [3.19657, 3.902] | 398 people |
+
+Reproduces. Compare the rounded points at three decimal places. The 95% interval comes from 2,000 new draws of speakers. The recordings share the original order and annotation. A replay cannot separate addressee from order.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-CRV1-pitch-c1-replay.md).
+
+### S15-W12-HARD-CRV1-pitch-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_spread in semitones for infant-directed minus adult-directed speech.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 1.12622 [0.776316, 1.48795] | 398 people |
+| Independent replay | 1.12622 [0.794964, 1.45865] | 398 people |
+
+Reproduces. Compare the rounded points at three decimal places. The 95% interval comes from 2,000 new draws of speakers. The recordings share the original order and annotation. A replay cannot separate addressee from order.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-CRV1-pitch-c2-replay.md).
+
+### S15-W12-HARD-SL-ES1a-0056-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.15249 [0.114373, 0.192636] | 285 people |
+| Independent replay | 0.15249 [0.113462, 0.19049] | 285 people |
+
+Reproduces. Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1a-0056-replay.md).
+
+### S15-W12-HARD-SL-ES1a-0057-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.139808 [0.108514, 0.170494] | 1171 people |
+| Independent replay | 0.139808 [0.109566, 0.169231] | 1171 people |
+
+Reproduces. Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1a-0057-replay.md).
+
+### S15-W12-HARD-SL-ES1c-0056-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.208743 [0.17128, 0.248306] | 285 people |
+| Independent replay | 0.208743 [0.170819, 0.245992] | 285 people |
+
+Reproduces. Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1c-0056-replay.md).
+
+### S15-W12-HARD-SL-ES1c-0057-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.230415 [0.203312, 0.257976] | 1171 people |
+| Independent replay | 0.230415 [0.20438, 0.257173] | 1171 people |
+
+Reproduces. Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1c-0057-replay.md).
+
+### S15-W12-HARD-SL-ES1e-0057-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.139445 [0.0959473, 0.185448] | 1171 people |
+| Independent replay | 0.139445 [0.095789, 0.183161] | 1171 people |
+
+Reproduces. Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1e-0057-replay.md).
+
+### S15-W12-X23-grid-120
+
+How often does each detector fire at 120 days? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 150 people, rate 1.0, fixed, exposure | 9 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, repair | 7 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, rise | 8 | 200 simulated diaries |
+| 150 people, rate 1.0, trait, exposure | 9 | 200 simulated diaries |
+
+Made diaries. Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-120.md).
+
+### S15-W12-X23-grid-56
+
+How often does each detector fire at 56 days? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 150 people, rate 1.0, fixed, exposure | 55 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, repair | 7 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, rise | 69 | 200 simulated diaries |
+| 150 people, rate 1.0, trait, exposure | 70 | 200 simulated diaries |
+
+Made diaries. Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-56.md).
 <!-- End Week 12 evidence -->

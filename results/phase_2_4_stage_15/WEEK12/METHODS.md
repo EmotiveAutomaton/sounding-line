@@ -191,3 +191,75 @@ How often does each detector fire at 30 days? A check of coverage or implementat
 Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams. Generated responses on repeated days of the same source. No seasonal change or population inference.
 
 [Report and table](../../../docs/exchange/r48/W12-X23-grid-30.md) · [Receipt](X23-grid-30.json)
+
+### S15-W12-HARD-CRV1-pitch-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_height in semitones for infant-directed minus adult-directed speech. The recordings share the original order and annotation. A replay cannot separate addressee from order.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-CRV1-pitch-c1-replay.md) · [Receipt](HARD-CRV1-pitch-c1-replay.json)
+
+### S15-W12-HARD-CRV1-pitch-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_spread in semitones for infant-directed minus adult-directed speech. The recordings share the original order and annotation. A replay cannot separate addressee from order.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-CRV1-pitch-c2-replay.md) · [Receipt](HARD-CRV1-pitch-c2-replay.json)
+
+### S15-W12-HARD-SL-ES1a-0056-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1a-0056-replay.md) · [Receipt](HARD-SL-ES1a-0056-replay.json)
+
+### S15-W12-HARD-SL-ES1a-0057-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1a-0057-replay.md) · [Receipt](HARD-SL-ES1a-0057-replay.json)
+
+### S15-W12-HARD-SL-ES1c-0056-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1c-0056-replay.md) · [Receipt](HARD-SL-ES1c-0056-replay.json)
+
+### S15-W12-HARD-SL-ES1c-0057-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1c-0057-replay.md) · [Receipt](HARD-SL-ES1c-0057-replay.json)
+
+### S15-W12-HARD-SL-ES1e-0057-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1e-0057-replay.md) · [Receipt](HARD-SL-ES1e-0057-replay.json)
+
+### S15-W12-X23-grid-120
+
+How often does each detector fire at 120 days? A check of coverage or implementation. No claim about people is tested.
+
+Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-grid-120.md) · [Receipt](X23-grid-120.json)
+
+### S15-W12-X23-grid-56
+
+How often does each detector fire at 56 days? A check of coverage or implementation. No claim about people is tested.
+
+Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-grid-56.md) · [Receipt](X23-grid-56.json)
