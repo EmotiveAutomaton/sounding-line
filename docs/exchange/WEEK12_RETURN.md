@@ -1,4 +1,4 @@
-The ready list has been empty since 18 December at 21:29:30 UTC. 49 of 123 units landed (39.8%) as of 18 December 21:32 UTC.
+The ready list has been empty since 18 December at 21:34:39 UTC. 51 of 123 units landed (41.5%) as of 18 December 21:36 UTC.
 
 # Week 12 · Round 45
 
@@ -8,7 +8,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 4.1176 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 38,561.00 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 4.1226 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 38,570.78 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -49,7 +49,7 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-SL-D12-accept-replay | landed | [Report and figures](r48/W12-HARD-SL-D12-accept-replay.md) |
 | W12-HARD-SL-D17-replay | landed | [Report and figures](r48/W12-HARD-SL-D17-replay.md) |
 | W12-HARD-SL-D33-replay | landed | [Report and figures](r48/W12-HARD-SL-D33-replay.md) |
-| W12-HARD-SL-DR1-context-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
+| W12-HARD-SL-DR1-context-replay | landed | [Report and figures](r48/W12-HARD-SL-DR1-context-replay.md) |
 | W12-HARD-SL-ES1a-0056-replay | landed | [Report and figures](r48/W12-HARD-SL-ES1a-0056-replay.md) |
 | W12-HARD-SL-ES1a-0057-replay | landed | [Report and figures](r48/W12-HARD-SL-ES1a-0057-replay.md) |
 | W12-HARD-SL-ES1c-0056-replay | landed | [Report and figures](r48/W12-HARD-SL-ES1c-0056-replay.md) |
@@ -60,7 +60,7 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-SL-MD1-replay | landed | [Report and figures](r48/W12-HARD-SL-MD1-replay.md) |
 | W12-HARD-SL-PMAP-rhythm-replay | landed | [Report and figures](r48/W12-HARD-SL-PMAP-rhythm-replay.md) |
 | W12-HARD-SL-S4b-rel-replay | landed | [Report and figures](r48/W12-HARD-SL-S4b-rel-replay.md) |
-| W12-HARD-SL-S6-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
+| W12-HARD-SL-S6-replay | landed | [Report and figures](r48/W12-HARD-SL-S6-replay.md) |
 | W12-HARD-SL-TR1-carry-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-SL-TR1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-W10-OWN1-all-heldback-b2-c1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
@@ -156,5 +156,6 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 20:45:31 | 2026-12-18 20:51:06 |
 | 2026-12-18 20:51:16 | 2026-12-18 20:56:41 |
 | 2026-12-18 20:57:05 | 2026-12-18 21:29:16 |
+| 2026-12-18 21:29:30 | 2026-12-18 21:34:28 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.
