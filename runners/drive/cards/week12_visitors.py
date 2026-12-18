@@ -41,7 +41,7 @@ def inputs(pins):
 def design(bound):
     from .week12_hard import LIST
     key,leg,fit,ref,pins,public,review=bound
-    if leg!='replay' or ref['name']!='held back, not later / own_over_'+ARMS[KEYS.index(key)]:
+    if leg not in ('replay','halves') or ref['name']!='held back, not later / own_over_'+ARMS[KEYS.index(key)]:
         raise ValueError('Wrong choice comparison')
     inputs(pins)
     return w.plan(fit['source'],pins,[LIST],1800,2.5,[public,review,Path(__file__),Path(inv.__file__)])
@@ -67,7 +67,7 @@ def tabulate(records):
     return counts
 
 
-def collect(pins,d):
+def collect(pins,d,half=None):
     db,source,cfg=inputs(pins)
     roster={}
     with gzip.open(source,'rt',encoding='utf8') as stream:
@@ -77,6 +77,7 @@ def collect(pins,d):
     if len(roster)!=cfg['n_people']:
         raise ValueError('Different returning cohort')
     matrix=np.empty((len(roster),4,4),float)
+    assignment=np.empty(len(roster),np.int8) if half else None
     query=('SELECT usr,rid,chosen,dim,levels,positive FROM pairs '
            'WHERE bad=0 AND interventions=1 AND saved=1 AND n=2 ORDER BY usr,rid')
     i=0
@@ -91,6 +92,8 @@ def collect(pins,d):
             if any((n[j]+h[j],k[j]+t[j])!=expected[j] for j in range(4)):
                 raise ValueError('Per-browser count changed')
             matrix[i]=(n,k,h,t)
+            if half:
+                assignment[i]=half(user)
             i+=1
             if i%10000==0:
                 atomic(d/'COUNT_PROGRESS.json',dict(at=now(),fingerprints=i))
@@ -99,7 +102,7 @@ def collect(pins,d):
     n,k,h,t=matrix.transpose(1,0,2)
     if (n.sum(),h.sum())!=(cfg['n_trace'],cfg['n_heldout']) or min(n.sum(1).min(),h.sum(1).min())<=0:
         raise ValueError('Changed held-back support')
-    return n,k,h,t
+    return n,k,h,t,assignment
 
 
 def shrink(n,k):
@@ -148,15 +151,46 @@ def fixture():
     assert np.isclose(p[0,0],20/39)
     for other in (False,True):
         assert gains(n,k,n,k,other).mean()>0 and gains(n,k,n,n-k,other).mean()<0
-    return dict(odd=True,stable=True,two_dimensions=True,leave_one_out=True,reversal=True)
+        sides=np.repeat([0,1],20)
+        test=k.copy()
+        test[sides==1]=n[sides==1]-k[sides==1]
+        answers=split_gains(n,k,n,test,sides,other)
+        assert answers[0]['val']>0>answers[1]['val'] and sum(r['n'] for r in answers)==40
+    return dict(odd=True,stable=True,two_dimensions=True,leave_one_out=True,reversal=True,split=True)
+
+
+def split_gains(n,k,h,t,side,stranger):
+    out=[]
+    for j in (0,1):
+        use=side==j
+        if use.sum()<2:
+            raise ValueError('Too few distinct browser keys')
+        gain=gains(n[use],k[use],h[use],t[use],stranger)
+        out.append(dict(label='held back, not later / '+ARMS[int(stranger)]+' / browser half '+str(j),
+                        val=gain.mean(),n=len(gain),obs=int(h[use].sum()),unit='browser fingerprints'))
+    return out
 
 
 def run(bound,u,d,classify):
-    key,_,fit,ref,pins,_,_=bound
+    from .week12_hard import half
+    key,leg,fit,ref,pins,_,_=bound
     arm=KEYS.index(key)
-    n,k,h,t=collect(pins,d)
+    n,k,h,t,side=collect(pins,d,half if leg=='halves' else None)
     if (len(n),h.sum())!=(ref['people'],ref['observations']):
         raise ValueError('Published choice totals differ')
+    if leg=='halves':
+        rows=split_gains(n,k,h,t,side,bool(arm))
+        same=all(np.sign(r['val'])==np.sign(ref['estimate']) for r in rows)
+        summary(d,u,source='Awad et al. (2018), Moral Machine. [Source archive](https://osf.io/3hvt2/).',
+                sample='Returning browser fingerprints, held back, not later. Each browser has equal weight.',
+                method='Hash each fingerprint into one half by the first SHA-256 byte. Preserve the seeded within-browser split. Refit shrinkage and crowd rates in each half, excluding the target browser. Compare own log loss against '+
+                       ('20 other traces drawn from the same half.' if arm else 'the crowd in the same half.'),
+                decision='sign kept' if same else 'sign changed',
+                basis='Compare only the sign of the reduction in log loss per choice against the filed sign.',
+                limit='The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.',
+                quantities=[dict(label='held back, not later / '+ARMS[arm]+' / filed gain',
+                                 val=ref['estimate'],iv=ref['interval'],n=len(n),unit='browser fingerprints',obs=int(h.sum())),*rows])
+        return
     values=gains(n,k,h,t,bool(arm))
     point=values.mean()
     rng=np.random.default_rng(451827)

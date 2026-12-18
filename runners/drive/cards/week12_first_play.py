@@ -22,7 +22,7 @@ RATES = np.arange(1, 19) / 20
 
 def source(bound):
     key, leg, _, ref, pins, public, _ = bound
-    if leg != 'replay' or key not in KEYS or read(public)['aggregate']['decision'] != 'kept':
+    if leg not in ('replay','halves') or key not in KEYS or read(public)['aggregate']['decision'] != 'kept':
         raise ValueError('Invalid replay')
     if key != MD and ref['name'] != ('all_players' if key==FULL else 'endpoint_sensitivity'):
         raise ValueError('Panel mismatch')
@@ -164,18 +164,27 @@ def pieces(p):
         yield p[first:first+384]
 
 
-def calculate(plays, key):
+def calculate(plays, key, membership=None):
+    # Keep the original seed assignment on the full roster, then intersect
+    # each development and scoring set with the requested key-defined half.
+    def selected(index):
+        return index if membership is None else index[membership[index]]
     if key == MD:
-        main = plays[np.sort(np.random.default_rng(20261107).permutation(len(plays))[5000:])]
+        main = plays[np.sort(selected(np.random.default_rng(20261107).permutation(len(plays))[5000:]))]
         bank = np.concatenate([moments(piece,gain=True) for piece in pieces(main)])
+        if membership is not None:
+            return len(bank),prediction(bank.sum(axis=0,keepdims=True))[0]
         return len(bank), resample(bank,prediction,451811)
     train, test = np.split(np.random.default_rng(2026112708).permutation(len(plays)),[int(.7*len(plays))])
+    train,test=selected(train),selected(test)
     if key == TRIM:
         eligible = keep(clock(plays)[0])
         train, test = train[eligible[train]], test[eligible[test]]
     gram = sum(moments(x).sum(axis=0) for x in pieces(plays[np.sort(train)]))
     rate = RATES[best_base(gram)]
     bank = np.concatenate([moments(x,rate) for x in pieces(plays[np.sort(test)])])
+    if membership is not None:
+        return len(bank),asymmetry(bank.sum(axis=0,keepdims=True))[0]
     return len(bank), resample(bank,asymmetry,451812)
 
 
@@ -216,15 +225,46 @@ def fixture():
     p[:,slots,9] = 50+np.take_along_axis(balance,t,axis=1)
     g = moments(p,rates=rates,gain=True).sum(axis=0,keepdims=True)
     assert np.isclose(prediction(g)[0],1.)
-    return dict(pre_task=True,signs=True,scale=True,constant=True,gain=True)
+    p[:,slots,9]=50+common+scalar(signs[2],.2)+scalar(signs[3],.8)
+    parts=[calculate(p,FULL,np.arange(len(p))%2==j) for j in (0,1)]
+    assert sum(n for n,_ in parts)==20 and all(n and value>0 for n,value in parts)
+    return dict(pre_task=True,signs=True,scale=True,constant=True,gain=True,disjoint_holdout=True)
 
 
 def run(bound,u,d,classify):
-    key, _, _, ref, _, _, _ = bound
+    key, leg, _, ref, _, _, _ = bound
     with np.load(source(bound),allow_pickle=False) as bundle:
         plays = bundle['first']
+        if leg=='halves':
+            players=bundle['first_person']
     if plays.shape[:2] != (42380,30):
         raise ValueError('First-play roster')
+    if leg=='halves':
+        from .week12_hard import half
+        if players.shape!=(len(plays),) or len(np.unique(players))!=len(plays):
+            raise ValueError('First play does not identify one row per player')
+        group=np.array([half(int(x)) for x in players])
+        total=ref['people']
+        rows=[dict(label='Filed estimate',val=ref['estimate'],iv=ref['interval'],n=total,unit='players',obs=total*12)]
+        for j in (0,1):
+            n,point=calculate(plays,key,group==j)
+            if not n or not np.isfinite(point):
+                raise ValueError('Unsupported player half')
+            rows.append(dict(label='Player half '+str(j),val=point,n=n,obs=n*12,unit='players'))
+        if sum(r['n'] for r in rows[1:])!=total:
+            raise ValueError('Original scored players were not partitioned exactly')
+        kept=all(np.sign(r['val'])==np.sign(ref['estimate']) for r in rows[1:])
+        sample=('Exclude the original 5,000 exploratory players and constant training ratings.' if key==MD else
+                'Keep the original development and test memberships.'+
+                (' Exclude players with more than three endpoint ratings.' if key==TRIM else ''))
+        method=('Select the rate on the first ten ratings in each half and estimate error reduction from reward balance on the last two.' if key==MD else
+                'Refit the development rate within each half and estimate negative minus positive surprise rate on the corresponding test players.')
+        summary(d,u,source='Rutledge et al., Great Brain Experiment. CC0. Dryad doi:10.5061/dryad.prr4xgxkk.',
+                sample=sample,method=method,decision='sign kept' if kept else 'sign changed',
+                basis='Hash the original player key by the first SHA-256 byte. Compare signs only.',
+                limit='Both halves use the same short game and rating scale. Only the first play enters.',
+                quantities=rows)
+        return
     n, values = calculate(plays,key)
     if n!=ref['people'] or len(values)!=2001 or not np.isfinite(values).all():
         raise ValueError('Incomplete first-play replay')
