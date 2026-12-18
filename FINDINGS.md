@@ -101686,4 +101686,76 @@ Selected quantities from the full report. Brackets give the interval where avail
 Sign kept. Group by the first SHA-256 byte of the writer key and compare signs only. Both halves use the original writing conditions. Pauses can include other activities.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-S6-halves.md).
+
+### S15-W12-HARD-SL-TR1-carry-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.00766085 [0.00634838, 0.00882946] | 15344 players |
+| Earlier days | 0.00880062 | 1922 players |
+| Later days | 0.00578541 | 1922 players |
+
+Sign kept. Split distinct integer days on the saved game clock within each player, giving a middle day to the earlier part. Keep players with adjacent pairs on both sides. Discard links crossing the boundary. Compare signs only. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-TR1-carry-early.md).
+
+### S15-W12-HARD-SL-TR1-carry-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.00766085 [0.00634838, 0.00882946] | 15344 players |
+| Player half zero | 0.00760472 | 7709 players |
+| Player half one | 0.00771952 | 7635 players |
+
+Sign kept. Group by the first SHA-256 byte of the player ordinal before repeat-player filtering. Compare signs only. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-TR1-carry-halves.md).
+
+### S15-W12-HARD-SL-TR1-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Estimate recent-luck slopes per play. Refit the pooled residual autocorrelation in each subset and remove estimated sampling noise from adjacent-play slope variances.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.727601 [0.647341, 0.914235] | 15344 players |
+| Earlier days | 0.758262 | 1922 players |
+| Later days | 0.747356 | 1922 players |
+
+Sign kept. Split distinct integer days on the saved game clock within each player, giving a middle day to the earlier part. Keep players with adjacent pairs on both sides. Discard links crossing the boundary. Compare signs only. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-TR1-early.md).
+
+### S15-W12-HARD-SL-TR1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Estimate recent-luck slopes per play. Refit the pooled residual autocorrelation in each subset and remove estimated sampling noise from adjacent-play slope variances.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.727601 [0.647341, 0.914235] | 15344 players |
+| Player half zero | 0.778168 | 7709 players |
+| Player half one | 0.689614 | 7635 players |
+
+Sign kept. Group by the first SHA-256 byte of the player ordinal before repeat-player filtering. Compare signs only. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-TR1-halves.md).
 <!-- End Week 12 evidence -->

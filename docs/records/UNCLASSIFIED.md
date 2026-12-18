@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3348 legacy records retained; 12 reviewed annotations; 3336 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3352 legacy records retained; 12 reviewed annotations; 3340 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2307,7 +2307,11 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-HARD-SL-S4b-rel-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-S4b-rel-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L123) |
 | [S15-W12-HARD-SL-S6-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-S6-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L939) |
 | [S15-W12-HARD-SL-S6-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-S6-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L403) |
+| [S15-W12-HARD-SL-TR1-carry-early](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-carry-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L947) |
+| [S15-W12-HARD-SL-TR1-carry-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-carry-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L955) |
 | [S15-W12-HARD-SL-TR1-carry-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-carry-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L411) |
+| [S15-W12-HARD-SL-TR1-early](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L963) |
+| [S15-W12-HARD-SL-TR1-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L971) |
 | [S15-W12-HARD-SL-TR1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L419) |
 | [S15-W12-HARD-T21-0056-c1-early](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0056-c1-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L659) |
 | [S15-W12-HARD-T21-0056-c1-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0056-c1-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L667) |

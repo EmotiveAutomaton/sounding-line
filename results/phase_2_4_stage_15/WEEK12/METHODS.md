@@ -943,3 +943,35 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Refit the log pause slope for own surprise with a random writer intercept. Include donor, population and session surprise, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin. Both halves use the original writing conditions. Pauses can include other activities.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-SL-S6-halves.md) · [Receipt](HARD-SL-S6-halves.json)
+
+### S15-W12-HARD-SL-TR1-carry-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-TR1-carry-early.md) · [Receipt](HARD-SL-TR1-carry-early.json)
+
+### S15-W12-HARD-SL-TR1-carry-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-TR1-carry-halves.md) · [Receipt](HARD-SL-TR1-carry-halves.json)
+
+### S15-W12-HARD-SL-TR1-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Estimate recent-luck slopes per play. Refit the pooled residual autocorrelation in each subset and remove estimated sampling noise from adjacent-play slope variances. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-TR1-early.md) · [Receipt](HARD-SL-TR1-early.json)
+
+### S15-W12-HARD-SL-TR1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Estimate recent-luck slopes per play. Refit the pooled residual autocorrelation in each subset and remove estimated sampling noise from adjacent-play slope variances. These are observed plays. Missing attempts and changes in play conditions can affect both estimates.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-TR1-halves.md) · [Receipt](HARD-SL-TR1-halves.json)

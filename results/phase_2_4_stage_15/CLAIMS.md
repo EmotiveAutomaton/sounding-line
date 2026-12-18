@@ -3441,4 +3441,8 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-SL-IN1-halves](../../docs/exchange/r48/W12-HARD-SL-IN1-halves.md) | sign kept |
 | [S15-W12-HARD-SL-PMAP-rhythm-halves](../../docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-halves.md) | sign kept |
 | [S15-W12-HARD-SL-S6-halves](../../docs/exchange/r48/W12-HARD-SL-S6-halves.md) | sign kept |
+| [S15-W12-HARD-SL-TR1-carry-early](../../docs/exchange/r48/W12-HARD-SL-TR1-carry-early.md) | sign kept |
+| [S15-W12-HARD-SL-TR1-carry-halves](../../docs/exchange/r48/W12-HARD-SL-TR1-carry-halves.md) | sign kept |
+| [S15-W12-HARD-SL-TR1-early](../../docs/exchange/r48/W12-HARD-SL-TR1-early.md) | sign kept |
+| [S15-W12-HARD-SL-TR1-halves](../../docs/exchange/r48/W12-HARD-SL-TR1-halves.md) | sign kept |
 <!-- End Week 12 evidence -->

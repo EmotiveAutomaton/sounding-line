@@ -20616,5 +20616,93 @@
       "Both halves use the original writing conditions. Pauses can include other activities."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-TR1-carry-early": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-carry-early.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Rutledge verified repeat-play projection",
+    "sample": "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+    "method": "Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope.",
+    "basis": "Split distinct integer days on the saved game clock within each player, giving a middle day to the earlier part. Keep players with adjacent pairs on both sides. Discard links crossing the boundary. Compare signs only.",
+    "limit": "These are observed plays. Missing attempts and changes in play conditions can affect both estimates.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Earlier days",
+    "reader_block": [
+      "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+      "Split distinct integer days on the saved game clock within each player, giving a middle day to the earlier part. Keep players with adjacent pairs on both sides. Discard links crossing the boundary. Compare signs only.",
+      "These are observed plays. Missing attempts and changes in play conditions can affect both estimates."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-TR1-carry-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-carry-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Rutledge verified repeat-play projection",
+    "sample": "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+    "method": "Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope.",
+    "basis": "Group by the first SHA-256 byte of the player ordinal before repeat-player filtering. Compare signs only.",
+    "limit": "These are observed plays. Missing attempts and changes in play conditions can affect both estimates.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Player half zero",
+    "reader_block": [
+      "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+      "Group by the first SHA-256 byte of the player ordinal before repeat-player filtering. Compare signs only.",
+      "These are observed plays. Missing attempts and changes in play conditions can affect both estimates."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-TR1-early": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-early.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Rutledge verified repeat-play projection",
+    "sample": "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+    "method": "Estimate recent-luck slopes per play. Refit the pooled residual autocorrelation in each subset and remove estimated sampling noise from adjacent-play slope variances.",
+    "basis": "Split distinct integer days on the saved game clock within each player, giving a middle day to the earlier part. Keep players with adjacent pairs on both sides. Discard links crossing the boundary. Compare signs only.",
+    "limit": "These are observed plays. Missing attempts and changes in play conditions can affect both estimates.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Earlier days",
+    "reader_block": [
+      "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+      "Split distinct integer days on the saved game clock within each player, giving a middle day to the earlier part. Keep players with adjacent pairs on both sides. Discard links crossing the boundary. Compare signs only.",
+      "These are observed plays. Missing attempts and changes in play conditions can affect both estimates."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-TR1-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Rutledge verified repeat-play projection",
+    "sample": "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+    "method": "Estimate recent-luck slopes per play. Refit the pooled residual autocorrelation in each subset and remove estimated sampling noise from adjacent-play slope variances.",
+    "basis": "Group by the first SHA-256 byte of the player ordinal before repeat-player filtering. Compare signs only.",
+    "limit": "These are observed plays. Missing attempts and changes in play conditions can affect both estimates.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Player half zero",
+    "reader_block": [
+      "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+      "Group by the first SHA-256 byte of the player ordinal before repeat-player filtering. Compare signs only.",
+      "These are observed plays. Missing attempts and changes in play conditions can affect both estimates."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }
