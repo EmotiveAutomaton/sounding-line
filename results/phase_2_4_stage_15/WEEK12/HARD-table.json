@@ -1,0 +1,432 @@
+{
+  "unit": "HARD-table",
+  "attempt": "U10-W12-HARD-table-retry1",
+  "completed": "2026-12-18T22:17:54.704799+00:00",
+  "terminal_sha256": "695fd9ca92668c4c0f79227a9c6d7de03ef278c9a04114767c1a992205573a74",
+  "cost_cpu_seconds": 0.234375,
+  "aggregate": {
+    "basis": "0 of 42 estimates had a replay difference or a change of sign. [All estimates and checks](../WEEK12_HARD_TABLE.md).",
+    "decision": "description",
+    "limit": "These checks reuse the original sources. A matching sign can accompany a smaller estimate and does not establish replication in a new population.",
+    "method": "Match the original estimate to three decimals or within 0.005 for randomized fits. Compare each half with the original sign without a magnitude threshold.",
+    "quantities": [
+      {
+        "label": "Estimates reproduced",
+        "n": 42,
+        "unit": "estimates",
+        "val": 42
+      },
+      {
+        "label": "Sign kept in both person halves",
+        "n": 42,
+        "unit": "estimates",
+        "val": 42
+      },
+      {
+        "label": "Sign kept on earlier and later days",
+        "n": 19,
+        "unit": "estimates",
+        "val": 19
+      },
+      {
+        "label": "Estimates with any disagreement",
+        "n": 42,
+        "unit": "estimates",
+        "val": 0
+      }
+    ],
+    "rows": [
+      {
+        "call": "pitch_height in semitones",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "CRV1-pitch-c1",
+        "replay": "reproduces",
+        "report": "UNUL-CRV1-pitch"
+      },
+      {
+        "call": "pitch_spread in semitones",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "CRV1-pitch-c2",
+        "replay": "reproduces",
+        "report": "UNUL-CRV1-pitch"
+      },
+      {
+        "call": "vowel_ms",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "CRV1-timing-c1",
+        "replay": "reproduces",
+        "report": "UNUL-CRV1-timing"
+      },
+      {
+        "call": "syllables_per_phonation_second",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "CRV1-timing-c2",
+        "replay": "reproduces",
+        "report": "UNUL-CRV1-timing"
+      },
+      {
+        "call": "row/29 stressed",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W6-LB4-0076-20261120",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W6-LB4-0076-20261120"
+      },
+      {
+        "call": "company.O.ashamed_minus_sad",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W6-LD1-0056-20261120",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W6-LD1-0056-20261120"
+      },
+      {
+        "call": "0056 a/contrast",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W6-PRD1-20261121-c1",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W6-PRD1-20261121"
+      },
+      {
+        "call": "0057 a/contrast",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W6-PRD1-20261121-c2",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W6-PRD1-20261121"
+      },
+      {
+        "call": "Combined a/contrast",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W6-PRD1-20261121-c3",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W6-PRD1-20261121"
+      },
+      {
+        "call": "Median pause ratio minus one",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W6-WLG1-20261121",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W6-WLG1-20261121"
+      },
+      {
+        "call": "Conflict and irritation",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W7-ATL-DIARIES",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W7-ATL-DIARIES"
+      },
+      {
+        "call": "all_players",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W8-ADP1-R48-c1",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W8-ADP1-R48"
+      },
+      {
+        "call": "endpoint_sensitivity",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "S15-W8-ADP1-R48-c2",
+        "replay": "reproduces",
+        "report": "UNUL-S15-W8-ADP1-R48"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-CA5r",
+        "replay": "reproduces",
+        "report": "UNUL-SL-CA5r"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-D12-accept",
+        "replay": "reproduces",
+        "report": "UNUL-SL-D12-accept"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-D17",
+        "replay": "reproduces",
+        "report": "UNUL-SL-D17"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-D33",
+        "replay": "reproduces",
+        "report": "UNUL-SL-D33"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-DR1-context",
+        "replay": "reproduces",
+        "report": "UNUL-SL-DR1-context"
+      },
+      {
+        "call": "a / a",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-ES1a-0056",
+        "replay": "reproduces",
+        "report": "UNUL-SL-ES1a-0056"
+      },
+      {
+        "call": "primary_ab / a",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-ES1a-0057",
+        "replay": "reproduces",
+        "report": "UNUL-SL-ES1a-0057"
+      },
+      {
+        "call": "c / c",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-ES1c-0056",
+        "replay": "reproduces",
+        "report": "UNUL-SL-ES1c-0056"
+      },
+      {
+        "call": "c / c",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-ES1c-0057",
+        "replay": "reproduces",
+        "report": "UNUL-SL-ES1c-0057"
+      },
+      {
+        "call": "e / e",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-ES1e-0057",
+        "replay": "reproduces",
+        "report": "UNUL-SL-ES1e-0057"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-EV1",
+        "replay": "reproduces",
+        "report": "UNUL-SL-EV1"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-IN1",
+        "replay": "reproduces",
+        "report": "UNUL-SL-IN1"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-MD1",
+        "replay": "reproduces",
+        "report": "UNUL-SL-MD1"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-PMAP-rhythm",
+        "replay": "reproduces",
+        "report": "UNUL-SL-PMAP-rhythm"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-S4b-rel",
+        "replay": "reproduces",
+        "report": "UNUL-SL-S4b-rel"
+      },
+      {
+        "call": "registered estimate",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-S6",
+        "replay": "reproduces",
+        "report": "UNUL-SL-S6"
+      },
+      {
+        "call": "registered estimate",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-TR1",
+        "replay": "reproduces",
+        "report": "UNUL-SL-TR1"
+      },
+      {
+        "call": "registered estimate",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "SL-TR1-carry",
+        "replay": "reproduces",
+        "report": "UNUL-SL-TR1-carry"
+      },
+      {
+        "call": "split",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "T21-0056-c1",
+        "replay": "reproduces",
+        "report": "T21-0056"
+      },
+      {
+        "call": "gain",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "T21-0056-c2",
+        "replay": "reproduces",
+        "report": "T21-0056"
+      },
+      {
+        "call": "split",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "T21-0057-c1",
+        "replay": "reproduces",
+        "report": "T21-0057"
+      },
+      {
+        "call": "gain",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "T21-0057-c2",
+        "replay": "reproduces",
+        "report": "T21-0057"
+      },
+      {
+        "call": "excess share",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "T91-rank-0056",
+        "replay": "reproduces",
+        "report": "T91-rank-0056"
+      },
+      {
+        "call": "excess share",
+        "early": "sign kept",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "T91-rank-0057",
+        "replay": "reproduces",
+        "report": "T91-rank-0057"
+      },
+      {
+        "call": "held back, not later / own_over_crowd",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "W10-OWN1-all-heldback-b2-c1",
+        "replay": "reproduces",
+        "report": "UNUL-W10-OWN1-all-heldback-b2"
+      },
+      {
+        "call": "held back, not later / own_over_stranger",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "W10-OWN1-all-heldback-b2-c2",
+        "replay": "reproduces",
+        "report": "UNUL-W10-OWN1-all-heldback-b2"
+      },
+      {
+        "call": "attr",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "W9-SPD1-keyed-c1",
+        "replay": "reproduces",
+        "report": "UNUL-W9-SPD1-keyed"
+      },
+      {
+        "call": "shar",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "W9-SPD1-keyed-c2",
+        "replay": "reproduces",
+        "report": "UNUL-W9-SPD1-keyed"
+      },
+      {
+        "call": "attr minus shar",
+        "early": "not applicable",
+        "exception": false,
+        "halves": "sign kept",
+        "key": "W9-SPD1-keyed-c3",
+        "replay": "reproduces",
+        "report": "UNUL-W9-SPD1-keyed"
+      }
+    ],
+    "sample": "42 estimates from 32 reports. Only 19 estimates support a within-person split by day.",
+    "source": "The Week 12 inventory and the released replay and split tables.",
+    "unit": "U10-W12-HARD-table-retry1"
+  },
+  "review_sha256": "7f31dd343d7b469df95125aec5643fc973374d7130f3ef5754f24d4573d9c3d0",
+  "started": "2026-12-18T22:17:52.013558+00:00",
+  "failed_attempt": {
+    "attempt": "U10-W12-HARD-table",
+    "block": 183,
+    "terminal_sha256": "14a16192ec8f15dad80b8a74e4a4e9e684054a9060893269995c4da2d556dde7",
+    "block_sha256": "0d4a194a22eb16afc33ea496c359135a8790d5155961e4f972ea779907af3a72",
+    "cost_cpu_seconds": 0.25,
+    "reason": "The table runner omitted the standard output validator. The corrected attempt passed it with identical rows."
+  }
+}
