@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-T91-rank-0056-replay",
+  "attempt": "U10-W12-HARD-T91-rank-0056-replay",
+  "completed": "2026-12-18T21:50:06.644519+00:00",
+  "terminal_sha256": "990526635c027714904af8ba3b48dc2b9f0738209fe6ae315d61566f93f3378e",
+  "cost_cpu_seconds": 1.546875,
+  "aggregate": {
+    "basis": "Random folds allow 0.005 absolute error. The 95% interval uses the leave-one-fold-out jackknife.",
+    "decision": "reproduces",
+    "limit": "The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.",
+    "method": "Dichotomize each feeling at the closest balanced cut. Fit ridge logistic models within ten disjoint person folds with person means as controls. Estimate the share beyond two patterns on each held-out fold using directions learned in the other nine.",
+    "quantities": [
+      {
+        "iv": [
+          0.11427295327850986,
+          0.19309956733121056
+        ],
+        "label": "Filed estimate",
+        "n": 296,
+        "obs": 17969,
+        "unit": "diarists",
+        "val": 0.1536862603048602
+      },
+      {
+        "iv": [
+          0.11427295327851908,
+          0.193099567331219
+        ],
+        "label": "Independent replay",
+        "n": 296,
+        "obs": 17969,
+        "unit": "diarists",
+        "val": 0.15368626030486904
+      }
+    ],
+    "sample": "Complete interactions in diary 0056, at least six per person.",
+    "source": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases.",
+    "unit": "U10-W12-HARD-T91-rank-0056-replay"
+  },
+  "review_sha256": "7e296b74fd69ea8e7cb6c9b8f61d17afdc98d144b603e121203367e16ac9ae38",
+  "started": "2026-12-18T21:50:04.086280+00:00"
+}
