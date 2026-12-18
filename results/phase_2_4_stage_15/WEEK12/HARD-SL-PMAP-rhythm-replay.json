@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-PMAP-rhythm-replay",
+  "attempt": "U10-W12-HARD-SL-PMAP-rhythm-replay",
+  "completed": "2026-12-18T20:39:20.537922+00:00",
+  "terminal_sha256": "4375127d7504ccceb83e0b39081ce07bbe146f63c70c87ecbaa315dfd7b36461",
+  "cost_cpu_seconds": 1.015625,
+  "aggregate": {
+    "basis": "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+    "decision": "reproduces",
+    "limit": "Device and setting may help identify writers. The same profiles are used again.",
+    "method": "Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy. Keep the gallery fixed when drawing writers.",
+    "quantities": [
+      {
+        "iv": [
+          0.7111111111111111,
+          0.9333333333333333
+        ],
+        "label": "Filed estimate",
+        "n": 45,
+        "obs": "",
+        "unit": "writers",
+        "val": 0.8222222222222222
+      },
+      {
+        "iv": [
+          0.7111111111111111,
+          0.9333333333333333
+        ],
+        "label": "Independent replay",
+        "n": 45,
+        "obs": "",
+        "unit": "writers",
+        "val": 0.8222222222222222
+      }
+    ],
+    "sample": "CoAuthor writers with both session profiles in the original gallery.",
+    "source": "Original complete 45-writer PMAP rhythm and handling gallery",
+    "unit": "U10-W12-HARD-SL-PMAP-rhythm-replay"
+  },
+  "review_sha256": "88d4dc6d037f984a3f12f15ff51fa9649f52e50b65b6d69b9fd870ca3d4a6de6",
+  "started": "2026-12-18T20:39:17.897213+00:00"
+}
