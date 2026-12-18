@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-W10-OWN1-all-heldback-b2-c2-halves",
+  "attempt": "U10-W12-HARD-W10-OWN1-all-heldback-b2-c2-halves",
+  "completed": "2026-12-18T22:02:52.510809+00:00",
+  "terminal_sha256": "f82e535e7728afc216fce2704a12b095551b06fbe17ea3c19dbe1ab32001013c",
+  "cost_cpu_seconds": 121.34375,
+  "aggregate": {
+    "basis": "Compare only the sign of the reduction in log loss per choice against the filed sign.",
+    "decision": "sign kept",
+    "limit": "The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.",
+    "method": "Hash each fingerprint into one half by the first SHA-256 byte. Preserve the seeded within-browser split. Refit shrinkage and crowd rates in each half, excluding the target browser. Compare own log loss against 20 other traces drawn from the same half.",
+    "quantities": [
+      {
+        "iv": [
+          0.006836050899372843,
+          0.006989774244777994
+        ],
+        "label": "held back, not later / stranger / filed gain",
+        "n": 301689,
+        "obs": 11580288,
+        "unit": "browser fingerprints",
+        "val": 0.006914654081486314
+      },
+      {
+        "label": "held back, not later / stranger / browser half 0",
+        "n": 151094,
+        "obs": 5871230,
+        "unit": "browser fingerprints",
+        "val": 0.0069481145962513305
+      },
+      {
+        "label": "held back, not later / stranger / browser half 1",
+        "n": 150595,
+        "obs": 5709058,
+        "unit": "browser fingerprints",
+        "val": 0.0068829254612079865
+      }
+    ],
+    "sample": "Returning browser fingerprints, held back, not later. Each browser has equal weight.",
+    "source": "Awad et al. (2018), Moral Machine. [Source archive](https://osf.io/3hvt2/).",
+    "unit": "U10-W12-HARD-W10-OWN1-all-heldback-b2-c2-halves"
+  },
+  "review_sha256": "a4a6a914f1cee5aff2169d732d99c85b66501517ada2092183fb1b1df6804992",
+  "started": "2026-12-18T22:00:45.399793+00:00"
+}
