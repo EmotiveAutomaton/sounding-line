@@ -20748,5 +20748,71 @@
       "These counts describe one simulated learning rule. Omitting a requirement illustrates a failure mode and does not qualify a design."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-EXPO-extra-days": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/EXPO-extra-days.json",
+    "short": "Exploratory. Does giving each day equal weight change the interaction association?",
+    "class": "P",
+    "question": "Exploratory. Does giving each day equal weight change the interaction association?",
+    "prediction": "Exploratory. The original trait and exposure slopes were visible before this comparison.",
+    "source": "OpenESM diary 0057, Wave 1, answered forms.",
+    "sample": "Respondents with complete trait scores and ten or more answers. Show the original group excluding interaction-only reporters and the full group.",
+    "method": "Compare the fraction of all answers reporting an interaction with the mean of daily fractions. Include observed days without interactions. Hold log answered count fixed. Both standardized slopes use the first outcome’s scale. Intervals use 2,000 paired draws of people.",
+    "basis": "The first two slopes give percentage points per standard deviation of Extraversion. Their paired difference measures how much days with more reports influence the slope.",
+    "limit": "The diary contains no independent record of encounters or of contact on unanswered days. Equal day weighting cannot separate encounter choice from reporting choice.",
+    "verdict": "description",
+    "status": "aggregate report",
+    "headline": "Both forms / All reports, percentage points",
+    "reader_block": [
+      "Respondents with complete trait scores and ten or more answers. Show the original group excluding interaction-only reporters and the full group.",
+      "The first two slopes give percentage points per standard deviation of Extraversion. Their paired difference measures how much days with more reports influence the slope.",
+      "The diary contains no independent record of encounters or of contact on unanswered days. Equal day weighting cannot separate encounter choice from reporting choice."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-EXPO-extra-roles": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/EXPO-extra-roles.json",
+    "short": "Exploratory. Does role variety still differ after equalizing opportunities?",
+    "class": "P",
+    "question": "Exploratory. Does role variety still differ after equalizing opportunities?",
+    "prediction": "Exploratory. The original trait and exposure slopes were visible before this comparison.",
+    "source": "OpenESM diary 0057, Wave 1, answered forms.",
+    "sample": "Respondents with complete trait scores and at least ten interactions. Paired estimates require ten recorded first-slot roles.",
+    "method": "Count distinct first-slot roles and their expected count in ten reports sampled without replacement. Hold log answered and log interaction counts fixed. Both standardized slopes use the first outcome’s scale. Intervals use 2,000 paired draws of people.",
+    "basis": "The first two slopes are in roles per standard deviation of Extraversion. Their paired difference measures the effect of equalizing opportunities to record distinct roles.",
+    "limit": "A role is a category. The same role may represent several people. A fixed number of reports does not remove selective reporting.",
+    "verdict": "description",
+    "status": "aggregate report",
+    "headline": "Roles / Observed roles",
+    "reader_block": [
+      "Respondents with complete trait scores and at least ten interactions. Paired estimates require ten recorded first-slot roles.",
+      "The first two slopes are in roles per standard deviation of Extraversion. Their paired difference measures the effect of equalizing opportunities to record distinct roles.",
+      "A role is a category. The same role may represent several people. A fixed number of reports does not remove selective reporting."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-X21-extra-within": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/X21-extra-within.json",
+    "short": "Exploratory. Does anger differ when the same respondent reports both kinds of return?",
+    "class": "P",
+    "question": "Exploratory. Does anger differ when the same respondent reports both kinds of return?",
+    "prediction": "Exploratory. The three original pooled intervals spanned zero. These contrasts give each eligible person one vote.",
+    "source": "OpenESM Wave 1 diaries 0057 and 0056. First role slot, adjacent answered interactions within 24 hours.",
+    "sample": "People who reported warm returns to the same role and switches to a different role after anger and criticism. The support denominator counts people with at least one eligible warm pair. Observations count complete pairs among people with both kinds.",
+    "method": "Within each person subtract the different-role mean from the same-role mean. Regress the next-anger difference on differences in earlier anger, next respect and log minutes. The adjusted contrast is the intercept. Intervals resample people 2,000 times.",
+    "basis": "Below the 80-person floor, counts only for 0056 respected. Negative differences mean less anger with the same role. Warmth requires minimum criticism and at least four on the named cue.",
+    "limit": "A role can include several people. Requiring both kinds of pair selects repeat reporters. This comparison cannot identify repair by the same individual.",
+    "verdict": "description",
+    "status": "aggregate report",
+    "headline": "0057 respected / people with both conditions",
+    "reader_block": [
+      "People who reported warm returns to the same role and switches to a different role after anger and criticism. The support denominator counts people with at least one eligible warm pair. Observations count complete pairs among people with both kinds.",
+      "Below the 80-person floor, counts only for 0056 respected. Negative differences mean less anger with the same role. Warmth requires minimum criticism and at least four on the named cue.",
+      "A role can include several people. Requiring both kinds of pair selects repeat reporters. This comparison cannot identify repair by the same individual."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }

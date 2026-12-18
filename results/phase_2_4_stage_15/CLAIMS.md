@@ -3447,4 +3447,7 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-SL-TR1-halves](../../docs/exchange/r48/W12-HARD-SL-TR1-halves.md) | sign kept |
 | [S15-W12-HARD-table](../../docs/exchange/r48/W12-HARD-table.md) | description |
 | [S15-W12-X23-extra-gates](../../docs/exchange/r48/W12-X23-extra-gates.md) | description |
+| [S15-W12-EXPO-extra-days](../../docs/exchange/r48/W12-EXPO-extra-days.md) | description |
+| [S15-W12-EXPO-extra-roles](../../docs/exchange/r48/W12-EXPO-extra-roles.md) | description |
+| [S15-W12-X21-extra-within](../../docs/exchange/r48/W12-X21-extra-within.md) | description |
 <!-- End Week 12 evidence -->

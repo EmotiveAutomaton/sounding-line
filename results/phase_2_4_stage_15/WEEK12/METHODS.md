@@ -991,3 +991,27 @@ Exploratory. Which requirements prevent the simulated detectors from qualifying?
 At learning rate 0.1 require 80% detection, at most 10% calls in each control, and rising recovery across rates. Count overlapping failures, then count layouts failing each requirement alone. These counts describe one simulated learning rule. Omitting a requirement illustrates a failure mode and does not qualify a design.
 
 [Report and table](../../../docs/exchange/r48/W12-X23-extra-gates.md) · [Receipt](X23-extra-gates.json)
+
+### S15-W12-EXPO-extra-days
+
+Exploratory. Does giving each day equal weight change the interaction association? Exploratory. The original trait and exposure slopes were visible before this comparison.
+
+Compare the fraction of all answers reporting an interaction with the mean of daily fractions. Include observed days without interactions. Hold log answered count fixed. Both standardized slopes use the first outcome’s scale. Intervals use 2,000 paired draws of people. The diary contains no independent record of encounters or of contact on unanswered days. Equal day weighting cannot separate encounter choice from reporting choice.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-extra-days.md) · [Receipt](EXPO-extra-days.json)
+
+### S15-W12-EXPO-extra-roles
+
+Exploratory. Does role variety still differ after equalizing opportunities? Exploratory. The original trait and exposure slopes were visible before this comparison.
+
+Count distinct first-slot roles and their expected count in ten reports sampled without replacement. Hold log answered and log interaction counts fixed. Both standardized slopes use the first outcome’s scale. Intervals use 2,000 paired draws of people. A role is a category. The same role may represent several people. A fixed number of reports does not remove selective reporting.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-extra-roles.md) · [Receipt](EXPO-extra-roles.json)
+
+### S15-W12-X21-extra-within
+
+Exploratory. Does anger differ when the same respondent reports both kinds of return? Exploratory. The three original pooled intervals spanned zero. These contrasts give each eligible person one vote.
+
+Within each person subtract the different-role mean from the same-role mean. Regress the next-anger difference on differences in earlier anger, next respect and log minutes. The adjusted contrast is the intercept. Intervals resample people 2,000 times. A role can include several people. Requiring both kinds of pair selects repeat reporters. This comparison cannot identify repair by the same individual.
+
+[Report and table](../../../docs/exchange/r48/W12-X21-extra-within.md) · [Receipt](X21-extra-within.json)

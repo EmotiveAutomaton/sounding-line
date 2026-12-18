@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3354 legacy records retained; 12 reviewed annotations; 3342 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3357 legacy records retained; 12 reviewed annotations; 3345 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2236,6 +2236,8 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-EXPO-any](../../results/phase_2_4_stage_15/WEEK12/EXPO-any.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L19) |
 | [S15-W12-EXPO-bind](../../results/phase_2_4_stage_15/WEEK12/EXPO-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L27) |
 | [S15-W12-EXPO-cal](../../results/phase_2_4_stage_15/WEEK12/EXPO-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L35) |
+| [S15-W12-EXPO-extra-days](../../results/phase_2_4_stage_15/WEEK12/EXPO-extra-days.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L995) |
+| [S15-W12-EXPO-extra-roles](../../results/phase_2_4_stage_15/WEEK12/EXPO-extra-roles.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L1003) |
 | [S15-W12-EXPO-one](../../results/phase_2_4_stage_15/WEEK12/EXPO-one.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L43) |
 | [S15-W12-EXPO-table](../../results/phase_2_4_stage_15/WEEK12/EXPO-table.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L51) |
 | [S15-W12-HARD-CRV1-pitch-c1-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-pitch-c1-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L643) |
@@ -2345,6 +2347,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-HARD-table](../../results/phase_2_4_stage_15/WEEK12/HARD-table.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L979) |
 | [S15-W12-X21-0056](../../results/phase_2_4_stage_15/WEEK12/X21-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L91) |
 | [S15-W12-X21-bind](../../results/phase_2_4_stage_15/WEEK12/X21-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L67) |
+| [S15-W12-X21-extra-within](../../results/phase_2_4_stage_15/WEEK12/X21-extra-within.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L1011) |
 | [S15-W12-X21-table](../../results/phase_2_4_stage_15/WEEK12/X21-table.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L99) |
 | [S15-W12-X23-anchor](../../results/phase_2_4_stage_15/WEEK12/X23-anchor.json) | unknown / unreviewed | unknown | matched / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L75) |
 | [S15-W12-X23-extra-gates](../../results/phase_2_4_stage_15/WEEK12/X23-extra-gates.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L987) |

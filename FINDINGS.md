@@ -101796,4 +101796,61 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The exposure detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The rise detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The repair detector reached 80% detection in 0 of 40 layouts and exceeded the false-call limit for a single jump in 0. Removing any one requirement alone admitted no additional layout. These counts describe one simulated learning rule. Omitting a requirement illustrates a failure mode and does not qualify a design.
 
 X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-extra-gates.md).
+
+### S15-W12-EXPO-extra-days
+
+Exploratory. Does giving each day equal weight change the interaction association? Exploratory. The original trait and exposure slopes were visible before this comparison.
+
+**Method.** Compare the fraction of all answers reporting an interaction with the mean of daily fractions. Include observed days without interactions. Hold log answered count fixed. Both standardized slopes use the first outcome’s scale. Intervals use 2,000 paired draws of people.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Both forms / All reports, percentage points | 3.78073 [2.53437, 5.01802] | 920 people |
+| Both forms / Equally weighted days, percentage points | 3.61364 [2.31274, 4.85747] | 920 people |
+| Both forms / Second less first | -0.167088 [-0.467236, 0.14279] | 920 people |
+| Both forms / Original SD scale, first | 0.195309 [0.130687, 0.257864] | 920 people |
+
+Description. The first two slopes give percentage points per standard deviation of Extraversion. Their paired difference measures how much days with more reports influence the slope. The diary contains no independent record of encounters or of contact on unanswered days. Equal day weighting cannot separate encounter choice from reporting choice.
+
+EXPO · Infrastructure. No new theoretical claim. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-extra-days.md).
+
+### S15-W12-EXPO-extra-roles
+
+Exploratory. Does role variety still differ after equalizing opportunities? Exploratory. The original trait and exposure slopes were visible before this comparison.
+
+**Method.** Count distinct first-slot roles and their expected count in ten reports sampled without replacement. Hold log answered and log interaction counts fixed. Both standardized slopes use the first outcome’s scale. Intervals use 2,000 paired draws of people.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Roles / Observed roles | 0.23 [0.125343, 0.338208] | 817 people |
+| Roles / Expected roles in ten reports | 0.138438 [0.0738832, 0.206616] | 817 people |
+| Roles / Second less first | -0.0915622 [-0.154087, -0.0336233] | 817 people |
+| Roles / Original SD scale, first | 0.135645 [0.0736915, 0.198984] | 817 people |
+
+Description. The first two slopes are in roles per standard deviation of Extraversion. Their paired difference measures the effect of equalizing opportunities to record distinct roles. A role is a category. The same role may represent several people. A fixed number of reports does not remove selective reporting.
+
+EXPO · Infrastructure. No new theoretical claim. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-extra-roles.md).
+
+### S15-W12-X21-extra-within
+
+Exploratory. Does anger differ when the same respondent reports both kinds of return? Exploratory. The three original pooled intervals spanned zero. These contrasts give each eligible person one vote.
+
+**Method.** Within each person subtract the different-role mean from the same-role mean. Regress the next-anger difference on differences in earlier anger, next respect and log minutes. The adjusted contrast is the intercept. Intervals resample people 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0057 respected / people with both conditions | 133 | 584 people |
+| 0057 respected / Raw difference | -0.0537594 [-0.232867, 0.113672] | 133 people |
+| 0057 respected / Adjusted difference | -0.102072 [-0.297994, 0.0820343] | 133 people |
+| 0057 respected / Adjusted less raw | -0.0483122 [-0.120946, 0.0167769] | 133 people |
+
+Description. Below the 80-person floor, counts only for 0056 respected. Negative differences mean less anger with the same role. Warmth requires minimum criticism and at least four on the named cue. A role can include several people. Requiring both kinds of pair selects repeat reporters. This comparison cannot identify repair by the same individual.
+
+X21 · Infrastructure. No new theoretical claim. Partner identity requires a source with person-level partner keys. No curator decision is needed. [Report](docs/exchange/r48/W12-X21-extra-within.md).
 <!-- End Week 12 evidence -->
