@@ -1,0 +1,38 @@
+{
+  "unit": "HARD-SL-D17-replay",
+  "attempt": "U10-W12-HARD-SL-D17-replay",
+  "completed": "2026-12-18T15:15:14.892279+00:00",
+  "terminal_sha256": "f5a27da17e2e981323204674f1217a04e4df042b8316c7da9d145d63c42c607c",
+  "cost_cpu_seconds": 0.28125,
+  "aggregate": {
+    "basis": "Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement.",
+    "decision": "reproduces",
+    "limit": "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.",
+    "method": "Use count, sum and squared sum of slow-component weights per writer with at least two sessions. Estimate a one-way intraclass correlation with unequal group sizes.",
+    "quantities": [
+      {
+        "iv": [
+          0.5386715265887597,
+          0.7989506283738639
+        ],
+        "label": "Filed estimate",
+        "n": 53,
+        "val": 0.7240861500490923
+      },
+      {
+        "iv": [
+          0.53406335004275,
+          0.8084378003931031
+        ],
+        "label": "Independent replay",
+        "n": 53,
+        "val": 0.7240861500490912
+      }
+    ],
+    "sample": "The original eligible CoAuthor writers.",
+    "source": "Original D17 per-character timing roster and verified slow-pause mixture weights",
+    "unit": "U10-W12-HARD-SL-D17-replay"
+  },
+  "review_sha256": "fceb6adce1487309386824effd26daacc3356e173307a23ad2bd4e8088d28401",
+  "started": "2026-12-18T15:15:11.863911+00:00"
+}
