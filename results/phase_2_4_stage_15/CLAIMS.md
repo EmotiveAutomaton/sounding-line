@@ -3336,4 +3336,5 @@ One line per released estimate, check or inventory.
 | [S15-W12-X23-time](../../docs/exchange/r48/W12-X23-time.md) | timed |
 | [S15-W12-X21-0056](../../docs/exchange/r48/W12-X21-0056.md) | description |
 | [S15-W12-X21-table](../../docs/exchange/r48/W12-X21-table.md) | description |
+| [S15-W12-HARD-SL-D12-accept-replay](../../docs/exchange/r48/W12-HARD-SL-D12-accept-replay.md) | reproduces |
 <!-- End Week 12 evidence -->

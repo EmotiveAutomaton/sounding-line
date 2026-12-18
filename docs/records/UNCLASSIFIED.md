@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3243 legacy records retained; 12 reviewed annotations; 3231 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3244 legacy records retained; 12 reviewed annotations; 3232 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2238,6 +2238,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-EXPO-cal](../../results/phase_2_4_stage_15/WEEK12/EXPO-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L35) |
 | [S15-W12-EXPO-one](../../results/phase_2_4_stage_15/WEEK12/EXPO-one.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L43) |
 | [S15-W12-EXPO-table](../../results/phase_2_4_stage_15/WEEK12/EXPO-table.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L51) |
+| [S15-W12-HARD-SL-D12-accept-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-D12-accept-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L107) |
 | [S15-W12-HARD-list](../../results/phase_2_4_stage_15/WEEK12/HARD-list.json) | unknown / unreviewed | unknown | inventory / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L59) |
 | [S15-W12-X21-0056](../../results/phase_2_4_stage_15/WEEK12/X21-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L91) |
 | [S15-W12-X21-bind](../../results/phase_2_4_stage_15/WEEK12/X21-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L67) |

@@ -155,7 +155,8 @@ def descriptions(key,a,rows):
     else:
         raise ValueError(key)
     return dict(question=question,prediction=pred,source=source,sample=sample,method=method,basis=basis,
-                limit=a['limit'],verdict=decision,status='aggregate report',headline=rows[0]['quantity'],
+                limit=a['limit'],verdict=decision,status='aggregate report',
+                headline=rows[1 if key.startswith('HARD-') and key!='HARD-list' else 0]['quantity'],
                 reader_block=[sample,basis,a['limit']],withheld='All registered aggregate results are reported. Individual records remain private.')
 
 def register(key,attempt):

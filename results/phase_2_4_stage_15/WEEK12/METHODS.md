@@ -103,3 +103,11 @@ Does anger differ at the next warm encounter with the same role? Earlier reports
 Same role less another role, adjusting for earlier anger, next respect and log minutes. Reverse time on the same pairs. The 95% intervals use 2,000 whole-person draws. Warmth requires minimum criticism and at least four on the stated cue. Role does not identify a person outside the partner group. Anger and respect are rated together.
 
 [Report and table](../../../docs/exchange/r48/W12-X21-table.md) · [Receipt](X21-table.json)
+
+### S15-W12-HARD-SL-D12-accept-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Correlate the two acceptance shares across writers. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-D12-accept-replay.md) · [Receipt](HARD-SL-D12-accept-replay.json)

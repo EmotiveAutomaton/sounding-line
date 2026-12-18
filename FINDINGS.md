@@ -99832,4 +99832,21 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Only pooled role comparisons qualified. Reverse estimates use the same reports. The design cannot establish repair by a particular person. Role does not identify a person outside the partner group. Anger and respect are rated together.
 
 X21 · Infrastructure. No new theoretical claim. Partner identity requires a source with person-level partner keys. No curator decision is needed. [Report](docs/exchange/r48/W12-X21-table.md).
+
+### S15-W12-HARD-SL-D12-accept-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Correlate the two acceptance shares across writers.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.780262 [0.591884, 0.901492] | 53 people |
+| Independent replay | 0.780262 [0.60461, 0.89825] | 53 people |
+
+Reproduces. Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-D12-accept-replay.md).
 <!-- End Week 12 evidence -->
