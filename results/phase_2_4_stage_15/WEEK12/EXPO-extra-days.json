@@ -1,0 +1,165 @@
+{
+  "unit": "EXPO-extra-days",
+  "attempt": "U10-W12-EXPO-extra-days",
+  "completed": "2026-12-18T23:02:32.627997+00:00",
+  "terminal_sha256": "4068be978e1a571fcefe752006209331b50c6df201a3f5f7bb6adc98f42a1a39",
+  "cost_cpu_seconds": 1.59375,
+  "aggregate": {
+    "basis": "The first two slopes give percentage points per standard deviation of Extraversion. Their paired difference measures how much days with more reports influence the slope.",
+    "decision": "description",
+    "limit": "The diary contains no independent record of encounters or of contact on unanswered days. Equal day weighting cannot separate encounter choice from reporting choice.",
+    "method": "Compare the fraction of all answers reporting an interaction with the mean of daily fractions. Include observed days without interactions. Hold log answered count fixed. Both standardized slopes use the first outcome’s scale. Intervals use 2,000 paired draws of people.",
+    "quantities": [
+      {
+        "iv": [
+          2.534368483629321,
+          5.018022835854133
+        ],
+        "label": "Both forms / All reports, percentage points",
+        "n": 920,
+        "unit": "people",
+        "val": 3.7807278054019364
+      },
+      {
+        "iv": [
+          2.3127397743638296,
+          4.857467822766876
+        ],
+        "label": "Both forms / Equally weighted days, percentage points",
+        "n": 920,
+        "unit": "people",
+        "val": 3.6136393521252077
+      },
+      {
+        "iv": [
+          -0.46723637093064435,
+          0.14278985018318682
+        ],
+        "label": "Both forms / Second less first",
+        "n": 920,
+        "unit": "people",
+        "val": -0.16708845327672872
+      },
+      {
+        "iv": [
+          0.130687267771773,
+          0.257863530383434
+        ],
+        "label": "Both forms / Original SD scale, first",
+        "n": 920,
+        "unit": "people",
+        "val": 0.19530854424429825
+      },
+      {
+        "iv": [
+          0.12090981638790528,
+          0.24835460288740993
+        ],
+        "label": "Both forms / Original SD scale, second",
+        "n": 920,
+        "unit": "people",
+        "val": 0.18667692508280193
+      },
+      {
+        "iv": [
+          -0.024192582338403025,
+          0.0073579376728824955
+        ],
+        "label": "Both forms / Original SD scale, second less first",
+        "n": 920,
+        "unit": "people",
+        "val": -0.008631619161496334
+      },
+      {
+        "label": "Both forms / Parent standardized slope",
+        "n": 920,
+        "unit": "people",
+        "val": 0.19530854424429905
+      },
+      {
+        "label": "Both forms / People excluded for missing support",
+        "n": 920,
+        "unit": "people",
+        "val": 0
+      },
+      {
+        "iv": [
+          2.987920461711882,
+          5.472790049373963
+        ],
+        "label": "All reporters / All reports, percentage points",
+        "n": 952,
+        "unit": "people",
+        "val": 4.252995957392232
+      },
+      {
+        "iv": [
+          2.7787974894714407,
+          5.297862749556138
+        ],
+        "label": "All reporters / Equally weighted days, percentage points",
+        "n": 952,
+        "unit": "people",
+        "val": 4.052740583187725
+      },
+      {
+        "iv": [
+          -0.48236699881459977,
+          0.09407379064110234
+        ],
+        "label": "All reporters / Second less first",
+        "n": 952,
+        "unit": "people",
+        "val": -0.2002553742045068
+      },
+      {
+        "iv": [
+          0.1488578222102026,
+          0.2689706982613034
+        ],
+        "label": "All reporters / Original SD scale, first",
+        "n": 952,
+        "unit": "people",
+        "val": 0.21041725906878977
+      },
+      {
+        "iv": [
+          0.13849128088444157,
+          0.25860267374194457
+        ],
+        "label": "All reporters / Original SD scale, second",
+        "n": 952,
+        "unit": "people",
+        "val": 0.20050961105406087
+      },
+      {
+        "iv": [
+          -0.023784716510518025,
+          0.004797396487030043
+        ],
+        "label": "All reporters / Original SD scale, second less first",
+        "n": 952,
+        "unit": "people",
+        "val": -0.009907648014728892
+      },
+      {
+        "label": "All reporters / Parent standardized slope",
+        "n": 952,
+        "unit": "people",
+        "val": 0.21041725906878875
+      },
+      {
+        "label": "All reporters / People excluded for missing support",
+        "n": 952,
+        "unit": "people",
+        "val": 0
+      }
+    ],
+    "sample": "Respondents with complete trait scores and ten or more answers. Show the original group excluding interaction-only reporters and the full group.",
+    "seen": "Exploratory. The original trait and exposure slopes were visible before this comparison.",
+    "source": "OpenESM diary 0057, Wave 1, answered forms.",
+    "unit": "U10-W12-EXPO-extra-days"
+  },
+  "review_sha256": "108a47d3901fde547c7b690182b9cd00a04f6a8bee9b0a74340ecd2b7b1311be",
+  "started": "2026-12-18T23:02:28.907586+00:00"
+}
