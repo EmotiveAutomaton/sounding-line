@@ -81,3 +81,7 @@ Verified the 14 hashed splits preserve the original totals and the five earlier 
 ## December 18 · Block 175
 
 Block 174 completed both paired speaker checks and twelve diary splits across this handoff. Nine diary launchers timed out at the Windows lock while the audio archive was checked. All nine exited before reservation and had no result directory. Preserved their logs and review hashes, confirmed resource headroom and carried the second active audio worker into Block 175. Only the nine unstarted checks were readmitted, with their original reviews. All nine completed. Checked person totals, paired support and signs for the fourteen reports. No extra study or duplicate charge.
+
+## December 18 · Block 177
+
+Both choice checks from Block 176 kept their native workers while the three first-play checks joined them. The five person partitions conserve their original participant and observation totals. The browser comparisons remain held back, not later. The first-play checks keep development and test membership fixed. Ten historical diary splits follow in Block 178.
