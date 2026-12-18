@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-T21-0056-c1-halves",
+  "attempt": "U10-W12-HARD-T21-0056-c1-halves",
+  "completed": "2026-12-18T21:58:56.320120+00:00",
+  "terminal_sha256": "853564c4c6dfbce53a49544c8e104b852f836766b19d7ca57d85f65e868f0aaf",
+  "cost_cpu_seconds": 1.296875,
+  "aggregate": {
+    "basis": "Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies.",
+    "decision": "sign kept",
+    "limit": "These are subsets of the original diary. Splitting the observations cannot establish independent replication.",
+    "method": "Refit the correlation of personal weights orthogonal to the common direction across odd and even days.",
+    "quantities": [
+      {
+        "iv": [
+          0.03420445626795288,
+          0.2039114877192176
+        ],
+        "label": "Filed estimate",
+        "n": 288,
+        "obs": 17904,
+        "unit": "diarists",
+        "val": 0.1206940207483279
+      },
+      {
+        "label": "Person half zero",
+        "n": 142,
+        "obs": 8707,
+        "unit": "diarists",
+        "val": 0.14888878198528605
+      },
+      {
+        "label": "Person half one",
+        "n": 146,
+        "obs": 9197,
+        "unit": "diarists",
+        "val": 0.0631469013682528
+      }
+    ],
+    "sample": "Complete interactions in diary 0056. At least three reports per person on each side of both the parity and calendar partitions.",
+    "source": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases.",
+    "unit": "U10-W12-HARD-T21-0056-c1-halves"
+  },
+  "review_sha256": "719b98b01bab097a098fe73e7a463e953dcdedb861a4fe3b5b81568839522afd",
+  "started": "2026-12-18T21:58:53.656830+00:00"
+}
