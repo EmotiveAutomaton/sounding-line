@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T22:13:56.868756+00:00",
-  "block": 182,
+  "as_of": "2026-12-18T22:17:07.371948+00:00",
+  "block": 183,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": true,
-  "roster_dry_at": "2026-12-18T22:12:02.583401+00:00",
-  "ready_state_since": "2026-12-18T22:12:02.583401+00:00",
+  "roster_dry_at": "2026-12-18T22:16:47.279244+00:00",
+  "ready_state_since": "2026-12-18T22:16:47.279244+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -105,10 +105,14 @@
     [
       "2026-12-18T22:09:24.532993+00:00",
       "2026-12-18T22:11:38.531238+00:00"
+    ],
+    [
+      "2026-12-18T22:12:02.583401+00:00",
+      "2026-12-18T22:16:42.589371+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 5.298107458055556,
-  "settled_cpu_seconds": 39292.375,
+  "idle_fault_hours_upper_bound": 5.299410200555556,
+  "settled_cpu_seconds": 39292.625,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -467,12 +471,12 @@
       "note": "[Report and figures](r48/W12-HARD-SL-S6-halves.md)"
     },
     "HARD-SL-TR1-carry-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-TR1-carry-halves.md)"
     },
     "HARD-SL-TR1-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-TR1-halves.md)"
     },
     "HARD-W10-OWN1-all-heldback-b2-c1-halves": {
       "status": "landed",
@@ -563,12 +567,12 @@
       "note": "[Report and figures](r48/W12-HARD-SL-ES1e-0057-early.md)"
     },
     "HARD-SL-TR1-carry-early": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-TR1-carry-early.md)"
     },
     "HARD-SL-TR1-early": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-TR1-early.md)"
     },
     "HARD-T21-0057-c1-early": {
       "status": "landed",
@@ -596,7 +600,7 @@
     },
     "HARD-table": {
       "status": "blocked",
-      "note": "Sounding Line awaits the replay and split dispositions."
+      "note": "Sounding Line is reconciling failed."
     },
     "X23-map": {
       "status": "landed",
@@ -604,7 +608,7 @@
     }
   },
   "counts": {
-    "landed": 118,
-    "blocked": 5
+    "landed": 122,
+    "blocked": 1
   }
 }

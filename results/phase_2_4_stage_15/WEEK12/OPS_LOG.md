@@ -93,3 +93,7 @@ All ten historical diary checks are on file. The time comparisons keep ties on a
 ## December 18 · Block 181
 
 Blocks 179 to 181 refitted the writer, rater and event diary comparisons in their own groups. All nine totals and sign decisions checked. The first preflight for the returning players correctly refused an additional file in the projection manifest. The corrected design verifies the unchanged projection and pins the original player key crosswalk separately. No research call or charge preceded the repair.
+
+## December 18 · Block 182
+
+The four repeat-player checks preserve the attempted-play key and day binding. Earlier and later parts use only original pairs within a part and players observed on both sides. All 42 replays and all 61 applicable split checks now have reports. Block 183 assembles the table from the verified inventory and those receipts.
