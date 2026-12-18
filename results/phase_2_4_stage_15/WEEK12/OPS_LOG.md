@@ -47,3 +47,7 @@ All three reports, numerical tables and receipts were checked against GitHub. Th
 ## December 18 · Block 166
 
 The original 365-day simulation continued while the independent Jester replay ran. The known-answer checks covered missing cells, additive effects, matching and reversed preferences. The source index, topic weights and 50,691-rater sample matched the registered comparison. The report, numerical table and source receipt were verified on GitHub. The cumulative fault bound includes every wait between review and admission. The next independent check is the D33 comparison from the frozen word roster and session clocks.
+
+## December 18 · Block 167
+
+The 365-day grid retained its original worker. Both writing-pause checks used the frozen evaluation words and the registered controls. D33 checked the hash of each included session against the P6 index and separated writer means from within-writer differences. EV1 removed session means. Before admission the checks recovered a planted slope and its reversal, tested clock scaling and rejected a missing predictor. Both reports, released tables and receipts matched the published versions. They repeat calculations on the same sessions. The remaining writer-profile replay needs a separate implementation of the independent prompt gallery. The last grid completion releases X23-map.

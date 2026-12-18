@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T20:53:19.288297+00:00",
-  "block": 166,
+  "as_of": "2026-12-18T20:59:03.866765+00:00",
+  "block": 167,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": true,
-  "roster_dry_at": "2026-12-18T20:51:16.437842+00:00",
-  "ready_state_since": "2026-12-18T20:51:16.437842+00:00",
+  "roster_dry_at": "2026-12-18T20:57:05.651157+00:00",
+  "ready_state_since": "2026-12-18T20:57:05.651157+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -45,10 +45,14 @@
     [
       "2026-12-18T20:45:31.829578+00:00",
       "2026-12-18T20:51:06.411940+00:00"
+    ],
+    [
+      "2026-12-18T20:51:16.437842+00:00",
+      "2026-12-18T20:56:41.124156+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 4.101277051944445,
-  "settled_cpu_seconds": 16977.125,
+  "idle_fault_hours_upper_bound": 4.113586386111111,
+  "settled_cpu_seconds": 16984.328125,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -187,8 +191,8 @@
       "note": "[Report and figures](r48/W12-HARD-SL-D17-replay.md)"
     },
     "HARD-SL-D33-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-D33-replay.md)"
     },
     "HARD-SL-DR1-context-replay": {
       "status": "blocked",
@@ -215,8 +219,8 @@
       "note": "[Report and figures](r48/W12-HARD-SL-ES1e-0057-replay.md)"
     },
     "HARD-SL-EV1-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-EV1-replay.md)"
     },
     "HARD-SL-IN1-replay": {
       "status": "landed",
@@ -544,8 +548,8 @@
     }
   },
   "counts": {
-    "landed": 45,
+    "landed": 47,
     "running": 1,
-    "blocked": 77
+    "blocked": 75
   }
 }
