@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T21:56:02.539362+00:00",
-  "block": 174,
+  "as_of": "2026-12-18T22:01:36.815658+00:00",
+  "block": 176,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
-  "roster_dry": false,
-  "roster_dry_at": null,
-  "ready_state_since": "2026-12-18T21:55:04.912430+00:00",
+  "roster_dry": true,
+  "roster_dry_at": "2026-12-18T22:00:45.399793+00:00",
+  "ready_state_since": "2026-12-18T22:00:45.399793+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -77,10 +77,14 @@
     [
       "2026-12-18T21:53:08.869775+00:00",
       "2026-12-18T21:55:04.912430+00:00"
+    ],
+    [
+      "2026-12-18T21:59:16.336535+00:00",
+      "2026-12-18T22:00:26.126988+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 4.6931898586111105,
-  "settled_cpu_seconds": 38871.625,
+  "idle_fault_hours_upper_bound": 5.156335955,
+  "settled_cpu_seconds": 39001.375,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -323,12 +327,12 @@
       "note": "[Report and figures](r48/W12-HARD-T91-rank-0056-replay.md)"
     },
     "HARD-CRV1-pitch-c1-halves": {
-      "status": "runnable",
-      "note": "The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-CRV1-pitch-c1-halves.md)"
     },
     "HARD-CRV1-pitch-c2-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is serializing the archive check behind HARD-CRV1-pitch-c1-halves."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-CRV1-pitch-c2-halves.md)"
     },
     "HARD-CRV1-timing-c1-halves": {
       "status": "landed",
@@ -447,12 +451,12 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-W10-OWN1-all-heldback-b2-c1-halves": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "running",
+      "note": "Workstation in Gear 2."
     },
     "HARD-W10-OWN1-all-heldback-b2-c2-halves": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "running",
+      "note": "Workstation in Gear 2."
     },
     "HARD-W9-SPD1-keyed-c1-halves": {
       "status": "landed",
@@ -467,28 +471,28 @@
       "note": "[Report and figures](r48/W12-HARD-W9-SPD1-keyed-c3-halves.md)"
     },
     "HARD-T21-0057-c1-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is reconciling held."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T21-0057-c1-halves.md)"
     },
     "HARD-T21-0057-c2-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is reconciling held."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T21-0057-c2-halves.md)"
     },
     "HARD-T91-rank-0057-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is reconciling held."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T91-rank-0057-halves.md)"
     },
     "HARD-T21-0056-c1-halves": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T21-0056-c1-halves.md)"
     },
     "HARD-T21-0056-c2-halves": {
-      "status": "runnable",
-      "note": "The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T21-0056-c2-halves.md)"
     },
     "HARD-T91-rank-0056-halves": {
-      "status": "runnable",
-      "note": "The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T91-rank-0056-halves.md)"
     },
     "HARD-S15-W6-LB4-0076-20261120-early": {
       "status": "blocked",
@@ -543,28 +547,28 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-T21-0057-c1-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T21-0057-c1-early.md)"
     },
     "HARD-T21-0057-c2-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T21-0057-c2-early.md)"
     },
     "HARD-T91-rank-0057-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T91-rank-0057-early.md)"
     },
     "HARD-T21-0056-c1-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T21-0056-c1-early.md)"
     },
     "HARD-T21-0056-c2-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T21-0056-c2-early.md)"
     },
     "HARD-T91-rank-0056-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-T91-rank-0056-early.md)"
     },
     "HARD-table": {
       "status": "blocked",
@@ -576,8 +580,8 @@
     }
   },
   "counts": {
-    "landed": 80,
-    "runnable": 10,
-    "blocked": 33
+    "landed": 94,
+    "blocked": 27,
+    "running": 2
   }
 }

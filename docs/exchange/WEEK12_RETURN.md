@@ -1,4 +1,4 @@
-The ready list has been nonempty since 18 December at 21:55:04 UTC. 80 of 123 units landed (65.0%) as of 18 December 21:56 UTC.
+The ready list has been empty since 18 December at 22:00:45 UTC. 94 of 123 units landed (76.4%) as of 18 December 22:01 UTC.
 
 # Week 12 · Round 45
 
@@ -8,7 +8,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 4.6932 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 38,871.62 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 5.1563 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,001.38 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -74,8 +74,8 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-T21-0056-c1-replay | landed | [Report and figures](r48/W12-HARD-T21-0056-c1-replay.md) |
 | W12-HARD-T21-0056-c2-replay | landed | [Report and figures](r48/W12-HARD-T21-0056-c2-replay.md) |
 | W12-HARD-T91-rank-0056-replay | landed | [Report and figures](r48/W12-HARD-T91-rank-0056-replay.md) |
-| W12-HARD-CRV1-pitch-c1-halves | runnable | The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet. |
-| W12-HARD-CRV1-pitch-c2-halves | blocked | Sounding Line is serializing the archive check behind HARD-CRV1-pitch-c1-halves. |
+| W12-HARD-CRV1-pitch-c1-halves | landed | [Report and figures](r48/W12-HARD-CRV1-pitch-c1-halves.md) |
+| W12-HARD-CRV1-pitch-c2-halves | landed | [Report and figures](r48/W12-HARD-CRV1-pitch-c2-halves.md) |
 | W12-HARD-CRV1-timing-c1-halves | landed | [Report and figures](r48/W12-HARD-CRV1-timing-c1-halves.md) |
 | W12-HARD-CRV1-timing-c2-halves | landed | [Report and figures](r48/W12-HARD-CRV1-timing-c2-halves.md) |
 | W12-HARD-S15-W6-LB4-0076-20261120-halves | blocked | Sounding Line will run this after the replay queue. |
@@ -105,17 +105,17 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-SL-S6-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-TR1-carry-halves | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-TR1-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-W10-OWN1-all-heldback-b2-c1-halves | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-W10-OWN1-all-heldback-b2-c2-halves | blocked | Sounding Line will run this after the replay queue. |
+| W12-HARD-W10-OWN1-all-heldback-b2-c1-halves | running | Workstation in Gear 2. |
+| W12-HARD-W10-OWN1-all-heldback-b2-c2-halves | running | Workstation in Gear 2. |
 | W12-HARD-W9-SPD1-keyed-c1-halves | landed | [Report and figures](r48/W12-HARD-W9-SPD1-keyed-c1-halves.md) |
 | W12-HARD-W9-SPD1-keyed-c2-halves | landed | [Report and figures](r48/W12-HARD-W9-SPD1-keyed-c2-halves.md) |
 | W12-HARD-W9-SPD1-keyed-c3-halves | landed | [Report and figures](r48/W12-HARD-W9-SPD1-keyed-c3-halves.md) |
-| W12-HARD-T21-0057-c1-halves | blocked | Sounding Line is reconciling held. |
-| W12-HARD-T21-0057-c2-halves | blocked | Sounding Line is reconciling held. |
-| W12-HARD-T91-rank-0057-halves | blocked | Sounding Line is reconciling held. |
-| W12-HARD-T21-0056-c1-halves | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
-| W12-HARD-T21-0056-c2-halves | runnable | The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet. |
-| W12-HARD-T91-rank-0056-halves | runnable | The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet. |
+| W12-HARD-T21-0057-c1-halves | landed | [Report and figures](r48/W12-HARD-T21-0057-c1-halves.md) |
+| W12-HARD-T21-0057-c2-halves | landed | [Report and figures](r48/W12-HARD-T21-0057-c2-halves.md) |
+| W12-HARD-T91-rank-0057-halves | landed | [Report and figures](r48/W12-HARD-T91-rank-0057-halves.md) |
+| W12-HARD-T21-0056-c1-halves | landed | [Report and figures](r48/W12-HARD-T21-0056-c1-halves.md) |
+| W12-HARD-T21-0056-c2-halves | landed | [Report and figures](r48/W12-HARD-T21-0056-c2-halves.md) |
+| W12-HARD-T91-rank-0056-halves | landed | [Report and figures](r48/W12-HARD-T91-rank-0056-halves.md) |
 | W12-HARD-S15-W6-LB4-0076-20261120-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W6-LD1-0056-20261120-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-S15-W6-PRD1-20261121-c1-early | blocked | Sounding Line will run this after the replay queue. |
@@ -129,12 +129,12 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-SL-ES1e-0057-early | landed | [Report and figures](r48/W12-HARD-SL-ES1e-0057-early.md) |
 | W12-HARD-SL-TR1-carry-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-SL-TR1-early | blocked | Sounding Line will run this after the replay queue. |
-| W12-HARD-T21-0057-c1-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
-| W12-HARD-T21-0057-c2-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
-| W12-HARD-T91-rank-0057-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
-| W12-HARD-T21-0056-c1-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
-| W12-HARD-T21-0056-c2-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
-| W12-HARD-T91-rank-0056-early | runnable | Reviewed and queued. Eligible at the next dispatcher check. |
+| W12-HARD-T21-0057-c1-early | landed | [Report and figures](r48/W12-HARD-T21-0057-c1-early.md) |
+| W12-HARD-T21-0057-c2-early | landed | [Report and figures](r48/W12-HARD-T21-0057-c2-early.md) |
+| W12-HARD-T91-rank-0057-early | landed | [Report and figures](r48/W12-HARD-T91-rank-0057-early.md) |
+| W12-HARD-T21-0056-c1-early | landed | [Report and figures](r48/W12-HARD-T21-0056-c1-early.md) |
+| W12-HARD-T21-0056-c2-early | landed | [Report and figures](r48/W12-HARD-T21-0056-c2-early.md) |
+| W12-HARD-T91-rank-0056-early | landed | [Report and figures](r48/W12-HARD-T91-rank-0056-early.md) |
 | W12-HARD-table | blocked | Sounding Line awaits the replay and split dispositions. |
 | W12-X23-map | landed | [Report and figures](r48/W12-X23-map.md) |
 
@@ -162,5 +162,6 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 21:42:37 | 2026-12-18 21:49:22 |
 | 2026-12-18 21:50:04 | 2026-12-18 21:51:26 |
 | 2026-12-18 21:53:08 | 2026-12-18 21:55:04 |
+| 2026-12-18 21:59:16 | 2026-12-18 22:00:26 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.

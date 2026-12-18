@@ -77,3 +77,7 @@ The six final replays ran on the two original interaction diaries. Checked sourc
 ## December 18 · Block 173
 
 Verified the 14 hashed splits preserve the original totals and the five earlier and later comparisons use matching person counts. Checked all 19 sign calls against the original estimates independently. Each report uses the original design. Block 174 takes twelve further diary splits and two speaker checks. The audio checks read their archive in succession.
+
+## December 18 · Block 175
+
+Block 174 completed both paired speaker checks and twelve diary splits across this handoff. Nine diary launchers timed out at the Windows lock while the audio archive was checked. All nine exited before reservation and had no result directory. Preserved their logs and review hashes, confirmed resource headroom and carried the second active audio worker into Block 175. Only the nine unstarted checks were readmitted, with their original reviews. All nine completed. Checked person totals, paired support and signs for the fourteen reports. No extra study or duplicate charge.
