@@ -3432,4 +3432,13 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-S15-W6-PRD1-20261121-c2-halves](../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c2-halves.md) | sign kept |
 | [S15-W12-HARD-S15-W6-PRD1-20261121-c3-early](../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-early.md) | sign kept |
 | [S15-W12-HARD-S15-W6-PRD1-20261121-c3-halves](../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-halves.md) | sign kept |
+| [S15-W12-HARD-S15-W7-ATL-DIARIES-early](../../docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-early.md) | sign kept |
+| [S15-W12-HARD-S15-W7-ATL-DIARIES-halves](../../docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-halves.md) | sign kept |
+| [S15-W12-HARD-SL-CA5r-halves](../../docs/exchange/r48/W12-HARD-SL-CA5r-halves.md) | sign kept |
+| [S15-W12-HARD-SL-D33-halves](../../docs/exchange/r48/W12-HARD-SL-D33-halves.md) | sign kept |
+| [S15-W12-HARD-SL-DR1-context-halves](../../docs/exchange/r48/W12-HARD-SL-DR1-context-halves.md) | sign kept |
+| [S15-W12-HARD-SL-EV1-halves](../../docs/exchange/r48/W12-HARD-SL-EV1-halves.md) | sign kept |
+| [S15-W12-HARD-SL-IN1-halves](../../docs/exchange/r48/W12-HARD-SL-IN1-halves.md) | sign kept |
+| [S15-W12-HARD-SL-PMAP-rhythm-halves](../../docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-halves.md) | sign kept |
+| [S15-W12-HARD-SL-S6-halves](../../docs/exchange/r48/W12-HARD-SL-S6-halves.md) | sign kept |
 <!-- End Week 12 evidence -->

@@ -871,3 +871,75 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights. These subsets share the original measures and selection. They cannot establish replication on another source.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-halves.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c3-halves.json)
+
+### S15-W12-HARD-S15-W7-ATL-DIARIES-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation. The ratings were simultaneous. This check cannot determine which came first.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-early.md) · [Receipt](HARD-S15-W7-ATL-DIARIES-early.json)
+
+### S15-W12-HARD-S15-W7-ATL-DIARIES-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation. The ratings were simultaneous. This check cannot determine which came first.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-halves.md) · [Receipt](HARD-S15-W7-ATL-DIARIES-halves.json)
+
+### S15-W12-HARD-SL-CA5r-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit rater and joke effects within each group, separately by odd and even item positions. Average within-rater correlations of eight topic profiles, retaining constants as zero. Both groups rated items from the same collection and share the topic definitions.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-CA5r-halves.md) · [Receipt](HARD-SL-CA5r-halves.json)
+
+### S15-W12-HARD-SL-D33-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the log pause slope for personal surprise with a random writer intercept and controls for log position, word count and session duration. Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation. Pause duration includes activities outside the measured writing decision.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-D33-halves.md) · [Receipt](HARD-SL-D33-halves.json)
+
+### S15-W12-HARD-SL-DR1-context-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit style matching less separate-donor prompt matching. Alternate entire prompts and rotate the three writer roles within each half. Split ties equally. Smaller galleries and fewer prompt donors can change the comparison.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-DR1-context-halves.md) · [Receipt](HARD-SL-DR1-context-halves.json)
+
+### S15-W12-HARD-SL-EV1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the log pause slope for departure from the predicted word, centering within session and controlling for personal surprise and log word position. Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation. Pause duration includes activities outside the measured writing decision.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-EV1-halves.md) · [Receipt](HARD-SL-EV1-halves.json)
+
+### S15-W12-HARD-SL-IN1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Standardize ratings within prompt. Predict intensity from the signed appraisal score, adjusting for prompt, unpleasantness, confidence and response style. Each writer rated both the situation and its intensity. A shared reporting habit can affect both.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-IN1-halves.md) · [Receipt](HARD-SL-IN1-halves.json)
+
+### S15-W12-HARD-SL-PMAP-rhythm-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy. Device and setting may help identify writers. The same profiles are used again.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-halves.md) · [Receipt](HARD-SL-PMAP-rhythm-halves.json)
+
+### S15-W12-HARD-SL-S6-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the log pause slope for own surprise with a random writer intercept. Include donor, population and session surprise, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin. Both halves use the original writing conditions. Pauses can include other activities.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-S6-halves.md) · [Receipt](HARD-SL-S6-halves.json)

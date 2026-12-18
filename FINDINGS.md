@@ -101524,4 +101524,166 @@ Selected quantities from the full report. Brackets give the interval where avail
 Sign kept. Use the first SHA-256 byte of each original person key. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-halves.md).
+
+### S15-W12-HARD-S15-W7-ATL-DIARIES-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.559027 [0.440166, 0.699304] | 122 people |
+| Earlier days | 0.592696 | 122 people |
+| Later days | 0.492721 | 122 people |
+
+Sign kept. Divide each person’s distinct report days in order. Require at least two days and keep the middle day in the earlier part. Compare only the sign. The ratings were simultaneous. This check cannot determine which came first.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-early.md).
+
+### S15-W12-HARD-S15-W7-ATL-DIARIES-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.559027 [0.440166, 0.699304] | 122 people |
+| Person half zero | 0.469515 | 61 people |
+| Person half one | 0.640728 | 61 people |
+
+Sign kept. Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign. The ratings were simultaneous. This check cannot determine which came first.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-halves.md).
+
+### S15-W12-HARD-SL-CA5r-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit rater and joke effects within each group, separately by odd and even item positions. Average within-rater correlations of eight topic profiles, retaining constants as zero.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0246695 [0.0208845, 0.0284796] | 50691 raters |
+| Rater half 0 | 0.0218287 | 25528 raters |
+| Rater half 1 | 0.0275086 | 25163 raters |
+
+Sign kept. Use the first SHA-256 byte of the original zero-based rating row, the anonymous rater key. Compare signs only. Both groups rated items from the same collection and share the topic definitions.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-CA5r-halves.md).
+
+### S15-W12-HARD-SL-D33-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the log pause slope for personal surprise with a random writer intercept and controls for log position, word count and session duration. Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.047644 [0.0340235, 0.0599003] | 41 writers |
+| Writer half 0 | 0.0334387 | 15 writers |
+| Writer half 1 | 0.0597796 | 26 writers |
+
+Sign kept. Use the first SHA-256 byte of the writer key. Only direction is compared. Pause duration includes activities outside the measured writing decision.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-D33-halves.md).
+
+### S15-W12-HARD-SL-DR1-context-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit style matching less separate-donor prompt matching. Alternate entire prompts and rotate the three writer roles within each half. Split ties equally.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.758621 [0.586207, 0.896552] | 29 writers |
+| Writer half 0 | 0.833333 | 12 writers |
+| Writer half 1 | 0.588235 | 17 writers |
+
+Sign kept. Group by the first SHA-256 byte of the writer key and compare signs only. Smaller galleries and fewer prompt donors can change the comparison.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-DR1-context-halves.md).
+
+### S15-W12-HARD-SL-EV1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the log pause slope for departure from the predicted word, centering within session and controlling for personal surprise and log word position. Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0722751 [0.0592069, 0.0860194] | 41 writers |
+| Writer half 0 | 0.0518591 | 15 writers |
+| Writer half 1 | 0.086009 | 26 writers |
+
+Sign kept. Use the first SHA-256 byte of the writer key. Only direction is compared. Pause duration includes activities outside the measured writing decision.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-EV1-halves.md).
+
+### S15-W12-HARD-SL-IN1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Standardize ratings within prompt. Predict intensity from the signed appraisal score, adjusting for prompt, unpleasantness, confidence and response style.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.171252 [0.132517, 0.208841] | 1322 writers |
+| Person half zero | 0.195501 | 644 writers |
+| Person half one | 0.141841 | 678 writers |
+
+Sign kept. Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign. Each writer rated both the situation and its intensity. A shared reporting habit can affect both.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-IN1-halves.md).
+
+### S15-W12-HARD-SL-PMAP-rhythm-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.822222 [0.711111, 0.933333] | 45 writers |
+| Person half zero | 0.842105 | 19 writers |
+| Person half one | 0.730769 | 26 writers |
+
+Sign kept. Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign. Device and setting may help identify writers. The same profiles are used again.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-halves.md).
+
+### S15-W12-HARD-SL-S6-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the log pause slope for own surprise with a random writer intercept. Include donor, population and session surprise, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.033212 [0.0183961, 0.0497418] | 20 writers |
+| Writer half 0 | 0.0299359 | 9 writers |
+| Writer half 1 | 0.0407851 | 11 writers |
+
+Sign kept. Group by the first SHA-256 byte of the writer key and compare signs only. Both halves use the original writing conditions. Pauses can include other activities.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-S6-halves.md).
 <!-- End Week 12 evidence -->

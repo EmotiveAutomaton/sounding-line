@@ -20418,5 +20418,203 @@
       "These subsets share the original measures and selection. They cannot establish replication on another source."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-S15-W7-ATL-DIARIES-early": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-S15-W7-ATL-DIARIES-early.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Corrected Week 7 twelve-diary atlas, source-pinned 0003 conflict and irritation replay",
+    "sample": "OpenESM 0003, complete paired reports of argument stress and irritation.",
+    "method": "Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation.",
+    "basis": "Divide each person’s distinct report days in order. Require at least two days and keep the middle day in the earlier part. Compare only the sign.",
+    "limit": "The ratings were simultaneous. This check cannot determine which came first.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Earlier days",
+    "reader_block": [
+      "OpenESM 0003, complete paired reports of argument stress and irritation.",
+      "Divide each person’s distinct report days in order. Require at least two days and keep the middle day in the earlier part. Compare only the sign.",
+      "The ratings were simultaneous. This check cannot determine which came first."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-S15-W7-ATL-DIARIES-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-S15-W7-ATL-DIARIES-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Corrected Week 7 twelve-diary atlas, source-pinned 0003 conflict and irritation replay",
+    "sample": "OpenESM 0003, complete paired reports of argument stress and irritation.",
+    "method": "Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation.",
+    "basis": "Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign.",
+    "limit": "The ratings were simultaneous. This check cannot determine which came first.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Person half zero",
+    "reader_block": [
+      "OpenESM 0003, complete paired reports of argument stress and irritation.",
+      "Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign.",
+      "The ratings were simultaneous. This check cannot determine which came first."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-CA5r-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-CA5r-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Jester full-population rating matrix and frozen lexical-topic weights.",
+    "sample": "All raters with both item halves in the pinned rating matrix.",
+    "method": "Refit rater and joke effects within each group, separately by odd and even item positions. Average within-rater correlations of eight topic profiles, retaining constants as zero.",
+    "basis": "Use the first SHA-256 byte of the original zero-based rating row, the anonymous rater key. Compare signs only.",
+    "limit": "Both groups rated items from the same collection and share the topic definitions.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Rater half 0",
+    "reader_block": [
+      "All raters with both item halves in the pinned rating matrix.",
+      "Use the first SHA-256 byte of the original zero-based rating row, the anonymous rater key. Compare signs only.",
+      "Both groups rated items from the same collection and share the topic definitions."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-D33-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-D33-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "CoAuthor D33 original evaluation words and P6 verified session clocks.",
+    "sample": "Original scored words, with all sessions of each writer together.",
+    "method": "Refit the log pause slope for personal surprise with a random writer intercept and controls for log position, word count and session duration. Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation.",
+    "basis": "Use the first SHA-256 byte of the writer key. Only direction is compared.",
+    "limit": "Pause duration includes activities outside the measured writing decision.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Writer half 0",
+    "reader_block": [
+      "Original scored words, with all sessions of each writer together.",
+      "Use the first SHA-256 byte of the writer key. Only direction is compared.",
+      "Pause duration includes activities outside the measured writing decision."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-DR1-context-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-DR1-context-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "CoAuthor. Original independent prompt-context and session-style profiles.",
+    "sample": "The original writers and all their eligible sessions.",
+    "method": "Refit style matching less separate-donor prompt matching. Alternate entire prompts and rotate the three writer roles within each half. Split ties equally.",
+    "basis": "Group by the first SHA-256 byte of the writer key and compare signs only.",
+    "limit": "Smaller galleries and fewer prompt donors can change the comparison.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Writer half 0",
+    "reader_block": [
+      "The original writers and all their eligible sessions.",
+      "Group by the first SHA-256 byte of the writer key and compare signs only.",
+      "Smaller galleries and fewer prompt donors can change the comparison."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-EV1-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-EV1-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "EV1 exact scored-word roster, original word positions and verified writing-pause fit.",
+    "sample": "Original scored words, with all sessions of each writer together.",
+    "method": "Refit the log pause slope for departure from the predicted word, centering within session and controlling for personal surprise and log word position. Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation.",
+    "basis": "Use the first SHA-256 byte of the writer key. Only direction is compared.",
+    "limit": "Pause duration includes activities outside the measured writing decision.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Writer half 0",
+    "reader_block": [
+      "Original scored words, with all sessions of each writer together.",
+      "Use the first SHA-256 byte of the writer key. Only direction is compared.",
+      "Pause duration includes activities outside the measured writing decision."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-IN1-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-IN1-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Crowd-enVENT original numeric appraisal and intensity projection",
+    "sample": "Crowd-enVENT writers who reported fear, anger, sadness or disgust.",
+    "method": "Standardize ratings within prompt. Predict intensity from the signed appraisal score, adjusting for prompt, unpleasantness, confidence and response style.",
+    "basis": "Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign.",
+    "limit": "Each writer rated both the situation and its intensity. A shared reporting habit can affect both.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Person half zero",
+    "reader_block": [
+      "Crowd-enVENT writers who reported fear, anger, sadness or disgust.",
+      "Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign.",
+      "Each writer rated both the situation and its intensity. A shared reporting habit can affect both."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-PMAP-rhythm-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-PMAP-rhythm-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Original complete 45-writer PMAP rhythm and handling gallery",
+    "sample": "CoAuthor writers with both session profiles in the original gallery.",
+    "method": "Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy.",
+    "basis": "Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign.",
+    "limit": "Device and setting may help identify writers. The same profiles are used again.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Person half zero",
+    "reader_block": [
+      "CoAuthor writers with both session profiles in the original gallery.",
+      "Group by the first SHA-256 byte of the original person key. Refit within each group. Compare only the sign.",
+      "Device and setting may help identify writers. The same profiles are used again."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-S6-halves": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-S6-halves.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "CoAuthor S6 verified conflict and pause design, and P6 recorded session clocks.",
+    "sample": "The original writers and all their eligible sessions.",
+    "method": "Refit the log pause slope for own surprise with a random writer intercept. Include donor, population and session surprise, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin.",
+    "basis": "Group by the first SHA-256 byte of the writer key and compare signs only.",
+    "limit": "Both halves use the original writing conditions. Pauses can include other activities.",
+    "verdict": "sign kept",
+    "status": "aggregate report",
+    "headline": "Writer half 0",
+    "reader_block": [
+      "The original writers and all their eligible sessions.",
+      "Group by the first SHA-256 byte of the writer key and compare signs only.",
+      "Both halves use the original writing conditions. Pauses can include other activities."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }
