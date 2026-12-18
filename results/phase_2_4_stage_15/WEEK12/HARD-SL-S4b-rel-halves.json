@@ -1,0 +1,39 @@
+{
+  "unit": "HARD-SL-S4b-rel-halves",
+  "attempt": "U10-W12-HARD-SL-S4b-rel-halves",
+  "completed": "2026-12-18T21:52:35.663671+00:00",
+  "terminal_sha256": "27bdf7b0e96967926740eae005c18de49d371b89c7ba7856966048c2e0330659",
+  "cost_cpu_seconds": 1.15625,
+  "aggregate": {
+    "basis": "The first SHA-256 byte of each original writer key determines the half. Only the sign is compared.",
+    "decision": "sign kept",
+    "limit": "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.",
+    "method": "Correlate observed exclusive-navigation shares in both session halves across writers with two available shares.",
+    "quantities": [
+      {
+        "iv": [
+          0.9305047969270704,
+          0.9965488044249349
+        ],
+        "label": "Filed estimate",
+        "n": 53,
+        "val": 0.9674307971098538
+      },
+      {
+        "label": "Hashed writer half 0",
+        "n": 24,
+        "val": 0.9877544102163105
+      },
+      {
+        "label": "Hashed writer half 1",
+        "n": 29,
+        "val": 0.9737811898554661
+      }
+    ],
+    "sample": "The original eligible CoAuthor writers.",
+    "source": "CoAuthor S4(b) verified exclusive-navigation shares by whole-session half",
+    "unit": "U10-W12-HARD-SL-S4b-rel-halves"
+  },
+  "review_sha256": "d5db74cb8843a2a69036fe849f3f67914259b7ce8aa3457564e3c52b22ce3e32",
+  "started": "2026-12-18T21:52:33.127204+00:00"
+}
