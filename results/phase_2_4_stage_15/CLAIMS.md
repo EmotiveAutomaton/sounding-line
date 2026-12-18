@@ -3376,4 +3376,6 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-SL-S6-replay](../../docs/exchange/r48/W12-HARD-SL-S6-replay.md) | reproduces |
 | [S15-W12-HARD-SL-TR1-carry-replay](../../docs/exchange/r48/W12-HARD-SL-TR1-carry-replay.md) | reproduces |
 | [S15-W12-HARD-SL-TR1-replay](../../docs/exchange/r48/W12-HARD-SL-TR1-replay.md) | reproduces |
+| [S15-W12-HARD-W10-OWN1-all-heldback-b2-c1-replay](../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c1-replay.md) | reproduces |
+| [S15-W12-HARD-W10-OWN1-all-heldback-b2-c2-replay](../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-replay.md) | reproduces |
 <!-- End Week 12 evidence -->

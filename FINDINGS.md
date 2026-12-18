@@ -100524,4 +100524,38 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Compare point estimates to three decimal places. The independent 95% interval resamples whole players 2,000 times. The correction assumes a common residual correlation. The replay shares the original task and projection.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-TR1-replay.md).
+
+### S15-W12-HARD-W10-OWN1-all-heldback-b2-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Hold back the lowest half of seeded response hashes inside each browser. Estimate crowd rates without the target browser and choose shrinkage by leaving out one trace choice at a time. Compare log loss in nats per choice against the crowd.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| held back, not later / crowd / filed gain | 0.00369033 [0.00361209, 0.00376457] | 301689 browser fingerprints |
+| held back, not later / crowd / independent gain | 0.00369033 [0.00361369, 0.0037637] | 301689 browser fingerprints |
+
+Reproduces. Point estimates must match to three decimals. The independent 95% interval resamples whole fingerprints 2,000 times. The split is not in time. A browser’s own choices predict other choices, without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c1-replay.md).
+
+### S15-W12-HARD-W10-OWN1-all-heldback-b2-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Hold back the lowest half of seeded response hashes inside each browser. Estimate crowd rates without the target browser and choose shrinkage by leaving out one trace choice at a time. Compare log loss in nats per choice against 20 randomly selected other traces per fingerprint.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| held back, not later / stranger / filed gain | 0.00691465 [0.00683605, 0.00698977] | 301689 browser fingerprints |
+| held back, not later / stranger / independent gain | 0.00691465 [0.00683471, 0.00699099] | 301689 browser fingerprints |
+
+Reproduces. Random stranger agreement uses a tolerance of 0.005. The independent 95% interval resamples whole fingerprints 2,000 times. The split is not in time. A browser’s own choices predict other choices, without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-replay.md).
 <!-- End Week 12 evidence -->
