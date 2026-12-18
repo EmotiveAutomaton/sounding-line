@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T21:52:45.896934+00:00",
-  "block": 173,
+  "as_of": "2026-12-18T21:56:02.539362+00:00",
+  "block": 174,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": false,
   "roster_dry_at": null,
-  "ready_state_since": "2026-12-18T21:51:26.269727+00:00",
+  "ready_state_since": "2026-12-18T21:55:04.912430+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -73,10 +73,14 @@
     [
       "2026-12-18T21:50:04.086280+00:00",
       "2026-12-18T21:51:26.269727+00:00"
+    ],
+    [
+      "2026-12-18T21:53:08.869775+00:00",
+      "2026-12-18T21:55:04.912430+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 4.487355255,
-  "settled_cpu_seconds": 38863.40625,
+  "idle_fault_hours_upper_bound": 4.6931898586111105,
+  "settled_cpu_seconds": 38871.625,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -319,20 +323,20 @@
       "note": "[Report and figures](r48/W12-HARD-T91-rank-0056-replay.md)"
     },
     "HARD-CRV1-pitch-c1-halves": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet."
     },
     "HARD-CRV1-pitch-c2-halves": {
       "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "note": "Sounding Line is serializing the archive check behind HARD-CRV1-pitch-c1-halves."
     },
     "HARD-CRV1-timing-c1-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-CRV1-timing-c1-halves.md)"
     },
     "HARD-CRV1-timing-c2-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-CRV1-timing-c2-halves.md)"
     },
     "HARD-S15-W6-LB4-0076-20261120-halves": {
       "status": "blocked",
@@ -355,8 +359,8 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-S15-W6-WLG1-20261121-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W6-WLG1-20261121-halves.md)"
     },
     "HARD-S15-W7-ATL-DIARIES-halves": {
       "status": "blocked",
@@ -375,12 +379,12 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-SL-D12-accept-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-D12-accept-halves.md)"
     },
     "HARD-SL-D17-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-D17-halves.md)"
     },
     "HARD-SL-D33-halves": {
       "status": "blocked",
@@ -391,24 +395,24 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-SL-ES1a-0056-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1a-0056-halves.md)"
     },
     "HARD-SL-ES1a-0057-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1a-0057-halves.md)"
     },
     "HARD-SL-ES1c-0056-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1c-0056-halves.md)"
     },
     "HARD-SL-ES1c-0057-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1c-0057-halves.md)"
     },
     "HARD-SL-ES1e-0057-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1e-0057-halves.md)"
     },
     "HARD-SL-EV1-halves": {
       "status": "blocked",
@@ -427,8 +431,8 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-SL-S4b-rel-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-S4b-rel-halves.md)"
     },
     "HARD-SL-S6-halves": {
       "status": "blocked",
@@ -451,40 +455,40 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-W9-SPD1-keyed-c1-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-W9-SPD1-keyed-c1-halves.md)"
     },
     "HARD-W9-SPD1-keyed-c2-halves": {
-      "status": "blocked",
-      "note": "Sounding Line is verifying the terminal and preparing its report."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-W9-SPD1-keyed-c2-halves.md)"
     },
     "HARD-W9-SPD1-keyed-c3-halves": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-W9-SPD1-keyed-c3-halves.md)"
     },
     "HARD-T21-0057-c1-halves": {
       "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "note": "Sounding Line is reconciling held."
     },
     "HARD-T21-0057-c2-halves": {
       "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "note": "Sounding Line is reconciling held."
     },
     "HARD-T91-rank-0057-halves": {
       "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "note": "Sounding Line is reconciling held."
     },
     "HARD-T21-0056-c1-halves": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "Reviewed and queued. Eligible at the next dispatcher check."
     },
     "HARD-T21-0056-c2-halves": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet."
     },
     "HARD-T91-rank-0056-halves": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet."
     },
     "HARD-S15-W6-LB4-0076-20261120-early": {
       "status": "blocked",
@@ -511,24 +515,24 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-SL-ES1a-0056-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1a-0056-early.md)"
     },
     "HARD-SL-ES1a-0057-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1a-0057-early.md)"
     },
     "HARD-SL-ES1c-0056-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1c-0056-early.md)"
     },
     "HARD-SL-ES1c-0057-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1c-0057-early.md)"
     },
     "HARD-SL-ES1e-0057-early": {
-      "status": "runnable",
-      "note": "Reviewed and queued. Eligible at the next dispatcher check."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-ES1e-0057-early.md)"
     },
     "HARD-SL-TR1-carry-early": {
       "status": "blocked",
@@ -539,28 +543,28 @@
       "note": "Sounding Line will run this after the replay queue."
     },
     "HARD-T21-0057-c1-early": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "Reviewed and queued. Eligible at the next dispatcher check."
     },
     "HARD-T21-0057-c2-early": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "Reviewed and queued. Eligible at the next dispatcher check."
     },
     "HARD-T91-rank-0057-early": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "Reviewed and queued. Eligible at the next dispatcher check."
     },
     "HARD-T21-0056-c1-early": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "Reviewed and queued. Eligible at the next dispatcher check."
     },
     "HARD-T21-0056-c2-early": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "Reviewed and queued. Eligible at the next dispatcher check."
     },
     "HARD-T91-rank-0056-early": {
-      "status": "blocked",
-      "note": "Sounding Line will run this after the replay queue."
+      "status": "runnable",
+      "note": "Reviewed and queued. Eligible at the next dispatcher check."
     },
     "HARD-table": {
       "status": "blocked",
@@ -572,8 +576,8 @@
     }
   },
   "counts": {
-    "landed": 61,
-    "blocked": 56,
-    "runnable": 6
+    "landed": 80,
+    "runnable": 10,
+    "blocked": 33
   }
 }

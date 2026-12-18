@@ -73,3 +73,7 @@ Both choice replays reproduced on the original 301,689 browser fingerprints. The
 ## December 18 · Block 172
 
 The six final replays ran on the two original interaction diaries. Checked source hashes, person and report totals, crossed day support, planted weights and held-out pattern rank. The whole replay roster is now on file. After all six terminals the workstation took Block 173, fourteen person splits and five day splits. No additional source, model call or rental.
+
+## December 18 · Block 173
+
+Verified the 14 hashed splits preserve the original totals and the five earlier and later comparisons use matching person counts. Checked all 19 sign calls against the original estimates independently. Each report uses the original design. Block 174 takes twelve further diary splits and two speaker checks. The audio checks read their archive in succession.
