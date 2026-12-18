@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-CRV1-timing-c1-replay",
+  "attempt": "U10-W12-HARD-CRV1-timing-c1-replay",
+  "completed": "2026-12-18T15:17:07.772509+00:00",
+  "terminal_sha256": "9e38a8c8cd71c9d643d4d31cf0e33410813390f56e5d3d853d06ecf2ce325c11",
+  "cost_cpu_seconds": 0.953125,
+  "aggregate": {
+    "basis": "The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement.",
+    "decision": "reproduces",
+    "limit": "The recordings are paired within a visit. Differences in material or delivery remain possible.",
+    "method": "Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is vowel_ms.",
+    "quantities": [
+      {
+        "iv": [
+          19.931953453682517,
+          25.906362544961514
+        ],
+        "label": "Filed estimate",
+        "n": 124,
+        "obs": 314,
+        "val": 22.950552400562515
+      },
+      {
+        "iv": [
+          19.91629471390006,
+          25.96185447154882
+        ],
+        "label": "Independent replay",
+        "n": 124,
+        "obs": 314,
+        "val": 22.950552400562515
+      }
+    ],
+    "sample": "Rosslund et al. (2024), paired parental speech.",
+    "source": "Rosslund et al. 2024, OSF mbuzs v1, paired picture-book readings",
+    "unit": "U10-W12-HARD-CRV1-timing-c1-replay"
+  },
+  "review_sha256": "94e341ab98a66c27ebb8eb28827d4c5a66eaf01c80a13f1cd6f3dc76e8c76c80",
+  "started": "2026-12-18T15:17:04.764680+00:00"
+}
