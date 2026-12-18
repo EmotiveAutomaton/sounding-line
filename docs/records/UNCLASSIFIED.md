@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3277 legacy records retained; 12 reviewed annotations; 3265 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3279 legacy records retained; 12 reviewed annotations; 3267 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2276,7 +2276,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-X23-grid-120](../../results/phase_2_4_stage_15/WEEK12/X23-grid-120.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L251) |
 | [S15-W12-X23-grid-14](../../results/phase_2_4_stage_15/WEEK12/X23-grid-14.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L131) |
 | [S15-W12-X23-grid-30](../../results/phase_2_4_stage_15/WEEK12/X23-grid-30.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L187) |
+| [S15-W12-X23-grid-365](../../results/phase_2_4_stage_15/WEEK12/X23-grid-365.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L379) |
 | [S15-W12-X23-grid-56](../../results/phase_2_4_stage_15/WEEK12/X23-grid-56.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L259) |
+| [S15-W12-X23-map](../../results/phase_2_4_stage_15/WEEK12/X23-map.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L387) |
 | [S15-W12-X23-time](../../results/phase_2_4_stage_15/WEEK12/X23-time.json) | unknown / unreviewed | unknown | timed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L83) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |

@@ -100418,4 +100418,42 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model. The same writing sessions supply both estimates. A pause can reflect several activities.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-EV1-replay.md).
+
+### S15-W12-X23-grid-365
+
+How often does each detector fire at 365 days? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 150 people, rate 1.0, fixed, exposure | 1 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, repair | 12 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, rise | 2 | 200 simulated diaries |
+| 150 people, rate 1.0, trait, exposure | 5 | 200 simulated diaries |
+
+Made diaries. Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-365.md).
+
+### S15-W12-X23-map
+
+How long must a simulated diary run to distinguish learning from other changes? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Require at least 160 detections in the learning cell and at most 20 in each control. Change uses fixed and trait controls. Learning adds a jump and a bad patch. The narrower repair comparison uses only the trait control. Read the five checks in order of increasing duration. Unsound means recovery fell at a step or stayed flat across all three learning rates. Unclean means recovery rose but a control failed. Only qualifying lengths count toward the shortest duration.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Comparisons with a qualifying length | 0 | 168 comparisons |
+| change with a qualifying length | 0 | 72 comparisons |
+| learning with a qualifying length | 0 | 72 comparisons |
+| trait_only with a qualifying length | 0 | 24 comparisons |
+
+Made diaries. 0 of 168 comparisons had a qualifying length. Recovery rose in 21 of 120 detector layouts. For the data collection team, the following counts use the full learning rule and the paired durations 14 to 30, 30 to 56 and 56 to 120 days. Roughly doubling the days qualified 0 of 54 designs, compared with 0 for doubling the sample from 150 to 300 and 0 at baseline. Halving reports left 0 of 108 designs eligible against 0 for roughly halving the days and 0 before either cut. Neither expansion produced a usable design, so the two cuts cannot be ranked by lost qualifications. The simulated learners use one update rule on resampled days. Seasons and unrelated drift are absent.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-map.md).
 <!-- End Week 12 evidence -->

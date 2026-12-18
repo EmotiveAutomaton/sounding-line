@@ -375,3 +375,19 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Estimate the log pause slope for departure from the predicted word. Center every column by session, including log word position and personal surprise. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation. The same writing sessions supply both estimates. A pause can reflect several activities.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-SL-EV1-replay.md) · [Receipt](HARD-SL-EV1-replay.json)
+
+### S15-W12-X23-grid-365
+
+How often does each detector fire at 365 days? A check of coverage or implementation. No claim about people is tested.
+
+Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-grid-365.md) · [Receipt](X23-grid-365.json)
+
+### S15-W12-X23-map
+
+How long must a simulated diary run to distinguish learning from other changes? A check of coverage or implementation. No claim about people is tested.
+
+Require at least 160 detections in the learning cell and at most 20 in each control. Change uses fixed and trait controls. Learning adds a jump and a bad patch. The narrower repair comparison uses only the trait control. Read the five checks in order of increasing duration. Unsound means recovery fell at a step or stayed flat across all three learning rates. Unclean means recovery rose but a control failed. Only qualifying lengths count toward the shortest duration. The simulated learners use one update rule on resampled days. Seasons and unrelated drift are absent.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-map.md) · [Receipt](X23-map.json)
