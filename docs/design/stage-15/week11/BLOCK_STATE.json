@@ -28174,9 +28174,92 @@
       "plan_sha256": "c44e13f40ed8cf37a47203ed5ab3a1e754c5ef0ca0d93fcf6b2e0f8bf792ced3",
       "held": {},
       "sealed": []
+    },
+    "166": {
+      "armed": "2026-12-18T20:51:06.510176+00:00",
+      "block": 166,
+      "deadline": "2026-12-19T02:51:06.510176+00:00",
+      "filler_dependency": "Oldest eligible audit first, at original source size.",
+      "named_filler": "UNUL",
+      "units": [
+        {
+          "cap_cpu_seconds": 1200,
+          "card": "U10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U10",
+            "U10-W12-HARD-SL-CA5r-replay",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U10-W12-HARD-SL-CA5r-replay",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U10-W12-HARD-list-retry1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W12-HARD-SL-CA5r-replay.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/U10-W12-HARD-SL-CA5r-replay.json",
+          "review_sha256": "2d1f2c549ceb321a7ae243b1dbafd8aab8ae2d37e74ceba8c3cdb6f15ad73484",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U10-W12-HARD-SL-CA5r-replay",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W12-HARD-SL-CA5r-replay.md"
+        },
+        {
+          "cap_cpu_seconds": 40000,
+          "card": "U10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U10",
+            "U10-W12-X23-grid-365",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U10-W12-X23-grid-365",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U10-W12-X23-time",
+            "U10-W12-X23-anchor"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/U10-W12-X23-grid-365.json",
+          "review_sha256": "bbe67bb1426f83657cf521ff780f346988698e72a38dc1a0448b7d9c9b750719",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U10-W12-X23-grid-365",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W12-X23-grid-365.md"
+        }
+      ],
+      "plan_sha256": "82e61a9466c11b00fbe2b7cd0141763245efac4e7ed37fa37171fb5c9dcfbb7a",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-18T20:47:33.337446+00:00",
+  "as_of": "2026-12-18T20:53:18.331654+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -28214,7 +28297,7 @@
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
-    "U10": 18824.65625,
+    "U10": 18827.265625,
     "U11": 3310.09375,
     "U12": 36.546875,
     "U13": 8.609375,
@@ -28266,7 +28349,7 @@
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
-    "U10": 18824.65625,
+    "U10": 18827.265625,
     "U11": 3310.09375,
     "U12": 36.546875,
     "U13": 8.609375,
@@ -28288,8 +28371,8 @@
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 95788.59006080001,
-  "week11_slot_minutes_since_open": 6528.23975418333,
+  "nominal_slot_minutes_since_open": 95834.58928853335,
+  "week11_slot_minutes_since_open": 6534.067903266663,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
