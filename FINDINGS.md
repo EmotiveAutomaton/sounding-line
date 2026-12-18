@@ -100660,4 +100660,346 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Random folds allow 0.005 absolute error. The 95% interval uses the leave-one-fold-out jackknife. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T91-rank-0057-replay.md).
+
+### S15-W12-HARD-CRV1-timing-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is vowel_ms.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 22.9506 [19.932, 25.9064] | 124 people |
+| Person half 0 | 22.3829 | 62 people |
+| Person half 1 | 23.5182 | 62 people |
+
+Sign kept. Membership is set by the first byte of the SHA-256 digest. Only direction is compared. The recordings are paired within a visit. Differences in material or delivery remain possible.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-CRV1-timing-c1-halves.md).
+
+### S15-W12-HARD-CRV1-timing-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is syllables_per_phonation_second.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | -0.408013 [-0.489254, -0.326361] | 124 people |
+| Person half 0 | -0.445479 | 62 people |
+| Person half 1 | -0.370547 | 62 people |
+
+Sign kept. Membership is set by the first byte of the SHA-256 digest. Only direction is compared. The recordings are paired within a visit. Differences in material or delivery remain possible.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-CRV1-timing-c2-halves.md).
+
+### S15-W12-HARD-S15-W6-WLG1-20261121-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** For single-character insertions compute the median sentence-start pause divided by the median word-start pause for each writer. Report the median ratio across writers minus one. The recorded comparison is Median pause ratio minus one.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 2.25694 [1.83425, 3.18644] | 61 people |
+| Person half 0 | 2.02291 | 28 people |
+| Person half 1 | 2.41732 | 33 people |
+
+Sign kept. Membership is set by the first byte of the SHA-256 digest. Only direction is compared. Typing, editing and planning can all affect a boundary pause.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-WLG1-20261121-halves.md).
+
+### S15-W12-HARD-SL-D12-accept-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Correlate the two acceptance shares across writers.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.780262 [0.591884, 0.901492] | 53 people |
+| Hashed writer half 0 | 0.894472 | 24 people |
+| Hashed writer half 1 | 0.585328 | 29 people |
+
+Sign kept. The first SHA-256 byte of each original writer key determines the half. Only the sign is compared. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-D12-accept-halves.md).
+
+### S15-W12-HARD-SL-D17-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Use count, sum and squared sum of slow-component weights per writer with at least two sessions. Estimate a one-way intraclass correlation with unequal group sizes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.724086 [0.538672, 0.798951] | 53 people |
+| Hashed writer half 0 | 0.769613 | 24 people |
+| Hashed writer half 1 | 0.646984 | 29 people |
+
+Sign kept. The first SHA-256 byte of each original writer key determines the half. Only the sign is compared. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-D17-halves.md).
+
+### S15-W12-HARD-SL-ES1a-0056-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.15249 [0.114373, 0.192636] | 285 people |
+| Earlier days | 0.180328 | 253 people |
+| Later days | 0.123242 | 253 people |
+
+Sign kept. Split distinct observed days within person, assigning the middle day to the earlier half. Retain the same people with ten complete reports on each side. Compare signs only. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1a-0056-early.md).
+
+### S15-W12-HARD-SL-ES1a-0056-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.15249 [0.114373, 0.192636] | 285 people |
+| Person half zero | 0.102103 | 142 people |
+| Person half one | 0.19512 | 143 people |
+
+Sign kept. Hash the original person key, then compare each sign with the original. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1a-0056-halves.md).
+
+### S15-W12-HARD-SL-ES1a-0057-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.139808 [0.108514, 0.170494] | 1171 people |
+| Earlier days | 0.104101 | 645 people |
+| Later days | 0.16533 | 645 people |
+
+Sign kept. Split distinct observed days within person, assigning the middle day to the earlier half. Retain the same people with ten complete reports on each side. Compare signs only. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1a-0057-early.md).
+
+### S15-W12-HARD-SL-ES1a-0057-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.139808 [0.108514, 0.170494] | 1171 people |
+| Person half zero | 0.110657 | 585 people |
+| Person half one | 0.169654 | 586 people |
+
+Sign kept. Hash the original person key, then compare each sign with the original. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1a-0057-halves.md).
+
+### S15-W12-HARD-SL-ES1c-0056-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.208743 [0.17128, 0.248306] | 285 people |
+| Earlier days | 0.22142 | 253 people |
+| Later days | 0.193555 | 253 people |
+
+Sign kept. Split distinct observed days within person, assigning the middle day to the earlier half. Retain the same people with ten complete reports on each side. Compare signs only. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1c-0056-early.md).
+
+### S15-W12-HARD-SL-ES1c-0056-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.208743 [0.17128, 0.248306] | 285 people |
+| Person half zero | 0.187039 | 142 people |
+| Person half one | 0.227394 | 143 people |
+
+Sign kept. Hash the original person key, then compare each sign with the original. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1c-0056-halves.md).
+
+### S15-W12-HARD-SL-ES1c-0057-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.230415 [0.203312, 0.257976] | 1171 people |
+| Earlier days | 0.231021 | 645 people |
+| Later days | 0.238764 | 645 people |
+
+Sign kept. Split distinct observed days within person, assigning the middle day to the earlier half. Retain the same people with ten complete reports on each side. Compare signs only. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1c-0057-early.md).
+
+### S15-W12-HARD-SL-ES1c-0057-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.230415 [0.203312, 0.257976] | 1171 people |
+| Person half zero | 0.216031 | 585 people |
+| Person half one | 0.244916 | 586 people |
+
+Sign kept. Hash the original person key, then compare each sign with the original. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1c-0057-halves.md).
+
+### S15-W12-HARD-SL-ES1e-0057-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.139445 [0.0959473, 0.185448] | 1171 people |
+| Earlier days | 0.133391 | 645 people |
+| Later days | 0.0956072 | 645 people |
+
+Sign kept. Split distinct observed days within person, assigning the middle day to the earlier half. Retain the same people with ten complete reports on each side. Compare signs only. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1e-0057-early.md).
+
+### S15-W12-HARD-SL-ES1e-0057-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.139445 [0.0959473, 0.185448] | 1171 people |
+| Person half zero | 0.168345 | 585 people |
+| Person half one | 0.106024 | 586 people |
+
+Sign kept. Hash the original person key, then compare each sign with the original. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-ES1e-0057-halves.md).
+
+### S15-W12-HARD-SL-S4b-rel-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Correlate observed exclusive-navigation shares in both session halves across writers with two available shares.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.967431 [0.930505, 0.996549] | 53 people |
+| Hashed writer half 0 | 0.987754 | 24 people |
+| Hashed writer half 1 | 0.973781 | 29 people |
+
+Sign kept. The first SHA-256 byte of each original writer key determines the half. Only the sign is compared. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-S4b-rel-halves.md).
+
+### S15-W12-HARD-W9-SPD1-keyed-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.183701 [0.170131, 0.195651] | 534 people |
+| Person half 0 | 0.176803 | 281 people |
+| Person half 1 | 0.191221 | 253 people |
+
+Sign kept. Membership is set by the first byte of the SHA-256 digest. Only direction is compared. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c1-halves.md).
+
+### S15-W12-HARD-W9-SPD1-keyed-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is shar.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.118409 [0.106453, 0.130238] | 534 people |
+| Person half 0 | 0.115811 | 281 people |
+| Person half 1 | 0.121459 | 253 people |
+
+Sign kept. Membership is set by the first byte of the SHA-256 digest. Only direction is compared. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c2-halves.md).
+
+### S15-W12-HARD-W9-SPD1-keyed-c3-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr minus shar.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0652922 [0.0446997, 0.0847694] | 534 people |
+| Person half 0 | 0.0609927 | 281 people |
+| Person half 1 | 0.0697615 | 253 people |
+
+Sign kept. Membership is set by the first byte of the SHA-256 digest. Only direction is compared. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-halves.md).
 <!-- End Week 12 evidence -->

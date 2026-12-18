@@ -487,3 +487,155 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Dichotomize each feeling at the closest balanced cut. Fit ridge logistic models within ten disjoint person folds with person means as controls. Estimate the share beyond two patterns on each held-out fold using directions learned in the other nine. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-T91-rank-0057-replay.md) · [Receipt](HARD-T91-rank-0057-replay.json)
+
+### S15-W12-HARD-CRV1-timing-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is vowel_ms. The recordings are paired within a visit. Differences in material or delivery remain possible.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-CRV1-timing-c1-halves.md) · [Receipt](HARD-CRV1-timing-c1-halves.json)
+
+### S15-W12-HARD-CRV1-timing-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is syllables_per_phonation_second. The recordings are paired within a visit. Differences in material or delivery remain possible.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-CRV1-timing-c2-halves.md) · [Receipt](HARD-CRV1-timing-c2-halves.json)
+
+### S15-W12-HARD-S15-W6-WLG1-20261121-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+For single-character insertions compute the median sentence-start pause divided by the median word-start pause for each writer. Report the median ratio across writers minus one. The recorded comparison is Median pause ratio minus one. Typing, editing and planning can all affect a boundary pause.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-WLG1-20261121-halves.md) · [Receipt](HARD-S15-W6-WLG1-20261121-halves.json)
+
+### S15-W12-HARD-SL-D12-accept-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Correlate the two acceptance shares across writers. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-D12-accept-halves.md) · [Receipt](HARD-SL-D12-accept-halves.json)
+
+### S15-W12-HARD-SL-D17-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Use count, sum and squared sum of slow-component weights per writer with at least two sessions. Estimate a one-way intraclass correlation with unequal group sizes. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-D17-halves.md) · [Receipt](HARD-SL-D17-halves.json)
+
+### S15-W12-HARD-SL-ES1a-0056-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1a-0056-early.md) · [Receipt](HARD-SL-ES1a-0056-early.json)
+
+### S15-W12-HARD-SL-ES1a-0056-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1a-0056-halves.md) · [Receipt](HARD-SL-ES1a-0056-halves.json)
+
+### S15-W12-HARD-SL-ES1a-0057-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1a-0057-early.md) · [Receipt](HARD-SL-ES1a-0057-early.json)
+
+### S15-W12-HARD-SL-ES1a-0057-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1a-0057-halves.md) · [Receipt](HARD-SL-ES1a-0057-halves.json)
+
+### S15-W12-HARD-SL-ES1c-0056-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1c-0056-early.md) · [Receipt](HARD-SL-ES1c-0056-early.json)
+
+### S15-W12-HARD-SL-ES1c-0056-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1c-0056-halves.md) · [Receipt](HARD-SL-ES1c-0056-halves.json)
+
+### S15-W12-HARD-SL-ES1c-0057-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1c-0057-early.md) · [Receipt](HARD-SL-ES1c-0057-early.json)
+
+### S15-W12-HARD-SL-ES1c-0057-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1c-0057-halves.md) · [Receipt](HARD-SL-ES1c-0057-halves.json)
+
+### S15-W12-HARD-SL-ES1e-0057-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1e-0057-early.md) · [Receipt](HARD-SL-ES1e-0057-early.json)
+
+### S15-W12-HARD-SL-ES1e-0057-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings. The same people rated the event and the feeling in the same report. The replay shares that design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-ES1e-0057-halves.md) · [Receipt](HARD-SL-ES1e-0057-halves.json)
+
+### S15-W12-HARD-SL-S4b-rel-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Correlate observed exclusive-navigation shares in both session halves across writers with two available shares. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-S4b-rel-halves.md) · [Receipt](HARD-SL-S4b-rel-halves.json)
+
+### S15-W12-HARD-W9-SPD1-keyed-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c1-halves.md) · [Receipt](HARD-W9-SPD1-keyed-c1-halves.json)
+
+### S15-W12-HARD-W9-SPD1-keyed-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is shar. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c2-halves.md) · [Receipt](HARD-W9-SPD1-keyed-c2-halves.json)
+
+### S15-W12-HARD-W9-SPD1-keyed-c3-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr minus shar. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-halves.md) · [Receipt](HARD-W9-SPD1-keyed-c3-halves.json)

@@ -3384,4 +3384,23 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-T21-0057-c2-replay](../../docs/exchange/r48/W12-HARD-T21-0057-c2-replay.md) | reproduces |
 | [S15-W12-HARD-T91-rank-0056-replay](../../docs/exchange/r48/W12-HARD-T91-rank-0056-replay.md) | reproduces |
 | [S15-W12-HARD-T91-rank-0057-replay](../../docs/exchange/r48/W12-HARD-T91-rank-0057-replay.md) | reproduces |
+| [S15-W12-HARD-CRV1-timing-c1-halves](../../docs/exchange/r48/W12-HARD-CRV1-timing-c1-halves.md) | sign kept |
+| [S15-W12-HARD-CRV1-timing-c2-halves](../../docs/exchange/r48/W12-HARD-CRV1-timing-c2-halves.md) | sign kept |
+| [S15-W12-HARD-S15-W6-WLG1-20261121-halves](../../docs/exchange/r48/W12-HARD-S15-W6-WLG1-20261121-halves.md) | sign kept |
+| [S15-W12-HARD-SL-D12-accept-halves](../../docs/exchange/r48/W12-HARD-SL-D12-accept-halves.md) | sign kept |
+| [S15-W12-HARD-SL-D17-halves](../../docs/exchange/r48/W12-HARD-SL-D17-halves.md) | sign kept |
+| [S15-W12-HARD-SL-ES1a-0056-early](../../docs/exchange/r48/W12-HARD-SL-ES1a-0056-early.md) | sign kept |
+| [S15-W12-HARD-SL-ES1a-0056-halves](../../docs/exchange/r48/W12-HARD-SL-ES1a-0056-halves.md) | sign kept |
+| [S15-W12-HARD-SL-ES1a-0057-early](../../docs/exchange/r48/W12-HARD-SL-ES1a-0057-early.md) | sign kept |
+| [S15-W12-HARD-SL-ES1a-0057-halves](../../docs/exchange/r48/W12-HARD-SL-ES1a-0057-halves.md) | sign kept |
+| [S15-W12-HARD-SL-ES1c-0056-early](../../docs/exchange/r48/W12-HARD-SL-ES1c-0056-early.md) | sign kept |
+| [S15-W12-HARD-SL-ES1c-0056-halves](../../docs/exchange/r48/W12-HARD-SL-ES1c-0056-halves.md) | sign kept |
+| [S15-W12-HARD-SL-ES1c-0057-early](../../docs/exchange/r48/W12-HARD-SL-ES1c-0057-early.md) | sign kept |
+| [S15-W12-HARD-SL-ES1c-0057-halves](../../docs/exchange/r48/W12-HARD-SL-ES1c-0057-halves.md) | sign kept |
+| [S15-W12-HARD-SL-ES1e-0057-early](../../docs/exchange/r48/W12-HARD-SL-ES1e-0057-early.md) | sign kept |
+| [S15-W12-HARD-SL-ES1e-0057-halves](../../docs/exchange/r48/W12-HARD-SL-ES1e-0057-halves.md) | sign kept |
+| [S15-W12-HARD-SL-S4b-rel-halves](../../docs/exchange/r48/W12-HARD-SL-S4b-rel-halves.md) | sign kept |
+| [S15-W12-HARD-W9-SPD1-keyed-c1-halves](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c1-halves.md) | sign kept |
+| [S15-W12-HARD-W9-SPD1-keyed-c2-halves](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c2-halves.md) | sign kept |
+| [S15-W12-HARD-W9-SPD1-keyed-c3-halves](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-halves.md) | sign kept |
 <!-- End Week 12 evidence -->
