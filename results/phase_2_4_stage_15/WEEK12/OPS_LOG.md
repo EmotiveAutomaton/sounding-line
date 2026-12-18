@@ -101,3 +101,7 @@ The four repeat-player checks preserve the attempted-play key and day binding. E
 ## December 18 · Block 184
 
 Block 183 failed at output validation because the table runner omitted the installed check function. Its 0.25 CPU-seconds remain charged. Block 184 restored the validator and reproduced the same 42 rows with 319 verified input hashes. The failed receipt and its block digest are retained in [the table record](HARD-table.json). All 42 estimates reproduced and retained their signs across people. All 19 applicable time splits retained their signs. These comparisons reuse the same sources. The [pooled table](../../../docs/exchange/WEEK12_HARD_TABLE.md) links each decision to its evidence. No registered Week 12 unit remains. The Week 11 closing marker retains priority at 04:00 UTC on December 19.
+
+## December 18 · Block 185
+
+The workstation moved to Gear 1 with a single CPU job, below-normal priority and a two-logical-processor mask. Spark remained in Gear 2 with no work assigned. The [follow-up design](../../../docs/design/stage-15/week12/FOLLOWUPS_2026-12-18.md) keeps all four comparisons exploratory and retains the ceiling. X23-extra-gates reproduced the map and checked overlapping failure reasons. Neither detector that frequently detected learning could reject the single-jump alternative consistently. The remaining three comparisons use the original diary bindings.

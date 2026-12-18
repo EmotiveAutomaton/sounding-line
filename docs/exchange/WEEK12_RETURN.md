@@ -1,4 +1,4 @@
-The ready list has been empty since 18 December at 22:17:52 UTC. 123 of 123 units landed (100.0%) as of 18 December 22:20 UTC.
+The ready list has been empty since 18 December at 22:58:44 UTC. 123 of 123 original units and 1 of 4 exploratory follow-ups (25.0%) landed as of 18 December 23:01 UTC.
 
 # Week 12 · Round 45
 
@@ -6,11 +6,11 @@ The ready list has been empty since 18 December at 22:17:52 UTC. 123 of 123 unit
 
 The Week 11 closing table takes priority at 04:00 UTC on December 19. The earlier reports remain [on file](WEEK11_RETURN.md). All earlier inventoried studies have reports.
 
-The five starters entered Block 152 together. The workstation uses Gear 2 on the existing shared CPU budget. Spark has no assigned job on this sheet. No sealed or paid call was made. [Decisions before the first draw](../design/stage-15/week12/DESIGN.md).
+The original sheet opened in Gear 2. The workstation now uses Gear 1 on the existing shared CPU budget. Spark has no assigned job on this sheet. No sealed or paid call was made. [Original design](../design/stage-15/week12/DESIGN.md) · [Exploratory follow-ups](../design/stage-15/week12/FOLLOWUPS_2026-12-18.md).
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 5.3018 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,292.86 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 5.3032 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,293.06 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -140,6 +140,15 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-table | landed | [Report and figures](r48/W12-HARD-table.md) |
 | W12-X23-map | landed | [Report and figures](r48/W12-X23-map.md) |
 
+## Exploratory follow-ups
+
+| Unit | State | Evidence or next action |
+|---|---|---|
+| W12-X23-extra-gates | landed | [Report and figures](r48/W12-X23-extra-gates.md) |
+| W12-EXPO-extra-days | blocked | Sounding Line is building and validating this follow-up. |
+| W12-EXPO-extra-roles | blocked | Sounding Line is building and validating this follow-up. |
+| W12-X21-extra-within | blocked | Sounding Line is building and validating this follow-up. |
+
 ## Earlier gaps in the ready list
 
 A gap begins when the last waiting job takes its reservation. Running jobs continue. It ends at the next completed admission review.
@@ -173,5 +182,6 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 22:09:24 | 2026-12-18 22:11:38 |
 | 2026-12-18 22:12:02 | 2026-12-18 22:16:42 |
 | 2026-12-18 22:16:47 | 2026-12-18 22:17:43 |
+| 2026-12-18 22:17:52 | 2026-12-18 22:58:39 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.
