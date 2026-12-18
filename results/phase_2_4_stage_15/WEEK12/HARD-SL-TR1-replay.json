@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-TR1-replay",
+  "attempt": "U10-W12-HARD-SL-TR1-replay",
+  "completed": "2026-12-18T21:38:13.235508+00:00",
+  "terminal_sha256": "5b66dbb63a36e1ba5ad7ff04db660b3048fcc50ad373b92575957552ba24cee5",
+  "cost_cpu_seconds": 2.671875,
+  "aggregate": {
+    "basis": "Compare point estimates to three decimal places. The independent 95% interval resamples whole players 2,000 times.",
+    "decision": "reproduces",
+    "limit": "The correction assumes a common residual correlation. The replay shares the original task and projection.",
+    "method": "Fit the response to recent luck within each play. Correlate the slopes of adjacent completed plays, subtracting estimated sampling noise from both variances. Refit the lag-one error correlation on each draw.",
+    "quantities": [
+      {
+        "iv": [
+          0.6473412760398726,
+          0.9142351637255954
+        ],
+        "label": "Filed estimate",
+        "n": 15344,
+        "obs": 42847,
+        "unit": "players",
+        "val": 0.7276013112672604
+      },
+      {
+        "iv": [
+          0.6485672275827349,
+          0.933997277008578
+        ],
+        "label": "Independent replay",
+        "n": 15344,
+        "obs": 42847,
+        "unit": "players",
+        "val": 0.7276013112672607
+      }
+    ],
+    "sample": "Adjacent observed plays with an estimable slope in each full play and both halves. Unsupported plays break the link.",
+    "source": "Rutledge et al., phone game. Dryad doi:10.5061/dryad.prr4xgxkk, CC0.",
+    "unit": "U10-W12-HARD-SL-TR1-replay"
+  },
+  "review_sha256": "ea68439de6337aa8954bec984be638ab6e058a39ccee8297044b6cf615f738d2",
+  "started": "2026-12-18T21:38:08.499993+00:00"
+}
