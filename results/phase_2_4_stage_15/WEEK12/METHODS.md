@@ -983,3 +983,11 @@ Which estimates differ on replay or change sign in a split? A check of coverage 
 Match the original estimate to three decimals or within 0.005 for randomized fits. Compare each half with the original sign without a magnitude threshold. These checks reuse the original sources. A matching sign can accompany a smaller estimate and does not establish replication in a new population.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-table.md) · [Receipt](HARD-table.json)
+
+### S15-W12-X23-extra-gates
+
+Exploratory. Which requirements prevent the simulated detectors from qualifying? Exploratory. X23-map had no qualifying length. Each requirement is checked separately here.
+
+At learning rate 0.1 require 80% detection, at most 10% calls in each control, and rising recovery across rates. Count overlapping failures, then count layouts failing each requirement alone. These counts describe one simulated learning rule. Omitting a requirement illustrates a failure mode and does not qualify a design.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-extra-gates.md) · [Receipt](X23-extra-gates.json)

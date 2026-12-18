@@ -3446,4 +3446,5 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-SL-TR1-early](../../docs/exchange/r48/W12-HARD-SL-TR1-early.md) | sign kept |
 | [S15-W12-HARD-SL-TR1-halves](../../docs/exchange/r48/W12-HARD-SL-TR1-halves.md) | sign kept |
 | [S15-W12-HARD-table](../../docs/exchange/r48/W12-HARD-table.md) | description |
+| [S15-W12-X23-extra-gates](../../docs/exchange/r48/W12-X23-extra-gates.md) | description |
 <!-- End Week 12 evidence -->

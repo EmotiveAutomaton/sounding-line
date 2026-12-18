@@ -101777,4 +101777,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. 0 of 42 estimates had a replay difference or a change of sign. [All estimates and checks](../WEEK12_HARD_TABLE.md). These checks reuse the original sources. A matching sign can accompany a smaller estimate and does not establish replication in a new population.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-table.md).
+
+### S15-W12-X23-extra-gates
+
+Exploratory. Which requirements prevent the simulated detectors from qualifying? Exploratory. X23-map had no qualifying length. Each requirement is checked separately here.
+
+**Method.** At learning rate 0.1 require 80% detection, at most 10% calls in each control, and rising recovery across rates. Count overlapping failures, then count layouts failing each requirement alone.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| exposure / Detected learning at 0.1 | 25 | 40 layouts |
+| exposure / Clean on all four controls | 0 | 40 layouts |
+| exposure / Pass before requiring rising recovery | 0 | 40 layouts |
+| exposure / Pass all requirements | 0 | 40 layouts |
+
+Description. The exposure detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The rise detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The repair detector reached 80% detection in 0 of 40 layouts and exceeded the false-call limit for a single jump in 0. Removing any one requirement alone admitted no additional layout. These counts describe one simulated learning rule. Omitting a requirement illustrates a failure mode and does not qualify a design.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-extra-gates.md).
 <!-- End Week 12 evidence -->

@@ -20726,5 +20726,27 @@
       "These checks reuse the original sources. A matching sign can accompany a smaller estimate and does not establish replication in a new population."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-X23-extra-gates": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/X23-extra-gates.json",
+    "short": "Exploratory. Which requirements prevent the simulated detectors from qualifying?",
+    "class": "P",
+    "question": "Exploratory. Which requirements prevent the simulated detectors from qualifying?",
+    "prediction": "Exploratory. X23-map had no qualifying length. Each requirement is checked separately here.",
+    "source": "The five verified Week 12 X23 count tables and the exact reconstructed map.",
+    "sample": "Each detector has 40 layouts across five durations, four sample sizes and two sampling rates. The same simulated diaries are scored by all three detectors.",
+    "method": "At learning rate 0.1 require 80% detection, at most 10% calls in each control, and rising recovery across rates. Count overlapping failures, then count layouts failing each requirement alone.",
+    "basis": "The exposure detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The rise detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The repair detector reached 80% detection in 0 of 40 layouts and exceeded the false-call limit for a single jump in 0. Removing any one requirement alone admitted no additional layout.",
+    "limit": "These counts describe one simulated learning rule. Omitting a requirement illustrates a failure mode and does not qualify a design.",
+    "verdict": "description",
+    "status": "aggregate report",
+    "headline": "exposure / Detected learning at 0.1",
+    "reader_block": [
+      "Each detector has 40 layouts across five durations, four sample sizes and two sampling rates. The same simulated diaries are scored by all three detectors.",
+      "The exposure detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The rise detector reached 80% detection in 25 of 40 layouts and exceeded the false-call limit for a single jump in 40. The repair detector reached 80% detection in 0 of 40 layouts and exceeded the false-call limit for a single jump in 0. Removing any one requirement alone admitted no additional layout.",
+      "These counts describe one simulated learning rule. Omitting a requirement illustrates a failure mode and does not qualify a design."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }

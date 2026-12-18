@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3353 legacy records retained; 12 reviewed annotations; 3341 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3354 legacy records retained; 12 reviewed annotations; 3342 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2347,6 +2347,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-X21-bind](../../results/phase_2_4_stage_15/WEEK12/X21-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L67) |
 | [S15-W12-X21-table](../../results/phase_2_4_stage_15/WEEK12/X21-table.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L99) |
 | [S15-W12-X23-anchor](../../results/phase_2_4_stage_15/WEEK12/X23-anchor.json) | unknown / unreviewed | unknown | matched / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L75) |
+| [S15-W12-X23-extra-gates](../../results/phase_2_4_stage_15/WEEK12/X23-extra-gates.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L987) |
 | [S15-W12-X23-grid-120](../../results/phase_2_4_stage_15/WEEK12/X23-grid-120.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L251) |
 | [S15-W12-X23-grid-14](../../results/phase_2_4_stage_15/WEEK12/X23-grid-14.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L131) |
 | [S15-W12-X23-grid-30](../../results/phase_2_4_stage_15/WEEK12/X23-grid-30.json) | unknown / unreviewed | unknown | made diaries / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L187) |
