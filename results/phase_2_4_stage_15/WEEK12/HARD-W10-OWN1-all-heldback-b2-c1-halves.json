@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-W10-OWN1-all-heldback-b2-c1-halves",
+  "attempt": "U10-W12-HARD-W10-OWN1-all-heldback-b2-c1-halves",
+  "completed": "2026-12-18T22:02:45.963733+00:00",
+  "terminal_sha256": "faaad86dbfc29bd73a638aa6cb0ae7b3ef31087f6a27753db8e0e5513179ca3c",
+  "cost_cpu_seconds": 118.65625,
+  "aggregate": {
+    "basis": "Compare only the sign of the reduction in log loss per choice against the filed sign.",
+    "decision": "sign kept",
+    "limit": "The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.",
+    "method": "Hash each fingerprint into one half by the first SHA-256 byte. Preserve the seeded within-browser split. Refit shrinkage and crowd rates in each half, excluding the target browser. Compare own log loss against the crowd in the same half.",
+    "quantities": [
+      {
+        "iv": [
+          0.0036120928299934432,
+          0.003764569325452822
+        ],
+        "label": "held back, not later / crowd / filed gain",
+        "n": 301689,
+        "obs": 11580288,
+        "unit": "browser fingerprints",
+        "val": 0.0036903265038529627
+      },
+      {
+        "label": "held back, not later / crowd / browser half 0",
+        "n": 151094,
+        "obs": 5871230,
+        "unit": "browser fingerprints",
+        "val": 0.0037321303603174505
+      },
+      {
+        "label": "held back, not later / crowd / browser half 1",
+        "n": 150595,
+        "obs": 5709058,
+        "unit": "browser fingerprints",
+        "val": 0.0036484825843740216
+      }
+    ],
+    "sample": "Returning browser fingerprints, held back, not later. Each browser has equal weight.",
+    "source": "Awad et al. (2018), Moral Machine. [Source archive](https://osf.io/3hvt2/).",
+    "unit": "U10-W12-HARD-W10-OWN1-all-heldback-b2-c1-halves"
+  },
+  "review_sha256": "871c95bab0695464233e7367ed829da8a85d9bdc99e38841933a972d41057879",
+  "started": "2026-12-18T22:00:40.876090+00:00"
+}
