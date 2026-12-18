@@ -1,0 +1,155 @@
+{
+  "unit": "X23-anchor",
+  "attempt": "U10-W12-X23-anchor",
+  "completed": "2026-12-18T14:46:09.972178+00:00",
+  "terminal_sha256": "d622d38a9352ecdbe9e5612da9055c7b5a76cecd9b58536a8c9e0af7f2c6735d",
+  "cost_cpu_seconds": 57.875,
+  "aggregate": {
+    "comparisons": {
+      "0.02/exposure": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "0.02/repair": {
+        "exact": 0,
+        "filed": 0,
+        "stretched": 4
+      },
+      "0.02/rise": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "0.05/exposure": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "0.05/repair": {
+        "exact": 2,
+        "filed": 2,
+        "stretched": 1
+      },
+      "0.05/rise": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "0.1/exposure": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "0.1/repair": {
+        "exact": 4,
+        "filed": 4,
+        "stretched": 3
+      },
+      "0.1/rise": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "fixed/exposure": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "fixed/repair": {
+        "exact": 0,
+        "filed": 0,
+        "stretched": 1
+      },
+      "fixed/rise": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "jump/exposure": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "jump/repair": {
+        "exact": 1,
+        "filed": 1,
+        "stretched": 1
+      },
+      "jump/rise": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "patch/exposure": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "patch/repair": {
+        "exact": 2,
+        "filed": 2,
+        "stretched": 6
+      },
+      "patch/rise": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "trait/exposure": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      },
+      "trait/repair": {
+        "exact": 14,
+        "filed": 14,
+        "stretched": 14
+      },
+      "trait/rise": {
+        "exact": 20,
+        "filed": 20,
+        "stretched": 20
+      }
+    },
+    "days": {
+      "1": 400,
+      "10": 80,
+      "11": 95,
+      "12": 104,
+      "13": 132,
+      "14": 189,
+      "15": 40,
+      "16": 19,
+      "17": 8,
+      "18": 10,
+      "19": 7,
+      "2": 190,
+      "20": 14,
+      "21": 10,
+      "22": 14,
+      "23": 12,
+      "24": 24,
+      "25": 19,
+      "26": 18,
+      "27": 19,
+      "28": 29,
+      "29": 9,
+      "3": 149,
+      "4": 104,
+      "5": 100,
+      "6": 90,
+      "7": 91,
+      "8": 68,
+      "9": 78
+    },
+    "decision": "matched",
+    "faults": [],
+    "limit": "The unchanged layout tests replay. Resampled days need not reproduce seasons or drift.",
+    "people": 2122,
+    "unit": "U10-W12-X23-anchor",
+    "worlds_per_cell": 20
+  },
+  "review_sha256": "9fc1b1a4548ef15f88c76661a465c244e39e31a8e6620e35d285df20a340ddd1",
+  "started": "2026-12-18T14:45:08.350344+00:00"
+}
