@@ -37,9 +37,11 @@ def inputs(pins):
 def design(bound):
     from .week12_hard import LIST
     _,leg,fit,_,pins,public,review=bound
-    if leg!='replay' or read(public)['aggregate']['decision']!='kept':
+    if leg not in ('replay','early','halves') or read(public)['aggregate']['decision']!='kept':
         raise ValueError('Registered replay required')
     extra=[p.with_suffix('.sha256.json') for p in inputs(pins)]
+    if leg!='replay':
+        pins={**pins,TASK:TASK_SHA}
     return w.plan(fit['source'],pins,[LIST],1800,2.5,[public,review,Path(__file__),Path(inv.__file__),*extra])
 
 
@@ -110,7 +112,91 @@ def corrected(a,b,ea,eb,counts):
     return ((a*b)@counts)/np.sqrt(spread(a,ea)*spread(b,eb))
 
 
+TASK=w.SHEET.parents[4]/'results/phase_2_4_stage_15/raw/drive-week5-20261107/MD-source.h1/output/task.npz'
+TASK_SHA='6b64993bf3335eaa819bf9ecd896b0a405267ae4691b38795a0e0077653cd221'
+
+
+def original_keys(person,attempt,day):
+    # Reconstruct the ordinal before the repeat-play roster was compacted.
+    with np.load(TASK,allow_pickle=False) as data:
+        key=data['person']
+        idx=np.lexsort((data['counter'],key))
+        ok=data['repeat_eligible']
+        size=np.bincount(key)
+        take=idx[(size[key[idx]]>=2)&(np.bincount(key,weights=~ok)[key[idx]]==0)]
+        codes,dense=np.unique(key[take],return_inverse=True)
+        if not (np.array_equal(person,dense) and np.array_equal(attempt,data['counter'][take])
+                and np.array_equal(day,data['day'][take],equal_nan=True)):
+            raise ValueError('Game crosswalk mismatch')
+    return codes
+
+
+def calendar(person,day):
+    if not np.isfinite(day).all():
+        raise ValueError('Unbound play day')
+    # Use complete integer days on the registered study clock. Do not
+    # treat two times on a single study day as distinct days.
+    groups=np.full(len(day),-1)
+    order=np.argsort(person,kind='stable')
+    for idx in np.split(order,np.flatnonzero(np.diff(person[order]))+1):
+        days,ordinal=np.unique(np.floor(day[idx]),return_inverse=True)
+        if len(days)>=2:
+            groups[idx]=(ordinal>=(len(days)+1)//2).astype(int)
+    return groups
+
+
+def by_part(bound,u,d,x,y,person,attempt,luck,day,full,l,r):
+    from .week12_hard import half
+    key,leg,fit,ref,_,_,_=bound
+    keys=original_keys(person,attempt,day)
+    timing=leg=='early'
+    group=calendar(person,day) if timing else np.array([half(int(k)) for k in keys])[person]
+    # Select links only after forming the original adjacency. A gap, an
+    # unsupported play or a split boundary can never create a new pair.
+    eligible=[(group[l]==j)&(group[r]==j) for j in (0,1)]
+    if timing:
+        shared=np.intersect1d(person[l[eligible[0]]],person[l[eligible[1]]])
+        group[~np.isin(person,shared)]=-1
+    q=[dict(label='Filed estimate',val=ref['estimate'],iv=ref['interval'],
+            n=ref['people'],obs=ref['observations'],unit='players')]
+    labels=('Earlier days','Later days') if timing else ('Player half zero','Player half one')
+    for j,label in enumerate(labels):
+        use=eligible[j]&(group[l]==j)
+        left,right=l[use],r[use]
+        if not len(left):
+            raise ValueError('No pairs in split')
+        if key==KEYS[0]:
+            grouped,informative=carry(luck,y[:,0],person,left,right)
+            xy,xx=grouped.sum(0)
+            if xx<=0:
+                raise ValueError('No within-player variation')
+            value=xy/xx
+        else:
+            keep=full&(group==j)
+            gain,scale,corr,moments=play_stats(x[keep],y[keep])
+            cross,var=moments.sum(0)
+            err=errors(np.clip(cross/var,-.95,.95),scale,corr)
+            index=np.cumsum(keep)-1
+            a,b=index[left],index[right]
+            value=corrected(gain[a],gain[b],err[a],err[b],np.ones(len(left)))
+        if not np.isfinite(value):
+            raise ValueError('Undefined slope')
+        q.append(dict(label=label,n=len(np.unique(person[left])),unit='players',obs=len(left),val=value))
+    if not timing and any(sum(item[k] for item in q[1:])!=q[0][k] for k in ('n','obs')):
+        raise ValueError('Incomplete player split')
+    same=all(np.sign(item['val'])==np.sign(ref['estimate']) for item in q[1:])
+    basis=('Split distinct integer days on the saved game clock within each player, giving a middle day to the earlier part. Keep players with adjacent pairs on both sides. Discard links crossing the boundary.' if timing else
+           'Group by the first SHA-256 byte of the player ordinal before repeat-player filtering.')
+    method=('Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope.' if key==KEYS[0] else
+            'Estimate recent-luck slopes per play. Refit the pooled residual autocorrelation in each subset and remove estimated sampling noise from adjacent-play slope variances.')
+    summary(d,u,source=fit['source'],sample='Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.',
+            method=method,basis=basis+' Compare signs only.',decision='sign kept' if same else 'sign changed',
+            limit='These are observed plays. Missing attempts and changes in play conditions can affect both estimates.',quantities=q)
+
+
 def fixture():
+    given=calendar(np.array([0,0,0,0,1,1]),np.array([2.2,2.8,3.1,9.2,5.2,5.8]))
+    assert given.tolist()==[0,0,0,1,-1,-1]
     x=np.tile(np.arange(12.),(5,1))
     x[1,:6]=0
     y=x*2+1
@@ -140,8 +226,11 @@ def fixture():
 def run(bound,u,d,classify):
     key,_,fit,ref,pins,_,_=bound
     pieces={k:[] for k in ('x','y','person','counter','total_luck')}
+    days=[]
     for path in inputs(pins):
         with np.load(path,allow_pickle=False) as z:
+            if bound[1]!='replay':
+                days.append(z['day'])
             for k,values in pieces.items():
                 values.append(z[k])
     x,y,person,attempt,luck=[np.concatenate(v) for v in pieces.values()]
@@ -153,6 +242,8 @@ def run(bound,u,d,classify):
     population=int(person.max())+1
     if not np.array_equal(np.unique(person),np.arange(population)):
         raise ValueError('Unexpected player indices')
+    if bound[1]!='replay':
+        return by_part(bound,u,d,x,y,person,attempt,luck,np.concatenate(days),full,l,r)
     rng=np.random.default_rng(451826)
     if key==KEYS[0]:
         stats,informative=carry(luck,y[:,0],person,l,r)
