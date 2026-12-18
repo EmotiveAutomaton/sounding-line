@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-T91-rank-0056-halves",
+  "attempt": "U10-W12-HARD-T91-rank-0056-halves",
+  "completed": "2026-12-18T21:59:05.351361+00:00",
+  "terminal_sha256": "75bcc88f530b2264149d5d0b340851c8d40b40f1a91d3ec0151425fd54e34250",
+  "cost_cpu_seconds": 1.59375,
+  "aggregate": {
+    "basis": "Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies.",
+    "decision": "sign kept",
+    "limit": "These are subsets of the original diary. Splitting the observations cannot establish independent replication.",
+    "method": "Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations.",
+    "quantities": [
+      {
+        "iv": [
+          0.11427295327850986,
+          0.19309956733121056
+        ],
+        "label": "Filed estimate",
+        "n": 296,
+        "obs": 17969,
+        "unit": "diarists",
+        "val": 0.1536862603048602
+      },
+      {
+        "label": "Person half zero",
+        "n": 146,
+        "obs": 8741,
+        "unit": "diarists",
+        "val": 0.16720608823001956
+      },
+      {
+        "label": "Person half one",
+        "n": 150,
+        "obs": 9228,
+        "unit": "diarists",
+        "val": 0.09981490854962764
+      }
+    ],
+    "sample": "Complete interactions in diary 0056. Six complete reports per person.",
+    "source": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases.",
+    "unit": "U10-W12-HARD-T91-rank-0056-halves"
+  },
+  "review_sha256": "5cd37940b3641efe0c79925dcf1f29621e95234b5f1b50f524434e55b204e853",
+  "started": "2026-12-18T21:59:02.712265+00:00"
+}
