@@ -1,12 +1,30 @@
 {
-  "as_of": "2026-12-18T15:11:05.710635+00:00",
-  "block": 158,
+  "as_of": "2026-12-18T15:22:48.169462+00:00",
+  "block": 160,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": false,
   "roster_dry_at": null,
-  "ready_state_since": "2026-12-18T14:47:04.156010+00:00",
-  "idle_fault_hours_upper_bound": 1.129245572222222,
-  "settled_cpu_seconds": 105.34375,
+  "ready_state_since": "2026-12-18T15:21:15.129467+00:00",
+  "ready_gaps": [
+    [
+      "2026-12-18T14:44:03.877749+00:00",
+      "2026-12-18T14:44:52.674308+00:00"
+    ],
+    [
+      "2026-12-18T14:45:08.350344+00:00",
+      "2026-12-18T14:46:27.729567+00:00"
+    ],
+    [
+      "2026-12-18T14:46:32.760249+00:00",
+      "2026-12-18T14:47:04.156010+00:00"
+    ],
+    [
+      "2026-12-18T15:18:32.900108+00:00",
+      "2026-12-18T15:21:15.129467+00:00"
+    ]
+  ],
+  "idle_fault_hours_upper_bound": 1.588147673611111,
+  "settled_cpu_seconds": 1706.375,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -33,8 +51,8 @@
       "note": "[Report and figures](r48/W12-X23-anchor.md)"
     },
     "X23-grid-14": {
-      "status": "running",
-      "note": "Workstation in Gear 2."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X23-grid-14.md)"
     },
     "X23-grid-30": {
       "status": "running",
@@ -49,8 +67,8 @@
       "note": "Workstation in Gear 2."
     },
     "X23-grid-365": {
-      "status": "runnable",
-      "note": "Reviewed and queued under the shared workstation admission checks."
+      "status": "running",
+      "note": "Workstation in Gear 2."
     },
     "EXPO-cal": {
       "status": "landed",
@@ -81,20 +99,20 @@
       "note": "[Report and figures](r48/W12-X21-0056.md)"
     },
     "HARD-CRV1-pitch-c1-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "runnable",
+      "note": "Reviewed and queued under the shared workstation admission checks."
     },
     "HARD-CRV1-pitch-c2-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "runnable",
+      "note": "Reviewed and queued under the shared workstation admission checks."
     },
     "HARD-CRV1-timing-c1-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-CRV1-timing-c1-replay.md)"
     },
     "HARD-CRV1-timing-c2-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-CRV1-timing-c2-replay.md)"
     },
     "HARD-S15-W6-LB4-0076-20261120-replay": {
       "status": "blocked",
@@ -117,8 +135,8 @@
       "note": "Sounding Line is building the independent replay from the original inputs."
     },
     "HARD-S15-W6-WLG1-20261121-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W6-WLG1-20261121-replay.md)"
     },
     "HARD-S15-W7-ATL-DIARIES-replay": {
       "status": "blocked",
@@ -141,8 +159,8 @@
       "note": "[Report and figures](r48/W12-HARD-SL-D12-accept-replay.md)"
     },
     "HARD-SL-D17-replay": {
-      "status": "runnable",
-      "note": "Reviewed and queued under the shared workstation admission checks."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-D17-replay.md)"
     },
     "HARD-SL-D33-replay": {
       "status": "blocked",
@@ -189,8 +207,8 @@
       "note": "Sounding Line is building the independent replay from the original inputs."
     },
     "HARD-SL-S4b-rel-replay": {
-      "status": "runnable",
-      "note": "Reviewed and queued under the shared workstation admission checks."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-SL-S4b-rel-replay.md)"
     },
     "HARD-SL-S6-replay": {
       "status": "blocked",
@@ -213,16 +231,16 @@
       "note": "Sounding Line is building the independent replay from the original inputs."
     },
     "HARD-W9-SPD1-keyed-c1-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-W9-SPD1-keyed-c1-replay.md)"
     },
     "HARD-W9-SPD1-keyed-c2-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-W9-SPD1-keyed-c2-replay.md)"
     },
     "HARD-W9-SPD1-keyed-c3-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-W9-SPD1-keyed-c3-replay.md)"
     },
     "HARD-T21-0057-c1-replay": {
       "status": "blocked",
@@ -502,9 +520,9 @@
     }
   },
   "counts": {
-    "landed": 14,
+    "landed": 23,
     "running": 4,
-    "runnable": 3,
-    "blocked": 102
+    "runnable": 2,
+    "blocked": 94
   }
 }

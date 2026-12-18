@@ -49,11 +49,13 @@ def collect(verified):
             charges+=read(folder/'COST.json')['charged_cpu_seconds']
         stop=DT.fromisoformat(read(folder/'RESERVATION.json')['at']) if (folder/'RESERVATION.json').exists() else now
         periods.append((min(reviewed,start),stop))
-    since=None
+    since=end=None
+    gaps=[]
     for start,stop in sorted(periods):
-        if since is None or start>end:
+        if end is None or start>end:
+            if end is not None:gaps.append((end,start))
             since=start
-        end=max(stop,end) if 'end' in locals() else stop
+        end=max(stop,end) if end is not None else stop
     dry=end<now
     if dry:since=end
     fault=sum(max(0,(b-a).total_seconds()) for a,b in periods)/3600
@@ -95,9 +97,15 @@ def collect(verified):
            'Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.','',
            '| Unit | State | Evidence or next action |','|---|---|---|']
     lines.extend(f"| W12-{k} | {v['status']} | {v['note']} |" for k,v in terminal.items())
+    if gaps:
+        lines+=['','## Earlier gaps in the ready list','',
+                'A gap begins when the last waiting job takes its reservation. Running jobs continue. It ends at the next completed admission review.','',
+                '| Empty from (UTC) | Ready again (UTC) |','|---|---|']
+        lines.extend(f'| {a:%Y-%m-%d %H:%M:%S} | {b:%Y-%m-%d %H:%M:%S} |' for a,b in gaps)
     lines+=['','The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.']
     state=dict(as_of=now.isoformat(),block=read(STATE/'active.json')['block'],sheet_sha256=filehash(w.SHEET),
                roster_dry=dry,roster_dry_at=since.isoformat() if dry else None,ready_state_since=since.isoformat(),
+               ready_gaps=[[a.isoformat(),b.isoformat()] for a,b in gaps],
                idle_fault_hours_upper_bound=fault,settled_cpu_seconds=charges,units=terminal,counts=dict(count))
     save(PUBLIC/'CURRENT.json',state)
     for label in ('RETURN','FIRST'):
