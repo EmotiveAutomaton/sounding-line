@@ -3315,3 +3315,25 @@ OPS-S15-W3-TR4-H1-COST admission disposition is superseded by OPS-S15-W3-TR4-H1-
 | [S15-W11-UNUL-W9-SET2-phone-recovered-FM](../../docs/exchange/r48/W11-UNUL-W9-SET2-phone-recovered-FM.md) | could not say |
 | [S15-W11-UNUL-W9-SPD1-keyed](../../docs/exchange/r48/W11-UNUL-W9-SPD1-keyed.md) | kept |
 <!-- End Round 42 released units -->
+
+<!-- Week 12 evidence -->
+## Round 45 · Week 12
+
+One line per released estimate, check or inventory.
+
+| Report | Disposition |
+|---|---|
+| [S15-W12-CW-bind](../../docs/exchange/r48/W12-CW-bind.md) | description |
+| [S15-W12-EXPO-0056](../../docs/exchange/r48/W12-EXPO-0056.md) | description |
+| [S15-W12-EXPO-any](../../docs/exchange/r48/W12-EXPO-any.md) | met |
+| [S15-W12-EXPO-bind](../../docs/exchange/r48/W12-EXPO-bind.md) | description |
+| [S15-W12-EXPO-cal](../../docs/exchange/r48/W12-EXPO-cal.md) | calibration |
+| [S15-W12-EXPO-one](../../docs/exchange/r48/W12-EXPO-one.md) | met |
+| [S15-W12-EXPO-table](../../docs/exchange/r48/W12-EXPO-table.md) | description |
+| [S15-W12-HARD-list](../../docs/exchange/r48/W12-HARD-list.md) | inventory |
+| [S15-W12-X21-bind](../../docs/exchange/r48/W12-X21-bind.md) | description |
+| [S15-W12-X23-anchor](../../docs/exchange/r48/W12-X23-anchor.md) | matched |
+| [S15-W12-X23-time](../../docs/exchange/r48/W12-X23-time.md) | timed |
+| [S15-W12-X21-0056](../../docs/exchange/r48/W12-X21-0056.md) | description |
+| [S15-W12-X21-table](../../docs/exchange/r48/W12-X21-table.md) | description |
+<!-- End Week 12 evidence -->

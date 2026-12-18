@@ -99583,3 +99583,253 @@ Does the original interval clear its source-sized chance margin?
 
 Applied the two boundaries separately to each contrast. Mixed readings leave the unit inconclusive. attr / kept = 0.1837011455074152 [0.170130868234615, 0.19565144951446034]. The control mixes raters with different willingness to meet again. It cannot establish why people chose a date. [Method and released figures](docs/exchange/r48/W11-UNUL-W9-SPD1-keyed.md).
 <!-- End Round 42 released units -->
+
+<!-- Week 12 evidence -->
+## Round 45 · Week 12
+
+### S15-W12-CW-bind
+
+How many co-writing prompts change after correcting accepted text? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Rebuild the canonical option positions. Verify the original rendered histories inside each archived prompt and keep donor selection fixed. Scale the original two-lane forecast to three arms, with its load time, reserve and historical price.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| H1 Same session, prompts changed | 10 | 234 targets |
+| H2 Earlier sessions, prompts changed | 50 | 234 targets |
+| H3 Other writer, prompts changed | 103 | 234 targets |
+| forecast USD | 9.8737 | 702 prompts |
+
+Description. The local Qwen2.5 Instruct family is a possible substitute. No inference ran and no money was spent. Corrected labels stay outside this repository. A changed prompt need not change a forecast. The price uses the original rate. The installed family is untested.
+
+CW · Infrastructure. No new theoretical claim. A forecast rerun would need separate authorization. No curator decision is needed. [Report](docs/exchange/r48/W12-CW-bind.md).
+
+### S15-W12-EXPO-0056
+
+Which contacts and ratings vary with negative emotionality in the second diary? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.
+
+**Method.** Standardized slopes control log answered reports and, for role count, log interactions. Intervals use 2,000 person draws. Bands use 200 absolute trait shuffles. The principal interaction share excludes people reporting only interactions.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Neuroticism / Interaction share excluding people who reported only interactions | -0.0217519 [-0.140608, 0.102831] | 272 people |
+| Neuroticism / Interaction share excluding people who reported only interactions band | 0.109101 | 272 people |
+| Neuroticism / Friend or acquaintance share | 0.0578018 [-0.0557645, 0.172231] | 266 people |
+| Neuroticism / Friend or acquaintance share band | 0.114804 | 266 people |
+
+Description. This table describes the reported settings and ratings. It carries no new reading. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+EXPO · Infrastructure. No new theoretical claim. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-0056.md).
+
+### S15-W12-EXPO-any
+
+Do more trait associations clear their bands than expected by chance? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions. The number beyond the bands must exceed the joint 95th percentile. All five scores move together.
+
+**Method.** Standardized slopes control log answered reports and, for role count, log interactions. Intervals use 2,000 person draws. Bands use 200 absolute trait shuffles. The principal interaction share excludes people reporting only interactions. Count twenty comparisons on each joint reassignment. The all-reporter count is a sensitivity check.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Principal count outside bands | 7 | 20 comparisons |
+| Principal 95th percentile | 3 | 200 joint shuffles |
+| Principal joint draws with 0 exceedances | 64 | 200 shuffles |
+| Principal joint draws with 1 exceedances | 65 | 200 shuffles |
+
+Met. The principal count was 7 with a joint threshold of 3. There is no registered negative reading. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+EXPO · Strengthens. Association within this diary. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-any.md).
+
+### S15-W12-EXPO-bind
+
+Which encounters and ratings can be counted for each respondent? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.
+
+**Method.** Count both forms on the answered clock. Require ten reports overall and ten interactions for interaction measures. Use partner slot one. Quartiles here describe the measure across people, including all eligible reporters for interaction share.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0056 people with no non-interaction form | 1 | 273 people |
+| 0056 Answered forms percentile 25 | 65 | 273 people |
+| 0056 Answered forms percentile 50 | 102 | 273 people |
+| 0056 Answered forms percentile 75 | 144 | 273 people |
+
+Description. All six measures are available in 0057. The second diary has no helping item. The principal interaction-share comparison excludes those who never filed the other form. One wave of self-reports. A role outside the partner group cannot establish identity.
+
+EXPO · Infrastructure. No new theoretical claim. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-bind.md).
+
+### S15-W12-EXPO-cal
+
+Which planted exposure slopes can the diary recover? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.
+
+**Method.** On each eligible layout shuffle Extraversion, plant three standardized effects on the same twenty sets of draws and compare with the 95th percentile of 200 absolute shuffled slopes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Interaction share excluding people who reported only interactions passes at 0.05 | 6 | 20 plants |
+| Interaction share excluding people who reported only interactions passes at 0.1 | 17 | 20 plants |
+| Interaction share excluding people who reported only interactions passes at 0.15 | 20 | 20 plants |
+| Interaction share excluding people who reported only interactions smallest recovered slope | 0.1 | 920 people |
+
+Calibration. Recovery rose on all seven layouts. The first size found at least 16 times in 20 for the principal interaction share was 0.10. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+EXPO · Infrastructure. No new theoretical claim. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-cal.md).
+
+### S15-W12-EXPO-one
+
+Does Extraversion go with a larger interaction share? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions. The standardized slope for Extraversion should be positive beyond the shuffle band with its interval above zero.
+
+**Method.** Standardized slopes control log answered reports and, for role count, log interactions. Intervals use 2,000 person draws. Bands use 200 absolute trait shuffles. The principal interaction share excludes people reporting only interactions.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Extraversion / Interaction share excluding people who reported only interactions | 0.195309 [0.130016, 0.256167] | 920 people |
+| Extraversion / Interaction share excluding people who reported only interactions band | 0.0613588 | 920 people |
+| Extraversion / Interaction share including all reporters | 0.210417 [0.148489, 0.271752] | 952 people |
+| Extraversion / Interaction share including all reporters band | 0.0631439 | 952 people |
+
+Met. The first line uses only people who filed both forms. The second population includes interaction-only reporters. The calibrated detectable slope is 0.10. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+EXPO · Strengthens. Association within this diary. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-one.md).
+
+### S15-W12-EXPO-table
+
+Which traits vary with reported contacts and ratings? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.
+
+**Method.** Standardized slopes control log answered reports and, for role count, log interactions. Intervals use 2,000 person draws. Bands use 200 absolute trait shuffles. The principal interaction share excludes people reporting only interactions.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Extraversion / Interaction share excluding people who reported only interactions | 0.195309 [0.130016, 0.256167] | 920 people |
+| Extraversion / Interaction share excluding people who reported only interactions band | 0.0613588 | 920 people |
+| Extraversion / Friend or acquaintance share | 0.0113016 [-0.0578244, 0.0798707] | 817 people |
+| Extraversion / Friend or acquaintance share band | 0.0732961 | 817 people |
+
+Description. This table describes the reported settings and ratings. It carries no new reading. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+EXPO · Infrastructure. No new theoretical claim. Keep the report-only sensitivity separate and test exposure in independent measurements. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-table.md).
+
+### S15-W12-HARD-list
+
+Which earlier estimates require an independent replay? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Reconcile the original review and completion hashes. Check local availability of the frozen inputs. Separate repeated days from single plays. The corrected inventory removes three first-play estimates from the time split.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| early eligible | 19 | 42 estimates |
+| halves eligible | 42 | 42 estimates |
+| replay eligible | 42 | 42 estimates |
+| CRV1-pitch-c1 / pitch_height in semitones / missing files | 0 | 6 files |
+
+Inventory. 42 estimates in 32 reports. [Source, call and applicable checks](../WEEK12_HARD.md). Presence checks the historical input files on this host. It does not validate a fit or establish that dates or person keys are usable.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-list.md).
+
+### S15-W12-X21-bind
+
+How often does a warm encounter follow an angry, criticised one? Earlier reports compared respect with anger, counted role returns and fitted the selection of the next role. Diary 0057 is exploratory. Roles usually do not identify a person.
+
+**Method.** Require criticism above the minimum and anger at least one point above the personal mean. Count the next interaction within 24 hours by answer time. Require minimum criticism and respect of four or more, separately replacing respect with comfort in 0057. Group by the first role at the index interaction.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0056 index interactions | 1045 | 222 people |
+| 0056 adjacent pairs | 973 | 214 people |
+| 0056 pairs missing role | 0 | 214 people |
+| 0056 status_respected all people with both kinds | 72 | 214 people |
+
+Description. No partner-only comparison reaches the required 80 people with both kinds. The pooled description remains eligible. One wave of self-reports. A role outside the partner group cannot establish identity.
+
+X21 · Infrastructure. No new theoretical claim. Partner identity requires a source with person-level partner keys. No curator decision is needed. [Report](docs/exchange/r48/W12-X21-bind.md).
+
+### S15-W12-X23-anchor
+
+Does the original diary replay survive the layout check? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Replay U12 in the original order and stream, then resample whole days within donors. Each cell reports passes among twenty diaries. The review threshold is a change of more than six.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0.02/exposure / exact | 20 | 20 simulated diaries |
+| 0.02/exposure / filed | 20 | 20 simulated diaries |
+| 0.02/exposure / stretched | 20 | 20 simulated diaries |
+| 0.02/repair / exact | 0 | 20 simulated diaries |
+
+Matched. All 21 pass counts agree exactly on the original layout. No resampled count crossed the review threshold. The unchanged layout tests replay. Resampled days need not reproduce seasons or drift.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-anchor.md).
+
+### S15-W12-X23-time
+
+How much CPU time does the diary grid need? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Timed the middle learning rate, including layout generation and all three detectors. Scale linearly in people and reports.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Projected CPU hours at 200 per cell | 11.3997 | 280 cells |
+| 120 days, measured CPU seconds | 2.28125 | 2122 simulated people |
+| 120 days, projected CPU seconds | 8064.14 | 56 cells |
+| 14 days, measured CPU seconds | 0.3125 | 2122 simulated people |
+
+Timed. The measured forecast allows 200 diaries in every cell. No length exceeds the unit cap. One learning diary per length. The linear forecast assumes proportional cost per report.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-time.md).
+
+### S15-W12-X21-0056
+
+Does anger differ at the next warm encounter with the same role? Earlier reports compared respect with anger, counted role returns and fitted the selection of the next role. Diary 0057 is exploratory. Roles usually do not identify a person.
+
+**Method.** Same role less another role, adjusting for earlier anger, next respect and log minutes. Reverse time on the same pairs. The 95% intervals use 2,000 whole-person draws. Warmth requires minimum criticism and at least four on the stated cue.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| status_respected/all forward | 0.088607 [-0.0821601, 0.270956] | 176 people |
+| status_respected/all reverse | -0.14406 [-0.318444, 0.0212543] | 176 people |
+| status_respected/partner both kinds, below floor of 80 | 15 | 15 people |
+
+Description. Only pooled role comparisons qualified. Reverse estimates use the same reports. The design cannot establish repair by a particular person. Role does not identify a person outside the partner group. Anger and respect are rated together.
+
+X21 · Infrastructure. No new theoretical claim. Partner identity requires a source with person-level partner keys. No curator decision is needed. [Report](docs/exchange/r48/W12-X21-0056.md).
+
+### S15-W12-X21-table
+
+Does anger differ at the next warm encounter with the same role? Earlier reports compared respect with anger, counted role returns and fitted the selection of the next role. Diary 0057 is exploratory. Roles usually do not identify a person.
+
+**Method.** Same role less another role, adjusting for earlier anger, next respect and log minutes. Reverse time on the same pairs. The 95% intervals use 2,000 whole-person draws. Warmth requires minimum criticism and at least four on the stated cue.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| comfort/all forward | -0.0395559 [-0.178976, 0.0909666] | 439 people |
+| comfort/all reverse | -0.090602 [-0.230131, 0.0616299] | 439 people |
+| comfort/partner both kinds, below floor of 80 | 27 | 27 people |
+| status_respected/all forward | 0.0131161 [-0.112707, 0.137358] | 584 people |
+
+Description. Only pooled role comparisons qualified. Reverse estimates use the same reports. The design cannot establish repair by a particular person. Role does not identify a person outside the partner group. Anger and respect are rated together.
+
+X21 · Infrastructure. No new theoretical claim. Partner identity requires a source with person-level partner keys. No curator decision is needed. [Report](docs/exchange/r48/W12-X21-table.md).
+<!-- End Week 12 evidence -->

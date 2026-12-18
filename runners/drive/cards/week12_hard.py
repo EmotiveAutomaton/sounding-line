@@ -1,0 +1,115 @@
+"""Independent HARD estimates. No estimator or operator from the bundle.
+
+DESIGN CHECK. LESSONS sections 2 to 5, CONTROLS section 1.
+Null and alternative: reproduce the filed estimate to three decimals for
+deterministic calls or .005 for a random fit. Otherwise report a difference.
+Split sign never promotes a claim. Missing support is explicitly identified.
+"""
+import gzip
+import hashlib
+import json
+from pathlib import Path
+import numpy as np
+from runners.stage14.common import filehash,read
+from . import week12 as w, week12_inventory as inv
+from .week11_r44_common import summary,check,result
+
+WRITERS = {'SL-D12-accept':'SUMMARY.json','SL-D17':'D17_WEIGHTS.json','SL-S4b-rel':'PRIVATE_BANKS.json.gz'}
+LIST = w.PREFIX+'HARD-list-retry1'
+
+
+def bind(u):
+    name,leg = w.name(u)[5:].rsplit('-',1)
+    fit, = [v for v in result(LIST)['rows'] if v['key']==name]
+    if not fit[leg]:
+        raise ValueError('Unregistered branch')
+    public = inv.PRIOR/(fit['report']+'.json')
+    row = read(public)
+    review = inv.review(row)
+    pins = inv.sources(row)
+    cells = row['aggregate']['cells']
+    ref = cells[fit['component']] if isinstance(cells,list) else cells
+    return name,leg,fit,ref,pins,public,review
+
+
+def design(u):
+    name,leg,fit,ref,pins,public,review = bind(u)
+    if name not in WRITERS:raise ValueError('Unbuilt independent estimator')
+    assert sum(p.name==WRITERS[name] for p in pins)==1
+    return w.plan(fit['source'],pins,[LIST],600,.6,[public,review,Path(inv.__file__)])
+
+
+def half(key):
+    return hashlib.sha256(str(key).encode('utf8')).digest()[0]%2
+
+
+def fixture():
+    assert abs(statistic('SL-D12-accept',np.array([[0,1],[1,3],[2,5]]))-1)<1e-10
+    assert half('abc')==0 and half('1')==1
+    assert np.isclose(statistic('SL-D17',np.array([[2,0,0],[2,2,2],[2,4,8]])),1)
+    assert classify(.1022,.1024,False) and not classify(.1022,.1026,False)
+    return dict(hash=True,correlation=True,unequal_sessions_formula=True,decimal_boundary=True)
+
+
+def classify(x,y,random):
+    return abs(x-y)<=.005 if random else format(x,'.3f')==format(y,'.3f')
+
+
+def pairs(name,pins):
+    path, = [p for p in pins if p.name==WRITERS[name]]
+    if name=='SL-D17':
+        by={}
+        for row in read(path):
+            by.setdefault(row['writer'],[]).append(row['slowest_weight'])
+        return [(k,(len(y),sum(y),np.dot(y,y))) for k,y in sorted(by.items()) if len(y)>=2]
+    if name=='SL-S4b-rel':
+        with gzip.open(path,'rt',encoding='utf8') as f:
+            rows=json.load(f)['writers']
+        return [(r['writer'],r['half_shares']) for r in rows if None not in r['half_shares']]
+    return [(r['writer'],[s['accept'] for s in r['halves']]) for r in read(path)['profiles']]
+
+
+def statistic(name,x):
+    if name!='SL-D17':
+        return np.corrcoef(x.T)[0,1]
+    # Independent sufficient statistics for an unbalanced one-way random effect.
+    count,total,squares=x.T
+    n=count.sum()
+    k=len(x)
+    pooled=(total**2/count).sum()
+    msw=(squares.sum()-pooled)/(n-k)
+    msb=(pooled-total.sum()**2/n)/(k-1)
+    scale=(n-(count@count)/n)/(k-1)
+    return (msb-msw)/(msb+(scale-1)*msw)
+
+
+def run(u,d,mode):
+    name,leg,fit,ref,pins,_,_ = bind(u)
+    people=pairs(name,pins)
+    assert len(set(k for k,x in people))==len(people)==ref['people']
+    original=ref['estimate']
+    quantities=[dict(label='Filed estimate',val=original,n=len(people),iv=ref['interval'])]
+    if leg=='replay':
+        x=np.array([y for _,y in people],float)
+        point=statistic(name,x)
+        rng=np.random.default_rng(45)
+        dist=np.array([statistic(name,x[rng.integers(len(x),size=len(x))]) for _ in range(2000)])
+        if not np.isfinite(dist).all():raise ValueError('Undefined bootstrap estimate')
+        quantities.append(dict(label='Independent replay',val=point,n=len(x),iv=np.quantile(dist,[.025,.975])))
+        decision='reproduces' if classify(point,original,False) else 'differs'
+        basis='Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement.'
+    else:
+        same=True
+        for side in range(2):
+            x=np.array([y for k,y in people if half(k)==side],float)
+            point=statistic(name,x)
+            same &= bool(np.sign(point)==np.sign(original))
+            quantities.append(dict(label='Hashed writer half '+str(side),val=point,n=len(x)))
+        decision='sign kept' if same else 'sign changed'
+        basis='The first SHA-256 byte of each original writer key determines the half. Only the sign is compared.'
+    call={'SL-D12-accept':'Correlate the two acceptance shares across writers.',
+          'SL-D17':'Use count, sum and squared sum of slow-component weights per writer with at least two sessions. Estimate a one-way intraclass correlation with unequal group sizes.',
+          'SL-S4b-rel':'Correlate observed exclusive-navigation shares in both session halves across writers with two available shares.'}
+    summary(d,u,source=fit['source'],sample='The original eligible CoAuthor writers.',method=call[name],
+            decision=decision,basis=basis,quantities=quantities,
+            limit='Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.')

@@ -1,0 +1,105 @@
+# Week 12 methods and released evidence
+
+### S15-W12-CW-bind
+
+How many co-writing prompts change after correcting accepted text? A check of coverage or implementation. No claim about people is tested.
+
+Rebuild the canonical option positions. Verify the original rendered histories inside each archived prompt and keep donor selection fixed. Scale the original two-lane forecast to three arms, with its load time, reserve and historical price. A changed prompt need not change a forecast. The price uses the original rate. The installed family is untested.
+
+[Report and table](../../../docs/exchange/r48/W12-CW-bind.md) · [Receipt](CW-bind.json)
+
+### S15-W12-EXPO-0056
+
+Which contacts and ratings vary with negative emotionality in the second diary? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.
+
+Standardized slopes control log answered reports and, for role count, log interactions. Intervals use 2,000 person draws. Bands use 200 absolute trait shuffles. The principal interaction share excludes people reporting only interactions. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-0056.md) · [Receipt](EXPO-0056.json)
+
+### S15-W12-EXPO-any
+
+Do more trait associations clear their bands than expected by chance? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions. The number beyond the bands must exceed the joint 95th percentile. All five scores move together.
+
+Standardized slopes control log answered reports and, for role count, log interactions. Intervals use 2,000 person draws. Bands use 200 absolute trait shuffles. The principal interaction share excludes people reporting only interactions. Count twenty comparisons on each joint reassignment. The all-reporter count is a sensitivity check. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-any.md) · [Receipt](EXPO-any.json)
+
+### S15-W12-EXPO-bind
+
+Which encounters and ratings can be counted for each respondent? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.
+
+Count both forms on the answered clock. Require ten reports overall and ten interactions for interaction measures. Use partner slot one. Quartiles here describe the measure across people, including all eligible reporters for interaction share. One wave of self-reports. A role outside the partner group cannot establish identity.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-bind.md) · [Receipt](EXPO-bind.json)
+
+### S15-W12-EXPO-cal
+
+Which planted exposure slopes can the diary recover? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.
+
+On each eligible layout shuffle Extraversion, plant three standardized effects on the same twenty sets of draws and compare with the 95th percentile of 200 absolute shuffled slopes. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-cal.md) · [Receipt](EXPO-cal.json)
+
+### S15-W12-EXPO-one
+
+Does Extraversion go with a larger interaction share? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions. The standardized slope for Extraversion should be positive beyond the shuffle band with its interval above zero.
+
+Standardized slopes control log answered reports and, for role count, log interactions. Intervals use 2,000 person draws. Bands use 200 absolute trait shuffles. The principal interaction share excludes people reporting only interactions. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-one.md) · [Receipt](EXPO-one.json)
+
+### S15-W12-EXPO-table
+
+Which traits vary with reported contacts and ratings? Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.
+
+Standardized slopes control log answered reports and, for role count, log interactions. Intervals use 2,000 person draws. Bands use 200 absolute trait shuffles. The principal interaction share excludes people reporting only interactions. One wave of self-reports. Rating shares can reflect interpretation as well as exposure.
+
+[Report and table](../../../docs/exchange/r48/W12-EXPO-table.md) · [Receipt](EXPO-table.json)
+
+### S15-W12-HARD-list
+
+Which earlier estimates require an independent replay? A check of coverage or implementation. No claim about people is tested.
+
+Reconcile the original review and completion hashes. Check local availability of the frozen inputs. Separate repeated days from single plays. The corrected inventory removes three first-play estimates from the time split. Presence checks the historical input files on this host. It does not validate a fit or establish that dates or person keys are usable.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-list.md) · [Receipt](HARD-list.json)
+
+### S15-W12-X21-bind
+
+How often does a warm encounter follow an angry, criticised one? Earlier reports compared respect with anger, counted role returns and fitted the selection of the next role. Diary 0057 is exploratory. Roles usually do not identify a person.
+
+Require criticism above the minimum and anger at least one point above the personal mean. Count the next interaction within 24 hours by answer time. Require minimum criticism and respect of four or more, separately replacing respect with comfort in 0057. Group by the first role at the index interaction. One wave of self-reports. A role outside the partner group cannot establish identity.
+
+[Report and table](../../../docs/exchange/r48/W12-X21-bind.md) · [Receipt](X21-bind.json)
+
+### S15-W12-X23-anchor
+
+Does the original diary replay survive the layout check? A check of coverage or implementation. No claim about people is tested.
+
+Replay U12 in the original order and stream, then resample whole days within donors. Each cell reports passes among twenty diaries. The review threshold is a change of more than six. The unchanged layout tests replay. Resampled days need not reproduce seasons or drift.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-anchor.md) · [Receipt](X23-anchor.json)
+
+### S15-W12-X23-time
+
+How much CPU time does the diary grid need? A check of coverage or implementation. No claim about people is tested.
+
+Timed the middle learning rate, including layout generation and all three detectors. Scale linearly in people and reports. One learning diary per length. The linear forecast assumes proportional cost per report.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-time.md) · [Receipt](X23-time.json)
+
+### S15-W12-X21-0056
+
+Does anger differ at the next warm encounter with the same role? Earlier reports compared respect with anger, counted role returns and fitted the selection of the next role. Diary 0057 is exploratory. Roles usually do not identify a person.
+
+Same role less another role, adjusting for earlier anger, next respect and log minutes. Reverse time on the same pairs. The 95% intervals use 2,000 whole-person draws. Warmth requires minimum criticism and at least four on the stated cue. Role does not identify a person outside the partner group. Anger and respect are rated together.
+
+[Report and table](../../../docs/exchange/r48/W12-X21-0056.md) · [Receipt](X21-0056.json)
+
+### S15-W12-X21-table
+
+Does anger differ at the next warm encounter with the same role? Earlier reports compared respect with anger, counted role returns and fitted the selection of the next role. Diary 0057 is exploratory. Roles usually do not identify a person.
+
+Same role less another role, adjusting for earlier anger, next respect and log minutes. Reverse time on the same pairs. The 95% intervals use 2,000 whole-person draws. Warmth requires minimum criticism and at least four on the stated cue. Role does not identify a person outside the partner group. Anger and respect are rated together.
+
+[Report and table](../../../docs/exchange/r48/W12-X21-table.md) · [Receipt](X21-table.json)

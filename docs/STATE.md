@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 18 · Week 12
+
+The [Round 45 sheet](design/stage-15/week12/SHEET_2026-12-18.md) opened on the workstation in Gear 2. [Current unit roster](exchange/WEEK12_RETURN.md) · [Independent replay inventory](exchange/WEEK12_HARD.md). The five starters entered Block 152 together. The Week 11 closing table has priority at 04:00 UTC on December 19. Its clock and prior evidence remain separate from the new sheet.
+
 ## December 16 · Comparing what follows different feelings
 
 The [December 16 sheet](design/stage-15/week11/SHEET_2026-12-16.md) has a local disposition for all 37 eligible units. The [first inventory](exchange/WEEK11_IJ_FIRST.md) preserves opening status. The [current inventory](exchange/WEEK11_RETURN.md) tracks every unit, including three conditional entries that did not open. The [joint table](exchange/WEEK11_AQ14.md) keeps registered readings separate from descriptions.

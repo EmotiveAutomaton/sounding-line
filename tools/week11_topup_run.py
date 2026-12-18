@@ -29,6 +29,9 @@ MODULES = {card: 'week11_topup_' + card.lower() for card in gear.TOPUP_CARDS | g
 def study(name, unit):
     if name != unit.split('-')[0]:
         raise ValueError('Unit and row differ')
+    if name == 'U10' and unit.startswith('U10-W12-'):
+        from runners.drive.cards import week12
+        return week12.module(unit)
     if name == 'U10' and unit.startswith('U10-AQ'):
         if unit.split('-retry')[0] in ('U10-AQ7-extra-nulls','U10-AQ13-extra-nulls'):
             from runners.drive.cards import week11_ij_fresh

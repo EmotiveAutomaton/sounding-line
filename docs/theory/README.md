@@ -465,6 +465,31 @@ Both diaries exceeded their margins. In 0057, the advance guess was that the thi
 
 Two patterns leave repeatable structure unexplained on the tested scale. A third general dimension, such as dominance, or a nonlinear response to two underlying dimensions could produce extra patterns. People rated features and feelings at the same prompt, so these data leave the causal route open. Adding features to the two sliders improved held-out prediction for anger, loneliness and pride in 0057. Measurement error in the simulated sliders produced the same gain, so that second comparison is descriptive. [Slider comparison](../exchange/r48/W11-T91-cond-0057.md) · [0057 calibration](../exchange/r48/W11-T91-cal-0057.md) · [0056 calibration](../exchange/r48/W11-T91-cal-0056.md).
 
+## Round 45 · Do people with different traits report different encounters?
+
+The December 18 test distinguishes who reports an encounter from how strongly someone reacts to it. The first comparison uses people who answered both interaction and non-interaction forms. The second checks four counts against five traits and moves each person's five scores together in the shuffle. Earlier comparisons involving mean ratings leave those ratings descriptive.
+
+These are human reports from diary 0057. The slope is in standard deviations. Its interval comes from 2,000 draws of people. The comparison count uses 200 joint shuffles.
+
+| Question | Estimate | Reference |
+|---|---|---|
+| Does Extraversion go with a higher share of interaction reports? (test, S15-W12-EXPO-one) | [0.195, interval 0.130 to 0.256, in 920 people](../exchange/r48/W12-EXPO-one.md) | Absolute shuffle band 0.061 |
+| How many trait associations exceeded their own bands? (test, S15-W12-EXPO-any) | [7 of 20](../exchange/r48/W12-EXPO-any.md) | The 95th percentile was 3 |
+
+People higher in Extraversion reported a larger proportion of encounters. Differences in the circumstances people reported also extended beyond the number expected from the joint shuffles. A person can choose an encounter and can also choose whether to answer a prompt. These data leave the two choices entangled. Confidence: one bad test away.
+
+## Round 45 · Does anger subside when the same kind of partner returns?
+
+The December 18 description follows unusually angry reports of criticism to the next warm interaction within a day. The numbers are adjusted differences in anger points for the same role less a different role. They hold earlier anger, next respect and elapsed time fixed. Each interval draws whole people. The analyst had seen the first diary.
+
+| Human diary and warmth cue | People | Difference and 95% interval |
+|---|---:|---|
+| [0057, respect](../exchange/r48/W12-X21-table.md) (test, S15-W12-X21-table) | 584 | 0.013 [−0.113, 0.137] |
+| [0057, comfort](../exchange/r48/W12-X21-table.md) (test, S15-W12-X21-table) | 439 | −0.040 [−0.179, 0.091] |
+| [0056, respect](../exchange/r48/W12-X21-0056.md) (test, S15-W12-X21-0056) | 176 | 0.089 [−0.082, 0.271] |
+
+All three intervals span zero. A return to a co-worker can mean a different co-worker. The partner-only comparison fell below its support floor in both diaries, so whether anger subsides when the original person restores the situation remains open. Confidence: untested, logic only.
+
 ## Round 44 · What carries into the next interaction?
 
 The December 16 question asks whether two different social experiences leave distinguishable traces at the next interaction. In a human diary, do people report more anger after criticism and more exclusion after being ignored? Each estimate compares criticism with being ignored, then subtracts the same comparison with report order reversed. The proposed pattern requires the anger interval to lie above zero and the exclusion interval below zero.

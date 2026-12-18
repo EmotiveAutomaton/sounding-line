@@ -147,7 +147,9 @@ def snapshot():
             report_unit=report_unit.split('-',1)[1]
         if report_unit.startswith('U10-AQ'):
             report_unit=report_unit.split('-',1)[1].split('-retry')[0]
-        report=ROOT/'docs/exchange/r48'/('W11-'+report_unit+'.md')
+        tag = (report_unit.removeprefix('U10-').split('-retry')[0]
+               if report_unit.startswith('U10-W12-') else 'W11-'+report_unit)
+        report=ROOT/'docs/exchange/r48'/(tag+'.md')
         i['expected_report']=report.relative_to(ROOT).as_posix()
         if report.is_file():
             i['report']=report.relative_to(ROOT).as_posix()
