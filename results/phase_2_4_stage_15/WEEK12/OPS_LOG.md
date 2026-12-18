@@ -85,3 +85,7 @@ Block 174 completed both paired speaker checks and twelve diary splits across th
 ## December 18 · Block 177
 
 Both choice checks from Block 176 kept their native workers while the three first-play checks joined them. The five person partitions conserve their original participant and observation totals. The browser comparisons remain held back, not later. The first-play checks keep development and test membership fixed. Ten historical diary splits follow in Block 178.
+
+## December 18 · Block 178
+
+All ten historical diary checks are on file. The time comparisons keep ties on a single side and restrict to repeated days. Both pooled comparison arms use the original fixed weights. The next checks divide the writer, anonymous rater and event-diary panels.
