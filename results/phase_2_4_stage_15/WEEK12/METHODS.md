@@ -391,3 +391,19 @@ How long must a simulated diary run to distinguish learning from other changes? 
 Require at least 160 detections in the learning cell and at most 20 in each control. Change uses fixed and trait controls. Learning adds a jump and a bad patch. The narrower repair comparison uses only the trait control. Read the five checks in order of increasing duration. Unsound means recovery fell at a step or stayed flat across all three learning rates. Unclean means recovery rose but a control failed. Only qualifying lengths count toward the shortest duration. The simulated learners use one update rule on resampled days. Seasons and unrelated drift are absent.
 
 [Report and table](../../../docs/exchange/r48/W12-X23-map.md) · [Receipt](X23-map.json)
+
+### S15-W12-HARD-SL-DR1-context-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Split each writer’s sessions by alternating whole prompts. Compare nearest profile accuracy for style against prompt means from separate writers, rotating the three writer groups so each writer is tested once. Split ties equally. A reduced gallery and shared writing conditions limit generalization.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-DR1-context-replay.md) · [Receipt](HARD-SL-DR1-context-replay.json)
+
+### S15-W12-HARD-SL-S6-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit log pause duration with a writer intercept of random size. Include own and donor surprise, population and session surprisal, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin. These are the same pauses. Other activities can contribute to their duration.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-S6-replay.md) · [Receipt](HARD-SL-S6-replay.json)

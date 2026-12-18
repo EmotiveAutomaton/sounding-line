@@ -100456,4 +100456,38 @@ Selected quantities from the full report. Brackets give the interval where avail
 Made diaries. 0 of 168 comparisons had a qualifying length. Recovery rose in 21 of 120 detector layouts. For the data collection team, the following counts use the full learning rule and the paired durations 14 to 30, 30 to 56 and 56 to 120 days. Roughly doubling the days qualified 0 of 54 designs, compared with 0 for doubling the sample from 150 to 300 and 0 at baseline. Halving reports left 0 of 108 designs eligible against 0 for roughly halving the days and 0 before either cut. Neither expansion produced a usable design, so the two cuts cannot be ranked by lost qualifications. The simulated learners use one update rule on resampled days. Seasons and unrelated drift are absent.
 
 X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-map.md).
+
+### S15-W12-HARD-SL-DR1-context-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Split each writer’s sessions by alternating whole prompts. Compare nearest profile accuracy for style against prompt means from separate writers, rotating the three writer groups so each writer is tested once. Split ties equally.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.758621 [0.586207, 0.896552] | 29 writers |
+| Independent replay | 0.758621 [0.586207, 0.896552] | 29 writers |
+
+Reproduces. Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with fixed galleries. A reduced gallery and shared writing conditions limit generalization.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-DR1-context-replay.md).
+
+### S15-W12-HARD-SL-S6-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit log pause duration with a writer intercept of random size. Include own and donor surprise, population and session surprisal, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.033212 [0.0183961, 0.0497418] | 20 writers |
+| Independent replay | 0.033212 [0.0191104, 0.0496425] | 20 writers |
+
+Reproduces. Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with the joint model refitted each time. These are the same pauses. Other activities can contribute to their duration.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-S6-replay.md).
 <!-- End Week 12 evidence -->

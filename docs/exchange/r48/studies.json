@@ -19098,5 +19098,49 @@
       "The simulated learners use one update rule on resampled days. Seasons and unrelated drift are absent."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-DR1-context-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-DR1-context-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "CoAuthor. Original independent prompt-context and session-style profiles.",
+    "sample": "Original writer roster and their sessions.",
+    "method": "Split each writer’s sessions by alternating whole prompts. Compare nearest profile accuracy for style against prompt means from separate writers, rotating the three writer groups so each writer is tested once. Split ties equally.",
+    "basis": "Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with fixed galleries.",
+    "limit": "A reduced gallery and shared writing conditions limit generalization.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "Original writer roster and their sessions.",
+      "Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with fixed galleries.",
+      "A reduced gallery and shared writing conditions limit generalization."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-S6-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-S6-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "CoAuthor S6 verified conflict and pause design, and P6 recorded session clocks.",
+    "sample": "All words in the original supported joint comparison.",
+    "method": "Fit log pause duration with a writer intercept of random size. Include own and donor surprise, population and session surprisal, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin.",
+    "basis": "Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with the joint model refitted each time.",
+    "limit": "These are the same pauses. Other activities can contribute to their duration.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "All words in the original supported joint comparison.",
+      "Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with the joint model refitted each time.",
+      "These are the same pauses. Other activities can contribute to their duration."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }
