@@ -34,6 +34,9 @@ def bind(u):
 
 def design(u):
     name,leg,fit,ref,pins,public,review = bind(u)
+    from . import week12_pauses
+    if name in week12_pauses.FILES:
+        return week12_pauses.design((name,leg,fit,ref,pins,public,review))
     if name=='SL-CA5r':
         from . import week12_preferences
         return week12_preferences.design((name,leg,fit,ref,pins,public,review))
@@ -67,7 +70,7 @@ def half(key):
 
 
 def fixture():
-    from . import week12_preferences
+    from . import week12_preferences, week12_pauses
     from . import week12_pairs,week12_pitch,week12_es,week12_diary_replay
     from . import week12_ratings_replay as ratings, week12_first_play as games
     pairs=week12_pairs.fixture()
@@ -78,7 +81,8 @@ def fixture():
     assert classify(.1022,.1024,False) and not classify(.1022,.1026,False)
     return dict(hash=True,correlation=True,unequal_sessions_formula=True,decimal_boundary=True,
                 pairs=pairs,audio=audio,diary=week12_es.fixture(),historical=week12_diary_replay.fixture(),
-                ratings=ratings.fixture(),games=games.fixture(),preferences=week12_preferences.fixture())
+                ratings=ratings.fixture(),games=games.fixture(),preferences=week12_preferences.fixture(),
+                pauses=week12_pauses.fixture())
 
 
 def classify(x,y,random):
@@ -116,6 +120,9 @@ def statistic(name,x):
 def run(u,d,mode):
     bound=bind(u)
     name,leg,fit,ref,pins,_,_ = bound
+    from . import week12_pauses
+    if name in week12_pauses.FILES:
+        return week12_pauses.run(bound,u,d,classify)
     if name=='SL-CA5r':
         from . import week12_preferences
         return week12_preferences.run(bound,u,d,classify)
