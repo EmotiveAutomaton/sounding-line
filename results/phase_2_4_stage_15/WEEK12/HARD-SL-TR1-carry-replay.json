@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-TR1-carry-replay",
+  "attempt": "U10-W12-HARD-SL-TR1-carry-replay",
+  "completed": "2026-12-18T21:38:06.767058+00:00",
+  "terminal_sha256": "7a2541db1bf894f6ba705b909be563b0d0a43a4d6b0720a5bc4f105e029f8f3b",
+  "cost_cpu_seconds": 0.578125,
+  "aggregate": {
+    "basis": "Compare point estimates to three decimal places. The independent 95% interval resamples whole players 2,000 times.",
+    "decision": "reproduces",
+    "limit": "Missing attempts may separate the completed plays. Co-occurring changes are uncontrolled.",
+    "method": "Predict the next play’s first rating from total luck in the preceding play after removing each player’s mean. 7,097 players have repeated pairs and varying preceding luck.",
+    "quantities": [
+      {
+        "iv": [
+          0.006348380135461775,
+          0.008829463520740512
+        ],
+        "label": "Filed estimate",
+        "n": 15344,
+        "obs": 42847,
+        "unit": "players",
+        "val": 0.007660848511984893
+      },
+      {
+        "iv": [
+          0.006493223331647613,
+          0.008828631084451566
+        ],
+        "label": "Independent replay",
+        "n": 15344,
+        "obs": 42847,
+        "unit": "players",
+        "val": 0.007660848511984939
+      }
+    ],
+    "sample": "Adjacent observed plays with an estimable slope in each full play and both halves. Unsupported plays break the link.",
+    "source": "Rutledge et al., phone game. Dryad doi:10.5061/dryad.prr4xgxkk, CC0.",
+    "unit": "U10-W12-HARD-SL-TR1-carry-replay"
+  },
+  "review_sha256": "9def33f78dfdc38750765da8cb0bef33215c0593f0bbbfe11a6cdb09148197df",
+  "started": "2026-12-18T21:38:04.026819+00:00"
+}
