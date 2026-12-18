@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-S15-W6-LB4-0076-20261120-replay",
+  "attempt": "U10-W12-HARD-S15-W6-LB4-0076-20261120-replay",
+  "completed": "2026-12-18T18:47:26.524729+00:00",
+  "terminal_sha256": "c00d8b39c2558eb6718434054067f6131a2a8220c1de3cedd61ebe95c5f5c8b9",
+  "cost_cpu_seconds": 0.921875,
+  "aggregate": {
+    "basis": "Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples.",
+    "decision": "reproduces",
+    "limit": "These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.",
+    "method": "Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed.",
+    "quantities": [
+      {
+        "iv": [
+          -0.18742144446498687,
+          -0.09064435413125047
+        ],
+        "label": "Filed estimate",
+        "n": 173,
+        "obs": 1878,
+        "unit": "people",
+        "val": -0.13972317276934326
+      },
+      {
+        "iv": [
+          -0.19032380781638816,
+          -0.08916862742496716
+        ],
+        "label": "Independent replay",
+        "n": 173,
+        "obs": 1878,
+        "unit": "people",
+        "val": -0.139723172769343
+      }
+    ],
+    "sample": "Original complete reports for row/29 stressed.",
+    "source": "OpenESM 0076, original complete-case LB4 diary panel",
+    "unit": "U10-W12-HARD-S15-W6-LB4-0076-20261120-replay"
+  },
+  "review_sha256": "c4ffb9abce09d0e7fb1a07c972385682c8411655314f04580607fd161a700c07",
+  "started": "2026-12-18T18:47:23.817093+00:00"
+}
