@@ -27,6 +27,10 @@ def bind(u):
     row = read(public)
     review = inv.review(row)
     pins = inv.sources(row)
+    if name.startswith(('T21-','T91-rank-')):
+        from . import week12_diary_estimates as diaries
+        ref=diaries.reference(name,row['aggregate'])
+        return name,leg,fit,ref,pins,public,review
     cells = row['aggregate']['cells']
     ref = cells[fit['component']] if isinstance(cells,list) else cells
     return name,leg,fit,ref,pins,public,review
@@ -34,6 +38,9 @@ def bind(u):
 
 def design(u):
     name,leg,fit,ref,pins,public,review = bind(u)
+    from . import week12_diary_estimates
+    if name in week12_diary_estimates.KEYS:
+        return week12_diary_estimates.design((name,leg,fit,ref,pins,public,review))
     from . import week12_visitors
     if name in week12_visitors.KEYS:
         return week12_visitors.design((name,leg,fit,ref,pins,public,review))
@@ -79,6 +86,7 @@ def half(key):
 
 
 def fixture():
+    from . import week12_diary_estimates
     from . import week12_visitors
     from . import week12_repeat_play
     from . import week12_writer_checks
@@ -92,6 +100,7 @@ def fixture():
     assert np.isclose(statistic('SL-D17',np.array([[2,0,0],[2,2,2],[2,4,8]])),1)
     assert classify(.1022,.1024,False) and not classify(.1022,.1026,False)
     return dict(hash=True,correlation=True,unequal_sessions_formula=True,decimal_boundary=True,
+                diary_estimates=week12_diary_estimates.fixture(),
                 visitors=week12_visitors.fixture(),
                 repeat_play=week12_repeat_play.fixture(),
                 writers=week12_writer_checks.fixture(),
@@ -135,6 +144,9 @@ def statistic(name,x):
 def run(u,d,mode):
     bound=bind(u)
     name,leg,fit,ref,pins,_,_ = bound
+    from . import week12_diary_estimates
+    if name in week12_diary_estimates.KEYS:
+        return week12_diary_estimates.run(bound,u,d,classify)
     from . import week12_visitors
     if name in week12_visitors.KEYS:
         return week12_visitors.run(bound,u,d,classify)
