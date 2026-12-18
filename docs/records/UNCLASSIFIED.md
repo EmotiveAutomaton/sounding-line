@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3310 legacy records retained; 12 reviewed annotations; 3298 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3324 legacy records retained; 12 reviewed annotations; 3312 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2238,7 +2238,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-EXPO-cal](../../results/phase_2_4_stage_15/WEEK12/EXPO-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L35) |
 | [S15-W12-EXPO-one](../../results/phase_2_4_stage_15/WEEK12/EXPO-one.json) | unknown / unreviewed | unknown | met / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L43) |
 | [S15-W12-EXPO-table](../../results/phase_2_4_stage_15/WEEK12/EXPO-table.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L51) |
+| [S15-W12-HARD-CRV1-pitch-c1-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-pitch-c1-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L643) |
 | [S15-W12-HARD-CRV1-pitch-c1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-pitch-c1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L195) |
+| [S15-W12-HARD-CRV1-pitch-c2-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-pitch-c2-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L651) |
 | [S15-W12-HARD-CRV1-pitch-c2-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-pitch-c2-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L203) |
 | [S15-W12-HARD-CRV1-timing-c1-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-timing-c1-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L491) |
 | [S15-W12-HARD-CRV1-timing-c1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-timing-c1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L139) |
@@ -2285,11 +2287,23 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-HARD-SL-S6-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-S6-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L403) |
 | [S15-W12-HARD-SL-TR1-carry-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-carry-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L411) |
 | [S15-W12-HARD-SL-TR1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-TR1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L419) |
+| [S15-W12-HARD-T21-0056-c1-early](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0056-c1-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L659) |
+| [S15-W12-HARD-T21-0056-c1-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0056-c1-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L667) |
 | [S15-W12-HARD-T21-0056-c1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0056-c1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L443) |
+| [S15-W12-HARD-T21-0056-c2-early](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0056-c2-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L675) |
+| [S15-W12-HARD-T21-0056-c2-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0056-c2-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L683) |
 | [S15-W12-HARD-T21-0056-c2-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0056-c2-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L451) |
+| [S15-W12-HARD-T21-0057-c1-early](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0057-c1-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L691) |
+| [S15-W12-HARD-T21-0057-c1-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0057-c1-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L699) |
 | [S15-W12-HARD-T21-0057-c1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0057-c1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L459) |
+| [S15-W12-HARD-T21-0057-c2-early](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0057-c2-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L707) |
+| [S15-W12-HARD-T21-0057-c2-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0057-c2-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L715) |
 | [S15-W12-HARD-T21-0057-c2-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-T21-0057-c2-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L467) |
+| [S15-W12-HARD-T91-rank-0056-early](../../results/phase_2_4_stage_15/WEEK12/HARD-T91-rank-0056-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L723) |
+| [S15-W12-HARD-T91-rank-0056-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-T91-rank-0056-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L731) |
 | [S15-W12-HARD-T91-rank-0056-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-T91-rank-0056-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L475) |
+| [S15-W12-HARD-T91-rank-0057-early](../../results/phase_2_4_stage_15/WEEK12/HARD-T91-rank-0057-early.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L739) |
+| [S15-W12-HARD-T91-rank-0057-halves](../../results/phase_2_4_stage_15/WEEK12/HARD-T91-rank-0057-halves.json) | unknown / unreviewed | unknown | sign kept / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L747) |
 | [S15-W12-HARD-T91-rank-0057-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-T91-rank-0057-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L483) |
 | [S15-W12-HARD-W10-OWN1-all-heldback-b2-c1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-W10-OWN1-all-heldback-b2-c1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L427) |
 | [S15-W12-HARD-W10-OWN1-all-heldback-b2-c2-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-W10-OWN1-all-heldback-b2-c2-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L435) |

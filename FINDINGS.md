@@ -101002,4 +101002,256 @@ Selected quantities from the full report. Brackets give the interval where avail
 Sign kept. Membership is set by the first byte of the SHA-256 digest. Only direction is compared. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-halves.md).
+
+### S15-W12-HARD-CRV1-pitch-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_height in semitones for infant-directed minus adult-directed speech.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 3.55388 [3.2119, 3.91477] | 398 people |
+| Speaker half 0 | 3.77503 | 194 people |
+| Speaker half 1 | 3.34356 | 204 people |
+
+Sign kept. Only the sign in each hash-defined half is compared. The recordings share the original order and annotation. A replay cannot separate addressee from order.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-CRV1-pitch-c1-halves.md).
+
+### S15-W12-HARD-CRV1-pitch-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_spread in semitones for infant-directed minus adult-directed speech.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 1.12622 [0.776316, 1.48795] | 398 people |
+| Speaker half 0 | 0.682536 | 194 people |
+| Speaker half 1 | 1.54816 | 204 people |
+
+Sign kept. Only the sign in each hash-defined half is compared. The recordings share the original order and annotation. A replay cannot separate addressee from order.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-CRV1-pitch-c2-halves.md).
+
+### S15-W12-HARD-T21-0056-c1-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the correlation of personal weights orthogonal to the common direction across odd and even days.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.120694 [0.0342045, 0.203911] | 288 diarists |
+| Earlier days | 0.0698868 | 266 diarists |
+| Later days | 0.0993134 | 266 diarists |
+
+Sign kept. Split each person’s distinct observed days in order, giving an odd middle day to the earlier part. Reapply the original observation floors in each part and retain people eligible in both. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0056-c1-early.md).
+
+### S15-W12-HARD-T21-0056-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the correlation of personal weights orthogonal to the common direction across odd and even days.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.120694 [0.0342045, 0.203911] | 288 diarists |
+| Person half zero | 0.148889 | 142 diarists |
+| Person half one | 0.0631469 | 146 diarists |
+
+Sign kept. Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0056-c1-halves.md).
+
+### S15-W12-HARD-T21-0056-c2-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the share of common squared error removed by personal weights from the other day parity.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.01551 [0.0026375, 0.0308213] | 288 diarists |
+| Earlier days | 0.00332689 | 266 diarists |
+| Later days | 0.0204857 | 266 diarists |
+
+Sign kept. Split each person’s distinct observed days in order, giving an odd middle day to the earlier part. Reapply the original observation floors in each part and retain people eligible in both. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0056-c2-early.md).
+
+### S15-W12-HARD-T21-0056-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the share of common squared error removed by personal weights from the other day parity.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.01551 [0.0026375, 0.0308213] | 288 diarists |
+| Person half zero | 0.0234582 | 142 diarists |
+| Person half one | 0.00697499 | 146 diarists |
+
+Sign kept. Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0056-c2-halves.md).
+
+### S15-W12-HARD-T21-0057-c1-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the correlation of personal weights orthogonal to the common direction across odd and even days.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.146848 [0.102533, 0.191547] | 1252 diarists |
+| Earlier days | 0.0805967 | 758 diarists |
+| Later days | 0.129387 | 758 diarists |
+
+Sign kept. Split each person’s distinct observed days in order, giving an odd middle day to the earlier part. Reapply the original observation floors in each part and retain people eligible in both. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0057-c1-early.md).
+
+### S15-W12-HARD-T21-0057-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the correlation of personal weights orthogonal to the common direction across odd and even days.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.146848 [0.102533, 0.191547] | 1252 diarists |
+| Person half zero | 0.165259 | 636 diarists |
+| Person half one | 0.135092 | 616 diarists |
+
+Sign kept. Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0057-c1-halves.md).
+
+### S15-W12-HARD-T21-0057-c2-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the share of common squared error removed by personal weights from the other day parity.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0240953 [0.0174573, 0.0313892] | 1252 diarists |
+| Earlier days | 0.0159752 | 758 diarists |
+| Later days | 0.013562 | 758 diarists |
+
+Sign kept. Split each person’s distinct observed days in order, giving an odd middle day to the earlier part. Reapply the original observation floors in each part and retain people eligible in both. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0057-c2-early.md).
+
+### S15-W12-HARD-T21-0057-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the share of common squared error removed by personal weights from the other day parity.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0240953 [0.0174573, 0.0313892] | 1252 diarists |
+| Person half zero | 0.0249633 | 636 diarists |
+| Person half one | 0.0221499 | 616 diarists |
+
+Sign kept. Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0057-c2-halves.md).
+
+### S15-W12-HARD-T91-rank-0056-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.153686 [0.114273, 0.1931] | 296 diarists |
+| Earlier days | 0.146932 | 275 diarists |
+| Later days | 0.150296 | 275 diarists |
+
+Sign kept. Split each person’s distinct observed days in order, giving an odd middle day to the earlier part. Reapply the original observation floors in each part and retain people eligible in both. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T91-rank-0056-early.md).
+
+### S15-W12-HARD-T91-rank-0056-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.153686 [0.114273, 0.1931] | 296 diarists |
+| Person half zero | 0.167206 | 146 diarists |
+| Person half one | 0.0998149 | 150 diarists |
+
+Sign kept. Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T91-rank-0056-halves.md).
+
+### S15-W12-HARD-T91-rank-0057-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.301809 [0.282773, 0.320844] | 1429 diarists |
+| Earlier days | 0.31698 | 950 diarists |
+| Later days | 0.28302 | 950 diarists |
+
+Sign kept. Split each person’s distinct observed days in order, giving an odd middle day to the earlier part. Reapply the original observation floors in each part and retain people eligible in both. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T91-rank-0057-early.md).
+
+### S15-W12-HARD-T91-rank-0057-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.301809 [0.282773, 0.320844] | 1429 diarists |
+| Person half zero | 0.277691 | 737 diarists |
+| Person half one | 0.313662 | 692 diarists |
+
+Sign kept. Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T91-rank-0057-halves.md).
 <!-- End Week 12 evidence -->

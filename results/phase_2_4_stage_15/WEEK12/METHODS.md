@@ -639,3 +639,115 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr minus shar. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-halves.md) · [Receipt](HARD-W9-SPD1-keyed-c3-halves.json)
+
+### S15-W12-HARD-CRV1-pitch-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_height in semitones for infant-directed minus adult-directed speech. The recordings share the original order and annotation. A replay cannot separate addressee from order.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-CRV1-pitch-c1-halves.md) · [Receipt](HARD-CRV1-pitch-c1-halves.json)
+
+### S15-W12-HARD-CRV1-pitch-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Use the archived ZIP and annotation readers. Estimate fundamental frequency again in 40 ms frames using normalized autocorrelation. Average speaker differences in pitch_spread in semitones for infant-directed minus adult-directed speech. The recordings share the original order and annotation. A replay cannot separate addressee from order.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-CRV1-pitch-c2-halves.md) · [Receipt](HARD-CRV1-pitch-c2-halves.json)
+
+### S15-W12-HARD-T21-0056-c1-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the correlation of personal weights orthogonal to the common direction across odd and even days. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0056-c1-early.md) · [Receipt](HARD-T21-0056-c1-early.json)
+
+### S15-W12-HARD-T21-0056-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the correlation of personal weights orthogonal to the common direction across odd and even days. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0056-c1-halves.md) · [Receipt](HARD-T21-0056-c1-halves.json)
+
+### S15-W12-HARD-T21-0056-c2-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the share of common squared error removed by personal weights from the other day parity. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0056-c2-early.md) · [Receipt](HARD-T21-0056-c2-early.json)
+
+### S15-W12-HARD-T21-0056-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the share of common squared error removed by personal weights from the other day parity. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0056-c2-halves.md) · [Receipt](HARD-T21-0056-c2-halves.json)
+
+### S15-W12-HARD-T21-0057-c1-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the correlation of personal weights orthogonal to the common direction across odd and even days. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0057-c1-early.md) · [Receipt](HARD-T21-0057-c1-early.json)
+
+### S15-W12-HARD-T21-0057-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the correlation of personal weights orthogonal to the common direction across odd and even days. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0057-c1-halves.md) · [Receipt](HARD-T21-0057-c1-halves.json)
+
+### S15-W12-HARD-T21-0057-c2-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the share of common squared error removed by personal weights from the other day parity. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0057-c2-early.md) · [Receipt](HARD-T21-0057-c2-early.json)
+
+### S15-W12-HARD-T21-0057-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the share of common squared error removed by personal weights from the other day parity. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0057-c2-halves.md) · [Receipt](HARD-T21-0057-c2-halves.json)
+
+### S15-W12-HARD-T91-rank-0056-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T91-rank-0056-early.md) · [Receipt](HARD-T91-rank-0056-early.json)
+
+### S15-W12-HARD-T91-rank-0056-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T91-rank-0056-halves.md) · [Receipt](HARD-T91-rank-0056-halves.json)
+
+### S15-W12-HARD-T91-rank-0057-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T91-rank-0057-early.md) · [Receipt](HARD-T91-rank-0057-early.json)
+
+### S15-W12-HARD-T91-rank-0057-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T91-rank-0057-halves.md) · [Receipt](HARD-T91-rank-0057-halves.json)
