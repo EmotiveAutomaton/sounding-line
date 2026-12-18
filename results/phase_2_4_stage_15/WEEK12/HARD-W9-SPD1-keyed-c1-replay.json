@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-W9-SPD1-keyed-c1-replay",
+  "attempt": "U10-W12-HARD-W9-SPD1-keyed-c1-replay",
+  "completed": "2026-12-18T15:17:16.972286+00:00",
+  "terminal_sha256": "df8ad4f65692329edb5e5d95a1669779706dec2a1bf014cdb4b655576c9fe689",
+  "cost_cpu_seconds": 1.203125,
+  "aggregate": {
+    "basis": "The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement.",
+    "decision": "reproduces",
+    "limit": "These are ratings made for the same date as the decision. A coefficient is not a causal weight.",
+    "method": "Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr.",
+    "quantities": [
+      {
+        "iv": [
+          0.170130868234615,
+          0.19565144951446034
+        ],
+        "label": "Filed estimate",
+        "n": 534,
+        "obs": 7188,
+        "val": 0.1837011455074152
+      },
+      {
+        "iv": [
+          0.171425742568173,
+          0.1962722837919125
+        ],
+        "label": "Independent replay",
+        "n": 534,
+        "obs": 7188,
+        "val": 0.18370114550741531
+      }
+    ],
+    "sample": "Columbia Speed Dating Experiment. The original eligible raters.",
+    "source": "Original keyed Columbia speed-dating release and codebook, class P",
+    "unit": "U10-W12-HARD-W9-SPD1-keyed-c1-replay"
+  },
+  "review_sha256": "1c3c86bce84931cda40ab12634626d2799453849ced60b55d2c86026c8c9f11b",
+  "started": "2026-12-18T15:17:14.010056+00:00"
+}
