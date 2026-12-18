@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-EV1-replay",
+  "attempt": "U10-W12-HARD-SL-EV1-replay",
+  "completed": "2026-12-18T20:57:08.313669+00:00",
+  "terminal_sha256": "fdb4f443bfa7ee3f5b24a7ce991139695eae80ade6757d42e4d5f97efc4f880b",
+  "cost_cpu_seconds": 1.015625,
+  "aggregate": {
+    "basis": "Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model.",
+    "decision": "reproduces",
+    "limit": "The same writing sessions supply both estimates. A pause can reflect several activities.",
+    "method": "Estimate the log pause slope for departure from the predicted word. Center every column by session, including log word position and personal surprise. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation.",
+    "quantities": [
+      {
+        "iv": [
+          0.05920692661153351,
+          0.08601944251123536
+        ],
+        "label": "Filed estimate",
+        "n": 41,
+        "obs": 44494,
+        "unit": "writers",
+        "val": 0.0722750710407921
+      },
+      {
+        "iv": [
+          0.05865869334797148,
+          0.086293803364969
+        ],
+        "label": "Independent replay",
+        "n": 41,
+        "obs": 44494,
+        "unit": "writers",
+        "val": 0.07227507104079206
+      }
+    ],
+    "sample": "All evaluation words in the original scored roster.",
+    "source": "EV1 exact scored-word roster, original word positions and verified writing-pause fit.",
+    "unit": "U10-W12-HARD-SL-EV1-replay"
+  },
+  "review_sha256": "7979c250cb87878697a706368a6504019bd94649b4c1908173af6ebec9cbbe45",
+  "started": "2026-12-18T20:57:05.651157+00:00"
+}
