@@ -32170,9 +32170,61 @@
       "sealed": [],
       "completed_utc": "2026-12-18T23:02:41.592711+00:00",
       "block_done_sha256": "931f985da08c8b78b68e27111ddb6bf6b7a69b7be71f205725df84a686409bff"
+    },
+    "187": {
+      "armed": "2026-12-18T23:05:29.363660+00:00",
+      "block": 187,
+      "deadline": "2026-12-19T04:00:00+00:00",
+      "filler_dependency": "Oldest eligible audit first, at original source size.",
+      "named_filler": "UNUL",
+      "units": [
+        {
+          "cap_cpu_seconds": 240,
+          "card": "U10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U10",
+            "U10-W12-EXPO-extra-mix",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U10-W12-EXPO-extra-mix",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U10-clock",
+            "U10-W12-EXPO-table",
+            "U10-W12-EXPO-extra-roles"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W12-EXPO-extra-mix.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/U10-W12-EXPO-extra-mix.json",
+          "review_sha256": "49768fdb586ba46394b8baefea1a46fdc3710adcd10e078c915770325a1e9c67",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U10-W12-EXPO-extra-mix",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W12-EXPO-extra-mix.md",
+          "state_observed_at": "2026-12-18T23:06:06.109503+00:00"
+        }
+      ],
+      "plan_sha256": "87eedf07757f7698b42cd58d9447f857e90385edfbab781a473164571e927b12",
+      "held": {},
+      "sealed": [],
+      "completed_utc": "2026-12-18T23:06:06.109503+00:00",
+      "block_done_sha256": "23952847760e2d251e910a6b50ca51fb39f7368fbb932157167408b0760d52ab"
     }
   },
-  "as_of": "2026-12-18T23:04:22.569953+00:00",
+  "as_of": "2026-12-18T23:08:44.603232+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -32210,7 +32262,7 @@
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
-    "U10": 41147.75,
+    "U10": 41149.5,
     "U11": 3310.09375,
     "U12": 36.546875,
     "U13": 8.609375,
@@ -32262,7 +32314,7 @@
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
-    "U10": 41147.75,
+    "U10": 41149.5,
     "U11": 3310.09375,
     "U12": 36.546875,
     "U13": 8.609375,
@@ -32282,8 +32334,8 @@
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 96883.15439506667,
-  "week11_slot_minutes_since_open": 6582.929819833328,
+  "nominal_slot_minutes_since_open": 96918.0921656,
+  "week11_slot_minutes_since_open": 6583.028847983328,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,

@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T23:04:23.500415+00:00",
-  "block": 186,
+  "as_of": "2026-12-18T23:08:45.605665+00:00",
+  "block": 187,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": true,
-  "roster_dry_at": "2026-12-18T23:02:37.723200+00:00",
-  "ready_state_since": "2026-12-18T23:02:37.723200+00:00",
+  "roster_dry_at": "2026-12-18T23:05:42.223049+00:00",
+  "ready_state_since": "2026-12-18T23:05:42.223049+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -121,10 +121,14 @@
     [
       "2026-12-18T22:58:44.465219+00:00",
       "2026-12-18T23:02:15.932975+00:00"
+    ],
+    [
+      "2026-12-18T23:02:37.723200+00:00",
+      "2026-12-18T23:05:29.302782+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 5.317530700833333,
-  "settled_cpu_seconds": 39297.609375,
+  "idle_fault_hours_upper_bound": 5.321119663888889,
+  "settled_cpu_seconds": 39299.359375,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -633,13 +637,17 @@
     "X21-extra-within": {
       "status": "landed",
       "note": "[Report and figures](r48/W12-X21-extra-within.md)"
+    },
+    "EXPO-extra-mix": {
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-EXPO-extra-mix.md)"
     }
   },
   "counts": {
-    "landed": 127
+    "landed": 128
   },
   "local_gear": 1,
   "original_landed": 123,
-  "followups_landed": 4,
-  "followups_total": 4
+  "followups_landed": 5,
+  "followups_total": 5
 }

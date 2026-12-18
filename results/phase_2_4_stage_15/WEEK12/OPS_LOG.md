@@ -109,3 +109,7 @@ The workstation moved to Gear 1 with a single CPU job, below-normal priority and
 ## December 18 · Block 186
 
 The three diary comparisons ran serially in Gear 1. Their reservation periods did not overlap. Paired estimates retain the parent rosters and exclusions. Equal day weights changed the interaction slope little. Estimating role variety at ten reports reduced the slope. Both 0057 within-person anger intervals include zero and 0056 supplies counts only. The next useful distinction is breadth across work and family groups versus distinctions within them. No partner identity can be inferred.
+
+## December 18 · Block 187
+
+All five exploratory follow-ups ran serially on the workstation under Gear 1 and used 6.50 CPU-seconds in all. X23-extra-gates used 0.203125, EXPO-extra-days 1.59375, EXPO-extra-roles 1.515625, X21-extra-within 1.4375 and EXPO-extra-mix 1.75. No allowance increased. The final comparison rechecked the earlier slope and preserved all 817 respondents. After pooling work and family categories, Extraversion remained associated with a wider variety of reported roles. Further partitions of the same reports cannot distinguish who was encountered from who was reported. Direct contact observations, partner keys or a detector that can reject an isolated jump would support a different test. The Week 11 closing marker retains priority at 04:00 UTC on December 19.

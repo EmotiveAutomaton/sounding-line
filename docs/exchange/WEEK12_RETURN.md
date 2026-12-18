@@ -1,4 +1,4 @@
-The ready list has been empty since 18 December at 23:02:37 UTC. 123 of 123 original units and 4 of 4 exploratory follow-ups (100.0%) landed as of 18 December 23:04 UTC.
+The ready list has been empty since 18 December at 23:05:42 UTC. 123 of 123 original units and 5 of 5 exploratory follow-ups (100.0%) landed as of 18 December 23:08 UTC.
 
 # Week 12 · Round 45
 
@@ -10,7 +10,7 @@ The original sheet opened in Gear 2. The workstation now uses Gear 1 on the exis
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 5.3175 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,297.61 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 5.3211 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,299.36 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -142,12 +142,15 @@ Each row is one report. A pending independent implementation belongs to Sounding
 
 ## Exploratory follow-ups
 
+The ten-report comparison prompted a [fifth check of role categories](../design/stage-15/week12/ROLE_MIX_2026-12-18.md).
+
 | Unit | State | Evidence or next action |
 |---|---|---|
 | W12-X23-extra-gates | landed | [Report and figures](r48/W12-X23-extra-gates.md) |
 | W12-EXPO-extra-days | landed | [Report and figures](r48/W12-EXPO-extra-days.md) |
 | W12-EXPO-extra-roles | landed | [Report and figures](r48/W12-EXPO-extra-roles.md) |
 | W12-X21-extra-within | landed | [Report and figures](r48/W12-X21-extra-within.md) |
+| W12-EXPO-extra-mix | landed | [Report and figures](r48/W12-EXPO-extra-mix.md) |
 
 ## Earlier gaps in the ready list
 
@@ -184,5 +187,6 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 22:16:47 | 2026-12-18 22:17:43 |
 | 2026-12-18 22:17:52 | 2026-12-18 22:58:39 |
 | 2026-12-18 22:58:44 | 2026-12-18 23:02:15 |
+| 2026-12-18 23:02:37 | 2026-12-18 23:05:29 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.
