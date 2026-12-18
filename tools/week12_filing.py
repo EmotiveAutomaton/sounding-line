@@ -143,7 +143,16 @@ def descriptions(key,a,rows):
         for cell in a['cells']:
             for k,v in cell['passes'].items():
                 add(f"{cell['people']} people, rate {cell['rate']}, {cell['world']}, {k}",v,cell['draws'],'simulated diaries')
-        basis='Raw counts are retained for both specificity rules. Read lengths together in the map after the final cell.'
+        by={}
+        for cell in a['cells']:
+            for detector,x in cell['passes'].items():
+                by.setdefault((cell['people'],cell['rate'],detector),{})[cell['world']]=x
+        assert len(by)==24 and all(len(s)==7 for s in by.values())
+        for (people,rate,detector),v in by.items():
+            low,mid,high=(v[x] for x in ('0.02','0.05','0.1'))
+            sound=int(low<=mid<=high and low<high)
+            add(f'{people} people, rate {rate}, {detector}, recovery rises',sound,1,'layout',kind='control')
+        basis='Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell.'
     elif key.startswith('HARD-'):
         question='Does the independent check preserve the earlier estimate or sign?'
         source = a['source']

@@ -99899,7 +99899,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 | 150 people, rate 1.0, fixed, rise | 200 | 200 simulated diaries |
 | 150 people, rate 1.0, trait, exposure | 198 | 200 simulated diaries |
 
-Made diaries. Raw counts are retained for both specificity rules. Read lengths together in the map after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
+Made diaries. Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
 
 X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-14.md).
 

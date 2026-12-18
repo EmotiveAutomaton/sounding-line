@@ -66,6 +66,8 @@ def collect(verified):
         note='Sounding Line is building the independent replay from the original inputs.'
         if k=='HARD-table':note='Sounding Line awaits the replay and split dispositions.'
         elif k=='X23-map':note='Sounding Line awaits the five complete lengths.'
+        elif k.startswith('HARD-SL-ES1') and k.endswith('-replay'):
+            note='Sounding Line tested the independent diary fit. Attach it after the approved audio jobs release their runner version.'
         elif k.endswith(('-halves','-early')):note='Sounding Line will run this after the replay queue.'
         if a:
             unit=a['unit']
@@ -82,7 +84,8 @@ def collect(verified):
                 note='Workstation in Gear 2.'
             elif phase=='queued':
                 status='runnable'
-                note='Reviewed and queued under the shared workstation admission checks.'
+                reason=q.headroom(read(STATE/'reviews'/(unit+'.json')))
+                note='Reviewed and queued. '+('The workstation admission check is waiting on '+reason+'.' if reason else 'Eligible at the next dispatcher check.')
             else:note='Sounding Line is reconciling '+phase+'.'
         terminal[k]=dict(status=status,note=note)
     count=Counter(v['status'] for v in terminal.values())
