@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-ES1e-0057-early",
+  "attempt": "U10-W12-HARD-SL-ES1e-0057-early",
+  "completed": "2026-12-18T21:53:11.416987+00:00",
+  "terminal_sha256": "c39d6986030d451e40649ee86199d2ed77387019275586f9d5924e27fed8398a",
+  "cost_cpu_seconds": 1.328125,
+  "aggregate": {
+    "basis": "Split distinct observed days within person, assigning the middle day to the earlier half. Retain the same people with ten complete reports on each side. Compare signs only.",
+    "decision": "sign kept",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings.",
+    "quantities": [
+      {
+        "iv": [
+          0.09594727724373929,
+          0.1854476627001587
+        ],
+        "label": "Filed estimate",
+        "n": 1171,
+        "obs": 36103,
+        "val": 0.13944543274378002
+      },
+      {
+        "label": "Earlier days",
+        "n": 645,
+        "obs": 15146,
+        "val": 0.13339053845023016
+      },
+      {
+        "label": "Later days",
+        "n": 645,
+        "obs": 12459,
+        "val": 0.0956071808118521
+      }
+    ],
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "unit": "U10-W12-HARD-SL-ES1e-0057-early"
+  },
+  "review_sha256": "3faebd66c70a5290c2a295766b1a23a14deca2d9071f67699f9e7913060e380f",
+  "started": "2026-12-18T21:53:08.869775+00:00"
+}
