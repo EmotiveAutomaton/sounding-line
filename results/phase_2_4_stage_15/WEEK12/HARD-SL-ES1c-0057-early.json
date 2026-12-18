@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-ES1c-0057-early",
+  "attempt": "U10-W12-HARD-SL-ES1c-0057-early",
+  "completed": "2026-12-18T21:53:07.032800+00:00",
+  "terminal_sha256": "1c8294114137830c3fd71c2e46df6410fdc3eb374b7d4cd1b46e15d20411a931",
+  "cost_cpu_seconds": 1.390625,
+  "aggregate": {
+    "basis": "Split distinct observed days within person, assigning the middle day to the earlier half. Retain the same people with ten complete reports on each side. Compare signs only.",
+    "decision": "sign kept",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for anger on criticism less the mean of ignoring and sidelining.",
+    "quantities": [
+      {
+        "iv": [
+          0.20331199751840007,
+          0.25797626422196435
+        ],
+        "label": "Filed estimate",
+        "n": 1171,
+        "obs": 36103,
+        "val": 0.2304152745691128
+      },
+      {
+        "label": "Earlier days",
+        "n": 645,
+        "obs": 15146,
+        "val": 0.23102078095194237
+      },
+      {
+        "label": "Later days",
+        "n": 645,
+        "obs": 12459,
+        "val": 0.2387635287384599
+      }
+    ],
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "unit": "U10-W12-HARD-SL-ES1c-0057-early"
+  },
+  "review_sha256": "cc646b77de4d56a2428685773486c9d01a1150f62d73409898cb04ab7d969afc",
+  "started": "2026-12-18T21:53:04.479019+00:00"
+}
