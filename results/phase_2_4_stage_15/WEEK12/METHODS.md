@@ -135,3 +135,51 @@ How often does each detector fire at 14 days? A check of coverage or implementat
 Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams. Generated responses on repeated days of the same source. No seasonal change or population inference.
 
 [Report and table](../../../docs/exchange/r48/W12-X23-grid-14.md) · [Receipt](X23-grid-14.json)
+
+### S15-W12-HARD-CRV1-timing-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is vowel_ms. The recordings are paired within a visit. Differences in material or delivery remain possible.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-CRV1-timing-c1-replay.md) · [Receipt](HARD-CRV1-timing-c1-replay.json)
+
+### S15-W12-HARD-CRV1-timing-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is syllables_per_phonation_second. The recordings are paired within a visit. Differences in material or delivery remain possible.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-CRV1-timing-c2-replay.md) · [Receipt](HARD-CRV1-timing-c2-replay.json)
+
+### S15-W12-HARD-S15-W6-WLG1-20261121-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+For single-character insertions compute the median sentence-start pause divided by the median word-start pause for each writer. Report the median ratio across writers minus one. The recorded comparison is Median pause ratio minus one. Typing, editing and planning can all affect a boundary pause.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-WLG1-20261121-replay.md) · [Receipt](HARD-S15-W6-WLG1-20261121-replay.json)
+
+### S15-W12-HARD-W9-SPD1-keyed-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c1-replay.md) · [Receipt](HARD-W9-SPD1-keyed-c1-replay.json)
+
+### S15-W12-HARD-W9-SPD1-keyed-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is shar. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c2-replay.md) · [Receipt](HARD-W9-SPD1-keyed-c2-replay.json)
+
+### S15-W12-HARD-W9-SPD1-keyed-c3-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr minus shar. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-replay.md) · [Receipt](HARD-W9-SPD1-keyed-c3-replay.json)

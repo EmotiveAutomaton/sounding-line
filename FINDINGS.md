@@ -99902,4 +99902,106 @@ Selected quantities from the full report. Brackets give the interval where avail
 Made diaries. Raw counts are retained for both specificity rules. Read lengths together in the map after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
 
 X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-14.md).
+
+### S15-W12-HARD-CRV1-timing-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is vowel_ms.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 22.9506 [19.932, 25.9064] | 124 people |
+| Independent replay | 22.9506 [19.9163, 25.9619] | 124 people |
+
+Reproduces. The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement. The recordings are paired within a visit. Differences in material or delivery remain possible.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-CRV1-timing-c1-replay.md).
+
+### S15-W12-HARD-CRV1-timing-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is syllables_per_phonation_second.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | -0.408013 [-0.489254, -0.326361] | 124 people |
+| Independent replay | -0.408013 [-0.488991, -0.330761] | 124 people |
+
+Reproduces. The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement. The recordings are paired within a visit. Differences in material or delivery remain possible.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-CRV1-timing-c2-replay.md).
+
+### S15-W12-HARD-S15-W6-WLG1-20261121-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** For single-character insertions compute the median sentence-start pause divided by the median word-start pause for each writer. Report the median ratio across writers minus one. The recorded comparison is Median pause ratio minus one.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 2.25694 [1.83425, 3.18644] | 61 people |
+| Independent replay | 2.25694 [1.85771, 3.25439] | 61 people |
+
+Reproduces. The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement. Typing, editing and planning can all affect a boundary pause.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-WLG1-20261121-replay.md).
+
+### S15-W12-HARD-W9-SPD1-keyed-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.183701 [0.170131, 0.195651] | 534 people |
+| Independent replay | 0.183701 [0.171426, 0.196272] | 534 people |
+
+Reproduces. The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c1-replay.md).
+
+### S15-W12-HARD-W9-SPD1-keyed-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is shar.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.118409 [0.106453, 0.130238] | 534 people |
+| Independent replay | 0.118409 [0.105858, 0.130592] | 534 people |
+
+Reproduces. The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c2-replay.md).
+
+### S15-W12-HARD-W9-SPD1-keyed-c3-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr minus shar.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0652922 [0.0446997, 0.0847694] | 534 people |
+| Independent replay | 0.0652922 [0.045498, 0.086099] | 534 people |
+
+Reproduces. The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-replay.md).
 <!-- End Week 12 evidence -->

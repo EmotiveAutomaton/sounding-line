@@ -3340,4 +3340,10 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-SL-D17-replay](../../docs/exchange/r48/W12-HARD-SL-D17-replay.md) | reproduces |
 | [S15-W12-HARD-SL-S4b-rel-replay](../../docs/exchange/r48/W12-HARD-SL-S4b-rel-replay.md) | reproduces |
 | [S15-W12-X23-grid-14](../../docs/exchange/r48/W12-X23-grid-14.md) | made diaries |
+| [S15-W12-HARD-CRV1-timing-c1-replay](../../docs/exchange/r48/W12-HARD-CRV1-timing-c1-replay.md) | reproduces |
+| [S15-W12-HARD-CRV1-timing-c2-replay](../../docs/exchange/r48/W12-HARD-CRV1-timing-c2-replay.md) | reproduces |
+| [S15-W12-HARD-S15-W6-WLG1-20261121-replay](../../docs/exchange/r48/W12-HARD-S15-W6-WLG1-20261121-replay.md) | reproduces |
+| [S15-W12-HARD-W9-SPD1-keyed-c1-replay](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c1-replay.md) | reproduces |
+| [S15-W12-HARD-W9-SPD1-keyed-c2-replay](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c2-replay.md) | reproduces |
+| [S15-W12-HARD-W9-SPD1-keyed-c3-replay](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-replay.md) | reproduces |
 <!-- End Week 12 evidence -->
