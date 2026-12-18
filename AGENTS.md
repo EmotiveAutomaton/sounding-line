@@ -65,7 +65,7 @@ qualified-event primaries from the separately labelled all-report preflight
 reference. New runtime admission requires its own verified transition. No
 theory text changes merely on packet arrival. Wake policy remains unchanged.
 
-**Current sheet: Week 12, the December 18 sheet (IQ to IT), read beside the December 16 sheet (IJ to IM) and the December 15 sheet (HT to HW).**
+**Current sheet: [Week 13, December 18](docs/design/stage-15/week13/SHEET_2026-12-18.md) including the Curator Launch Rider.** The Week 12 and earlier sheets retain their outstanding duties and controls. Start with one workstation CPU worker. Only after the December 18 closing duties clear, move the workstation to Gear 2 with at most five Sounding Line CPU workers. The Sunday cutoffs govern Week 13 alone.
 
 Historical Week 5 packet. Its sections 2 and 4 add table-card admission, packet fixtures,
 the activation log and a fixed review order with three explicitly commissioned
