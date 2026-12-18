@@ -100004,4 +100004,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. The point must agree to three decimal places. The new interval uses 2,000 whole-person draws and does not decide agreement. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-replay.md).
+
+### S15-W12-X23-grid-30
+
+How often does each detector fire at 30 days? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 150 people, rate 1.0, fixed, exposure | 167 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, repair | 9 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, rise | 173 | 200 simulated diaries |
+| 150 people, rate 1.0, trait, exposure | 165 | 200 simulated diaries |
+
+Made diaries. Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-30.md).
 <!-- End Week 12 evidence -->

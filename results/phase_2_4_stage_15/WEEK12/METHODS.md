@@ -183,3 +183,11 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr minus shar. These are ratings made for the same date as the decision. A coefficient is not a causal weight.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-replay.md) · [Receipt](HARD-W9-SPD1-keyed-c3-replay.json)
+
+### S15-W12-X23-grid-30
+
+How often does each detector fire at 30 days? A check of coverage or implementation. No claim about people is tested.
+
+Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-grid-30.md) · [Receipt](X23-grid-30.json)

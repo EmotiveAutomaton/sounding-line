@@ -3346,4 +3346,5 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-W9-SPD1-keyed-c1-replay](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c1-replay.md) | reproduces |
 | [S15-W12-HARD-W9-SPD1-keyed-c2-replay](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c2-replay.md) | reproduces |
 | [S15-W12-HARD-W9-SPD1-keyed-c3-replay](../../docs/exchange/r48/W12-HARD-W9-SPD1-keyed-c3-replay.md) | reproduces |
+| [S15-W12-X23-grid-30](../../docs/exchange/r48/W12-X23-grid-30.md) | made diaries |
 <!-- End Week 12 evidence -->
