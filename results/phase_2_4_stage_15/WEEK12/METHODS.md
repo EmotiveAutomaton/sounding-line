@@ -263,3 +263,43 @@ How often does each detector fire at 56 days? A check of coverage or implementat
 Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams. Generated responses on repeated days of the same source. No seasonal change or population inference.
 
 [Report and table](../../../docs/exchange/r48/W12-X23-grid-56.md) · [Receipt](X23-grid-56.json)
+
+### S15-W12-HARD-S15-W6-LB4-0076-20261120-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-LB4-0076-20261120-replay.md) · [Receipt](HARD-S15-W6-LB4-0076-20261120-replay.json)
+
+### S15-W12-HARD-S15-W6-LD1-0056-20261120-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit two logistic regressions on the same reports. Compare the company interaction with within-person failure for shame versus sadness, controlling for mean failure. Occurrence means a rating above one. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-LD1-0056-20261120-replay.md) · [Receipt](HARD-S15-W6-LD1-0056-20261120-replay.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c1-replay.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c1-replay.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c2-replay.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c2-replay.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c3-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights, resampling people independently in each diary. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-replay.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c3-replay.json)

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3263 legacy records retained; 12 reviewed annotations; 3251 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3268 legacy records retained; 12 reviewed annotations; 3256 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2242,6 +2242,11 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W12-HARD-CRV1-pitch-c2-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-pitch-c2-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L203) |
 | [S15-W12-HARD-CRV1-timing-c1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-timing-c1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L139) |
 | [S15-W12-HARD-CRV1-timing-c2-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-CRV1-timing-c2-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L147) |
+| [S15-W12-HARD-S15-W6-LB4-0076-20261120-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-S15-W6-LB4-0076-20261120-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L267) |
+| [S15-W12-HARD-S15-W6-LD1-0056-20261120-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-S15-W6-LD1-0056-20261120-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L275) |
+| [S15-W12-HARD-S15-W6-PRD1-20261121-c1-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-S15-W6-PRD1-20261121-c1-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L283) |
+| [S15-W12-HARD-S15-W6-PRD1-20261121-c2-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-S15-W6-PRD1-20261121-c2-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L291) |
+| [S15-W12-HARD-S15-W6-PRD1-20261121-c3-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-S15-W6-PRD1-20261121-c3-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L299) |
 | [S15-W12-HARD-S15-W6-WLG1-20261121-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-S15-W6-WLG1-20261121-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L155) |
 | [S15-W12-HARD-SL-D12-accept-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-D12-accept-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L107) |
 | [S15-W12-HARD-SL-D17-replay](../../results/phase_2_4_stage_15/WEEK12/HARD-SL-D17-replay.json) | unknown / unreviewed | unknown | reproduces / none recorded | [original](../../results/phase_2_4_stage_15/WEEK12/METHODS.md#L115) |

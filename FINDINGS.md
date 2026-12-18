@@ -100180,4 +100180,89 @@ Selected quantities from the full report. Brackets give the interval where avail
 Made diaries. Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
 
 X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-56.md).
+
+### S15-W12-HARD-S15-W6-LB4-0076-20261120-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | -0.139723 [-0.187421, -0.0906444] | 173 people |
+| Independent replay | -0.139723 [-0.190324, -0.0891686] | 173 people |
+
+Reproduces. Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-LB4-0076-20261120-replay.md).
+
+### S15-W12-HARD-S15-W6-LD1-0056-20261120-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit two logistic regressions on the same reports. Compare the company interaction with within-person failure for shame versus sadness, controlling for mean failure. Occurrence means a rating above one.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | -0.170158 [-0.276909, -0.0710632] | 327 people |
+| Independent replay | -0.170158 [-0.275252, -0.0711086] | 327 people |
+
+Reproduces. Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-LD1-0056-20261120-replay.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.266914 [0.155321, 0.389477] | 323 people |
+| Independent replay | 0.266914 [0.152213, 0.396583] | 323 people |
+
+Reproduces. Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c1-replay.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.206026 [0.157864, 0.255565] | 2190 people |
+| Independent replay | 0.206026 [0.159393, 0.25517] | 2190 people |
+
+Reproduces. Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c2-replay.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c3-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights, resampling people independently in each diary.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.214657 [0.170488, 0.258826] | 2 diaries |
+| Independent replay | 0.214657 [0.172572, 0.259923] | 2 diaries |
+
+Reproduces. Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-replay.md).
 <!-- End Week 12 evidence -->
