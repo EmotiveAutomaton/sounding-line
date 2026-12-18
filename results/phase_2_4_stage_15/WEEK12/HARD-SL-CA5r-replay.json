@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-SL-CA5r-replay",
+  "attempt": "U10-W12-HARD-SL-CA5r-replay",
+  "completed": "2026-12-18T20:51:21.133884+00:00",
+  "terminal_sha256": "4bce01bab2aed54f0e29adb50c1c2957a3838dab7c5642b61897cec696bf6aa4",
+  "cost_cpu_seconds": 2.609375,
+  "aggregate": {
+    "basis": "Agreement uses the mean rounded to three decimal places. The independent 95% interval draws whole raters 2,000 times from the fitted profiles.",
+    "decision": "reproduces",
+    "limit": "Both fits use the same jokes and lexical weights. They cannot establish whether preferences transfer to new material.",
+    "method": "Split jokes by odd and even positions. Remove rater and joke effects separately in each half by alternating mean subtraction on observed ratings. Average residuals using the eight fixed topic weights. Take each person’s correlation across topics and average over raters, retaining constant profiles as zero.",
+    "quantities": [
+      {
+        "iv": [
+          0.020884456416965978,
+          0.02847963823165322
+        ],
+        "label": "Filed estimate",
+        "n": 50691,
+        "unit": "raters",
+        "val": 0.02466947448086336
+      },
+      {
+        "iv": [
+          0.02084710213577693,
+          0.028187528571591628
+        ],
+        "label": "Independent replay",
+        "n": 50691,
+        "unit": "raters",
+        "val": 0.024669474480863242
+      }
+    ],
+    "sample": "All original raters with both item halves.",
+    "source": "Jester full-population rating matrix and frozen lexical-topic weights.",
+    "unit": "U10-W12-HARD-SL-CA5r-replay"
+  },
+  "review_sha256": "2d1f2c549ceb321a7ae243b1dbafd8aab8ae2d37e74ceba8c3cdb6f15ad73484",
+  "started": "2026-12-18T20:51:16.437842+00:00"
+}
