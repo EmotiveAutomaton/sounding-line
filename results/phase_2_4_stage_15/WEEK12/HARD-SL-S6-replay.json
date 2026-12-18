@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-S6-replay",
+  "attempt": "U10-W12-HARD-SL-S6-replay",
+  "completed": "2026-12-18T21:34:46.149343+00:00",
+  "terminal_sha256": "8fce794dc9a7a93ef40ceda95355ecd9abc5125995933199c7ed88a4ee5183ff",
+  "cost_cpu_seconds": 4.90625,
+  "aggregate": {
+    "basis": "Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with the joint model refitted each time.",
+    "decision": "reproduces",
+    "limit": "These are the same pauses. Other activities can contribute to their duration.",
+    "method": "Fit log pause duration with a writer intercept of random size. Include own and donor surprise, population and session surprisal, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin.",
+    "quantities": [
+      {
+        "iv": [
+          0.018396090763996075,
+          0.049741793680813634
+        ],
+        "label": "Filed estimate",
+        "n": 20,
+        "obs": 34706,
+        "unit": "writers",
+        "val": 0.033211962508244444
+      },
+      {
+        "iv": [
+          0.019110370428349926,
+          0.049642455842859236
+        ],
+        "label": "Independent replay",
+        "n": 20,
+        "obs": 34706,
+        "unit": "writers",
+        "val": 0.03321196249870178
+      }
+    ],
+    "sample": "All words in the original supported joint comparison.",
+    "source": "CoAuthor S6 verified conflict and pause design, and P6 recorded session clocks.",
+    "unit": "U10-W12-HARD-SL-S6-replay"
+  },
+  "review_sha256": "ca0d4bf7c21c6cb85d24cd7f309cbc65b5e9468e72eaa68a9778585b7ae5afbe",
+  "started": "2026-12-18T21:34:39.577594+00:00"
+}
