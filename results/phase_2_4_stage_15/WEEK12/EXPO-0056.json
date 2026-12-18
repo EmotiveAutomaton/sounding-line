@@ -1,0 +1,91 @@
+{
+  "unit": "EXPO-0056",
+  "attempt": "U10-W12-EXPO-0056",
+  "completed": "2026-12-18T14:52:25.474170+00:00",
+  "terminal_sha256": "0af6c62a01562d107252accbd21671c0c22d344fb53a9519cb417b412aebdac3",
+  "cost_cpu_seconds": 1.6875,
+  "aggregate": {
+    "decision": "description",
+    "draws": 2000,
+    "limit": "One wave of self-reports. Rating shares can reflect interpretation as well as exposure.",
+    "rows": [
+      {
+        "band": 0.10910098191117368,
+        "interval": [
+          -0.14060805672230298,
+          0.10283129116263913
+        ],
+        "measure": "e1",
+        "outside": false,
+        "people": 272,
+        "slope": -0.021751884956851077,
+        "trait": "Neuroticism"
+      },
+      {
+        "band": 0.11480354389394135,
+        "interval": [
+          -0.05576445312311866,
+          0.17223122440874042
+        ],
+        "measure": "e2",
+        "outside": false,
+        "people": 266,
+        "slope": 0.05780182241446989,
+        "trait": "Neuroticism"
+      },
+      {
+        "band": 0.1004730125161454,
+        "interval": [
+          -0.16051038030686451,
+          0.044216571237800505
+        ],
+        "measure": "e3",
+        "outside": false,
+        "people": 266,
+        "slope": -0.05726395744560958,
+        "trait": "Neuroticism"
+      },
+      {
+        "band": 0.1132982047521381,
+        "interval": [
+          -0.26190144741249033,
+          0.04294280891817249
+        ],
+        "measure": "e5",
+        "outside": true,
+        "people": 266,
+        "slope": -0.11385335196887822,
+        "trait": "Neuroticism"
+      },
+      {
+        "band": 0.11621011600077605,
+        "interval": [
+          -0.141675089924205,
+          0.10125517800845034
+        ],
+        "measure": "e1all",
+        "outside": false,
+        "people": 273,
+        "slope": -0.01631127585684363,
+        "trait": "Neuroticism"
+      },
+      {
+        "band": 0.11984829690394341,
+        "interval": [
+          -0.045265983328402364,
+          0.18040569146244914
+        ],
+        "measure": "e4",
+        "outside": false,
+        "people": 266,
+        "slope": 0.06741812582064659,
+        "trait": "Neuroticism"
+      }
+    ],
+    "seen": "Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.",
+    "shuffles": 200,
+    "unit": "U10-W12-EXPO-0056"
+  },
+  "review_sha256": "1aa8eb3491557ffeddaca5cf79c67db52ea9e65ca594c758faa42166deca37b5",
+  "started": "2026-12-18T14:52:18.714735+00:00"
+}
