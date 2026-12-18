@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-S15-W8-ADP1-R48-c1-halves",
+  "attempt": "U10-W12-HARD-S15-W8-ADP1-R48-c1-halves",
+  "completed": "2026-12-18T22:02:16.726043+00:00",
+  "terminal_sha256": "7c697b1796074932d396bb8c30d9573ffb900891625d7e5be2e53224efd83fab",
+  "cost_cpu_seconds": 4.15625,
+  "aggregate": {
+    "basis": "Hash the original player key by the first SHA-256 byte. Compare signs only.",
+    "decision": "sign kept",
+    "limit": "Both halves use the same short game and rating scale. Only the first play enters.",
+    "method": "Refit the development rate within each half and estimate negative minus positive surprise rate on the corresponding test players.",
+    "quantities": [
+      {
+        "iv": [
+          0.19999999999999996,
+          0.24999999999999994
+        ],
+        "label": "Filed estimate",
+        "n": 12715,
+        "obs": 152580,
+        "unit": "players",
+        "val": 0.19999999999999996
+      },
+      {
+        "label": "Player half 0",
+        "n": 6314,
+        "obs": 75768,
+        "unit": "players",
+        "val": 0.24999999999999994
+      },
+      {
+        "label": "Player half 1",
+        "n": 6401,
+        "obs": 76812,
+        "unit": "players",
+        "val": 0.19999999999999996
+      }
+    ],
+    "sample": "Keep the original development and test memberships.",
+    "source": "Rutledge et al., Great Brain Experiment. CC0. Dryad doi:10.5061/dryad.prr4xgxkk.",
+    "unit": "U10-W12-HARD-S15-W8-ADP1-R48-c1-halves"
+  },
+  "review_sha256": "395c1a65786700ea45ea22aa6b2403894b6aaa1a51299ff84f6a3ed128404643",
+  "started": "2026-12-18T22:02:10.002098+00:00"
+}
