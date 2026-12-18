@@ -25,7 +25,7 @@ FIELDS=['success','ashamed','sad']
 
 def bind(bound):
     name,leg,fit,ref,pins,public,review=bound
-    if leg!='replay' or name not in NAMES or ref['name']!=fit['call']:
+    if leg not in ('replay','halves','early') or name not in NAMES or ref['name']!=fit['call']:
         raise ValueError('Wrong replay component')
     members={PLAY:['0076'],FAIL:['0056'],PRIDE+'1':['0056'],PRIDE+'2':['0057'],PRIDE+'3':['0056','0057']}[name]
     cells=read(public)['aggregate']['cells']
@@ -56,12 +56,14 @@ def design(bound):
                   [Path(__file__),Path(inv.__file__),public,review])
 
 
-def panel(tab,name):
+def panel(tab,name,days=False):
     if name==PLAY:cols=ACT
     elif name==FAIL:cols=['interaction']+[k+'_'+s for k in ('int','occup') for s in FIELDS]
     else:cols=['interaction',*STATUS,'int_proud','int_enthusiastic']
-    f=pd.read_csv(tab,sep='\t',usecols=['id',*cols],dtype={'id':str},
+    f=pd.read_csv(tab,sep='\t',usecols=['id',*cols]+(['day'] if days else []),dtype={'id':str},
                   keep_default_na=False,na_values=['','NA']).dropna(subset=['id'])
+    if days:
+        clock=f.pop('day')
     if name!=PLAY:
         f=f.dropna(subset=['interaction'])
         if not f.interaction.isin([1,2]).all():raise ValueError('Context code')
@@ -74,6 +76,10 @@ def panel(tab,name):
     values=good.drop(columns='id').to_numpy(float)
     if not ((values>=1)&(values<=(5 if name==PLAY else 6))&(values%1==0)).all():
         raise ValueError('Scale')
+    if days:
+        good['day']=clock.loc[good.index]
+        if not good.day.mod(1).eq(0).all():
+            raise ValueError('Incomplete source clock')
     return good
 
 
@@ -159,6 +165,28 @@ def pool(bank,sd):
     return np.average(bank,axis=0,weights=sd**-2)
 
 
+def split_groups(f,leg):
+    if leg=='halves':
+        from .week12_hard import half
+        group=f.id.map(half)
+    elif leg=='early':
+        dates=f.groupby('id').day
+        count=dates.transform('nunique')
+        group=dates.rank(method='dense')>(count+1)//2
+        f=f.loc[count>1]
+        group=group.loc[f.index]
+    else:
+        raise ValueError('Unknown split')
+    return [f.loc[group.eq(side)] for side in (0,1)]
+
+
+def split_value(f,name):
+    if name!=PLAY:
+        return paired(f,name)()
+    z=(f[ACT]-f.groupby('id')[ACT].transform('mean')).to_numpy(float)
+    return partial(z.T@z)
+
+
 def fixture():
     assert np.isclose(partial(np.array([[1.,-.1,.3],[-.1,1.,.5],[.3,.5,1.]])),-1/3)
     assert np.isclose(pool([0.,1.],[1.,2.]),.2)
@@ -179,23 +207,35 @@ def fixture():
     f['int_proud']=rng.integers(1,3,len(f))
     f['int_enthusiastic']=f.int_proud
     assert abs(paired(f,PRIDE+'1')())<1e-10
-    return dict(partial=True,paired_null=True,log_three=True,fixed_weights=True)
+    time=pd.DataFrame(dict(id=['a']*4+['b'],day=[10,1,4,4,8]))
+    left,right=split_groups(time,'early')
+    assert sorted(left.day)==[1,4,4] and list(right.day)==[10]
+    left,right=split_groups(time,'halves')
+    assert len(left)+len(right)==len(time) and set(left.id).isdisjoint(right.id)
+    return dict(partial=True,paired_null=True,log_three=True,fixed_weights=True,day_ties=True)
 
 
 def run(bound,u,d,classify):
-    name,_,fit,ref,_,_,_=bound
+    name,leg,fit,ref,_,_,_=bound
     estimates=[];errors=[]
+    sizes=np.zeros((2,2),int)
     for tab,prior,sd in bind(bound):
-        f=panel(tab,name)
+        f=panel(tab,name,leg=='early')
         if (f.id.nunique(),len(f))!=(prior['people'],prior['observations']):
             raise ValueError('Mismatched original sample')
         member=int(tab.name[:4])
-        estimates.append(sample(f,name,np.random.default_rng([4518,member]),d,member))
+        if leg=='replay':
+            estimates.append(sample(f,name,np.random.default_rng([4518,member]),d,member))
+        else:
+            parts=split_groups(f,leg)
+            estimates.append([split_value(p,name) for p in parts])
+            sizes+=np.array([(p.id.nunique(),len(p)) for p in parts])
         errors.append(sd)
     values=pool(estimates,errors)
     design=dict(n=ref['people'],unit=ref.get('unit','people'),obs=ref.get('observations') or '')
-    rows=[dict(label='Filed estimate',val=ref['estimate'],iv=ref['interval'],**design),
-          dict(label='Independent replay',val=values[0],iv=np.quantile(values[1:],[.025,.975]),**design)]
+    rows=[dict(label='Filed estimate',val=ref['estimate'],iv=ref['interval'],**design)]
+    if leg=='replay':
+        rows.append(dict(label='Independent replay',val=values[0],iv=np.quantile(values[1:],[.025,.975]),**design))
     if name==PLAY:
         method='Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed.'
     elif name==FAIL:
@@ -203,6 +243,21 @@ def run(bound,u,d,classify):
     else:
         method='Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.'
         if len(errors)==2:method+=' Pool using the original fixed inverse-variance weights, resampling people independently in each diary.'
+    if leg!='replay':
+        if not np.isfinite(values).all():
+            raise ValueError('Undefined split estimate')
+        method=method.replace(', resampling people independently in each diary','')
+        labels=('Person half zero','Person half one') if leg=='halves' else ('Earlier days','Later days')
+        sides=[dict(label=label,val=v,n=int(n),obs=int(count),unit='diarists' if len(errors)==1 else 'diarist memberships')
+               for label,v,(n,count) in zip(labels,values,sizes,strict=True)]
+        basis=('Use the first SHA-256 byte of each original person key.' if leg=='halves' else
+               'Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together.')
+        same=all(np.sign(v)==np.sign(ref['estimate']) for v in values)
+        summary(d,u,source=fit['source'],sample='Original complete reports for '+ref['name']+'.',
+                method=method,decision='sign kept' if same else 'sign changed',
+                basis=basis+' Compare the two signs with the filed sign without a size threshold.',
+                quantities=[rows[0],*sides],limit='These subsets share the original measures and selection. They cannot establish replication on another source.')
+        return
     summary(d,u,source='Ryvkina (2023), OpenESM. '+fit['source'] if name!=PLAY else fit['source'],
             sample='Original complete reports for '+ref['name']+'.',
             method=method,decision='reproduces' if classify(values[0],ref['estimate'],False) else 'differs',
