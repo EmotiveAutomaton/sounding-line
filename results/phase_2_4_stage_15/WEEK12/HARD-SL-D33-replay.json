@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-D33-replay",
+  "attempt": "U10-W12-HARD-SL-D33-replay",
+  "completed": "2026-12-18T20:57:11.744814+00:00",
+  "terminal_sha256": "5a44c0c4584ff385a555ed916f9b7bf53eb8be51d04cbf2950b3e7fb927dbe1a",
+  "cost_cpu_seconds": 6.1875,
+  "aggregate": {
+    "basis": "Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model.",
+    "decision": "reproduces",
+    "limit": "The same writing sessions supply both estimates. A pause can reflect several activities. Total duration and word count use the completed session.",
+    "method": "Estimate the log pause slope for personal surprise with a random writer intercept. Include standardized log word position, session duration and word count. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation.",
+    "quantities": [
+      {
+        "iv": [
+          0.03402354558038621,
+          0.05990028212465945
+        ],
+        "label": "Filed estimate",
+        "n": 41,
+        "obs": 78602,
+        "unit": "writers",
+        "val": 0.047643965339885644
+      },
+      {
+        "iv": [
+          0.03371747411230186,
+          0.05919817612272743
+        ],
+        "label": "Independent replay",
+        "n": 41,
+        "obs": 78602,
+        "unit": "writers",
+        "val": 0.04764396539533638
+      }
+    ],
+    "sample": "All evaluation words in the original scored roster.",
+    "source": "CoAuthor D33 original evaluation words and P6 verified session clocks.",
+    "unit": "U10-W12-HARD-SL-D33-replay"
+  },
+  "review_sha256": "6619f8a15f183d43826d5c0dcfe42f0374d3abe684562fbacd1f2ab2d03f478a",
+  "started": "2026-12-18T20:57:01.057596+00:00"
+}
