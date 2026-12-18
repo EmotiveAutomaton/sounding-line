@@ -100558,4 +100558,106 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Random stranger agreement uses a tolerance of 0.005. The independent 95% interval resamples whole fingerprints 2,000 times. The split is not in time. A browser’s own choices predict other choices, without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-replay.md).
+
+### S15-W12-HARD-T21-0056-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit common response levels and personal slope departures separately on odd and even days. Remove the common fitted response before estimating departures and compare the remaining weights perpendicular to the pooled slope.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.120694 [0.0342045, 0.203911] | 288 diarists |
+| Independent replay | 0.120694 [0.0313731, 0.211598] | 288 diarists |
+
+Reproduces. Compare to three decimals. The 95% interval resamples whole people 2,000 times with fitted weights fixed. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0056-c1-replay.md).
+
+### S15-W12-HARD-T21-0056-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit common response levels and personal slope departures separately on odd and even days. Use personal departures trained on the other parity to calculate the reduction in squared error relative to common predictions.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.01551 [0.0026375, 0.0308213] | 288 diarists |
+| Independent replay | 0.01551 [0.00221606, 0.0304292] | 288 diarists |
+
+Reproduces. Compare to three decimals. The 95% interval resamples whole people 2,000 times with fitted weights fixed. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0056-c2-replay.md).
+
+### S15-W12-HARD-T21-0057-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit common response levels and personal slope departures separately on odd and even days. Remove the common fitted response before estimating departures and compare the remaining weights perpendicular to the pooled slope.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.146848 [0.102533, 0.191547] | 1252 diarists |
+| Independent replay | 0.146848 [0.103248, 0.191067] | 1252 diarists |
+
+Reproduces. Compare to three decimals. The 95% interval resamples whole people 2,000 times with fitted weights fixed. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0057-c1-replay.md).
+
+### S15-W12-HARD-T21-0057-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit common response levels and personal slope departures separately on odd and even days. Use personal departures trained on the other parity to calculate the reduction in squared error relative to common predictions.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0240953 [0.0174573, 0.0313892] | 1252 diarists |
+| Independent replay | 0.0240953 [0.016654, 0.0313536] | 1252 diarists |
+
+Reproduces. Compare to three decimals. The 95% interval resamples whole people 2,000 times with fitted weights fixed. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T21-0057-c2-replay.md).
+
+### S15-W12-HARD-T91-rank-0056-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Dichotomize each feeling at the closest balanced cut. Fit ridge logistic models within ten disjoint person folds with person means as controls. Estimate the share beyond two patterns on each held-out fold using directions learned in the other nine.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.153686 [0.114273, 0.1931] | 296 diarists |
+| Independent replay | 0.153686 [0.114273, 0.1931] | 296 diarists |
+
+Reproduces. Random folds allow 0.005 absolute error. The 95% interval uses the leave-one-fold-out jackknife. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T91-rank-0056-replay.md).
+
+### S15-W12-HARD-T91-rank-0057-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Dichotomize each feeling at the closest balanced cut. Fit ridge logistic models within ten disjoint person folds with person means as controls. Estimate the share beyond two patterns on each held-out fold using directions learned in the other nine.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.301809 [0.282773, 0.320844] | 1429 diarists |
+| Independent replay | 0.301809 [0.282773, 0.320844] | 1429 diarists |
+
+Reproduces. Random folds allow 0.005 absolute error. The 95% interval uses the leave-one-fold-out jackknife. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T91-rank-0057-replay.md).
 <!-- End Week 12 evidence -->

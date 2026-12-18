@@ -439,3 +439,51 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Hold back the lowest half of seeded response hashes inside each browser. Estimate crowd rates without the target browser and choose shrinkage by leaving out one trace choice at a time. Compare log loss in nats per choice against 20 randomly selected other traces per fingerprint. The split is not in time. A browser’s own choices predict other choices, without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-replay.md) · [Receipt](HARD-W10-OWN1-all-heldback-b2-c2-replay.json)
+
+### S15-W12-HARD-T21-0056-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit common response levels and personal slope departures separately on odd and even days. Remove the common fitted response before estimating departures and compare the remaining weights perpendicular to the pooled slope. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0056-c1-replay.md) · [Receipt](HARD-T21-0056-c1-replay.json)
+
+### S15-W12-HARD-T21-0056-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit common response levels and personal slope departures separately on odd and even days. Use personal departures trained on the other parity to calculate the reduction in squared error relative to common predictions. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0056-c2-replay.md) · [Receipt](HARD-T21-0056-c2-replay.json)
+
+### S15-W12-HARD-T21-0057-c1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit common response levels and personal slope departures separately on odd and even days. Remove the common fitted response before estimating departures and compare the remaining weights perpendicular to the pooled slope. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0057-c1-replay.md) · [Receipt](HARD-T21-0057-c1-replay.json)
+
+### S15-W12-HARD-T21-0057-c2-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit common response levels and personal slope departures separately on odd and even days. Use personal departures trained on the other parity to calculate the reduction in squared error relative to common predictions. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T21-0057-c2-replay.md) · [Receipt](HARD-T21-0057-c2-replay.json)
+
+### S15-W12-HARD-T91-rank-0056-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Dichotomize each feeling at the closest balanced cut. Fit ridge logistic models within ten disjoint person folds with person means as controls. Estimate the share beyond two patterns on each held-out fold using directions learned in the other nine. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T91-rank-0056-replay.md) · [Receipt](HARD-T91-rank-0056-replay.json)
+
+### S15-W12-HARD-T91-rank-0057-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Dichotomize each feeling at the closest balanced cut. Fit ridge logistic models within ten disjoint person folds with person means as controls. Estimate the share beyond two patterns on each held-out fold using directions learned in the other nine. The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-T91-rank-0057-replay.md) · [Receipt](HARD-T91-rank-0057-replay.json)

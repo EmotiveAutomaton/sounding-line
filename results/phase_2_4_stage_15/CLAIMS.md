@@ -3378,4 +3378,10 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-SL-TR1-replay](../../docs/exchange/r48/W12-HARD-SL-TR1-replay.md) | reproduces |
 | [S15-W12-HARD-W10-OWN1-all-heldback-b2-c1-replay](../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c1-replay.md) | reproduces |
 | [S15-W12-HARD-W10-OWN1-all-heldback-b2-c2-replay](../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-replay.md) | reproduces |
+| [S15-W12-HARD-T21-0056-c1-replay](../../docs/exchange/r48/W12-HARD-T21-0056-c1-replay.md) | reproduces |
+| [S15-W12-HARD-T21-0056-c2-replay](../../docs/exchange/r48/W12-HARD-T21-0056-c2-replay.md) | reproduces |
+| [S15-W12-HARD-T21-0057-c1-replay](../../docs/exchange/r48/W12-HARD-T21-0057-c1-replay.md) | reproduces |
+| [S15-W12-HARD-T21-0057-c2-replay](../../docs/exchange/r48/W12-HARD-T21-0057-c2-replay.md) | reproduces |
+| [S15-W12-HARD-T91-rank-0056-replay](../../docs/exchange/r48/W12-HARD-T91-rank-0056-replay.md) | reproduces |
+| [S15-W12-HARD-T91-rank-0057-replay](../../docs/exchange/r48/W12-HARD-T91-rank-0057-replay.md) | reproduces |
 <!-- End Week 12 evidence -->
