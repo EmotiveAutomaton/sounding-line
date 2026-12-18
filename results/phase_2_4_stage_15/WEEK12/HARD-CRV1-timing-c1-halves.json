@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-CRV1-timing-c1-halves",
+  "attempt": "U10-W12-HARD-CRV1-timing-c1-halves",
+  "completed": "2026-12-18T21:51:51.214288+00:00",
+  "terminal_sha256": "84312a86522257f635d347249f3bc02afeb09ea740c21d48c92e7bfea014225c",
+  "cost_cpu_seconds": 1.4375,
+  "aggregate": {
+    "basis": "Membership is set by the first byte of the SHA-256 digest. Only direction is compared.",
+    "decision": "sign kept",
+    "limit": "The recordings are paired within a visit. Differences in material or delivery remain possible.",
+    "method": "Compute visit means by register. Subtract adult-directed from infant-directed speech within a matched visit. Average differences first by parent, then equally across parents. The recorded comparison is vowel_ms.",
+    "quantities": [
+      {
+        "iv": [
+          19.931953453682517,
+          25.906362544961514
+        ],
+        "label": "Filed estimate",
+        "n": 124,
+        "obs": 314,
+        "val": 22.950552400562515
+      },
+      {
+        "label": "Person half 0",
+        "n": 62,
+        "val": 22.38294239159059
+      },
+      {
+        "label": "Person half 1",
+        "n": 62,
+        "val": 23.518162409534437
+      }
+    ],
+    "sample": "Rosslund et al. (2024), paired parental speech.",
+    "source": "Rosslund et al. 2024, OSF mbuzs v1, paired picture-book readings",
+    "unit": "U10-W12-HARD-CRV1-timing-c1-halves"
+  },
+  "review_sha256": "ccfd269a45be31c4b0031c8993e1543810bfe292ca2007a6c88620da11f5afcb",
+  "started": "2026-12-18T21:51:48.551159+00:00"
+}
