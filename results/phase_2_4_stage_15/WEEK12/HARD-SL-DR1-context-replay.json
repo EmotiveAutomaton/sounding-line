@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-DR1-context-replay",
+  "attempt": "U10-W12-HARD-SL-DR1-context-replay",
+  "completed": "2026-12-18T21:34:47.652105+00:00",
+  "terminal_sha256": "3ce5522641e3e8135bcd2b2920428c88be7127739ac46558c5d474d668fcc015",
+  "cost_cpu_seconds": 4.875,
+  "aggregate": {
+    "basis": "Compare at three decimals. The independent 95% interval uses 2,000 whole-writer draws with fixed galleries.",
+    "decision": "reproduces",
+    "limit": "A reduced gallery and shared writing conditions limit generalization.",
+    "method": "Split each writer’s sessions by alternating whole prompts. Compare nearest profile accuracy for style against prompt means from separate writers, rotating the three writer groups so each writer is tested once. Split ties equally.",
+    "quantities": [
+      {
+        "iv": [
+          0.5862068965517241,
+          0.896551724137931
+        ],
+        "label": "Filed estimate",
+        "n": 29,
+        "obs": 1265,
+        "unit": "writers",
+        "val": 0.7586206896551724
+      },
+      {
+        "iv": [
+          0.5862068965517241,
+          0.896551724137931
+        ],
+        "label": "Independent replay",
+        "n": 29,
+        "obs": 1265,
+        "unit": "writers",
+        "val": 0.7586206896551724
+      }
+    ],
+    "sample": "Original writer roster and their sessions.",
+    "source": "CoAuthor. Original independent prompt-context and session-style profiles.",
+    "unit": "U10-W12-HARD-SL-DR1-context-replay"
+  },
+  "review_sha256": "e04223c9bfa08a4c4931f459e1892a59b75094c86a64be6c8e1e646a357a888b",
+  "started": "2026-12-18T21:34:35.122981+00:00"
+}
