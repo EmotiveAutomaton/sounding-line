@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-T21-0057-c1-early",
+  "attempt": "U10-W12-HARD-T21-0057-c1-early",
+  "completed": "2026-12-18T21:59:12.922402+00:00",
+  "terminal_sha256": "fe7041192840879954ac54d131196f25701ae5217244724b5e383e06d9ac4fde",
+  "cost_cpu_seconds": 1.859375,
+  "aggregate": {
+    "basis": "Split each person’s distinct observed days in order, giving an odd middle day to the earlier part. Reapply the original observation floors in each part and retain people eligible in both. Compare signs only. No size threshold applies.",
+    "decision": "sign kept",
+    "limit": "These are subsets of the original diary. Splitting the observations cannot establish independent replication.",
+    "method": "Refit the correlation of personal weights orthogonal to the common direction across odd and even days.",
+    "quantities": [
+      {
+        "iv": [
+          0.10253268274455637,
+          0.1915466702021086
+        ],
+        "label": "Filed estimate",
+        "n": 1252,
+        "obs": 36663,
+        "unit": "diarists",
+        "val": 0.14684784297747147
+      },
+      {
+        "label": "Earlier days",
+        "n": 758,
+        "obs": 16469,
+        "unit": "diarists",
+        "val": 0.08059667042077426
+      },
+      {
+        "label": "Later days",
+        "n": 758,
+        "obs": 13376,
+        "unit": "diarists",
+        "val": 0.1293865653093758
+      }
+    ],
+    "sample": "Complete interactions in diary 0057. At least three reports per person on each side of both the parity and calendar partitions.",
+    "source": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases.",
+    "unit": "U10-W12-HARD-T21-0057-c1-early"
+  },
+  "review_sha256": "99eacd0ad1cbdd9400481de0143aa959cfbb834d1d38ff1f0b8f83bd92aa8ea3",
+  "started": "2026-12-18T21:59:07.265438+00:00"
+}
