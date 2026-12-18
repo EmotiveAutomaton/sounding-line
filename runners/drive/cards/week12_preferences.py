@@ -15,7 +15,7 @@ from .week11_r44_common import summary
 
 def source(bound):
     key, leg, _, _, pins, public, _ = bound
-    if (key,leg) != ('SL-CA5r','replay') or read(public)['aggregate']['decision']!='kept':
+    if key!='SL-CA5r' or leg not in ('replay','halves') or read(public)['aggregate']['decision']!='kept':
         raise ValueError('Unregistered topic comparison')
     index, = [p for p in pins if p.name=='RATINGS_INDEX.json']
     topics, = [p for p in pins if p.name=='TOPICS.json']
@@ -92,6 +92,23 @@ def run(bound,u,d,classify):
     y=np.concatenate([np.load(p,allow_pickle=False) for p in paths])
     if y.shape!=(ref['people'],150):
         raise ValueError('Rater or item count differs')
+    if bound[1]=='halves':
+        from .week12_hard import half
+        weights=np.asarray(read(topics)['weights'],float)
+        mask=np.array([half(i) for i in range(len(y))])
+        rows=[dict(label='Filed estimate',n=len(y),unit='raters',val=ref['estimate'],iv=ref['interval'])]
+        for j in (0,1):
+            vals=correlations(y[mask==j],weights)
+            if not np.isfinite(vals).all() or len(vals)!=sum(mask==j):
+                raise ValueError('Missing rater')
+            rows.append(dict(label='Rater half '+str(j),val=vals.mean(),n=len(vals),unit='raters'))
+        kept=all(np.sign(z['val'])==np.sign(ref['estimate']) for z in rows[1:])
+        summary(d,u,source=fit['source']+'.',sample='All raters with both item halves in the pinned rating matrix.',
+                method='Refit rater and joke effects within each group, separately by odd and even item positions. Average within-rater correlations of eight topic profiles, retaining constants as zero.',
+                decision='sign kept' if kept else 'sign changed',
+                basis='Use the first SHA-256 byte of the original zero-based rating row, the anonymous rater key. Compare signs only.',
+                limit='Both groups rated items from the same collection and share the topic definitions.',quantities=rows)
+        return
     scores=correlations(y,np.asarray(read(topics)['weights'],float))
     n=len(scores)
     if not np.isfinite(scores).all():

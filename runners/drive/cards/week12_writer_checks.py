@@ -43,7 +43,7 @@ def original_inputs(pins):
 def design(bound):
     from .week12_hard import LIST
     key,leg,fit,_,pins,public,review = bound
-    if leg!='replay' or read(public)['aggregate']['decision']!='kept':
+    if leg not in ('replay','halves') or read(public)['aggregate']['decision']!='kept':
         raise ValueError('Wrong prior or leg')
     if key==KEYS[0]:
         _,manifest,_=original_inputs(pins)
@@ -93,7 +93,7 @@ def style(rows, seed):
     return np.array([scores[k] for k in ids])
 
 
-def gallery(pins, ref, rng):
+def gallery(pins, ref, rng,split=False):
     seed, manifest, people=original_inputs(pins)
     paths=read(manifest)['outputs']
     def path(k):
@@ -115,6 +115,14 @@ def gallery(pins, ref, rng):
         rows.append((r['writer'],r['session'],r['timestamp'],r['prompt'],x))
     if {r[0] for r in rows}!=set(people) or len(people)!=ref['people']:
         raise ValueError('Probe roster changed')
+    if split:
+        from .week12_hard import half
+        parts=[]
+        for j in (0,1):
+            selected=[r for r in rows if half(r[0])==j]
+            scores=style(selected,seed)
+            parts.append((len(scores),len(selected),scores.mean()))
+        return parts
     scores=style(rows,seed)
     return scores.mean(),rng.choice(scores,(2000,len(scores))).mean(axis=1),len(rows)
 
@@ -135,7 +143,7 @@ def joint(parts, counts):
     return pauses.slope((n,within[:,ix][:,:,ix],means[:,ix]),counts,True)
 
 
-def conflict(pins,ref,rng):
+def conflict(pins,ref,rng,split=False):
     rows=pauses.unpack(pauses.unique(pins,'PRIVATE_DESIGN.json.gz'))
     by=defaultdict(list)
     for r in rows:
@@ -148,6 +156,13 @@ def conflict(pins,ref,rng):
     groups=[np.array(v,float) for v in by.values()]
     if any(not np.isfinite(x).all() for x in groups):
         raise ValueError('Missing scored predictor')
+    if split:
+        from .week12_hard import half
+        result=[]
+        for j in (0,1):
+            chosen=[g for k,g in zip(by,groups,strict=True) if half(k)==j]
+            result.append((len(chosen),sum(map(len,chosen)),joint(pauses.components(chosen),np.ones(len(chosen)))))
+        return result
     parts=pauses.components(groups)
     point=joint(parts,np.ones(n))
     return point,[joint(parts,a) for a in rng.multinomial(n,np.full(n,1/n),size=2000)],len(rows)
@@ -186,6 +201,23 @@ def fixture():
 def run(bound,u,d,classify):
     key,_,fit,ref,pins,_,_=bound
     context=key==KEYS[0]
+    if bound[1]=='halves':
+        parts=(gallery if context else conflict)(pins,ref,None,split=True)
+        if sum(n for n,_,_ in parts)!=ref['people'] or not all(np.isfinite(x) for _,_,x in parts):
+            raise ValueError('Writer split failed')
+        kept=all(np.sign(x)==np.sign(ref['estimate']) for _,_,x in parts)
+        rows=[dict(label='Filed estimate',val=ref['estimate'],iv=ref['interval'],
+                   n=ref['people'],unit='writers',obs=sum(c for _,c,_ in parts))]
+        rows.extend(dict(label='Writer half '+str(j),val=x,n=n,unit='writers',obs=c)
+                    for j,(n,c,x) in enumerate(parts))
+        summary(d,u,source=fit['source']+'.',sample='The original writers and all their eligible sessions.',
+                method=('Refit style matching less separate-donor prompt matching. Alternate entire prompts and rotate the three writer roles within each half. Split ties equally.' if context else
+                        'Refit the log pause slope for own surprise with a random writer intercept. Include donor, population and session surprise, word length and frequency, sentence start, preceding punctuation, screen presence, entropy and negative margin.'),
+                decision='sign kept' if kept else 'sign changed',
+                basis='Group by the first SHA-256 byte of the writer key and compare signs only.',
+                limit=('Smaller galleries and fewer prompt donors can change the comparison.' if context else
+                       'Both halves use the original writing conditions. Pauses can include other activities.'),quantities=rows)
+        return
     point,draws,obs=(gallery if context else conflict)(pins,ref,np.random.default_rng(451825))
     sizes=dict(n=ref['people'],obs=obs,unit='writers')
     summary(d,u,source=fit['source']+'.',

@@ -30,7 +30,7 @@ def unique(pins, name):
 def design(bound):
     from .week12_hard import LIST
     key, leg, fit, ref, pins, public, review = bound
-    if leg != 'replay' or read(public)['aggregate']['decision'] != 'kept':
+    if leg not in ('replay','halves') or read(public)['aggregate']['decision'] != 'kept':
         raise ValueError('Unregistered adjusted fit')
     unique(pins, FILES[key])
     if key == 'SL-D33':
@@ -175,6 +175,25 @@ def run(bound, u, d, classify):
     n = len(groups)
     if (len(rows), n) != (ref['words'], ref['people']):
         raise ValueError('Writer or word roster changed')
+    if bound[1]=='halves':
+        from .week12_hard import half
+        results=[dict(label='Filed estimate',val=ref['estimate'],iv=ref['interval'],n=n,unit='writers',obs=len(rows))]
+        for j in (0,1):
+            subset=[r for r in rows if half(r['writer'])==j]
+            sample=prepare(subset,unique(pins,'P6_INDEX.json') if mixed else None)
+            point=slope(components(sample),np.ones(len(sample)),mixed)
+            results.append(dict(label='Writer half '+str(j),val=point,n=len(sample),unit='writers',obs=len(subset)))
+        if sum(r['n'] for r in results[1:])!=n:
+            raise ValueError('Nonexclusive writer halves')
+        kept=all(np.sign(r['val'])==np.sign(ref['estimate']) for r in results[1:])
+        summary(d,u,source=fit['source']+'.',sample='Original scored words, with all sessions of each writer together.',
+                method=('Refit the log pause slope for personal surprise with a random writer intercept and controls for log position, word count and session duration.' if mixed else
+                        'Refit the log pause slope for departure from the predicted word, centering within session and controlling for personal surprise and log word position.')+
+                       ' Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation.',
+                decision='sign kept' if kept else 'sign changed',
+                basis='Use the first SHA-256 byte of the writer key. Only direction is compared.',
+                limit='Pause duration includes activities outside the measured writing decision.',quantities=results)
+        return
     parts = components(groups)
     point = slope(parts, np.ones(n), mixed)
     rng = np.random.default_rng(451824)
