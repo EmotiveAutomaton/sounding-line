@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-S15-W6-LD1-0056-20261120-early",
+  "attempt": "U10-W12-HARD-S15-W6-LD1-0056-20261120-early",
+  "completed": "2026-12-18T22:05:13.327034+00:00",
+  "terminal_sha256": "745291e57ca4ace964d6d3a705f51d89a4aad477a4859771a89a25c221ee3930",
+  "cost_cpu_seconds": 1.484375,
+  "aggregate": {
+    "basis": "Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together. Compare the two signs with the filed sign without a size threshold.",
+    "decision": "sign kept",
+    "limit": "These subsets share the original measures and selection. They cannot establish replication on another source.",
+    "method": "Fit two logistic regressions on the same reports. Compare the company interaction with within-person failure for shame versus sadness, controlling for mean failure. Occurrence means a rating above one.",
+    "quantities": [
+      {
+        "iv": [
+          -0.27690938697186934,
+          -0.07106320333586418
+        ],
+        "label": "Filed estimate",
+        "n": 327,
+        "obs": 29512,
+        "unit": "people",
+        "val": -0.17015795073795706
+      },
+      {
+        "label": "Earlier days",
+        "n": 310,
+        "obs": 15077,
+        "unit": "diarists",
+        "val": -0.20285853902164605
+      },
+      {
+        "label": "Later days",
+        "n": 310,
+        "obs": 14407,
+        "unit": "diarists",
+        "val": -0.07693340700827751
+      }
+    ],
+    "sample": "Original complete reports for company.O.ashamed_minus_sad.",
+    "source": "OpenESM 0056 frozen LD1 primary paired occurrence contrast",
+    "unit": "U10-W12-HARD-S15-W6-LD1-0056-20261120-early"
+  },
+  "review_sha256": "658cea99f0ce83e16d20aa6b3330295fd0e780c107c707d5c15beb6a3a076d72",
+  "started": "2026-12-18T22:05:10.685951+00:00"
+}
