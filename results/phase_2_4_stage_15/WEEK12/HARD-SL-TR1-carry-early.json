@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-SL-TR1-carry-early",
+  "attempt": "U10-W12-HARD-SL-TR1-carry-early",
+  "completed": "2026-12-18T22:12:00.876410+00:00",
+  "terminal_sha256": "e225a70c741f61a5a6451b726c63dad154a8530498660f2b71d4da30719cc44d",
+  "cost_cpu_seconds": 1.65625,
+  "aggregate": {
+    "basis": "Split distinct integer days on the saved game clock within each player, giving a middle day to the earlier part. Keep players with adjacent pairs on both sides. Discard links crossing the boundary. Compare signs only.",
+    "decision": "sign kept",
+    "limit": "These are observed plays. Missing attempts and changes in play conditions can affect both estimates.",
+    "method": "Predict the next play’s initial rating from preceding total luck within player. Only players with repeated pairs and varying preceding luck identify the slope.",
+    "quantities": [
+      {
+        "iv": [
+          0.006348380135461775,
+          0.008829463520740512
+        ],
+        "label": "Filed estimate",
+        "n": 15344,
+        "obs": 42847,
+        "unit": "players",
+        "val": 0.007660848511984893
+      },
+      {
+        "label": "Earlier days",
+        "n": 1922,
+        "obs": 10850,
+        "unit": "players",
+        "val": 0.008800623647402953
+      },
+      {
+        "label": "Later days",
+        "n": 1922,
+        "obs": 6160,
+        "unit": "players",
+        "val": 0.005785413509511457
+      }
+    ],
+    "sample": "Returning players in the verified phone-game projection. Retain original adjacent completed plays with support in both halves of each play.",
+    "source": "Rutledge verified repeat-play projection",
+    "unit": "U10-W12-HARD-SL-TR1-carry-early"
+  },
+  "review_sha256": "8d9666c3f3e3c4ac2242e807fbfe65e9014aa61adc1b8f43f56975a2a94f479b",
+  "started": "2026-12-18T22:11:58.055222+00:00"
+}
