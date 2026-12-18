@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-W9-SPD1-keyed-c3-halves",
+  "attempt": "U10-W12-HARD-W9-SPD1-keyed-c3-halves",
+  "completed": "2026-12-18T21:52:49.157301+00:00",
+  "terminal_sha256": "a79aa4292cc391f4fb1f94d543e7c9069ba29abcb9b100a3fd0c1a5dd78118c6",
+  "cost_cpu_seconds": 1.484375,
+  "aggregate": {
+    "basis": "Membership is set by the first byte of the SHA-256 digest. Only direction is compared.",
+    "decision": "sign kept",
+    "limit": "These are ratings made for the same date as the decision. A coefficient is not a causal weight.",
+    "method": "Standardize attractiveness and shared interest inside each rater with sample standard deviations. Fit yes on both ratings together after removing the rater means. Compute their difference from the joint fit. The recorded comparison is attr minus shar.",
+    "quantities": [
+      {
+        "iv": [
+          0.044699711902021405,
+          0.08476935883505991
+        ],
+        "label": "Filed estimate",
+        "n": 534,
+        "obs": 7188,
+        "val": 0.06529219537083544
+      },
+      {
+        "label": "Person half 0",
+        "n": 281,
+        "val": 0.060992733089724735
+      },
+      {
+        "label": "Person half 1",
+        "n": 253,
+        "val": 0.06976151917120046
+      }
+    ],
+    "sample": "Columbia Speed Dating Experiment. The original eligible raters.",
+    "source": "Original keyed Columbia speed-dating release and codebook, class P",
+    "unit": "U10-W12-HARD-W9-SPD1-keyed-c3-halves"
+  },
+  "review_sha256": "c68969d3dfa5c31e61285d1d0d59296637ce7ae30803059c1777ce206b91d97f",
+  "started": "2026-12-18T21:52:46.581082+00:00"
+}
