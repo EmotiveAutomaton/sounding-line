@@ -37,3 +37,9 @@ The next five HARD reviews cover playfulness with stress, the shame and sadness 
 The deadline inspection confirmed both local dispatcher processes and their locks, the original simulation worker, a fresh checkpoint and the shared CPU reservation. At the inspection the workstation had over 46 GiB of available RAM and 23 GiB of commit capacity. No new failure or delivery error required a restart. Twenty archive records and both earlier report references remained unchanged. The existing source holds stand. Spark has no assigned work on this sheet. The Week 11 closing table keeps priority at 04 UTC on December 19.
 
 The atlas, appraisal and profile checks passed the constructed tests and source checks before the block opened at 20:38:54 UTC. All three checks used their original samples. The reports, tables and receipts matched GitHub. The original 365-day simulation continued throughout. The return includes time from review to reservation in the upper bound on idle slot-hours.
+
+## December 18 · Block 165
+
+The original 365-day worker continued while three independent first-play replays were admitted at 20:45:15 UTC. The first constructed example gave each player a different spread of balances. Standardizing only the ratings then made a perfect common slope impossible. We corrected the invented balances to have equal training spread before any study admission. The registered estimators and criteria stayed fixed. Known-answer checks recovered the equal and reversed rates and the planted gain. Direct player draws agreed with the weighted calculation.
+
+All three reports, numerical tables and receipts were checked against GitHub. The first-play entries have no later-day branch. The count in the return includes each estimate once and includes review-to-start waits in the cumulative dispatch fault bound. The remaining first task in inventory order is to reconstruct the preference comparison from the frozen numeric Jester ratings and topic weights.

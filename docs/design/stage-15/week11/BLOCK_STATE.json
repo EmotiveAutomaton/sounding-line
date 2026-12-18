@@ -28021,9 +28021,162 @@
       "plan_sha256": "15218a04f8814391c8cf1ba15c963c96a901bd473a9db78f0b8a74009439db1d",
       "held": {},
       "sealed": []
+    },
+    "165": {
+      "armed": "2026-12-18T20:45:15.924981+00:00",
+      "block": 165,
+      "deadline": "2026-12-19T02:45:15.924981+00:00",
+      "filler_dependency": "Oldest eligible audit first, at original source size.",
+      "named_filler": "UNUL",
+      "units": [
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "U10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U10",
+            "U10-W12-HARD-S15-W8-ADP1-R48-c1-replay",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U10-W12-HARD-S15-W8-ADP1-R48-c1-replay",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U10-W12-HARD-list-retry1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c1-replay.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/U10-W12-HARD-S15-W8-ADP1-R48-c1-replay.json",
+          "review_sha256": "d6b65d6a47c93c230c7518db05b3a28145b7f374e36fca08b40430c4f58c0ee5",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U10-W12-HARD-S15-W8-ADP1-R48-c1-replay",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c1-replay.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "U10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U10",
+            "U10-W12-HARD-S15-W8-ADP1-R48-c2-replay",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U10-W12-HARD-S15-W8-ADP1-R48-c2-replay",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U10-W12-HARD-list-retry1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c2-replay.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/U10-W12-HARD-S15-W8-ADP1-R48-c2-replay.json",
+          "review_sha256": "a7883db82866d7aed802da127a766ddf10355687bd8928987db5975bc1f2fdac",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U10-W12-HARD-S15-W8-ADP1-R48-c2-replay",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c2-replay.md"
+        },
+        {
+          "cap_cpu_seconds": 7200,
+          "card": "U10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U10",
+            "U10-W12-HARD-SL-MD1-replay",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U10-W12-HARD-SL-MD1-replay",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U10-W12-HARD-list-retry1"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": "docs/exchange/r48/W12-HARD-SL-MD1-replay.md",
+          "review": ".agent-state/drive-20261209/week11/reviews/U10-W12-HARD-SL-MD1-replay.json",
+          "review_sha256": "57dc12b60854497e6a3e119cc5df414a9a027b7a1635db8c8f58ff319b9b475c",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U10-W12-HARD-SL-MD1-replay",
+          "state": "complete",
+          "expected_report": "docs/exchange/r48/W12-HARD-SL-MD1-replay.md"
+        },
+        {
+          "cap_cpu_seconds": 40000,
+          "card": "U10",
+          "command": [
+            ".venv/Scripts/python.exe",
+            "-B",
+            "tools/week11_topup_run.py",
+            "U10",
+            "U10-W12-X23-grid-365",
+            "dispatch"
+          ],
+          "directory": "results/phase_2_4_stage_15/raw/drive-week11-20261209/U10-W12-X23-grid-365",
+          "expected_on_success": [
+            "execute_SUMMARY.json",
+            "LOCAL_REVIEW.json",
+            "COST.json",
+            "COMPLETE.json"
+          ],
+          "filler": false,
+          "lane": "local",
+          "needs": [
+            "U10-W12-X23-time",
+            "U10-W12-X23-anchor"
+          ],
+          "on_stop": [
+            "FAILED.json or PAUSED.json",
+            "COST.json"
+          ],
+          "report": null,
+          "review": ".agent-state/drive-20261209/week11/reviews/U10-W12-X23-grid-365.json",
+          "review_sha256": "bbe67bb1426f83657cf521ff780f346988698e72a38dc1a0448b7d9c9b750719",
+          "stop": "Enforce native CPU cap, shared resource floors and campaign drain. Record failed prerequisites as held. One bounded retry at the next block.",
+          "unit": "U10-W12-X23-grid-365",
+          "state": "running",
+          "expected_report": "docs/exchange/r48/W12-X23-grid-365.md"
+        }
+      ],
+      "plan_sha256": "c44e13f40ed8cf37a47203ed5ab3a1e754c5ef0ca0d93fcf6b2e0f8bf792ced3",
+      "held": {},
+      "sealed": []
     }
   },
-  "as_of": "2026-12-18T20:42:35.489048+00:00",
+  "as_of": "2026-12-18T20:47:33.337446+00:00",
   "charged_cpu_seconds_by_row": {
     "ANG1": 87.28125,
     "CAL4": 22837.171875,
@@ -28061,7 +28214,7 @@
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 22000.0,
-    "U10": 18805.328125,
+    "U10": 18824.65625,
     "U11": 3310.09375,
     "U12": 36.546875,
     "U13": 8.609375,
@@ -28113,7 +28266,7 @@
     "TRC1": 116.453125,
     "TRC2": 129.015625,
     "TRS1": 0.0,
-    "U10": 18805.328125,
+    "U10": 18824.65625,
     "U11": 3310.09375,
     "U12": 36.546875,
     "U13": 8.609375,
@@ -28135,8 +28288,8 @@
   "sealed_calls_used": 6,
   "sealed_calls_available": 2,
   "first_armed_utc": "2026-12-10T13:13:58.911990+00:00",
-  "nominal_slot_minutes_since_open": 95748.87694106667,
-  "week11_slot_minutes_since_open": 6522.87060533333,
+  "nominal_slot_minutes_since_open": 95788.59006080001,
+  "week11_slot_minutes_since_open": 6528.23975418333,
   "rates": {
     "prior_round40_units_per_hour": [
       7.916666666666667,
