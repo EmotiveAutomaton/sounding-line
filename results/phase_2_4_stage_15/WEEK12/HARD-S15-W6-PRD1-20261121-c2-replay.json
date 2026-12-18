@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-S15-W6-PRD1-20261121-c2-replay",
+  "attempt": "U10-W12-HARD-S15-W6-PRD1-20261121-c2-replay",
+  "completed": "2026-12-18T18:49:06.431870+00:00",
+  "terminal_sha256": "a115ceeadca778eb142216cdb432f7baf50e0d04af01156a160d69600c1e719a",
+  "cost_cpu_seconds": 84.0,
+  "aggregate": {
+    "basis": "Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples.",
+    "decision": "reproduces",
+    "limit": "These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.",
+    "method": "Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.",
+    "quantities": [
+      {
+        "iv": [
+          0.15786443842973505,
+          0.255564894031179
+        ],
+        "label": "Filed estimate",
+        "n": 2190,
+        "obs": 39873,
+        "unit": "people",
+        "val": 0.20602643731607762
+      },
+      {
+        "iv": [
+          0.15939257634893989,
+          0.25517030946165875
+        ],
+        "label": "Independent replay",
+        "n": 2190,
+        "obs": 39873,
+        "unit": "people",
+        "val": 0.20602643729701947
+      }
+    ],
+    "sample": "Original complete reports for 0057 a/contrast.",
+    "source": "Ryvkina (2023), OpenESM. Original openESM 0056 and 0057 status-diary tables and published PRD1 pooling record",
+    "unit": "U10-W12-HARD-S15-W6-PRD1-20261121-c2-replay"
+  },
+  "review_sha256": "eb93b29ac95e806d3f6f738c2efb8b4ce4f1b8aa056e2906079bacec7d970bd1",
+  "started": "2026-12-18T18:47:37.491159+00:00"
+}
