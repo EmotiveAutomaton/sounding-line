@@ -469,14 +469,17 @@ Two patterns leave repeatable structure unexplained on the tested scale. A third
 
 The December 18 test distinguishes who reports an encounter from how strongly someone reacts to it. The first comparison uses people who answered both interaction and non-interaction forms. The second checks four counts against five traits and moves each person's five scores together in the shuffle. Earlier comparisons involving mean ratings leave those ratings descriptive.
 
-These are human reports from diary 0057. The slope is in standard deviations. Its interval comes from 2,000 draws of people. The comparison count uses 200 joint shuffles.
+These are human reports from diary 0057. The original slope is in standard deviations. The exploratory rows use the units shown, per standard deviation of Extraversion. Intervals come from 2,000 draws of people. The comparison count uses 200 joint shuffles.
 
 | Question | Estimate | Reference |
 |---|---|---|
 | Does Extraversion go with a higher share of interaction reports? (test, S15-W12-EXPO-one) | [0.195, interval 0.130 to 0.256, in 920 people](../exchange/r48/W12-EXPO-one.md) | Absolute shuffle band 0.061 |
 | How many trait associations exceeded their own bands? (test, S15-W12-EXPO-any) | [7 of 20](../exchange/r48/W12-EXPO-any.md) | The 95th percentile was 3 |
+| Does a busy reporting day drive the association? Exploratory human diary check (test, S15-W12-EXPO-extra-days) | [3.61 percentage points per standard deviation of Extraversion with equal day weights, in 920 people](../exchange/r48/W12-EXPO-extra-days.md) | Change from weighting each answer equally, −0.17 [−0.47, 0.14] |
+| Do people report a wider variety of roles at equal opportunity? Exploratory human diary check (test, S15-W12-EXPO-extra-roles) | [0.138 additional roles per standard deviation in ten reports from each of 817 people](../exchange/r48/W12-EXPO-extra-roles.md) | Change from using every interaction, −0.092 [−0.154, −0.034] |
+| Do two reports differ in the kind of partner? Exploratory human diary check (test, S15-W12-EXPO-extra-mix) | [2.24 percentage points more per standard deviation with five broad groups, in 817 people](../exchange/r48/W12-EXPO-extra-mix.md) | With eleven categories, 2.27 points. Paired change, −0.03 [−0.67, 0.61] |
 
-People higher in Extraversion reported a larger proportion of encounters. Differences in the circumstances people reported also extended beyond the number expected from the joint shuffles. A person can choose an encounter and can also choose whether to answer a prompt. These data leave the two choices entangled. Confidence: one bad test away.
+People higher in Extraversion reported a larger share of interactions even when every observed day counted equally. They also reported a wider mix of roles. Giving everyone ten reports to draw from reduced the difference in variety. At higher Extraversion, two reports drawn from the same person were more likely to describe different partner roles. The difference persisted when we grouped work roles together and family roles together. The diary leaves the choice of encounters entangled with the choice to answer a prompt. Confidence: one bad test away.
 
 ## Round 45 · Does anger subside when the same kind of partner returns?
 
@@ -487,8 +490,10 @@ The December 18 description follows unusually angry reports of criticism to the 
 | [0057, respect](../exchange/r48/W12-X21-table.md) (test, S15-W12-X21-table) | 584 | 0.013 [−0.113, 0.137] |
 | [0057, comfort](../exchange/r48/W12-X21-table.md) (test, S15-W12-X21-table) | 439 | −0.040 [−0.179, 0.091] |
 | [0056, respect](../exchange/r48/W12-X21-0056.md) (test, S15-W12-X21-0056) | 176 | 0.089 [−0.082, 0.271] |
+| [0057, respect, within person](../exchange/r48/W12-X21-extra-within.md) (test, S15-W12-X21-extra-within, exploratory) | 133 | −0.102 [−0.298, 0.082] |
+| [0057, comfort, within person](../exchange/r48/W12-X21-extra-within.md) (test, S15-W12-X21-extra-within, exploratory) | 90 | −0.139 [−0.345, 0.074] |
 
-All three intervals span zero. A return to a co-worker can mean a different co-worker. The partner-only comparison fell below its support floor in both diaries, so whether anger subsides when the original person restores the situation remains open. Confidence: untested, logic only.
+All five intervals span zero. Comparing each respondent with themselves gives the same uncertainty. Only 72 people in the second diary reported both kinds of return, below the minimum of 80 for this comparison. A return to a co-worker can mean a different co-worker. Both diaries lacked enough observations for the partner-only comparison, so whether anger subsides when the original person restores the situation remains open. Confidence: untested, logic only.
 
 ## Round 44 · What carries into the next interaction?
 

@@ -2,6 +2,8 @@
 
 ## December 18 · Week 12
 
+The 123 original units are filed. Blocks 185 to 187 used Gear 1 locally for [five exploratory checks](exchange/WEEK12_RETURN.md#exploratory-follow-ups). The workstation remains on one CPU job at a time. Spark stays in Gear 2 with no assignment on this sheet. The scheduled Week 11 close remains separate.
+
 The [Round 45 sheet](design/stage-15/week12/SHEET_2026-12-18.md) opened on the workstation in Gear 2. [Current unit roster](exchange/WEEK12_RETURN.md) · [Independent replay inventory](exchange/WEEK12_HARD.md). The five starters entered Block 152 together. The Week 11 closing table has priority at 04:00 UTC on December 19. Its clock and prior evidence remain separate from the new sheet.
 
 ## December 16 · Comparing what follows different feelings
