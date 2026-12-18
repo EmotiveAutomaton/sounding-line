@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-SL-ES1e-0057-replay",
+  "attempt": "U10-W12-HARD-SL-ES1e-0057-replay",
+  "completed": "2026-12-18T16:00:30.044393+00:00",
+  "terminal_sha256": "d4508619411e95bf8de973f02754f40ae89cbe9d78bb501bccb21f634a4daea2",
+  "cost_cpu_seconds": 1.109375,
+  "aggregate": {
+    "basis": "Compare the third decimal. A separate 95% interval uses 2,000 whole-person resamples.",
+    "decision": "reproduces",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for envy on being upstaged, conditional on the other five ratings.",
+    "quantities": [
+      {
+        "iv": [
+          0.09594727724373929,
+          0.1854476627001587
+        ],
+        "label": "Filed estimate",
+        "n": 1171,
+        "obs": 36103,
+        "val": 0.13944543274378002
+      },
+      {
+        "iv": [
+          0.09578900433468825,
+          0.18316124627591676
+        ],
+        "label": "Independent replay",
+        "n": 1171,
+        "obs": 36103,
+        "val": 0.13944543274377996
+      }
+    ],
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "unit": "U10-W12-HARD-SL-ES1e-0057-replay"
+  },
+  "review_sha256": "20eea1bebc33669dfac7d72dc8c01ab431b16eac9e57e427d1375c158f7bcf04",
+  "started": "2026-12-18T16:00:27.044004+00:00"
+}
