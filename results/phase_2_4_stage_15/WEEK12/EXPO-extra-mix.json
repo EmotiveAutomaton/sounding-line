@@ -1,0 +1,81 @@
+{
+  "unit": "EXPO-extra-mix",
+  "attempt": "U10-W12-EXPO-extra-mix",
+  "completed": "2026-12-18T23:05:48.165730+00:00",
+  "terminal_sha256": "8de93ecd3665dd4360029f09af57421c5d2e028ed1acad1f57863afd9ab341a2",
+  "cost_cpu_seconds": 1.75,
+  "aggregate": {
+    "basis": "The first comparison counts expected categories in ten reports. The second is the probability that two reports from one respondent name different categories. The last line of each comparison measures the change from grouping.",
+    "decision": "description",
+    "limit": "The categories reflect the questionnaire. The reports cannot distinguish the number of individuals encountered or the effect of deciding when to answer.",
+    "method": "Combine roles 1–4 as work and 7–10 as family. Keep friend or acquaintance, partner and other separate. Draw without replacement. Estimate slopes per standard deviation of Extraversion holding log answers and log interactions fixed. Intervals resample people together 2,000 times.",
+    "quantities": [
+      {
+        "iv": [
+          0.06938154258781346,
+          0.20532314069572205
+        ],
+        "label": "Expected roles in ten reports / Eleven categories",
+        "n": 817,
+        "unit": "people",
+        "val": 0.1384381543629692
+      },
+      {
+        "iv": [
+          0.05486442008414918,
+          0.15019490396576526
+        ],
+        "label": "Expected roles in ten reports / Five groups",
+        "n": 817,
+        "unit": "people",
+        "val": 0.10541938658425792
+      },
+      {
+        "iv": [
+          -0.07249011324251171,
+          0.008196141942120917
+        ],
+        "label": "Expected roles in ten reports / Grouped minus original",
+        "n": 817,
+        "unit": "people",
+        "val": -0.03301876777871127
+      },
+      {
+        "iv": [
+          0.9972608938569906,
+          3.5699988108281846
+        ],
+        "label": "Two different categories, percentage points / Eleven categories",
+        "n": 817,
+        "unit": "people",
+        "val": 2.271735369859804
+      },
+      {
+        "iv": [
+          1.024537624380351,
+          3.4549582785303876
+        ],
+        "label": "Two different categories, percentage points / Five groups",
+        "n": 817,
+        "unit": "people",
+        "val": 2.244020566199649
+      },
+      {
+        "iv": [
+          -0.6700396176262641,
+          0.606287776321388
+        ],
+        "label": "Two different categories, percentage points / Grouped minus original",
+        "n": 817,
+        "unit": "people",
+        "val": -0.02771480366015533
+      }
+    ],
+    "sample": "The same people and eligible reports as in the [ten-report comparison](W12-EXPO-extra-roles.md).",
+    "seen": "Exploratory. The slope for role variety was smaller at ten reports than across all reports. The grouping was chosen after that comparison.",
+    "source": "OpenESM 0057 Wave 1. First recorded role in each interaction. See the [role codes](W11-AQ10-bind.md).",
+    "unit": "U10-W12-EXPO-extra-mix"
+  },
+  "review_sha256": "49768fdb586ba46394b8baefea1a46fdc3710adcd10e078c915770325a1e9c67",
+  "started": "2026-12-18T23:05:42.223049+00:00"
+}
