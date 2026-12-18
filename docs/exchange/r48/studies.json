@@ -19010,5 +19010,49 @@
       "Both fits use the same jokes and lexical weights. They cannot establish whether preferences transfer to new material."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-D33-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-D33-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "CoAuthor D33 original evaluation words and P6 verified session clocks.",
+    "sample": "All evaluation words in the original scored roster.",
+    "method": "Estimate the log pause slope for personal surprise with a random writer intercept. Include standardized log word position, session duration and word count. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation.",
+    "basis": "Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model.",
+    "limit": "The same writing sessions supply both estimates. A pause can reflect several activities. Total duration and word count use the completed session.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "All evaluation words in the original scored roster.",
+      "Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model.",
+      "The same writing sessions supply both estimates. A pause can reflect several activities. Total duration and word count use the completed session."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-EV1-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-EV1-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "EV1 exact scored-word roster, original word positions and verified writing-pause fit.",
+    "sample": "All evaluation words in the original scored roster.",
+    "method": "Estimate the log pause slope for departure from the predicted word. Center every column by session, including log word position and personal surprise. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation.",
+    "basis": "Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model.",
+    "limit": "The same writing sessions supply both estimates. A pause can reflect several activities.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "All evaluation words in the original scored roster.",
+      "Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model.",
+      "The same writing sessions supply both estimates. A pause can reflect several activities."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }

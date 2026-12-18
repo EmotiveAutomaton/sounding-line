@@ -100384,4 +100384,38 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Agreement uses the mean rounded to three decimal places. The independent 95% interval draws whole raters 2,000 times from the fitted profiles. Both fits use the same jokes and lexical weights. They cannot establish whether preferences transfer to new material.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-CA5r-replay.md).
+
+### S15-W12-HARD-SL-D33-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Estimate the log pause slope for personal surprise with a random writer intercept. Include standardized log word position, session duration and word count. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.047644 [0.0340235, 0.0599003] | 41 writers |
+| Independent replay | 0.047644 [0.0337175, 0.0591982] | 41 writers |
+
+Reproduces. Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model. The same writing sessions supply both estimates. A pause can reflect several activities. Total duration and word count use the completed session.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-D33-replay.md).
+
+### S15-W12-HARD-SL-EV1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Estimate the log pause slope for departure from the predicted word. Center every column by session, including log word position and personal surprise. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.0722751 [0.0592069, 0.0860194] | 41 writers |
+| Independent replay | 0.0722751 [0.0586587, 0.0862938] | 41 writers |
+
+Reproduces. Compare point estimates to three decimal places. The independent 95% interval resamples whole writers 2,000 times and refits the model. The same writing sessions supply both estimates. A pause can reflect several activities.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-EV1-replay.md).
 <!-- End Week 12 evidence -->

@@ -359,3 +359,19 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Split jokes by odd and even positions. Remove rater and joke effects separately in each half by alternating mean subtraction on observed ratings. Average residuals using the eight fixed topic weights. Take each person’s correlation across topics and average over raters, retaining constant profiles as zero. Both fits use the same jokes and lexical weights. They cannot establish whether preferences transfer to new material.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-SL-CA5r-replay.md) · [Receipt](HARD-SL-CA5r-replay.json)
+
+### S15-W12-HARD-SL-D33-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Estimate the log pause slope for personal surprise with a random writer intercept. Include standardized log word position, session duration and word count. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation. The same writing sessions supply both estimates. A pause can reflect several activities. Total duration and word count use the completed session.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-D33-replay.md) · [Receipt](HARD-SL-D33-replay.json)
+
+### S15-W12-HARD-SL-EV1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Estimate the log pause slope for departure from the predicted word. Center every column by session, including log word position and personal surprise. Both the target and log pause are adjusted for population surprisal, word length, log frequency, sentence start and preceding punctuation. The same writing sessions supply both estimates. A pause can reflect several activities.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-EV1-replay.md) · [Receipt](HARD-SL-EV1-replay.json)
