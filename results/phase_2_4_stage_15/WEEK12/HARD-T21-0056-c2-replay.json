@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-T21-0056-c2-replay",
+  "attempt": "U10-W12-HARD-T21-0056-c2-replay",
+  "completed": "2026-12-18T21:50:02.496391+00:00",
+  "terminal_sha256": "23c6fa15b556d584cf0a18513402429fb5100a234ccb1ac47a68e3d22c328e89",
+  "cost_cpu_seconds": 1.21875,
+  "aggregate": {
+    "basis": "Compare to three decimals. The 95% interval resamples whole people 2,000 times with fitted weights fixed.",
+    "decision": "reproduces",
+    "limit": "The same people rated the interaction and their feelings at one prompt. The replay checks the computation on that source.",
+    "method": "Fit common response levels and personal slope departures separately on odd and even days. Use personal departures trained on the other parity to calculate the reduction in squared error relative to common predictions.",
+    "quantities": [
+      {
+        "iv": [
+          0.002637499531607346,
+          0.03082134885955165
+        ],
+        "label": "Filed estimate",
+        "n": 288,
+        "obs": 17904,
+        "unit": "diarists",
+        "val": 0.015509991774483756
+      },
+      {
+        "iv": [
+          0.0022160588581031262,
+          0.03042916892524557
+        ],
+        "label": "Independent replay",
+        "n": 288,
+        "obs": 17904,
+        "unit": "diarists",
+        "val": 0.015509991774483645
+      }
+    ],
+    "sample": "Complete interactions in diary 0056, at least three per person in both halves of both day partitions.",
+    "source": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases.",
+    "unit": "U10-W12-HARD-T21-0056-c2-replay"
+  },
+  "review_sha256": "4dacef38acb8f3ed9ba0d4763e71c266e0517924893ecda8ff91f67e98381604",
+  "started": "2026-12-18T21:49:59.700193+00:00"
+}
