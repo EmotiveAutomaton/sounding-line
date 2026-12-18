@@ -65,3 +65,7 @@ The two writer replays completed with the original 29 and 20 writers. The prompt
 ## December 18 · Block 170
 
 Both returning-player replays used 42,847 adjacent observed pairs from 15,344 players. All 232 original projection blocks and their bindings were checked for each fit. The constructed tests rejected bridging a failed play, retained gaps in attempts and recovered both a negative slope and the full-matrix sampling error. The replay refit the lagged error correlation in all 2,000 player draws. Both point estimates agreed to three decimals. Both reports, tables and receipts matched the remote. The two held-back choice checks and six diary estimates remain before the split queue.
+
+## December 18 · Block 171
+
+Both choice replays reproduced on the original 301,689 browser fingerprints. The crowd comparison excludes that browser. The other comparison redraws strangers. Both choice dimensions use the same partition, held back, not later. The fingerprints may combine visitors. No order in time follows. The next six replays cover diary weights and held-out rank.
