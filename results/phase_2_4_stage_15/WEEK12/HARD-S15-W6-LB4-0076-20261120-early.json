@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-S15-W6-LB4-0076-20261120-early",
+  "attempt": "U10-W12-HARD-S15-W6-LB4-0076-20261120-early",
+  "completed": "2026-12-18T22:05:08.708753+00:00",
+  "terminal_sha256": "591cc98c49f1e9625d1e6065c4b0cc4ccd69a6e5dae0c4bdee13e32c226c8abc",
+  "cost_cpu_seconds": 1.28125,
+  "aggregate": {
+    "basis": "Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together. Compare the two signs with the filed sign without a size threshold.",
+    "decision": "sign kept",
+    "limit": "These subsets share the original measures and selection. They cannot establish replication on another source.",
+    "method": "Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed.",
+    "quantities": [
+      {
+        "iv": [
+          -0.18742144446498687,
+          -0.09064435413125047
+        ],
+        "label": "Filed estimate",
+        "n": 173,
+        "obs": 1878,
+        "unit": "people",
+        "val": -0.13972317276934326
+      },
+      {
+        "label": "Earlier days",
+        "n": 171,
+        "obs": 978,
+        "unit": "diarists",
+        "val": -0.12400316749162146
+      },
+      {
+        "label": "Later days",
+        "n": 171,
+        "obs": 898,
+        "unit": "diarists",
+        "val": -0.15739351597836582
+      }
+    ],
+    "sample": "Original complete reports for row/29 stressed.",
+    "source": "OpenESM 0076, original complete-case LB4 diary panel",
+    "unit": "U10-W12-HARD-S15-W6-LB4-0076-20261120-early"
+  },
+  "review_sha256": "a6046839e6397b3e8ca0e7cada017783d0e126fd8db0a937b33d342074fd373f",
+  "started": "2026-12-18T22:05:06.056877+00:00"
+}
