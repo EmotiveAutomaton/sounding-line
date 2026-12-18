@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-IN1-replay",
+  "attempt": "U10-W12-HARD-SL-IN1-replay",
+  "completed": "2026-12-18T20:39:16.010244+00:00",
+  "terminal_sha256": "10cce5a20031037aa4611b01f3577e1caacf173e8a4e4f8e6c9a747ed557e1a1",
+  "cost_cpu_seconds": 1.140625,
+  "aggregate": {
+    "basis": "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+    "decision": "reproduces",
+    "limit": "Each writer rated both the situation and its intensity. A shared reporting habit can affect both.",
+    "method": "Standardize ratings within prompt. Predict intensity from the signed appraisal score, adjusting for prompt, unpleasantness, confidence and response style. Keep the original scales in each resample.",
+    "quantities": [
+      {
+        "iv": [
+          0.13251685791039908,
+          0.20884080670160873
+        ],
+        "label": "Filed estimate",
+        "n": 1322,
+        "obs": 2190,
+        "unit": "writers",
+        "val": 0.17125158844245553
+      },
+      {
+        "iv": [
+          0.1327216700803391,
+          0.2110177280756382
+        ],
+        "label": "Independent replay",
+        "n": 1322,
+        "obs": 2190,
+        "unit": "writers",
+        "val": 0.1712515884424552
+      }
+    ],
+    "sample": "Crowd-enVENT writers who reported fear, anger, sadness or disgust.",
+    "source": "Crowd-enVENT original numeric appraisal and intensity projection",
+    "unit": "U10-W12-HARD-SL-IN1-replay"
+  },
+  "review_sha256": "8a2777b77ac7aadebf6dd8ae0904b44049d1c21befc9f0053b9db81f2852b4ee",
+  "started": "2026-12-18T20:39:13.360819+00:00"
+}
