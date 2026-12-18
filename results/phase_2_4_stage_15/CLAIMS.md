@@ -3361,4 +3361,7 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-S15-W6-PRD1-20261121-c1-replay](../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c1-replay.md) | reproduces |
 | [S15-W12-HARD-S15-W6-PRD1-20261121-c2-replay](../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c2-replay.md) | reproduces |
 | [S15-W12-HARD-S15-W6-PRD1-20261121-c3-replay](../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-replay.md) | reproduces |
+| [S15-W12-HARD-S15-W7-ATL-DIARIES-replay](../../docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-replay.md) | reproduces |
+| [S15-W12-HARD-SL-IN1-replay](../../docs/exchange/r48/W12-HARD-SL-IN1-replay.md) | reproduces |
+| [S15-W12-HARD-SL-PMAP-rhythm-replay](../../docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-replay.md) | reproduces |
 <!-- End Week 12 evidence -->

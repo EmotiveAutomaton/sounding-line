@@ -303,3 +303,27 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights, resampling people independently in each diary. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-replay.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c3-replay.json)
+
+### S15-W12-HARD-S15-W7-ATL-DIARIES-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation. The ratings were simultaneous. This check cannot determine which came first.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-replay.md) · [Receipt](HARD-S15-W7-ATL-DIARIES-replay.json)
+
+### S15-W12-HARD-SL-IN1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Standardize ratings within prompt. Predict intensity from the signed appraisal score, adjusting for prompt, unpleasantness, confidence and response style. Keep the original scales in each resample. Each writer rated both the situation and its intensity. A shared reporting habit can affect both.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-IN1-replay.md) · [Receipt](HARD-SL-IN1-replay.json)
+
+### S15-W12-HARD-SL-PMAP-rhythm-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy. Keep the gallery fixed when drawing writers. Device and setting may help identify writers. The same profiles are used again.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-replay.md) · [Receipt](HARD-SL-PMAP-rhythm-replay.json)

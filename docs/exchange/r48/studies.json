@@ -18856,5 +18856,71 @@
       "These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-S15-W7-ATL-DIARIES-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-S15-W7-ATL-DIARIES-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Corrected Week 7 twelve-diary atlas, source-pinned 0003 conflict and irritation replay",
+    "sample": "OpenESM 0003, complete paired reports of argument stress and irritation.",
+    "method": "Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation.",
+    "basis": "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+    "limit": "The ratings were simultaneous. This check cannot determine which came first.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "OpenESM 0003, complete paired reports of argument stress and irritation.",
+      "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+      "The ratings were simultaneous. This check cannot determine which came first."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-IN1-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-IN1-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Crowd-enVENT original numeric appraisal and intensity projection",
+    "sample": "Crowd-enVENT writers who reported fear, anger, sadness or disgust.",
+    "method": "Standardize ratings within prompt. Predict intensity from the signed appraisal score, adjusting for prompt, unpleasantness, confidence and response style. Keep the original scales in each resample.",
+    "basis": "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+    "limit": "Each writer rated both the situation and its intensity. A shared reporting habit can affect both.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "Crowd-enVENT writers who reported fear, anger, sadness or disgust.",
+      "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+      "Each writer rated both the situation and its intensity. A shared reporting habit can affect both."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-PMAP-rhythm-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-PMAP-rhythm-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Original complete 45-writer PMAP rhythm and handling gallery",
+    "sample": "CoAuthor writers with both session profiles in the original gallery.",
+    "method": "Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy. Keep the gallery fixed when drawing writers.",
+    "basis": "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+    "limit": "Device and setting may help identify writers. The same profiles are used again.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "CoAuthor writers with both session profiles in the original gallery.",
+      "Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times.",
+      "Device and setting may help identify writers. The same profiles are used again."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }

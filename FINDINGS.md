@@ -100265,4 +100265,55 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples. These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-replay.md).
+
+### S15-W12-HARD-S15-W7-ATL-DIARIES-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit a logistic regression of irritation above one on argument stress relative to the person’s mean and the mean itself. Scale the first slope by the within-person standard deviation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.559027 [0.440166, 0.699304] | 122 people |
+| Independent replay | 0.559027 [0.439657, 0.700402] | 122 people |
+
+Reproduces. Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times. The ratings were simultaneous. This check cannot determine which came first.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W7-ATL-DIARIES-replay.md).
+
+### S15-W12-HARD-SL-IN1-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Standardize ratings within prompt. Predict intensity from the signed appraisal score, adjusting for prompt, unpleasantness, confidence and response style. Keep the original scales in each resample.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.171252 [0.132517, 0.208841] | 1322 writers |
+| Independent replay | 0.171252 [0.132722, 0.211018] | 1322 writers |
+
+Reproduces. Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times. Each writer rated both the situation and its intensity. A shared reporting habit can affect both.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-IN1-replay.md).
+
+### S15-W12-HARD-SL-PMAP-rhythm-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Scale both halves by the second half. Match each first profile to its nearest second profile by squared distance, splitting ties equally. Subtract lean accuracy from rhythm accuracy. Keep the gallery fixed when drawing writers.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.822222 [0.711111, 0.933333] | 45 writers |
+| Independent replay | 0.822222 [0.711111, 0.933333] | 45 writers |
+
+Reproduces. Agreement uses only the two point estimates rounded to three decimals. The new 95% interval resamples whole people 2,000 times. Device and setting may help identify writers. The same profiles are used again.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-PMAP-rhythm-replay.md).
 <!-- End Week 12 evidence -->
