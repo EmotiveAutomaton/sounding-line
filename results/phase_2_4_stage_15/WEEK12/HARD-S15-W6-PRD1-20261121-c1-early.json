@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-S15-W6-PRD1-20261121-c1-early",
+  "attempt": "U10-W12-HARD-S15-W6-PRD1-20261121-c1-early",
+  "completed": "2026-12-18T22:05:18.002145+00:00",
+  "terminal_sha256": "426489bd5cf543b351807ccbfe0642a765f7a0f9f17922254210e502f0fb67fb",
+  "cost_cpu_seconds": 1.5,
+  "aggregate": {
+    "basis": "Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together. Compare the two signs with the filed sign without a size threshold.",
+    "decision": "sign kept",
+    "limit": "These subsets share the original measures and selection. They cannot establish replication on another source.",
+    "method": "Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.",
+    "quantities": [
+      {
+        "iv": [
+          0.1553209206634177,
+          0.3894767386476863
+        ],
+        "label": "Filed estimate",
+        "n": 323,
+        "obs": 18034,
+        "unit": "people",
+        "val": 0.26691377507119185
+      },
+      {
+        "label": "Earlier days",
+        "n": 307,
+        "obs": 9297,
+        "unit": "diarists",
+        "val": 0.22139237434589307
+      },
+      {
+        "label": "Later days",
+        "n": 307,
+        "obs": 8713,
+        "unit": "diarists",
+        "val": 0.23936977425566655
+      }
+    ],
+    "sample": "Original complete reports for 0056 a/contrast.",
+    "source": "Original openESM 0056 and 0057 status-diary tables and published PRD1 pooling record",
+    "unit": "U10-W12-HARD-S15-W6-PRD1-20261121-c1-early"
+  },
+  "review_sha256": "756c2f8efdbd55dcfc1c0e95b06a818f248e58991803c74132749beabdfd30ac",
+  "started": "2026-12-18T22:05:15.152661+00:00"
+}
