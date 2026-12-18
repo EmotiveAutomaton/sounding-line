@@ -1,0 +1,39 @@
+{
+  "unit": "HARD-SL-D12-accept-halves",
+  "attempt": "U10-W12-HARD-SL-D12-accept-halves",
+  "completed": "2026-12-18T21:52:04.561530+00:00",
+  "terminal_sha256": "4672ab0c4059f45c3df6e6b1f7b10989ee26cc28c19131c91630595e2aaccaeb",
+  "cost_cpu_seconds": 1.265625,
+  "aggregate": {
+    "basis": "The first SHA-256 byte of each original writer key determines the half. Only the sign is compared.",
+    "decision": "sign kept",
+    "limit": "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.",
+    "method": "Correlate the two acceptance shares across writers.",
+    "quantities": [
+      {
+        "iv": [
+          0.5918841277938333,
+          0.9014921096981804
+        ],
+        "label": "Filed estimate",
+        "n": 53,
+        "val": 0.7802622575370918
+      },
+      {
+        "label": "Hashed writer half 0",
+        "n": 24,
+        "val": 0.8944716391267103
+      },
+      {
+        "label": "Hashed writer half 1",
+        "n": 29,
+        "val": 0.5853277431093971
+      }
+    ],
+    "sample": "The original eligible CoAuthor writers.",
+    "source": "Original verified D12 acceptance profiles on both session halves",
+    "unit": "U10-W12-HARD-SL-D12-accept-halves"
+  },
+  "review_sha256": "b5014d6720ff91707953e29fc1c4d44c937535fa604605fb8692fede0e474732",
+  "started": "2026-12-18T21:52:01.984022+00:00"
+}
