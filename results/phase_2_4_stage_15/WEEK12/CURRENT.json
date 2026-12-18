@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T20:59:03.866765+00:00",
-  "block": 167,
+  "as_of": "2026-12-18T21:32:08.295102+00:00",
+  "block": 168,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": true,
-  "roster_dry_at": "2026-12-18T20:57:05.651157+00:00",
-  "ready_state_since": "2026-12-18T20:57:05.651157+00:00",
+  "roster_dry_at": "2026-12-18T21:29:30.540585+00:00",
+  "ready_state_since": "2026-12-18T21:29:30.540585+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -49,10 +49,14 @@
     [
       "2026-12-18T20:51:16.437842+00:00",
       "2026-12-18T20:56:41.124156+00:00"
+    ],
+    [
+      "2026-12-18T20:57:05.651157+00:00",
+      "2026-12-18T21:29:16.147427+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 4.113586386111111,
-  "settled_cpu_seconds": 16984.328125,
+  "idle_fault_hours_upper_bound": 4.117584485555556,
+  "settled_cpu_seconds": 38561.0,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -95,8 +99,8 @@
       "note": "[Report and figures](r48/W12-X23-grid-120.md)"
     },
     "X23-grid-365": {
-      "status": "running",
-      "note": "Workstation in Gear 2."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X23-grid-365.md)"
     },
     "EXPO-cal": {
       "status": "landed",
@@ -543,13 +547,12 @@
       "note": "Sounding Line awaits the replay and split dispositions."
     },
     "X23-map": {
-      "status": "blocked",
-      "note": "Sounding Line awaits the five complete lengths."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X23-map.md)"
     }
   },
   "counts": {
-    "landed": 47,
-    "running": 1,
-    "blocked": 75
+    "landed": 49,
+    "blocked": 74
   }
 }

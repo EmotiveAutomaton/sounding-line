@@ -51,3 +51,9 @@ The original 365-day simulation continued while the independent Jester replay ra
 ## December 18 · Block 167
 
 The 365-day grid retained its original worker. Both writing-pause checks used the frozen evaluation words and the registered controls. D33 checked the hash of each included session against the P6 index and separated writer means from within-writer differences. EV1 removed session means. Before admission the checks recovered a planted slope and its reversal, tested clock scaling and rejected a missing predictor. Both reports, released tables and receipts matched the published versions. They repeat calculations on the same sessions. The remaining writer-profile replay needs a separate implementation of the independent prompt gallery. The last grid completion releases X23-map.
+
+## December 18 · Block 168
+
+The 365-day worker settled after 21,576.47 CPU-seconds of its 40,000 allowance. The five terminal tables each matched their saved 56-cell checkpoint. No worker was restarted. The combined map now has its own dispatch route and pins the five terminal receipts and all five tables. Its boundary and paired-design fixtures passed. A separate count-based check matched all 840 detector totals to the reviewed summaries and verified all 168 answers. The reports, released tables and original receipts matched GitHub before updating this roster.
+
+For the collection team, neither adding days nor adding people produced a qualifying design in the tested grid. Halving reports and roughly halving days cannot be ranked by lost qualifications because even the full starting designs failed. This is a limit of the simulated tests. The grid does not determine how long real learning takes. The next independent estimates concern the held writing profiles and the returning players.

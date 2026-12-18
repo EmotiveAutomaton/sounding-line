@@ -1,4 +1,4 @@
-The ready list has been empty since 18 December at 20:57:05 UTC. 47 of 123 units landed (38.2%) as of 18 December 20:59 UTC.
+The ready list has been empty since 18 December at 21:29:30 UTC. 49 of 123 units landed (39.8%) as of 18 December 21:32 UTC.
 
 # Week 12 · Round 45
 
@@ -8,7 +8,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 4.1136 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 16,984.33 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 4.1176 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 38,561.00 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -24,7 +24,7 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-X23-grid-30 | landed | [Report and figures](r48/W12-X23-grid-30.md) |
 | W12-X23-grid-56 | landed | [Report and figures](r48/W12-X23-grid-56.md) |
 | W12-X23-grid-120 | landed | [Report and figures](r48/W12-X23-grid-120.md) |
-| W12-X23-grid-365 | running | Workstation in Gear 2. |
+| W12-X23-grid-365 | landed | [Report and figures](r48/W12-X23-grid-365.md) |
 | W12-EXPO-cal | landed | [Report and figures](r48/W12-EXPO-cal.md) |
 | W12-EXPO-one | landed | [Report and figures](r48/W12-EXPO-one.md) |
 | W12-EXPO-any | landed | [Report and figures](r48/W12-EXPO-any.md) |
@@ -136,7 +136,7 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-T21-0056-c2-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-T91-rank-0056-early | blocked | Sounding Line will run this after the replay queue. |
 | W12-HARD-table | blocked | Sounding Line awaits the replay and split dispositions. |
-| W12-X23-map | blocked | Sounding Line awaits the five complete lengths. |
+| W12-X23-map | landed | [Report and figures](r48/W12-X23-map.md) |
 
 ## Earlier gaps in the ready list
 
@@ -155,5 +155,6 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 20:39:17 | 2026-12-18 20:45:15 |
 | 2026-12-18 20:45:31 | 2026-12-18 20:51:06 |
 | 2026-12-18 20:51:16 | 2026-12-18 20:56:41 |
+| 2026-12-18 20:57:05 | 2026-12-18 21:29:16 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.
