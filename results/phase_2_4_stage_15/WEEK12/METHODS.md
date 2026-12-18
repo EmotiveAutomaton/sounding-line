@@ -751,3 +751,43 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-T91-rank-0057-halves.md) · [Receipt](HARD-T91-rank-0057-halves.json)
+
+### S15-W12-HARD-S15-W8-ADP1-R48-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the development rate within each half and estimate negative minus positive surprise rate on the corresponding test players. Both halves use the same short game and rating scale. Only the first play enters.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c1-halves.md) · [Receipt](HARD-S15-W8-ADP1-R48-c1-halves.json)
+
+### S15-W12-HARD-S15-W8-ADP1-R48-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Refit the development rate within each half and estimate negative minus positive surprise rate on the corresponding test players. Both halves use the same short game and rating scale. Only the first play enters.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c2-halves.md) · [Receipt](HARD-S15-W8-ADP1-R48-c2-halves.json)
+
+### S15-W12-HARD-SL-MD1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Select the rate on the first ten ratings in each half and estimate error reduction from reward balance on the last two. Both halves use the same short game and rating scale. Only the first play enters.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-MD1-halves.md) · [Receipt](HARD-SL-MD1-halves.json)
+
+### S15-W12-HARD-W10-OWN1-all-heldback-b2-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Hash each fingerprint into one half by the first SHA-256 byte. Preserve the seeded within-browser split. Refit shrinkage and crowd rates in each half, excluding the target browser. Compare own log loss against the crowd in the same half. The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c1-halves.md) · [Receipt](HARD-W10-OWN1-all-heldback-b2-c1-halves.json)
+
+### S15-W12-HARD-W10-OWN1-all-heldback-b2-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Hash each fingerprint into one half by the first SHA-256 byte. Preserve the seeded within-browser split. Refit shrinkage and crowd rates in each half, excluding the target browser. Compare own log loss against 20 other traces drawn from the same half. The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-halves.md) · [Receipt](HARD-W10-OWN1-all-heldback-b2-c2-halves.json)

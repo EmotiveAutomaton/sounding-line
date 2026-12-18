@@ -3417,4 +3417,9 @@ One line per released estimate, check or inventory.
 | [S15-W12-HARD-T91-rank-0056-halves](../../docs/exchange/r48/W12-HARD-T91-rank-0056-halves.md) | sign kept |
 | [S15-W12-HARD-T91-rank-0057-early](../../docs/exchange/r48/W12-HARD-T91-rank-0057-early.md) | sign kept |
 | [S15-W12-HARD-T91-rank-0057-halves](../../docs/exchange/r48/W12-HARD-T91-rank-0057-halves.md) | sign kept |
+| [S15-W12-HARD-S15-W8-ADP1-R48-c1-halves](../../docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c1-halves.md) | sign kept |
+| [S15-W12-HARD-S15-W8-ADP1-R48-c2-halves](../../docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c2-halves.md) | sign kept |
+| [S15-W12-HARD-SL-MD1-halves](../../docs/exchange/r48/W12-HARD-SL-MD1-halves.md) | sign kept |
+| [S15-W12-HARD-W10-OWN1-all-heldback-b2-c1-halves](../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c1-halves.md) | sign kept |
+| [S15-W12-HARD-W10-OWN1-all-heldback-b2-c2-halves](../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-halves.md) | sign kept |
 <!-- End Week 12 evidence -->

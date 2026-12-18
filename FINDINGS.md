@@ -101254,4 +101254,94 @@ Selected quantities from the full report. Brackets give the interval where avail
 Sign kept. Assign people by the low bit of the first SHA-256 byte of their source key. Compare signs only. No size threshold applies. These are subsets of the original diary. Splitting the observations cannot establish independent replication.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-T91-rank-0057-halves.md).
+
+### S15-W12-HARD-S15-W8-ADP1-R48-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the development rate within each half and estimate negative minus positive surprise rate on the corresponding test players.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.2 [0.2, 0.25] | 12715 players |
+| Player half 0 | 0.25 | 6314 players |
+| Player half 1 | 0.2 | 6401 players |
+
+Sign kept. Hash the original player key by the first SHA-256 byte. Compare signs only. Both halves use the same short game and rating scale. Only the first play enters.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c1-halves.md).
+
+### S15-W12-HARD-S15-W8-ADP1-R48-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Refit the development rate within each half and estimate negative minus positive surprise rate on the corresponding test players.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.2 [0.15, 0.25] | 11652 players |
+| Player half 0 | 0.2 | 5792 players |
+| Player half 1 | 0.2 | 5860 players |
+
+Sign kept. Hash the original player key by the first SHA-256 byte. Compare signs only. Both halves use the same short game and rating scale. Only the first play enters.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W8-ADP1-R48-c2-halves.md).
+
+### S15-W12-HARD-SL-MD1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Select the rate on the first ten ratings in each half and estimate error reduction from reward balance on the last two.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.00928198 [0.00701671, 0.0119423] | 36685 players |
+| Player half 0 | 0.00876352 | 18461 players |
+| Player half 1 | 0.00984159 | 18224 players |
+
+Sign kept. Hash the original player key by the first SHA-256 byte. Compare signs only. Both halves use the same short game and rating scale. Only the first play enters.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-MD1-halves.md).
+
+### S15-W12-HARD-W10-OWN1-all-heldback-b2-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Hash each fingerprint into one half by the first SHA-256 byte. Preserve the seeded within-browser split. Refit shrinkage and crowd rates in each half, excluding the target browser. Compare own log loss against the crowd in the same half.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| held back, not later / crowd / filed gain | 0.00369033 [0.00361209, 0.00376457] | 301689 browser fingerprints |
+| held back, not later / crowd / browser half 0 | 0.00373213 | 151094 browser fingerprints |
+| held back, not later / crowd / browser half 1 | 0.00364848 | 150595 browser fingerprints |
+
+Sign kept. Compare only the sign of the reduction in log loss per choice against the filed sign. The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c1-halves.md).
+
+### S15-W12-HARD-W10-OWN1-all-heldback-b2-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Hash each fingerprint into one half by the first SHA-256 byte. Preserve the seeded within-browser split. Refit shrinkage and crowd rates in each half, excluding the target browser. Compare own log loss against 20 other traces drawn from the same half.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| held back, not later / stranger / filed gain | 0.00691465 [0.00683605, 0.00698977] | 301689 browser fingerprints |
+| held back, not later / stranger / browser half 0 | 0.00694811 | 151094 browser fingerprints |
+| held back, not later / stranger / browser half 1 | 0.00688293 | 150595 browser fingerprints |
+
+Sign kept. Compare only the sign of the reduction in log loss per choice against the filed sign. The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-halves.md).
 <!-- End Week 12 evidence -->
