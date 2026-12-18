@@ -1,0 +1,93 @@
+{
+  "unit": "EXPO-extra-roles",
+  "attempt": "U10-W12-EXPO-extra-roles",
+  "completed": "2026-12-18T23:02:36.443174+00:00",
+  "terminal_sha256": "36726d832f91d45884ddf52e2ebcdddcec44823572fe1fdd1c874c710c77c73b",
+  "cost_cpu_seconds": 1.515625,
+  "aggregate": {
+    "basis": "The first two slopes are in roles per standard deviation of Extraversion. Their paired difference measures the effect of equalizing opportunities to record distinct roles.",
+    "decision": "description",
+    "limit": "A role is a category. The same role may represent several people. A fixed number of reports does not remove selective reporting.",
+    "method": "Count distinct first-slot roles and their expected count in ten reports sampled without replacement. Hold log answered and log interaction counts fixed. Both standardized slopes use the first outcome’s scale. Intervals use 2,000 paired draws of people.",
+    "quantities": [
+      {
+        "iv": [
+          0.12534333813713336,
+          0.3382075641548925
+        ],
+        "label": "Roles / Observed roles",
+        "n": 817,
+        "unit": "people",
+        "val": 0.23000037552393848
+      },
+      {
+        "iv": [
+          0.07388317182881318,
+          0.2066162742945365
+        ],
+        "label": "Roles / Expected roles in ten reports",
+        "n": 817,
+        "unit": "people",
+        "val": 0.1384381543629692
+      },
+      {
+        "iv": [
+          -0.15408656510406646,
+          -0.0336233010144702
+        ],
+        "label": "Roles / Second less first",
+        "n": 817,
+        "unit": "people",
+        "val": -0.09156222116096929
+      },
+      {
+        "iv": [
+          0.07369148891821398,
+          0.19898360733673465
+        ],
+        "label": "Roles / Original SD scale, first",
+        "n": 817,
+        "unit": "people",
+        "val": 0.13564522633080003
+      },
+      {
+        "iv": [
+          0.043313346113737466,
+          0.1207909286182757
+        ],
+        "label": "Roles / Original SD scale, second",
+        "n": 817,
+        "unit": "people",
+        "val": 0.08164540922425025
+      },
+      {
+        "iv": [
+          -0.090454541864383,
+          -0.01973011275741896
+        ],
+        "label": "Roles / Original SD scale, second less first",
+        "n": 817,
+        "unit": "people",
+        "val": -0.05399981710654979
+      },
+      {
+        "label": "Roles / Parent standardized slope",
+        "n": 817,
+        "unit": "people",
+        "val": 0.1356452263307973
+      },
+      {
+        "label": "Roles / People excluded for missing support",
+        "n": 817,
+        "unit": "people",
+        "val": 0
+      }
+    ],
+    "sample": "Respondents with complete trait scores and at least ten interactions. Paired estimates require ten recorded first-slot roles.",
+    "seen": "Exploratory. The original trait and exposure slopes were visible before this comparison.",
+    "source": "OpenESM diary 0057, Wave 1, answered forms.",
+    "unit": "U10-W12-EXPO-extra-roles"
+  },
+  "review_sha256": "afe7f975bfe461c115a5b091a8ab6910792e90b86bd5b3e7d3c071db12a959bf",
+  "started": "2026-12-18T23:02:33.291854+00:00"
+}
