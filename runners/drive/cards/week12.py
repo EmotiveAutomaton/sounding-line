@@ -30,6 +30,8 @@ def module(u):
         leaf = 'fits'
     elif key == 'HARD-list':
         leaf = 'inventory'
+    elif key == 'HARD-table':
+        leaf = 'hard_table'
     elif key.startswith('HARD-'):
         leaf = 'hard'
     elif key == 'CW-bind':

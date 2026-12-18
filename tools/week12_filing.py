@@ -200,6 +200,8 @@ def descriptions(key,a,rows):
         basis='Recovery rises (1) when counts never decrease from .02 to .05 to .10 and the last exceeds the first. A zero excludes this detector at this length, size and report rate. The map compares lengths after the final cell.'
     elif key.startswith('HARD-'):
         question='Does the independent check preserve the earlier estimate or sign?'
+        if key=='HARD-table':
+            question='Which estimates differ on replay or change sign in a split?'
         source = a['source']
         sample = a['sample']
         method = a['method']
@@ -238,6 +240,33 @@ def register(key,attempt):
             table.append(f"| [{v['key']}](r48/W11-{old}.md) | {v['source']} | {v['call']} | {v['input_files']-v['missing_files']} of {v['input_files']} | "+
                          ' | '.join('yes' if v[k] else 'no' for k in ('replay','halves','early'))+' |')
         (rr.EXCHANGE/'WEEK12_HARD.md').write_text('\n'.join(table)+'\n',encoding='utf8',newline='\n')
+    elif key=='HARD-table':
+        if attempt == w.PREFIX+'HARD-table-retry1':
+            prior = RAW/(w.PREFIX+'HARD-table')
+            failure = read(prior/'FAILED.json')
+            cost = read(prior/'COST.json')
+            assert failure['unit']==prior.name and "has no attribute 'check'" in failure['reason']
+            assert not (prior/'COMPLETE.json').exists()
+            assert cost['reservation_sha256']==filehash(prior/'RESERVATION.json')
+            assert read(prior/'execute_SUMMARY.json')['rows']==a['rows']
+            rec['failed_attempt']=dict(attempt=prior.name,block=183,terminal_sha256=filehash(prior/'FAILED.json'),
+                block_sha256=filehash(STATE/'block-183/done-record.json'),cost_cpu_seconds=cost['charged_cpu_seconds'],
+                reason='The table runner omitted the standard output validator. The corrected attempt passed it with identical rows.')
+        table=['# Week 12 · Independent checks','',
+               '[Summary and totals](r48/W12-HARD-table.md) · [Source inventory](WEEK12_HARD.md) · [Week 12 return](WEEK12_RETURN.md)','',
+               'Each estimate links to its original report. Each check links to the refit and its numbers. Replay differences and sign changes come first.',
+               '',a['method']+' '+a['limit'],'',
+               'The time-use comparisons by year remain separate. See [2010](r48/W11-U31-year-2010.md), [2012](r48/W11-U31-year-2012.md), [2013](r48/W11-U31-year-2013.md) and [2021](r48/W11-U31-year-2021.md).','',
+               '| Estimate | Comparison | Replay | Split by person | Earlier and later days |',
+               '|---|---|---|---|---|']
+        for v in a['rows']:
+            name=v['key']
+            cells=[f"[{name}](r48/W11-{v['report']}.md)",v['call'].replace('|','\\|')]
+            for leg in ('replay','halves','early'):
+                word=v[leg]
+                cells.append(word if word=='not applicable' else f'[{word}](r48/W12-HARD-{name}-{leg}.md)')
+            table.append('| '+' | '.join(cells)+' |')
+        (rr.EXCHANGE/'WEEK12_HARD_TABLE.md').write_text('\n'.join(table)+'\n',encoding='utf8',newline='\n')
     dest=PUBLIC/(key+'.json')
     save(dest,rec)
     buf=io.StringIO()

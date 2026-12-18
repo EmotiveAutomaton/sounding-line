@@ -118,6 +118,8 @@ def collect(verified):
            f"**Dispatch fault accounting.** {fault:.4f} slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals {charges:,.2f} CPU-seconds. Open reservations are separate.",'',
            'Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.','',
            '| Unit | State | Evidence or next action |','|---|---|---|']
+    if 'HARD-table' in verified:
+        lines[4:4]=['[Independent checks for all 42 estimates](WEEK12_HARD_TABLE.md) · [Diary simulation map](r48/W12-X23-map.md)','']
     lines.extend(f"| W12-{k} | {v['status']} | {v['note']} |" for k,v in terminal.items())
     if gaps:
         lines+=['','## Earlier gaps in the ready list','',
