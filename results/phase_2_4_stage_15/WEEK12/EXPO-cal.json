@@ -1,0 +1,93 @@
+{
+  "unit": "EXPO-cal",
+  "attempt": "U10-W12-EXPO-cal",
+  "completed": "2026-12-18T14:50:05.512888+00:00",
+  "terminal_sha256": "2404144f97a737802b79b67909ab67d16d15ebb090cdced0b7777fe7989b51cd",
+  "cost_cpu_seconds": 4.453125,
+  "aggregate": {
+    "calibrations": {
+      "e1": {
+        "detectable": 0.1,
+        "passes": [
+          6,
+          17,
+          20
+        ],
+        "people": 920,
+        "rising": true
+      },
+      "e1all": {
+        "detectable": 0.15,
+        "passes": [
+          5,
+          15,
+          20
+        ],
+        "people": 952,
+        "rising": true
+      },
+      "e2": {
+        "detectable": 0.1,
+        "passes": [
+          7,
+          16,
+          20
+        ],
+        "people": 817,
+        "rising": true
+      },
+      "e3": {
+        "detectable": 0.1,
+        "passes": [
+          4,
+          20,
+          20
+        ],
+        "people": 817,
+        "rising": true
+      },
+      "e4": {
+        "detectable": 0.15,
+        "passes": [
+          3,
+          11,
+          20
+        ],
+        "people": 817,
+        "rising": true
+      },
+      "e5": {
+        "detectable": 0.1,
+        "passes": [
+          5,
+          16,
+          20
+        ],
+        "people": 817,
+        "rising": true
+      },
+      "e6": {
+        "detectable": 0.15,
+        "passes": [
+          4,
+          15,
+          20
+        ],
+        "people": 817,
+        "rising": true
+      }
+    },
+    "copies": 20,
+    "decision": "calibration",
+    "limit": "One wave of self-reports. Rating shares can reflect interpretation as well as exposure.",
+    "seen": "Earlier work compared traits with mean ratings and predicted negative emotionality from features. Ratings and their shares are descriptions.",
+    "sizes": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "unit": "U10-W12-EXPO-cal"
+  },
+  "review_sha256": "ffc292ffd178eb9ef98aa305957ea9036a5cdf1966a14bf0653196904e10f1a0",
+  "started": "2026-12-18T14:49:56.629408+00:00"
+}
