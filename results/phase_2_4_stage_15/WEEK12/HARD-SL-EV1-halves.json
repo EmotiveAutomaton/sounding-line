@@ -1,0 +1,45 @@
+{
+  "unit": "HARD-SL-EV1-halves",
+  "attempt": "U10-W12-HARD-SL-EV1-halves",
+  "completed": "2026-12-18T22:07:35.842374+00:00",
+  "terminal_sha256": "cfd6d04738d65b23803c288e2eeb62d606c9edf78f8e6e7049d49e24ac61973d",
+  "cost_cpu_seconds": 1.671875,
+  "aggregate": {
+    "basis": "Use the first SHA-256 byte of the writer key. Only direction is compared.",
+    "decision": "sign kept",
+    "limit": "Pause duration includes activities outside the measured writing decision.",
+    "method": "Refit the log pause slope for departure from the predicted word, centering within session and controlling for personal surprise and log word position. Adjust for population surprisal, word length, frequency, sentence start and preceding punctuation.",
+    "quantities": [
+      {
+        "iv": [
+          0.05920692661153351,
+          0.08601944251123536
+        ],
+        "label": "Filed estimate",
+        "n": 41,
+        "obs": 44494,
+        "unit": "writers",
+        "val": 0.0722750710407921
+      },
+      {
+        "label": "Writer half 0",
+        "n": 15,
+        "obs": 18373,
+        "unit": "writers",
+        "val": 0.051859064493899154
+      },
+      {
+        "label": "Writer half 1",
+        "n": 26,
+        "obs": 26121,
+        "unit": "writers",
+        "val": 0.0860090456040411
+      }
+    ],
+    "sample": "Original scored words, with all sessions of each writer together.",
+    "source": "EV1 exact scored-word roster, original word positions and verified writing-pause fit.",
+    "unit": "U10-W12-HARD-SL-EV1-halves"
+  },
+  "review_sha256": "d0af96202ff4928ed073caaf05bc92f6cfc4888e98021c17f3972ed1368049ec",
+  "started": "2026-12-18T22:07:33.226947+00:00"
+}
