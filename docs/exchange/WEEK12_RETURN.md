@@ -1,6 +1,8 @@
-The ready list has been empty since 18 December at 22:16:47 UTC. 122 of 123 units landed (99.2%) as of 18 December 22:17 UTC.
+The ready list has been empty since 18 December at 22:17:52 UTC. 123 of 123 units landed (100.0%) as of 18 December 22:20 UTC.
 
 # Week 12 · Round 45
+
+[Independent checks for all 42 estimates](WEEK12_HARD_TABLE.md) · [Diary simulation map](r48/W12-X23-map.md)
 
 The Week 11 closing table takes priority at 04:00 UTC on December 19. The earlier reports remain [on file](WEEK11_RETURN.md). All earlier inventoried studies have reports.
 
@@ -8,7 +10,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 5.2994 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,292.62 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 5.3018 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 39,292.86 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -135,7 +137,7 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-T21-0056-c1-early | landed | [Report and figures](r48/W12-HARD-T21-0056-c1-early.md) |
 | W12-HARD-T21-0056-c2-early | landed | [Report and figures](r48/W12-HARD-T21-0056-c2-early.md) |
 | W12-HARD-T91-rank-0056-early | landed | [Report and figures](r48/W12-HARD-T91-rank-0056-early.md) |
-| W12-HARD-table | blocked | Sounding Line is reconciling failed. |
+| W12-HARD-table | landed | [Report and figures](r48/W12-HARD-table.md) |
 | W12-X23-map | landed | [Report and figures](r48/W12-X23-map.md) |
 
 ## Earlier gaps in the ready list
@@ -170,5 +172,6 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 22:08:35 | 2026-12-18 22:09:10 |
 | 2026-12-18 22:09:24 | 2026-12-18 22:11:38 |
 | 2026-12-18 22:12:02 | 2026-12-18 22:16:42 |
+| 2026-12-18 22:16:47 | 2026-12-18 22:17:43 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.

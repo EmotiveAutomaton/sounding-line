@@ -97,3 +97,7 @@ Blocks 179 to 181 refitted the writer, rater and event diary comparisons in thei
 ## December 18 · Block 182
 
 The four repeat-player checks preserve the attempted-play key and day binding. Earlier and later parts use only original pairs within a part and players observed on both sides. All 42 replays and all 61 applicable split checks now have reports. Block 183 assembles the table from the verified inventory and those receipts.
+
+## December 18 · Block 184
+
+Block 183 failed at output validation because the table runner omitted the installed check function. Its 0.25 CPU-seconds remain charged. Block 184 restored the validator and reproduced the same 42 rows with 319 verified input hashes. The failed receipt and its block digest are retained in [the table record](HARD-table.json). All 42 estimates reproduced and retained their signs across people. All 19 applicable time splits retained their signs. These comparisons reuse the same sources. The [pooled table](../../../docs/exchange/WEEK12_HARD_TABLE.md) links each decision to its evidence. No registered Week 12 unit remains. The Week 11 closing marker retains priority at 04:00 UTC on December 19.

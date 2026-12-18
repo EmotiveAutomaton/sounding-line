@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T22:17:07.371948+00:00",
-  "block": 183,
+  "as_of": "2026-12-18T22:20:04.252415+00:00",
+  "block": 184,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": true,
-  "roster_dry_at": "2026-12-18T22:16:47.279244+00:00",
-  "ready_state_since": "2026-12-18T22:16:47.279244+00:00",
+  "roster_dry_at": "2026-12-18T22:17:52.013558+00:00",
+  "ready_state_since": "2026-12-18T22:17:52.013558+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -109,10 +109,14 @@
     [
       "2026-12-18T22:12:02.583401+00:00",
       "2026-12-18T22:16:42.589371+00:00"
+    ],
+    [
+      "2026-12-18T22:16:47.279244+00:00",
+      "2026-12-18T22:17:43.280762+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 5.299410200555556,
-  "settled_cpu_seconds": 39292.625,
+  "idle_fault_hours_upper_bound": 5.301835977222223,
+  "settled_cpu_seconds": 39292.859375,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -599,8 +603,8 @@
       "note": "[Report and figures](r48/W12-HARD-T91-rank-0056-early.md)"
     },
     "HARD-table": {
-      "status": "blocked",
-      "note": "Sounding Line is reconciling failed."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-table.md)"
     },
     "X23-map": {
       "status": "landed",
@@ -608,7 +612,6 @@
     }
   },
   "counts": {
-    "landed": 122,
-    "blocked": 1
+    "landed": 123
   }
 }
