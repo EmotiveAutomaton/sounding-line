@@ -34,9 +34,14 @@ def bind(u):
 
 def design(u):
     name,leg,fit,ref,pins,public,review = bind(u)
+    from . import week12_pairs as pairs
+    if pairs.family(name) in pairs.NOTES:
+        peak=1.5 if name.startswith('S15-W6-WLG') else 1.
+        return w.plan(fit['source'],pins,[LIST],600,peak,
+                      [public,review,Path(inv.__file__),Path(pairs.__file__)])
     if name not in WRITERS:raise ValueError('Unbuilt independent estimator')
     assert sum(p.name==WRITERS[name] for p in pins)==1
-    return w.plan(fit['source'],pins,[LIST],600,.6,[public,review,Path(inv.__file__)])
+    return w.plan(fit['source'],pins,[LIST],600,.6,[public,review,Path(inv.__file__),Path(pairs.__file__)])
 
 
 def half(key):
@@ -44,11 +49,13 @@ def half(key):
 
 
 def fixture():
+    from . import week12_pairs
+    pairs=week12_pairs.fixture()
     assert abs(statistic('SL-D12-accept',np.array([[0,1],[1,3],[2,5]]))-1)<1e-10
     assert half('abc')==0 and half('1')==1
     assert np.isclose(statistic('SL-D17',np.array([[2,0,0],[2,2,2],[2,4,8]])),1)
     assert classify(.1022,.1024,False) and not classify(.1022,.1026,False)
-    return dict(hash=True,correlation=True,unequal_sessions_formula=True,decimal_boundary=True)
+    return dict(hash=True,correlation=True,unequal_sessions_formula=True,decimal_boundary=True,pairs=pairs)
 
 
 def classify(x,y,random):
@@ -84,7 +91,11 @@ def statistic(name,x):
 
 
 def run(u,d,mode):
-    name,leg,fit,ref,pins,_,_ = bind(u)
+    bound=bind(u)
+    name,leg,fit,ref,pins,_,_ = bound
+    if name not in WRITERS:
+        from . import week12_pairs
+        return week12_pairs.run(bound,u,d,half,classify,summary)
     people=pairs(name,pins)
     assert len(set(k for k,x in people))==len(people)==ref['people']
     original=ref['estimate']

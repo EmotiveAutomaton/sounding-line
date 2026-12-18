@@ -111,3 +111,27 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Correlate the two acceptance shares across writers. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-SL-D12-accept-replay.md) · [Receipt](HARD-SL-D12-accept-replay.json)
+
+### S15-W12-HARD-SL-D17-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Use count, sum and squared sum of slow-component weights per writer with at least two sessions. Estimate a one-way intraclass correlation with unequal group sizes. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-D17-replay.md) · [Receipt](HARD-SL-D17-replay.json)
+
+### S15-W12-HARD-SL-S4b-rel-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Correlate observed exclusive-navigation shares in both session halves across writers with two available shares. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-SL-S4b-rel-replay.md) · [Receipt](HARD-SL-S4b-rel-replay.json)
+
+### S15-W12-X23-grid-14
+
+How often does each detector fire at 14 days? A check of coverage or implementation. No claim about people is tested.
+
+Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+[Report and table](../../../docs/exchange/r48/W12-X23-grid-14.md) · [Receipt](X23-grid-14.json)

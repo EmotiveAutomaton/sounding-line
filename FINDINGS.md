@@ -99849,4 +99849,57 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduces. Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-D12-accept-replay.md).
+
+### S15-W12-HARD-SL-D17-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Use count, sum and squared sum of slow-component weights per writer with at least two sessions. Estimate a one-way intraclass correlation with unequal group sizes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.724086 [0.538672, 0.798951] | 53 people |
+| Independent replay | 0.724086 [0.534063, 0.808438] | 53 people |
+
+Reproduces. Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-D17-replay.md).
+
+### S15-W12-HARD-SL-S4b-rel-replay
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Correlate observed exclusive-navigation shares in both session halves across writers with two available shares.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.967431 [0.930505, 0.996549] | 53 people |
+| Independent replay | 0.967431 [0.928833, 0.995498] | 53 people |
+
+Reproduces. Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement. Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-SL-S4b-rel-replay.md).
+
+### S15-W12-X23-grid-14
+
+How often does each detector fire at 14 days? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 150 people, rate 1.0, fixed, exposure | 200 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, repair | 7 | 200 simulated diaries |
+| 150 people, rate 1.0, fixed, rise | 200 | 200 simulated diaries |
+| 150 people, rate 1.0, trait, exposure | 198 | 200 simulated diaries |
+
+Made diaries. Raw counts are retained for both specificity rules. Read lengths together in the map after the final cell. Generated responses on repeated days of the same source. No seasonal change or population inference.
+
+X23 · Infrastructure. No new theoretical claim. Compare false calls and recovery separately at each length. No curator decision is needed. [Report](docs/exchange/r48/W12-X23-grid-14.md).
 <!-- End Week 12 evidence -->

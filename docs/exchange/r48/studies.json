@@ -18328,5 +18328,71 @@
       "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design."
     ],
     "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-D17-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-D17-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "Original D17 per-character timing roster and verified slow-pause mixture weights",
+    "sample": "The original eligible CoAuthor writers.",
+    "method": "Use count, sum and squared sum of slow-component weights per writer with at least two sessions. Estimate a one-way intraclass correlation with unequal group sizes.",
+    "basis": "Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement.",
+    "limit": "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "The original eligible CoAuthor writers.",
+      "Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement.",
+      "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-HARD-SL-S4b-rel-replay": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/HARD-SL-S4b-rel-replay.json",
+    "short": "Does the independent check preserve the earlier estimate or sign?",
+    "class": "P",
+    "question": "Does the independent check preserve the earlier estimate or sign?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "CoAuthor S4(b) verified exclusive-navigation shares by whole-session half",
+    "sample": "The original eligible CoAuthor writers.",
+    "method": "Correlate observed exclusive-navigation shares in both session halves across writers with two available shares.",
+    "basis": "Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement.",
+    "limit": "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.",
+    "verdict": "reproduces",
+    "status": "aggregate report",
+    "headline": "Independent replay",
+    "reader_block": [
+      "The original eligible CoAuthor writers.",
+      "Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement.",
+      "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
+  },
+  "W12-X23-grid-14": {
+    "week": 12,
+    "record": "results/phase_2_4_stage_15/WEEK12/X23-grid-14.json",
+    "short": "How often does each detector fire at 14 days?",
+    "class": "P",
+    "question": "How often does each detector fire at 14 days?",
+    "prediction": "A check of coverage or implementation. No claim about people is tested.",
+    "source": "OpenESM interaction diaries, first wave. See the prior [field inventory](W11-AQ10-bind.md).",
+    "sample": "Made diaries only. Each estimate counts detections among the stated number of independent generated diaries.",
+    "method": "Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.",
+    "basis": "Raw counts are retained for both specificity rules. Read lengths together in the map after the final cell.",
+    "limit": "Generated responses on repeated days of the same source. No seasonal change or population inference.",
+    "verdict": "made diaries",
+    "status": "aggregate report",
+    "headline": "150 people, rate 1.0, fixed, exposure",
+    "reader_block": [
+      "Made diaries only. Each estimate counts detections among the stated number of independent generated diaries.",
+      "Raw counts are retained for both specificity rules. Read lengths together in the map after the final cell.",
+      "Generated responses on repeated days of the same source. No seasonal change or population inference."
+    ],
+    "withheld": "All registered aggregate results are reported. Individual records remain private."
   }
 }
