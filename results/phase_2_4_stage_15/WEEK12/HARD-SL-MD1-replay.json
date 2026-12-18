@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-MD1-replay",
+  "attempt": "U10-W12-HARD-SL-MD1-replay",
+  "completed": "2026-12-18T20:45:42.632828+00:00",
+  "terminal_sha256": "2411affed0b8dd78e604013925784958abd055702c5cd0d0d433d0d7a39cfe0a",
+  "cost_cpu_seconds": 8.703125,
+  "aggregate": {
+    "basis": "The original split was fixed by seed. Agreement uses three decimal places. The new 95% interval draws whole players 2,000 times.",
+    "decision": "reproduces",
+    "limit": "The same short game and bounded rating scale are used again. Agreement checks the calculation only.",
+    "method": "Select a fading rate on each player’s first ten ratings pooled across players. Compare squared error on the last two ratings with and without accumulated reward. Report the reduction divided by baseline error. Refit the rate on every draw.",
+    "quantities": [
+      {
+        "iv": [
+          0.007016712755905432,
+          0.011942342002685426
+        ],
+        "label": "Filed estimate",
+        "n": 36685,
+        "obs": 440220,
+        "unit": "players",
+        "val": 0.009281981064152428
+      },
+      {
+        "iv": [
+          0.007040540851893656,
+          0.011969203388288377
+        ],
+        "label": "Independent replay",
+        "n": 36685,
+        "obs": 440220,
+        "unit": "players",
+        "val": 0.009281981064150902
+      }
+    ],
+    "sample": "Exclude the 5,000 exploratory players by the original seed and omit constant training ratings.",
+    "source": "Rutledge et al., Great Brain Experiment. CC0. Dryad doi:10.5061/dryad.prr4xgxkk.",
+    "unit": "U10-W12-HARD-SL-MD1-replay"
+  },
+  "review_sha256": "57dc12b60854497e6a3e119cc5df414a9a027b7a1635db8c8f58ff319b9b475c",
+  "started": "2026-12-18T20:45:31.829578+00:00"
+}
