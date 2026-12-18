@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-CA5r-halves",
+  "attempt": "U10-W12-HARD-SL-CA5r-halves",
+  "completed": "2026-12-18T22:07:42.298246+00:00",
+  "terminal_sha256": "aeccf9771aabaec0c04a9b3df78d39e04215caf00314baea4190015e23b47d81",
+  "cost_cpu_seconds": 2.6875,
+  "aggregate": {
+    "basis": "Use the first SHA-256 byte of the original zero-based rating row, the anonymous rater key. Compare signs only.",
+    "decision": "sign kept",
+    "limit": "Both groups rated items from the same collection and share the topic definitions.",
+    "method": "Refit rater and joke effects within each group, separately by odd and even item positions. Average within-rater correlations of eight topic profiles, retaining constants as zero.",
+    "quantities": [
+      {
+        "iv": [
+          0.020884456416965978,
+          0.02847963823165322
+        ],
+        "label": "Filed estimate",
+        "n": 50691,
+        "unit": "raters",
+        "val": 0.02466947448086336
+      },
+      {
+        "label": "Rater half 0",
+        "n": 25528,
+        "unit": "raters",
+        "val": 0.021828656851022792
+      },
+      {
+        "label": "Rater half 1",
+        "n": 25163,
+        "unit": "raters",
+        "val": 0.027508627694332103
+      }
+    ],
+    "sample": "All raters with both item halves in the pinned rating matrix.",
+    "source": "Jester full-population rating matrix and frozen lexical-topic weights.",
+    "unit": "U10-W12-HARD-SL-CA5r-halves"
+  },
+  "review_sha256": "db89c4f33f4fe7010a88475959b34a2e465f73c4387685a23644cf717804d641",
+  "started": "2026-12-18T22:07:37.680729+00:00"
+}
