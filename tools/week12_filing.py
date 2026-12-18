@@ -136,6 +136,51 @@ def descriptions(key,a,rows):
                 for label,x in g.items():
                     add(cue+' '+label,x.get('estimate'),x['people'],iv=x.get('interval'),obs=x['pairs'])
         basis='Only pooled role comparisons qualified. Reverse estimates use the same reports. The design cannot establish repair by a particular person.'
+    elif key=='X23-map':
+        question='How long must a simulated diary run to distinguish learning from other changes?'
+        answers=a['rows']
+        lengths=a['lengths']
+        assert lengths==[14,30,56,120,365] and len(answers)==168
+        source='OpenESM 0057 simulated layouts. Raw counts by duration in days are '+', '.join(
+            f'[{d}](W12-X23-grid-{d}.md)' for d in lengths)+'.'
+        sample='Five lengths, four sample sizes and two reporting rates. Each of 280 cells contains 200 simulated diaries.'
+        method=('Require at least 160 detections in the learning cell and at most 20 in each control. '
+                'Change uses fixed and trait controls. Learning adds a jump and a bad patch. '
+                'The narrower repair comparison uses only the trait control. '
+                'Read the five checks in order of increasing duration. Unsound means recovery fell at a step or stayed flat across all three learning rates. '
+                'Unclean means recovery rose but a control failed. Only qualifying lengths count toward the shortest duration.')
+        valid=sum(r['shortest'].isdigit() for r in answers)
+        add('Comparisons with a qualifying length',valid,len(answers),'comparisons')
+        for rule in ('change','learning','trait_only'):
+            subset=[r for r in answers if r['rule']==rule]
+            add(rule+' with a qualifying length',sum(r['shortest'].isdigit() for r in subset),len(subset),'comparisons')
+        layouts={}
+        for r in answers:
+            states=r['checks']
+            assert len(states)==len(lengths)
+            k=(r['people'],r['rate'],r['detector'])
+            flags=tuple(s!='unsound' for s in states)
+            assert layouts.setdefault(k,flags)==flags
+            label=(f"{k[0]} people, rate {k[1]}, {k[2]}, learning {r['learning']}, {r['rule']}. "
+                   f"Shortest = {r['shortest']}. "+', '.join(states)+'. Qualifying lengths')
+            add(label,states.count('qualifies'),len(lengths),'lengths')
+        assert len(layouts)==24
+        rising=sum(sum(flags) for flags in layouts.values())
+        add('Recovery rises',rising,120,'detector layouts',kind='control')
+        for name,contrast in a['collection'].items():
+            options=('starting design','more days','more people') if name.endswith('_add') else ('starting design','fewer days','fewer reports')
+            for arm,count in zip(options,contrast['qualified'],strict=True):
+                add(name+' / '+arm+' qualifies',count,contrast['total'],'matched designs')
+        more=a['collection']['learning_add']
+        less=a['collection']['learning_cut']
+        base,days,people=more['qualified']
+        full,short,thin=less['qualified']
+        basis=(f"{valid} of {len(answers)} comparisons had a qualifying length. Recovery rose in {rising} of 120 detector layouts. "
+               "For the data collection team, the following counts use the full learning rule and the paired durations 14 to 30, 30 to 56 and 56 to 120 days. "
+               f"Roughly doubling the days qualified {days} of {more['total']} designs, compared with {people} for doubling the sample from 150 to 300 and {base} at baseline. "
+               f"Halving reports left {thin} of {less['total']} designs eligible against {short} for roughly halving the days and {full} before either cut.")
+        if not valid:
+            basis+=' Neither expansion produced a usable design, so the two cuts cannot be ranked by lost qualifications.'
     elif key.startswith('X23-grid-'):
         question='How often does each detector fire at '+str(a['length'])+' days?'
         method='Sample people and whole days with replacement. Retain all reports or thin them by half. Use the U12 maker and three frozen directional interval tests on separate four-index streams.'

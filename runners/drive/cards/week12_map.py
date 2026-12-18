@@ -6,6 +6,7 @@ Flat or decreasing recovery cannot supply a qualifying length. A missing
 length before a qualified one prevents a claim about the shortest duration.
 """
 from itertools import product
+from runners.stage14.common import filehash,read
 from . import week12 as w
 from .week11_r44_common import check,summary,result
 
@@ -22,7 +23,16 @@ def grid_units():
 
 def design(u):
     if w.name(u)!='X23-map':raise ValueError(u)
-    return w.plan('Five finished X23 simulation tables only',{},grid_units(),180,.6)
+    pins={}
+    for unit in grid_units():
+        parent=w.c.ROOT/unit
+        terminal=parent/'COMPLETE.json'
+        proof=read(terminal)
+        if not proof.get('verified') or proof['unit']!=unit:
+            raise ValueError('Missing verified grid')
+        pins[terminal]=filehash(terminal)
+        pins[parent/'execute_SUMMARY.json']=proof['results']['execute_SUMMARY.json']
+    return w.plan('Five finished X23 simulation tables only',pins,grid_units(),180,.6)
 
 
 def one(counts,total,control,plant):
@@ -39,6 +49,28 @@ def earliest(checks):
     return 'none'
 
 
+def collection(rows):
+    """Matched design comparisons. Count full-rule successes, including
+    all unsound designs in the denominator. There is no half of 365 on the grid.
+    """
+    result={}
+    for rule in ('change','learning'):
+        table={(r['people'],r['rate'],r['detector'],r['learning']):r['checks']
+               for r in rows if r['rule']==rule}
+        assert len(table)==72
+        more=[];less=[]
+        for (n,rate,detector,plant),series in table.items():
+            for j in range(3):  # 14 to 30, 30 to 56, 56 to 120
+                if n==150:
+                    more.append((series[j],series[j+1],table[300,rate,detector,plant][j]))
+                if rate==1.:
+                    less.append((series[j+1],series[j],table[n,.5,detector,plant][j+1]))
+        for label,triples in (('add',more),('cut',less)):
+            result[rule+'_'+label]=dict(total=len(triples),
+                qualified=[col.count('qualifies') for col in zip(*triples)])
+    return result
+
+
 def fixture():
     good=[10,9,11,10,10,50,80]
     assert one(good,100,RULES['change'],6)=='qualifies'
@@ -49,7 +81,15 @@ def fixture():
     assert earliest(['unsound','missing']+['qualifies']*3)=='cell not run'
     assert earliest(['unclean','qualifies']+['missing']*3)=='30'
     assert earliest(['below sensitivity']*5)=='none'
-    return dict(inclusive_limits=True,reversal=True,missing=True,shortest=True)
+    mock=[dict(people=n,rate=r,detector=f,learning=p,rule=rule,
+               checks=['qualifies' if n==300 or (r==1 and i==3) else 'unclean'
+                       for i in range(5)])
+          for n,r,f,p,rule in product((150,300,1000,2122),DENSITIES,DETECTORS,
+                                      WORLDS[4:],('change','learning'))]
+    contrast=collection(mock)
+    assert contrast['learning_add']==dict(total=54,qualified=[0,9,54])
+    assert contrast['change_cut']==dict(total=108,qualified=[54,27,27])
+    return dict(inclusive_limits=True,reversal=True,missing=True,shortest=True,matched=True)
 
 def calculate(tables):
     by={}
@@ -85,5 +125,5 @@ def calculate(tables):
 def run(u,d,mode):
     rows=calculate([result(k) for k in grid_units()])
     assert len(rows)==168
-    summary(d,u,decision='made diaries',rows=rows,lengths=LENGTHS,
+    summary(d,u,decision='made diaries',rows=rows,lengths=LENGTHS,collection=collection(rows),
             limit='The simulated learners use one update rule on resampled days. Seasons and unrelated drift are absent.')

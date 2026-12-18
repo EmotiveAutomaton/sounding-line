@@ -20,7 +20,9 @@ def module(u):
     key = name(u)
     if key in ('X23-time','X23-anchor'):
         leaf = 'stretch'
-    elif key.startswith('X23-'):
+    elif key == 'X23-map':
+        leaf = 'map'
+    elif key.startswith('X23-grid-'):
         leaf = 'grid'
     elif key in ('EXPO-bind','X21-bind'):
         leaf = 'diary'
