@@ -1,0 +1,40 @@
+{
+  "unit": "HARD-S15-W6-WLG1-20261121-halves",
+  "attempt": "U10-W12-HARD-S15-W6-WLG1-20261121-halves",
+  "completed": "2026-12-18T21:52:06.014221+00:00",
+  "terminal_sha256": "1f51c49b25b9146ba738a0e614b7c05fc0e1fb5c3e8755db8388920d39b5e536",
+  "cost_cpu_seconds": 7.421875,
+  "aggregate": {
+    "basis": "Membership is set by the first byte of the SHA-256 digest. Only direction is compared.",
+    "decision": "sign kept",
+    "limit": "Typing, editing and planning can all affect a boundary pause.",
+    "method": "For single-character insertions compute the median sentence-start pause divided by the median word-start pause for each writer. Report the median ratio across writers minus one. The recorded comparison is Median pause ratio minus one.",
+    "quantities": [
+      {
+        "iv": [
+          1.834254143645654,
+          3.1864406779655248
+        ],
+        "label": "Filed estimate",
+        "n": 61,
+        "obs": 351106,
+        "val": 2.256944444445137
+      },
+      {
+        "label": "Person half 0",
+        "n": 28,
+        "val": 2.0229103004833933
+      },
+      {
+        "label": "Person half 1",
+        "n": 33,
+        "val": 2.417322834645887
+      }
+    ],
+    "sample": "CoAuthor writers with both kinds of boundary.",
+    "source": "Original CoAuthor PP1 pause ledger and verified P6 full-session clocks and counts",
+    "unit": "U10-W12-HARD-S15-W6-WLG1-20261121-halves"
+  },
+  "review_sha256": "229d1d337c232ab02ff729c38d34faad5e578360f7ef5382fdc9485ef4b1a0c5",
+  "started": "2026-12-18T21:51:57.436953+00:00"
+}
