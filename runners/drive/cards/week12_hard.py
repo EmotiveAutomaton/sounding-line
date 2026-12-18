@@ -69,7 +69,10 @@ def design(u):
         return week12_es.design(u)
     if name.startswith('CRV1-pitch-'):
         from . import week12_pitch as pitch
-        return w.plan(fit['source'],{**pins,**pitch.expected(review)},[LIST],1200,2.,
+        dependencies=[LIST]
+        if name=='CRV1-pitch-c2' and leg=='halves':
+            dependencies.append(w.PREFIX+'HARD-CRV1-pitch-c1-halves')
+        return w.plan(fit['source'],{**pins,**pitch.expected(review)},dependencies,1200,2.,
                       [public,review,Path(inv.__file__),Path(pitch.__file__)])
     from . import week12_pairs as pairs
     if pairs.family(name) in pairs.NOTES:

@@ -41,8 +41,8 @@ def reference(key,aggregate):
 
 def design(bound):
     key,leg,fit,ref,pins,public,review=bound
-    if leg!='replay':
-        raise ValueError('Split needs its own review')
+    if leg not in ('replay','halves','early'):
+        raise ValueError('Unknown component')
     assert len(ref['features'])==ref['counts']['features']
     return w.plan(fit['source'],pins,[w.PREFIX+'HARD-list-retry1'],1200,1.8,
                   [Path(__file__),Path(inv.__file__),public,review])
@@ -202,10 +202,66 @@ def ranked(X,Y,unit):
     return excess(tables/np.where(spread>0,spread,1))
 
 
+def divided(frame,rank,leg,half):
+    if leg=='halves':
+        side=frame.id.map(half)
+        return [frame.loc[side.eq(k)] for k in (0,1)]
+    if leg!='early':
+        raise ValueError('Unknown diary split')
+    g=frame.groupby('id').day
+    late=g.rank(method='dense')>(g.transform('nunique')+1)//2
+    pieces=[eligible(frame.loc[late.eq(k)],rank) for k in (False,True)]
+    common=set(pieces[0].id)&set(pieces[1].id)
+    return [p.loc[p.id.isin(common)] for p in pieces]
+
+
+def split_summary(bound,u,d,f):
+    from .week12_hard import half
+    key,leg,fit,ref,_,_,_=bound
+    rank=key.startswith('T91-')
+    split=key.endswith('c1')
+    people=leg=='halves'
+    q=[dict(label='Filed estimate',val=ref['estimate'],iv=ref['interval'],
+            n=f.id.nunique(),obs=len(f),unit='diarists')]
+    labels=['Person half zero','Person half one'] if people else ['Earlier days','Later days']
+    pieces=divided(f,rank,leg,half)
+    for label,p in zip(labels,pieces,strict=True):
+        if p.id.nunique()<(10 if rank else 2):
+            raise ValueError('Insufficient people to fit a half')
+        a=p[ref['features']].to_numpy(float)
+        b=p[ref['outcomes']].to_numpy(float)
+        if rank:
+            value=ranked(a,b,p.id)[0]
+        else:
+            first,second=slopes(a,b[:,0],p.id,p.day,split)
+            value=compare(first,second,split)
+        if not np.isfinite(value):
+            raise ValueError('Undefined half')
+        q.append(dict(label=label,val=value,n=p.id.nunique(),obs=len(p),unit='diarists'))
+    same=all(np.sign(z['val'])==np.sign(ref['estimate']) for z in q[1:])
+    basis=('Assign people by the low bit of the first SHA-256 byte of their source key.' if people else
+           'Split each person’s distinct observed days in order, giving an odd middle day to the earlier part. Reapply the original observation floors in each part and retain people eligible in both.')
+    method=('Refit the share beyond two feature patterns with ten person folds and ridge logistic score equations.' if rank else
+            'Refit the correlation of personal weights orthogonal to the common direction across odd and even days.' if split else
+            'Refit the share of common squared error removed by personal weights from the other day parity.')
+    code=key[-4:] if rank else key.split('-')[1]
+    floor='Six complete reports per person.' if rank else 'At least three reports per person on each side of both the parity and calendar partitions.'
+    summary(d,u,source=fit['source']+'.',sample='Complete interactions in diary '+code+'. '+floor,
+            method=method,basis=basis+' Compare signs only. No size threshold applies.',
+            decision='sign kept' if same else 'sign changed',quantities=q,
+            limit='These are subsets of the original diary. Splitting the observations cannot establish independent replication.')
+
+
 def fixture():
     toy=pd.DataFrame(dict(id=['a']*8+['b']*8,day=list(range(1,9))+[1,3,5,7]*2))
     assert eligible(toy,False).id.unique().tolist()==['a']
     assert len(eligible(toy,True))==16
+    cal=pd.DataFrame(dict(id=['a']*25+['b']*9,day=list(range(1,26))+list(range(1,10))))
+    for rank in (True,False):
+        left,right=divided(cal,rank,'early',None)
+        assert (len(left),len(right))==(13,12) and left.day.max()<right.day.min()
+        x,y=divided(cal,rank,'halves',lambda k:int(k=='a'))
+        assert len(x)==9 and len(y)==25 and set(x.id).isdisjoint(y.id)
     ids=np.repeat(np.arange(36),48)
     day=np.tile(np.arange(48),36)
     rng=np.random.default_rng(523)
@@ -222,7 +278,8 @@ def fixture():
     for last in (0.,1.):
         point,iv=excess(np.tile(np.diag([4.,2.,last]),(10,1,1)))
         assert np.isclose(point,last/(6+last)) and np.allclose(iv,point)
-    return dict(rosters=True,planted_weights=True,zero_signal=True,rank_two_and_three=True)
+    return dict(rosters=True,planted_weights=True,zero_signal=True,rank_two_and_three=True,
+                complete_people=True,ordered_days=True)
 
 
 def negative_check():
@@ -236,6 +293,8 @@ def run(bound,u,d,classify):
     code=key[-4:] if rank else key.split('-')[1]
     path,=[p for p in pins if p.name==code+'_ryvkina_ts.tsv']
     f=ratings(path,ref,rank)
+    if bound[1]!='replay':
+        return split_summary(bound,u,d,f)
     x=f[ref['features']].to_numpy(float)
     y=f[ref['outcomes']].to_numpy(float)
     if rank:
