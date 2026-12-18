@@ -1,0 +1,126 @@
+{
+  "unit": "GAME-clock",
+  "attempt": "GAME-clock",
+  "completed": "2026-12-18T23:41:33.621051+00:00",
+  "terminal_sha256": "04efaf94f7e89881cba62ffac8a123f97bf24302e58822abe443339cdb37e342",
+  "result_sha256": "fca74df0e17e414fc0aa4a9be0ca6faacf030c92d321d6e039ece643ea962222",
+  "review_sha256": "677b7bc0eee4dddd3ca1276bc09a1cb5437a805cee865b15706144d398d2aa98",
+  "cost_cpu_seconds": 2.4375,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "Reconstructed accumulated increments need not equal the displayed balance. Device effects are not inferred. No time exclusions at binding.",
+    "method": "Order by verified play counter then trial. Baseline is visible at entry. Every later rating and outcome enters only after its trial. Perturb outcome, response, rating and latency at trial eleven.",
+    "question": "Does the returning-player clock permit a forecast before each choice?",
+    "reading": "Description",
+    "rows": [
+      [
+        "players",
+        15463,
+        "people"
+      ],
+      [
+        "plays",
+        59291,
+        "plays"
+      ],
+      [
+        "trials",
+        1778730,
+        "trials"
+      ],
+      [
+        "previous_row_has_rating",
+        652201,
+        "trials"
+      ],
+      [
+        "first_row_baselines",
+        59291,
+        "plays"
+      ],
+      [
+        "previous_row_has_post_trial_rating",
+        592910,
+        "trials"
+      ],
+      [
+        "gain",
+        652201,
+        "trials"
+      ],
+      [
+        "loss",
+        652201,
+        "trials"
+      ],
+      [
+        "mixed",
+        474328,
+        "trials"
+      ],
+      [
+        "other_signs",
+        0,
+        "trials"
+      ],
+      [
+        "choice_rt",
+        1778730,
+        "trials"
+      ],
+      [
+        "finite_outcomes",
+        1778730,
+        "trials"
+      ],
+      [
+        "recorded_starts_match_pretrial",
+        64232,
+        "trials"
+      ],
+      [
+        "missing time",
+        0,
+        "trials"
+      ],
+      [
+        "nonpositive time",
+        1,
+        "trials"
+      ],
+      [
+        "baseline only",
+        177873,
+        "decisions"
+      ],
+      [
+        "at least four plays",
+        4240,
+        "people"
+      ],
+      [
+        "development RT quantile 0.01",
+        0.906,
+        "source clock units"
+      ],
+      [
+        "development RT quantile 0.5",
+        2.701,
+        "source clock units"
+      ],
+      [
+        "development RT quantile 0.99",
+        14.051,
+        "source clock units"
+      ]
+    ],
+    "sample": "Rutledge phone game, eligible returning players only. The first-play panel is not added.",
+    "sample_hash": "80365179335a14681c159a9b718e9aed8b1d8f50fda89538071d210ceb6adcef"
+  },
+  "operator_pins": {
+    "week13.py": "570c4ea1663b085dd24b30e994dc14fcb87f6d4ba490b4af78ce3f839d196ef4",
+    "week13_heads.py": "f902f5568e2756f4311b2aabb913ca1a02c628e6ac93c3a401be4f0bb98931fa",
+    "week13_block.py": "1fce7d9c89c4b3925fc7a99708e05cb7ef917260fb9fc5f4d049062a5c0d3af5"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

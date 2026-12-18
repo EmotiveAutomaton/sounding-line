@@ -60,9 +60,15 @@ def require(ok, why):
 def digest(x):
     return hashlib.sha256(json.dumps(x,sort_keys=True,allow_nan=False).encode()).hexdigest()
 
+def completed(u):
+    cand=[d for d in (RAW/u,RAW/(u+'-repair1')) if (d/'COMPLETE.json').exists()]
+    require(len(cand)<=1,'Duplicate terminal')
+    return cand[0] if cand else None
+
 def result(u):
-    terminal = read(RAW/u/'COMPLETE.json')
-    path = RAW/u/'RESULT.json'
+    d=completed(u)
+    terminal = read(d/'COMPLETE.json')
+    path = d/'RESULT.json'
     require(terminal['unit']==u and filehash(path)==terminal['result_sha256'],'Invalid upstream result')
     return read(path)
 
@@ -79,7 +85,7 @@ def pins(u):
             Path(old.resources.__file__), Path(common.__file__)]
     for parent in UNITS[u][-1]:
         result(parent)
-        docs.extend([RAW/parent/'COMPLETE.json',RAW/parent/'RESULT.json'])
+        docs.extend([completed(parent)/'COMPLETE.json',completed(parent)/'RESULT.json'])
     ps={str(p):filehash(p) for p in docs}
     require(ps[str(SHEET)]==SHEET_HASH and ps[str(old.RULING)]==old.RULING_SHA256,'Authority mismatch')
     for p,h in m.inputs(u).items():

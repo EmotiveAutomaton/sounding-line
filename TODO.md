@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 18 · Week 13
+
+Follow the [live roster](docs/exchange/WEEK13_RETURN.md) and [design checks](docs/design/stage-15/week13/DESIGN.md). Prioritize the price comparison including silent trials, the last-play forecast and the independent jump check. Preserve the earlier closing appointment and the Sunday freeze.
+
 ## December 18 · Week 12
 
 The [four exploratory follow-ups](docs/design/stage-15/week12/FOLLOWUPS_2026-12-18.md) and [role grouping check](docs/design/stage-15/week12/ROLE_MIX_2026-12-18.md) have finished. [Results by unit](docs/exchange/WEEK12_RETURN.md#exploratory-follow-ups). X23-extra-gates points to the need for a detector that can reject a single jump. EXPO-extra-days, EXPO-extra-roles and EXPO-extra-mix leave selective reporting open. X21-extra-within still needs partner identities to assess repair by a particular person. No further partition of these same role codes answers either source question.

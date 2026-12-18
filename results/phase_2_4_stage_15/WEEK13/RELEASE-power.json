@@ -1,0 +1,860 @@
+{
+  "unit": "RELEASE-power",
+  "attempt": "RELEASE-power",
+  "completed": "2026-12-18T23:46:01.620000+00:00",
+  "terminal_sha256": "cc1614afa32152a990f6ffb6da0c3faa63c901d776173fc26c8046a9214e8bd0",
+  "result_sha256": "5b33995fec58574c78e3bfb34c9704667376cbbb3c13a974d2dd11fb0f2ba5ee",
+  "review_sha256": "767ac85c499175e5b4d23643a173c1fc3198a5ebdd1c7f9ff35c737ada567df8",
+  "cost_cpu_seconds": 2.125,
+  "scope": "synthetic",
+  "aggregate": {
+    "limit": "A power surface under random loss. Selective attrition or a different within-editor correlation can change it.",
+    "method": "Independent uniform baseline repair probabilities from .20 to .60. Compare agent means at a positive two-sided 95 percent lower limit. Require 160 detections and at most 20 false alarms.",
+    "question": "Which randomized repair differences can the editing design resolve?",
+    "reading": "Description",
+    "rows": [
+      [
+        "50 per arm / 4 decisions / loss 0 / plant 0.0",
+        4,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0 / plant 0.01",
+        6,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0 / plant 0.02",
+        10,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0 / plant 0.04",
+        27,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0 / plant 0.08",
+        61,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0 / plant 0.16",
+        165,
+        "detections in 200 sets"
+      ],
+      [
+        "50 / 4 / loss 0 minimum tested",
+        0.16,
+        "risk difference"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0.2 / plant 0.0",
+        2,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0.2 / plant 0.01",
+        11,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0.2 / plant 0.02",
+        11,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0.2 / plant 0.04",
+        26,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0.2 / plant 0.08",
+        54,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 4 decisions / loss 0.2 / plant 0.16",
+        153,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0 / plant 0.0",
+        2,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0 / plant 0.01",
+        12,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0 / plant 0.02",
+        21,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0 / plant 0.04",
+        38,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0 / plant 0.08",
+        120,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "50 / 12 / loss 0 minimum tested",
+        0.16,
+        "risk difference"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0.2 / plant 0.0",
+        2,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0.2 / plant 0.01",
+        6,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0.2 / plant 0.02",
+        17,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0.2 / plant 0.04",
+        30,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0.2 / plant 0.08",
+        111,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 12 decisions / loss 0.2 / plant 0.16",
+        194,
+        "detections in 200 sets"
+      ],
+      [
+        "50 / 12 / loss 0.2 minimum tested",
+        0.16,
+        "risk difference"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0 / plant 0.0",
+        5,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0 / plant 0.01",
+        6,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0 / plant 0.02",
+        14,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0 / plant 0.04",
+        46,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0 / plant 0.08",
+        148,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "50 / 24 / loss 0 minimum tested",
+        0.16,
+        "risk difference"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0.2 / plant 0.0",
+        4,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0.2 / plant 0.01",
+        9,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0.2 / plant 0.02",
+        23,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0.2 / plant 0.04",
+        50,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0.2 / plant 0.08",
+        125,
+        "detections in 200 sets"
+      ],
+      [
+        "50 per arm / 24 decisions / loss 0.2 / plant 0.16",
+        199,
+        "detections in 200 sets"
+      ],
+      [
+        "50 / 24 / loss 0.2 minimum tested",
+        0.16,
+        "risk difference"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0 / plant 0.0",
+        3,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0 / plant 0.01",
+        9,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0 / plant 0.02",
+        14,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0 / plant 0.04",
+        71,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0 / plant 0.08",
+        150,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "150 / 4 / loss 0 minimum tested",
+        0.16,
+        "risk difference"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0.2 / plant 0.0",
+        4,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0.2 / plant 0.01",
+        7,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0.2 / plant 0.02",
+        21,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0.2 / plant 0.04",
+        44,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0.2 / plant 0.08",
+        131,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 4 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "150 / 4 / loss 0.2 minimum tested",
+        0.16,
+        "risk difference"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0 / plant 0.0",
+        8,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0 / plant 0.01",
+        13,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0 / plant 0.02",
+        18,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0 / plant 0.04",
+        95,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0 / plant 0.08",
+        191,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "150 / 12 / loss 0 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0.2 / plant 0.0",
+        3,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0.2 / plant 0.01",
+        6,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0.2 / plant 0.02",
+        26,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0.2 / plant 0.04",
+        84,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0.2 / plant 0.08",
+        191,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 12 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "150 / 12 / loss 0.2 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0 / plant 0.0",
+        6,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0 / plant 0.01",
+        23,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0 / plant 0.02",
+        39,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0 / plant 0.04",
+        127,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0 / plant 0.08",
+        198,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "150 / 24 / loss 0 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0.2 / plant 0.0",
+        3,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0.2 / plant 0.01",
+        14,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0.2 / plant 0.02",
+        37,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0.2 / plant 0.04",
+        102,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0.2 / plant 0.08",
+        198,
+        "detections in 200 sets"
+      ],
+      [
+        "150 per arm / 24 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "150 / 24 / loss 0.2 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0 / plant 0.0",
+        8,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0 / plant 0.01",
+        9,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0 / plant 0.02",
+        28,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0 / plant 0.04",
+        102,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0 / plant 0.08",
+        192,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 / 4 / loss 0 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0.2 / plant 0.0",
+        4,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0.2 / plant 0.01",
+        12,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0.2 / plant 0.02",
+        32,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0.2 / plant 0.04",
+        68,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0.2 / plant 0.08",
+        181,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 4 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 / 4 / loss 0.2 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0 / plant 0.0",
+        2,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0 / plant 0.01",
+        22,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0 / plant 0.02",
+        59,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0 / plant 0.04",
+        146,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 / 12 / loss 0 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0.2 / plant 0.0",
+        5,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0.2 / plant 0.01",
+        17,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0.2 / plant 0.02",
+        54,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0.2 / plant 0.04",
+        138,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0.2 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 12 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 / 12 / loss 0.2 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0 / plant 0.0",
+        7,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0 / plant 0.01",
+        32,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0 / plant 0.02",
+        69,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0 / plant 0.04",
+        181,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 / 24 / loss 0 minimum tested",
+        0.04,
+        "risk difference"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0.2 / plant 0.0",
+        8,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0.2 / plant 0.01",
+        21,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0.2 / plant 0.02",
+        57,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0.2 / plant 0.04",
+        153,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0.2 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 per arm / 24 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "300 / 24 / loss 0.2 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0 / plant 0.0",
+        5,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0 / plant 0.01",
+        25,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0 / plant 0.02",
+        60,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0 / plant 0.04",
+        146,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 / 4 / loss 0 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0.2 / plant 0.0",
+        6,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0.2 / plant 0.01",
+        17,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0.2 / plant 0.02",
+        39,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0.2 / plant 0.04",
+        135,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0.2 / plant 0.08",
+        199,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 4 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 / 4 / loss 0.2 minimum tested",
+        0.08,
+        "risk difference"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0 / plant 0.0",
+        6,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0 / plant 0.01",
+        29,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0 / plant 0.02",
+        99,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0 / plant 0.04",
+        195,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 / 12 / loss 0 minimum tested",
+        0.04,
+        "risk difference"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0.2 / plant 0.0",
+        6,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0.2 / plant 0.01",
+        29,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0.2 / plant 0.02",
+        66,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0.2 / plant 0.04",
+        185,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0.2 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 12 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 / 12 / loss 0.2 minimum tested",
+        0.04,
+        "risk difference"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0 / plant 0.0",
+        9,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0 / plant 0.01",
+        42,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0 / plant 0.02",
+        123,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0 / plant 0.04",
+        198,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 / 24 / loss 0 minimum tested",
+        0.04,
+        "risk difference"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0.2 / plant 0.0",
+        7,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0.2 / plant 0.01",
+        37,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0.2 / plant 0.02",
+        103,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0.2 / plant 0.04",
+        196,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0.2 / plant 0.08",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 per arm / 24 decisions / loss 0.2 / plant 0.16",
+        200,
+        "detections in 200 sets"
+      ],
+      [
+        "600 / 24 / loss 0.2 minimum tested",
+        0.04,
+        "risk difference"
+      ]
+    ],
+    "sample": "Two generated arms, 50 to 600 editors per arm and 4 to 24 decisions, with zero or 20 percent person attrition."
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_release.py": "bec65e46d8616a0e67b2d283b616f56b903d12ce6803b0c1125993463e81670e",
+    "week13_block.py": "e5083183efe7c7f00331cd4d24dc964dbef149860bf66095757422a7cacd3f4e"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

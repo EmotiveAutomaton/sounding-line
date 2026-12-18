@@ -1,0 +1,214 @@
+{
+  "unit": "CW-contract",
+  "attempt": "CW-contract",
+  "completed": "2026-12-18T23:41:29.066997+00:00",
+  "terminal_sha256": "b5ee209b881b92758e1aafa5e8f0c0d99484e60cf7956119b040cafdda14100d",
+  "result_sha256": "9202e896e6347c7ab96f29c82d69243d36da2b658fac7e12796839fd55a99165",
+  "review_sha256": "6a8aa29066cdb31c610b6d4af2477f2888e927b7e835de40a514d22b3ef56cf9",
+  "cost_cpu_seconds": 0.3125,
+  "scope": "exposed",
+  "aggregate": {
+    "fixtures": [
+      [
+        "identical",
+        [
+          [
+            "ink",
+            "ink"
+          ],
+          [
+            1,
+            2
+          ],
+          "accept",
+          [
+            1
+          ],
+          1,
+          2
+        ],
+        "hold"
+      ],
+      [
+        "edit before log",
+        [
+          [
+            "ink",
+            "pen"
+          ],
+          [
+            1,
+            2
+          ],
+          "edit",
+          [
+            2
+          ],
+          1,
+          2
+        ],
+        "pen"
+      ],
+      [
+        "ambiguous",
+        [
+          [
+            "ink",
+            "pen"
+          ],
+          [
+            1,
+            2
+          ],
+          "accept",
+          [
+            1,
+            2
+          ],
+          1,
+          2
+        ],
+        "hold"
+      ],
+      [
+        "dismiss",
+        [
+          [
+            "ink",
+            "pen"
+          ],
+          [
+            1,
+            2
+          ],
+          "dismiss",
+          [],
+          1,
+          2
+        ],
+        null
+      ],
+      [
+        "ignore",
+        [
+          [
+            "ink",
+            "pen"
+          ],
+          [
+            1,
+            2
+          ],
+          "timeout",
+          [],
+          1,
+          2
+        ],
+        null
+      ],
+      [
+        "reorder",
+        [
+          [
+            "pen",
+            "ink"
+          ],
+          [
+            2,
+            1
+          ],
+          "accept",
+          [
+            1
+          ],
+          1,
+          2
+        ],
+        "ink"
+      ],
+      [
+        "undo after resolution",
+        [
+          [
+            "ink",
+            "pen"
+          ],
+          [
+            1,
+            2
+          ],
+          "accept",
+          [
+            1
+          ],
+          1,
+          2
+        ],
+        "ink"
+      ],
+      [
+        "cutoff",
+        [
+          [
+            "ink",
+            "pen"
+          ],
+          [
+            1,
+            2
+          ],
+          "accept",
+          [
+            2
+          ],
+          3,
+          2
+        ],
+        null
+      ]
+    ],
+    "limit": "Fixtures use invented text. There was no inference or new observed sample.",
+    "method": "Canonical selection v1. Join the session and ordinal to verified original option IDs in menu order. Require one verified accepted insertion. Ignore the logged index. Keep edited selections as their original menu text. Preserve true dismissals. At opening take the last 16 resolved same-session items in reverse order. Render earlier sessions and matched donors with the original renderer.",
+    "question": "What writer history is visible at the decision cutoff?",
+    "reading": "Description",
+    "rows": [
+      [
+        "sessions",
+        1445,
+        "sessions"
+      ],
+      [
+        "menus",
+        16855,
+        "menus"
+      ],
+      [
+        "nonpilot targets",
+        234,
+        "targets"
+      ],
+      [
+        "H1 changed",
+        10,
+        "of 234 prompts"
+      ],
+      [
+        "H2 changed",
+        50,
+        "of 234 prompts"
+      ],
+      [
+        "H3 changed",
+        103,
+        "of 234 prompts"
+      ]
+    ],
+    "sample": "CoAuthor, archived Week 12 canonical audit. All counts are carried forward."
+  },
+  "operator_pins": {
+    "week13.py": "570c4ea1663b085dd24b30e994dc14fcb87f6d4ba490b4af78ce3f839d196ef4",
+    "week13_heads.py": "f902f5568e2756f4311b2aabb913ca1a02c628e6ac93c3a401be4f0bb98931fa",
+    "week13_block.py": "1fce7d9c89c4b3925fc7a99708e05cb7ef917260fb9fc5f4d049062a5c0d3af5"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

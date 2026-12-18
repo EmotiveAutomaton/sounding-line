@@ -1,0 +1,161 @@
+{
+  "unit": "LOOK-replay",
+  "attempt": "LOOK-replay",
+  "completed": "2026-12-18T23:43:37.466723+00:00",
+  "terminal_sha256": "9416bbd3b4e67abc8cebe2065d11d5dc82d0ec3d5f073a7946284d34a0efc4a9",
+  "result_sha256": "f1811dbcff1667d90c0430b66d7fd1756ad8defce21b670d8295b8975316bf90",
+  "review_sha256": "6b62e463c6bb7977bf9160039574fdeac9eeb911aac4255c46f18d1417a070da",
+  "cost_cpu_seconds": 1.140625,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "Previously inspected. Payment can require three clicks. Trial duration in milliseconds cannot date a particular click.",
+    "method": "Decrement the displayed price once per attempt in row-major order. Match the complete ordered list and final earnings. Split ties equally among maxima. Separate targeted layouts.",
+    "question": "Which cheap rules match the first completed reveal?",
+    "reading": "Description",
+    "rows": [
+      [
+        "random uniform",
+        0.039999999999999265,
+        "share of 1535 first reveals"
+      ],
+      [
+        "random upper left",
+        0.07035830618892508,
+        "share of 1535 first reveals"
+      ],
+      [
+        "random weight",
+        0.12254071661237635,
+        "share of 1535 first reveals"
+      ],
+      [
+        "random price",
+        0.1437567861020605,
+        "share of 1535 first reveals"
+      ],
+      [
+        "random weight then price",
+        0.4026492942453857,
+        "share of 1535 first reveals"
+      ],
+      [
+        "random Gaussian",
+        0.4179804560260593,
+        "share of 1535 first reveals"
+      ],
+      [
+        "random ratio",
+        0.42507238508867184,
+        "share of 1535 first reveals"
+      ],
+      [
+        "random price then weight",
+        0.425939196525516,
+        "share of 1535 first reveals"
+      ],
+      [
+        "random disjoint net and ratio",
+        165,
+        "revealing trials"
+      ],
+      [
+        "greedy uniform",
+        0.039999999999999265,
+        "share of 1545 first reveals"
+      ],
+      [
+        "greedy upper left",
+        0.07831715210355987,
+        "share of 1545 first reveals"
+      ],
+      [
+        "greedy weight",
+        0.12210355987054863,
+        "share of 1545 first reveals"
+      ],
+      [
+        "greedy price",
+        0.1454153182308496,
+        "share of 1545 first reveals"
+      ],
+      [
+        "greedy weight then price",
+        0.42428263214671,
+        "share of 1545 first reveals"
+      ],
+      [
+        "greedy Gaussian",
+        0.43470334412082,
+        "share of 1545 first reveals"
+      ],
+      [
+        "greedy ratio",
+        0.4460255817537373,
+        "share of 1545 first reveals"
+      ],
+      [
+        "greedy price then weight",
+        0.44772384034519974,
+        "share of 1545 first reveals"
+      ],
+      [
+        "greedy disjoint net and ratio",
+        119,
+        "revealing trials"
+      ],
+      [
+        "extreme uniform",
+        0.039999999999999265,
+        "share of 1529 first reveals"
+      ],
+      [
+        "extreme upper left",
+        0.08894702419882276,
+        "share of 1529 first reveals"
+      ],
+      [
+        "extreme weight",
+        0.12212775234357823,
+        "share of 1529 first reveals"
+      ],
+      [
+        "extreme price",
+        0.14137780684543041,
+        "share of 1529 first reveals"
+      ],
+      [
+        "extreme weight then price",
+        0.37935469805973365,
+        "share of 1529 first reveals"
+      ],
+      [
+        "extreme Gaussian",
+        0.3932962720732503,
+        "share of 1529 first reveals"
+      ],
+      [
+        "extreme ratio",
+        0.40537180645094334,
+        "share of 1529 first reveals"
+      ],
+      [
+        "extreme price then weight",
+        0.4044146500981034,
+        "share of 1529 first reveals"
+      ],
+      [
+        "extreme disjoint net and ratio",
+        172,
+        "revealing trials"
+      ]
+    ],
+    "sample": "Callaway, Hardy and Griffiths, Experiment 5. 7500 nonpractice trials from 250 participants.",
+    "sample_hash": "7ee0c34b1567a29bb0c738c847651a5fa8e97a192028e7cd3867b4fe4a7ba101"
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_block.py": "e5083183efe7c7f00331cd4d24dc964dbef149860bf66095757422a7cacd3f4e"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

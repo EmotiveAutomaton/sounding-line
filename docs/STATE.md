@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 18 · Week 13
+
+The [Sunday leg](design/stage-15/week13/SHEET_2026-12-18.md) has a separate run directory and uses the same slot bank. [Unit register, attempts and report links](exchange/WEEK13_RETURN.md) · [Aggregate exchange](exchange/NS1/S/INDEX.md). The workstation starts with one CPU worker. Friday's preceding closure must clear before the five-worker limit takes effect. No guest GPU window is held.
+
 ## December 18 · Week 12
 
 The 123 original units are filed. Blocks 185 to 187 used Gear 1 locally for [five exploratory checks](exchange/WEEK12_RETURN.md#exploratory-follow-ups). The workstation remains on one CPU job at a time. Spark stays in Gear 2 with no assignment on this sheet. The scheduled Week 11 close remains separate.

@@ -1,0 +1,213 @@
+"""Week 13 release. Only draw from checked, settled local terminals."""
+from runners.drive.cards import week13 as w
+from runners.stage14.common import read, filehash, REPO, freeze, now
+from tools import week13_block as queue, week13_index as index, r48_reports as rr
+from tools.week11_reports import save,field
+import argparse, hashlib, io, csv, json, subprocess, time, re
+from datetime import datetime,timezone
+from pathlib import Path
+
+REG='8ddc9ed92b0ac33a6030e6567214b0af73cb48e7'
+EX=rr.EXCHANGE
+NS=EX/'NS1/S'
+RELEASE=EX/'WEEK13_RETURN.md'
+BASE='results/phase_2_4_stage_15/WEEK13/'
+HEADLINES={'CW-contract':'H3 changed','GAME-clock':'players','LOOK-bind':'random no reveal',
+           'LOOK-replay':'random price then weight','SOURCE':'value of disclosure',
+           'GAP-grid':'two cues jointly valuable','LEARN-anchor':'exposure false calls'}
+QUESTIONS={
+    'CW':'Correcting an insertion can alter the history available before the target. The archived pilot stays out.',
+    'GAME':'An earlier rating might improve the next decision forecast after controlling for choices and outcomes.',
+    'LOOK':'A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.',
+    'GAP':'The benefit of a look should depend on the lead even with the price held fixed.',
+    'SOURCE':'An independent record can be worth its extra cost when rereading copies an earlier error.',
+    'LEARN':'A change aligned with assigned information should separate some mimics that fool comparisons across halves.',
+    'RELEASE':'Resolving a specific uncertainty could predict a private repair beyond total vigilance.',
+    'CHECK':'The alternate reconstruction must match counts and agree at the registered precision.'}
+ACTIONS={'CW':'Keep the original renderer and verify each matched option before scoring.',
+         'GAME':'Check the forecast on a later play without using same-trial answers.',
+         'LOOK':'Compare value with price on every trial, including no purchase.',
+         'SOURCE':'Move independent evidence between locations without changing its reliability.',
+         'GAP':'Vary the lead at fixed cost and effort.',
+         'LEARN':'Require the event-aligned detector to reject the single-jump mimic.',
+         'RELEASE':'Separate genuine release from continuing enforcement.',
+         'CHECK':'Preserve a discrepancy and hold the affected reading.'}
+def git(*args):return subprocess.check_output(['git',*args],cwd=REPO).decode().strip()
+def scope(u):
+    if u.startswith('CW') or u.startswith('GAME') or (u.startswith('LOOK') and u!='LOOK-made'):return 'exposed'
+    return 'fixture' if u in ('SOURCE','GAP-grid','CHECK','LOOK-made') else 'synthetic'
+
+def verify(u):
+    d=w.completed(u)
+    x=w.result(u)
+    c=read(d/'COMPLETE.json')
+    r=read(d/'RESERVATION.json')
+    cost=read(d/'COST.json')
+    f=w.STATE/'reviews'/r['review']['review']
+    w.require(c['verified'] and c['review']==filehash(f)==r['review']['hash'] and c['cost_sha256']==filehash(d/'COST.json')
+              and cost['reservation_sha256']==filehash(d/'RESERVATION.json') and
+              read(d/'EXECUTE_JOB_USAGE.json')['exit_code']==0 and read(f)['unit']==u,'Receipt mismatch')
+    paths=read(f)['pins']
+    w.require(paths[str(w.SHEET)]==w.SHEET_HASH,'Review authority')
+    public=dict(unit=u,attempt=d.name,completed=c['at'],terminal_sha256=filehash(d/'COMPLETE.json'),
+                result_sha256=c['result_sha256'],review_sha256=c['review'],cost_cpu_seconds=cost['cpu_seconds'],
+                scope=scope(u),aggregate=x,operator_pins={Path(k).name:v for k,v in paths.items()
+                     if Path(k).name.startswith('week13')},design=paths[str(w.DESIGN/'DESIGN.md')])
+    return public
+
+def register(u,rec):
+    x=rec['aggregate']
+    tag='W13-'+u
+    card=u.split('-')[0]
+    title=x['question']
+    rows=[]
+    for label,estimate,unit in x['rows']:
+        inter=x.get('intervals',{}).get(label,('',''))
+        size=x.get('sizes',{}).get(label,'')
+        if not size:
+            m=re.search(r'(?:of |^)(\d+)\b',unit)
+            if m:size=int(m[1])
+        rows.append(field(label,estimate,size,*inter,unit=unit))
+    w.require(len(rows)==len(set(r['quantity'] for r in rows)),'Duplicate measures')
+    dest=w.PUB/(u+'.json')
+    save(dest,rec)
+    buf=io.StringIO()
+    writer=csv.DictWriter(buf,fieldnames=rr.FIELDS,lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(rows)
+    (rr.OUT/(tag+'.csv')).write_bytes(buf.getvalue().encode())
+    source='[Source and design](../../design/stage-15/week13/DESIGN.md).'
+    if card=='LOOK' and u!='LOOK-made':
+        source+=' [Experiment 5](https://github.com/fredcallaway/optimal-nudging/tree/f8d1719725b23851078dc137dff242a0a97b8af0).'
+    header=x.get('headline',HEADLINES.get(u,rows[0]['quantity']))
+    w.require(any(r['quantity']==header for r in rows),'Missing headline')
+    method=x['method']+f" [Operator](../../../runners/drive/cards/week13_{w.UNITS[u][0]}.py)."
+    basis=x.get('basis',{'exposed':'The source was already inspected. This comparison carries no fresh confirmation.',
+            'fixture':'This is a calculation on known inputs.','synthetic':'This tests recovery under the stated generator.'}[scope(u)])
+    return dict(week=13,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
+        prediction=QUESTIONS[card],source=source,sample=x['sample'],method=method,verdict=x['reading'].lower(),
+        basis=basis,limit=x['limit'],headline=header,status='Aggregate release',
+        withheld='Source records, private keys and individual predictions stay local. Only aggregates and invented examples are released.',
+        **{'class':'P'})
+
+def exchange(records,specs,stamp):
+    NS.mkdir(parents=True,exist_ok=True)
+    text=['# Sounding Line · NS1.1','',f'[Registration](../../design/stage-15/week13/DESIGN.md) · [Current return](../../WEEK13_RETURN.md) · [Manifest](manifest.json)',
+          '', 'Each line names a single reviewed aggregate and links to its complete table. No receipt from either recipient is assumed. Synthetic calculations describe their generated worlds.','',
+          'The writer reader joins the verified original option to a unique menu position. An edit keeps that option. Never select by the logged index. A dismissal has no inserted alternative. Use only history resolved by opening and preserve the earlier-session and donor assignments.',
+          '', 'The SOURCE harness randomizes which location carries the independent record. Half of the generated regimes copy the first observation completely. The other half are independent. Show the regime only in the informed arm. Keep the safe fallback, pay for at most one more look and score the final choice. Change appearance alone in sham trials.',
+          '', '| Recipient | Payload | Reports |','|---|---|---:|']
+    for peer in ('T','G'):
+        out=[]
+        for u,r in records.items():
+            x=r['aggregate']
+            card=u.split('-')[0]
+            sp=specs['W13-'+u]
+            q,value,unit=next(row for row in x['rows'] if row[0]==sp['headline'])
+            out.append(dict(schema='NS1.1',to=peer,id='W13-'+u,revision=1,supersedes=None,
+                consumer=card,scope=scope(u),status=x['reading'],population=x['sample'],cutoff=x.get('cutoff','visible prefix or generated trial'),
+                outcome=x['question'],metric=q,unit=unit,direction=x.get('direction','descriptive'),estimate=value,
+                interval=x.get('intervals',{}).get(q),n=x.get('sizes',{}).get(q),
+                reason='Detailed denominators, deterministic checks and available intervals are in the report.',
+                rival=x.get('rival',{'SOURCE':'best fixed source','LOOK':'price then weight','CW':'archived history',
+                    'RELEASE':'vigilance alone','GAME':'offer and past actions','GAP':'price','LEARN':'abrupt jump','CHECK':'original operator'}[card]),
+                limit=x['limit'],action=ACTIONS[card],report='../../r48/W13-'+u+'.md',**{'from':'S'}))
+        p=NS/f'to-{peer}.jsonl'
+        data=''.join(json.dumps(t,allow_nan=False,ensure_ascii=False)+'\n' for t in out)
+        if p.is_file():
+            prior=[json.loads(line) for line in p.read_text(encoding='utf8').splitlines()]
+            w.require(all(row in out for row in prior),'New revision required')
+        p.write_text(data,encoding='utf8',newline='\n')
+        text.append(f'| {peer} | [{p.name}]({p.name}) | {len(out)} |')
+    (NS/'INDEX.md').write_text('\n'.join(text)+'\n',encoding='utf8',newline='\n')
+    files=[NS/'INDEX.md',NS/'to-T.jsonl',NS/'to-G.jsonl']
+    save(NS/'manifest.json',dict(schema='NS1.1',sender='S',utc=stamp,registration_commit=REG,
+        source_pins=dict(sheet=w.SHEET_HASH,look='39e360b5002babf22454031666249507873aec64b9a736e359c2c72fd16f9532',
+                         game='6b64993bf3335eaa819bf9ecd896b0a405267ae4691b38795a0e0077653cd221'),
+        operator_pins={u:r['operator_pins'] for u,r in records.items()},release_class='P aggregate and generated examples',
+        split='root 0, SHA-256 domain-separated streams v1',files={p.name:dict(bytes=p.stat().st_size,sha256=filehash(p)) for p in files}))
+
+def build():
+    records={u:verify(u) for u in w.UNITS if w.completed(u)}
+    specs=read(rr.SPECS)
+    for u,r in records.items():
+        key='W13-'+u
+        if key in specs:
+            w.require(read(REPO/specs[key]['record'])==r,'Changed landing')
+        else:specs[key]=register(u,r)
+    save(rr.SPECS,specs)
+    rr.build()
+    index.build()
+    stamp=now()
+    exchange(records,specs,stamp)
+    rows=[]
+    status={}
+    for folder in sorted((w.STATE/'blocks').glob('*')):
+        if (folder/'STATUS.json').is_file():status.update(read(folder/'STATUS.json')['states'])
+    used=0.
+    reserved=0.
+    for u,(_,peak,cap,forecast,parents) in w.UNITS.items():
+        attempts=[]
+        for d in (w.RAW/u,w.RAW/(u+'-repair1')):
+            if not (d/'RESERVATION.json').exists():continue
+            if (d/'COST.json').is_file():
+                cost=read(d/'COST.json')['cpu_seconds']
+                used+=cost
+                attempts.append(('failed' if (d/'FAILED.json').is_file() else 'complete')+f' {cost:.4f}')
+            else:
+                reserved+=cap
+                attempts.append('reserved '+str(cap))
+        state=status.get(u,'building')
+        if u in records:
+            state='[report](r48/W13-'+u+'.md)'
+        elif any(x not in records for x in parents):state='needs '+', '.join(x for x in parents if x not in records)
+        elif state=='building' and not queue.eligible_quick(u):state='fixture review'
+        rows.append(f"| {u} | {state} | {', '.join(attempts) or '—'} | {forecast} | {cap} |")
+    ready=[u for u,v in status.items() if v=='ready']
+    running=[u for u,v in status.items() if v=='running']
+    latest=max([r['completed'] for r in records.values()],default=stamp)
+    hrs=(queue.FINAL-time.time())/3600
+    close='cleared' if queue.closed() else 'due at its original 04:00 UTC event'
+    line=(f'{len(ready)} reviewed units waiting and {len(running)} running.' if ready or running else
+          f'The last reviewed block finished at {latest[:19]} UTC. Its ready list is empty.')
+    lines=[f'{line} Oldest eligible wait at this check is zero hours. {hrs:.2f} hours to the Sunday return. Week 11 closing table {close}.',
+          '', '# Week 13 · What is worth finding out?','',
+          '**Correction.** The original LOOK binder refused clicks on already revealed cells. The task logs those clicks before testing whether to charge. The repaired reader preserves those attempts, verifies paid clicks against the recorded price and matches the ordered reveals and final earnings. Both charges remain in the ledger.',
+          '', f'{len(records)} of {len(w.UNITS)} units have checked local reports ({100*len(records)/len(w.UNITS):.1f}%). Publication is verified separately. Records as of {stamp}.',
+          '', 'The price-first rule is the main inexpensive alternative. A matched change in the lead, holding price and effort fixed, separates that rule from the benefit of looking. A reported feeling and a decision time cannot identify what the player inspected.',
+          '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. The workstation has a limit of {queue.width()} concurrent workers. No device loan is required. The finite list falls short of three times remaining capacity.',
+          '', 'All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours.',
+          '', '| Unit | State or release | Attempts and CPU seconds | Forecast | Cap |','|---|---|---|---:|---:|',*rows,
+          '', '## Comparisons and limits','']
+    for u,r in records.items():
+        x=r['aggregate']
+        sp=specs['W13-'+u]
+        q,v,label=next(row for row in x['rows'] if row[0]==sp['headline'])
+        lines.extend([f"**[{u}](r48/W13-{u}.md)** · {q} {v:.6g} {label}. {x['limit']}",''])
+    lines+=['[Design](../design/stage-15/week13/DESIGN.md) · [Exchange](NS1/S/INDEX.md) · [All reports](HELD_RESULTS_DIGEST.md)',
+            '', 'Run the synthetic fixtures with `python -m runners.drive.cards.week13 --fixture all` and the clock and recovery checks with `python -m tools.week13_block --plan --check-clock --check-resume`. The dispatcher takes the reviewed unit names after `--arm-reviewed`. Rebuild the release with `python -m tools.week13_return`.']
+    RELEASE.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
+    print('Prepared',len(records),'units',used,'CPU seconds')
+
+def confirm():
+    head=git('ls-remote','origin','refs/heads/main').split()[0]
+    w.require(head==git('rev-parse','HEAD')==git('rev-parse','origin/main'),'Remote head mismatch')
+    paths=[rr.SPECS,rr.DIGEST,RELEASE,*NS.glob('*')]
+    names=[]
+    for p in w.PUB.glob('*.json'):
+        u=p.stem
+        names.append(u)
+        w.require(verify(u)==read(p),'Receipt mismatch')
+        paths.extend([p,rr.OUT/('W13-'+u+'.md'),rr.OUT/('W13-'+u+'.csv')])
+    refs={p.relative_to(REPO).as_posix() for p in paths}
+    found={line.split('\t',1)[1]:line.split()[2] for line in git('ls-tree','-r',head,'--','docs/exchange',BASE).splitlines() if '\t' in line}
+    for f in sorted(refs):
+        w.require(found[f]==git('hash-object','--path='+f,f),'GitHub publication mismatch '+f)
+    freeze(w.STATE/'published'/(head+'.json'),dict(commit=head,files={f:found[f] for f in sorted(refs)},units=sorted(names)))
+    print(head,len(names),'reports',len(refs),'verified files')
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--confirm',action='store_true')
+    if p.parse_args().confirm:confirm()
+    else:build()

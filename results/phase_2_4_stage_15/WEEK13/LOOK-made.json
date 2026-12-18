@@ -1,0 +1,45 @@
+{
+  "unit": "LOOK-made",
+  "attempt": "LOOK-made",
+  "completed": "2026-12-18T23:41:43.388700+00:00",
+  "terminal_sha256": "704a75665c6b411166a5d7d95b5b05d3d512339a3ce1a3f34fdeaf4b11860a35",
+  "result_sha256": "c019f1045aad14b59c110cdc79cb85e2feb2aa5cc74d245186e2d471db2ca55f",
+  "review_sha256": "e40bab020c7ba3015bdbe749928c75d41525ccdc08351cf0da5ae318eec9003d",
+  "cost_cpu_seconds": 0.21875,
+  "scope": "fixture",
+  "aggregate": {
+    "limit": "Known inversion only. This is not a calibrated test of a participant mechanism.",
+    "method": "Enumerate one preferred cell, 24 equiprobable alternatives and no purchase.",
+    "question": "Can a better conditional fit damage the all-trial likelihood?",
+    "reading": "Description",
+    "rows": [
+      [
+        "conditional A",
+        1.9643687126991236,
+        "nats"
+      ],
+      [
+        "joint A",
+        1.675331536909507,
+        "nats"
+      ],
+      [
+        "conditional B",
+        1.944233199148435,
+        "nats"
+      ],
+      [
+        "joint B",
+        2.1760894039001535,
+        "nats"
+      ]
+    ],
+    "sample": "Constructed 26-way choice with half of trials silent."
+  },
+  "operator_pins": {
+    "week13.py": "570c4ea1663b085dd24b30e994dc14fcb87f6d4ba490b4af78ce3f839d196ef4",
+    "week13_heads.py": "f902f5568e2756f4311b2aabb913ca1a02c628e6ac93c3a401be4f0bb98931fa",
+    "week13_block.py": "1fce7d9c89c4b3925fc7a99708e05cb7ef917260fb9fc5f4d049062a5c0d3af5"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

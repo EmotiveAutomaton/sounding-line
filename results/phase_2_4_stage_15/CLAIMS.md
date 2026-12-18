@@ -3452,3 +3452,24 @@ One line per released estimate, check or inventory.
 | [S15-W12-X21-extra-within](../../docs/exchange/r48/W12-X21-extra-within.md) | description |
 | [S15-W12-EXPO-extra-mix](../../docs/exchange/r48/W12-EXPO-extra-mix.md) | description |
 <!-- End Week 12 evidence -->
+
+<!-- Week 13 evidence -->
+## Week 13 · Information purchases and stopping
+
+One line per released estimate, check or inventory.
+
+| Report | Disposition |
+|---|---|
+| [S15-W13-CW-contract](../../docs/exchange/r48/W13-CW-contract.md) | description |
+| [S15-W13-GAME-clock](../../docs/exchange/r48/W13-GAME-clock.md) | description |
+| [S15-W13-LOOK-bind](../../docs/exchange/r48/W13-LOOK-bind.md) | description |
+| [S15-W13-LOOK-replay](../../docs/exchange/r48/W13-LOOK-replay.md) | description |
+| [S15-W13-GAP-grid](../../docs/exchange/r48/W13-GAP-grid.md) | description |
+| [S15-W13-SOURCE](../../docs/exchange/r48/W13-SOURCE.md) | description |
+| [S15-W13-LEARN-anchor](../../docs/exchange/r48/W13-LEARN-anchor.md) | description |
+| [S15-W13-RELEASE-identify](../../docs/exchange/r48/W13-RELEASE-identify.md) | description |
+| [S15-W13-LOOK-made](../../docs/exchange/r48/W13-LOOK-made.md) | description |
+| [S15-W13-RELEASE-stop](../../docs/exchange/r48/W13-RELEASE-stop.md) | description |
+| [S15-W13-RELEASE-transfer](../../docs/exchange/r48/W13-RELEASE-transfer.md) | description |
+| [S15-W13-RELEASE-power](../../docs/exchange/r48/W13-RELEASE-power.md) | description |
+<!-- End Week 13 evidence -->

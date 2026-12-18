@@ -60,8 +60,8 @@ def eligible(u,at=None):
     _,peak,cap,forecast,parents=units[u]
     if t>=FREEZE or t+2*forecast+120>=DRAIN:return 'clock'
     if (STATE/'STOP').exists() or (PREV/'STOP').exists():return 'stop'
-    if (RAW/u/'COMPLETE.json').exists():return 'complete'
-    if any(not (RAW/p/'COMPLETE.json').exists() for p in parents):return 'dependency'
+    if w.completed(u):return 'complete'
+    if any(not w.completed(p) for p in parents):return 'dependency'
     leases=R.lease_paths()
     if local_count(leases)>=width() or len(leases)>=old.shared_slot_limit():return 'slots'
     snap=old.resource_snapshot()
@@ -205,7 +205,7 @@ def plan():
 
 def eligible_quick(u):
     return (RAW/u).exists() or not Path(w.__file__).with_name('week13_'+units[u][0]+'.py').exists() or any(
-        not (RAW/v/'COMPLETE.json').exists() for v in units[u][-1])
+        not w.completed(v) for v in units[u][-1])
 
 def watch_paths(folder,items):
     sys.path.insert(0,str(REPO/'tools'))

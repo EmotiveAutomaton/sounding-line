@@ -117,15 +117,21 @@ def worth(w,g,c):
     delta=np.asarray(w)[...,None]*(np.arange(11)-5)
     return (np.maximum(0,np.asarray(g)[...,None]+delta)@task_mass()-np.maximum(g,0))-c
 
-def replay(cost,clicks):
+def paid_events(cost,clicks):
     rem=np.asarray(cost,int).reshape(25).copy()
     require(np.isin(rem,[1,3]).all(),'Unexpected price')
-    done=[]
+    done,paid=[],[]
     for i in clicks:
-        require(0<=i<25 and rem[i]>0,'Illegal click or paid cell')
+        require(0<=i<25,'Illegal cell')
+        # The demo logs an attempt before testing its CSS payment state.
+        if rem[i]==0:continue
+        paid.append(i)
         rem[i]-=1
         if rem[i]==0: done.append(i)
-    return done
+    return done,paid
+
+def replay(cost,clicks):
+    return paid_events(cost,clicks)[0]
 
 def logcheck():
     def ce(p,q):
@@ -155,10 +161,11 @@ def trials():
             require(np.all(w>0) and 0<=choice<5 and np.isin(pay,range(11)).all(),'Coding mismatch')
             require(abs(float(w@pay[:,choice])-float(r['points_action_utility']))<1e-7,'Final option orientation')
             require(replay(c,click)==seen and len(seen)==int(r['num_values_revealed']),'Reveal mismatch')
-            require(len(click)==int(r['points_click_cost']),'Inconsistent payment')
+            _,paid=paid_events(c,click)
+            require(len(paid)==int(r['points_click_cost']),'Inconsistent payment')
             yield dict(pid=r['participant_id'],task=r['problem_id'],layout=r['nudge_type'],
                        index=int(r['trial_index']),weights=np.repeat(w,5),price=c,click=click,
-                       seen=seen,prizes=pay.ravel(),choice=choice,ms=float(r['reaction_time']))
+                       paid=paid,seen=seen,prizes=pay.ravel(),choice=choice,ms=float(r['reaction_time']))
 
 def rule_scores(w,c):
     return np.stack([np.zeros_like(w),-(np.arange(25).astype(float)),w,-c,100*w-c,
@@ -177,6 +184,7 @@ def lookup(u):
         if key=='random':
             require([paid,len(seen),people]==[1557,1535,183],'Random denominators')
         if u=='LOOK-bind':
+            rows.append([key+' already open',sum(len(t['click'])-len(t['paid']) for t in arm),'unpaid clicks'])
             for label,value in [('people',len({t['pid'] for t in arm})),('trials',count),('attempts',paid),
                                 ('revealed',len(seen)),('no reveal',count-len(seen)),('no attempt',count-paid),
                                 ('partial only',paid-len(seen)),('people revealing',people),
@@ -281,7 +289,8 @@ def cw():
 
 def fixture(u):
     require(replay([3]*25,[0,2,0,0,1])==[0],'Click fixture')
-    for fn in [lambda:replay([1]*25,[1,1]),lambda:accept([(2,0),(1,1)],2),
+    require(paid_events([1]*25,[1,1])==([1],[1]),'Already open')
+    for fn in [lambda:replay([1]*25,[25]),lambda:accept([(2,0),(1,1)],2),
                lambda:accept([(1,0),(1,1)],1),lambda:accept([(1,None)],1),lambda:accept([],1,0)]:
         try: fn()
         except ValueError: continue

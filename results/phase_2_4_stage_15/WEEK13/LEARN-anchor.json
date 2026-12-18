@@ -1,0 +1,145 @@
+{
+  "unit": "LEARN-anchor",
+  "attempt": "LEARN-anchor",
+  "completed": "2026-12-18T23:43:04.766802+00:00",
+  "terminal_sha256": "f21099f613cec3521043acde2fcdcbe4a4913f551f4d7597b0fe72616d4cc444",
+  "result_sha256": "a93a012ee29532ad89ac0f1f6c14b9445d020dc5ac9bc9eefcf6f75817528ddd",
+  "review_sha256": "bc212123270c8e86febfb1a6746e3c03e79423691de6050edbbc2ef1c61cc105",
+  "cost_cpu_seconds": 6.734375,
+  "scope": "synthetic",
+  "aggregate": {
+    "limit": "A false call here disqualifies that detector for distinguishing cause. Replaying an old cell adds no independent evidence.",
+    "method": "Replay the entire original jump cell on its original random stream. Compare every count with the saved grid. Show the other archived cases for orientation.",
+    "question": "Can one abrupt change fool the whole-half learning detectors?",
+    "reading": "Description",
+    "rows": [
+      [
+        "exposure false calls",
+        200,
+        "of 200 generated sets"
+      ],
+      [
+        "rise false calls",
+        200,
+        "of 200 generated sets"
+      ],
+      [
+        "repair false calls",
+        8,
+        "of 200 generated sets"
+      ],
+      [
+        "reference fixed exposure",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference fixed repair",
+        7,
+        "of 200 archived sets"
+      ],
+      [
+        "reference fixed rise",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference trait exposure",
+        198,
+        "of 200 archived sets"
+      ],
+      [
+        "reference trait repair",
+        38,
+        "of 200 archived sets"
+      ],
+      [
+        "reference trait rise",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference jump exposure",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference jump repair",
+        8,
+        "of 200 archived sets"
+      ],
+      [
+        "reference jump rise",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference patch exposure",
+        199,
+        "of 200 archived sets"
+      ],
+      [
+        "reference patch repair",
+        15,
+        "of 200 archived sets"
+      ],
+      [
+        "reference patch rise",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.02 exposure",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.02 repair",
+        13,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.02 rise",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.05 exposure",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.05 repair",
+        8,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.05 rise",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.1 exposure",
+        200,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.1 repair",
+        15,
+        "of 200 archived sets"
+      ],
+      [
+        "reference 0.1 rise",
+        200,
+        "of 200 archived sets"
+      ]
+    ],
+    "sample": "Generated responses on the 0057 layout, 150 people, 14 days, full reporting."
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_anchor.py": "d1aa26049cc7a8a111b3e71c37112ac9f68382739120bd5ccb95b0339eb6bd70",
+    "week13_block.py": "e5083183efe7c7f00331cd4d24dc964dbef149860bf66095757422a7cacd3f4e"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

@@ -101873,3 +101873,235 @@ Description. The first comparison counts expected categories in ten reports. The
 
 EXPO · Narrows. Exploratory description of human diary reports. Separate encounter selection from reporting with an independent record of contact. No curator decision is needed. [Report](docs/exchange/r48/W12-EXPO-extra-mix.md).
 <!-- End Week 12 evidence -->
+
+<!-- Week 13 evidence -->
+## Week 13 · Information purchases and stopping
+
+### S15-W13-CW-contract
+
+What writer history is visible at the decision cutoff? Correcting an insertion can alter the history available before the target. The archived pilot stays out.
+
+**Method.** Canonical selection v1. Join the session and ordinal to verified original option IDs in menu order. Require one verified accepted insertion. Ignore the logged index. Keep edited selections as their original menu text. Preserve true dismissals. At opening take the last 16 resolved same-session items in reverse order. Render earlier sessions and matched donors with the original renderer. [Operator](../../../runners/drive/cards/week13_heads.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| sessions | 1445 |  sessions |
+| menus | 16855 |  menus |
+| nonpilot targets | 234 |  targets |
+| H1 changed | 10 | 234 of 234 prompts |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Fixtures use invented text. There was no inference or new observed sample.
+
+CW · Infrastructure. No new theoretical claim. Keep targets and donors fixed while comparing the two reconstructions. No curator decision is needed. [Report](docs/exchange/r48/W13-CW-contract.md).
+
+### S15-W13-GAME-clock
+
+Does the returning-player clock permit a forecast before each choice? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+**Method.** Order by verified play counter then trial. Baseline is visible at entry. Every later rating and outcome enters only after its trial. Perturb outcome, response, rating and latency at trial eleven. [Operator](../../../runners/drive/cards/week13_heads.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| players | 15463 |  people |
+| plays | 59291 |  plays |
+| trials | 1.77873e+06 |  trials |
+| previous_row_has_rating | 652201 |  trials |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Reconstructed accumulated increments need not equal the displayed balance. Device effects are not inferred. No time exclusions at binding.
+
+GAME · Infrastructure. No new theoretical claim. Compare timing and choice separately with strictly earlier outcomes. No curator decision is needed. [Report](docs/exchange/r48/W13-GAME-clock.md).
+
+### S15-W13-LOOK-bind
+
+Can all recorded purchases be reconstructed? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** Decrement the displayed price once per attempt in row-major order. Match the complete ordered list and final earnings. Split ties equally among maxima. Separate targeted layouts. [Operator](../../../runners/drive/cards/week13_heads.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random already open | 371 |  unpaid clicks |
+| random people | 250 |  people |
+| random trials | 2500 |  trials |
+| random attempts | 1557 |  trials |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Previously inspected. Payment can require three clicks. Trial duration in milliseconds cannot date a particular click.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-bind.md).
+
+### S15-W13-LOOK-replay
+
+Which cheap rules match the first completed reveal? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** Decrement the displayed price once per attempt in row-major order. Match the complete ordered list and final earnings. Split ties equally among maxima. Separate targeted layouts. [Operator](../../../runners/drive/cards/week13_heads.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random uniform | 0.04 | 1535 share of 1535 first reveals |
+| random upper left | 0.0703583 | 1535 share of 1535 first reveals |
+| random weight | 0.122541 | 1535 share of 1535 first reveals |
+| random price | 0.143757 | 1535 share of 1535 first reveals |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Previously inspected. Payment can require three clicks. Trial duration in milliseconds cannot date a particular click.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-replay.md).
+
+### S15-W13-GAP-grid
+
+Where does a fixed price rule disagree with the value of looking? The benefit of a look should depend on the lead even with the price held fixed.
+
+**Method.** Compare a Gaussian one-look value with a separate complementary binary cue pair and a redundant copy control. [Operator](../../../runners/drive/cards/week13_heads.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| factorial menus | 672 |  menus |
+| no purchase | 564 |  menus |
+| disagreement with obligatory look | 396 |  menus |
+| two cues jointly valuable | 18 |  menus |
+
+Description. This is a calculation on known inputs. These are trial designs. The full factorial and its disagreement subset are not prevalence estimates.
+
+GAP · Infrastructure. No new theoretical claim. Compare appearances on gap-matched trial pairs. No curator decision is needed. [Report](docs/exchange/r48/W13-GAP-grid.md).
+
+### S15-W13-SOURCE
+
+When is a second reading worth less than an independent record? An independent record can be worth its extra cost when rereading copies an earlier error.
+
+**Method.** Enumerate each message by latent fault. Compare the best action with a fixed archive and location and price policies. [Operator](../../../runners/drive/cards/week13_heads.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| copy probability at switch | 0.160417 |  probability |
+| fixed archive | 0.7806 |  payoff |
+| known regime | 0.7883 |  payoff |
+| value of disclosure | 0.0077 |  payoff |
+
+Description. This is a calculation on known inputs. One further reading and a safe fallback. A repeated payment does not supply new evidence.
+
+SOURCE · Infrastructure. No new theoretical claim. Separate the price of rereading from the chance of independent evidence. No curator decision is needed. [Report](docs/exchange/r48/W13-SOURCE.md).
+
+### S15-W13-LEARN-anchor
+
+Can one abrupt change fool the whole-half learning detectors? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+**Method.** Replay the entire original jump cell on its original random stream. Compare every count with the saved grid. Show the other archived cases for orientation. [Operator](../../../runners/drive/cards/week13_anchor.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| exposure false calls | 200 | 200 of 200 generated sets |
+| rise false calls | 200 | 200 of 200 generated sets |
+| repair false calls | 8 | 200 of 200 generated sets |
+| reference fixed exposure | 200 | 200 of 200 archived sets |
+
+Description. This tests recovery under the stated generator. A false call here disqualifies that detector for distinguishing cause. Replaying an old cell adds no independent evidence.
+
+LEARN · Infrastructure. No new theoretical claim. Test signed feedback against the single-jump mimic on fresh draws. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-anchor.md).
+
+### S15-W13-RELEASE-identify
+
+Can the editing task distinguish a private costly repair from rule compliance? Resolving a specific uncertainty could predict a private repair beyond total vigilance.
+
+**Method.** Yoke compulsory acquisition. Randomize independent resolution, position and effort before a new editing decision. Both twins have the same observable law. [Operator](../../../runners/drive/cards/week13_release.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| costly repairs after credible release | 9885 |  generated actions |
+| imposed eligible | 2426 |  decisions |
+| imposed prepared style | 0.635614 |  share |
+| imposed recipient repair | 0.255977 |  share |
+
+Description. This tests recovery under the stated generator. Only the generated rules are identified. Neither a check nor its duration establishes human motivation.
+
+RELEASE · Infrastructure. No new theoretical claim. Require credible release and a costly private choice before testing transfer. No curator decision is needed. [Report](docs/exchange/r48/W13-RELEASE-identify.md).
+
+### S15-W13-LOOK-made
+
+Can a better conditional fit damage the all-trial likelihood? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** Enumerate one preferred cell, 24 equiprobable alternatives and no purchase. [Operator](../../../runners/drive/cards/week13_heads.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| conditional A | 1.96437 |  nats |
+| joint A | 1.67533 |  nats |
+| conditional B | 1.94423 |  nats |
+| joint B | 2.17609 |  nats |
+
+Description. This is a calculation on known inputs. Known inversion only. This is not a calibrated test of a participant mechanism.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-made.md).
+
+### S15-W13-RELEASE-stop
+
+Does resolving uncertainty change the next inspection at equal opportunity? Resolving a specific uncertainty could predict a private repair beyond total vigilance.
+
+**Method.** Randomize one of three disclosures. Estimate each next-action risk and its difference from sham. Resample the same editing agent as a cluster. [Operator](../../../runners/drive/cards/week13_release.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| style resolved / stop | 0.351114 | 12842 12842 decisions |
+| style versus sham / stop | 0.102836 [0.0910402, 0.1148] |  risk difference |
+| meaning resolved / stop | 0.371929 | 12782 12782 decisions |
+| meaning versus sham / stop | 0.123651 [0.111581, 0.135986] |  risk difference |
+
+Description. This tests recovery under the stated generator. Only the generated rules are identified. Neither a check nor its duration establishes human motivation.
+
+RELEASE · Infrastructure. No new theoretical claim. Require credible release and a costly private choice before testing transfer. No curator decision is needed. [Report](docs/exchange/r48/W13-RELEASE-stop.md).
+
+### S15-W13-RELEASE-transfer
+
+Does the destination of a check predict private repair in a new task? Resolving a specific uncertainty could predict a private repair beyond total vigilance.
+
+**Method.** Five held-agent folds. Compare fixed stakes, prior compliance and inspection counts, destination, planning terms and recency state. [Operator](../../../runners/drive/cards/week13_release.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| overt stakes | 0.661893 |  nats per eligible decision |
+| checks | 0.59222 |  nats per eligible decision |
+| destination | 0.581432 |  nats per eligible decision |
+| recurrent | 0.58496 |  nats per eligible decision |
+
+Description. This tests recovery under the stated generator. Prediction under specified rules. Both twin types share the same law and the reader abstains. No ownership classification is validated.
+
+RELEASE · Infrastructure. No new theoretical claim. Require credible release and a costly private choice before testing transfer. No curator decision is needed. [Report](docs/exchange/r48/W13-RELEASE-transfer.md).
+
+### S15-W13-RELEASE-power
+
+Which randomized repair differences can the editing design resolve? Resolving a specific uncertainty could predict a private repair beyond total vigilance.
+
+**Method.** Independent uniform baseline repair probabilities from .20 to .60. Compare agent means at a positive two-sided 95 percent lower limit. Require 160 detections and at most 20 false alarms. [Operator](../../../runners/drive/cards/week13_release.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 50 per arm / 4 decisions / loss 0 / plant 0.0 | 4 |  detections in 200 sets |
+| 50 per arm / 4 decisions / loss 0 / plant 0.01 | 6 |  detections in 200 sets |
+| 50 per arm / 4 decisions / loss 0 / plant 0.02 | 10 |  detections in 200 sets |
+| 50 per arm / 4 decisions / loss 0 / plant 0.04 | 27 |  detections in 200 sets |
+
+Description. This tests recovery under the stated generator. A power surface under random loss. Selective attrition or a different within-editor correlation can change it.
+
+RELEASE · Infrastructure. No new theoretical claim. Require credible release and a costly private choice before testing transfer. No curator decision is needed. [Report](docs/exchange/r48/W13-RELEASE-power.md).
+<!-- End Week 13 evidence -->
