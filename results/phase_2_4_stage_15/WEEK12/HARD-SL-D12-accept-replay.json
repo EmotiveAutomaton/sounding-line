@@ -1,0 +1,38 @@
+{
+  "unit": "HARD-SL-D12-accept-replay",
+  "attempt": "U10-W12-HARD-SL-D12-accept-replay",
+  "completed": "2026-12-18T15:05:32.532221+00:00",
+  "terminal_sha256": "7396dba616afa886ec358c7108573564c76c97629cc789238d84c0f78b149964",
+  "cost_cpu_seconds": 0.296875,
+  "aggregate": {
+    "basis": "Agreement is measured to three decimals. The new 95% interval uses 2,000 whole-writer draws and does not decide agreement.",
+    "decision": "reproduces",
+    "limit": "Reusing the measured source profiles can detect an estimator error but shares the original extraction and design.",
+    "method": "Correlate the two acceptance shares across writers.",
+    "quantities": [
+      {
+        "iv": [
+          0.5918841277938333,
+          0.9014921096981804
+        ],
+        "label": "Filed estimate",
+        "n": 53,
+        "val": 0.7802622575370918
+      },
+      {
+        "iv": [
+          0.6046099195901842,
+          0.8982500895034731
+        ],
+        "label": "Independent replay",
+        "n": 53,
+        "val": 0.7802622575370918
+      }
+    ],
+    "sample": "The original eligible CoAuthor writers.",
+    "source": "Original verified D12 acceptance profiles on both session halves",
+    "unit": "U10-W12-HARD-SL-D12-accept-replay"
+  },
+  "review_sha256": "a75d38096055a5c1d35f349de0b77794aef70f2c008a815c9f155b0d53f8ab3b",
+  "started": "2026-12-18T15:05:29.623529+00:00"
+}
