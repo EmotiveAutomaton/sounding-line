@@ -1,0 +1,35 @@
+{
+  "unit": "CW-bind",
+  "attempt": "U10-W12-CW-bind",
+  "completed": "2026-12-18T14:44:26.570621+00:00",
+  "terminal_sha256": "7ab46ffb5e0230aec369f68131a2552c01b668f1043aa7e4a4626842ed09f91c",
+  "cost_cpu_seconds": 5.171875,
+  "aggregate": {
+    "changed": {
+      "H1": 10,
+      "H2": 50,
+      "H3": 103
+    },
+    "decision": "description",
+    "held": 1445,
+    "labels_sha256": "45757232c38d3c45d8a02780b5a71da1e4d12c90e4e2a2465039c4bbedc6c4ce",
+    "limit": "A changed prompt need not change a forecast. The price uses the original rate. The installed family is untested.",
+    "menus": 16855,
+    "prices": {
+      "forecast_USD": 9.873701039999998,
+      "forecast_seconds": 15446,
+      "local_candidate": "Qwen2.5 Instruct",
+      "model_calls": 0,
+      "old_rate_USD_second": 0.0006392399999999999,
+      "original_calls": 936,
+      "pilot_p99_seconds": 30.791077852249146,
+      "prompts": 702,
+      "rented_seconds": 0,
+      "reservation_cents": 1018
+    },
+    "targets": 234,
+    "unit": "U10-W12-CW-bind"
+  },
+  "review_sha256": "e440bf8a8882ec61113934aa7b2661bf729c2429ce565acb154fef06f9d0ccb9",
+  "started": "2026-12-18T14:44:03.877749+00:00"
+}
