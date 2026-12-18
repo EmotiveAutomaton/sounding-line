@@ -1,4 +1,4 @@
-The ready list has been empty since 18 December at 16:02:36 UTC. 33 of 123 units landed (26.8%) as of 18 December 18:42 UTC.
+The ready list has been empty since 18 December at 18:47:42 UTC. 38 of 123 units landed (30.9%) as of 18 December 18:52 UTC.
 
 # Week 12 · Round 45
 
@@ -8,7 +8,7 @@ The five starters entered Block 152 together. The workstation uses Gear 2 on the
 
 The [HARD inventory](WEEK12_HARD.md) expands 32 reports into 42 separate estimates. It schedules 42 replays, 42 splits by people and 19 time splits. MD1 and both ADP1 estimates use first plays only. Their initial time flags were corrected before replay. The two pooled tables count as units.
 
-**Dispatch fault accounting.** 4.0299 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 16,657.00 CPU-seconds. Open reservations are separate.
+**Dispatch fault accounting.** 4.0727 slot-hours is the conservative upper bound on ready work waiting beside a free slot. It includes every second from review to reservation, including dispatcher polling and waits for the shared memory floor. The floor still applies with a nominally free slot. Settled Week 12 use totals 16,950.02 CPU-seconds. Open reservations are separate.
 
 Each row is one report. A pending independent implementation belongs to Sounding Line. The order follows section 5.
 
@@ -36,11 +36,11 @@ Each row is one report. A pending independent implementation belongs to Sounding
 | W12-HARD-CRV1-pitch-c2-replay | landed | [Report and figures](r48/W12-HARD-CRV1-pitch-c2-replay.md) |
 | W12-HARD-CRV1-timing-c1-replay | landed | [Report and figures](r48/W12-HARD-CRV1-timing-c1-replay.md) |
 | W12-HARD-CRV1-timing-c2-replay | landed | [Report and figures](r48/W12-HARD-CRV1-timing-c2-replay.md) |
-| W12-HARD-S15-W6-LB4-0076-20261120-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-S15-W6-LD1-0056-20261120-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-S15-W6-PRD1-20261121-c1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-S15-W6-PRD1-20261121-c2-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
-| W12-HARD-S15-W6-PRD1-20261121-c3-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
+| W12-HARD-S15-W6-LB4-0076-20261120-replay | landed | [Report and figures](r48/W12-HARD-S15-W6-LB4-0076-20261120-replay.md) |
+| W12-HARD-S15-W6-LD1-0056-20261120-replay | landed | [Report and figures](r48/W12-HARD-S15-W6-LD1-0056-20261120-replay.md) |
+| W12-HARD-S15-W6-PRD1-20261121-c1-replay | landed | [Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c1-replay.md) |
+| W12-HARD-S15-W6-PRD1-20261121-c2-replay | landed | [Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c2-replay.md) |
+| W12-HARD-S15-W6-PRD1-20261121-c3-replay | landed | [Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c3-replay.md) |
 | W12-HARD-S15-W6-WLG1-20261121-replay | landed | [Report and figures](r48/W12-HARD-S15-W6-WLG1-20261121-replay.md) |
 | W12-HARD-S15-W7-ATL-DIARIES-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
 | W12-HARD-S15-W8-ADP1-R48-c1-replay | blocked | Sounding Line is building the independent replay from the original inputs. |
@@ -150,5 +150,6 @@ A gap begins when the last waiting job takes its reservation. Running jobs conti
 | 2026-12-18 15:18:32 | 2026-12-18 15:21:15 |
 | 2026-12-18 15:39:45 | 2026-12-18 15:41:07 |
 | 2026-12-18 16:00:31 | 2026-12-18 16:02:26 |
+| 2026-12-18 16:02:36 | 2026-12-18 18:47:00 |
 
 The original same-person repair test still needs partner identities from the data collection thread. The co-writing rerun needs a separate curator decision. Earlier source requests and the unregistered first-meeting comparison do not count as open Week 12 units.

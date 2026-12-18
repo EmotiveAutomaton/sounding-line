@@ -25,3 +25,9 @@ The five ES1 replays have independent complete-case and pooled correlation fits 
 The 30-day simulation finished all 56 cells. The first pitch launch failed its post-claim memory check. The second timed out on the Windows admission lock. Neither acquired a reservation or ran an analysis. The two launch processes had exited and all four occupied slots had live owners. The logs and original reviews remain under Block 160.
 
 Block 161 carried the three running grids unchanged while the two unstarted plans retired. After the dispatcher confirmed that handoff, the next HARD version included the five ES1 replays. Block 162 admitted those reviews and both refreshed audio plans to the queue at 15:42 UTC. The source hashes, estimates and caps for both pitch checks stayed fixed. The second archive scan waits for the first to finish. The roster stops counting the old attempts at retirement and excludes the time spent waiting for a prerequisite. Shared memory checks stay in place.
+
+## December 18 · Block 163
+
+The last waiting review entered a slot at 16:02:36 UTC. Five ES1 and both pitch replays ran. The 56-day and 120-day grids also completed. All nine reports and tables were verified on the remote before their receipts were acknowledged. At 18:39 UTC 51.3 GiB of RAM and 35.9 GiB of commit capacity were available. The original 365-day worker was advancing. No process was stopped and no memory limit changed.
+
+The next five HARD reviews cover playfulness with stress, the shame and sadness comparison and the two admiration estimates with their pooled comparison. Each matched the historical input hashes. The constructed partial slope, the paired null, the signed log odds contrast and fixed pooling weights passed before dispatch. Block 163 opened at 18:47:04 UTC, carrying the same live simulation. The dry interval records time with no further reviewed work. Waiting after review continues to count in the dispatch fault bound.

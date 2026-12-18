@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T18:42:19.930389+00:00",
-  "block": 162,
+  "as_of": "2026-12-18T18:52:31.480602+00:00",
+  "block": 163,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": true,
-  "roster_dry_at": "2026-12-18T16:02:36.356783+00:00",
-  "ready_state_since": "2026-12-18T16:02:36.356783+00:00",
+  "roster_dry_at": "2026-12-18T18:47:42.341242+00:00",
+  "ready_state_since": "2026-12-18T18:47:42.341242+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -29,10 +29,14 @@
     [
       "2026-12-18T16:00:31.614191+00:00",
       "2026-12-18T16:02:26.205173+00:00"
+    ],
+    [
+      "2026-12-18T16:02:36.356783+00:00",
+      "2026-12-18T18:47:00.745062+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 4.0298943,
-  "settled_cpu_seconds": 16657.0,
+  "idle_fault_hours_upper_bound": 4.072723664444444,
+  "settled_cpu_seconds": 16950.015625,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -123,24 +127,24 @@
       "note": "[Report and figures](r48/W12-HARD-CRV1-timing-c2-replay.md)"
     },
     "HARD-S15-W6-LB4-0076-20261120-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W6-LB4-0076-20261120-replay.md)"
     },
     "HARD-S15-W6-LD1-0056-20261120-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W6-LD1-0056-20261120-replay.md)"
     },
     "HARD-S15-W6-PRD1-20261121-c1-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c1-replay.md)"
     },
     "HARD-S15-W6-PRD1-20261121-c2-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c2-replay.md)"
     },
     "HARD-S15-W6-PRD1-20261121-c3-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-HARD-S15-W6-PRD1-20261121-c3-replay.md)"
     },
     "HARD-S15-W6-WLG1-20261121-replay": {
       "status": "landed",
@@ -528,8 +532,8 @@
     }
   },
   "counts": {
-    "landed": 33,
+    "landed": 38,
     "running": 1,
-    "blocked": 89
+    "blocked": 84
   }
 }
