@@ -32,23 +32,36 @@ def collect(verified):
     now=DT.now(timezone.utc)
     actual={}
     armed={}
+    needs={}
     for num,v in sorted(snap['blocks'].items(),key=lambda item:int(item[0])):
         if int(num)<152:continue
         for i in v['units']:
             if not i['unit'].startswith(w.PREFIX):continue
             armed.setdefault(i['unit'],DT.fromisoformat(v['armed']))
+            needs.setdefault(i['unit'],i['needs'])
             actual[w.name(i['unit'])]=i
     # Count wait conservatively from the immutable review, including any time
     # spent between validation and arming, until the metered reservation.
     periods=[]
     charges=0.
+    retired={}
+    for handoff in STATE.glob('block-*/pitch-admission-handoff.json'):
+        record=read(handoff)
+        for unit,digest in record['logs'].items():
+            if filehash(handoff.parent/(unit+'.log'))!=digest or (RAW/unit/'RESERVATION.json').exists():
+                raise ValueError('An archived pre-admission attempt changed')
+            retired[unit]=DT.fromisoformat(record['at'])
     for unit,start in armed.items():
         folder=RAW/unit
         reviewed=DT.fromtimestamp((STATE/'reviews'/(unit+'.json')).stat().st_mtime,timezone.utc)
         if (folder/'COST.json').is_file():
             charges+=read(folder/'COST.json')['charged_cpu_seconds']
         stop=DT.fromisoformat(read(folder/'RESERVATION.json')['at']) if (folder/'RESERVATION.json').exists() else now
-        periods.append((min(reviewed,start),stop))
+        prior=[RAW/dep/'COMPLETE.json' for dep in needs[unit] if dep.startswith(w.PREFIX)]
+        if any(not p.exists() for p in prior):
+            continue
+        ready=max([min(reviewed,start)]+[DT.fromtimestamp(p.stat().st_mtime,timezone.utc) for p in prior])
+        periods.append((ready,retired.get(unit,stop)))
     since=end=None
     gaps=[]
     for start,stop in sorted(periods):
@@ -66,8 +79,6 @@ def collect(verified):
         note='Sounding Line is building the independent replay from the original inputs.'
         if k=='HARD-table':note='Sounding Line awaits the replay and split dispositions.'
         elif k=='X23-map':note='Sounding Line awaits the five complete lengths.'
-        elif k.startswith('HARD-SL-ES1') and k.endswith('-replay'):
-            note='Sounding Line tested the independent diary fit. Attach it after the approved audio jobs release their runner version.'
         elif k.endswith(('-halves','-early')):note='Sounding Line will run this after the replay queue.'
         if a:
             unit=a['unit']
@@ -79,13 +90,21 @@ def collect(verified):
                 else:
                     status='landed'
                     note='[Report and figures](r48/W12-'+k+'.md)'
-            elif phase in ('running','starting'):
+            elif phase=='running':
                 status='running'
                 note='Workstation in Gear 2.'
+            elif phase=='starting':
+                status='runnable'
+                note='The dispatcher is checking the inputs and the shared memory reserve. No confirmed worker yet.'
             elif phase=='queued':
                 status='runnable'
-                reason=q.headroom(read(STATE/'reviews'/(unit+'.json')))
-                note='Reviewed and queued. '+('The workstation admission check is waiting on '+reason+'.' if reason else 'Eligible at the next dispatcher check.')
+                pending=[w.name(dep) for dep in a['needs'] if dep.startswith(w.PREFIX) and not q.successful(dep)]
+                if pending:
+                    status='blocked'
+                    note='Sounding Line is serializing the archive check behind '+', '.join(pending)+'.'
+                else:
+                    reason=q.headroom(read(STATE/'reviews'/(unit+'.json')))
+                    note='Reviewed and queued. '+('The workstation admission check is waiting on '+reason+'.' if reason else 'Eligible at the next dispatcher check.')
             else:note='Sounding Line is reconciling '+phase+'.'
         terminal[k]=dict(status=status,note=note)
     count=Counter(v['status'] for v in terminal.values())

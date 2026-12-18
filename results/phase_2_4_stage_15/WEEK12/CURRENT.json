@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-18T15:22:48.169462+00:00",
-  "block": 160,
+  "as_of": "2026-12-18T15:43:06.265035+00:00",
+  "block": 162,
   "sheet_sha256": "471396e1d968b73b5f236a6d96ca91d2162c7849f64d236c4138445738848739",
   "roster_dry": false,
   "roster_dry_at": null,
-  "ready_state_since": "2026-12-18T15:21:15.129467+00:00",
+  "ready_state_since": "2026-12-18T15:41:07.380543+00:00",
   "ready_gaps": [
     [
       "2026-12-18T14:44:03.877749+00:00",
@@ -21,10 +21,14 @@
     [
       "2026-12-18T15:18:32.900108+00:00",
       "2026-12-18T15:21:15.129467+00:00"
+    ],
+    [
+      "2026-12-18T15:39:45.194398+00:00",
+      "2026-12-18T15:41:07.380543+00:00"
     ]
   ],
-  "idle_fault_hours_upper_bound": 1.588147673611111,
-  "settled_cpu_seconds": 1706.375,
+  "idle_fault_hours_upper_bound": 2.3352988891666664,
+  "settled_cpu_seconds": 4259.25,
   "units": {
     "X23-time": {
       "status": "landed",
@@ -55,8 +59,8 @@
       "note": "[Report and figures](r48/W12-X23-grid-14.md)"
     },
     "X23-grid-30": {
-      "status": "running",
-      "note": "Workstation in Gear 2."
+      "status": "landed",
+      "note": "[Report and figures](r48/W12-X23-grid-30.md)"
     },
     "X23-grid-56": {
       "status": "running",
@@ -100,11 +104,11 @@
     },
     "HARD-CRV1-pitch-c1-replay": {
       "status": "runnable",
-      "note": "Reviewed and queued under the shared workstation admission checks."
+      "note": "Reviewed and queued. The workstation admission check is waiting on memory."
     },
     "HARD-CRV1-pitch-c2-replay": {
-      "status": "runnable",
-      "note": "Reviewed and queued under the shared workstation admission checks."
+      "status": "blocked",
+      "note": "Sounding Line is serializing the archive check behind HARD-CRV1-pitch-c1-replay."
     },
     "HARD-CRV1-timing-c1-replay": {
       "status": "landed",
@@ -171,24 +175,24 @@
       "note": "Sounding Line is building the independent replay from the original inputs."
     },
     "HARD-SL-ES1a-0056-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "runnable",
+      "note": "Reviewed and queued. The workstation admission check is waiting on memory."
     },
     "HARD-SL-ES1a-0057-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "runnable",
+      "note": "Reviewed and queued. The workstation admission check is waiting on memory."
     },
     "HARD-SL-ES1c-0056-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "runnable",
+      "note": "Reviewed and queued. The workstation admission check is waiting on memory."
     },
     "HARD-SL-ES1c-0057-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "runnable",
+      "note": "Reviewed and queued. The workstation admission check is waiting on memory."
     },
     "HARD-SL-ES1e-0057-replay": {
-      "status": "blocked",
-      "note": "Sounding Line is building the independent replay from the original inputs."
+      "status": "runnable",
+      "note": "Reviewed and queued. The workstation admission check is waiting on memory."
     },
     "HARD-SL-EV1-replay": {
       "status": "blocked",
@@ -520,9 +524,9 @@
     }
   },
   "counts": {
-    "landed": 23,
-    "running": 4,
-    "runnable": 2,
-    "blocked": 94
+    "landed": 24,
+    "running": 3,
+    "runnable": 6,
+    "blocked": 90
   }
 }
