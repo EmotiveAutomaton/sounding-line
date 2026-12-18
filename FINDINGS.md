@@ -101344,4 +101344,184 @@ Selected quantities from the full report. Brackets give the interval where avail
 Sign kept. Compare only the sign of the reduction in log loss per choice against the filed sign. The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
 
 HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-halves.md).
+
+### S15-W12-HARD-S15-W6-LB4-0076-20261120-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | -0.139723 [-0.187421, -0.0906444] | 173 people |
+| Earlier days | -0.124003 | 171 diarists |
+| Later days | -0.157394 | 171 diarists |
+
+Sign kept. Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-LB4-0076-20261120-early.md).
+
+### S15-W12-HARD-S15-W6-LB4-0076-20261120-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | -0.139723 [-0.187421, -0.0906444] | 173 people |
+| Person half zero | -0.136313 | 85 diarists |
+| Person half one | -0.143392 | 88 diarists |
+
+Sign kept. Use the first SHA-256 byte of each original person key. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-LB4-0076-20261120-halves.md).
+
+### S15-W12-HARD-S15-W6-LD1-0056-20261120-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit two logistic regressions on the same reports. Compare the company interaction with within-person failure for shame versus sadness, controlling for mean failure. Occurrence means a rating above one.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | -0.170158 [-0.276909, -0.0710632] | 327 people |
+| Earlier days | -0.202859 | 310 diarists |
+| Later days | -0.0769334 | 310 diarists |
+
+Sign kept. Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-LD1-0056-20261120-early.md).
+
+### S15-W12-HARD-S15-W6-LD1-0056-20261120-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit two logistic regressions on the same reports. Compare the company interaction with within-person failure for shame versus sadness, controlling for mean failure. Occurrence means a rating above one.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | -0.170158 [-0.276909, -0.0710632] | 327 people |
+| Person half zero | -0.0966092 | 162 diarists |
+| Person half one | -0.23696 | 165 diarists |
+
+Sign kept. Use the first SHA-256 byte of each original person key. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-LD1-0056-20261120-halves.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c1-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.266914 [0.155321, 0.389477] | 323 people |
+| Earlier days | 0.221392 | 307 diarists |
+| Later days | 0.23937 | 307 diarists |
+
+Sign kept. Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c1-early.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.266914 [0.155321, 0.389477] | 323 people |
+| Person half zero | 0.29285 | 159 diarists |
+| Person half one | 0.250191 | 164 diarists |
+
+Sign kept. Use the first SHA-256 byte of each original person key. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c1-halves.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c2-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.206026 [0.157864, 0.255565] | 2190 people |
+| Earlier days | 0.201292 | 1780 diarists |
+| Later days | 0.158088 | 1780 diarists |
+
+Sign kept. Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c2-early.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.206026 [0.157864, 0.255565] | 2190 people |
+| Person half zero | 0.222804 | 1122 diarists |
+| Person half one | 0.189929 | 1068 diarists |
+
+Sign kept. Use the first SHA-256 byte of each original person key. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c2-halves.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c3-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.214657 [0.170488, 0.258826] | 2 diaries |
+| Earlier days | 0.204141 | 2087 diarist memberships |
+| Later days | 0.169609 | 2087 diarist memberships |
+
+Sign kept. Keep people with at least two distinct complete-report days. Assign the middle day to the earlier part and keep all same-day reports together. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-early.md).
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c3-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+**Method.** Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Filed estimate | 0.214657 [0.170488, 0.258826] | 2 diaries |
+| Person half zero | 0.232733 | 1281 diarist memberships |
+| Person half one | 0.198471 | 1232 diarist memberships |
+
+Sign kept. Use the first SHA-256 byte of each original person key. Compare the two signs with the filed sign without a size threshold. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+HARD · Infrastructure. No new theoretical claim. Retain failures of reproduction and sign changes alongside the original. No curator decision is needed. [Report](docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-halves.md).
 <!-- End Week 12 evidence -->

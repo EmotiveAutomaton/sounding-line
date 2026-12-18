@@ -1,6 +1,6 @@
 # Reviewed texture notes
 
-Coverage: 3329 legacy records retained; 12 reviewed annotations; 3317 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3339 legacy records retained; 12 reviewed annotations; 3327 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 - [S15-W5-IN1-BINARY4-TEXTURE-20261109](texture/S15-W5-IN1-BINARY4-TEXTURE-20261109.md)
 - [S15-W5-IN1-DOUBLE_FIRST-TEXTURE-20261109](texture/S15-W5-IN1-DOUBLE_FIRST-TEXTURE-20261109.md)

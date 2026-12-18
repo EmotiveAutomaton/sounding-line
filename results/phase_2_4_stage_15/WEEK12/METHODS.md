@@ -791,3 +791,83 @@ Does the independent check preserve the earlier estimate or sign? A check of cov
 Hash each fingerprint into one half by the first SHA-256 byte. Preserve the seeded within-browser split. Refit shrinkage and crowd rates in each half, excluding the target browser. Compare own log loss against 20 other traces drawn from the same half. The split is not in time. A browser’s own choices can predict other choices without showing that earlier choices predict later ones. A fingerprint can represent multiple visitors.
 
 [Report and table](../../../docs/exchange/r48/W12-HARD-W10-OWN1-all-heldback-b2-c2-halves.md) · [Receipt](HARD-W10-OWN1-all-heldback-b2-c2-halves.json)
+
+### S15-W12-HARD-S15-W6-LB4-0076-20261120-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-LB4-0076-20261120-early.md) · [Receipt](HARD-S15-W6-LB4-0076-20261120-early.json)
+
+### S15-W12-HARD-S15-W6-LB4-0076-20261120-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Within each person, center playfulness, stress and pleasantness. Derive the standardized partial slope of playfulness on stress holding pleasantness fixed. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-LB4-0076-20261120-halves.md) · [Receipt](HARD-S15-W6-LB4-0076-20261120-halves.json)
+
+### S15-W12-HARD-S15-W6-LD1-0056-20261120-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit two logistic regressions on the same reports. Compare the company interaction with within-person failure for shame versus sadness, controlling for mean failure. Occurrence means a rating above one. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-LD1-0056-20261120-early.md) · [Receipt](HARD-S15-W6-LD1-0056-20261120-early.json)
+
+### S15-W12-HARD-S15-W6-LD1-0056-20261120-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit two logistic regressions on the same reports. Compare the company interaction with within-person failure for shame versus sadness, controlling for mean failure. Occurrence means a rating above one. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-LD1-0056-20261120-halves.md) · [Receipt](HARD-S15-W6-LD1-0056-20261120-halves.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c1-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c1-early.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c1-early.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c1-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c1-halves.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c1-halves.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c2-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c2-early.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c2-early.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c2-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c2-halves.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c2-halves.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c3-early
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-early.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c3-early.json)
+
+### S15-W12-HARD-S15-W6-PRD1-20261121-c3-halves
+
+Does the independent check preserve the earlier estimate or sign? A check of coverage or implementation. No claim about people is tested.
+
+Fit separate logistic regressions for pride and enthusiasm above one on six status ratings, with both within-person deviations and person means. Subtract the two standardized admiration slopes. Pool using the original fixed inverse-variance weights. These subsets share the original measures and selection. They cannot establish replication on another source.
+
+[Report and table](../../../docs/exchange/r48/W12-HARD-S15-W6-PRD1-20261121-c3-halves.md) · [Receipt](HARD-S15-W6-PRD1-20261121-c3-halves.json)
