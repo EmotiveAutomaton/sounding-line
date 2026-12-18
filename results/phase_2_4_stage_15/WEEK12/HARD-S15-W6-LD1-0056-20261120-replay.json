@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-S15-W6-LD1-0056-20261120-replay",
+  "attempt": "U10-W12-HARD-S15-W6-LD1-0056-20261120-replay",
+  "completed": "2026-12-18T18:48:11.212983+00:00",
+  "terminal_sha256": "86243da39d85f6f54206a32e0b3aef04801e407cdd6ec9c9797ad6970977007a",
+  "cost_cpu_seconds": 39.53125,
+  "aggregate": {
+    "basis": "Only the point rounded to three decimal places decides agreement. The 95% interval uses 2,000 whole-person resamples.",
+    "decision": "reproduces",
+    "limit": "These ratings share a prompt. Recomputing the same contrast on the same people gives no independent evidence of causality.",
+    "method": "Fit two logistic regressions on the same reports. Compare the company interaction with within-person failure for shame versus sadness, controlling for mean failure. Occurrence means a rating above one.",
+    "quantities": [
+      {
+        "iv": [
+          -0.27690938697186934,
+          -0.07106320333586418
+        ],
+        "label": "Filed estimate",
+        "n": 327,
+        "obs": 29512,
+        "unit": "people",
+        "val": -0.17015795073795706
+      },
+      {
+        "iv": [
+          -0.2752519484912363,
+          -0.07110862957016964
+        ],
+        "label": "Independent replay",
+        "n": 327,
+        "obs": 29512,
+        "unit": "people",
+        "val": -0.17015795073733567
+      }
+    ],
+    "sample": "Original complete reports for company.O.ashamed_minus_sad.",
+    "source": "Ryvkina (2023), OpenESM. OpenESM 0056 frozen LD1 primary paired occurrence contrast",
+    "unit": "U10-W12-HARD-S15-W6-LD1-0056-20261120-replay"
+  },
+  "review_sha256": "1341a94f7aaa63ce3bbf71095aa24a310dda77d5d1027ad92ddc27791b5eebc3",
+  "started": "2026-12-18T18:47:28.371448+00:00"
+}
