@@ -1,0 +1,42 @@
+{
+  "unit": "HARD-SL-ES1a-0057-early",
+  "attempt": "U10-W12-HARD-SL-ES1a-0057-early",
+  "completed": "2026-12-18T21:52:58.232316+00:00",
+  "terminal_sha256": "bf6be2e30c099ccd269c5f19987d3abbb2bcf1f7d7bd06140ba45102e3c9456d",
+  "cost_cpu_seconds": 1.453125,
+  "aggregate": {
+    "basis": "Split distinct observed days within person, assigning the middle day to the earlier half. Retain the same people with ten complete reports on each side. Compare signs only.",
+    "decision": "sign kept",
+    "limit": "The same people rated the event and the feeling in the same report. The replay shares that design.",
+    "method": "Center the six simultaneous status items and the outcome within person, then solve the pooled correlation equations for shame on criticism less ignoring. Loneliness is also required on the original common panel.",
+    "quantities": [
+      {
+        "iv": [
+          0.10851356425834532,
+          0.17049399170944066
+        ],
+        "label": "Filed estimate",
+        "n": 1171,
+        "obs": 36103,
+        "val": 0.13980811792815426
+      },
+      {
+        "label": "Earlier days",
+        "n": 645,
+        "obs": 15146,
+        "val": 0.10410051784917132
+      },
+      {
+        "label": "Later days",
+        "n": 645,
+        "obs": 12459,
+        "val": 0.16532952607921347
+      }
+    ],
+    "sample": "OpenESM 0057, at least ten complete interaction reports per person.",
+    "source": "OpenESM original ES1 interaction diary and verified named panel",
+    "unit": "U10-W12-HARD-SL-ES1a-0057-early"
+  },
+  "review_sha256": "f55cbd0d14b1e2e32c778c434849b5dda333c04bba8b7656cbf8862af189428d",
+  "started": "2026-12-18T21:52:55.517742+00:00"
+}
