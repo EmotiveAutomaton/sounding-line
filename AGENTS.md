@@ -65,7 +65,7 @@ qualified-event primaries from the separately labelled all-report preflight
 reference. New runtime admission requires its own verified transition. No
 theory text changes merely on packet arrival. Wake policy remains unchanged.
 
-**Current sheet: [Week 13, December 18](docs/design/stage-15/week13/SHEET_2026-12-18.md) including the Curator Launch Rider.** The Week 12 and earlier sheets retain their outstanding duties and controls. Start with one workstation CPU worker. Only after the December 18 closing duties clear, move the workstation to Gear 2 with at most five Sounding Line CPU workers. The Sunday cutoffs govern Week 13 alone.
+**Current sheet: [Week 14, December 19](docs/design/stage-15/week14/SHEET_2026-12-19.md).** Keep the [Week 13 Sunday handoff](docs/design/stage-15/week13/SHEET_2026-12-18.md), previous charges, shared admission and earlier deadlines. Gear 2 permits at most five local CPU workers subject to live controls and peer reservations. No GPU loan is presumed.
 
 Historical Week 5 packet. Its sections 2 and 4 add table-card admission, packet fixtures,
 the activation log and a fixed review order with three explicitly commissioned
