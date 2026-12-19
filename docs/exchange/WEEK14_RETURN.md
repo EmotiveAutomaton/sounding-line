@@ -1,8 +1,8 @@
-1 reviewed unit waiting, longest queued 0.20 h. 2 running. 38/41 built units complete locally (92.7%). 18.73 hours to Sunday handoff.
+1 reviewed unit waiting, longest queued 0.30 h. 1 running. 39/41 built units complete locally (95.1%). 18.63 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T22:16:29.499207+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T22:22:27.377235+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -36,9 +36,20 @@ Independent reconstruction matched the denominators, signs and losses rounded to
 
 In the [stationary simulation](r48/W14-OVERLAY-stationary.md), 0 of 200 panels cleared both the .005-nat threshold and the positive lower bound. In 198 of 200 panels the simulated gain reached the observed gain, which was slightly negative. These counts answer different questions. A model can match the observed result without showing a useful advantage. Keep the direct forecast and assess the other controls separately.
 
+## Paired checks on generated choices
+
+After a low draw, a simulated player sometimes used the earlier choice rule again. In the paired simulation a fair coin took its place. Both used the same initial schedules and random seeds. Later choices could change which gambles occurred.
+
+| Simulation | Panels | Players per panel | Cleared the screen | Also beat the matched history | CPU-seconds |
+|---|---:|---:|---:|---:|---:|
+| [Earlier rule](r48/W14-OVERLAY-planted.md) | 200 | 4,240 | 200 | 200 | 33253.83 |
+| [Fair coin](r48/W14-OVERLAY-lapse.md) | 200 | 4,240 | 0 | 0 | 32744.73 |
+
+The screen required a gain above 0.005 nats per choice and a positive lower interval bound. These checks measure sensitivity to the particular signal imposed here and false alarms under random lapses. They leave open whether the test could detect a weaker signal or distinguish why a person returned to a previous choice. [Design and limits](../design/stage-15/week14/RECOVERY_CONTROLS.md).
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 112636.047 CPU-seconds including the failed diary and timing attempts. Open reservations total 93,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 145889.875 CPU-seconds including the failed diary and timing attempts. Open reservations total 42,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -70,7 +81,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | CHECK14-short | [report](r48/W14-CHECK14-short.md) | complete 120.6562 | 2400 | 6000 |
 | CHECK14-middle | [report](r48/W14-CHECK14-middle.md) | complete 101.8594 | 2400 | 6000 |
 | CHECK14-recovery | [report](r48/W14-CHECK14-recovery.md) | complete 120.7031 | 2400 | 6000 |
-| OVERLAY-planted | running | reserved 51000 | 43000 | 51000 |
+| OVERLAY-planted | [report](r48/W14-OVERLAY-planted.md) | complete 33253.8281 | 43000 | 51000 |
 | OVERLAY-lapse | [report](r48/W14-OVERLAY-lapse.md) | complete 32744.7344 | 43000 | 51000 |
 | OVERLAY-scaled-immediate | [report](r48/W14-OVERLAY-scaled-immediate.md) | complete 791.3594 | 1000 | 2400 |
 | OVERLAY-sham-immediate | [report](r48/W14-OVERLAY-sham-immediate.md) | complete 742.5938 | 1000 | 2400 |

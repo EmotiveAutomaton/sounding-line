@@ -133,3 +133,9 @@ At 22:03 UTC the workstation switched to Gear 1. Earlier workers share two logic
 The [lapse simulation](../../../docs/exchange/r48/W14-OVERLAY-lapse.md) finished on December 19 at 22:10 UTC. The measured charge was 32744.734375 CPU-seconds. The 199 checkpoints from the preceding inspection were unchanged. The final receipt, all 200 panel identities and digests, the two counts and the returning-player denominator reconciled. Keep this generated control separate from the human evidence. The paired sensitivity check still governs what the test can detect.
 
 At 22:13 UTC two earlier simulations shared the restricted workstation CPUs, with zero eligible idle hours since the previous check. The common diary retry is ready with 120 forecast CPU-seconds. Gear 1 admits it when the earlier workers finish. The exchange run risks reaching its CPU limit. Preserve its completed panels and original charge. No live reservation, assignment or limit changed.
+
+## Saturday paired control block
+
+The [planted comparison](../../../docs/exchange/r48/W14-OVERLAY-planted.md) finished on December 19 at 22:19 UTC for 33253.828125 CPU-seconds. Its 199 earlier checkpoints were unchanged. Both [control arms](../../../docs/exchange/WEEK14_RETURN.md#paired-checks-on-generated-choices) reconciled with the block plan, their reviews, terminal receipts and charges. All 400 panel IDs, input and result digests, denominators and summary counts verified. These checks use generated choices on matched schedules. Keep human inference separate.
+
+At 22:20 UTC the exchange run held the single Gear 1 slot. The diary retry waited under its original review. There were zero eligible idle hours. The full-bank restart window has passed. The exchange worker retains its original cap. Preserve the checkpoint sequence and check the actual unfinished workload against the admission and reserve rules only after a settled exit.

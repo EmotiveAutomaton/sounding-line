@@ -303,3 +303,11 @@ Can a fair-coin lapse mimic personal return? An impersonal lapse should rarely c
 Generate early offsets of plus or minus 1.5 log odds. A low gamble from play four allows an 80 percent mixture with a fair coin. Refit the full lag-one comparison on 200 paired schedules. Count gains above .005 nats with positive fitted-player lower bounds. [Operator](../../../runners/drive/cards/week14_recovery_controls.py). Each panel uses the same returning-player schedules. Rebuild the choices, refit the models and compare the gain with a matched player’s history. Resample fitted losses by player 2,000 times per panel. Generated sensitivity only. At least 21 lapse passes invalidates a private-direction reading. No inference about inhibition or optimality.
 
 [Report and table](../../../docs/exchange/r48/W14-OVERLAY-lapse.md) · [Receipt](OVERLAY-lapse.json)
+
+### S15-W14-OVERLAY-planted
+
+Can the lag-one screen detect a planted return? The screen should detect an imposed personal return beyond a matched donor.
+
+Generate early offsets of plus or minus 1.5 log odds. A low gamble from play four allows an 80 percent mixture with the early policy. Refit the full lag-one comparison on 200 paired schedules. Count gains above .005 nats with positive fitted-player lower bounds. [Operator](../../../runners/drive/cards/week14_recovery_controls.py). Each panel uses the same returning-player schedules. Rebuild the choices, refit the models and compare the gain with a matched player’s history. Resample fitted losses by player 2,000 times per panel. Generated sensitivity only. At least 21 lapse passes invalidates a private-direction reading. No inference about inhibition or optimality.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-planted.md) · [Receipt](OVERLAY-planted.json)

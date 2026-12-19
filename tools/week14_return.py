@@ -298,6 +298,16 @@ def build():
         matched=control['At least observed gain']
         timing.extend(['','## Stable preferences as a control','',
             f"In the [stationary simulation](r48/W14-OVERLAY-stationary.md), {passed} of {total} panels cleared both the .005-nat threshold and the positive lower bound. In {matched} of {total} panels the simulated gain reached the observed gain, which was slightly negative. These counts answer different questions. A model can match the observed result without showing a useful advantage. Keep the direct forecast and assess the other controls separately."])
+    if all(u in records for u in queue.CALIBRATIONS):
+        timing.extend(['', '## Paired checks on generated choices', '',
+            'After a low draw, a simulated player sometimes used the earlier choice rule again. In the paired simulation a fair coin took its place. Both used the same initial schedules and random seeds. Later choices could change which gambles occurred.', '',
+            '| Simulation | Panels | Players per panel | Cleared the screen | Also beat the matched history | CPU-seconds |',
+            '|---|---:|---:|---:|---:|---:|'])
+        for unit, label in [('OVERLAY-planted', 'Earlier rule'), ('OVERLAY-lapse', 'Fair coin')]:
+            rec = records[unit]
+            counts = {k: v for k, v, _ in rec['aggregate']['rows']}
+            timing.append(f"| [{label}](r48/W14-{unit}.md) | {counts['Complete refits']} | {counts['Generated players per panel']:,} | {counts['Positive screens']} | {counts['Also beats donor']} | {rec['cost_cpu_seconds']:.2f} |")
+        timing.extend(['', 'The screen required a gain above 0.005 nats per choice and a positive lower interval bound. These checks measure sensitivity to the particular signal imposed here and false alarms under random lapses. They leave open whether the test could detect a weaker signal or distinguish why a person returned to a previous choice. [Design and limits](../design/stage-15/week14/RECOVERY_CONTROLS.md).'])
     report=f"""{line}
 
 # Week 14 · Player timing return
@@ -320,7 +330,7 @@ Positive gain means lower loss than the rival. Brackets show fitted-sample resam
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. {local_profile} No GPU loan. Settled attempts used {used:.3f} CPU-seconds including the failed diary and timing attempts. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. {local_profile} No GPU loan. Settled attempts used {used:.3f} CPU-seconds including the failed diary and timing attempts. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|

@@ -22162,5 +22162,22 @@
     "status": "Aggregate release",
     "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
     "class": "P"
+  },
+  "W14-OVERLAY-planted": {
+    "week": 14,
+    "question": "Can the lag-one screen detect a planted return?",
+    "short": "Can the lag-one screen detect a planted return?",
+    "record": "results/phase_2_4_stage_15/WEEK14/OVERLAY-planted.json",
+    "prediction": "The screen should detect an imposed personal return beyond a matched donor.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Paired simulation design](../../design/stage-15/week14/RECOVERY_CONTROLS.md).",
+    "sample": "Generated choices using the returning Rutledge player schedules. All later plays included.",
+    "method": "Generate early offsets of plus or minus 1.5 log odds. A low gamble from play four allows an 80 percent mixture with the early policy. Refit the full lag-one comparison on 200 paired schedules. Count gains above .005 nats with positive fitted-player lower bounds. [Operator](../../../runners/drive/cards/week14_recovery_controls.py). Each panel uses the same returning-player schedules. Rebuild the choices, refit the models and compare the gain with a matched player’s history. Resample fitted losses by player 2,000 times per panel.",
+    "verdict": "description",
+    "basis": "This is a sensitivity check with a known signal in generated choices. Report the recovery count and donor comparison without a new threshold. Neither count tests human behavior.",
+    "limit": "Generated sensitivity only. At least 21 lapse passes invalidates a private-direction reading. No inference about inhibition or optimality.",
+    "headline": "Positive screens",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
   }
 }

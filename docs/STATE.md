@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 paired controls
+
+Both generated checks are complete. All 400 checkpoints reconciled with the [paired reports](exchange/WEEK14_RETURN.md#paired-checks-on-generated-choices). At 22:20 UTC the history exchange occupied the single workstation slot. The common diary retry was ready.
+
 ## December 19 · Week 14 lapse check
 
 The [lapse control](exchange/r48/W14-OVERLAY-lapse.md) finished with all 200 panels verified. At 22:13 UTC the planted comparison and the history exchange were still running. The common diary retry waits for the single workstation slot.

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3436 legacy records retained; 12 reviewed annotations; 3424 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3437 legacy records retained; 12 reviewed annotations; 3425 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2417,6 +2417,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-OVERLAY-lapse](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-lapse.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L299) |
 | [S15-W14-OVERLAY-lead](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-lead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L131) |
 | [S15-W14-OVERLAY-middle](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-middle.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L147) |
+| [S15-W14-OVERLAY-planted](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-planted.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L307) |
 | [S15-W14-OVERLAY-recovery](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-recovery.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L155) |
 | [S15-W14-OVERLAY-scaled-immediate](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-scaled-immediate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L211) |
 | [S15-W14-OVERLAY-scaled-lead](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-scaled-lead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L235) |

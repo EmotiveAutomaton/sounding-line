@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 paired controls
+
+The [planted comparison](docs/exchange/r48/W14-OVERLAY-planted.md) and its [lapse control](docs/exchange/r48/W14-OVERLAY-lapse.md) are complete. Keep the original exchange limit. On exit check the charge, every panel ID and the remaining clock. A partial bank stays unresolved. The common diary retry has the next free slot.
+
 ## December 19 · Week 14 lapse check
 
 The lapse check is complete. Verify the planted control on the paired schedules. Check the exchange charge against its original limit. If it stops, authenticate the saved panels and assess the remaining work against the clock before any retry. Keep the common diary review queued.

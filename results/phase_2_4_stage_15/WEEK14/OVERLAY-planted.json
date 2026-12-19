@@ -1,0 +1,59 @@
+{
+  "unit": "OVERLAY-planted",
+  "attempt": "OVERLAY-planted",
+  "completed": "2026-12-19T22:19:21.003353+00:00",
+  "terminal_sha256": "ca38033d2bf12dd563b5a2ff15a517669787fd8720a3b0d0b0cb150f03baf3f5",
+  "result_sha256": "66d912ce44f05b27d727684db29653d26da1f7460e77a9ec99e04480620ee543",
+  "review_sha256": "784255e9ce9adeef87c66c01202f8aaba3c20229d39dbc24578ef6989d29ad0a",
+  "cost_cpu_seconds": 33253.828125,
+  "scope": "synthetic",
+  "aggregate": {
+    "limit": "Generated sensitivity only. At least 21 lapse passes invalidates a private-direction reading. No inference about inhibition or optimality.",
+    "method": "Generate early offsets of plus or minus 1.5 log odds. A low gamble from play four allows an 80 percent mixture with the early policy. Refit the full lag-one comparison on 200 paired schedules. Count gains above .005 nats with positive fitted-player lower bounds.",
+    "question": "Can the lag-one screen detect a planted return?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Positive screens",
+        200,
+        "panels"
+      ],
+      [
+        "Also beats donor",
+        200,
+        "panels"
+      ],
+      [
+        "Complete refits",
+        200,
+        "panels"
+      ],
+      [
+        "Generated players per panel",
+        4240,
+        "players"
+      ]
+    ],
+    "sample": "Generated choices using the returning Rutledge player schedules. All later plays included.",
+    "sizes": {
+      "Positive screens": 200
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_game.py": "86b175c737ec6c1447fdd9d0ca7ec5a82d982cbbcdfd8b5104bb02e52eb185a8",
+    "week14_recovery_controls.py": "8430f94914cf56e1526d9871950f2af9e56b6e819582e7959644895c4af2d118",
+    "week14_stationary.py": "21db03a8b131613097435c19227ac667eb14cafffe4fb13e0efdc10bc7df2e4c",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RECOVERY_CONTROLS.md": "418876f070346ab609f116930f44e522e6910984ad6ef9854fb9e5d6994f8ab0",
+    "RIVALS.md": "ee7a9623f4c4575ab25bfa9b77a793ffb4987785af54feaf14c8782cfff166da",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}
