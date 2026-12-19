@@ -207,3 +207,11 @@ Can the stationary rival mimic a lag-one gain? A rival without private retrieval
 Preserve the offer schedule and fit both logistic history models and the donor comparator anew. A screen needs more than .005 nats and a positive lower fitted-person bound. See the registered rival design. [Operator](../../../runners/drive/cards/week14_stationary.py). A constructed rival is a calibration test. Matched histories are not randomized. Hold interpretation at 21 positive screens or more.
 
 [Report and table](../../../docs/exchange/r48/W14-OVERLAY-stationary.md) · [Receipt](OVERLAY-stationary.json)
+
+### S15-W14-OVERLAY-scaled-immediate
+
+Does offer-scaled surprise improve personal prediction on the immediate clock? The immediate gain should exceed the recovery gain after scaling to the two prize outcomes.
+
+Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Equal odds are a reference assumption. Assignment is unverified.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-scaled-immediate.md) · [Receipt](OVERLAY-scaled-immediate.json)

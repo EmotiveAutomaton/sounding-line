@@ -75,3 +75,9 @@ All five current prefixes passed integrity checks. At 117 of 200 panels the exch
 The [stationary control](../../../docs/exchange/r48/W14-OVERLAY-stationary.md) ended at 20:36:20 UTC on December 19. The 200 contiguous panel identities, input pins, digests, screen counts and means were checked against the settled receipt. The attempt used 33,008.484375 CPU-seconds. This is a constructed control on the original offer schedules. It cannot establish a mechanism in people. The remaining rival and recovery checks already cover the next questions.
 
 The offer-scaled immediate check took the released slot 12.44 seconds later, within the dispatcher's 30-second polling interval. The handoff gap was 0.00346 worker-hours. Five workers were active again. Nine timing checks and the common diary comparison were waiting, with 9,120 CPU-seconds forecast in total. The threefold reserve remains short. All earlier charges, the checking reserve and the Sunday clocks stand.
+
+## Saturday offer-scaled timing handoff
+
+The [immediate comparison](../../../docs/exchange/r48/W14-OVERLAY-scaled-immediate.md) settled at 20:50:03 UTC on December 19 for 791.359375 CPU-seconds. The source pins and all 15 fold digests matched. Reassembling the held losses reproduced the estimates and intervals. Player, decision and observed gamble counts matched the original immediate comparison. The paired sham and other clocks remain necessary before a timing interpretation. No new branch or allowance is needed.
+
+The immediate sham started 3.86 seconds later. The dispatch gap was 0.00107 worker-hours. All five slots were occupied again. Eight further timing checks and one common diary comparison were ready, with 8,120 CPU-seconds forecast. The reserve target remains unmet. No resource limit or Sunday deadline changed.

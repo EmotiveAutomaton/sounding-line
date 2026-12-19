@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 first offer-scaled fit
+
+The [first offer-scaled timing check](exchange/r48/W14-OVERLAY-scaled-immediate.md) completed at 20:50 UTC on December 19. The immediate sham check took its slot. Preserve the full five-window comparison and the four continuing simulations.
+
 ## December 19 · Week 14 stationary control
 
 The [stationary control](exchange/r48/W14-OVERLAY-stationary.md) finished on December 19 at 20:36 UTC. The first offer-scaled check took the released slot. Keep the other simulations and the [common diary comparison](design/stage-15/week14/COMMON_FIELDS.md) under their existing limits.

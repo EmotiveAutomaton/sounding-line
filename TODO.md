@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 first offer-scaled fit
+
+The [immediate offer-scaled fit](docs/exchange/r48/W14-OVERLAY-scaled-immediate.md) is filed. Verify its sham on identical support. Keep the lead, recovery, short and middle pairs in order. Defer the timing interpretation until all pairs and rivals have been reconciled.
+
 ## December 19 · Week 14 stationary control
 
 Filed the [stationary simulation](docs/exchange/r48/W14-OVERLAY-stationary.md). Reconcile the common, exchange, lapse and planted controls separately. Check the offer-scaled immediate fit against its sham counterpart. Keep the transfer comparison behind the timing jobs.
