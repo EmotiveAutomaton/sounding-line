@@ -115,7 +115,7 @@ def main():
     complete=[u for u in QUESTIONS if file_one(u)]
     for marker in sorted(reports.RAW.glob('T*/COMPLETE.json')):
         u=marker.parent.name
-        if u in QUESTIONS or u.endswith('-repair1') or not (marker.parent/'execute_SUMMARY.json').exists():continue
+        if u in QUESTIONS or (u.endswith('-repair1') and u!='TAUD-S15-W7-LGH3-ICSI-CONTEXT-repair1') or not (marker.parent/'execute_SUMMARY.json').exists():continue
         if u.split('-')[0] in ('T21','T22','T23','T31','T42','T51','T52','T72','T73','T74','T75','T81','T91','TAUD') and outcomes.file_one(u):complete.append(u)
     r48_reports.build()
     r48_reports.build(check=True)

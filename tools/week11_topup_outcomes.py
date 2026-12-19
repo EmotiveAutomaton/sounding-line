@@ -97,6 +97,62 @@ def file_one(u):
             method='Reconstructed the original difference in half-Brier loss. Adjusted both forecasts for the same three session measures using five whole-writer folds. Estimated uncertainty with 2,000 whole-writer bootstrap samples.'
             rows[0]['quantity']='Original personal forecast gain'
             rows[1]['quantity']=headline='Adjusted personal forecast gain'
+    elif u=='TAUD-S15-W6-KP1-COMPLETE-20261121':
+        public=s
+        source='CoAuthor (Lee, Liang and Yang, 2022). The KP1 word cohort and verified session clocks are those used in the original study.'
+        sample=f"{s['people']} writers contributed {s['words']:,} eligible words across {s['sessions']} sessions."
+        q='Do unexpected pauses predict less predictable continuations after accounting for position and session size?'
+        pred='The continuation slope stays positive after adjustment. The original practical bar was 0.02 natural-log units per within-writer standard deviation of residual pause.'
+        method='Replayed the original fixed-writer slope and 2,000 whole-writer bootstrap draws. Added log-transformed word position, full-session duration and word count to the same model on the same words.'
+        rows=[base.field(label,s[key]['effect'],s['people'],*s[key]['ci95'],obs=s['words'])
+              for key,label in [('original','Original continuation slope'),('adjusted','Adjusted continuation slope')]]
+        headline=rows[1]['quantity']
+        v=s['reading']
+        basis=('The adjusted interval lies at or below zero.' if v=='gone' else
+               'The adjusted interval and the original practical bar are shown for comparison. '+s['world'])
+        limit=s['limit']
+    elif u=='TAUD-S15-W6-WLG1-20261121-repair1':
+        public=s
+        source='CoAuthor (Lee, Liang and Yang, 2022). Historical WLG1 single-character insertions and verified P6 session clocks.'
+        sample=f"{s['people']} writers across {s['sessions']:,} sessions supplied {s['starts']:,} sentence-start pauses and {s['comparisons']:,} other word-start pauses."
+        q='Are sentence-start pauses longer after accounting for position, session duration and word count?'
+        pred='The median writer ratio is at least 1.5 and its interval lies above one.'
+        method='Within writer, regressed log pause on the three log-transformed controls allowing separate boundary intercepts. Adjusted pauses to the same writer-specific reference, then repeated the original ratio of median seconds and 2,000 whole-writer draws.'
+        rows=[base.field('Original sentence-start ratio',s['original']['effect'],s['people'],*s['original']['ci95'],obs=s['intervals'])]
+        if s['unidentified_writers']:
+            rows.append(base.field('Writers with an unidentified adjusted ratio',s['unidentified_writers'],s['people'],kind='support'))
+            basis='The two boundary types could not be compared at a common session setting for every writer. The full-roster adjusted ratio has no estimate.'
+        else:
+            rows.append(base.field('Adjusted sentence-start ratio',s['adjusted']['effect'],s['people'],*s['adjusted']['ci95'],obs=s['intervals']))
+            basis=('The adjusted interval is at or below one.' if s['reading']=='gone' else s['world'])
+        headline=rows[1]['quantity'];v=s['reading']
+        limit=s['limit']
+    elif u in ('TAUD-S15-W7-LGH3-ICSI-CONTEXT','TAUD-S15-W7-LGH3-ICSI-CONTEXT-repair1'):
+        public=s
+        source='ICSI Meeting Corpus, original ICSI transcripts and assigned close-talk channels, CC BY 4.0.'
+        sample=f"{s['observations']:,} held-out laughter-only events, {s['people']} speakers and {s['meetings']} meetings."
+        q='Do acoustic groups distinguish laughter contexts after accounting for meeting length, position and frequency?'
+        pred='The first three registered context facts exceed their shuffle references after adjustment.'
+        method='Reproduced the original seeded split, fitted groups and eight aggregate tables. The adjusted fraction is the share of remaining variance explained by acoustic group after log meeting length, elapsed fraction, final-third status and log laughter count. Intervals use 2,000 whole-meeting draws. The pointwise reference comes from 200 residual shuffles within meetings.'
+        facts=['Another speaker recently began laughing','Three or more speakers laughed','The laugher began speaking','Laugh began in the last third']
+        rows=[]
+        for p in s['panels']:
+            label=facts[p['fact']-1]
+            rows.append(base.field(label+' / original fraction',p['original'],s['people'],obs=s['observations']))
+            rows.append(base.field(label+' / original shuffle threshold',p['original_shuffle95'],s['people'],kind='control'))
+            if p['adjusted'] is None:
+                continue
+            low,high=p['interval'] or (None,None)
+            rows.append(base.field(label+' / adjusted fraction',p['adjusted'],s['people'],low,high,obs=s['observations']))
+            rows.append(base.field(label+' / valid bootstrap draws',p['bootstrap_valid'],2000,unit='draws',kind='control'))
+            rows.append(base.field(label+' / valid shuffles',p['shuffles_valid'],200,unit='shuffles',kind='control'))
+            if p['shuffle95'] is not None:
+                rows.append(base.field(label+' / adjusted shuffle threshold',p['shuffle95'],s['people'],kind='control'))
+                rows.append(base.field(label+' / shuffles reaching observed fraction',p['exceedances'],200,unit='shuffles',kind='control'))
+        headline=rows[0]['quantity'];v=s['reading']
+        undefined=', '.join(facts[p['fact']-1] for p in s['panels'] if p['adjusted'] is None)
+        basis='No independently estimable adjusted fraction for '+undefined+'. Meeting position determines the last-third fact. '+s['world']
+        limit=s['limit']
     elif u=='TAUD-W10-OWN1-all-heldback-b2-bind-positions':
         c=s['cells'];public={'decision':s['decision'],'cells':c}
         source='Awad et al., Moral Machine original choice records.'
@@ -145,6 +201,318 @@ def file_one(u):
         else:
             basis='No exact position and session count reached the original support floor in both halves.'
         limit='The split is not in time. Prediction here concerns other choices by the same browser. It cannot establish that earlier choices predict later ones. Elapsed session time was unavailable, and the full audit remains undecided.'
+    elif u=='TAUD-W10-LEK1-game-bind-fit':
+        public={'decision':s['decision'],'cells':s['cells']};rows=[]
+        source='Rutledge repeat-play phone game, held-out changes in happiness after signed reward surprises.'
+        q='Does a common fading rate strictly between zero and one predict ratings on other plays?'
+        pred='The held-out skill profile peaks inside the grid in both the two-play and four-play panels.'
+        sample='The same players and actual consecutive attempts as the original game comparison. A single play has no opposing fold.'
+        method=('Reproduced the entire eleven-rate grid with 2,000 whole-player draws. Each panel was checked on 200 shuffles of ratings '
+                'inside each player, and 100 populations apiece with no signal, immediate responses, or fully persistent responses. '
+                'The bounds use identifiable replicates only. A kept joint reading requires both play counts to pass independently.')
+        for k,panel in s['cells'].items():
+            fit=panel['original'];n=fit['players'];prefix=k+'-play prefix'
+            rows.append(base.field(prefix+' / contributing players',fit['contributing'],n,unit='source players',kind='support'))
+            if fit['void']:continue
+            if len(fit['best_grid'])==1:
+                rows.append(base.field(prefix+' / best common rate',fit['best_grid'][0],fit['contributing'],*fit['best_interval'],unit='players'))
+            for label,freq in panel['controls'].items():
+                rows.append(base.field(prefix+' / '+label+' identifiable',freq['valid'],freq['total'],unit='replicates',kind='control'))
+                if freq['valid']:
+                    rows.append(base.field(prefix+' / '+label+' interior',freq['met'],freq['valid'],unit='valid replicates',kind='control'))
+                    rows.append(base.field(prefix+' / '+label+' upper false-positive bound',freq['upper95'],freq['valid'],unit='valid replicates',kind='control'))
+        headline='4-play prefix / best common rate';v=s['decision']
+        basis='Two-play prefix '+s['cells']['2']['reading']+'. Four-play prefix '+s['cells']['4']['reading']+'.'
+        limit='The common rate describes prediction across these game plays. The comparison leaves individual fading rates and their causes unresolved.'
+    elif u=='TAUD-W9-SET2-phone-recovered-FM':
+        public={'panels':s['panels'],'reading':s['reading']};rows=[]
+        source='Rutledge repeat-play phone game and the Round 39 game simulator.'
+        q='Do person-specific surprise slopes improve prediction of held-out mood ratings?'
+        pred='Personal slopes pulled toward the group improve predictions over group slopes when each model fits the same personal baseline.'
+        sample='The original held-out first-play panel, repeat players, and the subset with four or more plays. The two repeat panels overlap.'
+        method=('Reproduced all nine original estimates and whole-player intervals, then checked their 200 within-player shuffles. '
+                'Each panel also received 100 simulated populations on its recorded reward histories and rating clocks, with common settings, '
+                'play offsets, noise, rounding and arbitrary responses. The single-surprise world matches the surprise-only model.')
+        for model,panel in s['panels'].items():
+            est=panel['estimate'];n=panel['counts']['people']
+            rows.append(base.field(model+' / held-out slope gain',est['d'],n,est['d_lo'],est['d_hi'],unit='panel players',obs=panel['counts']['ratings']))
+            for label in ('shuffle','worlds'):
+                freq=panel[label]
+                rows.append(base.field(model+' / '+label+' identifiable',freq['valid'],freq['total'],unit='replicates',kind='control'))
+                if freq['valid']:
+                    rows.append(base.field(model+' / '+label+' positive',freq['met'],freq['valid'],unit='valid replicates',kind='control'))
+                    rows.append(base.field(model+' / '+label+' upper false-positive bound',freq['upper95'],freq['valid'],unit='valid replicates',kind='control'))
+        headline='repeat_surprise / held-out slope gain';v=s['reading']
+        basis='Repeat-player surprise-only primary. '+', '.join(k+' '+p['reading'] for k,p in s['panels'].items())+'.'
+        limit='The game lasted minutes. A single common surprise input can test the surprise-only fit. The signed and three-term fits retain descriptive sensitivity checks.'
+    elif u=='TAUD-W9-SPD1-keyed-bind-fit':
+        public=s;rows=[];source='The keyed Columbia speed-dating release and provider codebook.'
+        q='Does attraction exceed shared interests in initial choices after accounting for encounter order?'
+        pred='Attraction exceeds shared interests that night. The separate later-contact prediction requires both documented follow-up outcomes.'
+        sample='One initial observation per eligible rating and one follow-up response per eligible rater.'
+        method=('Reproduced the original within-rater fit and 2,000 whole-rater intervals. Added date order and any identifiable variation in '
+                'encounter count and nominal duration. Checked follow-up support using only the two documented answer codes.')
+        for form,fit in s['cells'].items():
+            for k,x in {**fit.get('terms',{}),**({'attraction minus shared interests':fit['first_minus_second']} if 'first_minus_second' in fit else {})}.items():
+                rows.append(base.field(form+' / '+k,x['estimate'],fit['people'],x['lo'],x['hi'],obs=fit['occasions']))
+        for k in ('eligible_yes','eligible_no'):
+            rows.append(base.field('follow-up / '+k,s['followup'][k],s['followup']['eligible_yes']+s['followup']['eligible_no'],unit='eligible respondents',kind='support'))
+        headline='adjusted / attraction minus shared interests' if 'first_minus_second' in s['cells']['adjusted'] else 'original / attraction minus shared interests'
+        v=s['decision'];basis='Identifiable controls included '+', '.join(s['included'])+'. Follow-up eligibility and outcome counts are given separately.'
+        limit='Actual elapsed session time was unavailable. A follow-up sample with one observed outcome cannot estimate the difference.'
+    elif u=='TAUD-W9-INV4-0057-all-prompts':
+        public={k:value for k,value in s.items() if k!='local_files'};rows=[]
+        source='openESM diary 0057, original answered-prompt clocks, Week 9 shuffle tables and Round 40 overnight generator.'
+        q='Does overnight sadness carry beyond the change expected from the hours that passed?'
+        pred='Sadness clears both the registered reset margin and the ordinary elapsed-time prediction in the original diary.'
+        sample='Each feeling uses its own recorded answers. The simulation preserves each corresponding participant and prompt clock.'
+        method=('Replayed the original estimates and their intervals from 2,000 whole-person resamples, and checked the historical within-person shuffle counts. '
+                'At each measured clock, simulated resets for the carry criterion and ordinary decay for excess carry, '
+                'with 100 populations each at four- and ten-hour decay times. The audit requires at least 190 identifiable shuffles '
+                'and a one-sided 95% upper false-positive bound of at most 5% in each applicable control.')
+        historical=read(base.RAW.parent/'drive-week9-20261129/INV4-0057-all-prompts/execute_SUMMARY.json')['readings']
+        for item,label in [('int_sad','Sadness'),('int_enthusiastic','Enthusiasm'),('fun','Fun')]:
+            for name,comparison in [('above_decay','Excess over ordinary decay'),('carries','Overnight carry')]:
+                panel=s['panels'][item][name];measured=panel['original']
+                prefix=label+' / '+comparison
+                sizes=historical[item]['table']['counts']
+                people=sizes['n_people_night_pairs'] if name=='carries' else sizes['n_people']
+                rows.append(base.field(prefix,measured['est'],people,measured['lo'],measured['hi'],
+                                       unit='people',obs=sizes['n_night_pairs'] if name=='carries' else panel['occasions']))
+                for context,v in [('Within-person shuffles',panel['shuffle']),*[(k+'-hour simulated populations',t) for k,t in panel['worlds'].items()]]:
+                    rows.append(base.field(prefix+' / '+context+' / identifiable',v['valid'],v['total'],unit='replicates',kind='control'))
+                    if v['valid']:
+                        rows.append(base.field(prefix+' / '+context+' / positive',v['met'],v['valid'],unit='valid replicates',kind='control'))
+                        rows.append(base.field(prefix+' / '+context+' / upper false-positive bound',v['upper95'],v['valid'],unit='valid replicates',kind='control'))
+        v=s['reading'];headline=rows[0]['quantity'];primary=s['panels']['int_sad']
+        basis='Sadness overnight carry: '+primary['carries']['reading']+'. Sadness above ordinary decay: '+primary['above_decay']['reading']+'.'
+        limit='The clock records answers. The simulated reset is fixed at seven on that clock. Actual sleep, waking times and their effect on each answer are unknown.'
+    elif u=='TAUD-W9-BND1-dating':
+        public=s; rows=[]
+        q='Does partner intelligence still predict a yes when date order is included?'
+        pred='Greater consensus intelligence predicts a yes. Similarity in ambition is a separate two-sided prediction.'
+        source='Columbia Speed Dating Experiment, original keyed data and provider dictionary.'
+        a=s['adjusted']
+        sample=f"{a['n_dates']:,} dates, {a['n_raters']} raters and {a['n_partners']} partners in the adjusted models."
+        method=('Replayed the three registered within-rater models, including their spline and separate ambition-distance arms. '
+                'Added estimable session controls to each model. Used the original 2,000 whole-rater and whole-partner draws, '
+                'recentring within rater on each partner draw. Other raters supplied each partner consensus.')
+        labels={'c_int':'Consensus intelligence','dist':'Absolute ambition distance','above':'Partner above self',
+                'below':'Partner below self','c_attr':'Consensus attractiveness','amb_linear':'Linear ambition'}
+        for which,label in [('adjusted','Adjusted'),('original','Original')]:
+            result=s[which]
+            for term,title in labels.items():
+                cell=result[term]
+                for suf,count in [('r','raters'),('p','partners')]:
+                    rows.append(base.field(label+' / '+title+' / '+count,cell['est'],result['n_'+count],
+                                           cell['lo_'+suf],cell['hi_'+suf],unit=count,obs=result['n_dates']))
+        headline=rows[0]['quantity'];v=s['reading']
+        basis=(f"After adjustment, intelligence was {a['c_int']['clear']} across the two cluster intervals. "
+               f"The registered two-sided ambition band was {a['decisions']['band']['verdict']}.")
+        limit=('Separately estimable session controls: '+', '.join(s['included'])+
+               '. Rater intercepts absorb constant encounter counts and nominal session length. Actual elapsed session duration is unavailable.')
+    elif u=='TAUD-S15-W8-ADP1-R48':
+        public={key:value for key,value in s.items() if key!='local_files'}
+        source='Rutledge et al., Great Brain Experiment first plays (Dryad, CC0). The three equal-rate scenarios come from Round 37 pf_accel.'
+        sample=f"{s['people']:,} players provided twelve happiness ratings during their first game."
+        q='Do bad surprises fade more slowly after controlling for shuffled ratings and equal fading rates?'
+        pred='Both held-out rate differences exceed their shuffled references and false positives stay rare in every equal-rate scenario.'
+        method=('Repeated the original player split, rate grid and 2,000 whole-player resamples. Refit both panels on 200 within-player rating permutations. '
+                'Repeated the same fits on 100 simulated populations per equal-rate scenario using the original rating clocks.')
+        rows=[]
+        for name,label in [('all_players','All held-out players'),('endpoint_sensitivity','Scale-end exclusion')]:
+            panel=s['panels'][name]; observed=panel['original']
+            rows.append(base.field(label+' / bad minus good fading rate',observed['estimate'],panel['people'],observed['lower'],observed['upper']))
+            rows.append(base.field(label+' / identifiable shuffles',panel['valid'],200,unit='shuffles',kind='control'))
+            if panel['shuffle95'] is not None:
+                rows.append(base.field(label+' / 95th percentile of shuffled rate differences',panel['shuffle95'],panel['valid'],unit='shuffles',kind='control'))
+        for name,panel in s['worlds'].items():
+            rows.append(base.field(name+' / identifiable populations',panel['valid'],100,unit='populations',kind='control'))
+            rows.append(base.field(name+' / both lower bounds positive',panel['joint_positive'],panel['valid'],unit='populations',kind='control'))
+            if panel['upper95'] is not None:
+                rows.append(base.field(name+' / upper false-positive bound',panel['upper95'],panel['valid'],unit='populations',kind='control'))
+        v=s['reading'];headline=rows[0]['quantity']
+        shuffle_passes=sum(p['valid']==200 and p['original']['lower']>0 and p['original']['estimate']>p['shuffle95'] for p in s['panels'].values())
+        world_passes=sum(p['valid']==100 and p['upper95'] is not None and p['upper95']<=.05 for p in s['worlds'].values())
+        basis=(f'Panels clearing zero and their own shuffled upper tail: {shuffle_passes} of 2. '
+               f'Equal-rate scenarios meeting the 5% upper false-positive bound: {world_passes} of 3. Retention requires every check to pass.')
+        limit='The rates use a discrete grid. The observations cover a few minutes of game play, and scale endpoints can change how long a surprise appears to last.'
+    elif u=='TAUD-S15-W8-ACC1-R48':
+        public={k:val for k,val in s.items() if k!='local_files'};rows=[]
+        q='Does the held-out acceleration result survive shuffling and five no-acceleration scenarios?'
+        pred='All three observed acceleration slopes clear the corresponding shuffle thresholds and false positives stay rare in every null scenario.'
+        source='Great Brain Experiment first plays, Rutledge et al. (Dryad, CC0). Round 37 pf_accel2 supplies the simulation parameters.'
+        sample=f"{s['people']:,} first-play clocks with 30 trials and 12 ratings each."
+        method=('Replayed the original 70/30 split and all three held-out fits. Shuffled ratings independently within player 200 times. '
+                'Simulated 100 populations at the original clocks in each of five no-acceleration scenarios. A positive verdict '
+                'requires three lower whole-player interval bounds above zero. Each scenario has a one-sided 95% exact upper bound on its false-positive rate.')
+        names={'common':'Common fading rate','two_rates':'Separate fading rates','endpoint':'Scale-end exclusion'}
+        old=read(base.RAW.parent/'drive-week8-20261127/ACC1-first-plays/verify_SUMMARY.json')['panels']
+        for key,label in names.items():
+            panel=s['shuffled'][key];original=panel['original']
+            n=old['endpoint_sensitivity' if key=='endpoint' else 'all_players']['test']
+            rows.append(base.field(label+' / observed slope',original['estimate'],n,original['lower'],original['upper']))
+            if panel['shuffle_95'] is not None:
+                rows.append(base.field(label+' / 95th percentile of shuffled slopes',panel['shuffle_95'],panel['valid'],unit='shuffles',kind='control'))
+        for world,panel in s['worlds'].items():
+            rows.append(base.field(world+' / populations with three positive lower bounds',panel['joint_positive'],panel['replicates'],unit='populations',kind='control'))
+            rows.append(base.field(world+' / identifiable populations',panel['valid'],panel['replicates'],unit='populations',kind='control'))
+            if panel['upper95'] is not None:
+                rows.append(base.field(world+' / upper bound on false-positive probability',panel['upper95'],panel['valid'],unit='valid populations',kind='control'))
+        v=s['reading']
+        passed=sum(p['valid']==200 and p['original']['lower']>0 and p['original']['estimate']>p['shuffle_95'] for p in s['shuffled'].values())
+        cleared=sum(p['upper95'] is not None and p['upper95']<=.05 for p in s['worlds'].values())
+        basis=f'{passed} of three observed slopes cleared zero and their shuffle thresholds. {cleared} of five simulated scenarios met the required 5% upper bound on false positives.'
+        limit='The worlds reproduce rating counts and timings. They simulate rewards and personal variation. A rating covers several trials, and the size of a simulated reward is specific to the generator.'
+        rec['component_costs_cpu_seconds']={'calibration':rec['cost_cpu_seconds'],'shuffle':read(base.RAW/(u+'-bind-shuffles')/'COST.json')['charged_cpu_seconds']}
+        rec['total_cost_cpu_seconds']=sum(rec['component_costs_cpu_seconds'].values())
+        headline=rows[0]['quantity']
+    elif u=='TAUD-S15-W8-ACC1-R48-bind-shuffles':
+        public={k:val for k,val in s.items() if k!='local_files'};rows=[]
+        q='Does the held-out reward-acceleration slope survive shuffling ratings within each player?'
+        pred='All three original slopes exceed the upper tail of their own within-player shuffle comparison.'
+        source='Rutledge et al., Great Brain Experiment, verified first plays (Dryad, CC0).'
+        sample=f"{s['participants']:,} players in the original seeded development and evaluation split."
+        method=('Reproduced the original three estimates, endpoints and whole-player intervals. '
+                'Shuffled the twelve observed ratings separately within each player 200 times on their original clocks. '
+                'Refitted development rates and evaluated on held-out players, including the original endpoint restriction.')
+        for name,panel in s['cells'].items():
+            rows.append(base.field(name+' / valid shuffled fits',panel['valid'],200,unit='shuffles',kind='control'))
+            if panel['shuffle_95'] is not None:
+                rows.append(base.field(name+' / 95th percentile of shuffled slopes',panel['shuffle_95'],200,unit='shuffles',kind='control'))
+            rows.append(base.field(name+' / shuffles at or above original slope',panel['reached'],panel['valid'],unit='shuffles',kind='control'))
+        v='shuffle control';basis='The no-acceleration simulations at the original sample size remain a separate part of the audit.'
+        limit='The shuffles preserve each player’s ratings and their times but break temporal dependence between successive values.'
+        headline=rows[0]['quantity']
+    elif u=='TAUD-S15-W8-GAT3-DN-bind-fit':
+        public={};v=s['decision'];rows=[]
+        q='Do other raters’ judgments still predict choices after accounting for date order?'
+        pred='Partners judged more ambitious receive more yes decisions after the other consensus ratings and session controls are held.'
+        source='Columbia Speed Dating Experiment, original keyed encounter table and data dictionary.'
+        sample='The registered model includes ambition, intelligence and attractiveness. The second model adds the deciding person’s liking.'
+        method=('Excluded each deciding rater’s ratings when forming partner consensus. Reproduced the historical models and their '
+                '2,000 whole-rater and whole-partner resamples and 200 within-rater decision shuffles. Refit both models with '
+                'recorded date order, logged encounter count and nominal minutes. Rater-constant controls are absorbed by the rater intercept.')
+        for model,panel in s['cells'].items():
+            public[model]={key:val for key,val in panel.items() if key not in ('original','adjusted')}
+            for form in ('original','adjusted'):
+                fit=panel[form]
+                public[model][form]={k:val for k,val in fit.items() if k!='null'}
+                if 'status' in fit:
+                    continue
+                for j,term in enumerate(fit['terms']):
+                    for cluster in ('rater','partner'):
+                        group=fit['intervals'][cluster]
+                        lo,hi=group['intervals'][j] if group['intervals'] is not None else (None,None)
+                        rows.append(base.field(f'{model} / {form} / {term} / {cluster} interval',fit['point'][j],fit[cluster+'s'],lo,hi,unit=cluster+'s',obs=fit['dates']))
+                    if fit['shuffle_95'] is not None:
+                        rows.append(base.field(f'{model} / {form} / {term} / 95th shuffle percentile',fit['shuffle_95'][j],
+                                               fit['valid_shuffles'],unit='shuffles',kind='control'))
+        headline=next((r['quantity'] for r in rows if r['quantity']=='B / adjusted / amb / partner interval'),rows[0]['quantity'])
+        basis='The original and adjusted coefficients use probability points per rating point. The second model is descriptive.'
+        limit='The data key gives nominal four-minute rounds. Actual session length including breaks and a calibrated matched simulation are unavailable.'
+    elif u=='TAUD-CRV1-timing-bind-fit':
+        public=s;v=s['decision'];rows=[]
+        q='Do timing differences between infant and adult readings survive order and exposure adjustment?'
+        pred='Infant-directed readings have longer vowels and fewer syllables per second of phonation.'
+        source='Rosslund et al. (2024), Norwegian parents reading the same picture book to an infant and an adult. OSF mbuzs v1, CC BY 4.0. https://doi.org/10.1098/rsos.240572'
+        sample='Parents with both readings in a visit. Each parent has equal total weight.'
+        method=('Replayed the original paired estimates and 2,000 whole-parent resamples. '
+                'For each visit, differenced infant and adult readings and adjusted for block order, '
+                'log ratios of observation counts and log ratios of annotated passage spans. '
+                'The adjusted contrast is evaluated at equal exposure with order balanced.')
+        for key,label in [('vowel_ms','Vowel duration difference (ms)'),
+                          ('syllables_per_phonation_second','Articulation rate difference (syllables per phonation second)')]:
+            panel=s['cells'][key]
+            for model,stat in [('original','mean'),('adjusted','estimate')]:
+                fit=panel[model]
+                if fit[stat] is not None:
+                    lo,hi=fit['interval'] or (None,None)
+                    rows.append(base.field(label+' / '+model,fit[stat],fit['people'],lo,hi,obs=fit['paired_sessions']))
+            rows.append(base.field(label+' / valid adjusted resamples',panel['adjusted']['valid_draws'],2000,unit='draws',kind='control'))
+            for reason,count in panel['exclusions'].items():
+                rows.append(base.field(label+' / '+reason.replace('_',' '),count,panel['original']['paired_sessions'],unit='paired visits',kind='control'))
+        headline=rows[0]['quantity']
+        basis='The recorded controls permit a partial adjustment. Actual session exposure and the audit’s matched simulation are unavailable.'
+        limit=s['limit']+' Parents in the same family may be related across bootstrap clusters.'
+    elif u=='TAUD-GAT1-bind-fit':
+        public=s; n=s['raters']; obs=s['encounters']; rows=[]
+        q='Does shared interest still amplify partner ratings after accounting for date order and count?'
+        pred='The within-rater interaction remains positive after adding the recorded session controls.'
+        source='Columbia Speed Dating Experiment, original keyed encounter file and accompanying data key.'
+        sample=f'{n} raters and {obs:,} encounters on the same eligibility rules as the original GAT1.'
+        method=('Reproduced the original product coefficient and 2,000 whole-rater bootstrap draws. '
+                'Added date order, the number of logged encounters per rater and nominal minutes at four minutes per round. '
+                'Counted encounters before applying rating exclusions. Redundant controls enter once.')
+        for key,label in [('original','Original'),('adjusted','Adjusted')]:
+            panel=s['cells'][key]
+            if panel['estimate'] is not None:
+                low,high=panel['interval'] or (None,None)
+                rows.append(base.field(label+' rating by shared-interest coefficient',panel['estimate'],n,low,high,obs=obs))
+            rows.append(base.field(label+' valid whole-rater draws',panel['valid_draws'],2000,kind='control',unit='bootstrap draws'))
+        rows.append(base.field('Encounters missing a usable session control',s['missing_controls'],obs,unit='encounters'))
+        headline=next((r['quantity'] for r in rows if r['quantity'].startswith('Adjusted rating')),rows[0]['quantity'])
+        v=s['decision']
+        basis=('Independently estimable added controls: '+', '.join(s['independent_controls'])+'.'
+               if s['independent_controls'] else 'No additional control could be fitted independently on the full roster.')
+        limit=('The key gives nominal date length. The actual elapsed session time, including breaks, is unavailable. '
+               'All ratings came from the same person at one sitting. No matched simulation establishes the sensitivity of the full adjustment.')
+    elif u=='TAUD-CRV1-pitch-bind':
+        public=s; cells=s['cells']; status='source binding'
+        source=('Hilton, Moser and Mehr, v1 (doi:10.5281/zenodo.5525161). Recording protocol, Procedure 3a–d, '
+                'pages 1–2, Music Lab revision b54579a5a861394cab0740be1e496256410b054f.')
+        sample='The protocol specifies four tasks. This check uses the two requested speech conditions.'
+        q='Can the paired pitch comparison distinguish listener effects from recording order?'
+        pred='The registered refit requires session length, position and count.'
+        method='Checked the protocol, released filenames, timing dictionary and fieldsite companion. Tested the rank of the paired condition and position columns under fixed and counterbalanced orders.'
+        rows=[base.field('Planned protocol position / '+label,cells[key],4,unit='protocol tasks')
+              for label,key in [('infant-directed speech','infant_position'),('adult-directed speech','adult_position')]]
+        rows.append(base.field('Independent columns in the paired planned-order design',cells['planned_design_rank'],cells['design_columns'],unit='design columns'))
+        headline=rows[-1]['quantity'];v=s['decision']
+        basis='Planned order and addressee coincide. The released clips give no actual take order, elapsed session duration or total take count for each speaker.'
+        limit='The clips were elicited in separate takes. This audit cannot bound an order-adjusted pitch effect. The original descriptive paired comparison stands.'
+    elif u=='TAUD-W9-INV1-own':
+        public=s
+        source='Rutledge et al., Great Brain Experiment repeat plays and the Round 40 carry-forms generator.'
+        sample='Separate groups of players with two, three, or at least four plays. Each last play was held out.'
+        q='Do personal reward settings predict the last play better than a stranger’s settings?'
+        pred='The observed advantage exceeds the range generated by common settings, and rarely survives shuffling.'
+        method='Reproduced the original fit and intervals. Verified the 200 historical within-player rating shuffles. Simulated 40 common-setting games per cohort with the original play counts and rating clocks. Refit the registered operator with the published reward terms and 2,000 player resamples.'
+        rows=[]
+        for panel in s['panels']:
+            label=panel['band']+' plays'
+            estimate=panel['original']
+            rows.append(base.field(label+' / held-out squared-error advantage',estimate['estimate'],panel['people'],estimate['lo'],estimate['hi']))
+            rows.append(base.field(label+' / shuffled positive verdicts',panel['shuffle_votes'].get('met',0),s['shuffles'],unit='shuffles',kind='control'))
+            rows.append(base.field(label+' / estimable null worlds',panel['valid_worlds'],s['worlds_per_band'],unit='worlds',kind='control'))
+            if panel['null95'] is not None:
+                for tag,value in zip(('lower','upper'),panel['null95']):
+                    rows.append(base.field(label+' / '+tag+' simulated null bound',value,panel['people'],kind='control'))
+        headline=rows[0]['quantity'];v=s['reading']
+        basis='. '.join('Players with '+p['band']+' plays: '+p['reading'] for p in s['panels'])+'. The intervals give the sizes compatible with each observed advantage.'
+        limit=s['limit']
+    elif u=='TAUD-S15-W6-PST-0056-MORE-20261121':
+        public=s
+        source='Ryvkina (2023), openESM diary 0056 and its original item dictionary. [Provider record](https://zenodo.org/records/17386601).'
+        sample=f"{s['people']} people supplied {s['prompts']:,} dated prompts. Each slope has its own paired support."
+        q='Do personal event responses repeat across diary halves after accounting for level and spread?'
+        pred='The observed adjusted cross-half covariances exceed the pointwise references from dealing second halves across people.'
+        method='Reproduced the original time and odd/even splits, event counts, weights and adjustment. Dealt the entire second-half profile 200 times on each original support set, recalculating weights and the spread-selection rule after every deal.'
+        rows=[]
+        for panel in s['panels']:
+            label=panel['split']+' / '+panel['name']
+            if not panel['estimable']:
+                rows.append(base.field(label+' / supported people',panel['people'],s['people'],kind='support'))
+                continue
+            rows.append(base.field(label+' / adjusted covariance',panel['original'],panel['people'],*panel['interval']))
+            rows.append(base.field(label+' / valid deals',panel['valid'],s['deals'],unit='deals',kind='control'))
+            if panel['null95'] is not None:
+                for tag,value in zip(('lower','upper'),panel['null95']):
+                    rows.append(base.field(label+' / '+tag+' shuffle bound',value,panel['people'],kind='control'))
+        headline=rows[0]['quantity'];v=s['reading']
+        compared=[p for p in s['panels'] if p.get('above') is not None]
+        basis=f"{sum(p['above'] for p in compared)} of {len(compared)} comparable adjusted covariances exceeded their upper pointwise shuffle bound. "+s['world']
+        limit=s['limit']
     elif card=='T75':
         q='How do the three dating comparisons read within each recorded gender group?'
         source='Keyed Columbia speed-dating release. The original codebook identifies two rater gender categories.'
@@ -711,9 +1079,23 @@ def file_one(u):
               headline=headline,status=status)
     canonical={'TAUD-S15-W6-LB1-0060-20261120-repair1':'TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W6-LD3-0057-20261120-repair1':'TAUD-S15-W6-LD3-0057-20261120','T81-feelings-0057-order1':'T81-feelings-0057','TAUD-SL-B2-reader1':'TAUD-SL-B2'}
     name=canonical.get(u,u.replace('-calendar1-','-'))
+    if u=='TAUD-W9-SPD1-keyed-bind-fit':
+        name='TAUD-W9-SPD1-keyed'
+    if u=='TAUD-W10-LEK1-game-bind-fit':
+        name='TAUD-W10-LEK1-game'
+    if u=='TAUD-CRV1-pitch-bind':
+        name='TAUD-CRV1-pitch'
+    if u=='TAUD-GAT1-bind-fit':
+        name='TAUD-GAT1'
+    if u=='TAUD-CRV1-timing-bind-fit':
+        name='TAUD-CRV1-timing'
+    if u=='TAUD-S15-W8-GAT3-DN-bind-fit':
+        name='TAUD-S15-W8-GAT3-DN'
+    if u in ('TAUD-S15-W6-WLG1-20261121-repair1','TAUD-S15-W7-LGH3-ICSI-CONTEXT-repair1'):
+        name=u.removesuffix('-repair1')
     if name!=u:
         rec['unit']=name
-        if u in ('TAUD-S15-W6-LD3-0057-20261120-repair1','TAUD-S15-W6-LB1-0060-20261120-repair1'):
+        if u in ('TAUD-S15-W6-LD3-0057-20261120-repair1','TAUD-S15-W6-LB1-0060-20261120-repair1','TAUD-S15-W6-WLG1-20261121-repair1','TAUD-S15-W7-LGH3-ICSI-CONTEXT-repair1'):
             predecessor=read(base.RAW/name/'COST.json')['charged_cpu_seconds']
             rec['attempt_costs_cpu_seconds']={name:predecessor,u:rec['cost_cpu_seconds']}
             rec['total_cost_cpu_seconds']=predecessor+rec['cost_cpu_seconds']

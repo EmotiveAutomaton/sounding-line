@@ -1,5 +1,7 @@
 # Codex operations
 
+Every progress report to the curator, including a brief wake or Gear check, gives the current package’s completion percentage and its numerator and denominator. Count each roster entry once across retries. Count a study as filed once the stage’s publication checks pass and include formally closed branches when the roster treats them as complete. Distinguish locally finished work awaiting publication. State the scope if the package spans a sheet and a top-up or either repository has its own roster.
+
 **November 20 diary and KP1 update.** The common diary producer passed 36 constructed checks. LD2 and LD3 preserved their first 100 original-source draws. LD2 and KP1 resumed under counted CPU-only Gear 2. [Execution record](../results/phase_2_4_stage_15/WEEK5/DIARY_OPENING_KP1_0400_20261120.md).
 
 **November 20 policy transition.** KP1 resumed in CPU-only Gear 2 from 200 authenticated draws. The next commissioned build is the common diary runner. [Checkpoint and cost record](../results/phase_2_4_stage_15/WEEK5/LATTICE_POLICY_KP1_0200_20261120.md).

@@ -34,6 +34,39 @@ def plain_columns(rows,sessions):
 
 
 def design(u):
+    if u=='TAUD-W10-OWN1-all-heldback-b2':
+        from . import week11_topup_own1_adjusted
+        return week11_topup_own1_adjusted.design(u)
+    if u=='TAUD-W9-SET2-phone-recovered-FM':
+        from . import week11_topup_set2
+        return week11_topup_set2.design(u)
+    if u=='TAUD-W9-INV4-0057-all-prompts':
+        from . import week11_topup_inv4
+        return week11_topup_inv4.design(u)
+    if u=='TAUD-W9-BND1-dating':
+        from . import week11_topup_bnd1
+        return week11_topup_bnd1.design(u)
+    if u=='TAUD-S15-W8-ADP1-R48':
+        from . import week11_topup_adp1
+        return week11_topup_adp1.design(u)
+    if u=='TAUD-S15-W8-ACC1-R48':
+        from . import week11_topup_acc1_worlds as acceleration
+        return acceleration.design(u)
+    if u in ('TAUD-S15-W7-LGH3-ICSI-CONTEXT','TAUD-S15-W7-LGH3-ICSI-CONTEXT-repair1'):
+        from . import week11_topup_audit_lgh3 as laughter
+        return laughter.design(u)
+    if u=='TAUD-W9-INV1-own':
+        from . import week11_topup_audit_inv1 as game
+        return game.design(u)
+    if u=='TAUD-S15-W6-PST-0056-MORE-20261121':
+        from . import week11_topup_audit_pst as pst
+        return pst.design(u)
+    if u=='TAUD-S15-W6-WLG1-20261121-repair1':
+        from . import week11_topup_audit_wlg1 as wlg1
+        return wlg1.design(u)
+    if u=='TAUD-S15-W6-KP1-COMPLETE-20261121':
+        from . import week11_topup_audit_kp1 as kp1
+        return kp1.design(u)
     if u=='TAUD-S15-W7-ATL-DIARIES':
         from . import week11_topup_audit_atlas as atlas
         return atlas.design(u)
@@ -132,6 +165,39 @@ def design(u):
 
 
 def run(unit,d,mode):
+    if unit=='TAUD-W10-OWN1-all-heldback-b2':
+        from . import week11_topup_own1_adjusted
+        return week11_topup_own1_adjusted.run(unit,d)
+    if unit=='TAUD-W9-SET2-phone-recovered-FM':
+        from . import week11_topup_set2
+        return week11_topup_set2.run(unit,d)
+    if unit=='TAUD-W9-INV4-0057-all-prompts':
+        from . import week11_topup_inv4
+        return week11_topup_inv4.run(unit,d)
+    if unit=='TAUD-W9-BND1-dating':
+        from . import week11_topup_bnd1
+        return week11_topup_bnd1.run(unit,d)
+    if unit=='TAUD-S15-W8-ADP1-R48':
+        from . import week11_topup_adp1
+        return week11_topup_adp1.run(unit,d)
+    if unit=='TAUD-S15-W8-ACC1-R48':
+        from . import week11_topup_acc1_worlds as acceleration
+        return acceleration.run(unit,d)
+    if unit in ('TAUD-S15-W7-LGH3-ICSI-CONTEXT','TAUD-S15-W7-LGH3-ICSI-CONTEXT-repair1'):
+        from . import week11_topup_audit_lgh3 as laughter
+        return laughter.run(unit,d)
+    if unit=='TAUD-W9-INV1-own':
+        from . import week11_topup_audit_inv1 as game
+        return game.run(unit,d)
+    if unit=='TAUD-S15-W6-PST-0056-MORE-20261121':
+        from . import week11_topup_audit_pst as pst
+        return pst.run(unit,d)
+    if unit=='TAUD-S15-W6-WLG1-20261121-repair1':
+        from . import week11_topup_audit_wlg1 as wlg1
+        return wlg1.run(unit,d)
+    if unit=='TAUD-S15-W6-KP1-COMPLETE-20261121':
+        from . import week11_topup_audit_kp1 as kp1
+        return kp1.run(unit,d)
     if unit=='TAUD-S15-W7-ATL-DIARIES':
         from . import week11_topup_audit_atlas as atlas
         return atlas.run(unit,d)

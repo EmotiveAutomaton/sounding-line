@@ -57,6 +57,18 @@ December 6. The TUS1 runner uses the four original ATUS survey-year bindings and
 
 December 6. The TXT1 invented comparison recovered the two planted signals. The original research adapter assumed the frozen reader supplied exactly nineteen outputs. The pinned reader also supplies emotion channels. The repaired adapter looks up each registered tag once by name, checks missing and duplicate names on invented inputs, and reproduces the original rehearsal table. [Receipt and limits](exchange/WEEK10_RETURN.md).
 
+## December 12 Round 43 archive checks
+
+| Source | Verified holding or binding |
+|---|---|
+| Sun, Kaufman and Smillie · `sun-kaufman-smillie-bfas` | Two original sample CSVs, the 706-person combined CSV and original codebook from OSF 6pjy9 v1. The combined file pairs all ten Big Five aspects with Ryff purpose (`PUR_POMP`) and PERMA meaning (`M_POMP`). The sample is cross-sectional. Class P, no licence stated, local tests only. [Provider files](https://osf.io/6pjy9/) |
+| ATUS activity and company files | Activity, Who and Well-Being releases are held for 2010, 2012, 2013 and 2021. The `atus-activity-lexicons` PDFs and lookup have a verified `atus-activity-lexicons-examples` companion containing all four official XLS workbooks. BLS public domain, cite BLS. [Lexicons](https://blsmon1.bls.gov/tus/lexicons.htm) |
+| PRISM | At revision `18ab5cfb37456f4ec8cbc00212ce54cf7b1239f6`, `conversation_type` has 2,438 controversy-guided, 2,460 values-guided and 3,113 unguided conversations. The Round 42 source receipt pins the existing engine input files. [Provider card](https://huggingface.co/datasets/HannahRoseKirk/prism-alignment/blob/18ab5cfb37456f4ec8cbc00212ce54cf7b1239f6/README.md) |
+| openESM 0056, 0057 and 0076 | The 0056 and 0057 prompt releases both hold `interaction_partner1` through `interaction_partner5`, with documented relationship roles, alongside `int_angry` and `status_respected`. The 0057 BFI-2-S baseline has separate item pairs for Organization and Productiveness. Diary 0076 documents pleasantness, playfulness and meaningfulness for the most recent interaction. |
+| ISEAR | The original free-text situation field is `SIT`. Appraisal fields are `EXPC`, `PLEA`, `PLAN`, `FAIR`, `CAUS`, `COPING`, `MORL`, `SELF` and `RELA`. The retained enISEAR/deISEAR package README gives ODC-BY 1.0 and identifies its separately post-annotated appraisal subsets. |
+
+The Round 43 archive receipts, source pins and outstanding access decisions are in `DATA_ROOT/_handoffs/repo-requests/DC-20261212-R43/`.
+
 ## December 10 Round 42 archive source
 
 The Rochester Adult Longitudinal Study export `RALSWBLGSitems.csv` and the original author scoring script are verified under `open/rals-generativity-wellbeing/`. The OSF v1 export binds 2002 and 2014 Ryff environmental mastery, Loyola generativity and Ryff purpose in life by `ID`. The six score fields use 0–1 units and `NA` for missing. Class P, no licence stated, local tests only. The field bindings, reporting terms and checksums are in `DATA_ROOT/_handoffs/repo-requests/DC-20261209-R42/02-rochester/`. [OSF file record](https://api.osf.io/v2/files/5fc697ec4269db00931c6407/).

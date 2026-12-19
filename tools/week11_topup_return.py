@@ -8,7 +8,7 @@ from tools import week11_reports as base, week11_queue as queue
 
 STATE=base.STATE
 RAW=base.RAW
-REPAIRS={'T21-bind','T31-bind','T42-bind','T43-bind','T91-bind'}
+REPAIRS={'T21-bind','T31-bind','T42-bind','T43-bind','T91-bind','TAUD-S15-W6-WLG1-20261121'}
 FAMILIES=[
  ('T20','T20-qualify'),
  ('T21','T21-bind T21-cal-0057 T21-cal-0056 T21-0057 T21-0056 T21-strata-0057 T21-feelings-list-0057 T21-feelings-list-0056 T21-feelings-0057 T21-feelings-0056'),
@@ -91,9 +91,23 @@ def roster(asof,plan,published):
     def status(u):
         if filed(u):return 'landed',source_link(u)
         actual='T81-feelings-0057-order1' if u=='T81-feelings-0057' else (u+'-repair1' if u in REPAIRS else u)
-        if u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LB1-0060-20261120') and (STATE/'reviews'/(u+'-repair1.json')).is_file():actual=u+'-repair1'
+        if u in ('TAUD-S15-W6-LD3-0057-20261120','TAUD-S15-W6-LB1-0060-20261120','TAUD-S15-W7-LGH3-ICSI-CONTEXT') and (STATE/'reviews'/(u+'-repair1.json')).is_file():actual=u+'-repair1'
         if u=='TAUD-SL-B2' and (STATE/'reviews/TAUD-SL-B2-reader1.json').is_file():
             actual='TAUD-SL-B2-reader1'
+        if u=='TAUD-CRV1-pitch' and (STATE/'reviews'/(u+'-bind.json')).is_file():
+            actual=u+'-bind'
+        if u in ('TAUD-GAT1','TAUD-CRV1-timing','TAUD-S15-W8-GAT3-DN','TAUD-W9-SPD1-keyed','TAUD-W10-LEK1-game') and (STATE/'reviews'/(u+'-bind-fit.json')).is_file():
+            actual=u+'-bind-fit'
+        if u=='TAUD-W10-OWN1-all-heldback-b2' and (STATE/'reviews'/(u+'-bind-positions.json')).is_file() and not (STATE/'reviews'/(u+'.json')).is_file():
+            actual=u+'-bind-positions'
+            if (RAW/actual/'COMPLETE.json').is_file():
+                return 'blocked','Sounding Line. The held-back choice keys are bound to encounter position and session counts. The adjusted refit awaits qualification.'
+        if u=='TAUD-S15-W8-ACC1-R48' and (STATE/'reviews'/(u+'-bind-shuffles.json')).is_file():
+            shuffle=u+'-bind-shuffles'
+            if not (RAW/shuffle/'COMPLETE.json').is_file():
+                actual=shuffle
+            elif not (STATE/'reviews'/(u+'.json')).is_file():
+                return 'blocked','Sounding Line. The 200 within-player shuffles are complete. The source-sized no-acceleration simulation is still required.'
         if u.startswith('T52-') and u[-4:].isdigit():
             prefix,source=u.rsplit('-',1)
             retry=prefix+'-calendar1-'+source
@@ -111,6 +125,13 @@ def roster(asof,plan,published):
             return 'blocked','Sounding Line. Required native completion: '+', '.join(dep)+'.' if dep else 'Sounding Line. Inspect the native attempt or its held disposition.'
         if u=='T92-meter':return 'blocked','ToMpathy verified the 616-event blind input. G62 awaits an available workstation GPU run. Its keyed eight-field return opens the meter.'
         if u=='T51-kernel':return 'blocked','Archive. Only the original first study is verified. A second ordered roster is required.'
+        if u=='TAUD-CRV1-pitch':
+            return 'blocked',('Sounding Line binding. The protocol fixes infant speech second and adult speech fourth. '
+                              'The archive confirmed the absence of actual take order, full session duration and take count.')
+        if u=='TAUD-S15-W8-LKG2-R48':
+            return 'blocked',('Only the pooled standing gap was released. The archive found neither the score-deal '
+                              'table nor the within-person comparison (DC-20261214-TAUD-LKG2). A newly released '
+                              'aggregate would reopen this row. The top-up has no sealed call.')
         if u=='TAUD-SL-CA5':return 'blocked','Sounding Line source intake. The original local run retained group summaries and item-wise deals. The whole-profile audit needs already-adjusted, paired half-profiles. The top-up permits gender data only in T75.'
         if u=='T51-forms':
             if summary('T51-forms-cal').get('opens') is False:return closure('T51-forms-cal','Both sets of twenty planted worlds lacked paired plays.')
@@ -171,6 +192,11 @@ def overlay(asof,plan,state,published,previous_text):
     line=f'The local ready list has been {"empty" if flag else "nonempty"} since {since:%Y-%m-%d %H:%M} UTC.'
     if ready:line+=f' {len(ready)} qualified unit'+('s await' if len(ready)!=1 else ' awaits')+' a start.'
     else:line+=' Running units are counted separately below.'
+    total = len(state['units']) + len(rows)
+    landed = sum(item['state'] == 'landed' for item in state['units']) + sum(status == 'landed' for _,_,status,_ in rows)
+    package_progress = (f'Of the {total} main-roster entries on the December 9 sheet and its December 12 top-up, '
+                        f'{landed} are filed or formally closed ({100*landed/total:.1f}%). '
+                        'The December 9 conditional checklist is tracked separately. Each audit counts once across its attempts.')
     own=next(u for u in ('SET5S-0057-resume2','SET5S-0057-resume1','SET5S-0057') if (STATE/'reviews'/(u+'.json')).is_file())
     if (RAW/own/'COMPLETE.json').is_file():
         diary='complete'
@@ -190,6 +216,7 @@ def overlay(asof,plan,state,published,previous_text):
     admission=(f'{seats} shared reservations were active. Available memory was {room["ram_available_GiB"]:.1f} GiB and commit headroom was {room["commit_headroom_GiB"]:.1f} GiB.'
                +(' At this snapshot the ready units were '+pending+'.' if pending else ''))
     lines=[line,'',f'# Week 11 · Round 43, Block {plan["block"]}','',
+        package_progress,'',
         f'The December 12 top-up and December 9 sheet share a ceiling of 3,700,000 CPU-seconds and up to eight local CPU slots. The workstation is in Gear {state["host_gears"]["workstation"]}. The original diary shuffle is '+diary+'. The closing table is due December 19 at 04:00 UTC.','',
         '| Pinned addition | SHA-256 |','|---|---|',
         f'| [Line 2.7 amendment](../design/stage-15/week11/LINE_2_7_2026-12-13.md) | `{gear.INCOME_SHA256}` |',
