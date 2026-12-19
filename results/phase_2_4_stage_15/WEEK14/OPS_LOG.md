@@ -111,3 +111,11 @@ Correction to the 21:18 UTC snapshot. The scaled recovery fit held the reservati
 At 21:37 UTC on December 19, the [lead sham](../../../docs/exchange/r48/W14-OVERLAY-sham-lead.md) and [middle sham](../../../docs/exchange/r48/W14-OVERLAY-sham-middle.md) settled for 717.921875 and 697.75 CPU-seconds respectively. All 30 fits reproduced their held losses and intervals. Counts of players, decisions and observed gambles agreed with each original window and, for the lead, the offer-scaled comparison. The middle pair still needs its offer-scaled fit. The same stream of generated signs serves both windows. Retain all pairs and rival checks before interpretation.
 
 The recovery sham reserved the slot released by OVERLAY-sham-lead after 3.24 seconds (0.00090 worker-hours). At 21:38 UTC four workers were active. The next timing admission needed about 37.01 GiB of headroom against 34.29 GiB available. The three remaining timing reviews and the common diary comparison represented 3,120 CPU-seconds of waiting work. The successor retained all four timing reservations or reviews still needed. No new allowance or change to Sunday duties.
+
+## Saturday third timing pair
+
+OVERLAY-sham-recovery finished at 21:48 UTC for 640.3125 CPU-seconds. OVERLAY-sham-short took its slot 4.88 seconds later (0.00136 worker-hours). OVERLAY-scaled-short finished at 21:53 UTC for 684.28125 CPU-seconds.
+
+The [recovery sham](../../../docs/exchange/r48/W14-OVERLAY-sham-recovery.md) had the same counts of players, decisions and observed gambles as both earlier recovery comparisons. The [offer-scaled short window](../../../docs/exchange/r48/W14-OVERLAY-scaled-short.md) also matched the original short window on those counts. All 30 saved fits reproduced the held losses and intervals. The sham uses one fixed sign stream. Keep the remaining pairs and competing simulations together before interpreting the pattern.
+
+At 21:51 UTC all five workers were active. The middle fit and common diary comparison had 1,120 CPU-seconds of forecast work waiting. The latter follows all timing admissions. The original exchange cap remains in force. No change to the scope or Sunday handoff.

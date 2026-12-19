@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 third timing pair
+
+The [recovery sham](exchange/r48/W14-OVERLAY-sham-recovery.md) matched the original and offer-scaled recovery windows on counts of players, decisions and observed gambles. The [offer-scaled short window](exchange/r48/W14-OVERLAY-scaled-short.md) also matched the original short window on those counts. The short sham took the recovery slot.
+
 ## December 19 · Week 14 lead and middle shams
 
 The [lead sham](exchange/r48/W14-OVERLAY-sham-lead.md) and [middle sham](exchange/r48/W14-OVERLAY-sham-middle.md) finished on December 19 at 21:37 UTC. The recovery sham followed. Check the middle window against its offer-scaled counterpart when available.

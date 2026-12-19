@@ -263,3 +263,19 @@ Can a fixed sham draw mimic personal gain on the middle clock? The sham sign sho
 Replace the added feedback clock by fixed independent signs on nonconstant chosen gambles. Keep the actual payment history in all rivals. Use shifts (4, 5, 6, 7, 8) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Single seeded specificity diagnostic only.
 
 [Report and table](../../../docs/exchange/r48/W14-OVERLAY-sham-middle.md) · [Receipt](OVERLAY-sham-middle.json)
+
+### S15-W14-OVERLAY-sham-recovery
+
+Can a fixed sham draw mimic personal gain on the recovery clock? The sham sign should give no private timing advantage.
+
+Replace the added feedback clock by fixed independent signs on nonconstant chosen gambles. Keep the actual payment history in all rivals. Use shifts (9, 10, 11, 12) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Single seeded specificity diagnostic only.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-sham-recovery.md) · [Receipt](OVERLAY-sham-recovery.json)
+
+### S15-W14-OVERLAY-scaled-short
+
+Does offer-scaled surprise improve personal prediction on the short clock? The immediate gain should exceed the recovery gain after scaling to the two prize outcomes.
+
+Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (2, 3) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Equal odds are a reference assumption. Assignment is unverified.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-scaled-short.md) · [Receipt](OVERLAY-scaled-short.json)

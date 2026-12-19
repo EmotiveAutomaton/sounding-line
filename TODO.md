@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 third timing pair
+
+The [recovery sham](docs/exchange/r48/W14-OVERLAY-sham-recovery.md) completes the third pair. Check both short and middle pairs before comparing all five windows. Retain the rival simulations and the common diary comparison. The exchange simulation may reach its CPU ceiling. Preserve its verified checkpoints.
+
 ## December 19 · Week 14 lead and middle shams
 
 The [lead sham](docs/exchange/r48/W14-OVERLAY-sham-lead.md) matched the offer-scaled lead on opportunity counts. The [middle sham](docs/exchange/r48/W14-OVERLAY-sham-middle.md) matched the original middle window. Reconcile the remaining recovery, short and middle pairs in order. Keep the simulation checks and diary comparison under their original limits.
