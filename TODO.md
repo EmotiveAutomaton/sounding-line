@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 lead and middle shams
+
+The [lead sham](docs/exchange/r48/W14-OVERLAY-sham-lead.md) matched the offer-scaled lead on opportunity counts. The [middle sham](docs/exchange/r48/W14-OVERLAY-sham-middle.md) matched the original middle window. Reconcile the remaining recovery, short and middle pairs in order. Keep the simulation checks and diary comparison under their original limits.
+
 ## December 19 · Week 14 recovery handoff
 
 Match the [offer-scaled recovery fit](docs/exchange/r48/W14-OVERLAY-scaled-recovery.md) to its sham. The lead and middle shams started first. Reconcile all five pairs in registered order, regardless of completion order. Keep the three remaining simulations and the common diary comparison under their existing limits.

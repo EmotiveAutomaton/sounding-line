@@ -103306,4 +103306,42 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Equal odds are a reference assumption. Assignment is unverified.
 
 OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-scaled-recovery.md).
+
+### S15-W14-OVERLAY-sham-lead
+
+Can a fixed sham draw mimic personal gain on the lead clock? The sham sign should give no private timing advantage.
+
+**Method.** Replace the added feedback clock by fixed independent signs on nonconstant chosen gambles. Keep the actual payment history in all rivals. Use shifts (-1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 199010 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Deliberately unavailable future feedback. Falsification only. Single seeded specificity diagnostic only.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-sham-lead.md).
+
+### S15-W14-OVERLAY-sham-middle
+
+Can a fixed sham draw mimic personal gain on the middle clock? The sham sign should give no private timing advantage.
+
+**Method.** Replace the added feedback clock by fixed independent signs on nonconstant chosen gambles. Keep the actual payment history in all rivals. Use shifts (4, 5, 6, 7, 8) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 334603 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Single seeded specificity diagnostic only.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-sham-middle.md).
 <!-- End Week 14 evidence -->

@@ -1,8 +1,8 @@
-5 reviewed units waiting, longest queued 6.63 h. 5 running. 31/41 built units complete locally (75.6%). 19.48 hours to Sunday handoff.
+4 reviewed units waiting, longest queued 6.77 h. 4 running. 33/41 built units complete locally (80.5%). 19.34 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T21:31:19.435606+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T21:39:20.678959+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -38,7 +38,7 @@ In the [stationary simulation](r48/W14-OVERLAY-stationary.md), 0 of 200 panels c
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 75835.828 CPU-seconds including the failed diary and timing attempts. Open reservations total 148,800.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 77251.500 CPU-seconds including the failed diary and timing attempts. Open reservations total 146,400.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -75,13 +75,13 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | OVERLAY-scaled-immediate | [report](r48/W14-OVERLAY-scaled-immediate.md) | complete 791.3594 | 1000 | 2400 |
 | OVERLAY-sham-immediate | [report](r48/W14-OVERLAY-sham-immediate.md) | complete 742.5938 | 1000 | 2400 |
 | OVERLAY-scaled-lead | [report](r48/W14-OVERLAY-scaled-lead.md) | complete 720.8594 | 1000 | 2400 |
-| OVERLAY-sham-lead | running | reserved 2400 | 1000 | 2400 |
+| OVERLAY-sham-lead | [report](r48/W14-OVERLAY-sham-lead.md) | complete 717.9219 | 1000 | 2400 |
 | OVERLAY-scaled-recovery | [report](r48/W14-OVERLAY-scaled-recovery.md) | complete 629.2188 | 1000 | 2400 |
-| OVERLAY-sham-recovery | ready | — | 1000 | 2400 |
+| OVERLAY-sham-recovery | running | reserved 2400 | 1000 | 2400 |
 | OVERLAY-scaled-short | ready | — | 1000 | 2400 |
 | OVERLAY-sham-short | ready | — | 1000 | 2400 |
 | OVERLAY-scaled-middle | ready | — | 1000 | 2400 |
-| OVERLAY-sham-middle | running | reserved 2400 | 1000 | 2400 |
+| OVERLAY-sham-middle | [report](r48/W14-OVERLAY-sham-middle.md) | complete 697.7500 | 1000 | 2400 |
 | PARAGON-common | ready | — | 120 | 900 |
 
 ## Coverage and reopening conditions
