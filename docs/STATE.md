@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 13 timing follow-ups
+
+The workstation returned to Gear 1 at 08:00 UTC. Spark remains in Gear 2. [LEARN-tail](exchange/r48/W13-LEARN-tail.md), [LEARN-clock](exchange/r48/W13-LEARN-clock.md) and [LEARN-pair](exchange/r48/W13-LEARN-pair.md) ran sequentially on the workstation. The ready list emptied at 08:06:18 UTC. The last job finished at 08:06:21. All 40 units are complete locally. The [return](exchange/WEEK13_RETURN.md) separates the three new simulations from the previous 37. No allowance increase or GPU loan was needed.
+
 ## December 18 · Week 13
 
 The ready list emptied at 01:53:25 UTC on December 19. All 37 units finished by 01:53:44, including one separate verification of the failed transfer control. The [operations log](../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) reconciles 37 successes and four failed attempts. The [sensitivity check](exchange/r48/W13-LOOK-bracket.md) leaves the original recovery failure intact. The [independent calculation](exchange/r48/W13-CHECK-transfer.md) reproduced the transfer control failure. The primary comparison is void. No new theory claim follows.

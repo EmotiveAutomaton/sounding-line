@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3395 legacy records retained; 12 reviewed annotations; 3383 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3398 legacy records retained; 12 reviewed annotations; 3386 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2372,10 +2372,13 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W13-GAME-paths](../../results/phase_2_4_stage_15/WEEK13/GAME-paths.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L219) |
 | [S15-W13-GAP-grid](../../results/phase_2_4_stage_15/WEEK13/GAP-grid.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L35) |
 | [S15-W13-LEARN-anchor](../../results/phase_2_4_stage_15/WEEK13/LEARN-anchor.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L51) |
+| [S15-W13-LEARN-clock](../../results/phase_2_4_stage_15/WEEK13/LEARN-clock.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L307) |
 | [S15-W13-LEARN-event](../../results/phase_2_4_stage_15/WEEK13/LEARN-event.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L115) |
 | [S15-W13-LEARN-lengths](../../results/phase_2_4_stage_15/WEEK13/LEARN-lengths.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L227) |
 | [S15-W13-LEARN-map](../../results/phase_2_4_stage_15/WEEK13/LEARN-map.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L171) |
+| [S15-W13-LEARN-pair](../../results/phase_2_4_stage_15/WEEK13/LEARN-pair.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L315) |
 | [S15-W13-LEARN-shifts](../../results/phase_2_4_stage_15/WEEK13/LEARN-shifts.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L275) |
+| [S15-W13-LEARN-tail](../../results/phase_2_4_stage_15/WEEK13/LEARN-tail.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L299) |
 | [S15-W13-LEARN-width](../../results/phase_2_4_stage_15/WEEK13/LEARN-width.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L203) |
 | [S15-W13-LOOK-bind](../../results/phase_2_4_stage_15/WEEK13/LOOK-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L19) |
 | [S15-W13-LOOK-bracket](../../results/phase_2_4_stage_15/WEEK13/LOOK-bracket.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L259) |

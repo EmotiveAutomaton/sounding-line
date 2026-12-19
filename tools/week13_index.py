@@ -60,6 +60,8 @@ def build():
             action='Verify the independence of any proposed comparison source separately from its accuracy.'
         if k=='W13-LEARN-shifts':
             action='Require independent timing evidence and reject displaced permanent changes before applying the detector.'
+        if k in ('W13-LEARN-tail','W13-LEARN-clock','W13-LEARN-pair'):
+            action='Validate the timing, scale and signal isolation of a comparison measure before any human test.'
         if k in ('W13-LOOK-transfer','W13-CHECK-transfer'):
             action='Withhold the primary transfer reading. Any new test needs an independently validated exchange.'
         row=dict(id=cid,at=rec['completed'],card=card,record_kind=kind,estimand=s['question'],
@@ -85,6 +87,9 @@ def build():
             selected=[r for r in t if r['quantity'].endswith((' value gain',' control passes',' exchangeable'))]
         if k=='W13-LEARN-shifts':
             selected=[r for r in t if ' audit ' in r['quantity']]
+        if k in ('W13-LEARN-tail','W13-LEARN-clock','W13-LEARN-pair'):
+            selected=[t[0]]+[r for r in t if ' audit ' in r['quantity'] and
+                              ('0.05' in r['quantity'] or r['quantity'].endswith('plateau'))]
         if k=='W13-CHECK-transfer':
             selected=[r for r in t if r['quantity'].endswith(('reproduced','absolute difference','control gain'))]
         for r in selected:

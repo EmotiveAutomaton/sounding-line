@@ -60,6 +60,9 @@ UNITS.update({
     'LEARN-shifts': ('stress', 1, 600, 10, ('LEARN-lengths','LEARN-event')),
     'LOOK-transfer': ('transfer', 7, 12000, 1500, ('LOOK-horizons','CHECK-look')),
     'CHECK-transfer': ('transfer_check', 4, 1800, 120, ('LOOK-transfer',)),
+    'LEARN-tail': ('tail', 1, 600, 15, ('LEARN-shifts','LEARN-lengths')),
+    'LEARN-clock': ('tail', 1, 600, 30, ('LEARN-shifts',)),
+    'LEARN-pair': ('pair', 1, 600, 15, ('LEARN-tail','LEARN-clock')),
 })
 def mod(u):
     return importlib.import_module('.week13_'+UNITS[u][0],__package__)

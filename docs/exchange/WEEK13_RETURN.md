@@ -1,4 +1,4 @@
-The ready list has been empty since 2026-12-19T01:53:25 UTC. The last job finished at 2026-12-19T01:53:44 UTC. Oldest eligible wait at most 0.000 hours. 36.90 hours to the Sunday return. [Week 11 closing table](WEEK11_CLOSING_TABLE.md) filed and verified.
+The ready list has been empty since 2026-12-19T08:06:18 UTC. The last job finished at 2026-12-19T08:06:21 UTC. Oldest eligible wait at most 0.000 hours. 32.83 hours to the Sunday return. Week 11 closing table [filed and verified](WEEK11_CLOSING_TABLE.md).
 
 # Week 13 · What is worth finding out?
 
@@ -8,7 +8,7 @@ The ready list has been empty since 2026-12-19T01:53:25 UTC. The last job finish
 
 **Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.
 
-23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 14 of 14 reports. Overall 37/37 (100.0%). All 37 reports were verified on [GitHub](https://github.com/EmotiveAutomaton/sounding-line/commit/65a1442bb6dce15310c9a13183948b92051aba89). Queue checked at 2026-12-19T04:05:58.383478+00:00.
+23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 17 of 17 reports. Overall 40/40 (100.0%). Publication is verified separately. Records as of 2026-12-19T08:10:22.038922+00:00.
 
 The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.
 
@@ -81,9 +81,21 @@ The transfer check withheld each price layout along with the participant and pro
 
 The random-price comparison is void. All 200 control exchanges cleared the test, above the permitted 20. The [independent calculation](r48/W13-CHECK-transfer.md) reproduced the original scores and control counts for all three layouts. It verifies the arithmetic and leaves the result void.
 
+## Can a second measure distinguish a brief response from a lasting change?
+
+Three exploratory simulations followed the first 37 units. Each required at least 160 detections in 200 useful cases and at most 20 false calls in 200 for each rival. The stricter recovery requirement was 180.
+
+[LEARN-tail](r48/W13-LEARN-tail.md) At 1,678 people the original detected 182 of 200 useful responses but failed five rival checks. Allowing for jumps up to two days away kept every rival under the limit and detected 78 of 200. Neither sample size reached the required 160 with this adjustment.
+
+[LEARN-clock](r48/W13-LEARN-clock.md) Across the three onset times, the best worst-case recovery was 131 of 200. Two-day and four-day adjustments protected against jumps within their respective ranges. Every layout confused a temporary plateau with a decay. None met all requirements.
+
+[LEARN-pair](r48/W13-LEARN-pair.md) At 300 people the matched comparison detected 198 of 200 useful responses. The largest false counts per 200 for matched, weakened and delayed comparisons were 11, 74, 199 respectively. At 1678 people the matched comparison detected 200 of 200 useful responses. The largest false counts per 200 for matched, weakened and delayed comparisons were 11, 198, 200 respectively.
+
+A comparison can help only if it tracks the disruption closely and misses the response of interest. A reporting effect confined to the first measure remains indistinguishable. These generated cases leave the original human question open.
+
 ## Accounting and queue
 
-CPU used 4,663.2344 seconds including failures. Reserved 0 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 5. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
+CPU used 4,666.1562 seconds including failures. Reserved 0 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
 
 Sounding Line owns all builds and release checks. Forecasts are seconds for whole units. Blocked work contributes no ready hours. The [bracket](../design/stage-15/week13/LOOK_BRACKET.md), [three further comparisons](../design/stage-15/week13/RANK5.md) and [verification](../design/stage-15/week13/TRANSFER_CHECK.md) have separate receipts. No allowance increased.
 
@@ -128,6 +140,9 @@ The registered queue is exhausted. The Sunday return remains open. A fresh human
 | LEARN-shifts | [report](r48/W13-LEARN-shifts.md) | complete 0.8750 | 10 | 600 |
 | LOOK-transfer | [report](r48/W13-LOOK-transfer.md) | complete 112.0781 | 1500 | 12000 |
 | CHECK-transfer | [report](r48/W13-CHECK-transfer.md) | complete 18.6719 | 120 | 1800 |
+| LEARN-tail | [report](r48/W13-LEARN-tail.md) | complete 0.9375 | 15 | 600 |
+| LEARN-clock | [report](r48/W13-LEARN-clock.md) | complete 1.0469 | 30 | 600 |
+| LEARN-pair | [report](r48/W13-LEARN-pair.md) | complete 0.9375 | 15 | 600 |
 
 ## Comparisons and limits
 
@@ -204,6 +219,12 @@ The registered queue is exhausted. The Sunday return remains open. A fresh human
 **[LOOK-transfer](r48/W13-LOOK-transfer.md)** · random value gain -0.000973491 nats per decision. The primary layout is random prices. A layout with no exchange or at least 21 control passes is void. Matching on duration makes this an implementation check. Exposure prevents fresh confirmation or a claim about mental computation.
 
 **[CHECK-transfer](r48/W13-CHECK-transfer.md)** · layouts reproduced 3 of 3 layouts. A match verifies the calculation only. A failed control still voids the original comparison. The control range is the minimum and maximum of exactly the same exchanges.
+
+**[LEARN-tail](r48/W13-LEARN-tail.md)** · Guarded layouts meeting all tested requirements 0 layouts. Exploratory simulation only. A matching reporting effect is indistinguishable. A symmetric range describes only tested jumps. No human inference or revision of the parent.
+
+**[LEARN-clock](r48/W13-LEARN-clock.md)** · Guarded layouts meeting all tested requirements 0 layouts. Exploratory simulation only. A matching reporting effect is indistinguishable. A symmetric range describes only tested jumps. No human inference or revision of the parent.
+
+**[LEARN-pair](r48/W13-LEARN-pair.md)** · Matched layouts meeting all requirements 2 layouts. An equally timed comparison free of the focal signal is assumed. A reporting artifact unique to the first measure can look identical to a response. This synthetic check does not establish a human mechanism.
 
 [Design](../design/stage-15/week13/DESIGN.md) · [Exchange](NS1/S/INDEX.md) · [All reports](HELD_RESULTS_DIGEST.md)
 

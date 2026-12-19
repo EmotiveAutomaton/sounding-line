@@ -1,0 +1,1139 @@
+{
+  "unit": "LEARN-pair",
+  "attempt": "LEARN-pair",
+  "completed": "2026-12-19T08:06:21.014083+00:00",
+  "terminal_sha256": "2e64ef8ec004fd67610382375076a4f878ca3a303a3b332abfcef7f28fe625df",
+  "result_sha256": "95be66090e8ddb66bdb77e1ae29f6f77ac8f463b7ae4f42828badf57902ad9e6",
+  "review_sha256": "6910d02101961b0558b0fb1db50c710e07f6247aac45d3f729c17b829fb74f2b",
+  "cost_cpu_seconds": 0.9375,
+  "scope": "synthetic",
+  "aggregate": {
+    "basis": "300 alone recovered 200/200 at .05. Worst rival 200/200. Failed rivals (numbers are jump days) ramp, plateau, -2, -1, 0, 1. Reversal False. 300 matched recovered 198/200 at .05. Worst rival 11/200. Failed rivals (numbers are jump days) none. Reversal False. 300 attenuated recovered 198/200 at .05. Worst rival 74/200. Failed rivals (numbers are jump days) plateau, -2, -1, 0. Reversal False. 300 late recovered 198/200 at .05. Worst rival 199/200. Failed rivals (numbers are jump days) ramp, 0, 1, 2. Reversal False. 1678 alone recovered 200/200 at .05. Worst rival 200/200. Failed rivals (numbers are jump days) ramp, plateau, -2, -1, 0, 1. Reversal False. 1678 matched recovered 200/200 at .05. Worst rival 11/200. Failed rivals (numbers are jump days) none. Reversal False. 1678 attenuated recovered 200/200 at .05. Worst rival 198/200. Failed rivals (numbers are jump days) ramp, plateau, -2, -1, 0, 1. Reversal False. 1678 late recovered 200/200 at .05. Worst rival 200/200. Failed rivals (numbers are jump days) ramp, 0, 1, 2. Reversal False.",
+    "headline": "Matched layouts meeting all requirements",
+    "intervals": {
+      "1678 alone audit 0.025": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit 0.05": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit jump +0": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit jump +1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit jump +2": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 alone audit jump -1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit jump -2": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit ramp": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 alone audit stable": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678 attenuated audit 0.025": [
+        194.49162030848834,
+        199.97468379439803
+      ],
+      "1678 attenuated audit 0.05": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 attenuated audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 attenuated audit jump +0": [
+        169.95744242644884,
+        187.56812674918677
+      ],
+      "1678 attenuated audit jump +1": [
+        24.1391246472028,
+        45.874320078779775
+      ],
+      "1678 attenuated audit jump +2": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678 attenuated audit jump -1": [
+        123.14446045491457,
+        149.7389348690963
+      ],
+      "1678 attenuated audit jump -2": [
+        59.646685273463675,
+        87.16680595799953
+      ],
+      "1678 attenuated audit plateau": [
+        192.86906632055204,
+        199.7573301972505
+      ],
+      "1678 attenuated audit ramp": [
+        33.820509425889576,
+        57.84792119379543
+      ],
+      "1678 attenuated audit stable": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 late audit 0.025": [
+        194.49162030848834,
+        199.97468379439803
+      ],
+      "1678 late audit 0.05": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 late audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 late audit jump +0": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 late audit jump +1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 late audit jump +2": [
+        180.7444711132238,
+        194.4455490895649
+      ],
+      "1678 late audit jump -1": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 late audit jump -2": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 late audit plateau": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 late audit ramp": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 late audit stable": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 matched audit 0.025": [
+        194.49162030848834,
+        199.97468379439803
+      ],
+      "1678 matched audit 0.05": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 matched audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 matched audit jump +0": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678 matched audit jump +1": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678 matched audit jump +2": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678 matched audit jump -1": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "1678 matched audit jump -2": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "1678 matched audit plateau": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "1678 matched audit ramp": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678 matched audit stable": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 alone audit 0.025": [
+        141.07872108680382,
+        165.2838274397241
+      ],
+      "300 alone audit 0.05": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 alone audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 alone audit jump +0": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 alone audit jump +1": [
+        136.80743333404087,
+        161.67856607548853
+      ],
+      "300 alone audit jump +2": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 alone audit jump -1": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 alone audit jump -2": [
+        194.49162030848834,
+        199.97468379439803
+      ],
+      "300 alone audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 alone audit ramp": [
+        167.6407568860634,
+        185.9533672941577
+      ],
+      "300 alone audit stable": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 attenuated audit 0.025": [
+        84.74741006341546,
+        113.28266900499658
+      ],
+      "300 attenuated audit 0.05": [
+        192.86906632055204,
+        199.7573301972505
+      ],
+      "300 attenuated audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 attenuated audit jump +0": [
+        41.96066749322888,
+        67.43051813750036
+      ],
+      "300 attenuated audit jump +1": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 attenuated audit jump +2": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300 attenuated audit jump -1": [
+        24.1391246472028,
+        45.874320078779775
+      ],
+      "300 attenuated audit jump -2": [
+        19.017503471803977,
+        39.18905222392286
+      ],
+      "300 attenuated audit plateau": [
+        60.5939648542474,
+        88.1892969569663
+      ],
+      "300 attenuated audit ramp": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "300 attenuated audit stable": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300 late audit 0.025": [
+        84.74741006341546,
+        113.28266900499658
+      ],
+      "300 late audit 0.05": [
+        192.86906632055204,
+        199.7573301972505
+      ],
+      "300 late audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 late audit jump +0": [
+        194.49162030848834,
+        199.97468379439803
+      ],
+      "300 late audit jump +1": [
+        164.2052499842401,
+        183.4895316342823
+      ],
+      "300 late audit jump +2": [
+        71.11223545170475,
+        99.33917363308421
+      ],
+      "300 late audit jump -1": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300 late audit jump -2": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 late audit plateau": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300 late audit ramp": [
+        160.81094777607714,
+        180.98249652819604
+      ],
+      "300 late audit stable": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300 matched audit 0.025": [
+        84.74741006341546,
+        113.28266900499658
+      ],
+      "300 matched audit 0.05": [
+        192.86906632055204,
+        199.7573301972505
+      ],
+      "300 matched audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 matched audit jump +0": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 matched audit jump +1": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300 matched audit jump +2": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 matched audit jump -1": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 matched audit jump -2": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300 matched audit plateau": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 matched audit ramp": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 matched audit stable": [
+        5.554450910435016,
+        19.25552888677617
+      ]
+    },
+    "layouts": [
+      {
+        "failed": [
+          "ramp",
+          "plateau",
+          "-2",
+          "-1",
+          "0",
+          "1"
+        ],
+        "method": "alone",
+        "ordinary": false,
+        "people": 300,
+        "pilot_seconds": {
+          "-1": 0.00025289994664490223,
+          "-2": 0.00026320014148950577,
+          "0": 0.00025109993293881416,
+          "0.025": 0.00026860018260776997,
+          "0.05": 0.00025899987667798996,
+          "0.1": 0.00025889999233186245,
+          "1": 0.0002541998401284218,
+          "2": 0.00024179997853934765,
+          "plateau": 0.0003011999651789665,
+          "ramp": 0.0003388000186532736,
+          "stable": 0.000695499824360013
+        },
+        "reversal": false,
+        "strict": false,
+        "threshold": 0.01846225389447217
+      },
+      {
+        "failed": [],
+        "method": "matched",
+        "ordinary": true,
+        "people": 300,
+        "pilot_seconds": {
+          "-1": 0.00025289994664490223,
+          "-2": 0.00026320014148950577,
+          "0": 0.00025109993293881416,
+          "0.025": 0.00026860018260776997,
+          "0.05": 0.00025899987667798996,
+          "0.1": 0.00025889999233186245,
+          "1": 0.0002541998401284218,
+          "2": 0.00024179997853934765,
+          "plateau": 0.0003011999651789665,
+          "ramp": 0.0003388000186532736,
+          "stable": 0.000695499824360013
+        },
+        "reversal": false,
+        "strict": true,
+        "threshold": 0.027785447420203196
+      },
+      {
+        "failed": [
+          "plateau",
+          "-2",
+          "-1",
+          "0"
+        ],
+        "method": "attenuated",
+        "ordinary": false,
+        "people": 300,
+        "pilot_seconds": {
+          "-1": 0.00025289994664490223,
+          "-2": 0.00026320014148950577,
+          "0": 0.00025109993293881416,
+          "0.025": 0.00026860018260776997,
+          "0.05": 0.00025899987667798996,
+          "0.1": 0.00025889999233186245,
+          "1": 0.0002541998401284218,
+          "2": 0.00024179997853934765,
+          "plateau": 0.0003011999651789665,
+          "ramp": 0.0003388000186532736,
+          "stable": 0.000695499824360013
+        },
+        "reversal": false,
+        "strict": false,
+        "threshold": 0.027785447420203196
+      },
+      {
+        "failed": [
+          "ramp",
+          "0",
+          "1",
+          "2"
+        ],
+        "method": "late",
+        "ordinary": false,
+        "people": 300,
+        "pilot_seconds": {
+          "-1": 0.00025289994664490223,
+          "-2": 0.00026320014148950577,
+          "0": 0.00025109993293881416,
+          "0.025": 0.00026860018260776997,
+          "0.05": 0.00025899987667798996,
+          "0.1": 0.00025889999233186245,
+          "1": 0.0002541998401284218,
+          "2": 0.00024179997853934765,
+          "plateau": 0.0003011999651789665,
+          "ramp": 0.0003388000186532736,
+          "stable": 0.000695499824360013
+        },
+        "reversal": false,
+        "strict": false,
+        "threshold": 0.027785447420203196
+      },
+      {
+        "failed": [
+          "ramp",
+          "plateau",
+          "-2",
+          "-1",
+          "0",
+          "1"
+        ],
+        "method": "alone",
+        "ordinary": false,
+        "people": 1678,
+        "pilot_seconds": {
+          "-1": 0.00024419999681413174,
+          "-2": 0.00024030008353292942,
+          "0": 0.00024249986745417118,
+          "0.025": 0.00024339999072253704,
+          "0.05": 0.00024159997701644897,
+          "0.1": 0.00023750006221234798,
+          "1": 0.00023159990087151527,
+          "2": 0.0002280999906361103,
+          "plateau": 0.00025739986449480057,
+          "ramp": 0.00027689989656209946,
+          "stable": 0.00029390002600848675
+        },
+        "reversal": false,
+        "strict": false,
+        "threshold": 0.007470196719544057
+      },
+      {
+        "failed": [],
+        "method": "matched",
+        "ordinary": true,
+        "people": 1678,
+        "pilot_seconds": {
+          "-1": 0.00024419999681413174,
+          "-2": 0.00024030008353292942,
+          "0": 0.00024249986745417118,
+          "0.025": 0.00024339999072253704,
+          "0.05": 0.00024159997701644897,
+          "0.1": 0.00023750006221234798,
+          "1": 0.00023159990087151527,
+          "2": 0.0002280999906361103,
+          "plateau": 0.00025739986449480057,
+          "ramp": 0.00027689989656209946,
+          "stable": 0.00029390002600848675
+        },
+        "reversal": false,
+        "strict": true,
+        "threshold": 0.011093098477510967
+      },
+      {
+        "failed": [
+          "ramp",
+          "plateau",
+          "-2",
+          "-1",
+          "0",
+          "1"
+        ],
+        "method": "attenuated",
+        "ordinary": false,
+        "people": 1678,
+        "pilot_seconds": {
+          "-1": 0.00024419999681413174,
+          "-2": 0.00024030008353292942,
+          "0": 0.00024249986745417118,
+          "0.025": 0.00024339999072253704,
+          "0.05": 0.00024159997701644897,
+          "0.1": 0.00023750006221234798,
+          "1": 0.00023159990087151527,
+          "2": 0.0002280999906361103,
+          "plateau": 0.00025739986449480057,
+          "ramp": 0.00027689989656209946,
+          "stable": 0.00029390002600848675
+        },
+        "reversal": false,
+        "strict": false,
+        "threshold": 0.011093098477510967
+      },
+      {
+        "failed": [
+          "ramp",
+          "0",
+          "1",
+          "2"
+        ],
+        "method": "late",
+        "ordinary": false,
+        "people": 1678,
+        "pilot_seconds": {
+          "-1": 0.00024419999681413174,
+          "-2": 0.00024030008353292942,
+          "0": 0.00024249986745417118,
+          "0.025": 0.00024339999072253704,
+          "0.05": 0.00024159997701644897,
+          "0.1": 0.00023750006221234798,
+          "1": 0.00023159990087151527,
+          "2": 0.0002280999906361103,
+          "plateau": 0.00025739986449480057,
+          "ramp": 0.00027689989656209946,
+          "stable": 0.00029390002600848675
+        },
+        "reversal": false,
+        "strict": false,
+        "threshold": 0.011093098477510967
+      }
+    ],
+    "limit": "An equally timed comparison free of the focal signal is assumed. A reporting artifact unique to the first measure can look identical to a response. This synthetic check does not establish a human mechanism.",
+    "method": "Match a signed decay after removing level and trend. Compare one measure with subtraction of a matched, 20% attenuated or one-day-late disturbance. Exclude 20 pilot sets per arm. Use the higher 95th percentile of 200 independent stable sets and 200 fresh sets per arm with exact 95% binomial bounds in counts. Require at most 20 false calls per rival, rising recovery and 160 hits at .05, strict at 180.",
+    "question": "Can a simultaneous comparison measure preserve a short response while cancelling permanent changes?",
+    "reading": "Description",
+    "rival": "a common disturbance measured on a different clock",
+    "rows": [
+      [
+        "Matched layouts meeting all requirements",
+        2,
+        "layouts"
+      ],
+      [
+        "300 alone audit stable",
+        7,
+        "sets"
+      ],
+      [
+        "300 matched audit stable",
+        11,
+        "sets"
+      ],
+      [
+        "300 attenuated audit stable",
+        11,
+        "sets"
+      ],
+      [
+        "300 late audit stable",
+        11,
+        "sets"
+      ],
+      [
+        "300 alone audit ramp",
+        178,
+        "sets"
+      ],
+      [
+        "300 matched audit ramp",
+        7,
+        "sets"
+      ],
+      [
+        "300 attenuated audit ramp",
+        16,
+        "sets"
+      ],
+      [
+        "300 late audit ramp",
+        172,
+        "sets"
+      ],
+      [
+        "300 alone audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "300 matched audit plateau",
+        8,
+        "sets"
+      ],
+      [
+        "300 attenuated audit plateau",
+        74,
+        "sets"
+      ],
+      [
+        "300 late audit plateau",
+        2,
+        "sets"
+      ],
+      [
+        "300 alone audit jump -2",
+        199,
+        "sets"
+      ],
+      [
+        "300 matched audit jump -2",
+        11,
+        "sets"
+      ],
+      [
+        "300 attenuated audit jump -2",
+        28,
+        "sets"
+      ],
+      [
+        "300 late audit jump -2",
+        0,
+        "sets"
+      ],
+      [
+        "300 alone audit jump -1",
+        200,
+        "sets"
+      ],
+      [
+        "300 matched audit jump -1",
+        8,
+        "sets"
+      ],
+      [
+        "300 attenuated audit jump -1",
+        34,
+        "sets"
+      ],
+      [
+        "300 late audit jump -1",
+        1,
+        "sets"
+      ],
+      [
+        "300 alone audit jump +0",
+        200,
+        "sets"
+      ],
+      [
+        "300 matched audit jump +0",
+        8,
+        "sets"
+      ],
+      [
+        "300 attenuated audit jump +0",
+        54,
+        "sets"
+      ],
+      [
+        "300 late audit jump +0",
+        199,
+        "sets"
+      ],
+      [
+        "300 alone audit jump +1",
+        150,
+        "sets"
+      ],
+      [
+        "300 matched audit jump +1",
+        3,
+        "sets"
+      ],
+      [
+        "300 attenuated audit jump +1",
+        8,
+        "sets"
+      ],
+      [
+        "300 late audit jump +1",
+        175,
+        "sets"
+      ],
+      [
+        "300 alone audit jump +2",
+        0,
+        "sets"
+      ],
+      [
+        "300 matched audit jump +2",
+        7,
+        "sets"
+      ],
+      [
+        "300 attenuated audit jump +2",
+        3,
+        "sets"
+      ],
+      [
+        "300 late audit jump +2",
+        85,
+        "sets"
+      ],
+      [
+        "300 alone audit 0.025",
+        154,
+        "sets"
+      ],
+      [
+        "300 matched audit 0.025",
+        99,
+        "sets"
+      ],
+      [
+        "300 attenuated audit 0.025",
+        99,
+        "sets"
+      ],
+      [
+        "300 late audit 0.025",
+        99,
+        "sets"
+      ],
+      [
+        "300 alone audit 0.05",
+        200,
+        "sets"
+      ],
+      [
+        "300 matched audit 0.05",
+        198,
+        "sets"
+      ],
+      [
+        "300 attenuated audit 0.05",
+        198,
+        "sets"
+      ],
+      [
+        "300 late audit 0.05",
+        198,
+        "sets"
+      ],
+      [
+        "300 alone audit 0.1",
+        200,
+        "sets"
+      ],
+      [
+        "300 matched audit 0.1",
+        200,
+        "sets"
+      ],
+      [
+        "300 attenuated audit 0.1",
+        200,
+        "sets"
+      ],
+      [
+        "300 late audit 0.1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 alone audit stable",
+        10,
+        "sets"
+      ],
+      [
+        "1678 matched audit stable",
+        7,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit stable",
+        7,
+        "sets"
+      ],
+      [
+        "1678 late audit stable",
+        7,
+        "sets"
+      ],
+      [
+        "1678 alone audit ramp",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit ramp",
+        4,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit ramp",
+        45,
+        "sets"
+      ],
+      [
+        "1678 late audit ramp",
+        200,
+        "sets"
+      ],
+      [
+        "1678 alone audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit plateau",
+        11,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit plateau",
+        198,
+        "sets"
+      ],
+      [
+        "1678 late audit plateau",
+        0,
+        "sets"
+      ],
+      [
+        "1678 alone audit jump -2",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit jump -2",
+        6,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit jump -2",
+        73,
+        "sets"
+      ],
+      [
+        "1678 late audit jump -2",
+        0,
+        "sets"
+      ],
+      [
+        "1678 alone audit jump -1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit jump -1",
+        11,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit jump -1",
+        137,
+        "sets"
+      ],
+      [
+        "1678 late audit jump -1",
+        0,
+        "sets"
+      ],
+      [
+        "1678 alone audit jump +0",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit jump +0",
+        8,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit jump +0",
+        180,
+        "sets"
+      ],
+      [
+        "1678 late audit jump +0",
+        200,
+        "sets"
+      ],
+      [
+        "1678 alone audit jump +1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit jump +1",
+        9,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit jump +1",
+        34,
+        "sets"
+      ],
+      [
+        "1678 late audit jump +1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 alone audit jump +2",
+        0,
+        "sets"
+      ],
+      [
+        "1678 matched audit jump +2",
+        8,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit jump +2",
+        2,
+        "sets"
+      ],
+      [
+        "1678 late audit jump +2",
+        189,
+        "sets"
+      ],
+      [
+        "1678 alone audit 0.025",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit 0.025",
+        199,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit 0.025",
+        199,
+        "sets"
+      ],
+      [
+        "1678 late audit 0.025",
+        199,
+        "sets"
+      ],
+      [
+        "1678 alone audit 0.05",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit 0.05",
+        200,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit 0.05",
+        200,
+        "sets"
+      ],
+      [
+        "1678 late audit 0.05",
+        200,
+        "sets"
+      ],
+      [
+        "1678 alone audit 0.1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 matched audit 0.1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 attenuated audit 0.1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 late audit 0.1",
+        200,
+        "sets"
+      ]
+    ],
+    "sample": "Generated 13-day windows for 300 and 1,678 people at 75% observation. Two independent noise streams.",
+    "sizes": {
+      "1678 alone audit 0.025": 200,
+      "1678 alone audit 0.05": 200,
+      "1678 alone audit 0.1": 200,
+      "1678 alone audit jump +0": 200,
+      "1678 alone audit jump +1": 200,
+      "1678 alone audit jump +2": 200,
+      "1678 alone audit jump -1": 200,
+      "1678 alone audit jump -2": 200,
+      "1678 alone audit plateau": 200,
+      "1678 alone audit ramp": 200,
+      "1678 alone audit stable": 200,
+      "1678 attenuated audit 0.025": 200,
+      "1678 attenuated audit 0.05": 200,
+      "1678 attenuated audit 0.1": 200,
+      "1678 attenuated audit jump +0": 200,
+      "1678 attenuated audit jump +1": 200,
+      "1678 attenuated audit jump +2": 200,
+      "1678 attenuated audit jump -1": 200,
+      "1678 attenuated audit jump -2": 200,
+      "1678 attenuated audit plateau": 200,
+      "1678 attenuated audit ramp": 200,
+      "1678 attenuated audit stable": 200,
+      "1678 late audit 0.025": 200,
+      "1678 late audit 0.05": 200,
+      "1678 late audit 0.1": 200,
+      "1678 late audit jump +0": 200,
+      "1678 late audit jump +1": 200,
+      "1678 late audit jump +2": 200,
+      "1678 late audit jump -1": 200,
+      "1678 late audit jump -2": 200,
+      "1678 late audit plateau": 200,
+      "1678 late audit ramp": 200,
+      "1678 late audit stable": 200,
+      "1678 matched audit 0.025": 200,
+      "1678 matched audit 0.05": 200,
+      "1678 matched audit 0.1": 200,
+      "1678 matched audit jump +0": 200,
+      "1678 matched audit jump +1": 200,
+      "1678 matched audit jump +2": 200,
+      "1678 matched audit jump -1": 200,
+      "1678 matched audit jump -2": 200,
+      "1678 matched audit plateau": 200,
+      "1678 matched audit ramp": 200,
+      "1678 matched audit stable": 200,
+      "300 alone audit 0.025": 200,
+      "300 alone audit 0.05": 200,
+      "300 alone audit 0.1": 200,
+      "300 alone audit jump +0": 200,
+      "300 alone audit jump +1": 200,
+      "300 alone audit jump +2": 200,
+      "300 alone audit jump -1": 200,
+      "300 alone audit jump -2": 200,
+      "300 alone audit plateau": 200,
+      "300 alone audit ramp": 200,
+      "300 alone audit stable": 200,
+      "300 attenuated audit 0.025": 200,
+      "300 attenuated audit 0.05": 200,
+      "300 attenuated audit 0.1": 200,
+      "300 attenuated audit jump +0": 200,
+      "300 attenuated audit jump +1": 200,
+      "300 attenuated audit jump +2": 200,
+      "300 attenuated audit jump -1": 200,
+      "300 attenuated audit jump -2": 200,
+      "300 attenuated audit plateau": 200,
+      "300 attenuated audit ramp": 200,
+      "300 attenuated audit stable": 200,
+      "300 late audit 0.025": 200,
+      "300 late audit 0.05": 200,
+      "300 late audit 0.1": 200,
+      "300 late audit jump +0": 200,
+      "300 late audit jump +1": 200,
+      "300 late audit jump +2": 200,
+      "300 late audit jump -1": 200,
+      "300 late audit jump -2": 200,
+      "300 late audit plateau": 200,
+      "300 late audit ramp": 200,
+      "300 late audit stable": 200,
+      "300 matched audit 0.025": 200,
+      "300 matched audit 0.05": 200,
+      "300 matched audit 0.1": 200,
+      "300 matched audit jump +0": 200,
+      "300 matched audit jump +1": 200,
+      "300 matched audit jump +2": 200,
+      "300 matched audit jump -1": 200,
+      "300 matched audit jump -2": 200,
+      "300 matched audit plateau": 200,
+      "300 matched audit ramp": 200,
+      "300 matched audit stable": 200,
+      "Matched layouts meeting all requirements": 2
+    }
+  },
+  "operator_pins": {
+    "week13.py": "e5fd44878064b76aea0978cd1e7967ee062fcebb4511cc06fdabdf8a447964cd",
+    "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+    "week13_pair.py": "876a3cdd373afd9cecf1f8ae3f2bd9583b3f58ac5308b58a85dff2f34a3de10d",
+    "week13_tail.py": "b1d63eb2c2385c3e14be6214113f48a0d1a3e2846c0ab05eec9c09818c8cac9a",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc",
+    "PAIRED_CLOCK.md": "a52c79951aa114e8f7baf6822e0bf2776798ab18fe39c5ea830e760d5c71de75",
+    "TAIL_CLOCK.md": "41d4c2ac2949bccb58e0fb68d60fe59a455d7745b09206cb9b05d1d52ea741dd"
+  }
+}

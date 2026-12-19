@@ -102614,4 +102614,104 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. All three layouts matched the recorded scores, support and control counts. The random-price control gains ranged from .00523 to .00637 nats per decision, above the .005 threshold throughout. A match verifies the calculation only. A failed control still voids the original comparison. The control range is the minimum and maximum of exactly the same exchanges.
 
 CHECK · Infrastructure. No new theoretical claim. Withhold the primary transfer reading. Any new test needs an independently validated exchange. No curator decision is needed. [Report](docs/exchange/r48/W13-CHECK-transfer.md).
+
+### S15-W13-LEARN-tail
+
+Can the response tail separate a decay from nearby permanent jumps? Removing the ambiguous days should reject displaced jumps but can lose real responses.
+
+**Method.** Project a signed three-day decay off level, drift and every step within the named radius. Exclude 20 pilots per arm. Calibrate at the higher 95th percentile of 200 stable draws. Compare the unchanged original boundary on paired draws. Audit 200 fresh sets per arm. Exact 95% binomial bounds are in counts. Hold above 20 calls for any rival, below 160 at .05 for any onset or on reversal. Strict requires 180. [Operator](../../../runners/drive/cards/week13_tail.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Guarded layouts meeting all tested requirements | 0 | 2 layouts |
+| 300 people 0.75 coverage guard 2 audit plant 0.05 day +0 | 29 [19.8617, 40.3123] | 200 sets |
+| 300 people 0.75 coverage original audit plant 0.05 day +0 | 30 [20.7099, 41.4317] | 200 sets |
+| 1678 people 0.75 coverage guard 2 audit plant 0.05 day +0 | 78 [64.3982, 92.2642] | 200 sets |
+| 1678 people 0.75 coverage original audit plant 0.05 day +0 | 182 [172.298, 189.157] | 200 sets |
+
+Description. At 1,678 people the original detected 182 of 200 useful responses but failed five rival checks. Allowing for jumps up to two days away kept every rival under the limit and detected 78 of 200. Neither sample size reached the required 160 with this adjustment. Exploratory simulation only. A matching reporting effect is indistinguishable. A symmetric range describes only tested jumps. No human inference or revision of the parent.
+
+LEARN · Infrastructure. No new theoretical claim. Validate the timing, scale and signal isolation of a comparison measure before any human test. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-tail.md).
+
+### S15-W13-LEARN-clock
+
+How much timing error can a later observation window tolerate? Widening the timing allowance should reject more displaced jumps at the cost of sensitivity.
+
+**Method.** Project a signed three-day decay off level, drift and every step within the named radius. Exclude 20 pilots per arm. Calibrate at the higher 95th percentile of 200 stable draws. Use onsets at days −2, 0 and +2. Audit 200 fresh sets per arm. Exact 95% binomial bounds are in counts. Hold above 20 calls for any rival, below 160 at .05 for any onset or on reversal. Strict requires 180. [Operator](../../../runners/drive/cards/week13_tail.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Guarded layouts meeting all tested requirements | 0 | 8 layouts |
+| 300 people 0.75 coverage guard 2 audit plateau | 200 [196.345, 200] | 200 sets |
+| 300 people 0.75 coverage guard 4 audit plateau | 200 [196.345, 200] | 200 sets |
+| 300 people 0.75 coverage guard 2 audit plant 0.05 day -2 | 20 [12.4319, 30.0426] | 200 sets |
+| 300 people 0.75 coverage guard 4 audit plant 0.05 day -2 | 21 [13.2362, 31.2037] | 200 sets |
+| 300 people 0.75 coverage guard 2 audit plant 0.05 day +0 | 63 [50.2611, 76.8555] | 200 sets |
+| 300 people 0.75 coverage guard 4 audit plant 0.05 day +0 | 37 [26.7457, 49.1727] | 200 sets |
+| 300 people 0.75 coverage guard 2 audit plant 0.05 day +2 | 175 [164.205, 183.49] | 200 sets |
+| 300 people 0.75 coverage guard 4 audit plant 0.05 day +2 | 72 [58.7009, 86.1428] | 200 sets |
+| 300 people 0.5 coverage guard 2 audit plateau | 200 [196.345, 200] | 200 sets |
+| 300 people 0.5 coverage guard 4 audit plateau | 197 [191.358, 199.379] | 200 sets |
+| 300 people 0.5 coverage guard 2 audit plant 0.05 day -2 | 14 [7.75911, 22.9319] | 200 sets |
+| 300 people 0.5 coverage guard 4 audit plant 0.05 day -2 | 10 [4.84683, 18.0055] | 200 sets |
+| 300 people 0.5 coverage guard 2 audit plant 0.05 day +0 | 52 [40.137, 65.3156] | 200 sets |
+| 300 people 0.5 coverage guard 4 audit plant 0.05 day +0 | 28 [19.0175, 39.1891] | 200 sets |
+| 300 people 0.5 coverage guard 2 audit plant 0.05 day +2 | 105 [90.6736, 119.176] | 200 sets |
+| 300 people 0.5 coverage guard 4 audit plant 0.05 day +2 | 40 [29.3789, 52.4453] | 200 sets |
+| 1678 people 0.75 coverage guard 2 audit plateau | 200 [196.345, 200] | 200 sets |
+| 1678 people 0.75 coverage guard 4 audit plateau | 200 [196.345, 200] | 200 sets |
+| 1678 people 0.75 coverage guard 2 audit plant 0.05 day -2 | 131 [116.939, 144.127] | 200 sets |
+| 1678 people 0.75 coverage guard 4 audit plant 0.05 day -2 | 60 [47.4779, 73.73] | 200 sets |
+| 1678 people 0.75 coverage guard 2 audit plant 0.05 day +0 | 197 [191.358, 199.379] | 200 sets |
+| 1678 people 0.75 coverage guard 4 audit plant 0.05 day +0 | 110 [95.6499, 124.049] | 200 sets |
+| 1678 people 0.75 coverage guard 2 audit plant 0.05 day +2 | 200 [196.345, 200] | 200 sets |
+| 1678 people 0.75 coverage guard 4 audit plant 0.05 day +2 | 196 [189.917, 198.905] | 200 sets |
+| 1678 people 0.5 coverage guard 2 audit plateau | 200 [196.345, 200] | 200 sets |
+| 1678 people 0.5 coverage guard 4 audit plateau | 200 [196.345, 200] | 200 sets |
+| 1678 people 0.5 coverage guard 2 audit plant 0.05 day -2 | 68 [54.9337, 82.0312] | 200 sets |
+| 1678 people 0.5 coverage guard 4 audit plant 0.05 day -2 | 22 [14.0466, 32.3592] | 200 sets |
+| 1678 people 0.5 coverage guard 2 audit plant 0.05 day +0 | 163 [150.827, 173.254] | 200 sets |
+| 1678 people 0.5 coverage guard 4 audit plant 0.05 day +0 | 47 [35.6141, 59.9924] | 200 sets |
+| 1678 people 0.5 coverage guard 2 audit plant 0.05 day +2 | 200 [196.345, 200] | 200 sets |
+| 1678 people 0.5 coverage guard 4 audit plant 0.05 day +2 | 128 [113.857, 141.299] | 200 sets |
+
+Description. Across the three onset times, the best worst-case recovery was 131 of 200. Two-day and four-day adjustments protected against jumps within their respective ranges. Every layout confused a temporary plateau with a decay. None met all requirements. Exploratory simulation only. A matching reporting effect is indistinguishable. A symmetric range describes only tested jumps. No human inference or revision of the parent.
+
+LEARN · Infrastructure. No new theoretical claim. Validate the timing, scale and signal isolation of a comparison measure before any human test. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-clock.md).
+
+### S15-W13-LEARN-pair
+
+Can a simultaneous comparison measure preserve a short response while cancelling permanent changes? A simultaneous comparison should cancel a shared disruption. An error in scale or timing could bring false calls back.
+
+**Method.** Match a signed decay after removing level and trend. Compare one measure with subtraction of a matched, 20% attenuated or one-day-late disturbance. Exclude 20 pilot sets per arm. Use the higher 95th percentile of 200 independent stable sets and 200 fresh sets per arm with exact 95% binomial bounds in counts. Require at most 20 false calls per rival, rising recovery and 160 hits at .05, strict at 180. [Operator](../../../runners/drive/cards/week13_pair.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Matched layouts meeting all requirements | 2 | 2 layouts |
+| 300 alone audit plateau | 200 [196.345, 200] | 200 sets |
+| 300 matched audit plateau | 8 [3.48496, 15.4584] | 200 sets |
+| 300 attenuated audit plateau | 74 [60.594, 88.1893] | 200 sets |
+| 300 late audit plateau | 2 [0.24267, 7.13093] | 200 sets |
+| 300 alone audit 0.05 | 200 [196.345, 200] | 200 sets |
+| 300 matched audit 0.05 | 198 [192.869, 199.757] | 200 sets |
+| 300 attenuated audit 0.05 | 198 [192.869, 199.757] | 200 sets |
+| 300 late audit 0.05 | 198 [192.869, 199.757] | 200 sets |
+| 1678 alone audit plateau | 200 [196.345, 200] | 200 sets |
+| 1678 matched audit plateau | 11 [5.55445, 19.2555] | 200 sets |
+| 1678 attenuated audit plateau | 198 [192.869, 199.757] | 200 sets |
+| 1678 late audit plateau | 0 [0, 3.65507] | 200 sets |
+| 1678 alone audit 0.05 | 200 [196.345, 200] | 200 sets |
+| 1678 matched audit 0.05 | 200 [196.345, 200] | 200 sets |
+| 1678 attenuated audit 0.05 | 200 [196.345, 200] | 200 sets |
+| 1678 late audit 0.05 | 200 [196.345, 200] | 200 sets |
+
+Description. At 300 people the matched comparison detected 198 of 200 useful responses. The largest false counts per 200 for matched, weakened and delayed comparisons were 11, 74, 199 respectively. At 1678 people the matched comparison detected 200 of 200 useful responses. The largest false counts per 200 for matched, weakened and delayed comparisons were 11, 198, 200 respectively. An equally timed comparison free of the focal signal is assumed. A reporting artifact unique to the first measure can look identical to a response. This synthetic check does not establish a human mechanism.
+
+LEARN · Infrastructure. No new theoretical claim. Validate the timing, scale and signal isolation of a comparison measure before any human test. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-pair.md).
 <!-- End Week 13 evidence -->

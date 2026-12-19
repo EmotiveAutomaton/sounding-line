@@ -8,6 +8,11 @@ from datetime import datetime,timezone
 from pathlib import Path
 
 REG='8ddc9ed92b0ac33a6030e6567214b0af73cb48e7'
+TIMING = {
+    'LEARN-tail': 'Removing the ambiguous days should reject displaced jumps but can lose real responses.',
+    'LEARN-clock': 'Widening the timing allowance should reject more displaced jumps at the cost of sensitivity.',
+    'LEARN-pair': 'A simultaneous comparison should cancel a shared disruption. An error in scale or timing could bring false calls back.',
+}
 EX=rr.EXCHANGE
 NS=EX/'NS1/S'
 RELEASE=EX/'WEEK13_RETURN.md'
@@ -58,7 +63,7 @@ def verify(u):
                      if Path(k).name.startswith('week13')},design=paths[str(w.DESIGN/'DESIGN.md')])
     if u not in w.INITIAL:
         public['additional_design_pins']={Path(k).name:v for k,v in paths.items()
-                    if Path(k).name in ('CHECKS.md','RESOLUTION.md','LOOK_BRACKET.md','RANK5.md','TRANSFER_CHECK.md')}
+                    if Path(k).name in ('CHECKS.md','RESOLUTION.md','LOOK_BRACKET.md','RANK5.md','TRANSFER_CHECK.md','TAIL_CLOCK.md','PAIRED_CLOCK.md')}
     return public
 
 def register(u,rec):
@@ -76,6 +81,8 @@ def register(u,rec):
         if u in ('LOOK-resolution','LOOK-bracket') and unit==f'of {size} sets':
             unit='sets'
         kind='descriptive'
+        if u in TIMING:
+            kind='control'
         if u in ('LOOK-transfer','CHECK-transfer','SOURCE-stress','LEARN-shifts'):
             if size and unit.startswith(f'of {size} '):
                 unit=unit.split(' ',2)[2]
@@ -115,6 +122,12 @@ def register(u,rec):
     basis=x.get('basis',{'exposed':'The source was already inspected. This comparison carries no fresh confirmation.',
             'fixture':'This is a calculation on known inputs.','synthetic':'This tests recovery under the stated generator.'}[scope(u)])
     prediction=QUESTIONS[card]
+    if u in TIMING:
+        prediction=TIMING[u]
+        source+=' [Timing design](../../design/stage-15/week13/TAIL_CLOCK.md).'
+        if u=='LEARN-pair':
+            source+=' [Paired design](../../design/stage-15/week13/PAIRED_CLOCK.md).'
+        basis=timing_summary(u,x)
     if u=='LOOK-resolution':
         prediction='Recovery should increase with the planted gain. Each rival must stay at or below 20 false calls in 200. The target requires 160 recoveries, or 180 under the strict rule.'
         method+=' Positive gains mean lower loss with the added value term. The joint rule requires a positive lower bound and an estimate strictly above the margin. The intervals on counts are exact 95% binomial limits scaled to 200 sets. See the [numerical recovery log](../../../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md).'
@@ -166,6 +179,8 @@ def exchange(records,specs,stamp):
             q,value,unit=next(row for row in x['rows'] if row[0]==sp['headline'])
             n=x.get('sizes',{}).get(q)
             action=ACTIONS[card]
+            if u in TIMING:
+                action='Establish the timing and scale of a separate comparison measure independently before testing on people.'
             if u=='LEARN-shifts':
                 n=7
                 action='Check timing uncertainty against permanent changes before interpreting event-aligned detection.'
@@ -253,6 +268,27 @@ def sensitivity_table(records):
             rows+=['','The first tested level with at least 160 recoveries there and at every larger level was .00550. For 180 it was .00600. These are tested points. The earlier miss at .005 stands.']
     return rows
 
+def timing_summary(u,x):
+    value={k:v for k,v,_ in x['rows']}
+    if u=='LEARN-tail':
+        a,b=(value[f'1678 people 0.75 coverage {m} audit plant 0.05 day +0']
+             for m in ('original','guard 2'))
+        return (f'At 1,678 people the original detected {a} of 200 useful responses but failed five rival checks. '
+                f'Allowing for jumps up to two days away kept every rival under the limit and detected {b} of 200. '
+                'Neither sample size reached the required 160 with this adjustment.')
+    if u=='LEARN-clock':
+        minimum=max(c['useful_min'] for layout in x['layouts'] for c in layout['cells'])
+        return (f'Across the three onset times, the best worst-case recovery was {minimum} of 200. '
+                'Two-day and four-day adjustments protected against jumps within their respective ranges. '
+                'Every layout confused a temporary plateau with a decay. None met all requirements.')
+    return ' '.join(
+        f"At {n} people the matched comparison detected {value[f'{n} matched audit 0.05']} of 200 useful responses. "
+        + 'The largest false counts per 200 for matched, weakened and delayed comparisons were '
+        + ', '.join(str(max(v for k,v in value.items() if k.startswith(f'{n} {m} audit ')
+                            and not k.split()[-1].startswith('0.'))) for m in ('matched','attenuated','late'))
+        + ' respectively.' for n in (300,1678))
+
+
 def diagnostic_table(records):
     lines=['## What changes under the remaining checks?','']
     for u in ('SOURCE-stress','LEARN-shifts','LOOK-transfer'):
@@ -279,6 +315,12 @@ def diagnostic_table(records):
     if 'CHECK-transfer' in records:
         a=records['CHECK-transfer']['aggregate']
         lines+=['The random-price comparison is void. All 200 control exchanges cleared the test, above the permitted 20. The [independent calculation](r48/W13-CHECK-transfer.md) reproduced the original scores and control counts for all three layouts. It verifies the arithmetic and leaves the result void.','']
+    if all(u in records for u in TIMING):
+        lines+=['## Can a second measure distinguish a brief response from a lasting change?', '',
+                'Three exploratory simulations followed the first 37 units. Each required at least 160 detections in 200 useful cases and at most 20 false calls in 200 for each rival. The stricter recovery requirement was 180.', '']
+        for u in TIMING:
+            lines+=[f'[{u}](r48/W13-{u}.md) '+timing_summary(u,records[u]['aggregate']), '']
+        lines+=['A comparison can help only if it tracks the disruption closely and misses the response of interest. A reporting effect confined to the first measure remains indistinguishable. These generated cases leave the original human question open.', '']
     return lines if len(lines)>2 else []
 
 def recovery_receipt():
@@ -364,7 +406,7 @@ def build():
     initial=sum(u in records for u in w.INITIAL)
     latest=max([r['completed'] for r in records.values()],default=stamp)
     hrs=(queue.FINAL-time.time())/3600
-    close='cleared' if queue.closed() else 'due at its original 04:00 UTC event'
+    close='[filed and verified](WEEK11_CLOSING_TABLE.md)' if queue.closed() else 'due at its original 04:00 UTC event'
     since=max((read(d/'RESERVATION.json')['at'] for d in w.RAW.iterdir()
                if (d/'RESERVATION.json').is_file()),default=latest)
     recovery=[]

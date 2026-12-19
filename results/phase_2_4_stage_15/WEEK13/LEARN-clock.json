@@ -1,0 +1,2209 @@
+{
+  "unit": "LEARN-clock",
+  "attempt": "LEARN-clock",
+  "completed": "2026-12-19T08:04:29.839081+00:00",
+  "terminal_sha256": "8bba5fb0f8fe24d58150be9e04b79786fb5e817617ec4220e510f6bf84d380f7",
+  "result_sha256": "0f4e479b6e51c6cecbdd43990d4e8f03195b7894e3b046f1cee1b89dcc36240d",
+  "review_sha256": "fe6c8e01897d4fb53db02be23569f73e8100232b32bffcff75f8404281ec91ac",
+  "cost_cpu_seconds": 1.046875,
+  "scope": "synthetic",
+  "aggregate": {
+    "basis": "300 at 75%, guard 2: minimum useful hits 20/200, symmetric jump range 2 days, failed rivals plateau, jump -5, jump -4, jump -3, reversals none, ordinary False, strict False. 300 at 75%, guard 4: minimum useful hits 21/200, symmetric jump range 4 days, failed rivals plateau, jump -5, reversals none, ordinary False, strict False. 300 at 50%, guard 2: minimum useful hits 14/200, symmetric jump range 2 days, failed rivals plateau, jump -5, jump -4, jump -3, reversals none, ordinary False, strict False. 300 at 50%, guard 4: minimum useful hits 10/200, symmetric jump range 4 days, failed rivals plateau, jump -5, reversals none, ordinary False, strict False. 1678 at 75%, guard 2: minimum useful hits 131/200, symmetric jump range 2 days, failed rivals plateau, jump -5, jump -4, jump -3, reversals none, ordinary False, strict False. 1678 at 75%, guard 4: minimum useful hits 60/200, symmetric jump range 4 days, failed rivals plateau, jump -5, reversals none, ordinary False, strict False. 1678 at 50%, guard 2: minimum useful hits 68/200, symmetric jump range 2 days, failed rivals plateau, jump -5, jump -4, jump -3, reversals none, ordinary False, strict False. 1678 at 50%, guard 4: minimum useful hits 22/200, symmetric jump range 4 days, failed rivals plateau, jump -5, reversals none, ordinary False, strict False.",
+    "headline": "Guarded layouts meeting all tested requirements",
+    "intervals": {
+      "1678 people 0.5 coverage guard 2 audit jump +0": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump +1": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump +2": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump +3": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump +4": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump +5": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump -1": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump -2": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump -3": [
+        109.77024841668963,
+        137.50691296446612
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump -4": [
+        183.25946238482916,
+        195.84391555459914
+      ],
+      "1678 people 0.5 coverage guard 2 audit jump -5": [
+        192.86906632055204,
+        199.7573301972505
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.025 day +0": [
+        45.6313978726834,
+        71.63749043245822
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.025 day +2": [
+        130.46225255907837,
+        156.2077688659935
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.025 day -2": [
+        23.27662399162148,
+        44.76869354236414
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.05 day +0": [
+        150.82730751026432,
+        173.2542679639724
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.05 day +2": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.05 day -2": [
+        54.933655166229855,
+        82.03118781774293
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.1 day +0": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.1 day +2": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.5 coverage guard 2 audit plant 0.1 day -2": [
+        135.74492067225503,
+        160.771836959909
+      ],
+      "1678 people 0.5 coverage guard 2 audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.5 coverage guard 2 audit ramp": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "1678 people 0.5 coverage guard 2 audit stable": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678 people 0.5 coverage guard 2 audit trend": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump +0": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump +1": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump +2": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump +3": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump +4": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump +5": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump -1": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump -2": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump -3": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump -4": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "1678 people 0.5 coverage guard 4 audit jump -5": [
+        85.73168618136243,
+        114.26831381863758
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.025 day +0": [
+        10.842850891212061,
+        27.701641694759243
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.025 day +2": [
+        20.709904704372516,
+        41.431740733710434
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.025 day -2": [
+        10.059183726048355,
+        26.521033165910502
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.05 day +0": [
+        35.614146920136776,
+        59.99237452945644
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.05 day +2": [
+        113.85721079625486,
+        141.29905582176698
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.05 day -2": [
+        14.04663270584233,
+        32.35924311393659
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.1 day +0": [
+        115.90987550440128,
+        143.18586593541184
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.1 day +2": [
+        192.86906632055204,
+        199.7573301972505
+      ],
+      "1678 people 0.5 coverage guard 4 audit plant 0.1 day -2": [
+        33.820509425889576,
+        57.84792119379543
+      ],
+      "1678 people 0.5 coverage guard 4 audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.5 coverage guard 4 audit ramp": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.5 coverage guard 4 audit stable": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "1678 people 0.5 coverage guard 4 audit trend": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump +0": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump +1": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump +2": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump +3": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump +4": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump +5": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump -1": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump -2": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump -3": [
+        175.86315492006776,
+        191.48343925259266
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump -4": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.75 coverage guard 2 audit jump -5": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.025 day +0": [
+        105.70713455940921,
+        133.69074725287214
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.025 day +2": [
+        187.16987465899473,
+        197.78250886555927
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.025 day -2": [
+        39.228163040091,
+        64.25507932774495
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.05 day +0": [
+        191.35834361645806,
+        199.37917847568897
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.05 day +2": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.05 day -2": [
+        116.93855219792214,
+        144.12690480568722
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.1 day +0": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.1 day +2": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.75 coverage guard 2 audit plant 0.1 day -2": [
+        192.86906632055204,
+        199.7573301972505
+      ],
+      "1678 people 0.75 coverage guard 2 audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.75 coverage guard 2 audit ramp": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "1678 people 0.75 coverage guard 2 audit stable": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678 people 0.75 coverage guard 2 audit trend": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump +0": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump +1": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump +2": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump +3": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump +4": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump +5": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump -1": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump -2": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump -3": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump -4": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "1678 people 0.75 coverage guard 4 audit jump -5": [
+        171.1246720046295,
+        188.36607805497616
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.025 day +0": [
+        37.41682521520017,
+        62.12797317239104
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.025 day +2": [
+        83.76450304108585,
+        112.29565548756857
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.025 day -2": [
+        19.861724511041505,
+        40.312299234722424
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.05 day +0": [
+        95.64986219870765,
+        124.04928200427622
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.05 day +2": [
+        189.91727818202077,
+        198.90488682408872
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.05 day -2": [
+        47.47792881508936,
+        73.72997509179979
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.1 day +0": [
+        188.5251297745466,
+        198.36676676185803
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.1 day +2": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.75 coverage guard 4 audit plant 0.1 day -2": [
+        109.77024841668963,
+        137.50691296446612
+      ],
+      "1678 people 0.75 coverage guard 4 audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 people 0.75 coverage guard 4 audit ramp": [
+        10.059183726048355,
+        26.521033165910502
+      ],
+      "1678 people 0.75 coverage guard 4 audit stable": [
+        8.516560747407343,
+        24.13684507993224
+      ],
+      "1678 people 0.75 coverage guard 4 audit trend": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300 people 0.5 coverage guard 2 audit jump +0": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300 people 0.5 coverage guard 2 audit jump +1": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 people 0.5 coverage guard 2 audit jump +2": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 people 0.5 coverage guard 2 audit jump +3": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 people 0.5 coverage guard 2 audit jump +4": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 people 0.5 coverage guard 2 audit jump +5": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 people 0.5 coverage guard 2 audit jump -1": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300 people 0.5 coverage guard 2 audit jump -2": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "300 people 0.5 coverage guard 2 audit jump -3": [
+        17.341670553715065,
+        36.930466104682516
+      ],
+      "300 people 0.5 coverage guard 2 audit jump -4": [
+        57.75675554271681,
+        85.11723338531591
+      ],
+      "300 people 0.5 coverage guard 2 audit jump -5": [
+        73.04341383393036,
+        101.34775843750555
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.025 day +0": [
+        10.842850891212061,
+        27.701641694759243
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.025 day +2": [
+        27.62062507456792,
+        50.26630372474883
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.025 day -2": [
+        10.059183726048355,
+        26.521033165910502
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.05 day +0": [
+        40.136970975267964,
+        65.31555073142798
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.05 day +2": [
+        90.6736034940648,
+        119.17599331500428
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.05 day -2": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.1 day +0": [
+        91.66610008229499,
+        120.15341176057723
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.1 day +2": [
+        191.35834361645806,
+        199.37917847568897
+      ],
+      "300 people 0.5 coverage guard 2 audit plant 0.1 day -2": [
+        23.27662399162148,
+        44.76869354236414
+      ],
+      "300 people 0.5 coverage guard 2 audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 people 0.5 coverage guard 2 audit ramp": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 people 0.5 coverage guard 2 audit stable": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300 people 0.5 coverage guard 2 audit trend": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300 people 0.5 coverage guard 4 audit jump +0": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 people 0.5 coverage guard 4 audit jump +1": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 people 0.5 coverage guard 4 audit jump +2": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 people 0.5 coverage guard 4 audit jump +3": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 people 0.5 coverage guard 4 audit jump +4": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 people 0.5 coverage guard 4 audit jump +5": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 people 0.5 coverage guard 4 audit jump -1": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300 people 0.5 coverage guard 4 audit jump -2": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "300 people 0.5 coverage guard 4 audit jump -3": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300 people 0.5 coverage guard 4 audit jump -4": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300 people 0.5 coverage guard 4 audit jump -5": [
+        32.927212262259154,
+        56.77224946270151
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.025 day +0": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.025 day +2": [
+        11.633921945023843,
+        28.875327995370487
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.025 day -2": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.05 day +0": [
+        19.017503471803977,
+        39.18905222392286
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.05 day +2": [
+        29.378897643148903,
+        52.44527291792003
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.05 day -2": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.1 day +0": [
+        23.27662399162148,
+        44.76869354236414
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.1 day +2": [
+        100.66082636691576,
+        128.88776454829525
+      ],
+      "300 people 0.5 coverage guard 4 audit plant 0.1 day -2": [
+        8.516560747407343,
+        24.13684507993224
+      ],
+      "300 people 0.5 coverage guard 4 audit plateau": [
+        191.35834361645806,
+        199.37917847568897
+      ],
+      "300 people 0.5 coverage guard 4 audit ramp": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "300 people 0.5 coverage guard 4 audit stable": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300 people 0.5 coverage guard 4 audit trend": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 people 0.75 coverage guard 2 audit jump +0": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300 people 0.75 coverage guard 2 audit jump +1": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300 people 0.75 coverage guard 2 audit jump +2": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300 people 0.75 coverage guard 2 audit jump +3": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 people 0.75 coverage guard 2 audit jump +4": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 people 0.75 coverage guard 2 audit jump +5": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 people 0.75 coverage guard 2 audit jump -1": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300 people 0.75 coverage guard 2 audit jump -2": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300 people 0.75 coverage guard 2 audit jump -3": [
+        61.542769643528125,
+        89.21027483659398
+      ],
+      "300 people 0.75 coverage guard 2 audit jump -4": [
+        97.65005381493935,
+        125.98888413219129
+      ],
+      "300 people 0.75 coverage guard 2 audit jump -5": [
+        138.93874287056224,
+        163.48561922150586
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.025 day +0": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.025 day +2": [
+        53.05964069451225,
+        79.96585206662465
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.025 day -2": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.05 day +0": [
+        50.26106513090368,
+        76.85553954508543
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.05 day +2": [
+        164.2052499842401,
+        183.4895316342823
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.05 day -2": [
+        12.431873250813217,
+        30.04255757355115
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.1 day +0": [
+        171.1246720046295,
+        188.36607805497616
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.1 day +2": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 people 0.75 coverage guard 2 audit plant 0.1 day -2": [
+        53.05964069451225,
+        79.96585206662465
+      ],
+      "300 people 0.75 coverage guard 2 audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 people 0.75 coverage guard 2 audit ramp": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300 people 0.75 coverage guard 2 audit stable": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "300 people 0.75 coverage guard 2 audit trend": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300 people 0.75 coverage guard 4 audit jump +0": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300 people 0.75 coverage guard 4 audit jump +1": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "300 people 0.75 coverage guard 4 audit jump +2": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300 people 0.75 coverage guard 4 audit jump +3": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300 people 0.75 coverage guard 4 audit jump +4": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300 people 0.75 coverage guard 4 audit jump +5": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 people 0.75 coverage guard 4 audit jump -1": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300 people 0.75 coverage guard 4 audit jump -2": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "300 people 0.75 coverage guard 4 audit jump -3": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "300 people 0.75 coverage guard 4 audit jump -4": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "300 people 0.75 coverage guard 4 audit jump -5": [
+        39.228163040091,
+        64.25507932774495
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.025 day +0": [
+        11.633921945023843,
+        28.875327995370487
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.025 day +2": [
+        23.27662399162148,
+        44.76869354236414
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.025 day -2": [
+        10.059183726048355,
+        26.521033165910502
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.05 day +0": [
+        26.745732036027587,
+        49.17269248973569
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.05 day +2": [
+        58.700944178233016,
+        86.14278920374512
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.05 day -2": [
+        13.23624540574137,
+        31.203741109488647
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.1 day +0": [
+        73.04341383393036,
+        101.34775843750555
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.1 day +2": [
+        173.47896683408948,
+        189.94081627395164
+      ],
+      "300 people 0.75 coverage guard 4 audit plant 0.1 day -2": [
+        22.417499529160317,
+        43.6598030702682
+      ],
+      "300 people 0.75 coverage guard 4 audit plateau": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 people 0.75 coverage guard 4 audit ramp": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300 people 0.75 coverage guard 4 audit stable": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300 people 0.75 coverage guard 4 audit trend": [
+        2.8371051796771836,
+        14.156199670190922
+      ]
+    },
+    "layouts": [
+      {
+        "cells": [
+          {
+            "failed": [
+              "plateau",
+              "jump -5",
+              "jump -4",
+              "jump -3"
+            ],
+            "method": "guard 2",
+            "ordinary": false,
+            "reversals": [],
+            "strict": false,
+            "symmetric_days": 2,
+            "threshold": 0.021132891988013124,
+            "useful_min": 20
+          },
+          {
+            "failed": [
+              "plateau",
+              "jump -5"
+            ],
+            "method": "guard 4",
+            "ordinary": false,
+            "reversals": [],
+            "strict": false,
+            "symmetric_days": 4,
+            "threshold": 0.01856613853476793,
+            "useful_min": 21
+          }
+        ],
+        "coverage": 0.75,
+        "people": 300,
+        "pilot_seconds": {
+          "jump +0": 8.66998452693224e-05,
+          "jump +1": 8.489983156323433e-05,
+          "jump +2": 9.029987268149853e-05,
+          "jump +3": 9.560002945363522e-05,
+          "jump +4": 8.849985897541046e-05,
+          "jump +5": 8.510006591677666e-05,
+          "jump -1": 8.510006591677666e-05,
+          "jump -2": 8.559995330870152e-05,
+          "jump -3": 8.700019679963589e-05,
+          "jump -4": 8.939998224377632e-05,
+          "jump -5": 9.139999747276306e-05,
+          "plant 0.025 day +0": 0.00010349997319281101,
+          "plant 0.025 day +2": 0.00010189996100962162,
+          "plant 0.025 day -2": 0.0001067998819053173,
+          "plant 0.05 day +0": 0.00010220007970929146,
+          "plant 0.05 day +2": 0.00010189996100962162,
+          "plant 0.05 day -2": 0.00010689999908208847,
+          "plant 0.1 day +0": 9.96000599116087e-05,
+          "plant 0.1 day +2": 9.920005686581135e-05,
+          "plant 0.1 day -2": 0.00010549998842179775,
+          "plateau": 9.439978748559952e-05,
+          "ramp": 0.00011809985153377056,
+          "stable": 0.00024110008962452412,
+          "trend": 9.949994273483753e-05
+        },
+        "rho": 0.0
+      },
+      {
+        "cells": [
+          {
+            "failed": [
+              "plateau",
+              "jump -5",
+              "jump -4",
+              "jump -3"
+            ],
+            "method": "guard 2",
+            "ordinary": false,
+            "reversals": [],
+            "strict": false,
+            "symmetric_days": 2,
+            "threshold": 0.03235301168264892,
+            "useful_min": 14
+          },
+          {
+            "failed": [
+              "plateau",
+              "jump -5"
+            ],
+            "method": "guard 4",
+            "ordinary": false,
+            "reversals": [],
+            "strict": false,
+            "symmetric_days": 4,
+            "threshold": 0.02986535633149689,
+            "useful_min": 10
+          }
+        ],
+        "coverage": 0.5,
+        "people": 300,
+        "pilot_seconds": {
+          "jump +0": 0.00015600002370774746,
+          "jump +1": 0.00016089994460344315,
+          "jump +2": 0.00016160006634891033,
+          "jump +3": 0.00015590013936161995,
+          "jump +4": 0.0001534000039100647,
+          "jump +5": 0.0001543997786939144,
+          "jump -1": 0.00015510013327002525,
+          "jump -2": 0.0001556000206619501,
+          "jump -3": 0.00016600009985268116,
+          "jump -4": 0.00016480009071528912,
+          "jump -5": 0.00016149994917213917,
+          "plant 0.025 day +0": 0.00017240014858543873,
+          "plant 0.025 day +2": 0.00016769999638199806,
+          "plant 0.025 day -2": 0.000170400133356452,
+          "plant 0.05 day +0": 0.00016940012574195862,
+          "plant 0.05 day +2": 0.00017449981532990932,
+          "plant 0.05 day -2": 0.00017230003140866756,
+          "plant 0.1 day +0": 0.00016719987615942955,
+          "plant 0.1 day +2": 0.00017450004816055298,
+          "plant 0.1 day -2": 0.00017000013031065464,
+          "plateau": 0.00016009993851184845,
+          "ramp": 0.0001726001501083374,
+          "stable": 0.0002001000102609396,
+          "trend": 0.00016469997353851795
+        },
+        "rho": 0.55
+      },
+      {
+        "cells": [
+          {
+            "failed": [
+              "plateau",
+              "jump -5",
+              "jump -4",
+              "jump -3"
+            ],
+            "method": "guard 2",
+            "ordinary": false,
+            "reversals": [],
+            "strict": false,
+            "symmetric_days": 2,
+            "threshold": 0.007843597729430916,
+            "useful_min": 131
+          },
+          {
+            "failed": [
+              "plateau",
+              "jump -5"
+            ],
+            "method": "guard 4",
+            "ordinary": false,
+            "reversals": [],
+            "strict": false,
+            "symmetric_days": 4,
+            "threshold": 0.006932571167680476,
+            "useful_min": 60
+          }
+        ],
+        "coverage": 0.75,
+        "people": 1678,
+        "pilot_seconds": {
+          "jump +0": 7.699988782405853e-05,
+          "jump +1": 7.850001566112041e-05,
+          "jump +2": 7.95999076217413e-05,
+          "jump +3": 7.509998977184296e-05,
+          "jump +4": 7.30000901967287e-05,
+          "jump +5": 7.440010085701942e-05,
+          "jump -1": 7.810001261532307e-05,
+          "jump -2": 7.730000652372837e-05,
+          "jump -3": 7.609999738633633e-05,
+          "jump -4": 7.79998954385519e-05,
+          "jump -5": 8.110003545880318e-05,
+          "plant 0.025 day +0": 9.270012378692627e-05,
+          "plant 0.025 day +2": 9.780004620552063e-05,
+          "plant 0.025 day -2": 9.580003097653389e-05,
+          "plant 0.05 day +0": 9.350012987852097e-05,
+          "plant 0.05 day +2": 9.449990466237068e-05,
+          "plant 0.05 day -2": 9.680003859102726e-05,
+          "plant 0.1 day +0": 9.729992598295212e-05,
+          "plant 0.1 day +2": 9.059999138116837e-05,
+          "plant 0.1 day -2": 9.400001727044582e-05,
+          "plateau": 8.270004764199257e-05,
+          "ramp": 9.480002336204052e-05,
+          "stable": 0.00013669999316334724,
+          "trend": 8.769985288381577e-05
+        },
+        "rho": 0.0
+      },
+      {
+        "cells": [
+          {
+            "failed": [
+              "plateau",
+              "jump -5",
+              "jump -4",
+              "jump -3"
+            ],
+            "method": "guard 2",
+            "ordinary": false,
+            "reversals": [],
+            "strict": false,
+            "symmetric_days": 2,
+            "threshold": 0.012453701724689183,
+            "useful_min": 68
+          },
+          {
+            "failed": [
+              "plateau",
+              "jump -5"
+            ],
+            "method": "guard 4",
+            "ordinary": false,
+            "reversals": [],
+            "strict": false,
+            "symmetric_days": 4,
+            "threshold": 0.013660649946089733,
+            "useful_min": 22
+          }
+        ],
+        "coverage": 0.5,
+        "people": 1678,
+        "pilot_seconds": {
+          "jump +0": 0.0001460001803934574,
+          "jump +1": 0.00014769984409213066,
+          "jump +2": 0.0001550000160932541,
+          "jump +3": 0.00014859996736049652,
+          "jump +4": 0.00014489982277154922,
+          "jump +5": 0.00014359992928802967,
+          "jump -1": 0.00014659995213150978,
+          "jump -2": 0.00014740019105374813,
+          "jump -3": 0.00014679995365440845,
+          "jump -4": 0.0001534000039100647,
+          "jump -5": 0.00016249995678663254,
+          "plant 0.025 day +0": 0.00016169995069503784,
+          "plant 0.025 day +2": 0.00015929993242025375,
+          "plant 0.025 day -2": 0.00016249995678663254,
+          "plant 0.05 day +0": 0.0001650999765843153,
+          "plant 0.05 day +2": 0.00016160006634891033,
+          "plant 0.05 day -2": 0.00016779988072812557,
+          "plant 0.1 day +0": 0.0001626000739634037,
+          "plant 0.1 day +2": 0.0001610000617802143,
+          "plant 0.1 day -2": 0.00016320007853209972,
+          "plateau": 0.00016109994612634182,
+          "ramp": 0.00017619994468986988,
+          "stable": 0.0002084001898765564,
+          "trend": 0.0001664001028984785
+        },
+        "rho": 0.55
+      }
+    ],
+    "limit": "Exploratory simulation only. A matching reporting effect is indistinguishable. A symmetric range describes only tested jumps. No human inference or revision of the parent.",
+    "method": "Project a signed three-day decay off level, drift and every step within the named radius. Exclude 20 pilots per arm. Calibrate at the higher 95th percentile of 200 stable draws. Use onsets at days −2, 0 and +2. Audit 200 fresh sets per arm. Exact 95% binomial bounds are in counts. Hold above 20 calls for any rival, below 160 at .05 for any onset or on reversal. Strict requires 180.",
+    "question": "How much timing error can a later observation window tolerate?",
+    "reading": "Description",
+    "rival": "permanent shifts bracketing the event",
+    "rows": [
+      [
+        "Guarded layouts meeting all tested requirements",
+        0,
+        "layouts"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit stable",
+        9,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit stable",
+        10,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit ramp",
+        8,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit ramp",
+        6,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit trend",
+        5,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit trend",
+        7,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump -5",
+        152,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump -5",
+        51,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump -4",
+        112,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump -4",
+        9,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump -3",
+        75,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump -3",
+        13,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump -2",
+        4,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump -2",
+        9,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump -1",
+        2,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump -1",
+        6,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump +0",
+        5,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump +0",
+        5,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump +1",
+        6,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump +1",
+        13,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump +2",
+        3,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump +2",
+        10,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump +3",
+        0,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump +3",
+        4,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump +4",
+        0,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump +4",
+        6,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit jump +5",
+        0,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit jump +5",
+        0,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.025 day -2",
+        11,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.025 day -2",
+        17,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.05 day -2",
+        20,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.05 day -2",
+        21,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.1 day -2",
+        66,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.1 day -2",
+        32,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.025 day +0",
+        16,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.025 day +0",
+        19,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.05 day +0",
+        63,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.05 day +0",
+        37,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.1 day +0",
+        181,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.1 day +0",
+        87,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.025 day +2",
+        66,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.025 day +2",
+        33,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.05 day +2",
+        175,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.05 day +2",
+        72,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 2 audit plant 0.1 day +2",
+        200,
+        "sets"
+      ],
+      [
+        "300 people 0.75 coverage guard 4 audit plant 0.1 day +2",
+        183,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit stable",
+        10,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit stable",
+        11,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit ramp",
+        8,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit ramp",
+        12,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit trend",
+        4,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit trend",
+        8,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plateau",
+        197,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump -5",
+        87,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump -5",
+        44,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump -4",
+        71,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump -4",
+        5,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump -3",
+        26,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump -3",
+        7,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump -2",
+        16,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump -2",
+        13,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump -1",
+        2,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump -1",
+        4,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump +0",
+        6,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump +0",
+        8,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump +1",
+        7,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump +1",
+        7,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump +2",
+        7,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump +2",
+        7,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump +3",
+        0,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump +3",
+        8,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump +4",
+        0,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump +4",
+        8,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit jump +5",
+        0,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit jump +5",
+        0,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.025 day -2",
+        17,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.025 day -2",
+        10,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.05 day -2",
+        14,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.05 day -2",
+        10,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.1 day -2",
+        33,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.1 day -2",
+        15,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.025 day +0",
+        18,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.025 day +0",
+        12,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.05 day +0",
+        52,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.05 day +0",
+        28,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.1 day +0",
+        106,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.1 day +0",
+        33,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.025 day +2",
+        38,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.025 day +2",
+        19,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.05 day +2",
+        105,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.05 day +2",
+        40,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 2 audit plant 0.1 day +2",
+        197,
+        "sets"
+      ],
+      [
+        "300 people 0.5 coverage guard 4 audit plant 0.1 day +2",
+        115,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit stable",
+        10,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit stable",
+        15,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit ramp",
+        11,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit ramp",
+        17,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit trend",
+        10,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit trend",
+        11,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump -5",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump -5",
+        181,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump -4",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump -4",
+        14,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump -3",
+        185,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump -3",
+        13,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump -2",
+        8,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump -2",
+        8,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump -1",
+        8,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump -1",
+        14,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump +0",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump +0",
+        13,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump +1",
+        10,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump +1",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump +2",
+        10,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump +2",
+        16,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump +3",
+        0,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump +3",
+        16,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump +4",
+        0,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump +4",
+        13,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit jump +5",
+        0,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit jump +5",
+        0,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.025 day -2",
+        51,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.025 day -2",
+        29,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.05 day -2",
+        131,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.05 day -2",
+        60,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.1 day -2",
+        198,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.1 day -2",
+        124,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.025 day +0",
+        120,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.025 day +0",
+        49,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.05 day +0",
+        197,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.05 day +0",
+        110,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.1 day +0",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.1 day +0",
+        195,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.025 day +2",
+        194,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.025 day +2",
+        98,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.05 day +2",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.05 day +2",
+        196,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 2 audit plant 0.1 day +2",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.75 coverage guard 4 audit plant 0.1 day +2",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit stable",
+        4,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit stable",
+        3,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit ramp",
+        12,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit ramp",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit trend",
+        8,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit trend",
+        1,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plateau",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump -5",
+        198,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump -5",
+        100,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump -4",
+        191,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump -4",
+        6,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump -3",
+        124,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump -3",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump -2",
+        9,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump -2",
+        4,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump -1",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump -1",
+        10,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump +0",
+        11,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump +0",
+        4,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump +1",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump +1",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump +2",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump +2",
+        9,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump +3",
+        0,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump +3",
+        8,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump +4",
+        0,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump +4",
+        7,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit jump +5",
+        0,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit jump +5",
+        0,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.025 day -2",
+        33,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.025 day -2",
+        17,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.05 day -2",
+        68,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.05 day -2",
+        22,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.1 day -2",
+        149,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.1 day -2",
+        45,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.025 day +0",
+        58,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.025 day +0",
+        18,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.05 day +0",
+        163,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.05 day +0",
+        47,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.1 day +0",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.1 day +0",
+        130,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.025 day +2",
+        144,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.025 day +2",
+        30,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.05 day +2",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.05 day +2",
+        128,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 2 audit plant 0.1 day +2",
+        200,
+        "sets"
+      ],
+      [
+        "1678 people 0.5 coverage guard 4 audit plant 0.1 day +2",
+        198,
+        "sets"
+      ]
+    ],
+    "sample": "Generated 56-day diaries at 300 and 1,678 people. Twenty-eight event days, 75% independent or 50% with lag-one correlation .55.",
+    "sizes": {
+      "1678 people 0.5 coverage guard 2 audit jump +0": 200,
+      "1678 people 0.5 coverage guard 2 audit jump +1": 200,
+      "1678 people 0.5 coverage guard 2 audit jump +2": 200,
+      "1678 people 0.5 coverage guard 2 audit jump +3": 200,
+      "1678 people 0.5 coverage guard 2 audit jump +4": 200,
+      "1678 people 0.5 coverage guard 2 audit jump +5": 200,
+      "1678 people 0.5 coverage guard 2 audit jump -1": 200,
+      "1678 people 0.5 coverage guard 2 audit jump -2": 200,
+      "1678 people 0.5 coverage guard 2 audit jump -3": 200,
+      "1678 people 0.5 coverage guard 2 audit jump -4": 200,
+      "1678 people 0.5 coverage guard 2 audit jump -5": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.025 day +0": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.025 day +2": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.025 day -2": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.05 day +0": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.05 day +2": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.05 day -2": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.1 day +0": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.1 day +2": 200,
+      "1678 people 0.5 coverage guard 2 audit plant 0.1 day -2": 200,
+      "1678 people 0.5 coverage guard 2 audit plateau": 200,
+      "1678 people 0.5 coverage guard 2 audit ramp": 200,
+      "1678 people 0.5 coverage guard 2 audit stable": 200,
+      "1678 people 0.5 coverage guard 2 audit trend": 200,
+      "1678 people 0.5 coverage guard 4 audit jump +0": 200,
+      "1678 people 0.5 coverage guard 4 audit jump +1": 200,
+      "1678 people 0.5 coverage guard 4 audit jump +2": 200,
+      "1678 people 0.5 coverage guard 4 audit jump +3": 200,
+      "1678 people 0.5 coverage guard 4 audit jump +4": 200,
+      "1678 people 0.5 coverage guard 4 audit jump +5": 200,
+      "1678 people 0.5 coverage guard 4 audit jump -1": 200,
+      "1678 people 0.5 coverage guard 4 audit jump -2": 200,
+      "1678 people 0.5 coverage guard 4 audit jump -3": 200,
+      "1678 people 0.5 coverage guard 4 audit jump -4": 200,
+      "1678 people 0.5 coverage guard 4 audit jump -5": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.025 day +0": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.025 day +2": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.025 day -2": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.05 day +0": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.05 day +2": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.05 day -2": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.1 day +0": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.1 day +2": 200,
+      "1678 people 0.5 coverage guard 4 audit plant 0.1 day -2": 200,
+      "1678 people 0.5 coverage guard 4 audit plateau": 200,
+      "1678 people 0.5 coverage guard 4 audit ramp": 200,
+      "1678 people 0.5 coverage guard 4 audit stable": 200,
+      "1678 people 0.5 coverage guard 4 audit trend": 200,
+      "1678 people 0.75 coverage guard 2 audit jump +0": 200,
+      "1678 people 0.75 coverage guard 2 audit jump +1": 200,
+      "1678 people 0.75 coverage guard 2 audit jump +2": 200,
+      "1678 people 0.75 coverage guard 2 audit jump +3": 200,
+      "1678 people 0.75 coverage guard 2 audit jump +4": 200,
+      "1678 people 0.75 coverage guard 2 audit jump +5": 200,
+      "1678 people 0.75 coverage guard 2 audit jump -1": 200,
+      "1678 people 0.75 coverage guard 2 audit jump -2": 200,
+      "1678 people 0.75 coverage guard 2 audit jump -3": 200,
+      "1678 people 0.75 coverage guard 2 audit jump -4": 200,
+      "1678 people 0.75 coverage guard 2 audit jump -5": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.025 day +0": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.025 day +2": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.025 day -2": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.05 day +0": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.05 day +2": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.05 day -2": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.1 day +0": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.1 day +2": 200,
+      "1678 people 0.75 coverage guard 2 audit plant 0.1 day -2": 200,
+      "1678 people 0.75 coverage guard 2 audit plateau": 200,
+      "1678 people 0.75 coverage guard 2 audit ramp": 200,
+      "1678 people 0.75 coverage guard 2 audit stable": 200,
+      "1678 people 0.75 coverage guard 2 audit trend": 200,
+      "1678 people 0.75 coverage guard 4 audit jump +0": 200,
+      "1678 people 0.75 coverage guard 4 audit jump +1": 200,
+      "1678 people 0.75 coverage guard 4 audit jump +2": 200,
+      "1678 people 0.75 coverage guard 4 audit jump +3": 200,
+      "1678 people 0.75 coverage guard 4 audit jump +4": 200,
+      "1678 people 0.75 coverage guard 4 audit jump +5": 200,
+      "1678 people 0.75 coverage guard 4 audit jump -1": 200,
+      "1678 people 0.75 coverage guard 4 audit jump -2": 200,
+      "1678 people 0.75 coverage guard 4 audit jump -3": 200,
+      "1678 people 0.75 coverage guard 4 audit jump -4": 200,
+      "1678 people 0.75 coverage guard 4 audit jump -5": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.025 day +0": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.025 day +2": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.025 day -2": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.05 day +0": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.05 day +2": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.05 day -2": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.1 day +0": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.1 day +2": 200,
+      "1678 people 0.75 coverage guard 4 audit plant 0.1 day -2": 200,
+      "1678 people 0.75 coverage guard 4 audit plateau": 200,
+      "1678 people 0.75 coverage guard 4 audit ramp": 200,
+      "1678 people 0.75 coverage guard 4 audit stable": 200,
+      "1678 people 0.75 coverage guard 4 audit trend": 200,
+      "300 people 0.5 coverage guard 2 audit jump +0": 200,
+      "300 people 0.5 coverage guard 2 audit jump +1": 200,
+      "300 people 0.5 coverage guard 2 audit jump +2": 200,
+      "300 people 0.5 coverage guard 2 audit jump +3": 200,
+      "300 people 0.5 coverage guard 2 audit jump +4": 200,
+      "300 people 0.5 coverage guard 2 audit jump +5": 200,
+      "300 people 0.5 coverage guard 2 audit jump -1": 200,
+      "300 people 0.5 coverage guard 2 audit jump -2": 200,
+      "300 people 0.5 coverage guard 2 audit jump -3": 200,
+      "300 people 0.5 coverage guard 2 audit jump -4": 200,
+      "300 people 0.5 coverage guard 2 audit jump -5": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.025 day +0": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.025 day +2": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.025 day -2": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.05 day +0": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.05 day +2": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.05 day -2": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.1 day +0": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.1 day +2": 200,
+      "300 people 0.5 coverage guard 2 audit plant 0.1 day -2": 200,
+      "300 people 0.5 coverage guard 2 audit plateau": 200,
+      "300 people 0.5 coverage guard 2 audit ramp": 200,
+      "300 people 0.5 coverage guard 2 audit stable": 200,
+      "300 people 0.5 coverage guard 2 audit trend": 200,
+      "300 people 0.5 coverage guard 4 audit jump +0": 200,
+      "300 people 0.5 coverage guard 4 audit jump +1": 200,
+      "300 people 0.5 coverage guard 4 audit jump +2": 200,
+      "300 people 0.5 coverage guard 4 audit jump +3": 200,
+      "300 people 0.5 coverage guard 4 audit jump +4": 200,
+      "300 people 0.5 coverage guard 4 audit jump +5": 200,
+      "300 people 0.5 coverage guard 4 audit jump -1": 200,
+      "300 people 0.5 coverage guard 4 audit jump -2": 200,
+      "300 people 0.5 coverage guard 4 audit jump -3": 200,
+      "300 people 0.5 coverage guard 4 audit jump -4": 200,
+      "300 people 0.5 coverage guard 4 audit jump -5": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.025 day +0": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.025 day +2": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.025 day -2": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.05 day +0": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.05 day +2": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.05 day -2": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.1 day +0": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.1 day +2": 200,
+      "300 people 0.5 coverage guard 4 audit plant 0.1 day -2": 200,
+      "300 people 0.5 coverage guard 4 audit plateau": 200,
+      "300 people 0.5 coverage guard 4 audit ramp": 200,
+      "300 people 0.5 coverage guard 4 audit stable": 200,
+      "300 people 0.5 coverage guard 4 audit trend": 200,
+      "300 people 0.75 coverage guard 2 audit jump +0": 200,
+      "300 people 0.75 coverage guard 2 audit jump +1": 200,
+      "300 people 0.75 coverage guard 2 audit jump +2": 200,
+      "300 people 0.75 coverage guard 2 audit jump +3": 200,
+      "300 people 0.75 coverage guard 2 audit jump +4": 200,
+      "300 people 0.75 coverage guard 2 audit jump +5": 200,
+      "300 people 0.75 coverage guard 2 audit jump -1": 200,
+      "300 people 0.75 coverage guard 2 audit jump -2": 200,
+      "300 people 0.75 coverage guard 2 audit jump -3": 200,
+      "300 people 0.75 coverage guard 2 audit jump -4": 200,
+      "300 people 0.75 coverage guard 2 audit jump -5": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.025 day +0": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.025 day +2": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.025 day -2": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.05 day +0": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.05 day +2": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.05 day -2": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.1 day +0": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.1 day +2": 200,
+      "300 people 0.75 coverage guard 2 audit plant 0.1 day -2": 200,
+      "300 people 0.75 coverage guard 2 audit plateau": 200,
+      "300 people 0.75 coverage guard 2 audit ramp": 200,
+      "300 people 0.75 coverage guard 2 audit stable": 200,
+      "300 people 0.75 coverage guard 2 audit trend": 200,
+      "300 people 0.75 coverage guard 4 audit jump +0": 200,
+      "300 people 0.75 coverage guard 4 audit jump +1": 200,
+      "300 people 0.75 coverage guard 4 audit jump +2": 200,
+      "300 people 0.75 coverage guard 4 audit jump +3": 200,
+      "300 people 0.75 coverage guard 4 audit jump +4": 200,
+      "300 people 0.75 coverage guard 4 audit jump +5": 200,
+      "300 people 0.75 coverage guard 4 audit jump -1": 200,
+      "300 people 0.75 coverage guard 4 audit jump -2": 200,
+      "300 people 0.75 coverage guard 4 audit jump -3": 200,
+      "300 people 0.75 coverage guard 4 audit jump -4": 200,
+      "300 people 0.75 coverage guard 4 audit jump -5": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.025 day +0": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.025 day +2": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.025 day -2": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.05 day +0": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.05 day +2": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.05 day -2": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.1 day +0": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.1 day +2": 200,
+      "300 people 0.75 coverage guard 4 audit plant 0.1 day -2": 200,
+      "300 people 0.75 coverage guard 4 audit plateau": 200,
+      "300 people 0.75 coverage guard 4 audit ramp": 200,
+      "300 people 0.75 coverage guard 4 audit stable": 200,
+      "300 people 0.75 coverage guard 4 audit trend": 200,
+      "Guarded layouts meeting all tested requirements": 8
+    }
+  },
+  "operator_pins": {
+    "week13.py": "6904073a133a10c092f98f4265cf1c3bed5889b849c9a11a0445e24a436a31f0",
+    "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+    "week13_tail.py": "b1d63eb2c2385c3e14be6214113f48a0d1a3e2846c0ab05eec9c09818c8cac9a",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc",
+    "TAIL_CLOCK.md": "41d4c2ac2949bccb58e0fb68d60fe59a455d7745b09206cb9b05d1d52ea741dd"
+  }
+}

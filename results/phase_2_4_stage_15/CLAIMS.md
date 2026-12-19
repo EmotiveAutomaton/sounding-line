@@ -3497,4 +3497,7 @@ One line per released estimate, check or inventory.
 | [S15-W13-LEARN-shifts](../../docs/exchange/r48/W13-LEARN-shifts.md) | description |
 | [S15-W13-LOOK-transfer](../../docs/exchange/r48/W13-LOOK-transfer.md) | void |
 | [S15-W13-CHECK-transfer](../../docs/exchange/r48/W13-CHECK-transfer.md) | description |
+| [S15-W13-LEARN-tail](../../docs/exchange/r48/W13-LEARN-tail.md) | description |
+| [S15-W13-LEARN-clock](../../docs/exchange/r48/W13-LEARN-clock.md) | description |
+| [S15-W13-LEARN-pair](../../docs/exchange/r48/W13-LEARN-pair.md) | description |
 <!-- End Week 13 evidence -->

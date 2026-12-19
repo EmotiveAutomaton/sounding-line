@@ -48,3 +48,15 @@ An independent enumeration with rational probabilities checked each of the 24 so
 The transfer check held out the person fold, problem fold and price layout together. The random-price control failed. The [verification](../../../docs/exchange/r48/W13-CHECK-transfer.md) reconstructed the paid sequence separately from logged attempts and checked all 225 saved fits and 600 exchanges. Losses and gains agreed to within 0.00000001 nats. All 200 random-price exchanges passed, even the smallest gain exceeded .005. The test is void. No control, predictor or cutoff was changed. The ordered private fit inventory has SHA-256 `dcd2c3260705259662dbd3fca1b1aab24d4d8b918d8223a9e92c9520827e5e6f`.
 
 The ready list emptied at the final admission at 01:53:25 UTC. The last block closed at 01:53:45. The gaps between these blocks went to construction, fixture checks and review. No qualified successor remained waiting. The four failed attempts and 37 successful jobs total 4,663.234375 CPU-seconds, including 59.921875 for CHECK jobs. Nothing remains reserved. The prior closing table is due at 04:00 UTC. The Sunday clock and ceilings are unchanged.
+
+## December 19 · Timing follow-ups
+
+The [Week 11 table](../../../docs/exchange/WEEK11_CLOSING_TABLE.md) cleared at 04:04 UTC. At the curator's subsequent request Gear 1 resumed on the workstation at 08:00 UTC. Both new blocks used one below-normal CPU job at a time on processors 16 and 17.
+
+| Unit | Parent | Question | CPU-seconds |
+|---|---|---|---:|
+| LEARN-tail | LEARN-shifts, LEARN-lengths | Does discarding ambiguous days prevent false detections? | 0.937500 |
+| LEARN-clock | LEARN-shifts | What happens under wider timing error and correlated noise? | 1.046875 |
+| LEARN-pair | LEARN-tail, LEARN-clock | Can a simultaneous comparison preserve the response? | 0.937500 |
+
+The first two operators shared a contrast check against a separate fit on retained days. The third checked the exact response to shared, weakened and delayed jumps. All three used generated cases only. The ready list emptied on the final admission at 08:06:18 UTC. Total use is 4,666.15625 CPU-seconds over 44 attempts. No change to the allowance, checks reserve, prior results or Sunday cutoff.

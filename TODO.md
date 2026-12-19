@@ -1,5 +1,11 @@
 # TODO: the study queue
 
+## December 19 · Week 13 timing follow-ups
+
+The [three exploratory simulations](docs/exchange/WEEK13_RETURN.md#can-a-second-measure-distinguish-a-brief-response-from-a-lasting-change) close this branch. Before a human test, identify a simultaneous measure that tracks the same disruption with independently verified timing and scale and does not also carry the response of interest. The simulations alone cannot establish those properties.
+
+The workstation is back in Gear 1. The Sunday return covers 40 units and 44 charged attempts, including four earlier failures. Keep the original clock.
+
 ## December 18 · Week 13
 
 All [37 registered units](docs/exchange/WEEK13_RETURN.md) finished. Retain the [original recovery failure](docs/exchange/r48/W13-LOOK-resolution.md) and the [void transfer comparison](docs/exchange/r48/W13-LOOK-transfer.md). The [independent check](docs/exchange/r48/W13-CHECK-transfer.md) reproduces the failure. A prospective comparison needs independently varied leads at fixed price, effort, position and weight. The [event detector](docs/exchange/r48/W13-LEARN-shifts.md) still mistakes nearby permanent changes for transients. No further search of these same layouts is queued.

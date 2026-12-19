@@ -295,3 +295,27 @@ Does a separate calculation reproduce the failed transfer control? An independen
 Recover the visible state from logged attempts with CHECK-look. Compute the cost relative to the chosen action. Rebuild the same participant and problem folds and the 200 within-person path rotations per layout. Verify a bijection, keep the original price and rival, compare counts exactly and require losses and gains within 0.00000001 nats. [Operator](../../../runners/drive/cards/week13_transfer_check.py). A match verifies the calculation only. A failed control still voids the original comparison. The control range is the minimum and maximum of exactly the same exchanges.
 
 [Report and table](../../../docs/exchange/r48/W13-CHECK-transfer.md) · [Receipt](CHECK-transfer.json)
+
+### S15-W13-LEARN-tail
+
+Can the response tail separate a decay from nearby permanent jumps? Removing the ambiguous days should reject displaced jumps but can lose real responses.
+
+Project a signed three-day decay off level, drift and every step within the named radius. Exclude 20 pilots per arm. Calibrate at the higher 95th percentile of 200 stable draws. Compare the unchanged original boundary on paired draws. Audit 200 fresh sets per arm. Exact 95% binomial bounds are in counts. Hold above 20 calls for any rival, below 160 at .05 for any onset or on reversal. Strict requires 180. [Operator](../../../runners/drive/cards/week13_tail.py). Exploratory simulation only. A matching reporting effect is indistinguishable. A symmetric range describes only tested jumps. No human inference or revision of the parent.
+
+[Report and table](../../../docs/exchange/r48/W13-LEARN-tail.md) · [Receipt](LEARN-tail.json)
+
+### S15-W13-LEARN-clock
+
+How much timing error can a later observation window tolerate? Widening the timing allowance should reject more displaced jumps at the cost of sensitivity.
+
+Project a signed three-day decay off level, drift and every step within the named radius. Exclude 20 pilots per arm. Calibrate at the higher 95th percentile of 200 stable draws. Use onsets at days −2, 0 and +2. Audit 200 fresh sets per arm. Exact 95% binomial bounds are in counts. Hold above 20 calls for any rival, below 160 at .05 for any onset or on reversal. Strict requires 180. [Operator](../../../runners/drive/cards/week13_tail.py). Exploratory simulation only. A matching reporting effect is indistinguishable. A symmetric range describes only tested jumps. No human inference or revision of the parent.
+
+[Report and table](../../../docs/exchange/r48/W13-LEARN-clock.md) · [Receipt](LEARN-clock.json)
+
+### S15-W13-LEARN-pair
+
+Can a simultaneous comparison measure preserve a short response while cancelling permanent changes? A simultaneous comparison should cancel a shared disruption. An error in scale or timing could bring false calls back.
+
+Match a signed decay after removing level and trend. Compare one measure with subtraction of a matched, 20% attenuated or one-day-late disturbance. Exclude 20 pilot sets per arm. Use the higher 95th percentile of 200 independent stable sets and 200 fresh sets per arm with exact 95% binomial bounds in counts. Require at most 20 false calls per rival, rising recovery and 160 hits at .05, strict at 180. [Operator](../../../runners/drive/cards/week13_pair.py). An equally timed comparison free of the focal signal is assumed. A reporting artifact unique to the first measure can look identical to a response. This synthetic check does not establish a human mechanism.
+
+[Report and table](../../../docs/exchange/r48/W13-LEARN-pair.md) · [Receipt](LEARN-pair.json)
