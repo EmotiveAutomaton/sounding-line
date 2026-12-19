@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3425 legacy records retained; 12 reviewed annotations; 3413 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3426 legacy records retained; 12 reviewed annotations; 3414 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2417,6 +2417,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-OVERLAY-middle](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-middle.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L147) |
 | [S15-W14-OVERLAY-recovery](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-recovery.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L155) |
 | [S15-W14-OVERLAY-scaled-immediate](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-scaled-immediate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L211) |
+| [S15-W14-OVERLAY-sham-immediate](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-sham-immediate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L219) |
 | [S15-W14-OVERLAY-short](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-short.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L139) |
 | [S15-W14-OVERLAY-stationary](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-stationary.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L203) |
 | [S15-W14-PARAGON-acts](../../results/phase_2_4_stage_15/WEEK14/PARAGON-acts.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L35) |

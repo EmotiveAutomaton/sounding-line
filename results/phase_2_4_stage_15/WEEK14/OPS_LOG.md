@@ -81,3 +81,9 @@ The offer-scaled immediate check took the released slot 12.44 seconds later, wit
 The [immediate comparison](../../../docs/exchange/r48/W14-OVERLAY-scaled-immediate.md) settled at 20:50:03 UTC on December 19 for 791.359375 CPU-seconds. The source pins and all 15 fold digests matched. Reassembling the held losses reproduced the estimates and intervals. Player, decision and observed gamble counts matched the original immediate comparison. The paired sham and other clocks remain necessary before a timing interpretation. No new branch or allowance is needed.
 
 The immediate sham started 3.86 seconds later. The dispatch gap was 0.00107 worker-hours. All five slots were occupied again. Eight further timing checks and one common diary comparison were ready, with 8,120 CPU-seconds forecast. The reserve target remains unmet. No resource limit or Sunday deadline changed.
+
+## Saturday immediate sham and lead handoff
+
+The [immediate sham](../../../docs/exchange/r48/W14-OVERLAY-sham-immediate.md) settled at 21:02 UTC on December 19 for 742.59375 CPU-seconds. Its 15 saved fits reproduced the held losses and intervals. The player, decision and observed gamble counts agreed with both immediate comparisons. One fixed stream of signs provides a diagnostic only. Retain the remaining four pairs and the rival simulations before interpreting the pattern.
+
+The offer-scaled lead took the slot 4.44 seconds later (0.00123 worker-hours). The shared lock held the sham lead and scaled recovery without issuing reservations. Five workers were active. Seven timing checks and the common diary comparison were ready with 7,120 CPU-seconds forecast. The reserve remains short. No new branch, allowance or change of deadline.

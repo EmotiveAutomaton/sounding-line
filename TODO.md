@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 immediate sham
+
+The [immediate sham](docs/exchange/r48/W14-OVERLAY-sham-immediate.md) matched the immediate comparison on player, decision and gamble counts. Reconcile both lead fits, then recovery, short and middle windows. Keep the full pattern open until the rival checks finish.
+
 ## December 19 · Week 14 first offer-scaled fit
 
 The [immediate offer-scaled fit](docs/exchange/r48/W14-OVERLAY-scaled-immediate.md) is filed. Verify its sham on identical support. Keep the lead, recovery, short and middle pairs in order. Defer the timing interpretation until all pairs and rivals have been reconciled.
