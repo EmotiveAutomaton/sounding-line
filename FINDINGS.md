@@ -103002,4 +103002,99 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Coverage or exploratory comparison only. No confirmatory conclusion. Task priority is an assigned role attribute. Repeated people cannot be excluded. No personal transfer, trade benefit, strategy or causal inference.
 
 DYAD · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-DYAD-casino.md).
+
+### S15-W14-OVERLAY-immediate
+
+Does the personal interaction improve loss on the immediate clock? Private gain should be larger immediately after feedback than during recovery.
+
+**Method.** Use shifts (1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 199280 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-immediate.md).
+
+### S15-W14-OVERLAY-lead
+
+Does the personal interaction improve loss on the lead clock? Future feedback cannot support a real forecast. A similar gain weakens a time-specific account.
+
+**Method.** Use shifts (-1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 199010 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Deliberately unavailable future feedback. Falsification only.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-lead.md).
+
+### S15-W14-OVERLAY-short
+
+Does the personal interaction improve loss on the short clock? Private gain should be larger immediately after feedback than during recovery.
+
+**Method.** Use shifts (2, 3) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 270479 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-short.md).
+
+### S15-W14-OVERLAY-middle
+
+Does the personal interaction improve loss on the middle clock? Private gain should be larger immediately after feedback than during recovery.
+
+**Method.** Use shifts (4, 5, 6, 7, 8) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 334603 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-middle.md).
+
+### S15-W14-OVERLAY-recovery
+
+Does the personal interaction improve loss on the recovery clock? Private gain should be larger immediately after feedback than during recovery.
+
+**Method.** Use shifts (9, 10, 11, 12) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 326222 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-recovery.md).
 <!-- End Week 14 evidence -->

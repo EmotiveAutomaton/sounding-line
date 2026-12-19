@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 timing return
+
+Verify the [independent timing fits](docs/design/stage-15/week14/CHECK_WINDOWS.md) against the five frozen comparisons. Trace discrepancies before interpretation. Monitor the exchange bank against its CPU cap. Keep the other two rival banks independent and prepare the next eligible source under the [sheet](docs/design/stage-15/week14/SHEET_2026-12-19.md).
+
 ## December 19 · Week 14 opening
 
 Verify the three player controls, track the five [timing checks](docs/design/stage-15/week14/WINDOWS.md) through the shared dispatcher and pursue the [remaining comparisons](docs/exchange/WEEK14_RETURN.md#coverage-and-reopening-conditions). Preserve Sunday’s start freeze and both returns. Reopen earlier source holds only on new evidence.

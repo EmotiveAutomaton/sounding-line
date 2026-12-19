@@ -1,0 +1,89 @@
+{
+  "unit": "OVERLAY-lead",
+  "attempt": "OVERLAY-lead",
+  "completed": "2026-12-19T12:21:17.680486+00:00",
+  "terminal_sha256": "aaeb338e79d1ec2cb0c693cbe7a756f5130ba17b3e7a913b7477c5881b731d7f",
+  "result_sha256": "5fa304374bfcfb1cd79b9359a88278cfa7813074f6803643b8165b5e42b0773c",
+  "review_sha256": "9a8e9057d3714752888df2fbd00962b6662234f4f4989c71ac15d93e34a17f6d",
+  "cost_cpu_seconds": 689.765625,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Own gain",
+    "intervals": {
+      "Direct loss": [
+        0.5213736924271201,
+        0.5315726462453273
+      ],
+      "Own advantage over donor": [
+        -1.7310606849490068e-05,
+        1.3688260230258366e-05
+      ],
+      "Own gain": [
+        -1.1321091076754705e-05,
+        2.694713309182869e-06
+      ]
+    },
+    "limit": "Deliberately unavailable future feedback. Falsification only.",
+    "method": "Use shifts (-1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses.",
+    "question": "Does the personal interaction improve loss on the lead clock?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Players",
+        4240,
+        "players"
+      ],
+      [
+        "Decisions",
+        359227,
+        "decisions"
+      ],
+      [
+        "With observed gamble",
+        199010,
+        "decisions"
+      ],
+      [
+        "Selected boundary penalties",
+        0,
+        "fits"
+      ],
+      [
+        "Direct loss",
+        0.5264184236631682,
+        "nats per decision"
+      ],
+      [
+        "Own gain",
+        -4.273093595023928e-06,
+        "nats per decision"
+      ],
+      [
+        "Own advantage over donor",
+        -1.4896480447265037e-06,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Previously exposed Rutledge players with four or more plays. Trials 13 through 29 of every later play. All players weighted equally.",
+    "sizes": {
+      "Direct loss": 4240,
+      "Own advantage over donor": 4240,
+      "Own gain": 4240
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_game.py": "86b175c737ec6c1447fdd9d0ca7ec5a82d982cbbcdfd8b5104bb02e52eb185a8",
+    "week14_windows.py": "560583361ba8c3cec3c154afd77e6ebf1b8f593fee5a8f1a6b2f3b48380a9f20",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_next.py": "931452ea1ac6d7bc1464ec2cea8c590f1fd2249164e8c02005c214b8fb853657"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WINDOWS.md": "62c47f1793ded490ac573c8ac3ba1e5f7b4201532e0f1cf659b9e64cfe8633b6"
+  }
+}

@@ -8,6 +8,10 @@ EXTRA=tuple("OVERLAY-"+s for s in ("immediate","lead","short","middle","recovery
 for u in EXTRA:
     units[u]=("windows",5,6000,1800,("OVERLAY-game",))
 
+CHECKS=tuple(name.replace("OVERLAY-","CHECK14-") for name in EXTRA)
+for ref,check_name in zip(EXTRA,CHECKS):
+    units[check_name]=("rebuild",5,6000,2400,(ref,))
+
 def dispatch(item):
     u=item['unit']
     with admit(item) as d:

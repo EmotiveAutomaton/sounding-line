@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3413 legacy records retained; 12 reviewed annotations; 3401 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3418 legacy records retained; 12 reviewed annotations; 3406 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2407,6 +2407,11 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-LOOK-postlead](../../results/phase_2_4_stage_15/WEEK14/LOOK-postlead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L51) |
 | [S15-W14-LOOK-switch](../../results/phase_2_4_stage_15/WEEK14/LOOK-switch.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L91) |
 | [S15-W14-OVERLAY-game](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-game.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L19) |
+| [S15-W14-OVERLAY-immediate](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-immediate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L123) |
+| [S15-W14-OVERLAY-lead](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-lead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L131) |
+| [S15-W14-OVERLAY-middle](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-middle.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L147) |
+| [S15-W14-OVERLAY-recovery](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-recovery.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L155) |
+| [S15-W14-OVERLAY-short](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-short.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L139) |
 | [S15-W14-PARAGON-acts](../../results/phase_2_4_stage_15/WEEK14/PARAGON-acts.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L35) |
 | [S15-W14-PARAGON-discover](../../results/phase_2_4_stage_15/WEEK14/PARAGON-discover.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L27) |
 | [S15-W14-PARAGON-stability](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stability.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L83) |

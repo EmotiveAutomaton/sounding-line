@@ -119,3 +119,43 @@ How much does a negotiator reveal in the first four records? Early mentions may 
 Count literal food, water and firewood mentions in the role’s own turns through record four. Preserve silence. Predict the role’s high priority from the other side of the table. Compare prior, add-one counts and multinomial logistic calibration in five dialogue folds. Bootstrap 2,000 dialogue means. [Operator](../../../runners/drive/cards/week14_casino.py). Task priority is an assigned role attribute. Repeated people cannot be excluded. No personal transfer, trade benefit, strategy or causal inference.
 
 [Report and table](../../../docs/exchange/r48/W14-DYAD-casino.md) · [Receipt](DYAD-casino.json)
+
+### S15-W14-OVERLAY-immediate
+
+Does the personal interaction improve loss on the immediate clock? Private gain should be larger immediately after feedback than during recovery.
+
+Use shifts (1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-immediate.md) · [Receipt](OVERLAY-immediate.json)
+
+### S15-W14-OVERLAY-lead
+
+Does the personal interaction improve loss on the lead clock? Future feedback cannot support a real forecast. A similar gain weakens a time-specific account.
+
+Use shifts (-1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py). Deliberately unavailable future feedback. Falsification only.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-lead.md) · [Receipt](OVERLAY-lead.json)
+
+### S15-W14-OVERLAY-short
+
+Does the personal interaction improve loss on the short clock? Private gain should be larger immediately after feedback than during recovery.
+
+Use shifts (2, 3) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-short.md) · [Receipt](OVERLAY-short.json)
+
+### S15-W14-OVERLAY-middle
+
+Does the personal interaction improve loss on the middle clock? Private gain should be larger immediately after feedback than during recovery.
+
+Use shifts (4, 5, 6, 7, 8) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-middle.md) · [Receipt](OVERLAY-middle.json)
+
+### S15-W14-OVERLAY-recovery
+
+Does the personal interaction improve loss on the recovery clock? Private gain should be larger immediately after feedback than during recovery.
+
+Use shifts (9, 10, 11, 12) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-recovery.md) · [Receipt](OVERLAY-recovery.json)

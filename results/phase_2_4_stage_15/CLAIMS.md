@@ -3524,4 +3524,9 @@ One line per released estimate, check or inventory.
 | [S15-W14-SPOTLIGHT-coauthor](../../docs/exchange/r48/W14-SPOTLIGHT-coauthor.md) | description |
 | [S15-W14-REPAIR-role](../../docs/exchange/r48/W14-REPAIR-role.md) | description |
 | [S15-W14-DYAD-casino](../../docs/exchange/r48/W14-DYAD-casino.md) | description |
+| [S15-W14-OVERLAY-immediate](../../docs/exchange/r48/W14-OVERLAY-immediate.md) | description |
+| [S15-W14-OVERLAY-lead](../../docs/exchange/r48/W14-OVERLAY-lead.md) | description |
+| [S15-W14-OVERLAY-short](../../docs/exchange/r48/W14-OVERLAY-short.md) | description |
+| [S15-W14-OVERLAY-middle](../../docs/exchange/r48/W14-OVERLAY-middle.md) | description |
+| [S15-W14-OVERLAY-recovery](../../docs/exchange/r48/W14-OVERLAY-recovery.md) | description |
 <!-- End Week 14 evidence -->

@@ -1,8 +1,8 @@
-5 reviewed units waiting, longest queued 0.02 h. 3 running. 15/23 built units complete locally (65.2%). 29.59 hours to Sunday handoff.
+3 reviewed units waiting, longest queued 0.02 h. 5 running. 20/28 built units complete locally (71.4%). 28.35 hours to Sunday handoff.
 
-# Week 14 · Opening return
+# Week 14 · Player timing return
 
-Snapshot 2026-12-19T11:24:26.137130+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T12:39:05.749208+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 10/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -16,9 +16,23 @@ The opening wave accounts for 10/11 locally complete. The denominator above coun
 
 Positive gain means lower loss than the rival. Brackets show fitted-sample resampling intervals. None of these first estimates establishes a mechanism or licenses a change to an assistant.
 
+## Timing after a gamble
+
+The five clocks use the same 4,240 returning players and 359,227 decisions. Each row compares a direct model with the added personal interaction. Positive gain favors the added term. The lead uses information from the following trial and cannot be used in a real forecast. Intervals resample fitted player losses.
+
+| Clock | Gain in nats per decision [95% interval] | Advantage over the donor [95% interval] | Successful attempt |
+|---|---:|---:|---:|
+| [OVERLAY-immediate](r48/W14-OVERLAY-immediate.md) | -0.0000030 [-0.0000107, 0.0000049] | -0.0000216 [-0.0000455, 0.0000020] | 752.70 CPU-seconds |
+| [OVERLAY-lead](r48/W14-OVERLAY-lead.md) | -0.0000043 [-0.0000113, 0.0000027] | -0.0000015 [-0.0000173, 0.0000137] | 689.77 CPU-seconds |
+| [OVERLAY-short](r48/W14-OVERLAY-short.md) | -0.0000095 [-0.0000174, -0.0000016] | -0.0000079 [-0.0000178, 0.0000020] | 604.11 CPU-seconds |
+| [OVERLAY-middle](r48/W14-OVERLAY-middle.md) | -0.0000048 [-0.0000105, 0.0000014] | -0.0000135 [-0.0000322, 0.0000044] | 728.06 CPU-seconds |
+| [OVERLAY-recovery](r48/W14-OVERLAY-recovery.md) | -0.0000016 [-0.0000074, 0.0000046] | -0.0000112 [-0.0000283, 0.0000050] | 691.64 CPU-seconds |
+
+All five estimates fall below the registered .005-nat margin. Keep the direct model on this panel. The signal may depend on the specific offer history or the decision to return. This comparison cannot establish whether an earlier routine survives. The [independent checks](../design/stage-15/week14/CHECK_WINDOWS.md) test implementation agreement on the same people. STALLED · DESCRIPTIVE ONLY.
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 597.281 CPU-seconds including the failed diary read. Open reservations total 126,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. The three 200-panel rival banks are independent jobs. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 4078.250 CPU-seconds including the failed diary and timing attempts. Open reservations total 138,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. The three 200-panel rival banks are independent jobs. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -40,21 +54,26 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | SPOTLIGHT-coauthor | [report](r48/W14-SPOTLIGHT-coauthor.md) | complete 7.3906 | 1800 | 24000 |
 | REPAIR-role | [report](r48/W14-REPAIR-role.md) | complete 5.8750 | 1800 | 24000 |
 | DYAD-casino | [report](r48/W14-DYAD-casino.md) | complete 4.9844 | 1800 | 24000 |
-| OVERLAY-immediate | ready | — | 1800 | 6000 |
-| OVERLAY-lead | ready | — | 1800 | 6000 |
-| OVERLAY-short | ready | — | 1800 | 6000 |
-| OVERLAY-middle | ready | — | 1800 | 6000 |
-| OVERLAY-recovery | ready | — | 1800 | 6000 |
+| OVERLAY-immediate | [report](r48/W14-OVERLAY-immediate.md) | complete 752.7031 | 1800 | 6000 |
+| OVERLAY-lead | [report](r48/W14-OVERLAY-lead.md) | complete 689.7656 | 1800 | 6000 |
+| OVERLAY-short | [report](r48/W14-OVERLAY-short.md) | complete 604.1094 | 1800 | 6000 |
+| OVERLAY-middle | [report](r48/W14-OVERLAY-middle.md) | complete 728.0625 | 1800 | 6000 |
+| OVERLAY-recovery | [report](r48/W14-OVERLAY-recovery.md) | failed 14.6875, complete 691.6406 | 1800 | 6000 |
+| CHECK14-immediate | running | reserved 6000 | 2400 | 6000 |
+| CHECK14-lead | running | reserved 6000 | 2400 | 6000 |
+| CHECK14-short | ready | — | 2400 | 6000 |
+| CHECK14-middle | ready | — | 2400 | 6000 |
+| CHECK14-recovery | ready | — | 2400 | 6000 |
 
 ## Coverage and reopening conditions
 
 The table links each completed unit to the prediction, population, paired results, limitations, withholding rule, operator and numerical table. All human comparisons here use exposed sources. Full verification and new evidence have separate roles. The second eligibility count checks the roster only.
 
-- OVERLAY. Keep the three rivals separate. Reopen latency windows, full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
+- OVERLAY. Keep the three rivals separate. Check the timing reconstruction before extending full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
 - PARAGON. The second diary is a separate refit. Freeze the common item and situation crosswalk before transport, crossover, ordinal controls and time-use comparisons. No promotion from simultaneous ratings.
 - REPAIR. The first timing and role counts leave onset and identity uncertain. Verify the 0039 and 0072 response clocks before directional tests. Require a defensible reference clock before interpreting reactivation or certainty.
 - LOOK and SPOTLIGHT. Compare regenerated policies with fixed prefixes. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) are registered. Independent repeated-decision checks and additional source bindings remain to build. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The independent checks have their own block. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
