@@ -311,3 +311,11 @@ Can the lag-one screen detect a planted return? The screen should detect an impo
 Generate early offsets of plus or minus 1.5 log odds. A low gamble from play four allows an 80 percent mixture with the early policy. Refit the full lag-one comparison on 200 paired schedules. Count gains above .005 nats with positive fitted-player lower bounds. [Operator](../../../runners/drive/cards/week14_recovery_controls.py). Each panel uses the same returning-player schedules. Rebuild the choices, refit the models and compare the gain with a matched player’s history. Resample fitted losses by player 2,000 times per panel. Generated sensitivity only. At least 21 lapse passes invalidates a private-direction reading. No inference about inhibition or optimality.
 
 [Report and table](../../../docs/exchange/r48/W14-OVERLAY-planted.md) · [Receipt](OVERLAY-planted.json)
+
+### S15-W14-PARAGON-common
+
+Can a fixed rating forecast travel from diary 0057 to 0056? The frozen 0057 context forecast should improve on the frozen marginal in 0056 by more than .005 nats per observed item.
+
+Average five smoothed six-category probability tables. Fit 0057 before loading 0056. Compare against the frozen 0057 marginal. Separately evaluate five held-person folds within each diary and a training-only target marginal adjustment. Average item log losses by report and then person. Intervals use 2,000 fitted-person resamples. [Operator](../../../runners/drive/cards/week14_transport.py). Exploratory probability reference on exposed reports. Participants may overlap. No independent cohort, causal, action, geometry or unseen-situation claim. No exchangeability assumed.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-common.md) · [Receipt](PARAGON-common.json)

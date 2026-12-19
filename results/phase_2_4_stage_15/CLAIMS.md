@@ -3548,4 +3548,5 @@ One line per released estimate, check or inventory.
 | [S15-W14-OVERLAY-scaled-middle](../../docs/exchange/r48/W14-OVERLAY-scaled-middle.md) | description |
 | [S15-W14-OVERLAY-lapse](../../docs/exchange/r48/W14-OVERLAY-lapse.md) | description |
 | [S15-W14-OVERLAY-planted](../../docs/exchange/r48/W14-OVERLAY-planted.md) | description |
+| [S15-W14-PARAGON-common](../../docs/exchange/r48/W14-PARAGON-common.md) | description |
 <!-- End Week 14 evidence -->

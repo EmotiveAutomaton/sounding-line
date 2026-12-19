@@ -22179,5 +22179,22 @@
     "status": "Aggregate release",
     "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
     "class": "P"
+  },
+  "W14-PARAGON-common": {
+    "week": 14,
+    "question": "Can a fixed rating forecast travel from diary 0057 to 0056?",
+    "short": "Can a fixed rating forecast travel from diary 0057 to 0056?",
+    "record": "results/phase_2_4_stage_15/WEEK14/PARAGON-common.json",
+    "prediction": "The frozen 0057 context forecast should improve on the frozen marginal in 0056 by more than .005 nats per observed item.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Common fields and frozen forecasts](../../design/stage-15/week14/COMMON_FIELDS.md).",
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. At least six complete interactions on the five common social ratings and twelve simultaneous feelings.",
+    "method": "Average five smoothed six-category probability tables. Fit 0057 before loading 0056. Compare against the frozen 0057 marginal. Separately evaluate five held-person folds within each diary and a training-only target marginal adjustment. Average item log losses by report and then person. Intervals use 2,000 fitted-person resamples. [Operator](../../../runners/drive/cards/week14_transport.py).",
+    "verdict": "description",
+    "basis": "Exploratory transfer between two previously examined diaries. The frozen forecast uses no target information. The recalibrated comparison uses local training frequencies. Simultaneous ratings and possible participant overlap limit interpretation.",
+    "limit": "Exploratory probability reference on exposed reports. Participants may overlap. No independent cohort, causal, action, geometry or unseen-situation claim. No exchangeability assumed.",
+    "headline": "Frozen context gain",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
   }
 }

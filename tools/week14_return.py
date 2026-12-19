@@ -149,6 +149,7 @@ def register(u,rec):
         basis=('A fair coin replaces the early policy in the lapse component. This counts false positives in generated choices. Detection of a real signal requires a separate test.' if u == 'OVERLAY-lapse' else
                'This is a sensitivity check with a known signal in generated choices. Report the recovery count and donor comparison without a new threshold. Neither count tests human behavior.')
     if u == queue.COMMON:
+        basis='Exploratory transfer between two previously examined diaries. The frozen forecast uses no target information. The recalibrated comparison uses local training frequencies. Simultaneous ratings and possible participant overlap limit interpretation.'
         src+=' [Common fields and frozen forecasts](../../design/stage-15/week14/COMMON_FIELDS.md).'
     if u in queue.SCALED:
         src+=' [Offer-scaled and sham clocks](../../design/stage-15/week14/SCALED_CLOCKS.md).'
@@ -234,11 +235,16 @@ def build():
                    if queue.width()==1 else 'Gear 2 permits up to five shared workstation CPU jobs.')
     status={}
     queued={}
+    continuations={}
     first_review={}
     for folder in sorted((w.STATE/'blocks').glob('*')):
         if (folder/'STATUS.json').is_file():
             states=read(folder/'STATUS.json')['states']
             plan=read(folder/'PLAN.json')
+            if (folder/'CONTINUATION.json').is_file():
+                cont=read(folder/'CONTINUATION.json')['evidence']
+                if len(plan['items'])==1:
+                    continuations[plan['items'][0]['unit']]=cont['forecast']
             # Transferring the same review to a successor preserves its original wait.
             for item in plan['items']:
                 k=item['unit']
@@ -265,6 +271,8 @@ def build():
             state='[report](r48/W14-'+u+'.md)'
         elif any(x not in records for x in parents):state='needs '+', '.join(x for x in parents if x not in records)
         elif state=='building' and not queue.eligible_quick(u):state='fixture review'
+        if u in continuations:
+            forecast=f"{forecast} full / {continuations[u]} remaining"
         rows.append(f"| {u} | {state} | {', '.join(attempts) or '—'} | {forecast} | {cap} |")
     ready=[u for u,v in status.items() if v=='ready' and u not in records]
     running=[u for u,v in status.items() if v=='running' and u not in records]
@@ -308,6 +316,13 @@ def build():
             counts = {k: v for k, v, _ in rec['aggregate']['rows']}
             timing.append(f"| [{label}](r48/W14-{unit}.md) | {counts['Complete refits']} | {counts['Generated players per panel']:,} | {counts['Positive screens']} | {counts['Also beats donor']} | {rec['cost_cpu_seconds']:.2f} |")
         timing.extend(['', 'The screen required a gain above 0.005 nats per choice and a positive lower interval bound. These checks measure sensitivity to the particular signal imposed here and false alarms under random lapses. They leave open whether the test could detect a weaker signal or distinguish why a person returned to a previous choice. [Design and limits](../design/stage-15/week14/RECOVERY_CONTROLS.md).'])
+    if queue.COMMON in records:
+        a=records[queue.COMMON]['aggregate']
+        counts={k:v for k,v,_ in a['rows']}
+        timing.extend(['', '## A forecast across diaries', '',
+            f"Someone describes a social encounter. Do five ratings about how others treated them help predict their twelve feelings in that same report? We froze both forecasts on {counts['0057 retained people']:,} people in diary 0057 before loading the second diary. We compared them on {counts['0056 retained reports']:,} reports from {counts['0056 retained people']:,} people in 0056, giving each person equal weight.", '',
+            f"Adding the social ratings reduced loss by {score(queue.COMMON,'Frozen context gain')} nats per item against the frozen frequency forecast. Adjusting the predictions with local training frequencies saved a further {score(queue.COMMON,'Recalibration gain')} nats per item. Only the first comparison uses no target information. The intervals resample people. {price(queue.COMMON)} for the successful attempt.", '',
+            'The ratings were simultaneous. A common response style could help both forecasts, and the two studies may share participants. This exploratory comparison cannot establish an independent replication, a causal direction or a geometry of emotion. [All estimates and exclusions](r48/W14-PARAGON-common.md) · [Common fields](../design/stage-15/week14/COMMON_FIELDS.md).'])
     report=f"""{line}
 
 # Week 14 · Player timing return
@@ -330,7 +345,7 @@ Positive gain means lower loss than the rival. Brackets show fitted-sample resam
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. {local_profile} No GPU loan. Settled attempts used {used:.3f} CPU-seconds including the failed diary and timing attempts. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. {local_profile} No GPU loan. Settled attempts used {used:.3f} CPU-seconds including all unsuccessful attempts. The exchange retry preserves 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|

@@ -103458,4 +103458,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. This is a sensitivity check with a known signal in generated choices. Report the recovery count and donor comparison without a new threshold. Neither count tests human behavior. Generated sensitivity only. At least 21 lapse passes invalidates a private-direction reading. No inference about inhibition or optimality.
 
 OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-planted.md).
+
+### S15-W14-PARAGON-common
+
+Can a fixed rating forecast travel from diary 0057 to 0056? The frozen 0057 context forecast should improve on the frozen marginal in 0056 by more than .005 nats per observed item.
+
+**Method.** Average five smoothed six-category probability tables. Fit 0057 before loading 0056. Compare against the frozen 0057 marginal. Separately evaluate five held-person folds within each diary and a training-only target marginal adjustment. Average item log losses by report and then person. Intervals use 2,000 fitted-person resamples. [Operator](../../../runners/drive/cards/week14_transport.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0057 retained people | 1429 |  people |
+| 0056 retained people | 296 |  people |
+| 0057 retained reports | 37997 |  reports |
+| 0056 retained reports | 17969 |  reports |
+
+Description. Exploratory transfer between two previously examined diaries. The frozen forecast uses no target information. The recalibrated comparison uses local training frequencies. Simultaneous ratings and possible participant overlap limit interpretation. Exploratory probability reference on exposed reports. Participants may overlap. No independent cohort, causal, action, geometry or unseen-situation claim. No exchangeability assumed.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-common.md).
 <!-- End Week 14 evidence -->

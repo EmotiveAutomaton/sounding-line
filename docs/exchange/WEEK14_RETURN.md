@@ -1,8 +1,8 @@
-1 reviewed unit waiting, longest queued 0.30 h. 1 running. 39/41 built units complete locally (95.1%). 18.63 hours to Sunday handoff.
+Ready list empty since 2026-12-19T23:12:39 UTC. No eligible unit waiting. 1 running. 40/41 built units complete locally (97.6%). 17.71 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T22:22:27.377235+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T23:17:18.260339+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -47,9 +47,17 @@ After a low draw, a simulated player sometimes used the earlier choice rule agai
 
 The screen required a gain above 0.005 nats per choice and a positive lower interval bound. These checks measure sensitivity to the particular signal imposed here and false alarms under random lapses. They leave open whether the test could detect a weaker signal or distinguish why a person returned to a previous choice. [Design and limits](../design/stage-15/week14/RECOVERY_CONTROLS.md).
 
+## A forecast across diaries
+
+Someone describes a social encounter. Do five ratings about how others treated them help predict their twelve feelings in that same report? We froze both forecasts on 1,429 people in diary 0057 before loading the second diary. We compared them on 17,969 reports from 296 people in 0056, giving each person equal weight.
+
+Adding the social ratings reduced loss by 0.0423426 [0.0352886, 0.0502378] nats per item against the frozen frequency forecast. Adjusting the predictions with local training frequencies saved a further 0.0127673 [0.0081523, 0.0173352] nats per item. Only the first comparison uses no target information. The intervals resample people. 2.80 CPU-seconds for the successful attempt.
+
+The ratings were simultaneous. A common response style could help both forecasts, and the two studies may share participants. This exploratory comparison cannot establish an independent replication, a causal direction or a geometry of emotion. [All estimates and exclusions](r48/W14-PARAGON-common.md) · [Common fields](../design/stage-15/week14/COMMON_FIELDS.md).
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 145889.875 CPU-seconds including the failed diary and timing attempts. Open reservations total 42,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 187885.234 CPU-seconds including all unsuccessful attempts. The exchange retry preserves 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 42,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -64,7 +72,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | PARAGON-transfer | [report](r48/W14-PARAGON-transfer.md) | complete 2.1406 | 110 | 3600 |
 | OVERLAY-stationary | [report](r48/W14-OVERLAY-stationary.md) | complete 33008.4844 | 32000 | 42000 |
 | CHECK14-game | [report](r48/W14-CHECK14-game.md) | complete 1.1719 | 130 | 2400 |
-| OVERLAY-exchange | running | reserved 42000 | 32000 | 42000 |
+| OVERLAY-exchange | running | failed 41992.5625, reserved 42000 | 32000 full / 2918 remaining | 42000 |
 | OVERLAY-common | [report](r48/W14-OVERLAY-common.md) | complete 35275.1250 | 32000 | 42000 |
 | PARAGON-stability | [report](r48/W14-PARAGON-stability.md) | complete 231.6719 | 1800 | 24000 |
 | LOOK-switch | [report](r48/W14-LOOK-switch.md) | complete 215.2188 | 1800 | 24000 |
@@ -93,7 +101,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | OVERLAY-sham-short | [report](r48/W14-OVERLAY-sham-short.md) | complete 673.0156 | 1000 | 2400 |
 | OVERLAY-scaled-middle | [report](r48/W14-OVERLAY-scaled-middle.md) | complete 638.0625 | 1000 | 2400 |
 | OVERLAY-sham-middle | [report](r48/W14-OVERLAY-sham-middle.md) | complete 697.7500 | 1000 | 2400 |
-| PARAGON-common | ready | failed 4.1406 | 120 | 900 |
+| PARAGON-common | [report](r48/W14-PARAGON-common.md) | failed 4.1406, complete 2.7969 | 120 | 900 |
 
 ## Coverage and reopening conditions
 

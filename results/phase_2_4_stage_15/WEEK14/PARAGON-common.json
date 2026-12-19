@@ -1,0 +1,149 @@
+{
+  "unit": "PARAGON-common",
+  "attempt": "PARAGON-common-repair1",
+  "completed": "2026-12-19T23:11:47.102567+00:00",
+  "terminal_sha256": "39e6037179252124b43099912b9f0ca9bf6b8d475e95e95180c0c27d974ef335",
+  "result_sha256": "dfb6b7a5dd9fea0fa4f2697ad8f039083ab213efe35abb14dd84ab385f8df58f",
+  "review_sha256": "420468865780c1773c5b8edcf8a95daf237534a76ac7e7225a3993e1fb312a7f",
+  "cost_cpu_seconds": 2.796875,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Frozen context gain",
+    "intervals": {
+      "0056 local context gain": [
+        0.024526582268475136,
+        0.03383431972766382
+      ],
+      "0057 local context gain": [
+        0.04090220868541972,
+        0.049571405366846705
+      ],
+      "Frozen context gain": [
+        0.03528859023369195,
+        0.05023783816836057
+      ],
+      "Local advantage over frozen": [
+        -0.003610746514768286,
+        0.005591515813041034
+      ],
+      "Recalibration gain": [
+        0.008152266169943585,
+        0.017335221333534503
+      ]
+    },
+    "limit": "Exploratory probability reference on exposed reports. Participants may overlap. No independent cohort, causal, action, geometry or unseen-situation claim. No exchangeability assumed.",
+    "method": "Average five smoothed six-category probability tables. Fit 0057 before loading 0056. Compare against the frozen 0057 marginal. Separately evaluate five held-person folds within each diary and a training-only target marginal adjustment. Average item log losses by report and then person. Intervals use 2,000 fitted-person resamples.",
+    "question": "Can a fixed rating forecast travel from diary 0057 to 0056?",
+    "reading": "Description",
+    "rows": [
+      [
+        "0057 retained people",
+        1429,
+        "people"
+      ],
+      [
+        "0056 retained people",
+        296,
+        "people"
+      ],
+      [
+        "0057 retained reports",
+        37997,
+        "reports"
+      ],
+      [
+        "0056 retained reports",
+        17969,
+        "reports"
+      ],
+      [
+        "0057 other interactions",
+        1876,
+        "reports"
+      ],
+      [
+        "0056 other interactions",
+        65,
+        "reports"
+      ],
+      [
+        "0057 local context gain",
+        0.04495654546196201,
+        "nats per item"
+      ],
+      [
+        "0056 local context gain",
+        0.02860865378210493,
+        "nats per item"
+      ],
+      [
+        "Frozen context gain",
+        0.04234260728198181,
+        "nats per item"
+      ],
+      [
+        "Recalibration gain",
+        0.0127673221713133,
+        "nats per item"
+      ],
+      [
+        "Local advantage over frozen",
+        0.001035845101717809,
+        "nats per item"
+      ],
+      [
+        "0056 Local marginal loss",
+        1.045911681409347,
+        "nats per item"
+      ],
+      [
+        "0056 Local context loss",
+        1.0173030276272421,
+        "nats per item"
+      ],
+      [
+        "0056 Frozen marginal loss",
+        1.0606814800109416,
+        "nats per item"
+      ],
+      [
+        "0056 Frozen context loss",
+        1.0183388727289597,
+        "nats per item"
+      ],
+      [
+        "0056 Recalibrated context loss",
+        1.0055715505576466,
+        "nats per item"
+      ],
+      [
+        "Frozen context gain by episode",
+        0.04357327379664189,
+        "nats per item"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. At least six complete interactions on the five common social ratings and twelve simultaneous feelings.",
+    "sizes": {
+      "0056 local context gain": 296,
+      "0057 local context gain": 1429,
+      "Frozen context gain": 296,
+      "Local advantage over frozen": 296,
+      "Recalibration gain": 296
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

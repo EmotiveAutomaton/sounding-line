@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 diary transfer and exchange restart
+
+The [common diary comparison](exchange/WEEK14_RETURN.md#a-forecast-across-diaries) finished at 23:11 UTC. The history exchange stopped at its CPU guard with 194 verified panels. A single reviewed retry started at 23:12 UTC in Gear 1 with six panels outstanding. No other reviewed unit was waiting.
+
 ## December 19 · Week 14 paired controls
 
 Both generated checks are complete. All 400 checkpoints reconciled with the [paired reports](exchange/WEEK14_RETURN.md#paired-checks-on-generated-choices). At 22:20 UTC the history exchange occupied the single workstation slot. The common diary retry was ready.

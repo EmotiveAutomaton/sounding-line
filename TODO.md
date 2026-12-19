@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 diary transfer and exchange restart
+
+The [diary retry](docs/exchange/r48/W14-PARAGON-common.md) is complete. The exchange retry owns the remaining six panels. Check the original 194 digests, all 200 refits and both charges before filing. Keep the Sunday handoff and deeper comparisons separate from the built roster.
+
 ## December 19 · Week 14 paired controls
 
 The [planted comparison](docs/exchange/r48/W14-OVERLAY-planted.md) and its [lapse control](docs/exchange/r48/W14-OVERLAY-lapse.md) are complete. Keep the original exchange limit. On exit check the charge, every panel ID and the remaining clock. A partial bank stays unresolved. The common diary retry has the next free slot.
