@@ -1,8 +1,8 @@
-8 reviewed units waiting, longest queued 0.02 h. 1 running. 43/52 built units complete locally (82.7%). 17.53 hours to Sunday handoff.
+8 reviewed units waiting, longest queued 0.03 h. 1 running. 52/61 built units complete locally (85.2%). 17.26 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T23:27:55.958619+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T23:44:08.775995+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -63,9 +63,13 @@ Keep later choices and offers in place, then give each of 4,240 players a matche
 
 The first attempt cost 41,992.5625 CPU-seconds. The remaining six panels cost 642.03 CPU-seconds. All 194 earlier panels were preserved.
 
+## Independent verification of the ten clocks
+
+We rebuilt the five offer-scaled comparisons and their five sham controls from the original plays. The independent implementation matched the three sample counts, signs and three-decimal loss comparisons in 10 of ten checks. It used 576.672 CPU-seconds across 150 model folds. A mismatch holds its own comparison for inspection. This verifies computation on the same players. It adds no new cohort. [Check design](../design/stage-15/week14/CHECK_SCALED.md).
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 188590.188 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 900.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 189105.062 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 4,800.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -112,15 +116,24 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | PARAGON-common | [report](r48/W14-PARAGON-common.md) | failed 4.1406, complete 2.7969 | 120 | 900 |
 | CHECK14-common | [report](r48/W14-CHECK14-common.md) | complete 1.1250 | 120 | 900 |
 | CHECK14-scaled-immediate | [report](r48/W14-CHECK14-scaled-immediate.md) | complete 61.7969 | 180 | 900 |
-| CHECK14-sham-immediate | running | reserved 900 | 180 | 900 |
-| CHECK14-scaled-lead | ready | — | 180 | 900 |
-| CHECK14-sham-lead | ready | — | 180 | 900 |
-| CHECK14-scaled-recovery | ready | — | 180 | 900 |
-| CHECK14-sham-recovery | ready | — | 180 | 900 |
-| CHECK14-scaled-short | ready | — | 180 | 900 |
-| CHECK14-sham-short | ready | — | 180 | 900 |
-| CHECK14-scaled-middle | ready | — | 180 | 900 |
-| CHECK14-sham-middle | ready | — | 180 | 900 |
+| CHECK14-sham-immediate | [report](r48/W14-CHECK14-sham-immediate.md) | complete 60.9531 | 180 | 900 |
+| CHECK14-scaled-lead | [report](r48/W14-CHECK14-scaled-lead.md) | complete 56.7656 | 180 | 900 |
+| CHECK14-sham-lead | [report](r48/W14-CHECK14-sham-lead.md) | complete 56.7188 | 180 | 900 |
+| CHECK14-scaled-recovery | [report](r48/W14-CHECK14-scaled-recovery.md) | complete 54.9531 | 180 | 900 |
+| CHECK14-sham-recovery | [report](r48/W14-CHECK14-sham-recovery.md) | complete 54.3594 | 180 | 900 |
+| CHECK14-scaled-short | [report](r48/W14-CHECK14-scaled-short.md) | complete 56.7656 | 180 | 900 |
+| CHECK14-sham-short | [report](r48/W14-CHECK14-sham-short.md) | complete 56.2969 | 180 | 900 |
+| CHECK14-scaled-middle | [report](r48/W14-CHECK14-scaled-middle.md) | complete 63.5156 | 180 | 900 |
+| CHECK14-sham-middle | [report](r48/W14-CHECK14-sham-middle.md) | complete 54.5469 | 180 | 900 |
+| LOOK-flex-revealed-joint | running | reserved 4800 | 1200 | 4800 |
+| LOOK-flex-revealed-person | ready | — | 480 | 1920 |
+| LOOK-flex-revealed-task | ready | — | 480 | 1920 |
+| LOOK-flex-resolved-joint | ready | — | 1200 | 4800 |
+| LOOK-flex-resolved-person | ready | — | 480 | 1920 |
+| LOOK-flex-resolved-task | ready | — | 480 | 1920 |
+| LOOK-flex-leader-joint | ready | — | 1200 | 4800 |
+| LOOK-flex-leader-person | ready | — | 480 | 1920 |
+| LOOK-flex-leader-task | ready | — | 480 | 1920 |
 
 ## Coverage and reopening conditions
 
@@ -129,8 +142,8 @@ The table links each completed unit to the prediction, population, paired result
 - OVERLAY. Keep the three rivals separate. Check the timing reconstruction before extending full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
 - PARAGON. The first second-diary estimate is a separate refit. The transport reference freezes five social ratings and twelve outputs. Situation holdouts, response contrasts, ordinal competitors and time-use comparisons remain distinct. No promotion from simultaneous ratings.
 - REPAIR. The first timing and role counts leave onset and identity uncertain. Verify the 0039 and 0072 response clocks before directional tests. Require a defensible reference clock before interpreting reactivation or certainty.
-- LOOK and SPOTLIGHT. Compare regenerated policies with fixed prefixes. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
+- LOOK and SPOTLIGHT. The [next LOOK block](../design/stage-15/week14/LOOK_FLEX.md) compares direct nonlinear features with the extra reveal value. Hold out people, problems or both. Compare regenerated policies with fixed prefixes separately. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) have a separate verification block. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine LOOK comparisons have a combined planning estimate of 6,480 CPU-seconds. They cannot fill the remaining window at the observed rate. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.

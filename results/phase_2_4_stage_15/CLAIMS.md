@@ -3552,4 +3552,13 @@ One line per released estimate, check or inventory.
 | [S15-W14-OVERLAY-exchange](../../docs/exchange/r48/W14-OVERLAY-exchange.md) | description |
 | [S15-W14-CHECK14-common](../../docs/exchange/r48/W14-CHECK14-common.md) | description |
 | [S15-W14-CHECK14-scaled-immediate](../../docs/exchange/r48/W14-CHECK14-scaled-immediate.md) | description |
+| [S15-W14-CHECK14-sham-immediate](../../docs/exchange/r48/W14-CHECK14-sham-immediate.md) | description |
+| [S15-W14-CHECK14-scaled-lead](../../docs/exchange/r48/W14-CHECK14-scaled-lead.md) | description |
+| [S15-W14-CHECK14-sham-lead](../../docs/exchange/r48/W14-CHECK14-sham-lead.md) | description |
+| [S15-W14-CHECK14-scaled-recovery](../../docs/exchange/r48/W14-CHECK14-scaled-recovery.md) | description |
+| [S15-W14-CHECK14-sham-recovery](../../docs/exchange/r48/W14-CHECK14-sham-recovery.md) | description |
+| [S15-W14-CHECK14-scaled-short](../../docs/exchange/r48/W14-CHECK14-scaled-short.md) | description |
+| [S15-W14-CHECK14-sham-short](../../docs/exchange/r48/W14-CHECK14-sham-short.md) | description |
+| [S15-W14-CHECK14-scaled-middle](../../docs/exchange/r48/W14-CHECK14-scaled-middle.md) | description |
+| [S15-W14-CHECK14-sham-middle](../../docs/exchange/r48/W14-CHECK14-sham-middle.md) | description |
 <!-- End Week 14 evidence -->

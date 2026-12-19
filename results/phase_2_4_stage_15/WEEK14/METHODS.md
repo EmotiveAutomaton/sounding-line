@@ -343,3 +343,75 @@ Does the independent scaled immediate clock refit agree? The independent model s
 Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
 
 [Report and table](../../../docs/exchange/r48/W14-CHECK14-scaled-immediate.md) · [Receipt](CHECK14-scaled-immediate.json)
+
+### S15-W14-CHECK14-sham-immediate
+
+Does the independent sham immediate clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-sham-immediate.md) · [Receipt](CHECK14-sham-immediate.json)
+
+### S15-W14-CHECK14-scaled-lead
+
+Does the independent scaled lead clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-scaled-lead.md) · [Receipt](CHECK14-scaled-lead.json)
+
+### S15-W14-CHECK14-sham-lead
+
+Does the independent sham lead clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-sham-lead.md) · [Receipt](CHECK14-sham-lead.json)
+
+### S15-W14-CHECK14-scaled-recovery
+
+Does the independent scaled recovery clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-scaled-recovery.md) · [Receipt](CHECK14-scaled-recovery.json)
+
+### S15-W14-CHECK14-sham-recovery
+
+Does the independent sham recovery clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-sham-recovery.md) · [Receipt](CHECK14-sham-recovery.json)
+
+### S15-W14-CHECK14-scaled-short
+
+Does the independent scaled short clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-scaled-short.md) · [Receipt](CHECK14-scaled-short.json)
+
+### S15-W14-CHECK14-sham-short
+
+Does the independent sham short clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-sham-short.md) · [Receipt](CHECK14-sham-short.json)
+
+### S15-W14-CHECK14-scaled-middle
+
+Does the independent scaled middle clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-scaled-middle.md) · [Receipt](CHECK14-scaled-middle.json)
+
+### S15-W14-CHECK14-sham-middle
+
+Does the independent sham middle clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-sham-middle.md) · [Receipt](CHECK14-sham-middle.json)

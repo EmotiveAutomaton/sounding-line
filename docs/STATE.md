@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 visible clues
+
+The [independent timing checks](exchange/WEEK14_RETURN.md#independent-verification-of-the-ten-clocks) completed at 23:36 UTC. All 52 earlier units now have terminal receipts. Nine further comparisons from section 8 took the roster to 61. At 23:42 UTC the joint after-reveal comparison held the Gear 1 slot, with eight units waiting. Sunday deadlines stand.
+
 ## December 19 · Week 14 verification block
 
 The [history exchange and independent diary check](exchange/WEEK14_RETURN.md#swapping-early-histories) finished by 23:24 UTC. The exchange retained all 194 earlier panels. At 23:26 UTC a block of ten independent timing checks took the single workstation slot. The roster now includes 52 built units. Further sheet comparisons remain outside that count.

@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 visible clues
+
+All ten independent timing checks reconciled. Finish the [nine LOOK comparisons](docs/design/stage-15/week14/LOOK_FLEX.md), verifying the full held union and restart receipts. Check depletion against the first two measured costs. The affordable two-look comparison and policy-generated paths remain separate. Preserve the earlier void transfer and both Sunday duties.
+
 ## December 19 · Week 14 verification block
 
 Check the ten [independent scaled and sham clocks](docs/design/stage-15/week14/CHECK_SCALED.md) against each parent. Preserve model-fold receipts and quarantine discrepancies. All three original rival banks and both paired simulations are complete. Keep the Sunday deadlines and the remaining sheet comparisons visible.

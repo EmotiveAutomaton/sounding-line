@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3441 legacy records retained; 12 reviewed annotations; 3429 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3450 legacy records retained; 12 reviewed annotations; 3438 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2408,6 +2408,15 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-CHECK14-middle](../../results/phase_2_4_stage_15/WEEK14/CHECK14-middle.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L187) |
 | [S15-W14-CHECK14-recovery](../../results/phase_2_4_stage_15/WEEK14/CHECK14-recovery.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L195) |
 | [S15-W14-CHECK14-scaled-immediate](../../results/phase_2_4_stage_15/WEEK14/CHECK14-scaled-immediate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L339) |
+| [S15-W14-CHECK14-scaled-lead](../../results/phase_2_4_stage_15/WEEK14/CHECK14-scaled-lead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L355) |
+| [S15-W14-CHECK14-scaled-middle](../../results/phase_2_4_stage_15/WEEK14/CHECK14-scaled-middle.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L403) |
+| [S15-W14-CHECK14-scaled-recovery](../../results/phase_2_4_stage_15/WEEK14/CHECK14-scaled-recovery.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L371) |
+| [S15-W14-CHECK14-scaled-short](../../results/phase_2_4_stage_15/WEEK14/CHECK14-scaled-short.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L387) |
+| [S15-W14-CHECK14-sham-immediate](../../results/phase_2_4_stage_15/WEEK14/CHECK14-sham-immediate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L347) |
+| [S15-W14-CHECK14-sham-lead](../../results/phase_2_4_stage_15/WEEK14/CHECK14-sham-lead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L363) |
+| [S15-W14-CHECK14-sham-middle](../../results/phase_2_4_stage_15/WEEK14/CHECK14-sham-middle.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L411) |
+| [S15-W14-CHECK14-sham-recovery](../../results/phase_2_4_stage_15/WEEK14/CHECK14-sham-recovery.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L379) |
+| [S15-W14-CHECK14-sham-short](../../results/phase_2_4_stage_15/WEEK14/CHECK14-sham-short.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L395) |
 | [S15-W14-CHECK14-short](../../results/phase_2_4_stage_15/WEEK14/CHECK14-short.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L179) |
 | [S15-W14-CLOCK](../../results/phase_2_4_stage_15/WEEK14/CLOCK.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L11) |
 | [S15-W14-DYAD-casino](../../results/phase_2_4_stage_15/WEEK14/DYAD-casino.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L115) |
