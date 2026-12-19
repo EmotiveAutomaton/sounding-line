@@ -5,6 +5,45 @@ from unittest.mock import patch
 from tools import week14_block as base, week14_next as depth, week14_return as filing
 
 class Week14(unittest.TestCase):
+    def test_bank_reconstruction(self):
+        import tempfile
+        from pathlib import Path
+        w = depth.w
+        pins = {'source':'invented'}
+        parent = {'sizes':{'Own gain':12},'rows':[['Own gain',0,'nats']]}
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            w.freeze(d/'progress-panels.json',dict(finished=200,total=200))
+            for u in ('OVERLAY-lapse','OVERLAY-exchange'):
+                paired = u in depth.CALIBRATIONS
+                def panel(j):
+                    v = [.006 if j<21 else .005,.001,.009,.01]
+                    if not paired:
+                        v.append(11)
+                    return dict(id=j,pin=w.digest(pins),values=v,digest=w.digest(v))
+                for j in range(200):
+                    depth.atomic(d/f'panel-{j:03}.json',panel(j))
+                stats = {'Complete refits':200,'Positive screens':21}
+                if paired:
+                    stats.update({'Generated players per panel':12,'Also beats donor':21})
+                else:
+                    stats.update({'Players':12,'At least observed gain':200,'Exchanged players':11,
+                                  'Mean gain':.005105,'Mean donor advantage of own term':.01})
+                def check():
+                    filing.verify_panels(u,d,pins,{'rows':[[k,x,'fixture'] for k,x in stats.items()]},parent)
+                check()
+                stats['Positive screens'] = 20
+                with self.assertRaises(ValueError):
+                    check()
+                stats['Positive screens'] = 21
+                for broken in [panel(1),dict(panel(0),digest='bad'),dict(panel(0),pin='stale')]:
+                    depth.atomic(d/'panel-000.json',broken)
+                    with self.assertRaises(ValueError):
+                        check()
+                (d/'panel-000.json').unlink()
+                with self.assertRaises(ValueError):
+                    check()
+
     def test_contract(self):
         self.assertEqual(inspect.getsource(depth.dispatch),
                          inspect.getsource(base.dispatch).replace("tools.week14_block","tools.week14_next"))

@@ -14,6 +14,48 @@ def scope(u):
     if u in ('OVERLAY-stationary','OVERLAY-common','OVERLAY-planted','OVERLAY-lapse'):return 'synthetic'
     return 'exposed'
 def git(*args):return subprocess.check_output(['git',*args],cwd=REPO).decode().strip()
+def verify_panels(u, d, paths, aggregate, parent):
+    """Rebuild the registered summary only after the bank has a final receipt."""
+    import math
+    paired = u in queue.CALIBRATIONS
+    pin = w.digest(paths)
+    expected = {f'panel-{j:03}.json' for j in range(200)}
+    w.require({p.name for p in d.glob('panel-*.json')} == expected, 'Panel inventory')
+    progress = read(d/'progress-panels.json')
+    w.require(progress['finished'] == progress['total'] == 200, 'Partial bank')
+    values = []
+    for j, name in enumerate(sorted(expected)):
+        rec = read(d/name)
+        v = rec['values']
+        w.require(rec['id'] == j and rec['pin'] == pin and rec['digest'] == w.digest(v),
+                  'Panel identity or digest')
+        w.require(len(v) == (4 if paired else 5) and all(math.isfinite(x) for x in v)
+                  and v[1] <= v[2], 'Panel values')
+        values.append(v)
+    players = parent['sizes']['Own gain']
+    passed = [v for v in values if v[0] > .005 and v[1] > 0]
+    counts = {'Positive screens':len(passed), 'Complete refits':len(values)}
+    if paired:
+        counts['Generated players per panel'] = players
+        counts['Also beats donor'] = sum(v[3] > 0 for v in passed)
+    else:
+        original = dict((k, x) for k, x, _ in parent['rows'])['Own gain']
+        counts['Players'] = players
+        counts['At least observed gain'] = sum(v[0] >= original for v in values)
+        if u == 'OVERLAY-exchange':
+            moved = values[0][4]
+            w.require(0 < moved <= players and all(v[4] == moved for v in values), 'Exchange count')
+            counts['Exchanged players'] = moved
+        else:
+            w.require(all(v[4] == 0 for v in values), 'Unexpected exchange')
+    rows = {k:x for k,x,_ in aggregate['rows']}
+    w.require(len(rows) == len(aggregate['rows']) == len(counts) + (0 if paired else 2)
+              and all(rows.get(k) == n for k,n in counts.items()), 'Bank counts')
+    if not paired:
+        for key, col in [('Mean gain',0), ('Mean donor advantage of own term',3)]:
+            mean = math.fsum(v[col] for v in values)/len(values)
+            w.require(math.isclose(rows[key],mean,abs_tol=1e-14,rel_tol=1e-12), 'Bank mean')
+
 def verify(u):
     d=w.completed(u)
     x=w.result(u)
@@ -26,6 +68,8 @@ def verify(u):
               read(d/'EXECUTE_JOB_USAGE.json')['exit_code']==0 and read(f)['unit']==u,'Receipt mismatch')
     paths=read(f)['pins']
     w.require(paths[str(w.SHEET)]==w.SHEET_HASH,'Review authority')
+    if queue.units[u][0] in ('stationary','recovery_controls'):
+        verify_panels(u,d,paths,x,w.result('OVERLAY-game'))
     public=dict(unit=u,attempt=d.name,completed=c['at'],terminal_sha256=filehash(d/'COMPLETE.json'),
                 result_sha256=c['result_sha256'],review_sha256=c['review'],cost_cpu_seconds=cost['cpu_seconds'],
                 scope=scope(u),aggregate=x,operator_pins={Path(k).name:v for k,v in paths.items()
