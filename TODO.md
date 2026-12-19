@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 common shift and lead
+
+The common shift and scaled lead checks are filed. Match the lead to its sham on identical support. Reconcile recovery, short and middle pairs and the remaining simulations before interpreting the pattern. Keep the common diary comparison behind timing admissions.
+
 ## December 19 · Week 14 immediate sham
 
 The [immediate sham](docs/exchange/r48/W14-OVERLAY-sham-immediate.md) matched the immediate comparison on player, decision and gamble counts. Reconcile both lead fits, then recovery, short and middle windows. Keep the full pattern open until the rival checks finish.

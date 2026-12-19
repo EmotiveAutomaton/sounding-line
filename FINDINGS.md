@@ -103249,4 +103249,42 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Single seeded specificity diagnostic only.
 
 OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-sham-immediate.md).
+
+### S15-W14-OVERLAY-common
+
+Can the common rival mimic a lag-one gain? A rival without private retrieval should rarely clear the complete predictive screen.
+
+**Method.** After an adverse gamble, lower the log odds of gambling on the next trial by 0.6 for every simulated player. Retain the original schedule and the stationary fitted preferences. Preserve the offer schedule and fit both logistic history models and the donor comparator anew. A screen needs more than .005 nats and a positive lower fitted-person bound. See the registered rival design. [Operator](../../../runners/drive/cards/week14_stationary.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Positive screens | 0 | 200 panels |
+| At least observed gain | 198 |  panels |
+| Mean gain | -1.14447e-06 |  nats per choice |
+| Mean donor advantage of own term | 3.93011e-07 |  nats per choice |
+
+Description. A shared response has no private retrieval term. Hold the affected interpretation if 21 or more of 200 panels pass. Matching the observed gain alone does not meet the screen. A constructed rival is a calibration test. Matched histories are not randomized. Hold interpretation at 21 positive screens or more.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-common.md).
+
+### S15-W14-OVERLAY-scaled-lead
+
+Does offer-scaled surprise improve personal prediction on the lead clock? The lead is a falsification check only.
+
+**Method.** Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (-1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 199010 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. This diagnostic uses the next trial, unavailable at the time of choice. Keep the paired sham and all five windows together before interpretation. Deliberately unavailable future feedback. Falsification only. Equal odds are a reference assumption. Assignment is unverified.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-scaled-lead.md).
 <!-- End Week 14 evidence -->

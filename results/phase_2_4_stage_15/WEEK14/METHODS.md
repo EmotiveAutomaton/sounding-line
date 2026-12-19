@@ -223,3 +223,19 @@ Can a fixed sham draw mimic personal gain on the immediate clock? The sham sign 
 Replace the added feedback clock by fixed independent signs on nonconstant chosen gambles. Keep the actual payment history in all rivals. Use shifts (1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Single seeded specificity diagnostic only.
 
 [Report and table](../../../docs/exchange/r48/W14-OVERLAY-sham-immediate.md) · [Receipt](OVERLAY-sham-immediate.json)
+
+### S15-W14-OVERLAY-common
+
+Can the common rival mimic a lag-one gain? A rival without private retrieval should rarely clear the complete predictive screen.
+
+After an adverse gamble, lower the log odds of gambling on the next trial by 0.6 for every simulated player. Retain the original schedule and the stationary fitted preferences. Preserve the offer schedule and fit both logistic history models and the donor comparator anew. A screen needs more than .005 nats and a positive lower fitted-person bound. See the registered rival design. [Operator](../../../runners/drive/cards/week14_stationary.py). A constructed rival is a calibration test. Matched histories are not randomized. Hold interpretation at 21 positive screens or more.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-common.md) · [Receipt](OVERLAY-common.json)
+
+### S15-W14-OVERLAY-scaled-lead
+
+Does offer-scaled surprise improve personal prediction on the lead clock? The lead is a falsification check only.
+
+Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (-1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Deliberately unavailable future feedback. Falsification only. Equal odds are a reference assumption. Assignment is unverified.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-scaled-lead.md) · [Receipt](OVERLAY-scaled-lead.json)

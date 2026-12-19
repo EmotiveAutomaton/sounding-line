@@ -137,6 +137,12 @@ def register(u,rec):
                'A count of 21 or more in 200 panels blocks the corresponding interpretation. '
                'Matching a small observed gain is a separate comparison.')
         src+=' [Stationary control](../../design/stage-15/week14/SHEET_2026-12-19.md).'
+    if u == 'OVERLAY-common':
+        src+=' [Common shift](../../design/stage-15/week14/RIVALS.md).'
+        body='After an adverse gamble, lower the log odds of gambling on the next trial by 0.6 for every simulated player. Retain the original schedule and the stationary fitted preferences. '+body
+        basis='A shared response has no private retrieval term. Hold the affected interpretation if 21 or more of 200 panels pass. Matching the observed gain alone does not meet the screen.'
+    if u == 'OVERLAY-scaled-lead':
+        basis='This diagnostic uses the next trial, unavailable at the time of choice. Keep the paired sham and all five windows together before interpretation.'
     if u == queue.COMMON:
         src+=' [Common fields and frozen forecasts](../../design/stage-15/week14/COMMON_FIELDS.md).'
     if u in queue.SCALED:
