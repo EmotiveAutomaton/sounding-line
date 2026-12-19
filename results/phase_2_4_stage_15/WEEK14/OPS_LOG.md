@@ -43,3 +43,21 @@ Block 1797683860816407000 finished at 12:43:51 UTC. Five clocks used 589.937500 
 The [recovery and lapse simulations](../../../docs/design/stage-15/week14/RECOVERY_CONTROLS.md) follow OVERLAY-game under section 2 of the sheet. Before launch, two constructed panels of 50 players each exercised the generator and all three held fits. Each recovered 1,450 eligible decisions. The first three plays were identical between worlds and the policies diverged only after a permitted cue. This qualifies the instruments for testing, without establishing sensitivity.
 
 Block 1797684268642448400 was registered at 2026-12-19T12:44:28 UTC after the independent jobs released their slots. The pair shares a random stream for each of 200 panel IDs but consumes two separate reservations. The 51,000-second limits cover distinct fits under the existing envelope. No new ceiling, remote computation or device allocation. The old dispatcher and the three earlier control banks retain their original pins. The next decision is whether the registered screen detects a strong planted response without mistaking a random lapse for that response. Keep partial banks unresolved.
+
+## Saturday throughput and reserve
+
+At 14:53 UTC on 19 December all five local Gear 2 slots were occupied. The five simulations advanced between two native inspections. Each row below forecasts the cost of one completed panel from CPU time divided by completed panels, including startup and any partly fitted panel. These are workload estimates. Keep each bank unresolved until 200 panels and the independent reconciliation pass.
+
+| Bank | Completed panels | CPU-seconds per panel so far | Remaining CPU-seconds under the reservation |
+|---|---:|---:|---:|
+| OVERLAY-common | 75/200 | 177.6 | 28676.7 |
+| OVERLAY-exchange | 55/200 | 241.7 | 28704.4 |
+| OVERLAY-lapse | 43/200 | 175.9 | 43434.4 |
+| OVERLAY-planted | 42/200 | 180.2 | 43433.0 |
+| OVERLAY-stationary | 80/200 | 166.2 | 28703.7 |
+
+Exchange would need about 198 CPU-seconds per remaining panel. Its measured pace puts the initial cap at risk. Preserve the attempt, meter and immutable panels. Reconcile the exit if it reaches the cap. Only a settled failure may qualify for one checkpointed retry, subject to the remaining clock and budget. No live cap changed.
+
+The first monetary windows ran in 604 to 753 CPU-seconds per comparison. [Offer-scaled and sham timing](../../../docs/design/stage-15/week14/SCALED_CLOCKS.md) retains the same number of fits and held decisions. Ten reviews passed their constructed fits, input pins and live slot checks. Block 1797691996373138400 queues five pairs, beginning with immediate feedback and then the lead. The next wave covers recovery, short and middle windows. No eligible idle interval. The dispatcher rechecks resources at admission. Each job forecasts 1,000 seconds and has a ceiling of 2,400 seconds. Ten waiting jobs provide 2.78 CPU-hours against the 360 CPU-hour gross planning target. The remaining 357.22 hours are uncovered by the ready queue. Running reservations, missing sources and unbuilt work contribute zero ready hours.
+
+The [Week 13 return](../../../docs/exchange/WEEK13_RETURN.md) has 40 settled units and no further qualified job. Preserve its separate Sunday handoff. The 20 earlier source documents and the two held reports matched the prior inventory. No new source release. No Spark or GPU job is authorized for these controls.

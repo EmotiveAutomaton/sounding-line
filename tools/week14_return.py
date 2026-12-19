@@ -1,7 +1,7 @@
 """Week 14 release. Only draw from checked, settled local terminals."""
 from runners.drive.cards import week14 as w
 from runners.stage14.common import read, filehash, REPO, freeze, now
-from tools import week14_next as queue, week14_index as index, r48_reports as rr
+from tools import week14_scaled as queue, week14_index as index, r48_reports as rr
 from tools.week11_reports import save,field
 import argparse, hashlib, io, csv, json, subprocess, time, re
 from datetime import datetime,timezone
@@ -96,6 +96,11 @@ PRED={
 'DYAD-casino':'Early mentions may beat a prior on a different dialogue.',
 'BST2009':'The observed points should form 95 triples but cannot supply absent paths.'}
 
+for clock in queue.SCALED:
+    PRED[clock]=('The sham sign should give no private timing advantage.' if '-sham-' in clock else
+                 'The lead is a falsification check only.' if clock.endswith('lead') else
+                 'The immediate gain should exceed the recovery gain after scaling to the two prize outcomes.')
+
 for clock in queue.EXTRA:
     PRED[clock]=('Future feedback cannot support a real forecast. A similar gain weakens a time-specific account.' if clock.endswith('lead') else 'Private gain should be larger immediately after feedback than during recovery.')
 
@@ -125,6 +130,8 @@ def register(u,rec):
     src='[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md).'
     body=x['method']+f" [Operator](../../../runners/drive/cards/week14_{w.UNITS[u][0]}.py)."
     basis='Exact bookkeeping only.' if scope(u)=='fixture' else 'Coverage or exploratory comparison only. No confirmatory conclusion.'
+    if u in queue.SCALED:
+        src+=' [Offer-scaled and sham clocks](../../design/stage-15/week14/SCALED_CLOCKS.md).'
     if u in queue.CHECKS:
         basis='Agreement verifies an implementation on the same observations. It cannot establish a mechanism.' if all(r[1]==1 for r in x['rows'][:2]) else 'Discrepancy. Hold for review.'
         src+=' [Independent protocol](../../design/stage-15/week14/CHECK_WINDOWS.md).'
@@ -294,7 +301,7 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The next ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)

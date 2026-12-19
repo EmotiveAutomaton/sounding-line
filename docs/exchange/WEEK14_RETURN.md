@@ -1,8 +1,8 @@
-Ready list empty since 2026-12-19T12:44:33 UTC. No eligible unit waiting. 5 running. 25/30 built units complete locally (83.3%). 28.21 hours to Sunday handoff.
+10 reviewed units waiting, longest queued 0.02 h. 5 running. 25/40 built units complete locally (62.5%). 26.10 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T12:47:13.486516+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T14:54:14.645098+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 10/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -68,6 +68,16 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | CHECK14-recovery | [report](r48/W14-CHECK14-recovery.md) | complete 120.7031 | 2400 | 6000 |
 | OVERLAY-planted | running | reserved 51000 | 43000 | 51000 |
 | OVERLAY-lapse | running | reserved 51000 | 43000 | 51000 |
+| OVERLAY-scaled-immediate | ready | — | 1000 | 2400 |
+| OVERLAY-sham-immediate | ready | — | 1000 | 2400 |
+| OVERLAY-scaled-lead | ready | — | 1000 | 2400 |
+| OVERLAY-sham-lead | ready | — | 1000 | 2400 |
+| OVERLAY-scaled-recovery | ready | — | 1000 | 2400 |
+| OVERLAY-sham-recovery | ready | — | 1000 | 2400 |
+| OVERLAY-scaled-short | ready | — | 1000 | 2400 |
+| OVERLAY-sham-short | ready | — | 1000 | 2400 |
+| OVERLAY-scaled-middle | ready | — | 1000 | 2400 |
+| OVERLAY-sham-middle | ready | — | 1000 | 2400 |
 
 ## Coverage and reopening conditions
 
@@ -80,4 +90,4 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The next ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.

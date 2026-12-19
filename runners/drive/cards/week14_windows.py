@@ -72,7 +72,7 @@ def innovation(a):
     return np.where(a[...,6]==1,a[...,7]-(a[...,3]+a[...,4])/2,0.)
 
 
-def panel(x,start,count,u,d,seed=0):
+def panel(x,start,count,u,d,seed=0,*,clock_fn=clocks):
     n=len(start)
     hist=x[start[:,None]+np.arange(3)]
     a=hist.reshape(n,90,-1)
@@ -126,7 +126,7 @@ def panel(x,start,count,u,d,seed=0):
     delta=e-r
     t=np.arange(12,29)
     name=u.split('-')[-1]
-    shock,opportunity=clocks(late,WINDOWS[name])
+    shock,opportunity=clock_fn(late,WINDOWS[name])
     shock=shock.ravel()
     person=np.repeat(pid,len(t))
     f=fold[person]
