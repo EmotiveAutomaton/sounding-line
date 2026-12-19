@@ -1,4 +1,4 @@
-The ready list has been empty since 2026-12-19T00:22:27 UTC with 1 running. Oldest eligible wait at most 0.000 hours. 40.56 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
+The ready list has been empty since 2026-12-19T00:38:50 UTC with 1 running. Oldest eligible wait at most 0.000 hours. 40.29 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
 
 # Week 13 · What is worth finding out?
 
@@ -8,9 +8,11 @@ The ready list has been empty since 2026-12-19T00:22:27 UTC with 1 running. Olde
 
 **Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.
 
-23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 8 of 9 reports. Overall 31/32 (96.9%). Publication is verified separately. Records as of 2026-12-19T00:26:16.246676+00:00.
+23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 8 of 9 reports. Overall 31/32 (96.9%). Publication is verified separately. Records as of 2026-12-19T00:42:52.486916+00:00.
 
 The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.
+
+**Conditional audit.** One numerical fit failed to converge. The first attempt used 536.21875 CPU-seconds. The [recovery log](../../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) verifies 415 completed sets carried forward once. A separate review added a fallback for failed fits with the same objective and gradient tolerance.
 
 ## What the comparisons can tell us
 
@@ -37,7 +39,7 @@ The [independent purchase replay](r48/W13-CHECK-look.md) matched all three leadi
 
 ## Accounting and queue
 
-CPU used 905.9375 seconds including failures. Reserved 72,000 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. One full conditional audit remains the largest reservation. No unqualified new population, GPU loan or unapproved job counts as ready work.
+CPU used 1,442.1562 seconds including failures. Reserved 72,000 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
 
 All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours.
 
@@ -74,7 +76,7 @@ All builds and release checks belong to Sounding Line. A dependency names the ch
 | LEARN-lengths | [report](r48/W13-LEARN-lengths.md) | complete 1.7812 | 700 | 32000 |
 | RELEASE-conflict | [report](r48/W13-RELEASE-conflict.md) | complete 2.5469 | 720 | 24000 |
 | LOOK-equivalence | [report](r48/W13-LOOK-equivalence.md) | complete 3.2031 | 60 | 1800 |
-| LOOK-resolution | running | reserved 72000 | 22000 | 72000 |
+| LOOK-resolution | running | failed 536.2188, reserved 72000 | 22000 | 72000 |
 
 ## Comparisons and limits
 

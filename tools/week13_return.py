@@ -11,6 +11,7 @@ REG='8ddc9ed92b0ac33a6030e6567214b0af73cb48e7'
 EX=rr.EXCHANGE
 NS=EX/'NS1/S'
 RELEASE=EX/'WEEK13_RETURN.md'
+OPS=w.PUB/'OPS_LOG.md'
 BASE='results/phase_2_4_stage_15/WEEK13/'
 HEADLINES={'CW-contract':'H3 changed','GAME-clock':'players','LOOK-bind':'random no reveal',
            'LOOK-replay':'random price then weight','SOURCE':'value of disclosure',
@@ -159,6 +160,42 @@ def comparison_table(records):
     return lines+['', 'The [independent purchase replay](r48/W13-CHECK-look.md) matched all three leading estimates at three decimals. Only matched trajectories entered the exchange. The [event-width](r48/W13-LEARN-width.md) and [calendar](r48/W13-LEARN-lengths.md) simulations found no layout clearing every distinct rival at the required recovery. In the [editor simulation](r48/W13-RELEASE-transfer.md), distinguishing destinations reduced loss from 0.59222 to 0.58143 versus check counts alone. Identical editors required abstention. The [writer comparison](r48/W13-CW-probe.md) used one local ranker on every history, with a separate pilot. The frontier model was never called.',
        '', '## Accounting and queue']
 
+def recovery_receipt():
+    """Verify the failed job and its separate repair without reading partial estimates."""
+    u='LOOK-resolution'
+    d=w.RAW/u
+    retry=w.RAW/(u+'-repair1')
+    block=w.STATE/'blocks'/'1797639746351701000'
+    done=read(block/'BLOCK_DONE.json')
+    result=read(d/'FAILED.json')
+    old=read(d/'RESERVATION.json')
+    cost=read(d/'COST.json')
+    usage=read(d/'EXECUTE_JOB_USAGE.json')
+    w.require(done['block']==block.name and done['plan']==filehash(block/'PLAN.json')
+              and read(block/'PLAN.json')['items']==[old['review']]
+              and done['states']==read(block/'STATUS.json')['states']=={u:'failed'}
+              and not (d/'COMPLETE.json').exists() and not (d/'RESULT.json').exists()
+              and result['review']==old['review']['hash'] and result['unit']==u
+              and usage['exit_code']==1 and usage['includes_all_descendants_and_exited_processes']
+              and usage['cpu_seconds']==cost['cpu_seconds']==536.21875,'Inconsistent initial failure')
+    newer=read(retry/'RESERVATION.json')
+    review=w.STATE/'reviews'/newer['review']['review']
+    proof=read(review)
+    w.require(newer['unit']==proof['unit']==u and newer['review']['hash']==filehash(review)
+              and proof['attempt']==retry.name and proof['fixture']['certified_newton']
+              and proof['cap']==old['cap']==newer['cap'] and newer['at']>done['at'],
+              'Invalid repair review')
+    stamp,shards=w.mod(u).certified_prefix(u,old,proof['pins'])
+    w.require(all(filehash(retry/name)==sha for name,sha in shards.items()),'Invalid recovered prefix')
+    if (retry/'COMPLETE.json').is_file():
+        diag=read(retry/'NUMERICS.json')
+        w.require(diag['prior']==stamp and diag['active']==w.digest(proof['pins'])
+                  and diag['prefix']==w.digest(shards) and diag['recovered']==len(shards)
+                  and all(0<=x['residual']<=1.e-8 for x in diag['repairs']),'Uncertified fallback')
+    return dict(failed=filehash(d/'FAILED.json'),original=result['review'],
+                block=filehash(block/'BLOCK_DONE.json'),cost=result['cost_sha256'],
+                prefix=w.digest(shards),repair=filehash(review))
+
 def build():
     records={u:verify(u) for u in w.UNITS if w.completed(u)}
     specs=read(rr.SPECS)
@@ -207,7 +244,13 @@ def build():
     latest=max([r['completed'] for r in records.values()],default=stamp)
     hrs=(queue.FINAL-time.time())/3600
     close='cleared' if queue.closed() else 'due at its original 04:00 UTC event'
-    since=max([read(w.RAW/u/'RESERVATION.json')['at'] for u in running if (w.RAW/u/'RESERVATION.json').exists()]+[latest])
+    since=max([read(d/'RESERVATION.json')['at'] for u in running
+               for d in (w.RAW/u,w.RAW/(u+'-repair1')) if (d/'RESERVATION.json').exists()]+[latest])
+    recovery=[]
+    if (w.RAW/'LOOK-resolution-repair1'/'RESERVATION.json').is_file():
+        proof=recovery_receipt()
+        w.require(all(v in OPS.read_text(encoding='utf8') for v in proof.values()),'Missing recovery record')
+        recovery=['','**Conditional audit.** One numerical fit failed to converge. The first attempt used 536.21875 CPU-seconds. The [recovery log](../../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) verifies 415 completed sets carried forward once. A separate review added a fallback for failed fits with the same objective and gradient tolerance.']
     line=(f'{len(ready)} reviewed units waiting and {len(running)} running.' if ready else
           f'The ready list has been empty since {since[:19]} UTC with {len(running)} running.' if running else
           f'The last reviewed block finished at {latest[:19]} UTC. Its ready list is empty.')
@@ -218,8 +261,8 @@ def build():
           '', '**Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.',
           '', f'{initial} of {len(w.INITIAL)} initial units have checked local reports ({100*initial/len(w.INITIAL):.1f}%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have {len(records)-initial} of {len(w.UNITS)-len(w.INITIAL)} reports. Overall {len(records)}/{len(w.UNITS)} ({100*len(records)/len(w.UNITS):.1f}%). Publication is verified separately. Records as of {stamp}.',
           '', 'The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.',
-          '',*comparison_table(records),
-          '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. Workstation worker limit {queue.width()}. No device loan is required. The finite list falls short of three times remaining capacity. One full conditional audit remains the largest reservation. No unqualified new population, GPU loan or unapproved job counts as ready work.',
+          *recovery,'',*comparison_table(records),
+          '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. Workstation worker limit {queue.width()}. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.',
           '', 'All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours.',
           '', '| Unit | State or release | Attempts and CPU seconds | Forecast | Cap |','|---|---|---|---:|---:|',*rows,
           '', '## Comparisons and limits','']
@@ -237,6 +280,10 @@ def confirm():
     head=git('ls-remote','origin','refs/heads/main').split()[0]
     w.require(head==git('rev-parse','HEAD')==git('rev-parse','origin/main'),'Remote head mismatch')
     paths=[rr.SPECS,rr.DIGEST,RELEASE,*NS.glob('*')]
+    if (w.RAW/'LOOK-resolution-repair1'/'RESERVATION.json').is_file():
+        w.require(all(v in OPS.read_text(encoding='utf8') for v in recovery_receipt().values()),
+                  'Missing verified recovery')
+        paths.append(OPS)
     names=[]
     for p in w.PUB.glob('*.json'):
         u=p.stem

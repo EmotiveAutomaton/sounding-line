@@ -58,7 +58,8 @@ def build():
                  pursuit=action,warrant=s['method'],public_wording=note,detail='WEEK13/'+k[4:]+'.json',
                  source=dict(file=METHOD,line=lines.index(anchor)+1,anchor=anchor,source_sha256=sha),
                  supersedes=[],superseded_by=[],correction_class=None,theory_tags=['Sunday leg '+card],
-                 theory_claims=[],activation=[],by_construction=card in ('GAP','SOURCE','RELEASE','LEARN') or k=='W13-LOOK-made',
+                 theory_claims=[],activation=[],by_construction=card in ('GAP','SOURCE','RELEASE','LEARN')
+                     or k in ('W13-LOOK-made','W13-LOOK-resolution'),
                  curator_rollup=dict(outcome_class=change,result=s['verdict'],next_obligation=action,
                                     public_claim=status,curator_decision='No'))
         rows.append(row)
