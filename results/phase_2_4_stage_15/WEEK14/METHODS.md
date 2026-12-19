@@ -319,3 +319,27 @@ Can a fixed rating forecast travel from diary 0057 to 0056? The frozen 0057 cont
 Average five smoothed six-category probability tables. Fit 0057 before loading 0056. Compare against the frozen 0057 marginal. Separately evaluate five held-person folds within each diary and a training-only target marginal adjustment. Average item log losses by report and then person. Intervals use 2,000 fitted-person resamples. [Operator](../../../runners/drive/cards/week14_transport.py). Exploratory probability reference on exposed reports. Participants may overlap. No independent cohort, causal, action, geometry or unseen-situation claim. No exchangeability assumed.
 
 [Report and table](../../../docs/exchange/r48/W14-PARAGON-common.md) · [Receipt](PARAGON-common.json)
+
+### S15-W14-OVERLAY-exchange
+
+Can the exchange rival mimic a lag-one gain? Exchanging matched early histories should rarely clear both the 0.005-nat margin and positive lower bound.
+
+Preserve the offer schedule and fit both logistic history models and the donor comparator anew. A screen needs more than .005 nats and a positive lower fitted-person bound. See the registered rival design. [Operator](../../../runners/drive/cards/week14_stationary.py). A constructed rival is a calibration test. Matched histories are not randomized. Hold interpretation at 21 positive screens or more.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-exchange.md) · [Receipt](OVERLAY-exchange.json)
+
+### S15-W14-CHECK14-common
+
+Does independent tabulation reproduce the common diary forecast? An independent reconstruction should match the exact denominators, signs and three-decimal estimates and interval limits from the common diary comparison.
+
+Rebuild person folds, categorical histograms and held losses from source. Check six counts exactly and signs and three-decimal agreement for eleven estimates and ten interval endpoints. [Operator](../../../runners/drive/cards/week14_check_common.py). Technical agreement on existing reports cannot establish independent replication. Hold any mismatch for reconciliation.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-common.md) · [Receipt](CHECK14-common.json)
+
+### S15-W14-CHECK14-scaled-immediate
+
+Does the independent scaled immediate clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-scaled-immediate.md) · [Receipt](CHECK14-scaled-immediate.json)

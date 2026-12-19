@@ -1,0 +1,11 @@
+# CHECK14 · Reconstruct the scaled clocks and their shams
+
+The [independent solver](CHECK_WINDOWS.md) checked the payment clocks. The [offer-scaled and sham comparisons](SCALED_CLOCKS.md) change the innovation and its interactions. An index error could link a future payoff to an earlier decision. Rebuild these ten comparisons from the raw task with the independent membership, donor, history and IRLS implementation. Check immediate, lead, recovery, short and middle in that order, real and sham in each window. No new outcome, selection rule or subgroup.
+
+Under the same seed-zero split, calculate a low draw as +1, a high draw as −1 and constant or unchosen support as zero. For the sham, reconstruct one fair sign per later play and trial from the w14-sham-v1 stream, including unused positions so later positions never move. Preserve the observed gamble indicator even on constant support. Check both ends of the clock, masking, sign, support and invariance to irrelevant future draws on constructed trials. Recompute all affected columns and both personal interactions. Refit the original penalty grid, direct model and both augmented models on whole people. Store each held fold with the full review digest. Open only the released aggregate after the complete refit is frozen.
+
+## DESIGN CHECK
+
+Lessons read in LESSONS sections 2 to 5 and CONTROLS section 1. Gates, null/alternative/direction: equivalent implementations must agree exactly on players, choices and gamble exposure. The three loss comparisons require equal signs and three-decimal agreement. Failure direction: leaking a later draw inflates a timing gain. Mishandling safe choices can attenuate it. Verdict bands per arm, exhaustive: agreement verifies computation on the same players. A mismatch quarantines that comparison. Incomplete support or optimization leaves it unresolved. These checks add no independent human evidence.
+
+The five payment-clock checks cost 102–124 CPU-seconds each. Forecast 180 seconds per check and cap each at 900 CPU-seconds from the check reserve. Keep the same one-slot admission, CPU, RAM and clock limits. The smaller route is a single complete clock with 15 model-fold checkpoints and at most one named recovery after a charged failure.

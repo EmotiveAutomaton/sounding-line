@@ -1,14 +1,14 @@
-Ready list empty since 2026-12-19T23:12:39 UTC. No eligible unit waiting. 1 running. 40/41 built units complete locally (97.6%). 17.71 hours to Sunday handoff.
+8 reviewed units waiting, longest queued 0.02 h. 1 running. 43/52 built units complete locally (82.7%). 17.53 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T23:17:18.260339+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T23:27:55.958619+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
 ## Three decisions worth checking
 
-**A player loses a gamble.** Does the next bet resemble that player’s early habits? Across 4,240 returning players, adding the personal interaction to a direct forecast changed held loss by -0.0000091 [-0.0000147, -0.0000038] nats per choice. Its advantage over the donor was -0.0000106 [-0.0000229, 0.0000011]. The subset where an informative gamble preceded disagreement included 814 players. Their choices cannot separate a change in willingness to take risks from retrieval of a past routine. Keep the cheaper predictor pending the rival panels. OPENED · DESCRIPTIVE ONLY. 111.00 CPU-seconds.
+**A player loses a gamble.** Does the next bet resemble that player’s early habits? Across 4,240 returning players, adding the personal interaction to a direct forecast changed held loss by -0.0000091 [-0.0000147, -0.0000038] nats per choice. Its advantage over the donor was -0.0000106 [-0.0000229, 0.0000011]. The subset where an informative gamble preceded disagreement included 814 players. Their choices cannot separate a change in willingness to take risks from retrieval of a past routine. Keep the cheaper predictor. The rival panels below test how often other explanations can match the observed gain. OPENED · DESCRIPTIVE ONLY. 111.00 CPU-seconds.
 
 **A searcher has a leader.** On 11,524 subsequent decisions, adding the value of a reveal gained 0.0023542 [0.0000505, 0.0047405] nats per decision when averaging by person and 0.0007189 [-0.0009507, 0.0023741] when averaging by task. The latter interval includes zero. The selected path to a lead and unequal task difficulty can both matter. Test the same rule on regenerated search paths before changing a search policy. OPENED · DESCRIPTIVE ONLY. 215.22 CPU-seconds.
 
@@ -55,9 +55,17 @@ Adding the social ratings reduced loss by 0.0423426 [0.0352886, 0.0502378] nats 
 
 The ratings were simultaneous. A common response style could help both forecasts, and the two studies may share participants. This exploratory comparison cannot establish an independent replication, a causal direction or a geometry of emotion. [All estimates and exclusions](r48/W14-PARAGON-common.md) · [Common fields](../design/stage-15/week14/COMMON_FIELDS.md).
 
+The [independent tabulation](r48/W14-CHECK14-common.md) matched 6/6 counts, 11/11 signed estimates and 10/10 interval endpoints under the registered precision rule. Computational agreement only. 1.12 CPU-seconds.
+
+## Swapping early histories
+
+Keep later choices and offers in place, then give each of 4,240 players a matched player’s early history. In 164 of 200 refits the gain reached the observed gain, which was slightly negative. Only 0 cleared the practical margin with a positive lower bound. These are different tests. A history can match a weak forecast without making a useful one. The matching rule cannot make the histories interchangeable by design. [Exchange report](r48/W14-OVERLAY-exchange.md).
+
+The first attempt cost 41,992.5625 CPU-seconds. The remaining six panels cost 642.03 CPU-seconds. All 194 earlier panels were preserved.
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 187885.234 CPU-seconds including all unsuccessful attempts. The exchange retry preserves 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 42,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 188590.188 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 900.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -72,7 +80,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | PARAGON-transfer | [report](r48/W14-PARAGON-transfer.md) | complete 2.1406 | 110 | 3600 |
 | OVERLAY-stationary | [report](r48/W14-OVERLAY-stationary.md) | complete 33008.4844 | 32000 | 42000 |
 | CHECK14-game | [report](r48/W14-CHECK14-game.md) | complete 1.1719 | 130 | 2400 |
-| OVERLAY-exchange | running | failed 41992.5625, reserved 42000 | 32000 full / 2918 remaining | 42000 |
+| OVERLAY-exchange | [report](r48/W14-OVERLAY-exchange.md) | failed 41992.5625, complete 642.0312 | 32000 full / 2918 remaining | 42000 |
 | OVERLAY-common | [report](r48/W14-OVERLAY-common.md) | complete 35275.1250 | 32000 | 42000 |
 | PARAGON-stability | [report](r48/W14-PARAGON-stability.md) | complete 231.6719 | 1800 | 24000 |
 | LOOK-switch | [report](r48/W14-LOOK-switch.md) | complete 215.2188 | 1800 | 24000 |
@@ -102,6 +110,17 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | OVERLAY-scaled-middle | [report](r48/W14-OVERLAY-scaled-middle.md) | complete 638.0625 | 1000 | 2400 |
 | OVERLAY-sham-middle | [report](r48/W14-OVERLAY-sham-middle.md) | complete 697.7500 | 1000 | 2400 |
 | PARAGON-common | [report](r48/W14-PARAGON-common.md) | failed 4.1406, complete 2.7969 | 120 | 900 |
+| CHECK14-common | [report](r48/W14-CHECK14-common.md) | complete 1.1250 | 120 | 900 |
+| CHECK14-scaled-immediate | [report](r48/W14-CHECK14-scaled-immediate.md) | complete 61.7969 | 180 | 900 |
+| CHECK14-sham-immediate | running | reserved 900 | 180 | 900 |
+| CHECK14-scaled-lead | ready | — | 180 | 900 |
+| CHECK14-sham-lead | ready | — | 180 | 900 |
+| CHECK14-scaled-recovery | ready | — | 180 | 900 |
+| CHECK14-sham-recovery | ready | — | 180 | 900 |
+| CHECK14-scaled-short | ready | — | 180 | 900 |
+| CHECK14-sham-short | ready | — | 180 | 900 |
+| CHECK14-scaled-middle | ready | — | 180 | 900 |
+| CHECK14-sham-middle | ready | — | 180 | 900 |
 
 ## Coverage and reopening conditions
 
@@ -114,4 +133,4 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) have a separate verification block. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.

@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 verification block
+
+Check the ten [independent scaled and sham clocks](docs/design/stage-15/week14/CHECK_SCALED.md) against each parent. Preserve model-fold receipts and quarantine discrepancies. All three original rival banks and both paired simulations are complete. Keep the Sunday deadlines and the remaining sheet comparisons visible.
+
 ## December 19 · Week 14 diary transfer and exchange restart
 
 The [diary retry](docs/exchange/r48/W14-PARAGON-common.md) is complete. The exchange retry owns the remaining six panels. Check the original 194 digests, all 200 refits and both charges before filing. Keep the Sunday handoff and deeper comparisons separate from the built roster.

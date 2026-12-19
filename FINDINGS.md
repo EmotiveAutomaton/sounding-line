@@ -103477,4 +103477,61 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Exploratory transfer between two previously examined diaries. The frozen forecast uses no target information. The recalibrated comparison uses local training frequencies. Simultaneous ratings and possible participant overlap limit interpretation. Exploratory probability reference on exposed reports. Participants may overlap. No independent cohort, causal, action, geometry or unseen-situation claim. No exchangeability assumed.
 
 PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-common.md).
+
+### S15-W14-OVERLAY-exchange
+
+Can the exchange rival mimic a lag-one gain? Exchanging matched early histories should rarely clear both the 0.005-nat margin and positive lower bound.
+
+**Method.** Preserve the offer schedule and fit both logistic history models and the donor comparator anew. A screen needs more than .005 nats and a positive lower fitted-person bound. See the registered rival design. [Operator](../../../runners/drive/cards/week14_stationary.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Positive screens | 0 | 200 panels |
+| At least observed gain | 164 |  panels |
+| Mean gain | -3.58639e-06 |  nats per choice |
+| Mean donor advantage of own term | 4.14618e-07 |  nats per choice |
+
+Description. Hold interpretation if at least 21 of the 200 exchanges pass the positive screen. Matching an observed gain near zero is a separate comparison. Matched self-selected histories need not be exchangeable. A constructed rival is a calibration test. Matched histories are not randomized. Hold interpretation at 21 positive screens or more.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-exchange.md).
+
+### S15-W14-CHECK14-common
+
+Does independent tabulation reproduce the common diary forecast? An independent reconstruction should match the exact denominators, signs and three-decimal estimates and interval limits from the common diary comparison.
+
+**Method.** Rebuild person folds, categorical histograms and held losses from source. Check six counts exactly and signs and three-decimal agreement for eleven estimates and ten interval endpoints. [Operator](../../../runners/drive/cards/week14_check_common.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Counts matching | 6 |  of 6 |
+| Estimates matching | 11 |  of 11 |
+| Interval endpoints matching | 10 |  of 10 |
+| 0057 retained people | 1429 |  people |
+
+Description. Technical agreement on the same diaries. No new cohort. Technical agreement on existing reports cannot establish independent replication. Hold any mismatch for reconciliation.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-common.md).
+
+### S15-W14-CHECK14-scaled-immediate
+
+Does the independent scaled immediate clock refit agree? The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.
+
+**Method.** Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Exact support agreement | 1 |  indicator |
+| Rounded losses and signs agree | 1 |  indicator |
+| Players | 4240 |  players |
+| Decisions | 359227 |  choices |
+
+Description. Technical agreement on the same players only. Technical agreement only. The same people contribute to both fits.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-scaled-immediate.md).
 <!-- End Week 14 evidence -->

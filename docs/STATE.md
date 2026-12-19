@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 verification block
+
+The [history exchange and independent diary check](exchange/WEEK14_RETURN.md#swapping-early-histories) finished by 23:24 UTC. The exchange retained all 194 earlier panels. At 23:26 UTC a block of ten independent timing checks took the single workstation slot. The roster now includes 52 built units. Further sheet comparisons remain outside that count.
+
 ## December 19 · Week 14 diary transfer and exchange restart
 
 The [common diary comparison](exchange/WEEK14_RETURN.md#a-forecast-across-diaries) finished at 23:11 UTC. The history exchange stopped at its CPU guard with 194 verified panels. A single reviewed retry started at 23:12 UTC in Gear 1 with six panels outstanding. No other reviewed unit was waiting.

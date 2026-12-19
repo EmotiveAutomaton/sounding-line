@@ -1,7 +1,7 @@
 """Week 14 release. Only draw from checked, settled local terminals."""
 from runners.drive.cards import week14 as w
 from runners.stage14.common import read, filehash, REPO, freeze, now
-from tools import week14_transport as queue, week14_index as index, r48_reports as rr
+from tools import week14_checks as queue, week14_index as index, r48_reports as rr
 from tools.week11_reports import save,field
 import argparse, hashlib, io, csv, json, subprocess, time, re
 from datetime import datetime,timezone
@@ -98,6 +98,10 @@ PRED={
 
 PRED[queue.COMMON]='The frozen 0057 context forecast should improve on the frozen marginal in 0056 by more than .005 nats per observed item.'
 
+PRED[queue.AUDIT]='An independent reconstruction should match the exact denominators, signs and three-decimal estimates and interval limits from the common diary comparison.'
+PRED['OVERLAY-exchange']='Exchanging matched early histories should rarely clear both the 0.005-nat margin and positive lower bound.'
+for clock in queue.REBUILDS:
+    PRED[clock]='The independent model should match player, decision and exposure counts, signs and rounded losses on the same clock.'
 for clock in queue.SCALED:
     PRED[clock]=('The sham sign should give no private timing advantage.' if '-sham-' in clock else
                  'The lead is a falsification check only.' if clock.endswith('lead') else
@@ -148,6 +152,15 @@ def register(u,rec):
         body+=' Each panel uses the same returning-player schedules. Rebuild the choices, refit the models and compare the gain with a matched player’s history. Resample fitted losses by player 2,000 times per panel.'
         basis=('A fair coin replaces the early policy in the lapse component. This counts false positives in generated choices. Detection of a real signal requires a separate test.' if u == 'OVERLAY-lapse' else
                'This is a sensitivity check with a known signal in generated choices. Report the recovery count and donor comparison without a new threshold. Neither count tests human behavior.')
+    if u == 'OVERLAY-exchange':
+        src+=' [Exchange rule](../../design/stage-15/week14/RIVALS.md).'
+        basis='Hold interpretation if at least 21 of the 200 exchanges pass the positive screen. Matching an observed gain near zero is a separate comparison. Matched self-selected histories need not be exchangeable.'
+    if u == queue.AUDIT:
+        src+=' [Independent diary reconstruction](../../design/stage-15/week14/CHECK_COMMON.md).'
+        basis=('Technical agreement on the same diaries. No new cohort.' if [r[1] for r in x['rows'][:3]]==[6,11,10] else 'Discrepancy. Hold for review.')
+    if u in queue.REBUILDS:
+        src+=' [Independent timing reconstruction](../../design/stage-15/week14/CHECK_SCALED.md).'
+        basis='Technical agreement on the same players only.' if all(v==1 for _,v,_ in x['rows'][:2]) else 'Discrepancy. Hold for review.'
     if u == queue.COMMON:
         basis='Exploratory transfer between two previously examined diaries. The frozen forecast uses no target information. The recalibrated comparison uses local training frequencies. Simultaneous ratings and possible participant overlap limit interpretation.'
         src+=' [Common fields and frozen forecasts](../../design/stage-15/week14/COMMON_FIELDS.md).'
@@ -323,6 +336,15 @@ def build():
             f"Someone describes a social encounter. Do five ratings about how others treated them help predict their twelve feelings in that same report? We froze both forecasts on {counts['0057 retained people']:,} people in diary 0057 before loading the second diary. We compared them on {counts['0056 retained reports']:,} reports from {counts['0056 retained people']:,} people in 0056, giving each person equal weight.", '',
             f"Adding the social ratings reduced loss by {score(queue.COMMON,'Frozen context gain')} nats per item against the frozen frequency forecast. Adjusting the predictions with local training frequencies saved a further {score(queue.COMMON,'Recalibration gain')} nats per item. Only the first comparison uses no target information. The intervals resample people. {price(queue.COMMON)} for the successful attempt.", '',
             'The ratings were simultaneous. A common response style could help both forecasts, and the two studies may share participants. This exploratory comparison cannot establish an independent replication, a causal direction or a geometry of emotion. [All estimates and exclusions](r48/W14-PARAGON-common.md) · [Common fields](../design/stage-15/week14/COMMON_FIELDS.md).'])
+    if queue.AUDIT in records:
+        match=records[queue.AUDIT]['aggregate']['rows']
+        status_text='Computational agreement only.' if [v for _,v,_ in match[:3]]==[6,11,10] else 'Quarantine the discrepancy.'
+        timing.extend(['', f"The [independent tabulation](r48/W14-CHECK14-common.md) matched {match[0][1]}/6 counts, {match[1][1]}/11 signed estimates and {match[2][1]}/10 interval endpoints under the registered precision rule. {status_text} {price(queue.AUDIT)}."])
+    if 'OVERLAY-exchange' in records:
+        counts={k:v for k,v,_ in records['OVERLAY-exchange']['aggregate']['rows']}
+        timing.extend(['', '## Swapping early histories', '',
+            f"Keep later choices and offers in place, then give each of {counts['Exchanged players']:,} players a matched player’s early history. In {counts['At least observed gain']} of {counts['Complete refits']} refits the gain reached the observed gain, which was slightly negative. Only {counts['Positive screens']} cleared the practical margin with a positive lower bound. These are different tests. A history can match a weak forecast without making a useful one. The matching rule cannot make the histories interchangeable by design. [Exchange report](r48/W14-OVERLAY-exchange.md).",
+            '', 'The first attempt cost 41,992.5625 CPU-seconds. The remaining six panels cost '+price('OVERLAY-exchange')+'. All 194 earlier panels were preserved.'])
     report=f"""{line}
 
 # Week 14 · Player timing return
@@ -333,7 +355,7 @@ The opening wave accounts for {initial}/{len(w.INITIAL)} locally complete. The d
 
 ## Three decisions worth checking
 
-**A player loses a gamble.** Does the next bet resemble that player’s early habits? Across 4,240 returning players, adding the personal interaction to a direct forecast changed held loss by {score('OVERLAY-game','Own gain')} nats per choice. Its advantage over the donor was {score('OVERLAY-game','Own advantage over donor')}. The subset where an informative gamble preceded disagreement included 814 players. Their choices cannot separate a change in willingness to take risks from retrieval of a past routine. Keep the cheaper predictor pending the rival panels. OPENED · DESCRIPTIVE ONLY. {price('OVERLAY-game')}.
+**A player loses a gamble.** Does the next bet resemble that player’s early habits? Across 4,240 returning players, adding the personal interaction to a direct forecast changed held loss by {score('OVERLAY-game','Own gain')} nats per choice. Its advantage over the donor was {score('OVERLAY-game','Own advantage over donor')}. The subset where an informative gamble preceded disagreement included 814 players. Their choices cannot separate a change in willingness to take risks from retrieval of a past routine. Keep the cheaper predictor. The rival panels below test how often other explanations can match the observed gain. OPENED · DESCRIPTIVE ONLY. {price('OVERLAY-game')}.
 
 **A searcher has a leader.** On 11,524 subsequent decisions, adding the value of a reveal gained {score('LOOK-switch','Participant gain')} nats per decision when averaging by person and {score('LOOK-switch','Task gain')} when averaging by task. The latter interval includes zero. The selected path to a lead and unequal task difficulty can both matter. Test the same rule on regenerated search paths before changing a search policy. OPENED · DESCRIPTIVE ONLY. {price('LOOK-switch')}.
 
@@ -345,7 +367,7 @@ Positive gain means lower loss than the rival. Brackets show fitted-sample resam
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. {local_profile} No GPU loan. Settled attempts used {used:.3f} CPU-seconds including all unsuccessful attempts. The exchange retry preserves 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. {local_profile} No GPU loan. Settled attempts used {used:.3f} CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -362,7 +384,7 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) have a separate verification block. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)
