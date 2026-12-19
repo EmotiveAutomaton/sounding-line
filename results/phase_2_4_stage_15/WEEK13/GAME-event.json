@@ -1,0 +1,271 @@
+{
+  "unit": "GAME-event",
+  "attempt": "GAME-event",
+  "completed": "2026-12-19T00:07:23.154109+00:00",
+  "terminal_sha256": "33b56df3228bcd97ea4342ef5cb88b8ddedd0d259f78fa8aac216fc8d7ebdf33",
+  "result_sha256": "d5164fcec02125b6ceca4764bd3fd3e435a6423c765228fde2eef79c47b30ba1",
+  "review_sha256": "d42cf23e499a973dfb4e1132f97233f8c41770689de842b524c3e4482764aa8c",
+  "cost_cpu_seconds": 15.0625,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "all lag 1": [
+        -0.021238058940142992,
+        -0.01414734193936749
+      ],
+      "all lag 2": [
+        -0.01779574161287532,
+        -0.010676386232624362
+      ],
+      "all lag 4": [
+        -0.015720450101935676,
+        -0.008597483161477763
+      ],
+      "all lag 8": [
+        -0.01244321933674964,
+        -0.004097438454972872
+      ],
+      "all lead 1": [
+        -0.009666758466628896,
+        -0.0029855021897318684
+      ],
+      "all lead 2": [
+        -0.008240489078627929,
+        -0.0014011724010009534
+      ],
+      "all lead 4": [
+        -0.009915732404994165,
+        -0.0029838919959249586
+      ],
+      "all lead 8": [
+        -0.010558351419458354,
+        -0.0024459450104766522
+      ],
+      "all placebo 1": [
+        -0.006588080098404929,
+        0.0004511631656985049
+      ],
+      "all placebo 2": [
+        -0.00354443690686837,
+        0.003393731867790075
+      ],
+      "all placebo 4": [
+        -0.0015697737640492737,
+        0.005609012297814191
+      ],
+      "all placebo 8": [
+        -0.007987660766822455,
+        -2.4601957543883303e-05
+      ],
+      "four or more lag 1": [
+        -0.03159592661080935,
+        -0.018420354051138135
+      ],
+      "four or more lag 2": [
+        -0.029992447365357718,
+        -0.016087072661461223
+      ],
+      "four or more lag 4": [
+        -0.027759788369072967,
+        -0.014096941956095208
+      ],
+      "four or more lag 8": [
+        -0.02527194683112596,
+        -0.009798097453990972
+      ],
+      "four or more lead 1": [
+        -0.018869420364877803,
+        -0.005970165744160773
+      ],
+      "four or more lead 2": [
+        -0.008514602277277081,
+        0.004371912635454721
+      ],
+      "four or more lead 4": [
+        -0.02267395401474199,
+        -0.009103688141300841
+      ],
+      "four or more lead 8": [
+        -0.009645230266721767,
+        0.00531377896867605
+      ],
+      "four or more placebo 1": [
+        -0.009528492215562663,
+        0.003861181855799818
+      ],
+      "four or more placebo 2": [
+        -0.009700819543266744,
+        0.004107383561833538
+      ],
+      "four or more placebo 4": [
+        -0.007015427948623766,
+        0.0064014998595154325
+      ],
+      "four or more placebo 8": [
+        -0.007751887750397241,
+        0.007269025652697857
+      ]
+    },
+    "limit": "Selection into gambling can create lead effects. This is a signed association, without causal or psychological attribution.",
+    "method": "Signed residual from the offered gamble mean at lags 1, 2, 4 and 8. Within exact next-offer and trial strata compare wins with losses. Repeat in the reverse direction and reassign whole event paths as a placebo. Resample players 2,000 times.",
+    "question": "Does surprising prior feedback predict a later gamble?",
+    "reading": "Description",
+    "rows": [
+      [
+        "all lag 1",
+        -0.01754626197684303,
+        "gamble probability difference"
+      ],
+      [
+        "all lead 1",
+        -0.006319437282465313,
+        "gamble probability difference"
+      ],
+      [
+        "all placebo 1",
+        -0.0032699243089504364,
+        "gamble probability difference"
+      ],
+      [
+        "all lag 2",
+        -0.014263977078756108,
+        "gamble probability difference"
+      ],
+      [
+        "all lead 2",
+        -0.00479295736677183,
+        "gamble probability difference"
+      ],
+      [
+        "all placebo 2",
+        -4.8742349285484205e-05,
+        "gamble probability difference"
+      ],
+      [
+        "all lag 4",
+        -0.012050028139600866,
+        "gamble probability difference"
+      ],
+      [
+        "all lead 4",
+        -0.006413367454980937,
+        "gamble probability difference"
+      ],
+      [
+        "all placebo 4",
+        0.0020838603204276027,
+        "gamble probability difference"
+      ],
+      [
+        "all lag 8",
+        -0.008239367818815945,
+        "gamble probability difference"
+      ],
+      [
+        "all lead 8",
+        -0.0065276048078956725,
+        "gamble probability difference"
+      ],
+      [
+        "all placebo 8",
+        -0.003885709484581691,
+        "gamble probability difference"
+      ],
+      [
+        "four or more lag 1",
+        -0.024886899460062752,
+        "gamble probability difference"
+      ],
+      [
+        "four or more lead 1",
+        -0.012203783917893264,
+        "gamble probability difference"
+      ],
+      [
+        "four or more placebo 1",
+        -0.0025399969404967075,
+        "gamble probability difference"
+      ],
+      [
+        "four or more lag 2",
+        -0.023129294569804254,
+        "gamble probability difference"
+      ],
+      [
+        "four or more lead 2",
+        -0.0021473002835346888,
+        "gamble probability difference"
+      ],
+      [
+        "four or more placebo 2",
+        -0.002789075166570491,
+        "gamble probability difference"
+      ],
+      [
+        "four or more lag 4",
+        -0.020663443035746437,
+        "gamble probability difference"
+      ],
+      [
+        "four or more lead 4",
+        -0.01579399713586114,
+        "gamble probability difference"
+      ],
+      [
+        "four or more placebo 4",
+        -7.20062091431848e-05,
+        "gamble probability difference"
+      ],
+      [
+        "four or more lag 8",
+        -0.017584274491378397,
+        "gamble probability difference"
+      ],
+      [
+        "four or more lead 8",
+        -0.002122096752891659,
+        "gamble probability difference"
+      ],
+      [
+        "four or more placebo 8",
+        -0.0003423731414598526,
+        "gamble probability difference"
+      ]
+    ],
+    "sample": "Returning panel, final play only. Separate four-play subset. Safe trials do not define feedback events.",
+    "sizes": {
+      "all lag 1": 15314,
+      "all lag 2": 15313,
+      "all lag 4": 15306,
+      "all lag 8": 15299,
+      "all lead 1": 15308,
+      "all lead 2": 15300,
+      "all lead 4": 15289,
+      "all lead 8": 15261,
+      "all placebo 1": 15314,
+      "all placebo 2": 15313,
+      "all placebo 4": 15306,
+      "all placebo 8": 15299,
+      "four or more lag 1": 4175,
+      "four or more lag 2": 4174,
+      "four or more lag 4": 4171,
+      "four or more lag 8": 4169,
+      "four or more lead 1": 4173,
+      "four or more lead 2": 4169,
+      "four or more lead 4": 4166,
+      "four or more lead 8": 4156,
+      "four or more placebo 1": 4196,
+      "four or more placebo 2": 4197,
+      "four or more placebo 4": 4189,
+      "four or more placebo 8": 4194
+    }
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_game.py": "70546cc34c7ea69f38a543f173d69155cd7875717c99b86bc8ec8278de025235",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "630c66733264ad3b49c00953c411b1f781ebeded428eb3a6b08a9f3ae691751a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

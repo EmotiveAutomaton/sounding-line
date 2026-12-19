@@ -48,7 +48,7 @@ def usage():
             charge=paid['cpu_seconds']
         w.require(0<=charge<=r['cap'],'Bad charge')
         charges+=charge
-        if u=='CHECK':checks+=charge
+        if u.split('-')[0]=='CHECK':checks+=charge
     return charges,checks
 
 def local_count(leases):
@@ -70,7 +70,7 @@ def eligible(u,at=None):
         return 'headroom'
     spent,checks=usage()
     if spent+cap>LIMIT or old.balance()[0]+spent+cap>old.CEILING:return 'CPU ceiling'
-    if u!='CHECK' and spent-checks+cap>LIMIT-CHECK:return 'check reserve'
+    if u.split('-')[0]!='CHECK' and spent-checks+cap>LIMIT-CHECK:return 'check reserve'
     return None
 
 def path_for(u):
@@ -238,7 +238,9 @@ def serve(folder):
     me=native_identity()
     def update():
         atomic(folder/'STATUS.json',dict(native=me,at=now(),states=status))
-    with concurrent.futures.ThreadPoolExecutor(max_workers=width()) as pool:
+    # A running single-worker block retains its original ceiling through a gear change.
+    admitted=width()
+    with concurrent.futures.ThreadPoolExecutor(max_workers=admitted) as pool:
         futures={}
         while True:
             for future in list(futures):
@@ -246,11 +248,11 @@ def serve(folder):
                 u=futures.pop(future)
                 try:status[u]=future.result()
                 except Exception as exc:
-                    status[u]='admission held'
+                    status[u]='ready' if str(exc) in ('Hold slots','Hold headroom','Hold disk','No free lease') else 'admission held'
                     atomic(folder/(u+'-hold.json'),dict(reason=str(exc),at=now()))
             for item in tasks:
                 u=item['unit']
-                if status[u]!='ready' or len(futures)>=width():continue
+                if status[u]!='ready' or len(futures)>=min(admitted,width()):continue
                 condition=eligible(u)
                 if condition in ('slots','headroom','disk'):continue
                 if condition:
@@ -259,7 +261,7 @@ def serve(folder):
                 futures[pool.submit(dispatch,item)]=u
                 status[u]='running'
             update()
-            if not futures and 'ready' not in status:break
+            if not futures and 'ready' not in status.values():break
             time.sleep(2 if futures else 30)
     freeze(folder/'BLOCK_DONE.json',dict(block=folder.name,at=now(),states=status,plan=filehash(folder/'PLAN.json')))
     print(status,flush=True)

@@ -1,0 +1,41 @@
+quantity,estimate,lower,upper,size,unit,observations,reading
+choice gain,3.4304260280688084e-05,-4.2148872572556443e-07,6.821096019519445e-05,15463,nats per decision,,descriptive
+choice gain half 1,2.6871686367679395e-05,,,7732,nats per decision,,descriptive
+choice gain half 2,4.1737795592469635e-05,,,7731,nats per decision,,descriptive
+choice gain task check,3.7393014334479024e-05,3.2113105552354696e-06,7.252386296816166e-05,251,nats per decision,,descriptive
+direct choice loss,0.5171620178886743,,,,nats,,descriptive
+own rating loss,0.5171277136283937,,,,nats,,descriptive
+nonpositive or missing excluded,0,,,,trials,,descriptive
+lognormal direct,0.8056482500019653,,,,log-time loss,,descriptive
+lognormal rating,0.8051081305209314,,,,log-time loss,,descriptive
+lognormal timing gain,0.0005401194810336211,0.00026672849083362763,0.000802170230365672,15463,nats per decision,,descriptive
+lognormal timing gain half 1,0.00040314234264510575,,,7732,nats per decision,,descriptive
+lognormal timing gain half 2,0.0006771143373290553,,,7731,nats per decision,,descriptive
+lognormal timing gain task check,0.000458669352992848,0.0003298211110383528,0.0005817009851300539,251,nats per decision,,descriptive
+lognormal joint gain,0.0005744237413143092,0.00029614948625806615,0.0008457085618187078,15463,nats per decision,,descriptive
+lognormal joint gain half 1,0.0004506078802518089,,,7732,nats per decision,,descriptive
+lognormal joint gain half 2,0.0006982556178807629,,,7731,nats per decision,,descriptive
+lognormal joint gain task check,0.0004960623673273273,0.0003614288992827183,0.0006339635564416064,251,nats per decision,,descriptive
+lognormal coverage 10,0.06492271874797904,,,,observed fraction,,descriptive
+Student direct,0.767267803681125,,,,log-time loss,,descriptive
+Student rating,0.7666017793777954,,,,log-time loss,,descriptive
+Student timing gain,0.0006660243033296446,0.0003922678001137088,0.0009363478243470758,15463,nats per decision,,descriptive
+Student timing gain half 1,0.0006250609083070931,,,7732,nats per decision,,descriptive
+Student timing gain half 2,0.000706992996941644,,,7731,nats per decision,,descriptive
+Student timing gain task check,0.0005199744744582478,0.0003801322580248664,0.0006565564785789552,251,nats per decision,,descriptive
+Student joint gain,0.0007003285636103327,0.00040036771419642693,0.0009913685841272792,15463,nats per decision,,descriptive
+Student joint gain half 1,0.000569514459495126,,,7732,nats per decision,,descriptive
+Student joint gain half 2,0.0008311595884478412,,,7731,nats per decision,,descriptive
+Student joint gain task check,0.0005573674887927273,0.0004199784075837031,0.0007002191056383485,251,nats per decision,,descriptive
+lognormal coverage 50,0.5467201276164608,,,,observed fraction,,descriptive
+shifted inverse Gaussian direct,2.7902696063458863,,,,log-time loss,,descriptive
+shifted inverse Gaussian rating,2.809147298425883,,,,log-time loss,,descriptive
+shifted inverse Gaussian timing gain,-0.01887769207999579,-0.054988704263899124,0.008102604475857353,15463,nats per decision,,descriptive
+shifted inverse Gaussian timing gain half 1,-0.011138985486879001,,,7732,nats per decision,,descriptive
+shifted inverse Gaussian timing gain half 2,-0.026617399669955563,,,7731,nats per decision,,descriptive
+shifted inverse Gaussian timing gain task check,-0.004419742606022499,-0.03360108896493286,0.025971675454192527,251,nats per decision,,descriptive
+shifted inverse Gaussian joint gain,-0.0188433878197151,-0.056210236514356963,0.008691785701044072,15463,nats per decision,,descriptive
+shifted inverse Gaussian joint gain half 1,-0.012889641030180888,,,7732,nats per decision,,descriptive
+shifted inverse Gaussian joint gain half 2,-0.024797904722661496,,,7731,nats per decision,,descriptive
+shifted inverse Gaussian joint gain task check,-0.004382349591688054,-0.03350227540948323,0.025533081601491498,251,nats per decision,,descriptive
+lognormal coverage 90,0.9071029769988574,,,,observed fraction,,descriptive

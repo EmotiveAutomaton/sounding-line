@@ -10,5 +10,5 @@ The SOURCE harness randomizes which location carries the independent record. Hal
 
 | Recipient | Payload | Reports |
 |---|---|---:|
-| T | [to-T.jsonl](to-T.jsonl) | 12 |
-| G | [to-G.jsonl](to-G.jsonl) | 12 |
+| T | [to-T.jsonl](to-T.jsonl) | 23 |
+| G | [to-G.jsonl](to-G.jsonl) | 23 |

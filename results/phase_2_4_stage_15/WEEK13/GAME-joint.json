@@ -1,0 +1,318 @@
+{
+  "unit": "GAME-joint",
+  "attempt": "GAME-joint",
+  "completed": "2026-12-19T00:07:05.740947+00:00",
+  "terminal_sha256": "1ca847445d5015e3d469d03df7a5ffe9adfad478d57b2727d2f9abf1dd394e1b",
+  "result_sha256": "519e05bf7ac8a6ce3454b2b76ce8a97bb3261890e48e023c6db8e7ca7717cdd6",
+  "review_sha256": "a9fead6d02887311817d1fe31d9f2210c28f08526465ff454ffc3c05bfe23fbd",
+  "cost_cpu_seconds": 15.0625,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "lognormal joint gain",
+    "intervals": {
+      "Student joint gain": [
+        0.00040036771419642693,
+        0.0009913685841272792
+      ],
+      "Student joint gain task check": [
+        0.0004199784075837031,
+        0.0007002191056383485
+      ],
+      "Student timing gain": [
+        0.0003922678001137088,
+        0.0009363478243470758
+      ],
+      "Student timing gain task check": [
+        0.0003801322580248664,
+        0.0006565564785789552
+      ],
+      "choice gain": [
+        -4.2148872572556443e-07,
+        6.821096019519445e-05
+      ],
+      "choice gain task check": [
+        3.2113105552354696e-06,
+        7.252386296816166e-05
+      ],
+      "lognormal joint gain": [
+        0.00029614948625806615,
+        0.0008457085618187078
+      ],
+      "lognormal joint gain task check": [
+        0.0003614288992827183,
+        0.0006339635564416064
+      ],
+      "lognormal timing gain": [
+        0.00026672849083362763,
+        0.000802170230365672
+      ],
+      "lognormal timing gain task check": [
+        0.0003298211110383528,
+        0.0005817009851300539
+      ],
+      "shifted inverse Gaussian joint gain": [
+        -0.056210236514356963,
+        0.008691785701044072
+      ],
+      "shifted inverse Gaussian joint gain task check": [
+        -0.03350227540948323,
+        0.025533081601491498
+      ],
+      "shifted inverse Gaussian timing gain": [
+        -0.054988704263899124,
+        0.008102604475857353
+      ],
+      "shifted inverse Gaussian timing gain task check": [
+        -0.03360108896493286,
+        0.025971675454192527
+      ]
+    },
+    "limit": "Exposed sample. A timing association cannot identify attention or a latent process. The full simulation gate is required before any new reading.",
+    "method": "Five disjoint player folds. Re-estimate shrunk choice and reward sensitivity from earlier plays and current visible history only. Include offer, balance, practice, time since rating and prior outcomes. Fit conditional log-time densities under both choices in each training fold. Use the actual choice only to evaluate its joint likelihood. Compare lognormal, heavy-tailed and shifted inverse Gaussian timing. Retain all positive times. Bootstrap player means 2,000 times and check exact offer groups.",
+    "question": "Is a forecast gain carried by choice or by timing conditional on choice?",
+    "reading": "Description",
+    "rival": "direct history without earlier rating",
+    "rows": [
+      [
+        "choice gain",
+        3.4304260280688084e-05,
+        "nats per decision"
+      ],
+      [
+        "choice gain half 1",
+        2.6871686367679395e-05,
+        "nats per decision"
+      ],
+      [
+        "choice gain half 2",
+        4.1737795592469635e-05,
+        "nats per decision"
+      ],
+      [
+        "choice gain task check",
+        3.7393014334479024e-05,
+        "nats per decision"
+      ],
+      [
+        "direct choice loss",
+        0.5171620178886743,
+        "nats"
+      ],
+      [
+        "own rating loss",
+        0.5171277136283937,
+        "nats"
+      ],
+      [
+        "nonpositive or missing excluded",
+        0,
+        "trials"
+      ],
+      [
+        "lognormal direct",
+        0.8056482500019653,
+        "log-time loss"
+      ],
+      [
+        "lognormal rating",
+        0.8051081305209314,
+        "log-time loss"
+      ],
+      [
+        "lognormal timing gain",
+        0.0005401194810336211,
+        "nats per decision"
+      ],
+      [
+        "lognormal timing gain half 1",
+        0.00040314234264510575,
+        "nats per decision"
+      ],
+      [
+        "lognormal timing gain half 2",
+        0.0006771143373290553,
+        "nats per decision"
+      ],
+      [
+        "lognormal timing gain task check",
+        0.000458669352992848,
+        "nats per decision"
+      ],
+      [
+        "lognormal joint gain",
+        0.0005744237413143092,
+        "nats per decision"
+      ],
+      [
+        "lognormal joint gain half 1",
+        0.0004506078802518089,
+        "nats per decision"
+      ],
+      [
+        "lognormal joint gain half 2",
+        0.0006982556178807629,
+        "nats per decision"
+      ],
+      [
+        "lognormal joint gain task check",
+        0.0004960623673273273,
+        "nats per decision"
+      ],
+      [
+        "lognormal coverage 10",
+        0.06492271874797904,
+        "observed fraction"
+      ],
+      [
+        "Student direct",
+        0.767267803681125,
+        "log-time loss"
+      ],
+      [
+        "Student rating",
+        0.7666017793777954,
+        "log-time loss"
+      ],
+      [
+        "Student timing gain",
+        0.0006660243033296446,
+        "nats per decision"
+      ],
+      [
+        "Student timing gain half 1",
+        0.0006250609083070931,
+        "nats per decision"
+      ],
+      [
+        "Student timing gain half 2",
+        0.000706992996941644,
+        "nats per decision"
+      ],
+      [
+        "Student timing gain task check",
+        0.0005199744744582478,
+        "nats per decision"
+      ],
+      [
+        "Student joint gain",
+        0.0007003285636103327,
+        "nats per decision"
+      ],
+      [
+        "Student joint gain half 1",
+        0.000569514459495126,
+        "nats per decision"
+      ],
+      [
+        "Student joint gain half 2",
+        0.0008311595884478412,
+        "nats per decision"
+      ],
+      [
+        "Student joint gain task check",
+        0.0005573674887927273,
+        "nats per decision"
+      ],
+      [
+        "lognormal coverage 50",
+        0.5467201276164608,
+        "observed fraction"
+      ],
+      [
+        "shifted inverse Gaussian direct",
+        2.7902696063458863,
+        "log-time loss"
+      ],
+      [
+        "shifted inverse Gaussian rating",
+        2.809147298425883,
+        "log-time loss"
+      ],
+      [
+        "shifted inverse Gaussian timing gain",
+        -0.01887769207999579,
+        "nats per decision"
+      ],
+      [
+        "shifted inverse Gaussian timing gain half 1",
+        -0.011138985486879001,
+        "nats per decision"
+      ],
+      [
+        "shifted inverse Gaussian timing gain half 2",
+        -0.026617399669955563,
+        "nats per decision"
+      ],
+      [
+        "shifted inverse Gaussian timing gain task check",
+        -0.004419742606022499,
+        "nats per decision"
+      ],
+      [
+        "shifted inverse Gaussian joint gain",
+        -0.0188433878197151,
+        "nats per decision"
+      ],
+      [
+        "shifted inverse Gaussian joint gain half 1",
+        -0.012889641030180888,
+        "nats per decision"
+      ],
+      [
+        "shifted inverse Gaussian joint gain half 2",
+        -0.024797904722661496,
+        "nats per decision"
+      ],
+      [
+        "shifted inverse Gaussian joint gain task check",
+        -0.004382349591688054,
+        "nats per decision"
+      ],
+      [
+        "lognormal coverage 90",
+        0.9071029769988574,
+        "observed fraction"
+      ]
+    ],
+    "sample": "Rutledge game. 15,463 players, 30 final decisions each. No separate first-play panel.",
+    "sample_hash": "80365179335a14681c159a9b718e9aed8b1d8f50fda89538071d210ceb6adcef",
+    "sizes": {
+      "Student joint gain": 15463,
+      "Student joint gain half 1": 7732,
+      "Student joint gain half 2": 7731,
+      "Student joint gain task check": 251,
+      "Student timing gain": 15463,
+      "Student timing gain half 1": 7732,
+      "Student timing gain half 2": 7731,
+      "Student timing gain task check": 251,
+      "choice gain": 15463,
+      "choice gain half 1": 7732,
+      "choice gain half 2": 7731,
+      "choice gain task check": 251,
+      "lognormal joint gain": 15463,
+      "lognormal joint gain half 1": 7732,
+      "lognormal joint gain half 2": 7731,
+      "lognormal joint gain task check": 251,
+      "lognormal timing gain": 15463,
+      "lognormal timing gain half 1": 7732,
+      "lognormal timing gain half 2": 7731,
+      "lognormal timing gain task check": 251,
+      "shifted inverse Gaussian joint gain": 15463,
+      "shifted inverse Gaussian joint gain half 1": 7732,
+      "shifted inverse Gaussian joint gain half 2": 7731,
+      "shifted inverse Gaussian joint gain task check": 251,
+      "shifted inverse Gaussian timing gain": 15463,
+      "shifted inverse Gaussian timing gain half 1": 7732,
+      "shifted inverse Gaussian timing gain half 2": 7731,
+      "shifted inverse Gaussian timing gain task check": 251
+    }
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_game.py": "70546cc34c7ea69f38a543f173d69155cd7875717c99b86bc8ec8278de025235",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "630c66733264ad3b49c00953c411b1f781ebeded428eb3a6b08a9f3ae691751a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

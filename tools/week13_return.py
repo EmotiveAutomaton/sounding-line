@@ -34,6 +34,7 @@ ACTIONS={'CW':'Keep the original renderer and verify each matched option before 
          'CHECK':'Preserve a discrepancy and hold the affected reading.'}
 def git(*args):return subprocess.check_output(['git',*args],cwd=REPO).decode().strip()
 def scope(u):
+    if u in ('CHECK-game','CHECK-look'):return 'exposed'
     if u.startswith('CW') or u.startswith('GAME') or (u.startswith('LOOK') and u!='LOOK-made'):return 'exposed'
     return 'fixture' if u in ('SOURCE','GAP-grid','CHECK','LOOK-made') else 'synthetic'
 
@@ -77,11 +78,14 @@ def register(u,rec):
     writer.writerows(rows)
     (rr.OUT/(tag+'.csv')).write_bytes(buf.getvalue().encode())
     source='[Source and design](../../design/stage-15/week13/DESIGN.md).'
-    if card=='LOOK' and u!='LOOK-made':
+    if u not in w.INITIAL:source+=' [Additional checks](../../design/stage-15/week13/CHECKS.md).'
+    if card=='LOOK' and u!='LOOK-made' or u=='CHECK-look':
         source+=' [Experiment 5](https://github.com/fredcallaway/optimal-nudging/tree/f8d1719725b23851078dc137dff242a0a97b8af0).'
     header=x.get('headline',HEADLINES.get(u,rows[0]['quantity']))
     w.require(any(r['quantity']==header for r in rows),'Missing headline')
     method=x['method']+f" [Operator](../../../runners/drive/cards/week13_{w.UNITS[u][0]}.py)."
+    if u=='GAME-fit':
+        method+=' **Correction to the operator description.** The main fit used each player’s own offers. The diagnostic exchange retained the direct offer predictors but moved the interaction with the donor offer along with the rating. Its control count cannot qualify the increment. See CHECK-game for the exchange with the original offer held fixed.'
     basis=x.get('basis',{'exposed':'The source was already inspected. This comparison carries no fresh confirmation.',
             'fixture':'This is a calculation on known inputs.','synthetic':'This tests recovery under the stated generator.'}[scope(u)])
     return dict(week=13,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
@@ -142,8 +146,13 @@ def build():
     exchange(records,specs,stamp)
     rows=[]
     status={}
+    queued={}
     for folder in sorted((w.STATE/'blocks').glob('*')):
-        if (folder/'STATUS.json').is_file():status.update(read(folder/'STATUS.json')['states'])
+        if (folder/'STATUS.json').is_file():
+            states=read(folder/'STATUS.json')['states']
+            status.update(states)
+            for k,v in states.items():
+                if v=='ready':queued[k]=datetime.fromisoformat(read(folder/'PLAN.json')['at']).timestamp()
     used=0.
     reserved=0.
     for u,(_,peak,cap,forecast,parents) in w.UNITS.items():
@@ -163,19 +172,24 @@ def build():
         elif any(x not in records for x in parents):state='needs '+', '.join(x for x in parents if x not in records)
         elif state=='building' and not queue.eligible_quick(u):state='fixture review'
         rows.append(f"| {u} | {state} | {', '.join(attempts) or '—'} | {forecast} | {cap} |")
-    ready=[u for u,v in status.items() if v=='ready']
-    running=[u for u,v in status.items() if v=='running']
+    ready=[u for u,v in status.items() if v=='ready' and u not in records]
+    running=[u for u,v in status.items() if v=='running' and u not in records]
+    waiting=max([max(0,time.time()-queued[u]) for u in ready]+[0])/3600
+    initial=sum(u in records for u in w.INITIAL)
     latest=max([r['completed'] for r in records.values()],default=stamp)
     hrs=(queue.FINAL-time.time())/3600
     close='cleared' if queue.closed() else 'due at its original 04:00 UTC event'
     line=(f'{len(ready)} reviewed units waiting and {len(running)} running.' if ready or running else
           f'The last reviewed block finished at {latest[:19]} UTC. Its ready list is empty.')
-    lines=[f'{line} Oldest eligible wait at this check is zero hours. {hrs:.2f} hours to the Sunday return. Week 11 closing table {close}.',
+    lines=[f'{line} Oldest eligible wait at most {waiting:.3f} hours. {hrs:.2f} hours to the Sunday return. Week 11 closing table {close}.',
           '', '# Week 13 · What is worth finding out?','',
           '**Correction.** The original LOOK binder refused clicks on already revealed cells. The task logs those clicks before testing whether to charge. The repaired reader preserves those attempts, verifies paid clicks against the recorded price and matches the ordered reveals and final earnings. Both charges remain in the ledger.',
-          '', f'{len(records)} of {len(w.UNITS)} units have checked local reports ({100*len(records)/len(w.UNITS):.1f}%). Publication is verified separately. Records as of {stamp}.',
+          '', '**Control correction.** The first GAME-fit permutation moved the interaction with the donor’s offer. Its control count is diagnostic only. CHECK-game recomputes that term on the recipient’s unchanged offer. Any interpretation of the increment waits on that check. The old likelihoods and charges are preserved.',
+          '', '**Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.',
+          '', f'{initial} of {len(w.INITIAL)} initial units have checked local reports ({100*initial/len(w.INITIAL):.1f}%). The [separate checks](../design/stage-15/week13/CHECKS.md) have {len(records)-initial} of {len(w.UNITS)-len(w.INITIAL)} reports. Publication is verified separately. Records as of {stamp}.',
+          '', 'The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.',
           '', 'The price-first rule is the main inexpensive alternative. A matched change in the lead, holding price and effort fixed, separates that rule from the benefit of looking. A reported feeling and a decision time cannot identify what the player inspected.',
-          '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. The workstation has a limit of {queue.width()} concurrent workers. No device loan is required. The finite list falls short of three times remaining capacity.',
+          '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. Workstation worker limit {queue.width()}. No device loan is required. The finite list falls short of three times remaining capacity.',
           '', 'All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours.',
           '', '| Unit | State or release | Attempts and CPU seconds | Forecast | Cap |','|---|---|---|---:|---:|',*rows,
           '', '## Comparisons and limits','']

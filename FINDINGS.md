@@ -102104,4 +102104,213 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. This tests recovery under the stated generator. A power surface under random loss. Selective attrition or a different within-editor correlation can change it.
 
 RELEASE · Infrastructure. No new theoretical claim. Require credible release and a costly private choice before testing transfer. No curator decision is needed. [Report](docs/exchange/r48/W13-RELEASE-power.md).
+
+### S15-W13-LOOK-start
+
+Does adding exact decision value improve the forecast including no purchase? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** Compare price and direct history conditional logits with Gaussian and exact value extensions. Stop is the reference. Mask revealed cells, carry partial payments, and fit all coefficients outside the held people. Repeat at completed reveals. Bootstrap held-person means 2,000 times and check tasks separately. The hurdle model fits entry separately. Shuffle only focal value across trials at fixed price and coordinate, leaving the fitted rival unchanged. [Operator](../../../runners/drive/cards/week13_look.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random paid price first | 1.8782 |  nats per decision |
+| random paid history | 1.36948 |  nats per decision |
+| random paid Gaussian | 1.36948 |  nats per decision |
+| random paid exact | 1.36948 |  nats per decision |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Exposed data. Value is computed from the same visible inputs, so a gain identifies a representation advantage only. The first-action shuffle is an implementation check. No fresh human verdict or claim about unobserved thought.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-start.md).
+
+### S15-W13-GAME-fit
+
+Does a previous rating improve the next choice forecast? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+**Method.** Five disjoint player folds. Re-estimate shrunk choice and reward sensitivity from earlier plays and current visible history only. Include offer, balance, practice, time since rating and prior outcomes. Compare direct history with the same model plus the earlier rating and its offer interactions. Exchange only complete rating paths within play-count strata 200 times, preserving trial order and offers. Singleton strata stay fixed. Bootstrap player means 2,000 times and check exact offer groups. [Operator](../../../runners/drive/cards/week13_game.py). **Correction to the operator description.** The main fit used each player’s own offers. The diagnostic exchange retained the direct offer predictors but moved the interaction with the donor offer along with the rating. Its control count cannot qualify the increment. See CHECK-game for the exchange with the original offer held fixed.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| choice gain | 3.43043e-05 [-4.21489e-07, 6.8211e-05] | 15463 nats per decision |
+| choice gain half 1 | 2.68717e-05 | 7732 nats per decision |
+| choice gain half 2 | 4.17378e-05 | 7731 nats per decision |
+| choice gain task check | 3.7393e-05 [3.21131e-06, 7.25239e-05] | 251 nats per decision |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Exposed sample. A timing association cannot identify attention or a latent process. The full simulation gate is required before any new reading.
+
+GAME · Infrastructure. No new theoretical claim. Compare timing and choice separately with strictly earlier outcomes. No curator decision is needed. [Report](docs/exchange/r48/W13-GAME-fit.md).
+
+### S15-W13-LEARN-event
+
+Can event timing distinguish learning from a single change and endogenous surprise? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+**Method.** Remove level, linear drift and permanent jump. Maximize nine lag templates for onset zero to two and decay 1.5, 3 or 6 days. Time 20 pilots per kind, calibrate on separate simulations and audit 200 fresh sets per kind. Report exact binomial intervals scaled to 200 draws. Preserve the initial cell in the map. [Operator](../../../runners/drive/cards/week13_learn.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| all-rival cells | 0 | 1 of 1 layouts |
+| strict cells | 0 |  layouts |
+| change only | 0 |  layouts |
+| 150/30/1.0/0 stable | 0 [0, 3.65507] | 200 of 200 audit sets |
+
+Description. This tests recovery under the stated generator. A signed endogenous response can look exactly like adaptation. The reduced Gaussian windows use generic spacing and omit a full diary state process. Detection of change does not identify learning.
+
+LEARN · Infrastructure. No new theoretical claim. Test signed feedback against the single-jump mimic on fresh draws. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-event.md).
+
+### S15-W13-CW-probe
+
+Does correcting the inserted option change a local history forecast? Correcting an insertion can alter the history available before the target. The archived pilot stays out.
+
+**Method.** Keep each archived menu, donor and renderer. Apply the same add-one action-frequency ranker in every arm, weighting earlier decisions by character-trigram overlap with the draft and available menu. H0 is the uniform prior. Bootstrap mean loss differences over writers 2,000 times. [Operator](../../../runners/drive/cards/week13_writer.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| excluded pilot | 12 |  targets |
+| H0 canonical loss | 1.38629 |  nats per decision |
+| H0 changed | 0 | 234 of 234 prompts |
+| H0 gain over archive | 0 [0, 0] | 31 nats per decision |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. This is a CPU retrieval comparator. No frontier or substitute language model ran. Reusing inspected targets cannot confirm a mechanism.
+
+CW · Infrastructure. No new theoretical claim. Keep targets and donors fixed while comparing the two reconstructions. No curator decision is needed. [Report](docs/exchange/r48/W13-CW-probe.md).
+
+### S15-W13-LOOK-worth
+
+When do the exact prize calculation and the Gaussian approximation disagree? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** Enumerate integers zero to ten, charge remaining price, compare with stopping and the continuous approximation. A two-reveal rollout allows a second best look or immediate termination on a fixed prefix of 250 trials per arm. [Operator](../../../runners/drive/cards/week13_look.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random states | 14561 |  decision opportunities |
+| random later states | 12061 |  opportunities |
+| random disjoint optima | 141 |  states |
+| random exact net | 4.35563 |  expected points |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Modelled points exclude motor time. Targeted price can itself signal value. Agreement on disagreement trials is conditional.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-worth.md).
+
+### S15-W13-LOOK-next
+
+Does exact decision value improve prediction of the next paid action? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** Compare price and direct history conditional logits with Gaussian and exact value extensions. Stop is the reference. Mask revealed cells, carry partial payments, and fit all coefficients outside the held people. Repeat at completed reveals. Bootstrap held-person means 2,000 times and check tasks separately. Sequence losses sum decisions within trial. Elapsed time does not time individual moves. [Operator](../../../runners/drive/cards/week13_look.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random paid price first | 2.21532 |  nats per decision |
+| random paid sequence price first | 12.6027 |  nats per trial |
+| random paid history | 1.18479 |  nats per decision |
+| random paid sequence history | 7.84659 |  nats per trial |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Exposed data. Value is computed from the same visible inputs, so a gain identifies a representation advantage only. The first-action shuffle is an implementation check. No fresh human verdict or claim about unobserved thought.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-next.md).
+
+### S15-W13-LOOK-stop
+
+Does exact decision value improve the hazard of terminating search? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** Compare price and direct history conditional logits with Gaussian and exact value extensions. Stop is the reference. Mask revealed cells, carry partial payments, and fit all coefficients outside the held people. Repeat at completed reveals. Bootstrap held-person means 2,000 times and check tasks separately. Sequence losses sum decisions within trial. Elapsed time does not time individual moves. [Operator](../../../runners/drive/cards/week13_look.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random paid price first | 1.0533 |  nats per decision |
+| random paid sequence price first | 2.82505 |  nats per trial |
+| random paid history | 0.358372 |  nats per decision |
+| random paid sequence history | 1.72126 |  nats per trial |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Exposed data. Value is computed from the same visible inputs, so a gain identifies a representation advantage only. The first-action shuffle is an implementation check. No fresh human verdict or claim about unobserved thought.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-stop.md).
+
+### S15-W13-GAME-joint
+
+Is a forecast gain carried by choice or by timing conditional on choice? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+**Method.** Five disjoint player folds. Re-estimate shrunk choice and reward sensitivity from earlier plays and current visible history only. Include offer, balance, practice, time since rating and prior outcomes. Fit conditional log-time densities under both choices in each training fold. Use the actual choice only to evaluate its joint likelihood. Compare lognormal, heavy-tailed and shifted inverse Gaussian timing. Retain all positive times. Bootstrap player means 2,000 times and check exact offer groups. [Operator](../../../runners/drive/cards/week13_game.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| choice gain | 3.43043e-05 [-4.21489e-07, 6.8211e-05] | 15463 nats per decision |
+| choice gain half 1 | 2.68717e-05 | 7732 nats per decision |
+| choice gain half 2 | 4.17378e-05 | 7731 nats per decision |
+| choice gain task check | 3.7393e-05 [3.21131e-06, 7.25239e-05] | 251 nats per decision |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Exposed sample. A timing association cannot identify attention or a latent process. The full simulation gate is required before any new reading.
+
+GAME · Infrastructure. No new theoretical claim. Compare timing and choice separately with strictly earlier outcomes. No curator decision is needed. [Report](docs/exchange/r48/W13-GAME-joint.md).
+
+### S15-W13-GAME-event
+
+Does surprising prior feedback predict a later gamble? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+**Method.** Signed residual from the offered gamble mean at lags 1, 2, 4 and 8. Within exact next-offer and trial strata compare wins with losses. Repeat in the reverse direction and reassign whole event paths as a placebo. Resample players 2,000 times. [Operator](../../../runners/drive/cards/week13_game.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| all lag 1 | -0.0175463 [-0.0212381, -0.0141473] | 15314 gamble probability difference |
+| all lead 1 | -0.00631944 [-0.00966676, -0.0029855] | 15308 gamble probability difference |
+| all placebo 1 | -0.00326992 [-0.00658808, 0.000451163] | 15314 gamble probability difference |
+| all lag 2 | -0.014264 [-0.0177957, -0.0106764] | 15313 gamble probability difference |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Selection into gambling can create lead effects. This is a signed association, without causal or psychological attribution.
+
+GAME · Infrastructure. No new theoretical claim. Compare timing and choice separately with strictly earlier outcomes. No curator decision is needed. [Report](docs/exchange/r48/W13-GAME-event.md).
+
+### S15-W13-LEARN-map
+
+Can event timing distinguish learning from a single change and endogenous surprise? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+**Method.** Remove level, linear drift and permanent jump. Maximize nine lag templates for onset zero to two and decay 1.5, 3 or 6 days. Time 20 pilots per kind, calibrate on separate simulations and audit 200 fresh sets per kind. Report exact binomial intervals scaled to 200 draws. Preserve the initial cell in the map. [Operator](../../../runners/drive/cards/week13_learn.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| all-rival cells | 0 | 16 of 16 layouts |
+| strict cells | 0 |  layouts |
+| change only | 2 |  layouts |
+| 150/30/1.0/0 0.02 | 0 [0, 3.65507] | 200 of 200 audit sets |
+
+Description. This tests recovery under the stated generator. A signed endogenous response can look exactly like adaptation. The reduced Gaussian windows use generic spacing and omit a full diary state process. Detection of change does not identify learning.
+
+LEARN · Infrastructure. No new theoretical claim. Test signed feedback against the single-jump mimic on fresh draws. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-map.md).
+
+### S15-W13-CHECK
+
+Do independent counts and the simple rival reproduce? The alternate reconstruction must match counts and agree at the registered precision.
+
+**Method.** Count the click crossing each original price. Rank cells lexicographically and award rational tie credit. Regroup eligible players by counter. Verify membership digests, the source equation, the archived jump reference and a no-look null. [Operator](../../../runners/drive/cards/week13_audit.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| discrepancies | 0 |  checked quantities |
+| LOOK-bind replay random no reveal | 965 |  original scale |
+| LOOK-bind difference random no reveal | 0 |  original scale |
+| LOOK-bind replay random partial only | 22 |  original scale |
+
+Description. This is a calculation on known inputs. Verifies the anchors only. A play-count fingerprint is weaker than a keyed membership check. Fitted coefficients and downstream model intervals require separate replication.
+
+CHECK · Infrastructure. No new theoretical claim. Reconcile independent calculations before interpreting the contrast. No curator decision is needed. [Report](docs/exchange/r48/W13-CHECK.md).
 <!-- End Week 13 evidence -->

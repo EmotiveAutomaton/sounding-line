@@ -1,0 +1,160 @@
+{
+  "unit": "GAME-fit",
+  "attempt": "GAME-fit",
+  "completed": "2026-12-19T00:06:42.719432+00:00",
+  "terminal_sha256": "9953664946798cd574e1eb7ad4a7513722d13134e7f51d5c9c7caa23e80a404b",
+  "result_sha256": "4f14cfb782d373f8a574cfd9a2a157b3c89bf86f6c15fb60a6343377dcbc3169",
+  "review_sha256": "fe5a10befe356507642efa515f5e5cc49ef3c85544af92e6c6ae9bce391dd176",
+  "cost_cpu_seconds": 42.078125,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "choice gain",
+    "intervals": {
+      "choice gain": [
+        -4.2148872572556443e-07,
+        6.821096019519445e-05
+      ],
+      "choice gain task check": [
+        3.2113105552354696e-06,
+        7.252386296816166e-05
+      ],
+      "prior rating control pass rate": [
+        0.0,
+        0.018275340355148804
+      ]
+    },
+    "limit": "Exposed sample. A timing association cannot identify attention or a latent process. The full simulation gate is required before any new reading.",
+    "method": "Five disjoint player folds. Re-estimate shrunk choice and reward sensitivity from earlier plays and current visible history only. Include offer, balance, practice, time since rating and prior outcomes. Compare direct history with the same model plus the earlier rating and its offer interactions. Exchange only complete rating paths within play-count strata 200 times, preserving trial order and offers. Singleton strata stay fixed. Bootstrap player means 2,000 times and check exact offer groups.",
+    "question": "Does a previous rating improve the next choice forecast?",
+    "reading": "Description",
+    "rival": "direct history without earlier rating",
+    "rows": [
+      [
+        "choice gain",
+        3.4304260280688084e-05,
+        "nats per decision"
+      ],
+      [
+        "choice gain half 1",
+        2.6871686367679395e-05,
+        "nats per decision"
+      ],
+      [
+        "choice gain half 2",
+        4.1737795592469635e-05,
+        "nats per decision"
+      ],
+      [
+        "choice gain task check",
+        3.7393014334479024e-05,
+        "nats per decision"
+      ],
+      [
+        "direct choice loss",
+        0.5171620178886743,
+        "nats"
+      ],
+      [
+        "own rating loss",
+        0.5171277136283937,
+        "nats"
+      ],
+      [
+        "prior rating control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "prior rating control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "matched donor loss",
+        0.5172215459417131,
+        "nats"
+      ],
+      [
+        "offer loss",
+        0.6054739973712705,
+        "nats"
+      ],
+      [
+        "balance and inertia loss",
+        0.5871590596824597,
+        "nats"
+      ],
+      [
+        "post only loss",
+        0.5171510849268551,
+        "nats"
+      ],
+      [
+        "last rating only loss",
+        0.5171572527700817,
+        "nats"
+      ],
+      [
+        "scalar confidence loss",
+        0.517087794255345,
+        "nats"
+      ],
+      [
+        "fixed projection loss",
+        0.5170453132667563,
+        "nats"
+      ],
+      [
+        "gain support",
+        170093,
+        "decisions"
+      ],
+      [
+        "gain gain",
+        -5.399991775726455e-05,
+        "nats"
+      ],
+      [
+        "loss support",
+        170093,
+        "decisions"
+      ],
+      [
+        "loss gain",
+        6.166780469211676e-05,
+        "nats"
+      ],
+      [
+        "mixed support",
+        123704,
+        "decisions"
+      ],
+      [
+        "mixed gain",
+        0.00011809763151715852,
+        "nats"
+      ],
+      [
+        "unseen player and offer",
+        -1.6646907304402178e-05,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Rutledge game. 15,463 players, 30 final decisions each. No separate first-play panel.",
+    "sample_hash": "80365179335a14681c159a9b718e9aed8b1d8f50fda89538071d210ceb6adcef",
+    "sizes": {
+      "choice gain": 15463,
+      "choice gain half 1": 7732,
+      "choice gain half 2": 7731,
+      "choice gain task check": 251
+    }
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_game.py": "70546cc34c7ea69f38a543f173d69155cd7875717c99b86bc8ec8278de025235",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "630c66733264ad3b49c00953c411b1f781ebeded428eb3a6b08a9f3ae691751a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

@@ -1,0 +1,192 @@
+{
+  "unit": "LOOK-worth",
+  "attempt": "LOOK-worth",
+  "completed": "2026-12-18T23:52:32.599854+00:00",
+  "terminal_sha256": "d44972cc339a6dcf98b67c9284db2c0a6c4d8133611246f30e08dd8027afa8bf",
+  "result_sha256": "db4bbd6f2bd4a9dfcce24745d8ecd60f55d640e147aceca3a501bb5fec4dc29f",
+  "review_sha256": "ed2e1861f5dbb9477f94d99a9ffdadc25ddde3f613fb192ba6070c0b3997fa8e",
+  "cost_cpu_seconds": 5.9375,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "Modelled points exclude motor time. Targeted price can itself signal value. Agreement on disagreement trials is conditional.",
+    "method": "Enumerate integers zero to ten, charge remaining price, compare with stopping and the continuous approximation. A two-reveal rollout allows a second best look or immediate termination on a fixed prefix of 250 trials per arm.",
+    "question": "When do the exact prize calculation and the Gaussian approximation disagree?",
+    "reading": "Description",
+    "rows": [
+      [
+        "random states",
+        14561,
+        "decision opportunities"
+      ],
+      [
+        "random later states",
+        12061,
+        "opportunities"
+      ],
+      [
+        "random disjoint optima",
+        141,
+        "states"
+      ],
+      [
+        "random exact net",
+        4.355628418953234,
+        "expected points"
+      ],
+      [
+        "random Gaussian net",
+        4.4085619340082545,
+        "expected points"
+      ],
+      [
+        "random exact observed agreement",
+        0.32764821882327483,
+        "tie credit"
+      ],
+      [
+        "random two-look net",
+        11.728244366786805,
+        "first 250 initial states"
+      ],
+      [
+        "random matched one-look net",
+        7.3806241571208515,
+        "first 250 initial states"
+      ],
+      [
+        "random different best cell",
+        0.036,
+        "first 250 initial states"
+      ],
+      [
+        "random disagreement / exact",
+        0.20330969267139481,
+        "141 disjoint states"
+      ],
+      [
+        "random disagreement / Gaussian",
+        0.3087470449172577,
+        "141 disjoint states"
+      ],
+      [
+        "greedy states",
+        13040,
+        "decision opportunities"
+      ],
+      [
+        "greedy later states",
+        10540,
+        "opportunities"
+      ],
+      [
+        "greedy disjoint optima",
+        120,
+        "states"
+      ],
+      [
+        "greedy exact net",
+        3.833901390710092,
+        "expected points"
+      ],
+      [
+        "greedy Gaussian net",
+        3.8755696116778444,
+        "expected points"
+      ],
+      [
+        "greedy exact observed agreement",
+        0.31530760054533125,
+        "tie credit"
+      ],
+      [
+        "greedy two-look net",
+        12.128406309737645,
+        "first 250 initial states"
+      ],
+      [
+        "greedy matched one-look net",
+        7.618404324744569,
+        "first 250 initial states"
+      ],
+      [
+        "greedy different best cell",
+        0.024,
+        "first 250 initial states"
+      ],
+      [
+        "greedy disagreement / exact",
+        0.13708333333333333,
+        "120 disjoint states"
+      ],
+      [
+        "greedy disagreement / Gaussian",
+        0.3361111111111111,
+        "120 disjoint states"
+      ],
+      [
+        "extreme states",
+        14156,
+        "decision opportunities"
+      ],
+      [
+        "extreme later states",
+        11656,
+        "opportunities"
+      ],
+      [
+        "extreme disjoint optima",
+        114,
+        "states"
+      ],
+      [
+        "extreme exact net",
+        4.158094684341741,
+        "expected points"
+      ],
+      [
+        "extreme Gaussian net",
+        4.210100344176832,
+        "expected points"
+      ],
+      [
+        "extreme exact observed agreement",
+        0.31003713720582926,
+        "tie credit"
+      ],
+      [
+        "extreme two-look net",
+        11.891557019038286,
+        "first 250 initial states"
+      ],
+      [
+        "extreme matched one-look net",
+        7.409133775783489,
+        "first 250 initial states"
+      ],
+      [
+        "extreme different best cell",
+        0.008,
+        "first 250 initial states"
+      ],
+      [
+        "extreme disagreement / exact",
+        0.17105263157894737,
+        "114 disjoint states"
+      ],
+      [
+        "extreme disagreement / Gaussian",
+        0.26169590643274854,
+        "114 disjoint states"
+      ]
+    ],
+    "sample": "Experiment 5. Each paid prefix and final decision, stratified by price assignment."
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_look.py": "8284b6b9f050c3ff942b096762d695f11e86667cf85beb355d86a686265f260b",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "e5083183efe7c7f00331cd4d24dc964dbef149860bf66095757422a7cacd3f4e"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

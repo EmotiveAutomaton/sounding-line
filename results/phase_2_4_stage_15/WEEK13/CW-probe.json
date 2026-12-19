@@ -1,0 +1,158 @@
+{
+  "unit": "CW-probe",
+  "attempt": "CW-probe",
+  "completed": "2026-12-19T00:02:59.369856+00:00",
+  "terminal_sha256": "0b52680aba275dd6931a6eb0efaeca39a07a7e96379efaaec71d1a9949a9b6c9",
+  "result_sha256": "2245f24c527b4e3c224be043cdd94d4c616018ac4ed7a4dd77ae7260218f4109",
+  "review_sha256": "53e3f98a204ab35c63977c3669b8f98f3b3bf3175c28b783ed784054e16e9563",
+  "cost_cpu_seconds": 10.515625,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "H2 gain over archive",
+    "intervals": {
+      "H0 gain over H0": [
+        0.0,
+        0.0
+      ],
+      "H0 gain over archive": [
+        0.0,
+        0.0
+      ],
+      "H1 gain over H0": [
+        0.12342337593784623,
+        0.3042480146882845
+      ],
+      "H1 gain over archive": [
+        -0.0004992956172181919,
+        0.0
+      ],
+      "H2 gain over H0": [
+        0.09168416223907457,
+        0.28473813567827566
+      ],
+      "H2 gain over archive": [
+        -0.0003415974358923081,
+        0.0016533235394745275
+      ],
+      "H3 gain over H0": [
+        0.029568612405899447,
+        0.25098632940259696
+      ],
+      "H3 gain over archive": [
+        -0.00026201250478695393,
+        0.0013972004856300064
+      ]
+    },
+    "limit": "This is a CPU retrieval comparator. No frontier or substitute language model ran. Reusing inspected targets cannot confirm a mechanism.",
+    "method": "Keep each archived menu, donor and renderer. Apply the same add-one action-frequency ranker in every arm, weighting earlier decisions by character-trigram overlap with the draft and available menu. H0 is the uniform prior. Bootstrap mean loss differences over writers 2,000 times.",
+    "question": "Does correcting the inserted option change a local history forecast?",
+    "reading": "Description",
+    "rival": "original reconstruction under the same ranker",
+    "rows": [
+      [
+        "excluded pilot",
+        12,
+        "targets"
+      ],
+      [
+        "H0 canonical loss",
+        1.3862943611198897,
+        "nats per decision"
+      ],
+      [
+        "H0 changed",
+        0,
+        "of 234 prompts"
+      ],
+      [
+        "H0 gain over archive",
+        0.0,
+        "nats per decision"
+      ],
+      [
+        "H0 gain over H0",
+        0.0,
+        "nats per decision"
+      ],
+      [
+        "H1 canonical loss",
+        1.1749028186520734,
+        "nats per decision"
+      ],
+      [
+        "H1 changed",
+        10,
+        "of 234 prompts"
+      ],
+      [
+        "H1 gain over archive",
+        -0.000217797720259579,
+        "nats per decision"
+      ],
+      [
+        "H1 gain over H0",
+        0.21139154246781716,
+        "nats per decision"
+      ],
+      [
+        "H2 canonical loss",
+        1.1936088501035842,
+        "nats per decision"
+      ],
+      [
+        "H2 changed",
+        50,
+        "of 234 prompts"
+      ],
+      [
+        "H2 gain over archive",
+        0.00048149670496949753,
+        "nats per decision"
+      ],
+      [
+        "H2 gain over H0",
+        0.1926855110163062,
+        "nats per decision"
+      ],
+      [
+        "H3 canonical loss",
+        1.246555558659088,
+        "nats per decision"
+      ],
+      [
+        "H3 changed",
+        103,
+        "of 234 prompts"
+      ],
+      [
+        "H3 gain over archive",
+        0.0004704222838986202,
+        "nats per decision"
+      ],
+      [
+        "H3 gain over H0",
+        0.13973880246080267,
+        "nats per decision"
+      ]
+    ],
+    "sample": "CoAuthor. Four-way handling prediction for 234 targets from 31 writers. Twelve excluded pilot targets.",
+    "sample_hash": "d2624b384a548c96c4b1c0ebf2fee9050973e5a87fa3ad2f132ddc5b8c868a80",
+    "sizes": {
+      "H0 gain over H0": 31,
+      "H0 gain over archive": 31,
+      "H1 gain over H0": 31,
+      "H1 gain over archive": 31,
+      "H2 gain over H0": 31,
+      "H2 gain over archive": 31,
+      "H3 gain over H0": 31,
+      "H3 gain over archive": 31
+    }
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_writer.py": "0830760b4ebf668ba7d56b54f93c482504dd61376bdf8bc5ebafd32640294abf",
+    "week13_block.py": "e5083183efe7c7f00331cd4d24dc964dbef149860bf66095757422a7cacd3f4e"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

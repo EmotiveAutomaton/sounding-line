@@ -43,6 +43,17 @@ UNITS = {
     'RELEASE-power': ('release', 2, 7200, 300, ('RELEASE-identify',)),
     'CHECK': ('audit', 6, 28000, 1800, ()),
 }
+INITIAL=tuple(UNITS)
+# Ranked additional checks have separate receipts. The original denominator stays fixed.
+UNITS.update({
+    'CHECK-game': ('independent', 7, 16000, 150, ('GAME-fit','GAME-joint')),
+    'CHECK-look': ('replay', 5, 12000, 300, ('LOOK-start','LOOK-next','LOOK-stop')),
+    'LEARN-width': ('widths', 3, 24000, 480, ('LEARN-map',)),
+    'LOOK-horizons': ('horizons', 5, 40000, 1300, ('LOOK-next','LOOK-worth')),
+    'GAME-paths': ('paths', 7, 24000, 650, ('GAME-event',)),
+    'LEARN-lengths': ('widths', 4, 32000, 700, ('LEARN-width',)),
+    'RELEASE-conflict': ('conflict', 3, 24000, 720, ('RELEASE-transfer','RELEASE-power')),
+})
 def mod(u):
     return importlib.import_module('.week13_'+UNITS[u][0],__package__)
 
@@ -83,6 +94,7 @@ def pins(u):
     docs = [SHEET, DESIGN/'DESIGN.md', REPO/'tools/week13_block.py', Path(__file__),
             Path(m.__file__), old.RULING, Path(old.__file__), Path(old.kernel.__file__),
             Path(old.resources.__file__), Path(common.__file__)]
+    if u not in INITIAL:docs.append(DESIGN/'CHECKS.md')
     for parent in UNITS[u][-1]:
         result(parent)
         docs.extend([completed(parent)/'COMPLETE.json',completed(parent)/'RESULT.json'])

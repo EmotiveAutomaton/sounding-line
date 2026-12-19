@@ -3472,4 +3472,15 @@ One line per released estimate, check or inventory.
 | [S15-W13-RELEASE-stop](../../docs/exchange/r48/W13-RELEASE-stop.md) | description |
 | [S15-W13-RELEASE-transfer](../../docs/exchange/r48/W13-RELEASE-transfer.md) | description |
 | [S15-W13-RELEASE-power](../../docs/exchange/r48/W13-RELEASE-power.md) | description |
+| [S15-W13-LOOK-start](../../docs/exchange/r48/W13-LOOK-start.md) | description |
+| [S15-W13-GAME-fit](../../docs/exchange/r48/W13-GAME-fit.md) | description |
+| [S15-W13-LEARN-event](../../docs/exchange/r48/W13-LEARN-event.md) | description |
+| [S15-W13-CW-probe](../../docs/exchange/r48/W13-CW-probe.md) | description |
+| [S15-W13-LOOK-worth](../../docs/exchange/r48/W13-LOOK-worth.md) | description |
+| [S15-W13-LOOK-next](../../docs/exchange/r48/W13-LOOK-next.md) | description |
+| [S15-W13-LOOK-stop](../../docs/exchange/r48/W13-LOOK-stop.md) | description |
+| [S15-W13-GAME-joint](../../docs/exchange/r48/W13-GAME-joint.md) | description |
+| [S15-W13-GAME-event](../../docs/exchange/r48/W13-GAME-event.md) | description |
+| [S15-W13-LEARN-map](../../docs/exchange/r48/W13-LEARN-map.md) | description |
+| [S15-W13-CHECK](../../docs/exchange/r48/W13-CHECK.md) | description |
 <!-- End Week 13 evidence -->

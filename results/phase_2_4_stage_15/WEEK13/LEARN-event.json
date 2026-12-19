@@ -1,0 +1,246 @@
+{
+  "unit": "LEARN-event",
+  "attempt": "LEARN-event",
+  "completed": "2026-12-19T00:06:46.101247+00:00",
+  "terminal_sha256": "1f6b6dc2cea92bfce563fea1f68c5e6a316f88fe74d618d8009fb69539d1a466",
+  "result_sha256": "53914b6a286e5a8980d59b62f36d73514716b294c2f68c342615eab9dfdfb3a6",
+  "review_sha256": "482acc5cec10f5b4fec68ff3bc705f85742cc738455550066cb52d4875a8f60c",
+  "cost_cpu_seconds": 0.9375,
+  "scope": "synthetic",
+  "aggregate": {
+    "cells": [
+      {
+        "change_only": false,
+        "hits": {
+          "0.02": 0,
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 111,
+          "correlated": 0,
+          "endogenous surprise": 0,
+          "jump": 0,
+          "novelty": 0,
+          "patch": 0,
+          "practice": 0,
+          "random placebo": 0,
+          "response style": 12,
+          "selective reporting": 0,
+          "signed jump": 0,
+          "stable": 0,
+          "trait": 0
+        },
+        "layout": [
+          150,
+          30,
+          1.0,
+          0
+        ],
+        "metrics": {
+          "decay_error": 1.56,
+          "first_response_error": 0.010782254781232155,
+          "onset_error": 0.1,
+          "oracle": 0.037240162238430276
+        },
+        "pilot_seconds": 0.004433800000697374,
+        "registered": false,
+        "reversal": false,
+        "strict": false,
+        "threshold": 0.07724723006746055
+      }
+    ],
+    "intervals": {
+      "150/30/1.0/0 0.02": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 0.1": [
+        96.64926223851474,
+        125.01978105629816
+      ],
+      "150/30/1.0/0 correlated": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 endogenous surprise": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 jump": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 novelty": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 practice": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 random placebo": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 response style": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "150/30/1.0/0 selective reporting": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 signed jump": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "150/30/1.0/0 trait": [
+        0.0,
+        3.6550680710297607
+      ]
+    },
+    "limit": "A signed endogenous response can look exactly like adaptation. The reduced Gaussian windows use generic spacing and omit a full diary state process. Detection of change does not identify learning.",
+    "method": "Remove level, linear drift and permanent jump. Maximize nine lag templates for onset zero to two and decay 1.5, 3 or 6 days. Time 20 pilots per kind, calibrate on separate simulations and audit 200 fresh sets per kind. Report exact binomial intervals scaled to 200 draws. Preserve the initial cell in the map.",
+    "question": "Can event timing distinguish learning from a single change and endogenous surprise?",
+    "reading": "Description",
+    "rows": [
+      [
+        "all-rival cells",
+        0,
+        "of 1 layouts"
+      ],
+      [
+        "strict cells",
+        0,
+        "layouts"
+      ],
+      [
+        "change only",
+        0,
+        "layouts"
+      ],
+      [
+        "150/30/1.0/0 stable",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 trait",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 jump",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 patch",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 practice",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 novelty",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 correlated",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 response style",
+        12,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 selective reporting",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 random placebo",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 endogenous surprise",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 signed jump",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 0.02",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 0.025",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 0.05",
+        0,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 0.1",
+        111,
+        "of 200 audit sets"
+      ],
+      [
+        "150/30/1.0/0 onset_error",
+        0.1,
+        "days"
+      ],
+      [
+        "150/30/1.0/0 decay_error",
+        1.56,
+        "days"
+      ],
+      [
+        "150/30/1.0/0 first_response_error",
+        0.010782254781232155,
+        "response units"
+      ],
+      [
+        "150/30/1.0/0 oracle",
+        0.037240162238430276,
+        "response units"
+      ]
+    ],
+    "sample": "Generic generated observation windows. Layout labels give editors, days, reporting fraction and jitter flag. One assigned signed event per person. No observed outcome or imputed event."
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+    "week13_block.py": "630c66733264ad3b49c00953c411b1f781ebeded428eb3a6b08a9f3ae691751a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

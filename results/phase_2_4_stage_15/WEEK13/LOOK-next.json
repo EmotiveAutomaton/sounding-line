@@ -1,0 +1,671 @@
+{
+  "unit": "LOOK-next",
+  "attempt": "LOOK-next-repair1",
+  "completed": "2026-12-18T23:57:48.413532+00:00",
+  "terminal_sha256": "5b510e500951b808f73e182f5860afa23f2dd25c30a154ba12eb6a4cae64fde5",
+  "result_sha256": "b0d77aa06ca8dfdad689e2217e52a3f391302fde0c99a9ca45b23dc4455eabfa",
+  "review_sha256": "830e589981ce6c5769b873861770f98e961c14ba9dfba701201bf2e3ee09c76d",
+  "cost_cpu_seconds": 244.765625,
+  "scope": "exposed",
+  "aggregate": {
+    "direction": "higher",
+    "headline": "random paid gain over history",
+    "intervals": {
+      "extreme paid gain over history": [
+        -0.00036539615742440834,
+        5.224269927359359e-05
+      ],
+      "extreme paid gain over history task check": [
+        -0.00030171500053784443,
+        7.273632286180099e-05
+      ],
+      "extreme seen gain over history": [
+        -0.0006430834579150117,
+        -3.153650424776948e-05
+      ],
+      "extreme seen gain over history task check": [
+        -0.000611427309013032,
+        -5.064280436018124e-05
+      ],
+      "greedy paid gain over history": [
+        -0.0011514062376310448,
+        0.001774143950724221
+      ],
+      "greedy paid gain over history task check": [
+        -9.133029790806278e-05,
+        0.00249548212625239
+      ],
+      "greedy seen gain over history": [
+        -0.0011627236132130884,
+        0.003129110637946897
+      ],
+      "greedy seen gain over history task check": [
+        -0.0001770575811282537,
+        0.003451053514613377
+      ],
+      "random paid gain over history": [
+        -0.00013278160257681817,
+        0.0015269252589667978
+      ],
+      "random paid gain over history task check": [
+        -0.00019932449850032922,
+        0.0012266616386019638
+      ],
+      "random seen gain over history": [
+        -0.0006311191999604796,
+        0.0016517047125173077
+      ],
+      "random seen gain over history task check": [
+        -0.0006814695912295767,
+        0.0013230231614601057
+      ]
+    },
+    "limit": "Exposed data. Value is computed from the same visible inputs, so a gain identifies a representation advantage only. The first-action shuffle is an implementation check. No fresh human verdict or claim about unobserved thought.",
+    "method": "Compare price and direct history conditional logits with Gaussian and exact value extensions. Stop is the reference. Mask revealed cells, carry partial payments, and fit all coefficients outside the held people. Repeat at completed reveals. Bootstrap held-person means 2,000 times and check tasks separately. Sequence losses sum decisions within trial. Elapsed time does not time individual moves.",
+    "question": "Does exact decision value improve prediction of the next paid action?",
+    "reading": "Description",
+    "rival": "direct history including price, weight and position",
+    "rows": [
+      [
+        "random paid price first",
+        2.2153200811513196,
+        "nats per decision"
+      ],
+      [
+        "random paid sequence price first",
+        12.602732331620052,
+        "nats per trial"
+      ],
+      [
+        "random paid history",
+        1.1847931804659892,
+        "nats per decision"
+      ],
+      [
+        "random paid sequence history",
+        7.846594263272655,
+        "nats per trial"
+      ],
+      [
+        "random paid Gaussian",
+        1.1841835963199243,
+        "nats per decision"
+      ],
+      [
+        "random paid sequence Gaussian",
+        7.845926023072385,
+        "nats per trial"
+      ],
+      [
+        "random paid exact",
+        1.184127542203962,
+        "nats per decision"
+      ],
+      [
+        "random paid sequence exact",
+        7.845409666026595,
+        "nats per trial"
+      ],
+      [
+        "random paid gain over history",
+        0.00066563826202721,
+        "nats per decision"
+      ],
+      [
+        "random paid gain over history half 1",
+        0.0009852449008681458,
+        "nats per decision"
+      ],
+      [
+        "random paid gain over history half 2",
+        0.00034603162318627446,
+        "nats per decision"
+      ],
+      [
+        "random paid gain over history task check",
+        0.0005017527468123476,
+        "nats per decision"
+      ],
+      [
+        "random paid opportunities",
+        14561,
+        "decisions"
+      ],
+      [
+        "random paid observed stop",
+        0.17169150470434724,
+        "fraction"
+      ],
+      [
+        "random paid predicted stop",
+        0.17162350607465054,
+        "fraction"
+      ],
+      [
+        "random paid person calibration gap",
+        0.10497710758835453,
+        "mean absolute difference"
+      ],
+      [
+        "random paid post-entry gain",
+        0.0016097209609643303,
+        "nats per decision"
+      ],
+      [
+        "random paid partially paid",
+        5391,
+        "opportunities"
+      ],
+      [
+        "random paid continue same",
+        5030,
+        "decisions"
+      ],
+      [
+        "random paid switch",
+        296,
+        "decisions"
+      ],
+      [
+        "unseen together gain",
+        0.0004807661304257401,
+        "nats per decision"
+      ],
+      [
+        "unseen together support",
+        2656,
+        "decisions"
+      ],
+      [
+        "random seen price first",
+        2.069944628580157,
+        "nats per decision"
+      ],
+      [
+        "random seen sequence price first",
+        8.464000670926096,
+        "nats per trial"
+      ],
+      [
+        "random seen history",
+        1.4861677600121412,
+        "nats per decision"
+      ],
+      [
+        "random seen sequence history",
+        7.258987978231693,
+        "nats per trial"
+      ],
+      [
+        "random seen Gaussian",
+        1.4857272133414,
+        "nats per decision"
+      ],
+      [
+        "random seen sequence Gaussian",
+        7.25826439917175,
+        "nats per trial"
+      ],
+      [
+        "random seen exact",
+        1.4856434736309307,
+        "nats per decision"
+      ],
+      [
+        "random seen sequence exact",
+        7.257703447564684,
+        "nats per trial"
+      ],
+      [
+        "random seen gain over history",
+        0.0005242863812103877,
+        "nats per decision"
+      ],
+      [
+        "random seen gain over history half 1",
+        0.0005779851619841731,
+        "nats per decision"
+      ],
+      [
+        "random seen gain over history half 2",
+        0.00047058760043660236,
+        "nats per decision"
+      ],
+      [
+        "random seen gain over history task check",
+        0.0003497217741567155,
+        "nats per decision"
+      ],
+      [
+        "random seen opportunities",
+        9320,
+        "decisions"
+      ],
+      [
+        "random seen observed stop",
+        0.26824034334763946,
+        "fraction"
+      ],
+      [
+        "random seen predicted stop",
+        0.26811243303997795,
+        "fraction"
+      ],
+      [
+        "random seen person calibration gap",
+        0.12061659257389995,
+        "mean absolute difference"
+      ],
+      [
+        "random seen post-entry gain",
+        0.002192221152916143,
+        "nats per decision"
+      ],
+      [
+        "greedy paid price first",
+        2.1512644272012102,
+        "nats per decision"
+      ],
+      [
+        "greedy paid sequence price first",
+        11.495419611809673,
+        "nats per trial"
+      ],
+      [
+        "greedy paid history",
+        1.2096816833900972,
+        "nats per decision"
+      ],
+      [
+        "greedy paid sequence history",
+        7.363529403245805,
+        "nats per trial"
+      ],
+      [
+        "greedy paid Gaussian",
+        1.2093895386705735,
+        "nats per decision"
+      ],
+      [
+        "greedy paid sequence Gaussian",
+        7.357376803987609,
+        "nats per trial"
+      ],
+      [
+        "greedy paid exact",
+        1.2094209039914876,
+        "nats per decision"
+      ],
+      [
+        "greedy paid sequence exact",
+        7.358226217381611,
+        "nats per trial"
+      ],
+      [
+        "greedy paid gain over history",
+        0.00026077939860950856,
+        "nats per decision"
+      ],
+      [
+        "greedy paid gain over history half 1",
+        0.00030748863552285393,
+        "nats per decision"
+      ],
+      [
+        "greedy paid gain over history half 2",
+        0.00021407016169616345,
+        "nats per decision"
+      ],
+      [
+        "greedy paid gain over history task check",
+        0.00119702101776255,
+        "nats per decision"
+      ],
+      [
+        "greedy paid opportunities",
+        13040,
+        "decisions"
+      ],
+      [
+        "greedy paid observed stop",
+        0.19171779141104295,
+        "fraction"
+      ],
+      [
+        "greedy paid predicted stop",
+        0.1914551761146498,
+        "fraction"
+      ],
+      [
+        "greedy paid person calibration gap",
+        0.10836243971847392,
+        "mean absolute difference"
+      ],
+      [
+        "greedy paid post-entry gain",
+        -0.0004936190927799382,
+        "nats per decision"
+      ],
+      [
+        "greedy paid partially paid",
+        4593,
+        "opportunities"
+      ],
+      [
+        "greedy paid continue same",
+        4155,
+        "decisions"
+      ],
+      [
+        "greedy paid switch",
+        380,
+        "decisions"
+      ],
+      [
+        "greedy seen price first",
+        1.9984084991588638,
+        "nats per decision"
+      ],
+      [
+        "greedy seen sequence price first",
+        7.711279640667338,
+        "nats per trial"
+      ],
+      [
+        "greedy seen history",
+        1.472748477271392,
+        "nats per decision"
+      ],
+      [
+        "greedy seen sequence history",
+        6.63067053597194,
+        "nats per trial"
+      ],
+      [
+        "greedy seen Gaussian",
+        1.4715638097439272,
+        "nats per decision"
+      ],
+      [
+        "greedy seen sequence Gaussian",
+        6.623779568216943,
+        "nats per trial"
+      ],
+      [
+        "greedy seen exact",
+        1.4717051293828207,
+        "nats per decision"
+      ],
+      [
+        "greedy seen sequence exact",
+        6.624808197790775,
+        "nats per trial"
+      ],
+      [
+        "greedy seen gain over history",
+        0.001043347888571322,
+        "nats per decision"
+      ],
+      [
+        "greedy seen gain over history half 1",
+        0.00021203490275381349,
+        "nats per decision"
+      ],
+      [
+        "greedy seen gain over history half 2",
+        0.0018746608743888313,
+        "nats per decision"
+      ],
+      [
+        "greedy seen gain over history task check",
+        0.001674995701915914,
+        "nats per decision"
+      ],
+      [
+        "greedy seen opportunities",
+        8617,
+        "decisions"
+      ],
+      [
+        "greedy seen observed stop",
+        0.29012417314610656,
+        "fraction"
+      ],
+      [
+        "greedy seen predicted stop",
+        0.28959730461768535,
+        "fraction"
+      ],
+      [
+        "greedy seen person calibration gap",
+        0.11982435420296327,
+        "mean absolute difference"
+      ],
+      [
+        "greedy seen post-entry gain",
+        0.0005642033325947112,
+        "nats per decision"
+      ],
+      [
+        "extreme paid price first",
+        2.19495319050078,
+        "nats per decision"
+      ],
+      [
+        "extreme paid sequence price first",
+        12.425292162863775,
+        "nats per trial"
+      ],
+      [
+        "extreme paid history",
+        1.1792860054479966,
+        "nats per decision"
+      ],
+      [
+        "extreme paid sequence history",
+        7.727414542030104,
+        "nats per trial"
+      ],
+      [
+        "extreme paid Gaussian",
+        1.179491103019275,
+        "nats per decision"
+      ],
+      [
+        "extreme paid sequence Gaussian",
+        7.729059380080958,
+        "nats per trial"
+      ],
+      [
+        "extreme paid exact",
+        1.179436749001075,
+        "nats per decision"
+      ],
+      [
+        "extreme paid sequence exact",
+        7.729033583469299,
+        "nats per trial"
+      ],
+      [
+        "extreme paid gain over history",
+        -0.00015074355307868209,
+        "nats per decision"
+      ],
+      [
+        "extreme paid gain over history half 1",
+        -0.00013540988044271962,
+        "nats per decision"
+      ],
+      [
+        "extreme paid gain over history half 2",
+        -0.00016607722571464464,
+        "nats per decision"
+      ],
+      [
+        "extreme paid gain over history task check",
+        -0.00011256522423971816,
+        "nats per decision"
+      ],
+      [
+        "extreme paid opportunities",
+        14156,
+        "decisions"
+      ],
+      [
+        "extreme paid observed stop",
+        0.17660356032777622,
+        "fraction"
+      ],
+      [
+        "extreme paid predicted stop",
+        0.17712714769631538,
+        "fraction"
+      ],
+      [
+        "extreme paid person calibration gap",
+        0.11115699603383156,
+        "mean absolute difference"
+      ],
+      [
+        "extreme paid post-entry gain",
+        -0.0004007581935132818,
+        "nats per decision"
+      ],
+      [
+        "extreme paid partially paid",
+        5135,
+        "opportunities"
+      ],
+      [
+        "extreme paid continue same",
+        4814,
+        "decisions"
+      ],
+      [
+        "extreme paid switch",
+        274,
+        "decisions"
+      ],
+      [
+        "extreme seen price first",
+        2.0542934091872103,
+        "nats per decision"
+      ],
+      [
+        "extreme seen sequence price first",
+        8.31161358670808,
+        "nats per trial"
+      ],
+      [
+        "extreme seen history",
+        1.4919074325673929,
+        "nats per decision"
+      ],
+      [
+        "extreme seen sequence history",
+        7.14032716854028,
+        "nats per trial"
+      ],
+      [
+        "extreme seen Gaussian",
+        1.492267702559107,
+        "nats per decision"
+      ],
+      [
+        "extreme seen sequence Gaussian",
+        7.142275005131458,
+        "nats per trial"
+      ],
+      [
+        "extreme seen exact",
+        1.4922461535664924,
+        "nats per decision"
+      ],
+      [
+        "extreme seen sequence exact",
+        7.142249962970423,
+        "nats per trial"
+      ],
+      [
+        "extreme seen gain over history",
+        -0.0003387209990995453,
+        "nats per decision"
+      ],
+      [
+        "extreme seen gain over history half 1",
+        -0.0005663779261940407,
+        "nats per decision"
+      ],
+      [
+        "extreme seen gain over history half 2",
+        -0.00011106407200505001,
+        "nats per decision"
+      ],
+      [
+        "extreme seen gain over history task check",
+        -0.0003314256257788059,
+        "nats per decision"
+      ],
+      [
+        "extreme seen opportunities",
+        9138,
+        "decisions"
+      ],
+      [
+        "extreme seen observed stop",
+        0.27358284088421975,
+        "fraction"
+      ],
+      [
+        "extreme seen predicted stop",
+        0.2744279076946987,
+        "fraction"
+      ],
+      [
+        "extreme seen person calibration gap",
+        0.12606396773884096,
+        "mean absolute difference"
+      ],
+      [
+        "extreme seen post-entry gain",
+        -0.0008442098624846919,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Experiment 5. Five disjoint participant folds, 250 people and 7,500 trials. Random prices lead, directed prices remain separate.",
+    "sizes": {
+      "extreme paid gain over history": 250,
+      "extreme paid gain over history half 1": 125,
+      "extreme paid gain over history half 2": 125,
+      "extreme paid gain over history task check": 915,
+      "extreme seen gain over history": 250,
+      "extreme seen gain over history half 1": 125,
+      "extreme seen gain over history half 2": 125,
+      "extreme seen gain over history task check": 915,
+      "greedy paid gain over history": 250,
+      "greedy paid gain over history half 1": 125,
+      "greedy paid gain over history half 2": 125,
+      "greedy paid gain over history task check": 935,
+      "greedy seen gain over history": 250,
+      "greedy seen gain over history half 1": 125,
+      "greedy seen gain over history half 2": 125,
+      "greedy seen gain over history task check": 935,
+      "random paid gain over history": 250,
+      "random paid gain over history half 1": 125,
+      "random paid gain over history half 2": 125,
+      "random paid gain over history task check": 914,
+      "random seen gain over history": 250,
+      "random seen gain over history half 1": 125,
+      "random seen gain over history half 2": 125,
+      "random seen gain over history task check": 914
+    }
+  },
+  "operator_pins": {
+    "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_look.py": "5ebd302262dc2f30c9375cc1e2ea5f5d766574106023c024d6cb6c3ddf8b9014",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "e5083183efe7c7f00331cd4d24dc964dbef149860bf66095757422a7cacd3f4e"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88"
+}

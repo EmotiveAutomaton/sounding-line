@@ -95,3 +95,91 @@ Which randomized repair differences can the editing design resolve? Resolving a 
 Independent uniform baseline repair probabilities from .20 to .60. Compare agent means at a positive two-sided 95 percent lower limit. Require 160 detections and at most 20 false alarms. [Operator](../../../runners/drive/cards/week13_release.py). A power surface under random loss. Selective attrition or a different within-editor correlation can change it.
 
 [Report and table](../../../docs/exchange/r48/W13-RELEASE-power.md) · [Receipt](RELEASE-power.json)
+
+### S15-W13-LOOK-start
+
+Does adding exact decision value improve the forecast including no purchase? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+Compare price and direct history conditional logits with Gaussian and exact value extensions. Stop is the reference. Mask revealed cells, carry partial payments, and fit all coefficients outside the held people. Repeat at completed reveals. Bootstrap held-person means 2,000 times and check tasks separately. The hurdle model fits entry separately. Shuffle only focal value across trials at fixed price and coordinate, leaving the fitted rival unchanged. [Operator](../../../runners/drive/cards/week13_look.py). Exposed data. Value is computed from the same visible inputs, so a gain identifies a representation advantage only. The first-action shuffle is an implementation check. No fresh human verdict or claim about unobserved thought.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-start.md) · [Receipt](LOOK-start.json)
+
+### S15-W13-GAME-fit
+
+Does a previous rating improve the next choice forecast? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+Five disjoint player folds. Re-estimate shrunk choice and reward sensitivity from earlier plays and current visible history only. Include offer, balance, practice, time since rating and prior outcomes. Compare direct history with the same model plus the earlier rating and its offer interactions. Exchange only complete rating paths within play-count strata 200 times, preserving trial order and offers. Singleton strata stay fixed. Bootstrap player means 2,000 times and check exact offer groups. [Operator](../../../runners/drive/cards/week13_game.py). **Correction to the operator description.** The main fit used each player’s own offers. The diagnostic exchange retained the direct offer predictors but moved the interaction with the donor offer along with the rating. Its control count cannot qualify the increment. See CHECK-game for the exchange with the original offer held fixed. Exposed sample. A timing association cannot identify attention or a latent process. The full simulation gate is required before any new reading.
+
+[Report and table](../../../docs/exchange/r48/W13-GAME-fit.md) · [Receipt](GAME-fit.json)
+
+### S15-W13-LEARN-event
+
+Can event timing distinguish learning from a single change and endogenous surprise? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+Remove level, linear drift and permanent jump. Maximize nine lag templates for onset zero to two and decay 1.5, 3 or 6 days. Time 20 pilots per kind, calibrate on separate simulations and audit 200 fresh sets per kind. Report exact binomial intervals scaled to 200 draws. Preserve the initial cell in the map. [Operator](../../../runners/drive/cards/week13_learn.py). A signed endogenous response can look exactly like adaptation. The reduced Gaussian windows use generic spacing and omit a full diary state process. Detection of change does not identify learning.
+
+[Report and table](../../../docs/exchange/r48/W13-LEARN-event.md) · [Receipt](LEARN-event.json)
+
+### S15-W13-CW-probe
+
+Does correcting the inserted option change a local history forecast? Correcting an insertion can alter the history available before the target. The archived pilot stays out.
+
+Keep each archived menu, donor and renderer. Apply the same add-one action-frequency ranker in every arm, weighting earlier decisions by character-trigram overlap with the draft and available menu. H0 is the uniform prior. Bootstrap mean loss differences over writers 2,000 times. [Operator](../../../runners/drive/cards/week13_writer.py). This is a CPU retrieval comparator. No frontier or substitute language model ran. Reusing inspected targets cannot confirm a mechanism.
+
+[Report and table](../../../docs/exchange/r48/W13-CW-probe.md) · [Receipt](CW-probe.json)
+
+### S15-W13-LOOK-worth
+
+When do the exact prize calculation and the Gaussian approximation disagree? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+Enumerate integers zero to ten, charge remaining price, compare with stopping and the continuous approximation. A two-reveal rollout allows a second best look or immediate termination on a fixed prefix of 250 trials per arm. [Operator](../../../runners/drive/cards/week13_look.py). Modelled points exclude motor time. Targeted price can itself signal value. Agreement on disagreement trials is conditional.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-worth.md) · [Receipt](LOOK-worth.json)
+
+### S15-W13-LOOK-next
+
+Does exact decision value improve prediction of the next paid action? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+Compare price and direct history conditional logits with Gaussian and exact value extensions. Stop is the reference. Mask revealed cells, carry partial payments, and fit all coefficients outside the held people. Repeat at completed reveals. Bootstrap held-person means 2,000 times and check tasks separately. Sequence losses sum decisions within trial. Elapsed time does not time individual moves. [Operator](../../../runners/drive/cards/week13_look.py). Exposed data. Value is computed from the same visible inputs, so a gain identifies a representation advantage only. The first-action shuffle is an implementation check. No fresh human verdict or claim about unobserved thought.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-next.md) · [Receipt](LOOK-next.json)
+
+### S15-W13-LOOK-stop
+
+Does exact decision value improve the hazard of terminating search? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+Compare price and direct history conditional logits with Gaussian and exact value extensions. Stop is the reference. Mask revealed cells, carry partial payments, and fit all coefficients outside the held people. Repeat at completed reveals. Bootstrap held-person means 2,000 times and check tasks separately. Sequence losses sum decisions within trial. Elapsed time does not time individual moves. [Operator](../../../runners/drive/cards/week13_look.py). Exposed data. Value is computed from the same visible inputs, so a gain identifies a representation advantage only. The first-action shuffle is an implementation check. No fresh human verdict or claim about unobserved thought.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-stop.md) · [Receipt](LOOK-stop.json)
+
+### S15-W13-GAME-joint
+
+Is a forecast gain carried by choice or by timing conditional on choice? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+Five disjoint player folds. Re-estimate shrunk choice and reward sensitivity from earlier plays and current visible history only. Include offer, balance, practice, time since rating and prior outcomes. Fit conditional log-time densities under both choices in each training fold. Use the actual choice only to evaluate its joint likelihood. Compare lognormal, heavy-tailed and shifted inverse Gaussian timing. Retain all positive times. Bootstrap player means 2,000 times and check exact offer groups. [Operator](../../../runners/drive/cards/week13_game.py). Exposed sample. A timing association cannot identify attention or a latent process. The full simulation gate is required before any new reading.
+
+[Report and table](../../../docs/exchange/r48/W13-GAME-joint.md) · [Receipt](GAME-joint.json)
+
+### S15-W13-GAME-event
+
+Does surprising prior feedback predict a later gamble? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+Signed residual from the offered gamble mean at lags 1, 2, 4 and 8. Within exact next-offer and trial strata compare wins with losses. Repeat in the reverse direction and reassign whole event paths as a placebo. Resample players 2,000 times. [Operator](../../../runners/drive/cards/week13_game.py). Selection into gambling can create lead effects. This is a signed association, without causal or psychological attribution.
+
+[Report and table](../../../docs/exchange/r48/W13-GAME-event.md) · [Receipt](GAME-event.json)
+
+### S15-W13-LEARN-map
+
+Can event timing distinguish learning from a single change and endogenous surprise? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+Remove level, linear drift and permanent jump. Maximize nine lag templates for onset zero to two and decay 1.5, 3 or 6 days. Time 20 pilots per kind, calibrate on separate simulations and audit 200 fresh sets per kind. Report exact binomial intervals scaled to 200 draws. Preserve the initial cell in the map. [Operator](../../../runners/drive/cards/week13_learn.py). A signed endogenous response can look exactly like adaptation. The reduced Gaussian windows use generic spacing and omit a full diary state process. Detection of change does not identify learning.
+
+[Report and table](../../../docs/exchange/r48/W13-LEARN-map.md) · [Receipt](LEARN-map.json)
+
+### S15-W13-CHECK
+
+Do independent counts and the simple rival reproduce? The alternate reconstruction must match counts and agree at the registered precision.
+
+Count the click crossing each original price. Rank cells lexicographically and award rational tie credit. Regroup eligible players by counter. Verify membership digests, the source equation, the archived jump reference and a no-look null. [Operator](../../../runners/drive/cards/week13_audit.py). Verifies the anchors only. A play-count fingerprint is weaker than a keyed membership check. Fitted coefficients and downstream model intervals require separate replication.
+
+[Report and table](../../../docs/exchange/r48/W13-CHECK.md) · [Receipt](CHECK.json)
