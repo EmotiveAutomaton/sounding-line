@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 timing checks complete
+
+Before comparing the five timing pairs, reconcile the remaining simulations. The [common diary comparison](docs/design/stage-15/week14/COMMON_FIELDS.md) stopped before fitting. Verify its single corrected attempt after the earlier jobs finish. The failed attempt stays charged.
+
 ## December 19 · Week 14 third timing pair
 
 The [recovery sham](docs/exchange/r48/W14-OVERLAY-sham-recovery.md) completes the third pair. Check both short and middle pairs before comparing all five windows. Retain the rival simulations and the common diary comparison. The exchange simulation may reach its CPU ceiling. Preserve its verified checkpoints.

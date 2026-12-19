@@ -3544,4 +3544,6 @@ One line per released estimate, check or inventory.
 | [S15-W14-OVERLAY-sham-middle](../../docs/exchange/r48/W14-OVERLAY-sham-middle.md) | description |
 | [S15-W14-OVERLAY-sham-recovery](../../docs/exchange/r48/W14-OVERLAY-sham-recovery.md) | description |
 | [S15-W14-OVERLAY-scaled-short](../../docs/exchange/r48/W14-OVERLAY-scaled-short.md) | description |
+| [S15-W14-OVERLAY-sham-short](../../docs/exchange/r48/W14-OVERLAY-sham-short.md) | description |
+| [S15-W14-OVERLAY-scaled-middle](../../docs/exchange/r48/W14-OVERLAY-scaled-middle.md) | description |
 <!-- End Week 14 evidence -->

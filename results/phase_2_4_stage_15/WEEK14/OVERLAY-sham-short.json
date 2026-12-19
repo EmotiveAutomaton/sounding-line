@@ -1,0 +1,91 @@
+{
+  "unit": "OVERLAY-sham-short",
+  "attempt": "OVERLAY-sham-short",
+  "completed": "2026-12-19T22:00:02.902675+00:00",
+  "terminal_sha256": "35ae79a88afd620263471b109e9cbdad20c2ab2f408eb11c96ecc1c822da3221",
+  "result_sha256": "5d32b2b6eecdcc8a5d2afa311e6d17b9ef492cff2ca2e63309bdea272a3fed18",
+  "review_sha256": "95a275113bdef6c51f41b80e953f7c15ef29d958b94135be5e9d150ce5724164",
+  "cost_cpu_seconds": 673.015625,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Own gain",
+    "intervals": {
+      "Direct loss": [
+        0.5283747197632008,
+        0.5378576610166362
+      ],
+      "Own advantage over donor": [
+        -7.413388227354183e-06,
+        5.690545294033608e-06
+      ],
+      "Own gain": [
+        -6.0497417391084556e-06,
+        3.541782475597943e-06
+      ]
+    },
+    "limit": "Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Single seeded specificity diagnostic only.",
+    "method": "Replace the added feedback clock by fixed independent signs on nonconstant chosen gambles. Keep the actual payment history in all rivals. Use shifts (2, 3) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses.",
+    "question": "Can a fixed sham draw mimic personal gain on the short clock?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Players",
+        4240,
+        "players"
+      ],
+      [
+        "Decisions",
+        359227,
+        "decisions"
+      ],
+      [
+        "With observed gamble",
+        270479,
+        "decisions"
+      ],
+      [
+        "Selected boundary penalties",
+        0,
+        "fits"
+      ],
+      [
+        "Direct loss",
+        0.5331371301976472,
+        "nats per decision"
+      ],
+      [
+        "Own gain",
+        -1.3107699880678323e-06,
+        "nats per decision"
+      ],
+      [
+        "Own advantage over donor",
+        -1.1460865318903882e-06,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Previously exposed Rutledge players with four or more plays. Trials 13 through 29 of every later play. All players weighted equally.",
+    "sizes": {
+      "Direct loss": 4240,
+      "Own advantage over donor": 4240,
+      "Own gain": 4240
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_game.py": "86b175c737ec6c1447fdd9d0ca7ec5a82d982cbbcdfd8b5104bb02e52eb185a8",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_windows.py": "9fa2f95f8bffb973a55daf499a462829d37c7d97cc57f29ed2d8f262ef41569e",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SCALED_CLOCKS.md": "dab1c4b44a539d5660d39e76ff57ce0e93b623eef64dea262f2f7eea285871fe",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WINDOWS.md": "62c47f1793ded490ac573c8ac3ba1e5f7b4201532e0f1cf659b9e64cfe8633b6"
+  }
+}

@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 timing checks complete
+
+All ten timing checks finished. The [short sham](exchange/r48/W14-OVERLAY-sham-short.md) and [offer-scaled middle fit](exchange/r48/W14-OVERLAY-scaled-middle.md) complete the last two pairs. Three simulations continue under reduced local capacity. The common diary retry passed review and waits for the single slot.
+
 ## December 19 · Week 14 third timing pair
 
 The [recovery sham](exchange/r48/W14-OVERLAY-sham-recovery.md) matched the original and offer-scaled recovery windows on counts of players, decisions and observed gambles. The [offer-scaled short window](exchange/r48/W14-OVERLAY-scaled-short.md) also matched the original short window on those counts. The short sham took the recovery slot.

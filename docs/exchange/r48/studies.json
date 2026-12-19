@@ -22111,5 +22111,39 @@
     "status": "Aggregate release",
     "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
     "class": "P"
+  },
+  "W14-OVERLAY-sham-short": {
+    "week": 14,
+    "question": "Can a fixed sham draw mimic personal gain on the short clock?",
+    "short": "Can a fixed sham draw mimic personal gain on the short clock?",
+    "record": "results/phase_2_4_stage_15/WEEK14/OVERLAY-sham-short.json",
+    "prediction": "The sham sign should give no private timing advantage.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Offer-scaled and sham clocks](../../design/stage-15/week14/SCALED_CLOCKS.md).",
+    "sample": "Previously exposed Rutledge players with four or more plays. Trials 13 through 29 of every later play. All players weighted equally.",
+    "method": "Replace the added feedback clock by fixed independent signs on nonconstant chosen gambles. Keep the actual payment history in all rivals. Use shifts (2, 3) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py).",
+    "verdict": "description",
+    "basis": "Coverage or exploratory comparison only. No confirmatory conclusion.",
+    "limit": "Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Single seeded specificity diagnostic only.",
+    "headline": "Own gain",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
+  },
+  "W14-OVERLAY-scaled-middle": {
+    "week": 14,
+    "question": "Does offer-scaled surprise improve personal prediction on the middle clock?",
+    "short": "Does offer-scaled surprise improve personal prediction on the middle clock?",
+    "record": "results/phase_2_4_stage_15/WEEK14/OVERLAY-scaled-middle.json",
+    "prediction": "The immediate gain should exceed the recovery gain after scaling to the two prize outcomes.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Offer-scaled and sham clocks](../../design/stage-15/week14/SCALED_CLOCKS.md).",
+    "sample": "Previously exposed Rutledge players with four or more plays. Trials 13 through 29 of every later play. All players weighted equally.",
+    "method": "Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (4, 5, 6, 7, 8) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py).",
+    "verdict": "description",
+    "basis": "Coverage or exploratory comparison only. No confirmatory conclusion.",
+    "limit": "Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Equal odds are a reference assumption. Assignment is unverified.",
+    "headline": "Own gain",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
   }
 }

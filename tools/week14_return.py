@@ -225,6 +225,8 @@ def build():
     stamp=now()
     exchange(records,specs,stamp)
     rows=[]
+    local_profile=('Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish.'
+                   if queue.width()==1 else 'Gear 2 permits up to five shared workstation CPU jobs.')
     status={}
     queued={}
     first_review={}
@@ -264,7 +266,7 @@ def build():
     waiting=max([max(0,time.time()-queued[u]) for u in ready]+[0])/3600
     initial=sum(u in records for u in w.INITIAL)
     since=max(read(d/'RESERVATION.json')['at'] for d in w.RAW.iterdir() if (d/'RESERVATION.json').is_file())
-    line=(f'{len(ready)} reviewed units waiting, longest queued {waiting:.2f} h.' if ready else f'Ready list empty since {since[:19]} UTC. No eligible unit waiting.')
+    line=(f"{len(ready)} reviewed unit{'s' if len(ready)!=1 else ''} waiting, longest queued {waiting:.2f} h." if ready else f'Ready list empty since {since[:19]} UTC. No eligible unit waiting.')
     line+=f' {len(running)} running. {len(records)}/{len(w.UNITS)} built units complete locally ({len(records)/len(w.UNITS):.1%}). {(queue.FINAL-time.time())/3600:.2f} hours to Sunday handoff.'
     def score(u,key):
         x=records[u]['aggregate']
@@ -313,7 +315,7 @@ Positive gain means lower loss than the rival. Brackets show fitted-sample resam
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used {used:.3f} CPU-seconds including the failed diary and timing attempts. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. {local_profile} No GPU loan. Settled attempts used {used:.3f} CPU-seconds including the failed diary and timing attempts. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -330,7 +332,7 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)

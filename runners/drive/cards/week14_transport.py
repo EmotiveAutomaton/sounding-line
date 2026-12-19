@@ -36,14 +36,16 @@ def mapping():
     require([k for k in a if k in c] == INPUTS and [k for k in b if k in d] == OUTPUTS,
             'Changed intersection')
 
-def panel(k):
+def checked_panel(frame):
     cols = INPUTS+OUTPUTS
-    frame = di.interactions(k,cols)
     f = frame.dropna(subset=cols)
     f = f[f.groupby('id').id.transform('size')>=6]
     p = np.unique(f.id,return_inverse=True)[1]
-    require(len(np.unique(p))>=20 and f[cols].isin(range(1,7)).all(), 'Insufficient common support')
+    require(len(np.unique(p))>=20 and f[cols].isin(range(1,7)).all(axis=None), 'Insufficient common support')
     return f[INPUTS].to_numpy(int)-1, f[OUTPUTS].to_numpy(int)-1, p, len(frame)
+
+def panel(k):
+    return checked_panel(di.interactions(k,INPUTS+OUTPUTS))
 
 def fit(x,y,p):
     # One unit of mass per person. One uniform pseudo-person at the margin.
@@ -83,7 +85,24 @@ def scores(x,y,p,key,frozen=None):
     return np.stack([means(v,p) for v in results]),results.mean(1)
 
 def fixture(u):
+    import pandas as pd
     mapping()
+    cols = INPUTS+OUTPUTS
+    frame = pd.DataFrame({c:np.tile(np.arange(1,7),20) for c in cols})
+    frame['id'] = np.repeat(np.arange(20),6)
+    xx,yy,pp,total = checked_panel(frame)
+    require(total==120 and xx.shape==(120,5) and yy.shape==(120,12)
+            and np.array_equal(pp,frame['id']) and np.array_equal(xx[:,0],yy[:,-1])
+            and set(xx[:,0])==set(range(6)), 'Invalid common panel conversion')
+    for col,bad in [(cols[0],0),(cols[-1],7),(cols[1],np.nan)]:
+        invalid = frame.copy()
+        invalid.loc[0,col] = bad
+        try:
+            checked_panel(invalid)
+        except ValueError as exc:
+            require(str(exc)=='Insufficient common support','Unexpected panel failure')
+        else:
+            raise ValueError('Invalid level or too few complete people accepted')
     p = np.repeat(np.arange(30),12)
     x = np.tile((np.arange(len(p))%6)[:,None],(1,5))
     y = np.tile(x[:,0,None],(1,12))

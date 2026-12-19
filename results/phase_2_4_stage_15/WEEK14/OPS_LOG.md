@@ -119,3 +119,11 @@ OVERLAY-sham-recovery finished at 21:48 UTC for 640.3125 CPU-seconds. OVERLAY-sh
 The [recovery sham](../../../docs/exchange/r48/W14-OVERLAY-sham-recovery.md) had the same counts of players, decisions and observed gambles as both earlier recovery comparisons. The [offer-scaled short window](../../../docs/exchange/r48/W14-OVERLAY-scaled-short.md) also matched the original short window on those counts. All 30 saved fits reproduced the held losses and intervals. The sham uses one fixed sign stream. Keep the remaining pairs and competing simulations together before interpreting the pattern.
 
 At 21:51 UTC all five workers were active. The middle fit and common diary comparison had 1,120 CPU-seconds of forecast work waiting. The latter follows all timing admissions. The original exchange cap remains in force. No change to the scope or Sunday handoff.
+
+## Saturday timing checks and common diary repair
+
+The [short sham](../../../docs/exchange/r48/W14-OVERLAY-sham-short.md) and [offer-scaled middle window](../../../docs/exchange/r48/W14-OVERLAY-scaled-middle.md) finished at 22:00 and 22:04 UTC on December 19. They used 673.015625 and 638.0625 CPU-seconds. All 30 fits reproduced the saved losses and intervals. Each window matched its original and paired control on counts of players, decisions and observed gambles. All ten timing checks are complete. The rival simulations still govern interpretation.
+
+The diary comparison reserved a slot 32.02 seconds after the short sham (0.00889 worker-hours). Input validation returned a separate truth value for each column and stopped before fitting. Charge 4.140625 CPU-seconds. The repair checks every level in every column with one Boolean. Constructed tests accepted all six valid levels, rejected values outside either end and rejected a missing response that took the panel below its minimum. The source pins, comparison, support requirements and forecast stayed fixed. The corrected review covers one retry. This failure carries no scientific reading.
+
+At 22:03 UTC the workstation switched to Gear 1. Earlier workers share two logical CPUs at below-normal priority and retain their checkpoints. Three simulations were active at 22:05 UTC. The diary retry waits behind them under the single-job limit. The native slot guard prevents a new start while earlier jobs remain. No Spark or GPU assignment changed.
