@@ -102465,4 +102465,25 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The source was already inspected. This comparison carries no fresh confirmation. An equivalent opening regressor can still change a penalized fit. An extra independent column later only makes a test possible. It does not prove that people use that calculation.
 
 LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-equivalence.md).
+
+### S15-W13-LOOK-resolution
+
+What size of search advantage would this conditional comparison reliably resolve? Recovery should increase with the planted gain. Each rival must stay at or below 20 false calls in 200. The target requires 160 recoveries, or 180 under the strict rule.
+
+**Method.** Hold price and trajectory features fixed. Set the unique value component to three expected person-average gains relative to the best direct logit. Fit both full logits outside each person fold. Bootstrap person means 2,000 times per generated set. Margin from a separate direct calibration, floor .005. Check direct, linear motor and nonlinear motor controls separately. Thresholds 20, 160 and 180 of 200. [Operator](../../../runners/drive/cards/week13_resolution.py). Positive gains mean lower loss with the added value term. The joint rule requires a positive lower bound and an estimate strictly above the margin. The intervals on counts are exact 95% binomial limits scaled to 200 sets. See the [numerical recovery log](../../../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| direct audit clears | 0 [0, 3.65507] | 200 sets |
+| motor audit clears | 0 [0, 3.65507] | 200 sets |
+| nonlinear motor audit clears | 0 [0, 3.65507] | 200 sets |
+| half audit clears | 0 [0, 3.65507] | 200 sets |
+| useful audit clears | 123 [108.752, 136.555] | 200 sets |
+| twice audit clears | 200 [196.345, 200] | 200 sets |
+
+Description. The lower bound was positive in 200 of 200 sets at .005 nats. Only 123 cleared the margin as well. This misses both recovery requirements. Each of three controls had zero false calls in 200. At .010 nats all 200 cleared both tests. The measurement cannot rule out a useful gain at .005. Full conditional audit. The planted reading and an identical behavioral law share labels and cannot identify a cause. This measures conditional resolution only. No new verdict on the exposed panel.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the original recovery failure and test four intermediate sizes under LOOK-bracket. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-resolution.md).
 <!-- End Week 13 evidence -->

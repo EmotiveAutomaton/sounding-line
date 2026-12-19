@@ -3491,4 +3491,5 @@ One line per released estimate, check or inventory.
 | [S15-W13-LEARN-lengths](../../docs/exchange/r48/W13-LEARN-lengths.md) | description |
 | [S15-W13-RELEASE-conflict](../../docs/exchange/r48/W13-RELEASE-conflict.md) | description |
 | [S15-W13-LOOK-equivalence](../../docs/exchange/r48/W13-LOOK-equivalence.md) | description |
+| [S15-W13-LOOK-resolution](../../docs/exchange/r48/W13-LOOK-resolution.md) | description |
 <!-- End Week 13 evidence -->

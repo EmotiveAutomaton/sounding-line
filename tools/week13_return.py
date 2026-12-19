@@ -35,7 +35,7 @@ ACTIONS={'CW':'Keep the original renderer and verify each matched option before 
          'CHECK':'Preserve a discrepancy and hold the affected reading.'}
 def git(*args):return subprocess.check_output(['git',*args],cwd=REPO).decode().strip()
 def scope(u):
-    if u=='LOOK-resolution':return 'synthetic'
+    if u in ('LOOK-resolution','LOOK-bracket'):return 'synthetic'
     if u in ('CHECK-game','CHECK-look'):return 'exposed'
     if u.startswith('CW') or u.startswith('GAME') or (u.startswith('LOOK') and u!='LOOK-made'):return 'exposed'
     return 'fixture' if u in ('SOURCE','GAP-grid','CHECK','LOOK-made') else 'synthetic'
@@ -58,7 +58,7 @@ def verify(u):
                      if Path(k).name.startswith('week13')},design=paths[str(w.DESIGN/'DESIGN.md')])
     if u not in w.INITIAL:
         public['additional_design_pins']={Path(k).name:v for k,v in paths.items()
-                    if Path(k).name in ('CHECKS.md','RESOLUTION.md')}
+                    if Path(k).name in ('CHECKS.md','RESOLUTION.md','LOOK_BRACKET.md')}
     return public
 
 def register(u,rec):
@@ -73,6 +73,8 @@ def register(u,rec):
         if not size:
             m=re.search(r'(?:of |^)(\d+)\b',unit)
             if m:size=int(m[1])
+        if u in ('LOOK-resolution','LOOK-bracket') and unit==f'of {size} sets':
+            unit='sets'
         rows.append(field(label,estimate,size,*inter,unit=unit))
     w.require(len(rows)==len(set(r['quantity'] for r in rows)),'Duplicate measures')
     dest=w.PUB/(u+'.json')
@@ -85,6 +87,9 @@ def register(u,rec):
     source='[Source and design](../../design/stage-15/week13/DESIGN.md).'
     if u not in w.INITIAL:source+=' [Additional checks](../../design/stage-15/week13/CHECKS.md).'
     if u in ('LOOK-equivalence','LOOK-resolution'):source+=' [Resolution design](../../design/stage-15/week13/RESOLUTION.md).'
+    if u=='LOOK-bracket':source+=' [Exploratory design](../../design/stage-15/week13/LOOK_BRACKET.md).'
+    if u in ('LOOK-resolution','LOOK-bracket'):
+        source+=' Only generated choices and aggregate quantities can be released here. The fixed opportunities come from the already examined random-price panel.'
     if card=='LOOK' and u!='LOOK-made' or u=='CHECK-look':
         source+=' [Experiment 5](https://github.com/fredcallaway/optimal-nudging/tree/f8d1719725b23851078dc137dff242a0a97b8af0).'
     header=x.get('headline',HEADLINES.get(u,rows[0]['quantity']))
@@ -94,8 +99,18 @@ def register(u,rec):
         method+=' **Correction to the operator description.** The main fit used each player’s own offers. The diagnostic exchange retained the direct offer predictors but moved the interaction with the donor offer along with the rating. Its control count cannot qualify the increment. See CHECK-game for the exchange with the original offer held fixed.'
     basis=x.get('basis',{'exposed':'The source was already inspected. This comparison carries no fresh confirmation.',
             'fixture':'This is a calculation on known inputs.','synthetic':'This tests recovery under the stated generator.'}[scope(u)])
+    prediction=QUESTIONS[card]
+    if u=='LOOK-resolution':
+        prediction='Recovery should increase with the planted gain. Each rival must stay at or below 20 false calls in 200. The target requires 160 recoveries, or 180 under the strict rule.'
+        method+=' Positive gains mean lower loss with the added value term. The joint rule requires a positive lower bound and an estimate strictly above the margin. The intervals on counts are exact 95% binomial limits scaled to 200 sets. See the [numerical recovery log](../../../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md).'
+        if x['complete']:
+            values={k:v for k,v,_ in x['rows']}
+            w.require(values['useful audit clears']==123 and values['useful recovery gate']==values['strict recovery gate']==0,'Unexpected audit')
+            basis='The lower bound was positive in 200 of 200 sets at .005 nats. Only 123 cleared the margin as well. This misses both recovery requirements. Each of three controls had zero false calls in 200. At .010 nats all 200 cleared both tests. The measurement cannot rule out a useful gain at .005.'
+    if u=='LOOK-bracket':
+        prediction='Reliability should rise at the four intermediate gains. The first qualifying level must keep every stronger tested level above the same recovery floor.'
     return dict(week=13,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
-        prediction=QUESTIONS[card],source=source,sample=x['sample'],method=method,verdict=x['reading'].lower(),
+        prediction=prediction,source=source,sample=x['sample'],method=method,verdict=x['reading'].lower(),
         basis=basis,limit=x['limit'],headline=header,status='Aggregate release',
         withheld='Source records, private keys and individual predictions stay local. Only aggregates and invented examples are released.',
         **{'class':'P'})
@@ -115,14 +130,19 @@ def exchange(records,specs,stamp):
             card=u.split('-')[0]
             sp=specs['W13-'+u]
             q,value,unit=next(row for row in x['rows'] if row[0]==sp['headline'])
+            n=x.get('sizes',{}).get(q)
+            action=ACTIONS[card]
+            if u in ('LOOK-resolution','LOOK-bracket'):
+                if q.endswith(' audit clears'):n=int(unit.split()[1])
+                action='Keep conditional simulation sensitivity separate from evidence on human choices.'
             out.append(dict(schema='NS1.1',to=peer,id='W13-'+u,revision=1,supersedes=None,
                 consumer=card,scope=scope(u),status=x['reading'],population=x['sample'],cutoff=x.get('cutoff','visible prefix or generated trial'),
                 outcome=x['question'],metric=q,unit=unit,direction=x.get('direction','descriptive'),estimate=value,
-                interval=x.get('intervals',{}).get(q),n=x.get('sizes',{}).get(q),
+                interval=x.get('intervals',{}).get(q),n=n,
                 reason='Detailed denominators, deterministic checks and available intervals are in the report.',
                 rival=x.get('rival',{'SOURCE':'best fixed source','LOOK':'price then weight','CW':'archived history',
                     'RELEASE':'vigilance alone','GAME':'offer and past actions','GAP':'price','LEARN':'abrupt jump','CHECK':'original operator'}[card]),
-                limit=x['limit'],action=ACTIONS[card],report='../../r48/W13-'+u+'.md',**{'from':'S'}))
+                limit=x['limit'],action=action,report='../../r48/W13-'+u+'.md',**{'from':'S'}))
         p=NS/f'to-{peer}.jsonl'
         data=''.join(json.dumps(t,allow_nan=False,ensure_ascii=False)+'\n' for t in out)
         if p.is_file():
@@ -159,6 +179,24 @@ def comparison_table(records):
         lines.append(f'| [S15-W13-{u}](r48/W13-{u}.md) | {label} | {value:.7f} | [{lo:.7f}, {hi:.7f}] |')
     return lines+['', 'The [independent purchase replay](r48/W13-CHECK-look.md) matched all three leading estimates at three decimals. Only matched trajectories entered the exchange. The [event-width](r48/W13-LEARN-width.md) and [calendar](r48/W13-LEARN-lengths.md) simulations found no layout clearing every distinct rival at the required recovery. In the [editor simulation](r48/W13-RELEASE-transfer.md), distinguishing destinations reduced loss from 0.59222 to 0.58143 versus check counts alone. Identical editors required abstention. The [writer comparison](r48/W13-CW-probe.md) used one local ranker on every history, with a separate pilot. The frontier model was never called.',
        '', '## Accounting and queue']
+
+def sensitivity_table(records):
+    if 'LOOK-resolution' not in records:return []
+    x=records['LOOK-resolution']['aggregate']
+    if not x['complete']:return []
+    v={k:z for k,z,_ in x['rows']}
+    rows=['## How small a gain can the comparison pick up?','',
+        'A positive estimate and evidence that a gain is large enough answer different questions. At the useful size, the lower bound exceeded zero every time. The point estimate also had to exceed .005 nats. It did so in 123 of 200 simulations, short of the required 160. A miss at this size cannot rule out a useful advantage. [S15-W13-LOOK-resolution](r48/W13-LOOK-resolution.md)','',
+        'Each row uses 200 fresh sets of simulated decisions at the same 14,561 opportunities. The last column gives an exact 95% binomial interval for the percentage clearing both tests.','',
+        '| Generating rule or planted gain | Lower bound above zero | Both tests passed | Joint rate and interval |',
+        '|---|---:|---:|---:|']
+    for arm,label in [('direct','Direct history'),('motor','Linear motor cost'),('nonlinear motor','Nonlinear motor cost'),
+                      ('half','.0025 nats'),('useful','.005 nats'),('twice','.010 nats')]:
+        key=arm+' audit clears'
+        lo,hi=x['intervals'][key]
+        rows.append(f"| {label} | {v[arm+' audit positive lower bound']} | {v[key]} | {v[key]/2:.1f}% ({lo/2:.1f}–{hi/2:.1f}%) |")
+    rows+=['','The experiment fixes the observed opportunities and generates choices. It cannot tell us why a person bought information. The [separate sensitivity check](../design/stage-15/week13/LOOK_BRACKET.md) tests four intermediate sizes without changing the original rule or verdict.']
+    return rows
 
 def recovery_receipt():
     """Verify the failed job and its separate repair without reading partial estimates."""
@@ -261,9 +299,9 @@ def build():
           '', '**Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.',
           '', f'{initial} of {len(w.INITIAL)} initial units have checked local reports ({100*initial/len(w.INITIAL):.1f}%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have {len(records)-initial} of {len(w.UNITS)-len(w.INITIAL)} reports. Overall {len(records)}/{len(w.UNITS)} ({100*len(records)/len(w.UNITS):.1f}%). Publication is verified separately. Records as of {stamp}.',
           '', 'The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.',
-          *recovery,'',*comparison_table(records),
+          *recovery,'',*comparison_table(records),'',*sensitivity_table(records),
           '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. Workstation worker limit {queue.width()}. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.',
-          '', 'All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours.',
+          '', 'All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours. LOOK-bracket is a separate rank-five extension to the preceding 32 units. Its 18,000 CPU-second cap fits the current allowance.',
           '', '| Unit | State or release | Attempts and CPU seconds | Forecast | Cap |','|---|---|---|---:|---:|',*rows,
           '', '## Comparisons and limits','']
     for u,r in records.items():

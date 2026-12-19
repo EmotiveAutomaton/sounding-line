@@ -55,6 +55,7 @@ UNITS.update({
     'RELEASE-conflict': ('conflict', 3, 24000, 720, ('RELEASE-transfer','RELEASE-power')),
     'LOOK-equivalence': ('resolution', 3, 1800, 60, ('LOOK-start','LOOK-next','CHECK-look')),
     'LOOK-resolution': ('resolution', 5, 72000, 22000, ('LOOK-equivalence',)),
+    'LOOK-bracket': ('bracket', 5, 18000, 2600, ('LOOK-resolution',)),
 })
 def mod(u):
     return importlib.import_module('.week13_'+UNITS[u][0],__package__)

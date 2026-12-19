@@ -1,0 +1,231 @@
+{
+  "unit": "LOOK-resolution",
+  "attempt": "LOOK-resolution-repair1",
+  "completed": "2026-12-19T01:02:36.498714+00:00",
+  "terminal_sha256": "75d13da0650c0296d6b7dc68d7ceb9b10855597008c096c1d25b5399f79a2333",
+  "result_sha256": "eec0f8a0173c0406966ddf01e6e15b043f1bc673ca8d2faa9576741875e9c2a4",
+  "review_sha256": "26bda127f2512a12b9c6b09831800f328d1988ef0918d635eb0ade1cb90a8c86",
+  "cost_cpu_seconds": 1408.078125,
+  "scope": "synthetic",
+  "aggregate": {
+    "complete": true,
+    "headline": "useful audit clears",
+    "intervals": {
+      "direct audit clears": [
+        0.0,
+        3.6550680710297607
+      ],
+      "half audit clears": [
+        0.0,
+        3.6550680710297607
+      ],
+      "motor audit clears": [
+        0.0,
+        3.6550680710297607
+      ],
+      "nonlinear motor audit clears": [
+        0.0,
+        3.6550680710297607
+      ],
+      "twice audit clears": [
+        196.34493192897025,
+        200.0
+      ],
+      "useful audit clears": [
+        108.75226144338288,
+        136.5550949274265
+      ]
+    },
+    "limit": "Full conditional audit. The planted reading and an identical behavioral law share labels and cannot identify a cause. This measures conditional resolution only. No new verdict on the exposed panel.",
+    "method": "Hold price and trajectory features fixed. Set the unique value component to three expected person-average gains relative to the best direct logit. Fit both full logits outside each person fold. Bootstrap person means 2,000 times per generated set. Margin from a separate direct calibration, floor .005. Check direct, linear motor and nonlinear motor controls separately. Thresholds 20, 160 and 180 of 200.",
+    "oracle": {
+      "half": 0.0025000006154691774,
+      "twice": 0.009999999871155435,
+      "useful": 0.005000000000236174
+    },
+    "question": "What size of search advantage would this conditional comparison reliably resolve?",
+    "reading": "Description",
+    "rival": "direct history plus price and motor distance",
+    "rows": [
+      [
+        "fixed states",
+        14561,
+        "decision opportunities"
+      ],
+      [
+        "held people",
+        250,
+        "participants"
+      ],
+      [
+        "pilot time",
+        0.359375,
+        "CPU seconds this attempt including checkpoint load"
+      ],
+      [
+        "pilot draws time",
+        160.54519640048966,
+        "summed wall seconds in originating draws"
+      ],
+      [
+        "half oracle gain",
+        0.0025000006154691774,
+        "nats per decision"
+      ],
+      [
+        "useful oracle gain",
+        0.005000000000236174,
+        "nats per decision"
+      ],
+      [
+        "twice oracle gain",
+        0.009999999871155435,
+        "nats per decision"
+      ],
+      [
+        "decision threshold",
+        0.005,
+        "nats per decision"
+      ],
+      [
+        "balanced audit sets per arm",
+        200,
+        "sets"
+      ],
+      [
+        "direct audit mean gain",
+        -2.874012911816532e-05,
+        "nats per decision"
+      ],
+      [
+        "direct audit positive lower bound",
+        0,
+        "sets"
+      ],
+      [
+        "direct audit clears",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "motor audit mean gain",
+        -3.4170128635362365e-05,
+        "nats per decision"
+      ],
+      [
+        "motor audit positive lower bound",
+        0,
+        "sets"
+      ],
+      [
+        "motor audit clears",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "nonlinear motor audit mean gain",
+        -2.7617041273936563e-05,
+        "nats per decision"
+      ],
+      [
+        "nonlinear motor audit positive lower bound",
+        0,
+        "sets"
+      ],
+      [
+        "nonlinear motor audit clears",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "half audit mean gain",
+        0.0025913742848693144,
+        "nats per decision"
+      ],
+      [
+        "half audit positive lower bound",
+        195,
+        "sets"
+      ],
+      [
+        "half audit clears",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "useful audit mean gain",
+        0.00531679831722281,
+        "nats per decision"
+      ],
+      [
+        "useful audit positive lower bound",
+        200,
+        "sets"
+      ],
+      [
+        "useful audit clears",
+        123,
+        "of 200 sets"
+      ],
+      [
+        "twice audit mean gain",
+        0.01072842904063778,
+        "nats per decision"
+      ],
+      [
+        "twice audit positive lower bound",
+        200,
+        "sets"
+      ],
+      [
+        "twice audit clears",
+        200,
+        "of 200 sets"
+      ],
+      [
+        "useful recovery gate",
+        0,
+        "one if clear"
+      ],
+      [
+        "strict recovery gate",
+        0,
+        "one if clear"
+      ],
+      [
+        "identical-law distinction",
+        0,
+        "identical labels forced abstention"
+      ],
+      [
+        "reused sets",
+        415,
+        "original complete draws counted once"
+      ],
+      [
+        "certified fallback fits",
+        1,
+        "fits meeting original gradient tolerance"
+      ],
+      [
+        "planned audit sets omitted",
+        0,
+        "sets"
+      ]
+    ],
+    "sample": "Generated decisions on 14,561 fixed, publicly exposed random-price opportunities. The conditional design retains 250 participants. Later states are fixed, not generated by the new labels."
+  },
+  "operator_pins": {
+    "week13.py": "13483b28a85a3936fa10e949e3f94dd66376bcd99e394eb776d9ddfa1b2fc58a",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_look.py": "5ebd302262dc2f30c9375cc1e2ea5f5d766574106023c024d6cb6c3ddf8b9014",
+    "week13_resolution.py": "b31e46934c92d87f1610901eb0a8ddbb483645f3935df3dbb31dfd248f129190",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc",
+    "RESOLUTION.md": "fbedecfead846351d075469089188d3a9dbc690bf057fcc82710ba399da3a563"
+  }
+}

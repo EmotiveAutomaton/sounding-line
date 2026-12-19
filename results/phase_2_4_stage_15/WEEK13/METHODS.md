@@ -247,3 +247,11 @@ Does the single-look calculation provide a new predictor before any reveal? A va
 At a tie, expected improvement is the displayed weight times the mean positive deviation from five, less remaining price. Check this identity on legal actions, including zero for stopping. Regress the exact column on all direct columns and compare numerical rank. Repeat after revealed information. [Operator](../../../runners/drive/cards/week13_resolution.py). An equivalent opening regressor can still change a penalized fit. An extra independent column later only makes a test possible. It does not prove that people use that calculation.
 
 [Report and table](../../../docs/exchange/r48/W13-LOOK-equivalence.md) · [Receipt](LOOK-equivalence.json)
+
+### S15-W13-LOOK-resolution
+
+What size of search advantage would this conditional comparison reliably resolve? Recovery should increase with the planted gain. Each rival must stay at or below 20 false calls in 200. The target requires 160 recoveries, or 180 under the strict rule.
+
+Hold price and trajectory features fixed. Set the unique value component to three expected person-average gains relative to the best direct logit. Fit both full logits outside each person fold. Bootstrap person means 2,000 times per generated set. Margin from a separate direct calibration, floor .005. Check direct, linear motor and nonlinear motor controls separately. Thresholds 20, 160 and 180 of 200. [Operator](../../../runners/drive/cards/week13_resolution.py). Positive gains mean lower loss with the added value term. The joint rule requires a positive lower bound and an estimate strictly above the margin. The intervals on counts are exact 95% binomial limits scaled to 200 sets. See the [numerical recovery log](../../../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md). Full conditional audit. The planted reading and an identical behavioral law share labels and cannot identify a cause. This measures conditional resolution only. No new verdict on the exposed panel.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-resolution.md) · [Receipt](LOOK-resolution.json)

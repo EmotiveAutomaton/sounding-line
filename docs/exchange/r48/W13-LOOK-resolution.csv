@@ -1,0 +1,34 @@
+quantity,estimate,lower,upper,size,unit,observations,reading
+fixed states,14561,,,,decision opportunities,,descriptive
+held people,250,,,,participants,,descriptive
+pilot time,0.359375,,,,CPU seconds this attempt including checkpoint load,,descriptive
+pilot draws time,160.54519640048966,,,,summed wall seconds in originating draws,,descriptive
+half oracle gain,0.0025000006154691774,,,,nats per decision,,descriptive
+useful oracle gain,0.005000000000236174,,,,nats per decision,,descriptive
+twice oracle gain,0.009999999871155435,,,,nats per decision,,descriptive
+decision threshold,0.005,,,,nats per decision,,descriptive
+balanced audit sets per arm,200,,,,sets,,descriptive
+direct audit mean gain,-2.874012911816532e-05,,,,nats per decision,,descriptive
+direct audit positive lower bound,0,,,,sets,,descriptive
+direct audit clears,0,0.0,3.6550680710297607,200,sets,,descriptive
+motor audit mean gain,-3.4170128635362365e-05,,,,nats per decision,,descriptive
+motor audit positive lower bound,0,,,,sets,,descriptive
+motor audit clears,0,0.0,3.6550680710297607,200,sets,,descriptive
+nonlinear motor audit mean gain,-2.7617041273936563e-05,,,,nats per decision,,descriptive
+nonlinear motor audit positive lower bound,0,,,,sets,,descriptive
+nonlinear motor audit clears,0,0.0,3.6550680710297607,200,sets,,descriptive
+half audit mean gain,0.0025913742848693144,,,,nats per decision,,descriptive
+half audit positive lower bound,195,,,,sets,,descriptive
+half audit clears,0,0.0,3.6550680710297607,200,sets,,descriptive
+useful audit mean gain,0.00531679831722281,,,,nats per decision,,descriptive
+useful audit positive lower bound,200,,,,sets,,descriptive
+useful audit clears,123,108.75226144338288,136.5550949274265,200,sets,,descriptive
+twice audit mean gain,0.01072842904063778,,,,nats per decision,,descriptive
+twice audit positive lower bound,200,,,,sets,,descriptive
+twice audit clears,200,196.34493192897025,200.0,200,sets,,descriptive
+useful recovery gate,0,,,,one if clear,,descriptive
+strict recovery gate,0,,,,one if clear,,descriptive
+identical-law distinction,0,,,,identical labels forced abstention,,descriptive
+reused sets,415,,,,original complete draws counted once,,descriptive
+certified fallback fits,1,,,,fits meeting original gradient tolerance,,descriptive
+planned audit sets omitted,0,,,,sets,,descriptive

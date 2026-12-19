@@ -1,4 +1,4 @@
-The ready list has been empty since 2026-12-19T00:38:50 UTC with 1 running. Oldest eligible wait at most 0.000 hours. 40.29 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
+The ready list has been empty since 2026-12-19T01:08:22 UTC with 1 running. Oldest eligible wait at most 0.000 hours. 39.82 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
 
 # Week 13 · What is worth finding out?
 
@@ -8,7 +8,7 @@ The ready list has been empty since 2026-12-19T00:38:50 UTC with 1 running. Olde
 
 **Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.
 
-23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 8 of 9 reports. Overall 31/32 (96.9%). Publication is verified separately. Records as of 2026-12-19T00:42:52.486916+00:00.
+23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 9 of 10 reports. Overall 32/33 (97.0%). Publication is verified separately. Records as of 2026-12-19T01:10:45.233548+00:00.
 
 The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.
 
@@ -39,9 +39,26 @@ The [independent purchase replay](r48/W13-CHECK-look.md) matched all three leadi
 
 ## Accounting and queue
 
-CPU used 1,442.1562 seconds including failures. Reserved 72,000 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
+## How small a gain can the comparison pick up?
 
-All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours.
+A positive estimate and evidence that a gain is large enough answer different questions. At the useful size, the lower bound exceeded zero every time. The point estimate also had to exceed .005 nats. It did so in 123 of 200 simulations, short of the required 160. A miss at this size cannot rule out a useful advantage. [S15-W13-LOOK-resolution](r48/W13-LOOK-resolution.md)
+
+Each row uses 200 fresh sets of simulated decisions at the same 14,561 opportunities. The last column gives an exact 95% binomial interval for the percentage clearing both tests.
+
+| Generating rule or planted gain | Lower bound above zero | Both tests passed | Joint rate and interval |
+|---|---:|---:|---:|
+| Direct history | 0 | 0 | 0.0% (0.0–1.8%) |
+| Linear motor cost | 0 | 0 | 0.0% (0.0–1.8%) |
+| Nonlinear motor cost | 0 | 0 | 0.0% (0.0–1.8%) |
+| .0025 nats | 195 | 0 | 0.0% (0.0–1.8%) |
+| .005 nats | 200 | 123 | 61.5% (54.4–68.3%) |
+| .010 nats | 200 | 200 | 100.0% (98.2–100.0%) |
+
+The experiment fixes the observed opportunities and generates choices. It cannot tell us why a person bought information. The [separate sensitivity check](../design/stage-15/week13/LOOK_BRACKET.md) tests four intermediate sizes without changing the original rule or verdict.
+
+CPU used 2,850.2344 seconds including failures. Reserved 18,000 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
+
+All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours. LOOK-bracket is a separate rank-five extension to the preceding 32 units. Its 18,000 CPU-second cap fits the current allowance.
 
 | Unit | State or release | Attempts and CPU seconds | Forecast | Cap |
 |---|---|---|---:|---:|
@@ -76,7 +93,8 @@ All builds and release checks belong to Sounding Line. A dependency names the ch
 | LEARN-lengths | [report](r48/W13-LEARN-lengths.md) | complete 1.7812 | 700 | 32000 |
 | RELEASE-conflict | [report](r48/W13-RELEASE-conflict.md) | complete 2.5469 | 720 | 24000 |
 | LOOK-equivalence | [report](r48/W13-LOOK-equivalence.md) | complete 3.2031 | 60 | 1800 |
-| LOOK-resolution | running | failed 536.2188, reserved 72000 | 22000 | 72000 |
+| LOOK-resolution | [report](r48/W13-LOOK-resolution.md) | failed 536.2188, complete 1408.0781 | 22000 | 72000 |
+| LOOK-bracket | running | reserved 18000 | 2600 | 18000 |
 
 ## Comparisons and limits
 
@@ -141,6 +159,8 @@ All builds and release checks belong to Sounding Line. A dependency names the ch
 **[RELEASE-conflict](r48/W13-RELEASE-conflict.md)** · 1111 gain 0.0569972 nats per decision. The mechanism is programmed. A poor preview is weak evidence and an incomplete release leaves enforcement active. The twin rule abstains by construction. Selective-loss estimates describe observed cases only.
 
 **[LOOK-equivalence](r48/W13-LOOK-equivalence.md)** · start additional rank 0 independent columns. An equivalent opening regressor can still change a penalized fit. An extra independent column later only makes a test possible. It does not prove that people use that calculation.
+
+**[LOOK-resolution](r48/W13-LOOK-resolution.md)** · useful audit clears 123 of 200 sets. Full conditional audit. The planted reading and an identical behavioral law share labels and cannot identify a cause. This measures conditional resolution only. No new verdict on the exposed panel.
 
 [Design](../design/stage-15/week13/DESIGN.md) · [Exchange](NS1/S/INDEX.md) · [All reports](HELD_RESULTS_DIGEST.md)
 

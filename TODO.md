@@ -2,7 +2,7 @@
 
 ## December 18 · Week 13
 
-Follow the [live roster](docs/exchange/WEEK13_RETURN.md) and [design checks](docs/design/stage-15/week13/DESIGN.md). Prioritize the price comparison including silent trials, the last-play forecast and the independent jump check. Preserve the earlier closing appointment and the Sunday freeze.
+The [first 32 units](docs/exchange/WEEK13_RETURN.md) finished. [LOOK-resolution](docs/exchange/r48/W13-LOOK-resolution.md) missed the recovery requirement at the useful margin. Keep that result fixed. [LOOK-bracket](docs/design/stage-15/week13/LOOK_BRACKET.md) measures how far above the margin a gain must be before recovery is reliable. Verify the new draws, controls, independent recount and released table before closing that separate unit. Keep the scheduled Week 11 closing appointment and Sunday freeze.
 
 ## December 18 · Week 12
 

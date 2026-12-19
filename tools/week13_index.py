@@ -52,6 +52,10 @@ def build():
                 'RELEASE':'Require credible release and a costly private choice before testing transfer.',
                 'GAP':'Compare appearances on gap-matched trial pairs.',
                 'CHECK':'Reconcile independent calculations before interpreting the contrast.'}[card]
+        if k=='W13-LOOK-resolution':
+            action='Keep the original recovery failure and test four intermediate sizes under LOOK-bracket.'
+        if k=='W13-LOOK-bracket':
+            action='Use the observed resolution limits in a separate prospective trial with independent assignments.'
         row=dict(id=cid,at=rec['completed'],card=card,record_kind=kind,estimand=s['question'],
                  estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],
                  scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='Sunday leg '+s['verdict']),
@@ -59,7 +63,7 @@ def build():
                  source=dict(file=METHOD,line=lines.index(anchor)+1,anchor=anchor,source_sha256=sha),
                  supersedes=[],superseded_by=[],correction_class=None,theory_tags=['Sunday leg '+card],
                  theory_claims=[],activation=[],by_construction=card in ('GAP','SOURCE','RELEASE','LEARN')
-                     or k in ('W13-LOOK-made','W13-LOOK-resolution'),
+                     or k in ('W13-LOOK-made','W13-LOOK-resolution','W13-LOOK-bracket'),
                  curator_rollup=dict(outcome_class=change,result=s['verdict'],next_obligation=action,
                                     public_claim=status,curator_decision='No'))
         rows.append(row)
@@ -68,7 +72,10 @@ def build():
         details=[anchor,'',s['question']+' '+s['prediction'],'','**Method.** '+s['method'],'',
                  'Selected quantities from the full report. Brackets give the interval where available.','',
                  '| Quantity | Estimate | Size |','|---|---:|---:|']
-        for r in t[:4]:
+        selected=t[:4]
+        if k in ('W13-LOOK-resolution','W13-LOOK-bracket'):
+            selected=[r for r in t if r['quantity'].endswith(' audit clears')] or selected
+        for r in selected:
             details.append(f"| {r['quantity']} | {rr.effect(r)} | {r['size']} {r['unit']} |")
         details.extend(['',s['verdict'].capitalize()+'. '+s['basis']+' '+s['limit'],'',
                         f"{card} · {change}. {status}. {action} No curator decision is needed. [Report](docs/exchange/r48/{k}.md)."])

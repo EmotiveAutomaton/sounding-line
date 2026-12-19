@@ -2,6 +2,8 @@
 
 **Week 13 · Conditional search audit.** The [numerical recovery check](../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) passed on invented masked choices with unequal weights. An analytic Newton step can finish a failed fit only under the original gradient tolerance. All 415 saved draws survived the review and byte comparison. This validates the repair procedure. The [return](exchange/WEEK13_RETURN.md) tracks the separate sensitivity test.
 
+**S15-W13-LOOK-resolution.** The [completed audit](exchange/r48/W13-LOOK-resolution.md) recovered a gain at the useful margin in 123 of 200 simulated sets. The minimum was 160. All three control groups stayed below the false-call limit. The comparison cannot exclude an advantage of .005 nats per decision. The [follow-up](design/stage-15/week13/LOOK_BRACKET.md) measures sensitivity at four larger gains under the same rule.
+
 ## December 16 · Rechecking fixed thresholds
 
 The [diary replay](exchange/r48/W11-AQ13-replay-0057.md) reproduced all 27 reference numbers. The [company calibration](exchange/r48/W11-AQ10-cal-company.md) retained the original seeds after a fit failed. Nine incomplete fits counted against qualification. Both attempts remain in the cost record.

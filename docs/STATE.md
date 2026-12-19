@@ -2,6 +2,8 @@
 
 ## December 18 · Week 13
 
+The first 32 units finished by 01:02 UTC on December 19. The [conditional audit](exchange/r48/W13-LOOK-resolution.md) includes one recovered numerical fit. The [operations log](../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) reconciles both charges and all saved draws. A separately registered [sensitivity check](design/stage-15/week13/LOOK_BRACKET.md) started at 01:08 UTC with one workstation CPU worker under the same ceiling.
+
 The [Sunday leg](design/stage-15/week13/SHEET_2026-12-18.md) has a separate run directory and uses the same slot bank. [Unit register, attempts and report links](exchange/WEEK13_RETURN.md) · [Aggregate exchange](exchange/NS1/S/INDEX.md). The workstation starts with one CPU worker. Friday's preceding closure must clear before the five-worker limit takes effect. No guest GPU window is held.
 
 ## December 18 · Week 12

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3389 legacy records retained; 12 reviewed annotations; 3377 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3390 legacy records retained; 12 reviewed annotations; 3378 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2381,6 +2381,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W13-LOOK-made](../../results/phase_2_4_stage_15/WEEK13/LOOK-made.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L67) |
 | [S15-W13-LOOK-next](../../results/phase_2_4_stage_15/WEEK13/LOOK-next.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L139) |
 | [S15-W13-LOOK-replay](../../results/phase_2_4_stage_15/WEEK13/LOOK-replay.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L27) |
+| [S15-W13-LOOK-resolution](../../results/phase_2_4_stage_15/WEEK13/LOOK-resolution.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L251) |
 | [S15-W13-LOOK-start](../../results/phase_2_4_stage_15/WEEK13/LOOK-start.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L99) |
 | [S15-W13-LOOK-stop](../../results/phase_2_4_stage_15/WEEK13/LOOK-stop.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L147) |
 | [S15-W13-LOOK-worth](../../results/phase_2_4_stage_15/WEEK13/LOOK-worth.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L131) |
