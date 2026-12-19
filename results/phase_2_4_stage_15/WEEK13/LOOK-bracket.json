@@ -1,0 +1,258 @@
+{
+  "unit": "LOOK-bracket",
+  "attempt": "LOOK-bracket",
+  "completed": "2026-12-19T01:36:44.207828+00:00",
+  "terminal_sha256": "c4e58ab05c363d587d9dd0d8040677dc78f73bbc9214844c22213f90af41573b",
+  "result_sha256": "3935949c2b6800970bc4940f509c74e6b79977066b5776578472ca4a1b67157c",
+  "review_sha256": "e08e559c2c50cdeb1ea6f59d530ac03834bf2fe25f7ec8fe30692ac48b57bb1d",
+  "cost_cpu_seconds": 1680.609375,
+  "scope": "synthetic",
+  "aggregate": {
+    "complete": true,
+    "headline": "gain-0.00525 audit clears",
+    "intervals": {
+      "direct audit clears": [
+        0.0,
+        3.6550680710297607
+      ],
+      "gain-0.00525 audit clears": [
+        132.56948186249963,
+        158.0393325067711
+      ],
+      "gain-0.00550 audit clears": [
+        151.92378062319852,
+        174.12621433032052
+      ],
+      "gain-0.00600 audit clears": [
+        173.47896683408948,
+        189.94081627395164
+      ],
+      "gain-0.00750 audit clears": [
+        196.34493192897025,
+        200.0
+      ],
+      "motor audit clears": [
+        0.0,
+        3.6550680710297607
+      ],
+      "nonlinear motor audit clears": [
+        0.0,
+        3.6550680710297607
+      ]
+    },
+    "limit": "Read only the tested levels with a stable suffix. This exploratory map cannot upgrade the original .005 result, identify a cause or establish a human effect. No interpolation between levels.",
+    "method": "Use the parent detector unchanged. Compare five-fold held-person logits with and without bounded value. Refit by fold and resample person means 2,000 times. Exclude 20 pilots per kind. Audit 200 fresh sets per kind, with three conditional controls. Count positive lower bounds separately from also exceeding the frozen margin. Give exact binomial 95% intervals on the count scale. Require at most 20 false alarms per control and a stable suffix of 160 or 180 recoveries.",
+    "question": "At what tested gain above the useful margin does the fixed search comparison become reliable?",
+    "reading": "Description",
+    "rival": "direct history with price and motor distance",
+    "rows": [
+      [
+        "fixed states",
+        14561,
+        "opportunities"
+      ],
+      [
+        "held people",
+        250,
+        "participants"
+      ],
+      [
+        "frozen margin",
+        0.005,
+        "nats per decision"
+      ],
+      [
+        "gain-0.00525 oracle",
+        0.005250000000000016,
+        "nats per decision"
+      ],
+      [
+        "gain-0.00550 oracle",
+        0.005500000000000004,
+        "nats per decision"
+      ],
+      [
+        "gain-0.00600 oracle",
+        0.006000000030846634,
+        "nats per decision"
+      ],
+      [
+        "gain-0.00750 oracle",
+        0.0074999999998231716,
+        "nats per decision"
+      ],
+      [
+        "pilot CPU",
+        165.28125,
+        "seconds including setup"
+      ],
+      [
+        "audit count",
+        200,
+        "sets per kind"
+      ],
+      [
+        "direct audit mean gain",
+        -2.7025271315294073e-05,
+        "nats per decision"
+      ],
+      [
+        "direct audit positive lower bound",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "direct audit clears",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "motor audit mean gain",
+        -1.8413309401564852e-05,
+        "nats per decision"
+      ],
+      [
+        "motor audit positive lower bound",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "motor audit clears",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "nonlinear motor audit mean gain",
+        -2.9160082583063125e-05,
+        "nats per decision"
+      ],
+      [
+        "nonlinear motor audit positive lower bound",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "nonlinear motor audit clears",
+        0,
+        "of 200 sets"
+      ],
+      [
+        "gain-0.00525 audit mean gain",
+        0.005513250758873144,
+        "nats per decision"
+      ],
+      [
+        "gain-0.00525 audit positive lower bound",
+        200,
+        "of 200 sets"
+      ],
+      [
+        "gain-0.00525 audit clears",
+        146,
+        "of 200 sets"
+      ],
+      [
+        "gain-0.00550 audit mean gain",
+        0.006052880294310302,
+        "nats per decision"
+      ],
+      [
+        "gain-0.00550 audit positive lower bound",
+        200,
+        "of 200 sets"
+      ],
+      [
+        "gain-0.00550 audit clears",
+        164,
+        "of 200 sets"
+      ],
+      [
+        "gain-0.00600 audit mean gain",
+        0.006313376551148695,
+        "nats per decision"
+      ],
+      [
+        "gain-0.00600 audit positive lower bound",
+        200,
+        "of 200 sets"
+      ],
+      [
+        "gain-0.00600 audit clears",
+        183,
+        "of 200 sets"
+      ],
+      [
+        "gain-0.00750 audit mean gain",
+        0.007995618762590478,
+        "nats per decision"
+      ],
+      [
+        "gain-0.00750 audit positive lower bound",
+        200,
+        "of 200 sets"
+      ],
+      [
+        "gain-0.00750 audit clears",
+        200,
+        "of 200 sets"
+      ],
+      [
+        "reversal",
+        0,
+        "one if triggered"
+      ],
+      [
+        "valid controls",
+        1,
+        "one if clear"
+      ],
+      [
+        "160 resolved",
+        1,
+        "one if a tested suffix clears"
+      ],
+      [
+        "160 first tested gain",
+        0.0055,
+        "nats per decision"
+      ],
+      [
+        "180 resolved",
+        1,
+        "one if a tested suffix clears"
+      ],
+      [
+        "180 first tested gain",
+        0.006,
+        "nats per decision"
+      ],
+      [
+        "omitted first audit sets",
+        0,
+        "sets"
+      ],
+      [
+        "certified fallback fits",
+        0,
+        "fits"
+      ]
+    ],
+    "sample": "Generated decisions at 14,561 fixed random-price opportunities from 250 people. No new observed choices.",
+    "valid": true
+  },
+  "operator_pins": {
+    "week13.py": "4e54f036ec3c7acf6c1c373168d89e6e9b4c962dbfbbec6a11dc9db1ab23042c",
+    "week13_bracket.py": "e2be6fa4c6cee1cfa0f449cb716692219ab4274dabb45f3ef51a1eb596e7e943",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_look.py": "5ebd302262dc2f30c9375cc1e2ea5f5d766574106023c024d6cb6c3ddf8b9014",
+    "week13_resolution.py": "b31e46934c92d87f1610901eb0a8ddbb483645f3935df3dbb31dfd248f129190",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc",
+    "LOOK_BRACKET.md": "955207b23f961a901ed802b9ece2ba8e8cbebee924ba6d6d8a4dfbb071fbd97e",
+    "RESOLUTION.md": "fbedecfead846351d075469089188d3a9dbc690bf057fcc82710ba399da3a563"
+  }
+}

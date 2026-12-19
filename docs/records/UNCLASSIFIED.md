@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3390 legacy records retained; 12 reviewed annotations; 3378 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3395 legacy records retained; 12 reviewed annotations; 3383 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2362,6 +2362,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W13-CHECK](../../results/phase_2_4_stage_15/WEEK13/CHECK.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L179) |
 | [S15-W13-CHECK-game](../../results/phase_2_4_stage_15/WEEK13/CHECK-game.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L187) |
 | [S15-W13-CHECK-look](../../results/phase_2_4_stage_15/WEEK13/CHECK-look.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L195) |
+| [S15-W13-CHECK-transfer](../../results/phase_2_4_stage_15/WEEK13/CHECK-transfer.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L291) |
 | [S15-W13-CW-contract](../../results/phase_2_4_stage_15/WEEK13/CW-contract.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L3) |
 | [S15-W13-CW-probe](../../results/phase_2_4_stage_15/WEEK13/CW-probe.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L123) |
 | [S15-W13-GAME-clock](../../results/phase_2_4_stage_15/WEEK13/GAME-clock.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L11) |
@@ -2374,8 +2375,10 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W13-LEARN-event](../../results/phase_2_4_stage_15/WEEK13/LEARN-event.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L115) |
 | [S15-W13-LEARN-lengths](../../results/phase_2_4_stage_15/WEEK13/LEARN-lengths.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L227) |
 | [S15-W13-LEARN-map](../../results/phase_2_4_stage_15/WEEK13/LEARN-map.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L171) |
+| [S15-W13-LEARN-shifts](../../results/phase_2_4_stage_15/WEEK13/LEARN-shifts.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L275) |
 | [S15-W13-LEARN-width](../../results/phase_2_4_stage_15/WEEK13/LEARN-width.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L203) |
 | [S15-W13-LOOK-bind](../../results/phase_2_4_stage_15/WEEK13/LOOK-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L19) |
+| [S15-W13-LOOK-bracket](../../results/phase_2_4_stage_15/WEEK13/LOOK-bracket.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L259) |
 | [S15-W13-LOOK-equivalence](../../results/phase_2_4_stage_15/WEEK13/LOOK-equivalence.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L243) |
 | [S15-W13-LOOK-horizons](../../results/phase_2_4_stage_15/WEEK13/LOOK-horizons.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L211) |
 | [S15-W13-LOOK-made](../../results/phase_2_4_stage_15/WEEK13/LOOK-made.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L67) |
@@ -2384,6 +2387,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W13-LOOK-resolution](../../results/phase_2_4_stage_15/WEEK13/LOOK-resolution.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L251) |
 | [S15-W13-LOOK-start](../../results/phase_2_4_stage_15/WEEK13/LOOK-start.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L99) |
 | [S15-W13-LOOK-stop](../../results/phase_2_4_stage_15/WEEK13/LOOK-stop.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L147) |
+| [S15-W13-LOOK-transfer](../../results/phase_2_4_stage_15/WEEK13/LOOK-transfer.json) | unknown / unreviewed | unknown | void / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L283) |
 | [S15-W13-LOOK-worth](../../results/phase_2_4_stage_15/WEEK13/LOOK-worth.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L131) |
 | [S15-W13-RELEASE-conflict](../../results/phase_2_4_stage_15/WEEK13/RELEASE-conflict.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L235) |
 | [S15-W13-RELEASE-identify](../../results/phase_2_4_stage_15/WEEK13/RELEASE-identify.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L59) |
@@ -2391,6 +2395,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W13-RELEASE-stop](../../results/phase_2_4_stage_15/WEEK13/RELEASE-stop.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L75) |
 | [S15-W13-RELEASE-transfer](../../results/phase_2_4_stage_15/WEEK13/RELEASE-transfer.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L83) |
 | [S15-W13-SOURCE](../../results/phase_2_4_stage_15/WEEK13/SOURCE.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L43) |
+| [S15-W13-SOURCE-stress](../../results/phase_2_4_stage_15/WEEK13/SOURCE-stress.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK13/METHODS.md#L267) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |
 | [S15-W4-PP1-FULL-20261103](../../results/phase_2_4_stage_15/DRIVE/WEEK4_PP1_FULL_20261103.md) | unknown / unreviewed | unknown | not detected; sensitivity untested / none recorded | [original](../../FINDINGS.md#L33519) |

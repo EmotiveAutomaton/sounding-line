@@ -56,6 +56,12 @@ def build():
             action='Keep the original recovery failure and test four intermediate sizes under LOOK-bracket.'
         if k=='W13-LOOK-bracket':
             action='Use the observed resolution limits in a separate prospective trial with independent assignments.'
+        if k=='W13-SOURCE-stress':
+            action='Verify the independence of any proposed comparison source separately from its accuracy.'
+        if k=='W13-LEARN-shifts':
+            action='Require independent timing evidence and reject displaced permanent changes before applying the detector.'
+        if k in ('W13-LOOK-transfer','W13-CHECK-transfer'):
+            action='Withhold the primary transfer reading. Any new test needs an independently validated exchange.'
         row=dict(id=cid,at=rec['completed'],card=card,record_kind=kind,estimand=s['question'],
                  estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],
                  scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='Sunday leg '+s['verdict']),
@@ -75,6 +81,12 @@ def build():
         selected=t[:4]
         if k in ('W13-LOOK-resolution','W13-LOOK-bracket'):
             selected=[r for r in t if r['quantity'].endswith(' audit clears')] or selected
+        if k=='W13-LOOK-transfer':
+            selected=[r for r in t if r['quantity'].endswith((' value gain',' control passes',' exchangeable'))]
+        if k=='W13-LEARN-shifts':
+            selected=[r for r in t if ' audit ' in r['quantity']]
+        if k=='W13-CHECK-transfer':
+            selected=[r for r in t if r['quantity'].endswith(('reproduced','absolute difference','control gain'))]
         for r in selected:
             details.append(f"| {r['quantity']} | {rr.effect(r)} | {r['size']} {r['unit']} |")
         details.extend(['',s['verdict'].capitalize()+'. '+s['basis']+' '+s['limit'],'',

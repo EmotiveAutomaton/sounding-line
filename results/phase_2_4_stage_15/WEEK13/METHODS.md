@@ -255,3 +255,43 @@ What size of search advantage would this conditional comparison reliably resolve
 Hold price and trajectory features fixed. Set the unique value component to three expected person-average gains relative to the best direct logit. Fit both full logits outside each person fold. Bootstrap person means 2,000 times per generated set. Margin from a separate direct calibration, floor .005. Check direct, linear motor and nonlinear motor controls separately. Thresholds 20, 160 and 180 of 200. [Operator](../../../runners/drive/cards/week13_resolution.py). Positive gains mean lower loss with the added value term. The joint rule requires a positive lower bound and an estimate strictly above the margin. The intervals on counts are exact 95% binomial limits scaled to 200 sets. See the [numerical recovery log](../../../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md). Full conditional audit. The planted reading and an identical behavioral law share labels and cannot identify a cause. This measures conditional resolution only. No new verdict on the exposed panel.
 
 [Report and table](../../../docs/exchange/r48/W13-LOOK-resolution.md) · [Receipt](LOOK-resolution.json)
+
+### S15-W13-LOOK-bracket
+
+At what tested gain above the useful margin does the fixed search comparison become reliable? Reliability should rise at the four intermediate gains. The first qualifying level must keep every stronger tested level above the same recovery floor.
+
+Use the parent detector unchanged. Compare five-fold held-person logits with and without bounded value. Refit by fold and resample person means 2,000 times. Exclude 20 pilots per kind. Audit 200 fresh sets per kind, with three conditional controls. Count positive lower bounds separately from also exceeding the frozen margin. Give exact binomial 95% intervals on the count scale. Require at most 20 false alarms per control and a stable suffix of 160 or 180 recoveries. [Operator](../../../runners/drive/cards/week13_bracket.py). Read only the tested levels with a stable suffix. This exploratory map cannot upgrade the original .005 result, identify a cause or establish a human effect. No interpolation between levels.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-bracket.md) · [Receipt](LOOK-bracket.json)
+
+### S15-W13-SOURCE-stress
+
+Can hidden copying reduce the value of an equally accurate archive? Treating a copy as independent can waste a purchase even if the archive remains equally accurate. Regret must vanish at independence.
+
+Enumerate both faults and both messages. Keep archive accuracy at .78 by adjusting its independent branch. Price rereading at .02 and the archive at .03. Score the independence policy under the true law, including its final act. Give ties to stopping, then rereading. [Operator](../../../runners/drive/cards/week13_stress.py). Loss is expected payoff per decision. A source change means that the two policies make different first choices. The mixture weights, fallback and payoffs are stipulated. The exact grid carries no sampling uncertainty or human estimate.
+
+[Report and table](../../../docs/exchange/r48/W13-SOURCE-stress.md) · [Receipt](SOURCE-stress.json)
+
+### S15-W13-LEARN-shifts
+
+Can a permanent jump near an event pass for a transient? A permanent jump exactly at the event should disappear under the detector. A jump displaced by one or two days may resemble a transient.
+
+Retain the LEARN-lengths threshold for a three-day decay without delay or sign error. Compare permanent .10 jumps at five offsets in days, a ramp and no change with three decays. Report exact 95% binomial limits in sets of 200. Repeat large reversals once. A rival above 20 holds the layout even with 160 or 180 useful recoveries. [Operator](../../../runners/drive/cards/week13_stress.py). The timing perturbation tests one model of event alignment. Identical observed responses cannot identify their cause. The earlier qualification stays fixed.
+
+[Report and table](../../../docs/exchange/r48/W13-LEARN-shifts.md) · [Receipt](LEARN-shifts.json)
+
+### S15-W13-LOOK-transfer
+
+Does bounded information value help when the price layout is absent from training? If the value of another look generalizes, it should reduce loss on random prices after training on the other two layouts with travel costs included.
+
+Use five participant folds crossed with five problem folds. Compare linear travel, added squared travel, then the exact bounded value of one look. Omit earlier-trial summaries. Positive gains reduce log loss. Average by person with 2,000 resamples, halves and a task check. In 200 controls rotate only gross-value paths within person, layout and length. Retain recipient prices, masks, travel, fitted coefficients and rival. Singletons stay fixed. [Operator](../../../runners/drive/cards/week13_transfer.py). Each loss and gain is in nats per decision. Size counts people for the main comparison and its halves, and problems for each task check. Control rates are fractions of 200 exchanges. The primary layout is random prices. A layout with no exchange or at least 21 control passes is void. Matching on duration makes this an implementation check. Exposure prevents fresh confirmation or a claim about mental computation.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-transfer.md) · [Receipt](LOOK-transfer.json)
+
+### S15-W13-CHECK-transfer
+
+Does a separate calculation reproduce the failed transfer control? An independent reconstruction using the same saved fits should match the original gains and reproduce the control failure.
+
+Recover the visible state from logged attempts with CHECK-look. Compute the cost relative to the chosen action. Rebuild the same participant and problem folds and the 200 within-person path rotations per layout. Verify a bijection, keep the original price and rival, compare counts exactly and require losses and gains within 0.00000001 nats. [Operator](../../../runners/drive/cards/week13_transfer_check.py). A match verifies the calculation only. A failed control still voids the original comparison. The control range is the minimum and maximum of exactly the same exchanges.
+
+[Report and table](../../../docs/exchange/r48/W13-CHECK-transfer.md) · [Receipt](CHECK-transfer.json)

@@ -1,0 +1,723 @@
+{
+  "unit": "LOOK-transfer",
+  "attempt": "LOOK-transfer",
+  "completed": "2026-12-19T01:50:03.301421+00:00",
+  "terminal_sha256": "a2822639f669190f3a443617a501926bdeb11b18a39b785c25ddb0fc28df8d65",
+  "result_sha256": "c39145be53e2e50e14a919915e5b5c8f8fdb370ce102ce31ff1c2802ad059974",
+  "review_sha256": "0f09638b24626497d25c0449c607dfdbfb2e25158b4f47f3f28608960dc16c1f",
+  "cost_cpu_seconds": 112.078125,
+  "scope": "exposed",
+  "aggregate": {
+    "clear": {
+      "extreme": true,
+      "greedy": true,
+      "random": false
+    },
+    "controls": {
+      "extreme": 0,
+      "greedy": 0,
+      "random": 200
+    },
+    "exchanged": {
+      "extreme": 7837,
+      "greedy": 7184,
+      "random": 7868
+    },
+    "headline": "random value gain",
+    "intervals": {
+      "extreme after reveal gain": [
+        -0.0009204159087490154,
+        2.2205906768155687e-05
+      ],
+      "extreme after reveal gain task check": [
+        -0.0009024444803593236,
+        -6.128283990051883e-05
+      ],
+      "extreme before reveal gain": [
+        -0.00010117492464726738,
+        0.0008501517922973546
+      ],
+      "extreme before reveal gain task check": [
+        0.00012231775927540222,
+        0.0007147393104416604
+      ],
+      "extreme control pass rate": [
+        0.0,
+        0.018275340355148804
+      ],
+      "extreme motor gain": [
+        0.0047783306181090396,
+        0.008168970837722297
+      ],
+      "extreme motor gain task check": [
+        0.0031493707055774856,
+        0.004827971927438911
+      ],
+      "extreme value gain": [
+        -0.0005772419288186223,
+        -2.675826480520905e-05
+      ],
+      "extreme value gain task check": [
+        -0.0006039768427942775,
+        -2.981834753408469e-05
+      ],
+      "greedy after reveal gain": [
+        -0.004103732801133312,
+        -0.0008817087033063272
+      ],
+      "greedy after reveal gain task check": [
+        -0.004796632914179344,
+        -0.0027414375056610974
+      ],
+      "greedy before reveal gain": [
+        -0.0006315539936015178,
+        0.0017142150669274979
+      ],
+      "greedy before reveal gain task check": [
+        -0.0004760020457345533,
+        0.000963312658586326
+      ],
+      "greedy control pass rate": [
+        0.0,
+        0.018275340355148804
+      ],
+      "greedy motor gain": [
+        0.006649974878279417,
+        0.012018751386902227
+      ],
+      "greedy motor gain task check": [
+        0.003916702035360879,
+        0.006449057026498282
+      ],
+      "greedy value gain": [
+        -0.001528589184068481,
+        9.558622957187802e-05
+      ],
+      "greedy value gain task check": [
+        -0.0023804968806145324,
+        -0.00099105285116581
+      ],
+      "random after reveal gain": [
+        -0.0025147238548785832,
+        -0.0008580798447464014
+      ],
+      "random after reveal gain task check": [
+        -0.001841555667324724,
+        -0.0006978936930526303
+      ],
+      "random before reveal gain": [
+        -0.00016034822985087777,
+        0.0014827635706944552
+      ],
+      "random before reveal gain task check": [
+        0.0005775560412287641,
+        0.0015419673406524682
+      ],
+      "random control pass rate": [
+        0.9817246596448512,
+        1.0
+      ],
+      "random motor gain": [
+        0.005018235699635708,
+        0.008690223742241753
+      ],
+      "random motor gain task check": [
+        0.00285393360448514,
+        0.004757185206463042
+      ],
+      "random value gain": [
+        -0.0014743798831188316,
+        -0.0004800703046883731
+      ],
+      "random value gain task check": [
+        -0.0010223648524245387,
+        -0.00019007958989312158
+      ]
+    },
+    "limit": "The primary layout is random prices. A layout with no exchange or at least 21 control passes is void. Matching on duration makes this an implementation check. Exposure prevents fresh confirmation or a claim about mental computation.",
+    "method": "Use five participant folds crossed with five problem folds. Compare linear travel, added squared travel, then the exact bounded value of one look. Omit earlier-trial summaries. Positive gains reduce log loss. Average by person with 2,000 resamples, halves and a task check. In 200 controls rotate only gross-value paths within person, layout and length. Retain recipient prices, masks, travel, fitted coefficients and rival. Singletons stay fixed.",
+    "question": "Does bounded information value help when the price layout is absent from training?",
+    "reading": "Void",
+    "rival": "direct search with linear and quadratic travel costs",
+    "rows": [
+      [
+        "random held trials",
+        2500,
+        "trials"
+      ],
+      [
+        "random decisions",
+        14561,
+        "decisions"
+      ],
+      [
+        "random people",
+        250,
+        "people"
+      ],
+      [
+        "random problems",
+        914,
+        "problems"
+      ],
+      [
+        "random no purchase stops",
+        943,
+        "trials"
+      ],
+      [
+        "random censored endings",
+        0,
+        "trials"
+      ],
+      [
+        "random test folds",
+        25,
+        "intersections"
+      ],
+      [
+        "random linear loss",
+        1.526485542163502,
+        "nats per decision"
+      ],
+      [
+        "random quadratic loss",
+        1.5196561999200744,
+        "nats per decision"
+      ],
+      [
+        "random with value loss",
+        1.5206296910008008,
+        "nats per decision"
+      ],
+      [
+        "random value decisions scored",
+        14561,
+        "decisions"
+      ],
+      [
+        "random value gain",
+        -0.0009734910807262465,
+        "nats per decision"
+      ],
+      [
+        "random value gain half 1",
+        -0.0009089044963917887,
+        "nats per decision"
+      ],
+      [
+        "random value gain half 2",
+        -0.0010380776650607043,
+        "nats per decision"
+      ],
+      [
+        "random value gain task check",
+        -0.0005972319490987585,
+        "nats per decision"
+      ],
+      [
+        "random motor decisions scored",
+        14561,
+        "decisions"
+      ],
+      [
+        "random motor gain",
+        0.006829342243427476,
+        "nats per decision"
+      ],
+      [
+        "random motor gain half 1",
+        0.005567926275711946,
+        "nats per decision"
+      ],
+      [
+        "random motor gain half 2",
+        0.008090758211143006,
+        "nats per decision"
+      ],
+      [
+        "random motor gain task check",
+        0.00377199684023136,
+        "nats per decision"
+      ],
+      [
+        "random before reveal decisions scored",
+        3037,
+        "decisions"
+      ],
+      [
+        "random before reveal gain",
+        0.0006870708186867942,
+        "nats per decision"
+      ],
+      [
+        "random before reveal gain half 1",
+        0.0006633244090305959,
+        "nats per decision"
+      ],
+      [
+        "random before reveal gain half 2",
+        0.0007108172283429924,
+        "nats per decision"
+      ],
+      [
+        "random before reveal gain task check",
+        0.001063078583328797,
+        "nats per decision"
+      ],
+      [
+        "random after reveal decisions scored",
+        11524,
+        "decisions"
+      ],
+      [
+        "random after reveal gain",
+        -0.0016524429945018377,
+        "nats per decision"
+      ],
+      [
+        "random after reveal gain half 1",
+        -0.002378668914759625,
+        "nats per decision"
+      ],
+      [
+        "random after reveal gain half 2",
+        -0.0009182365696258324,
+        "nats per decision"
+      ],
+      [
+        "random after reveal gain task check",
+        -0.0012629681423035923,
+        "nats per decision"
+      ],
+      [
+        "random exchangeable",
+        7868,
+        "decisions"
+      ],
+      [
+        "random control passes",
+        200,
+        "of 200 exchanges"
+      ],
+      [
+        "random control pass rate",
+        1.0,
+        "fraction"
+      ],
+      [
+        "greedy held trials",
+        2500,
+        "trials"
+      ],
+      [
+        "greedy decisions",
+        13040,
+        "decisions"
+      ],
+      [
+        "greedy people",
+        250,
+        "people"
+      ],
+      [
+        "greedy problems",
+        935,
+        "problems"
+      ],
+      [
+        "greedy no purchase stops",
+        929,
+        "trials"
+      ],
+      [
+        "greedy censored endings",
+        0,
+        "trials"
+      ],
+      [
+        "greedy test folds",
+        25,
+        "intersections"
+      ],
+      [
+        "greedy linear loss",
+        1.5514888262930613,
+        "nats per decision"
+      ],
+      [
+        "greedy quadratic loss",
+        1.5421238285793086,
+        "nats per decision"
+      ],
+      [
+        "greedy with value loss",
+        1.542837358729771,
+        "nats per decision"
+      ],
+      [
+        "greedy value decisions scored",
+        13040,
+        "decisions"
+      ],
+      [
+        "greedy value gain",
+        -0.0007135301504623841,
+        "nats per decision"
+      ],
+      [
+        "greedy value gain half 1",
+        -5.4991667751782975e-05,
+        "nats per decision"
+      ],
+      [
+        "greedy value gain half 2",
+        -0.001372068633172985,
+        "nats per decision"
+      ],
+      [
+        "greedy value gain task check",
+        -0.0016936072812883708,
+        "nats per decision"
+      ],
+      [
+        "greedy motor decisions scored",
+        13040,
+        "decisions"
+      ],
+      [
+        "greedy motor gain",
+        0.009364997713752807,
+        "nats per decision"
+      ],
+      [
+        "greedy motor gain half 1",
+        0.006965569477639991,
+        "nats per decision"
+      ],
+      [
+        "greedy motor gain half 2",
+        0.011764425949865627,
+        "nats per decision"
+      ],
+      [
+        "greedy motor gain task check",
+        0.005203107249649145,
+        "nats per decision"
+      ],
+      [
+        "greedy before reveal decisions scored",
+        2994,
+        "decisions"
+      ],
+      [
+        "greedy before reveal gain",
+        0.0004952383934977121,
+        "nats per decision"
+      ],
+      [
+        "greedy before reveal gain half 1",
+        0.00026715150162663956,
+        "nats per decision"
+      ],
+      [
+        "greedy before reveal gain half 2",
+        0.000723325285368785,
+        "nats per decision"
+      ],
+      [
+        "greedy before reveal gain task check",
+        0.00023460253804411926,
+        "nats per decision"
+      ],
+      [
+        "greedy after reveal decisions scored",
+        10046,
+        "decisions"
+      ],
+      [
+        "greedy after reveal gain",
+        -0.002569070254916732,
+        "nats per decision"
+      ],
+      [
+        "greedy after reveal gain half 1",
+        -0.002282261575491816,
+        "nats per decision"
+      ],
+      [
+        "greedy after reveal gain half 2",
+        -0.002855878934341649,
+        "nats per decision"
+      ],
+      [
+        "greedy after reveal gain task check",
+        -0.0037466408521161024,
+        "nats per decision"
+      ],
+      [
+        "greedy exchangeable",
+        7184,
+        "decisions"
+      ],
+      [
+        "greedy control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "greedy control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "extreme held trials",
+        2500,
+        "trials"
+      ],
+      [
+        "extreme decisions",
+        14156,
+        "decisions"
+      ],
+      [
+        "extreme people",
+        250,
+        "people"
+      ],
+      [
+        "extreme problems",
+        915,
+        "problems"
+      ],
+      [
+        "extreme no purchase stops",
+        950,
+        "trials"
+      ],
+      [
+        "extreme censored endings",
+        0,
+        "trials"
+      ],
+      [
+        "extreme test folds",
+        25,
+        "intersections"
+      ],
+      [
+        "extreme linear loss",
+        1.5107593342846894,
+        "nats per decision"
+      ],
+      [
+        "extreme quadratic loss",
+        1.5043463579549494,
+        "nats per decision"
+      ],
+      [
+        "extreme with value loss",
+        1.5046486734534736,
+        "nats per decision"
+      ],
+      [
+        "extreme value decisions scored",
+        14156,
+        "decisions"
+      ],
+      [
+        "extreme value gain",
+        -0.0003023154985244672,
+        "nats per decision"
+      ],
+      [
+        "extreme value gain half 1",
+        -0.00011811005475304629,
+        "nats per decision"
+      ],
+      [
+        "extreme value gain half 2",
+        -0.0004865209422958881,
+        "nats per decision"
+      ],
+      [
+        "extreme value gain task check",
+        -0.00031712033422247944,
+        "nats per decision"
+      ],
+      [
+        "extreme motor decisions scored",
+        14156,
+        "decisions"
+      ],
+      [
+        "extreme motor gain",
+        0.0064129763297403825,
+        "nats per decision"
+      ],
+      [
+        "extreme motor gain half 1",
+        0.005002361285295887,
+        "nats per decision"
+      ],
+      [
+        "extreme motor gain half 2",
+        0.007823591374184879,
+        "nats per decision"
+      ],
+      [
+        "extreme motor gain task check",
+        0.0039678943134338574,
+        "nats per decision"
+      ],
+      [
+        "extreme before reveal decisions scored",
+        3060,
+        "decisions"
+      ],
+      [
+        "extreme before reveal gain",
+        0.0004031110477466475,
+        "nats per decision"
+      ],
+      [
+        "extreme before reveal gain half 1",
+        0.0004636765663142076,
+        "nats per decision"
+      ],
+      [
+        "extreme before reveal gain half 2",
+        0.0003425455291790874,
+        "nats per decision"
+      ],
+      [
+        "extreme before reveal gain task check",
+        0.0004184126904708168,
+        "nats per decision"
+      ],
+      [
+        "extreme after reveal decisions scored",
+        11096,
+        "decisions"
+      ],
+      [
+        "extreme after reveal gain",
+        -0.00046016112093038794,
+        "nats per decision"
+      ],
+      [
+        "extreme after reveal gain half 1",
+        -0.0008899981697942249,
+        "nats per decision"
+      ],
+      [
+        "extreme after reveal gain half 2",
+        -2.554810485695241e-05,
+        "nats per decision"
+      ],
+      [
+        "extreme after reveal gain task check",
+        -0.0004894897182561362,
+        "nats per decision"
+      ],
+      [
+        "extreme exchangeable",
+        7837,
+        "decisions"
+      ],
+      [
+        "extreme control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "extreme control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "random control clear",
+        0,
+        "one for yes"
+      ],
+      [
+        "greedy control clear",
+        1,
+        "one for yes"
+      ],
+      [
+        "extreme control clear",
+        1,
+        "one for yes"
+      ]
+    ],
+    "sample": "Experiment 5. All 7,500 exposed trials, including immediate stops. Each forecast excludes the entire target layout and both the participant and problem folds. Unobserved endings are censored.",
+    "sizes": {
+      "extreme after reveal gain": 181,
+      "extreme after reveal gain half 1": 91,
+      "extreme after reveal gain half 2": 90,
+      "extreme after reveal gain task check": 775,
+      "extreme before reveal gain": 250,
+      "extreme before reveal gain half 1": 125,
+      "extreme before reveal gain half 2": 125,
+      "extreme before reveal gain task check": 915,
+      "extreme control pass rate": 200,
+      "extreme motor gain": 250,
+      "extreme motor gain half 1": 125,
+      "extreme motor gain half 2": 125,
+      "extreme motor gain task check": 915,
+      "extreme value gain": 250,
+      "extreme value gain half 1": 125,
+      "extreme value gain half 2": 125,
+      "extreme value gain task check": 915,
+      "greedy after reveal gain": 188,
+      "greedy after reveal gain half 1": 94,
+      "greedy after reveal gain half 2": 94,
+      "greedy after reveal gain task check": 794,
+      "greedy before reveal gain": 250,
+      "greedy before reveal gain half 1": 125,
+      "greedy before reveal gain half 2": 125,
+      "greedy before reveal gain task check": 935,
+      "greedy control pass rate": 200,
+      "greedy motor gain": 250,
+      "greedy motor gain half 1": 125,
+      "greedy motor gain half 2": 125,
+      "greedy motor gain task check": 935,
+      "greedy value gain": 250,
+      "greedy value gain half 1": 125,
+      "greedy value gain half 2": 125,
+      "greedy value gain task check": 935,
+      "random after reveal gain": 183,
+      "random after reveal gain half 1": 92,
+      "random after reveal gain half 2": 91,
+      "random after reveal gain task check": 776,
+      "random before reveal gain": 250,
+      "random before reveal gain half 1": 125,
+      "random before reveal gain half 2": 125,
+      "random before reveal gain task check": 914,
+      "random control pass rate": 200,
+      "random motor gain": 250,
+      "random motor gain half 1": 125,
+      "random motor gain half 2": 125,
+      "random motor gain task check": 914,
+      "random value gain": 250,
+      "random value gain half 1": 125,
+      "random value gain half 2": 125,
+      "random value gain task check": 914
+    }
+  },
+  "operator_pins": {
+    "week13.py": "af0d439f5800b46debb6c3f0d9099aa5ce7829b6aae4e15a7e459bf9cfd258c5",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_look.py": "5ebd302262dc2f30c9375cc1e2ea5f5d766574106023c024d6cb6c3ddf8b9014",
+    "week13_resolution.py": "b31e46934c92d87f1610901eb0a8ddbb483645f3935df3dbb31dfd248f129190",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_transfer.py": "6046ab423782e65301f6c5a219197c152c6c3cd3abda13f3f6e1b7c71c1fe7da",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc",
+    "RANK5.md": "867178a4d6d60142c02d5356f0faabf207731998d7fe6c30390da33c23c5d787"
+  }
+}

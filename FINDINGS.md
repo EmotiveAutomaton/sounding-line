@@ -102486,4 +102486,132 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The lower bound was positive in 200 of 200 sets at .005 nats. Only 123 cleared the margin as well. This misses both recovery requirements. Each of three controls had zero false calls in 200. At .010 nats all 200 cleared both tests. The measurement cannot rule out a useful gain at .005. Full conditional audit. The planted reading and an identical behavioral law share labels and cannot identify a cause. This measures conditional resolution only. No new verdict on the exposed panel.
 
 LOOK · Infrastructure. No new theoretical claim. Keep the original recovery failure and test four intermediate sizes under LOOK-bracket. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-resolution.md).
+
+### S15-W13-LOOK-bracket
+
+At what tested gain above the useful margin does the fixed search comparison become reliable? Reliability should rise at the four intermediate gains. The first qualifying level must keep every stronger tested level above the same recovery floor.
+
+**Method.** Use the parent detector unchanged. Compare five-fold held-person logits with and without bounded value. Refit by fold and resample person means 2,000 times. Exclude 20 pilots per kind. Audit 200 fresh sets per kind, with three conditional controls. Count positive lower bounds separately from also exceeding the frozen margin. Give exact binomial 95% intervals on the count scale. Require at most 20 false alarms per control and a stable suffix of 160 or 180 recoveries. [Operator](../../../runners/drive/cards/week13_bracket.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| direct audit clears | 0 [0, 3.65507] | 200 sets |
+| motor audit clears | 0 [0, 3.65507] | 200 sets |
+| nonlinear motor audit clears | 0 [0, 3.65507] | 200 sets |
+| gain-0.00525 audit clears | 146 [132.569, 158.039] | 200 sets |
+| gain-0.00550 audit clears | 164 [151.924, 174.126] | 200 sets |
+| gain-0.00600 audit clears | 183 [173.479, 189.941] | 200 sets |
+| gain-0.00750 audit clears | 200 [196.345, 200] | 200 sets |
+
+Description. The first tested gain to reach 160 recoveries was .00550 nats per decision. The first to reach 180 was .00600. The three control groups each gave zero false calls in 200. The original .005 result still falls short. Read only the tested levels with a stable suffix. This exploratory map cannot upgrade the original .005 result, identify a cause or establish a human effect. No interpolation between levels.
+
+LOOK · Infrastructure. No new theoretical claim. Use the observed resolution limits in a separate prospective trial with independent assignments. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-bracket.md).
+
+### S15-W13-SOURCE-stress
+
+Can hidden copying reduce the value of an equally accurate archive? Treating a copy as independent can waste a purchase even if the archive remains equally accurate. Regret must vanish at independence.
+
+**Method.** Enumerate both faults and both messages. Keep archive accuracy at .78 by adjusting its independent branch. Price rereading at .02 and the archive at .03. Score the independence policy under the true law, including its final act. Give ties to stopping, then rereading. [Operator](../../../runners/drive/cards/week13_stress.py). Loss is expected payoff per decision. A source change means that the two policies make different first choices.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| average payoff loss | 0.003775 | 24 cells |
+| changed first choices | 5 | 24 cells |
+| informed ties | 1 | 24 cells |
+| largest payoff loss | 0.0394 | 24 cells |
+
+Description. Ignoring copying changes 5 of 24 first choices and costs 0.003775 payoff per decision on average. The mixture weights, fallback and payoffs are stipulated. The exact grid carries no sampling uncertainty or human estimate.
+
+SOURCE · Infrastructure. No new theoretical claim. Verify the independence of any proposed comparison source separately from its accuracy. No curator decision is needed. [Report](docs/exchange/r48/W13-SOURCE-stress.md).
+
+### S15-W13-LEARN-shifts
+
+Can a permanent jump near an event pass for a transient? A permanent jump exactly at the event should disappear under the detector. A jump displaced by one or two days may resemble a transient.
+
+**Method.** Retain the LEARN-lengths threshold for a three-day decay without delay or sign error. Compare permanent .10 jumps at five offsets in days, a ramp and no change with three decays. Report exact 95% binomial limits in sets of 200. Repeat large reversals once. A rival above 20 holds the layout even with 160 or 180 useful recoveries. [Operator](../../../runners/drive/cards/week13_stress.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 300 audit stable | 0 [0, 3.65507] | 200 sets |
+| 300 audit ramp | 171 [159.688, 180.138] | 200 sets |
+| 300 audit jump -2 | 200 [196.345, 200] | 200 sets |
+| 300 audit jump -1 | 195 [188.525, 198.367] | 200 sets |
+| 300 audit jump +0 | 0 [0, 3.65507] | 200 sets |
+| 300 audit jump +1 | 200 [196.345, 200] | 200 sets |
+| 300 audit jump +2 | 200 [196.345, 200] | 200 sets |
+| 300 audit 0.025 | 2 [0.24267, 7.13093] | 200 sets |
+| 300 audit 0.05 | 18 [10.8429, 27.7016] | 200 sets |
+| 300 audit 0.1 | 142 [128.363, 154.369] | 200 sets |
+| 1678 audit stable | 0 [0, 3.65507] | 200 sets |
+| 1678 audit ramp | 200 [196.345, 200] | 200 sets |
+| 1678 audit jump -2 | 200 [196.345, 200] | 200 sets |
+| 1678 audit jump -1 | 200 [196.345, 200] | 200 sets |
+| 1678 audit jump +0 | 1 [0.0253162, 5.50838] | 200 sets |
+| 1678 audit jump +1 | 200 [196.345, 200] | 200 sets |
+| 1678 audit jump +2 | 200 [196.345, 200] | 200 sets |
+| 1678 audit 0.025 | 41 [30.2621, 53.5308] | 200 sets |
+| 1678 audit 0.05 | 182 [172.298, 189.157] | 200 sets |
+| 1678 audit 0.1 | 200 [196.345, 200] | 200 sets |
+
+Description. At 300 people the rivals above 20 of 200 were ramp, -2, -1, 1, 2. The useful transient cleared 18 times. At 1678 people the rivals above 20 of 200 were ramp, -2, -1, 1, 2. The useful transient cleared 182 times. The timing perturbation tests one model of event alignment. Identical observed responses cannot identify their cause. The earlier qualification stays fixed.
+
+LEARN · Infrastructure. No new theoretical claim. Require independent timing evidence and reject displaced permanent changes before applying the detector. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-shifts.md).
+
+### S15-W13-LOOK-transfer
+
+Does bounded information value help when the price layout is absent from training? If the value of another look generalizes, it should reduce loss on random prices after training on the other two layouts with travel costs included.
+
+**Method.** Use five participant folds crossed with five problem folds. Compare linear travel, added squared travel, then the exact bounded value of one look. Omit earlier-trial summaries. Positive gains reduce log loss. Average by person with 2,000 resamples, halves and a task check. In 200 controls rotate only gross-value paths within person, layout and length. Retain recipient prices, masks, travel, fitted coefficients and rival. Singletons stay fixed. [Operator](../../../runners/drive/cards/week13_transfer.py). Each loss and gain is in nats per decision. Size counts people for the main comparison and its halves, and problems for each task check. Control rates are fractions of 200 exchanges.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random value gain | -0.000973491 [-0.00147438, -0.00048007] | 250 people |
+| random exchangeable | 7868 |  decisions |
+| random control passes | 200 | 200 exchanges |
+| greedy value gain | -0.00071353 [-0.00152859, 9.55862e-05] | 250 people |
+| greedy exchangeable | 7184 |  decisions |
+| greedy control passes | 0 | 200 exchanges |
+| extreme value gain | -0.000302315 [-0.000577242, -2.67583e-05] | 250 people |
+| extreme exchangeable | 7837 |  decisions |
+| extreme control passes | 0 | 200 exchanges |
+
+Void. All 200 exchanges cleared the test on random prices. The limit was 20. This voids the primary comparison. Neither secondary layout had a positive control. Their estimates are descriptive only. The primary layout is random prices. A layout with no exchange or at least 21 control passes is void. Matching on duration makes this an implementation check. Exposure prevents fresh confirmation or a claim about mental computation.
+
+LOOK · Infrastructure. No new theoretical claim. Withhold the primary transfer reading. Any new test needs an independently validated exchange. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-transfer.md).
+
+### S15-W13-CHECK-transfer
+
+Does a separate calculation reproduce the failed transfer control? An independent reconstruction using the same saved fits should match the original gains and reproduce the control failure.
+
+**Method.** Recover the visible state from logged attempts with CHECK-look. Compute the cost relative to the chosen action. Rebuild the same participant and problem folds and the 200 within-person path rotations per layout. Verify a bijection, keep the original price and rival, compare counts exactly and require losses and gains within 0.00000001 nats. [Operator](../../../runners/drive/cards/week13_transfer_check.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| layouts reproduced | 3 | 3 layouts |
+| random maximum absolute difference | 1.12757e-17 |  nats per decision |
+| random controls reproduced | 200 | 200 exchanges |
+| random lowest control gain | 0.00522777 |  nats per decision |
+| random highest control gain | 0.00636577 |  nats per decision |
+| greedy maximum absolute difference | 2.22045e-16 |  nats per decision |
+| greedy controls reproduced | 0 | 200 exchanges |
+| greedy lowest control gain | -0.0175753 |  nats per decision |
+| greedy highest control gain | -0.0159105 |  nats per decision |
+| extreme maximum absolute difference | 1.04083e-17 |  nats per decision |
+| extreme controls reproduced | 0 | 200 exchanges |
+| extreme lowest control gain | 0.00149531 |  nats per decision |
+| extreme highest control gain | 0.00218782 |  nats per decision |
+
+Description. All three layouts matched the recorded scores, support and control counts. The random-price control gains ranged from .00523 to .00637 nats per decision, above the .005 threshold throughout. A match verifies the calculation only. A failed control still voids the original comparison. The control range is the minimum and maximum of exactly the same exchanges.
+
+CHECK · Infrastructure. No new theoretical claim. Withhold the primary transfer reading. Any new test needs an independently validated exchange. No curator decision is needed. [Report](docs/exchange/r48/W13-CHECK-transfer.md).
 <!-- End Week 13 evidence -->

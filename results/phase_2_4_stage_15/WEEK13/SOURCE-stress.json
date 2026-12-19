@@ -1,0 +1,353 @@
+{
+  "unit": "SOURCE-stress",
+  "attempt": "SOURCE-stress",
+  "completed": "2026-12-19T01:46:16.743066+00:00",
+  "terminal_sha256": "c10a200f74950a6b7569bab82607868ee7ca0d186995c8012c189c005860d0d3",
+  "result_sha256": "4b166df99f2472ff19e315be323cd6aa095dbfab7b208095590159e5b8e83289",
+  "review_sha256": "e7356331a017ffdb7a4e95364f9c7d8ca04c52289a5b3a98711bec33ce5bf924",
+  "cost_cpu_seconds": 0.765625,
+  "scope": "fixture",
+  "aggregate": {
+    "basis": "Ignoring copying changes 5 of 24 first choices and costs 0.003775 payoff per decision on average.",
+    "cells": [
+      [
+        0.0,
+        0.0,
+        1,
+        1,
+        false,
+        0.7960000000000002,
+        0.7960000000000002,
+        0.0
+      ],
+      [
+        0.1,
+        0.0,
+        1,
+        1,
+        false,
+        0.7864000000000001,
+        0.7864000000000001,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        2,
+        2,
+        false,
+        0.7806000000000001,
+        0.7806000000000001,
+        0.0
+      ],
+      [
+        0.5,
+        0.0,
+        2,
+        2,
+        false,
+        0.7806000000000001,
+        0.7806000000000001,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        2,
+        2,
+        false,
+        0.7806000000000001,
+        0.7806000000000001,
+        0.0
+      ],
+      [
+        0.1604166666666675,
+        0.0,
+        1,
+        1,
+        true,
+        0.7806,
+        0.7806,
+        0.0
+      ],
+      [
+        0.0,
+        0.1,
+        1,
+        1,
+        false,
+        0.7960000000000002,
+        0.7960000000000002,
+        0.0
+      ],
+      [
+        0.1,
+        0.1,
+        1,
+        1,
+        false,
+        0.7864000000000001,
+        0.7864000000000001,
+        0.0
+      ],
+      [
+        0.25,
+        0.1,
+        1,
+        2,
+        false,
+        0.7720000000000002,
+        0.7710000000000001,
+        0.001000000000000112
+      ],
+      [
+        0.5,
+        0.1,
+        2,
+        2,
+        false,
+        0.7710000000000001,
+        0.7710000000000001,
+        0.0
+      ],
+      [
+        1.0,
+        0.1,
+        2,
+        2,
+        false,
+        0.7710000000000001,
+        0.7710000000000001,
+        0.0
+      ],
+      [
+        0.1604166666666675,
+        0.1,
+        1,
+        1,
+        false,
+        0.7806,
+        0.7806,
+        0.0
+      ],
+      [
+        0.0,
+        0.25,
+        1,
+        1,
+        false,
+        0.7960000000000002,
+        0.7960000000000002,
+        0.0
+      ],
+      [
+        0.1,
+        0.25,
+        1,
+        1,
+        false,
+        0.7864000000000001,
+        0.7864000000000001,
+        0.0
+      ],
+      [
+        0.25,
+        0.25,
+        1,
+        2,
+        false,
+        0.7720000000000002,
+        0.7566,
+        0.015400000000000191
+      ],
+      [
+        0.5,
+        0.25,
+        2,
+        2,
+        false,
+        0.7566,
+        0.7566,
+        0.0
+      ],
+      [
+        1.0,
+        0.25,
+        2,
+        2,
+        false,
+        0.7566,
+        0.7566,
+        0.0
+      ],
+      [
+        0.1604166666666675,
+        0.25,
+        1,
+        1,
+        false,
+        0.7806,
+        0.7806,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        1,
+        1,
+        false,
+        0.7960000000000002,
+        0.7960000000000002,
+        0.0
+      ],
+      [
+        0.1,
+        0.5,
+        1,
+        1,
+        false,
+        0.7864000000000001,
+        0.7864000000000001,
+        0.0
+      ],
+      [
+        0.25,
+        0.5,
+        1,
+        2,
+        false,
+        0.7720000000000002,
+        0.7326,
+        0.03940000000000021
+      ],
+      [
+        0.5,
+        0.5,
+        0,
+        2,
+        false,
+        0.75,
+        0.7326,
+        0.01739999999999997
+      ],
+      [
+        1.0,
+        0.5,
+        0,
+        2,
+        false,
+        0.75,
+        0.7326,
+        0.01739999999999997
+      ],
+      [
+        0.1604166666666675,
+        0.5,
+        1,
+        1,
+        false,
+        0.7806,
+        0.7806,
+        0.0
+      ]
+    ],
+    "columns": [
+      "reread copy",
+      "archive copy",
+      "informed source",
+      "independence source",
+      "informed tie",
+      "informed payoff",
+      "independence payoff",
+      "regret"
+    ],
+    "headline": "average payoff loss",
+    "limit": "The mixture weights, fallback and payoffs are stipulated. The exact grid carries no sampling uncertainty or human estimate.",
+    "method": "Enumerate both faults and both messages. Keep archive accuracy at .78 by adjusting its independent branch. Price rereading at .02 and the archive at .03. Score the independence policy under the true law, including its final act. Give ties to stopping, then rereading.",
+    "question": "Can hidden copying reduce the value of an equally accurate archive?",
+    "reading": "Description",
+    "rows": [
+      [
+        "average payoff loss",
+        0.0037750000000000192,
+        "payoff per decision"
+      ],
+      [
+        "changed first choices",
+        5,
+        "of 24 cells"
+      ],
+      [
+        "informed ties",
+        1,
+        "of 24 cells"
+      ],
+      [
+        "largest payoff loss",
+        0.03940000000000021,
+        "payoff per decision"
+      ],
+      [
+        "copy 0 changes",
+        0,
+        "of 6 cells"
+      ],
+      [
+        "copy 0 mean loss",
+        0.0,
+        "payoff per decision"
+      ],
+      [
+        "copy 0.1 changes",
+        1,
+        "of 6 cells"
+      ],
+      [
+        "copy 0.1 mean loss",
+        0.0001666666666666853,
+        "payoff per decision"
+      ],
+      [
+        "copy 0.25 changes",
+        1,
+        "of 6 cells"
+      ],
+      [
+        "copy 0.25 mean loss",
+        0.0025666666666666984,
+        "payoff per decision"
+      ],
+      [
+        "copy 0.5 changes",
+        3,
+        "of 6 cells"
+      ],
+      [
+        "copy 0.5 mean loss",
+        0.012366666666666692,
+        "payoff per decision"
+      ]
+    ],
+    "sample": "One first reading and one optional purchase. Six reread regimes crossed with four archive regimes, each cell weighted equally.",
+    "sizes": {
+      "average payoff loss": 24
+    },
+    "sources": [
+      "stop",
+      "reread",
+      "archive"
+    ]
+  },
+  "operator_pins": {
+    "week13.py": "af0d439f5800b46debb6c3f0d9099aa5ce7829b6aae4e15a7e459bf9cfd258c5",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+    "week13_stress.py": "089996a4285dcf2dd9812b8027bb7c95aab5115ef808179cde8be658993ed35a",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc",
+    "RANK5.md": "867178a4d6d60142c02d5356f0faabf207731998d7fe6c30390da33c23c5d787"
+  }
+}

@@ -4,6 +4,8 @@
 
 **S15-W13-LOOK-resolution.** The [completed audit](exchange/r48/W13-LOOK-resolution.md) recovered a gain at the useful margin in 123 of 200 simulated sets. The minimum was 160. All three control groups stayed below the false-call limit. The comparison cannot exclude an advantage of .005 nats per decision. The [follow-up](design/stage-15/week13/LOOK_BRACKET.md) measures sensitivity at four larger gains under the same rule.
 
+**Week 13 · Resolution, dependence and transfer.** [LOOK-bracket](exchange/r48/W13-LOOK-bracket.md) passed an independent count of 1,540 simulated sets including pilots. The [remaining checks](design/stage-15/week13/RANK5.md) separate accuracy from copying, move permanent jumps around an event, and hold out a price layout, person fold and problem fold together. Exact enumeration verified 24 source policies. [CHECK-transfer](exchange/r48/W13-CHECK-transfer.md) reproduced 600 exchanges from 225 saved fits. The primary transfer comparison is void because all 200 random-price controls passed.
+
 ## December 16 · Rechecking fixed thresholds
 
 The [diary replay](exchange/r48/W11-AQ13-replay-0057.md) reproduced all 27 reference numbers. The [company calibration](exchange/r48/W11-AQ10-cal-company.md) retained the original seeds after a fit failed. Nine incomplete fits counted against qualification. Both attempts remain in the cost record.

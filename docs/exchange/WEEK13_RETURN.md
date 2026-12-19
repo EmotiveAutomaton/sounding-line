@@ -1,4 +1,4 @@
-The ready list has been empty since 2026-12-19T01:08:22 UTC with 1 running. Oldest eligible wait at most 0.000 hours. 39.82 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
+The ready list has been empty since 2026-12-19T01:53:25 UTC. The last job finished at 2026-12-19T01:53:44 UTC. Oldest eligible wait at most 0.000 hours. 39.02 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
 
 # Week 13 · What is worth finding out?
 
@@ -8,7 +8,7 @@ The ready list has been empty since 2026-12-19T01:08:22 UTC with 1 running. Olde
 
 **Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.
 
-23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 9 of 10 reports. Overall 32/33 (97.0%). Publication is verified separately. Records as of 2026-12-19T01:10:45.233548+00:00.
+23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 14 of 14 reports. Overall 37/37 (100.0%). Publication is verified separately. Records as of 2026-12-19T01:58:39.068437+00:00.
 
 The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.
 
@@ -37,8 +37,6 @@ Positive gain favors the added term. The table gives nats per held decision and 
 
 The [independent purchase replay](r48/W13-CHECK-look.md) matched all three leading estimates at three decimals. Only matched trajectories entered the exchange. The [event-width](r48/W13-LEARN-width.md) and [calendar](r48/W13-LEARN-lengths.md) simulations found no layout clearing every distinct rival at the required recovery. In the [editor simulation](r48/W13-RELEASE-transfer.md), distinguishing destinations reduced loss from 0.59222 to 0.58143 versus check counts alone. Identical editors required abstention. The [writer comparison](r48/W13-CW-probe.md) used one local ranker on every history, with a separate pilot. The frontier model was never called.
 
-## Accounting and queue
-
 ## How small a gain can the comparison pick up?
 
 A positive estimate and evidence that a gain is large enough answer different questions. At the useful size, the lower bound exceeded zero every time. The point estimate also had to exceed .005 nats. It did so in 123 of 200 simulations, short of the required 160. A miss at this size cannot rule out a useful advantage. [S15-W13-LOOK-resolution](r48/W13-LOOK-resolution.md)
@@ -54,11 +52,42 @@ Each row uses 200 fresh sets of simulated decisions at the same 14,561 opportuni
 | .005 nats | 200 | 123 | 61.5% (54.4–68.3%) |
 | .010 nats | 200 | 200 | 100.0% (98.2–100.0%) |
 
-The experiment fixes the observed opportunities and generates choices. It cannot tell us why a person bought information. The [separate sensitivity check](../design/stage-15/week13/LOOK_BRACKET.md) tests four intermediate sizes without changing the original rule or verdict.
+The experiment fixes the observed opportunities and generates choices. It cannot tell us why a person bought information.
 
-CPU used 2,850.2344 seconds including failures. Reserved 18,000 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
+The [separate sensitivity check](r48/W13-LOOK-bracket.md) used 1,400 fresh sets after 140 excluded pilots. Each of three control groups had zero false calls in 200. At all four gains every lower bound exceeded zero. The point estimate also had to exceed .005 nats. The intervals below describe simulation uncertainty.
 
-All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours. LOOK-bracket is a separate rank-five extension to the preceding 32 units. Its 18,000 CPU-second cap fits the current allowance.
+| Added gain in nats per decision | Both tests passed | Rate and exact 95% interval |
+|---:|---:|---:|
+| 0.00525 | 146/200 | 73.0% (66.3–79.0%) |
+| 0.00550 | 164/200 | 82.0% (76.0–87.1%) |
+| 0.00600 | 183/200 | 91.5% (86.7–95.0%) |
+| 0.00750 | 200/200 | 100.0% (98.2–100.0%) |
+
+The first tested level with at least 160 recoveries there and at every larger level was .00550. For 180 it was .00600. These are tested points. The earlier miss at .005 stands.
+
+## What changes under the remaining checks?
+
+Ignoring copying changes 5 of 24 first choices and costs 0.003775 payoff per decision on average. At independence the loss is zero. These are model payoffs under the stated mixture. [S15-W13-SOURCE-stress](r48/W13-SOURCE-stress.md)
+
+At both sample sizes, a permanent change one or two days away from the event exceeded the false-call limit in every tested direction. The gradual ramp did too. Even one day of misalignment matters. The larger sample recovered 182 of 200 useful transients, yet failed the rival checks. These generated diaries cannot distinguish learning from a nearby jump. [S15-W13-LEARN-shifts](r48/W13-LEARN-shifts.md)
+
+The transfer check withheld each price layout along with the participant and problem folds. The direct comparison includes squared travel distance. A positive number means that adding bounded value reduced loss. The exposed trials permit a description only. [S15-W13-LOOK-transfer](r48/W13-LOOK-transfer.md)
+
+| Held layout | Gain in nats per decision and 95% interval | Exchanged decisions | Control passes in 200 | Status |
+|---|---:|---:|---:|---|
+| extreme | -0.000302 [-0.000577, -0.000027] | 7837 of 14156 | 0 | Description |
+| greedy | -0.000714 [-0.001529, 0.000096] | 7184 of 13040 | 0 | Description |
+| random | -0.000973 [-0.001474, -0.000480] | 7868 of 14561 | 200 | Void |
+
+The random-price comparison is void. All 200 control exchanges cleared the test, above the permitted 20. The [independent calculation](r48/W13-CHECK-transfer.md) reproduced the original scores and control counts for all three layouts. It verifies the arithmetic and leaves the result void.
+
+## Accounting and queue
+
+CPU used 4,663.2344 seconds including failures. Reserved 0 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
+
+Sounding Line owns all builds and release checks. Forecasts are seconds for whole units. Blocked work contributes no ready hours. The [bracket](../design/stage-15/week13/LOOK_BRACKET.md), [three further comparisons](../design/stage-15/week13/RANK5.md) and [verification](../design/stage-15/week13/TRANSFER_CHECK.md) have separate receipts. No allowance increased.
+
+The registered queue is exhausted. The Sunday return remains open. A fresh human comparison needs an unexposed panel from the study owner. Timing the learning response requires an independently recorded event and a test that rejects nearby permanent changes. An additional pass through the same trials cannot meet either requirement.
 
 | Unit | State or release | Attempts and CPU seconds | Forecast | Cap |
 |---|---|---|---:|---:|
@@ -94,7 +123,11 @@ All builds and release checks belong to Sounding Line. A dependency names the ch
 | RELEASE-conflict | [report](r48/W13-RELEASE-conflict.md) | complete 2.5469 | 720 | 24000 |
 | LOOK-equivalence | [report](r48/W13-LOOK-equivalence.md) | complete 3.2031 | 60 | 1800 |
 | LOOK-resolution | [report](r48/W13-LOOK-resolution.md) | failed 536.2188, complete 1408.0781 | 22000 | 72000 |
-| LOOK-bracket | running | reserved 18000 | 2600 | 18000 |
+| LOOK-bracket | [report](r48/W13-LOOK-bracket.md) | complete 1680.6094 | 2600 | 18000 |
+| SOURCE-stress | [report](r48/W13-SOURCE-stress.md) | complete 0.7656 | 5 | 300 |
+| LEARN-shifts | [report](r48/W13-LEARN-shifts.md) | complete 0.8750 | 10 | 600 |
+| LOOK-transfer | [report](r48/W13-LOOK-transfer.md) | complete 112.0781 | 1500 | 12000 |
+| CHECK-transfer | [report](r48/W13-CHECK-transfer.md) | complete 18.6719 | 120 | 1800 |
 
 ## Comparisons and limits
 
@@ -161,6 +194,16 @@ All builds and release checks belong to Sounding Line. A dependency names the ch
 **[LOOK-equivalence](r48/W13-LOOK-equivalence.md)** · start additional rank 0 independent columns. An equivalent opening regressor can still change a penalized fit. An extra independent column later only makes a test possible. It does not prove that people use that calculation.
 
 **[LOOK-resolution](r48/W13-LOOK-resolution.md)** · useful audit clears 123 of 200 sets. Full conditional audit. The planted reading and an identical behavioral law share labels and cannot identify a cause. This measures conditional resolution only. No new verdict on the exposed panel.
+
+**[LOOK-bracket](r48/W13-LOOK-bracket.md)** · gain-0.00525 audit clears 146 of 200 sets. Read only the tested levels with a stable suffix. This exploratory map cannot upgrade the original .005 result, identify a cause or establish a human effect. No interpolation between levels.
+
+**[SOURCE-stress](r48/W13-SOURCE-stress.md)** · average payoff loss 0.003775 payoff per decision. The mixture weights, fallback and payoffs are stipulated. The exact grid carries no sampling uncertainty or human estimate.
+
+**[LEARN-shifts](r48/W13-LEARN-shifts.md)** · 300 false conditions above limit 5 of 7 rivals. The timing perturbation tests one model of event alignment. Identical observed responses cannot identify their cause. The earlier qualification stays fixed.
+
+**[LOOK-transfer](r48/W13-LOOK-transfer.md)** · random value gain -0.000973491 nats per decision. The primary layout is random prices. A layout with no exchange or at least 21 control passes is void. Matching on duration makes this an implementation check. Exposure prevents fresh confirmation or a claim about mental computation.
+
+**[CHECK-transfer](r48/W13-CHECK-transfer.md)** · layouts reproduced 3 of 3 layouts. A match verifies the calculation only. A failed control still voids the original comparison. The control range is the minimum and maximum of exactly the same exchanges.
 
 [Design](../design/stage-15/week13/DESIGN.md) · [Exchange](NS1/S/INDEX.md) · [All reports](HELD_RESULTS_DIGEST.md)
 

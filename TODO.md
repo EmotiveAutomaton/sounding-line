@@ -2,7 +2,9 @@
 
 ## December 18 · Week 13
 
-The [first 32 units](docs/exchange/WEEK13_RETURN.md) finished. [LOOK-resolution](docs/exchange/r48/W13-LOOK-resolution.md) missed the recovery requirement at the useful margin. Keep that result fixed. [LOOK-bracket](docs/design/stage-15/week13/LOOK_BRACKET.md) measures how far above the margin a gain must be before recovery is reliable. Verify the new draws, controls, independent recount and released table before closing that separate unit. Keep the scheduled Week 11 closing appointment and Sunday freeze.
+All [37 registered units](docs/exchange/WEEK13_RETURN.md) finished. Retain the [original recovery failure](docs/exchange/r48/W13-LOOK-resolution.md) and the [void transfer comparison](docs/exchange/r48/W13-LOOK-transfer.md). The [independent check](docs/exchange/r48/W13-CHECK-transfer.md) reproduces the failure. A prospective comparison needs independently varied leads at fixed price, effort, position and weight. The [event detector](docs/exchange/r48/W13-LEARN-shifts.md) still mistakes nearby permanent changes for transients. No further search of these same layouts is queued.
+
+File and verify the Week 11 closing table at the December 19 04:00 UTC event. Apply the five-worker workstation cap only after that verification. Keep the Sunday freeze, drain, seal and final return on their original clock.
 
 ## December 18 · Week 12
 

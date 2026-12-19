@@ -36,9 +36,9 @@ ACTIONS={'CW':'Keep the original renderer and verify each matched option before 
 def git(*args):return subprocess.check_output(['git',*args],cwd=REPO).decode().strip()
 def scope(u):
     if u in ('LOOK-resolution','LOOK-bracket'):return 'synthetic'
-    if u in ('CHECK-game','CHECK-look'):return 'exposed'
+    if u in ('CHECK-game','CHECK-look','CHECK-transfer'):return 'exposed'
     if u.startswith('CW') or u.startswith('GAME') or (u.startswith('LOOK') and u!='LOOK-made'):return 'exposed'
-    return 'fixture' if u in ('SOURCE','GAP-grid','CHECK','LOOK-made') else 'synthetic'
+    return 'fixture' if u in ('SOURCE','SOURCE-stress','GAP-grid','CHECK','LOOK-made') else 'synthetic'
 
 def verify(u):
     d=w.completed(u)
@@ -58,7 +58,7 @@ def verify(u):
                      if Path(k).name.startswith('week13')},design=paths[str(w.DESIGN/'DESIGN.md')])
     if u not in w.INITIAL:
         public['additional_design_pins']={Path(k).name:v for k,v in paths.items()
-                    if Path(k).name in ('CHECKS.md','RESOLUTION.md','LOOK_BRACKET.md')}
+                    if Path(k).name in ('CHECKS.md','RESOLUTION.md','LOOK_BRACKET.md','RANK5.md','TRANSFER_CHECK.md')}
     return public
 
 def register(u,rec):
@@ -75,7 +75,19 @@ def register(u,rec):
             if m:size=int(m[1])
         if u in ('LOOK-resolution','LOOK-bracket') and unit==f'of {size} sets':
             unit='sets'
-        rows.append(field(label,estimate,size,*inter,unit=unit))
+        kind='descriptive'
+        if u in ('LOOK-transfer','CHECK-transfer','SOURCE-stress','LEARN-shifts'):
+            if size and unit.startswith(f'of {size} '):
+                unit=unit.split(' ',2)[2]
+            if u=='LOOK-transfer' and size and unit=='nats per decision':
+                unit='problems' if label.endswith(' task check') else 'people'
+            if u=='LOOK-transfer' and unit=='fraction':
+                unit='exchanges'
+            if u=='SOURCE-stress' and unit=='payoff per decision':
+                size,unit=(6 if label.startswith('copy ') else 24),'cells'
+            if u=='LEARN-shifts' or 'control' in label or u=='CHECK-transfer':
+                kind='control'
+        rows.append(field(label,estimate,size,*inter,unit=unit,kind=kind))
     w.require(len(rows)==len(set(r['quantity'] for r in rows)),'Duplicate measures')
     dest=w.PUB/(u+'.json')
     save(dest,rec)
@@ -88,9 +100,12 @@ def register(u,rec):
     if u not in w.INITIAL:source+=' [Additional checks](../../design/stage-15/week13/CHECKS.md).'
     if u in ('LOOK-equivalence','LOOK-resolution'):source+=' [Resolution design](../../design/stage-15/week13/RESOLUTION.md).'
     if u=='LOOK-bracket':source+=' [Exploratory design](../../design/stage-15/week13/LOOK_BRACKET.md).'
+    if u in ('SOURCE-stress','LEARN-shifts','LOOK-transfer'):
+        source+=' [Diagnostic design](../../design/stage-15/week13/RANK5.md).'
     if u in ('LOOK-resolution','LOOK-bracket'):
         source+=' Only generated choices and aggregate quantities can be released here. The fixed opportunities come from the already examined random-price panel.'
-    if card=='LOOK' and u!='LOOK-made' or u=='CHECK-look':
+    if u=='CHECK-transfer':source+=' [Control verification](../../design/stage-15/week13/TRANSFER_CHECK.md).'
+    if card=='LOOK' and u!='LOOK-made' or u in ('CHECK-look','CHECK-transfer'):
         source+=' [Experiment 5](https://github.com/fredcallaway/optimal-nudging/tree/f8d1719725b23851078dc137dff242a0a97b8af0).'
     header=x.get('headline',HEADLINES.get(u,rows[0]['quantity']))
     w.require(any(r['quantity']==header for r in rows),'Missing headline')
@@ -109,6 +124,25 @@ def register(u,rec):
             basis='The lower bound was positive in 200 of 200 sets at .005 nats. Only 123 cleared the margin as well. This misses both recovery requirements. Each of three controls had zero false calls in 200. At .010 nats all 200 cleared both tests. The measurement cannot rule out a useful gain at .005.'
     if u=='LOOK-bracket':
         prediction='Reliability should rise at the four intermediate gains. The first qualifying level must keep every stronger tested level above the same recovery floor.'
+        if x['complete'] and x['valid']:
+            values={k:v for k,v,_ in x['rows']}
+            w.require([values[str(n)+' first tested gain'] for n in (160,180)]==[.0055,.006],'Bracket changed')
+            basis='The first tested gain to reach 160 recoveries was .00550 nats per decision. The first to reach 180 was .00600. The three control groups each gave zero false calls in 200. The original .005 result still falls short.'
+    if u=='SOURCE-stress':
+        prediction='Treating a copy as independent can waste a purchase even if the archive remains equally accurate. Regret must vanish at independence.'
+        method+=' Loss is expected payoff per decision. A source change means that the two policies make different first choices.'
+    if u=='LEARN-shifts':
+        prediction='A permanent jump exactly at the event should disappear under the detector. A jump displaced by one or two days may resemble a transient.'
+    if u=='LOOK-transfer':
+        prediction='If the value of another look generalizes, it should reduce loss on random prices after training on the other two layouts with travel costs included.'
+        method+=' Each loss and gain is in nats per decision. Size counts people for the main comparison and its halves, and problems for each task check. Control rates are fractions of 200 exchanges.'
+        if 'controls' in x:
+            w.require(x['controls']==dict(random=200,greedy=0,extreme=0),'Unexpected exchange counts')
+            basis='All 200 exchanges cleared the test on random prices. The limit was 20. This voids the primary comparison. Neither secondary layout had a positive control. Their estimates are descriptive only.'
+    if u=='CHECK-transfer':
+        prediction='An independent reconstruction using the same saved fits should match the original gains and reproduce the control failure.'
+        if x['rows'][0][1]==3:
+            basis='All three layouts matched the recorded scores, support and control counts. The random-price control gains ranged from .00523 to .00637 nats per decision, above the .005 threshold throughout.'
     return dict(week=13,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
         prediction=prediction,source=source,sample=x['sample'],method=method,verdict=x['reading'].lower(),
         basis=basis,limit=x['limit'],headline=header,status='Aggregate release',
@@ -132,6 +166,15 @@ def exchange(records,specs,stamp):
             q,value,unit=next(row for row in x['rows'] if row[0]==sp['headline'])
             n=x.get('sizes',{}).get(q)
             action=ACTIONS[card]
+            if u=='LEARN-shifts':
+                n=7
+                action='Check timing uncertainty against permanent changes before interpreting event-aligned detection.'
+            if u=='LOOK-transfer':
+                action='Keep transfer to an unseen price layout separate from confirmation in a new sample.'
+            if u=='SOURCE-stress':
+                action='Keep marginal accuracy and dependence between sources separate.'
+            if u=='CHECK-transfer':
+                action='Treat the primary transfer comparison as void even if its arithmetic is reproduced.'
             if u in ('LOOK-resolution','LOOK-bracket'):
                 if q.endswith(' audit clears'):n=int(unit.split()[1])
                 action='Keep conditional simulation sensitivity separate from evidence on human choices.'
@@ -140,7 +183,7 @@ def exchange(records,specs,stamp):
                 outcome=x['question'],metric=q,unit=unit,direction=x.get('direction','descriptive'),estimate=value,
                 interval=x.get('intervals',{}).get(q),n=n,
                 reason='Detailed denominators, deterministic checks and available intervals are in the report.',
-                rival=x.get('rival',{'SOURCE':'best fixed source','LOOK':'price then weight','CW':'archived history',
+                rival=x.get('rival',{'SOURCE':'independence policy' if u=='SOURCE-stress' else 'best fixed source','LOOK':'price then weight','CW':'archived history',
                     'RELEASE':'vigilance alone','GAME':'offer and past actions','GAP':'price','LEARN':'abrupt jump','CHECK':'original operator'}[card]),
                 limit=x['limit'],action=action,report='../../r48/W13-'+u+'.md',**{'from':'S'}))
         p=NS/f'to-{peer}.jsonl'
@@ -178,7 +221,7 @@ def comparison_table(records):
         lo,hi=x['intervals'][metric]
         lines.append(f'| [S15-W13-{u}](r48/W13-{u}.md) | {label} | {value:.7f} | [{lo:.7f}, {hi:.7f}] |')
     return lines+['', 'The [independent purchase replay](r48/W13-CHECK-look.md) matched all three leading estimates at three decimals. Only matched trajectories entered the exchange. The [event-width](r48/W13-LEARN-width.md) and [calendar](r48/W13-LEARN-lengths.md) simulations found no layout clearing every distinct rival at the required recovery. In the [editor simulation](r48/W13-RELEASE-transfer.md), distinguishing destinations reduced loss from 0.59222 to 0.58143 versus check counts alone. Identical editors required abstention. The [writer comparison](r48/W13-CW-probe.md) used one local ranker on every history, with a separate pilot. The frontier model was never called.',
-       '', '## Accounting and queue']
+       '']
 
 def sensitivity_table(records):
     if 'LOOK-resolution' not in records:return []
@@ -195,8 +238,48 @@ def sensitivity_table(records):
         key=arm+' audit clears'
         lo,hi=x['intervals'][key]
         rows.append(f"| {label} | {v[arm+' audit positive lower bound']} | {v[key]} | {v[key]/2:.1f}% ({lo/2:.1f}–{hi/2:.1f}%) |")
-    rows+=['','The experiment fixes the observed opportunities and generates choices. It cannot tell us why a person bought information. The [separate sensitivity check](../design/stage-15/week13/LOOK_BRACKET.md) tests four intermediate sizes without changing the original rule or verdict.']
+    rows+=['','The experiment fixes the observed opportunities and generates choices. It cannot tell us why a person bought information.']
+    if 'LOOK-bracket' in records:
+        b=records['LOOK-bracket']['aggregate']
+        if b['complete'] and b['valid']:
+            values={k:z for k,z,_ in b['rows']}
+            rows+=['','The [separate sensitivity check](r48/W13-LOOK-bracket.md) used 1,400 fresh sets after 140 excluded pilots. Each of three control groups had zero false calls in 200. At all four gains every lower bound exceeded zero. The point estimate also had to exceed .005 nats. The intervals below describe simulation uncertainty.','',
+                   '| Added gain in nats per decision | Both tests passed | Rate and exact 95% interval |',
+                   '|---:|---:|---:|']
+            for gain in ('0.00525','0.00550','0.00600','0.00750'):
+                k='gain-'+gain+' audit clears'
+                lo,hi=b['intervals'][k]
+                rows.append(f'| {gain} | {values[k]}/200 | {values[k]/2:.1f}% ({lo/2:.1f}–{hi/2:.1f}%) |')
+            rows+=['','The first tested level with at least 160 recoveries there and at every larger level was .00550. For 180 it was .00600. These are tested points. The earlier miss at .005 stands.']
     return rows
+
+def diagnostic_table(records):
+    lines=['## What changes under the remaining checks?','']
+    for u in ('SOURCE-stress','LEARN-shifts','LOOK-transfer'):
+        if u not in records:continue
+        x=records[u]['aggregate']
+        link=f'[S15-W13-{u}](r48/W13-{u}.md)'
+        if u=='SOURCE-stress':
+            lines+=[x['basis']+' At independence the loss is zero. These are model payoffs under the stated mixture. '+link,'']
+        elif u=='LEARN-shifts':
+            lines+=['At both sample sizes, a permanent change one or two days away from the event exceeded the false-call limit in every tested direction. The gradual ramp did too. Even one day of misalignment matters. The larger sample recovered 182 of 200 useful transients, yet failed the rival checks. These generated diaries cannot distinguish learning from a nearby jump. '+link,'']
+        elif 'controls' in x:
+            v={k:z for k,z,_ in x['rows']}
+            lines+=['The transfer check withheld each price layout along with the participant and problem folds. The direct comparison includes squared travel distance. A positive number means that adding bounded value reduced loss. The exposed trials permit a description only. '+link,'',
+                    '| Held layout | Gain in nats per decision and 95% interval | Exchanged decisions | Control passes in 200 | Status |',
+                    '|---|---:|---:|---:|---|']
+            for arm,k in x['controls'].items():
+                key=arm+' value gain'
+                lo,hi=x['intervals'][key]
+                n=x['exchanged'][arm]
+                status='Description' if x['clear'][arm] else 'Void'
+                lines.append(f"| {arm} | {v[key]:.6f} [{lo:.6f}, {hi:.6f}] | {n} of {v[arm+' decisions']} | {k if k is not None else 'No exchange'} | {status} |")
+            lines+=['']
+        else:lines+=[x['limit']+' '+link,'']
+    if 'CHECK-transfer' in records:
+        a=records['CHECK-transfer']['aggregate']
+        lines+=['The random-price comparison is void. All 200 control exchanges cleared the test, above the permitted 20. The [independent calculation](r48/W13-CHECK-transfer.md) reproduced the original scores and control counts for all three layouts. It verifies the arithmetic and leaves the result void.','']
+    return lines if len(lines)>2 else []
 
 def recovery_receipt():
     """Verify the failed job and its separate repair without reading partial estimates."""
@@ -282,8 +365,8 @@ def build():
     latest=max([r['completed'] for r in records.values()],default=stamp)
     hrs=(queue.FINAL-time.time())/3600
     close='cleared' if queue.closed() else 'due at its original 04:00 UTC event'
-    since=max([read(d/'RESERVATION.json')['at'] for u in running
-               for d in (w.RAW/u,w.RAW/(u+'-repair1')) if (d/'RESERVATION.json').exists()]+[latest])
+    since=max((read(d/'RESERVATION.json')['at'] for d in w.RAW.iterdir()
+               if (d/'RESERVATION.json').is_file()),default=latest)
     recovery=[]
     if (w.RAW/'LOOK-resolution-repair1'/'RESERVATION.json').is_file():
         proof=recovery_receipt()
@@ -291,7 +374,7 @@ def build():
         recovery=['','**Conditional audit.** One numerical fit failed to converge. The first attempt used 536.21875 CPU-seconds. The [recovery log](../../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) verifies 415 completed sets carried forward once. A separate review added a fallback for failed fits with the same objective and gradient tolerance.']
     line=(f'{len(ready)} reviewed units waiting and {len(running)} running.' if ready else
           f'The ready list has been empty since {since[:19]} UTC with {len(running)} running.' if running else
-          f'The last reviewed block finished at {latest[:19]} UTC. Its ready list is empty.')
+          f'The ready list has been empty since {since[:19]} UTC. The last job finished at {latest[:19]} UTC.')
     lines=[f'{line} Oldest eligible wait at most {waiting:.3f} hours. {hrs:.2f} hours to the Sunday return. Week 11 closing table {close}.',
           '', '# Week 13 · What is worth finding out?','',
           '**Correction.** The original LOOK binder refused clicks on already revealed cells. The task logs those clicks before testing whether to charge. The repaired reader preserves those attempts, verifies paid clicks against the recorded price and matches the ordered reveals and final earnings. Both charges remain in the ledger.',
@@ -299,9 +382,10 @@ def build():
           '', '**Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.',
           '', f'{initial} of {len(w.INITIAL)} initial units have checked local reports ({100*initial/len(w.INITIAL):.1f}%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have {len(records)-initial} of {len(w.UNITS)-len(w.INITIAL)} reports. Overall {len(records)}/{len(w.UNITS)} ({100*len(records)/len(w.UNITS):.1f}%). Publication is verified separately. Records as of {stamp}.',
           '', 'The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.',
-          *recovery,'',*comparison_table(records),'',*sensitivity_table(records),
+          *recovery,'',*comparison_table(records),*sensitivity_table(records),'',*diagnostic_table(records),'## Accounting and queue',
           '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. Workstation worker limit {queue.width()}. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.',
-          '', 'All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours. LOOK-bracket is a separate rank-five extension to the preceding 32 units. Its 18,000 CPU-second cap fits the current allowance.',
+          '', 'Sounding Line owns all builds and release checks. Forecasts are seconds for whole units. Blocked work contributes no ready hours. The [bracket](../design/stage-15/week13/LOOK_BRACKET.md), [three further comparisons](../design/stage-15/week13/RANK5.md) and [verification](../design/stage-15/week13/TRANSFER_CHECK.md) have separate receipts. No allowance increased.',
+          '', 'The registered queue is exhausted. The Sunday return remains open. A fresh human comparison needs an unexposed panel from the study owner. Timing the learning response requires an independently recorded event and a test that rejects nearby permanent changes. An additional pass through the same trials cannot meet either requirement.',
           '', '| Unit | State or release | Attempts and CPU seconds | Forecast | Cap |','|---|---|---|---:|---:|',*rows,
           '', '## Comparisons and limits','']
     for u,r in records.items():

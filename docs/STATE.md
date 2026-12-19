@@ -2,7 +2,7 @@
 
 ## December 18 · Week 13
 
-The first 32 units finished by 01:02 UTC on December 19. The [conditional audit](exchange/r48/W13-LOOK-resolution.md) includes one recovered numerical fit. The [operations log](../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) reconciles both charges and all saved draws. A separately registered [sensitivity check](design/stage-15/week13/LOOK_BRACKET.md) started at 01:08 UTC with one workstation CPU worker under the same ceiling.
+The ready list emptied at 01:53:25 UTC on December 19. All 37 units finished by 01:53:44, including one separate verification of the failed transfer control. The [operations log](../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) reconciles 37 successes and four failed attempts. The [sensitivity check](exchange/r48/W13-LOOK-bracket.md) leaves the original recovery failure intact. The [independent calculation](exchange/r48/W13-CHECK-transfer.md) reproduced the transfer control failure. The primary comparison is void. No new theory claim follows.
 
 The [Sunday leg](design/stage-15/week13/SHEET_2026-12-18.md) has a separate run directory and uses the same slot bank. [Unit register, attempts and report links](exchange/WEEK13_RETURN.md) · [Aggregate exchange](exchange/NS1/S/INDEX.md). The workstation starts with one CPU worker. Friday's preceding closure must clear before the five-worker limit takes effect. No guest GPU window is held.
 

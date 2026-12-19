@@ -1,0 +1,39 @@
+quantity,estimate,lower,upper,size,unit,observations,reading
+fixed states,14561,,,,opportunities,,descriptive
+held people,250,,,,participants,,descriptive
+frozen margin,0.005,,,,nats per decision,,descriptive
+gain-0.00525 oracle,0.005250000000000016,,,,nats per decision,,descriptive
+gain-0.00550 oracle,0.005500000000000004,,,,nats per decision,,descriptive
+gain-0.00600 oracle,0.006000000030846634,,,,nats per decision,,descriptive
+gain-0.00750 oracle,0.0074999999998231716,,,,nats per decision,,descriptive
+pilot CPU,165.28125,,,,seconds including setup,,descriptive
+audit count,200,,,,sets per kind,,descriptive
+direct audit mean gain,-2.7025271315294073e-05,,,,nats per decision,,descriptive
+direct audit positive lower bound,0,,,200,sets,,descriptive
+direct audit clears,0,0.0,3.6550680710297607,200,sets,,descriptive
+motor audit mean gain,-1.8413309401564852e-05,,,,nats per decision,,descriptive
+motor audit positive lower bound,0,,,200,sets,,descriptive
+motor audit clears,0,0.0,3.6550680710297607,200,sets,,descriptive
+nonlinear motor audit mean gain,-2.9160082583063125e-05,,,,nats per decision,,descriptive
+nonlinear motor audit positive lower bound,0,,,200,sets,,descriptive
+nonlinear motor audit clears,0,0.0,3.6550680710297607,200,sets,,descriptive
+gain-0.00525 audit mean gain,0.005513250758873144,,,,nats per decision,,descriptive
+gain-0.00525 audit positive lower bound,200,,,200,sets,,descriptive
+gain-0.00525 audit clears,146,132.56948186249963,158.0393325067711,200,sets,,descriptive
+gain-0.00550 audit mean gain,0.006052880294310302,,,,nats per decision,,descriptive
+gain-0.00550 audit positive lower bound,200,,,200,sets,,descriptive
+gain-0.00550 audit clears,164,151.92378062319852,174.12621433032052,200,sets,,descriptive
+gain-0.00600 audit mean gain,0.006313376551148695,,,,nats per decision,,descriptive
+gain-0.00600 audit positive lower bound,200,,,200,sets,,descriptive
+gain-0.00600 audit clears,183,173.47896683408948,189.94081627395164,200,sets,,descriptive
+gain-0.00750 audit mean gain,0.007995618762590478,,,,nats per decision,,descriptive
+gain-0.00750 audit positive lower bound,200,,,200,sets,,descriptive
+gain-0.00750 audit clears,200,196.34493192897025,200.0,200,sets,,descriptive
+reversal,0,,,,one if triggered,,descriptive
+valid controls,1,,,,one if clear,,descriptive
+160 resolved,1,,,,one if a tested suffix clears,,descriptive
+160 first tested gain,0.0055,,,,nats per decision,,descriptive
+180 resolved,1,,,,one if a tested suffix clears,,descriptive
+180 first tested gain,0.006,,,,nats per decision,,descriptive
+omitted first audit sets,0,,,,sets,,descriptive
+certified fallback fits,0,,,,fits,,descriptive

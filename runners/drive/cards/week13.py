@@ -56,6 +56,10 @@ UNITS.update({
     'LOOK-equivalence': ('resolution', 3, 1800, 60, ('LOOK-start','LOOK-next','CHECK-look')),
     'LOOK-resolution': ('resolution', 5, 72000, 22000, ('LOOK-equivalence',)),
     'LOOK-bracket': ('bracket', 5, 18000, 2600, ('LOOK-resolution',)),
+    'SOURCE-stress': ('stress', 1, 300, 5, ('SOURCE',)),
+    'LEARN-shifts': ('stress', 1, 600, 10, ('LEARN-lengths','LEARN-event')),
+    'LOOK-transfer': ('transfer', 7, 12000, 1500, ('LOOK-horizons','CHECK-look')),
+    'CHECK-transfer': ('transfer_check', 4, 1800, 120, ('LOOK-transfer',)),
 })
 def mod(u):
     return importlib.import_module('.week13_'+UNITS[u][0],__package__)

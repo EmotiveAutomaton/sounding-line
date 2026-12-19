@@ -1,0 +1,309 @@
+{
+  "unit": "LEARN-shifts",
+  "attempt": "LEARN-shifts",
+  "completed": "2026-12-19T01:46:21.413672+00:00",
+  "terminal_sha256": "0183f1cc2bd02f6b4cea33f7ad902052db4f0d38fc65014643a93ac4fd294ed6",
+  "result_sha256": "36a4d10dcedb504511331537363bb13ce88978bab90073046f0f2f3e003d2f93",
+  "review_sha256": "1ad7c23d91852d2e64945ebc6b63a004ceec7d619a7ab2464f519e06e4301d28",
+  "cost_cpu_seconds": 0.875,
+  "scope": "synthetic",
+  "aggregate": {
+    "basis": "At 300 people the rivals above 20 of 200 were ramp, -2, -1, 1, 2. The useful transient cleared 18 times. At 1678 people the rivals above 20 of 200 were ramp, -2, -1, 1, 2. The useful transient cleared 182 times.",
+    "cells": [
+      {
+        "bound": 0.033996548385656834,
+        "failed": [
+          "ramp",
+          "-2",
+          "-1",
+          "1",
+          "2"
+        ],
+        "false": [
+          0,
+          171,
+          200,
+          195,
+          0,
+          200,
+          200
+        ],
+        "n": 300,
+        "ordinary": false,
+        "pilot_seconds": 0.003134500002488494,
+        "plants": [
+          2,
+          18,
+          142
+        ],
+        "repeat": [],
+        "reversal": false,
+        "strict": false
+      },
+      {
+        "bound": 0.013870037225726238,
+        "failed": [
+          "ramp",
+          "-2",
+          "-1",
+          "1",
+          "2"
+        ],
+        "false": [
+          0,
+          200,
+          200,
+          200,
+          1,
+          200,
+          200
+        ],
+        "n": 1678,
+        "ordinary": false,
+        "pilot_seconds": 0.0019099998753517866,
+        "plants": [
+          41,
+          182,
+          200
+        ],
+        "repeat": [],
+        "reversal": false,
+        "strict": false
+      }
+    ],
+    "headline": "300 false conditions above limit",
+    "intervals": {
+      "1678 audit 0.025": [
+        30.262114399103705,
+        53.53078415705704
+      ],
+      "1678 audit 0.05": [
+        172.29835830524078,
+        189.15714910878793
+      ],
+      "1678 audit 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 audit jump +0": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678 audit jump +1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 audit jump +2": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 audit jump -1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 audit jump -2": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 audit ramp": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678 audit stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 audit 0.025": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300 audit 0.05": [
+        10.842850891212061,
+        27.701641694759243
+      ],
+      "300 audit 0.1": [
+        128.3625095675418,
+        154.3686021273166
+      ],
+      "300 audit jump +0": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300 audit jump +1": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 audit jump +2": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 audit jump -1": [
+        188.5251297745466,
+        198.36676676185803
+      ],
+      "300 audit jump -2": [
+        196.34493192897025,
+        200.0
+      ],
+      "300 audit ramp": [
+        159.68770076527764,
+        180.1382754889585
+      ],
+      "300 audit stable": [
+        0.0,
+        3.6550680710297607
+      ]
+    },
+    "limit": "The timing perturbation tests one model of event alignment. Identical observed responses cannot identify their cause. The earlier qualification stays fixed.",
+    "method": "Retain the LEARN-lengths threshold for a three-day decay without delay or sign error. Compare permanent .10 jumps at five offsets in days, a ramp and no change with three decays. Report exact 95% binomial limits in sets of 200. Repeat large reversals once. A rival above 20 holds the layout even with 160 or 180 useful recoveries.",
+    "question": "Can a permanent jump near an event pass for a transient?",
+    "reading": "Description",
+    "rows": [
+      [
+        "300 audit stable",
+        0,
+        "sets"
+      ],
+      [
+        "300 audit ramp",
+        171,
+        "sets"
+      ],
+      [
+        "300 audit jump -2",
+        200,
+        "sets"
+      ],
+      [
+        "300 audit jump -1",
+        195,
+        "sets"
+      ],
+      [
+        "300 audit jump +0",
+        0,
+        "sets"
+      ],
+      [
+        "300 audit jump +1",
+        200,
+        "sets"
+      ],
+      [
+        "300 audit jump +2",
+        200,
+        "sets"
+      ],
+      [
+        "300 audit 0.025",
+        2,
+        "sets"
+      ],
+      [
+        "300 audit 0.05",
+        18,
+        "sets"
+      ],
+      [
+        "300 audit 0.1",
+        142,
+        "sets"
+      ],
+      [
+        "300 false conditions above limit",
+        5,
+        "of 7 rivals"
+      ],
+      [
+        "1678 audit stable",
+        0,
+        "sets"
+      ],
+      [
+        "1678 audit ramp",
+        200,
+        "sets"
+      ],
+      [
+        "1678 audit jump -2",
+        200,
+        "sets"
+      ],
+      [
+        "1678 audit jump -1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 audit jump +0",
+        1,
+        "sets"
+      ],
+      [
+        "1678 audit jump +1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 audit jump +2",
+        200,
+        "sets"
+      ],
+      [
+        "1678 audit 0.025",
+        41,
+        "sets"
+      ],
+      [
+        "1678 audit 0.05",
+        182,
+        "sets"
+      ],
+      [
+        "1678 audit 0.1",
+        200,
+        "sets"
+      ],
+      [
+        "1678 false conditions above limit",
+        5,
+        "of 7 rivals"
+      ]
+    ],
+    "sample": "Generated 56-day diaries at 75% observation, 300 or 1,678 people, centered on a signed event. Each of ten conditions per size has 20 excluded pilot sets and 200 independent audit sets.",
+    "sizes": {
+      "1678 audit 0.025": 200,
+      "1678 audit 0.05": 200,
+      "1678 audit 0.1": 200,
+      "1678 audit jump +0": 200,
+      "1678 audit jump +1": 200,
+      "1678 audit jump +2": 200,
+      "1678 audit jump -1": 200,
+      "1678 audit jump -2": 200,
+      "1678 audit ramp": 200,
+      "1678 audit stable": 200,
+      "300 audit 0.025": 200,
+      "300 audit 0.05": 200,
+      "300 audit 0.1": 200,
+      "300 audit jump +0": 200,
+      "300 audit jump +1": 200,
+      "300 audit jump +2": 200,
+      "300 audit jump -1": 200,
+      "300 audit jump -2": 200,
+      "300 audit ramp": 200,
+      "300 audit stable": 200
+    }
+  },
+  "operator_pins": {
+    "week13.py": "af0d439f5800b46debb6c3f0d9099aa5ce7829b6aae4e15a7e459bf9cfd258c5",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+    "week13_stress.py": "089996a4285dcf2dd9812b8027bb7c95aab5115ef808179cde8be658993ed35a",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc",
+    "RANK5.md": "867178a4d6d60142c02d5356f0faabf207731998d7fe6c30390da33c23c5d787"
+  }
+}

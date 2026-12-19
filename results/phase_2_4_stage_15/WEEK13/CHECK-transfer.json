@@ -1,0 +1,118 @@
+{
+  "unit": "CHECK-transfer",
+  "attempt": "CHECK-transfer",
+  "completed": "2026-12-19T01:53:44.864403+00:00",
+  "terminal_sha256": "94ee800295a8e93ff4ab4459b54eb4e0a32147a2ae11af6133eaa0a690367278",
+  "result_sha256": "87cd4f848a153095b11198550b23944fbdf5c6b18b3515020a57aad62dd8c9a2",
+  "review_sha256": "8cb5f95b1f4a20a82847c85678f57b490880d5124fcddf8efc2a6c593e0c8dd1",
+  "cost_cpu_seconds": 18.671875,
+  "scope": "exposed",
+  "aggregate": {
+    "basis": "3 of three layouts matched the saved scores, support and control counts.",
+    "headline": "layouts reproduced",
+    "limit": "A match verifies the calculation only. A failed control still voids the original comparison. The control range is the minimum and maximum of exactly the same exchanges.",
+    "method": "Recover the visible state from logged attempts with CHECK-look. Compute the cost relative to the chosen action. Rebuild the same participant and problem folds and the 200 within-person path rotations per layout. Verify a bijection, keep the original price and rival, compare counts exactly and require losses and gains within 0.00000001 nats.",
+    "question": "Does a separate calculation reproduce the failed transfer control?",
+    "reading": "Description",
+    "rival": "recorded transfer losses and exchanges",
+    "rows": [
+      [
+        "layouts reproduced",
+        3,
+        "of 3 layouts"
+      ],
+      [
+        "random maximum absolute difference",
+        1.1275702593849246e-17,
+        "nats per decision"
+      ],
+      [
+        "random controls reproduced",
+        200,
+        "of 200 exchanges"
+      ],
+      [
+        "random lowest control gain",
+        0.0052277721516795946,
+        "nats per decision"
+      ],
+      [
+        "random highest control gain",
+        0.00636576955682127,
+        "nats per decision"
+      ],
+      [
+        "random reconciled",
+        1,
+        "one for yes"
+      ],
+      [
+        "greedy maximum absolute difference",
+        2.220446049250313e-16,
+        "nats per decision"
+      ],
+      [
+        "greedy controls reproduced",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "greedy lowest control gain",
+        -0.017575329724258643,
+        "nats per decision"
+      ],
+      [
+        "greedy highest control gain",
+        -0.015910533804252093,
+        "nats per decision"
+      ],
+      [
+        "greedy reconciled",
+        1,
+        "one for yes"
+      ],
+      [
+        "extreme maximum absolute difference",
+        1.0408340855860843e-17,
+        "nats per decision"
+      ],
+      [
+        "extreme controls reproduced",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "extreme lowest control gain",
+        0.0014953054579470609,
+        "nats per decision"
+      ],
+      [
+        "extreme highest control gain",
+        0.0021878241812560944,
+        "nats per decision"
+      ],
+      [
+        "extreme reconciled",
+        1,
+        "one for yes"
+      ]
+    ],
+    "sample": "The same 7,500 exposed trials, 225 frozen coefficient sets and three price layouts. No new participants or fits.",
+    "sizes": {
+      "layouts reproduced": 3
+    }
+  },
+  "operator_pins": {
+    "week13.py": "fa93fc4632155c75fe88f06dd6efec1ec0370229a4b86c89af126fc9bbe92673",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_replay.py": "f40e1ac72d98f227a309823ecdf12e66108226be6dbf89cb9d5cc059fbd1d9c6",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_transfer_check.py": "d5319db6d110b40e041feeaf1e935ee59ebc63100276e32e332fd1e7b97d5c36",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc",
+    "TRANSFER_CHECK.md": "de6b47f14416bc177c14acd98f08bc842b04ea4778268264b77aab87164cd138"
+  }
+}

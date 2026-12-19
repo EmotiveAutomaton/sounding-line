@@ -3492,4 +3492,9 @@ One line per released estimate, check or inventory.
 | [S15-W13-RELEASE-conflict](../../docs/exchange/r48/W13-RELEASE-conflict.md) | description |
 | [S15-W13-LOOK-equivalence](../../docs/exchange/r48/W13-LOOK-equivalence.md) | description |
 | [S15-W13-LOOK-resolution](../../docs/exchange/r48/W13-LOOK-resolution.md) | description |
+| [S15-W13-LOOK-bracket](../../docs/exchange/r48/W13-LOOK-bracket.md) | description |
+| [S15-W13-SOURCE-stress](../../docs/exchange/r48/W13-SOURCE-stress.md) | description |
+| [S15-W13-LEARN-shifts](../../docs/exchange/r48/W13-LEARN-shifts.md) | description |
+| [S15-W13-LOOK-transfer](../../docs/exchange/r48/W13-LOOK-transfer.md) | void |
+| [S15-W13-CHECK-transfer](../../docs/exchange/r48/W13-CHECK-transfer.md) | description |
 <!-- End Week 13 evidence -->

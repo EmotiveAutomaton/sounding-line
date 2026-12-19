@@ -1,7 +1,7 @@
 {
   "schema": "NS1.1",
   "sender": "S",
-  "utc": "2026-12-19T01:10:45.233548+00:00",
+  "utc": "2026-12-19T01:58:39.068437+00:00",
   "registration_commit": "8ddc9ed92b0ac33a6030e6567214b0af73cb48e7",
   "source_pins": {
     "sheet": "9fe81f7307b110fe8ad3ea08d64bbf0e36cc12bd006f580a87f0518f697aff5e",
@@ -200,6 +200,46 @@
       "week13_resolution.py": "b31e46934c92d87f1610901eb0a8ddbb483645f3935df3dbb31dfd248f129190",
       "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
       "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "LOOK-bracket": {
+      "week13.py": "4e54f036ec3c7acf6c1c373168d89e6e9b4c962dbfbbec6a11dc9db1ab23042c",
+      "week13_bracket.py": "e2be6fa4c6cee1cfa0f449cb716692219ab4274dabb45f3ef51a1eb596e7e943",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_look.py": "5ebd302262dc2f30c9375cc1e2ea5f5d766574106023c024d6cb6c3ddf8b9014",
+      "week13_resolution.py": "b31e46934c92d87f1610901eb0a8ddbb483645f3935df3dbb31dfd248f129190",
+      "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "SOURCE-stress": {
+      "week13.py": "af0d439f5800b46debb6c3f0d9099aa5ce7829b6aae4e15a7e459bf9cfd258c5",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+      "week13_stress.py": "089996a4285dcf2dd9812b8027bb7c95aab5115ef808179cde8be658993ed35a",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "LEARN-shifts": {
+      "week13.py": "af0d439f5800b46debb6c3f0d9099aa5ce7829b6aae4e15a7e459bf9cfd258c5",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+      "week13_stress.py": "089996a4285dcf2dd9812b8027bb7c95aab5115ef808179cde8be658993ed35a",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "LOOK-transfer": {
+      "week13.py": "af0d439f5800b46debb6c3f0d9099aa5ce7829b6aae4e15a7e459bf9cfd258c5",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_look.py": "5ebd302262dc2f30c9375cc1e2ea5f5d766574106023c024d6cb6c3ddf8b9014",
+      "week13_resolution.py": "b31e46934c92d87f1610901eb0a8ddbb483645f3935df3dbb31dfd248f129190",
+      "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+      "week13_transfer.py": "6046ab423782e65301f6c5a219197c152c6c3cd3abda13f3f6e1b7c71c1fe7da",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "CHECK-transfer": {
+      "week13.py": "fa93fc4632155c75fe88f06dd6efec1ec0370229a4b86c89af126fc9bbe92673",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_replay.py": "f40e1ac72d98f227a309823ecdf12e66108226be6dbf89cb9d5cc059fbd1d9c6",
+      "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+      "week13_transfer_check.py": "d5319db6d110b40e041feeaf1e935ee59ebc63100276e32e332fd1e7b97d5c36",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
     }
   },
   "release_class": "P aggregate and generated examples",
@@ -207,15 +247,15 @@
   "files": {
     "INDEX.md": {
       "bytes": 1500,
-      "sha256": "e8f9d41418baad860e08729d48bc45e5f0b1d83c3fc926a1adaeb47a99393cdc"
+      "sha256": "d41cd9e32816a75c7a544d78522a813a874173ad579d91a4ca24888aeb08d45c"
     },
     "to-T.jsonl": {
-      "bytes": 33057,
-      "sha256": "2034fecfb2ea5fe83fa8625336dde986247444ec0dd8469ffc8e31eaecc43299"
+      "bytes": 38532,
+      "sha256": "00729fde7283b81c2e049f425a8964c4238ffee06688b1ffe872c9e12b9acd12"
     },
     "to-G.jsonl": {
-      "bytes": 33057,
-      "sha256": "6fa2f83c5254d78fee3848c440c0226a3e8855d690aa2438707c6abc0785fc31"
+      "bytes": 38532,
+      "sha256": "b684b12d0a07da4e1c890b4336cb88ddef7266a337ac3ec4bd08dd2d02ce24bc"
     }
   }
 }

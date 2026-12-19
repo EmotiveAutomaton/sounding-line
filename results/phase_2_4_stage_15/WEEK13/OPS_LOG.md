@@ -28,3 +28,23 @@ The repair finished at 01:02:36. Its Windows job used 1,408.078125 CPU-seconds, 
 The recount reconciled all 1,520 distinct sets against the two reviews. It checked the 415 recovered files byte for byte, excluded 120 pilots and 200 calibration sets, and reconstructed the counts from six groups of 200. The separate calculation used sorted null gains, paired interval endpoints and beta quantiles for exact binomial bounds. All means, counts, intervals and decisions matched. No reversal required a repeat. The SHA-256 of the ordered file inventory is `200560b64db71a57c214098c62790f473599512b2b8f6255dd62cf0411539c75`.
 
 The [report](../../../docs/exchange/r48/W13-LOOK-resolution.md) retains the failed recovery requirement. The [next comparison](../../../docs/design/stage-15/week13/LOOK_BRACKET.md) is a separate diagnostic. It entered the one-worker queue at 01:08:21 and started at 01:08:22 after source checks, constructed trials and review. No ready comparison waited during the build. No change to the ceiling or the prior closing duty.
+
+## December 19 UTC · resolution and transfer checks
+
+The [bracket](../../../docs/exchange/r48/W13-LOOK-bracket.md) finished at 01:36:44. Its block ended one second later. The independent recount verified all 1,540 file digests and distinct draw keys, excluded 140 pilots and reconstructed every count, exact binomial interval and recovery decision in 1,400 audits. No fit required the fallback. No reversal required a repeat. The ordered inventory has SHA-256 `54c55cd610ec1815c6132bb9485a49ca03802db6fcccc8f7c934f57360cc330c`. The original margin and reading stand.
+
+The [remaining diagnostics](../../../docs/design/stage-15/week13/RANK5.md) ran in the same single workstation slot. The table gives UTC start and end times, charged CPU seconds from the Windows jobs, and each immutable review. All five jobs exited successfully.
+
+| Unit | Start | End | CPU seconds | Review SHA-256 |
+|---|---|---|---:|---|
+| LOOK-bracket | 01:08:22 | 01:36:44 | 1680.609375 | `e08e559c2c50cdeb1ea6f59d530ac03834bf2fe25f7ec8fe30692ac48b57bb1d` |
+| SOURCE-stress | 01:46:14 | 01:46:16 | 0.765625 | `e7356331a017ffdb7a4e95364f9c7d8ca04c52289a5b3a98711bec33ce5bf924` |
+| LEARN-shifts | 01:46:19 | 01:46:21 | 0.875 | `1ad7c23d91852d2e64945ebc6b63a004ceec7d619a7ab2464f519e06e4301d28` |
+| LOOK-transfer | 01:48:09 | 01:50:03 | 112.078125 | `0f09638b24626497d25c0449c607dfdbfb2e25158b4f47f3f28608960dc16c1f` |
+| CHECK-transfer | 01:53:25 | 01:53:44 | 18.671875 | `8cb5f95b1f4a20a82847c85678f57b490880d5124fcddf8efc2a6c593e0c8dd1` |
+
+An independent enumeration with rational probabilities checked each of the 24 source cells, including the exact tie and fully copied reread. The timing audit used both original thresholds unchanged. Its false-call counts, exact intervals, ordering and hold decisions were checked on both layouts. No causal or human claim follows from either simulation.
+
+The transfer check held out the person fold, problem fold and price layout together. The random-price control failed. The [verification](../../../docs/exchange/r48/W13-CHECK-transfer.md) reconstructed the paid sequence separately from logged attempts and checked all 225 saved fits and 600 exchanges. Losses and gains agreed to within 0.00000001 nats. All 200 random-price exchanges passed, even the smallest gain exceeded .005. The test is void. No control, predictor or cutoff was changed. The ordered private fit inventory has SHA-256 `dcd2c3260705259662dbd3fca1b1aab24d4d8b918d8223a9e92c9520827e5e6f`.
+
+The ready list emptied at the final admission at 01:53:25 UTC. The last block closed at 01:53:45. The gaps between these blocks went to construction, fixture checks and review. No qualified successor remained waiting. The four failed attempts and 37 successful jobs total 4,663.234375 CPU-seconds, including 59.921875 for CHECK jobs. Nothing remains reserved. The prior closing table is due at 04:00 UTC. The Sunday clock and ceilings are unchanged.
