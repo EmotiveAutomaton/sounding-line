@@ -239,3 +239,11 @@ Does offer-scaled surprise improve personal prediction on the lead clock? The le
 Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (-1,) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Deliberately unavailable future feedback. Falsification only. Equal odds are a reference assumption. Assignment is unverified.
 
 [Report and table](../../../docs/exchange/r48/W14-OVERLAY-scaled-lead.md) · [Receipt](OVERLAY-scaled-lead.json)
+
+### S15-W14-OVERLAY-scaled-recovery
+
+Does offer-scaled surprise improve personal prediction on the recovery clock? The immediate gain should exceed the recovery gain after scaling to the two prize outcomes.
+
+Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (9, 10, 11, 12) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Equal odds are a reference assumption. Assignment is unverified.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-scaled-recovery.md) · [Receipt](OVERLAY-scaled-recovery.json)

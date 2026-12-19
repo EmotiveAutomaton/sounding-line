@@ -227,12 +227,19 @@ def build():
     rows=[]
     status={}
     queued={}
+    first_review={}
     for folder in sorted((w.STATE/'blocks').glob('*')):
         if (folder/'STATUS.json').is_file():
             states=read(folder/'STATUS.json')['states']
-            status.update(states)
-            for k,v in states.items():
-                if v=='ready':queued[k]=datetime.fromisoformat(read(folder/'PLAN.json')['at']).timestamp()
+            plan=read(folder/'PLAN.json')
+            # Transferring the same review to a successor preserves its original wait.
+            for item in plan['items']:
+                k=item['unit']
+                key=(k,item['hash'])
+                first_review.setdefault(key,datetime.fromisoformat(plan['at']).timestamp())
+                if k in states:
+                    status[k]=states[k]
+                    queued[k]=first_review[key]
     used=0.
     reserved=0.
     for u,(_,peak,cap,forecast,parents) in w.UNITS.items():

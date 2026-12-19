@@ -103287,4 +103287,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. This diagnostic uses the next trial, unavailable at the time of choice. Keep the paired sham and all five windows together before interpretation. Deliberately unavailable future feedback. Falsification only. Equal odds are a reference assumption. Assignment is unverified.
 
 OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-scaled-lead.md).
+
+### S15-W14-OVERLAY-scaled-recovery
+
+Does offer-scaled surprise improve personal prediction on the recovery clock? The immediate gain should exceed the recovery gain after scaling to the two prize outcomes.
+
+**Method.** Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (9, 10, 11, 12) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| With observed gamble | 326222 |  decisions |
+| Selected boundary penalties | 0 |  fits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Equal odds are a reference assumption. Assignment is unverified.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-scaled-recovery.md).
 <!-- End Week 14 evidence -->

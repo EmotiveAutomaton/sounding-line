@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 recovery handoff
+
+Match the [offer-scaled recovery fit](docs/exchange/r48/W14-OVERLAY-scaled-recovery.md) to its sham. The lead and middle shams started first. Reconcile all five pairs in registered order, regardless of completion order. Keep the three remaining simulations and the common diary comparison under their existing limits.
+
 ## December 19 · Week 14 common shift and lead
 
 The common shift and scaled lead checks are filed. Match the lead to its sham on identical support. Reconcile recovery, short and middle pairs and the remaining simulations before interpreting the pattern. Keep the common diary comparison behind timing admissions.

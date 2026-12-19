@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 recovery handoff
+
+The [offer-scaled recovery check](exchange/r48/W14-OVERLAY-scaled-recovery.md) finished on December 19 at 21:25 UTC. The original timing dispatcher exited after a shared lease disappeared during a memory check. Its worker finished normally. The successor started the lead and middle shams. All six transferred reviews match the original plan.
+
 ## December 19 · Week 14 common shift and lead
 
 The [common shift](exchange/r48/W14-OVERLAY-common.md) and [offer-scaled lead](exchange/r48/W14-OVERLAY-scaled-lead.md) finished on December 19 at 21:13 and 21:15 UTC. The recovery fit started at 21:14 UTC. Use the worker reservations and terminal receipts to reconcile the timing dispatcher.
