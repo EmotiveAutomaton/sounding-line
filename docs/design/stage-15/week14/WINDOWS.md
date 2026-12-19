@@ -9,3 +9,7 @@ Preserve the conditional play sample and offer-adjusted policies. Average advers
 Lessons read: LESSONS sections 2–5, CONTROLS section 1. Gates, null/alternative/direction: no incremental prediction versus positive personal gain. Failure direction: selecting returners can make movement too high and averaging safe exposures can make it too low. Verdict bands per arm, exhaustive: missing or corrupt folds void. Gains below the margin or intervals crossing zero remain descriptive. Above the margin still requires the rival controls and the donor contrast. No automatic change to a claim.
 
 The 111-second initial game fit used 15 choice fits with longer trial sequences. Budget 1,800 seconds per clock for nine times the fits plus overhead. Cap each at 6,000 CPU-seconds. Checkpoint each held fold with exact source pins. A failed job gets one retry. No extra budget, GPU or source permissions. The extended command uses the same Week 14 ledger, leases, limits and pinned base dispatch code. Use the extended entry for all subsequent admissions.
+
+## Runtime correction
+
+The first timing attempt encountered a training mask with the same name as the fitting helper. The unstarted reviews in block 1797679390612969700 are superseded. Preserve the failure charge. Require an end-to-end constructed fit before requalification of each clock. Keep the lags, split, estimands, controls and caps unchanged. No original review may launch against this revised design.

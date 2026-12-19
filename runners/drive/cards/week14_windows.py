@@ -39,7 +39,7 @@ def fixture(u):
             not np.array_equal(later,clocks(a,(-1,))[0][:,0]),'Lead leakage')
     return dict(**g.fixture(u),boundaries=True,window=WINDOWS[u.split('-')[-1]][0])
 
-def train(X,y,tr,te,c):
+def fit_loss(X,y,tr,te,c):
     mu=X[tr].mean(0)
     sd=np.maximum(1.e-7,X[tr].std(0))
     m=LogisticRegression(C=c,max_iter=500,tol=1e-7).fit((X[tr]-mu)/sd,y[tr])
@@ -158,10 +158,10 @@ def panel(x,start,count,u,d,seed=0):
                 inner=(k+1)%5
                 risks=[]
                 for c in cs:
-                    loss=train(A,y,(f!=k)&(f!=inner),f==inner,c)
+                    loss=fit_loss(A,y,(f!=k)&(f!=inner),f==inner,c)
                     risks.append(means(loss,person[f==inner]).mean())
                 idx=int(np.argmin(risks))
-                test=train(A,y,f!=k,f==k,cs[idx])
+                test=fit_loss(A,y,f!=k,f==k,cs[idx])
                 values=means(test,person[f==k])
                 dat=[idx,values.tolist()]
                 rec=dict(pin=pins,key=path,hash=digest(dat),data=dat)
