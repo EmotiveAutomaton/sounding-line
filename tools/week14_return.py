@@ -1,7 +1,7 @@
 """Week 14 release. Only draw from checked, settled local terminals."""
 from runners.drive.cards import week14 as w
 from runners.stage14.common import read, filehash, REPO, freeze, now
-from tools import week14_scaled as queue, week14_index as index, r48_reports as rr
+from tools import week14_transport as queue, week14_index as index, r48_reports as rr
 from tools.week11_reports import save,field
 import argparse, hashlib, io, csv, json, subprocess, time, re
 from datetime import datetime,timezone
@@ -96,6 +96,8 @@ PRED={
 'DYAD-casino':'Early mentions may beat a prior on a different dialogue.',
 'BST2009':'The observed points should form 95 triples but cannot supply absent paths.'}
 
+PRED[queue.COMMON]='The frozen 0057 context forecast should improve on the frozen marginal in 0056 by more than .005 nats per observed item.'
+
 for clock in queue.SCALED:
     PRED[clock]=('The sham sign should give no private timing advantage.' if '-sham-' in clock else
                  'The lead is a falsification check only.' if clock.endswith('lead') else
@@ -130,6 +132,8 @@ def register(u,rec):
     src='[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md).'
     body=x['method']+f" [Operator](../../../runners/drive/cards/week14_{w.UNITS[u][0]}.py)."
     basis='Exact bookkeeping only.' if scope(u)=='fixture' else 'Coverage or exploratory comparison only. No confirmatory conclusion.'
+    if u == queue.COMMON:
+        src+=' [Common fields and frozen forecasts](../../design/stage-15/week14/COMMON_FIELDS.md).'
     if u in queue.SCALED:
         src+=' [Offer-scaled and sham clocks](../../design/stage-15/week14/SCALED_CLOCKS.md).'
     if u in queue.CHECKS:
@@ -295,13 +299,13 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 The table links each completed unit to the prediction, population, paired results, limitations, withholding rule, operator and numerical table. All human comparisons here use exposed sources. Full verification and new evidence have separate roles. The second eligibility count checks the roster only.
 
 - OVERLAY. Keep the three rivals separate. Check the timing reconstruction before extending full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
-- PARAGON. The second diary is a separate refit. Freeze the common item and situation crosswalk before transport, crossover, ordinal controls and time-use comparisons. No promotion from simultaneous ratings.
+- PARAGON. The first second-diary estimate is a separate refit. The transport reference freezes five social ratings and twelve outputs. Situation holdouts, response contrasts, ordinal competitors and time-use comparisons remain distinct. No promotion from simultaneous ratings.
 - REPAIR. The first timing and role counts leave onset and identity uncertain. Verify the 0039 and 0072 response clocks before directional tests. Require a defensible reference clock before interpreting reactivation or certainty.
 - LOOK and SPOTLIGHT. Compare regenerated policies with fixed prefixes. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The next ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The next ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)
