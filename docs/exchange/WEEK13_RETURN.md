@@ -1,4 +1,4 @@
-The ready list has been empty since 2026-12-19T01:53:25 UTC. The last job finished at 2026-12-19T01:53:44 UTC. Oldest eligible wait at most 0.000 hours. 39.02 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
+The ready list has been empty since 2026-12-19T01:53:25 UTC. The last job finished at 2026-12-19T01:53:44 UTC. Oldest eligible wait at most 0.000 hours. 36.90 hours to the Sunday return. [Week 11 closing table](WEEK11_CLOSING_TABLE.md) filed and verified.
 
 # Week 13 · What is worth finding out?
 
@@ -8,7 +8,7 @@ The ready list has been empty since 2026-12-19T01:53:25 UTC. The last job finish
 
 **Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.
 
-23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 14 of 14 reports. Overall 37/37 (100.0%). Publication is verified separately. Records as of 2026-12-19T01:58:39.068437+00:00.
+23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 14 of 14 reports. Overall 37/37 (100.0%). All 37 reports were verified on [GitHub](https://github.com/EmotiveAutomaton/sounding-line/commit/65a1442bb6dce15310c9a13183948b92051aba89). Queue checked at 2026-12-19T04:05:58.383478+00:00.
 
 The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.
 
@@ -83,7 +83,7 @@ The random-price comparison is void. All 200 control exchanges cleared the test,
 
 ## Accounting and queue
 
-CPU used 4,663.2344 seconds including failures. Reserved 0 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
+CPU used 4,663.2344 seconds including failures. Reserved 0 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 5. No device loan is required. The finite list falls short of three times remaining capacity. No unqualified new population, GPU loan or unapproved job counts as ready work.
 
 Sounding Line owns all builds and release checks. Forecasts are seconds for whole units. Blocked work contributes no ready hours. The [bracket](../design/stage-15/week13/LOOK_BRACKET.md), [three further comparisons](../design/stage-15/week13/RANK5.md) and [verification](../design/stage-15/week13/TRANSFER_CHECK.md) have separate receipts. No allowance increased.
 

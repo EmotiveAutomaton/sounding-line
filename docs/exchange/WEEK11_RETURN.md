@@ -2,6 +2,8 @@ The ready list has been empty since 2026-12-16 20:47 UTC.
 
 # Week 11 · Round 44 · Block 151
 
+[Week 11 closing table](WEEK11_CLOSING_TABLE.md) · Filed at the December 19, 04:00 UTC checkpoint. The Block 151 snapshot below preserves the earlier queue and cost figures.
+
 Measured 2026-12-17 02:28 UTC. December 15 sheet and addendum only. 162 of 162 units filed (100.0%). 162 have finished locally, including filed units. The base list has 159 units including the mirror. Of 16 conditional units, 3 opened (U14b-cal, U13-0056, U13-0057). The others stay outside the denominator.
 
 

@@ -4,7 +4,7 @@
 
 All [37 registered units](docs/exchange/WEEK13_RETURN.md) finished. Retain the [original recovery failure](docs/exchange/r48/W13-LOOK-resolution.md) and the [void transfer comparison](docs/exchange/r48/W13-LOOK-transfer.md). The [independent check](docs/exchange/r48/W13-CHECK-transfer.md) reproduces the failure. A prospective comparison needs independently varied leads at fixed price, effort, position and weight. The [event detector](docs/exchange/r48/W13-LEARN-shifts.md) still mistakes nearby permanent changes for transients. No further search of these same layouts is queued.
 
-File and verify the Week 11 closing table at the December 19 04:00 UTC event. Apply the five-worker workstation cap only after that verification. Keep the Sunday freeze, drain, seal and final return on their original clock.
+WK11T is [filed and verified](docs/exchange/WEEK11_CLOSING_TABLE.md). The workstation now allows up to five Sounding Line CPU workers in Gear 2. Keep the Sunday freeze at 14:00 UTC, drain at 15:30, seal at 16:15 and final return at 17:00. Reconcile the 37 units and all 41 attempts at close.
 
 ## December 18 · Week 12
 

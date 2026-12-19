@@ -4,7 +4,7 @@
 
 The ready list emptied at 01:53:25 UTC on December 19. All 37 units finished by 01:53:44, including one separate verification of the failed transfer control. The [operations log](../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) reconciles 37 successes and four failed attempts. The [sensitivity check](exchange/r48/W13-LOOK-bracket.md) leaves the original recovery failure intact. The [independent calculation](exchange/r48/W13-CHECK-transfer.md) reproduced the transfer control failure. The primary comparison is void. No new theory claim follows.
 
-The [Sunday leg](design/stage-15/week13/SHEET_2026-12-18.md) has a separate run directory and uses the same slot bank. [Unit register, attempts and report links](exchange/WEEK13_RETURN.md) · [Aggregate exchange](exchange/NS1/S/INDEX.md). The workstation starts with one CPU worker. Friday's preceding closure must clear before the five-worker limit takes effect. No guest GPU window is held.
+The [Sunday leg](design/stage-15/week13/SHEET_2026-12-18.md) has a separate run directory and uses the same slot bank. [Unit register, attempts and report links](exchange/WEEK13_RETURN.md) · [Aggregate exchange](exchange/NS1/S/INDEX.md). The [Week 11 closing table](exchange/WEEK11_CLOSING_TABLE.md) covers 481 released reports through Block 151 and 63 other dispositions. After verifying [the published table](https://github.com/EmotiveAutomaton/sounding-line/commit/54665c3a7a8ea59f4410ca068f02c559680217c3) at 04:04 UTC on December 19, the workstation moved to Gear 2 with a maximum of five Sounding Line CPU workers. Spark remains in Gear 2. Neither host has an eligible study waiting. No guest GPU window is held.
 
 ## December 18 · Week 12
 
