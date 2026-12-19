@@ -1,0 +1,13 @@
+# OVERLAY · Positive recovery and general lapses
+
+These two controls were requested by the December 19 sheet in the section on response return. They address one question left by OVERLAY-game. Can the original lag-one screen detect a strong return when the old direction is known, and can a random lapse pass it without retrieving any old preference?
+
+## DESIGN CHECK
+
+Lessons read: LESSONS sections 2–5 and CONTROLS section 1. Gates, null/alternative/direction: the lapse arm has no personal retrieval. The planted return arm should gain more than .005 nats with a positive lower fitted-player interval, and improve on the matched donor. Failure direction: a lapse that looks like personal return drives the false-positive rate too high. Weak measurement or a misspecified interaction pushes sensitivity too low. Verdict bands per arm, exhaustive: a partial or corrupted bank is unresolved. At least 21 positive screens in 200 lapse panels voids a specific reading. The planted arm reports the observed recovery rate and donor comparisons without a new decision threshold. No generated result changes a human verdict.
+
+Freeze 200 paired seeds. Use the exposure schedule of all eligible returning players. Calibrate the same baseline from the first three plays as in [the earlier rivals](RIVALS.md). Add one equally likely positive or negative 1.5 log-odds shift for each player in play one. All players then revert to their own baseline. In play four and later, on the next decision within a play after a chosen gamble draws low, replace the baseline probability with an 80% mixture component. That component is the old policy in the return world and a fair coin in the lapse world. Use identical random uniforms until the policies diverge. Preserve offers, payment rules and play boundaries. Lower draws following safe choices have no effect. The paired seeds couple simulations, with subsequent on-policy exposures allowed to differ.
+
+Refit the full lag-one screen, including policies, folds and donor assignments, separately on each complete panel. Use 2,000 fitted-player resamples, count positive screens using the original rule, and separately count positive screens that also beat the donor. The return and a payoff change favoring the old choice may be observationally identical. No inhibition or optimality inference follows.
+
+The first two comparable generated-policy banks had roughly 155–165 measured CPU-seconds per panel over their first 30 panels. Budget 43,000 seconds per bank including margin and reporting, with a 51,000-second cap each in the existing envelope. Preserve one immutable checkpoint per panel. Reuse only matching completed panel IDs on a single charged retry. If the clock no longer fits, retain a partial bank without a verdict.

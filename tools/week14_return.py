@@ -11,7 +11,7 @@ RELEASE=rr.EXCHANGE/'WEEK14_RETURN.md'
 NS=rr.EXCHANGE/'NS1/S/dec19c/01-bind'
 def scope(u):
     if u in ('BIND','CLOCK'):return 'fixture'
-    if u in ('OVERLAY-stationary','OVERLAY-common'):return 'synthetic'
+    if u in ('OVERLAY-stationary','OVERLAY-common','OVERLAY-planted','OVERLAY-lapse'):return 'synthetic'
     return 'exposed'
 def git(*args):return subprocess.check_output(['git',*args],cwd=REPO).decode().strip()
 def verify(u):
@@ -58,6 +58,9 @@ for clock in queue.EXTRA:
 for u in queue.CHECKS:
     PRED[u]='Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.'
 
+PRED['OVERLAY-planted']='The screen should detect an imposed personal return beyond a matched donor.'
+PRED['OVERLAY-lapse']='An impersonal lapse should rarely cross the private-return screen.'
+
 def register(u,rec):
     x=rec['aggregate']
     tag='W14-'+u
@@ -78,6 +81,9 @@ def register(u,rec):
     src='[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md).'
     body=x['method']+f" [Operator](../../../runners/drive/cards/week14_{w.UNITS[u][0]}.py)."
     basis='Exact bookkeeping only.' if scope(u)=='fixture' else 'Coverage or exploratory comparison only. No confirmatory conclusion.'
+    if u in queue.CHECKS:
+        basis='Agreement verifies an implementation on the same observations. It cannot establish a mechanism.' if all(r[1]==1 for r in x['rows'][:2]) else 'Discrepancy. Hold for review.'
+        src+=' [Independent protocol](../../design/stage-15/week14/CHECK_WINDOWS.md).'
     return dict(week=14,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
         prediction=PRED.get(u,'A rival without private retrieval should rarely clear the complete predictive screen.'),source=src,sample=x['sample'],method=body,verdict='description',
         basis=basis,limit=x['limit'],headline=x.get('headline',rows[0]['quantity']),status='Aggregate release',
@@ -202,6 +208,9 @@ def build():
             timing.append(f"| [{u}](r48/W14-{u}.md) | {score(u,'Own gain')} | {score(u,'Own advantage over donor')} | {price(u)} |")
     if all(u in records for u in queue.EXTRA):
         timing.extend(['','All five estimates fall below the registered .005-nat margin. Keep the direct model on this panel. The signal may depend on the specific offer history or the decision to return. This comparison cannot establish whether an earlier routine survives. The [independent checks](../design/stage-15/week14/CHECK_WINDOWS.md) test implementation agreement on the same people. STALLED · DESCRIPTIVE ONLY.'])
+    if all(u in records for u in queue.CHECKS):
+        agreed=sum(all(row[1]==1 for row in records[u]['aggregate']['rows'][:2]) for u in queue.CHECKS)
+        timing.extend(['',f'Independent reconstruction matched the denominators, signs and losses rounded to three decimals in {agreed} of five clocks. The two implementations use the same people. Hold any discrepancy for review. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) test whether a return can be detected and whether a lapse can mimic it.'])
     report=f"""{line}
 
 # Week 14 · Player timing return
@@ -224,7 +233,7 @@ Positive gain means lower loss than the rival. Brackets show fitted-sample resam
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used {used:.3f} CPU-seconds including the failed diary and timing attempts. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. The three 200-panel rival banks are independent jobs. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used {used:.3f} CPU-seconds including the failed diary and timing attempts. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -241,7 +250,7 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The independent checks have their own block. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)

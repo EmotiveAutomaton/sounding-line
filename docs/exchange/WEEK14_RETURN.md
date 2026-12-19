@@ -1,8 +1,8 @@
-3 reviewed units waiting, longest queued 0.02 h. 5 running. 20/28 built units complete locally (71.4%). 28.35 hours to Sunday handoff.
+Ready list empty since 2026-12-19T12:44:33 UTC. No eligible unit waiting. 5 running. 25/30 built units complete locally (83.3%). 28.21 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T12:39:05.749208+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T12:47:13.486516+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 10/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -30,9 +30,11 @@ The five clocks use the same 4,240 returning players and 359,227 decisions. Each
 
 All five estimates fall below the registered .005-nat margin. Keep the direct model on this panel. The signal may depend on the specific offer history or the decision to return. This comparison cannot establish whether an earlier routine survives. The [independent checks](../design/stage-15/week14/CHECK_WINDOWS.md) test implementation agreement on the same people. STALLED · DESCRIPTIVE ONLY.
 
+Independent reconstruction matched the denominators, signs and losses rounded to three decimals in 5 of five clocks. The two implementations use the same people. Hold any discrepancy for review. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) test whether a return can be detected and whether a lapse can mimic it.
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 4078.250 CPU-seconds including the failed diary and timing attempts. Open reservations total 138,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. The three 200-panel rival banks are independent jobs. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 4668.188 CPU-seconds including the failed diary and timing attempts. Open reservations total 228,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -59,11 +61,13 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | OVERLAY-short | [report](r48/W14-OVERLAY-short.md) | complete 604.1094 | 1800 | 6000 |
 | OVERLAY-middle | [report](r48/W14-OVERLAY-middle.md) | complete 728.0625 | 1800 | 6000 |
 | OVERLAY-recovery | [report](r48/W14-OVERLAY-recovery.md) | failed 14.6875, complete 691.6406 | 1800 | 6000 |
-| CHECK14-immediate | running | reserved 6000 | 2400 | 6000 |
-| CHECK14-lead | running | reserved 6000 | 2400 | 6000 |
-| CHECK14-short | ready | — | 2400 | 6000 |
-| CHECK14-middle | ready | — | 2400 | 6000 |
-| CHECK14-recovery | ready | — | 2400 | 6000 |
+| CHECK14-immediate | [report](r48/W14-CHECK14-immediate.md) | complete 123.1250 | 2400 | 6000 |
+| CHECK14-lead | [report](r48/W14-CHECK14-lead.md) | complete 123.5938 | 2400 | 6000 |
+| CHECK14-short | [report](r48/W14-CHECK14-short.md) | complete 120.6562 | 2400 | 6000 |
+| CHECK14-middle | [report](r48/W14-CHECK14-middle.md) | complete 101.8594 | 2400 | 6000 |
+| CHECK14-recovery | [report](r48/W14-CHECK14-recovery.md) | complete 120.7031 | 2400 | 6000 |
+| OVERLAY-planted | running | reserved 51000 | 43000 | 51000 |
+| OVERLAY-lapse | running | reserved 51000 | 43000 | 51000 |
 
 ## Coverage and reopening conditions
 
@@ -76,4 +80,4 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The independent checks have their own block. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.

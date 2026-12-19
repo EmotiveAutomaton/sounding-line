@@ -1,0 +1,89 @@
+{
+  "unit": "CHECK14-middle",
+  "attempt": "CHECK14-middle",
+  "completed": "2026-12-19T12:43:50.292528+00:00",
+  "terminal_sha256": "c614ad3a38d8ab430a51a68122700f89eb714c835fdee954ac0c3f9456ede807",
+  "result_sha256": "a50081185798012730deb40f6bbc506f1fce8c8b50fb181bad5a0998ec673453",
+  "review_sha256": "7cd30a1e318aabcf5e09b43fd1bd9272f516495055e44a751b0e902423ce74a1",
+  "cost_cpu_seconds": 101.859375,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "Technical agreement only. The same people contribute to both fits.",
+    "method": "Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction.",
+    "question": "Does the independent middle clock refit agree?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Exact support agreement",
+        1,
+        "indicator"
+      ],
+      [
+        "Rounded losses and signs agree",
+        1,
+        "indicator"
+      ],
+      [
+        "Players",
+        4240,
+        "players"
+      ],
+      [
+        "Decisions",
+        359227,
+        "choices"
+      ],
+      [
+        "Decisions with gamble",
+        334603,
+        "choices"
+      ],
+      [
+        "Rebuilt Direct loss",
+        0.52598352229583,
+        "nats per decision"
+      ],
+      [
+        "Difference in Direct loss",
+        1.838079910498891e-09,
+        "nats per decision"
+      ],
+      [
+        "Rebuilt Own gain",
+        -4.79468042058506e-06,
+        "nats per decision"
+      ],
+      [
+        "Difference in Own gain",
+        1.7008825865668669e-09,
+        "nats per decision"
+      ],
+      [
+        "Rebuilt Own advantage over donor",
+        -1.3458344658424576e-05,
+        "nats per decision"
+      ],
+      [
+        "Difference in Own advantage over donor",
+        -3.6325974927315963e-09,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Rutledge repeat players with four or more plays. Common trials 13 to 29 after play three."
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_rebuild.py": "c9ab22205677884afc808112da4aa7ddcf705db1eb14495424fc73bd51f2367f",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_next.py": "d4328f064ecf9972e3abb3b6d179aeb869f0871f878fd9e929d417e4545df467"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "CHECK_WINDOWS.md": "c449449ccddd1e3e8ed663a49084676723c2e09a9b98ab0aa2fc01c64de832cf",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WINDOWS.md": "62c47f1793ded490ac573c8ac3ba1e5f7b4201532e0f1cf659b9e64cfe8633b6"
+  }
+}

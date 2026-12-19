@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 independent reconstruction
+
+Verify each [control bank](docs/exchange/WEEK14_RETURN.md#admission-and-accounting) from its own checkpoint and charge chain. Check the exchange forecast against its cap first. Keep the paired controls separate and preserve the return and lapse contrast. Revisit the source opportunities and both Sunday duties at the next scheduled review.
+
 ## December 19 · Week 14 timing return
 
 Verify the [independent timing fits](docs/design/stage-15/week14/CHECK_WINDOWS.md) against the five frozen comparisons. Trace discrepancies before interpretation. Monitor the exchange bank against its CPU cap. Keep the other two rival banks independent and prepare the next eligible source under the [sheet](docs/design/stage-15/week14/SHEET_2026-12-19.md).

@@ -159,3 +159,43 @@ Does the personal interaction improve loss on the recovery clock? Private gain s
 Use shifts (9, 10, 11, 12) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_windows.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
 
 [Report and table](../../../docs/exchange/r48/W14-OVERLAY-recovery.md) · [Receipt](OVERLAY-recovery.json)
+
+### S15-W14-CHECK14-immediate
+
+Does the independent immediate clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-immediate.md) · [Receipt](CHECK14-immediate.json)
+
+### S15-W14-CHECK14-lead
+
+Does the independent lead clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-lead.md) · [Receipt](CHECK14-lead.json)
+
+### S15-W14-CHECK14-short
+
+Does the independent short clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-short.md) · [Receipt](CHECK14-short.json)
+
+### S15-W14-CHECK14-middle
+
+Does the independent middle clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-middle.md) · [Receipt](CHECK14-middle.json)
+
+### S15-W14-CHECK14-recovery
+
+Does the independent recovery clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py). Technical agreement only. The same people contribute to both fits.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-recovery.md) · [Receipt](CHECK14-recovery.json)

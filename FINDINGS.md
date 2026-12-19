@@ -103097,4 +103097,99 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks.
 
 OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-recovery.md).
+
+### S15-W14-CHECK14-immediate
+
+Does the independent immediate clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+**Method.** Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Exact support agreement | 1 |  indicator |
+| Rounded losses and signs agree | 1 |  indicator |
+| Players | 4240 |  players |
+| Decisions | 359227 |  choices |
+
+Description. Agreement verifies an implementation on the same observations. It cannot establish a mechanism. Technical agreement only. The same people contribute to both fits.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-immediate.md).
+
+### S15-W14-CHECK14-lead
+
+Does the independent lead clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+**Method.** Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Exact support agreement | 1 |  indicator |
+| Rounded losses and signs agree | 1 |  indicator |
+| Players | 4240 |  players |
+| Decisions | 359227 |  choices |
+
+Description. Agreement verifies an implementation on the same observations. It cannot establish a mechanism. Technical agreement only. The same people contribute to both fits.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-lead.md).
+
+### S15-W14-CHECK14-short
+
+Does the independent short clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+**Method.** Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Exact support agreement | 1 |  indicator |
+| Rounded losses and signs agree | 1 |  indicator |
+| Players | 4240 |  players |
+| Decisions | 359227 |  choices |
+
+Description. Agreement verifies an implementation on the same observations. It cannot establish a mechanism. Technical agreement only. The same people contribute to both fits.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-short.md).
+
+### S15-W14-CHECK14-middle
+
+Does the independent middle clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+**Method.** Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Exact support agreement | 1 |  indicator |
+| Rounded losses and signs agree | 1 |  indicator |
+| Players | 4240 |  players |
+| Decisions | 359227 |  choices |
+
+Description. Agreement verifies an implementation on the same observations. It cannot establish a mechanism. Technical agreement only. The same people contribute to both fits.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-middle.md).
+
+### S15-W14-CHECK14-recovery
+
+Does the independent recovery clock refit agree? Independent construction and IRLS should recover identical support, direction and loss rounded to three decimals.
+
+**Method.** Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Exact support agreement | 1 |  indicator |
+| Rounded losses and signs agree | 1 |  indicator |
+| Players | 4240 |  players |
+| Decisions | 359227 |  choices |
+
+Description. Agreement verifies an implementation on the same observations. It cannot establish a mechanism. Technical agreement only. The same people contribute to both fits.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-recovery.md).
 <!-- End Week 14 evidence -->

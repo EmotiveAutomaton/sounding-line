@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 independent reconstruction
+
+The five [independent timing checks](exchange/WEEK14_RETURN.md#timing-after-a-gamble) finished. The original three control banks continue. Two [paired simulations](design/stage-15/week14/RECOVERY_CONTROLS.md) share the five-worker workstation cap. Neither comparison needs a GPU or Spark loan.
+
 ## December 19 · Week 14 timing return
 
 All five [player timing comparisons](exchange/WEEK14_RETURN.md#timing-after-a-gamble) have complete receipts. Independent refits are in block 1797683860816407000 alongside three ongoing rival banks. Keep the Gear 2 cap of five and the earlier Sunday obligations. The [operations log](../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) reconciles the old plan and its replacement.

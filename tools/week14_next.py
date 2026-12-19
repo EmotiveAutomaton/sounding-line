@@ -12,6 +12,10 @@ CHECKS=tuple(name.replace("OVERLAY-","CHECK14-") for name in EXTRA)
 for ref,check_name in zip(EXTRA,CHECKS):
     units[check_name]=("rebuild",5,6000,2400,(ref,))
 
+CALIBRATIONS=('OVERLAY-planted','OVERLAY-lapse')
+for calibration in CALIBRATIONS:
+    units[calibration]=('recovery_controls',5,51000,43000,('OVERLAY-game',))
+
 def dispatch(item):
     u=item['unit']
     with admit(item) as d:
