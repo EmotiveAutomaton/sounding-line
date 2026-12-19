@@ -143,6 +143,11 @@ def register(u,rec):
         basis='A shared response has no private retrieval term. Hold the affected interpretation if 21 or more of 200 panels pass. Matching the observed gain alone does not meet the screen.'
     if u == 'OVERLAY-scaled-lead':
         basis='This diagnostic uses the next trial, unavailable at the time of choice. Keep the paired sham and all five windows together before interpretation.'
+    if u in queue.CALIBRATIONS:
+        src+=' [Paired simulation design](../../design/stage-15/week14/RECOVERY_CONTROLS.md).'
+        body+=' Each panel uses the same returning-player schedules. Rebuild the choices, refit the models and compare the gain with a matched player’s history. Resample fitted losses by player 2,000 times per panel.'
+        basis=('A fair coin replaces the early policy in the lapse component. This counts false positives in generated choices. Detection of a real signal requires a separate test.' if u == 'OVERLAY-lapse' else
+               'This is a sensitivity check with a known signal in generated choices. Report the recovery count and donor comparison without a new threshold. Neither count tests human behavior.')
     if u == queue.COMMON:
         src+=' [Common fields and frozen forecasts](../../design/stage-15/week14/COMMON_FIELDS.md).'
     if u in queue.SCALED:
@@ -332,7 +337,7 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)

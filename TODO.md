@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 lapse check
+
+The lapse check is complete. Verify the planted control on the paired schedules. Check the exchange charge against its original limit. If it stops, authenticate the saved panels and assess the remaining work against the clock before any retry. Keep the common diary review queued.
+
 ## December 19 · Week 14 timing checks complete
 
 Before comparing the five timing pairs, reconcile the remaining simulations. The [common diary comparison](docs/design/stage-15/week14/COMMON_FIELDS.md) stopped before fitting. Verify its single corrected attempt after the earlier jobs finish. The failed attempt stays charged.

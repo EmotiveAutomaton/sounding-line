@@ -103420,4 +103420,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Coverage or exploratory comparison only. No confirmatory conclusion. Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Equal odds are a reference assumption. Assignment is unverified.
 
 OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-scaled-middle.md).
+
+### S15-W14-OVERLAY-lapse
+
+Can a fair-coin lapse mimic personal return? An impersonal lapse should rarely cross the private-return screen.
+
+**Method.** Generate early offsets of plus or minus 1.5 log odds. A low gamble from play four allows an 80 percent mixture with a fair coin. Refit the full lag-one comparison on 200 paired schedules. Count gains above .005 nats with positive fitted-player lower bounds. [Operator](../../../runners/drive/cards/week14_recovery_controls.py). Each panel uses the same returning-player schedules. Rebuild the choices, refit the models and compare the gain with a matched player’s history. Resample fitted losses by player 2,000 times per panel.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Positive screens | 0 | 200 panels |
+| Also beats donor | 0 |  panels |
+| Complete refits | 200 |  panels |
+| Generated players per panel | 4240 |  players |
+
+Description. A fair coin replaces the early policy in the lapse component. This counts false positives in generated choices. Detection of a real signal requires a separate test. Generated sensitivity only. At least 21 lapse passes invalidates a private-direction reading. No inference about inhibition or optimality.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-lapse.md).
 <!-- End Week 14 evidence -->

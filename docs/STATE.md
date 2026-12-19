@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 lapse check
+
+The [lapse control](exchange/r48/W14-OVERLAY-lapse.md) finished with all 200 panels verified. At 22:13 UTC the planted comparison and the history exchange were still running. The common diary retry waits for the single workstation slot.
+
 ## December 19 · Week 14 timing checks complete
 
 All ten timing checks finished. The [short sham](exchange/r48/W14-OVERLAY-sham-short.md) and [offer-scaled middle fit](exchange/r48/W14-OVERLAY-scaled-middle.md) complete the last two pairs. Three simulations continue under reduced local capacity. The common diary retry passed review and waits for the single slot.

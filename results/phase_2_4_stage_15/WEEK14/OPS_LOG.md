@@ -127,3 +127,9 @@ The [short sham](../../../docs/exchange/r48/W14-OVERLAY-sham-short.md) and [offe
 The diary comparison reserved a slot 32.02 seconds after the short sham (0.00889 worker-hours). Input validation returned a separate truth value for each column and stopped before fitting. Charge 4.140625 CPU-seconds. The repair checks every level in every column with one Boolean. Constructed tests accepted all six valid levels, rejected values outside either end and rejected a missing response that took the panel below its minimum. The source pins, comparison, support requirements and forecast stayed fixed. The corrected review covers one retry. This failure carries no scientific reading.
 
 At 22:03 UTC the workstation switched to Gear 1. Earlier workers share two logical CPUs at below-normal priority and retain their checkpoints. Three simulations were active at 22:05 UTC. The diary retry waits behind them under the single-job limit. The native slot guard prevents a new start while earlier jobs remain. No Spark or GPU assignment changed.
+
+## Saturday lapse control
+
+The [lapse simulation](../../../docs/exchange/r48/W14-OVERLAY-lapse.md) finished on December 19 at 22:10 UTC. The measured charge was 32744.734375 CPU-seconds. The 199 checkpoints from the preceding inspection were unchanged. The final receipt, all 200 panel identities and digests, the two counts and the returning-player denominator reconciled. Keep this generated control separate from the human evidence. The paired sensitivity check still governs what the test can detect.
+
+At 22:13 UTC two earlier simulations shared the restricted workstation CPUs, with zero eligible idle hours since the previous check. The common diary retry is ready with 120 forecast CPU-seconds. Gear 1 admits it when the earlier workers finish. The exchange run risks reaching its CPU limit. Preserve its completed panels and original charge. No live reservation, assignment or limit changed.

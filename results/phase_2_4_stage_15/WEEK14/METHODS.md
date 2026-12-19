@@ -295,3 +295,11 @@ Does offer-scaled surprise improve personal prediction on the middle clock? The 
 Under the equal-probability offer reference, code a low draw +1 and a high draw -1, zero for constant support. Use shifts (4, 5, 6, 7, 8) in trials. Average signed adverse surprises with safe exposures coded zero and separate opportunity share. Compare direct, own and matched donor interactions with five held player folds and eight training penalties selected on a rotating inner fold. Intervals use 2,000 player resamples of fitted losses. [Operator](../../../runners/drive/cards/week14_scaled.py). Conditional on return. Varying exposure and correlated shocks can mimic recovery. No mechanism reading before rival checks. Equal odds are a reference assumption. Assignment is unverified.
 
 [Report and table](../../../docs/exchange/r48/W14-OVERLAY-scaled-middle.md) · [Receipt](OVERLAY-scaled-middle.json)
+
+### S15-W14-OVERLAY-lapse
+
+Can a fair-coin lapse mimic personal return? An impersonal lapse should rarely cross the private-return screen.
+
+Generate early offsets of plus or minus 1.5 log odds. A low gamble from play four allows an 80 percent mixture with a fair coin. Refit the full lag-one comparison on 200 paired schedules. Count gains above .005 nats with positive fitted-player lower bounds. [Operator](../../../runners/drive/cards/week14_recovery_controls.py). Each panel uses the same returning-player schedules. Rebuild the choices, refit the models and compare the gain with a matched player’s history. Resample fitted losses by player 2,000 times per panel. Generated sensitivity only. At least 21 lapse passes invalidates a private-direction reading. No inference about inhibition or optimality.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-lapse.md) · [Receipt](OVERLAY-lapse.json)
