@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 stationary control
+
+Filed the [stationary simulation](docs/exchange/r48/W14-OVERLAY-stationary.md). Reconcile the common, exchange, lapse and planted controls separately. Check the offer-scaled immediate fit against its sham counterpart. Keep the transfer comparison behind the timing jobs.
+
 ## December 19 · Week 14 independent reconstruction
 
 Verify each [control bank](docs/exchange/WEEK14_RETURN.md#admission-and-accounting) from its own checkpoint and charge chain. Check the exchange forecast against its cap first. Keep the paired controls separate and preserve the return and lapse contrast. Revisit the source opportunities and both Sunday duties at the next scheduled review.

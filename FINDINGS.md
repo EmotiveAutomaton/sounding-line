@@ -103192,4 +103192,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Agreement verifies an implementation on the same observations. It cannot establish a mechanism. Technical agreement only. The same people contribute to both fits.
 
 CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-recovery.md).
+
+### S15-W14-OVERLAY-stationary
+
+Can the stationary rival mimic a lag-one gain? A rival without private retrieval should rarely clear the complete predictive screen.
+
+**Method.** Preserve the offer schedule and fit both logistic history models and the donor comparator anew. A screen needs more than .005 nats and a positive lower fitted-person bound. See the registered rival design. [Operator](../../../runners/drive/cards/week14_stationary.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Positive screens | 0 | 200 panels |
+| At least observed gain | 198 |  panels |
+| Mean gain | -1.06893e-06 |  nats per choice |
+| Mean donor advantage of own term | -1.13874e-07 |  nats per choice |
+
+Description. This simulation measures false positives under stable player preferences. A count of 21 or more in 200 panels blocks the corresponding interpretation. Matching a small observed gain is a separate comparison. A constructed rival is a calibration test. Matched histories are not randomized. Hold interpretation at 21 positive screens or more.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-stationary.md).
 <!-- End Week 14 evidence -->

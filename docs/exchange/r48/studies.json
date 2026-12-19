@@ -21941,5 +21941,22 @@
     "status": "Aggregate release",
     "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
     "class": "P"
+  },
+  "W14-OVERLAY-stationary": {
+    "week": 14,
+    "question": "Can the stationary rival mimic a lag-one gain?",
+    "short": "Can the stationary rival mimic a lag-one gain?",
+    "record": "results/phase_2_4_stage_15/WEEK14/OVERLAY-stationary.json",
+    "prediction": "A rival without private retrieval should rarely clear the complete predictive screen.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Stationary control](../../design/stage-15/week14/SHEET_2026-12-19.md).",
+    "sample": "Rutledge returners with four or more plays. Refit 200 full panels on the original offer schedules.",
+    "method": "Preserve the offer schedule and fit both logistic history models and the donor comparator anew. A screen needs more than .005 nats and a positive lower fitted-person bound. See the registered rival design. [Operator](../../../runners/drive/cards/week14_stationary.py).",
+    "verdict": "description",
+    "basis": "This simulation measures false positives under stable player preferences. A count of 21 or more in 200 panels blocks the corresponding interpretation. Matching a small observed gain is a separate comparison.",
+    "limit": "A constructed rival is a calibration test. Matched histories are not randomized. Hold interpretation at 21 positive screens or more.",
+    "headline": "Positive screens",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
   }
 }

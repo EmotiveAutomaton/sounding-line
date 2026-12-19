@@ -199,3 +199,11 @@ Does the independent recovery clock refit agree? Independent construction and IR
 Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_rebuild.py). Technical agreement only. The same people contribute to both fits.
 
 [Report and table](../../../docs/exchange/r48/W14-CHECK14-recovery.md) · [Receipt](CHECK14-recovery.json)
+
+### S15-W14-OVERLAY-stationary
+
+Can the stationary rival mimic a lag-one gain? A rival without private retrieval should rarely clear the complete predictive screen.
+
+Preserve the offer schedule and fit both logistic history models and the donor comparator anew. A screen needs more than .005 nats and a positive lower fitted-person bound. See the registered rival design. [Operator](../../../runners/drive/cards/week14_stationary.py). A constructed rival is a calibration test. Matched histories are not randomized. Hold interpretation at 21 positive screens or more.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-stationary.md) · [Receipt](OVERLAY-stationary.json)

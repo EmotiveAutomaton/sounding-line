@@ -3534,4 +3534,5 @@ One line per released estimate, check or inventory.
 | [S15-W14-CHECK14-short](../../docs/exchange/r48/W14-CHECK14-short.md) | description |
 | [S15-W14-CHECK14-middle](../../docs/exchange/r48/W14-CHECK14-middle.md) | description |
 | [S15-W14-CHECK14-recovery](../../docs/exchange/r48/W14-CHECK14-recovery.md) | description |
+| [S15-W14-OVERLAY-stationary](../../docs/exchange/r48/W14-OVERLAY-stationary.md) | description |
 <!-- End Week 14 evidence -->

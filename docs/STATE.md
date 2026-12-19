@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 stationary control
+
+The [stationary control](exchange/r48/W14-OVERLAY-stationary.md) finished on December 19 at 20:36 UTC. The first offer-scaled check took the released slot. Keep the other simulations and the [common diary comparison](design/stage-15/week14/COMMON_FIELDS.md) under their existing limits.
+
 ## December 19 · Week 14 independent reconstruction
 
 The five [independent timing checks](exchange/WEEK14_RETURN.md#timing-after-a-gamble) finished. The original three control banks continue. Two [paired simulations](design/stage-15/week14/RECOVERY_CONTROLS.md) share the five-worker workstation cap. Neither comparison needs a GPU or Spark loan.

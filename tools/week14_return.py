@@ -132,6 +132,11 @@ def register(u,rec):
     src='[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md).'
     body=x['method']+f" [Operator](../../../runners/drive/cards/week14_{w.UNITS[u][0]}.py)."
     basis='Exact bookkeeping only.' if scope(u)=='fixture' else 'Coverage or exploratory comparison only. No confirmatory conclusion.'
+    if u == 'OVERLAY-stationary':
+        basis=('This simulation measures false positives under stable player preferences. '
+               'A count of 21 or more in 200 panels blocks the corresponding interpretation. '
+               'Matching a small observed gain is a separate comparison.')
+        src+=' [Stationary control](../../design/stage-15/week14/SHEET_2026-12-19.md).'
     if u == queue.COMMON:
         src+=' [Common fields and frozen forecasts](../../design/stage-15/week14/COMMON_FIELDS.md).'
     if u in queue.SCALED:
@@ -266,6 +271,13 @@ def build():
     if all(u in records for u in queue.CHECKS):
         agreed=sum(all(row[1]==1 for row in records[u]['aggregate']['rows'][:2]) for u in queue.CHECKS)
         timing.extend(['',f'Independent reconstruction matched the denominators, signs and losses rounded to three decimals in {agreed} of five clocks. The two implementations use the same people. Hold any discrepancy for review. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) test whether a return can be detected and whether a lapse can mimic it.'])
+    if 'OVERLAY-stationary' in records:
+        control={k:v for k,v,_ in records['OVERLAY-stationary']['aggregate']['rows']}
+        total=control['Complete refits']
+        passed=control['Positive screens']
+        matched=control['At least observed gain']
+        timing.extend(['','## Stable preferences as a control','',
+            f"In the [stationary simulation](r48/W14-OVERLAY-stationary.md), {passed} of {total} panels cleared both the .005-nat threshold and the positive lower bound. In {matched} of {total} panels the simulated gain reached the observed gain, which was slightly negative. These counts answer different questions. A model can match the observed result without showing a useful advantage. Keep the direct forecast and assess the other controls separately."])
     report=f"""{line}
 
 # Week 14 · Player timing return
@@ -305,7 +317,7 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The next ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)

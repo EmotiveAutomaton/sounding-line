@@ -1,10 +1,10 @@
-11 reviewed units waiting, longest queued 4.27 h. 5 running. 25/41 built units complete locally (61.0%). 21.84 hours to Sunday handoff.
+10 reviewed units waiting, longest queued 5.78 h. 5 running. 26/41 built units complete locally (63.4%). 20.34 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T19:09:42.738047+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-19T20:39:50.475335+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
-The opening wave accounts for 10/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
+The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
 ## Three decisions worth checking
 
@@ -32,9 +32,13 @@ All five estimates fall below the registered .005-nat margin. Keep the direct mo
 
 Independent reconstruction matched the denominators, signs and losses rounded to three decimals in 5 of five clocks. The two implementations use the same people. Hold any discrepancy for review. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) test whether a return can be detected and whether a lapse can mimic it.
 
+## Stable preferences as a control
+
+In the [stationary simulation](r48/W14-OVERLAY-stationary.md), 0 of 200 panels cleared both the .005-nat threshold and the positive lower bound. In 198 of 200 panels the simulated gain reached the observed gain, which was slightly negative. These counts answer different questions. A model can match the observed result without showing a useful advantage. Keep the direct forecast and assess the other controls separately.
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 4668.188 CPU-seconds including the failed diary and timing attempts. Open reservations total 228,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 37676.672 CPU-seconds including the failed diary and timing attempts. Open reservations total 188,400.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds, not fitted predictions. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -47,7 +51,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | LOOK-postlead | [report](r48/W14-LOOK-postlead.md) | complete 5.5312 | 300 | 7200 |
 | BST2009 | [report](r48/W14-BST2009.md) | complete 0.6562 | 15 | 300 |
 | PARAGON-transfer | [report](r48/W14-PARAGON-transfer.md) | complete 2.1406 | 110 | 3600 |
-| OVERLAY-stationary | running | reserved 42000 | 32000 | 42000 |
+| OVERLAY-stationary | [report](r48/W14-OVERLAY-stationary.md) | complete 33008.4844 | 32000 | 42000 |
 | CHECK14-game | [report](r48/W14-CHECK14-game.md) | complete 1.1719 | 130 | 2400 |
 | OVERLAY-exchange | running | reserved 42000 | 32000 | 42000 |
 | OVERLAY-common | running | reserved 42000 | 32000 | 42000 |
@@ -68,7 +72,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | CHECK14-recovery | [report](r48/W14-CHECK14-recovery.md) | complete 120.7031 | 2400 | 6000 |
 | OVERLAY-planted | running | reserved 51000 | 43000 | 51000 |
 | OVERLAY-lapse | running | reserved 51000 | 43000 | 51000 |
-| OVERLAY-scaled-immediate | ready | — | 1000 | 2400 |
+| OVERLAY-scaled-immediate | running | reserved 2400 | 1000 | 2400 |
 | OVERLAY-sham-immediate | ready | — | 1000 | 2400 |
 | OVERLAY-scaled-lead | ready | — | 1000 | 2400 |
 | OVERLAY-sham-lead | ready | — | 1000 | 2400 |
@@ -91,4 +95,4 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The next ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. The five independent checks have finished. The two paired control banks have separate reservations. The ten [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) have passed their fixtures. Their aggregate forecast is 2.78 CPU-hours. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) adds 120 forecast seconds. It fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
