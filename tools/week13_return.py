@@ -34,6 +34,7 @@ ACTIONS={'CW':'Keep the original renderer and verify each matched option before 
          'CHECK':'Preserve a discrepancy and hold the affected reading.'}
 def git(*args):return subprocess.check_output(['git',*args],cwd=REPO).decode().strip()
 def scope(u):
+    if u=='LOOK-resolution':return 'synthetic'
     if u in ('CHECK-game','CHECK-look'):return 'exposed'
     if u.startswith('CW') or u.startswith('GAME') or (u.startswith('LOOK') and u!='LOOK-made'):return 'exposed'
     return 'fixture' if u in ('SOURCE','GAP-grid','CHECK','LOOK-made') else 'synthetic'
@@ -54,6 +55,9 @@ def verify(u):
                 result_sha256=c['result_sha256'],review_sha256=c['review'],cost_cpu_seconds=cost['cpu_seconds'],
                 scope=scope(u),aggregate=x,operator_pins={Path(k).name:v for k,v in paths.items()
                      if Path(k).name.startswith('week13')},design=paths[str(w.DESIGN/'DESIGN.md')])
+    if u not in w.INITIAL:
+        public['additional_design_pins']={Path(k).name:v for k,v in paths.items()
+                    if Path(k).name in ('CHECKS.md','RESOLUTION.md')}
     return public
 
 def register(u,rec):
@@ -79,6 +83,7 @@ def register(u,rec):
     (rr.OUT/(tag+'.csv')).write_bytes(buf.getvalue().encode())
     source='[Source and design](../../design/stage-15/week13/DESIGN.md).'
     if u not in w.INITIAL:source+=' [Additional checks](../../design/stage-15/week13/CHECKS.md).'
+    if u in ('LOOK-equivalence','LOOK-resolution'):source+=' [Resolution design](../../design/stage-15/week13/RESOLUTION.md).'
     if card=='LOOK' and u!='LOOK-made' or u=='CHECK-look':
         source+=' [Experiment 5](https://github.com/fredcallaway/optimal-nudging/tree/f8d1719725b23851078dc137dff242a0a97b8af0).'
     header=x.get('headline',HEADLINES.get(u,rows[0]['quantity']))
@@ -96,10 +101,11 @@ def register(u,rec):
 
 def exchange(records,specs,stamp):
     NS.mkdir(parents=True,exist_ok=True)
-    text=['# Sounding Line · NS1.1','',f'[Registration](../../design/stage-15/week13/DESIGN.md) · [Current return](../../WEEK13_RETURN.md) · [Manifest](manifest.json)',
+    text=['# Sounding Line · NS1.1','',f'[Registration](../../../design/stage-15/week13/DESIGN.md) · [Current return](../../WEEK13_RETURN.md) · [Manifest](manifest.json)',
           '', 'Each line names a single reviewed aggregate and links to its complete table. No receipt from either recipient is assumed. Synthetic calculations describe their generated worlds.','',
           'The writer reader joins the verified original option to a unique menu position. An edit keeps that option. Never select by the logged index. A dismissal has no inserted alternative. Use only history resolved by opening and preserve the earlier-session and donor assignments.',
-          '', 'The SOURCE harness randomizes which location carries the independent record. Half of the generated regimes copy the first observation completely. The other half are independent. Show the regime only in the informed arm. Keep the safe fallback, pay for at most one more look and score the final choice. Change appearance alone in sham trials.',
+          '', 'The SOURCE harness randomizes which location carries the independent record. In the binary benchmark the regimes have equal probability. The trial bank also contains intermediate copying probabilities. Show the regime only in the informed arm. Keep the safe fallback, pay for at most one more look and score the final choice. Change appearance alone in sham trials.',
+          '', '[Measurement protocol](../../../design/stage-15/week13/PROTOCOL.md) · [Generated trial bank](../../../../results/phase_2_4_stage_15/WEEK13/SOURCE.json) · [Editor visibility and cessation codebook](../../../../results/phase_2_4_stage_15/WEEK13/RELEASE-identify.json). The model receives only the visible stimulus. Keep maximizers, utilities and hidden generator labels separate until scoring.',
           '', '| Recipient | Payload | Reports |','|---|---|---:|']
     for peer in ('T','G'):
         out=[]
@@ -130,6 +136,28 @@ def exchange(records,specs,stamp):
                          game='6b64993bf3335eaa819bf9ecd896b0a405267ae4691b38795a0e0077653cd221'),
         operator_pins={u:r['operator_pins'] for u,r in records.items()},release_class='P aggregate and generated examples',
         split='root 0, SHA-256 domain-separated streams v1',files={p.name:dict(bytes=p.stat().st_size,sha256=filehash(p)) for p in files}))
+
+def comparison_table(records):
+    lines=['## What the comparisons can tell us','',
+          'At the opening of a trial, all five options tie. The exact value of one look is 0.687609 times the displayed weight minus the remaining price. The direct model already contains both terms. The extra column could change a penalty, but it gave the model no new information in any of 2,500 random-price openings. The identity broke at all 1,287 first nonzero leads. [S15-W13-LOOK-equivalence](r48/W13-LOOK-equivalence.md)',
+          '', 'The strongest inexpensive opening comparison estimated entry separately from the cell to buy. Its loss was 1.36363 nats per decision, against 1.36948 for the exact-value model. The interval for the difference includes zero. Among the 1,535 trials with a reveal, cheapest then highest weight earned 42.59% tie-split credit. That number excludes the 965 trials without a reveal. [S15-W13-LOOK-start](r48/W13-LOOK-start.md) · [S15-W13-LOOK-replay](r48/W13-LOOK-replay.md)',
+          '', 'The next informative trial holds price, effort, position and weight fixed and changes only the lead. Compare buying, switching and stopping at the first unequal state. In the phone game most of the small joint gain came from timing. No forecast on this exposed panel establishes what a player inspected. [Measurement protocol](../design/stage-15/week13/PROTOCOL.md)',
+          '', 'Positive gain favors the added term. The table gives nats per held decision and person-cluster 95% intervals. The useful gain is .005. These comparisons are descriptive.',
+          '', '| Report | Comparison | Gain | Interval |','|---|---|---:|---:|']
+    for u,label,metric in [('LOOK-start','First action vs direct history','random paid gain over history'),
+            ('LOOK-start','First action vs separate entry model','random paid gain over hurdle'),
+            ('LOOK-next','All paid states vs direct history','random paid gain over history'),
+            ('LOOK-stop','Termination vs direct history','random paid gain over history'),
+            ('LOOK-horizons','Two reveals vs one at entry','random two reveal gain'),
+            ('GAME-fit','Earlier ratings for choice','choice gain'),
+            ('GAME-joint','Earlier ratings for time','lognormal timing gain'),
+            ('GAME-joint','Earlier ratings for choice and time','lognormal joint gain')]:
+        x=records[u]['aggregate']
+        value=next(v for k,v,_ in x['rows'] if k==metric)
+        lo,hi=x['intervals'][metric]
+        lines.append(f'| [S15-W13-{u}](r48/W13-{u}.md) | {label} | {value:.7f} | [{lo:.7f}, {hi:.7f}] |')
+    return lines+['', 'The [independent purchase replay](r48/W13-CHECK-look.md) matched all three leading estimates at three decimals. Only matched trajectories entered the exchange. The [event-width](r48/W13-LEARN-width.md) and [calendar](r48/W13-LEARN-lengths.md) simulations found no layout clearing every distinct rival at the required recovery. In the [editor simulation](r48/W13-RELEASE-transfer.md), distinguishing destinations reduced loss from 0.59222 to 0.58143 versus check counts alone. Identical editors required abstention. The [writer comparison](r48/W13-CW-probe.md) used one local ranker on every history, with a separate pilot. The frontier model was never called.',
+       '', '## Accounting and queue']
 
 def build():
     records={u:verify(u) for u in w.UNITS if w.completed(u)}
@@ -179,17 +207,19 @@ def build():
     latest=max([r['completed'] for r in records.values()],default=stamp)
     hrs=(queue.FINAL-time.time())/3600
     close='cleared' if queue.closed() else 'due at its original 04:00 UTC event'
-    line=(f'{len(ready)} reviewed units waiting and {len(running)} running.' if ready or running else
+    since=max([read(w.RAW/u/'RESERVATION.json')['at'] for u in running if (w.RAW/u/'RESERVATION.json').exists()]+[latest])
+    line=(f'{len(ready)} reviewed units waiting and {len(running)} running.' if ready else
+          f'The ready list has been empty since {since[:19]} UTC with {len(running)} running.' if running else
           f'The last reviewed block finished at {latest[:19]} UTC. Its ready list is empty.')
     lines=[f'{line} Oldest eligible wait at most {waiting:.3f} hours. {hrs:.2f} hours to the Sunday return. Week 11 closing table {close}.',
           '', '# Week 13 · What is worth finding out?','',
           '**Correction.** The original LOOK binder refused clicks on already revealed cells. The task logs those clicks before testing whether to charge. The repaired reader preserves those attempts, verifies paid clicks against the recorded price and matches the ordered reveals and final earnings. Both charges remain in the ledger.',
-          '', '**Control correction.** The first GAME-fit permutation moved the interaction with the donor’s offer. Its control count is diagnostic only. CHECK-game recomputes that term on the recipient’s unchanged offer. Any interpretation of the increment waits on that check. The old likelihoods and charges are preserved.',
+          '', '**Control correction.** The first GAME-fit permutation moved the interaction with the donor’s offer. Its control count is diagnostic only. [S15-W13-CHECK-game](r48/W13-CHECK-game.md) kept the recipient’s offer and posting schedule fixed. The independently fitted choice, timing and joint gains matched at three decimals. None of 200 exchanges cleared the rule for any of the three. The old likelihoods and charges are preserved.',
           '', '**Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.',
-          '', f'{initial} of {len(w.INITIAL)} initial units have checked local reports ({100*initial/len(w.INITIAL):.1f}%). The [separate checks](../design/stage-15/week13/CHECKS.md) have {len(records)-initial} of {len(w.UNITS)-len(w.INITIAL)} reports. Publication is verified separately. Records as of {stamp}.',
+          '', f'{initial} of {len(w.INITIAL)} initial units have checked local reports ({100*initial/len(w.INITIAL):.1f}%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have {len(records)-initial} of {len(w.UNITS)-len(w.INITIAL)} reports. Overall {len(records)}/{len(w.UNITS)} ({100*len(records)/len(w.UNITS):.1f}%). Publication is verified separately. Records as of {stamp}.',
           '', 'The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.',
-          '', 'The price-first rule is the main inexpensive alternative. A matched change in the lead, holding price and effort fixed, separates that rule from the benefit of looking. A reported feeling and a decision time cannot identify what the player inspected.',
-          '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. Workstation worker limit {queue.width()}. No device loan is required. The finite list falls short of three times remaining capacity.',
+          '',*comparison_table(records),
+          '',f'CPU used {used:,.4f} seconds including failures. Reserved {reserved:,.0f} seconds. Ceiling {queue.LIMIT:,} seconds within the shared balance, with {queue.CHECK:,} protected for checks and return. No GPU time used or reserved. Workstation worker limit {queue.width()}. No device loan is required. The finite list falls short of three times remaining capacity. One full conditional audit remains the largest reservation. No unqualified new population, GPU loan or unapproved job counts as ready work.',
           '', 'All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours.',
           '', '| Unit | State or release | Attempts and CPU seconds | Forecast | Cap |','|---|---|---|---:|---:|',*rows,
           '', '## Comparisons and limits','']
@@ -199,7 +229,7 @@ def build():
         q,v,label=next(row for row in x['rows'] if row[0]==sp['headline'])
         lines.extend([f"**[{u}](r48/W13-{u}.md)** · {q} {v:.6g} {label}. {x['limit']}",''])
     lines+=['[Design](../design/stage-15/week13/DESIGN.md) · [Exchange](NS1/S/INDEX.md) · [All reports](HELD_RESULTS_DIGEST.md)',
-            '', 'Run the synthetic fixtures with `python -m runners.drive.cards.week13 --fixture all` and the clock and recovery checks with `python -m tools.week13_block --plan --check-clock --check-resume`. The dispatcher takes the reviewed unit names after `--arm-reviewed`. Rebuild the release with `python -m tools.week13_return`.']
+            '', 'Run the synthetic fixtures with `python -m runners.drive.cards.week13 --fixture all` and the clock and recovery checks with `python -m tools.week13_block --plan --check-clock --check-resume`. The dispatcher takes the reviewed unit names after `--arm-reviewed`. After the genuine closing event file Week 11 with `python tools/week11_closing.py --file`. Once its publication is verified, `python -m tools.week13_closing --clear-closing` checks the event and published bytes before enabling up to five workstation workers. Rebuild the release with `python -m tools.week13_return`.']
     RELEASE.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
     print('Prepared',len(records),'units',used,'CPU seconds')
 

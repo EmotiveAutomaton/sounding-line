@@ -102313,4 +102313,156 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. This is a calculation on known inputs. Verifies the anchors only. A play-count fingerprint is weaker than a keyed membership check. Fitted coefficients and downstream model intervals require separate replication.
 
 CHECK · Infrastructure. No new theoretical claim. Reconcile independent calculations before interpreting the contrast. No curator decision is needed. [Report](docs/exchange/r48/W13-CHECK.md).
+
+### S15-W13-CHECK-game
+
+Do earlier-rating increments survive an independent reconstruction with the recipient offer fixed? The alternate reconstruction must match counts and agree at the registered precision.
+
+**Method.** Rebuild the prefix in trial order and use an independent Newton solver. Check choice and normal log-time gains to three decimals. Resample people 2,000 times. In 200 exchanges move only prior ratings within play count, recomputing all interactions at the recipient offer and prompt schedule. Keep both direct scores fixed. [Operator](../../../runners/drive/cards/week13_independent.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| held players | 15463 |  players |
+| decisions | 463890 |  choices |
+| valid times | 463890 |  decisions |
+| singleton strata | 20 |  people left in place |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Use these control counts in place of the original diagnostic interaction swap. No assignment of attention. Unmatched strata stay fixed. A discrepancy holds the affected estimate.
+
+CHECK · Infrastructure. No new theoretical claim. Reconcile independent calculations before interpreting the contrast. No curator decision is needed. [Report](docs/exchange/r48/W13-CHECK-game.md).
+
+### S15-W13-CHECK-look
+
+Can the principal purchase and stop estimates be rebuilt without the original fitted operator? The alternate reconstruction must match counts and agree at the registered precision.
+
+**Method.** Rebuild payment states and enumerate bounded prizes with a separate probability calculation. Refit a rescaled conditional logit. Check paired held-person mean gain to three decimals with 2,000 resamples. For 200 controls, exchange only gross-value trajectories within person and observed length, retaining recipient prices, legal cells and unchanged rival. Void at 21 positive controls. [Operator](../../../runners/drive/cards/week13_replay.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| first exchanged opportunities | 2500 | 2500 of 2500 decisions |
+| first held support | 2500 |  decisions |
+| LOOK-start independent gain | -2.70847e-06 [-2.09236e-05, 1.43925e-05] | 250 nats per decision |
+| LOOK-start original gain | -2.8553e-06 |  nats per decision |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. Matching on duration makes the exchange an implementation check only. Unmatched paths stay in place. The exposed sample cannot establish a mechanism.
+
+CHECK · Infrastructure. No new theoretical claim. Reconcile independent calculations before interpreting the contrast. No curator decision is needed. [Report](docs/exchange/r48/W13-CHECK-look.md).
+
+### S15-W13-LEARN-width
+
+Which event widths and recording conditions allow change detection despite competing generators? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+**Method.** Random signed events. Apply the unchanged nine-template detector to Gaussian group means. Pilot 20 sets per arm and calibrate separately on 200. Count detections on 200 fresh sets per arm with exact binomial bounds. Require 160 useful hits, 180 strict, no distinct rival above 20 and no material reversal. An identical twin reuses the same observations. [Operator](../../../runners/drive/cards/week13_widths.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| layouts | 96 |  generated conditions |
+| change clears all distinct rivals | 0 |  layouts |
+| strict change | 0 |  layouts |
+| causes identified | 0 |  identical rivals preclude identification |
+
+Description. This tests recovery under the stated generator. An alert can detect a transient without identifying its cause. A clean result on distinct generators cannot distinguish identical causes. Reporting is simulated and the full calendar only sets background precision.
+
+LEARN · Infrastructure. No new theoretical claim. Test signed feedback against the single-jump mimic on fresh draws. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-width.md).
+
+### S15-W13-LOOK-horizons
+
+When in the first four purchase decisions does a value-based forecast help? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** Fit each model on training trajectories once. Score held prefixes through each action limit. Resample held-person mean losses 2,000 times and check tasks. Compare an exact two-reveal rollout with an immediate stopping option against a one-reveal calculation on first actions. Test the final ten trials per person separately after training on the first twenty. [Operator](../../../runners/drive/cards/week13_horizons.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random first 1 opportunities | 2500 |  decisions |
+| random first 1 trials | 2500 |  starts |
+| random first 1 price | 2.22573 |  nats per sequence |
+| random first 1 price normalized | 2.22573 |  nats per decision |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. The 240 fold cells reuse the same people. Horizons count paid decisions or termination. Two-reveal planning treats a completed reveal as a single purchase at its full price. The chronological arm reuses participants. No model sees hidden prize realizations.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-horizons.md).
+
+### S15-W13-GAME-paths
+
+Does the direction of earlier feedback matter after separating surprise size and current offer? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+**Method.** Within exact trial and current offer, partial out absolute feedback size, then compare positive with negative surprises. Repeat at four lags, equivalent leads and unrelated whole paths matched on play-count group. Use 2,000 player-cluster draws on score contributions after adjustment. Require 20 contributing players. [Operator](../../../runners/drive/cards/week13_paths.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 2-3 plays / gain / past 1 eligible | 70928 |  decisions |
+| 2-3 plays / gain / past 1 | 0.00118567 [-0.00481921, 0.00734175] | 11078 gamble probability difference |
+| 2-3 plays / loss / past 1 eligible | 70358 |  decisions |
+| 2-3 plays / loss / past 1 | -0.0170265 [-0.0242738, -0.00964742] | 11061 gamble probability difference |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. These selected contrasts may reflect gambling propensity or dependence across trials. Unidentified cells give support only. Intervals hold the nuisance adjustment fixed. Future and unrelated paths test confounding, without identifying causation.
+
+GAME · Infrastructure. No new theoretical claim. Compare timing and choice separately with strictly earlier outcomes. No curator decision is needed. [Report](docs/exchange/r48/W13-GAME-paths.md).
+
+### S15-W13-LEARN-lengths
+
+Which event widths and recording conditions allow change detection despite competing generators? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+**Method.** Random signed events. Apply the unchanged nine-template detector to Gaussian group means. Pilot 20 sets per arm and calibrate separately on 200. Count detections on 200 fresh sets per arm with exact binomial bounds. Require 160 useful hits, 180 strict, no distinct rival above 20 and no material reversal. An identical twin reuses the same observations. [Operator](../../../runners/drive/cards/week13_widths.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| layouts | 54 |  generated conditions |
+| change clears all distinct rivals | 0 |  layouts |
+| strict change | 0 |  layouts |
+| causes identified | 0 |  identical rivals preclude identification |
+
+Description. This tests recovery under the stated generator. An alert can detect a transient without identifying its cause. A clean result on distinct generators cannot distinguish identical causes. Reporting is simulated and the full calendar only sets background precision.
+
+LEARN · Infrastructure. No new theoretical claim. Test signed feedback against the single-jump mimic on fresh draws. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-lengths.md).
+
+### S15-W13-RELEASE-conflict
+
+When can the destination of a check improve prediction of a costly private correction? Resolving a specific uncertainty could predict a private repair beyond total vigilance.
+
+**Method.** The four digits mark conflict, credible release, independent preview and high cost. Hold the two acquisition checks fixed. Fit a vigilance model and add prior destinations and their preview interactions in five disjoint folds. Resample agent means 2,000 times. Repeat scoring under outcome-dependent attrition. [Operator](../../../runners/drive/cards/week13_conflict.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0000 gain | 0.0354256 [0.0312224, 0.039894] | 1400 nats per decision |
+| 0000 vigilance | 0.633999 |  nats per decision |
+| 0000 destination | 0.598573 |  nats per decision |
+| 0000 price | 0.08 |  reward units |
+
+Description. This tests recovery under the stated generator. The mechanism is programmed. A poor preview is weak evidence and an incomplete release leaves enforcement active. The twin rule abstains by construction. Selective-loss estimates describe observed cases only.
+
+RELEASE · Infrastructure. No new theoretical claim. Require credible release and a costly private choice before testing transfer. No curator decision is needed. [Report](docs/exchange/r48/W13-RELEASE-conflict.md).
+
+### S15-W13-LOOK-equivalence
+
+Does the single-look calculation provide a new predictor before any reveal? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+**Method.** At a tie, expected improvement is the displayed weight times the mean positive deviation from five, less remaining price. Check this identity on legal actions, including zero for stopping. Regress the exact column on all direct columns and compare numerical rank. Repeat after revealed information. [Operator](../../../runners/drive/cards/week13_resolution.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| tied multiplier | 0.687609 |  points per unit weight |
+| start states | 2500 |  decision opportunities |
+| start maximum error | 1.77636e-15 |  points |
+| start differs from entry formula | 0 |  states |
+
+Description. The source was already inspected. This comparison carries no fresh confirmation. An equivalent opening regressor can still change a penalized fit. An extra independent column later only makes a test possible. It does not prove that people use that calculation.
+
+LOOK · Infrastructure. No new theoretical claim. Retain silent trials and isolate the effect of the incremental value term. No curator decision is needed. [Report](docs/exchange/r48/W13-LOOK-equivalence.md).
 <!-- End Week 13 evidence -->

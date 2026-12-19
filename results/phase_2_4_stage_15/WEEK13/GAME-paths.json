@@ -1,0 +1,1120 @@
+{
+  "unit": "GAME-paths",
+  "attempt": "GAME-paths",
+  "completed": "2026-12-19T00:18:32.522802+00:00",
+  "terminal_sha256": "9c2cb2ab5ac5184d94a672eec8b089b4b618e971488bda3b6ece6cad5eaa9768",
+  "result_sha256": "9243e6a2c3b5db8df4f251562c152d85ad1a5d7b25b1e1d9c1dca68d109d519e",
+  "review_sha256": "66aa851c83300d91f27a3074595f689957ec6787688f225234b12ba04122aebf",
+  "cost_cpu_seconds": 12.625,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "2-3 plays / gain / past 1",
+    "intervals": {
+      "2-3 plays / gain / future 1": [
+        -0.01210671429235171,
+        0.00022252739178642563
+      ],
+      "2-3 plays / gain / future 2": [
+        -0.01345048501264188,
+        -0.0009070570000408116
+      ],
+      "2-3 plays / gain / future 4": [
+        -0.007461319751802701,
+        0.005290479455366379
+      ],
+      "2-3 plays / gain / future 8": [
+        -0.00818638331073515,
+        0.006166560675303717
+      ],
+      "2-3 plays / gain / past 1": [
+        -0.004819209094409582,
+        0.007341750823142594
+      ],
+      "2-3 plays / gain / past 2": [
+        0.004575250333209472,
+        0.016837548465086147
+      ],
+      "2-3 plays / gain / past 4": [
+        0.0006109677507615547,
+        0.012955104701436689
+      ],
+      "2-3 plays / gain / past 8": [
+        -0.0024261501193389157,
+        0.011127073113304598
+      ],
+      "2-3 plays / gain / unrelated 1": [
+        -0.008737316356149874,
+        0.003536276028563502
+      ],
+      "2-3 plays / gain / unrelated 2": [
+        -0.014328352804679414,
+        -0.0015909745883080065
+      ],
+      "2-3 plays / gain / unrelated 4": [
+        -0.00544055380081031,
+        0.0078276686802126
+      ],
+      "2-3 plays / gain / unrelated 8": [
+        -0.0056538081434803975,
+        0.00901367782754568
+      ],
+      "2-3 plays / loss / future 1": [
+        -0.010632907063806,
+        0.0033777640960553903
+      ],
+      "2-3 plays / loss / future 2": [
+        -0.013105159350672808,
+        0.0008581820805115955
+      ],
+      "2-3 plays / loss / future 4": [
+        -0.011137310464156008,
+        0.003721673056419799
+      ],
+      "2-3 plays / loss / future 8": [
+        -0.015845751065174673,
+        0.00033757003021792125
+      ],
+      "2-3 plays / loss / past 1": [
+        -0.024273797028220603,
+        -0.009647416505802075
+      ],
+      "2-3 plays / loss / past 2": [
+        -0.027710657128925602,
+        -0.013382227410741816
+      ],
+      "2-3 plays / loss / past 4": [
+        -0.025663115566960028,
+        -0.010622292944850155
+      ],
+      "2-3 plays / loss / past 8": [
+        -0.017902166737266547,
+        -0.002395890599040084
+      ],
+      "2-3 plays / loss / unrelated 1": [
+        -0.0037041806277338554,
+        0.010226306021261069
+      ],
+      "2-3 plays / loss / unrelated 2": [
+        -0.004373872373866797,
+        0.009669569769104415
+      ],
+      "2-3 plays / loss / unrelated 4": [
+        -0.0077154274685428065,
+        0.006864098016854233
+      ],
+      "2-3 plays / loss / unrelated 8": [
+        -0.0035016160358057524,
+        0.012094337272572931
+      ],
+      "2-3 plays / mixed / future 1": [
+        -0.011080662325120873,
+        0.00331456176687089
+      ],
+      "2-3 plays / mixed / future 2": [
+        -0.011515984901144648,
+        0.004284936034798418
+      ],
+      "2-3 plays / mixed / future 4": [
+        -0.014800980212604299,
+        0.00199361545525699
+      ],
+      "2-3 plays / mixed / future 8": [
+        -0.0289022614691413,
+        -0.01173156971809291
+      ],
+      "2-3 plays / mixed / past 1": [
+        -0.04339405238483571,
+        -0.028377415752273222
+      ],
+      "2-3 plays / mixed / past 2": [
+        -0.03611591542596243,
+        -0.020779741807282932
+      ],
+      "2-3 plays / mixed / past 4": [
+        -0.026592749079459906,
+        -0.01077877874450666
+      ],
+      "2-3 plays / mixed / past 8": [
+        -0.020003231914660274,
+        -0.0027766845710859365
+      ],
+      "2-3 plays / mixed / unrelated 1": [
+        -0.005911851788413989,
+        0.009614810911455805
+      ],
+      "2-3 plays / mixed / unrelated 2": [
+        -0.009906019663015577,
+        0.005616717836980815
+      ],
+      "2-3 plays / mixed / unrelated 4": [
+        -0.005704394430818891,
+        0.009934289498611373
+      ],
+      "2-3 plays / mixed / unrelated 8": [
+        -0.007912370267123022,
+        0.009502234688839456
+      ],
+      "4+ plays / gain / future 1": [
+        -0.020246070962830882,
+        -0.0012660789844485753
+      ],
+      "4+ plays / gain / future 2": [
+        -0.005690724393880211,
+        0.014657926172701586
+      ],
+      "4+ plays / gain / future 4": [
+        -0.025302325415517014,
+        -0.0042540148033857845
+      ],
+      "4+ plays / gain / future 8": [
+        -0.011926765737713885,
+        0.011019493932062955
+      ],
+      "4+ plays / gain / past 1": [
+        -0.022237865467659757,
+        -0.0014501979728704048
+      ],
+      "4+ plays / gain / past 2": [
+        -0.010509472841388832,
+        0.009409407129092991
+      ],
+      "4+ plays / gain / past 4": [
+        -0.02002252446167923,
+        0.001039041793174958
+      ],
+      "4+ plays / gain / past 8": [
+        -0.01871381923291488,
+        0.0050800555111490744
+      ],
+      "4+ plays / gain / unrelated 1": [
+        -0.020001207784323224,
+        0.0018216593721903363
+      ],
+      "4+ plays / gain / unrelated 2": [
+        -0.0034196189837154426,
+        0.018522065885815384
+      ],
+      "4+ plays / gain / unrelated 4": [
+        -0.0157042075518149,
+        0.007554962876725574
+      ],
+      "4+ plays / gain / unrelated 8": [
+        -0.006401924471885758,
+        0.019727321544043927
+      ],
+      "4+ plays / loss / future 1": [
+        -0.027364528015315095,
+        -0.0050902322857555755
+      ],
+      "4+ plays / loss / future 2": [
+        -0.011914189884832251,
+        0.011732170765769436
+      ],
+      "4+ plays / loss / future 4": [
+        -0.03320855343214156,
+        -0.009579659451674749
+      ],
+      "4+ plays / loss / future 8": [
+        -0.007105616377799749,
+        0.019820873527157074
+      ],
+      "4+ plays / loss / past 1": [
+        -0.04034489645558244,
+        -0.016676594594839323
+      ],
+      "4+ plays / loss / past 2": [
+        -0.04233179330081299,
+        -0.019050250704592316
+      ],
+      "4+ plays / loss / past 4": [
+        -0.04211204399727714,
+        -0.01796148662869744
+      ],
+      "4+ plays / loss / past 8": [
+        -0.03596379970662213,
+        -0.009557414459244322
+      ],
+      "4+ plays / loss / unrelated 1": [
+        -0.02001066471635308,
+        0.0035396794256672705
+      ],
+      "4+ plays / loss / unrelated 2": [
+        -0.0007664801700923641,
+        0.021600172670040177
+      ],
+      "4+ plays / loss / unrelated 4": [
+        -0.011962956028329455,
+        0.012085901155861117
+      ],
+      "4+ plays / loss / unrelated 8": [
+        -0.020871195799080536,
+        0.005675292033744468
+      ],
+      "4+ plays / mixed / future 1": [
+        -0.021345671004875073,
+        0.002867325228840201
+      ],
+      "4+ plays / mixed / future 2": [
+        -0.02791461794937639,
+        -0.0022872405889561007
+      ],
+      "4+ plays / mixed / future 4": [
+        -0.02453872114743762,
+        0.0022677407194858917
+      ],
+      "4+ plays / mixed / future 8": [
+        -0.02959647661484287,
+        -0.0013111969055790431
+      ],
+      "4+ plays / mixed / past 1": [
+        -0.0492762519453141,
+        -0.02468457920196716
+      ],
+      "4+ plays / mixed / past 2": [
+        -0.056219423780508926,
+        -0.030418129072476572
+      ],
+      "4+ plays / mixed / past 4": [
+        -0.03638895502064361,
+        -0.009976305650538876
+      ],
+      "4+ plays / mixed / past 8": [
+        -0.0393346525986904,
+        -0.010700981305990216
+      ],
+      "4+ plays / mixed / unrelated 1": [
+        -0.019467013844869346,
+        0.007791069591085735
+      ],
+      "4+ plays / mixed / unrelated 2": [
+        -0.012682023415123818,
+        0.014315351448756541
+      ],
+      "4+ plays / mixed / unrelated 4": [
+        -0.013947154185595926,
+        0.012352932234321136
+      ],
+      "4+ plays / mixed / unrelated 8": [
+        0.00043350532693922216,
+        0.02941875261454472
+      ]
+    },
+    "limit": "These selected contrasts may reflect gambling propensity or dependence across trials. Unidentified cells give support only. Intervals hold the nuisance adjustment fixed. Future and unrelated paths test confounding, without identifying causation.",
+    "method": "Within exact trial and current offer, partial out absolute feedback size, then compare positive with negative surprises. Repeat at four lags, equivalent leads and unrelated whole paths matched on play-count group. Use 2,000 player-cluster draws on score contributions after adjustment. Require 20 contributing players.",
+    "question": "Does the direction of earlier feedback matter after separating surprise size and current offer?",
+    "reading": "Description",
+    "rival": "absolute shock and exact current offer",
+    "rows": [
+      [
+        "2-3 plays / gain / past 1 eligible",
+        70928,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / past 1",
+        0.0011856694685627178,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / past 1 eligible",
+        70358,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / past 1",
+        -0.017026493557034367,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / past 1 eligible",
+        51411,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / past 1",
+        -0.03563252643301328,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / future 1 eligible",
+        68393,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / future 1",
+        -0.005870671697837837,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / future 1 eligible",
+        72925,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / future 1",
+        -0.00335024811452951,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / future 1 eligible",
+        50480,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / future 1",
+        -0.0038626651090452584,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / unrelated 1 eligible",
+        70693,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / unrelated 1",
+        -0.002897008091156532,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / unrelated 1 eligible",
+        70472,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / unrelated 1",
+        0.0035709815289458255,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / unrelated 1 eligible",
+        51532,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / unrelated 1",
+        0.001478980307756487,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / past 2 eligible",
+        68359,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / past 2",
+        0.010705306609927183,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / past 2 eligible",
+        68073,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / past 2",
+        -0.020625736868555653,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / past 2 eligible",
+        49823,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / past 2",
+        -0.028356292852749765,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / future 2 eligible",
+        66343,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / future 2",
+        -0.007268033366137899,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / future 2 eligible",
+        69452,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / future 2",
+        -0.006146335908812838,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / future 2 eligible",
+        49146,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / future 2",
+        -0.003590965594272068,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / unrelated 2 eligible",
+        68294,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / unrelated 2",
+        -0.00773187183907478,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / unrelated 2 eligible",
+        68334,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / unrelated 2",
+        0.0025858162354823314,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / unrelated 2 eligible",
+        49627,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / unrelated 2",
+        -0.00213324575792041,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / past 4 eligible",
+        63470,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / past 4",
+        0.00670408318346338,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / past 4 eligible",
+        63696,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / past 4",
+        -0.018210519096025325,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / past 4 eligible",
+        46234,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / past 4",
+        -0.0187108788900741,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / future 4 eligible",
+        61742,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / future 4",
+        -0.0009254039777196988,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / future 4 eligible",
+        63836,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / future 4",
+        -0.0038502775095172474,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / future 4 eligible",
+        45733,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / future 4",
+        -0.006352432620828419,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / unrelated 4 eligible",
+        63665,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / unrelated 4",
+        0.0013236843343983763,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / unrelated 4 eligible",
+        63492,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / unrelated 4",
+        -0.0007893525796942879,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / unrelated 4 eligible",
+        46243,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / unrelated 4",
+        0.001967557553484577,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / past 8 eligible",
+        54162,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / past 8",
+        0.004415785454556458,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / past 8 eligible",
+        54002,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / past 8",
+        -0.010300146154227089,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / past 8 eligible",
+        39369,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / past 8",
+        -0.011331533331219034,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / future 8 eligible",
+        52036,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / future 8",
+        -0.0007839796014927937,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / future 8 eligible",
+        53596,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / future 8",
+        -0.007582459888748189,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / future 8 eligible",
+        38596,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / future 8",
+        -0.02015947769085367,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / gain / unrelated 8 eligible",
+        54126,
+        "decisions"
+      ],
+      [
+        "2-3 plays / gain / unrelated 8",
+        0.0016407579273238376,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / loss / unrelated 8 eligible",
+        54216,
+        "decisions"
+      ],
+      [
+        "2-3 plays / loss / unrelated 8",
+        0.004370166834135061,
+        "gamble probability difference"
+      ],
+      [
+        "2-3 plays / mixed / unrelated 8 eligible",
+        39191,
+        "decisions"
+      ],
+      [
+        "2-3 plays / mixed / unrelated 8",
+        0.0007548486509117665,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / past 1 eligible",
+        25946,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / past 1",
+        -0.012141437622114854,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / past 1 eligible",
+        25882,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / past 1",
+        -0.028376571686715323,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / past 1 eligible",
+        18903,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / past 1",
+        -0.03734260309089572,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / future 1 eligible",
+        25092,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / future 1",
+        -0.010725409578683173,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / future 1 eligible",
+        26562,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / future 1",
+        -0.016084437332899413,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / future 1 eligible",
+        18706,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / future 1",
+        -0.009268833243127755,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / unrelated 1 eligible",
+        25829,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / unrelated 1",
+        -0.00914058734889987,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / unrelated 1 eligible",
+        26052,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / unrelated 1",
+        -0.008133107190915458,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / unrelated 1 eligible",
+        18850,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / unrelated 1",
+        -0.005759967210480927,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / past 2 eligible",
+        25006,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / past 2",
+        -0.0009021512239453383,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / past 2 eligible",
+        25201,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / past 2",
+        -0.03049634120489504,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / past 2 eligible",
+        18148,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / past 2",
+        -0.04352077270086251,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / future 2 eligible",
+        24488,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / future 2",
+        0.004086222611119492,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / future 2 eligible",
+        25242,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / future 2",
+        0.00027127734619337084,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / future 2 eligible",
+        18109,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / future 2",
+        -0.014885474895049263,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / unrelated 2 eligible",
+        24908,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / unrelated 2",
+        0.007315731393967035,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / unrelated 2 eligible",
+        25148,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / unrelated 2",
+        0.010643056986108346,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / unrelated 2 eligible",
+        18299,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / unrelated 2",
+        0.0007752212103218657,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / past 4 eligible",
+        23159,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / past 4",
+        -0.009721363907245286,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / past 4 eligible",
+        23419,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / past 4",
+        -0.029967235247139373,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / past 4 eligible",
+        17006,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / past 4",
+        -0.023024209056547028,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / future 4 eligible",
+        22615,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / future 4",
+        -0.014600090187056955,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / future 4 eligible",
+        23264,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / future 4",
+        -0.02112689614675983,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / future 4 eligible",
+        16899,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / future 4",
+        -0.011048622946275713,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / unrelated 4 eligible",
+        23303,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / unrelated 4",
+        -0.004361100793934237,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / unrelated 4 eligible",
+        23394,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / unrelated 4",
+        7.47745032704724e-05,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / unrelated 4 eligible",
+        16887,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / unrelated 4",
+        -0.0010533883719182756,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / past 8 eligible",
+        19739,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / past 8",
+        -0.0068726487915408245,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / past 8 eligible",
+        19938,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / past 8",
+        -0.023252166755931697,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / past 8 eligible",
+        14385,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / past 8",
+        -0.02530175715141898,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / future 8 eligible",
+        19184,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / future 8",
+        -0.0005830111930569658,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / future 8 eligible",
+        19422,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / future 8",
+        0.005796342563185238,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / future 8 eligible",
+        14179,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / future 8",
+        -0.015303146609989398,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / gain / unrelated 8 eligible",
+        19624,
+        "decisions"
+      ],
+      [
+        "4+ plays / gain / unrelated 8",
+        0.006961584172950173,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / loss / unrelated 8 eligible",
+        19930,
+        "decisions"
+      ],
+      [
+        "4+ plays / loss / unrelated 8",
+        -0.007965109480568862,
+        "gamble probability difference"
+      ],
+      [
+        "4+ plays / mixed / unrelated 8 eligible",
+        14508,
+        "decisions"
+      ],
+      [
+        "4+ plays / mixed / unrelated 8",
+        0.015369980656625096,
+        "gamble probability difference"
+      ],
+      [
+        "unidentified cells",
+        0,
+        "of 72 strata"
+      ]
+    ],
+    "sample": "One final play per returning player. Two or three plays and four or more are disjoint. Split the current offer into gains, losses and mixed options. Only earlier or comparator gambles with a nonzero shock supply a direction.",
+    "sizes": {
+      "2-3 plays / gain / future 1": 11052,
+      "2-3 plays / gain / future 2": 11038,
+      "2-3 plays / gain / future 4": 11026,
+      "2-3 plays / gain / future 8": 10944,
+      "2-3 plays / gain / past 1": 11078,
+      "2-3 plays / gain / past 2": 11067,
+      "2-3 plays / gain / past 4": 11041,
+      "2-3 plays / gain / past 8": 11005,
+      "2-3 plays / gain / unrelated 1": 11073,
+      "2-3 plays / gain / unrelated 2": 11068,
+      "2-3 plays / gain / unrelated 4": 11061,
+      "2-3 plays / gain / unrelated 8": 11014,
+      "2-3 plays / loss / future 1": 11079,
+      "2-3 plays / loss / future 2": 11068,
+      "2-3 plays / loss / future 4": 11031,
+      "2-3 plays / loss / future 8": 10962,
+      "2-3 plays / loss / past 1": 11061,
+      "2-3 plays / loss / past 2": 11055,
+      "2-3 plays / loss / past 4": 11046,
+      "2-3 plays / loss / past 8": 11005,
+      "2-3 plays / loss / unrelated 1": 11070,
+      "2-3 plays / loss / unrelated 2": 11060,
+      "2-3 plays / loss / unrelated 4": 11059,
+      "2-3 plays / loss / unrelated 8": 11003,
+      "2-3 plays / mixed / future 1": 10977,
+      "2-3 plays / mixed / future 2": 10963,
+      "2-3 plays / mixed / future 4": 10903,
+      "2-3 plays / mixed / future 8": 10766,
+      "2-3 plays / mixed / past 1": 11000,
+      "2-3 plays / mixed / past 2": 10991,
+      "2-3 plays / mixed / past 4": 10965,
+      "2-3 plays / mixed / past 8": 10851,
+      "2-3 plays / mixed / unrelated 1": 11000,
+      "2-3 plays / mixed / unrelated 2": 10987,
+      "2-3 plays / mixed / unrelated 4": 10934,
+      "2-3 plays / mixed / unrelated 8": 10847,
+      "4+ plays / gain / future 1": 4126,
+      "4+ plays / gain / future 2": 4128,
+      "4+ plays / gain / future 4": 4111,
+      "4+ plays / gain / future 8": 4077,
+      "4+ plays / gain / past 1": 4136,
+      "4+ plays / gain / past 2": 4136,
+      "4+ plays / gain / past 4": 4126,
+      "4+ plays / gain / past 8": 4102,
+      "4+ plays / gain / unrelated 1": 4138,
+      "4+ plays / gain / unrelated 2": 4132,
+      "4+ plays / gain / unrelated 4": 4116,
+      "4+ plays / gain / unrelated 8": 4107,
+      "4+ plays / loss / future 1": 4143,
+      "4+ plays / loss / future 2": 4125,
+      "4+ plays / loss / future 4": 4112,
+      "4+ plays / loss / future 8": 4071,
+      "4+ plays / loss / past 1": 4135,
+      "4+ plays / loss / past 2": 4140,
+      "4+ plays / loss / past 4": 4122,
+      "4+ plays / loss / past 8": 4107,
+      "4+ plays / loss / unrelated 1": 4134,
+      "4+ plays / loss / unrelated 2": 4137,
+      "4+ plays / loss / unrelated 4": 4143,
+      "4+ plays / loss / unrelated 8": 4114,
+      "4+ plays / mixed / future 1": 4088,
+      "4+ plays / mixed / future 2": 4094,
+      "4+ plays / mixed / future 4": 4069,
+      "4+ plays / mixed / future 8": 3994,
+      "4+ plays / mixed / past 1": 4102,
+      "4+ plays / mixed / past 2": 4101,
+      "4+ plays / mixed / past 4": 4074,
+      "4+ plays / mixed / past 8": 4035,
+      "4+ plays / mixed / unrelated 1": 4098,
+      "4+ plays / mixed / unrelated 2": 4095,
+      "4+ plays / mixed / unrelated 4": 4076,
+      "4+ plays / mixed / unrelated 8": 4037
+    }
+  },
+  "operator_pins": {
+    "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_paths.py": "c9f6cccc93c146160c59283fc1733f974653932a9cf5f50bcad6a9df198d245f",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc"
+  }
+}

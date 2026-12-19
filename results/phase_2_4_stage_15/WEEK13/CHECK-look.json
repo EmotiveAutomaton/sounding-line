@@ -1,0 +1,173 @@
+{
+  "unit": "CHECK-look",
+  "attempt": "CHECK-look",
+  "completed": "2026-12-19T00:13:01.846427+00:00",
+  "terminal_sha256": "a2e72ec025dd26e27da22a360f61e3f626914b52bf274c05dd4b853a05fe8cb8",
+  "result_sha256": "b7c1e1ac6e7f5e7520eb8341c9c2154c2ce2266829e64e6ee540b91470ac8db4",
+  "review_sha256": "f3646b7300290e1373ba625ffeb2fa5d4bb43f89aafc90d12d1f84878ecba4ee",
+  "cost_cpu_seconds": 17.0625,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "LOOK-next independent gain",
+    "intervals": {
+      "LOOK-next control pass rate": [
+        0.0,
+        0.018275340355148804
+      ],
+      "LOOK-next independent gain": [
+        -0.00014721384324343424,
+        0.0014484175202677013
+      ],
+      "LOOK-start control pass rate": [
+        0.0,
+        0.018275340355148804
+      ],
+      "LOOK-start independent gain": [
+        -2.0923634358500156e-05,
+        1.4392542583241337e-05
+      ],
+      "LOOK-stop control pass rate": [
+        0.0,
+        0.018275340355148804
+      ],
+      "LOOK-stop independent gain": [
+        -4.225793683981341e-06,
+        0.00046116809207836417
+      ]
+    },
+    "limit": "Matching on duration makes the exchange an implementation check only. Unmatched paths stay in place. The exposed sample cannot establish a mechanism.",
+    "method": "Rebuild payment states and enumerate bounded prizes with a separate probability calculation. Refit a rescaled conditional logit. Check paired held-person mean gain to three decimals with 2,000 resamples. For 200 controls, exchange only gross-value trajectories within person and observed length, retaining recipient prices, legal cells and unchanged rival. Void at 21 positive controls.",
+    "question": "Can the principal purchase and stop estimates be rebuilt without the original fitted operator?",
+    "reading": "Description",
+    "rows": [
+      [
+        "first exchanged opportunities",
+        2500,
+        "of 2500 decisions"
+      ],
+      [
+        "first held support",
+        2500,
+        "decisions"
+      ],
+      [
+        "LOOK-start independent gain",
+        -2.708471751357306e-06,
+        "nats per decision"
+      ],
+      [
+        "LOOK-start original gain",
+        -2.8553020397227676e-06,
+        "nats per decision"
+      ],
+      [
+        "LOOK-start difference",
+        1.4683028836546146e-07,
+        "nats per decision"
+      ],
+      [
+        "LOOK-start control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "LOOK-start control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "LOOK-start audit clear",
+        1,
+        "one for yes"
+      ],
+      [
+        "sequence exchanged opportunities",
+        7868,
+        "of 14561 decisions"
+      ],
+      [
+        "sequence held support",
+        14561,
+        "decisions"
+      ],
+      [
+        "LOOK-next independent gain",
+        0.000665317812487801,
+        "nats per decision"
+      ],
+      [
+        "LOOK-next original gain",
+        0.00066563826202721,
+        "nats per decision"
+      ],
+      [
+        "LOOK-next difference",
+        -3.20449539409004e-07,
+        "nats per decision"
+      ],
+      [
+        "LOOK-next control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "LOOK-next control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "LOOK-next audit clear",
+        1,
+        "one for yes"
+      ],
+      [
+        "LOOK-stop independent gain",
+        0.0002197063276539581,
+        "nats per decision"
+      ],
+      [
+        "LOOK-stop original gain",
+        0.00022203843202957014,
+        "nats per decision"
+      ],
+      [
+        "LOOK-stop difference",
+        -2.3321043756120393e-06,
+        "nats per decision"
+      ],
+      [
+        "LOOK-stop control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "LOOK-stop control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "LOOK-stop audit clear",
+        1,
+        "one for yes"
+      ]
+    ],
+    "sample": "Random-price Experiment 5 trials only. Include no click and censor unobserved endings. The same frozen input, order and participant folds enter both fits.",
+    "sample_hash": "af58fb95691927c01845333d4cb0fb982f4f7f49bcd93fb930dc30526691a50e",
+    "sizes": {
+      "LOOK-next independent gain": 250,
+      "LOOK-start independent gain": 250,
+      "LOOK-stop independent gain": 250
+    }
+  },
+  "operator_pins": {
+    "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_replay.py": "f40e1ac72d98f227a309823ecdf12e66108226be6dbf89cb9d5cc059fbd1d9c6",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc"
+  }
+}

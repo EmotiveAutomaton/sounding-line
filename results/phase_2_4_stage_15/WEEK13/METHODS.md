@@ -183,3 +183,67 @@ Do independent counts and the simple rival reproduce? The alternate reconstructi
 Count the click crossing each original price. Rank cells lexicographically and award rational tie credit. Regroup eligible players by counter. Verify membership digests, the source equation, the archived jump reference and a no-look null. [Operator](../../../runners/drive/cards/week13_audit.py). Verifies the anchors only. A play-count fingerprint is weaker than a keyed membership check. Fitted coefficients and downstream model intervals require separate replication.
 
 [Report and table](../../../docs/exchange/r48/W13-CHECK.md) · [Receipt](CHECK.json)
+
+### S15-W13-CHECK-game
+
+Do earlier-rating increments survive an independent reconstruction with the recipient offer fixed? The alternate reconstruction must match counts and agree at the registered precision.
+
+Rebuild the prefix in trial order and use an independent Newton solver. Check choice and normal log-time gains to three decimals. Resample people 2,000 times. In 200 exchanges move only prior ratings within play count, recomputing all interactions at the recipient offer and prompt schedule. Keep both direct scores fixed. [Operator](../../../runners/drive/cards/week13_independent.py). Use these control counts in place of the original diagnostic interaction swap. No assignment of attention. Unmatched strata stay fixed. A discrepancy holds the affected estimate.
+
+[Report and table](../../../docs/exchange/r48/W13-CHECK-game.md) · [Receipt](CHECK-game.json)
+
+### S15-W13-CHECK-look
+
+Can the principal purchase and stop estimates be rebuilt without the original fitted operator? The alternate reconstruction must match counts and agree at the registered precision.
+
+Rebuild payment states and enumerate bounded prizes with a separate probability calculation. Refit a rescaled conditional logit. Check paired held-person mean gain to three decimals with 2,000 resamples. For 200 controls, exchange only gross-value trajectories within person and observed length, retaining recipient prices, legal cells and unchanged rival. Void at 21 positive controls. [Operator](../../../runners/drive/cards/week13_replay.py). Matching on duration makes the exchange an implementation check only. Unmatched paths stay in place. The exposed sample cannot establish a mechanism.
+
+[Report and table](../../../docs/exchange/r48/W13-CHECK-look.md) · [Receipt](CHECK-look.json)
+
+### S15-W13-LEARN-width
+
+Which event widths and recording conditions allow change detection despite competing generators? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+Random signed events. Apply the unchanged nine-template detector to Gaussian group means. Pilot 20 sets per arm and calibrate separately on 200. Count detections on 200 fresh sets per arm with exact binomial bounds. Require 160 useful hits, 180 strict, no distinct rival above 20 and no material reversal. An identical twin reuses the same observations. [Operator](../../../runners/drive/cards/week13_widths.py). An alert can detect a transient without identifying its cause. A clean result on distinct generators cannot distinguish identical causes. Reporting is simulated and the full calendar only sets background precision.
+
+[Report and table](../../../docs/exchange/r48/W13-LEARN-width.md) · [Receipt](LEARN-width.json)
+
+### S15-W13-LOOK-horizons
+
+When in the first four purchase decisions does a value-based forecast help? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+Fit each model on training trajectories once. Score held prefixes through each action limit. Resample held-person mean losses 2,000 times and check tasks. Compare an exact two-reveal rollout with an immediate stopping option against a one-reveal calculation on first actions. Test the final ten trials per person separately after training on the first twenty. [Operator](../../../runners/drive/cards/week13_horizons.py). The 240 fold cells reuse the same people. Horizons count paid decisions or termination. Two-reveal planning treats a completed reveal as a single purchase at its full price. The chronological arm reuses participants. No model sees hidden prize realizations.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-horizons.md) · [Receipt](LOOK-horizons.json)
+
+### S15-W13-GAME-paths
+
+Does the direction of earlier feedback matter after separating surprise size and current offer? An earlier rating might improve the next decision forecast after controlling for choices and outcomes.
+
+Within exact trial and current offer, partial out absolute feedback size, then compare positive with negative surprises. Repeat at four lags, equivalent leads and unrelated whole paths matched on play-count group. Use 2,000 player-cluster draws on score contributions after adjustment. Require 20 contributing players. [Operator](../../../runners/drive/cards/week13_paths.py). These selected contrasts may reflect gambling propensity or dependence across trials. Unidentified cells give support only. Intervals hold the nuisance adjustment fixed. Future and unrelated paths test confounding, without identifying causation.
+
+[Report and table](../../../docs/exchange/r48/W13-GAME-paths.md) · [Receipt](GAME-paths.json)
+
+### S15-W13-LEARN-lengths
+
+Which event widths and recording conditions allow change detection despite competing generators? A change aligned with assigned information should separate some mimics that fool comparisons across halves.
+
+Random signed events. Apply the unchanged nine-template detector to Gaussian group means. Pilot 20 sets per arm and calibrate separately on 200. Count detections on 200 fresh sets per arm with exact binomial bounds. Require 160 useful hits, 180 strict, no distinct rival above 20 and no material reversal. An identical twin reuses the same observations. [Operator](../../../runners/drive/cards/week13_widths.py). An alert can detect a transient without identifying its cause. A clean result on distinct generators cannot distinguish identical causes. Reporting is simulated and the full calendar only sets background precision.
+
+[Report and table](../../../docs/exchange/r48/W13-LEARN-lengths.md) · [Receipt](LEARN-lengths.json)
+
+### S15-W13-RELEASE-conflict
+
+When can the destination of a check improve prediction of a costly private correction? Resolving a specific uncertainty could predict a private repair beyond total vigilance.
+
+The four digits mark conflict, credible release, independent preview and high cost. Hold the two acquisition checks fixed. Fit a vigilance model and add prior destinations and their preview interactions in five disjoint folds. Resample agent means 2,000 times. Repeat scoring under outcome-dependent attrition. [Operator](../../../runners/drive/cards/week13_conflict.py). The mechanism is programmed. A poor preview is weak evidence and an incomplete release leaves enforcement active. The twin rule abstains by construction. Selective-loss estimates describe observed cases only.
+
+[Report and table](../../../docs/exchange/r48/W13-RELEASE-conflict.md) · [Receipt](RELEASE-conflict.json)
+
+### S15-W13-LOOK-equivalence
+
+Does the single-look calculation provide a new predictor before any reveal? A value calculation might outperform cheapest then most important. Silence and incomplete attempts count.
+
+At a tie, expected improvement is the displayed weight times the mean positive deviation from five, less remaining price. Check this identity on legal actions, including zero for stopping. Regress the exact column on all direct columns and compare numerical rank. Repeat after revealed information. [Operator](../../../runners/drive/cards/week13_resolution.py). An equivalent opening regressor can still change a penalized fit. An extra independent column later only makes a test possible. It does not prove that people use that calculation.
+
+[Report and table](../../../docs/exchange/r48/W13-LOOK-equivalence.md) · [Receipt](LOOK-equivalence.json)

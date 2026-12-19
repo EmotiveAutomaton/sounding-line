@@ -1,0 +1,164 @@
+{
+  "unit": "CHECK-game",
+  "attempt": "CHECK-game",
+  "completed": "2026-12-19T00:11:39.891957+00:00",
+  "terminal_sha256": "390355903abb53331287d7c6af3255afabca9b35794faa0fcb453d5c1b7e3b15",
+  "result_sha256": "11fe9209fd10c21eba21d7ebfe5feef0be3650f90c9eb20b485e1fff85f04a43",
+  "review_sha256": "0c4b25896a8aedbdeb747cb952fe4969b0e66a143c6e9602680a809b02c5de44",
+  "cost_cpu_seconds": 23.1875,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "choice gain",
+    "intervals": {
+      "choice gain": [
+        1.609702745648157e-06,
+        6.8994973083801e-05
+      ],
+      "choice gain control pass rate": [
+        0.0,
+        0.018275340355148804
+      ],
+      "lognormal joint gain": [
+        0.00030252041056341456,
+        0.0008439909725159651
+      ],
+      "lognormal joint gain control pass rate": [
+        0.0,
+        0.018275340355148804
+      ],
+      "lognormal timing gain": [
+        0.00028754096311795944,
+        0.0008063298375772687
+      ],
+      "lognormal timing gain control pass rate": [
+        0.0,
+        0.018275340355148804
+      ]
+    },
+    "limit": "Use these control counts in place of the original diagnostic interaction swap. No assignment of attention. Unmatched strata stay fixed. A discrepancy holds the affected estimate.",
+    "method": "Rebuild the prefix in trial order and use an independent Newton solver. Check choice and normal log-time gains to three decimals. Resample people 2,000 times. In 200 exchanges move only prior ratings within play count, recomputing all interactions at the recipient offer and prompt schedule. Keep both direct scores fixed.",
+    "question": "Do earlier-rating increments survive an independent reconstruction with the recipient offer fixed?",
+    "reading": "Description",
+    "rival": "fixed direct history model",
+    "rows": [
+      [
+        "held players",
+        15463,
+        "players"
+      ],
+      [
+        "decisions",
+        463890,
+        "choices"
+      ],
+      [
+        "valid times",
+        463890,
+        "decisions"
+      ],
+      [
+        "singleton strata",
+        20,
+        "people left in place"
+      ],
+      [
+        "choice gain",
+        3.4304260271868614e-05,
+        "nats per decision"
+      ],
+      [
+        "choice gain initial",
+        3.4304260280688084e-05,
+        "nats per decision"
+      ],
+      [
+        "choice gain difference",
+        -8.819469677137648e-15,
+        "nats per decision"
+      ],
+      [
+        "choice gain control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "choice gain control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "lognormal timing gain",
+        0.0005401194810335175,
+        "nats per decision"
+      ],
+      [
+        "lognormal timing gain initial",
+        0.0005401194810336211,
+        "nats per decision"
+      ],
+      [
+        "lognormal timing gain difference",
+        -1.0354130747236567e-16,
+        "nats per decision"
+      ],
+      [
+        "lognormal timing gain control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "lognormal timing gain control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "lognormal joint gain",
+        0.0005744237413053861,
+        "nats per decision"
+      ],
+      [
+        "lognormal joint gain initial",
+        0.0005744237413143092,
+        "nats per decision"
+      ],
+      [
+        "lognormal joint gain difference",
+        -8.92309229977295e-15,
+        "nats per decision"
+      ],
+      [
+        "lognormal joint gain control passes",
+        0,
+        "of 200 exchanges"
+      ],
+      [
+        "lognormal joint gain control pass rate",
+        0.0,
+        "fraction"
+      ],
+      [
+        "all estimates agree",
+        1,
+        "one for yes"
+      ]
+    ],
+    "sample": "Returning game panel. Final plays only. Identical play-count digest and source, 15,463 players in five folds.",
+    "sample_hash": "80365179335a14681c159a9b718e9aed8b1d8f50fda89538071d210ceb6adcef",
+    "sizes": {
+      "choice gain": 15463,
+      "lognormal joint gain": 15463,
+      "lognormal timing gain": 15463
+    }
+  },
+  "operator_pins": {
+    "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+    "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+    "week13_independent.py": "895048b1de1c18b4c8aa3bcdee7668a7a49f5b00744d80cdcf08eda4c93b8a57",
+    "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc"
+  }
+}

@@ -53,6 +53,8 @@ UNITS.update({
     'GAME-paths': ('paths', 7, 24000, 650, ('GAME-event',)),
     'LEARN-lengths': ('widths', 4, 32000, 700, ('LEARN-width',)),
     'RELEASE-conflict': ('conflict', 3, 24000, 720, ('RELEASE-transfer','RELEASE-power')),
+    'LOOK-equivalence': ('resolution', 3, 1800, 60, ('LOOK-start','LOOK-next','CHECK-look')),
+    'LOOK-resolution': ('resolution', 5, 72000, 22000, ('LOOK-equivalence',)),
 })
 def mod(u):
     return importlib.import_module('.week13_'+UNITS[u][0],__package__)
@@ -95,6 +97,7 @@ def pins(u):
             Path(m.__file__), old.RULING, Path(old.__file__), Path(old.kernel.__file__),
             Path(old.resources.__file__), Path(common.__file__)]
     if u not in INITIAL:docs.append(DESIGN/'CHECKS.md')
+    if u in ('LOOK-equivalence','LOOK-resolution'):docs.append(DESIGN/'RESOLUTION.md')
     for parent in UNITS[u][-1]:
         result(parent)
         docs.extend([completed(parent)/'COMPLETE.json',completed(parent)/'RESULT.json'])

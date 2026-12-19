@@ -1,7 +1,7 @@
 {
   "schema": "NS1.1",
   "sender": "S",
-  "utc": "2026-12-19T00:10:18.500635+00:00",
+  "utc": "2026-12-19T00:26:16.246676+00:00",
   "registration_commit": "8ddc9ed92b0ac33a6030e6567214b0af73cb48e7",
   "source_pins": {
     "sheet": "9fe81f7307b110fe8ad3ea08d64bbf0e36cc12bd006f580a87f0518f697aff5e",
@@ -138,22 +138,76 @@
       "week13.py": "d081da9621cb432b08568a3e15e29332c1948530e3f775d850d4ec5d772bb99b",
       "week13_audit.py": "78a3a194024aa629fb6bd4744691b3c937736ee4a201436480aec5140e54b4c0",
       "week13_block.py": "e5083183efe7c7f00331cd4d24dc964dbef149860bf66095757422a7cacd3f4e"
+    },
+    "CHECK-game": {
+      "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_independent.py": "895048b1de1c18b4c8aa3bcdee7668a7a49f5b00744d80cdcf08eda4c93b8a57",
+      "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "CHECK-look": {
+      "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_replay.py": "f40e1ac72d98f227a309823ecdf12e66108226be6dbf89cb9d5cc059fbd1d9c6",
+      "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "LEARN-width": {
+      "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+      "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+      "week13_widths.py": "b05abbfce688a8ad6da0fffd696c3270015884f3d005f4e1479a97f3de0c699c",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "LOOK-horizons": {
+      "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_horizons.py": "65e77f74888d470e07683b6e19b40c381c60a83f95ad54d2ebda8242451494e4",
+      "week13_look.py": "5ebd302262dc2f30c9375cc1e2ea5f5d766574106023c024d6cb6c3ddf8b9014",
+      "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "GAME-paths": {
+      "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_paths.py": "c9f6cccc93c146160c59283fc1733f974653932a9cf5f50bcad6a9df198d245f",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "LEARN-lengths": {
+      "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+      "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+      "week13_widths.py": "b05abbfce688a8ad6da0fffd696c3270015884f3d005f4e1479a97f3de0c699c",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "RELEASE-conflict": {
+      "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+      "week13_conflict.py": "447a1e6138250452097548c1cbcea4a03e0bd9a46a97592ef881347be661e3e4",
+      "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+    },
+    "LOOK-equivalence": {
+      "week13.py": "13483b28a85a3936fa10e949e3f94dd66376bcd99e394eb776d9ddfa1b2fc58a",
+      "week13_heads.py": "c8c78e8f1a3ae74bc4dd09f99cd0d81dcc97a1263233417cd9cfb5f254e6e466",
+      "week13_look.py": "5ebd302262dc2f30c9375cc1e2ea5f5d766574106023c024d6cb6c3ddf8b9014",
+      "week13_resolution.py": "a15e941978006a85f28170c7453376affc060ddab2b29e1a51d0e67738962aae",
+      "week13_stats.py": "eed3285773dedf9ca1adaeb943d0faf01cdbf6f07f04a1cdec0246895f0c8fe1",
+      "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
     }
   },
   "release_class": "P aggregate and generated examples",
   "split": "root 0, SHA-256 domain-separated streams v1",
   "files": {
     "INDEX.md": {
-      "bytes": 1078,
-      "sha256": "888c9a9ac08670a91a86e87108f8b9e6697005963c5728c783ea9d2d4a0e095e"
+      "bytes": 1500,
+      "sha256": "bf5539cd934a66ea1a8bb886d343274585fe8e160ccca7fdc03adc96a2ac1a7d"
     },
     "to-T.jsonl": {
-      "bytes": 22516,
-      "sha256": "e352b842220cb44b87650c11aaf17cd4bcee243845093131f539354ce543287c"
+      "bytes": 31863,
+      "sha256": "db49c3393307cc32570703896fd3a61b93f695a88e3a774661903ab8acecd78b"
     },
     "to-G.jsonl": {
-      "bytes": 22516,
-      "sha256": "f0d8722b5f267bac3cb1554fb9105d06ccf440a95494cd23b88b909c2535729c"
+      "bytes": 31863,
+      "sha256": "e5ee23742b942558136f9fe463563dce5dddb7e8ace118ba9c1feb46578b8cd5"
     }
   }
 }

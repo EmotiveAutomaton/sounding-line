@@ -3483,4 +3483,12 @@ One line per released estimate, check or inventory.
 | [S15-W13-GAME-event](../../docs/exchange/r48/W13-GAME-event.md) | description |
 | [S15-W13-LEARN-map](../../docs/exchange/r48/W13-LEARN-map.md) | description |
 | [S15-W13-CHECK](../../docs/exchange/r48/W13-CHECK.md) | description |
+| [S15-W13-CHECK-game](../../docs/exchange/r48/W13-CHECK-game.md) | description |
+| [S15-W13-CHECK-look](../../docs/exchange/r48/W13-CHECK-look.md) | description |
+| [S15-W13-LEARN-width](../../docs/exchange/r48/W13-LEARN-width.md) | description |
+| [S15-W13-LOOK-horizons](../../docs/exchange/r48/W13-LOOK-horizons.md) | description |
+| [S15-W13-GAME-paths](../../docs/exchange/r48/W13-GAME-paths.md) | description |
+| [S15-W13-LEARN-lengths](../../docs/exchange/r48/W13-LEARN-lengths.md) | description |
+| [S15-W13-RELEASE-conflict](../../docs/exchange/r48/W13-RELEASE-conflict.md) | description |
+| [S15-W13-LOOK-equivalence](../../docs/exchange/r48/W13-LOOK-equivalence.md) | description |
 <!-- End Week 13 evidence -->

@@ -1,0 +1,6480 @@
+{
+  "unit": "LEARN-lengths",
+  "attempt": "LEARN-lengths",
+  "completed": "2026-12-19T00:19:05.307723+00:00",
+  "terminal_sha256": "666cf07736a71573ae6f0dfb491c3105919602fc74e6cd90043d27b56cd56061",
+  "result_sha256": "215bd465ef6e00474a60d4917de272ee1edc5287237fa2ed4c40ba3fe1c45ae9",
+  "review_sha256": "051c9035c17abafd50d66cd6ad08d82437a6245b90979974f61d3a407a42a422",
+  "cost_cpu_seconds": 1.78125,
+  "scope": "synthetic",
+  "aggregate": {
+    "cells": [
+      {
+        "bound": 0.03556892000892671,
+        "counts": {
+          "0.025": 1,
+          "0.05": 3,
+          "0.1": 17,
+          "abrupt": 0,
+          "endogenous": 8,
+          "gradual": 0,
+          "observational twin": 3,
+          "patch": 6,
+          "sham": 1,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0026938999071717262,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          0,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.05727260629941342,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 21,
+          "abrupt": 10,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0022961997892707586,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          1,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.027628975139809497,
+        "counts": {
+          "0.025": 3,
+          "0.05": 1,
+          "0.1": 6,
+          "abrupt": 1,
+          "endogenous": 5,
+          "gradual": 8,
+          "observational twin": 1,
+          "patch": 5,
+          "sham": 5,
+          "stable": 5
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.00229899981059134,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          4,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.034353628680652906,
+        "counts": {
+          "0.025": 5,
+          "0.05": 8,
+          "0.1": 62,
+          "abrupt": 0,
+          "endogenous": 31,
+          "gradual": 1,
+          "observational twin": 8,
+          "patch": 5,
+          "sham": 2,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002269200049340725,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          0,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.07827062822418543,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 16,
+          "abrupt": 5,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002276600105687976,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          1,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.026852680008007907,
+        "counts": {
+          "0.025": 4,
+          "0.05": 9,
+          "0.1": 18,
+          "abrupt": 1,
+          "endogenous": 14,
+          "gradual": 7,
+          "observational twin": 9,
+          "patch": 8,
+          "sham": 4,
+          "stable": 2
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021617000456899405,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          4,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.03124493641490606,
+        "counts": {
+          "0.025": 4,
+          "0.05": 45,
+          "0.1": 154,
+          "abrupt": 3,
+          "endogenous": 82,
+          "gradual": 4,
+          "observational twin": 45,
+          "patch": 13,
+          "sham": 3,
+          "stable": 5
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0020389000419527292,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          0,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.09837920408770304,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 10,
+          "abrupt": 6,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021273999009281397,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          1,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.02798062053414075,
+        "counts": {
+          "0.025": 1,
+          "0.05": 5,
+          "0.1": 23,
+          "abrupt": 0,
+          "endogenous": 17,
+          "gradual": 7,
+          "observational twin": 5,
+          "patch": 4,
+          "sham": 5,
+          "stable": 4
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0020468998700380325,
+        "reversal": false,
+        "shape": [
+          300,
+          14,
+          3.0,
+          0.75,
+          4,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.013581397321974508,
+        "counts": {
+          "0.025": 5,
+          "0.05": 46,
+          "0.1": 173,
+          "abrupt": 2,
+          "endogenous": 114,
+          "gradual": 1,
+          "observational twin": 46,
+          "patch": 14,
+          "sham": 2,
+          "stable": 2
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0027173999696969986,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          0,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.048515432929989784,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 9,
+          "abrupt": 2,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0020709000527858734,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          1,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.011268532477627546,
+        "counts": {
+          "0.025": 7,
+          "0.05": 10,
+          "0.1": 53,
+          "abrupt": 0,
+          "endogenous": 22,
+          "gradual": 7,
+          "observational twin": 10,
+          "patch": 12,
+          "sham": 4,
+          "stable": 4
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0020546000450849533,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          4,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.015193497618723946,
+        "counts": {
+          "0.025": 18,
+          "0.05": 79,
+          "0.1": 199,
+          "abrupt": 0,
+          "endogenous": 180,
+          "gradual": 2,
+          "observational twin": 79,
+          "patch": 8,
+          "sham": 2,
+          "stable": 2
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002463999902829528,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          0,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.06529995892525682,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 34,
+          "abrupt": 12,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002442500088363886,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          1,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.01118070642008193,
+        "counts": {
+          "0.025": 4,
+          "0.05": 21,
+          "0.1": 119,
+          "abrupt": 0,
+          "endogenous": 65,
+          "gradual": 10,
+          "observational twin": 21,
+          "patch": 5,
+          "sham": 7,
+          "stable": 5
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002063299994915724,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          4,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.01389921256479012,
+        "counts": {
+          "0.025": 50,
+          "0.05": 182,
+          "0.1": 200,
+          "abrupt": 3,
+          "endogenous": 200,
+          "gradual": 0,
+          "observational twin": 182,
+          "patch": 7,
+          "sham": 4,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021055000834167004,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          0,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.08438311361576825,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 58,
+          "abrupt": 6,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002476500114426017,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          1,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.01138807130250116,
+        "counts": {
+          "0.025": 13,
+          "0.05": 57,
+          "0.1": 169,
+          "abrupt": 0,
+          "endogenous": 98,
+          "gradual": 5,
+          "observational twin": 57,
+          "patch": 7,
+          "sham": 9,
+          "stable": 8
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021568001247942448,
+        "reversal": false,
+        "shape": [
+          1678,
+          14,
+          3.0,
+          0.75,
+          4,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.0352217867355513,
+        "counts": {
+          "0.025": 1,
+          "0.05": 4,
+          "0.1": 14,
+          "abrupt": 0,
+          "endogenous": 7,
+          "gradual": 0,
+          "observational twin": 4,
+          "patch": 7,
+          "sham": 2,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002126300008967519,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          0,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.05579585707176157,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 20,
+          "abrupt": 12,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021569000091403723,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          1,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.02784179729818797,
+        "counts": {
+          "0.025": 0,
+          "0.05": 3,
+          "0.1": 4,
+          "abrupt": 0,
+          "endogenous": 5,
+          "gradual": 3,
+          "observational twin": 3,
+          "patch": 6,
+          "sham": 5,
+          "stable": 6
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0026290002278983593,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          4,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.03197273045677143,
+        "counts": {
+          "0.025": 1,
+          "0.05": 19,
+          "0.1": 85,
+          "abrupt": 1,
+          "endogenous": 33,
+          "gradual": 4,
+          "observational twin": 19,
+          "patch": 8,
+          "sham": 4,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.00354600022546947,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          0,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.07611714333574608,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 23,
+          "abrupt": 14,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0029297000728547573,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          1,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.026695691118741708,
+        "counts": {
+          "0.025": 5,
+          "0.05": 3,
+          "0.1": 16,
+          "abrupt": 0,
+          "endogenous": 11,
+          "gradual": 8,
+          "observational twin": 3,
+          "patch": 15,
+          "sham": 7,
+          "stable": 9
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002646799897775054,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          4,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.033996548385656834,
+        "counts": {
+          "0.025": 1,
+          "0.05": 16,
+          "0.1": 144,
+          "abrupt": 1,
+          "endogenous": 68,
+          "gradual": 0,
+          "observational twin": 16,
+          "patch": 9,
+          "sham": 1,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021056998521089554,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          0,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.09500119469658018,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 15,
+          "abrupt": 16,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0020568999461829662,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          1,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.026242157904035963,
+        "counts": {
+          "0.025": 3,
+          "0.05": 11,
+          "0.1": 29,
+          "abrupt": 0,
+          "endogenous": 17,
+          "gradual": 10,
+          "observational twin": 11,
+          "patch": 6,
+          "sham": 6,
+          "stable": 7
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0020894999615848064,
+        "reversal": false,
+        "shape": [
+          300,
+          56,
+          3.0,
+          0.75,
+          4,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.01379799076644733,
+        "counts": {
+          "0.025": 9,
+          "0.05": 40,
+          "0.1": 175,
+          "abrupt": 3,
+          "endogenous": 113,
+          "gradual": 1,
+          "observational twin": 40,
+          "patch": 8,
+          "sham": 0,
+          "stable": 1
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002370300004258752,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          0,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.04548480595602797,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 26,
+          "abrupt": 12,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002423100173473358,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          1,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.011548885734758272,
+        "counts": {
+          "0.025": 3,
+          "0.05": 13,
+          "0.1": 42,
+          "abrupt": 0,
+          "endogenous": 26,
+          "gradual": 3,
+          "observational twin": 13,
+          "patch": 11,
+          "sham": 4,
+          "stable": 3
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0024129999801516533,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          4,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.013575689046088754,
+        "counts": {
+          "0.025": 19,
+          "0.05": 129,
+          "0.1": 200,
+          "abrupt": 0,
+          "endogenous": 195,
+          "gradual": 1,
+          "observational twin": 129,
+          "patch": 8,
+          "sham": 0,
+          "stable": 1
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002397199859842658,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          0,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.06514099656472375,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 37,
+          "abrupt": 9,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021528000943362713,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          1,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.010600236920422515,
+        "counts": {
+          "0.025": 11,
+          "0.05": 26,
+          "0.1": 131,
+          "abrupt": 0,
+          "endogenous": 61,
+          "gradual": 5,
+          "observational twin": 26,
+          "patch": 5,
+          "sham": 11,
+          "stable": 7
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021063999738544226,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          4,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.013870037225726238,
+        "counts": {
+          "0.025": 39,
+          "0.05": 184,
+          "0.1": 200,
+          "abrupt": 0,
+          "endogenous": 200,
+          "gradual": 2,
+          "observational twin": 184,
+          "patch": 8,
+          "sham": 2,
+          "stable": 1
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.001978999935090542,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          0,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.08606120673218791,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 27,
+          "abrupt": 9,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021345000714063644,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          1,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.010718453086913304,
+        "counts": {
+          "0.025": 12,
+          "0.05": 51,
+          "0.1": 173,
+          "abrupt": 0,
+          "endogenous": 118,
+          "gradual": 12,
+          "observational twin": 51,
+          "patch": 8,
+          "sham": 9,
+          "stable": 5
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.00197380012832582,
+        "reversal": false,
+        "shape": [
+          1678,
+          56,
+          3.0,
+          0.75,
+          4,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.03780289688656915,
+        "counts": {
+          "0.025": 1,
+          "0.05": 2,
+          "0.1": 18,
+          "abrupt": 1,
+          "endogenous": 2,
+          "gradual": 0,
+          "observational twin": 2,
+          "patch": 6,
+          "sham": 1,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002962399972602725,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          0,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.056873379907947184,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 14,
+          "abrupt": 5,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0023170001804828644,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          1,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.026677932590075188,
+        "counts": {
+          "0.025": 3,
+          "0.05": 6,
+          "0.1": 13,
+          "abrupt": 0,
+          "endogenous": 6,
+          "gradual": 8,
+          "observational twin": 6,
+          "patch": 10,
+          "sham": 3,
+          "stable": 5
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0022221000399440527,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          4,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.030952322921847644,
+        "counts": {
+          "0.025": 2,
+          "0.05": 14,
+          "0.1": 94,
+          "abrupt": 0,
+          "endogenous": 43,
+          "gradual": 2,
+          "observational twin": 14,
+          "patch": 13,
+          "sham": 6,
+          "stable": 2
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002247400116175413,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          0,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.07725848248773727,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 19,
+          "abrupt": 5,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021675999742001295,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          1,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.027527755614458336,
+        "counts": {
+          "0.025": 0,
+          "0.05": 5,
+          "0.1": 12,
+          "abrupt": 0,
+          "endogenous": 5,
+          "gradual": 5,
+          "observational twin": 5,
+          "patch": 6,
+          "sham": 9,
+          "stable": 3
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002184599870815873,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          4,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.0332063381100255,
+        "counts": {
+          "0.025": 3,
+          "0.05": 28,
+          "0.1": 148,
+          "abrupt": 0,
+          "endogenous": 66,
+          "gradual": 1,
+          "observational twin": 28,
+          "patch": 6,
+          "sham": 1,
+          "stable": 1
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002199999988079071,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          0,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.09573786358231204,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 21,
+          "abrupt": 7,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0023276000283658504,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          1,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.029611259261911774,
+        "counts": {
+          "0.025": 3,
+          "0.05": 1,
+          "0.1": 12,
+          "abrupt": 0,
+          "endogenous": 12,
+          "gradual": 6,
+          "observational twin": 1,
+          "patch": 4,
+          "sham": 1,
+          "stable": 4
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021817998494952917,
+        "reversal": false,
+        "shape": [
+          300,
+          365,
+          3.0,
+          0.75,
+          4,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.014688730692312477,
+        "counts": {
+          "0.025": 3,
+          "0.05": 31,
+          "0.1": 171,
+          "abrupt": 2,
+          "endogenous": 103,
+          "gradual": 2,
+          "observational twin": 31,
+          "patch": 5,
+          "sham": 2,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0020644001197069883,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          0,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.04511582283034438,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 37,
+          "abrupt": 16,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021089999936521053,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          1,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.012298115925281173,
+        "counts": {
+          "0.025": 5,
+          "0.05": 5,
+          "0.1": 32,
+          "abrupt": 0,
+          "endogenous": 19,
+          "gradual": 6,
+          "observational twin": 5,
+          "patch": 2,
+          "sham": 4,
+          "stable": 1
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002532399957999587,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          4,
+          0.5
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.01458777010465085,
+        "counts": {
+          "0.025": 15,
+          "0.05": 109,
+          "0.1": 200,
+          "abrupt": 0,
+          "endogenous": 181,
+          "gradual": 1,
+          "observational twin": 109,
+          "patch": 4,
+          "sham": 1,
+          "stable": 1
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021671000868082047,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          0,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.06465165629326382,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 47,
+          "abrupt": 13,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.002050100127235055,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          1,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.011462145435814511,
+        "counts": {
+          "0.025": 4,
+          "0.05": 24,
+          "0.1": 116,
+          "abrupt": 0,
+          "endogenous": 55,
+          "gradual": 8,
+          "observational twin": 24,
+          "patch": 7,
+          "sham": 4,
+          "stable": 5
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0022477000020444393,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          4,
+          0.75
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.013851107263127074,
+        "counts": {
+          "0.025": 40,
+          "0.05": 185,
+          "0.1": 200,
+          "abrupt": 2,
+          "endogenous": 200,
+          "gradual": 3,
+          "observational twin": 185,
+          "patch": 8,
+          "sham": 4,
+          "stable": 2
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021703001111745834,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          0,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.08488414350879206,
+        "counts": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.1": 41,
+          "abrupt": 8,
+          "endogenous": 0,
+          "gradual": 0,
+          "observational twin": 0,
+          "patch": 0,
+          "sham": 0,
+          "stable": 0
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.0021352998446673155,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          1,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      },
+      {
+        "bound": 0.011575166716876433,
+        "counts": {
+          "0.025": 7,
+          "0.05": 42,
+          "0.1": 166,
+          "abrupt": 0,
+          "endogenous": 99,
+          "gradual": 4,
+          "observational twin": 42,
+          "patch": 9,
+          "sham": 4,
+          "stable": 5
+        },
+        "fresh": [],
+        "operator": "493692ada820439157ecdc207cc45881ce4728d79689038fb420f3f5f5586386",
+        "pilot": 0.00208289991132915,
+        "reversal": false,
+        "shape": [
+          1678,
+          365,
+          3.0,
+          0.75,
+          4,
+          1.0
+        ],
+        "strict": false,
+        "useful": false
+      }
+    ],
+    "headline": "change clears all distinct rivals",
+    "intervals": {
+      "1678/14/3.0/0.75/0/0.5 0.025": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/14/3.0/0.75/0/0.5 0.05": [
+        34.716172560275915,
+        58.921278913196176
+      ],
+      "1678/14/3.0/0.75/0/0.5 0.1": [
+        161.9381654633203,
+        181.8225796490262
+      ],
+      "1678/14/3.0/0.75/0/0.5 abrupt": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/14/3.0/0.75/0/0.5 endogenous": [
+        99.65583056564958,
+        127.92288163460226
+      ],
+      "1678/14/3.0/0.75/0/0.5 gradual": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/14/3.0/0.75/0/0.5 observational twin": [
+        34.716172560275915,
+        58.921278913196176
+      ],
+      "1678/14/3.0/0.75/0/0.5 patch": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "1678/14/3.0/0.75/0/0.5 sham": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/14/3.0/0.75/0/0.5 stable": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/14/3.0/0.75/0/0.75 0.025": [
+        10.842850891212061,
+        27.701641694759243
+      ],
+      "1678/14/3.0/0.75/0/0.75 0.05": [
+        65.35299836097889,
+        93.27928560530366
+      ],
+      "1678/14/3.0/0.75/0/0.75 0.1": [
+        194.49162030848834,
+        199.97468379439803
+      ],
+      "1678/14/3.0/0.75/0/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/0/0.75 endogenous": [
+        169.95744242644884,
+        187.56812674918677
+      ],
+      "1678/14/3.0/0.75/0/0.75 gradual": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/14/3.0/0.75/0/0.75 observational twin": [
+        65.35299836097889,
+        93.27928560530366
+      ],
+      "1678/14/3.0/0.75/0/0.75 patch": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/14/3.0/0.75/0/0.75 sham": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/14/3.0/0.75/0/0.75 stable": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/14/3.0/0.75/0/1.0 0.025": [
+        38.32143392451145,
+        63.19256666595917
+      ],
+      "1678/14/3.0/0.75/0/1.0 0.05": [
+        172.29835830524078,
+        189.15714910878793
+      ],
+      "1678/14/3.0/0.75/0/1.0 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678/14/3.0/0.75/0/1.0 abrupt": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "1678/14/3.0/0.75/0/1.0 endogenous": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678/14/3.0/0.75/0/1.0 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/0/1.0 observational twin": [
+        172.29835830524078,
+        189.15714910878793
+      ],
+      "1678/14/3.0/0.75/0/1.0 patch": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678/14/3.0/0.75/0/1.0 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/14/3.0/0.75/0/1.0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.5 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.5 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.5 0.1": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678/14/3.0/0.75/1/0.5 abrupt": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/14/3.0/0.75/1/0.5 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.5 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.5 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.5 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.75 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.75 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.75 0.1": [
+        24.1391246472028,
+        45.874320078779775
+      ],
+      "1678/14/3.0/0.75/1/0.75 abrupt": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "1678/14/3.0/0.75/1/0.75 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.75 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.75 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.75 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.75 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/0.75 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/1.0 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/1.0 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/1.0 0.1": [
+        45.6313978726834,
+        71.63749043245822
+      ],
+      "1678/14/3.0/0.75/1/1.0 abrupt": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "1678/14/3.0/0.75/1/1.0 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/1.0 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/1.0 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/1.0 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/1.0 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/1/1.0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/4/0.5 0.025": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678/14/3.0/0.75/4/0.5 0.05": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678/14/3.0/0.75/4/0.5 0.1": [
+        41.04781827718289,
+        66.37401844172362
+      ],
+      "1678/14/3.0/0.75/4/0.5 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/4/0.5 endogenous": [
+        14.04663270584233,
+        32.35924311393659
+      ],
+      "1678/14/3.0/0.75/4/0.5 gradual": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678/14/3.0/0.75/4/0.5 observational twin": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678/14/3.0/0.75/4/0.5 patch": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "1678/14/3.0/0.75/4/0.5 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/14/3.0/0.75/4/0.5 stable": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/14/3.0/0.75/4/0.75 0.025": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/14/3.0/0.75/4/0.75 0.05": [
+        13.23624540574137,
+        31.203741109488647
+      ],
+      "1678/14/3.0/0.75/4/0.75 0.1": [
+        104.69500494334447,
+        132.73303398907657
+      ],
+      "1678/14/3.0/0.75/4/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/4/0.75 endogenous": [
+        52.12510295072295,
+        78.93074126096151
+      ],
+      "1678/14/3.0/0.75/4/0.75 gradual": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "1678/14/3.0/0.75/4/0.75 observational twin": [
+        13.23624540574137,
+        31.203741109488647
+      ],
+      "1678/14/3.0/0.75/4/0.75 patch": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/14/3.0/0.75/4/0.75 sham": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678/14/3.0/0.75/4/0.75 stable": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/14/3.0/0.75/4/1.0 0.025": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "1678/14/3.0/0.75/4/1.0 0.05": [
+        44.710879602064296,
+        70.58853995030799
+      ],
+      "1678/14/3.0/0.75/4/1.0 0.1": [
+        157.45247135685884,
+        178.43811997918198
+      ],
+      "1678/14/3.0/0.75/4/1.0 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/14/3.0/0.75/4/1.0 endogenous": [
+        83.76450304108585,
+        112.29565548756857
+      ],
+      "1678/14/3.0/0.75/4/1.0 gradual": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/14/3.0/0.75/4/1.0 observational twin": [
+        44.710879602064296,
+        70.58853995030799
+      ],
+      "1678/14/3.0/0.75/4/1.0 patch": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678/14/3.0/0.75/4/1.0 sham": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678/14/3.0/0.75/4/1.0 stable": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/365/3.0/0.75/0/0.5 0.025": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "1678/365/3.0/0.75/0/0.5 0.05": [
+        21.56188002081802,
+        42.547528643141206
+      ],
+      "1678/365/3.0/0.75/0/0.5 0.1": [
+        159.68770076527764,
+        180.1382754889585
+      ],
+      "1678/365/3.0/0.75/0/0.5 abrupt": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/365/3.0/0.75/0/0.5 endogenous": [
+        88.6927271498374,
+        117.21703407699455
+      ],
+      "1678/365/3.0/0.75/0/0.5 gradual": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/365/3.0/0.75/0/0.5 observational twin": [
+        21.56188002081802,
+        42.547528643141206
+      ],
+      "1678/365/3.0/0.75/0/0.5 patch": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/365/3.0/0.75/0/0.5 sham": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/365/3.0/0.75/0/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/0/0.75 0.025": [
+        8.516560747407343,
+        24.13684507993224
+      ],
+      "1678/365/3.0/0.75/0/0.75 0.05": [
+        94.65184950377954,
+        123.07739159222031
+      ],
+      "1678/365/3.0/0.75/0/0.75 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678/365/3.0/0.75/0/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/0/0.75 endogenous": [
+        171.1246720046295,
+        188.36607805497616
+      ],
+      "1678/365/3.0/0.75/0/0.75 gradual": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/365/3.0/0.75/0/0.75 observational twin": [
+        94.65184950377954,
+        123.07739159222031
+      ],
+      "1678/365/3.0/0.75/0/0.75 patch": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/365/3.0/0.75/0/0.75 sham": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/365/3.0/0.75/0/0.75 stable": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/365/3.0/0.75/0/1.0 0.025": [
+        29.378897643148903,
+        52.44527291792003
+      ],
+      "1678/365/3.0/0.75/0/1.0 0.05": [
+        175.86315492006776,
+        191.48343925259266
+      ],
+      "1678/365/3.0/0.75/0/1.0 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678/365/3.0/0.75/0/1.0 abrupt": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/365/3.0/0.75/0/1.0 endogenous": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678/365/3.0/0.75/0/1.0 gradual": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "1678/365/3.0/0.75/0/1.0 observational twin": [
+        175.86315492006776,
+        191.48343925259266
+      ],
+      "1678/365/3.0/0.75/0/1.0 patch": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/365/3.0/0.75/0/1.0 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/365/3.0/0.75/0/1.0 stable": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/365/3.0/0.75/1/0.5 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.5 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.5 0.1": [
+        26.745732036027587,
+        49.17269248973569
+      ],
+      "1678/365/3.0/0.75/1/0.5 abrupt": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "1678/365/3.0/0.75/1/0.5 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.5 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.5 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.5 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.75 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.75 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.75 0.1": [
+        35.614146920136776,
+        59.99237452945644
+      ],
+      "1678/365/3.0/0.75/1/0.75 abrupt": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "1678/365/3.0/0.75/1/0.75 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.75 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.75 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.75 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.75 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/0.75 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/1.0 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/1.0 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/1.0 0.1": [
+        30.262114399103705,
+        53.53078415705704
+      ],
+      "1678/365/3.0/0.75/1/1.0 abrupt": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/365/3.0/0.75/1/1.0 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/1.0 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/1.0 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/1.0 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/1.0 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/1/1.0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/4/0.5 0.025": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/365/3.0/0.75/4/0.5 0.05": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/365/3.0/0.75/4/0.5 0.1": [
+        22.417499529160317,
+        43.6598030702682
+      ],
+      "1678/365/3.0/0.75/4/0.5 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/4/0.5 endogenous": [
+        11.633921945023843,
+        28.875327995370487
+      ],
+      "1678/365/3.0/0.75/4/0.5 gradual": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "1678/365/3.0/0.75/4/0.5 observational twin": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/365/3.0/0.75/4/0.5 patch": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/365/3.0/0.75/4/0.5 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/365/3.0/0.75/4/0.5 stable": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/365/3.0/0.75/4/0.75 0.025": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/365/3.0/0.75/4/0.75 0.05": [
+        15.684049599329434,
+        34.65447023284209
+      ],
+      "1678/365/3.0/0.75/4/0.75 0.1": [
+        101.66723497547608,
+        129.85122844179438
+      ],
+      "1678/365/3.0/0.75/4/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/4/0.75 endogenous": [
+        42.87548304861895,
+        68.4850837248087
+      ],
+      "1678/365/3.0/0.75/4/0.75 gradual": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/365/3.0/0.75/4/0.75 observational twin": [
+        15.684049599329434,
+        34.65447023284209
+      ],
+      "1678/365/3.0/0.75/4/0.75 patch": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678/365/3.0/0.75/4/0.75 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/365/3.0/0.75/4/0.75 stable": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/365/3.0/0.75/4/1.0 0.025": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678/365/3.0/0.75/4/1.0 0.05": [
+        31.14795134482359,
+        54.61374092275978
+      ],
+      "1678/365/3.0/0.75/4/1.0 0.1": [
+        154.12567992122024,
+        175.86087535279728
+      ],
+      "1678/365/3.0/0.75/4/1.0 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/365/3.0/0.75/4/1.0 endogenous": [
+        84.74741006341546,
+        113.28266900499658
+      ],
+      "1678/365/3.0/0.75/4/1.0 gradual": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/365/3.0/0.75/4/1.0 observational twin": [
+        31.14795134482359,
+        54.61374092275978
+      ],
+      "1678/365/3.0/0.75/4/1.0 patch": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678/365/3.0/0.75/4/1.0 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/365/3.0/0.75/4/1.0 stable": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/56/3.0/0.75/0/0.5 0.025": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678/56/3.0/0.75/0/0.5 0.05": [
+        29.378897643148903,
+        52.44527291792003
+      ],
+      "1678/56/3.0/0.75/0/0.5 0.1": [
+        164.2052499842401,
+        183.4895316342823
+      ],
+      "1678/56/3.0/0.75/0/0.5 abrupt": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "1678/56/3.0/0.75/0/0.5 endogenous": [
+        98.65224156249445,
+        126.95658616606964
+      ],
+      "1678/56/3.0/0.75/0/0.5 gradual": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/56/3.0/0.75/0/0.5 observational twin": [
+        29.378897643148903,
+        52.44527291792003
+      ],
+      "1678/56/3.0/0.75/0/0.5 patch": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/56/3.0/0.75/0/0.5 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/0/0.5 stable": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/56/3.0/0.75/0/0.75 0.025": [
+        11.633921945023843,
+        28.875327995370487
+      ],
+      "1678/56/3.0/0.75/0/0.75 0.05": [
+        114.88276661468409,
+        142.2432444572832
+      ],
+      "1678/56/3.0/0.75/0/0.75 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678/56/3.0/0.75/0/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/0/0.75 endogenous": [
+        188.5251297745466,
+        198.36676676185803
+      ],
+      "1678/56/3.0/0.75/0/0.75 gradual": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/56/3.0/0.75/0/0.75 observational twin": [
+        114.88276661468409,
+        142.2432444572832
+      ],
+      "1678/56/3.0/0.75/0/0.75 patch": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/56/3.0/0.75/0/0.75 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/0/0.75 stable": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/56/3.0/0.75/0/1.0 0.025": [
+        28.4983749558135,
+        51.3571375053119
+      ],
+      "1678/56/3.0/0.75/0/1.0 0.05": [
+        174.66702879558366,
+        190.71647832008438
+      ],
+      "1678/56/3.0/0.75/0/1.0 0.1": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678/56/3.0/0.75/0/1.0 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/0/1.0 endogenous": [
+        196.34493192897025,
+        200.0
+      ],
+      "1678/56/3.0/0.75/0/1.0 gradual": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/56/3.0/0.75/0/1.0 observational twin": [
+        174.66702879558366,
+        190.71647832008438
+      ],
+      "1678/56/3.0/0.75/0/1.0 patch": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/56/3.0/0.75/0/1.0 sham": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "1678/56/3.0/0.75/0/1.0 stable": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "1678/56/3.0/0.75/1/0.5 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.5 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.5 0.1": [
+        17.341670553715065,
+        36.930466104682516
+      ],
+      "1678/56/3.0/0.75/1/0.5 abrupt": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "1678/56/3.0/0.75/1/0.5 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.5 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.5 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.5 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.75 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.75 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.75 0.1": [
+        26.745732036027587,
+        49.17269248973569
+      ],
+      "1678/56/3.0/0.75/1/0.75 abrupt": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678/56/3.0/0.75/1/0.75 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.75 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.75 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.75 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.75 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/0.75 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/1.0 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/1.0 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/1.0 0.1": [
+        18.17742035097379,
+        38.0618345366797
+      ],
+      "1678/56/3.0/0.75/1/1.0 abrupt": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678/56/3.0/0.75/1/1.0 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/1.0 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/1.0 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/1.0 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/1.0 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/1/1.0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/4/0.5 0.025": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "1678/56/3.0/0.75/4/0.5 0.05": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "1678/56/3.0/0.75/4/0.5 0.1": [
+        31.14795134482359,
+        54.61374092275978
+      ],
+      "1678/56/3.0/0.75/4/0.5 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/4/0.5 endogenous": [
+        17.341670553715065,
+        36.930466104682516
+      ],
+      "1678/56/3.0/0.75/4/0.5 gradual": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "1678/56/3.0/0.75/4/0.5 observational twin": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "1678/56/3.0/0.75/4/0.5 patch": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "1678/56/3.0/0.75/4/0.5 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "1678/56/3.0/0.75/4/0.5 stable": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "1678/56/3.0/0.75/4/0.75 0.025": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "1678/56/3.0/0.75/4/0.75 0.05": [
+        17.341670553715065,
+        36.930466104682516
+      ],
+      "1678/56/3.0/0.75/4/0.75 0.1": [
+        116.93855219792214,
+        144.12690480568722
+      ],
+      "1678/56/3.0/0.75/4/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/4/0.75 endogenous": [
+        48.40388740471827,
+        74.77356090678894
+      ],
+      "1678/56/3.0/0.75/4/0.75 gradual": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/56/3.0/0.75/4/0.75 observational twin": [
+        17.341670553715065,
+        36.930466104682516
+      ],
+      "1678/56/3.0/0.75/4/0.75 patch": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "1678/56/3.0/0.75/4/0.75 sham": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "1678/56/3.0/0.75/4/0.75 stable": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "1678/56/3.0/0.75/4/1.0 0.025": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "1678/56/3.0/0.75/4/1.0 0.05": [
+        39.228163040091,
+        64.25507932774495
+      ],
+      "1678/56/3.0/0.75/4/1.0 0.1": [
+        161.9381654633203,
+        181.8225796490262
+      ],
+      "1678/56/3.0/0.75/4/1.0 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "1678/56/3.0/0.75/4/1.0 endogenous": [
+        103.68431704255485,
+        131.7738708657065
+      ],
+      "1678/56/3.0/0.75/4/1.0 gradual": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "1678/56/3.0/0.75/4/1.0 observational twin": [
+        39.228163040091,
+        64.25507932774495
+      ],
+      "1678/56/3.0/0.75/4/1.0 patch": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "1678/56/3.0/0.75/4/1.0 sham": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "1678/56/3.0/0.75/4/1.0 stable": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/0/0.5 0.025": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/14/3.0/0.75/0/0.5 0.05": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/14/3.0/0.75/0/0.5 0.1": [
+        10.059183726048355,
+        26.521033165910502
+      ],
+      "300/14/3.0/0.75/0/0.5 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/0/0.5 endogenous": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300/14/3.0/0.75/0/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/0/0.5 observational twin": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/14/3.0/0.75/0/0.5 patch": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/14/3.0/0.75/0/0.5 sham": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/14/3.0/0.75/0/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/0/0.75 0.025": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/0/0.75 0.05": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300/14/3.0/0.75/0/0.75 0.1": [
+        49.33160748834509,
+        75.81540810406943
+      ],
+      "300/14/3.0/0.75/0/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/0/0.75 endogenous": [
+        21.56188002081802,
+        42.547528643141206
+      ],
+      "300/14/3.0/0.75/0/0.75 gradual": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/14/3.0/0.75/0/0.75 observational twin": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300/14/3.0/0.75/0/0.75 patch": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/0/0.75 sham": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/14/3.0/0.75/0/0.75 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/0/1.0 0.025": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/14/3.0/0.75/0/1.0 0.05": [
+        33.820509425889576,
+        57.84792119379543
+      ],
+      "300/14/3.0/0.75/0/1.0 0.1": [
+        141.07872108680382,
+        165.2838274397241
+      ],
+      "300/14/3.0/0.75/0/1.0 abrupt": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/14/3.0/0.75/0/1.0 endogenous": [
+        68.2261291342935,
+        96.31568295744515
+      ],
+      "300/14/3.0/0.75/0/1.0 gradual": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/14/3.0/0.75/0/1.0 observational twin": [
+        33.820509425889576,
+        57.84792119379543
+      ],
+      "300/14/3.0/0.75/0/1.0 patch": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "300/14/3.0/0.75/0/1.0 sham": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/14/3.0/0.75/0/1.0 stable": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/1/0.5 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.5 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.5 0.1": [
+        13.23624540574137,
+        31.203741109488647
+      ],
+      "300/14/3.0/0.75/1/0.5 abrupt": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300/14/3.0/0.75/1/0.5 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.5 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.5 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.5 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.75 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.75 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.75 0.1": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "300/14/3.0/0.75/1/0.75 abrupt": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/1/0.75 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.75 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.75 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.75 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.75 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/0.75 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/1.0 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/1.0 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/1.0 0.1": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300/14/3.0/0.75/1/1.0 abrupt": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/14/3.0/0.75/1/1.0 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/1.0 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/1.0 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/1.0 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/1.0 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/1/1.0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/4/0.5 0.025": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/14/3.0/0.75/4/0.5 0.05": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/14/3.0/0.75/4/0.5 0.1": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/14/3.0/0.75/4/0.5 abrupt": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/14/3.0/0.75/4/0.5 endogenous": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/4/0.5 gradual": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300/14/3.0/0.75/4/0.5 observational twin": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/14/3.0/0.75/4/0.5 patch": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/4/0.5 sham": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/4/0.5 stable": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/4/0.75 0.025": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/14/3.0/0.75/4/0.75 0.05": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "300/14/3.0/0.75/4/0.75 0.1": [
+        10.842850891212061,
+        27.701641694759243
+      ],
+      "300/14/3.0/0.75/4/0.75 abrupt": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/14/3.0/0.75/4/0.75 endogenous": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "300/14/3.0/0.75/4/0.75 gradual": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300/14/3.0/0.75/4/0.75 observational twin": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "300/14/3.0/0.75/4/0.75 patch": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300/14/3.0/0.75/4/0.75 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/14/3.0/0.75/4/0.75 stable": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/14/3.0/0.75/4/1.0 0.025": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/14/3.0/0.75/4/1.0 0.05": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/4/1.0 0.1": [
+        14.862674738455778,
+        33.50938889645106
+      ],
+      "300/14/3.0/0.75/4/1.0 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/14/3.0/0.75/4/1.0 endogenous": [
+        10.059183726048355,
+        26.521033165910502
+      ],
+      "300/14/3.0/0.75/4/1.0 gradual": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300/14/3.0/0.75/4/1.0 observational twin": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/4/1.0 patch": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/14/3.0/0.75/4/1.0 sham": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/14/3.0/0.75/4/1.0 stable": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/365/3.0/0.75/0/0.5 0.025": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/0/0.5 0.05": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/365/3.0/0.75/0/0.5 0.1": [
+        10.842850891212061,
+        27.701641694759243
+      ],
+      "300/365/3.0/0.75/0/0.5 abrupt": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/0/0.5 endogenous": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/365/3.0/0.75/0/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/0/0.5 observational twin": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/365/3.0/0.75/0/0.5 patch": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/365/3.0/0.75/0/0.5 sham": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/0/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/0/0.75 0.025": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/365/3.0/0.75/0/0.75 0.05": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "300/365/3.0/0.75/0/0.75 0.1": [
+        79.84658823942273,
+        108.33389991770504
+      ],
+      "300/365/3.0/0.75/0/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/0/0.75 endogenous": [
+        32.03633906646727,
+        55.69420877681118
+      ],
+      "300/365/3.0/0.75/0/0.75 gradual": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/365/3.0/0.75/0/0.75 observational twin": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "300/365/3.0/0.75/0/0.75 patch": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "300/365/3.0/0.75/0/0.75 sham": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/365/3.0/0.75/0/0.75 stable": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/365/3.0/0.75/0/1.0 0.025": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/365/3.0/0.75/0/1.0 0.05": [
+        19.017503471803977,
+        39.18905222392286
+      ],
+      "300/365/3.0/0.75/0/1.0 0.1": [
+        134.68444926857202,
+        159.86302902473204
+      ],
+      "300/365/3.0/0.75/0/1.0 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/0/1.0 endogenous": [
+        53.05964069451225,
+        79.96585206662465
+      ],
+      "300/365/3.0/0.75/0/1.0 gradual": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/0/1.0 observational twin": [
+        19.017503471803977,
+        39.18905222392286
+      ],
+      "300/365/3.0/0.75/0/1.0 patch": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/365/3.0/0.75/0/1.0 sham": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/0/1.0 stable": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/1/0.5 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.5 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.5 0.1": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "300/365/3.0/0.75/1/0.5 abrupt": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/365/3.0/0.75/1/0.5 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.5 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.5 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.5 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.75 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.75 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.75 0.1": [
+        11.633921945023843,
+        28.875327995370487
+      ],
+      "300/365/3.0/0.75/1/0.75 abrupt": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/365/3.0/0.75/1/0.75 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.75 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.75 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.75 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.75 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/0.75 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/1.0 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/1.0 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/1.0 0.1": [
+        13.23624540574137,
+        31.203741109488647
+      ],
+      "300/365/3.0/0.75/1/1.0 abrupt": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300/365/3.0/0.75/1/1.0 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/1.0 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/1.0 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/1.0 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/1.0 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/1/1.0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/4/0.5 0.025": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/365/3.0/0.75/4/0.5 0.05": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/365/3.0/0.75/4/0.5 0.1": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "300/365/3.0/0.75/4/0.5 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/4/0.5 endogenous": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/365/3.0/0.75/4/0.5 gradual": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300/365/3.0/0.75/4/0.5 observational twin": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/365/3.0/0.75/4/0.5 patch": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300/365/3.0/0.75/4/0.5 sham": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/365/3.0/0.75/4/0.5 stable": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/365/3.0/0.75/4/0.75 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/4/0.75 0.05": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/365/3.0/0.75/4/0.75 0.1": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "300/365/3.0/0.75/4/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/4/0.75 endogenous": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/365/3.0/0.75/4/0.75 gradual": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/365/3.0/0.75/4/0.75 observational twin": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/365/3.0/0.75/4/0.75 patch": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/365/3.0/0.75/4/0.75 sham": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "300/365/3.0/0.75/4/0.75 stable": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/365/3.0/0.75/4/1.0 0.025": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/365/3.0/0.75/4/1.0 0.05": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/4/1.0 0.1": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "300/365/3.0/0.75/4/1.0 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/365/3.0/0.75/4/1.0 endogenous": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "300/365/3.0/0.75/4/1.0 gradual": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/365/3.0/0.75/4/1.0 observational twin": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/4/1.0 patch": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/365/3.0/0.75/4/1.0 sham": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/365/3.0/0.75/4/1.0 stable": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/56/3.0/0.75/0/0.5 0.025": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/56/3.0/0.75/0/0.5 0.05": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/56/3.0/0.75/0/0.5 0.1": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "300/56/3.0/0.75/0/0.5 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/0/0.5 endogenous": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300/56/3.0/0.75/0/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/0/0.5 observational twin": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/56/3.0/0.75/0/0.5 patch": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300/56/3.0/0.75/0/0.5 sham": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "300/56/3.0/0.75/0/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/0/0.75 0.025": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/56/3.0/0.75/0/0.75 0.05": [
+        11.633921945023843,
+        28.875327995370487
+      ],
+      "300/56/3.0/0.75/0/0.75 0.1": [
+        71.11223545170475,
+        99.33917363308421
+      ],
+      "300/56/3.0/0.75/0/0.75 abrupt": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/56/3.0/0.75/0/0.75 endogenous": [
+        23.27662399162148,
+        44.76869354236414
+      ],
+      "300/56/3.0/0.75/0/0.75 gradual": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/56/3.0/0.75/0/0.75 observational twin": [
+        11.633921945023843,
+        28.875327995370487
+      ],
+      "300/56/3.0/0.75/0/0.75 patch": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300/56/3.0/0.75/0/0.75 sham": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/56/3.0/0.75/0/0.75 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/0/1.0 0.025": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/56/3.0/0.75/0/1.0 0.05": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "300/56/3.0/0.75/0/1.0 0.1": [
+        130.46225255907837,
+        156.2077688659935
+      ],
+      "300/56/3.0/0.75/0/1.0 abrupt": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/56/3.0/0.75/0/1.0 endogenous": [
+        54.933655166229855,
+        82.03118781774293
+      ],
+      "300/56/3.0/0.75/0/1.0 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/0/1.0 observational twin": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "300/56/3.0/0.75/0/1.0 patch": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "300/56/3.0/0.75/0/1.0 sham": [
+        0.025316205601880772,
+        5.50837969151168
+      ],
+      "300/56/3.0/0.75/0/1.0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.5 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.5 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.5 0.1": [
+        12.431873250813217,
+        30.04255757355115
+      ],
+      "300/56/3.0/0.75/1/0.5 abrupt": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "300/56/3.0/0.75/1/0.5 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.5 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.5 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.5 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.5 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.5 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.75 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.75 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.75 0.1": [
+        14.862674738455778,
+        33.50938889645106
+      ],
+      "300/56/3.0/0.75/1/0.75 abrupt": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "300/56/3.0/0.75/1/0.75 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.75 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.75 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.75 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.75 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/0.75 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/1.0 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/1.0 0.05": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/1.0 0.1": [
+        8.516560747407343,
+        24.13684507993224
+      ],
+      "300/56/3.0/0.75/1/1.0 abrupt": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "300/56/3.0/0.75/1/1.0 endogenous": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/1.0 gradual": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/1.0 observational twin": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/1.0 patch": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/1.0 sham": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/1/1.0 stable": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/4/0.5 0.025": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/4/0.5 0.05": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/56/3.0/0.75/4/0.5 0.1": [
+        1.095113175911289,
+        10.082721817979252
+      ],
+      "300/56/3.0/0.75/4/0.5 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/4/0.5 endogenous": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/56/3.0/0.75/4/0.5 gradual": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/56/3.0/0.75/4/0.5 observational twin": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/56/3.0/0.75/4/0.5 patch": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/56/3.0/0.75/4/0.5 sham": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/56/3.0/0.75/4/0.5 stable": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/56/3.0/0.75/4/0.75 0.025": [
+        1.633233238142048,
+        11.474870225453405
+      ],
+      "300/56/3.0/0.75/4/0.75 0.05": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/56/3.0/0.75/4/0.75 0.1": [
+        9.283521679915617,
+        25.33297120441633
+      ],
+      "300/56/3.0/0.75/4/0.75 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/4/0.75 endogenous": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300/56/3.0/0.75/4/0.75 gradual": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "300/56/3.0/0.75/4/0.75 observational twin": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/56/3.0/0.75/4/0.75 patch": [
+        8.516560747407343,
+        24.13684507993224
+      ],
+      "300/56/3.0/0.75/4/0.75 sham": [
+        2.8371051796771836,
+        14.156199670190922
+      ],
+      "300/56/3.0/0.75/4/0.75 stable": [
+        4.156084445400872,
+        16.740537615170823
+      ],
+      "300/56/3.0/0.75/4/1.0 0.025": [
+        0.620821524311017,
+        8.641656383541948
+      ],
+      "300/56/3.0/0.75/4/1.0 0.05": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300/56/3.0/0.75/4/1.0 0.1": [
+        19.861724511041505,
+        40.312299234722424
+      ],
+      "300/56/3.0/0.75/4/1.0 abrupt": [
+        0.0,
+        3.6550680710297607
+      ],
+      "300/56/3.0/0.75/4/1.0 endogenous": [
+        10.059183726048355,
+        26.521033165910502
+      ],
+      "300/56/3.0/0.75/4/1.0 gradual": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "300/56/3.0/0.75/4/1.0 observational twin": [
+        5.554450910435016,
+        19.25552888677617
+      ],
+      "300/56/3.0/0.75/4/1.0 patch": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/56/3.0/0.75/4/1.0 sham": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "300/56/3.0/0.75/4/1.0 stable": [
+        2.8371051796771836,
+        14.156199670190922
+      ]
+    },
+    "limit": "An alert can detect a transient without identifying its cause. A clean result on distinct generators cannot distinguish identical causes. Reporting is simulated and the full calendar only sets background precision.",
+    "method": "Random signed events. Apply the unchanged nine-template detector to Gaussian group means. Pilot 20 sets per arm and calibrate separately on 200. Count detections on 200 fresh sets per arm with exact binomial bounds. Require 160 useful hits, 180 strict, no distinct rival above 20 and no material reversal. An identical twin reuses the same observations.",
+    "question": "Which event widths and recording conditions allow change detection despite competing generators?",
+    "reading": "Description",
+    "rows": [
+      [
+        "layouts",
+        54,
+        "generated conditions"
+      ],
+      [
+        "change clears all distinct rivals",
+        0,
+        "layouts"
+      ],
+      [
+        "strict change",
+        0,
+        "layouts"
+      ],
+      [
+        "causes identified",
+        0,
+        "identical rivals preclude identification"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 patch",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 endogenous",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 sham",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 0.025",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 0.05",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 0.1",
+        17,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.5 observational twin",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 abrupt",
+        10,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 0.1",
+        21,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.5 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 stable",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 abrupt",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 patch",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 gradual",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 endogenous",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 sham",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 0.025",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 0.05",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 0.1",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.5 observational twin",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 patch",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 gradual",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 endogenous",
+        31,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 sham",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 0.025",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 0.05",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 0.1",
+        62,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/0.75 observational twin",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 abrupt",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 0.1",
+        16,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/0.75 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 stable",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 abrupt",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 patch",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 gradual",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 endogenous",
+        14,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 0.025",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 0.05",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 0.1",
+        18,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/0.75 observational twin",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 stable",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 abrupt",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 patch",
+        13,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 gradual",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 endogenous",
+        82,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 sham",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 0.025",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 0.05",
+        45,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 0.1",
+        154,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/0/1.0 observational twin",
+        45,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 abrupt",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 0.1",
+        10,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/1/1.0 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 stable",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 patch",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 gradual",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 endogenous",
+        17,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 sham",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 0.025",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 0.05",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 0.1",
+        23,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/14/3.0/0.75/4/1.0 observational twin",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 stable",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 abrupt",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 patch",
+        14,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 gradual",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 endogenous",
+        114,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 sham",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 0.025",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 0.05",
+        46,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 0.1",
+        173,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.5 observational twin",
+        46,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 abrupt",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 0.1",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.5 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 stable",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 patch",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 gradual",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 endogenous",
+        22,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 0.025",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 0.05",
+        10,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 0.1",
+        53,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.5 observational twin",
+        10,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 stable",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 patch",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 gradual",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 endogenous",
+        180,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 sham",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 0.025",
+        18,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 0.05",
+        79,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 0.1",
+        199,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/0.75 observational twin",
+        79,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 abrupt",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 0.1",
+        34,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/0.75 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 stable",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 patch",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 gradual",
+        10,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 endogenous",
+        65,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 sham",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 0.025",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 0.05",
+        21,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 0.1",
+        119,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/0.75 observational twin",
+        21,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 abrupt",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 patch",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 endogenous",
+        200,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 0.025",
+        50,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 0.05",
+        182,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 0.1",
+        200,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/0/1.0 observational twin",
+        182,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 abrupt",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 0.1",
+        58,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/1/1.0 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 stable",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 patch",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 gradual",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 endogenous",
+        98,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 sham",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 0.025",
+        13,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 0.05",
+        57,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 0.1",
+        169,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/14/3.0/0.75/4/1.0 observational twin",
+        57,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 patch",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 endogenous",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 sham",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 0.025",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 0.05",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 0.1",
+        14,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.5 observational twin",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 abrupt",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 0.1",
+        20,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.5 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 stable",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 patch",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 gradual",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 endogenous",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 sham",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 0.05",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 0.1",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.5 observational twin",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 abrupt",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 patch",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 gradual",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 endogenous",
+        33,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 0.025",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 0.05",
+        19,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 0.1",
+        85,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/0.75 observational twin",
+        19,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 abrupt",
+        14,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 0.1",
+        23,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/0.75 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 stable",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 patch",
+        15,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 gradual",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 endogenous",
+        11,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 sham",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 0.025",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 0.05",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 0.1",
+        16,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/0.75 observational twin",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 abrupt",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 patch",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 endogenous",
+        68,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 sham",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 0.025",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 0.05",
+        16,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 0.1",
+        144,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/0/1.0 observational twin",
+        16,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 abrupt",
+        16,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 0.1",
+        15,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/1/1.0 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 stable",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 patch",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 gradual",
+        10,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 endogenous",
+        17,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 sham",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 0.025",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 0.05",
+        11,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 0.1",
+        29,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/56/3.0/0.75/4/1.0 observational twin",
+        11,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 stable",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 abrupt",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 patch",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 gradual",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 endogenous",
+        113,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 0.025",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 0.05",
+        40,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 0.1",
+        175,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.5 observational twin",
+        40,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 abrupt",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 0.1",
+        26,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.5 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 stable",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 patch",
+        11,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 gradual",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 endogenous",
+        26,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 0.025",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 0.05",
+        13,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 0.1",
+        42,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.5 observational twin",
+        13,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 stable",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 patch",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 gradual",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 endogenous",
+        195,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 0.025",
+        19,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 0.05",
+        129,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 0.1",
+        200,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/0.75 observational twin",
+        129,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 abrupt",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 0.1",
+        37,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/0.75 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 stable",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 patch",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 gradual",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 endogenous",
+        61,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 sham",
+        11,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 0.025",
+        11,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 0.05",
+        26,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 0.1",
+        131,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/0.75 observational twin",
+        26,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 stable",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 patch",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 gradual",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 endogenous",
+        200,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 sham",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 0.025",
+        39,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 0.05",
+        184,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 0.1",
+        200,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/0/1.0 observational twin",
+        184,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 abrupt",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 0.1",
+        27,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/1/1.0 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 stable",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 patch",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 gradual",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 endogenous",
+        118,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 sham",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 0.025",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 0.05",
+        51,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 0.1",
+        173,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/56/3.0/0.75/4/1.0 observational twin",
+        51,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 abrupt",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 patch",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 endogenous",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 sham",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 0.025",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 0.05",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 0.1",
+        18,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.5 observational twin",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 abrupt",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 0.1",
+        14,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.5 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 stable",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 patch",
+        10,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 gradual",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 endogenous",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 sham",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 0.025",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 0.05",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 0.1",
+        13,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.5 observational twin",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 stable",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 patch",
+        13,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 gradual",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 endogenous",
+        43,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 sham",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 0.025",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 0.05",
+        14,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 0.1",
+        94,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/0.75 observational twin",
+        14,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 abrupt",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 0.1",
+        19,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/0.75 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 stable",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 patch",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 gradual",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 endogenous",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 sham",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 0.05",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 0.1",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/0.75 observational twin",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 stable",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 patch",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 gradual",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 endogenous",
+        66,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 sham",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 0.025",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 0.05",
+        28,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 0.1",
+        148,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/0/1.0 observational twin",
+        28,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 abrupt",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 0.1",
+        21,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/1/1.0 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 stable",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 patch",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 gradual",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 endogenous",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 sham",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 0.025",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 0.05",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 0.1",
+        12,
+        "of 200 fresh sets"
+      ],
+      [
+        "300/365/3.0/0.75/4/1.0 observational twin",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 abrupt",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 patch",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 gradual",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 endogenous",
+        103,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 sham",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 0.025",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 0.05",
+        31,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 0.1",
+        171,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.5 observational twin",
+        31,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 abrupt",
+        16,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 0.1",
+        37,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.5 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 stable",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 patch",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 gradual",
+        6,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 endogenous",
+        19,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 0.025",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 0.05",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 0.1",
+        32,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.5 observational twin",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 stable",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 patch",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 gradual",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 endogenous",
+        181,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 sham",
+        1,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 0.025",
+        15,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 0.05",
+        109,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 0.1",
+        200,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/0.75 observational twin",
+        109,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 abrupt",
+        13,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 0.1",
+        47,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/0.75 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 stable",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 patch",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 gradual",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 endogenous",
+        55,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 0.025",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 0.05",
+        24,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 0.1",
+        116,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/0.75 observational twin",
+        24,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 stable",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 abrupt",
+        2,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 patch",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 gradual",
+        3,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 endogenous",
+        200,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 0.025",
+        40,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 0.05",
+        185,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 0.1",
+        200,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/0/1.0 observational twin",
+        185,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 stable",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 abrupt",
+        8,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 patch",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 gradual",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 endogenous",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 sham",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 0.025",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 0.05",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 0.1",
+        41,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/1/1.0 observational twin",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 stable",
+        5,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 abrupt",
+        0,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 patch",
+        9,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 gradual",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 endogenous",
+        99,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 sham",
+        4,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 0.025",
+        7,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 0.05",
+        42,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 0.1",
+        166,
+        "of 200 fresh sets"
+      ],
+      [
+        "1678/365/3.0/0.75/4/1.0 observational twin",
+        42,
+        "of 200 fresh sets"
+      ]
+    ],
+    "sample": "Generated windows only. Labels give people, days, decay in days, observed fraction, delay in days and marker precision. The larger panel size matches the 1,678-person AQ10 adjacent-pair inventory. Spacing is generic."
+  },
+  "operator_pins": {
+    "week13.py": "9d5d730c5e5e5f86ea40981ba981c6248d060a7a718bee292ba7009e4d446f77",
+    "week13_learn.py": "36262213745c277c92f38ab6f5c7895f8d721c6f3435f667408f8fd63c62c845",
+    "week13_widths.py": "b05abbfce688a8ad6da0fffd696c3270015884f3d005f4e1479a97f3de0c699c",
+    "week13_block.py": "9f83da93f84eb31cf435d5457cac7a75a8d9ad144a15ed5d5aec856ac254ec3a"
+  },
+  "design": "e9f219f32af54fa8892e96a84841f347645e78c8cea6814f6b26e9deafcd2c88",
+  "additional_design_pins": {
+    "CHECKS.md": "1254ff2e58421dddabfccfd0021a11ebe1cba7d15032933b19084d6cbed709cc"
+  }
+}

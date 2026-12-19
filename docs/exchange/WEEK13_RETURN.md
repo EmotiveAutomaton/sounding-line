@@ -1,20 +1,43 @@
-The last reviewed block finished at 2026-12-19T00:07:45 UTC. Its ready list is empty. Oldest eligible wait at most 0.000 hours. 40.83 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
+The ready list has been empty since 2026-12-19T00:22:27 UTC with 1 running. Oldest eligible wait at most 0.000 hours. 40.56 hours to the Sunday return. Week 11 closing table due at its original 04:00 UTC event.
 
 # Week 13 · What is worth finding out?
 
 **Correction.** The original LOOK binder refused clicks on already revealed cells. The task logs those clicks before testing whether to charge. The repaired reader preserves those attempts, verifies paid clicks against the recorded price and matches the ordered reveals and final earnings. Both charges remain in the ledger.
 
-**Control correction.** The first GAME-fit permutation moved the interaction with the donor’s offer. Its control count is diagnostic only. CHECK-game recomputes that term on the recipient’s unchanged offer. Any interpretation of the increment waits on that check. The old likelihoods and charges are preserved.
+**Control correction.** The first GAME-fit permutation moved the interaction with the donor’s offer. Its control count is diagnostic only. [S15-W13-CHECK-game](r48/W13-CHECK-game.md) kept the recipient’s offer and posting schedule fixed. The independently fitted choice, timing and joint gains matched at three decimals. None of 200 exchanges cleared the rule for any of the three. The old likelihoods and charges are preserved.
 
 **Execution corrections.** Two LOOK fits reached the initial iteration limit. A longer optimization of the same penalized objective converged on the same folds. Two waiting plans closed with work marked ready, and a third lost the single slot. The dispatcher had tested unit names instead of states. All four affected jobs finished under a new review. The gap from the last competing finish to the next admission was 173 seconds (0.0481 slot-hours), charged here as an upper bound on the dispatch fault. Waiting plans contributed no study or CPU charge.
 
-23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) have 0 of 7 reports. Publication is verified separately. Records as of 2026-12-19T00:10:18.500635+00:00.
+23 of 23 initial units have checked local reports (100.0%). The [separate checks](../design/stage-15/week13/CHECKS.md) and [resolution studies](../design/stage-15/week13/RESOLUTION.md) have 8 of 9 reports. Overall 31/32 (96.9%). Publication is verified separately. Records as of 2026-12-19T00:26:16.246676+00:00.
 
 The initial units are the small versions. Additional resolution and qualification remain separate. A complete initial roster does not imply that every measurement earned a reading. The experimental panels were already exposed. The learning windows use a generic simulator and the conditional time model uses recorded time units. A separate causal claim would require independently verified assignment.
 
-The price-first rule is the main inexpensive alternative. A matched change in the lead, holding price and effort fixed, separates that rule from the benefit of looking. A reported feeling and a decision time cannot identify what the player inspected.
+## What the comparisons can tell us
 
-CPU used 674.2969 seconds including failures. Reserved 0 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity.
+At the opening of a trial, all five options tie. The exact value of one look is 0.687609 times the displayed weight minus the remaining price. The direct model already contains both terms. The extra column could change a penalty, but it gave the model no new information in any of 2,500 random-price openings. The identity broke at all 1,287 first nonzero leads. [S15-W13-LOOK-equivalence](r48/W13-LOOK-equivalence.md)
+
+The strongest inexpensive opening comparison estimated entry separately from the cell to buy. Its loss was 1.36363 nats per decision, against 1.36948 for the exact-value model. The interval for the difference includes zero. Among the 1,535 trials with a reveal, cheapest then highest weight earned 42.59% tie-split credit. That number excludes the 965 trials without a reveal. [S15-W13-LOOK-start](r48/W13-LOOK-start.md) · [S15-W13-LOOK-replay](r48/W13-LOOK-replay.md)
+
+The next informative trial holds price, effort, position and weight fixed and changes only the lead. Compare buying, switching and stopping at the first unequal state. In the phone game most of the small joint gain came from timing. No forecast on this exposed panel establishes what a player inspected. [Measurement protocol](../design/stage-15/week13/PROTOCOL.md)
+
+Positive gain favors the added term. The table gives nats per held decision and person-cluster 95% intervals. The useful gain is .005. These comparisons are descriptive.
+
+| Report | Comparison | Gain | Interval |
+|---|---|---:|---:|
+| [S15-W13-LOOK-start](r48/W13-LOOK-start.md) | First action vs direct history | -0.0000029 | [-0.0000214, 0.0000160] |
+| [S15-W13-LOOK-start](r48/W13-LOOK-start.md) | First action vs separate entry model | -0.0058517 | [-0.0126601, 0.0008575] |
+| [S15-W13-LOOK-next](r48/W13-LOOK-next.md) | All paid states vs direct history | 0.0006656 | [-0.0001328, 0.0015269] |
+| [S15-W13-LOOK-stop](r48/W13-LOOK-stop.md) | Termination vs direct history | 0.0002220 | [-0.0000133, 0.0004595] |
+| [S15-W13-LOOK-horizons](r48/W13-LOOK-horizons.md) | Two reveals vs one at entry | 0.0014634 | [-0.0034921, 0.0064580] |
+| [S15-W13-GAME-fit](r48/W13-GAME-fit.md) | Earlier ratings for choice | 0.0000343 | [-0.0000004, 0.0000682] |
+| [S15-W13-GAME-joint](r48/W13-GAME-joint.md) | Earlier ratings for time | 0.0005401 | [0.0002667, 0.0008022] |
+| [S15-W13-GAME-joint](r48/W13-GAME-joint.md) | Earlier ratings for choice and time | 0.0005744 | [0.0002961, 0.0008457] |
+
+The [independent purchase replay](r48/W13-CHECK-look.md) matched all three leading estimates at three decimals. Only matched trajectories entered the exchange. The [event-width](r48/W13-LEARN-width.md) and [calendar](r48/W13-LEARN-lengths.md) simulations found no layout clearing every distinct rival at the required recovery. In the [editor simulation](r48/W13-RELEASE-transfer.md), distinguishing destinations reduced loss from 0.59222 to 0.58143 versus check counts alone. Identical editors required abstention. The [writer comparison](r48/W13-CW-probe.md) used one local ranker on every history, with a separate pilot. The frontier model was never called.
+
+## Accounting and queue
+
+CPU used 905.9375 seconds including failures. Reserved 72,000 seconds. Ceiling 1,296,000 seconds within the shared balance, with 194,400 protected for checks and return. No GPU time used or reserved. Workstation worker limit 1. No device loan is required. The finite list falls short of three times remaining capacity. One full conditional audit remains the largest reservation. No unqualified new population, GPU loan or unapproved job counts as ready work.
 
 All builds and release checks belong to Sounding Line. A dependency names the check that must clear. The forecasts are planning seconds for whole units. Blocked work contributes no ready hours.
 
@@ -43,13 +66,15 @@ All builds and release checks belong to Sounding Line. A dependency names the ch
 | RELEASE-transfer | [report](r48/W13-RELEASE-transfer.md) | complete 1.8438 | 480 | 7200 |
 | RELEASE-power | [report](r48/W13-RELEASE-power.md) | complete 2.1250 | 300 | 7200 |
 | CHECK | [report](r48/W13-CHECK.md) | complete 1.0000 | 1800 | 28000 |
-| CHECK-game | building | — | 150 | 16000 |
-| CHECK-look | building | — | 300 | 12000 |
-| LEARN-width | building | — | 480 | 24000 |
-| LOOK-horizons | building | — | 1300 | 40000 |
-| GAME-paths | building | — | 650 | 24000 |
-| LEARN-lengths | needs LEARN-width | — | 700 | 32000 |
-| RELEASE-conflict | building | — | 720 | 24000 |
+| CHECK-game | [report](r48/W13-CHECK-game.md) | complete 23.1875 | 150 | 16000 |
+| CHECK-look | [report](r48/W13-CHECK-look.md) | complete 17.0625 | 300 | 12000 |
+| LEARN-width | [report](r48/W13-LEARN-width.md) | complete 2.1719 | 480 | 24000 |
+| LOOK-horizons | [report](r48/W13-LOOK-horizons.md) | complete 169.0625 | 1300 | 40000 |
+| GAME-paths | [report](r48/W13-GAME-paths.md) | complete 12.6250 | 650 | 24000 |
+| LEARN-lengths | [report](r48/W13-LEARN-lengths.md) | complete 1.7812 | 700 | 32000 |
+| RELEASE-conflict | [report](r48/W13-RELEASE-conflict.md) | complete 2.5469 | 720 | 24000 |
+| LOOK-equivalence | [report](r48/W13-LOOK-equivalence.md) | complete 3.2031 | 60 | 1800 |
+| LOOK-resolution | running | reserved 72000 | 22000 | 72000 |
 
 ## Comparisons and limits
 
@@ -99,6 +124,22 @@ All builds and release checks belong to Sounding Line. A dependency names the ch
 
 **[CHECK](r48/W13-CHECK.md)** · discrepancies 0 checked quantities. Verifies the anchors only. A play-count fingerprint is weaker than a keyed membership check. Fitted coefficients and downstream model intervals require separate replication.
 
+**[CHECK-game](r48/W13-CHECK-game.md)** · choice gain 3.43043e-05 nats per decision. Use these control counts in place of the original diagnostic interaction swap. No assignment of attention. Unmatched strata stay fixed. A discrepancy holds the affected estimate.
+
+**[CHECK-look](r48/W13-CHECK-look.md)** · LOOK-next independent gain 0.000665318 nats per decision. Matching on duration makes the exchange an implementation check only. Unmatched paths stay in place. The exposed sample cannot establish a mechanism.
+
+**[LEARN-width](r48/W13-LEARN-width.md)** · change clears all distinct rivals 0 layouts. An alert can detect a transient without identifying its cause. A clean result on distinct generators cannot distinguish identical causes. Reporting is simulated and the full calendar only sets background precision.
+
+**[LOOK-horizons](r48/W13-LOOK-horizons.md)** · random first 4 incremental gain 0.000928337 nats per decision. The 240 fold cells reuse the same people. Horizons count paid decisions or termination. Two-reveal planning treats a completed reveal as a single purchase at its full price. The chronological arm reuses participants. No model sees hidden prize realizations.
+
+**[GAME-paths](r48/W13-GAME-paths.md)** · 2-3 plays / gain / past 1 0.00118567 gamble probability difference. These selected contrasts may reflect gambling propensity or dependence across trials. Unidentified cells give support only. Intervals hold the nuisance adjustment fixed. Future and unrelated paths test confounding, without identifying causation.
+
+**[LEARN-lengths](r48/W13-LEARN-lengths.md)** · change clears all distinct rivals 0 layouts. An alert can detect a transient without identifying its cause. A clean result on distinct generators cannot distinguish identical causes. Reporting is simulated and the full calendar only sets background precision.
+
+**[RELEASE-conflict](r48/W13-RELEASE-conflict.md)** · 1111 gain 0.0569972 nats per decision. The mechanism is programmed. A poor preview is weak evidence and an incomplete release leaves enforcement active. The twin rule abstains by construction. Selective-loss estimates describe observed cases only.
+
+**[LOOK-equivalence](r48/W13-LOOK-equivalence.md)** · start additional rank 0 independent columns. An equivalent opening regressor can still change a penalized fit. An extra independent column later only makes a test possible. It does not prove that people use that calculation.
+
 [Design](../design/stage-15/week13/DESIGN.md) · [Exchange](NS1/S/INDEX.md) · [All reports](HELD_RESULTS_DIGEST.md)
 
-Run the synthetic fixtures with `python -m runners.drive.cards.week13 --fixture all` and the clock and recovery checks with `python -m tools.week13_block --plan --check-clock --check-resume`. The dispatcher takes the reviewed unit names after `--arm-reviewed`. Rebuild the release with `python -m tools.week13_return`.
+Run the synthetic fixtures with `python -m runners.drive.cards.week13 --fixture all` and the clock and recovery checks with `python -m tools.week13_block --plan --check-clock --check-resume`. The dispatcher takes the reviewed unit names after `--arm-reviewed`. After the genuine closing event file Week 11 with `python tools/week11_closing.py --file`. Once its publication is verified, `python -m tools.week13_closing --clear-closing` checks the event and published bytes before enabling up to five workstation workers. Rebuild the release with `python -m tools.week13_return`.
