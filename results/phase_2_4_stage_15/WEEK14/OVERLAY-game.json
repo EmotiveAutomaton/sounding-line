@@ -1,0 +1,151 @@
+{
+  "unit": "OVERLAY-game",
+  "attempt": "OVERLAY-game",
+  "completed": "2026-12-19T11:02:01.262541+00:00",
+  "terminal_sha256": "8c75d04c7cb2fc6ef554e2066fd59f057d33d5d03313b35f367df7eee21c1ec6",
+  "result_sha256": "d541b855923ee579c6529f2ca0abfd2458db613c804c84c1bbb1bf932ae4f9d1",
+  "review_sha256": "a56435c69669359e99175f45777d947c724ccb1680ddcb73c2c694d91b79b574",
+  "cost_cpu_seconds": 111.0,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Own gain",
+    "intervals": {
+      "Direct loss": [
+        0.5569953940175889,
+        0.5650777300311571
+      ],
+      "Matched donor loss": [
+        0.5564716554315615,
+        0.5653092997015721
+      ],
+      "Own advantage over donor": [
+        -2.292132296364087e-05,
+        1.1378061903784744e-06
+      ],
+      "Own gain": [
+        -1.4675529096054398e-05,
+        -3.788713406638575e-06
+      ],
+      "Own interaction loss": [
+        0.5568045694284792,
+        0.5652111589084369
+      ]
+    },
+    "limit": "Previously inspected players. This is an initial predictive comparison. Return selection, serial dependence, stationary refits, alternate shock clocks and richer dynamic rivals remain open. No causal claim or evidence for inhibition.",
+    "method": "Five held-player folds. Training-only logistic offer surface with moment-shrunk player intercepts for the first and next two plays. Add displacement times prior adverse surprise to a direct logistic history model. Match a different player on earlier exposure and policy. Show raw products separately. Intervals resample fitted player means 2,000 times.",
+    "question": "After a setback, does the next gamble track this player’s earlier choices?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Returning players evaluated",
+        4240,
+        "players"
+      ],
+      [
+        "Plays from fourth onward",
+        21131,
+        "plays"
+      ],
+      [
+        "Within-play lag-one evaluations",
+        612799,
+        "choices"
+      ],
+      [
+        "Prior informative gamble",
+        343498,
+        "choices"
+      ],
+      [
+        "Opposed to population, random and donor",
+        86041,
+        "choices"
+      ],
+      [
+        "Opposed after informative gamble",
+        48763,
+        "choices"
+      ],
+      [
+        "Players in opposed gamble subset",
+        814,
+        "players"
+      ],
+      [
+        "All own adverse minus favorable raw product",
+        0.0013525389288491629,
+        "probability squared"
+      ],
+      [
+        "All donor adverse minus favorable raw product",
+        0.0018035062065112429,
+        "probability squared"
+      ],
+      [
+        "Opposed own adverse minus favorable raw product",
+        0.0005970575746575243,
+        "probability squared"
+      ],
+      [
+        "Opposed donor adverse minus favorable raw product",
+        0.0009864966074039547,
+        "probability squared"
+      ],
+      [
+        "Players before four-play filter",
+        15463,
+        "players"
+      ],
+      [
+        "Excluded two or three plays",
+        11223,
+        "players"
+      ],
+      [
+        "Direct loss",
+        0.5610320378106044,
+        "nats per choice"
+      ],
+      [
+        "Own interaction loss",
+        0.5610411781985951,
+        "nats per choice"
+      ],
+      [
+        "Matched donor loss",
+        0.5610306181778761,
+        "nats per choice"
+      ],
+      [
+        "Own gain",
+        -9.140387990673937e-06,
+        "nats per choice"
+      ],
+      [
+        "Own advantage over donor",
+        -1.0560020719052703e-05,
+        "nats per choice"
+      ]
+    ],
+    "sample": "Rutledge returning-player projection. All plays from the fourth, excluding each opening choice. Each player weighs equally in losses.",
+    "sizes": {
+      "Direct loss": 4240,
+      "Matched donor loss": 4240,
+      "Own advantage over donor": 4240,
+      "Own gain": 4240,
+      "Own interaction loss": 4240
+    }
+  },
+  "operator_pins": {
+    "week14.py": "261bfc7d3d756a552a887bce344638d8cd436a9570406b65135c7a6173528233",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_game.py": "86b175c737ec6c1447fdd9d0ca7ec5a82d982cbbcdfd8b5104bb02e52eb185a8",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

@@ -102715,3 +102715,291 @@ Description. At 300 people the matched comparison detected 198 of 200 useful res
 
 LEARN · Infrastructure. No new theoretical claim. Validate the timing, scale and signal isolation of a comparison measure before any human test. No curator decision is needed. [Report](docs/exchange/r48/W13-LEARN-pair.md).
 <!-- End Week 13 evidence -->
+
+<!-- Week 14 evidence -->
+## Week 14 · What returns after a change?
+
+### S15-W14-BIND
+
+Does the cue have informational value without authority to revise? The cue can improve a forecast but cannot authorize a reversal.
+
+**Method.** Enumerate four actions conditional on a single binary cue. Charge .05 once. Refuse outside revision and verify writer undo. [Operator](../../../runners/drive/cards/week14_bind.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Prior reports checked | 18 |  reports |
+| Pre-cue accuracy | 0.5 |  probability |
+| Net gain at 50 percent | -0.05 |  loss per decision |
+| Net gain at 65 percent | 0.1 |  loss per decision |
+
+Description. Exact bookkeeping only. A fixture cannot measure later endorsement. A report alone does not grant access to its original rows.
+
+BIND · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-BIND.md).
+
+### S15-W14-CLOCK
+
+Can apparent return arise with no behavioral change? A noisy shared estimate alone produces apparent directional return.
+
+**Method.** Enumerate four early and four recent choices and one later choice. Exchange two disjoint recent halves. Separately gate the new contribution after 120 steps. [Operator](../../../runners/drive/cards/week14_bind.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Shared recent estimate | 0.0625 |  mean product |
+| Split recent estimate | 0 |  mean product |
+| Reverse split | 0 |  mean product |
+| full initial | 0.721115 |  probability |
+
+Description. Exact bookkeeping only. The gated value is forced to its initial probability. The split removes shared noise only under independence.
+
+CLOCK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CLOCK.md).
+
+### S15-W14-OVERLAY-game
+
+After a setback, does the next gamble track this player’s earlier choices? An interaction with the player’s earlier preference may reduce held choice loss beyond recent choices and offers.
+
+**Method.** Five held-player folds. Training-only logistic offer surface with moment-shrunk player intercepts for the first and next two plays. Add displacement times prior adverse surprise to a direct logistic history model. Match a different player on earlier exposure and policy. Show raw products separately. Intervals resample fitted player means 2,000 times. [Operator](../../../runners/drive/cards/week14_game.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Returning players evaluated | 4240 |  players |
+| Plays from fourth onward | 21131 |  plays |
+| Within-play lag-one evaluations | 612799 |  choices |
+| Prior informative gamble | 343498 |  choices |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Previously inspected players. This is an initial predictive comparison. Return selection, serial dependence, stationary refits, alternate shock clocks and richer dynamic rivals remain open. No causal claim or evidence for inhibition.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-game.md).
+
+### S15-W14-PARAGON-discover
+
+Does a third direction improve the anonymous rating reference in 0057? A third direction may reduce simultaneous rating error beyond two directions.
+
+**Method.** Five held-person folds. Predict simultaneous ordinal item means using a centered ridge fit with penalty 10 and training-only singular directions. Include rank zero and full fit. Average over items, reports within person, then people. Bootstrap fitted person averages 2,000 times. [Operator](../../../runners/drive/cards/week14_diary.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Third direction gain | 0.00433638 [0.00327963, 0.00540715] | 1429 squared rating units |
+| Respondents | 1429 |  people |
+| Complete interactions | 37997 |  reports |
+| Anonymous targets | 14 |  items |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Ordinal means are a screening reference. This is a within-source refit. It cannot establish transport, independent emotions or action prediction.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-discover.md).
+
+### S15-W14-PARAGON-acts
+
+Does reported activity, partner and help improve the next form forecast? Reported context could predict the next form beyond prompt order and past frequency.
+
+**Method.** Five held-person folds. Compare a logistic model of day, beep with a missing indicator and personal interaction frequency through this prompt with the same model adding current partner category, activity and reported help. Code missing categories as all-zero indicators. Bootstrap fitted person averages 2,000 times. [Operator](../../../runners/drive/cards/week14_diary.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Context gain | 0.00626831 [0.0035029, 0.00912347] | 1787 nats per prompt |
+| Frequency loss | 0.624296 |  nats per prompt |
+| Context loss | 0.618028 |  nats per prompt |
+| Missing beep number | 25430 |  prompts |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. This predicts the next answered form, not verified helping or a choice among known alternatives. No population transfer or mechanism claim.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-acts.md).
+
+### S15-W14-REPAIR-paired0057
+
+Which interaction pairs have an observable gap? Some adjacent answers may have overlapping prompt clocks.
+
+**Method.** Order answered reports before restricting to interactions. Within person and day subtract earlier submission from the next creation. Retain overlap separately. [Operator](../../../runners/drive/cards/week14_diary.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Adjacent same-day interactions | 20905 |  pairs |
+| Contributors | 1678 |  people |
+| Earlier submission after next creation | 0 |  pairs |
+| Missing gap | 0 |  pairs |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Prompt spacing does not time a real event. The comparison item and residual signal are unqualified.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-paired0057.md).
+
+### S15-W14-LOOK-postlead
+
+Does one more look have predictive value at the first positive lead? The discrete reveal score may improve log loss after the first positive lead.
+
+**Method.** Replay legal actions with stop. Check the exact opening price and weight identity. Compare five held-person conditional logit fits with 15 direct columns against adding discrete expected improvement. Resample person means 2,000 times. [Operator](../../../runners/drive/cards/week14_look.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Single-reveal gain | 0.0037017 [-0.00161401, 0.00878634] | 175 nats per choice |
+| Direct loss | 1.96122 |  nats per choice |
+| Augmented loss | 1.95752 |  nats per choice |
+| Random-price entries | 2500 |  tasks |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The selected gap follows earlier choices. The direct rival is linear. This exposed reference cannot decide whether people compute value. Stronger rivals and controls are outstanding.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-postlead.md).
+
+### S15-W14-BST2009
+
+What can the digitized benchmark check independently of path order? The observed points should form 95 triples but cannot supply absent paths.
+
+**Method.** Read three blocks of 95 in parallel. Check normalization and Pearson agreement with the human column. Preserve absent predictions. [Operator](../../../runners/drive/cards/week14_bst.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Complete point triples | 95 |  triples |
+| Experiment three human means | 32 |  means |
+| Experiment three model entries | 20 |  means |
+| human_mean maximum sum error | 0.00062 |  probability |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. No independently verified association between goals, paths and digitized points. No new fits or person-level intervals. Twelve absent third-experiment forecasts stay absent.
+
+BST2009 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-BST2009.md).
+
+### S15-W14-PARAGON-transfer
+
+Does a third direction improve the anonymous rating reference in 0056? The first rank comparison may recur within the other diary. This refit does not test transport.
+
+**Method.** Five held-person folds. Predict simultaneous ordinal item means using a centered ridge fit with penalty 10 and training-only singular directions. Include rank zero and full fit. Average over items, reports within person, then people. Bootstrap fitted person averages 2,000 times. [Operator](../../../runners/drive/cards/week14_diary.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Third direction gain | 0.0012252 [0.000221334, 0.00220887] | 296 squared rating units |
+| Respondents | 296 |  people |
+| Complete interactions | 17969 |  reports |
+| Anonymous targets | 12 |  items |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Ordinal means are a screening reference. This is a within-source refit. It cannot establish transport, independent emotions or action prediction.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-transfer.md).
+
+### S15-W14-CHECK14-game
+
+Does an independent count recover the lag-one panel? A second roster grouping should reproduce the exact exposure counts.
+
+**Method.** Group original eligible rows by key, reject duplicate counters, subtract three visits and count 29 lagged choices per remaining play. Open the earlier totals after counting. [Operator](../../../runners/drive/cards/week14_audit.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Returning players evaluated | 4240 |  players |
+| Plays from fourth onward | 21131 |  plays |
+| Within-play lag-one evaluations | 612799 |  choices |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. This verifies counts only. It cannot check fitted coefficients or demonstrate a personal return.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-game.md).
+
+### S15-W14-PARAGON-stability
+
+How reproducible are anonymous linear response directions? Nonlinear low-dimensional responses could create apparently stable additional axes.
+
+**Method.** Match sign-invariant centered output axes by optimal assignment on 64 contexts. Repeat nine sizes on 100 person splits in each of 200 curved worlds per dimension. Preserve marginal ordinal cutpoints with common and person noise. [Operator](../../../runners/drive/cards/week14_stability.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 1429 |  respondents |
+| Reports | 37997 |  interactions |
+| Observed binary contexts | 63 |  cells |
+| Rank 1 matched cosine | 0.987809 |  median across 100 splits |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. A repeatable axis need not be a distinct corner. These worlds do not reproduce every missingness or role process. No archetype or channel count is inferred.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-stability.md).
+
+### S15-W14-LOOK-switch
+
+Does the one-step feature help after a reveal on unseen people and problems? The score may predict later decisions under joint exclusion of people and tasks.
+
+**Method.** Exclude all training rows sharing either held fold. Predict each of 25 intersections exactly once. Compare direct and augmented conditional logit and resample each evaluation axis separately 2,000 times. [Operator](../../../runners/drive/cards/week14_switch.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| States evaluated | 11524 |  states |
+| Stop | 1535 |  choices |
+| Same cell | 4602 |  choices |
+| Other cell in same option | 1366 |  choices |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Observed paths only. No policy regeneration, selection correction or recovery claim. Earlier transfer remains void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-switch.md).
+
+### S15-W14-SPOTLIGHT-coauthor
+
+Which earlier menu resolutions could a writer-history forecast use? Some previous menu resolutions may still be unavailable when the next menu opens.
+
+**Method.** Rejoin the original ordered option for every acceptance or edit. Count menus with a resolved prior, any unresolved earlier menu, tied opening and resolution or negative duration. Prior and overlap can coexist. [Operator](../../../runners/drive/cards/week14_writing.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Canonical menus | 16855 |  menus |
+| Sessions | 1399 |  sessions |
+| accept | 9553 |  menus |
+| edit | 3128 |  menus |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. This coverage audit uses no old history variants. A menu event is not a physical keystroke or a measure of semantic effort. No text is released.
+
+SPOTLIGHT · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-SPOTLIGHT-coauthor.md).
+
+### S15-W14-REPAIR-role
+
+Does the later respect association differ when the same partner role recurs? The respect slope could depend on whether the earlier role recurs.
+
+**Method.** OLS of anger on prior and current appraisals, previous anger, log gap, same role and interactions with respect and comfort. Report later same-role minus different-role slopes and a reversed-time comparison. Elevated requires both prior anger and criticism above 3.5. [Operator](../../../runners/drive/cards/week14_role.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Complete nonoverlapping pairs | 20905 |  pairs |
+| Contributors | 1678 |  people |
+| Excluded from adjacency | 0 |  pairs |
+| Forward all pairs | 20905 |  pairs |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Concurrent report associations only. The same category need not mean the same person. Uncertainty, selection, regression to the mean and measurement spillover remain open.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-role.md).
+
+### S15-W14-DYAD-casino
+
+How much does a negotiator reveal in the first four records? Early mentions may beat a prior on a different dialogue.
+
+**Method.** Count literal food, water and firewood mentions in the role’s own turns through record four. Preserve silence. Predict the role’s high priority from the other side of the table. Compare prior, add-one counts and multinomial logistic calibration in five dialogue folds. Bootstrap 2,000 dialogue means. [Operator](../../../runners/drive/cards/week14_casino.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Calibrated mention gain | 0.188058 [0.161304, 0.214868] | 1030 nats per role |
+| Dialogues | 1030 |  dialogues |
+| Role records | 2060 |  roles |
+| No early issue mentions | 570 |  roles |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Task priority is an assigned role attribute. Repeated people cannot be excluded. No personal transfer, trade benefit, strategy or causal inference.
+
+DYAD · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-DYAD-casino.md).
+<!-- End Week 14 evidence -->

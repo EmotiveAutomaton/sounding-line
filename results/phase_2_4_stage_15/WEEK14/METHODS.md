@@ -1,0 +1,121 @@
+# Week 14 methods and released evidence
+
+### S15-W14-BIND
+
+Does the cue have informational value without authority to revise? The cue can improve a forecast but cannot authorize a reversal.
+
+Enumerate four actions conditional on a single binary cue. Charge .05 once. Refuse outside revision and verify writer undo. [Operator](../../../runners/drive/cards/week14_bind.py). A fixture cannot measure later endorsement. A report alone does not grant access to its original rows.
+
+[Report and table](../../../docs/exchange/r48/W14-BIND.md) · [Receipt](BIND.json)
+
+### S15-W14-CLOCK
+
+Can apparent return arise with no behavioral change? A noisy shared estimate alone produces apparent directional return.
+
+Enumerate four early and four recent choices and one later choice. Exchange two disjoint recent halves. Separately gate the new contribution after 120 steps. [Operator](../../../runners/drive/cards/week14_bind.py). The gated value is forced to its initial probability. The split removes shared noise only under independence.
+
+[Report and table](../../../docs/exchange/r48/W14-CLOCK.md) · [Receipt](CLOCK.json)
+
+### S15-W14-OVERLAY-game
+
+After a setback, does the next gamble track this player’s earlier choices? An interaction with the player’s earlier preference may reduce held choice loss beyond recent choices and offers.
+
+Five held-player folds. Training-only logistic offer surface with moment-shrunk player intercepts for the first and next two plays. Add displacement times prior adverse surprise to a direct logistic history model. Match a different player on earlier exposure and policy. Show raw products separately. Intervals resample fitted player means 2,000 times. [Operator](../../../runners/drive/cards/week14_game.py). Previously inspected players. This is an initial predictive comparison. Return selection, serial dependence, stationary refits, alternate shock clocks and richer dynamic rivals remain open. No causal claim or evidence for inhibition.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-game.md) · [Receipt](OVERLAY-game.json)
+
+### S15-W14-PARAGON-discover
+
+Does a third direction improve the anonymous rating reference in 0057? A third direction may reduce simultaneous rating error beyond two directions.
+
+Five held-person folds. Predict simultaneous ordinal item means using a centered ridge fit with penalty 10 and training-only singular directions. Include rank zero and full fit. Average over items, reports within person, then people. Bootstrap fitted person averages 2,000 times. [Operator](../../../runners/drive/cards/week14_diary.py). Ordinal means are a screening reference. This is a within-source refit. It cannot establish transport, independent emotions or action prediction.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-discover.md) · [Receipt](PARAGON-discover.json)
+
+### S15-W14-PARAGON-acts
+
+Does reported activity, partner and help improve the next form forecast? Reported context could predict the next form beyond prompt order and past frequency.
+
+Five held-person folds. Compare a logistic model of day, beep with a missing indicator and personal interaction frequency through this prompt with the same model adding current partner category, activity and reported help. Code missing categories as all-zero indicators. Bootstrap fitted person averages 2,000 times. [Operator](../../../runners/drive/cards/week14_diary.py). This predicts the next answered form, not verified helping or a choice among known alternatives. No population transfer or mechanism claim.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-acts.md) · [Receipt](PARAGON-acts.json)
+
+### S15-W14-REPAIR-paired0057
+
+Which interaction pairs have an observable gap? Some adjacent answers may have overlapping prompt clocks.
+
+Order answered reports before restricting to interactions. Within person and day subtract earlier submission from the next creation. Retain overlap separately. [Operator](../../../runners/drive/cards/week14_diary.py). Prompt spacing does not time a real event. The comparison item and residual signal are unqualified.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-paired0057.md) · [Receipt](REPAIR-paired0057.json)
+
+### S15-W14-LOOK-postlead
+
+Does one more look have predictive value at the first positive lead? The discrete reveal score may improve log loss after the first positive lead.
+
+Replay legal actions with stop. Check the exact opening price and weight identity. Compare five held-person conditional logit fits with 15 direct columns against adding discrete expected improvement. Resample person means 2,000 times. [Operator](../../../runners/drive/cards/week14_look.py). The selected gap follows earlier choices. The direct rival is linear. This exposed reference cannot decide whether people compute value. Stronger rivals and controls are outstanding.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-postlead.md) · [Receipt](LOOK-postlead.json)
+
+### S15-W14-BST2009
+
+What can the digitized benchmark check independently of path order? The observed points should form 95 triples but cannot supply absent paths.
+
+Read three blocks of 95 in parallel. Check normalization and Pearson agreement with the human column. Preserve absent predictions. [Operator](../../../runners/drive/cards/week14_bst.py). No independently verified association between goals, paths and digitized points. No new fits or person-level intervals. Twelve absent third-experiment forecasts stay absent.
+
+[Report and table](../../../docs/exchange/r48/W14-BST2009.md) · [Receipt](BST2009.json)
+
+### S15-W14-PARAGON-transfer
+
+Does a third direction improve the anonymous rating reference in 0056? The first rank comparison may recur within the other diary. This refit does not test transport.
+
+Five held-person folds. Predict simultaneous ordinal item means using a centered ridge fit with penalty 10 and training-only singular directions. Include rank zero and full fit. Average over items, reports within person, then people. Bootstrap fitted person averages 2,000 times. [Operator](../../../runners/drive/cards/week14_diary.py). Ordinal means are a screening reference. This is a within-source refit. It cannot establish transport, independent emotions or action prediction.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-transfer.md) · [Receipt](PARAGON-transfer.json)
+
+### S15-W14-CHECK14-game
+
+Does an independent count recover the lag-one panel? A second roster grouping should reproduce the exact exposure counts.
+
+Group original eligible rows by key, reject duplicate counters, subtract three visits and count 29 lagged choices per remaining play. Open the earlier totals after counting. [Operator](../../../runners/drive/cards/week14_audit.py). This verifies counts only. It cannot check fitted coefficients or demonstrate a personal return.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-game.md) · [Receipt](CHECK14-game.json)
+
+### S15-W14-PARAGON-stability
+
+How reproducible are anonymous linear response directions? Nonlinear low-dimensional responses could create apparently stable additional axes.
+
+Match sign-invariant centered output axes by optimal assignment on 64 contexts. Repeat nine sizes on 100 person splits in each of 200 curved worlds per dimension. Preserve marginal ordinal cutpoints with common and person noise. [Operator](../../../runners/drive/cards/week14_stability.py). A repeatable axis need not be a distinct corner. These worlds do not reproduce every missingness or role process. No archetype or channel count is inferred.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-stability.md) · [Receipt](PARAGON-stability.json)
+
+### S15-W14-LOOK-switch
+
+Does the one-step feature help after a reveal on unseen people and problems? The score may predict later decisions under joint exclusion of people and tasks.
+
+Exclude all training rows sharing either held fold. Predict each of 25 intersections exactly once. Compare direct and augmented conditional logit and resample each evaluation axis separately 2,000 times. [Operator](../../../runners/drive/cards/week14_switch.py). Observed paths only. No policy regeneration, selection correction or recovery claim. Earlier transfer remains void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-switch.md) · [Receipt](LOOK-switch.json)
+
+### S15-W14-SPOTLIGHT-coauthor
+
+Which earlier menu resolutions could a writer-history forecast use? Some previous menu resolutions may still be unavailable when the next menu opens.
+
+Rejoin the original ordered option for every acceptance or edit. Count menus with a resolved prior, any unresolved earlier menu, tied opening and resolution or negative duration. Prior and overlap can coexist. [Operator](../../../runners/drive/cards/week14_writing.py). This coverage audit uses no old history variants. A menu event is not a physical keystroke or a measure of semantic effort. No text is released.
+
+[Report and table](../../../docs/exchange/r48/W14-SPOTLIGHT-coauthor.md) · [Receipt](SPOTLIGHT-coauthor.json)
+
+### S15-W14-REPAIR-role
+
+Does the later respect association differ when the same partner role recurs? The respect slope could depend on whether the earlier role recurs.
+
+OLS of anger on prior and current appraisals, previous anger, log gap, same role and interactions with respect and comfort. Report later same-role minus different-role slopes and a reversed-time comparison. Elevated requires both prior anger and criticism above 3.5. [Operator](../../../runners/drive/cards/week14_role.py). Concurrent report associations only. The same category need not mean the same person. Uncertainty, selection, regression to the mean and measurement spillover remain open.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-role.md) · [Receipt](REPAIR-role.json)
+
+### S15-W14-DYAD-casino
+
+How much does a negotiator reveal in the first four records? Early mentions may beat a prior on a different dialogue.
+
+Count literal food, water and firewood mentions in the role’s own turns through record four. Preserve silence. Predict the role’s high priority from the other side of the table. Compare prior, add-one counts and multinomial logistic calibration in five dialogue folds. Bootstrap 2,000 dialogue means. [Operator](../../../runners/drive/cards/week14_casino.py). Task priority is an assigned role attribute. Repeated people cannot be excluded. No personal transfer, trade benefit, strategy or causal inference.
+
+[Report and table](../../../docs/exchange/r48/W14-DYAD-casino.md) · [Receipt](DYAD-casino.json)

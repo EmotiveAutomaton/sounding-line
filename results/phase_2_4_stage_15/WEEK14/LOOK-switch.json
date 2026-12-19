@@ -1,0 +1,108 @@
+{
+  "unit": "LOOK-switch",
+  "attempt": "LOOK-switch",
+  "completed": "2026-12-19T11:15:29.299248+00:00",
+  "terminal_sha256": "6ee6d117c81a582cd5851d7c3e4a704d56c4a9ba580d402dace7b38e3e491176",
+  "result_sha256": "35aa6f2b25b2466b081831e05c6922e4c28e0d3bee5bcd948a1034b7924db176",
+  "review_sha256": "ab33c5f6e627598c0405b80dae150cd263df503008b1f4fdf79909dcf050de98",
+  "cost_cpu_seconds": 215.21875,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Participant gain",
+    "intervals": {
+      "Participant gain": [
+        5.0546187176495054e-05,
+        0.004740492818979315
+      ],
+      "Task gain": [
+        -0.0009506870578798512,
+        0.002374074220012833
+      ]
+    },
+    "limit": "Observed paths only. No policy regeneration, selection correction or recovery claim. Earlier transfer remains void.",
+    "method": "Exclude all training rows sharing either held fold. Predict each of 25 intersections exactly once. Compare direct and augmented conditional logit and resample each evaluation axis separately 2,000 times.",
+    "question": "Does the one-step feature help after a reveal on unseen people and problems?",
+    "reading": "Description",
+    "rows": [
+      [
+        "States evaluated",
+        11524,
+        "states"
+      ],
+      [
+        "Stop",
+        1535,
+        "choices"
+      ],
+      [
+        "Same cell",
+        4602,
+        "choices"
+      ],
+      [
+        "Other cell in same option",
+        1366,
+        "choices"
+      ],
+      [
+        "Other option",
+        4021,
+        "choices"
+      ],
+      [
+        "Switch among continuations",
+        0.4025427970767845,
+        "fraction"
+      ],
+      [
+        "Participant gain",
+        0.002354186320375811,
+        "nats per decision"
+      ],
+      [
+        "Participant direct loss",
+        1.492076395921326,
+        "nats per decision"
+      ],
+      [
+        "Participant augmented loss",
+        1.4897222096009504,
+        "nats per decision"
+      ],
+      [
+        "Task gain",
+        0.0007188641478958424,
+        "nats per decision"
+      ],
+      [
+        "Task direct loss",
+        1.4158334271484916,
+        "nats per decision"
+      ],
+      [
+        "Task augmented loss",
+        1.415114563000596,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Experiment 5 random-price opportunities after a reveal. Stop remains eligible.",
+    "sizes": {
+      "Participant gain": 183,
+      "Task gain": 776
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_look.py": "b40c71d23bda8ba4bc328bc399515c801381a431776930df2a8aed21e4207c90",
+    "week14_switch.py": "2e71aed65f65e918c1e7be6c92dafa4333151148bef2d5352425ed528642e69f",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DEPTH.md": "93171e6fee4fe54063abc675a27d1b6efef97ccd3136825ea9bbf108123f4ed9",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

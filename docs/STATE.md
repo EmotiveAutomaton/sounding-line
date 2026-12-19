@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 opening
+
+The [Week 14 opening](exchange/WEEK14_RETURN.md) uses Gear 2 on the workstation with at most five CPU workers. Three rival banks are refitting the player comparison. Five temporal checks have a separate reviewed block under the same lease bank. The [operations log](../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) retains the diary failure, repair and charges. No device loan. Keep the earlier Sunday duty.
+
 ## December 19 · Week 13 timing follow-ups
 
 The workstation returned to Gear 1 at 08:00 UTC. Spark remains in Gear 2. [LEARN-tail](exchange/r48/W13-LEARN-tail.md), [LEARN-clock](exchange/r48/W13-LEARN-clock.md) and [LEARN-pair](exchange/r48/W13-LEARN-pair.md) ran sequentially on the workstation. The ready list emptied at 08:06:18 UTC. The last job finished at 08:06:21. All 40 units are complete locally. The [return](exchange/WEEK13_RETURN.md) separates the three new simulations from the previous 37. No allowance increase or GPU loan was needed.

@@ -3501,3 +3501,27 @@ One line per released estimate, check or inventory.
 | [S15-W13-LEARN-clock](../../docs/exchange/r48/W13-LEARN-clock.md) | description |
 | [S15-W13-LEARN-pair](../../docs/exchange/r48/W13-LEARN-pair.md) | description |
 <!-- End Week 13 evidence -->
+
+<!-- Week 14 evidence -->
+## Week 14 · What returns after a change?
+
+One line per released estimate, check or inventory.
+
+| Report | Disposition |
+|---|---|
+| [S15-W14-BIND](../../docs/exchange/r48/W14-BIND.md) | description |
+| [S15-W14-CLOCK](../../docs/exchange/r48/W14-CLOCK.md) | description |
+| [S15-W14-OVERLAY-game](../../docs/exchange/r48/W14-OVERLAY-game.md) | description |
+| [S15-W14-PARAGON-discover](../../docs/exchange/r48/W14-PARAGON-discover.md) | description |
+| [S15-W14-PARAGON-acts](../../docs/exchange/r48/W14-PARAGON-acts.md) | description |
+| [S15-W14-REPAIR-paired0057](../../docs/exchange/r48/W14-REPAIR-paired0057.md) | description |
+| [S15-W14-LOOK-postlead](../../docs/exchange/r48/W14-LOOK-postlead.md) | description |
+| [S15-W14-BST2009](../../docs/exchange/r48/W14-BST2009.md) | description |
+| [S15-W14-PARAGON-transfer](../../docs/exchange/r48/W14-PARAGON-transfer.md) | description |
+| [S15-W14-CHECK14-game](../../docs/exchange/r48/W14-CHECK14-game.md) | description |
+| [S15-W14-PARAGON-stability](../../docs/exchange/r48/W14-PARAGON-stability.md) | description |
+| [S15-W14-LOOK-switch](../../docs/exchange/r48/W14-LOOK-switch.md) | description |
+| [S15-W14-SPOTLIGHT-coauthor](../../docs/exchange/r48/W14-SPOTLIGHT-coauthor.md) | description |
+| [S15-W14-REPAIR-role](../../docs/exchange/r48/W14-REPAIR-role.md) | description |
+| [S15-W14-DYAD-casino](../../docs/exchange/r48/W14-DYAD-casino.md) | description |
+<!-- End Week 14 evidence -->

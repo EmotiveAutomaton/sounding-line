@@ -1,0 +1,108 @@
+{
+  "unit": "REPAIR-role",
+  "attempt": "REPAIR-role",
+  "completed": "2026-12-19T11:14:46.508173+00:00",
+  "terminal_sha256": "c62d85533d8da1d72b4617a84ce98d9e0bf7bc7232b926a6372c94c2e4c06d96",
+  "result_sha256": "1b8adb7bfcc874405eb238e641d038c4748c942cd2fe2e658c347393d250b747",
+  "review_sha256": "36dd1016725e0561164efc517f5fe8357ccc6334b8dac05a33cd515c75fe5819",
+  "cost_cpu_seconds": 5.875,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "Concurrent report associations only. The same category need not mean the same person. Uncertainty, selection, regression to the mean and measurement spillover remain open.",
+    "method": "OLS of anger on prior and current appraisals, previous anger, log gap, same role and interactions with respect and comfort. Report later same-role minus different-role slopes and a reversed-time comparison. Elevated requires both prior anger and criticism above 3.5.",
+    "question": "Does the later respect association differ when the same partner role recurs?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Complete nonoverlapping pairs",
+        20905,
+        "pairs"
+      ],
+      [
+        "Contributors",
+        1678,
+        "people"
+      ],
+      [
+        "Excluded from adjacency",
+        0,
+        "pairs"
+      ],
+      [
+        "Forward all pairs",
+        20905,
+        "pairs"
+      ],
+      [
+        "Forward all respect slope difference",
+        0.025780032299452395,
+        "anger units per rating step"
+      ],
+      [
+        "Forward all comfort slope difference",
+        -0.011745497366489025,
+        "anger units per rating step"
+      ],
+      [
+        "Forward elevated pairs",
+        617,
+        "pairs"
+      ],
+      [
+        "Forward elevated respect slope difference",
+        0.002882204848526424,
+        "anger units per rating step"
+      ],
+      [
+        "Forward elevated comfort slope difference",
+        0.01406065003318744,
+        "anger units per rating step"
+      ],
+      [
+        "Reverse all pairs",
+        20905,
+        "pairs"
+      ],
+      [
+        "Reverse all respect slope difference",
+        0.035902051264299475,
+        "anger units per rating step"
+      ],
+      [
+        "Reverse all comfort slope difference",
+        -0.009311905689359622,
+        "anger units per rating step"
+      ],
+      [
+        "Reverse elevated pairs",
+        597,
+        "pairs"
+      ],
+      [
+        "Reverse elevated respect slope difference",
+        -0.1557759815587152,
+        "anger units per rating step"
+      ],
+      [
+        "Reverse elevated comfort slope difference",
+        0.1360764884902608,
+        "anger units per rating step"
+      ]
+    ],
+    "sample": "OpenESM 0057. Same-day adjacent interaction reports with complete role and rating pairs."
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_role.py": "37c562ce977ae305a7347484dc1e75205deb9340b0f4fcb374352303190149bf",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DEPTH.md": "93171e6fee4fe54063abc675a27d1b6efef97ccd3136825ea9bbf108123f4ed9",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "unit": "DYAD-casino",
+  "attempt": "DYAD-casino",
+  "completed": "2026-12-19T11:14:59.240942+00:00",
+  "terminal_sha256": "ba1e6e5c5400e1a4e5684aff491d2d037bfa93925ee4215911682605fdbaaa47",
+  "result_sha256": "1981d9d1a0b6b34cb5dd3003573aec5e24ea0a843912a49f977a16c04f84d71d",
+  "review_sha256": "c2c7647b0b88f4eed4cdf43a7532c91f61868f49ac91a84e1f0d7cb0c19b6609",
+  "cost_cpu_seconds": 4.984375,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Calibrated mention gain": [
+        0.16130442635407566,
+        0.21486766771438023
+      ]
+    },
+    "limit": "Task priority is an assigned role attribute. Repeated people cannot be excluded. No personal transfer, trade benefit, strategy or causal inference.",
+    "method": "Count literal food, water and firewood mentions in the role’s own turns through record four. Preserve silence. Predict the role’s high priority from the other side of the table. Compare prior, add-one counts and multinomial logistic calibration in five dialogue folds. Bootstrap 2,000 dialogue means.",
+    "question": "How much does a negotiator reveal in the first four records?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Calibrated mention gain",
+        0.18805845050804235,
+        "nats per role"
+      ],
+      [
+        "Dialogues",
+        1030,
+        "dialogues"
+      ],
+      [
+        "Role records",
+        2060,
+        "roles"
+      ],
+      [
+        "No early issue mentions",
+        570,
+        "roles"
+      ],
+      [
+        "Prior loss",
+        1.1007359634164045,
+        "nats per role"
+      ],
+      [
+        "Raw counts loss",
+        0.9648923136412626,
+        "nats per role"
+      ],
+      [
+        "Calibrated counts loss",
+        0.9126775129083623,
+        "nats per role"
+      ]
+    ],
+    "sample": "Chawla et al., CaSiNo, CC BY 4.0. Original full corpus only, both roles per dialogue.",
+    "sizes": {
+      "Calibrated mention gain": 1030
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_casino.py": "6eb4cc315d2a94564d97835e8a78bb5dc264b7e74eb56f1dfcc4d33f6784381b",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "OPPORTUNITIES.md": "6fcdc778cd6b7cbc792f30ca76c9a0ce051c2e10fb82038f8d3563b3d755e5d7",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

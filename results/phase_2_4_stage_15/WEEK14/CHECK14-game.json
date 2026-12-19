@@ -1,0 +1,46 @@
+{
+  "unit": "CHECK14-game",
+  "attempt": "CHECK14-game",
+  "completed": "2026-12-19T11:03:50.100188+00:00",
+  "terminal_sha256": "3a8b2604b18ccd991272b333444454b12421758ff5f6bc89eff64a974154af91",
+  "result_sha256": "eaaf552e91d72255613e284f6ffbee00c68120378c1e5a34981a8e3c73e3bd88",
+  "review_sha256": "02657341c3435b7dd157b7f980a2015aee62b55e14400decf336e36ed8eae438",
+  "cost_cpu_seconds": 1.171875,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "This verifies counts only. It cannot check fitted coefficients or demonstrate a personal return.",
+    "method": "Group original eligible rows by key, reject duplicate counters, subtract three visits and count 29 lagged choices per remaining play. Open the earlier totals after counting.",
+    "question": "Does an independent count recover the lag-one panel?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Returning players evaluated",
+        4240,
+        "players"
+      ],
+      [
+        "Plays from fourth onward",
+        21131,
+        "plays"
+      ],
+      [
+        "Within-play lag-one evaluations",
+        612799,
+        "choices"
+      ]
+    ],
+    "sample": "Rutledge phone-game roster. Only repeat eligibility, person and counter fields."
+  },
+  "operator_pins": {
+    "week14.py": "261bfc7d3d756a552a887bce344638d8cd436a9570406b65135c7a6173528233",
+    "week14_audit.py": "d49b614b8d0fae7197c90e60ed74654193ef6f3dfa3ed84321bbe58f4551cf81",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

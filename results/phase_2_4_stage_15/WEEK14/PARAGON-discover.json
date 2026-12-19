@@ -1,0 +1,85 @@
+{
+  "unit": "PARAGON-discover",
+  "attempt": "PARAGON-discover",
+  "completed": "2026-12-19T11:02:28.064542+00:00",
+  "terminal_sha256": "4f481495780e75f22db8e93f8933a94431e4a882ecad3068c86f2a93d440311f",
+  "result_sha256": "9c6e34d23b3cbba3c7bd6e04fc1999fb8c5fd947e8c61ca9388fc2aced348b90",
+  "review_sha256": "e885cbfa9d5fa03898f3bfdcedf222c7df60feff1726ec2b6e157983ab589cbf",
+  "cost_cpu_seconds": 2.875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Third direction gain": [
+        0.003279631763222373,
+        0.005407153047645436
+      ]
+    },
+    "limit": "Ordinal means are a screening reference. This is a within-source refit. It cannot establish transport, independent emotions or action prediction.",
+    "method": "Five held-person folds. Predict simultaneous ordinal item means using a centered ridge fit with penalty 10 and training-only singular directions. Include rank zero and full fit. Average over items, reports within person, then people. Bootstrap fitted person averages 2,000 times.",
+    "question": "Does a third direction improve the anonymous rating reference in 0057?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Third direction gain",
+        0.004336376356175607,
+        "squared rating units"
+      ],
+      [
+        "Respondents",
+        1429,
+        "people"
+      ],
+      [
+        "Complete interactions",
+        37997,
+        "reports"
+      ],
+      [
+        "Anonymous targets",
+        14,
+        "items"
+      ],
+      [
+        "Rank 0 loss",
+        1.3151725903219595,
+        "squared rating units"
+      ],
+      [
+        "Rank 1 loss",
+        1.1891772333436414,
+        "squared rating units"
+      ],
+      [
+        "Rank 2 loss",
+        1.1291206073802196,
+        "squared rating units"
+      ],
+      [
+        "Rank 3 loss",
+        1.1247842310240441,
+        "squared rating units"
+      ],
+      [
+        "Rank 6 loss",
+        1.120646218629636,
+        "squared rating units"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases · 0057, six or more complete interactions.",
+    "sizes": {
+      "Third direction gain": 1429
+    }
+  },
+  "operator_pins": {
+    "week14.py": "261bfc7d3d756a552a887bce344638d8cd436a9570406b65135c7a6173528233",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "dd19b9af5412c2513004d4ceea8a13ec805ef0222fa59f089cf3b593311c76ba",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

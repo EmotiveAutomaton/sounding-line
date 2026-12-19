@@ -1,0 +1,257 @@
+"""Week 14 release. Only draw from checked, settled local terminals."""
+from runners.drive.cards import week14 as w
+from runners.stage14.common import read, filehash, REPO, freeze, now
+from tools import week14_next as queue, week14_index as index, r48_reports as rr
+from tools.week11_reports import save,field
+import argparse, hashlib, io, csv, json, subprocess, time, re
+from datetime import datetime,timezone
+from pathlib import Path
+
+RELEASE=rr.EXCHANGE/'WEEK14_RETURN.md'
+NS=rr.EXCHANGE/'NS1/S/dec19c/01-bind'
+def scope(u):
+    if u in ('BIND','CLOCK'):return 'fixture'
+    if u in ('OVERLAY-stationary','OVERLAY-common'):return 'synthetic'
+    return 'exposed'
+def git(*args):return subprocess.check_output(['git',*args],cwd=REPO).decode().strip()
+def verify(u):
+    d=w.completed(u)
+    x=w.result(u)
+    c=read(d/'COMPLETE.json')
+    r=read(d/'RESERVATION.json')
+    cost=read(d/'COST.json')
+    f=w.STATE/'reviews'/r['review']['review']
+    w.require(c['verified'] and c['review']==filehash(f)==r['review']['hash'] and c['cost_sha256']==filehash(d/'COST.json')
+              and cost['reservation_sha256']==filehash(d/'RESERVATION.json') and
+              read(d/'EXECUTE_JOB_USAGE.json')['exit_code']==0 and read(f)['unit']==u,'Receipt mismatch')
+    paths=read(f)['pins']
+    w.require(paths[str(w.SHEET)]==w.SHEET_HASH,'Review authority')
+    public=dict(unit=u,attempt=d.name,completed=c['at'],terminal_sha256=filehash(d/'COMPLETE.json'),
+                result_sha256=c['result_sha256'],review_sha256=c['review'],cost_cpu_seconds=cost['cpu_seconds'],
+                scope=scope(u),aggregate=x,operator_pins={Path(k).name:v for k,v in paths.items()
+                     if Path(k).name.startswith('week14')},design=paths[str(w.DESIGN/'DESIGN.md')])
+
+    public['additional_design_pins']={Path(k).name:v for k,v in paths.items() if Path(k).parent==w.DESIGN}
+    w.require(all(n==1 for _,n in read(d/'THREADS.json')['pools']),'Threads')
+    return public
+
+PRED={
+'BIND':'The cue can improve a forecast but cannot authorize a reversal.',
+'CLOCK':'A noisy shared estimate alone produces apparent directional return.',
+'OVERLAY-game':'An interaction with the player’s earlier preference may reduce held choice loss beyond recent choices and offers.',
+'CHECK14-game':'A second roster grouping should reproduce the exact exposure counts.',
+'PARAGON-discover':'A third direction may reduce simultaneous rating error beyond two directions.',
+'PARAGON-transfer':'The first rank comparison may recur within the other diary. This refit does not test transport.',
+'PARAGON-acts':'Reported context could predict the next form beyond prompt order and past frequency.',
+'PARAGON-stability':'Nonlinear low-dimensional responses could create apparently stable additional axes.',
+'REPAIR-paired0057':'Some adjacent answers may have overlapping prompt clocks.',
+'REPAIR-role':'The respect slope could depend on whether the earlier role recurs.',
+'LOOK-postlead':'The discrete reveal score may improve log loss after the first positive lead.',
+'LOOK-switch':'The score may predict later decisions under joint exclusion of people and tasks.',
+'SPOTLIGHT-coauthor':'Some previous menu resolutions may still be unavailable when the next menu opens.',
+'DYAD-casino':'Early mentions may beat a prior on a different dialogue.',
+'BST2009':'The observed points should form 95 triples but cannot supply absent paths.'}
+
+for clock in queue.EXTRA:
+    PRED[clock]=('Future feedback cannot support a real forecast. A similar gain weakens a time-specific account.' if clock.endswith('lead') else 'Private gain should be larger immediately after feedback than during recovery.')
+
+def register(u,rec):
+    x=rec['aggregate']
+    tag='W14-'+u
+    rows=[]
+    for label,val,unit in x['rows']:
+        lo,hi=x.get('intervals',{}).get(label,('',''))
+        rows.append(field(label,val,x.get('sizes',{}).get(label,''),lo,hi,unit=unit,
+                          kind='control' if scope(u)!='exposed' or u.startswith('CHECK') else 'descriptive'))
+    w.require(len(rows)==len(set(r['quantity'] for r in rows)),'Repeated label')
+    dest=w.PUB/(u+'.json')
+    save(dest,rec)
+    buf=io.StringIO()
+    writer=csv.DictWriter(buf,fieldnames=rr.FIELDS,lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(rows)
+    (rr.OUT/(tag+'.csv')).write_bytes(buf.getvalue().encode())
+    title=x['question']
+    src='[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md).'
+    body=x['method']+f" [Operator](../../../runners/drive/cards/week14_{w.UNITS[u][0]}.py)."
+    basis='Exact bookkeeping only.' if scope(u)=='fixture' else 'Coverage or exploratory comparison only. No confirmatory conclusion.'
+    return dict(week=14,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
+        prediction=PRED.get(u,'A rival without private retrieval should rarely clear the complete predictive screen.'),source=src,sample=x['sample'],method=body,verdict='description',
+        basis=basis,limit=x['limit'],headline=x.get('headline',rows[0]['quantity']),status='Aggregate release',
+        withheld='No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.',
+        **{'class':'P'})
+
+
+BASE=w.PUB.relative_to(REPO).as_posix()
+OPS=w.PUB/'OPS_LOG.md'
+
+def payload(peer):
+    obj=next(json.loads(s) for s in w.SHEET.read_text(encoding='utf8').splitlines() if s.startswith('{"schema":"NS1.2"'))
+    obj['to']=peer
+    return (json.dumps(obj,allow_nan=False,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+
+def check_stream(data,peer,expected,seen):
+    w.require(peer in ('G','T') and data==payload(peer) and hashlib.sha256(data).hexdigest()==expected,'Invalid stream')
+    x=json.loads(data)
+    key=tuple(x[k] for k in ['from','to','id','revision'])
+    w.require(x['to']==peer and x['report']=='INDEX.md' and seen.setdefault(key,data)==data,'Stream collision')
+
+def exchange(records,specs,stamp):
+    bind=records['BIND']
+    gain=dict((k,v) for k,v,_ in bind['aggregate']['rows'])['Net gain at 65 percent']
+    w.require(gain==json.loads(payload('G'))['estimate'],'Fixture mismatch')
+    NS.mkdir(parents=True,exist_ok=True)
+    m=NS/'manifest.json'
+    if not m.exists():
+        text="""# W14 · Source binding and REVISION-1
+
+The cue costs 0.05. For balanced futures it improves expected accuracy by 0.15 at reliability 0.65. Net gain is 0.10. It provides information about a later reversal and cannot cancel a current instruction. [Enumeration](../../../../r48/W14-BIND.md).
+
+[Cutoffs and exclusions](../../../../../design/stage-15/week14/FIELDS.md) apply before prediction. The phone game observes outcomes of chosen gambles only. Diary reports cannot date the start of a feeling. Search uses visible cells only. CaSiNo roles are local to a dialogue. A CoAuthor edit keeps its original option and an unresolved menu supplies no outcome. BST paths are missing. Neither stream contains fitted results or human records. No receipt or replay by another project is assumed.
+"""
+        files={'INDEX.md':text.encode(),**{'to-'+peer+'.jsonl':payload(peer) for peer in 'GT'}}
+        for name,b in files.items():
+            dest=NS/name
+            if dest.exists():w.require(dest.read_bytes()==b,'Changed snapshot')
+            else:dest.write_bytes(b)
+        commit=git('log','-1','--format=%H','--','docs/design/stage-15/week14/SHEET_2026-12-19.md')
+        w.require(len(commit)==40,'Missing registration')
+        freeze(m,dict(schema='NS1.2',sender='S',utc=stamp,registration_commit=commit,
+                      source=bind['additional_design_pins'],operators=bind['operator_pins'],release_class='P fixture',
+                      seed=0,split='exact-enumeration-v1',files={k:dict(bytes=len(v),lines=len(v.splitlines()),
+                      sha256=hashlib.sha256(v).hexdigest()) for k,v in files.items()}))
+    listing=read(m)['files']
+    w.require(set(listing)=={'INDEX.md','to-G.jsonl','to-T.jsonl'},'Invalid paths')
+    seen={}
+    for name,meta in listing.items():
+        data=(NS/name).read_bytes()
+        w.require(len(data)==meta['bytes'] and len(data.splitlines())==meta['lines'] and filehash(NS/name)==meta['sha256'],'Stale snapshot')
+        if name.endswith('.jsonl'):
+            for _ in range(2):check_stream(data,name[3],meta['sha256'],seen)
+            try:check_stream(data+b'!',name[3],meta['sha256'],seen)
+            except ValueError:pass
+            else:raise ValueError('Accepted corrupt copy')
+    w.require(len(seen)==2,'Bad replay count')
+    parent=NS.parents[1]/'INDEX.md'
+    if 'dec19c/01-bind/' not in parent.read_text(encoding='utf8'):
+        parent.write_bytes(parent.read_bytes()+b'\n[Week 14 first binding and permission fixture](dec19c/01-bind/INDEX.md)\n')
+
+def build():
+    records={u:verify(u) for u in w.UNITS if w.completed(u)}
+    specs=read(rr.SPECS)
+    for u,r in records.items():
+        key='W14-'+u
+        if key in specs:
+            w.require(read(REPO/specs[key]['record'])==r,'Changed landing')
+        else:specs[key]=register(u,r)
+    save(rr.SPECS,specs)
+    rr.build()
+    index.build()
+    stamp=now()
+    exchange(records,specs,stamp)
+    rows=[]
+    status={}
+    queued={}
+    for folder in sorted((w.STATE/'blocks').glob('*')):
+        if (folder/'STATUS.json').is_file():
+            states=read(folder/'STATUS.json')['states']
+            status.update(states)
+            for k,v in states.items():
+                if v=='ready':queued[k]=datetime.fromisoformat(read(folder/'PLAN.json')['at']).timestamp()
+    used=0.
+    reserved=0.
+    for u,(_,peak,cap,forecast,parents) in w.UNITS.items():
+        attempts=[]
+        for d in (w.RAW/u,w.RAW/(u+'-repair1')):
+            if not (d/'RESERVATION.json').exists():continue
+            if (d/'COST.json').is_file():
+                cost=read(d/'COST.json')['cpu_seconds']
+                used+=cost
+                attempts.append(('failed' if (d/'FAILED.json').is_file() else 'complete')+f' {cost:.4f}')
+            else:
+                reserved+=cap
+                attempts.append('reserved '+str(cap))
+        state=status.get(u,'building')
+        if u in records:
+            state='[report](r48/W14-'+u+'.md)'
+        elif any(x not in records for x in parents):state='needs '+', '.join(x for x in parents if x not in records)
+        elif state=='building' and not queue.eligible_quick(u):state='fixture review'
+        rows.append(f"| {u} | {state} | {', '.join(attempts) or '—'} | {forecast} | {cap} |")
+    ready=[u for u,v in status.items() if v=='ready' and u not in records]
+    running=[u for u,v in status.items() if v=='running' and u not in records]
+    waiting=max([max(0,time.time()-queued[u]) for u in ready]+[0])/3600
+    initial=sum(u in records for u in w.INITIAL)
+    since=max(read(d/'RESERVATION.json')['at'] for d in w.RAW.iterdir() if (d/'RESERVATION.json').is_file())
+    line=(f'{len(ready)} reviewed units waiting, longest queued {waiting:.2f} h.' if ready else f'Ready list empty since {since[:19]} UTC. No eligible unit waiting.')
+    line+=f' {len(running)} running. {len(records)}/{len(w.UNITS)} built units complete locally ({len(records)/len(w.UNITS):.1%}). {(queue.FINAL-time.time())/3600:.2f} hours to Sunday handoff.'
+    def score(u,key):
+        x=records[u]['aggregate']
+        value=next(v for k,v,_ in x['rows'] if k==key)
+        a,b=x['intervals'][key]
+        return f'{value:.7f} [{a:.7f}, {b:.7f}]'
+    def price(u):return f"{records[u]['cost_cpu_seconds']:.2f} CPU-seconds"
+    report=f"""{line}
+
+# Week 14 · Opening return
+
+Snapshot {stamp}. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+
+The opening wave accounts for {initial}/{len(w.INITIAL)} locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
+
+## Three decisions worth checking
+
+**A player loses a gamble.** Does the next bet resemble that player’s early habits? Across 4,240 returning players, adding the personal interaction to a direct forecast changed held loss by {score('OVERLAY-game','Own gain')} nats per choice. Its advantage over the donor was {score('OVERLAY-game','Own advantage over donor')}. The subset where an informative gamble preceded disagreement included 814 players. Their choices cannot separate a change in willingness to take risks from retrieval of a past routine. Keep the cheaper predictor pending the rival panels. OPENED · DESCRIPTIVE ONLY. {price('OVERLAY-game')}.
+
+**A searcher has a leader.** On 11,524 subsequent decisions, adding the value of a reveal gained {score('LOOK-switch','Participant gain')} nats per decision when averaging by person and {score('LOOK-switch','Task gain')} when averaging by task. The latter interval includes zero. The selected path to a lead and unequal task difficulty can both matter. Test the same rule on regenerated search paths before changing a search policy. OPENED · DESCRIPTIVE ONLY. {price('LOOK-switch')}.
+
+**Two people bargain over supplies.** After four records, issue mentions helped predict the most valued item across 1,030 dialogues, including 570 roles with no mention. Calibrated counts gained {score('DYAD-casino','Calibrated mention gain')} nats per role over the training prior. A cheap count already carries information. The same person might also occur in several dialogues. Require verified person separation before inferring generalization to new negotiators. PROMISING · DESCRIPTIVE ONLY. {price('DYAD-casino')}.
+
+Positive gain means lower loss than the rival. Brackets show fitted-sample resampling intervals. None of these first estimates establishes a mechanism or licenses a change to an assistant.
+
+## Admission and accounting
+
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used {used:.3f} CPU-seconds including the failed diary read. Open reservations total {reserved:,}. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. The three 200-panel rival banks are independent jobs. Preserve the checkpoints even if a bank cannot finish.
+
+| Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
+|---|---|---|---:|---:|
+"""+'\n'.join(rows)+"""
+
+## Coverage and reopening conditions
+
+The table links each completed unit to the prediction, population, paired results, limitations, withholding rule, operator and numerical table. All human comparisons here use exposed sources. Full verification and new evidence have separate roles. The second eligibility count checks the roster only.
+
+- OVERLAY. Keep the three rivals separate. Reopen latency windows, full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
+- PARAGON. The second diary is a separate refit. Freeze the common item and situation crosswalk before transport, crossover, ordinal controls and time-use comparisons. No promotion from simultaneous ratings.
+- REPAIR. The first timing and role counts leave onset and identity uncertain. Verify the 0039 and 0072 response clocks before directional tests. Require a defensible reference clock before interpreting reactivation or certainty.
+- LOOK and SPOTLIGHT. Compare regenerated policies with fixed prefixes. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
+- DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
+- HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
+
+The requested threefold buffer would require as much as 360 worker-hours over five available slots. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) are registered. Independent repeated-decision checks and additional source bindings remain to build. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+"""
+    RELEASE.write_bytes(report.encode())
+    print(line)
+
+def confirm():
+    head=git('ls-remote','origin','refs/heads/main').split()[0]
+    w.require(head==git('rev-parse','HEAD')==git('rev-parse','origin/main'),'Remote head mismatch')
+    paths=[rr.SPECS,rr.DIGEST,RELEASE,*NS.glob('*')]
+    paths.extend([OPS,NS.parents[1]/'INDEX.md'])
+    names=[]
+    for p in w.PUB.glob('*.json'):
+        u=p.stem
+        names.append(u)
+        w.require(verify(u)==read(p),'Receipt mismatch')
+        paths.extend([p,rr.OUT/('W14-'+u+'.md'),rr.OUT/('W14-'+u+'.csv')])
+    refs={p.relative_to(REPO).as_posix() for p in paths}
+    found={line.split('\t',1)[1]:line.split()[2] for line in git('ls-tree','-r',head,'--','docs/exchange',BASE).splitlines() if '\t' in line}
+    for f in sorted(refs):
+        w.require(found[f]==git('hash-object','--path='+f,f),'GitHub publication mismatch '+f)
+    freeze(w.STATE/'published'/(head+'.json'),dict(commit=head,files={f:found[f] for f in sorted(refs)},units=sorted(names)))
+    print(head,len(names),'reports',len(refs),'verified files')
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--confirm',action='store_true')
+    if p.parse_args().confirm:confirm()
+    else:build()

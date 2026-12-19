@@ -1,0 +1,106 @@
+{
+  "unit": "CLOCK",
+  "attempt": "CLOCK",
+  "completed": "2026-12-19T10:58:26.179771+00:00",
+  "terminal_sha256": "1d1359a78532d67507cd9ef830dc220ddb9d1d84c7a5e6cebabedc1585746e07",
+  "result_sha256": "bd960db0bcb1d372df3fc95607a84a824caf37068f3e8a3e9cc37d9106b90d0a",
+  "review_sha256": "2e07f1bc894fdf9d161fa639cb6888d5d5fff77b196d3dd018e68643b53fd524",
+  "cost_cpu_seconds": 0.171875,
+  "scope": "fixture",
+  "aggregate": {
+    "limit": "The gated value is forced to its initial probability. The split removes shared noise only under independence.",
+    "method": "Enumerate four early and four recent choices and one later choice. Exchange two disjoint recent halves. Separately gate the new contribution after 120 steps.",
+    "question": "Can apparent return arise with no behavioral change?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Shared recent estimate",
+        0.0625,
+        "mean product"
+      ],
+      [
+        "Split recent estimate",
+        0.0,
+        "mean product"
+      ],
+      [
+        "Reverse split",
+        0.0,
+        "mean product"
+      ],
+      [
+        "full initial",
+        0.7211151780228631,
+        "probability"
+      ],
+      [
+        "full end",
+        0.04313341023557072,
+        "probability"
+      ],
+      [
+        "full gated",
+        0.7211151780228631,
+        "probability"
+      ],
+      [
+        "equal cost initial",
+        0.8175744761936437,
+        "probability"
+      ],
+      [
+        "equal cost end",
+        0.495355088781378,
+        "probability"
+      ],
+      [
+        "equal cost gated",
+        0.8175744761936437,
+        "probability"
+      ],
+      [
+        "no practice initial",
+        0.7211151780228631,
+        "probability"
+      ],
+      [
+        "no practice end",
+        0.6046243855721203,
+        "probability"
+      ],
+      [
+        "no practice gated",
+        0.7211151780228631,
+        "probability"
+      ],
+      [
+        "neither initial",
+        0.8175744761936437,
+        "probability"
+      ],
+      [
+        "neither end",
+        0.8175744761936437,
+        "probability"
+      ],
+      [
+        "neither gated",
+        0.8175744761936437,
+        "probability"
+      ]
+    ],
+    "sample": "All 512 histories of nine independent fair choices and four invented practice settings."
+  },
+  "operator_pins": {
+    "week14.py": "261bfc7d3d756a552a887bce344638d8cd436a9570406b65135c7a6173528233",
+    "week14_bind.py": "a60b5bf5bd7708bb7988339b8b1c61bc985cdf5f4789ab0953ff43db2b689eb1",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 opening
+
+Verify the three player controls, track the five [timing checks](docs/design/stage-15/week14/WINDOWS.md) through the shared dispatcher and pursue the [remaining comparisons](docs/exchange/WEEK14_RETURN.md#coverage-and-reopening-conditions). Preserve Sunday’s start freeze and both returns. Reopen earlier source holds only on new evidence.
+
 ## December 19 · Week 13 timing follow-ups
 
 The [three exploratory simulations](docs/exchange/WEEK13_RETURN.md#can-a-second-measure-distinguish-a-brief-response-from-a-lasting-change) close this branch. Before a human test, identify a simultaneous measure that tracks the same disruption with independently verified timing and scale and does not also carry the response of interest. The simulations alone cannot establish those properties.

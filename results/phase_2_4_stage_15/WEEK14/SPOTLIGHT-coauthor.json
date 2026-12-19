@@ -1,0 +1,77 @@
+{
+  "unit": "SPOTLIGHT-coauthor",
+  "attempt": "SPOTLIGHT-coauthor",
+  "completed": "2026-12-19T11:15:33.410642+00:00",
+  "terminal_sha256": "2a7637e996ef716512f615ce5463ef346374c39ab17412e0cc15113d16402162",
+  "result_sha256": "678750174e2ef82538dd5a554f0447a6eceb45a0635277a7893aaf6024a40af0",
+  "review_sha256": "eb098e1d55a4f411333f12457f83e3466bdf7faa29de9309a9b3c94b6108d518",
+  "cost_cpu_seconds": 7.390625,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "This coverage audit uses no old history variants. A menu event is not a physical keystroke or a measure of semantic effort. No text is released.",
+    "method": "Rejoin the original ordered option for every acceptance or edit. Count menus with a resolved prior, any unresolved earlier menu, tied opening and resolution or negative duration. Prior and overlap can coexist.",
+    "question": "Which earlier menu resolutions could a writer-history forecast use?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Canonical menus",
+        16855,
+        "menus"
+      ],
+      [
+        "Sessions",
+        1399,
+        "sessions"
+      ],
+      [
+        "accept",
+        9553,
+        "menus"
+      ],
+      [
+        "edit",
+        3128,
+        "menus"
+      ],
+      [
+        "prior",
+        15456,
+        "menus"
+      ],
+      [
+        "overlap",
+        0,
+        "menus"
+      ],
+      [
+        "tie",
+        2,
+        "menus"
+      ],
+      [
+        "reverse",
+        0,
+        "menus"
+      ],
+      [
+        "Other resolutions including dismissal",
+        4174,
+        "menus"
+      ]
+    ],
+    "sample": "CoAuthor previously released choice projection. Keep all menu opportunities."
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_writing.py": "f651e00860b4b10e098b81681fa07b8674d446b8aafd664a513a2c053497c50f",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "OPPORTUNITIES.md": "6fcdc778cd6b7cbc792f30ca76c9a0ce051c2e10fb82038f8d3563b3d755e5d7",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

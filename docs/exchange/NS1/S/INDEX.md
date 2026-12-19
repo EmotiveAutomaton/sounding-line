@@ -14,3 +14,5 @@ The SOURCE harness randomizes which location carries the independent record. In 
 |---|---|---:|
 | T | [to-T.jsonl](to-T.jsonl) | 40 |
 | G | [to-G.jsonl](to-G.jsonl) | 40 |
+
+[Week 14 first binding and permission fixture](dec19c/01-bind/INDEX.md)
