@@ -131,6 +131,9 @@ def register(u,rec):
     rows=[]
     for label,val,unit in x['rows']:
         lo,hi=x.get('intervals',{}).get(label,('',''))
+        if u in queue.POLICY and unit=='nats per decision':
+            w.require(x['sizes'][label]==20,'Policy panel denominator')
+            unit='panels'
         rows.append(field(label,val,x.get('sizes',{}).get(label,''),lo,hi,unit=unit,
                           kind='control' if scope(u)!='exposed' or u.startswith('CHECK') else 'descriptive'))
     w.require(len(rows)==len(set(r['quantity'] for r in rows)),'Repeated label')
@@ -172,6 +175,7 @@ def register(u,rec):
         basis='Exact agreement with the earlier calendar is a prerequisite for a daily fit. It supplies no event timing or evidence of recovery.'
     if u in queue.POLICY:
         src+=' [Regenerated searches](../../design/stage-15/week14/LOOK_POLICY.md).'
+        body+=' Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation.'
         basis='Generated targets on exposed task schedules. Compare the fixed and regenerated panels under the same fitted generator. No permutation claim or human reading.'
     if u in queue.LOOK_TWO:
         src+=' [Optional second disclosure](../../design/stage-15/week14/LOOK_TWO.md).'
@@ -389,6 +393,22 @@ def build():
         screen=observed>.005 and main['intervals'][metric][0]>0
         reading=('The lead comparison clears the descriptive margin.' if screen else 'The lead comparison does not establish a useful gain above .005 nats with a positive lower bound.')
         timing.extend(['',reading+' It holds out both people and problems on all after-reveal decisions. The other views start immediately after a completed reveal or at the first positive lead. Selection into those views can change the comparison. Rebuild choices and stopping under cheaper policies before interpreting the difference. The older transfer test stays void. OPENED · DESCRIPTIVE ONLY.'])
+    banks=[u for u in queue.POLICY if u in records]
+    if banks:
+        timing.extend(['','## Search decisions under a fitted rule','',
+            'Imagine a simulated searcher who has paid for half a clue. A fitted rule can buy the rest, switch or stop without calculating the value of another look. In the path condition each decision changes the next screen. The fixed condition redraws the action on the screens the original players reached. The difference tests whether selection into a lead can create an apparent advantage.', '',
+            'Each completed control uses 20 generated panels of 2,500 task schedules. Positive gain means that adding one-look value reduced loss in nats per action, including stops. Brackets show 95% intervals across panels. Counts show how often gain exceeded .005 with a positive lower bound within that panel. The linked tables also cover switches among those who continued.', '',
+            '| Generator and condition | Decision point | Gain by person | Gain by problem | Passes by person | Passes by problem |',
+            '|---|---|---:|---:|---:|---:|'])
+        for u in banks:
+            counts={h:v for h,v,_ in records[u]['aggregate']['rows']}
+            w.require(counts['Completed panels']==20 and counts['Source trials per panel']==2500,'Incomplete search control')
+            for view,label in [('revealed','After a reveal'),('leader','First lead')]:
+                prefix=view+' action '
+                gains=[score(u,prefix+axis+' gain') for axis in ('person','task')]
+                passes=[str(counts[prefix+axis+' screens'])+'/20' for axis in ('person','task')]
+                timing.append(f"| [{u}](r48/W14-{u}.md) | {label} | "+' | '.join(gains+passes)+' |')
+        timing.extend(['',f'{len(banks)} of four controls complete. Any pass under the cheap rule shows a possible false alarm. Twenty draws cannot establish specificity. Compare matched conditions within each generator. The task schedules were previously examined and the decisions here are simulated. The earlier transfer remains void. PRELIMINARY · SIMULATION ONLY.',''])
     report=f"""{line}
 
 # Week 14 · Player timing return
@@ -424,11 +444,11 @@ The table links each completed unit to the prediction, population, paired result
 - OVERLAY. Keep the three rivals separate. Check the timing reconstruction before extending full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
 - PARAGON. The first second-diary estimate is a separate refit. The transport reference freezes five social ratings and twelve outputs. Situation holdouts, response contrasts, ordinal competitors and time-use comparisons remain distinct. No promotion from simultaneous ratings.
 - REPAIR. The first timing and role counts leave onset and identity uncertain. The [0039 and 0072 calendar checks](../design/stage-15/week14/DAILY_CLOCKS.md) follow the four search controls. Each requires the original T52 counts before a daily fit. Require a defensible reference clock before interpreting reactivation or certainty.
-- LOOK and SPOTLIGHT. The [flexible comparisons](../design/stage-15/week14/LOOK_FLEX.md) covered all 105 folds. The [two-look comparison](../design/stage-15/week14/LOOK_TWO.md) adds the option of a second purchase. The next controls compare regenerated searches with fixed prefixes under two fitted policies. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
+- LOOK and SPOTLIGHT. The [flexible comparisons](../design/stage-15/week14/LOOK_FLEX.md) covered all 105 folds. The [two-look comparison](../design/stage-15/week14/LOOK_TWO.md) adds the option of a second purchase. The [search controls](#search-decisions-under-a-fitted-rule) compare regenerated searches with fixed prefixes under two fitted policies. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine two-look comparisons took 379.297 CPU-seconds against 3,240 forecast. The four [policy controls](../design/stage-15/week14/LOOK_POLICY.md) cover 80 generated panels. At launch they represented 7.89 forecast CPU-hours. The first 18 complete panels of the regenerated flexible policy took a median of 149.6 wall seconds each. The other policies may run at different rates. The two daily checks add 180 forecast CPU-seconds. The threefold buffer remains short. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine two-look comparisons took 379.297 CPU-seconds against 3,240 forecast. The four [policy controls](../design/stage-15/week14/LOOK_POLICY.md) cover 80 generated panels. At launch they represented 7.89 forecast CPU-hours. The first 20-panel control used 2,943.766 CPU-seconds in 49.5 elapsed minutes. The median panel took 149.6 seconds. The other policies may run at different rates. The two daily checks add 180 forecast CPU-seconds. The threefold buffer remains short. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)

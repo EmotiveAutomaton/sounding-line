@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Week 14 first search control
+
+Verified all 20 regenerated panels of the flexible rule and their 48 summary rows. Check the fixed-screen control against the same [plan](docs/design/stage-15/week14/LOOK_POLICY.md), then repeat for the direct rule. Compare conditions only after both banks finish. The two [calendar checks](docs/design/stage-15/week14/DAILY_CLOCKS.md) follow on the same slot. Preserve the Sunday verification reserve and the earlier void transfer.
+
 ## December 20 · Week 14 generated searches
 
 All 105 two-look folds reproduced the one-look baseline. Check the [generated searches](docs/design/stage-15/week14/LOOK_POLICY.md) against the calibrated cheap rules. Verify all 20 panels in each bank, including stopping, selection and the first positive lead. Measure the first panels before updating the time budget. Preserve the void transfer. Review the next independent diary or writing comparison against the Sunday cutoff.

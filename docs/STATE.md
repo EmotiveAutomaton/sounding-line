@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Week 14 first search control
+
+The first [simulated search control](exchange/WEEK14_RETURN.md#search-decisions-under-a-fitted-rule) finished at 00:55 UTC. The fixed-screen comparison took the one Gear 1 slot 2.8 seconds later. Of 76 built units, 71 finished and four were ready behind the active job. The count excludes unbuilt comparisons and both Sunday handoffs.
+
 ## December 20 · Week 14 generated searches
 
 At 00:05 UTC the [optional second purchase](exchange/WEEK14_RETURN.md#the-option-to-look-again) completed the first 70 units. The first of four policy controls took the Gear 1 slot with three waiting. Each control covers 20 generated panels. The Sunday cutoffs and both handoffs remain in place.

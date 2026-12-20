@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3468 legacy records retained; 12 reviewed annotations; 3456 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3469 legacy records retained; 12 reviewed annotations; 3457 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2429,6 +2429,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-LOOK-flex-revealed-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L419) |
 | [S15-W14-LOOK-flex-revealed-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L427) |
 | [S15-W14-LOOK-flex-revealed-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L435) |
+| [S15-W14-LOOK-policy-flex-path](../../results/phase_2_4_stage_15/WEEK14/LOOK-policy-flex-path.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L563) |
 | [S15-W14-LOOK-postlead](../../results/phase_2_4_stage_15/WEEK14/LOOK-postlead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L51) |
 | [S15-W14-LOOK-switch](../../results/phase_2_4_stage_15/WEEK14/LOOK-switch.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L91) |
 | [S15-W14-LOOK-two-leader-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-leader-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L539) |

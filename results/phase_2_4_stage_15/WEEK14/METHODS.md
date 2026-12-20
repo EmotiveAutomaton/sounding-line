@@ -559,3 +559,11 @@ Does an optional second reveal add to the one-look model on the leader view with
 Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
 
 [Report and table](../../../docs/exchange/r48/W14-LOOK-two-leader-task.md) · [Receipt](LOOK-two-leader-task.json)
+
+### S15-W14-LOOK-policy-flex-path
+
+Does a fitted cheap search generate one-look advantages under path selection? A fitted low-cost policy should rarely produce a one-look gain above .005 nats per action with a positive lower bound.
+
+Simulate path choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-policy-flex-path.md) · [Receipt](LOOK-policy-flex-path.json)
