@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Sixth simulation check in the extension
+
+The [curved input check](docs/exchange/r48/W14-PARAGON-curved-centers-0057.md) for the center model on the 0057 schedule is filed. Keep the remaining 18 controls in their reviewed order. Compare the two schedules separately and retain the independent fitting check as an open requirement for PARAGON-stability. [Coverage](docs/exchange/WEEK14_COVERAGE.md#december-20--sixth-simulation-check-in-the-extension).
+
 ## December 20 · First five simulation checks in the extension
 
 The two adverse reporting checks and three shape controls for the 0057 mixture fit are complete. [Each report and table](docs/exchange/WEEK14_COVERAGE.md#december-20--first-five-simulation-checks-in-the-extension) belongs to PARAGON-stability. Keep the other 19 simulations under their original review IDs and separate the two diary schedules. Reconcile all remaining control families and the independent fitting check before considering a change in interpretation. Keep the [Sunday snapshot](https://github.com/EmotiveAutomaton/sounding-line/blob/574da30657023623f4c2f38e8e33b21bb995e06a/docs/exchange/WEEK14_RETURN.md) accessible.

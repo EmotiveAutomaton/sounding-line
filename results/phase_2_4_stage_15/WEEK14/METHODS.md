@@ -1503,3 +1503,11 @@ How often does mixture flag an extra direction under adverse observation in 0057
 Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py). The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
 
 [Report and table](../../../docs/exchange/r48/W14-PARAGON-stress2-mixture-0057.md) · [Receipt](PARAGON-stress2-mixture-0057.json)
+
+### S15-W14-PARAGON-curved-centers-0057
+
+Does centers select an additional direction under curved on the 0057 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-curved-centers-0057.md) · [Receipt](PARAGON-curved-centers-0057.json)

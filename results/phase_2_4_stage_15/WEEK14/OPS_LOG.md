@@ -480,3 +480,9 @@ Each row pairs a completed run with the next reservation on the same workstation
 | [PARAGON-overlap-mixture-0057](../../../docs/exchange/r48/W14-PARAGON-overlap-mixture-0057.md) | 15:33:55 | 6,623.422 | PARAGON-curved-centers-0057 | 15:34:02 | 6.64 |
 
 The five runs used 32,235.688 CPU-seconds. Settled Week 14 costs reached 411,996.531 CPU-seconds including 1,174.578 for checks. At 2026-12-20 15:36:17 UTC, five Gear 2 workers reserved 81,525 CPU-seconds. Fourteen reviewed jobs waiting for capacity accounted for 118,180 forecast CPU-seconds and no reservation. The threefold reserve target remains unmet. The 900,000 ceiling and 135,000 check allocation stand. Monday starts close at 14:00 UTC and the extension drains at 15:30 UTC.
+
+## December 20 · Sixth simulation check in the extension
+
+[The curved input for the 0057 center model](../../../docs/exchange/r48/W14-PARAGON-curved-centers-0057.md) finished at 17:03:51 UTC after 5,352.266 CPU-seconds. The registered review, ten-world pilot, 200 individual checkpoints, reconstructed aggregate, numerical threads, exit and measured charge passed verification. The same slot took PARAGON-overlap-centers-0057 at 17:03:57 UTC after 6.00 seconds for turnover.
+
+At 2026-12-20 17:09:51 UTC, Gear 2 had five workers with 81,525 CPU-seconds reserved. The settled total was 417,348.797 CPU-seconds, including 1,174.578 for checks. The 13 ready controls account for 108,310 forecast CPU-seconds. This is below the threefold reserve target. All 24 approved controls are built. The Sunday snapshot stays fixed at 183 results.

@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Sixth simulation check in the extension
+
+The [Sunday handoff](exchange/NS1/S/dec19c/02-sunday/INDEX.md) is filed. The [supplement](exchange/WEEK14_COVERAGE.md#december-20--sixth-simulation-check-in-the-extension) now covers six of the 24 simulations. The [return](exchange/WEEK14_RETURN.md) accounts for 189 of 207 runs (91.3%). Five workers are active and 13 further jobs are ready. The [extension](design/stage-15/week14/EXTENSION.md) closes to new starts on December 21 at 14:00 UTC and drains at 15:30 UTC.
+
 ## December 20 · First five simulation checks in the extension
 
 The [Sunday snapshot](https://github.com/EmotiveAutomaton/sounding-line/blob/574da30657023623f4c2f38e8e33b21bb995e06a/docs/exchange/WEEK14_RETURN.md) contains 183 reports. The original Week 13 and Week 14 windows drained with no unfinished original job. The [one-day extension](design/stage-15/week14/EXTENSION.md) applies only to the 24 previously unstarted simulations. The first five finished by 15:33:55 UTC. The [updated return](exchange/WEEK14_RETURN.md) covers 188 of 207 jobs locally. Five successors are running in Gear 2 and 14 are ready. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 46 of 75 milestones.

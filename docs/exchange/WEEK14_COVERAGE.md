@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This estimate includes the first five [simulation checks in the extension](#december-20--first-five-simulation-checks-in-the-extension). The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This estimate includes the [first six extension simulations](#december-20--sixth-simulation-check-in-the-extension). The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 46 of 75 milestones, or 61.3%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 21 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
 
@@ -324,3 +324,7 @@ The [Sunday analysis snapshot](https://github.com/EmotiveAutomaton/sounding-line
 | Two inputs under adverse reporting | [Report](r48/W14-PARAGON-stress2-mixture-0057.md) | [Table](r48/W14-PARAGON-stress2-mixture-0057.csv) |
 
 These checks contribute to PARAGON-stability. They add no new respondents or independently reviewed milestone. The estimate remains **46 of 75 (61.3%)**. The [current return](WEEK14_RETURN.md) lists the remaining 19 simulations separately.
+
+## December 20 · Sixth simulation check in the extension
+
+The [center model report](r48/W14-PARAGON-curved-centers-0057.md) and [released table](r48/W14-PARAGON-curved-centers-0057.csv) cover 200 generated datasets with one curved input on diary 0057's observation schedule. This brings the [extension](../design/stage-15/week14/EXTENSION.md) to **6 of 24 (25%)** and the [run count](WEEK14_RETURN.md) to **189 of 207 (91.3%)**. The check belongs to the existing PARAGON-stability comparison. Coverage stays at **46 of 75 milestones (61.3%)** pending the remaining controls and independent review.
