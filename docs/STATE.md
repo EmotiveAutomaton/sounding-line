@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Simplex comparison on 0056 and three expired center starts
+
+At 10:06 UTC, 120 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 25 ready and twelve outside the start window. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.
+
 ## December 20 · Two completed pairs in the stability checks
 
 At 09:53 UTC, 119 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 29 ready and nine outside the start window. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.
