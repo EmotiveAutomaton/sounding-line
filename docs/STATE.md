@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · First mixture control on diary 0056
+
+At 08:01 UTC, 108 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Three mixture jobs and both center comparisons for separated profiles were running. The 49 ready jobs include both calendar checks. The [reserve forecast](exchange/WEEK14_COVERAGE.md) now includes the first mixture timing for 0056. Both Sunday handoffs remain due.
+
 ## December 20 · Four factor controls on two diaries
 
 At 07:00 UTC, 107 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Four mixture jobs and the first center comparison for separated profiles were running. The 50 ready jobs include both calendar checks. The [reserve forecast](exchange/WEEK14_COVERAGE.md) uses both factor timings for each diary. Both Sunday handoffs remain due.

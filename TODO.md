@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · First mixture control on diary 0056
+
+The [0056 one-index mixture run](docs/exchange/r48/W14-PARAGON-rank1-mixture-0056.md) is filed. Verify the other three mixture jobs and both center comparisons for separated profiles as each finishes. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.
+
 ## December 20 · Four factor controls on two diaries
 
 The [0056 two-index factor run](docs/exchange/r48/W14-PARAGON-rank2-factors-0056.md) is filed. Verify the four mixture jobs and the 0057 center comparison for separated profiles as each finishes. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.

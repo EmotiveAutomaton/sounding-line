@@ -293,3 +293,9 @@ At 06:52 UTC the five Gear 2 workers held live leases and had fresh output. The 
 The 0056 two-index factor run used 3,421.281 CPU-seconds. The source and fixture, ten-set pilot, native exit and charge matched the reviewed plan and reservation. All 200 checkpoint identities and digests passed verification. The rebuilt summary agreed with the terminal. The same slot went to PARAGON-separated-centers-0057 after 18.2 seconds (0.0050 slot-hours).
 
 At 07:00 UTC the five Gear 2 workers held live leases and had fresh output. The [50 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) awaited shared capacity. Both calendar checks had cleared their prerequisites. Charges and active reservations totaled 347,170.25 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 56.1, 39.7 and 629.0 GiB. No new failure, stale lease or delivery error required intervention. Spark had no shared allocation for this queue.
+
+## December 20 · First mixture control on diary 0056
+
+The 0056 one-index mixture run used 5,352.500 CPU-seconds. The source and fixture, ten-set pilot, native exit and charge matched the reviewed plan and reservation. All 200 checkpoint identities and digests passed verification. The rebuilt summary agreed with the terminal. The same slot went to PARAGON-separated-centers-0056 after 7.6 seconds (0.0021 slot-hours).
+
+At 08:01 UTC the five Gear 2 workers held live leases and had fresh output. The [49 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) awaited shared capacity. Both calendar checks had cleared their prerequisites. Charges and active reservations totaled 349,897.75 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 54.2, 38.9 and 628.9 GiB. No new failure, stale lease or delivery error required intervention. Spark had no shared allocation for this queue.

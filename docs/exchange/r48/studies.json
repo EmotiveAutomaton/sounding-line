@@ -23335,5 +23335,22 @@
     "status": "Aggregate release",
     "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
     "class": "P"
+  },
+  "W14-PARAGON-rank1-mixture-0056": {
+    "week": 14,
+    "question": "Does mixture select an additional direction under rank1 on the 0056 schedule?",
+    "short": "Does mixture select an additional direction under rank1 on the 0056 schedule?",
+    "record": "results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-mixture-0056.json",
+    "prediction": "Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Generated comparison](../../design/stage-15/week14/WORLDS.md).",
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Generated items on 17969 eligible forms from 296 contributors to 0056.",
+    "method": "Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py).",
+    "verdict": "description",
+    "basis": "Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient.",
+    "limit": "Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.",
+    "headline": "Flagged searches",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
   }
 }
