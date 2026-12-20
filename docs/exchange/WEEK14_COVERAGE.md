@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This estimate includes the [first ten extension simulations](#december-20--four-simplex-checks-on-the-0057-schedule). The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This estimate includes [all 15 extension simulations on the 0057 schedule](#december-20--last-five-controls-on-the-0057-schedule). The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 46 of 75 milestones, or 61.3%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 21 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
 
@@ -341,3 +341,17 @@ Each row covers 200 generated datasets. All four use the same observation schedu
 | Two inputs under adverse reporting | [Report](r48/W14-PARAGON-stress2-simplex-0057.md) | [Table](r48/W14-PARAGON-stress2-simplex-0057.csv) |
 
 The [extension](../design/stage-15/week14/EXTENSION.md) now covers **10 of 24 simulations (41.7%)**. The [registered count](WEEK14_RETURN.md) is **193 of 207 (93.2%)**. These checks belong to PARAGON-stability, so the estimate stays at **46 of 75 milestones (61.3%)**. Five comparisons on the 0057 schedule and nine on the 0056 schedule remain. Independent review of the fitting method is still open.
+
+## December 20 · Last five controls on the 0057 schedule
+
+These two center fits and three factor fits complete the 0057 portion of the [extension](../design/stage-15/week14/EXTENSION.md). Each row covers 200 generated datasets using the diary's observation schedule. Fits that share a condition use matched simulations.
+
+| Generated condition | Model | Method and limits | Released quantities |
+|---|---|---|---|
+| One curved input | Factors | [Report](r48/W14-PARAGON-curved-factors-0057.md) | [Table](r48/W14-PARAGON-curved-factors-0057.csv) |
+| Three overlapping profiles | Centers | [Report](r48/W14-PARAGON-overlap-centers-0057.md) | [Table](r48/W14-PARAGON-overlap-centers-0057.csv) |
+| Three overlapping profiles | Factors | [Report](r48/W14-PARAGON-overlap-factors-0057.md) | [Table](r48/W14-PARAGON-overlap-factors-0057.csv) |
+| Two inputs under adverse reporting | Centers | [Report](r48/W14-PARAGON-stress2-centers-0057.md) | [Table](r48/W14-PARAGON-stress2-centers-0057.csv) |
+| Two inputs under adverse reporting | Factors | [Report](r48/W14-PARAGON-stress2-factors-0057.md) | [Table](r48/W14-PARAGON-stress2-factors-0057.csv) |
+
+The extension now covers **15 of 24 simulations (62.5%)**. The [registered count](WEEK14_RETURN.md) is **198 of 207 (95.7%)**. All nine remaining controls use the 0056 schedule. The five reports contribute to PARAGON-stability. Coverage remains **46 of 75 milestones (61.3%)** with independent review of the fitting method still open.

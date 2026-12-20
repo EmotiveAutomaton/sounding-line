@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3591 legacy records retained; 12 reviewed annotations; 3579 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3596 legacy records retained; 12 reviewed annotations; 3584 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2509,6 +2509,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-curved-centers-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-curved-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1083) |
 | [S15-W14-PARAGON-curved-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-curved-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1507) |
 | [S15-W14-PARAGON-curved-factors-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-curved-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1091) |
+| [S15-W14-PARAGON-curved-factors-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-curved-factors-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1563) |
 | [S15-W14-PARAGON-curved-mixture-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-curved-mixture-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1483) |
 | [S15-W14-PARAGON-curved-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-curved-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1051) |
 | [S15-W14-PARAGON-curved-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-curved-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1043) |
@@ -2522,7 +2523,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L587) |
 | [S15-W14-PARAGON-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L579) |
 | [S15-W14-PARAGON-overlap-centers-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1035) |
+| [S15-W14-PARAGON-overlap-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1547) |
 | [S15-W14-PARAGON-overlap-factors-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1019) |
+| [S15-W14-PARAGON-overlap-factors-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-factors-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1555) |
 | [S15-W14-PARAGON-overlap-mixture-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-mixture-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1475) |
 | [S15-W14-PARAGON-overlap-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L987) |
 | [S15-W14-PARAGON-overlap-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L963) |
@@ -2568,7 +2571,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-stress1-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L947) |
 | [S15-W14-PARAGON-stress1-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L931) |
 | [S15-W14-PARAGON-stress1-simplex-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1531) |
+| [S15-W14-PARAGON-stress2-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress2-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1571) |
 | [S15-W14-PARAGON-stress2-factors-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress2-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1179) |
+| [S15-W14-PARAGON-stress2-factors-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress2-factors-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1579) |
 | [S15-W14-PARAGON-stress2-mixture-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress2-mixture-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1499) |
 | [S15-W14-PARAGON-stress2-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress2-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1075) |
 | [S15-W14-PARAGON-stress2-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress2-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1067) |

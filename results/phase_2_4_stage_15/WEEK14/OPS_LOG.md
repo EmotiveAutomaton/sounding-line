@@ -501,3 +501,21 @@ Each row pairs a completed simulation with its successor on the same Gear 2 slot
 Turnover took 25.12 slot-seconds (0.0070 slot-hours), including admission. All four slots refilled automatically. The four runs used 25,225.844 CPU-seconds. At 17:20 UTC the settled total was 442,574.641 CPU-seconds including 1,174.578 for checks. The five active jobs reserved 69,525 CPU-seconds. The 900,000 ceiling and 135,000 check allocation stand.
 
 Nine reviewed jobs are ready, with 71,830 forecast CPU-seconds and no reservation. Their combined caps of 107,745 CPU-seconds fit the remaining research allocation. The reserve is 690,395 CPU-seconds below the threefold target. All 24 jobs in the [extension](../../../docs/design/stage-15/week14/EXTENSION.md) are built. None is waiting on an external dependency.
+
+## December 20 · Last five controls on the 0057 schedule
+
+Each row pairs the completed 0057 simulation with the next 0056 reservation on the same workstation slot. Times are UTC on December 20. Checks covered all five reviews, the ten-world pilot in each job, 1,000 individual checkpoints, reconstructed aggregates, numerical thread counts, exits and measured charges.
+
+| Completed simulation | End | CPU-seconds | Next reservation | Start | Gap in seconds |
+|---|---|---:|---|---|---:|
+| [PARAGON-overlap-centers-0057](../../../docs/exchange/r48/W14-PARAGON-overlap-centers-0057.md) | 18:43:42 | 5,880.656 | PARAGON-curved-mixture-0056 | 18:43:49 | 7.04 |
+| [PARAGON-stress2-factors-0057](../../../docs/exchange/r48/W14-PARAGON-stress2-factors-0057.md) | 18:46:51 | 5,198.969 | PARAGON-overlap-mixture-0056 | 18:46:58 | 6.75 |
+| [PARAGON-curved-factors-0057](../../../docs/exchange/r48/W14-PARAGON-curved-factors-0057.md) | 18:48:07 | 5,492.641 | PARAGON-stress1-mixture-0056 | 18:48:13 | 6.22 |
+| [PARAGON-stress2-centers-0057](../../../docs/exchange/r48/W14-PARAGON-stress2-centers-0057.md) | 18:50:06 | 5,631.188 | PARAGON-stress2-mixture-0056 | 18:50:12 | 6.38 |
+| [PARAGON-overlap-factors-0057](../../../docs/exchange/r48/W14-PARAGON-overlap-factors-0057.md) | 18:51:41 | 5,544.797 | PARAGON-curved-simplex-0056 | 18:51:47 | 6.36 |
+
+The five turnovers took 32.76 slot-seconds (0.0091 slot-hours), including admission. All five slots refilled automatically. The runs used 27,748.250 CPU-seconds. At 2026-12-20 18:57:04 UTC, settled costs reached 470,322.891 CPU-seconds including 1,174.578 for checks. Five active jobs reserved 63,150 CPU-seconds under the original 900,000 ceiling and 135,000 check allocation.
+
+The four ready jobs account for 29,730 forecast CPU-seconds, with no reservation. Their combined caps of 44,595 CPU-seconds fit the remaining research allocation. The reserve at inspection was 668,375 CPU-seconds short of the threefold target. All 24 [authorized simulations](../../../docs/design/stage-15/week14/EXTENSION.md) are built. None needs an external delivery.
+
+The first attempt to save the next check met a temporary database lock. The inspection was already recorded and its deadline receipt acknowledged. A retry saved one check for 19:53 UTC. The workers continued throughout.

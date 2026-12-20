@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Last five controls on the 0057 schedule
+
+All 15 extension simulations using the 0057 observation schedule are complete. The [five new reports](exchange/WEEK14_COVERAGE.md#december-20--last-five-controls-on-the-0057-schedule) bring the [Week 14 return](exchange/WEEK14_RETURN.md) to 198 of 207 runs (95.7%). The nine remaining simulations use the 0056 schedule. Five are running in Gear 2 and four are ready. The [Sunday handoff](exchange/NS1/S/dec19c/02-sunday/INDEX.md) stays fixed. The [extension](design/stage-15/week14/EXTENSION.md) closes to new starts on December 21 at 14:00 UTC and drains at 15:30 UTC.
+
 ## December 20 · Four simplex checks on the 0057 schedule
 
 The [four new reports](exchange/WEEK14_COVERAGE.md#december-20--four-simplex-checks-on-the-0057-schedule) bring the [return](exchange/WEEK14_RETURN.md) to 193 of 207 runs (93.2%). Ten of the 24 extension simulations are complete. All five Gear 2 slots are running center or factor checks on the 0057 schedule. Nine checks on the 0056 schedule are ready. The [Sunday handoff](exchange/NS1/S/dec19c/02-sunday/INDEX.md) stays fixed. The [extension](design/stage-15/week14/EXTENSION.md) closes to new starts on December 21 at 14:00 UTC and drains at 15:30 UTC.
