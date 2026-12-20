@@ -3698,4 +3698,8 @@ One line per released estimate, check or inventory.
 | [S15-W14-PARAGON-stress1-mixture-0057](../../docs/exchange/r48/W14-PARAGON-stress1-mixture-0057.md) | description |
 | [S15-W14-PARAGON-stress2-mixture-0057](../../docs/exchange/r48/W14-PARAGON-stress2-mixture-0057.md) | description |
 | [S15-W14-PARAGON-curved-centers-0057](../../docs/exchange/r48/W14-PARAGON-curved-centers-0057.md) | description |
+| [S15-W14-PARAGON-overlap-simplex-0057](../../docs/exchange/r48/W14-PARAGON-overlap-simplex-0057.md) | description |
+| [S15-W14-PARAGON-curved-simplex-0057](../../docs/exchange/r48/W14-PARAGON-curved-simplex-0057.md) | description |
+| [S15-W14-PARAGON-stress1-simplex-0057](../../docs/exchange/r48/W14-PARAGON-stress1-simplex-0057.md) | description |
+| [S15-W14-PARAGON-stress2-simplex-0057](../../docs/exchange/r48/W14-PARAGON-stress2-simplex-0057.md) | description |
 <!-- End Week 14 evidence -->

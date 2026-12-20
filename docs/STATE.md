@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Four simplex checks on the 0057 schedule
+
+The [four new reports](exchange/WEEK14_COVERAGE.md#december-20--four-simplex-checks-on-the-0057-schedule) bring the [return](exchange/WEEK14_RETURN.md) to 193 of 207 runs (93.2%). Ten of the 24 extension simulations are complete. All five Gear 2 slots are running center or factor checks on the 0057 schedule. Nine checks on the 0056 schedule are ready. The [Sunday handoff](exchange/NS1/S/dec19c/02-sunday/INDEX.md) stays fixed. The [extension](design/stage-15/week14/EXTENSION.md) closes to new starts on December 21 at 14:00 UTC and drains at 15:30 UTC.
+
 ## December 20 · Sixth simulation check in the extension
 
 The [Sunday handoff](exchange/NS1/S/dec19c/02-sunday/INDEX.md) is filed. The [supplement](exchange/WEEK14_COVERAGE.md#december-20--sixth-simulation-check-in-the-extension) now covers six of the 24 simulations. The [return](exchange/WEEK14_RETURN.md) accounts for 189 of 207 runs (91.3%). Five workers are active and 13 further jobs are ready. The [extension](design/stage-15/week14/EXTENSION.md) closes to new starts on December 21 at 14:00 UTC and drains at 15:30 UTC.

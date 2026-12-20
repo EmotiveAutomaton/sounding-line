@@ -486,3 +486,18 @@ The five runs used 32,235.688 CPU-seconds. Settled Week 14 costs reached 411,996
 [The curved input for the 0057 center model](../../../docs/exchange/r48/W14-PARAGON-curved-centers-0057.md) finished at 17:03:51 UTC after 5,352.266 CPU-seconds. The registered review, ten-world pilot, 200 individual checkpoints, reconstructed aggregate, numerical threads, exit and measured charge passed verification. The same slot took PARAGON-overlap-centers-0057 at 17:03:57 UTC after 6.00 seconds for turnover.
 
 At 2026-12-20 17:09:51 UTC, Gear 2 had five workers with 81,525 CPU-seconds reserved. The settled total was 417,348.797 CPU-seconds, including 1,174.578 for checks. The 13 ready controls account for 108,310 forecast CPU-seconds. This is below the threefold reserve target. All 24 approved controls are built. The Sunday snapshot stays fixed at 183 results.
+
+## December 20 · Four simplex checks on the 0057 schedule
+
+Each row pairs a completed simulation with its successor on the same Gear 2 slot. Times are UTC on December 20. The four jobs passed the review and input checks, the ten-world pilots, verification of all 800 checkpoints, aggregate reconstruction, the single-thread check and exit and cost reconciliation.
+
+| Completed simulation | End | CPU-seconds | Next reservation | Start | Gap in seconds |
+|---|---|---:|---|---|---:|
+| [PARAGON-stress1-simplex-0057](../../../docs/exchange/r48/W14-PARAGON-stress1-simplex-0057.md) | 17:14:24 | 6,164.391 | PARAGON-stress2-centers-0057 | 17:14:30 | 5.80 |
+| [PARAGON-curved-simplex-0057](../../../docs/exchange/r48/W14-PARAGON-curved-simplex-0057.md) | 17:14:35 | 6,411.797 | PARAGON-curved-factors-0057 | 17:14:41 | 6.50 |
+| [PARAGON-stress2-simplex-0057](../../../docs/exchange/r48/W14-PARAGON-stress2-simplex-0057.md) | 17:17:24 | 6,213.922 | PARAGON-overlap-factors-0057 | 17:17:31 | 6.64 |
+| [PARAGON-overlap-simplex-0057](../../../docs/exchange/r48/W14-PARAGON-overlap-simplex-0057.md) | 17:18:27 | 6,435.734 | PARAGON-stress2-factors-0057 | 17:18:33 | 6.18 |
+
+Turnover took 25.12 slot-seconds (0.0070 slot-hours), including admission. All four slots refilled automatically. The four runs used 25,225.844 CPU-seconds. At 17:20 UTC the settled total was 442,574.641 CPU-seconds including 1,174.578 for checks. The five active jobs reserved 69,525 CPU-seconds. The 900,000 ceiling and 135,000 check allocation stand.
+
+Nine reviewed jobs are ready, with 71,830 forecast CPU-seconds and no reservation. Their combined caps of 107,745 CPU-seconds fit the remaining research allocation. The reserve is 690,395 CPU-seconds below the threefold target. All 24 jobs in the [extension](../../../docs/design/stage-15/week14/EXTENSION.md) are built. None is waiting on an external dependency.

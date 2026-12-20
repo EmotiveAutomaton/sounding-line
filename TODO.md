@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Four simplex checks on the 0057 schedule
+
+[PARAGON-stability](docs/exchange/WEEK14_COVERAGE.md#december-20--four-simplex-checks-on-the-0057-schedule) now has the four scheduled simplex checks for diary 0057. Finish the two center and three factor checks in progress. The remaining 0056 controls cover four mixture fits, four simplex fits and one center fit under adverse reporting. Keep the schedules separate and leave independent verification of the fitting method open.
+
 ## December 20 · Sixth simulation check in the extension
 
 The [curved input check](docs/exchange/r48/W14-PARAGON-curved-centers-0057.md) for the center model on the 0057 schedule is filed. Keep the remaining 18 controls in their reviewed order. Compare the two schedules separately and retain the independent fitting check as an open requirement for PARAGON-stability. [Coverage](docs/exchange/WEEK14_COVERAGE.md#december-20--sixth-simulation-check-in-the-extension).
