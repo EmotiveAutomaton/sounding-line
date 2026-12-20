@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the curved ordinal checks on both diary schedules. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the two rank-two ordinal stress checks and the 0056 rank-one factor stress check. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -255,3 +255,40 @@ Five comparisons were running. The reserve held 1.1 to 1.6 CPU-hours based on me
 The [0056 curved ordinal comparison](r48/W14-PARAGON-curved-ordinal-0056.md) joins [0057](r48/W14-PARAGON-curved-ordinal-0057.md). Both use generated responses. They contribute to the existing stability comparison. The independent fitting check remains open. Both rank-two ordinal stress checks were running. Only the 0056 rank-two factor stress check was waiting for a slot, with an exclusive start deadline of 12:12:20 UTC.
 
 Five comparisons were running. The reserve held 0.9 to 1.3 CPU-hours based on measured durations for the same method and diary. The target was 28.5 CPU-hours, three times usable capacity through the cutoff. The shortfall was 27.2 to 27.5 hours. The 24 jobs whose start deadlines passed retain their IDs without charge.
+
+## December 20 at 12:02 UTC
+
+The ready list emptied at 11:56:22 UTC. All 162 registered jobs have a disposition. At 12:02 UTC, 135 had local receipts, three were running and 24 had missed their individual start deadlines. No job was awaiting construction within this registered set. The threefold reserve target was 25.0 CPU-hours. The entire target was uncovered. The wider sheet still has unbuilt comparisons and source questions, as listed above.
+
+The two ordinal checks on [0056](r48/W14-PARAGON-stress2-ordinal-0056.md) and [0057](r48/W14-PARAGON-stress2-ordinal-0057.md) use two underlying directions. The [0056 factor check](r48/W14-PARAGON-stress1-factors-0056.md) uses one. These checks use simulated responses with uneven reporting and more answers in the lowest category. They extend the stability work. The independent fitting check remains open.
+
+### Sunday reserve manifest
+
+These 24 comparisons passed the source, review, fixture and prerequisite checks. No reservation or charge was made for any of them. Each row gives the original job identifier, its exclusive start deadline on December 20, the planning estimate and the per-job limit. The estimates total 231,880 CPU-seconds. Resumption requires an authorized window and a fresh review. The original deadlines stand.
+
+| Job | Start before (UTC) | Forecast CPU-seconds | Limit in CPU-seconds |
+|---|---|---:|---:|
+| PARAGON-curved-mixture-0057 | 08:52:20 | 11,870 | 17,805 |
+| PARAGON-overlap-mixture-0057 | 08:52:20 | 11,870 | 17,805 |
+| PARAGON-separated-mixture-0057 | 08:52:20 | 11,870 | 17,805 |
+| PARAGON-stress1-mixture-0057 | 08:52:20 | 11,870 | 17,805 |
+| PARAGON-stress2-mixture-0057 | 08:52:20 | 11,870 | 17,805 |
+| PARAGON-curved-simplex-0057 | 09:17:20 | 11,120 | 16,680 |
+| PARAGON-overlap-simplex-0057 | 09:17:20 | 11,120 | 16,680 |
+| PARAGON-stress1-simplex-0057 | 09:17:20 | 11,120 | 16,680 |
+| PARAGON-stress2-simplex-0057 | 09:17:20 | 11,120 | 16,680 |
+| PARAGON-curved-centers-0057 | 09:59:00 | 9,870 | 14,805 |
+| PARAGON-overlap-centers-0057 | 09:59:00 | 9,870 | 14,805 |
+| PARAGON-stress2-centers-0057 | 09:59:00 | 9,870 | 14,805 |
+| PARAGON-curved-factors-0057 | 10:32:20 | 8,870 | 13,305 |
+| PARAGON-overlap-factors-0057 | 10:32:20 | 8,870 | 13,305 |
+| PARAGON-stress2-factors-0057 | 10:32:20 | 8,870 | 13,305 |
+| PARAGON-curved-mixture-0056 | 10:40:40 | 8,620 | 12,930 |
+| PARAGON-overlap-mixture-0056 | 10:40:40 | 8,620 | 12,930 |
+| PARAGON-stress1-mixture-0056 | 10:40:40 | 8,620 | 12,930 |
+| PARAGON-stress2-mixture-0056 | 10:40:40 | 8,620 | 12,930 |
+| PARAGON-curved-simplex-0056 | 11:14:00 | 7,620 | 11,430 |
+| PARAGON-overlap-simplex-0056 | 11:14:00 | 7,620 | 11,430 |
+| PARAGON-stress1-simplex-0056 | 11:14:00 | 7,620 | 11,430 |
+| PARAGON-stress2-simplex-0056 | 11:14:00 | 7,620 | 11,430 |
+| PARAGON-stress2-centers-0056 | 11:39:00 | 6,870 | 10,305 |

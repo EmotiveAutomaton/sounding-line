@@ -413,3 +413,15 @@ At 11:42 UTC, all five Gear 2 CPU workers held live leases. The [reserve](../../
 The handoff time totaled 0.0016 slot-hours. Each receipt matched the source pins, fixture, ten-set pilot, 200 checkpoint identities and digests, reconstructed summary, process exit and charge.
 
 At 11:46 UTC, all five Gear 2 CPU workers held live leases. The [reserve](../../../docs/exchange/WEEK14_COVERAGE.md) had 1 waiting for capacity. The 24 uncharged holds include the 0056 rank-two center stress check that missed the 11:39 UTC cutoff. Charges and reservations totaled 394,998.27 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 52.7, 40.2 and 628.6 GiB. No new failure, stale lease or watcher error required intervention. Spark had no shared allocation for this queue.
+
+## December 20 · The last eligible stress check took its slot at 11:56 UTC
+
+[PARAGON-stress2-ordinal-0056](../../../docs/exchange/r48/W14-PARAGON-stress2-ordinal-0056.md) finished at 11:56:17 UTC and used 614.594 CPU-seconds. The final eligible job, PARAGON-stress2-factors-0056, took the slot 5.85 seconds later.
+
+[PARAGON-stress2-ordinal-0057](../../../docs/exchange/r48/W14-PARAGON-stress2-ordinal-0057.md) finished at 12:00:32 UTC and used 1,086.750 CPU-seconds. No eligible successor was waiting.
+
+[PARAGON-stress1-factors-0056](../../../docs/exchange/r48/W14-PARAGON-stress1-factors-0056.md) finished at 12:01:13 UTC and used 3,246.766 CPU-seconds. No eligible successor was waiting.
+
+All three receipts matched their source pins, fixtures, ten-set pilots, native exits, charges and reconstructed summaries. The 600 checkpoints passed identity and digest checks. The final eligible admission preceded its 12:12:20 UTC cutoff. The handoff took 0.0016 slot-hours. Through 12:02 UTC the two subsequently freed slots had accumulated 0.0409 slot-hours with no eligible work. The [24 missed starts](../../../docs/exchange/WEEK14_COVERAGE.md#sunday-reserve-manifest) remain uncharged.
+
+One worker released its lease during inspection at 12:01 UTC. A fresh read under the admission lock confirmed three live workers and both dispatchers. All three continued writing checkpoints. No new failure or delivery error required recovery. At 12:02 UTC charges and reservations totaled 392,461.38 CPU-seconds against 900,000, with 135,000 protected for checks. Available RAM, commit headroom and disk measured 54.4, 40.9 and 628.6 GiB. Spark had no shared allocation for this queue.

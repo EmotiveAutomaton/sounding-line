@@ -1,8 +1,8 @@
-1 reviewed unit waiting, longest queued 8.95 h. 24 outside the start window. 5 running. 132/162 registered units complete locally (81.5%). 5.21 hours to Sunday handoff.
+Ready list empty at 2026-12-20T12:02:59 UTC. No eligible unit waiting. 24 outside the start window. 3 running. 135/162 registered units complete locally (83.3%). 4.95 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T11:47:21.126887+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T12:02:59.236144+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 [Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
 
@@ -191,10 +191,13 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 - [PARAGON-stress1-centers-0057](r48/W14-PARAGON-stress1-centers-0057.md) · 5328.70 CPU-seconds.
 - [PARAGON-stress1-centers-0056](r48/W14-PARAGON-stress1-centers-0056.md) · 3570.09 CPU-seconds.
 - [PARAGON-stress1-factors-0057](r48/W14-PARAGON-stress1-factors-0057.md) · 4941.86 CPU-seconds.
+- [PARAGON-stress1-factors-0056](r48/W14-PARAGON-stress1-factors-0056.md) · 3246.77 CPU-seconds.
+- [PARAGON-stress2-ordinal-0057](r48/W14-PARAGON-stress2-ordinal-0057.md) · 1086.75 CPU-seconds.
+- [PARAGON-stress2-ordinal-0056](r48/W14-PARAGON-stress2-ordinal-0056.md) · 614.59 CPU-seconds.
 
 ## Reserve work
 
-The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 5 running, 1 in live plans and 40 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
+The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 3 running, 0 in live plans and 43 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
 
 The start window closed for the following jobs before a slot opened. Admission requires a start before the freeze and room for twice the registered forecast plus 120 seconds before drain. These jobs remain unfinished. Recheck their original IDs in the next authorized window.
 
@@ -226,7 +229,7 @@ The start window closed for the following jobs before a slot opened. Admission r
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 359598.266 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 35,400.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 364546.375 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 27,915.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -377,17 +380,17 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-stress1-centers-0057 | [report](r48/W14-PARAGON-stress1-centers-0057.md) | complete 5328.7031 | 9870 | 14805 |
 | PARAGON-stress1-centers-0056 | [report](r48/W14-PARAGON-stress1-centers-0056.md) | complete 3570.0938 | 6870 | 10305 |
 | PARAGON-stress1-factors-0057 | [report](r48/W14-PARAGON-stress1-factors-0057.md) | complete 4941.8594 | 8870 | 13305 |
-| PARAGON-stress1-factors-0056 | running | reserved 8805 | 5870 | 8805 |
+| PARAGON-stress1-factors-0056 | [report](r48/W14-PARAGON-stress1-factors-0056.md) | complete 3246.7656 | 5870 | 8805 |
 | PARAGON-stress1-simplex-0057 | held clock | — | 11120 | 16680 |
 | PARAGON-stress1-simplex-0056 | held clock | — | 7620 | 11430 |
 | PARAGON-stress1-mixture-0057 | held clock | — | 11870 | 17805 |
 | PARAGON-stress1-mixture-0056 | held clock | — | 8620 | 12930 |
-| PARAGON-stress2-ordinal-0057 | running | reserved 4305 | 2870 | 4305 |
-| PARAGON-stress2-ordinal-0056 | running | reserved 3180 | 2120 | 3180 |
+| PARAGON-stress2-ordinal-0057 | [report](r48/W14-PARAGON-stress2-ordinal-0057.md) | complete 1086.7500 | 2870 | 4305 |
+| PARAGON-stress2-ordinal-0056 | [report](r48/W14-PARAGON-stress2-ordinal-0056.md) | complete 614.5938 | 2120 | 3180 |
 | PARAGON-stress2-centers-0057 | held clock | — | 9870 | 14805 |
 | PARAGON-stress2-centers-0056 | held clock | — | 6870 | 10305 |
 | PARAGON-stress2-factors-0057 | held clock | — | 8870 | 13305 |
-| PARAGON-stress2-factors-0056 | ready | — | 5870 | 8805 |
+| PARAGON-stress2-factors-0056 | running | reserved 8805 | 5870 | 8805 |
 | PARAGON-stress2-simplex-0057 | held clock | — | 11120 | 16680 |
 | PARAGON-stress2-simplex-0056 | held clock | — | 7620 | 11430 |
 | PARAGON-stress2-mixture-0057 | held clock | — | 11870 | 17805 |

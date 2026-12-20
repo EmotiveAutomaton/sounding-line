@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · The last eligible stress check took its slot at 11:56 UTC
+
+Verify the 0056 curved center, curved factor and rank-two factor stress checks as they finish. Keep the 24 held jobs in the [Sunday reserve manifest](docs/exchange/WEEK14_COVERAGE.md#sunday-reserve-manifest). Reconcile both blocks and the shared costs before the evidence seal. Preserve the 14:00 UTC freeze, 15:30 drain, 16:15 seal and 17:00 handoffs.
+
 ## December 20 · Both curved ordinal comparisons recorded
 
 Confirm whether the last 0056 factor stress check starts before 12:12:20 UTC. Verify the five active jobs at completion. Preserve unstarted IDs without charge, keep the 14:00 UTC freeze and prepare both Sunday handoffs.
