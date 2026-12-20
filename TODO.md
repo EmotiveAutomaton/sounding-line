@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Week 14 generated searches
+
+All 105 two-look folds reproduced the one-look baseline. Check the [generated searches](docs/design/stage-15/week14/LOOK_POLICY.md) against the calibrated cheap rules. Verify all 20 panels in each bank, including stopping, selection and the first positive lead. Measure the first panels before updating the time budget. Preserve the void transfer. Review the next independent diary or writing comparison against the Sunday cutoff.
+
 ## December 19 · Week 14 optional second reveal
 
 All nine visible-clue comparisons reconciled across 105 held folds. Verify the [two-look comparisons](docs/design/stage-15/week14/LOOK_TWO.md) against their one-look parents. Check the first two costs, then the separate control that regenerates decisions, stopping and access to a first lead. Keep the void transfer and Sunday handoffs in view.

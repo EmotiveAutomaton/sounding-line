@@ -1,8 +1,8 @@
-8 reviewed units waiting, longest queued 0.02 h. 1 running. 61/70 built units complete locally (87.1%). 17.00 hours to Sunday handoff.
+3 reviewed units waiting, longest queued 0.03 h. 1 running. 70/74 built units complete locally (94.6%). 16.89 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-19T23:59:47.081801+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T00:06:49.207022+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -87,9 +87,29 @@ These are human decisions in 2,500 previously examined random-price trials. For 
 
 The lead comparison does not establish a useful gain above .005 nats with a positive lower bound. It holds out both people and problems on all after-reveal decisions. The other views start immediately after a completed reveal or at the first positive lead. Selection into those views can change the comparison. Rebuild choices and stopping under cheaper policies before interpreting the difference. The older transfer test stays void. OPENED · DESCRIPTIVE ONLY.
 
+## The option to look again
+
+Would a first answer be worth buying because it could make a second purchase attractive? The rival already uses flexible visible cues and the one-reveal value. The added term prices the option to buy another clue after seeing the first answer.
+
+These are human decisions in 2,500 previously examined random-price trials. For example, imagine a searcher facing a small lead with two partly paid clues. She can finish the cheaper one, switch, or stop. The first two columns of gains include stopping. The last two concern switching options among those who continue. Positive values favor the longer calculation. Intervals resample fitted losses by person or by problem, 2,000 times. All gains are in nats per decision.
+
+| View and held groups | Actions | Action by person | Action by problem | Switch by person | Switch by problem | CPU time |
+|---|---:|---:|---:|---:|---:|---:|
+| [LOOK-two-revealed-joint](r48/W14-LOOK-two-revealed-joint.md) | 11,524 | 0.0009510 [-0.0008255, 0.0030905] | -0.0007168 [-0.0019503, 0.0009557] | 0.0001624 [-0.0000116, 0.0003401] | 0.0001790 [0.0000111, 0.0003475] | 154.17 CPU-seconds |
+| [LOOK-two-revealed-person](r48/W14-LOOK-two-revealed-person.md) | 11,524 | 0.0011770 [-0.0006716, 0.0035468] | -0.0007514 [-0.0018355, 0.0005257] | 0.0001361 [-0.0000195, 0.0002946] | 0.0001967 [0.0000367, 0.0003596] | 40.92 CPU-seconds |
+| [LOOK-two-revealed-task](r48/W14-LOOK-two-revealed-task.md) | 11,524 | 0.0006051 [-0.0006052, 0.0020253] | -0.0005630 [-0.0014616, 0.0004650] | 0.0001737 [0.0000153, 0.0003472] | 0.0001477 [0.0000033, 0.0002923] | 38.08 CPU-seconds |
+| [LOOK-two-resolved-joint](r48/W14-LOOK-two-resolved-joint.md) | 6,820 | 0.0015021 [-0.0004350, 0.0039342] | -0.0004139 [-0.0018377, 0.0012989] | 0.0001783 [-0.0001361, 0.0004832] | 0.0003121 [0.0000204, 0.0006213] | 70.66 CPU-seconds |
+| [LOOK-two-resolved-person](r48/W14-LOOK-two-resolved-person.md) | 6,820 | 0.0013926 [-0.0005243, 0.0039197] | -0.0005796 [-0.0017797, 0.0008772] | 0.0001355 [-0.0001542, 0.0004066] | 0.0002806 [0.0000237, 0.0005351] | 26.08 CPU-seconds |
+| [LOOK-two-resolved-task](r48/W14-LOOK-two-resolved-task.md) | 6,820 | 0.0010488 [-0.0003904, 0.0028739] | -0.0002987 [-0.0013162, 0.0009018] | 0.0001996 [-0.0001101, 0.0004918] | 0.0002851 [0.0000134, 0.0005715] | 25.50 CPU-seconds |
+| [LOOK-two-leader-joint](r48/W14-LOOK-two-leader-joint.md) | 1,287 | -0.0002180 [-0.0053785, 0.0042617] | -0.0006937 [-0.0052085, 0.0036681] | -0.0010962 [-0.0030509, 0.0007695] | -0.0007510 [-0.0025199, 0.0008963] | 12.12 CPU-seconds |
+| [LOOK-two-leader-person](r48/W14-LOOK-two-leader-person.md) | 1,287 | -0.0001546 [-0.0050532, 0.0042273] | -0.0006164 [-0.0049930, 0.0035727] | -0.0012584 [-0.0031290, 0.0005228] | -0.0006688 [-0.0024324, 0.0010059] | 5.47 CPU-seconds |
+| [LOOK-two-leader-task](r48/W14-LOOK-two-leader-task.md) | 1,287 | 0.0007997 [-0.0046691, 0.0059986] | -0.0002980 [-0.0048537, 0.0038508] | -0.0006772 [-0.0026109, 0.0011418] | -0.0001822 [-0.0017883, 0.0014210] | 6.30 CPU-seconds |
+
+The lead comparison does not establish a useful gain above .005 nats with a positive lower bound. It holds out both people and problems on all after-reveal decisions. The other views start immediately after a completed reveal or at the first positive lead. Selection into those views can change the comparison. Rebuild choices and stopping under cheaper policies before interpreting the difference. The older transfer test stays void. OPENED · DESCRIPTIVE ONLY.
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 189498.406 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 2,400.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 189877.703 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 18,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -154,15 +174,19 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | LOOK-flex-leader-joint | [report](r48/W14-LOOK-flex-leader-joint.md) | complete 11.2969 | 1200 | 4800 |
 | LOOK-flex-leader-person | [report](r48/W14-LOOK-flex-leader-person.md) | complete 4.9062 | 480 | 1920 |
 | LOOK-flex-leader-task | [report](r48/W14-LOOK-flex-leader-task.md) | complete 4.8438 | 480 | 1920 |
-| LOOK-two-revealed-joint | running | reserved 2400 | 600 | 2400 |
-| LOOK-two-revealed-person | ready | — | 240 | 960 |
-| LOOK-two-revealed-task | ready | — | 240 | 960 |
-| LOOK-two-resolved-joint | ready | — | 600 | 2400 |
-| LOOK-two-resolved-person | ready | — | 240 | 960 |
-| LOOK-two-resolved-task | ready | — | 240 | 960 |
-| LOOK-two-leader-joint | ready | — | 600 | 2400 |
-| LOOK-two-leader-person | ready | — | 240 | 960 |
-| LOOK-two-leader-task | ready | — | 240 | 960 |
+| LOOK-two-revealed-joint | [report](r48/W14-LOOK-two-revealed-joint.md) | complete 154.1719 | 600 | 2400 |
+| LOOK-two-revealed-person | [report](r48/W14-LOOK-two-revealed-person.md) | complete 40.9219 | 240 | 960 |
+| LOOK-two-revealed-task | [report](r48/W14-LOOK-two-revealed-task.md) | complete 38.0781 | 240 | 960 |
+| LOOK-two-resolved-joint | [report](r48/W14-LOOK-two-resolved-joint.md) | complete 70.6562 | 600 | 2400 |
+| LOOK-two-resolved-person | [report](r48/W14-LOOK-two-resolved-person.md) | complete 26.0781 | 240 | 960 |
+| LOOK-two-resolved-task | [report](r48/W14-LOOK-two-resolved-task.md) | complete 25.5000 | 240 | 960 |
+| LOOK-two-leader-joint | [report](r48/W14-LOOK-two-leader-joint.md) | complete 12.1250 | 600 | 2400 |
+| LOOK-two-leader-person | [report](r48/W14-LOOK-two-leader-person.md) | complete 5.4688 | 240 | 960 |
+| LOOK-two-leader-task | [report](r48/W14-LOOK-two-leader-task.md) | complete 6.2969 | 240 | 960 |
+| LOOK-policy-flex-path | running | reserved 18000 | 7100 | 18000 |
+| LOOK-policy-flex-fixed | ready | — | 7100 | 18000 |
+| LOOK-policy-direct-path | ready | — | 7100 | 18000 |
+| LOOK-policy-direct-fixed | ready | — | 7100 | 18000 |
 
 ## Coverage and reopening conditions
 
@@ -171,8 +195,8 @@ The table links each completed unit to the prediction, population, paired result
 - OVERLAY. Keep the three rivals separate. Check the timing reconstruction before extending full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
 - PARAGON. The first second-diary estimate is a separate refit. The transport reference freezes five social ratings and twelve outputs. Situation holdouts, response contrasts, ordinal competitors and time-use comparisons remain distinct. No promotion from simultaneous ratings.
 - REPAIR. The first timing and role counts leave onset and identity uncertain. Verify the 0039 and 0072 response clocks before directional tests. Require a defensible reference clock before interpreting reactivation or certainty.
-- LOOK and SPOTLIGHT. The [flexible comparisons](../design/stage-15/week14/LOOK_FLEX.md) covered all 105 folds. The [two-look comparison](../design/stage-15/week14/LOOK_TWO.md) adds the option of a second purchase. Compare regenerated policies with fixed prefixes separately. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
+- LOOK and SPOTLIGHT. The [flexible comparisons](../design/stage-15/week14/LOOK_FLEX.md) covered all 105 folds. The [two-look comparison](../design/stage-15/week14/LOOK_TWO.md) adds the option of a second purchase. The next controls compare regenerated searches with fixed prefixes under two fitted policies. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine optional second purchases have a combined planning estimate of 3,240 CPU-seconds. Even that upper estimate leaves a substantial shortfall. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine two-look comparisons took 379.297 CPU-seconds against 3,240 forecast. The four [policy controls](../design/stage-15/week14/LOOK_POLICY.md) cover 80 generated panels. At launch they represented 7.89 forecast CPU-hours. Their rates still need measurement. The threefold buffer remains short. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3459 legacy records retained; 12 reviewed annotations; 3447 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3468 legacy records retained; 12 reviewed annotations; 3456 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2431,6 +2431,15 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-LOOK-flex-revealed-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L435) |
 | [S15-W14-LOOK-postlead](../../results/phase_2_4_stage_15/WEEK14/LOOK-postlead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L51) |
 | [S15-W14-LOOK-switch](../../results/phase_2_4_stage_15/WEEK14/LOOK-switch.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L91) |
+| [S15-W14-LOOK-two-leader-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-leader-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L539) |
+| [S15-W14-LOOK-two-leader-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-leader-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L547) |
+| [S15-W14-LOOK-two-leader-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-leader-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L555) |
+| [S15-W14-LOOK-two-resolved-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-resolved-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L515) |
+| [S15-W14-LOOK-two-resolved-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-resolved-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L523) |
+| [S15-W14-LOOK-two-resolved-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-resolved-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L531) |
+| [S15-W14-LOOK-two-revealed-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-revealed-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L491) |
+| [S15-W14-LOOK-two-revealed-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-revealed-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L499) |
+| [S15-W14-LOOK-two-revealed-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-two-revealed-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L507) |
 | [S15-W14-OVERLAY-common](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-common.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L227) |
 | [S15-W14-OVERLAY-exchange](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-exchange.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L323) |
 | [S15-W14-OVERLAY-game](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-game.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L19) |

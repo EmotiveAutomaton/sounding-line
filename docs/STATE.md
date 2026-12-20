@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Week 14 generated searches
+
+At 00:05 UTC the [optional second purchase](exchange/WEEK14_RETURN.md#the-option-to-look-again) completed the first 70 units. The first of four policy controls took the Gear 1 slot with three waiting. Each control covers 20 generated panels. The Sunday cutoffs and both handoffs remain in place.
+
 ## December 19 · Week 14 optional second reveal
 
 The [visible-clue comparisons](exchange/WEEK14_RETURN.md#what-one-more-clue-buys) finished at 23:49 UTC. The first 61 units now have terminal receipts. At 23:58 UTC the first of nine optional second-reveal comparisons entered the one Gear 1 workstation slot. Both Sunday handoffs remain due.

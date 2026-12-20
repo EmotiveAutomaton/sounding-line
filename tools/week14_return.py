@@ -1,7 +1,7 @@
 """Week 14 release. Only draw from checked, settled local terminals."""
 from runners.drive.cards import week14 as w
 from runners.stage14.common import read, filehash, REPO, freeze, now
-from tools import week14_two_block as queue, week14_index as index, r48_reports as rr
+from tools import week14_policy_block as queue, week14_index as index, r48_reports as rr
 from tools.week11_reports import save,field
 import argparse, hashlib, io, csv, json, subprocess, time, re
 from datetime import datetime,timezone
@@ -10,6 +10,7 @@ from pathlib import Path
 RELEASE=rr.EXCHANGE/'WEEK14_RETURN.md'
 NS=rr.EXCHANGE/'NS1/S/dec19c/01-bind'
 def scope(u):
+    if u in queue.POLICY:return 'synthetic'
     if u in ('BIND','CLOCK'):return 'fixture'
     if u in ('OVERLAY-stationary','OVERLAY-common','OVERLAY-planted','OVERLAY-lapse'):return 'synthetic'
     return 'exposed'
@@ -100,6 +101,8 @@ PRED[queue.COMMON]='The frozen 0057 context forecast should improve on the froze
 
 PRED[queue.AUDIT]='An independent reconstruction should match the exact denominators, signs and three-decimal estimates and interval limits from the common diary comparison.'
 PRED['OVERLAY-exchange']='Exchanging matched early histories should rarely clear both the 0.005-nat margin and positive lower bound.'
+for comparison in queue.POLICY:
+    PRED[comparison]='A fitted low-cost policy should rarely produce a one-look gain above .005 nats per action with a positive lower bound.'
 for comparison in queue.LOOK_TWO:
     PRED[comparison]='Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.'
 for comparison in queue.LOOK_FLEX:
@@ -162,6 +165,9 @@ def register(u,rec):
     if u == queue.AUDIT:
         src+=' [Independent diary reconstruction](../../design/stage-15/week14/CHECK_COMMON.md).'
         basis=('Technical agreement on the same diaries. No new cohort.' if [r[1] for r in x['rows'][:3]]==[6,11,10] else 'Discrepancy. Hold for review.')
+    if u in queue.POLICY:
+        src+=' [Regenerated searches](../../design/stage-15/week14/LOOK_POLICY.md).'
+        basis='Generated targets on exposed task schedules. Compare the fixed and regenerated panels under the same fitted generator. No permutation claim or human reading.'
     if u in queue.LOOK_TWO:
         src+=' [Optional second disclosure](../../design/stage-15/week14/LOOK_TWO.md).'
         basis='The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim.'
@@ -413,11 +419,11 @@ The table links each completed unit to the prediction, population, paired result
 - OVERLAY. Keep the three rivals separate. Check the timing reconstruction before extending full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
 - PARAGON. The first second-diary estimate is a separate refit. The transport reference freezes five social ratings and twelve outputs. Situation holdouts, response contrasts, ordinal competitors and time-use comparisons remain distinct. No promotion from simultaneous ratings.
 - REPAIR. The first timing and role counts leave onset and identity uncertain. Verify the 0039 and 0072 response clocks before directional tests. Require a defensible reference clock before interpreting reactivation or certainty.
-- LOOK and SPOTLIGHT. The [flexible comparisons](../design/stage-15/week14/LOOK_FLEX.md) covered all 105 folds. The [two-look comparison](../design/stage-15/week14/LOOK_TWO.md) adds the option of a second purchase. Compare regenerated policies with fixed prefixes separately. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
+- LOOK and SPOTLIGHT. The [flexible comparisons](../design/stage-15/week14/LOOK_FLEX.md) covered all 105 folds. The [two-look comparison](../design/stage-15/week14/LOOK_TWO.md) adds the option of a second purchase. The next controls compare regenerated searches with fixed prefixes under two fitted policies. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
 - DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine optional second purchases have a combined planning estimate of 3,240 CPU-seconds. Even that upper estimate leaves a substantial shortfall. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine two-look comparisons took 379.297 CPU-seconds against 3,240 forecast. The four [policy controls](../design/stage-15/week14/LOOK_POLICY.md) cover 80 generated panels. At launch they represented 7.89 forecast CPU-hours. Their rates still need measurement. The threefold buffer remains short. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
 """
     RELEASE.write_bytes(report.encode())
     print(line)

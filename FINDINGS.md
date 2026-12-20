@@ -103876,4 +103876,175 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
 
 LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-leader-task.md).
+
+### S15-W14-LOOK-two-revealed-joint
+
+Does an optional second reveal add to the one-look model on the revealed view with joint exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-revealed-joint.md).
+
+### S15-W14-LOOK-two-revealed-person
+
+Does an optional second reveal add to the one-look model on the revealed view with person exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-revealed-person.md).
+
+### S15-W14-LOOK-two-revealed-task
+
+Does an optional second reveal add to the one-look model on the revealed view with task exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-revealed-task.md).
+
+### S15-W14-LOOK-two-resolved-joint
+
+Does an optional second reveal add to the one-look model on the resolved view with joint exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-resolved-joint.md).
+
+### S15-W14-LOOK-two-resolved-person
+
+Does an optional second reveal add to the one-look model on the resolved view with person exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-resolved-person.md).
+
+### S15-W14-LOOK-two-resolved-task
+
+Does an optional second reveal add to the one-look model on the resolved view with task exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-resolved-task.md).
+
+### S15-W14-LOOK-two-leader-joint
+
+Does an optional second reveal add to the one-look model on the leader view with joint exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1287 |  trials |
+| Trial coverage | 0.5148 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-leader-joint.md).
+
+### S15-W14-LOOK-two-leader-person
+
+Does an optional second reveal add to the one-look model on the leader view with person exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1287 |  trials |
+| Trial coverage | 0.5148 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-leader-person.md).
+
+### S15-W14-LOOK-two-leader-task
+
+Does an optional second reveal add to the one-look model on the leader view with task exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+**Method.** Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1287 |  trials |
+| Trial coverage | 0.5148 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. The rival has the same nonlinear cues and the exact one-look value. Compare legal actions including stop before interpreting switches. The path is selected and previously examined. No new process claim. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-two-leader-task.md).
 <!-- End Week 14 evidence -->

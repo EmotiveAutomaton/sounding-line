@@ -487,3 +487,75 @@ Does exact reveal value add to flexible visible clues on the leader view with ta
 Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
 
 [Report and table](../../../docs/exchange/r48/W14-LOOK-flex-leader-task.md) · [Receipt](LOOK-flex-leader-task.json)
+
+### S15-W14-LOOK-two-revealed-joint
+
+Does an optional second reveal add to the one-look model on the revealed view with joint exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-revealed-joint.md) · [Receipt](LOOK-two-revealed-joint.json)
+
+### S15-W14-LOOK-two-revealed-person
+
+Does an optional second reveal add to the one-look model on the revealed view with person exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-revealed-person.md) · [Receipt](LOOK-two-revealed-person.json)
+
+### S15-W14-LOOK-two-revealed-task
+
+Does an optional second reveal add to the one-look model on the revealed view with task exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-revealed-task.md) · [Receipt](LOOK-two-revealed-task.json)
+
+### S15-W14-LOOK-two-resolved-joint
+
+Does an optional second reveal add to the one-look model on the resolved view with joint exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-resolved-joint.md) · [Receipt](LOOK-two-resolved-joint.json)
+
+### S15-W14-LOOK-two-resolved-person
+
+Does an optional second reveal add to the one-look model on the resolved view with person exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-resolved-person.md) · [Receipt](LOOK-two-resolved-person.json)
+
+### S15-W14-LOOK-two-resolved-task
+
+Does an optional second reveal add to the one-look model on the resolved view with task exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-resolved-task.md) · [Receipt](LOOK-two-resolved-task.json)
+
+### S15-W14-LOOK-two-leader-joint
+
+Does an optional second reveal add to the one-look model on the leader view with joint exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-leader-joint.md) · [Receipt](LOOK-two-leader-joint.json)
+
+### S15-W14-LOOK-two-leader-person
+
+Does an optional second reveal add to the one-look model on the leader view with person exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-leader-person.md) · [Receipt](LOOK-two-leader-person.json)
+
+### S15-W14-LOOK-two-leader-task
+
+Does an optional second reveal add to the one-look model on the leader view with task exclusion? Allowing a second purchase contingent on the first answer may improve on one-look value by more than .005 nats per held action.
+
+Compare flexible cues and one-look value with the same conditional logit plus the training-projected premium for an optional second reveal. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_two.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-two-leader-task.md) · [Receipt](LOOK-two-leader-task.json)
