@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the 0057 center comparison for separated profiles. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the center comparisons for separated profiles on both diaries. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -156,3 +156,17 @@ Of the 46 ready jobs, 43 now have timings from the same method and diary. The ot
 The [0057 center comparison for separated profiles](r48/W14-PARAGON-separated-centers-0057.md) is the third completed job in the 30-job block. The corresponding comparison on 0056 is running, as are the factor and simplex comparisons on both diaries. The remaining profile checks and independent verification are still open. Coverage remains 31 of 75 milestones.
 
 Of the 45 ready jobs, 42 now have timings from the same method and diary. The others retain their original estimates. The queue represents 52.6 CPU-hours at the faster rate and 68.9 with the release margin. At this inspection the threefold target was 68.0 hours. The faster estimate falls short by 15.4 hours. Including the release margin puts the estimate 0.9 hours above target. Both estimates cover the 22.7 usable CPU-hours before Sunday's start cutoff. Four waiting jobs use the range of timings from the three completed 0057 center comparisons.
+
+## December 20 at 09:08 UTC
+
+The [0056 center comparison for separated profiles](r48/W14-PARAGON-separated-centers-0056.md) completes the pair on both diaries. This brings the 30-job block to four completed jobs. The remaining profile checks and independent verification are still open. Coverage remains 31 of 75 milestones.
+
+Of the 39 ready jobs, 36 now have timings from the same method and diary. The others retain their original estimates. The queue represents 41.0 CPU-hours at the faster rate and 54.0 with the release margin. At 09:11 UTC the threefold target was 61.2 hours. The faster estimate falls short by 20.2 hours. With the release margin the shortfall is 7.2 hours. Both estimates cover the 20.4 usable CPU-hours before Sunday's start cutoff. This is a snapshot. Four queued 0057 simplex jobs lose eligibility at 09:17:20 UTC if no slot opens for them.
+
+The five 0057 mixture jobs below needed to start before 08:52:20 UTC. The 15:30 UTC drain requires twice the registered 11,870 seconds plus 120 seconds. One job was explicitly held and four still appeared ready behind occupied slots. All five are excluded from the reserve and remain unfinished. Recheck the original IDs when an authorized window can fit them.
+
+- PARAGON-curved-mixture-0057
+- PARAGON-overlap-mixture-0057
+- PARAGON-separated-mixture-0057
+- PARAGON-stress1-mixture-0057
+- PARAGON-stress2-mixture-0057

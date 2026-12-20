@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Both center comparisons and the start window
+
+The [0056 center comparison for separated profiles](docs/exchange/r48/W14-PARAGON-separated-centers-0056.md) is filed. Verify both factor and simplex pairs and the 0056 mixture run as each finishes. Preserve the five held 0057 mixture IDs for a later authorized window. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.
+
 ## December 20 · Center comparison on 0057 with separated profiles
 
 The [0057 center comparison for separated profiles](docs/exchange/r48/W14-PARAGON-separated-centers-0057.md) is filed. Verify the corresponding 0056 job and the factor and simplex comparisons on both diaries as each finishes. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.
