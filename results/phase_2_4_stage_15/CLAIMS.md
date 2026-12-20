@@ -3644,4 +3644,22 @@ One line per released estimate, check or inventory.
 | [S15-W14-PARAGON-stress1-factors-0056](../../docs/exchange/r48/W14-PARAGON-stress1-factors-0056.md) | description |
 | [S15-W14-PARAGON-stress2-ordinal-0057](../../docs/exchange/r48/W14-PARAGON-stress2-ordinal-0057.md) | description |
 | [S15-W14-PARAGON-stress2-ordinal-0056](../../docs/exchange/r48/W14-PARAGON-stress2-ordinal-0056.md) | description |
+| [S15-W14-PARAGON-curved-centers-0056](../../docs/exchange/r48/W14-PARAGON-curved-centers-0056.md) | description |
+| [S15-W14-PARAGON-curved-factors-0056](../../docs/exchange/r48/W14-PARAGON-curved-factors-0056.md) | description |
+| [S15-W14-DYAD-frontier](../../docs/exchange/r48/W14-DYAD-frontier.md) | description |
+| [S15-W14-OVERLAY-writing-return](../../docs/exchange/r48/W14-OVERLAY-writing-return.md) | description |
+| [S15-W14-SPOTLIGHT-writing-history](../../docs/exchange/r48/W14-SPOTLIGHT-writing-history.md) | description |
+| [S15-W14-OVERLAY-stack-edits](../../docs/exchange/r48/W14-OVERLAY-stack-edits.md) | description |
+| [S15-W14-MEANING-edit-clock](../../docs/exchange/r48/W14-MEANING-edit-clock.md) | description |
+| [S15-W14-OVERLAY-schola-edits](../../docs/exchange/r48/W14-OVERLAY-schola-edits.md) | description |
+| [S15-W14-SPOTLIGHT-manual](../../docs/exchange/r48/W14-SPOTLIGHT-manual.md) | description |
+| [S15-W14-OVERLAY-writing-spaced](../../docs/exchange/r48/W14-OVERLAY-writing-spaced.md) | description |
+| [S15-W14-CHECK14-look-path](../../docs/exchange/r48/W14-CHECK14-look-path.md) | description |
+| [S15-W14-DYAD-live-offers](../../docs/exchange/r48/W14-DYAD-live-offers.md) | description |
+| [S15-W14-PARAGON-stress2-factors-0056](../../docs/exchange/r48/W14-PARAGON-stress2-factors-0056.md) | description |
+| [S15-W14-CHECK14-pair-replay](../../docs/exchange/r48/W14-CHECK14-pair-replay.md) | description |
+| [S15-W14-PARAGON-next-help](../../docs/exchange/r48/W14-PARAGON-next-help.md) | description |
+| [S15-W14-REPAIR-role-within](../../docs/exchange/r48/W14-REPAIR-role-within.md) | description |
+| [S15-W14-REPAIR-calendar-0039](../../docs/exchange/r48/W14-REPAIR-calendar-0039.md) | description |
+| [S15-W14-REPAIR-calendar-0072](../../docs/exchange/r48/W14-REPAIR-calendar-0072.md) | description |
 <!-- End Week 14 evidence -->

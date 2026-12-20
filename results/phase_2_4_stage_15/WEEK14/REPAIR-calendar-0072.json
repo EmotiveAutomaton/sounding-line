@@ -1,0 +1,447 @@
+{
+  "unit": "REPAIR-calendar-0072",
+  "attempt": "REPAIR-calendar-0072",
+  "completed": "2026-12-20T12:47:02.612193+00:00",
+  "terminal_sha256": "6cdf6a04e2e2699f351e264d2408548efeb777b8d413983ac28cbedb9dffaf75",
+  "result_sha256": "70c8cb83a54c1e997d611cd9d0d5f953505eeae9701ae4457fd8c1010ccc9b2f",
+  "review_sha256": "41aca1d5226c8395f0bbe8dad87d8f4b4fcb016a805d8cacf1b6ef3957e347f2",
+  "cost_cpu_seconds": 4.15625,
+  "scope": "synthetic",
+  "aggregate": {
+    "intervals": {
+      "Delayed pulse": [
+        183.25946238482916,
+        195.84391555459914
+      ],
+      "Half leakage": [
+        174.66702879558366,
+        190.71647832008438
+      ],
+      "Higher -1": [
+        0.0,
+        3.6550680710297607
+      ],
+      "Higher -2": [
+        0.0,
+        3.6550680710297607
+      ],
+      "Higher 0": [
+        0.0,
+        3.6550680710297607
+      ],
+      "Higher 1": [
+        0.24266980274952007,
+        7.130933679447968
+      ],
+      "Higher 2": [
+        15.684049599329434,
+        34.65447023284209
+      ],
+      "Higher plateau": [
+        0.0,
+        3.6550680710297607
+      ],
+      "Higher trend": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "Late -1": [
+        0.0,
+        3.6550680710297607
+      ],
+      "Late -2": [
+        0.0,
+        3.6550680710297607
+      ],
+      "Late 0": [
+        196.34493192897025,
+        200.0
+      ],
+      "Late 1": [
+        194.49162030848834,
+        199.97468379439803
+      ],
+      "Late 2": [
+        173.47896683408948,
+        189.94081627395164
+      ],
+      "Late plateau": [
+        0.0,
+        3.6550680710297607
+      ],
+      "Late trend": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "Lower -1": [
+        84.74741006341546,
+        113.28266900499658
+      ],
+      "Lower -2": [
+        45.6313978726834,
+        71.63749043245822
+      ],
+      "Lower 0": [
+        108.75226144338288,
+        136.5550949274265
+      ],
+      "Lower 1": [
+        17.341670553715065,
+        36.930466104682516
+      ],
+      "Lower 2": [
+        2.2174911344407398,
+        12.830125341005266
+      ],
+      "Lower plateau": [
+        166.49061110354899,
+        185.13732526154422
+      ],
+      "Lower trend": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "Matched -1": [
+        7.759114085912594,
+        22.93194670742444
+      ],
+      "Matched -2": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "Matched 0": [
+        6.276790778696424,
+        20.492366261666305
+      ],
+      "Matched 1": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "Matched 2": [
+        4.846833094421658,
+        18.005507540311765
+      ],
+      "Matched plateau": [
+        3.484961798964202,
+        15.45839364520319
+      ],
+      "Matched trend": [
+        7.012141731396386,
+        21.71744730076357
+      ],
+      "Pulse": [
+        196.34493192897025,
+        200.0
+      ],
+      "Pulse with selective loss": [
+        196.34493192897025,
+        200.0
+      ],
+      "Reporting twin": [
+        196.34493192897025,
+        200.0
+      ],
+      "Stable": [
+        6.276790778696424,
+        20.492366261666305
+      ]
+    },
+    "limit": "The reporting twin is observationally identical. Observed dates alone cannot identify a real event, its onset or an unaffected item.",
+    "method": "Keep absent dates. Add correlated noise, clip and round to the item grid, then apply the frozen detrended pulse contrast. Calibrate on 200 separate panels and count 200 trials per condition with exact binomial limits. Hold at 21 false calls or fewer than 160 recoveries.",
+    "question": "How sensitive is the paired test to a shifted or mismeasured common change on calendar 0072?",
+    "reading": "Description",
+    "rows": [
+      [
+        "People",
+        553,
+        "people"
+      ],
+      [
+        "Observed calendar cells",
+        5121,
+        "person days"
+      ],
+      [
+        "Fewest contributors",
+        334,
+        "people"
+      ],
+      [
+        "Pulse",
+        200,
+        "panels"
+      ],
+      [
+        "Reporting twin",
+        200,
+        "panels"
+      ],
+      [
+        "Stable",
+        12,
+        "panels"
+      ],
+      [
+        "Delayed pulse",
+        191,
+        "panels"
+      ],
+      [
+        "Half leakage",
+        184,
+        "panels"
+      ],
+      [
+        "Pulse with selective loss",
+        200,
+        "panels"
+      ],
+      [
+        "Matched -2",
+        10,
+        "panels"
+      ],
+      [
+        "Lower -2",
+        58,
+        "panels"
+      ],
+      [
+        "Higher -2",
+        0,
+        "panels"
+      ],
+      [
+        "Late -2",
+        0,
+        "panels"
+      ],
+      [
+        "Matched -1",
+        14,
+        "panels"
+      ],
+      [
+        "Lower -1",
+        99,
+        "panels"
+      ],
+      [
+        "Higher -1",
+        0,
+        "panels"
+      ],
+      [
+        "Late -1",
+        0,
+        "panels"
+      ],
+      [
+        "Matched 0",
+        12,
+        "panels"
+      ],
+      [
+        "Lower 0",
+        123,
+        "panels"
+      ],
+      [
+        "Higher 0",
+        0,
+        "panels"
+      ],
+      [
+        "Late 0",
+        200,
+        "panels"
+      ],
+      [
+        "Matched 1",
+        10,
+        "panels"
+      ],
+      [
+        "Lower 1",
+        26,
+        "panels"
+      ],
+      [
+        "Higher 1",
+        2,
+        "panels"
+      ],
+      [
+        "Late 1",
+        199,
+        "panels"
+      ],
+      [
+        "Matched 2",
+        10,
+        "panels"
+      ],
+      [
+        "Lower 2",
+        6,
+        "panels"
+      ],
+      [
+        "Higher 2",
+        24,
+        "panels"
+      ],
+      [
+        "Late 2",
+        183,
+        "panels"
+      ],
+      [
+        "Matched plateau",
+        8,
+        "panels"
+      ],
+      [
+        "Lower plateau",
+        177,
+        "panels"
+      ],
+      [
+        "Higher plateau",
+        0,
+        "panels"
+      ],
+      [
+        "Late plateau",
+        0,
+        "panels"
+      ],
+      [
+        "Matched trend",
+        13,
+        "panels"
+      ],
+      [
+        "Lower trend",
+        13,
+        "panels"
+      ],
+      [
+        "Higher trend",
+        12,
+        "panels"
+      ],
+      [
+        "Late trend",
+        13,
+        "panels"
+      ],
+      [
+        "Higher maximum",
+        24,
+        "panels"
+      ],
+      [
+        "Higher held",
+        1,
+        "indicator"
+      ],
+      [
+        "Late maximum",
+        200,
+        "panels"
+      ],
+      [
+        "Late held",
+        1,
+        "indicator"
+      ],
+      [
+        "Lower maximum",
+        177,
+        "panels"
+      ],
+      [
+        "Lower held",
+        1,
+        "indicator"
+      ],
+      [
+        "Matched maximum",
+        14,
+        "panels"
+      ],
+      [
+        "Matched held",
+        0,
+        "indicator"
+      ]
+    ],
+    "sample": "Generated ratings on the first 13 calendar days from each person’s first joint OpenESM record. Actual item values do not enter the simulated responses.",
+    "sizes": {
+      "Delayed pulse": 200,
+      "Half leakage": 200,
+      "Higher -1": 200,
+      "Higher -2": 200,
+      "Higher 0": 200,
+      "Higher 1": 200,
+      "Higher 2": 200,
+      "Higher plateau": 200,
+      "Higher trend": 200,
+      "Late -1": 200,
+      "Late -2": 200,
+      "Late 0": 200,
+      "Late 1": 200,
+      "Late 2": 200,
+      "Late plateau": 200,
+      "Late trend": 200,
+      "Lower -1": 200,
+      "Lower -2": 200,
+      "Lower 0": 200,
+      "Lower 1": 200,
+      "Lower 2": 200,
+      "Lower plateau": 200,
+      "Lower trend": 200,
+      "Matched -1": 200,
+      "Matched -2": 200,
+      "Matched 0": 200,
+      "Matched 1": 200,
+      "Matched 2": 200,
+      "Matched plateau": 200,
+      "Matched trend": 200,
+      "Pulse": 200,
+      "Pulse with selective loss": 200,
+      "Reporting twin": 200,
+      "Stable": 200
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_calendar.py": "7fc5de6780c47866f05b844e1ff0230cda67f55563bf3444b7e66dae1d3f6cbc",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_paired.py": "a66d881604a6ca99b222897cb2c76b9ca2fcd99d9c5602ca2901c46c9c033a9e",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_calendars.py": "be1e9205c1a5c103e5d686c97590cd7b6819a00ab4ef258a234f9625cc3c0bfe",
+    "week14_checks.py": "d8c1bec80c09f99856e7cf905a5fcbcc3334a8d89d14d60d0fed35821f427b70",
+    "week14_decisions.py": "1e577a08670b13960358eda4e735e012784d2eb4082f1af09c0c92082486279d",
+    "week14_look_block.py": "c16ae79e6079c28ffe4512a9070ca487b0b7d25efec8a3862a9898158361011d",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831",
+    "week14_policy_block.py": "7c85fb7a102c2c29cdf3db6f5d81811d61a97f4ae5f1d6608ccf4738d7ba5574",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_spans.py": "0db8b69893bc418340e7c07795556c0ce5290a553d0a5180e69a68769b73cf3d",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_two_block.py": "9664a00aa104a673834111b6ccd5213fe330110a6a61f49319e207ab48fda615",
+    "week14_verification.py": "e6f978bb0ccbc60a502e88189aedb7e6dde302935ef3ec16f962b1af56a47e3d"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DAILY_CLOCKS.md": "91eab6c3afcb5de16104a1a2c97864233e138886fd90989a5e288a640dcc8079",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "PAIRED_SUNDAY.md": "d73e4d26c2f03317b08780b6abdd1285851a20c3d2b8abf34e8fa6c54e95f8dd",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Sunday comparisons on recorded choices and timing controls
+
+Review remaining explanations and the source-specific exclusions in [Week 14 coverage](docs/exchange/WEEK14_COVERAGE.md). Preserve the 24 missed starts under their original IDs. Reconcile the costs, verify the evidence seal and prepare both Sunday handoffs. Keep the 14:00 UTC freeze, 15:30 drain, 16:15 seal and 17:00 delivery.
+
 ## December 20 · The last eligible stress check took its slot at 11:56 UTC
 
 Verify the 0056 curved center, curved factor and rank-two factor stress checks as they finish. Keep the 24 held jobs in the [Sunday reserve manifest](docs/exchange/WEEK14_COVERAGE.md#sunday-reserve-manifest). Reconcile both blocks and the shared costs before the evidence seal. Preserve the 14:00 UTC freeze, 15:30 drain, 16:15 seal and 17:00 handoffs.

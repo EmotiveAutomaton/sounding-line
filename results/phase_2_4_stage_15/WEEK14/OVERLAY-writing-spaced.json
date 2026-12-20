@@ -1,0 +1,143 @@
+{
+  "unit": "OVERLAY-writing-spaced",
+  "attempt": "OVERLAY-writing-spaced",
+  "completed": "2026-12-20T12:34:04.149736+00:00",
+  "terminal_sha256": "c145c3b6dec90551a95896e7d73265d6ce570039a994a70ae38844d6a7d477cb",
+  "result_sha256": "088ac4f782bf4302c42f5ddc7fbd909d62f5d4c9e93d748aa01ca0c3ebdbb9a9",
+  "review_sha256": "aa91a006bececc3edf0405cc2884d1ef27a2acfd09fabb4f6903e9919a08d309",
+  "cost_cpu_seconds": 4.953125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Across matched return": [
+        0.3253968253968254,
+        0.6527876984126983
+      ],
+      "Across return": [
+        0.4008520054122547,
+        0.5360147125689023
+      ],
+      "Within matched return": [
+        0.38564236111111116,
+        0.6967592592592592
+      ],
+      "Within return": [
+        0.36341045099312475,
+        0.49133369731215243
+      ]
+    },
+    "limit": "Exploratory response to sparse consecutive triples. Prompts and menu content can change. This is neither manual effort nor a comparison of enduring preferences.",
+    "method": "After each retained menu take the first opening strictly after resolution. Separately take first menus from distinct nonoverlapping sessions with unique start times. Compare uptake with non-uptake following a reversal, then match menu count and draft length band. Bootstrap 2,000 writer means.",
+    "question": "Does the earlier action recur when tied menu openings are skipped?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Original menus",
+        16855,
+        "menus"
+      ],
+      [
+        "Spaced menus",
+        8793,
+        "menus"
+      ],
+      [
+        "Bypassed menus",
+        8062,
+        "menus"
+      ],
+      [
+        "Distinct session openings",
+        1385,
+        "sessions"
+      ],
+      [
+        "Within writers",
+        50,
+        "writers"
+      ],
+      [
+        "Within eligible",
+        1932,
+        "triples"
+      ],
+      [
+        "Within return",
+        0.42522609070319134,
+        "fraction"
+      ],
+      [
+        "Within matched writers",
+        24,
+        "writers"
+      ],
+      [
+        "Within matched eligible",
+        90,
+        "triples"
+      ],
+      [
+        "Within matched return",
+        0.540162037037037,
+        "fraction"
+      ],
+      [
+        "Across writers",
+        38,
+        "writers"
+      ],
+      [
+        "Across eligible",
+        439,
+        "triples"
+      ],
+      [
+        "Across return",
+        0.4712161284391202,
+        "fraction"
+      ],
+      [
+        "Across matched writers",
+        21,
+        "writers"
+      ],
+      [
+        "Across matched eligible",
+        60,
+        "triples"
+      ],
+      [
+        "Across matched return",
+        0.48769841269841274,
+        "fraction"
+      ]
+    ],
+    "sample": "CoAuthor canonical options. Use each writer separately and audit selection against original positions.",
+    "sizes": {
+      "Across matched return": 21,
+      "Across return": 38,
+      "Within matched return": 24,
+      "Within return": 50
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_menu.py": "45a7ac4fd25238c5a7da002b9029c1dbdad26751fe3549c1d8357e025690ebd0",
+    "week14_spans.py": "0db8b69893bc418340e7c07795556c0ce5290a553d0a5180e69a68769b73cf3d",
+    "week14_writing.py": "f651e00860b4b10e098b81681fa07b8674d446b8aafd664a513a2c053497c50f",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "OPPORTUNITIES.md": "6fcdc778cd6b7cbc792f30ca76c9a0ce051c2e10fb82038f8d3563b3d755e5d7",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "SPANS.md": "3d6da09e253ffa33b4b3a2525ac5e39d373cd196904c95afb2e198001e89bc71",
+    "SUNDAY.md": "a8b37cd4568253d1b91a0829352d5faf5add59fb09a80aa00ba12cc51007917f"
+  }
+}

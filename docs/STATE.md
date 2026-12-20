@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Sunday comparisons on recorded choices and timing controls
+
+All 15 added comparisons and three remaining 0056 banks finished in Gear 2. The last start emptied the ready list at 12:46:59 UTC. The last simulation block closed at 12:48:10. The [return](exchange/WEEK14_RETURN.md) covers 153 of 177 jobs. The [sheet estimate](exchange/WEEK14_COVERAGE.md) is 44 of 75 milestones. The 24 late starts remain uncharged. Use `python -m tools.week14_sunday_return` for the expanded registry and its `--confirm` option for remote verification.
+
 ## December 20 · The last eligible stress check took its slot at 11:56 UTC
 
 The ready list has been empty since 11:56:22 UTC. At 12:02 UTC, 135 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Three were running. The other 24 missed their start windows without charge. [Whole-sheet coverage and reserve manifest](exchange/WEEK14_COVERAGE.md) show 33 of 75 milestones. Both Sunday handoffs remain due.

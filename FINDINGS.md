@@ -105282,4 +105282,346 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
 
 PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-stress2-ordinal-0056.md).
+
+### S15-W14-PARAGON-curved-centers-0056
+
+Does centers select an additional direction under curved on the 0056 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 1 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-curved-centers-0056.md).
+
+### S15-W14-PARAGON-curved-factors-0056
+
+Does factors select an additional direction under curved on the 0056 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-curved-factors-0056.md).
+
+### S15-W14-DYAD-frontier
+
+How far were agreements from any efficient allocation? A settlement can lie on the efficient frontier without maximizing combined points.
+
+**Method.** Rebuild both scores from assigned priorities and offer direction. Enumerate 64 allocations and verify the Pareto set two ways. Measure minimum absolute point differences summed across parties. Compare consecutive formal offers in fixed roles. Resample 2,000 dialogue panels. [Operator](../../../runners/drive/cards/week14_deals.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Mean distance to frontier | 0.838806 [0.756219, 0.925423] | 1005 points per agreement |
+| Dialogues | 1030 |  dialogues |
+| Role records | 2060 |  roles |
+| Formal offers | 1181 |  offers |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Role codes repeat and cannot identify people. No participant transfer, subjective welfare, or claim that recognizing a priority caused a trade. Walkaways have no settlement.
+
+DYAD · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-DYAD-frontier.md).
+
+### S15-W14-OVERLAY-writing-return
+
+After changing how they handle a suggestion, how often do writers return to the first action? An opposite response may be followed by a return to the earlier kind of menu handling.
+
+**Method.** Combine unchanged and edited insertions as uptake. Require opposite first and second actions. Compare both directions and match menu size and 500-character draft bands. Average within writer. Resample writers 2,000 times. [Operator](../../../runners/drive/cards/week14_menu.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Writers | 61 |  writers |
+| Menus | 16855 |  menus |
+| Sessions | 1399 |  sessions |
+| All triples | 1 |  triples |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Menu handling only. Earlier actions can reflect task or menu changes. No manual effort, persistence of text, semantic endorsement or causal effect.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-writing-return.md).
+
+### S15-W14-SPOTLIGHT-writing-history
+
+Does strictly earlier handling help predict a new menu decision for a held writer? Resolved earlier decisions may reduce held menu loss beyond the visible features.
+
+**Method.** Compare a smoothed prior, an opening-only multinomial logit with position, draft length, menu size, lengths and punctuation, then add earlier resolution counts and last resolution. Train preprocessing within five writer folds. Repeat the split once. Bootstrap 2,000 writer means on the first split. [Operator](../../../runners/drive/cards/week14_menu.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Writers | 61 |  writers |
+| Menus | 16855 |  menus |
+| Sessions | 1399 |  sessions |
+| Resolved history gain | 0.0293358 [0.0162699, 0.0425858] | 61 nats per menu |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Menu handling only. Earlier actions can reflect task or menu changes. No manual effort, persistence of text, semantic endorsement or causal effect. The interval describes a fitted panel. The sequential histories cannot be freely exchanged.
+
+SPOTLIGHT · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-SPOTLIGHT-writing-history.md).
+
+### S15-W14-OVERLAY-stack-edits
+
+Does the early editing pattern recur on other posts after a change in the middle third? An early majority edit type can recur on a different post after a reversal.
+
+**Method.** Keep unique editor timestamps and first body change per post. Classify unchanged lowercased alphanumeric sequences as surface edits. Require nine posts and opposite strict majorities in the first two thirds. Compare final and middle shares oriented toward the early majority. Match calendar quarter and log length band within editor and average common strata equally. Resample 2,000 site-editor panels. [Operator](../../../runners/drive/cards/week14_edits.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All retained edits | 759354 |  edits |
+| All site editor identities | 56715 |  site editors |
+| Type five revisions | 604398 |  edits |
+| Type five editors | 54074 |  site editors |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Selection on the middle third can produce a rebound. Sites can share people. Edited posts do not enumerate all available opportunities. This measures neither effort nor semantic preservation.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-stack-edits.md).
+
+### S15-W14-MEANING-edit-clock
+
+How often do editors return after a fixed date, by prior activity on each site? Prior volume may separate observed future activity even without a reward measure.
+
+**Method.** Audit available fields. At 1 January 2022 UTC compare multiple versus single body edits over the preceding 90 days. Count a new body edit on days 1 through 30, 1 through 90 and 335 through 365. Require site follow-up and resample 2,000 editor panels separately within each group. [Operator](../../../runners/drive/cards/week14_edits.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All retained edits | 759354 |  edits |
+| All site editor identities | 56715 |  site editors |
+| Type five revisions | 604398 |  edits |
+| Type five editors | 54074 |  site editors |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The projection lacks pre-edit acceptance, creation and award histories. The contrast is a volume reference. Site coverage does not establish individual observation, a low expected reward or motivation.
+
+MEANING · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-MEANING-edit-clock.md).
+
+### S15-W14-OVERLAY-schola-edits
+
+Does the first operation recur after the opposite change in continuous editor views? In an unbroken editor view a pure change may recur after the opposite change.
+
+**Method.** Require unique increasing timestamps, gaps up to 30 minutes and exact continuity of the visible text. Use one contiguous insertion or deletion and retain replacements as possible third actions. [Operator](../../../runners/drive/cards/week14_edits.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Released edits | 61504 |  edits |
+| Project scoped author streams | 12 |  streams |
+| Projects | 5 |  projects |
+| Continuous triples | 44187 |  triples |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Overlapping triples in five projects. No population interval. Filtering, partial views and automatic edits prevent a manual-effort or retention interpretation.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-schola-edits.md).
+
+### S15-W14-SPOTLIGHT-manual
+
+Are adjacent typed word windows less alike across a long pause? A pause might separate less similar word windows than splits within a burst.
+
+**Method.** Compare five words on each side of the first matchable pause over two seconds with disjoint within-burst windows. Match session, token and elapsed thirds and sentence start. Average 200 placements, then sessions within writer. Resample 2,000 writer means. [Operator](../../../runners/drive/cards/week14_spans.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Matched sessions | 560 |  sessions |
+| Writers represented | 55 |  writers |
+| All sessions | 1399 |  sessions |
+| With a real split | 679 |  sessions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. This measures lexical overlap on selected stable runs. It does not identify a mental bottleneck, independent topic shifts, or the effect of a request. Pseudo placements are a sensitivity check.
+
+SPOTLIGHT · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-SPOTLIGHT-manual.md).
+
+### S15-W14-OVERLAY-writing-spaced
+
+Does the earlier action recur when tied menu openings are skipped? Spaced openings may support a return comparison even when consecutive strict triples are sparse.
+
+**Method.** After each retained menu take the first opening strictly after resolution. Separately take first menus from distinct nonoverlapping sessions with unique start times. Compare uptake with non-uptake following a reversal, then match menu count and draft length band. Bootstrap 2,000 writer means. [Operator](../../../runners/drive/cards/week14_spans.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Original menus | 16855 |  menus |
+| Spaced menus | 8793 |  menus |
+| Bypassed menus | 8062 |  menus |
+| Distinct session openings | 1385 |  sessions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Exploratory response to sparse consecutive triples. Prompts and menu content can change. This is neither manual effort nor a comparison of enduring preferences.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-writing-spaced.md).
+
+### S15-W14-CHECK14-look-path
+
+How does switch coverage change when unfinished purchases are removed? Reconstructing payments from attempts should recover the same legal paths, while conditioning on finished purchases changes support.
+
+**Method.** Count payments from logged attempts by cell and rebuild visible option totals. Compare every state to the original route. Count moves across options at paid continuations, without open purchases and at successive disclosures. Assign all trials outside first-lead support to each extreme for the bounds. [Operator](../../../runners/drive/cards/week14_decision.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Verified opportunities | 14561 |  states |
+| Entries | 2500 |  trials |
+| First leads | 1287 |  trials |
+| No payment | 943 |  trials |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Same exposed trials. Completed disclosures condition on later activity. Bounds describe missing support and do not estimate an intervention.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-look-path.md).
+
+### S15-W14-DYAD-live-offers
+
+Do earlier proposals help predict the other negotiator’s highest priority beyond literal issue counts? An earlier proposal or refusal may help identify the highest priority beyond literal mentions.
+
+**Method.** Use a training prior, multinomial ridge on length, activity and mentions, then proposal totals, latest requests and rejected quantities. Hold out dialogues in five folds and repeat. Average within dialogue. Resample 2,000 dialogue means. The four-record slice uses the same models. [Operator](../../../runners/drive/cards/week14_decision.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Dialogues | 1030 |  dialogues |
+| Role prefixes | 20354 |  prefixes |
+| No earlier rejection at four | 2060 |  roles |
+| With own proposal | 1768 |  prefixes |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Records differ in length and offer opportunities. Repeated people cannot be separated. No randomization, welfare or strategic inference.
+
+DYAD · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-DYAD-live-offers.md).
+
+### S15-W14-PARAGON-stress2-factors-0056
+
+How often does factors flag an extra direction under adverse observation in 0056 and rank2? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-stress2-factors-0056.md).
+
+### S15-W14-CHECK14-pair-replay
+
+Do the earlier shared-clock counts reproduce with the original seeds? The matched, delayed and attenuated generated panels should reproduce the original counts and limits.
+
+**Method.** Repeat LEARN-pair under its original unit key. Require the entire table, sample sizes and binomial limits to agree. Compare 200 panels per arm. [Operator](../../../runners/drive/cards/week14_paired.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Matched quantities | 89 |  rows |
+| matched pulse | 200 |  panels |
+| matched worst rival | 11 |  panels |
+| attenuated pulse | 200 |  panels |
+
+Description. Generated calibration only. No human outcome or scientific verdict. Same implementation and seeds. Reproduction on invented data does not validate a reference item in a diary.
+
+CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-pair-replay.md).
+
+### S15-W14-PARAGON-next-help
+
+Do earlier appraisals help anticipate the next help rating beyond role and earlier behavior? Earlier appraisals could improve prediction of later help reports conditional on the observed route.
+
+**Method.** Separate availability from the six recorded help codes. Compare clock, role and earlier help with the same controls plus anger, sadness, respect and criticism. Fit ridge logits within five participant folds twice. Resample 2,000 participant means for the first split. [Operator](../../../runners/drive/cards/week14_paired.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Same day prior interactions | 25430 |  pairs |
+| Nonoverlap with known route | 25430 |  pairs |
+| Next form without interaction | 8440 |  pairs |
+| Next help observed | 16990 |  pairs |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Form order does not establish episode onset. This forecasts reports on two different supports. Earlier behavior and selection can both contribute.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-next-help.md).
+
+### S15-W14-REPAIR-role-within
+
+Does a role-dependent association survive comparison within the same respondent? The repeated-role slope difference might persist after removing respondent averages.
+
+**Method.** Compare pooled and person-centered repeated-role interactions with respect and comfort. Adjust earlier anger, sadness and criticism, current criticism, timing and main effects. Reverse report roles as a diagnostic. Bootstrap 2,000 whole-person cross-products. [Operator](../../../runners/drive/cards/week14_paired.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Original pairs | 20905 |  pairs |
+| Strict clock | 20905 |  pairs |
+| Complete pairs | 20905 |  pairs |
+| Both role types | 19849 |  pairs |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The same category can contain different people. Concurrent appraisals, selection and event overlap limit the interpretation. The reverse analysis is a timing diagnostic only.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-role-within.md).
+
+### S15-W14-REPAIR-calendar-0039
+
+How sensitive is the paired test to a shifted or mismeasured common change on calendar 0039? A perturbed reference can mimic a short pulse on the observed 0039 calendar.
+
+**Method.** Keep absent dates. Add correlated noise, clip and round to the item grid, then apply the frozen detrended pulse contrast. Calibrate on 200 separate panels and count 200 trials per condition with exact binomial limits. Hold at 21 false calls or fewer than 160 recoveries. [Operator](../../../runners/drive/cards/week14_paired.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 514 |  people |
+| Observed calendar cells | 5671 |  person days |
+| Fewest contributors | 417 |  people |
+| Pulse | 200 [196.345, 200] | 200 panels |
+
+Description. Generated calibration only. No human outcome or scientific verdict. The reporting twin is observationally identical. Observed dates alone cannot identify a real event, its onset or an unaffected item.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-calendar-0039.md).
+
+### S15-W14-REPAIR-calendar-0072
+
+How sensitive is the paired test to a shifted or mismeasured common change on calendar 0072? A perturbed reference can mimic a short pulse on the observed 0072 calendar.
+
+**Method.** Keep absent dates. Add correlated noise, clip and round to the item grid, then apply the frozen detrended pulse contrast. Calibrate on 200 separate panels and count 200 trials per condition with exact binomial limits. Hold at 21 false calls or fewer than 160 recoveries. [Operator](../../../runners/drive/cards/week14_paired.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 553 |  people |
+| Observed calendar cells | 5121 |  person days |
+| Fewest contributors | 334 |  people |
+| Pulse | 200 [196.345, 200] | 200 panels |
+
+Description. Generated calibration only. No human outcome or scientific verdict. The reporting twin is observationally identical. Observed dates alone cannot identify a real event, its onset or an unaffected item.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-calendar-0072.md).
 <!-- End Week 14 evidence -->

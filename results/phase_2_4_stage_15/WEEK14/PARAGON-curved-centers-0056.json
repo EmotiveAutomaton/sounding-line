@@ -1,0 +1,233 @@
+{
+  "unit": "PARAGON-curved-centers-0056",
+  "attempt": "PARAGON-curved-centers-0056",
+  "completed": "2026-12-20T12:39:27.003276+00:00",
+  "terminal_sha256": "362632d9641a6d0c686029ae0c1b81171e4ecc34a15a5b72c291bebbd7431cc2",
+  "result_sha256": "79653a7c61921ce85a3acb032ccc32804f81499beba4717778694500953893af",
+  "review_sha256": "9681dca4afa1bf4def540ab316c3486fb42ca01255b6933534d52c3327160ce1",
+  "cost_cpu_seconds": 3778.984375,
+  "scope": "synthetic",
+  "aggregate": {
+    "intervals": {
+      "Size 1 increment": [
+        -0.0645044488714853,
+        -0.05396359347229453
+      ],
+      "Size 10 increment": [
+        -0.16060598860014982,
+        -0.15002979884324683
+      ],
+      "Size 12 increment": [
+        -0.1674245824073809,
+        -0.15626751432393177
+      ],
+      "Size 2 increment": [
+        -0.005036004510542981,
+        -0.0020670524602957553
+      ],
+      "Size 3 increment": [
+        -0.12849943392878355,
+        -0.11546592949033364
+      ],
+      "Size 4 increment": [
+        -0.13681921889503196,
+        -0.12493543177998181
+      ],
+      "Size 5 increment": [
+        -0.12337415329134338,
+        -0.10828220385557616
+      ],
+      "Size 6 increment": [
+        -0.14304345581984762,
+        -0.13066476140160976
+      ],
+      "Size 8 increment": [
+        -0.15762006725032204,
+        -0.14579723190898938
+      ]
+    },
+    "limit": "Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.",
+    "method": "Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times.",
+    "question": "Does centers select an additional direction under curved on the 0056 schedule?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Flagged searches",
+        1,
+        "worlds"
+      ],
+      [
+        "Complete searches",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 1 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 1 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 1 increment",
+        -0.05922082402357933,
+        "nats per item"
+      ],
+      [
+        "Size 2 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 2 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 2 increment",
+        -0.0034221617926262528,
+        "nats per item"
+      ],
+      [
+        "Size 3 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 3 flagged",
+        1,
+        "worlds"
+      ],
+      [
+        "Size 3 increment",
+        -0.12194831959329357,
+        "nats per item"
+      ],
+      [
+        "Size 4 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 4 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 4 increment",
+        -0.1310434136062347,
+        "nats per item"
+      ],
+      [
+        "Size 5 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 5 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 5 increment",
+        -0.11581532112245199,
+        "nats per item"
+      ],
+      [
+        "Size 6 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 6 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 6 increment",
+        -0.13684630802847514,
+        "nats per item"
+      ],
+      [
+        "Size 8 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 8 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 8 increment",
+        -0.1518340015668162,
+        "nats per item"
+      ],
+      [
+        "Size 10 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 10 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 10 increment",
+        -0.15499928649926342,
+        "nats per item"
+      ],
+      [
+        "Size 12 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 12 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 12 increment",
+        -0.16172344346119596,
+        "nats per item"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Generated items on 17969 eligible forms from 296 contributors to 0056.",
+    "sizes": {
+      "Size 1 increment": 200,
+      "Size 10 increment": 200,
+      "Size 12 increment": 200,
+      "Size 2 increment": 200,
+      "Size 3 increment": 200,
+      "Size 4 increment": 200,
+      "Size 5 increment": 200,
+      "Size 6 increment": 200,
+      "Size 8 increment": 200
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_geometry.py": "d3ffc5bce9389c57fb96ca4aec3ce457069f31e2b1dcee7e85bdb155ccc6d505",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_worlds.py": "fb70bb7cd2512f55b62b49aa88e6a20f49ae115e0796498d79edc8056d0e3aa1",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RESERVE.md": "bd39375b272489411c9bcef7d86a9119cc1321bfc24022d82eac50574fc171b6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WORLDS.md": "15ed345baec8c7f4c078548529b204b591383232fa76abf487aac3497bda892a"
+  }
+}

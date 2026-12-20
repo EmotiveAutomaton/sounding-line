@@ -1,0 +1,19 @@
+# Week 14 · Rebuild the opportunity before the response
+
+DESIGN CHECK (2026-12-20)
+
+Lessons read: LESSONS sections 2 to 5 and CONTROLS section 1.
+
+Gates, null/alternative/direction: under the null the two representations of the same observations give identical actions at every instant. A discrepancy in any path invalidates its reconstruction. Under the alternative to an uninformative bargaining history, observable earlier proposals reduce held priority loss. Failure direction: counting free retries as payments can overweight long paths. Reading an unexpressed priority or a later response can artificially lower held loss. Check duplicate clicks, tied scores, unpaid stops, a reversed role and a changed suffix on invented data.
+
+Verdict bands per arm, exhaustive: fail discrepancies, count absent support only, and otherwise report exposed diagnostics. There are no new verdicts. Each source has already been examined. Use the original clocks and the unmodified cost ceiling.
+
+## CHECK14-look-path · LOOK-postlead and LOOK-switch
+
+Reread the original Experiment 5 log for all nonpractice random-price trials. Independently count clicks by cell with a running ledger. A paid event uses one unit of the initial price. Ignore further attempts on a revealed cell for payment while retaining their count. Reveal only on full payment and update only that option. Compute a unique positive best versus second gap directly before action. Stop on a positive finite terminal time. Compare every paid action, stopping event, previous cell, remaining price, visible option total and legal reveal order with the Week 13 route. Require 2,500 entries, 14,561 opportunities, 3,037 before any reveal, 11,524 after and 1,287 first leads. Verify the exact discrete opening coefficient on the unseen state and compare the switch partition to the filed count.
+
+Report ordinary switch among continuations, that share after excluding states with any partially paid cell, and the share on completed-reveal paths where successive disclosures define the transition. The latter excludes an unfinished next choice and has a different target. Count starts with no payment, tied leaders, first leads, remaining incomplete purchases and missing terminal clocks. Bound the fraction switching after a first lead by placing every trial outside first-lead support at the two extreme outcomes. These are support bounds, not a hypothetical effect of forcing access to a lead. No forecast refit. Forecast 180 seconds, 720 CPU-second cap.
+
+## DYAD-live-offers · DYAD-casino
+
+Use the same 1,030 CaSiNo dialogues and fixed four-record cutoff. Predict the other role's top issue at the cutoff and on every further prefix before the next record. Stop before acceptance or walkaway. Keep both roles together, including roles that have said nothing. Only public turns may enter a feature. Count the target's literal issue mentions, own proposals, latest requested quantities, total requested quantities, and quantities offered to that target in the last rejected proposal. Count missing rejections separately. Require a rejection to immediately follow a formal proposal by the other role. No target priority, rating, negotiation outcome or disposition enters the forecast. Compare a training-only prior, literal counts with prefix length and role activity, and the same model with proposal and rejection history. Fit multinomial ridge in five dialogue folds and repeat with a second partition. Use equal weight per dialogue for the evaluation, 2,000 paired dialogue draws for the first fit and a separate four-record slice. The same actor can recur across conversations. Private preferences help shape proposals, so arbitrary offer shuffles do not supply a randomized test. This is predictive description only, with no claim about causal gains from trade. Forecast 180 seconds, 720 CPU-second cap.

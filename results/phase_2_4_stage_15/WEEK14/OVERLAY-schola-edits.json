@@ -1,0 +1,101 @@
+{
+  "unit": "OVERLAY-schola-edits",
+  "attempt": "OVERLAY-schola-edits",
+  "completed": "2026-12-20T12:30:02.528078+00:00",
+  "terminal_sha256": "b5d83454d2326b20a43e69b43f8df9d7dd7e0a67edd885d97d268716fe2fe809",
+  "result_sha256": "4493df8060888155bc28c61a44115939926d4b2295eede14f2b79cbc2c37f2b2",
+  "review_sha256": "2a56b5d8d51e83dbc50ee2ee694a210acf0705044511e4fe47292770de306e64",
+  "cost_cpu_seconds": 11.109375,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "Overlapping triples in five projects. No population interval. Filtering, partial views and automatic edits prevent a manual-effort or retention interpretation.",
+    "method": "Require unique increasing timestamps, gaps up to 30 minutes and exact continuity of the visible text. Use one contiguous insertion or deletion and retain replacements as possible third actions.",
+    "question": "Does the first operation recur after the opposite change in continuous editor views?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Released edits",
+        61504,
+        "edits"
+      ],
+      [
+        "Project scoped author streams",
+        12,
+        "streams"
+      ],
+      [
+        "Projects",
+        5,
+        "projects"
+      ],
+      [
+        "Continuous triples",
+        44187,
+        "triples"
+      ],
+      [
+        "Excluded triples",
+        17293,
+        "triples"
+      ],
+      [
+        "insert envelopes",
+        43014,
+        "edits"
+      ],
+      [
+        "delete envelopes",
+        9214,
+        "edits"
+      ],
+      [
+        "replace envelopes",
+        9276,
+        "edits"
+      ],
+      [
+        "same envelopes",
+        0,
+        "edits"
+      ],
+      [
+        "insert first",
+        3167,
+        "triples"
+      ],
+      [
+        "insert return",
+        0.3804862646037259,
+        "fraction"
+      ],
+      [
+        "delete first",
+        2126,
+        "triples"
+      ],
+      [
+        "delete return",
+        0.13781749764816556,
+        "fraction"
+      ]
+    ],
+    "sample": "Minnesota NLP ScholaWrite. Use all sorted released changes within each project and author. Aggregate research use only."
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_casino.py": "6eb4cc315d2a94564d97835e8a78bb5dc264b7e74eb56f1dfcc4d33f6784381b",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_edits.py": "819e93109c283c0d8dd7f51c83e9430ef251d2ff850228747670d7a43eaf41b7",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "REVISIONS.md": "60bbe0d2893b9e4a5f71cfd3448a2fcd3a808ca60464dbb2b3085bbe9e27a463",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "unit": "DYAD-frontier",
+  "attempt": "DYAD-frontier",
+  "completed": "2026-12-20T12:21:34.684993+00:00",
+  "terminal_sha256": "a2f9a1b5706f38d56eefab5cdf5cb86129dd473a8e42a0838c54fc4b4f332d6f",
+  "result_sha256": "f8616eed4a1fe123682144330c40c9434deecc4bb2477db0b04088ca816d40ca",
+  "review_sha256": "1f4c15801341942661619cfbb1edf360a02f12432daccfc1ff7dd24585d6135a",
+  "cost_cpu_seconds": 1.921875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Mean distance to frontier": [
+        0.7562189054726368,
+        0.925422885572139
+      ]
+    },
+    "limit": "Role codes repeat and cannot identify people. No participant transfer, subjective welfare, or claim that recognizing a priority caused a trade. Walkaways have no settlement.",
+    "method": "Rebuild both scores from assigned priorities and offer direction. Enumerate 64 allocations and verify the Pareto set two ways. Measure minimum absolute point differences summed across parties. Compare consecutive formal offers in fixed roles. Resample 2,000 dialogue panels.",
+    "question": "How far were agreements from any efficient allocation?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Mean distance to frontier",
+        0.8388059701492537,
+        "points per agreement"
+      ],
+      [
+        "Dialogues",
+        1030,
+        "dialogues"
+      ],
+      [
+        "Role records",
+        2060,
+        "roles"
+      ],
+      [
+        "Formal offers",
+        1181,
+        "offers"
+      ],
+      [
+        "Walkaways",
+        25,
+        "dialogues"
+      ],
+      [
+        "Agreements",
+        1005,
+        "dialogues"
+      ],
+      [
+        "Nondominated",
+        677,
+        "agreements"
+      ],
+      [
+        "Maximum total",
+        396,
+        "agreements"
+      ],
+      [
+        "Mean sum",
+        37.95323383084577,
+        "points"
+      ],
+      [
+        "Mean attainable fraction",
+        0.9640642939150402,
+        "fraction"
+      ],
+      [
+        "With previous offer",
+        83,
+        "agreements"
+      ],
+      [
+        "Without previous offer",
+        922,
+        "agreements"
+      ],
+      [
+        "Both gained",
+        4,
+        "agreements"
+      ],
+      [
+        "Blank satisfaction",
+        0,
+        "roles"
+      ],
+      [
+        "Blank partner rating",
+        0,
+        "roles"
+      ],
+      [
+        "Mean joint change from previous offer",
+        0.5180722891566265,
+        "points"
+      ]
+    ],
+    "sample": "Chawla et al., CaSiNo (CC BY 4.0). Count every dialogue. Score agreements only.",
+    "sizes": {
+      "Mean distance to frontier": 1005
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_casino.py": "6eb4cc315d2a94564d97835e8a78bb5dc264b7e74eb56f1dfcc4d33f6784381b",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_deals.py": "6f7c608e64806de90b9ca5531c06d4f5976021bc9f3c30963dbeab3dc46ab74a",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "OPPORTUNITIES.md": "6fcdc778cd6b7cbc792f30ca76c9a0ce051c2e10fb82038f8d3563b3d755e5d7",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "SUNDAY.md": "a8b37cd4568253d1b91a0829352d5faf5add59fb09a80aa00ba12cc51007917f"
+  }
+}

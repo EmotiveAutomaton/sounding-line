@@ -1,0 +1,90 @@
+{
+  "unit": "SPOTLIGHT-writing-history",
+  "attempt": "SPOTLIGHT-writing-history",
+  "completed": "2026-12-20T12:21:50.852423+00:00",
+  "terminal_sha256": "50e4e63a7f7bda7db41c5a5b7ed32a25b23bae2027d5ecef3b1104e589067c62",
+  "result_sha256": "ef65a2cf9ad6f65bd2de4f6132dff8fc095919d505800c4a1dd7396b74b78e22",
+  "review_sha256": "897a73b2750fdf0f835f8487956344a6942389f5478f4598dfd0750f66d8c24e",
+  "cost_cpu_seconds": 6.390625,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Resolved history gain": [
+        0.016269908670599412,
+        0.042585840031851833
+      ]
+    },
+    "limit": "Menu handling only. Earlier actions can reflect task or menu changes. No manual effort, persistence of text, semantic endorsement or causal effect. The interval describes a fitted panel. The sequential histories cannot be freely exchanged.",
+    "method": "Compare a smoothed prior, an opening-only multinomial logit with position, draft length, menu size, lengths and punctuation, then add earlier resolution counts and last resolution. Train preprocessing within five writer folds. Repeat the split once. Bootstrap 2,000 writer means on the first split.",
+    "question": "Does strictly earlier handling help predict a new menu decision for a held writer?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Writers",
+        61,
+        "writers"
+      ],
+      [
+        "Menus",
+        16855,
+        "menus"
+      ],
+      [
+        "Sessions",
+        1399,
+        "sessions"
+      ],
+      [
+        "Resolved history gain",
+        0.029335799047753647,
+        "nats per menu"
+      ],
+      [
+        "Second split gain",
+        0.027186904773712182,
+        "nats per menu"
+      ],
+      [
+        "Cold starts",
+        2768,
+        "menus"
+      ],
+      [
+        "Training prior loss",
+        1.0437002210690922,
+        "nats per menu"
+      ],
+      [
+        "Visible menu loss",
+        1.021819754787514,
+        "nats per menu"
+      ],
+      [
+        "With history loss",
+        0.9924839557397606,
+        "nats per menu"
+      ]
+    ],
+    "sample": "CoAuthor canonical menus. Retain unchanged uptake, editing, dismissal and ignore as four distinct outcomes, including cold starts.",
+    "sizes": {
+      "Resolved history gain": 61
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_menu.py": "45a7ac4fd25238c5a7da002b9029c1dbdad26751fe3549c1d8357e025690ebd0",
+    "week14_writing.py": "f651e00860b4b10e098b81681fa07b8674d446b8aafd664a513a2c053497c50f",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "OPPORTUNITIES.md": "6fcdc778cd6b7cbc792f30ca76c9a0ce051c2e10fb82038f8d3563b3d755e5d7",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "SUNDAY.md": "a8b37cd4568253d1b91a0829352d5faf5add59fb09a80aa00ba12cc51007917f"
+  }
+}

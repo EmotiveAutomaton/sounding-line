@@ -1,0 +1,194 @@
+{
+  "unit": "REPAIR-role-within",
+  "attempt": "REPAIR-role-within",
+  "completed": "2026-12-20T12:46:59.631063+00:00",
+  "terminal_sha256": "d04860ab1ae410d73ea966d286cd2b5a53c545ed3ece2901784d9741b55574f7",
+  "result_sha256": "2f17deb199520be4fc979dcc8228df1176799fffe5b7fb77f791247556907e15",
+  "review_sha256": "3d1a46297c858be665f2e3e5f72128d0e1edcffa9599ba5449b87b253b7bdf87",
+  "cost_cpu_seconds": 2.796875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Forward comfort anger": [
+        -0.02377423063064732,
+        0.013316569874523565
+      ],
+      "Forward comfort sadness": [
+        -0.04634261079480219,
+        -0.01145069203585242
+      ],
+      "Forward respect anger": [
+        -8.441553520745868e-05,
+        0.0489911638105625
+      ],
+      "Forward respect sadness": [
+        -0.012548565645723472,
+        0.03431386283217342
+      ],
+      "Reverse comfort anger": [
+        -0.01672130971298955,
+        0.025193815003928026
+      ],
+      "Reverse comfort sadness": [
+        -0.033847594290482626,
+        0.0031421458259807285
+      ],
+      "Reverse respect anger": [
+        0.004169244785947128,
+        0.05723519134886303
+      ],
+      "Reverse respect sadness": [
+        -0.007942143359554829,
+        0.04383509247757894
+      ]
+    },
+    "limit": "The same category can contain different people. Concurrent appraisals, selection and event overlap limit the interpretation. The reverse analysis is a timing diagnostic only.",
+    "method": "Compare pooled and person-centered repeated-role interactions with respect and comfort. Adjust earlier anger, sadness and criticism, current criticism, timing and main effects. Reverse report roles as a diagnostic. Bootstrap 2,000 whole-person cross-products.",
+    "question": "Does a role-dependent association survive comparison within the same respondent?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Original pairs",
+        20905,
+        "pairs"
+      ],
+      [
+        "Strict clock",
+        20905,
+        "pairs"
+      ],
+      [
+        "Complete pairs",
+        20905,
+        "pairs"
+      ],
+      [
+        "Both role types",
+        19849,
+        "pairs"
+      ],
+      [
+        "Both role types contributors",
+        1195,
+        "people"
+      ],
+      [
+        "Same role retained",
+        9406,
+        "pairs"
+      ],
+      [
+        "Forward respect anger pooled",
+        0.038319595229418656,
+        "rating slope difference"
+      ],
+      [
+        "Forward respect anger",
+        0.0241522667733352,
+        "rating slope difference"
+      ],
+      [
+        "Forward respect sadness pooled",
+        0.01672041097090615,
+        "rating slope difference"
+      ],
+      [
+        "Forward respect sadness",
+        0.010602781815436097,
+        "rating slope difference"
+      ],
+      [
+        "Forward comfort anger pooled",
+        -0.006968635918950901,
+        "rating slope difference"
+      ],
+      [
+        "Forward comfort anger",
+        -0.00437169116627923,
+        "rating slope difference"
+      ],
+      [
+        "Forward comfort sadness pooled",
+        -0.030435729935530526,
+        "rating slope difference"
+      ],
+      [
+        "Forward comfort sadness",
+        -0.029059724330413518,
+        "rating slope difference"
+      ],
+      [
+        "Reverse respect anger pooled",
+        0.036507739363137066,
+        "rating slope difference"
+      ],
+      [
+        "Reverse respect anger",
+        0.03122866332221622,
+        "rating slope difference"
+      ],
+      [
+        "Reverse respect sadness pooled",
+        0.02252857543167745,
+        "rating slope difference"
+      ],
+      [
+        "Reverse respect sadness",
+        0.01745172999897973,
+        "rating slope difference"
+      ],
+      [
+        "Reverse comfort anger pooled",
+        0.007780443217902113,
+        "rating slope difference"
+      ],
+      [
+        "Reverse comfort anger",
+        0.004300089178282712,
+        "rating slope difference"
+      ],
+      [
+        "Reverse comfort sadness pooled",
+        -0.02307210949546549,
+        "rating slope difference"
+      ],
+      [
+        "Reverse comfort sadness",
+        -0.0149554060630217,
+        "rating slope difference"
+      ]
+    ],
+    "sample": "OpenESM 0057. Same-day consecutive interaction reports. Require a strict submission gap and contributors with both changed and repeated role categories.",
+    "sizes": {
+      "Forward comfort anger": 1195,
+      "Forward comfort sadness": 1195,
+      "Forward respect anger": 1195,
+      "Forward respect sadness": 1195,
+      "Reverse comfort anger": 1195,
+      "Reverse comfort sadness": 1195,
+      "Reverse respect anger": 1195,
+      "Reverse respect sadness": 1195
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_paired.py": "a66d881604a6ca99b222897cb2c76b9ca2fcd99d9c5602ca2901c46c9c033a9e",
+    "week14_role.py": "37c562ce977ae305a7347484dc1e75205deb9340b0f4fcb374352303190149bf",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_decisions.py": "1e577a08670b13960358eda4e735e012784d2eb4082f1af09c0c92082486279d",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_spans.py": "0db8b69893bc418340e7c07795556c0ce5290a553d0a5180e69a68769b73cf3d",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DEPTH.md": "93171e6fee4fe54063abc675a27d1b6efef97ccd3136825ea9bbf108123f4ed9",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "PAIRED_SUNDAY.md": "d73e4d26c2f03317b08780b6abdd1285851a20c3d2b8abf34e8fa6c54e95f8dd",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

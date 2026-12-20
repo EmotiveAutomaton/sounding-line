@@ -425,3 +425,19 @@ At 11:46 UTC, all five Gear 2 CPU workers held live leases. The [reserve](../../
 All three receipts matched their source pins, fixtures, ten-set pilots, native exits, charges and reconstructed summaries. The 600 checkpoints passed identity and digest checks. The final eligible admission preceded its 12:12:20 UTC cutoff. The handoff took 0.0016 slot-hours. Through 12:02 UTC the two subsequently freed slots had accumulated 0.0409 slot-hours with no eligible work. The [24 missed starts](../../../docs/exchange/WEEK14_COVERAGE.md#sunday-reserve-manifest) remain uncharged.
 
 One worker released its lease during inspection at 12:01 UTC. A fresh read under the admission lock confirmed three live workers and both dispatchers. All three continued writing checkpoints. No new failure or delivery error required recovery. At 12:02 UTC charges and reservations totaled 392,461.38 CPU-seconds against 900,000, with 135,000 protected for checks. Available RAM, commit headroom and disk measured 54.4, 40.9 and 628.6 GiB. Spark had no shared allocation for this queue.
+
+## December 20 · Sunday comparisons on recorded choices and timing controls
+
+Gear 2 retained its five shared local CPU slots. The last long bank started at 11:56:22 UTC. Earlier exposure and eligibility checks identified smaller comparisons that could run while those banks finished. The earlier low support on strict consecutive openings is retained beside the spaced-opening sensitivity. No running code or earlier attempt changed.
+
+| Block | Comparisons | Closed UTC | CPU-seconds |
+|---|---|---|---:|
+| 1797769287253368700 | DYAD-frontier, OVERLAY-writing-return, SPOTLIGHT-writing-history | 12:21:51 | 13.016 |
+| 1797769769530488300 | OVERLAY-stack-edits, MEANING-edit-clock, OVERLAY-schola-edits | 12:32:03 | 163.484 |
+| 1797770030520619700 | SPOTLIGHT-manual, OVERLAY-writing-spaced | 12:34:14 | 14.609 |
+| 1797770375225262700 | CHECK14-look-path, DYAD-live-offers | 12:39:49 | 7.328 |
+| 1797770805135602700 | CHECK14-pair-replay, PARAGON-next-help, REPAIR-role-within, REPAIR-calendar-0039, REPAIR-calendar-0072 | 12:47:06 | 16.359 |
+
+The five blocks used 214.797 CPU-seconds. The three longer 0056 banks contributed another 10,148.719 CPU-seconds. The combined charge is 10,363.516 CPU-seconds. Each bank supplied 200 checked simulations. The new jobs passed the frozen source and fixture checks, settled their native job charges and left no new failures. The final admission at 12:46:59 UTC emptied the list. The last active block closed at 12:48:10 UTC. The 24 missed starts remain outside the evidence.
+
+Use the [expanded return](../../../docs/exchange/WEEK14_RETURN.md) and [coverage table](../../../docs/exchange/WEEK14_COVERAGE.md) together. The [Sunday publisher](../../../tools/week14_sunday_return.py) includes all five new blocks. The two handoffs remain separate from job completion.

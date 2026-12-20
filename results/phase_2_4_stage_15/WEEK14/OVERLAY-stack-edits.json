@@ -1,0 +1,130 @@
+{
+  "unit": "OVERLAY-stack-edits",
+  "attempt": "OVERLAY-stack-edits",
+  "completed": "2026-12-20T12:32:03.087503+00:00",
+  "terminal_sha256": "e38b6f64183a46f54dfc9aac2a4dad7536aff6f1eb98dcfc286a091ae8b25235",
+  "result_sha256": "806548b3b063ab0a00ac1378b1d59f4c030729906bb55fa04160ff2d4e0abf63",
+  "review_sha256": "e855eabc1dd064c3227a303aa236e16965595854cb2d61bd1b0dab3752ce8115",
+  "cost_cpu_seconds": 145.125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Content first all": [
+        0.30396623263843914,
+        0.49587112622826907
+      ],
+      "Content first matched": [
+        0.32482269100408634,
+        0.6983714520621496
+      ],
+      "Surface first all": [
+        -0.14825560224089637,
+        0.1481360877684405
+      ]
+    },
+    "limit": "Selection on the middle third can produce a rebound. Sites can share people. Edited posts do not enumerate all available opportunities. This measures neither effort nor semantic preservation.",
+    "method": "Keep unique editor timestamps and first body change per post. Classify unchanged lowercased alphanumeric sequences as surface edits. Require nine posts and opposite strict majorities in the first two thirds. Compare final and middle shares oriented toward the early majority. Match calendar quarter and log length band within editor and average common strata equally. Resample 2,000 site-editor panels.",
+    "question": "Does the early editing pattern recur on other posts after a change in the middle third?",
+    "reading": "Description",
+    "rows": [
+      [
+        "All retained edits",
+        759354,
+        "edits"
+      ],
+      [
+        "All site editor identities",
+        56715,
+        "site editors"
+      ],
+      [
+        "Type five revisions",
+        604398,
+        "edits"
+      ],
+      [
+        "Type five editors",
+        54074,
+        "site editors"
+      ],
+      [
+        "Difference from proposed edits",
+        197200,
+        "edits"
+      ],
+      [
+        "Difference from proposed editors",
+        7499,
+        "site editors"
+      ],
+      [
+        "Distinct posts after tie exclusion",
+        382384,
+        "editor and post pairs"
+      ],
+      [
+        "Nine or more posts",
+        3871,
+        "site editors"
+      ],
+      [
+        "Surface first all support",
+        15,
+        "site editors"
+      ],
+      [
+        "Surface first all",
+        -0.0058636788048552655,
+        "fraction difference"
+      ],
+      [
+        "Surface first matched support",
+        10,
+        "site editors"
+      ],
+      [
+        "Content first all support",
+        21,
+        "site editors"
+      ],
+      [
+        "Content first all",
+        0.3996474869883639,
+        "fraction difference"
+      ],
+      [
+        "Content first matched support",
+        13,
+        "site editors"
+      ],
+      [
+        "Content first matched",
+        0.5170852693321388,
+        "fraction difference"
+      ]
+    ],
+    "sample": "Stack Exchange contributors on Academia, English, Philosophy, Worldbuilding and Writers. GO3 projections. CC BY-SA according to revision. Only aggregate measures.",
+    "sizes": {
+      "Content first all": 21,
+      "Content first matched": 13,
+      "Surface first all": 15
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_casino.py": "6eb4cc315d2a94564d97835e8a78bb5dc264b7e74eb56f1dfcc4d33f6784381b",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_edits.py": "819e93109c283c0d8dd7f51c83e9430ef251d2ff850228747670d7a43eaf41b7",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "REVISIONS.md": "60bbe0d2893b9e4a5f71cfd3448a2fcd3a808ca60464dbb2b3085bbe9e27a463",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

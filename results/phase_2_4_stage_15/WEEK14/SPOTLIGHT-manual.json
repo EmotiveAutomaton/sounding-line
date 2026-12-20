@@ -1,0 +1,96 @@
+{
+  "unit": "SPOTLIGHT-manual",
+  "attempt": "SPOTLIGHT-manual",
+  "completed": "2026-12-20T12:34:13.677013+00:00",
+  "terminal_sha256": "5d5e92a98d5d7c45da5136328fc44531f3e501dbd13582b32adbcc77f639ae65",
+  "result_sha256": "9905c9b72e50bcb0c05428ccca77d522c038e9637d469a9757ee57d242111d29",
+  "review_sha256": "8e9793750fb064a2ff2d08379b2ff5e2adf7b9c7593b92c157e52ec6ba7140a0",
+  "cost_cpu_seconds": 9.65625,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Cosine difference": [
+        -0.008126697829826245,
+        0.033944264217907305
+      ],
+      "Lexical entropy difference": [
+        -0.025635710247977648,
+        0.0072659576914939975
+      ]
+    },
+    "limit": "This measures lexical overlap on selected stable runs. It does not identify a mental bottleneck, independent topic shifts, or the effect of a request. Pseudo placements are a sensitivity check.",
+    "method": "Compare five words on each side of the first matchable pause over two seconds with disjoint within-burst windows. Match session, token and elapsed thirds and sentence start. Average 200 placements, then sessions within writer. Resample 2,000 writer means.",
+    "question": "Are adjacent typed word windows less alike across a long pause?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Matched sessions",
+        560,
+        "sessions"
+      ],
+      [
+        "Writers represented",
+        55,
+        "writers"
+      ],
+      [
+        "All sessions",
+        1399,
+        "sessions"
+      ],
+      [
+        "With a real split",
+        679,
+        "sessions"
+      ],
+      [
+        "Production records",
+        460507,
+        "records"
+      ],
+      [
+        "Candidate splits",
+        1047,
+        "splits"
+      ],
+      [
+        "Matched pseudo sets",
+        200,
+        "sets"
+      ],
+      [
+        "Cosine difference",
+        0.012314177002053032,
+        "cosine"
+      ],
+      [
+        "Lexical entropy difference",
+        -0.00835591924315074,
+        "nats"
+      ]
+    ],
+    "sample": "CoAuthor P6 production ledger. Verify every session against its original index. Unrevised linked typed words with single-character deltas only.",
+    "sizes": {
+      "Cosine difference": 55,
+      "Lexical entropy difference": 55
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_menu.py": "45a7ac4fd25238c5a7da002b9029c1dbdad26751fe3549c1d8357e025690ebd0",
+    "week14_spans.py": "0db8b69893bc418340e7c07795556c0ce5290a553d0a5180e69a68769b73cf3d",
+    "week14_writing.py": "f651e00860b4b10e098b81681fa07b8674d446b8aafd664a513a2c053497c50f",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "SPANS.md": "3d6da09e253ffa33b4b3a2525ac5e39d373cd196904c95afb2e198001e89bc71"
+  }
+}

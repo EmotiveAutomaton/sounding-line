@@ -1079,3 +1079,147 @@ How often does ordinal flag an extra direction under adverse observation in 0056
 Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py). The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
 
 [Report and table](../../../docs/exchange/r48/W14-PARAGON-stress2-ordinal-0056.md) · [Receipt](PARAGON-stress2-ordinal-0056.json)
+
+### S15-W14-PARAGON-curved-centers-0056
+
+Does centers select an additional direction under curved on the 0056 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-curved-centers-0056.md) · [Receipt](PARAGON-curved-centers-0056.json)
+
+### S15-W14-PARAGON-curved-factors-0056
+
+Does factors select an additional direction under curved on the 0056 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-curved-factors-0056.md) · [Receipt](PARAGON-curved-factors-0056.json)
+
+### S15-W14-DYAD-frontier
+
+How far were agreements from any efficient allocation? A settlement can lie on the efficient frontier without maximizing combined points.
+
+Rebuild both scores from assigned priorities and offer direction. Enumerate 64 allocations and verify the Pareto set two ways. Measure minimum absolute point differences summed across parties. Compare consecutive formal offers in fixed roles. Resample 2,000 dialogue panels. [Operator](../../../runners/drive/cards/week14_deals.py). Role codes repeat and cannot identify people. No participant transfer, subjective welfare, or claim that recognizing a priority caused a trade. Walkaways have no settlement.
+
+[Report and table](../../../docs/exchange/r48/W14-DYAD-frontier.md) · [Receipt](DYAD-frontier.json)
+
+### S15-W14-OVERLAY-writing-return
+
+After changing how they handle a suggestion, how often do writers return to the first action? An opposite response may be followed by a return to the earlier kind of menu handling.
+
+Combine unchanged and edited insertions as uptake. Require opposite first and second actions. Compare both directions and match menu size and 500-character draft bands. Average within writer. Resample writers 2,000 times. [Operator](../../../runners/drive/cards/week14_menu.py). Menu handling only. Earlier actions can reflect task or menu changes. No manual effort, persistence of text, semantic endorsement or causal effect.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-writing-return.md) · [Receipt](OVERLAY-writing-return.json)
+
+### S15-W14-SPOTLIGHT-writing-history
+
+Does strictly earlier handling help predict a new menu decision for a held writer? Resolved earlier decisions may reduce held menu loss beyond the visible features.
+
+Compare a smoothed prior, an opening-only multinomial logit with position, draft length, menu size, lengths and punctuation, then add earlier resolution counts and last resolution. Train preprocessing within five writer folds. Repeat the split once. Bootstrap 2,000 writer means on the first split. [Operator](../../../runners/drive/cards/week14_menu.py). Menu handling only. Earlier actions can reflect task or menu changes. No manual effort, persistence of text, semantic endorsement or causal effect. The interval describes a fitted panel. The sequential histories cannot be freely exchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-SPOTLIGHT-writing-history.md) · [Receipt](SPOTLIGHT-writing-history.json)
+
+### S15-W14-OVERLAY-stack-edits
+
+Does the early editing pattern recur on other posts after a change in the middle third? An early majority edit type can recur on a different post after a reversal.
+
+Keep unique editor timestamps and first body change per post. Classify unchanged lowercased alphanumeric sequences as surface edits. Require nine posts and opposite strict majorities in the first two thirds. Compare final and middle shares oriented toward the early majority. Match calendar quarter and log length band within editor and average common strata equally. Resample 2,000 site-editor panels. [Operator](../../../runners/drive/cards/week14_edits.py). Selection on the middle third can produce a rebound. Sites can share people. Edited posts do not enumerate all available opportunities. This measures neither effort nor semantic preservation.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-stack-edits.md) · [Receipt](OVERLAY-stack-edits.json)
+
+### S15-W14-MEANING-edit-clock
+
+How often do editors return after a fixed date, by prior activity on each site? Prior volume may separate observed future activity even without a reward measure.
+
+Audit available fields. At 1 January 2022 UTC compare multiple versus single body edits over the preceding 90 days. Count a new body edit on days 1 through 30, 1 through 90 and 335 through 365. Require site follow-up and resample 2,000 editor panels separately within each group. [Operator](../../../runners/drive/cards/week14_edits.py). The projection lacks pre-edit acceptance, creation and award histories. The contrast is a volume reference. Site coverage does not establish individual observation, a low expected reward or motivation.
+
+[Report and table](../../../docs/exchange/r48/W14-MEANING-edit-clock.md) · [Receipt](MEANING-edit-clock.json)
+
+### S15-W14-OVERLAY-schola-edits
+
+Does the first operation recur after the opposite change in continuous editor views? In an unbroken editor view a pure change may recur after the opposite change.
+
+Require unique increasing timestamps, gaps up to 30 minutes and exact continuity of the visible text. Use one contiguous insertion or deletion and retain replacements as possible third actions. [Operator](../../../runners/drive/cards/week14_edits.py). Overlapping triples in five projects. No population interval. Filtering, partial views and automatic edits prevent a manual-effort or retention interpretation.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-schola-edits.md) · [Receipt](OVERLAY-schola-edits.json)
+
+### S15-W14-SPOTLIGHT-manual
+
+Are adjacent typed word windows less alike across a long pause? A pause might separate less similar word windows than splits within a burst.
+
+Compare five words on each side of the first matchable pause over two seconds with disjoint within-burst windows. Match session, token and elapsed thirds and sentence start. Average 200 placements, then sessions within writer. Resample 2,000 writer means. [Operator](../../../runners/drive/cards/week14_spans.py). This measures lexical overlap on selected stable runs. It does not identify a mental bottleneck, independent topic shifts, or the effect of a request. Pseudo placements are a sensitivity check.
+
+[Report and table](../../../docs/exchange/r48/W14-SPOTLIGHT-manual.md) · [Receipt](SPOTLIGHT-manual.json)
+
+### S15-W14-OVERLAY-writing-spaced
+
+Does the earlier action recur when tied menu openings are skipped? Spaced openings may support a return comparison even when consecutive strict triples are sparse.
+
+After each retained menu take the first opening strictly after resolution. Separately take first menus from distinct nonoverlapping sessions with unique start times. Compare uptake with non-uptake following a reversal, then match menu count and draft length band. Bootstrap 2,000 writer means. [Operator](../../../runners/drive/cards/week14_spans.py). Exploratory response to sparse consecutive triples. Prompts and menu content can change. This is neither manual effort nor a comparison of enduring preferences.
+
+[Report and table](../../../docs/exchange/r48/W14-OVERLAY-writing-spaced.md) · [Receipt](OVERLAY-writing-spaced.json)
+
+### S15-W14-CHECK14-look-path
+
+How does switch coverage change when unfinished purchases are removed? Reconstructing payments from attempts should recover the same legal paths, while conditioning on finished purchases changes support.
+
+Count payments from logged attempts by cell and rebuild visible option totals. Compare every state to the original route. Count moves across options at paid continuations, without open purchases and at successive disclosures. Assign all trials outside first-lead support to each extreme for the bounds. [Operator](../../../runners/drive/cards/week14_decision.py). Same exposed trials. Completed disclosures condition on later activity. Bounds describe missing support and do not estimate an intervention.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-look-path.md) · [Receipt](CHECK14-look-path.json)
+
+### S15-W14-DYAD-live-offers
+
+Do earlier proposals help predict the other negotiator’s highest priority beyond literal issue counts? An earlier proposal or refusal may help identify the highest priority beyond literal mentions.
+
+Use a training prior, multinomial ridge on length, activity and mentions, then proposal totals, latest requests and rejected quantities. Hold out dialogues in five folds and repeat. Average within dialogue. Resample 2,000 dialogue means. The four-record slice uses the same models. [Operator](../../../runners/drive/cards/week14_decision.py). Records differ in length and offer opportunities. Repeated people cannot be separated. No randomization, welfare or strategic inference.
+
+[Report and table](../../../docs/exchange/r48/W14-DYAD-live-offers.md) · [Receipt](DYAD-live-offers.json)
+
+### S15-W14-PARAGON-stress2-factors-0056
+
+How often does factors flag an extra direction under adverse observation in 0056 and rank2? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py). The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-stress2-factors-0056.md) · [Receipt](PARAGON-stress2-factors-0056.json)
+
+### S15-W14-CHECK14-pair-replay
+
+Do the earlier shared-clock counts reproduce with the original seeds? The matched, delayed and attenuated generated panels should reproduce the original counts and limits.
+
+Repeat LEARN-pair under its original unit key. Require the entire table, sample sizes and binomial limits to agree. Compare 200 panels per arm. [Operator](../../../runners/drive/cards/week14_paired.py). Same implementation and seeds. Reproduction on invented data does not validate a reference item in a diary.
+
+[Report and table](../../../docs/exchange/r48/W14-CHECK14-pair-replay.md) · [Receipt](CHECK14-pair-replay.json)
+
+### S15-W14-PARAGON-next-help
+
+Do earlier appraisals help anticipate the next help rating beyond role and earlier behavior? Earlier appraisals could improve prediction of later help reports conditional on the observed route.
+
+Separate availability from the six recorded help codes. Compare clock, role and earlier help with the same controls plus anger, sadness, respect and criticism. Fit ridge logits within five participant folds twice. Resample 2,000 participant means for the first split. [Operator](../../../runners/drive/cards/week14_paired.py). Form order does not establish episode onset. This forecasts reports on two different supports. Earlier behavior and selection can both contribute.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-next-help.md) · [Receipt](PARAGON-next-help.json)
+
+### S15-W14-REPAIR-role-within
+
+Does a role-dependent association survive comparison within the same respondent? The repeated-role slope difference might persist after removing respondent averages.
+
+Compare pooled and person-centered repeated-role interactions with respect and comfort. Adjust earlier anger, sadness and criticism, current criticism, timing and main effects. Reverse report roles as a diagnostic. Bootstrap 2,000 whole-person cross-products. [Operator](../../../runners/drive/cards/week14_paired.py). The same category can contain different people. Concurrent appraisals, selection and event overlap limit the interpretation. The reverse analysis is a timing diagnostic only.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-role-within.md) · [Receipt](REPAIR-role-within.json)
+
+### S15-W14-REPAIR-calendar-0039
+
+How sensitive is the paired test to a shifted or mismeasured common change on calendar 0039? A perturbed reference can mimic a short pulse on the observed 0039 calendar.
+
+Keep absent dates. Add correlated noise, clip and round to the item grid, then apply the frozen detrended pulse contrast. Calibrate on 200 separate panels and count 200 trials per condition with exact binomial limits. Hold at 21 false calls or fewer than 160 recoveries. [Operator](../../../runners/drive/cards/week14_paired.py). The reporting twin is observationally identical. Observed dates alone cannot identify a real event, its onset or an unaffected item.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-calendar-0039.md) · [Receipt](REPAIR-calendar-0039.json)
+
+### S15-W14-REPAIR-calendar-0072
+
+How sensitive is the paired test to a shifted or mismeasured common change on calendar 0072? A perturbed reference can mimic a short pulse on the observed 0072 calendar.
+
+Keep absent dates. Add correlated noise, clip and round to the item grid, then apply the frozen detrended pulse contrast. Calibrate on 200 separate panels and count 200 trials per condition with exact binomial limits. Hold at 21 false calls or fewer than 160 recoveries. [Operator](../../../runners/drive/cards/week14_paired.py). The reporting twin is observationally identical. Observed dates alone cannot identify a real event, its onset or an unaffected item.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-calendar-0072.md) · [Receipt](REPAIR-calendar-0072.json)

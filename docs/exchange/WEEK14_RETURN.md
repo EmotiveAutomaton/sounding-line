@@ -1,12 +1,32 @@
-Ready list empty at 2026-12-20T12:02:59 UTC. No eligible unit waiting. 24 outside the start window. 3 running. 135/162 registered units complete locally (83.3%). 4.95 hours to Sunday handoff.
+Ready list empty since 2026-12-20T12:46:59 UTC. Snapshot at 2026-12-20T12:49:10 UTC. No eligible unit waiting. 24 outside the start window. 0 running. 153/177 registered units complete locally (86.4%). 4.18 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T12:02:59.236144+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T12:49:10.626454+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 [Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts registered units once across retries. The full sheet uses named rows, which can require many such units. Local completion requires a verified receipt. Publication requires a separate remote check.
+
+## Sunday comparisons on recorded choices and generated controls
+
+Each report links to its contrasts, exclusions and numerical table. The first menu timing rule remains separate from the later spaced-opening comparison. Site and project identifiers do not establish identity elsewhere. The paired replay and two calendar simulations are generated controls.
+
+- [CHECK14-pair-replay](r48/W14-CHECK14-pair-replay.md) · Do the earlier shared-clock counts reproduce with the original seeds? 2.016 CPU-seconds.
+- [PARAGON-next-help](r48/W14-PARAGON-next-help.md) · Do earlier appraisals help anticipate the next help rating beyond role and earlier behavior? 3.625 CPU-seconds.
+- [REPAIR-role-within](r48/W14-REPAIR-role-within.md) · Does a role-dependent association survive comparison within the same respondent? 2.797 CPU-seconds.
+- [REPAIR-calendar-0039](r48/W14-REPAIR-calendar-0039.md) · How sensitive is the paired test to a shifted or mismeasured common change on calendar 0039? 3.766 CPU-seconds.
+- [REPAIR-calendar-0072](r48/W14-REPAIR-calendar-0072.md) · How sensitive is the paired test to a shifted or mismeasured common change on calendar 0072? 4.156 CPU-seconds.
+- [CHECK14-look-path](r48/W14-CHECK14-look-path.md) · How does switch coverage change when unfinished purchases are removed? 3.656 CPU-seconds.
+- [DYAD-live-offers](r48/W14-DYAD-live-offers.md) · Do earlier proposals help predict the other negotiator’s highest priority beyond literal issue counts? 3.672 CPU-seconds.
+- [DYAD-frontier](r48/W14-DYAD-frontier.md) · How far were agreements from any efficient allocation? 1.922 CPU-seconds.
+- [OVERLAY-writing-return](r48/W14-OVERLAY-writing-return.md) · After changing how they handle a suggestion, how often do writers return to the first action? 4.703 CPU-seconds.
+- [SPOTLIGHT-writing-history](r48/W14-SPOTLIGHT-writing-history.md) · Does strictly earlier handling help predict a new menu decision for a held writer? 6.391 CPU-seconds.
+- [OVERLAY-stack-edits](r48/W14-OVERLAY-stack-edits.md) · Does the early editing pattern recur on other posts after a change in the middle third? 145.125 CPU-seconds.
+- [MEANING-edit-clock](r48/W14-MEANING-edit-clock.md) · How often do editors return after a fixed date, by prior activity on each site? 7.250 CPU-seconds.
+- [OVERLAY-schola-edits](r48/W14-OVERLAY-schola-edits.md) · Does the first operation recur after the opposite change in continuous editor views? 11.109 CPU-seconds.
+- [SPOTLIGHT-manual](r48/W14-SPOTLIGHT-manual.md) · Are adjacent typed word windows less alike across a long pause? 9.656 CPU-seconds.
+- [OVERLAY-writing-spaced](r48/W14-OVERLAY-writing-spaced.md) · Does the earlier action recur when tied menu openings are skipped? 4.953 CPU-seconds.
 
 ## Three decisions worth checking
 
@@ -184,6 +204,8 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 - [PARAGON-overlap-factors-0056](r48/W14-PARAGON-overlap-factors-0056.md) · 3363.38 CPU-seconds.
 - [PARAGON-curved-ordinal-0057](r48/W14-PARAGON-curved-ordinal-0057.md) · 1194.89 CPU-seconds.
 - [PARAGON-curved-ordinal-0056](r48/W14-PARAGON-curved-ordinal-0056.md) · 707.03 CPU-seconds.
+- [PARAGON-curved-centers-0056](r48/W14-PARAGON-curved-centers-0056.md) · 3778.98 CPU-seconds.
+- [PARAGON-curved-factors-0056](r48/W14-PARAGON-curved-factors-0056.md) · 3310.41 CPU-seconds.
 - [PARAGON-crossover-0057](r48/W14-PARAGON-crossover-0057.md) · 2.22 CPU-seconds.
 - [PARAGON-crossover-0056](r48/W14-PARAGON-crossover-0056.md) · 2.39 CPU-seconds.
 - [PARAGON-stress1-ordinal-0057](r48/W14-PARAGON-stress1-ordinal-0057.md) · 1187.38 CPU-seconds.
@@ -194,10 +216,11 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 - [PARAGON-stress1-factors-0056](r48/W14-PARAGON-stress1-factors-0056.md) · 3246.77 CPU-seconds.
 - [PARAGON-stress2-ordinal-0057](r48/W14-PARAGON-stress2-ordinal-0057.md) · 1086.75 CPU-seconds.
 - [PARAGON-stress2-ordinal-0056](r48/W14-PARAGON-stress2-ordinal-0056.md) · 614.59 CPU-seconds.
+- [PARAGON-stress2-factors-0056](r48/W14-PARAGON-stress2-factors-0056.md) · 3059.33 CPU-seconds.
 
 ## Reserve work
 
-The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 3 running, 0 in live plans and 43 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
+The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 0 running, 0 in live plans and 46 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
 
 The start window closed for the following jobs before a slot opened. Admission requires a start before the freeze and room for twice the registered forecast plus 120 seconds before drain. These jobs remain unfinished. Recheck their original IDs in the next authorized window.
 
@@ -229,7 +252,7 @@ The start window closed for the following jobs before a slot opened. Admission r
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 364546.375 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 27,915.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 374909.891 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 0.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -366,9 +389,9 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-curved-ordinal-0057 | [report](r48/W14-PARAGON-curved-ordinal-0057.md) | complete 1194.8906 | 2870 | 4305 |
 | PARAGON-curved-ordinal-0056 | [report](r48/W14-PARAGON-curved-ordinal-0056.md) | complete 707.0312 | 2120 | 3180 |
 | PARAGON-curved-centers-0057 | held clock | — | 9870 | 14805 |
-| PARAGON-curved-centers-0056 | running | reserved 10305 | 6870 | 10305 |
+| PARAGON-curved-centers-0056 | [report](r48/W14-PARAGON-curved-centers-0056.md) | complete 3778.9844 | 6870 | 10305 |
 | PARAGON-curved-factors-0057 | held clock | — | 8870 | 13305 |
-| PARAGON-curved-factors-0056 | running | reserved 8805 | 5870 | 8805 |
+| PARAGON-curved-factors-0056 | [report](r48/W14-PARAGON-curved-factors-0056.md) | complete 3310.4062 | 5870 | 8805 |
 | PARAGON-curved-simplex-0057 | held clock | — | 11120 | 16680 |
 | PARAGON-curved-simplex-0056 | held clock | — | 7620 | 11430 |
 | PARAGON-curved-mixture-0057 | held clock | — | 11870 | 17805 |
@@ -390,21 +413,36 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-stress2-centers-0057 | held clock | — | 9870 | 14805 |
 | PARAGON-stress2-centers-0056 | held clock | — | 6870 | 10305 |
 | PARAGON-stress2-factors-0057 | held clock | — | 8870 | 13305 |
-| PARAGON-stress2-factors-0056 | running | reserved 8805 | 5870 | 8805 |
+| PARAGON-stress2-factors-0056 | [report](r48/W14-PARAGON-stress2-factors-0056.md) | complete 3059.3281 | 5870 | 8805 |
 | PARAGON-stress2-simplex-0057 | held clock | — | 11120 | 16680 |
 | PARAGON-stress2-simplex-0056 | held clock | — | 7620 | 11430 |
 | PARAGON-stress2-mixture-0057 | held clock | — | 11870 | 17805 |
 | PARAGON-stress2-mixture-0056 | held clock | — | 8620 | 12930 |
+| DYAD-frontier | [report](r48/W14-DYAD-frontier.md) | complete 1.9219 | 90 | 360 |
+| OVERLAY-writing-return | [report](r48/W14-OVERLAY-writing-return.md) | complete 4.7031 | 150 | 600 |
+| SPOTLIGHT-writing-history | [report](r48/W14-SPOTLIGHT-writing-history.md) | complete 6.3906 | 150 | 600 |
+| OVERLAY-stack-edits | [report](r48/W14-OVERLAY-stack-edits.md) | complete 145.1250 | 480 | 1800 |
+| MEANING-edit-clock | [report](r48/W14-MEANING-edit-clock.md) | complete 7.2500 | 150 | 600 |
+| OVERLAY-schola-edits | [report](r48/W14-OVERLAY-schola-edits.md) | complete 11.1094 | 300 | 1200 |
+| SPOTLIGHT-manual | [report](r48/W14-SPOTLIGHT-manual.md) | complete 9.6562 | 240 | 900 |
+| OVERLAY-writing-spaced | [report](r48/W14-OVERLAY-writing-spaced.md) | complete 4.9531 | 150 | 600 |
+| CHECK14-look-path | [report](r48/W14-CHECK14-look-path.md) | complete 3.6562 | 180 | 720 |
+| DYAD-live-offers | [report](r48/W14-DYAD-live-offers.md) | complete 3.6719 | 180 | 720 |
+| CHECK14-pair-replay | [report](r48/W14-CHECK14-pair-replay.md) | complete 2.0156 | 120 | 600 |
+| PARAGON-next-help | [report](r48/W14-PARAGON-next-help.md) | complete 3.6250 | 120 | 600 |
+| REPAIR-role-within | [report](r48/W14-REPAIR-role-within.md) | complete 2.7969 | 120 | 600 |
+| REPAIR-calendar-0039 | [report](r48/W14-REPAIR-calendar-0039.md) | complete 3.7656 | 120 | 600 |
+| REPAIR-calendar-0072 | [report](r48/W14-REPAIR-calendar-0072.md) | complete 4.1562 | 120 | 600 |
 
 ## Coverage and reopening conditions
 
 The table links each completed unit to the prediction, population, paired results, limitations, withholding rule, operator and numerical table. All human comparisons here use exposed sources. Full verification and new evidence have separate roles. The second eligibility count checks the roster only.
 
-- OVERLAY. Keep the three rivals separate. Check the timing reconstruction before extending full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor needs resolved histories. Stack and Schola need qualified histories and permitted event clocks.
+- OVERLAY. Keep the three rivals separate. Check the timing reconstruction before extending full play dynamics, donor opposition and within-player return after checking timing and offer paths. CoAuthor now separates strict and spaced histories. Stack and Schola have revision comparisons. Unobserved editing opportunities and automatic changes still limit interpretation.
 - PARAGON. The first second-diary estimate is a separate refit. The transport reference freezes five social ratings and twelve outputs. Situation holdouts, response contrasts, ordinal competitors and time-use comparisons remain distinct. No promotion from simultaneous ratings.
 - REPAIR. The first timing and role counts leave onset and identity uncertain. The [0039 and 0072 calendar checks](../design/stage-15/week14/DAILY_CLOCKS.md) follow the four search controls. Each requires the original T52 counts before a daily fit. Require a defensible reference clock before interpreting reactivation or certainty.
-- LOOK and SPOTLIGHT. The [flexible comparisons](../design/stage-15/week14/LOOK_FLEX.md) covered all 105 folds. The [two-look comparison](../design/stage-15/week14/LOOK_TWO.md) adds the option of a second purchase. The [search controls](#search-decisions-under-a-fitted-rule) compare regenerated searches with fixed prefixes under two fitted policies. Separate menu availability from resolution and later retention. Verify a lawful attention measure before the monotropy branch.
-- DYAD and MEANING. Check feasible allocations against the observed deal and carry disagreement forward. Require a verified opportunity to return before persistence or editing analyses. A dialogue role cannot identify repeat negotiators.
+- LOOK and SPOTLIGHT. The [flexible comparisons](../design/stage-15/week14/LOOK_FLEX.md) covered all 105 folds. The [two-look comparison](../design/stage-15/week14/LOOK_TWO.md) adds the option of a second purchase. The [search controls](#search-decisions-under-a-fitted-rule) compare regenerated searches with fixed prefixes under two fitted policies. Separate menu availability from resolution and later retention. Stable typed windows support a lexical comparison only. Request timing and topic shifts remain unresolved.
+- DYAD and MEANING. The settlement frontier is filed. Connect disagreement to the sequence of formal proposals next. The volume comparison has site follow-up. Require a pre-edit reward history before interpreting persistence. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
 At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine two-look comparisons took 379.297 CPU-seconds against 3,240 forecast. The four [policy controls](../design/stage-15/week14/LOOK_POLICY.md) cover 80 generated panels. At launch they represented 7.89 forecast CPU-hours. The first 20-panel control used 2,943.766 CPU-seconds in 49.5 elapsed minutes. The median panel took 149.6 seconds. The other policies may run at different rates. The two daily checks add 180 forecast CPU-seconds. The threefold buffer remains short. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.

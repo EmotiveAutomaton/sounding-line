@@ -1,36 +1,36 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the two rank-two ordinal stress checks and the 0056 rank-one factor stress check. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This estimate includes the Sunday shorter comparisons and final admitted 0056 banks. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
-**Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
+**Estimated scope covered is 44 of 75 milestones, or 58.7%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 19 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
 
 | Named row | Milestones | What would advance it |
 |---|---:|---|
 | BIND | 1 | Complete the rights and projection inventory for every source, including author scope and opportunity time. |
 | CLOCK | 1 | Verify permissible changes and withheld suffix invariance on the remaining real streams. |
 | PARAGON-discover | 2 | Extend the common-field ordinal fits to the richer role and activity design, with past-only personal history and additional observation models. |
-| PARAGON-acts | 2 | Go beyond form routing to next actions and a separate observation model, with availability checked before the target. |
+| PARAGON-acts | 2 | [Next help report](r48/W14-PARAGON-next-help.md) separates availability and reported category. The episode onset is unknown. Add other action families and richer history rivals. |
 | PARAGON-stability | 2 | Complete the matched low-dimensional searches, distinguish overlapping profiles and independently check the fitting route. |
 | PARAGON-transfer | 2 | Extend the frozen diary reference to eligible time-use years and held activity families. |
 | PARAGON-crossover | 2 | The [0056](r48/W14-PARAGON-crossover-0056.md) and [0057](r48/W14-PARAGON-crossover-0057.md) checks cover the shared adverse items. Only 0057 adds respect and comfort. Flexible rivals and replication remain open. |
 | OVERLAY-game | 2 | Add the full history rival, timing and personal opposition comparisons. Keep measured effort separate from choice. |
-| OVERLAY-stack | 0 | Check reuse terms and the editor, opportunity and revision order before constructing histories. |
-| OVERLAY-coauthor | 0 | Verify same-writer chronology, a baseline, a replacement and a later opportunity. Keep within-session estimates separate. |
-| OVERLAY-schola | 0 | Bind manual and automatic operations and the opportunity to retain or replace them. |
+| OVERLAY-stack | 2 | [Five sites](r48/W14-OVERLAY-stack-edits.md) have a comparison on distinct posts. Resolve the proposed population against the broader edit census and measure exposure to editable posts. |
+| OVERLAY-coauthor | 2 | [Spaced openings](r48/W14-OVERLAY-writing-spaced.md) follow an [insufficient consecutive sample](r48/W14-OVERLAY-writing-return.md). Separate physical editing costs from suggestion handling and retention. |
+| OVERLAY-schola | 2 | [Continuous triples](r48/W14-OVERLAY-schola-edits.md) compare insertions and deletions within project and author. Manual versus automatic operations and long-term retention are unresolved. |
 | REPAIR-paired0057 | 1 | Test empirical clock displacement, reference leakage and loading changes on the observed calendar. |
-| REPAIR-paired0039 | 1 | The [0039 calendar](r48/W14-REPAIR-paired0039.md) preserves missing days. Qualify a daily event and a reference before comparing trajectories. |
-| REPAIR-paired0072 | 1 | The [0072 calendar](r48/W14-REPAIR-paired0072.md) retains the original scale. Check event timing and reference suitability separately for this diary. |
-| REPAIR-role | 2 | Add within-person common support, selection and unrelated-response checks to the initial association. |
+| REPAIR-paired0039 | 1 | [Observed calendar stress test](r48/W14-REPAIR-calendar-0039.md) uses generated ratings. A qualified empirical event and unaffected reference are still needed. |
+| REPAIR-paired0072 | 1 | [Observed calendar stress test](r48/W14-REPAIR-calendar-0072.md) uses generated ratings. A qualified empirical event and unaffected reference are still needed. |
+| REPAIR-role | 2 | [Within-person comparison](r48/W14-REPAIR-role-within.md) has repeated and changed role support. Check selection and identity beyond a shared category. |
 | REPAIR-reactivation | 2 | Check cue-free episodes, measured repeat exposure, continuous and threshold recovery. |
 | REPAIR-certainty | 2 | Compare variance-matched histories and verify whether expectation or resolution was observed. |
-| SPOTLIGHT-coauthor | 1 | Resolve menu eligibility before the pause and manual effort comparison. |
-| SPOTLIGHT-monotropy | 0 | Bind manual spans and compare matched real and pseudo-boundaries with fixed token windows. |
-| LOOK-postlead | 2 | The four generated controls are filed. Check support and censoring bounds and verify decision reconstruction independently. |
-| LOOK-switch | 2 | The [last fixed-screen control](r48/W14-LOOK-policy-direct-fixed.md) completes the four policy comparisons. Verify the switch opportunities and task support independently before closure. |
-| DYAD-casino | 2 | Add feasible deal frontiers, disagreement and welfare comparisons, with repeated-actor scope checked. |
-| MEANING-persist | 0 | Establish visible acceptance, reward, authorship and follow-up clocks before comparing persistence. |
+| SPOTLIGHT-coauthor | 2 | [Held writer prediction](r48/W14-SPOTLIGHT-writing-history.md) uses strictly earlier decisions. Later repair, menu exposure and request delays are separate clocks. |
+| SPOTLIGHT-monotropy | 2 | [Matched boundaries](r48/W14-SPOTLIGHT-manual.md) use stable typed windows. Compare topic and display effects before interpreting the lexical contrast. |
+| LOOK-postlead | 2 | [Independent path check](r48/W14-CHECK14-look-path.md) includes first-lead support bounds. Audit nuisance model curvature on the same support. |
+| LOOK-switch | 2 | [Payment and disclosure paths](r48/W14-CHECK14-look-path.md) use different denominators. Carry both into the remaining model comparisons. |
+| DYAD-casino | 2 | [Offer prefixes](r48/W14-DYAD-live-offers.md) and the [settlement frontier](r48/W14-DYAD-frontier.md) are separate. Independent move coding and repeat-player identification remain open. |
+| MEANING-persist | 2 | [Return by earlier volume](r48/W14-MEANING-edit-clock.md) covers five sites. The projection lacks acceptance, post age and reward clocks. A volume reference alone cannot establish motivation. |
 | BST2009 | 1 | Verify the original geometry and stimulus mapping independently or document the registered fallback. |
-| CHECK14 | 2 | Finish independent principal rebuilds and reconcile discrepancies across all six families. |
+| CHECK14 | 2 | [Earlier pulse replay](r48/W14-CHECK14-pair-replay.md) and the independent click reconstruction are filed. Independent principal fits remain open. |
 
 ## Capacity and release
 
@@ -292,3 +292,9 @@ These 24 comparisons passed the source, review, fixture and prerequisite checks.
 | PARAGON-stress1-simplex-0056 | 11:14:00 | 7,620 | 11,430 |
 | PARAGON-stress2-simplex-0056 | 11:14:00 | 7,620 | 11,430 |
 | PARAGON-stress2-centers-0056 | 11:39:00 | 6,870 | 10,305 |
+
+## Sunday work after the reserve emptied
+
+At 11:56:22 UTC the last eligible generated bank started. The 24 remaining long comparisons had missed the individual start times above. Ten shorter checks and five additional diary and calibration units fit the remaining clock using the existing roster limits. All 15 started and finished in five new blocks, consuming 214.797 CPU-seconds. Three longer banks already under way finished alongside them. The last start at 12:46:59 UTC left no reviewed work waiting. There is no extra capacity credit for an expired review or an unbuilt analysis.
+
+The [Sunday design](../design/stage-15/week14/SUNDAY.md), [revision rules](../design/stage-15/week14/REVISIONS.md), [typed spans](../design/stage-15/week14/SPANS.md), [decisions](../design/stage-15/week14/DECISIONS.md) and [calendar checks](../design/stage-15/week14/PAIRED_SUNDAY.md) distinguish the support of each comparison. No additional allowance or change to the Sunday clocks was required.

@@ -1,0 +1,21 @@
+# Week 14 · Revision and return opportunities
+
+DESIGN CHECK (2026-12-20)
+
+Lessons read: LESSONS sections 2 to 5 and CONTROLS section 1.
+
+Gates, null/alternative/direction: Under the null, the next operation need not restore the early pattern after a different middle operation. Under the alternative a first operation can recur even on a different post. Failure direction: repeated documents, ambiguous timestamps, missing follow-up and collapsing projects can inflate apparent persistence. Test these on invented sequences. There is no random assignment of changes. No exchangeable shuffle is claimed.
+
+Verdict bands per arm, exhaustive: a broken pin or event census fails the unit. Ineligible strata receive counts only. Otherwise report exposed descriptive comparisons, without a verdict or any change to the existing clock. No IDs, document contents or examples leave the private source. All three units are CPU only and follow BIND and CLOCK.
+
+## OVERLAY-stack-edits
+
+Reuse only the five fully replayed GO3 projections. Check the archive and historical licence identities and each derivative against the frozen collection. Attribute to Stack Exchange contributors, with CC BY-SA version dependent on contribution and revision. No content is reproduced. Count all retained changes and type 5 body edits, site scoped. Compare with the proposed 407,198 edits and 46,575 editors, without imposing those numbers. Remove editor-time ties. Keep a post only once per editor and site, at its earliest unambiguous body edit. For each editor with at least nine distinct posts, split this ordered sequence into thirds. Classify a surface edit by exact equality of the lowercased alphanumeric sequence before and after. A change in that sequence is the rival, regardless of the comment. Require at least two surface edits and a strict surface majority in the first third, then a strict other majority in the second. Measure the third-minus-second surface share, also matching quarter and log base two initial length across the two periods. Repeat in the opposite direction with the sign oriented to the original majority. Bootstrap 2,000 editor means where at least 11 editors contribute. Selection on the middle third can itself cause a rebound. This does not measure effort, underlying opportunity to edit, information preserved or a person independent across sites. Forecast 480 seconds, cap 1,800 CPU-seconds.
+
+## MEANING-edit-clock
+
+Audit the same projection for pre-edit acceptance, creation and award fields. Treat a missing field as unavailable. No current flag may be backdated. Predeclare a narrower activity comparison at 1 January 2022 UTC for each site separately. Include editors with a body revision in the preceding 90 days. Compare 30-day, 90-day and days 335 through 365 return to observed body editing between one and multiple baseline revisions. Require that site coverage extends across each window, else record censoring. A day is elapsed UTC time since the landmark, with day one beginning at the landmark. Report multiple minus one and a stratified 2,000 editor bootstrap. This is a volume reference only. Neither calendar coverage nor inactivity verifies observation of an individual, and this source alone cannot identify a low-reward cohort. Forecast 150 seconds, cap 600 CPU-seconds.
+
+## OVERLAY-schola-edits
+
+Reuse Minnesota NLP ScholaWrite all_sorted only under the existing research agreement. Stage 9 author and exact visible-state boundaries apply. Count the entire filtered release and interrupted sequences. Require unique timestamps, continuity of visible text, the same project and author, and positive elapsed times up to 30 minutes on both transitions. Contrast restoration of a pure insertion after deletion with restoration of a deletion after insertion using consecutive edit envelopes. Keep replacements in the third position as non-returns. No cross-project linking or global person estimates. Publish only pooled counts and aggregate conditional fractions across the five projects. Do not treat five projects as a population of independent writers. No calibration, verdict, quoted text or inferred manual input. This release cannot distinguish automation or measure later retained text outside the visible window. Forecast 300 seconds, cap 1,200 CPU-seconds.
