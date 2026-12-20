@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · All 20 one- and two-index controls completed
+
+The [0057 two-index mixture run](docs/exchange/r48/W14-PARAGON-rank2-mixture-0057.md) closes this block. Verify the center, factor and simplex comparisons for separated profiles as each finishes. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.
+
 ## December 20 · Two-index mixture control on diary 0056
 
 The [0056 two-index mixture run](docs/exchange/r48/W14-PARAGON-rank2-mixture-0056.md) is filed. Verify the 0057 two-index mixture control and the center and factor comparisons for separated profiles as each finishes. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.

@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the two-index mixture control on 0056. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the completed block of one- and two-index controls. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -144,3 +144,9 @@ Of the 48 ready jobs, 45 now have timings from the same method and diary. The ot
 The [0056 two-index mixture run](r48/W14-PARAGON-rank2-mixture-0056.md) completes the one- and two-index pair for this diary. The 0057 two-index control is running alongside the center and factor comparisons for separated profiles on both diaries. All five address the existing stability question. Coverage remains 31 of 75 milestones.
 
 Of the 47 ready jobs, 44 now have timings from the same method and diary. The others retain their original estimates. The queue represents 55.9 CPU-hours at the faster rate and 72.9 with the release margin. At this inspection the threefold target was 71.7 hours. The faster estimate falls short by 15.9 hours. Including the release margin puts the estimate 1.1 hours above target. Both estimates cover the 23.9 usable CPU-hours before Sunday's start cutoff. The forecast for five waiting jobs now uses both 0056 mixture timings.
+
+## December 20 at 08:29 UTC
+
+The [0057 two-index mixture run](r48/W14-PARAGON-rank2-mixture-0057.md) completes the block of 20 controls. Both diaries now have one- and two-index runs for each of five methods, with 200 simulated datasets per run. These checks address the same stability question. Independent verification and the remaining profile comparisons are still open. Coverage remains 31 of 75 milestones.
+
+Of the 46 ready jobs, 43 now have timings from the same method and diary. The others retain their original estimates. The queue represents 54.1 CPU-hours at the faster rate and 70.5 with the release margin. At this inspection the threefold target was 70.2 hours. The faster estimate falls short by 16.1 hours. Including the release margin puts the estimate 0.4 hours above target. Both estimates cover the 23.4 usable CPU-hours before Sunday's start cutoff. The forecast for five waiting jobs now uses both 0057 mixture timings.
