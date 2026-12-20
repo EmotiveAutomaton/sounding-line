@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the two diary crossover comparisons and the 0056 center stress check. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through both diary crossover comparisons and both rank-one center stress checks. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -231,3 +231,9 @@ Five workers were busy, 14 jobs ready and 19 outside their start windows. Three 
 The [0056 center check](r48/W14-PARAGON-stress1-centers-0056.md) tests how the fitted profiles respond to missing reports and a heavier concentration at the bottom of the scale. Its 0057 counterpart is running. The [0057 crossover](r48/W14-PARAGON-crossover-0057.md) completes the two registered diary comparisons. The extra respect and comfort comparison uses fields available in 0057 only. Both diaries were previously examined. Neither comparison closes the full row.
 
 Five workers were active, 12 jobs ready and 19 outside their start windows. All 12 have observed timings for the same method and diary. They represent 9.9 to 14.3 CPU-hours against 12.2 usable hours before the Sunday cutoff. The threefold reserve target was 36.7 hours, a shortfall of 22.4 to 26.8 CPU-hours. Four 0056 simplex jobs need a slot before 11:14 UTC.
+
+## December 20 at 11:22 UTC
+
+The [0057 center stress check](r48/W14-PARAGON-stress1-centers-0057.md) completes the pair with [0056](r48/W14-PARAGON-stress1-centers-0056.md). Both use generated responses with missing reports and extra weight in the lowest category. They extend the stability comparison. Both factor checks under the same conditions remain in progress.
+
+Four 0056 simplex jobs missed their 11:14 UTC start deadline while all five slots were occupied. That leaves 23 held without charge. Seven jobs were ready, all with timings for the same method and diary. They represent 4.5 to 6.5 CPU-hours against 11.2 usable hours before the Sunday cutoff. The threefold reserve target of 33.5 hours exceeds the waiting work by 26.9 to 28.9 CPU-hours. These estimates exclude work already running. Two 0056 center jobs need to start before 11:39 UTC.

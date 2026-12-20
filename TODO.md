@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Rank-one center stress checks on both diaries
+
+The 0057 curved ordinal check took the slot released by the center stress test. Verify its receipt, the two overlap runs and both factor stress tests as they finish. Check the two remaining 0056 center starts before 11:39 UTC and two 0056 factor starts before 12:12:20 UTC. Retain the four expired simplex IDs without charge.
+
 ## December 20 · Both diary crossover checks and the 0056 center stress check
 
 The 0057 crossover completed its block. Retain the shared diary contrasts separately from the 0057-only comparison. Check the remaining 0057 center run, both factor stress tests and both 0056 overlap runs on completion. Reconcile four simplex starts against 11:14 UTC and two center starts against 11:39 UTC. Keep unstarted IDs without charge.

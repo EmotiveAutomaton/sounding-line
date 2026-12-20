@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Rank-one center stress checks on both diaries
+
+At 11:22 UTC, 127 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, seven ready and 23 outside their start windows. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.
+
 ## December 20 · Both diary crossover checks and the 0056 center stress check
 
 At 11:07 UTC, 126 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 12 ready and 19 outside their start windows. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.

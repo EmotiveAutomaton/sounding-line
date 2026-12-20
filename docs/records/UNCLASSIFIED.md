@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3524 legacy records retained; 12 reviewed annotations; 3512 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3525 legacy records retained; 12 reviewed annotations; 3513 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2513,6 +2513,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-simplex-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L611) |
 | [S15-W14-PARAGON-stability](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stability.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L83) |
 | [S15-W14-PARAGON-stress1-centers-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1003) |
+| [S15-W14-PARAGON-stress1-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1011) |
 | [S15-W14-PARAGON-stress1-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L947) |
 | [S15-W14-PARAGON-stress1-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L931) |
 | [S15-W14-PARAGON-transfer](../../results/phase_2_4_stage_15/WEEK14/PARAGON-transfer.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L67) |

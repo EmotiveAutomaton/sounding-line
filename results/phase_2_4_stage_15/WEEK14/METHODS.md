@@ -1007,3 +1007,11 @@ How often does centers flag an extra direction under adverse observation in 0056
 Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py). The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
 
 [Report and table](../../../docs/exchange/r48/W14-PARAGON-stress1-centers-0056.md) · [Receipt](PARAGON-stress1-centers-0056.json)
+
+### S15-W14-PARAGON-stress1-centers-0057
+
+How often does centers flag an extra direction under adverse observation in 0057 and rank1? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py). The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-stress1-centers-0057.md) · [Receipt](PARAGON-stress1-centers-0057.json)
