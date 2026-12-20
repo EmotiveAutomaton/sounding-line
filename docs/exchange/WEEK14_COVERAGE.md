@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through both diary crossover comparisons and both rank-one center stress checks. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the 0056 factor check for overlapping profiles and the 0057 rank-one factor stress check. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -237,3 +237,9 @@ Five workers were active, 12 jobs ready and 19 outside their start windows. All 
 The [0057 center stress check](r48/W14-PARAGON-stress1-centers-0057.md) completes the pair with [0056](r48/W14-PARAGON-stress1-centers-0056.md). Both use generated responses with missing reports and extra weight in the lowest category. They extend the stability comparison. Both factor checks under the same conditions remain in progress.
 
 Four 0056 simplex jobs missed their 11:14 UTC start deadline while all five slots were occupied. That leaves 23 held without charge. Seven jobs were ready, all with timings for the same method and diary. They represent 4.5 to 6.5 CPU-hours against 11.2 usable hours before the Sunday cutoff. The threefold reserve target of 33.5 hours exceeds the waiting work by 26.9 to 28.9 CPU-hours. These estimates exclude work already running. Two 0056 center jobs need to start before 11:39 UTC.
+
+## December 20 at 11:36 UTC
+
+The [0056 factor check](r48/W14-PARAGON-overlap-factors-0056.md) uses overlapping profiles. The [0057 factor stress check](r48/W14-PARAGON-stress1-factors-0057.md) uses a single underlying direction, missing reports and extra weight in the lowest category. The two checks address different questions about stability. The 0056 counterpart to the stress check is running.
+
+All five workers were busy. The 5 waiting jobs represent 3.3 to 4.8 CPU-hours based on observed durations for the same method and diary. Usable capacity before the Sunday cutoff was 10.2 CPU-hours. The threefold target of 30.6 hours exceeds the waiting work by 25.8 to 27.2 hours. These estimates exclude the five active jobs and 23 past their start windows. The 0056 curved center check started before the 11:39 UTC deadline.

@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Factor checks for overlapping profiles and uneven reporting
+
+Verify the 0056 overlap center and factor stress runs, both curved ordinal checks and the 0056 curved center check as they finish. Reconcile the 0056 rank-two center stress start against 11:39 UTC and the two 0056 factor starts against 12:12:20 UTC. Retain the original IDs for missed starts without charge.
+
 ## December 20 · Rank-one center stress checks on both diaries
 
 The 0057 curved ordinal check took the slot released by the center stress test. Verify its receipt, the two overlap runs and both factor stress tests as they finish. Check the two remaining 0056 center starts before 11:39 UTC and two 0056 factor starts before 12:12:20 UTC. Retain the four expired simplex IDs without charge.
