@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Two-index factor control on diary 0057
+
+At 06:52 UTC, 106 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). The 0056 two-index factor job and four mixture jobs were running. The 51 ready jobs include both calendar checks. The [reserve forecast](exchange/WEEK14_COVERAGE.md) uses both 0057 factor timings. Both Sunday handoffs remain due.
+
 ## December 20 · One-index factor controls on both diaries
 
 After the 0056 factor run, 105 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Two factor jobs and three mixture jobs were running. The 52 ready jobs include both calendar checks. The [reserve forecast](exchange/WEEK14_COVERAGE.md) includes the two measured factor timings. Both Sunday handoffs remain due.
