@@ -1,8 +1,8 @@
-46 reviewed units waiting, longest queued 7.70 h. 5 running. 111/162 registered units complete locally (68.5%). 8.46 hours to Sunday handoff.
+45 reviewed units waiting, longest queued 7.86 h. 5 running. 112/162 registered units complete locally (69.1%). 8.31 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T08:32:25.844954+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T08:41:41.679361+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 [Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
 
@@ -171,16 +171,17 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 - [PARAGON-rank2-mixture-0056](r48/W14-PARAGON-rank2-mixture-0056.md) · 5388.47 CPU-seconds.
 - [PARAGON-separated-ordinal-0057](r48/W14-PARAGON-separated-ordinal-0057.md) · 1097.72 CPU-seconds.
 - [PARAGON-separated-ordinal-0056](r48/W14-PARAGON-separated-ordinal-0056.md) · 634.75 CPU-seconds.
+- [PARAGON-separated-centers-0057](r48/W14-PARAGON-separated-centers-0057.md) · 5962.95 CPU-seconds.
 - [PARAGON-crossover-0056](r48/W14-PARAGON-crossover-0056.md) · 2.39 CPU-seconds.
 
 ## Reserve work
 
-The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 5 running, 43 in live plans and 22 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
+The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 5 running, 42 in live plans and 23 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
 
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 296292.328 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 63,900.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 302255.281 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 60,525.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -296,12 +297,12 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-rank2-mixture-0056 | [report](r48/W14-PARAGON-rank2-mixture-0056.md) | complete 5388.4688 | 8620 | 12930 |
 | PARAGON-separated-ordinal-0057 | [report](r48/W14-PARAGON-separated-ordinal-0057.md) | complete 1097.7188 | 2870 | 4305 |
 | PARAGON-separated-ordinal-0056 | [report](r48/W14-PARAGON-separated-ordinal-0056.md) | complete 634.7500 | 2120 | 3180 |
-| PARAGON-separated-centers-0057 | running | reserved 14805 | 9870 | 14805 |
+| PARAGON-separated-centers-0057 | [report](r48/W14-PARAGON-separated-centers-0057.md) | complete 5962.9531 | 9870 | 14805 |
 | PARAGON-separated-centers-0056 | running | reserved 10305 | 6870 | 10305 |
 | PARAGON-separated-factors-0057 | running | reserved 13305 | 8870 | 13305 |
 | PARAGON-separated-factors-0056 | running | reserved 8805 | 5870 | 8805 |
 | PARAGON-separated-simplex-0057 | running | reserved 16680 | 11120 | 16680 |
-| PARAGON-separated-simplex-0056 | ready | — | 7620 | 11430 |
+| PARAGON-separated-simplex-0056 | running | reserved 11430 | 7620 | 11430 |
 | PARAGON-separated-mixture-0057 | ready | — | 11870 | 17805 |
 | PARAGON-separated-mixture-0056 | ready | — | 8620 | 12930 |
 | PARAGON-overlap-ordinal-0057 | ready | — | 2870 | 4305 |

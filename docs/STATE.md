@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Center comparison on 0057 with separated profiles
+
+At 08:40 UTC, 112 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). The 0056 center comparison and both pairs of factor and simplex comparisons were running. The 45 ready jobs include both calendar checks. The [reserve forecast](exchange/WEEK14_COVERAGE.md) now includes a third center timing for 0057. Both Sunday handoffs remain due.
+
 ## December 20 · All 20 one- and two-index controls completed
 
 At 08:29 UTC, 111 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five comparisons for separated profiles were running across the two diaries. The 46 ready jobs include both calendar checks. The [reserve forecast](exchange/WEEK14_COVERAGE.md) now uses both mixture timings for each diary. Both Sunday handoffs remain due.

@@ -319,3 +319,9 @@ The 0057 two-index mixture run used 7,357.297 CPU-seconds. The source and fixtur
 The block closed at 08:28 UTC. Its 20 receipts cover both index counts, five methods and two diaries. All 4,000 checkpoints reconciled with the reviewed runs. The block used 89,924.672 CPU-seconds including this last run. The block receipt adds no separate job or charge.
 
 At 08:29 UTC the five Gear 2 workers held live leases and had fresh output. The [46 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) awaited shared capacity. Both calendar checks had cleared their prerequisites. Charges and active reservations totaled 360,192.33 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 55.3, 39.2 and 628.9 GiB. No new failure, stale lease or delivery error required intervention. Spark had no shared allocation for this queue.
+
+## December 20 · Center comparison on 0057 with separated profiles
+
+The 0057 center comparison for separated profiles used 5,962.953 CPU-seconds. The source and fixture, ten-set pilot, native exit and charge matched the reviewed plan and reservation. All 200 checkpoint identities and digests passed verification. The rebuilt summary agreed with the terminal. The same slot went to PARAGON-separated-simplex-0056 after 5.7 seconds (0.0016 slot-hours).
+
+At 08:40 UTC the five Gear 2 workers held live leases and had fresh output. The [45 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) awaited shared capacity. Both calendar checks had cleared their prerequisites. Charges and active reservations totaled 362,780.28 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 55.0, 38.9 and 628.8 GiB. No new failure, stale lease or delivery error required intervention. Spark had no shared allocation for this queue.
