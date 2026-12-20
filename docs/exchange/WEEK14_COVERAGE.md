@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through both ordinary 0057 center controls. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the separated-profile ordinal checks on both diaries. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -72,3 +72,9 @@ Five occupied slots had 61 reviewed jobs waiting. Their original estimates total
 The [two-index 0057 center control](r48/W14-PARAGON-rank2-centers-0057.md) completes the ordinary one- and two-index center checks on both diaries. The simplex and stress checks still bear on the same comparison, so coverage remains 31 of 75 milestones.
 
 Five workers were active. The 60 waiting jobs total 125.5 CPU-hours at their original estimates. Substituting observed timings for 18 comparable jobs gives 113.1 CPU-hours at the faster rate and 118.0 with the release margin. The threefold target was 117.4 CPU-hours. The faster scenario falls short by 4.3 hours and the slower one exceeds it by 0.6. Both cover the 39.1 usable CPU-hours to the Sunday start cutoff. The original admission limits stand.
+
+## December 20 at 04:57 UTC
+
+The ordinal checks on three separated profiles now cover the schedules of [0056](r48/W14-PARAGON-separated-ordinal-0056.md) and [0057](r48/W14-PARAGON-separated-ordinal-0057.md). Both belong to the existing stability comparison. Its other models and stress checks are still open, leaving coverage at 31 of 75 milestones.
+
+Five workers were active and 58 reviewed jobs were ready. The original estimates total 120.9 CPU-hours. Substituting measured times for 18 comparable jobs gives 108.2 hours at the faster rate and 113.4 with the release margin. The shortfall against the threefold target of 115.4 hours is 1.9 to 7.2 hours. Even the faster scenario covers about 2.8 times the 38.5 usable CPU-hours to the Sunday cutoff. Reprice the simplex and factor runs from their own completions.

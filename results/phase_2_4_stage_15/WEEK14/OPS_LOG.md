@@ -237,3 +237,11 @@ At 04:38 UTC all five Gear 2 workers held valid leases and had fresh output. Bot
 The two-index 0057 center simulation used 6,100.953 CPU-seconds. The measured exit matched its reservation. The source and fixture, ten-set pilot and 200 distinct checkpoint identities and digests passed review. The reconstructed summary matched the terminal. The next reservation went to PARAGON-separated-ordinal-0056 after 6.2 seconds (0.0017 slot-hours).
 
 At 04:47 UTC all five Gear 2 workers had valid leases and fresh output. The [60 waiting jobs](../../../docs/exchange/WEEK14_COVERAGE.md) include both paired calendars, which await slots alone. The account including active reservations stood at 281,436.59 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 56.8, 41.1 and 629.1 GiB. No unresolved failure, missed delivery or stale lease called for a restart. Spark served a separate workload.
+
+## December 20 · Separated profiles on two diary schedules
+
+The 0056 and 0057 ordinal simulations used 634.750 and 1,097.719 CPU-seconds respectively. Each passed its source and fixture checks, ten-set pilot and 200-set identity and digest review. Both rebuilt summaries matched. The native exits and charges reconciled with the reservations.
+
+The same slots went to PARAGON-rank2-simplex-0056 after 6.3 seconds and PARAGON-rank1-factors-0057 after 5.6 seconds, for 0.0033 slot-hours between completions and reservations. The 0057 process exited during the first inspection. A second inspection confirmed both successors and the other three workers. No recovery was needed.
+
+At 04:57 UTC all five Gear 2 slots were occupied. The [58 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) include both calendars, which await capacity alone. Charges including active reservations were 300,419.06 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 55.6, 38.2 and 629.1 GiB. No new failure or stale lease appeared. Spark had no shared allocation for this work.

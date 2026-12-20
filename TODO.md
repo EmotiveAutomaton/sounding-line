@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Separated profiles on two diary schedules
+
+The [0056](docs/exchange/r48/W14-PARAGON-separated-ordinal-0056.md) and [0057](docs/exchange/r48/W14-PARAGON-separated-ordinal-0057.md) separated-profile ordinal runs are complete. Check each simplex and factor run against its own saved inventory. Use the measured costs to update the reserve. The two daily calendars still await shared slots.
+
 ## December 20 · Second 0057 center control
 
 The [two-index 0057 inventory](docs/exchange/r48/W14-PARAGON-rank2-centers-0057.md) completes the ordinary center controls on both diaries. Check the two separated ordinal simulations and the continuing simplex runs against their own inventories. Keep the paired calendars ready for shared capacity.

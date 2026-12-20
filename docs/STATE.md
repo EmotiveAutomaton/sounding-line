@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Separated profiles on two diary schedules
+
+The [Week 14 return](exchange/WEEK14_RETURN.md) records both ordinal checks. At 04:57 UTC, 99 of 162 jobs had verified local receipts, five were running and 58 were ready. The [measured reserve](exchange/WEEK14_COVERAGE.md) covers the Sunday window but falls short of the threefold target. Keep both Sunday handoffs.
+
 ## December 20 · Second 0057 center control
 
 The [Week 14 return](exchange/WEEK14_RETURN.md) includes the two-index 0057 simulation. At 04:47 UTC, 97 of 162 jobs had verified local receipts, five were running and 60 were ready. The [timing estimates](exchange/WEEK14_COVERAGE.md) now fall on either side of the threefold reserve target. Both Sunday returns remain due.
