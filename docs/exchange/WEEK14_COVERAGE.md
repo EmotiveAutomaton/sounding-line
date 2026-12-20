@@ -1,8 +1,8 @@
 # Week 14 · How much of the sheet has been done?
 
-This estimate includes the Sunday additions through the benchmark fallback. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This estimate includes the Sunday additions through the adjacent-report block. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
-**Estimated scope covered is 45 of 75 milestones, or 60.0%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 20 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
+**Estimated scope covered is 46 of 75 milestones, or 61.3%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 21 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
 
 | Named row | Milestones | What would advance it |
 |---|---:|---|
@@ -17,7 +17,7 @@ This estimate includes the Sunday additions through the benchmark fallback. The 
 | OVERLAY-stack | 2 | [Five sites](r48/W14-OVERLAY-stack-edits.md) have a comparison on distinct posts. Resolve the proposed population against the broader edit census and measure exposure to editable posts. |
 | OVERLAY-coauthor | 2 | [Spaced openings](r48/W14-OVERLAY-writing-spaced.md) follow an [insufficient consecutive sample](r48/W14-OVERLAY-writing-return.md). Separate physical editing costs from suggestion handling and retention. |
 | OVERLAY-schola | 2 | [Continuous triples](r48/W14-OVERLAY-schola-edits.md) compare insertions and deletions within project and author. Manual versus automatic operations and long-term retention are unresolved. |
-| REPAIR-paired0057 | 1 | Test empirical clock displacement, reference leakage and loading changes on the observed calendar. |
+| REPAIR-paired0057 | 2 | [Conditional anger forecasts](r48/W14-REPAIR-adjacent-criticism-0057.md) and [sadness forecasts](r48/W14-REPAIR-adjacent-disregard-0057.md) now include a deliberately vulnerable comparison item. A valid event clock, reference and matched false-positive study remain open. |
 | REPAIR-paired0039 | 1 | [Observed calendar stress test](r48/W14-REPAIR-calendar-0039.md) uses generated ratings. A qualified empirical event and unaffected reference are still needed. |
 | REPAIR-paired0072 | 1 | [Observed calendar stress test](r48/W14-REPAIR-calendar-0072.md) uses generated ratings. A qualified empirical event and unaffected reference are still needed. |
 | REPAIR-role | 2 | [Within-person comparison](r48/W14-REPAIR-role-within.md) has repeated and changed role support. Check selection and identity beyond a shared category. |
@@ -306,3 +306,7 @@ The final start emptied the list at 13:20:21 UTC. Twenty game comparisons, five 
 The game analysis now compares [play histories](../design/stage-15/week14/HISTORY.md) with [one fixed sham schedule](../design/stage-15/week14/HISTORY_PLACEBO.md), checks [shared estimation error](../design/stage-15/week14/DISPLACEMENT.md) and changes the observation horizon for [selective return](../design/stage-15/week14/RETURN_SELECTION.md). A stationary refit at the measured mean of 316.6 CPU-seconds per history fit would need about 63,300 CPU-seconds for 200 panels on one clock alone. No complete bank fits the remaining Sunday window. A single sham cannot replace it.
 
 The [diary transfer](../design/stage-15/week14/DIARY_TRANSFER.md) uses the same five predictors in both sources. It cannot establish disjoint membership. The [benchmark](../design/stage-15/week14/BENCHMARK.md) leaves the absent forecasts missing. The 24 original start holds, the earlier budgets and the Sunday appointments stand.
+
+## Sunday · Adjacent reports
+
+The [adjacent-report design](../design/stage-15/week14/ADJACENT.md) takes the 0057 timing audit to a first conditional comparison. The 0056 runs keep [criticism](r48/W14-REPAIR-adjacent-criticism-0056.md) and [disregard](r48/W14-REPAIR-adjacent-disregard-0056.md) separate. All four compare the same earlier information within a diary, with and without changes by lag. Subtracting the companion rating is a separate descriptive sensitivity with no claim of an unaffected item. This adds one milestone to REPAIR-paired0057. The ready list emptied at 13:28:44 UTC. Completion is 183 of 207 jobs, or 88.4%. Both handoffs and independent review remain separate.

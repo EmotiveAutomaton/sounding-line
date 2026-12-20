@@ -1,6 +1,6 @@
 """Publish the complete Sunday registry, including the shorter CPU blocks."""
 import argparse
-from tools import week14_benchmark as q
+from tools import week14_adjacent as q
 from tools import week14_return as filing
 from runners.drive.cards.week14 import require
 from runners.stage14.common import read
@@ -37,6 +37,8 @@ DETAIL.update({k: ('RETURN_SELECTION', 'Selective return could change the estima
 DETAIL.update({k: ('DIARY_TRANSFER', 'A source-selected component map could improve target item log loss beyond the direct forecast, even after excluding matching situations.', 'Frozen gain over Direct')
                for k in q.BRIDGE})
 DETAIL['BST2009-aggregate'] = ('BENCHMARK', 'The available points allow a direct comparison and bounds. Missing path labels prevent individual reconstruction.', 'Paired absolute error')
+DETAIL.update({k: ('ADJACENT', 'A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.', 'Smooth gain')
+               for k in q.NEW})
 GENERATED = {'CHECK14-pair-replay','REPAIR-calendar-0039','REPAIR-calendar-0072'}
 _previous_scope = filing.scope
 
@@ -151,6 +153,21 @@ def sunday_verify(k):
             else:
                 require(parts[0][1][0]==cells['Whole selected size'],'Transfer selection')
         require(agreement==cells['Paired halves selecting same full size'],'Transfer agreement')
+    if k in q.NEW:
+        a = rec['aggregate']
+        cells = {label:value for label,value,_ in a['rows']}
+        require(cells['Adjacent pairs']>=cells['Ordered within one day']>=cells['Complete pairs']
+                >=cells['Contributors']>=100,'Adjacent support')
+        if k.endswith('0057'):
+            require(cells['Adjacent pairs']==20905,'Changed interaction clock')
+        for shift in (-1,0,1):
+            labels = [f'Shift {shift} band {j}' for j in range(1,5)]
+            require(sum(cells[z+' pairs'] for z in labels)==cells['Earlier high cue'],'Lag coverage')
+            for z in labels:
+                n = cells[z+' people']
+                require(0<=n<=min(cells[z+' pairs'],cells['Contributors']),'Band support')
+                require([v for key,v in a['sizes'].items() if key.startswith(z+' loading ')]
+                        ==([n]*4 if n>=20 else []),'Band release')
     return rec
 
 
@@ -159,7 +176,7 @@ filing.verify = sunday_verify
 
 def build():
     prior = q.SUNDAY+q.REVISION+q.SPANS+q.DECISIONS+q.PAIRED
-    require(set(DETAIL)==set(prior+HISTORY+q.PLACEBO+q.DISPLACEMENT+q.RETENTION+q.BRIDGE+q.NEW), 'Missing study description')
+    require(set(DETAIL)==set(prior+HISTORY+q.PLACEBO+q.DISPLACEMENT+q.RETENTION+q.BRIDGE+q.BENCHMARK+q.NEW), 'Missing study description')
     original = filing.register
 
     def register(u, rec):

@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Adjacent diary reports before the Sunday handoff
+
+The ready list emptied at 13:28:44 UTC. All four new comparisons closed by 13:28:47 UTC. The workstation remains in Gear 2 with no live research worker. [Week 14](exchange/WEEK14_RETURN.md) covers 183 of 207 registered jobs. The [whole sheet](exchange/WEEK14_COVERAGE.md) has 46 of 75 milestones. Twenty-four simulations missed their separate start windows. Keep the Sunday cutoffs and both handoffs. Restore the final packet using the Sunday publisher only after checking the roster.
+
 ## December 20 · Player histories, diary transfer and the published benchmark
 
 The final admission emptied the ready list at 13:20:21 UTC. All six blocks finished by 13:20:25 UTC in Gear 2. [Week 14](exchange/WEEK14_RETURN.md) has 179 completed jobs out of 203. The 24 longer simulations missed their registered start times and used no allowance. The [whole sheet](exchange/WEEK14_COVERAGE.md) is at 45 of 75 milestones after the benchmark comparison. No full row is counted as closed. The Sunday handoffs remain due at 17:00 UTC. Use the Sunday publisher and its remote confirmation check.

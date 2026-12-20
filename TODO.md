@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Adjacent diary reports before the Sunday handoff
+
+Keep the adjacent-report forecasts separate from a causal recovery test. Verify the release inventory, 24 late-start holds and separate Week 13 and Week 14 handoffs. A confirmed event clock and a defensible comparison item would reopen recovery inference. The remaining per-row requirements are in [Week 14 coverage](docs/exchange/WEEK14_COVERAGE.md).
+
 ## December 20 · Player histories, diary transfer and the published benchmark
 
 Preserve the six completed blocks and the 24 uncharged comparison IDs. The remaining game interpretation depends on a full stationary refit with the same model search. Keep actual and generated evidence separate. Finish the Sunday snapshot, independent checks and separate Week 13 and Week 14 handoffs. No rollover of the old clock. See [remaining work](docs/exchange/WEEK14_COVERAGE.md).

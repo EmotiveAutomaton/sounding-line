@@ -106118,4 +106118,80 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Coverage or exploratory comparison only. No confirmatory conclusion. The original retrospective query-to-point key, independent Figure 9 path coding, and participant judgments are unavailable in these inputs. No guessed stimulus labels, path fits, independent participant validation or reconstructed predictions. The reversal check is synthetic.
 
 BST2009 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-BST2009-aggregate.md).
+
+### S15-W14-REPAIR-adjacent-criticism-0057
+
+Does the time since a report of criticism improve the forecast of the next anger rating in 0057? A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.
+
+**Method.** Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Adjacent pairs | 20905 |  pairs |
+| Ordered within one day | 20905 |  pairs |
+| Complete pairs | 20905 |  pairs |
+| Contributors | 1678 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-adjacent-criticism-0057.md).
+
+### S15-W14-REPAIR-adjacent-disregard-0057
+
+Does the time since a report of disregard improve the forecast of the next sadness rating in 0057? A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.
+
+**Method.** Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Adjacent pairs | 20905 |  pairs |
+| Ordered within one day | 20905 |  pairs |
+| Complete pairs | 20905 |  pairs |
+| Contributors | 1678 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-adjacent-disregard-0057.md).
+
+### S15-W14-REPAIR-adjacent-criticism-0056
+
+Does the time since a report of criticism improve the forecast of the next anger rating in 0056? A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.
+
+**Method.** Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Adjacent pairs | 11755 |  pairs |
+| Ordered within one day | 11755 |  pairs |
+| Complete pairs | 11755 |  pairs |
+| Contributors | 303 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-adjacent-criticism-0056.md).
+
+### S15-W14-REPAIR-adjacent-disregard-0056
+
+Does the time since a report of disregard improve the forecast of the next sadness rating in 0056? A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.
+
+**Method.** Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Adjacent pairs | 11755 |  pairs |
+| Ordered within one day | 11755 |  pairs |
+| Complete pairs | 11755 |  pairs |
+| Contributors | 303 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-adjacent-disregard-0056.md).
 <!-- End Week 14 evidence -->

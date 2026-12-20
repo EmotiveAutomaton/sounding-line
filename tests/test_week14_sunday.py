@@ -129,3 +129,16 @@ def test_frozen_diary_matches_direct_scoring_and_held_labels():
     table = model.loss_table(c,y,p)
     direct = model.means(model.t.loss(pred[c],y),p)
     assert np.allclose(-table@np.log(pred.flatten()),direct)
+
+
+def test_adjacent_reference_ignores_held_outcomes():
+    import numpy as np
+    from runners.drive.cards import week14_adjacent as model
+    assert model.fixture('REPAIR-adjacent-criticism-0057')['penalties']==8
+    assert model.bands([89,90,240,720,1440],1).tolist()==[1,2,3,3,3]
+    p = np.arange(50)
+    x = np.linspace(0,5,len(p))
+    keep = p%5!=0
+    y = 2*x
+    y[~keep] = 500
+    assert np.isclose(model.neutral_slope(y,x,p,keep),2)

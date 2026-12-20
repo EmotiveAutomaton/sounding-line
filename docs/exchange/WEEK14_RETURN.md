@@ -1,8 +1,8 @@
-Ready list empty since 2026-12-20T13:20:21 UTC. Snapshot at 2026-12-20T13:22:55 UTC. No eligible unit waiting. 24 outside the start window. 0 running. 179/203 registered units complete locally (88.2%). 3.62 hours to Sunday handoff.
+Ready list empty since 2026-12-20T13:28:44 UTC. Snapshot at 2026-12-20T13:30:22 UTC. No eligible unit waiting. 24 outside the start window. 0 running. 183/207 registered units complete locally (88.4%). 3.49 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T13:22:55.057525+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T13:30:22.116336+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 [Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
 
@@ -53,6 +53,10 @@ Each report links to its contrasts, exclusions and numerical table. The first me
 - [PARAGON-bridge-factors](r48/W14-PARAGON-bridge-factors.md) · Does the factors response map transfer from diary 0057 to diary 0056 beyond a direct forecast? 163.094 CPU-seconds.
 - [PARAGON-bridge-ordinal](r48/W14-PARAGON-bridge-ordinal.md) · Does the ordinal response map transfer from diary 0057 to diary 0056 beyond a direct forecast? 62.156 CPU-seconds.
 - [BST2009-aggregate](r48/W14-BST2009-aggregate.md) · How closely do the published model markers match the digitized judgments without a path mapping? 2.016 CPU-seconds.
+- [REPAIR-adjacent-criticism-0057](r48/W14-REPAIR-adjacent-criticism-0057.md) · Does the time since a report of criticism improve the forecast of the next anger rating in 0057? 3.297 CPU-seconds.
+- [REPAIR-adjacent-disregard-0057](r48/W14-REPAIR-adjacent-disregard-0057.md) · Does the time since a report of disregard improve the forecast of the next sadness rating in 0057? 2.953 CPU-seconds.
+- [REPAIR-adjacent-criticism-0056](r48/W14-REPAIR-adjacent-criticism-0056.md) · Does the time since a report of criticism improve the forecast of the next anger rating in 0056? 2.500 CPU-seconds.
+- [REPAIR-adjacent-disregard-0056](r48/W14-REPAIR-adjacent-disregard-0056.md) · Does the time since a report of disregard improve the forecast of the next sadness rating in 0056? 2.188 CPU-seconds.
 
 ## Three decisions worth checking
 
@@ -278,7 +282,7 @@ The start window closed for the following jobs before a slot opened. Admission r
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 379749.906 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 0.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 379760.844 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 0.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -485,6 +489,10 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-bridge-factors | [report](r48/W14-PARAGON-bridge-factors.md) | complete 163.0938 | 1100 | 2400 |
 | PARAGON-bridge-ordinal | [report](r48/W14-PARAGON-bridge-ordinal.md) | complete 62.1562 | 1100 | 2400 |
 | BST2009-aggregate | [report](r48/W14-BST2009-aggregate.md) | complete 2.0156 | 50 | 240 |
+| REPAIR-adjacent-criticism-0057 | [report](r48/W14-REPAIR-adjacent-criticism-0057.md) | complete 3.2969 | 480 | 1200 |
+| REPAIR-adjacent-disregard-0057 | [report](r48/W14-REPAIR-adjacent-disregard-0057.md) | complete 2.9531 | 480 | 1200 |
+| REPAIR-adjacent-criticism-0056 | [report](r48/W14-REPAIR-adjacent-criticism-0056.md) | complete 2.5000 | 480 | 1200 |
+| REPAIR-adjacent-disregard-0056 | [report](r48/W14-REPAIR-adjacent-disregard-0056.md) | complete 2.1875 | 480 | 1200 |
 
 ## Coverage and reopening conditions
 

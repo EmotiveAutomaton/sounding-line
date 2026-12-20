@@ -458,3 +458,9 @@ All 26 terminals and their measured child charges agree. The six blocks used 4,8
 The five transfer workers each saved 101 batches with a full-source fit and 100 partition pairs. Each group includes five held situation sets in addition to the full context fit. The game comparisons preserve the original timing support and the explicit exception for future information. Retention restricts the horizon to the fourth play. The benchmark uses the aggregate fallback. No source rows or fit files are part of the release.
 
 At 13:20:21 UTC no reviewed work remained in the queue. The final block closed at 13:20:25 UTC. Earlier gaps include time spent writing and qualifying successors. The full recorded completion count, the clock holds and [whole-sheet coverage](../../../docs/exchange/WEEK14_COVERAGE.md) have separate denominators.
+
+## December 20 · Adjacent diary reports
+
+Block 1797773312473028300 admitted four comparisons in Gear 2. The last start at 13:28:44 UTC left the ready list empty. The block closed at 13:28:47 UTC. The four measured jobs used 10.9375 CPU-seconds. The common sampling counts agree within each diary. Each of three timing assignments accounts for every earlier high-cue pair. The reference item may respond to the same situation. The conditional forecasts use no later rating as input.
+
+[Aggregate reports](../../../docs/exchange/WEEK14_RETURN.md) cover 183 of 207 registered comparisons. Week 14 charges are 379,760.844 CPU-seconds including 1,174.578 for checks. No allowances changed. The existing 24 start holds remain uncharged. The [coverage table](../../../docs/exchange/WEEK14_COVERAGE.md) lists the remaining evidence requirements. Use 14:00 UTC for new starts to close, 15:30 for drain, 16:15 for seal and 17:00 for the separate handoffs.

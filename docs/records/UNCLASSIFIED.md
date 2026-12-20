@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3577 legacy records retained; 12 reviewed annotations; 3565 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3581 legacy records retained; 12 reviewed annotations; 3569 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2564,6 +2564,10 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-stress2-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress2-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1075) |
 | [S15-W14-PARAGON-stress2-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress2-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1067) |
 | [S15-W14-PARAGON-transfer](../../results/phase_2_4_stage_15/WEEK14/PARAGON-transfer.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L67) |
+| [S15-W14-REPAIR-adjacent-criticism-0056](../../results/phase_2_4_stage_15/WEEK14/REPAIR-adjacent-criticism-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1451) |
+| [S15-W14-REPAIR-adjacent-criticism-0057](../../results/phase_2_4_stage_15/WEEK14/REPAIR-adjacent-criticism-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1435) |
+| [S15-W14-REPAIR-adjacent-disregard-0056](../../results/phase_2_4_stage_15/WEEK14/REPAIR-adjacent-disregard-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1459) |
+| [S15-W14-REPAIR-adjacent-disregard-0057](../../results/phase_2_4_stage_15/WEEK14/REPAIR-adjacent-disregard-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1443) |
 | [S15-W14-REPAIR-calendar-0039](../../results/phase_2_4_stage_15/WEEK14/REPAIR-calendar-0039.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1211) |
 | [S15-W14-REPAIR-calendar-0072](../../results/phase_2_4_stage_15/WEEK14/REPAIR-calendar-0072.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1219) |
 | [S15-W14-REPAIR-certainty-0056](../../results/phase_2_4_stage_15/WEEK14/REPAIR-certainty-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L683) |

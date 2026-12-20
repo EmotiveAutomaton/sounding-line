@@ -1431,3 +1431,35 @@ How closely do the published model markers match the digitized judgments without
 Read blocks of 95. For distances only, clip to unit support and normalize each triple. Preserve original coordinates for correlation. Bound absolute error over all 32 later markers by allowing any probability for the twelve gaps. Test path reversal and a closed passage on an invented grid. [Operator](../../../runners/drive/cards/week14_benchmark.py). The original retrospective query-to-point key, independent Figure 9 path coding, and participant judgments are unavailable in these inputs. No guessed stimulus labels, path fits, independent participant validation or reconstructed predictions. The reversal check is synthetic.
 
 [Report and table](../../../docs/exchange/r48/W14-BST2009-aggregate.md) · [Receipt](BST2009-aggregate.json)
+
+### S15-W14-REPAIR-adjacent-criticism-0057
+
+Does the time since a report of criticism improve the forecast of the next anger rating in 0057? A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.
+
+Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py). The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-adjacent-criticism-0057.md) · [Receipt](REPAIR-adjacent-criticism-0057.json)
+
+### S15-W14-REPAIR-adjacent-disregard-0057
+
+Does the time since a report of disregard improve the forecast of the next sadness rating in 0057? A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.
+
+Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py). The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-adjacent-disregard-0057.md) · [Receipt](REPAIR-adjacent-disregard-0057.json)
+
+### S15-W14-REPAIR-adjacent-criticism-0056
+
+Does the time since a report of criticism improve the forecast of the next anger rating in 0056? A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.
+
+Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py). The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-adjacent-criticism-0056.md) · [Receipt](REPAIR-adjacent-criticism-0056.json)
+
+### S15-W14-REPAIR-adjacent-disregard-0056
+
+Does the time since a report of disregard improve the forecast of the next sadness rating in 0056? A smooth lag interaction could predict the next report beyond prior ratings and the time gap. Check it against free time bands.
+
+Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py). The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-adjacent-disregard-0056.md) · [Receipt](REPAIR-adjacent-disregard-0056.json)
