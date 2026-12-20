@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the two 0056 center controls. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the first 0057 center control. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -60,3 +60,9 @@ Five simulation jobs were running. The 64 reviewed jobs waiting for a shared slo
 Both center searches on the 0056 schedule have finished for the [one-index](r48/W14-PARAGON-rank1-centers-0056.md) and [two-index](r48/W14-PARAGON-rank2-centers-0056.md) generators. They check an existing PARAGON comparison. The other diary, rival models and stress conditions remain separate, so the milestone count stays at 31 of 75.
 
 The 62 jobs waiting behind five workers carried 126.9 forecast CPU-hours against the threefold target of 124.6. For the 15 jobs with a completed simulation using the same method and diary, substituting the slowest measured run plus 25% and 120 seconds for release gives 121.7 hours for the queue. Substituting the fastest measured run without margins gives 118.9 hours. Both scenarios retain the original estimates for other jobs. They show how quickly work might run out, without changing any admission or budget. The usable capacity before Sunday's cutoff is about 41.5 CPU-hours.
+
+## December 20 at 04:38 UTC
+
+The [one-index 0057 center control](r48/W14-PARAGON-rank1-centers-0057.md) extends an existing comparison. Its two-index counterpart and other models are still required. The scope estimate remains 31 of 75 milestones.
+
+Five occupied slots had 61 reviewed jobs waiting. Their original estimates total 126.1 CPU-hours. With measured substitutes for 19 jobs, the two timing scenarios above now give 113.3 to 118.3 hours. That leaves a gap of 0.9 to 5.9 hours against a threefold target of 119.2. Usable time to the Sunday start cutoff was about 39.7 CPU-hours. No change to the admission limits.

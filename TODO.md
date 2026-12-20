@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · First 0057 center control
+
+The [one-index 0057 inventory](docs/exchange/r48/W14-PARAGON-rank1-centers-0057.md) is complete. Verify the two-index companion and the remaining rival and stress controls separately. Keep 0039 and 0072 ready for the next shared slot that their dispatcher can claim.
+
 ## December 20 · Two 0056 center controls
 
 The two 0056 [center controls](docs/design/stage-15/week14/WORLDS.md) have complete inventories. Check the corresponding 0057 banks, remaining basis families and adverse observation schedules separately. Keep the two calendar checks eligible for shared slots. Each needs its own T52 counts and day-gap check.

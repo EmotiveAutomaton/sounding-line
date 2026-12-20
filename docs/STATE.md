@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · First 0057 center control
+
+The [Week 14 return](exchange/WEEK14_RETURN.md) includes the one-index 0057 simulation. At 04:38 UTC, 96 of 162 jobs had verified local receipts. Five workers were running and 61 jobs were ready. The [coverage record](exchange/WEEK14_COVERAGE.md) updates the timing estimate without closing the family. Both Sunday returns remain due.
+
 ## December 20 · Two 0056 center controls
 
 The [Week 14 return](exchange/WEEK14_RETURN.md) includes both 0056 center controls. At 04:13 UTC, 95 of 162 jobs had verified receipts locally. Five simulation jobs were active and 62 jobs were ready, including both calendar checks. [Scope and measured timing](exchange/WEEK14_COVERAGE.md) distinguish the simulations from a complete scientific row. Both Sunday handoffs remain due.
