@@ -1,0 +1,7 @@
+# History comparisons on answered interactions
+
+The [reserve design](RESERVE.md) sets the roster, supports, priors and limits. Use criticism and being ignored as the two focal status items. All five status items remain available to the separate geometry analysis. In these models the other three are not covariates. The first recorded partner role is comparable within diary 0057. In 0056 mark it missing throughout. Use a complete chain of nonoverlapping records in one answer day. Missing or overlapping intervals exclude that prefix. No current feeling enters the design.
+
+For reactivation, compare a decaying weighted mean of prior exposures with the base model. Then allow the current cue slope to depend on that trace. Contrast the other trace at the same current cue. Select 30, 90, 240 or 720 minutes jointly with the penalty on one development fold. For certainty, compare the squared deviation from the earlier cue mean and its extension by prior precision and the signed deviation times precision. Both use the same frozen outcome scale. Reverse the prior rating sequence while retaining the gaps as a diagnostic. Report the same bands with the right endpoint excluded except for 1,440 minutes. Resample the same people on both sides of each contrast.
+
+This is the cold-person conditional comparison. Threshold simulation, cue-free checks, variance-preserving shuffles and identification of a resolved goal are outside this component. No reading is assigned.

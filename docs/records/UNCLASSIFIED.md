@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3470 legacy records retained; 12 reviewed annotations; 3458 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3484 legacy records retained; 12 reviewed annotations; 3472 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2464,11 +2464,25 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-OVERLAY-short](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-short.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L139) |
 | [S15-W14-OVERLAY-stationary](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-stationary.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L203) |
 | [S15-W14-PARAGON-acts](../../results/phase_2_4_stage_15/WEEK14/PARAGON-acts.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L35) |
+| [S15-W14-PARAGON-centers-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L603) |
+| [S15-W14-PARAGON-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L595) |
 | [S15-W14-PARAGON-common](../../results/phase_2_4_stage_15/WEEK14/PARAGON-common.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L315) |
 | [S15-W14-PARAGON-discover](../../results/phase_2_4_stage_15/WEEK14/PARAGON-discover.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L27) |
+| [S15-W14-PARAGON-factors-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L635) |
+| [S15-W14-PARAGON-factors-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-factors-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L627) |
+| [S15-W14-PARAGON-mixture-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-mixture-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L651) |
+| [S15-W14-PARAGON-mixture-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-mixture-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L643) |
+| [S15-W14-PARAGON-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L587) |
+| [S15-W14-PARAGON-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L579) |
+| [S15-W14-PARAGON-simplex-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-simplex-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L619) |
+| [S15-W14-PARAGON-simplex-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L611) |
 | [S15-W14-PARAGON-stability](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stability.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L83) |
 | [S15-W14-PARAGON-transfer](../../results/phase_2_4_stage_15/WEEK14/PARAGON-transfer.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L67) |
+| [S15-W14-REPAIR-certainty-0056](../../results/phase_2_4_stage_15/WEEK14/REPAIR-certainty-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L683) |
+| [S15-W14-REPAIR-certainty-0057](../../results/phase_2_4_stage_15/WEEK14/REPAIR-certainty-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L675) |
 | [S15-W14-REPAIR-paired0057](../../results/phase_2_4_stage_15/WEEK14/REPAIR-paired0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L43) |
+| [S15-W14-REPAIR-reactivation-0056](../../results/phase_2_4_stage_15/WEEK14/REPAIR-reactivation-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L667) |
+| [S15-W14-REPAIR-reactivation-0057](../../results/phase_2_4_stage_15/WEEK14/REPAIR-reactivation-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L659) |
 | [S15-W14-REPAIR-role](../../results/phase_2_4_stage_15/WEEK14/REPAIR-role.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L107) |
 | [S15-W14-SPOTLIGHT-coauthor](../../results/phase_2_4_stage_15/WEEK14/SPOTLIGHT-coauthor.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L99) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |

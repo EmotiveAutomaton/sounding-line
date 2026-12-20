@@ -1,0 +1,238 @@
+{
+  "unit": "REPAIR-certainty-0057",
+  "attempt": "REPAIR-certainty-0057",
+  "completed": "2026-12-20T02:31:29.604066+00:00",
+  "terminal_sha256": "9de6af697a8328c40fc64d72b24f5a1e78da59fbc1ca93e5e6fa6e9a53d2615d",
+  "result_sha256": "7425b5437d72d7991d73032eaad77d01a41280157725a79f40e6d8f1cf3223a2",
+  "review_sha256": "ce17e927aa40f3b1358f756be20120c903074d71ea4744a6055e10c8d71d84fd",
+  "cost_cpu_seconds": 8.171875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Criticism precision over base": [
+        0.002277642898795945,
+        0.02535341946385123
+      ],
+      "Criticism precision over base 0 to under 90": [
+        -0.0010398027803342287,
+        0.011924789596023753
+      ],
+      "Criticism precision over base 240 to under 720": [
+        -0.0055303829702255305,
+        0.0256022295034657
+      ],
+      "Criticism precision over base 90 to under 240": [
+        0.0017151283355198582,
+        0.02734216039366249
+      ],
+      "Criticism precision over surprise": [
+        -0.0026516889624727106,
+        0.009786841990029846
+      ],
+      "Criticism reverse over reverse base": [
+        -0.0007366510452064384,
+        0.015003419410369857
+      ],
+      "Criticism surprise over base": [
+        -1.2095665239179808e-05,
+        0.021276044138128555
+      ],
+      "Disregard precision over base": [
+        -0.012932173520288878,
+        0.001985105251483719
+      ],
+      "Disregard precision over base 0 to under 90": [
+        -0.03254455673751794,
+        0.011173821512113146
+      ],
+      "Disregard precision over base 240 to under 720": [
+        -0.004705907469716658,
+        0.00908517800298358
+      ],
+      "Disregard precision over base 90 to under 240": [
+        -0.022048168816997282,
+        0.0012914244858928763
+      ],
+      "Disregard precision over surprise": [
+        -0.012724936024011113,
+        0.0037060401701026462
+      ],
+      "Disregard reverse over reverse base": [
+        -0.0038794224798355714,
+        0.007978187525984889
+      ],
+      "Disregard surprise over base": [
+        -0.006687486981794306,
+        0.004897049541995964
+      ]
+    },
+    "limit": "The prompt gap measures observation time. No independent onset or resolved goal is known. Roles are categories in 0057 and unavailable in this comparison in 0056. Sparse bands retain counts only. The analysis cannot identify a mechanism.",
+    "method": "Predict a current six-level rating conditional on the current cue. Separate five person folds and tune penalties inside training. Compare equal-person held log loss with 2,000 fitted-person resamples. Reverse only earlier reports for a diagnostic. Use graded criticism and disregard separately.",
+    "question": "Does earlier cue history improve the certainty comparison in 0057?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Interaction reports",
+        38458,
+        "reports"
+      ],
+      [
+        "Eligible histories",
+        4090,
+        "reports"
+      ],
+      [
+        "Distinct contributors",
+        799,
+        "people"
+      ],
+      [
+        "0 to under 90 minutes",
+        765,
+        "reports"
+      ],
+      [
+        "0 to under 90 contributors",
+        369,
+        "people"
+      ],
+      [
+        "90 to under 240 minutes",
+        2788,
+        "reports"
+      ],
+      [
+        "90 to under 240 contributors",
+        692,
+        "people"
+      ],
+      [
+        "240 to under 720 minutes",
+        537,
+        "reports"
+      ],
+      [
+        "240 to under 720 contributors",
+        353,
+        "people"
+      ],
+      [
+        "720 to 1440 minutes",
+        0,
+        "reports"
+      ],
+      [
+        "720 to 1440 contributors",
+        0,
+        "people"
+      ],
+      [
+        "Criticism surprise over base",
+        0.008965796874877679,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over base",
+        0.012739038939311578,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over base 0 to under 90",
+        0.004694138477177778,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over base 90 to under 240",
+        0.01247556199361862,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over base 240 to under 720",
+        0.00773575092890784,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over surprise",
+        0.003773242064433897,
+        "nats per report"
+      ],
+      [
+        "Criticism reverse over reverse base",
+        0.007512515789948236,
+        "nats per report"
+      ],
+      [
+        "Disregard surprise over base",
+        -0.0010140145110708963,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over base",
+        -0.004915113080694396,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over base 0 to under 90",
+        -0.005628024902054705,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over base 90 to under 240",
+        -0.009709205938178206,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over base 240 to under 720",
+        0.0018916217064743172,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over surprise",
+        -0.0039010985696235003,
+        "nats per report"
+      ],
+      [
+        "Disregard reverse over reverse base",
+        0.0016721588351893708,
+        "nats per report"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Diary 0057, complete nonoverlapping same-day interactions with at least three earlier reports.",
+    "sizes": {
+      "Criticism precision over base": 799,
+      "Criticism precision over base 0 to under 90": 369,
+      "Criticism precision over base 240 to under 720": 353,
+      "Criticism precision over base 90 to under 240": 692,
+      "Criticism precision over surprise": 799,
+      "Criticism reverse over reverse base": 799,
+      "Criticism surprise over base": 799,
+      "Disregard precision over base": 799,
+      "Disregard precision over base 0 to under 90": 369,
+      "Disregard precision over base 240 to under 720": 353,
+      "Disregard precision over base 90 to under 240": 692,
+      "Disregard precision over surprise": 799,
+      "Disregard reverse over reverse base": 799,
+      "Disregard surprise over base": 799
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_geometry.py": "d3ffc5bce9389c57fb96ca4aec3ce457069f31e2b1dcee7e85bdb155ccc6d505",
+    "week14_traces.py": "bc15356f15e270f04bb13945d4d2ebc3f86087b73c2cf596bf63b4632a44dd2e",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RESERVE.md": "bd39375b272489411c9bcef7d86a9119cc1321bfc24022d82eac50574fc171b6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "TRACES.md": "aa133930c6fc263d6b083b0ac13e37000f8ac95a6ba0caa6d6a1ac5a57329f93"
+  }
+}

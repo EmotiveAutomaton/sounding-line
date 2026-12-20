@@ -1,0 +1,258 @@
+{
+  "unit": "REPAIR-reactivation-0056",
+  "attempt": "REPAIR-reactivation-0056",
+  "completed": "2026-12-20T02:31:23.607701+00:00",
+  "terminal_sha256": "19d7ff8e35753e034b65ac8225d0bfdcb99fa500fc82c735ddad2d13daa1d47b",
+  "result_sha256": "24f5178d6de1a4aba782c7341a0c70563c208170d9173ee70d076df2c263f10f",
+  "review_sha256": "b8f9456518a27b4eec3bc484dc9e4799d86a36f1a785c724b683dc658e510d78",
+  "cost_cpu_seconds": 6.484375,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Criticism gain over base": [
+        -0.01064015935265488,
+        0.0009992961077403936
+      ],
+      "Criticism gain over base 0 to under 90": [
+        -0.009085877931076817,
+        0.016709545352866916
+      ],
+      "Criticism gain over base 240 to under 720": [
+        -0.00749622305111425,
+        0.011477078824675687
+      ],
+      "Criticism gain over base 90 to under 240": [
+        -0.018942329203419688,
+        -0.004349907809987449
+      ],
+      "Criticism gain over shift": [
+        -0.010611543804554122,
+        0.001226031531415063
+      ],
+      "Criticism reverse over reverse base": [
+        -0.003689445497847838,
+        0.0024844116422698286
+      ],
+      "Criticism shift over base": [
+        -0.0005156850438725227,
+        0.0007168850234229706
+      ],
+      "Criticism unrelated over base": [
+        -0.014111272131018359,
+        -0.0005600613705246427
+      ],
+      "Disregard gain over base": [
+        -0.0007758170134064286,
+        0.0012811290083582362
+      ],
+      "Disregard gain over base 0 to under 90": [
+        -0.003143300339709513,
+        0.001844075397140252
+      ],
+      "Disregard gain over base 240 to under 720": [
+        -0.0019104154999111482,
+        0.002764807020069765
+      ],
+      "Disregard gain over base 90 to under 240": [
+        -0.00016547854080099667,
+        0.0016090089696645053
+      ],
+      "Disregard gain over shift": [
+        -0.0004729627197810108,
+        0.0011963392039829794
+      ],
+      "Disregard reverse over reverse base": [
+        -0.0024174562783390446,
+        0.0014708088005743341
+      ],
+      "Disregard shift over base": [
+        -0.0008991903818835787,
+        0.000544752111156472
+      ],
+      "Disregard unrelated over base": [
+        -0.0016144813987232617,
+        0.0026254185869797773
+      ]
+    },
+    "limit": "The prompt gap measures observation time. No independent onset or resolved goal is known. Roles are categories in 0057 and unavailable in this comparison in 0056. Sparse bands retain counts only. The analysis cannot identify a mechanism.",
+    "method": "Predict a current six-level rating conditional on the current cue. Separate five person folds and tune penalties inside training. Compare equal-person held log loss with 2,000 fitted-person resamples. Reverse only earlier reports for a diagnostic. Use graded criticism and disregard separately.",
+    "question": "Does earlier cue history improve the reactivation comparison in 0056?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Interaction reports",
+        17538,
+        "reports"
+      ],
+      [
+        "Eligible histories",
+        3438,
+        "reports"
+      ],
+      [
+        "Distinct contributors",
+        256,
+        "people"
+      ],
+      [
+        "0 to under 90 minutes",
+        788,
+        "reports"
+      ],
+      [
+        "0 to under 90 contributors",
+        191,
+        "people"
+      ],
+      [
+        "90 to under 240 minutes",
+        2372,
+        "reports"
+      ],
+      [
+        "90 to under 240 contributors",
+        248,
+        "people"
+      ],
+      [
+        "240 to under 720 minutes",
+        278,
+        "reports"
+      ],
+      [
+        "240 to under 720 contributors",
+        156,
+        "people"
+      ],
+      [
+        "720 to 1440 minutes",
+        0,
+        "reports"
+      ],
+      [
+        "720 to 1440 contributors",
+        0,
+        "people"
+      ],
+      [
+        "Criticism shift over base",
+        0.00013685105126420928,
+        "nats per report"
+      ],
+      [
+        "Criticism gain over base",
+        -0.004797796261068856,
+        "nats per report"
+      ],
+      [
+        "Criticism gain over base 0 to under 90",
+        0.003121800670966023,
+        "nats per report"
+      ],
+      [
+        "Criticism gain over base 90 to under 240",
+        -0.010769476265932797,
+        "nats per report"
+      ],
+      [
+        "Criticism gain over base 240 to under 720",
+        0.0015025235729348397,
+        "nats per report"
+      ],
+      [
+        "Criticism unrelated over base",
+        -0.007038811145679676,
+        "nats per report"
+      ],
+      [
+        "Criticism gain over shift",
+        -0.004934647312333066,
+        "nats per report"
+      ],
+      [
+        "Criticism reverse over reverse base",
+        -0.0008211831782296973,
+        "nats per report"
+      ],
+      [
+        "Disregard shift over base",
+        -0.0001666831417818659,
+        "nats per report"
+      ],
+      [
+        "Disregard gain over base",
+        0.00017530901955910012,
+        "nats per report"
+      ],
+      [
+        "Disregard gain over base 0 to under 90",
+        -0.0006673510119954967,
+        "nats per report"
+      ],
+      [
+        "Disregard gain over base 90 to under 240",
+        0.0007041943029689855,
+        "nats per report"
+      ],
+      [
+        "Disregard gain over base 240 to under 720",
+        0.00023335602229183788,
+        "nats per report"
+      ],
+      [
+        "Disregard unrelated over base",
+        0.0005387801820196299,
+        "nats per report"
+      ],
+      [
+        "Disregard gain over shift",
+        0.0003419921613409663,
+        "nats per report"
+      ],
+      [
+        "Disregard reverse over reverse base",
+        -0.0002856454259152317,
+        "nats per report"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Diary 0056, complete nonoverlapping same-day interactions with at least three earlier reports.",
+    "sizes": {
+      "Criticism gain over base": 256,
+      "Criticism gain over base 0 to under 90": 191,
+      "Criticism gain over base 240 to under 720": 156,
+      "Criticism gain over base 90 to under 240": 248,
+      "Criticism gain over shift": 256,
+      "Criticism reverse over reverse base": 256,
+      "Criticism shift over base": 256,
+      "Criticism unrelated over base": 256,
+      "Disregard gain over base": 256,
+      "Disregard gain over base 0 to under 90": 191,
+      "Disregard gain over base 240 to under 720": 156,
+      "Disregard gain over base 90 to under 240": 248,
+      "Disregard gain over shift": 256,
+      "Disregard reverse over reverse base": 256,
+      "Disregard shift over base": 256,
+      "Disregard unrelated over base": 256
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_geometry.py": "d3ffc5bce9389c57fb96ca4aec3ce457069f31e2b1dcee7e85bdb155ccc6d505",
+    "week14_traces.py": "bc15356f15e270f04bb13945d4d2ebc3f86087b73c2cf596bf63b4632a44dd2e",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RESERVE.md": "bd39375b272489411c9bcef7d86a9119cc1321bfc24022d82eac50574fc171b6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "TRACES.md": "aa133930c6fc263d6b083b0ac13e37000f8ac95a6ba0caa6d6a1ac5a57329f93"
+  }
+}

@@ -1,10 +1,12 @@
-3 reviewed units waiting, longest queued 1.73 h. 1 running. 72/76 built units complete locally (94.7%). 15.18 hours to Sunday handoff.
+49 reviewed units waiting, longest queued 1.84 h. 5 running. 86/140 registered units complete locally (61.4%). 14.32 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T01:49:06.256466+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T02:40:35.198266+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
-The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
+[Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
+
+The opening wave accounts for 11/11 locally complete. The denominator above counts registered units once across retries. The full sheet uses named rows, which can require many such units. Local completion requires a verified receipt. Publication requires a separate remote check.
 
 ## Three decisions worth checking
 
@@ -123,9 +125,35 @@ Each completed control uses 20 generated panels of 2,500 task schedules. Positiv
 2 of four controls complete. Any pass under the cheap rule shows a possible false alarm. Twenty draws cannot establish specificity. Compare matched conditions within each generator. The task schedules were previously examined and the decisions here are simulated. The earlier transfer remains void. PRELIMINARY · SIMULATION ONLY.
 
 
+## Repeat cues and unfamiliar settings
+
+Consider a person who reports criticism after several quiet encounters. The [profile comparison](../design/stage-15/week14/RESERVE.md) withholds both the person and the specific combination of five social cues. It asks whether a model of the other forms can anticipate this set of simultaneous ratings. A person-specific explanation or response style can still fit the same pattern.
+
+The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the same level of criticism means something different after a sequence of earlier reports. The current cue is already visible. Earlier exposure alone cannot establish a resolved expectation. Each link below gives the full curve or all supported time bands.
+
+- [PARAGON-ordinal-0057](r48/W14-PARAGON-ordinal-0057.md) · 10.48 CPU-seconds.
+- [PARAGON-ordinal-0056](r48/W14-PARAGON-ordinal-0056.md) · 7.30 CPU-seconds.
+- [PARAGON-centers-0057](r48/W14-PARAGON-centers-0057.md) · 38.69 CPU-seconds.
+- [PARAGON-centers-0056](r48/W14-PARAGON-centers-0056.md) · 26.34 CPU-seconds.
+- [PARAGON-simplex-0057](r48/W14-PARAGON-simplex-0057.md) · 43.11 CPU-seconds.
+- [PARAGON-simplex-0056](r48/W14-PARAGON-simplex-0056.md) · 29.56 CPU-seconds.
+- [PARAGON-factors-0057](r48/W14-PARAGON-factors-0057.md) · 34.09 CPU-seconds.
+- [PARAGON-factors-0056](r48/W14-PARAGON-factors-0056.md) · 22.31 CPU-seconds.
+- [PARAGON-mixture-0057](r48/W14-PARAGON-mixture-0057.md) · 46.09 CPU-seconds.
+- [PARAGON-mixture-0056](r48/W14-PARAGON-mixture-0056.md) · 33.55 CPU-seconds.
+- [REPAIR-reactivation-0057](r48/W14-REPAIR-reactivation-0057.md) · 8.95 CPU-seconds.
+- [REPAIR-reactivation-0056](r48/W14-REPAIR-reactivation-0056.md) · 6.48 CPU-seconds.
+- [REPAIR-certainty-0057](r48/W14-REPAIR-certainty-0057.md) · 8.17 CPU-seconds.
+- [REPAIR-certainty-0056](r48/W14-REPAIR-certainty-0056.md) · 5.61 CPU-seconds.
+
+## Reserve work
+
+The [generated controls](../design/stage-15/week14/WORLDS.md) include 50 individual banks of 200 searches, with 3 running, 47 in live plans and 0 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
+
+
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 195970.750 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 18,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 196291.500 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 47,790.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -202,9 +230,73 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | LOOK-policy-flex-path | [report](r48/W14-LOOK-policy-flex-path.md) | complete 2943.7656 | 7100 | 18000 |
 | LOOK-policy-flex-fixed | [report](r48/W14-LOOK-policy-flex-fixed.md) | complete 3149.2812 | 7100 | 18000 |
 | LOOK-policy-direct-path | running | reserved 18000 | 7100 | 18000 |
-| LOOK-policy-direct-fixed | ready | — | 7100 | 18000 |
+| LOOK-policy-direct-fixed | running | reserved 18000 | 7100 | 18000 |
 | REPAIR-paired0039 | ready | — | 90 | 600 |
 | REPAIR-paired0072 | ready | — | 90 | 600 |
+| PARAGON-ordinal-0057 | [report](r48/W14-PARAGON-ordinal-0057.md) | complete 10.4844 | 1250 | 10800 |
+| PARAGON-ordinal-0056 | [report](r48/W14-PARAGON-ordinal-0056.md) | complete 7.2969 | 1250 | 10800 |
+| PARAGON-centers-0057 | [report](r48/W14-PARAGON-centers-0057.md) | complete 38.6875 | 1250 | 10800 |
+| PARAGON-centers-0056 | [report](r48/W14-PARAGON-centers-0056.md) | complete 26.3438 | 1250 | 10800 |
+| PARAGON-simplex-0057 | [report](r48/W14-PARAGON-simplex-0057.md) | complete 43.1094 | 1250 | 10800 |
+| PARAGON-simplex-0056 | [report](r48/W14-PARAGON-simplex-0056.md) | complete 29.5625 | 1250 | 10800 |
+| PARAGON-factors-0057 | [report](r48/W14-PARAGON-factors-0057.md) | complete 34.0938 | 1250 | 10800 |
+| PARAGON-factors-0056 | [report](r48/W14-PARAGON-factors-0056.md) | complete 22.3125 | 1250 | 10800 |
+| PARAGON-mixture-0057 | [report](r48/W14-PARAGON-mixture-0057.md) | complete 46.0938 | 1250 | 10800 |
+| PARAGON-mixture-0056 | [report](r48/W14-PARAGON-mixture-0056.md) | complete 33.5469 | 1250 | 10800 |
+| REPAIR-reactivation-0057 | [report](r48/W14-REPAIR-reactivation-0057.md) | complete 8.9531 | 460 | 7200 |
+| REPAIR-reactivation-0056 | [report](r48/W14-REPAIR-reactivation-0056.md) | complete 6.4844 | 460 | 7200 |
+| REPAIR-certainty-0057 | [report](r48/W14-REPAIR-certainty-0057.md) | complete 8.1719 | 460 | 7200 |
+| REPAIR-certainty-0056 | [report](r48/W14-REPAIR-certainty-0056.md) | complete 5.6094 | 460 | 7200 |
+| PARAGON-rank1-ordinal-0057 | running | reserved 4305 | 2870 | 4305 |
+| PARAGON-rank1-ordinal-0056 | running | reserved 3180 | 2120 | 3180 |
+| PARAGON-rank1-centers-0057 | ready | — | 9870 | 14805 |
+| PARAGON-rank1-centers-0056 | ready | — | 6870 | 10305 |
+| PARAGON-rank1-factors-0057 | ready | — | 8870 | 13305 |
+| PARAGON-rank1-factors-0056 | ready | — | 5870 | 8805 |
+| PARAGON-rank1-simplex-0057 | ready | — | 11120 | 16680 |
+| PARAGON-rank1-simplex-0056 | ready | — | 7620 | 11430 |
+| PARAGON-rank1-mixture-0057 | ready | — | 11870 | 17805 |
+| PARAGON-rank1-mixture-0056 | ready | — | 8620 | 12930 |
+| PARAGON-rank2-ordinal-0057 | running | reserved 4305 | 2870 | 4305 |
+| PARAGON-rank2-ordinal-0056 | ready | — | 2120 | 3180 |
+| PARAGON-rank2-centers-0057 | ready | — | 9870 | 14805 |
+| PARAGON-rank2-centers-0056 | ready | — | 6870 | 10305 |
+| PARAGON-rank2-factors-0057 | ready | — | 8870 | 13305 |
+| PARAGON-rank2-factors-0056 | ready | — | 5870 | 8805 |
+| PARAGON-rank2-simplex-0057 | ready | — | 11120 | 16680 |
+| PARAGON-rank2-simplex-0056 | ready | — | 7620 | 11430 |
+| PARAGON-rank2-mixture-0057 | ready | — | 11870 | 17805 |
+| PARAGON-rank2-mixture-0056 | ready | — | 8620 | 12930 |
+| PARAGON-separated-ordinal-0057 | ready | — | 2870 | 4305 |
+| PARAGON-separated-ordinal-0056 | ready | — | 2120 | 3180 |
+| PARAGON-separated-centers-0057 | ready | — | 9870 | 14805 |
+| PARAGON-separated-centers-0056 | ready | — | 6870 | 10305 |
+| PARAGON-separated-factors-0057 | ready | — | 8870 | 13305 |
+| PARAGON-separated-factors-0056 | ready | — | 5870 | 8805 |
+| PARAGON-separated-simplex-0057 | ready | — | 11120 | 16680 |
+| PARAGON-separated-simplex-0056 | ready | — | 7620 | 11430 |
+| PARAGON-separated-mixture-0057 | ready | — | 11870 | 17805 |
+| PARAGON-separated-mixture-0056 | ready | — | 8620 | 12930 |
+| PARAGON-overlap-ordinal-0057 | ready | — | 2870 | 4305 |
+| PARAGON-overlap-ordinal-0056 | ready | — | 2120 | 3180 |
+| PARAGON-overlap-centers-0057 | ready | — | 9870 | 14805 |
+| PARAGON-overlap-centers-0056 | ready | — | 6870 | 10305 |
+| PARAGON-overlap-factors-0057 | ready | — | 8870 | 13305 |
+| PARAGON-overlap-factors-0056 | ready | — | 5870 | 8805 |
+| PARAGON-overlap-simplex-0057 | ready | — | 11120 | 16680 |
+| PARAGON-overlap-simplex-0056 | ready | — | 7620 | 11430 |
+| PARAGON-overlap-mixture-0057 | ready | — | 11870 | 17805 |
+| PARAGON-overlap-mixture-0056 | ready | — | 8620 | 12930 |
+| PARAGON-curved-ordinal-0057 | ready | — | 2870 | 4305 |
+| PARAGON-curved-ordinal-0056 | ready | — | 2120 | 3180 |
+| PARAGON-curved-centers-0057 | ready | — | 9870 | 14805 |
+| PARAGON-curved-centers-0056 | ready | — | 6870 | 10305 |
+| PARAGON-curved-factors-0057 | ready | — | 8870 | 13305 |
+| PARAGON-curved-factors-0056 | ready | — | 5870 | 8805 |
+| PARAGON-curved-simplex-0057 | ready | — | 11120 | 16680 |
+| PARAGON-curved-simplex-0056 | ready | — | 7620 | 11430 |
+| PARAGON-curved-mixture-0057 | ready | — | 11870 | 17805 |
+| PARAGON-curved-mixture-0056 | ready | — | 8620 | 12930 |
 
 ## Coverage and reopening conditions
 

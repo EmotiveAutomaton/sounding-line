@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · First reserve return
+
+At 02:41 UTC all five CPU slots were in use. Two LOOK controls and three generated profile banks were running. There were 49 waiting units. A [whole-sheet inventory](exchange/WEEK14_COVERAGE.md) separates 17 rows with evidence from 25 named rows. The first 14 new diary units completed locally. See the [return](exchange/WEEK14_RETURN.md) and [receipts](../results/phase_2_4_stage_15/WEEK14/METHODS.md). The admission clock and both Sunday returns remain in force.
+
 ## December 20 · Week 14 fixed screens
 
 At 01:48 UTC the [fixed-screen control](exchange/r48/W14-LOOK-policy-flex-fixed.md) completed the first pair of simulated searches. Of 76 built units, 72 had settled. The direct rule began regenerating paths in the single Gear 1 slot. Three units remained ready, the direct fixed-screen comparison and two daily calendar checks. Sunday verification and both handoffs remain due.

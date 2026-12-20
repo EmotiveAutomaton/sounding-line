@@ -575,3 +575,115 @@ Does a fitted cheap search generate one-look advantages under fixed selection? A
 Simulate fixed choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
 
 [Report and table](../../../docs/exchange/r48/W14-LOOK-policy-flex-fixed.md) · [Receipt](LOOK-policy-flex-fixed.json)
+
+### S15-W14-PARAGON-ordinal-0057
+
+How well does the ordinal model predict a new person in a held situation in 0057? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-ordinal-0057.md) · [Receipt](PARAGON-ordinal-0057.json)
+
+### S15-W14-PARAGON-ordinal-0056
+
+How well does the ordinal model predict a new person in a held situation in 0056? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-ordinal-0056.md) · [Receipt](PARAGON-ordinal-0056.json)
+
+### S15-W14-PARAGON-centers-0057
+
+How well does the centers model predict a new person in a held situation in 0057? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-centers-0057.md) · [Receipt](PARAGON-centers-0057.json)
+
+### S15-W14-PARAGON-centers-0056
+
+How well does the centers model predict a new person in a held situation in 0056? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-centers-0056.md) · [Receipt](PARAGON-centers-0056.json)
+
+### S15-W14-PARAGON-simplex-0057
+
+How well does the simplex model predict a new person in a held situation in 0057? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-simplex-0057.md) · [Receipt](PARAGON-simplex-0057.json)
+
+### S15-W14-PARAGON-simplex-0056
+
+How well does the simplex model predict a new person in a held situation in 0056? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-simplex-0056.md) · [Receipt](PARAGON-simplex-0056.json)
+
+### S15-W14-PARAGON-factors-0057
+
+How well does the factors model predict a new person in a held situation in 0057? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-factors-0057.md) · [Receipt](PARAGON-factors-0057.json)
+
+### S15-W14-PARAGON-factors-0056
+
+How well does the factors model predict a new person in a held situation in 0056? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-factors-0056.md) · [Receipt](PARAGON-factors-0056.json)
+
+### S15-W14-PARAGON-mixture-0057
+
+How well does the mixture model predict a new person in a held situation in 0057? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-mixture-0057.md) · [Receipt](PARAGON-mixture-0057.json)
+
+### S15-W14-PARAGON-mixture-0056
+
+How well does the mixture model predict a new person in a held situation in 0056? A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.
+
+Hold out each of five groups of people crossed with each of five groups of binary midpoint contexts. Compare frozen probabilities with the training marginal. Average over items, forms and then contributors. Gain intervals resample people 2,000 times. Match all-low-centered grid contributions across 100 independent person splits. Cosine ranges cover the middle 95% of splits. [Operator](../../../runners/drive/cards/week14_geometry.py). Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title. Exposed simultaneous reports only. Activity and role are outside this common-field comparison. Similarity alone cannot establish a reproducible corner. Size is model capacity. Collapsed or indistinguishable components supply no count of human feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-mixture-0056.md) · [Receipt](PARAGON-mixture-0056.json)
+
+### S15-W14-REPAIR-reactivation-0057
+
+Does earlier cue history improve the reactivation comparison in 0057? A graded trace or a precision term may add more than .005 nats per report beyond prior exposure and response.
+
+Predict a current six-level rating conditional on the current cue. Separate five person folds and tune penalties inside training. Compare equal-person held log loss with 2,000 fitted-person resamples. Reverse only earlier reports for a diagnostic. Use graded criticism and disregard separately. [Operator](../../../runners/drive/cards/week14_traces.py). The prompt gap measures observation time. No independent onset or resolved goal is known. Roles are categories in 0057 and unavailable in this comparison in 0056. Sparse bands retain counts only. The analysis cannot identify a mechanism.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-reactivation-0057.md) · [Receipt](REPAIR-reactivation-0057.json)
+
+### S15-W14-REPAIR-reactivation-0056
+
+Does earlier cue history improve the reactivation comparison in 0056? A graded trace or a precision term may add more than .005 nats per report beyond prior exposure and response.
+
+Predict a current six-level rating conditional on the current cue. Separate five person folds and tune penalties inside training. Compare equal-person held log loss with 2,000 fitted-person resamples. Reverse only earlier reports for a diagnostic. Use graded criticism and disregard separately. [Operator](../../../runners/drive/cards/week14_traces.py). The prompt gap measures observation time. No independent onset or resolved goal is known. Roles are categories in 0057 and unavailable in this comparison in 0056. Sparse bands retain counts only. The analysis cannot identify a mechanism.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-reactivation-0056.md) · [Receipt](REPAIR-reactivation-0056.json)
+
+### S15-W14-REPAIR-certainty-0057
+
+Does earlier cue history improve the certainty comparison in 0057? A graded trace or a precision term may add more than .005 nats per report beyond prior exposure and response.
+
+Predict a current six-level rating conditional on the current cue. Separate five person folds and tune penalties inside training. Compare equal-person held log loss with 2,000 fitted-person resamples. Reverse only earlier reports for a diagnostic. Use graded criticism and disregard separately. [Operator](../../../runners/drive/cards/week14_traces.py). The prompt gap measures observation time. No independent onset or resolved goal is known. Roles are categories in 0057 and unavailable in this comparison in 0056. Sparse bands retain counts only. The analysis cannot identify a mechanism.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-certainty-0057.md) · [Receipt](REPAIR-certainty-0057.json)
+
+### S15-W14-REPAIR-certainty-0056
+
+Does earlier cue history improve the certainty comparison in 0056? A graded trace or a precision term may add more than .005 nats per report beyond prior exposure and response.
+
+Predict a current six-level rating conditional on the current cue. Separate five person folds and tune penalties inside training. Compare equal-person held log loss with 2,000 fitted-person resamples. Reverse only earlier reports for a diagnostic. Use graded criticism and disregard separately. [Operator](../../../runners/drive/cards/week14_traces.py). The prompt gap measures observation time. No independent onset or resolved goal is known. Roles are categories in 0057 and unavailable in this comparison in 0056. Sparse bands retain counts only. The analysis cannot identify a mechanism.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-certainty-0056.md) · [Receipt](REPAIR-certainty-0056.json)

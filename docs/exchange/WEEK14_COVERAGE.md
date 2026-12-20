@@ -1,0 +1,39 @@
+# Week 14 · How much of the sheet has been done?
+
+This is an estimate of scope at the first common-field reserve return. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+
+**Estimated scope covered is 29 of 75 milestones, or 38.7%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 17 rows have evidence, 12 have reached a first comparison and none is credited for final closure. Eight rows have no filed unit. The two calendar jobs are included in those eight until filed. Larger simulation banks may consume much of the available time without changing this count.
+
+| Named row | Milestones | What would advance it |
+|---|---:|---|
+| BIND | 1 | Complete the rights and projection inventory for every source, including author scope and opportunity time. |
+| CLOCK | 1 | Verify permissible changes and withheld suffix invariance on the remaining real streams. |
+| PARAGON-discover | 2 | Extend the common-field ordinal fits to the richer role and activity design, with past-only personal history and additional observation models. |
+| PARAGON-acts | 2 | Go beyond form routing to next actions and a separate observation model, with availability checked before the target. |
+| PARAGON-stability | 2 | Complete the matched low-dimensional searches, distinguish overlapping profiles and independently check the fitting route. |
+| PARAGON-transfer | 2 | Extend the frozen diary reference to eligible time-use years and held activity families. |
+| PARAGON-crossover | 0 | Freeze common-support contrasts. The common items omit loneliness and comfort. Keep any substitute contrast separate. |
+| OVERLAY-game | 2 | Add the full history rival, timing and personal opposition comparisons. Keep measured effort separate from choice. |
+| OVERLAY-stack | 0 | Check reuse terms and the editor, opportunity and revision order before constructing histories. |
+| OVERLAY-coauthor | 0 | Verify same-writer chronology, a baseline, a replacement and a later opportunity. Keep within-session estimates separate. |
+| OVERLAY-schola | 0 | Bind manual and automatic operations and the opportunity to retain or replace them. |
+| REPAIR-paired0057 | 1 | Test empirical clock displacement, reference leakage and loading changes on the observed calendar. |
+| REPAIR-paired0039 | 0 | Complete the scheduled calendar check and retain missing days when constructing comparisons. |
+| REPAIR-paired0072 | 0 | Complete the other calendar check on its own response scale before any paired model. |
+| REPAIR-role | 2 | Add within-person common support, selection and unrelated-response checks to the initial association. |
+| REPAIR-reactivation | 2 | Check cue-free episodes, measured repeat exposure, continuous and threshold recovery. |
+| REPAIR-certainty | 2 | Compare variance-matched histories and verify whether expectation or resolution was observed. |
+| SPOTLIGHT-coauthor | 1 | Resolve menu eligibility before the pause and manual effort comparison. |
+| SPOTLIGHT-monotropy | 0 | Bind manual spans and compare matched real and pseudo-boundaries with fixed token windows. |
+| LOOK-postlead | 2 | Complete the matched path controls, support and censoring bounds. Verify the decision reconstruction independently. |
+| LOOK-switch | 2 | Compare generated stopping and switching with fixed opportunities, retaining people and tasks separately. |
+| DYAD-casino | 2 | Add feasible deal frontiers, disagreement and welfare comparisons, with repeated-actor scope checked. |
+| MEANING-persist | 0 | Establish visible acceptance, reward, authorship and follow-up clocks before comparing persistence. |
+| BST2009 | 1 | Verify the original geometry and stimulus mapping independently or document the registered fallback. |
+| CHECK14 | 2 | Finish independent principal rebuilds and reconcile discrepancies across all six families. |
+
+## Capacity and release
+
+The first two geometry and history blocks completed 14 units in 320.75 CPU-seconds. The [simulation plan](../design/stage-15/week14/WORLDS.md) prices 50 additional banks from those observations. The full forecast is 378,500 CPU-seconds, approximately 105.1 CPU-hours including admission margins. It is a queue forecast, not consumed time or guaranteed coverage. Each admission must still clear the shared slot, protected verification budget, memory, disk, stop and time checks. Source-dependent rows and unimplemented comparisons contribute zero ready hours.
+
+The operator owns the remaining implementation and source checks. Unverifiable exposure, rights, time order or identity requires a documented source decision before that particular claim. The first-page comparison, independent evidence review, release-safe sibling tables, cost reconciliation and separate Sunday handoffs remain delivery obligations outside the row estimate.

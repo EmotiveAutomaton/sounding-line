@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Reserve comparisons
+
+Compare the direct policy controls only after both banks settle. The calendar dispatcher follows policy settlement. Keep the simulated one- and two-index searches, separated, overlapping and curved controls distinct. [Full scope and remaining comparison by row](docs/exchange/WEEK14_COVERAGE.md). Hold interpretation of repeated profiles until the corresponding null search and independent checks pass.
+
 ## December 20 · Week 14 fixed screens
 
 Verified the two [flexible search controls](docs/exchange/WEEK14_RETURN.md#search-decisions-under-a-fitted-rule) against their separate schedules and all 40 panel receipts. For the direct rule, check generated stopping on regenerated paths and unchanged opportunity counts on fixed screens. Keep the four controls separate. The [daily checks](docs/design/stage-15/week14/DAILY_CLOCKS.md) need exact T52 day and contributor counts before a daily fit. Review the next independent comparison against the Sunday cutoff and preserve time for both returns.

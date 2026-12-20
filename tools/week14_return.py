@@ -1,7 +1,7 @@
 """Week 14 release. Only draw from checked, settled local terminals."""
 from runners.drive.cards import week14 as w
 from runners.stage14.common import read, filehash, REPO, freeze, now
-from tools import week14_calendars as queue, week14_index as index, r48_reports as rr
+from tools import week14_worlds as queue, week14_index as index, r48_reports as rr
 from tools.week11_reports import save,field
 import argparse, hashlib, io, csv, json, subprocess, time, re
 from datetime import datetime,timezone
@@ -10,7 +10,7 @@ from pathlib import Path
 RELEASE=rr.EXCHANGE/'WEEK14_RETURN.md'
 NS=rr.EXCHANGE/'NS1/S/dec19c/01-bind'
 def scope(u):
-    if u in queue.POLICY:return 'synthetic'
+    if u in queue.POLICY or u in queue.WORLDS:return 'synthetic'
     if u in ('BIND','CLOCK'):return 'fixture'
     if u in ('OVERLAY-stationary','OVERLAY-common','OVERLAY-planted','OVERLAY-lapse'):return 'synthetic'
     return 'exposed'
@@ -58,8 +58,8 @@ def verify_panels(u, d, paths, aggregate, parent):
             w.require(math.isclose(rows[key],mean,abs_tol=1e-14,rel_tol=1e-12), 'Bank mean')
 
 def verify(u):
-    d=w.completed(u)
-    x=w.result(u)
+    d=queue.completed(u)
+    x=queue.result(u)
     c=read(d/'COMPLETE.json')
     r=read(d/'RESERVATION.json')
     cost=read(d/'COST.json')
@@ -71,6 +71,12 @@ def verify(u):
     w.require(paths[str(w.SHEET)]==w.SHEET_HASH,'Review authority')
     if queue.units[u][0] in ('stationary','recovery_controls'):
         verify_panels(u,d,paths,x,w.result('OVERLAY-game'))
+    if u in queue.WORLDS:
+        from runners.drive.cards import week14_worlds as worlds
+        pin=w.digest([u,paths])
+        bank=[worlds.checked(read(d/f'world-{i:03}.json'),pin,i) for i in range(worlds.N)]
+        w.require(len(list(d.glob('world-*.json')))==worlds.N+1 and read(d/'world-progress.json')['done']==worlds.N and
+                  worlds.summary(bank)==(x['rows'],x['sizes'],x['intervals']),'Incomplete world bank')
     public=dict(unit=u,attempt=d.name,completed=c['at'],terminal_sha256=filehash(d/'COMPLETE.json'),
                 result_sha256=c['result_sha256'],review_sha256=c['review'],cost_cpu_seconds=cost['cpu_seconds'],
                 scope=scope(u),aggregate=x,operator_pins={Path(k).name:v for k,v in paths.items()
@@ -101,6 +107,12 @@ PRED[queue.COMMON]='The frozen 0057 context forecast should improve on the froze
 
 PRED[queue.AUDIT]='An independent reconstruction should match the exact denominators, signs and three-decimal estimates and interval limits from the common diary comparison.'
 PRED['OVERLAY-exchange']='Exchanging matched early histories should rarely clear both the 0.005-nat margin and positive lower bound.'
+for k in queue.WORLDS:
+    PRED[k]='Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.'
+for k in queue.GEOMETRY:
+    PRED[k]='A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.'
+for k in queue.TIMING:
+    PRED[k]='A graded trace or a precision term may add more than .005 nats per report beyond prior exposure and response.'
 for k in queue.CALENDARS:
     PRED[k]='The eight-day windows and participant counts should match the earlier T52 calendar after incomplete pairs and day gaps are handled separately.'
 for comparison in queue.POLICY:
@@ -173,6 +185,17 @@ def register(u,rec):
     if u in queue.CALENDARS:
         src+=' [Daily item dictionaries and T52 calendar checks](../../design/stage-15/week14/DAILY_CLOCKS.md).'
         basis='Exact agreement with the earlier calendar is a prerequisite for a daily fit. It supplies no event timing or evidence of recovery.'
+    if u in queue.WORLDS:
+        src+=' [Generated comparison](../../design/stage-15/week14/WORLDS.md).'
+        basis='Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient.'
+    elif u in queue.DEPTH:
+        src+=' [Reserve comparisons](../../design/stage-15/week14/RESERVE.md).'
+        if u in queue.TIMING:
+            src+=' [Prior cues](../../design/stage-15/week14/TRACES.md).'
+            basis='Within-day associations only. Timing, selection and a stable response style can explain an apparent increment. No validated threshold or resolution marker.'
+        else:
+            basis='Common-field comparison only. These are reported ratings. Agreement without a calibrated null search does not identify a corner or the number of feelings.'
+            body+=' Size indexes the number of components. The ordinal arm uses a reduced-rank map. The other arms use hard centers, convex archetypes, sparse nonnegative factors or soft centers as named in the title.'
     if u in queue.POLICY:
         src+=' [Regenerated searches](../../design/stage-15/week14/LOOK_POLICY.md).'
         body+=' Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation.'
@@ -256,7 +279,7 @@ The cue costs 0.05. For balanced futures it improves expected accuracy by 0.15 a
         parent.write_bytes(parent.read_bytes()+b'\n[Week 14 first binding and permission fixture](dec19c/01-bind/INDEX.md)\n')
 
 def build():
-    records={u:verify(u) for u in w.UNITS if w.completed(u)}
+    records={u:verify(u) for u in w.UNITS if queue.completed(u)}
     specs=read(rr.SPECS)
     for u,r in records.items():
         key='W14-'+u
@@ -295,7 +318,7 @@ def build():
     reserved=0.
     for u,(_,peak,cap,forecast,parents) in w.UNITS.items():
         attempts=[]
-        for d in (w.RAW/u,w.RAW/(u+'-repair1')):
+        for d in (queue.root_for(u)/u,queue.root_for(u)/(u+'-repair1')):
             if not (d/'RESERVATION.json').exists():continue
             if (d/'COST.json').is_file():
                 cost=read(d/'COST.json')['cpu_seconds']
@@ -316,9 +339,9 @@ def build():
     running=[u for u,v in status.items() if v=='running' and u not in records]
     waiting=max([max(0,time.time()-queued[u]) for u in ready]+[0])/3600
     initial=sum(u in records for u in w.INITIAL)
-    since=max(read(d/'RESERVATION.json')['at'] for d in w.RAW.iterdir() if (d/'RESERVATION.json').is_file())
+    since=max(read(d/'RESERVATION.json')['at'] for root in (w.RAW,queue.RAW) for d in root.iterdir() if (d/'RESERVATION.json').is_file())
     line=(f"{len(ready)} reviewed unit{'s' if len(ready)!=1 else ''} waiting, longest queued {waiting:.2f} h." if ready else f'Ready list empty since {since[:19]} UTC. No eligible unit waiting.')
-    line+=f' {len(running)} running. {len(records)}/{len(w.UNITS)} built units complete locally ({len(records)/len(w.UNITS):.1%}). {(queue.FINAL-time.time())/3600:.2f} hours to Sunday handoff.'
+    line+=f' {len(running)} running. {len(records)}/{len(w.UNITS)} registered units complete locally ({len(records)/len(w.UNITS):.1%}). {(queue.FINAL-time.time())/3600:.2f} hours to Sunday handoff.'
     def score(u,key):
         x=records[u]['aggregate']
         value=next(v for k,v,_ in x['rows'] if k==key)
@@ -409,13 +432,26 @@ def build():
                 passes=[str(counts[prefix+axis+' screens'])+'/20' for axis in ('person','task')]
                 timing.append(f"| [{u}](r48/W14-{u}.md) | {label} | "+' | '.join(gains+passes)+' |')
         timing.extend(['',f'{len(banks)} of four controls complete. Any pass under the cheap rule shows a possible false alarm. Twenty draws cannot establish specificity. Compare matched conditions within each generator. The task schedules were previously examined and the decisions here are simulated. The earlier transfer remains void. PRELIMINARY · SIMULATION ONLY.',''])
+    if any(u in records for u in queue.DEPTH):
+        timing.extend(['','## Repeat cues and unfamiliar settings','',
+            'Consider a person who reports criticism after several quiet encounters. The [profile comparison](../design/stage-15/week14/RESERVE.md) withholds both the person and the specific combination of five social cues. It asks whether a model of the other forms can anticipate this set of simultaneous ratings. A person-specific explanation or response style can still fit the same pattern.',
+            '', 'The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the same level of criticism means something different after a sequence of earlier reports. The current cue is already visible. Earlier exposure alone cannot establish a resolved expectation. Each link below gives the full curve or all supported time bands.',''])
+        for key in queue.DEPTH:
+            if key in records:
+                timing.append(f"- [{key}](r48/W14-{key}.md) · {price(key)}.")
+    run_worlds = [u for u in running if u in queue.WORLDS]
+    wait_worlds = [u for u in ready if u in queue.WORLDS]
+    timing.extend(['','## Reserve work','',
+        f"The [generated controls](../design/stage-15/week14/WORLDS.md) include {len(queue.WORLDS)} individual banks of 200 searches, with {len(run_worlds)} running, {len(wait_worlds)} in live plans and {sum(u in records for u in queue.WORLDS)} complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.",''])
     report=f"""{line}
 
 # Week 14 · Player timing return
 
 Snapshot {stamp}. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
-The opening wave accounts for {initial}/{len(w.INITIAL)} locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
+[Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
+
+The opening wave accounts for {initial}/{len(w.INITIAL)} locally complete. The denominator above counts registered units once across retries. The full sheet uses named rows, which can require many such units. Local completion requires a verified receipt. Publication requires a separate remote check.
 
 ## Three decisions worth checking
 

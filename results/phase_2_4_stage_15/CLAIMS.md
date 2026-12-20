@@ -3581,4 +3581,18 @@ One line per released estimate, check or inventory.
 | [S15-W14-LOOK-two-leader-task](../../docs/exchange/r48/W14-LOOK-two-leader-task.md) | description |
 | [S15-W14-LOOK-policy-flex-path](../../docs/exchange/r48/W14-LOOK-policy-flex-path.md) | description |
 | [S15-W14-LOOK-policy-flex-fixed](../../docs/exchange/r48/W14-LOOK-policy-flex-fixed.md) | description |
+| [S15-W14-PARAGON-ordinal-0057](../../docs/exchange/r48/W14-PARAGON-ordinal-0057.md) | description |
+| [S15-W14-PARAGON-ordinal-0056](../../docs/exchange/r48/W14-PARAGON-ordinal-0056.md) | description |
+| [S15-W14-PARAGON-centers-0057](../../docs/exchange/r48/W14-PARAGON-centers-0057.md) | description |
+| [S15-W14-PARAGON-centers-0056](../../docs/exchange/r48/W14-PARAGON-centers-0056.md) | description |
+| [S15-W14-PARAGON-simplex-0057](../../docs/exchange/r48/W14-PARAGON-simplex-0057.md) | description |
+| [S15-W14-PARAGON-simplex-0056](../../docs/exchange/r48/W14-PARAGON-simplex-0056.md) | description |
+| [S15-W14-PARAGON-factors-0057](../../docs/exchange/r48/W14-PARAGON-factors-0057.md) | description |
+| [S15-W14-PARAGON-factors-0056](../../docs/exchange/r48/W14-PARAGON-factors-0056.md) | description |
+| [S15-W14-PARAGON-mixture-0057](../../docs/exchange/r48/W14-PARAGON-mixture-0057.md) | description |
+| [S15-W14-PARAGON-mixture-0056](../../docs/exchange/r48/W14-PARAGON-mixture-0056.md) | description |
+| [S15-W14-REPAIR-reactivation-0057](../../docs/exchange/r48/W14-REPAIR-reactivation-0057.md) | description |
+| [S15-W14-REPAIR-reactivation-0056](../../docs/exchange/r48/W14-REPAIR-reactivation-0056.md) | description |
+| [S15-W14-REPAIR-certainty-0057](../../docs/exchange/r48/W14-REPAIR-certainty-0057.md) | description |
+| [S15-W14-REPAIR-certainty-0056](../../docs/exchange/r48/W14-REPAIR-certainty-0056.md) | description |
 <!-- End Week 14 evidence -->
