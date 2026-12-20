@@ -257,3 +257,9 @@ At 05:22 UTC all five Gear 2 workers held live leases and were writing checkpoin
 The 0056 one-index simplex run used 4,662.922 CPU-seconds. The ten-set pilot and all 200 checkpoint identities and digests passed verification. The reconstructed summary matched the terminal. The source, fixture, native exit and charge reconciled with the registered plan. The same slot went to PARAGON-rank1-factors-0056 after 5.0 seconds (0.0014 slot-hours).
 
 At 05:34 UTC all five Gear 2 workers had live leases and fresh checkpoints. The [56 waiting jobs](../../../docs/exchange/WEEK14_COVERAGE.md) included both calendars, which had cleared their prerequisites and awaited slots. Charges and reservations totaled 305,988.58 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 55.4, 40.4 and 629.1 GiB. The watcher delivered both events. No unresolved failure or stale lease required a restart. Spark had no shared allocation for this work.
+
+## December 20 · Two-index simplex control on 0057
+
+The 0057 two-index simplex run used 6,553.891 CPU-seconds. The source, fixture, ten-set pilot and all 200 checkpoint identities and digests passed verification. The rebuilt summary agreed with the terminal and the measured exit and charge matched the admission. The same slot went to PARAGON-rank2-factors-0056 after 5.5 seconds (0.0015 slot-hours).
+
+At 06:02 UTC all five Gear 2 workers held live leases and had fresh output. The [55 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) awaited shared capacity, including both calendars. Charges and active reservations totaled 304,667.47 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 54.5, 40.5 and 629.1 GiB. No new failure or lost lease required a restart. Spark had no shared allocation for these jobs.

@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the one-index simplex controls on both diaries. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the two-index 0057 simplex control. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -90,3 +90,9 @@ The first completed 0057 simplex run took 1.92 CPU-hours. Five waiting jobs shar
 The [0056 one-index simplex control](r48/W14-PARAGON-rank1-simplex-0056.md) joins its [0057 counterpart](r48/W14-PARAGON-rank1-simplex-0057.md). Both check the same stability comparison. The two-index runs and the competing models remain open, so the estimate stays at 31 of 75 milestones.
 
 The 0056 run took 1.30 CPU-hours. Its timing applies to five waiting jobs. Half of the 56 ready jobs now have a measured time from the same method and diary. The other half keep their original estimates. That gives 94.1 CPU-hours at the faster rate and 103.7 with the release margin. The threefold reserve target was 107.5 hours, a shortfall of 3.8 to 13.4 hours. Both estimates cover the remaining 35.8 usable CPU-hours before the Sunday start cutoff.
+
+## December 20 at 06:02 UTC
+
+The [two-index 0057 simplex control](r48/W14-PARAGON-rank2-simplex-0057.md) completes the one- and two-index pair on that diary. The 0056 companion and other models remain open. This work checks an existing comparison and leaves coverage at 31 of 75 milestones.
+
+Both 0057 simplex runs now inform the estimates for five waiting jobs. Across all 55 ready jobs, 28 have a measured time for the same method and diary. The rest keep their original estimates. The faster scenario gives 92.0 CPU-hours and the estimate with the release margin gives 102.1. Against the threefold target of 101.5 hours, the faster estimate falls short by 9.5 hours and the second exceeds it by 0.6. Both cover the 33.8 usable CPU-hours to Sunday's start cutoff.
