@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the 0057 ordinal comparison for overlapping profiles. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the simplex comparisons for separated profiles on both diaries. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -213,3 +213,9 @@ Five jobs were running and 25 ready. The 0057 crossover retains its original est
 The [0057 ordinal comparison](r48/W14-PARAGON-overlap-ordinal-0057.md) is the first of ten checks on overlapping profiles. Six are waiting for a slot, including the same method on 0056. Three 0057 comparisons (centers, simplex and mixture) have missed their start deadlines. The stability row remains open.
 
 Five jobs were running and 24 ready. The 0057 crossover retains its original estimate. Timings for the other 23 use the same method and diary. The queue represents 23.7 to 32.3 CPU-hours against 16.0 usable hours before the Sunday cutoff. The threefold target of 48.0 CPU-hours exceeds this range by 15.7 to 24.3 hours. One 0057 factor job has started. The remaining three need a slot before 10:32:20 UTC.
+
+## December 20 at 10:25 UTC
+
+The [0057 simplex comparison](r48/W14-PARAGON-separated-simplex-0057.md) completes the pair with [0056](r48/W14-PARAGON-separated-simplex-0056.md). Eight of ten checks for separated profiles are complete. The 0056 mixture job is running and the 0057 mixture job missed its start window. The [ordinal comparison for overlapping profiles on 0057](r48/W14-PARAGON-overlap-ordinal-0057.md) now has its 0056 counterpart in progress. These checks extend the existing stability comparison.
+
+Five jobs were running and 23 ready. The 0057 crossover retains its original estimate. Timings for the other 22 use the same method and diary. The queue represents 23.5 to 32.0 CPU-hours against 15.2 usable hours before the Sunday cutoff. The threefold target of 45.5 CPU-hours exceeds this range by 13.5 to 22.0 hours. One 0057 factor job has started. The remaining three need a slot before 10:32:20 UTC.

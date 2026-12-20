@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Simplex comparisons on both diaries
+
+At 10:25 UTC, 122 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 23 ready and twelve outside the start window. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.
+
 ## December 20 · First comparison on overlapping profiles
 
 At 10:14 UTC, 121 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 24 ready and twelve outside the start window. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.

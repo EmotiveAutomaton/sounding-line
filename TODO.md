@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Simplex comparisons on both diaries
+
+Both simplex comparisons for separated profiles are filed. Verify the 0056 ordinal overlap and mixture runs, both center stress tests and the 0057 factor stress test as they finish. Recheck the three remaining 0057 factor starts before 10:32:20 UTC and four 0056 mixture starts before 10:40:40 UTC. Keep the twelve unstarted IDs for a later authorized window.
+
 ## December 20 · First comparison on overlapping profiles
 
 The 0057 ordinal overlap comparison is filed. Verify the two center stress tests, 0057 factor stress test, 0057 simplex and 0056 mixture as they finish. Recheck the three remaining 0057 factor starts before 10:32:20 UTC and four 0056 mixture starts before 10:40:40 UTC. Keep the twelve unstarted IDs for a later authorized window.
