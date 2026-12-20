@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the fourth LOOK policy control. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the two 0056 center controls. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -54,3 +54,9 @@ Five workers held the five local slots. Of 65 waiting jobs, 63 could take a shar
 All four policy controls have a complete set of 20 panels each. Together they used 14,434.344 CPU-seconds. These controls extend two existing LOOK comparisons. Neither has a full-scope disposition yet, so the estimate stays at 31 of 75. The two daily calendars have cleared the policy prerequisite and can start when a slot is available.
 
 Five simulation jobs were running. The 64 reviewed jobs waiting for a shared slot represented 132.1 forecast CPU-hours against 134.5 hours for three times the remaining usable capacity. The gap was 2.4 hours. The queue still covered the remaining Sunday window at these rates. No Spark allocation or unqualified source contributes to this estimate.
+
+## December 20 at 04:13 UTC
+
+Both center searches on the 0056 schedule have finished for the [one-index](r48/W14-PARAGON-rank1-centers-0056.md) and [two-index](r48/W14-PARAGON-rank2-centers-0056.md) generators. They check an existing PARAGON comparison. The other diary, rival models and stress conditions remain separate, so the milestone count stays at 31 of 75.
+
+The 62 jobs waiting behind five workers carried 126.9 forecast CPU-hours against the threefold target of 124.6. For the 15 jobs with a completed simulation using the same method and diary, substituting the slowest measured run plus 25% and 120 seconds for release gives 121.7 hours for the queue. Substituting the fastest measured run without margins gives 118.9 hours. Both scenarios retain the original estimates for other jobs. They show how quickly work might run out, without changing any admission or budget. The usable capacity before Sunday's cutoff is about 41.5 CPU-hours.

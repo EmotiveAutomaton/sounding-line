@@ -743,3 +743,19 @@ Does a fitted cheap search generate one-look advantages under fixed selection? A
 Simulate fixed choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
 
 [Report and table](../../../docs/exchange/r48/W14-LOOK-policy-direct-fixed.md) · [Receipt](LOOK-policy-direct-fixed.json)
+
+### S15-W14-PARAGON-rank1-centers-0056
+
+Does centers select an additional direction under rank1 on the 0056 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-rank1-centers-0056.md) · [Receipt](PARAGON-rank1-centers-0056.json)
+
+### S15-W14-PARAGON-rank2-centers-0056
+
+Does centers select an additional direction under rank2 on the 0056 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-rank2-centers-0056.md) · [Receipt](PARAGON-rank2-centers-0056.json)

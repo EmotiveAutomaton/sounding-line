@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Two 0056 center controls
+
+The two 0056 [center controls](docs/design/stage-15/week14/WORLDS.md) have complete inventories. Check the corresponding 0057 banks, remaining basis families and adverse observation schedules separately. Keep the two calendar checks eligible for shared slots. Each needs its own T52 counts and day-gap check.
+
 ## December 20 · LOOK policy bank and calendar release
 
 Close the four registered [LOOK policy simulations](docs/design/stage-15/week14/LOOK_POLICY.md) at 80 checked panels. Keep support, censoring and independent reconstruction open. The [two daily calendar checks](docs/design/stage-15/week14/DAILY_CLOCKS.md) can proceed under their existing reviews as slots open. Compare both calendars with T52 and retain missing intervening days before considering any daily fit.
