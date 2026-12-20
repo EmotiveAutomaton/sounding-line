@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Four simplex controls on two diaries
+
+At 06:14 UTC, 103 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Four factor jobs and one mixture job were running. The 54 ready jobs include both calendar checks. The [reserve forecast](exchange/WEEK14_COVERAGE.md) includes the latest 0056 timing. Both Sunday handoffs remain due.
+
 ## December 20 · Two-index simplex control on 0057
 
 At 06:02 UTC the [Week 14 return](exchange/WEEK14_RETURN.md) had 102 verified local receipts for 162 jobs. All five workers were active and 55 jobs awaited capacity. The [reserve estimates](exchange/WEEK14_COVERAGE.md) now use both completed simplex timings for 0057. Both Sunday handoffs remain due.
