@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Second 0057 center control
+
+The [two-index 0057 inventory](docs/exchange/r48/W14-PARAGON-rank2-centers-0057.md) completes the ordinary center controls on both diaries. Check the two separated ordinal simulations and the continuing simplex runs against their own inventories. Keep the paired calendars ready for shared capacity.
+
 ## December 20 · First 0057 center control
 
 The [one-index 0057 inventory](docs/exchange/r48/W14-PARAGON-rank1-centers-0057.md) is complete. Verify the two-index companion and the remaining rival and stress controls separately. Keep 0039 and 0072 ready for the next shared slot that their dispatcher can claim.

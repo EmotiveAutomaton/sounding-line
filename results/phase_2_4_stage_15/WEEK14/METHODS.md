@@ -767,3 +767,11 @@ Does centers select an additional direction under rank1 on the 0057 schedule? St
 Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
 
 [Report and table](../../../docs/exchange/r48/W14-PARAGON-rank1-centers-0057.md) · [Receipt](PARAGON-rank1-centers-0057.json)
+
+### S15-W14-PARAGON-rank2-centers-0057
+
+Does centers select an additional direction under rank2 on the 0057 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-rank2-centers-0057.md) · [Receipt](PARAGON-rank2-centers-0057.json)

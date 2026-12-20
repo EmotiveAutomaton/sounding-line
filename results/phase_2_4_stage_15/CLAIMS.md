@@ -3605,4 +3605,5 @@ One line per released estimate, check or inventory.
 | [S15-W14-PARAGON-rank1-centers-0056](../../docs/exchange/r48/W14-PARAGON-rank1-centers-0056.md) | description |
 | [S15-W14-PARAGON-rank2-centers-0056](../../docs/exchange/r48/W14-PARAGON-rank2-centers-0056.md) | description |
 | [S15-W14-PARAGON-rank1-centers-0057](../../docs/exchange/r48/W14-PARAGON-rank1-centers-0057.md) | description |
+| [S15-W14-PARAGON-rank2-centers-0057](../../docs/exchange/r48/W14-PARAGON-rank2-centers-0057.md) | description |
 <!-- End Week 14 evidence -->
