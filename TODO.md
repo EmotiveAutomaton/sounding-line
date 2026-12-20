@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · One-index simplex checks on both diaries
+
+The [0056 check](docs/exchange/r48/W14-PARAGON-rank1-simplex-0056.md) completes the one-index simplex pair. Verify the two-index pair and the three running factor jobs from their own inventories. Keep both calendars ready for shared capacity and reprice the waiting factor jobs as matching runs finish.
+
 ## December 20 · First 0057 simplex control
 
 The [one-index 0057 run](docs/exchange/r48/W14-PARAGON-rank1-simplex-0057.md) is complete. Check the other three simplex runs and both 0057 factor runs against their own checkpoints. Retain the paired calendars in the ready queue and update the forecast as each method finishes on each diary.

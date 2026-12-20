@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · One-index simplex checks on both diaries
+
+The [Week 14 return](exchange/WEEK14_RETURN.md) records 101 of 162 jobs complete locally at 05:34 UTC. Five jobs were running and 56 were ready. The [coverage estimate](exchange/WEEK14_COVERAGE.md) now prices simplex work separately for each diary. Both Sunday handoffs remain due.
+
 ## December 20 · First 0057 simplex control
 
 At 05:22 UTC the [Week 14 return](exchange/WEEK14_RETURN.md) had 100 verified local receipts for 162 jobs. All five workers were active and 57 reviewed jobs awaited capacity. The [reserve estimate](exchange/WEEK14_COVERAGE.md) now uses the first completed simplex timing. The two Sunday handoffs remain due.

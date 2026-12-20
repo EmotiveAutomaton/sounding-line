@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3498 legacy records retained; 12 reviewed annotations; 3486 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3499 legacy records retained; 12 reviewed annotations; 3487 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2481,6 +2481,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-rank1-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L763) |
 | [S15-W14-PARAGON-rank1-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L699) |
 | [S15-W14-PARAGON-rank1-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L707) |
+| [S15-W14-PARAGON-rank1-simplex-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-simplex-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L803) |
 | [S15-W14-PARAGON-rank1-simplex-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L795) |
 | [S15-W14-PARAGON-rank2-centers-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank2-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L755) |
 | [S15-W14-PARAGON-rank2-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank2-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L771) |
