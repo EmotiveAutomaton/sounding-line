@@ -405,3 +405,11 @@ At 11:36 UTC, five Gear 2 workers held live leases with fresh progress. The new 
 The handoff time totaled 0.0032 slot-hours. Each receipt matched the source pins, fixture, ten-set pilot, 200 checkpoint identities and digests, reconstructed summary, process exit and charge.
 
 At 11:42 UTC, all five Gear 2 CPU workers held live leases. The [reserve](../../../docs/exchange/WEEK14_COVERAGE.md) had 2 waiting for capacity. The 0056 rank-two center stress check missed the 11:39 UTC cutoff, bringing the uncharged holds to 24. Charges and reservations totaled 394,291.23 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 52.7, 40.1 and 628.6 GiB. No new failure, stale lease or watcher error required intervention. Spark had no shared allocation for this queue.
+
+## December 20 · Both curved ordinal comparisons recorded
+
+[PARAGON-curved-ordinal-0056](../../../docs/exchange/r48/W14-PARAGON-curved-ordinal-0056.md) finished at 11:45:50 UTC and used 707.031 CPU-seconds. PARAGON-stress2-ordinal-0056 took its slot 5.84 seconds later.
+
+The handoff time totaled 0.0016 slot-hours. Each receipt matched the source pins, fixture, ten-set pilot, 200 checkpoint identities and digests, reconstructed summary, process exit and charge.
+
+At 11:46 UTC, all five Gear 2 CPU workers held live leases. The [reserve](../../../docs/exchange/WEEK14_COVERAGE.md) had 1 waiting for capacity. The 24 uncharged holds include the 0056 rank-two center stress check that missed the 11:39 UTC cutoff. Charges and reservations totaled 394,998.27 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 52.7, 40.2 and 628.6 GiB. No new failure, stale lease or watcher error required intervention. Spark had no shared allocation for this queue.

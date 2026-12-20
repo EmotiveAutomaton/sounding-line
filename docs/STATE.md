@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Both curved ordinal comparisons recorded
+
+At 11:46 UTC, 132 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 1 ready and 24 outside their start windows. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.
+
 ## December 20 · Overlapping centers and a curved ordinal comparison
 
 At 11:42 UTC, 131 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 2 ready and 24 outside their start windows. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.

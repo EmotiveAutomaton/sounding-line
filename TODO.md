@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Both curved ordinal comparisons recorded
+
+Confirm whether the last 0056 factor stress check starts before 12:12:20 UTC. Verify the five active jobs at completion. Preserve unstarted IDs without charge, keep the 14:00 UTC freeze and prepare both Sunday handoffs.
+
 ## December 20 · Overlapping centers and a curved ordinal comparison
 
 Verify the remaining curved comparisons and stress checks as they finish. Check admission for the last 0056 factor run before 12:12:20 UTC. Keep the 24 missed starts separate from completed comparisons for both Sunday returns.

@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the 0056 center check for overlapping profiles and the 0057 curved ordinal check. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the curved ordinal checks on both diary schedules. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -249,3 +249,9 @@ All five workers were busy. The 5 waiting jobs represent 3.3 to 4.8 CPU-hours ba
 The [0056 center comparison](r48/W14-PARAGON-overlap-centers-0056.md) checks how well the method handles overlapping profiles. The [0057 ordinal comparison](r48/W14-PARAGON-curved-ordinal-0057.md) uses a curved pattern. Its 0056 counterpart was still running. The two waiting jobs were the 0056 rank-two ordinal and factor stress checks.
 
 Five comparisons were running. The reserve held 1.1 to 1.6 CPU-hours based on measured durations for the same method and diary. The target was 29.2 CPU-hours, three times usable capacity through the cutoff. The shortfall was 27.6 to 28.0 hours. The 24 jobs whose start deadlines passed retain their IDs without charge.
+
+## December 20 at 11:46 UTC
+
+The [0056 curved ordinal comparison](r48/W14-PARAGON-curved-ordinal-0056.md) joins [0057](r48/W14-PARAGON-curved-ordinal-0057.md). Both use generated responses. They contribute to the existing stability comparison. The independent fitting check remains open. Both rank-two ordinal stress checks were running. Only the 0056 rank-two factor stress check was waiting for a slot, with an exclusive start deadline of 12:12:20 UTC.
+
+Five comparisons were running. The reserve held 0.9 to 1.3 CPU-hours based on measured durations for the same method and diary. The target was 28.5 CPU-hours, three times usable capacity through the cutoff. The shortfall was 27.2 to 27.5 hours. The 24 jobs whose start deadlines passed retain their IDs without charge.
