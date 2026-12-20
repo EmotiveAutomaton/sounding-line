@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Ordinal checks for overlapping profiles on both diaries
+
+The 0056 overlap checks using centers and factors now have workers. Check their receipts and the three stress tests as they finish. Four 0056 mixture jobs also passed their start deadline at 10:40:40 UTC. Four 0056 simplex jobs need to start before 11:14 UTC. Retain unstarted IDs and charges separately for both Sunday handoffs.
+
 ## December 20 · Simplex comparisons on both diaries
 
 Both simplex comparisons for separated profiles are filed. Verify the 0056 ordinal overlap and mixture runs, both center stress tests and the 0057 factor stress test as they finish. Recheck the three remaining 0057 factor starts before 10:32:20 UTC and four 0056 mixture starts before 10:40:40 UTC. Keep the twelve unstarted IDs for a later authorized window.

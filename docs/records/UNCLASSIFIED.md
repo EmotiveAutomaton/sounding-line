@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3520 legacy records retained; 12 reviewed annotations; 3508 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3522 legacy records retained; 12 reviewed annotations; 3510 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2477,6 +2477,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-mixture-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-mixture-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L643) |
 | [S15-W14-PARAGON-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L587) |
 | [S15-W14-PARAGON-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L579) |
+| [S15-W14-PARAGON-overlap-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L987) |
 | [S15-W14-PARAGON-overlap-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-overlap-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L963) |
 | [S15-W14-PARAGON-rank1-centers-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L747) |
 | [S15-W14-PARAGON-rank1-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L763) |
@@ -2502,6 +2503,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-separated-centers-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-separated-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L891) |
 | [S15-W14-PARAGON-separated-factors-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-separated-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L907) |
 | [S15-W14-PARAGON-separated-factors-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-separated-factors-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L939) |
+| [S15-W14-PARAGON-separated-mixture-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-separated-mixture-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L979) |
 | [S15-W14-PARAGON-separated-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-separated-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L787) |
 | [S15-W14-PARAGON-separated-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-separated-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L779) |
 | [S15-W14-PARAGON-separated-simplex-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-separated-simplex-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L955) |

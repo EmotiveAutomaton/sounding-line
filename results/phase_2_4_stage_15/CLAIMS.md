@@ -3631,4 +3631,6 @@ One line per released estimate, check or inventory.
 | [S15-W14-PARAGON-separated-simplex-0056](../../docs/exchange/r48/W14-PARAGON-separated-simplex-0056.md) | description |
 | [S15-W14-PARAGON-overlap-ordinal-0057](../../docs/exchange/r48/W14-PARAGON-overlap-ordinal-0057.md) | description |
 | [S15-W14-PARAGON-separated-simplex-0057](../../docs/exchange/r48/W14-PARAGON-separated-simplex-0057.md) | description |
+| [S15-W14-PARAGON-separated-mixture-0056](../../docs/exchange/r48/W14-PARAGON-separated-mixture-0056.md) | description |
+| [S15-W14-PARAGON-overlap-ordinal-0056](../../docs/exchange/r48/W14-PARAGON-overlap-ordinal-0056.md) | description |
 <!-- End Week 14 evidence -->
