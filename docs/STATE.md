@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Factor comparison on 0056 and four more clock holds
+
+At 09:21 UTC, 114 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 34 ready and nine outside the start window. The [reserve forecast](exchange/WEEK14_COVERAGE.md) excludes the nine unstarted jobs. Both Sunday handoffs remain due.
+
 ## December 20 · Both center comparisons and the start window
 
 At 09:08 UTC, 113 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five jobs were running. The [reserve forecast](exchange/WEEK14_COVERAGE.md) counts 39 ready jobs including both calendar checks and excludes five past their start window. Both Sunday handoffs remain due.

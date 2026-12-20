@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the center comparisons for separated profiles on both diaries. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the 0056 factor comparison for separated profiles. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -170,3 +170,16 @@ The five 0057 mixture jobs below needed to start before 08:52:20 UTC. The 15:30 
 - PARAGON-separated-mixture-0057
 - PARAGON-stress1-mixture-0057
 - PARAGON-stress2-mixture-0057
+
+## December 20 at 09:21 UTC
+
+The [0056 factor comparison for separated profiles](r48/W14-PARAGON-separated-factors-0056.md) is the fifth completed job in its 30-job block. Its counterpart on 0057 remains active. The first ordinal stress test on 0057 took the newly available slot. These checks address the existing stability question. Coverage remains 31 of 75 milestones.
+
+Of the 34 ready jobs, 31 have timings from the same method and diary. The queue represents 33.4 to 44.0 CPU-hours. Both estimates exceed the 19.7 usable CPU-hours before the Sunday start cutoff. They fall short of the threefold target of 59.1 CPU-hours by 15.1 to 25.7 hours. The next four 0057 center jobs need a slot before 09:59 UTC.
+
+Four more 0057 jobs needed a start before 09:17:20 UTC. All five workers were occupied through that boundary. The simplex run already in progress keeps its slot. These four join the five mixture jobs listed above with no CPU charge or completion credit. Recheck the original IDs when an authorized window can accommodate them.
+
+- PARAGON-curved-simplex-0057
+- PARAGON-overlap-simplex-0057
+- PARAGON-stress1-simplex-0057
+- PARAGON-stress2-simplex-0057
