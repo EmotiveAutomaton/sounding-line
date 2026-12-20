@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This estimate includes the Sunday additions through the adjacent-report block. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This estimate includes the first five [simulation checks in the extension](#december-20--first-five-simulation-checks-in-the-extension). The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 46 of 75 milestones, or 61.3%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 21 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
 
@@ -310,3 +310,17 @@ The [diary transfer](../design/stage-15/week14/DIARY_TRANSFER.md) uses the same 
 ## Sunday · Adjacent reports
 
 The [adjacent-report design](../design/stage-15/week14/ADJACENT.md) takes the 0057 timing audit to a first conditional comparison. The 0056 runs keep [criticism](r48/W14-REPAIR-adjacent-criticism-0056.md) and [disregard](r48/W14-REPAIR-adjacent-disregard-0056.md) separate. All four compare the same earlier information within a diary, with and without changes by lag. Subtracting the companion rating is a separate descriptive sensitivity with no claim of an unaffected item. This adds one milestone to REPAIR-paired0057. The ready list emptied at 13:28:44 UTC. Completion is 183 of 207 jobs, or 88.4%. Both handoffs and independent review remain separate.
+
+## December 20 · First five simulation checks in the extension
+
+The [Sunday analysis snapshot](https://github.com/EmotiveAutomaton/sounding-line/blob/574da30657023623f4c2f38e8e33b21bb995e06a/docs/exchange/WEEK14_RETURN.md) is fixed at 183 jobs. Five of the 24 [additional simulations](../design/stage-15/week14/EXTENSION.md) bring the local total to **188 of 207 (90.8%)**. Each check reruns the mixture search on 200 generated datasets using diary 0057's observation schedule. The two adverse conditions change both report availability and the share of lowest-category responses. The other three vary the shape of the generated responses.
+
+| Generated condition | Method and limits | Released quantities |
+|---|---|---|
+| One curved input | [Report](r48/W14-PARAGON-curved-mixture-0057.md) | [Table](r48/W14-PARAGON-curved-mixture-0057.csv) |
+| Three overlapping profiles | [Report](r48/W14-PARAGON-overlap-mixture-0057.md) | [Table](r48/W14-PARAGON-overlap-mixture-0057.csv) |
+| Three separated profiles | [Report](r48/W14-PARAGON-separated-mixture-0057.md) | [Table](r48/W14-PARAGON-separated-mixture-0057.csv) |
+| One input under adverse reporting | [Report](r48/W14-PARAGON-stress1-mixture-0057.md) | [Table](r48/W14-PARAGON-stress1-mixture-0057.csv) |
+| Two inputs under adverse reporting | [Report](r48/W14-PARAGON-stress2-mixture-0057.md) | [Table](r48/W14-PARAGON-stress2-mixture-0057.csv) |
+
+These checks contribute to PARAGON-stability. They add no new respondents or independently reviewed milestone. The estimate remains **46 of 75 (61.3%)**. The [current return](WEEK14_RETURN.md) lists the remaining 19 simulations separately.

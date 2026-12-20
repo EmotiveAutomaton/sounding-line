@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · First five simulation checks in the extension
+
+The two adverse reporting checks and three shape controls for the 0057 mixture fit are complete. [Each report and table](docs/exchange/WEEK14_COVERAGE.md#december-20--first-five-simulation-checks-in-the-extension) belongs to PARAGON-stability. Keep the other 19 simulations under their original review IDs and separate the two diary schedules. Reconcile all remaining control families and the independent fitting check before considering a change in interpretation. Keep the [Sunday snapshot](https://github.com/EmotiveAutomaton/sounding-line/blob/574da30657023623f4c2f38e8e33b21bb995e06a/docs/exchange/WEEK14_RETURN.md) accessible.
+
 ## December 20 · Adjacent diary reports before the Sunday handoff
 
 Keep the adjacent-report forecasts separate from a causal recovery test. Verify the release inventory, 24 late-start holds and separate Week 13 and Week 14 handoffs. A confirmed event clock and a defensible comparison item would reopen recovery inference. The remaining per-row requirements are in [Week 14 coverage](docs/exchange/WEEK14_COVERAGE.md).

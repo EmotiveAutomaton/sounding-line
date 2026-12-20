@@ -464,3 +464,19 @@ At 13:20:21 UTC no reviewed work remained in the queue. The final block closed a
 Block 1797773312473028300 admitted four comparisons in Gear 2. The last start at 13:28:44 UTC left the ready list empty. The block closed at 13:28:47 UTC. The four measured jobs used 10.9375 CPU-seconds. The common sampling counts agree within each diary. Each of three timing assignments accounts for every earlier high-cue pair. The reference item may respond to the same situation. The conditional forecasts use no later rating as input.
 
 [Aggregate reports](../../../docs/exchange/WEEK14_RETURN.md) cover 183 of 207 registered comparisons. Week 14 charges are 379,760.844 CPU-seconds including 1,174.578 for checks. No allowances changed. The existing 24 start holds remain uncharged. The [coverage table](../../../docs/exchange/WEEK14_COVERAGE.md) lists the remaining evidence requirements. Use 14:00 UTC for new starts to close, 15:30 for drain, 16:15 for seal and 17:00 for the separate handoffs.
+
+## December 20 · First five simulation checks in the extension
+
+The 24 simulations use the [extended start window](../../../docs/design/stage-15/week14/EXTENSION.md) under the original Week 14 account. Block 1797774143963294400 opened at 13:42:23 UTC. The first worker started at 13:42:28 UTC. The [original Sunday snapshot](https://github.com/EmotiveAutomaton/sounding-line/blob/574da30657023623f4c2f38e8e33b21bb995e06a/docs/exchange/WEEK14_RETURN.md) and Week 13 return stay separate. No original job remained at the 15:30 UTC drain. Each active job held a lease in the authorized extension.
+
+Each row pairs a completed run with the next reservation on the same workstation slot. Times are UTC on December 20. The gap includes the admission checks. Each of the five jobs completed the ten-world pilot and all 200 individually verified checkpoints. The recorded input hashes, review, numerical thread count, successful exit, output and measured CPU charge agree.
+
+| Completed simulation | End | CPU-seconds | Next reservation | Start | Gap in seconds |
+|---|---|---:|---|---|---:|
+| [PARAGON-stress1-mixture-0057](../../../docs/exchange/r48/W14-PARAGON-stress1-mixture-0057.md) | 15:26:38 | 6,198.312 | PARAGON-curved-simplex-0057 | 15:26:42 | 4.94 |
+| [PARAGON-stress2-mixture-0057](../../../docs/exchange/r48/W14-PARAGON-stress2-mixture-0057.md) | 15:30:01 | 6,384.562 | PARAGON-overlap-simplex-0057 | 15:30:09 | 7.35 |
+| [PARAGON-curved-mixture-0057](../../../docs/exchange/r48/W14-PARAGON-curved-mixture-0057.md) | 15:30:48 | 6,457.297 | PARAGON-stress1-simplex-0057 | 15:30:54 | 5.95 |
+| [PARAGON-separated-mixture-0057](../../../docs/exchange/r48/W14-PARAGON-separated-mixture-0057.md) | 15:33:00 | 6,572.094 | PARAGON-stress2-simplex-0057 | 15:33:05 | 5.59 |
+| [PARAGON-overlap-mixture-0057](../../../docs/exchange/r48/W14-PARAGON-overlap-mixture-0057.md) | 15:33:55 | 6,623.422 | PARAGON-curved-centers-0057 | 15:34:02 | 6.64 |
+
+The five runs used 32,235.688 CPU-seconds. Settled Week 14 costs reached 411,996.531 CPU-seconds including 1,174.578 for checks. At 2026-12-20 15:36:17 UTC, five Gear 2 workers reserved 81,525 CPU-seconds. Fourteen reviewed jobs waiting for capacity accounted for 118,180 forecast CPU-seconds and no reservation. The threefold reserve target remains unmet. The 900,000 ceiling and 135,000 check allocation stand. Monday starts close at 14:00 UTC and the extension drains at 15:30 UTC.

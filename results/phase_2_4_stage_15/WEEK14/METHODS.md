@@ -1463,3 +1463,43 @@ Does the time since a report of disregard improve the forecast of the next sadne
 Hold out people. Compare a prior-rating and elapsed-time forecast with smooth and binned time interactions. Choose among eight penalties in training. Separately measure next-minus-prior change after a high cue, subtracting the other feeling at zero, 80, 100 and 120 percent of a low-cue training loading. Shift whole lag bins one step each way, clipping at the edges. Bootstrap 2,000 paired person means. [Operator](../../../runners/drive/cards/week14_adjacent.py). The forecast conditions on the observed gap at prompt creation. Bins in minutes are [0,90), [90,240), [240,720), [720,1440]. The companion rating may also respond. Report time cannot date the event. No unaffected reference, causal effect or half-life is identified.
 
 [Report and table](../../../docs/exchange/r48/W14-REPAIR-adjacent-disregard-0056.md) · [Receipt](REPAIR-adjacent-disregard-0056.json)
+
+### S15-W14-PARAGON-separated-mixture-0057
+
+Does mixture select an additional direction under separated on the 0057 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-separated-mixture-0057.md) · [Receipt](PARAGON-separated-mixture-0057.json)
+
+### S15-W14-PARAGON-overlap-mixture-0057
+
+Does mixture select an additional direction under overlap on the 0057 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-overlap-mixture-0057.md) · [Receipt](PARAGON-overlap-mixture-0057.json)
+
+### S15-W14-PARAGON-curved-mixture-0057
+
+Does mixture select an additional direction under curved on the 0057 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-curved-mixture-0057.md) · [Receipt](PARAGON-curved-mixture-0057.json)
+
+### S15-W14-PARAGON-stress1-mixture-0057
+
+How often does mixture flag an extra direction under adverse observation in 0057 and rank1? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py). The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-stress1-mixture-0057.md) · [Receipt](PARAGON-stress1-mixture-0057.json)
+
+### S15-W14-PARAGON-stress2-mixture-0057
+
+How often does mixture flag an extra direction under adverse observation in 0057 and rank2? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py). The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-stress2-mixture-0057.md) · [Receipt](PARAGON-stress2-mixture-0057.json)

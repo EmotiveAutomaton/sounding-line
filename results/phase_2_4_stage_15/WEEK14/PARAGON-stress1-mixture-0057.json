@@ -1,0 +1,235 @@
+{
+  "unit": "PARAGON-stress1-mixture-0057",
+  "attempt": "PARAGON-stress1-mixture-0057",
+  "completed": "2026-12-20T15:26:38.047093+00:00",
+  "terminal_sha256": "75084c813812d44bd09b6685afd00bd8ab74b84df31211d453d0dc0a21189739",
+  "result_sha256": "1315c54c6f35984e812e95960443a611f544217ff3b38901402c834514e2cc2c",
+  "review_sha256": "94b7c9f735ec54fe731d8ce56edb8cd1f36d19daec7d840d5ac4331e16f95f77",
+  "cost_cpu_seconds": 6198.3125,
+  "scope": "synthetic",
+  "aggregate": {
+    "intervals": {
+      "Size 1 increment": [
+        -0.057733755253768455,
+        -0.055153695727797235
+      ],
+      "Size 10 increment": [
+        0.003013855148308342,
+        0.005104049112345752
+      ],
+      "Size 12 increment": [
+        0.0021634127155112028,
+        0.004277806139449052
+      ],
+      "Size 2 increment": [
+        0.0,
+        0.0
+      ],
+      "Size 3 increment": [
+        0.004284023618065568,
+        0.006310033726419242
+      ],
+      "Size 4 increment": [
+        0.006759261056548885,
+        0.008934062368357183
+      ],
+      "Size 5 increment": [
+        0.005832100099856889,
+        0.007946102186164358
+      ],
+      "Size 6 increment": [
+        0.005100935465305619,
+        0.007292227450853781
+      ],
+      "Size 8 increment": [
+        0.003937034827774035,
+        0.00606889480952369
+      ]
+    },
+    "limit": "The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.",
+    "method": "Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds.",
+    "question": "How often does mixture flag an extra direction under adverse observation in 0057 and rank1?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Flagged searches",
+        88,
+        "worlds"
+      ],
+      [
+        "Complete searches",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 1 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 1 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 1 increment",
+        -0.056397200458302946,
+        "nats per item"
+      ],
+      [
+        "Size 2 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 2 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 2 increment",
+        0.0,
+        "nats per item"
+      ],
+      [
+        "Size 3 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 3 flagged",
+        1,
+        "worlds"
+      ],
+      [
+        "Size 3 increment",
+        0.005272786596055158,
+        "nats per item"
+      ],
+      [
+        "Size 4 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 4 flagged",
+        2,
+        "worlds"
+      ],
+      [
+        "Size 4 increment",
+        0.007813329126155176,
+        "nats per item"
+      ],
+      [
+        "Size 5 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 5 flagged",
+        17,
+        "worlds"
+      ],
+      [
+        "Size 5 increment",
+        0.006854407193805122,
+        "nats per item"
+      ],
+      [
+        "Size 6 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 6 flagged",
+        5,
+        "worlds"
+      ],
+      [
+        "Size 6 increment",
+        0.00617994442575492,
+        "nats per item"
+      ],
+      [
+        "Size 8 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 8 flagged",
+        77,
+        "worlds"
+      ],
+      [
+        "Size 8 increment",
+        0.0049980444184531255,
+        "nats per item"
+      ],
+      [
+        "Size 10 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 10 flagged",
+        76,
+        "worlds"
+      ],
+      [
+        "Size 10 increment",
+        0.004058415437924421,
+        "nats per item"
+      ],
+      [
+        "Size 12 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 12 flagged",
+        68,
+        "worlds"
+      ],
+      [
+        "Size 12 increment",
+        0.003169304770314739,
+        "nats per item"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Simulated ordinal reports on 34892 of 37997 eligible schedules from 1382 people in 0057.",
+    "sizes": {
+      "Size 1 increment": 200,
+      "Size 10 increment": 200,
+      "Size 12 increment": 200,
+      "Size 2 increment": 200,
+      "Size 3 increment": 200,
+      "Size 4 increment": 200,
+      "Size 5 increment": 200,
+      "Size 6 increment": 200,
+      "Size 8 increment": 200
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_geometry.py": "d3ffc5bce9389c57fb96ca4aec3ce457069f31e2b1dcee7e85bdb155ccc6d505",
+    "week14_selection.py": "4d516202514abd79662caa142f39da22409b845cb2aadfaad5d855609961bb47",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_worlds.py": "fb70bb7cd2512f55b62b49aa88e6a20f49ae115e0796498d79edc8056d0e3aa1",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RESERVE.md": "bd39375b272489411c9bcef7d86a9119cc1321bfc24022d82eac50574fc171b6",
+    "SELECTION.md": "6483170750f76eb77e12bc03071454eeb2a541b8fb59a364d9966ccc41231940",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WORLDS.md": "15ed345baec8c7f4c078548529b204b591383232fa76abf487aac3497bda892a"
+  }
+}

@@ -1,7 +1,7 @@
 """Week 14 release. Only draw from checked, settled local terminals."""
 from runners.drive.cards import week14 as w
 from runners.stage14.common import read, filehash, REPO, freeze, now
-from tools import week14_selection as queue, week14_index as index, r48_reports as rr
+from tools import week14_block as admission, week14_selection as queue, week14_index as index, r48_reports as rr
 from tools.week11_reports import save,field
 from tools.week14_worlds import EXTRA as OVERLAY_WINDOWS
 import argparse, hashlib, io, csv, json, subprocess, time, re
@@ -286,6 +286,19 @@ The cue costs 0.05. For balanced futures it improves expected accuracy by 0.15 a
     if 'dec19c/01-bind/' not in parent.read_text(encoding='utf8'):
         parent.write_bytes(parent.read_bytes()+b'\n[Week 14 first binding and permission fixture](dec19c/01-bind/INDEX.md)\n')
 
+def report_states(status, records, at):
+    """Check the start window even for jobs behind a full set of workers.
+
+    A dispatcher can stop scanning a plan at the first occupied slot. Never
+    change the plan, reclassify a running job or count a hold as a completion.
+    """
+    result = dict(status)
+    for unit, state in status.items():
+        if unit not in records and state == 'ready' and admission.eligible(unit, at) == 'clock':
+            result[unit] = 'held clock'
+    return result
+
+
 def build():
     records={u:verify(u) for u in w.UNITS if queue.completed(u)}
     specs=read(rr.SPECS)
@@ -322,6 +335,8 @@ def build():
                 if k in states:
                     status[k]=states[k]
                     queued[k]=first_review[key]
+    status=report_states(status, records, datetime.fromisoformat(stamp).timestamp())
+    clock_held={u for u,v in status.items() if v=='held clock' and u not in records}
     used=0.
     reserved=0.
     for u,(_,peak,cap,forecast,parents) in w.UNITS.items():
@@ -347,8 +362,9 @@ def build():
     running=[u for u,v in status.items() if v=='running' and u not in records]
     waiting=max([max(0,time.time()-queued[u]) for u in ready]+[0])/3600
     initial=sum(u in records for u in w.INITIAL)
-    since=max(read(d/'RESERVATION.json')['at'] for root in (w.RAW,queue.RAW) for d in root.iterdir() if (d/'RESERVATION.json').is_file())
-    line=(f"{len(ready)} reviewed unit{'s' if len(ready)!=1 else ''} waiting, longest queued {waiting:.2f} h." if ready else f'Ready list empty since {since[:19]} UTC. No eligible unit waiting.')
+    line=(f"{len(ready)} reviewed unit{'s' if len(ready)!=1 else ''} waiting, longest queued {waiting:.2f} h." if ready else f'Ready list empty at {stamp[:19]} UTC. No eligible unit waiting.')
+    if clock_held:
+        line+=f' {len(clock_held)} outside the start window.'
     line+=f' {len(running)} running. {len(records)}/{len(w.UNITS)} registered units complete locally ({len(records)/len(w.UNITS):.1%}). {(queue.FINAL-time.time())/3600:.2f} hours to Sunday handoff.'
     def score(u,key):
         x=records[u]['aggregate']
@@ -451,6 +467,11 @@ def build():
     wait_worlds = [u for u in ready if u in SIMULATIONS]
     timing.extend(['','## Reserve work','',
         f"The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include {len(SIMULATIONS)} individual banks of 200 searches, with {len(run_worlds)} running, {len(wait_worlds)} in live plans and {sum(u in records for u in SIMULATIONS)} complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.",''])
+    if clock_held:
+        timing.extend(['The start window closed for the following jobs before a slot opened. '
+            'Admission requires a start before the freeze and room for twice the registered forecast plus 120 seconds before drain. '
+            'These jobs remain unfinished. Recheck their original IDs in the next authorized window.', '',
+            *[f'- {u}' for u in sorted(clock_held)], ''])
     report=f"""{line}
 
 # Week 14 · Player timing return

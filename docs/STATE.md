@@ -1,5 +1,11 @@
 # STATE: the agent's operational file
 
+## December 20 · First five simulation checks in the extension
+
+The [Sunday snapshot](https://github.com/EmotiveAutomaton/sounding-line/blob/574da30657023623f4c2f38e8e33b21bb995e06a/docs/exchange/WEEK14_RETURN.md) contains 183 reports. The original Week 13 and Week 14 windows drained with no unfinished original job. The [one-day extension](design/stage-15/week14/EXTENSION.md) applies only to the 24 previously unstarted simulations. The first five finished by 15:33:55 UTC. The [updated return](exchange/WEEK14_RETURN.md) covers 188 of 207 jobs locally. Five successors are running in Gear 2 and 14 are ready. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 46 of 75 milestones.
+
+Keep the Sunday seal at 16:15 UTC and both handoffs at 17:00 UTC. Use `tools.week14_extension_return` for the supplement and verify its publication against the release receipts. New starts for that block close December 21 at 14:00 UTC. Drain it at 15:30 UTC. [Costs and slot turnover](../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#december-20--first-five-simulation-checks-in-the-extension).
+
 ## December 20 · Adjacent diary reports before the Sunday handoff
 
 The ready list emptied at 13:28:44 UTC. All four new comparisons closed by 13:28:47 UTC. The workstation remains in Gear 2 with no live research worker. [Week 14](exchange/WEEK14_RETURN.md) covers 183 of 207 registered jobs. The [whole sheet](exchange/WEEK14_COVERAGE.md) has 46 of 75 milestones. Twenty-four simulations missed their separate start windows. Keep the Sunday cutoffs and both handoffs. Restore the final packet using the Sunday publisher only after checking the roster.

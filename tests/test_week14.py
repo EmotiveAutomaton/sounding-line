@@ -5,6 +5,23 @@ from unittest.mock import patch
 from tools import week14_block as base, week14_next as depth, week14_return as filing
 
 class Week14(unittest.TestCase):
+    def test_return_checks_the_clock_beyond_occupied_slots(self):
+        late = 'PARAGON-overlap-mixture-0057'
+        shorter = 'PARAGON-overlap-mixture-0056'
+        running = 'PARAGON-separated-simplex-0057'
+        settled = 'PARAGON-rank2-mixture-0057'
+        held = 'PARAGON-separated-mixture-0057'
+        states = {late:'ready', shorter:'ready', running:'running',
+                  settled:'ready', held:'held clock'}
+        cutoff = base.DRAIN - 2 * base.units[late][3] - 120
+        with patch.object(base,'stopped',return_value=True):
+            self.assertEqual(filing.report_states(states, {settled}, cutoff-1), states)
+            observed = filing.report_states(states, {settled}, cutoff)
+            self.assertEqual(observed, {**states, late:'held clock'})
+            self.assertEqual(states[late], 'ready')
+            self.assertEqual(filing.report_states(states, {settled}, base.FREEZE),
+                             {**observed, shorter:'held clock'})
+
     def test_bank_reconstruction(self):
         import tempfile
         from pathlib import Path
