@@ -1,0 +1,15 @@
+# Week 14 · Common support and adverse reporting
+
+## DESIGN CHECK (2026-12-19)
+
+Lessons read in LESSONS §§2–5 and CONTROLS §1. Two open parts of §4 drive this successor. The first compares specific reports on common support. The second asks whether a floor-heavy instrument with uneven opportunities creates misleading extra directions. Preserve the first common-field comparisons, original pin set, source terms, appearance order and separate diaries.
+
+### PARAGON-crossover
+
+Use the five common status items. Contrast a high rating of criticism or being upstaged with a high rating of being ignored or sidelined. Require the opposite set to stay below the midpoint. In 0057 also compare high respect with high comfort on the same exclusive rule. Use the highest member of each adverse pair. Hold the maximum exposure fixed and require the same person to have both kinds of report. Compare mean anger and sadness, then pride and relaxation, keeping all four response variables out of matching. Sadness is a distinct item. Loneliness is unavailable in the common dictionary.
+
+Calculate both mean differences before and after adding ten-point bins of simultaneous pleasure to the matching keys. Retain the unconditioned comparison on all complete forms. Give each matched cell the smaller of the two counts in that cell, normalize within person and weight people equally. Report matched mass, retained contributors and dropped reports by step. Require 20 people for a scored contrast. Derive simultaneous intervals by a joint maximum absolute deviation across four responses in 2,000 paired person resamples within each comparison. Under a common same-direction effect the joint intervals need not have opposite signs. A possible crossing requires both intervals to exclude zero in opposite directions, with replication and flexible rivals before interpretation. Conditioning on pleasure can itself create a crossing. Incomplete common support can mask it. This descriptive component makes no representation claim.
+
+### PARAGON stress comparisons
+
+The [original controls](WORLDS.md) use complete schedules. In an adverse version, hide 35 percent of reports with high criticism or high disregard and 5 percent of other reports by seeded independent thinning. Retain people with at least six remaining reports. The same masks apply to all candidates. Increase the lowest-category mass by moving 35 percent of the remaining probability into it at each item. Hold those thresholds and schedules fixed across 200 simulated sets per rank and diary. The original ordinal grids, three-start selection, rank rules, 100 paired splits, .85 match rule and 10-of-200 failure boundary apply unchanged. Compare ordinary with adverse conditions as a joint stress, without attributing changes to one cause. The prior cost plus 25 percent and release overhead is an upper planning reference for the smaller panel. The two crossover fits have separate 600-second caps. The same shared dispatcher protections apply. No new human observations, extra budget or change of scale.

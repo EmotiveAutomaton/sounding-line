@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Opportunity and response checks
+
+Verify the [matched exposure contrasts](docs/design/stage-15/week14/SELECTION.md) and retain the ordinary and adverse schedule controls separately. Check the paired support and joint intervals before interpreting any crossing. Reprice the large banks on actual measurements. Use the [source inventory](docs/exchange/WEEK14_COVERAGE.md) to carry unbuilt comparisons to the next available window.
+
 ## December 20 · Reserve comparisons
 
 Compare the direct policy controls only after both banks settle. The calendar dispatcher follows policy settlement. Keep the simulated one- and two-index searches, separated, overlapping and curved controls distinct. [Full scope and remaining comparison by row](docs/exchange/WEEK14_COVERAGE.md). Hold interpretation of repeated profiles until the corresponding null search and independent checks pass.

@@ -104351,4 +104351,42 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Within-day associations only. Timing, selection and a stable response style can explain an apparent increment. No validated threshold or resolution marker. The prompt gap measures observation time. No independent onset or resolved goal is known. Roles are categories in 0057 and unavailable in this comparison in 0056. Sparse bands retain counts only. The analysis cannot identify a mechanism.
 
 REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-certainty-0056.md).
+
+### S15-W14-LOOK-policy-direct-path
+
+Does a fitted cheap search generate one-look advantages under path selection? A fitted low-cost policy should rarely produce a one-look gain above .005 nats per action with a positive lower bound.
+
+**Method.** Simulate path choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Completed panels | 20 |  panels |
+| Source trials per panel | 2500 |  trials |
+| Missing terminal times per original panel | 0 |  trials |
+| Exchangeable states | 0 |  states |
+
+Description. Generated targets on exposed task schedules. Compare the fixed and regenerated panels under the same fitted generator. No permutation claim or human reading. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-policy-direct-path.md).
+
+### S15-W14-PARAGON-rank1-ordinal-0056
+
+Does ordinal select an additional direction under rank1 on the 0056 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-rank1-ordinal-0056.md).
 <!-- End Week 14 evidence -->

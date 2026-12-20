@@ -1,16 +1,18 @@
 """Week 14 release. Only draw from checked, settled local terminals."""
 from runners.drive.cards import week14 as w
 from runners.stage14.common import read, filehash, REPO, freeze, now
-from tools import week14_worlds as queue, week14_index as index, r48_reports as rr
+from tools import week14_selection as queue, week14_index as index, r48_reports as rr
 from tools.week11_reports import save,field
+from tools.week14_worlds import EXTRA as OVERLAY_WINDOWS
 import argparse, hashlib, io, csv, json, subprocess, time, re
 from datetime import datetime,timezone
 from pathlib import Path
 
 RELEASE=rr.EXCHANGE/'WEEK14_RETURN.md'
+SIMULATIONS=queue.WORLDS + queue.STRESS
 NS=rr.EXCHANGE/'NS1/S/dec19c/01-bind'
 def scope(u):
-    if u in queue.POLICY or u in queue.WORLDS:return 'synthetic'
+    if u in queue.POLICY or u in SIMULATIONS:return 'synthetic'
     if u in ('BIND','CLOCK'):return 'fixture'
     if u in ('OVERLAY-stationary','OVERLAY-common','OVERLAY-planted','OVERLAY-lapse'):return 'synthetic'
     return 'exposed'
@@ -71,7 +73,7 @@ def verify(u):
     w.require(paths[str(w.SHEET)]==w.SHEET_HASH,'Review authority')
     if queue.units[u][0] in ('stationary','recovery_controls'):
         verify_panels(u,d,paths,x,w.result('OVERLAY-game'))
-    if u in queue.WORLDS:
+    if u in SIMULATIONS:
         from runners.drive.cards import week14_worlds as worlds
         pin=w.digest([u,paths])
         bank=[worlds.checked(read(d/f'world-{i:03}.json'),pin,i) for i in range(worlds.N)]
@@ -107,8 +109,10 @@ PRED[queue.COMMON]='The frozen 0057 context forecast should improve on the froze
 
 PRED[queue.AUDIT]='An independent reconstruction should match the exact denominators, signs and three-decimal estimates and interval limits from the common diary comparison.'
 PRED['OVERLAY-exchange']='Exchanging matched early histories should rarely clear both the 0.005-nat margin and positive lower bound.'
-for k in queue.WORLDS:
+for k in SIMULATIONS:
     PRED[k]='Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.'
+for k in queue.CROSSOVER:
+    PRED[k]='Matched contexts may give opposite differences for two of the four feelings. Concurrent pleasantness may also create a crossing.'
 for k in queue.GEOMETRY:
     PRED[k]='A training-only map may improve held log probability by more than .005 nats per item over the marginal on new people in new situations.'
 for k in queue.TIMING:
@@ -128,7 +132,7 @@ for clock in queue.SCALED:
                  'The lead is a falsification check only.' if clock.endswith('lead') else
                  'The immediate gain should exceed the recovery gain after scaling to the two prize outcomes.')
 
-for clock in queue.EXTRA:
+for clock in OVERLAY_WINDOWS:
     PRED[clock]=('Future feedback cannot support a real forecast. A similar gain weakens a time-specific account.' if clock.endswith('lead') else 'Private gain should be larger immediately after feedback than during recovery.')
 
 for u in queue.CHECKS:
@@ -185,9 +189,13 @@ def register(u,rec):
     if u in queue.CALENDARS:
         src+=' [Daily item dictionaries and T52 calendar checks](../../design/stage-15/week14/DAILY_CLOCKS.md).'
         basis='Exact agreement with the earlier calendar is a prerequisite for a daily fit. It supplies no event timing or evidence of recovery.'
-    if u in queue.WORLDS:
+    if u in queue.EXTRA:
+        src+=' [Common support and adverse observation](../../design/stage-15/week14/SELECTION.md).'
+    if u in SIMULATIONS:
         src+=' [Generated comparison](../../design/stage-15/week14/WORLDS.md).'
         basis='Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient.'
+    elif u in queue.CROSSOVER:
+        basis='Simultaneous within-person contrast only. Conditioning on a consequence can create opposite differences. Replication and nonlinear rivals are outstanding.'
     elif u in queue.DEPTH:
         src+=' [Reserve comparisons](../../design/stage-15/week14/RESERVE.md).'
         if u in queue.TIMING:
@@ -352,10 +360,10 @@ def build():
         'The five clocks use the same 4,240 returning players and 359,227 decisions. Each row compares a direct model with the added personal interaction. Positive gain favors the added term. The lead uses information from the following trial and cannot be used in a real forecast. Intervals resample fitted player losses.','',
         '| Clock | Gain in nats per decision [95% interval] | Advantage over the donor [95% interval] | Successful attempt |',
         '|---|---:|---:|---:|']
-    for u in queue.EXTRA:
+    for u in OVERLAY_WINDOWS:
         if u in records:
             timing.append(f"| [{u}](r48/W14-{u}.md) | {score(u,'Own gain')} | {score(u,'Own advantage over donor')} | {price(u)} |")
-    if all(u in records for u in queue.EXTRA):
+    if all(u in records for u in OVERLAY_WINDOWS):
         timing.extend(['','All five estimates fall below the registered .005-nat margin. Keep the direct model on this panel. The signal may depend on the specific offer history or the decision to return. This comparison cannot establish whether an earlier routine survives. The [independent checks](../design/stage-15/week14/CHECK_WINDOWS.md) test implementation agreement on the same people. STALLED · DESCRIPTIVE ONLY.'])
     if all(u in records for u in queue.CHECKS):
         agreed=sum(all(row[1]==1 for row in records[u]['aggregate']['rows'][:2]) for u in queue.CHECKS)
@@ -439,10 +447,10 @@ def build():
         for key in queue.DEPTH:
             if key in records:
                 timing.append(f"- [{key}](r48/W14-{key}.md) · {price(key)}.")
-    run_worlds = [u for u in running if u in queue.WORLDS]
-    wait_worlds = [u for u in ready if u in queue.WORLDS]
+    run_worlds = [u for u in running if u in SIMULATIONS]
+    wait_worlds = [u for u in ready if u in SIMULATIONS]
     timing.extend(['','## Reserve work','',
-        f"The [generated controls](../design/stage-15/week14/WORLDS.md) include {len(queue.WORLDS)} individual banks of 200 searches, with {len(run_worlds)} running, {len(wait_worlds)} in live plans and {sum(u in records for u in queue.WORLDS)} complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.",''])
+        f"The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include {len(SIMULATIONS)} individual banks of 200 searches, with {len(run_worlds)} running, {len(wait_worlds)} in live plans and {sum(u in records for u in SIMULATIONS)} complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.",''])
     report=f"""{line}
 
 # Week 14 · Player timing return

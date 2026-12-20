@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3484 legacy records retained; 12 reviewed annotations; 3472 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3486 legacy records retained; 12 reviewed annotations; 3474 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2429,6 +2429,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-LOOK-flex-revealed-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L419) |
 | [S15-W14-LOOK-flex-revealed-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L427) |
 | [S15-W14-LOOK-flex-revealed-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L435) |
+| [S15-W14-LOOK-policy-direct-path](../../results/phase_2_4_stage_15/WEEK14/LOOK-policy-direct-path.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L691) |
 | [S15-W14-LOOK-policy-flex-fixed](../../results/phase_2_4_stage_15/WEEK14/LOOK-policy-flex-fixed.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L571) |
 | [S15-W14-LOOK-policy-flex-path](../../results/phase_2_4_stage_15/WEEK14/LOOK-policy-flex-path.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L563) |
 | [S15-W14-LOOK-postlead](../../results/phase_2_4_stage_15/WEEK14/LOOK-postlead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L51) |
@@ -2474,6 +2475,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-mixture-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-mixture-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L643) |
 | [S15-W14-PARAGON-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L587) |
 | [S15-W14-PARAGON-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L579) |
+| [S15-W14-PARAGON-rank1-ordinal-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-rank1-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L699) |
 | [S15-W14-PARAGON-simplex-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-simplex-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L619) |
 | [S15-W14-PARAGON-simplex-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L611) |
 | [S15-W14-PARAGON-stability](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stability.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L83) |

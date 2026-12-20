@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Evening reserve depth
+
+The [Week 14 inventory](exchange/WEEK14_COVERAGE.md) counts 25 named rows. At 02:52 UTC the added exposure checks and simulated controls brought the registry to 162 jobs across the same five local CPU slots. The first 200-world search settled and another job took the slot. Use the [return](exchange/WEEK14_RETURN.md) for the latest snapshot and separate reports. The two Sunday returns keep their original appointments.
+
 ## December 20 · First reserve return
 
 At 02:41 UTC all five CPU slots were in use. Two LOOK controls and three generated profile banks were running. There were 49 waiting units. A [whole-sheet inventory](exchange/WEEK14_COVERAGE.md) separates 17 rows with evidence from 25 named rows. The first 14 new diary units completed locally. See the [return](exchange/WEEK14_RETURN.md) and [receipts](../results/phase_2_4_stage_15/WEEK14/METHODS.md). The admission clock and both Sunday returns remain in force.

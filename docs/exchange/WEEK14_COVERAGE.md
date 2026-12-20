@@ -34,6 +34,13 @@ This is an estimate of scope at the first common-field reserve return. The [work
 
 ## Capacity and release
 
-The first two geometry and history blocks completed 14 units in 320.75 CPU-seconds. The [simulation plan](../design/stage-15/week14/WORLDS.md) prices 50 additional banks from those observations. The full forecast is 378,500 CPU-seconds, approximately 105.1 CPU-hours including admission margins. It is a queue forecast, not consumed time or guaranteed coverage. Each admission must still clear the shared slot, protected verification budget, memory, disk, stop and time checks. Source-dependent rows and unimplemented comparisons contribute zero ready hours.
+The first two geometry and history blocks completed 14 units in 320.75 CPU-seconds. The [simulation plan](../design/stage-15/week14/WORLDS.md) prices 50 additional banks from those observations. The first forecast was 378,500 CPU-seconds, approximately 105.1 CPU-hours including admission margins. A [separate challenge](../design/stage-15/week14/SELECTION.md) then added 20 comparisons with missing observations and a heavier floor plus two matched human contrasts. All 72 additions after the first reserve return total 530,080 forecast CPU-seconds before starts. It is a queue forecast, not consumed time or guaranteed coverage. Each admission must still clear the shared slot, protected verification budget, memory, disk, stop and time checks. Source-dependent rows and unimplemented comparisons contribute zero ready hours.
 
 The operator owns the remaining implementation and source checks. Unverifiable exposure, rights, time order or identity requires a documented source decision before that particular claim. The first-page comparison, independent evidence review, release-safe sibling tables, cost reconciliation and separate Sunday handoffs remain delivery obligations outside the row estimate.
+
+
+## Evening admission check
+
+At 02:52 UTC on December 20, 71 reviewed jobs waited beside five live CPU workers. They represented 522,400 forecast CPU-seconds including the two calendar checks. The threefold planning target at that time was 510,965 seconds, allowing 15 percent for checks and the returns. The two calendar checks alone account for 180 forecast seconds behind an earlier dispatcher. Excluding both still leaves 145.1 forecast CPU-hours. This is an upper planning estimate. The first smaller-diary 200-world search completed in 793.56 CPU-seconds against 2,120 forecast. The actual queue may therefore deplete faster. Reprice the other methods from their own runs.
+
+Sunday's science cutoff is 14:00 UTC. The available five-worker time at the check was only about 55.7 CPU-hours before protection. The queue is deliberately deeper than this window. Its size cannot establish that the whole sheet will finish by the handoff.
