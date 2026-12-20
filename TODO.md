@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · First 0057 simplex control
+
+The [one-index 0057 run](docs/exchange/r48/W14-PARAGON-rank1-simplex-0057.md) is complete. Check the other three simplex runs and both 0057 factor runs against their own checkpoints. Retain the paired calendars in the ready queue and update the forecast as each method finishes on each diary.
+
 ## December 20 · Separated profiles on two diary schedules
 
 The [0056](docs/exchange/r48/W14-PARAGON-separated-ordinal-0056.md) and [0057](docs/exchange/r48/W14-PARAGON-separated-ordinal-0057.md) separated-profile ordinal runs are complete. Check each simplex and factor run against its own saved inventory. Use the measured costs to update the reserve. The two daily calendars still await shared slots.

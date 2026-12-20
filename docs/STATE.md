@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · First 0057 simplex control
+
+At 05:22 UTC the [Week 14 return](exchange/WEEK14_RETURN.md) had 100 verified local receipts for 162 jobs. All five workers were active and 57 reviewed jobs awaited capacity. The [reserve estimate](exchange/WEEK14_COVERAGE.md) now uses the first completed simplex timing. The two Sunday handoffs remain due.
+
 ## December 20 · Separated profiles on two diary schedules
 
 The [Week 14 return](exchange/WEEK14_RETURN.md) records both ordinal checks. At 04:57 UTC, 99 of 162 jobs had verified local receipts, five were running and 58 were ready. The [measured reserve](exchange/WEEK14_COVERAGE.md) covers the Sunday window but falls short of the threefold target. Keep both Sunday handoffs.

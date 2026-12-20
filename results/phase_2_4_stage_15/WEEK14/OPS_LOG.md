@@ -245,3 +245,9 @@ The 0056 and 0057 ordinal simulations used 634.750 and 1,097.719 CPU-seconds res
 The same slots went to PARAGON-rank2-simplex-0056 after 6.3 seconds and PARAGON-rank1-factors-0057 after 5.6 seconds, for 0.0033 slot-hours between completions and reservations. The 0057 process exited during the first inspection. A second inspection confirmed both successors and the other three workers. No recovery was needed.
 
 At 04:57 UTC all five Gear 2 slots were occupied. The [58 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) include both calendars, which await capacity alone. Charges including active reservations were 300,419.06 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 55.6, 38.2 and 629.1 GiB. No new failure or stale lease appeared. Spark had no shared allocation for this work.
+
+## December 20 · First 0057 simplex control
+
+The one-index 0057 simplex run used 6,906.594 CPU-seconds. Its source and fixture, ten-set pilot, 200 checkpoint identities and digests, reconstructed summary, native exit and charge matched the admission and terminal records. The same slot went to PARAGON-rank2-factors-0057 after 4.8 seconds (0.0013 slot-hours).
+
+At 05:22 UTC all five Gear 2 workers held live leases and were writing checkpoints. All [57 waiting jobs](../../../docs/exchange/WEEK14_COVERAGE.md) awaited shared capacity, including the two daily calendars. The account carried 303,950.66 CPU-seconds including reservations against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 54.6, 38.4 and 629.1 GiB. No new failures, unresolved leases or delivery errors required intervention. No Spark lease was available for this work.
