@@ -911,3 +911,27 @@ Does factors select an additional direction under separated on the 0056 schedule
 Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py). Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
 
 [Report and table](../../../docs/exchange/r48/W14-PARAGON-separated-factors-0056.md) · [Receipt](PARAGON-separated-factors-0056.json)
+
+### S15-W14-REPAIR-paired0039
+
+Which daily intervals can be reconstructed in diary 0039? The eight-day windows and participant counts should match the earlier T52 calendar after incomplete pairs and day gaps are handled separately.
+
+Require both answers on one record, then collapse person-days. Check consecutive run counts by exact day membership and reconcile eight-day support with T52. [Operator](../../../runners/drive/cards/week14_calendar.py). Calendar coverage only. No separate consent, form route, creation, submission, overlap or event-time clock. No recovery or reference-item inference.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-paired0039.md) · [Receipt](REPAIR-paired0039.json)
+
+### S15-W14-REPAIR-paired0072
+
+Which daily intervals can be reconstructed in diary 0072? The eight-day windows and participant counts should match the earlier T52 calendar after incomplete pairs and day gaps are handled separately.
+
+Require both answers on one record, then collapse person-days. Check consecutive run counts by exact day membership and reconcile eight-day support with T52. [Operator](../../../runners/drive/cards/week14_calendar.py). Calendar coverage only. No separate consent, form route, creation, submission, overlap or event-time clock. No recovery or reference-item inference.
+
+[Report and table](../../../docs/exchange/r48/W14-REPAIR-paired0072.md) · [Receipt](REPAIR-paired0072.json)
+
+### S15-W14-PARAGON-stress1-ordinal-0057
+
+How often does ordinal flag an extra direction under adverse observation in 0057 and rank1? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py). The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
+
+[Report and table](../../../docs/exchange/r48/W14-PARAGON-stress1-ordinal-0057.md) · [Receipt](PARAGON-stress1-ordinal-0057.json)

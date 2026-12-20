@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3512 legacy records retained; 12 reviewed annotations; 3500 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3515 legacy records retained; 12 reviewed annotations; 3503 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2505,10 +2505,13 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-PARAGON-simplex-0056](../../results/phase_2_4_stage_15/WEEK14/PARAGON-simplex-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L619) |
 | [S15-W14-PARAGON-simplex-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L611) |
 | [S15-W14-PARAGON-stability](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stability.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L83) |
+| [S15-W14-PARAGON-stress1-ordinal-0057](../../results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L931) |
 | [S15-W14-PARAGON-transfer](../../results/phase_2_4_stage_15/WEEK14/PARAGON-transfer.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L67) |
 | [S15-W14-REPAIR-certainty-0056](../../results/phase_2_4_stage_15/WEEK14/REPAIR-certainty-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L683) |
 | [S15-W14-REPAIR-certainty-0057](../../results/phase_2_4_stage_15/WEEK14/REPAIR-certainty-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L675) |
+| [S15-W14-REPAIR-paired0039](../../results/phase_2_4_stage_15/WEEK14/REPAIR-paired0039.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L915) |
 | [S15-W14-REPAIR-paired0057](../../results/phase_2_4_stage_15/WEEK14/REPAIR-paired0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L43) |
+| [S15-W14-REPAIR-paired0072](../../results/phase_2_4_stage_15/WEEK14/REPAIR-paired0072.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L923) |
 | [S15-W14-REPAIR-reactivation-0056](../../results/phase_2_4_stage_15/WEEK14/REPAIR-reactivation-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L667) |
 | [S15-W14-REPAIR-reactivation-0057](../../results/phase_2_4_stage_15/WEEK14/REPAIR-reactivation-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L659) |
 | [S15-W14-REPAIR-role](../../results/phase_2_4_stage_15/WEEK14/REPAIR-role.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L107) |

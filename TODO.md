@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Both daily calendars and the first ordinal stress test
+
+Both calendar checks matched T52 and preserved gaps. Before any daily fit, qualify the event and reference clocks for each diary separately. Check the 0056 ordinal stress test, 0057 factor run, both simplex runs and 0056 mixture as each finishes. Recheck all waiting jobs against their latest start, including the four 0057 center comparisons at 09:59 UTC. Preserve the nine unstarted IDs for a later authorized window.
+
 ## December 20 · Factor comparison on 0056 and four more clock holds
 
 The [0056 factor comparison](docs/exchange/r48/W14-PARAGON-separated-factors-0056.md) is filed. Check the 0057 factor job, the simplex pair, the 0056 mixture and the first 0057 ordinal stress test as each finishes. Apply the start window to every waiting job and preserve all nine held IDs for a later authorized window. Both daily calendar checks still await a shared slot.

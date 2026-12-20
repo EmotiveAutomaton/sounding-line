@@ -104883,4 +104883,61 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
 
 PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-separated-factors-0056.md).
+
+### S15-W14-REPAIR-paired0039
+
+Which daily intervals can be reconstructed in diary 0039? The eight-day windows and participant counts should match the earlier T52 calendar after incomplete pairs and day gaps are handled separately.
+
+**Method.** Require both answers on one record, then collapse person-days. Check consecutive run counts by exact day membership and reconcile eight-day support with T52. [Operator](../../../runners/drive/cards/week14_calendar.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Released rows | 28027 |  rows |
+| Known person and day | 28027 |  rows |
+| Also observed first item | 27873 |  rows |
+| Both items on one row | 27827 |  rows |
+
+Description. Exact agreement with the earlier calendar is a prerequisite for a daily fit. It supplies no event timing or evidence of recovery. Calendar coverage only. No separate consent, form route, creation, submission, overlap or event-time clock. No recovery or reference-item inference.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-paired0039.md).
+
+### S15-W14-REPAIR-paired0072
+
+Which daily intervals can be reconstructed in diary 0072? The eight-day windows and participant counts should match the earlier T52 calendar after incomplete pairs and day gaps are handled separately.
+
+**Method.** Require both answers on one record, then collapse person-days. Check consecutive run counts by exact day membership and reconcile eight-day support with T52. [Operator](../../../runners/drive/cards/week14_calendar.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Released rows | 7747 |  rows |
+| Known person and day | 7747 |  rows |
+| Also observed first item | 7648 |  rows |
+| Both items on one row | 7640 |  rows |
+
+Description. Exact agreement with the earlier calendar is a prerequisite for a daily fit. It supplies no event timing or evidence of recovery. Calendar coverage only. No separate consent, form route, creation, submission, overlap or event-time clock. No recovery or reference-item inference.
+
+REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-paired0072.md).
+
+### S15-W14-PARAGON-stress1-ordinal-0057
+
+How often does ordinal flag an extra direction under adverse observation in 0057 and rank1? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 84 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-stress1-ordinal-0057.md).
 <!-- End Week 14 evidence -->

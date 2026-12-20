@@ -1,8 +1,8 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the 0056 factor comparison for separated profiles. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the two daily calendar checks and the first 0057 ordinal stress test. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
-**Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
+**Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
 
 | Named row | Milestones | What would advance it |
 |---|---:|---|
@@ -18,8 +18,8 @@ This is an estimate of scope through the 0056 factor comparison for separated pr
 | OVERLAY-coauthor | 0 | Verify same-writer chronology, a baseline, a replacement and a later opportunity. Keep within-session estimates separate. |
 | OVERLAY-schola | 0 | Bind manual and automatic operations and the opportunity to retain or replace them. |
 | REPAIR-paired0057 | 1 | Test empirical clock displacement, reference leakage and loading changes on the observed calendar. |
-| REPAIR-paired0039 | 0 | Complete the scheduled calendar check and retain missing days when constructing comparisons. |
-| REPAIR-paired0072 | 0 | Complete the other calendar check on its own response scale before any paired model. |
+| REPAIR-paired0039 | 1 | The [0039 calendar](r48/W14-REPAIR-paired0039.md) preserves missing days. Qualify a daily event and a reference before comparing trajectories. |
+| REPAIR-paired0072 | 1 | The [0072 calendar](r48/W14-REPAIR-paired0072.md) retains the original scale. Check event timing and reference suitability separately for this diary. |
 | REPAIR-role | 2 | Add within-person common support, selection and unrelated-response checks to the initial association. |
 | REPAIR-reactivation | 2 | Check cue-free episodes, measured repeat exposure, continuous and threshold recovery. |
 | REPAIR-certainty | 2 | Compare variance-matched histories and verify whether expectation or resolution was observed. |
@@ -183,3 +183,9 @@ Four more 0057 jobs needed a start before 09:17:20 UTC. All five workers were oc
 - PARAGON-overlap-simplex-0057
 - PARAGON-stress1-simplex-0057
 - PARAGON-stress2-simplex-0057
+
+## December 20 at 09:41 UTC
+
+Both daily calendars reproduce the earlier T52 counts. Each contributes a clock check. Neither supplies an event time or establishes recovery. The [0057 ordinal stress test](r48/W14-PARAGON-stress1-ordinal-0057.md) contributes to the existing PARAGON stability comparison. The corresponding check on 0056 is running.
+
+Five jobs are running and 31 are ready. Thirty have timings for the same method and diary. The 0057 crossover retains its registered estimate. At 09:41 UTC their estimated duration was 33.2 to 43.6 CPU-hours against 18.3 usable before the Sunday cutoff. The threefold target was 54.9 CPU-hours, leaving a shortfall of 11.2 to 21.7 hours. The nine unstarted jobs above remain excluded. Four 0057 center comparisons need a slot before 09:59 UTC.

@@ -1,0 +1,187 @@
+{
+  "unit": "REPAIR-paired0072",
+  "attempt": "REPAIR-paired0072",
+  "completed": "2026-12-20T09:41:28.441313+00:00",
+  "terminal_sha256": "64c2103b79d7a70d9dda037f714f02488e2d48febf636de5c514fab7513746b7",
+  "result_sha256": "46f13185c5b2eaccfdf1e6b523f823c9d5a4326124c7ddd6663c2a3334a5253a",
+  "review_sha256": "e3238e94509b2b3422a5e961172d35663a980b8b20054681224a59a2bcc33e4b",
+  "cost_cpu_seconds": 0.96875,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Lag 7 days uninterrupted pairs",
+    "limit": "Calendar coverage only. No separate consent, form route, creation, submission, overlap or event-time clock. No recovery or reference-item inference.",
+    "method": "Require both answers on one record, then collapse person-days. Check consecutive run counts by exact day membership and reconcile eight-day support with T52.",
+    "question": "Which daily intervals can be reconstructed in diary 0072?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Released rows",
+        7747,
+        "rows"
+      ],
+      [
+        "Known person and day",
+        7747,
+        "rows"
+      ],
+      [
+        "Also observed first item",
+        7648,
+        "rows"
+      ],
+      [
+        "Both items on one row",
+        7640,
+        "rows"
+      ],
+      [
+        "Distinct complete days",
+        7640,
+        "person-days"
+      ],
+      [
+        "People with complete days",
+        553,
+        "people"
+      ],
+      [
+        "Unbroken runs including single days",
+        1626,
+        "runs"
+      ],
+      [
+        "Lag 1 days uninterrupted pairs",
+        6014,
+        "pairs"
+      ],
+      [
+        "Lag 1 days contributing people",
+        512,
+        "people"
+      ],
+      [
+        "Lag 1 days excluded across gaps",
+        0,
+        "pairs"
+      ],
+      [
+        "Lag 2 days uninterrupted pairs",
+        4954,
+        "pairs"
+      ],
+      [
+        "Lag 2 days contributing people",
+        452,
+        "people"
+      ],
+      [
+        "Lag 2 days excluded across gaps",
+        736,
+        "pairs"
+      ],
+      [
+        "Lag 3 days uninterrupted pairs",
+        4167,
+        "pairs"
+      ],
+      [
+        "Lag 3 days contributing people",
+        422,
+        "people"
+      ],
+      [
+        "Lag 3 days excluded across gaps",
+        1165,
+        "pairs"
+      ],
+      [
+        "Lag 4 days uninterrupted pairs",
+        3523,
+        "pairs"
+      ],
+      [
+        "Lag 4 days contributing people",
+        389,
+        "people"
+      ],
+      [
+        "Lag 4 days excluded across gaps",
+        1454,
+        "pairs"
+      ],
+      [
+        "Lag 5 days uninterrupted pairs",
+        2995,
+        "pairs"
+      ],
+      [
+        "Lag 5 days contributing people",
+        351,
+        "people"
+      ],
+      [
+        "Lag 5 days excluded across gaps",
+        1675,
+        "pairs"
+      ],
+      [
+        "Lag 6 days uninterrupted pairs",
+        2555,
+        "pairs"
+      ],
+      [
+        "Lag 6 days contributing people",
+        309,
+        "people"
+      ],
+      [
+        "Lag 6 days excluded across gaps",
+        1794,
+        "pairs"
+      ],
+      [
+        "Lag 7 days uninterrupted pairs",
+        2195,
+        "pairs"
+      ],
+      [
+        "Lag 7 days contributing people",
+        272,
+        "people"
+      ],
+      [
+        "Lag 7 days excluded across gaps",
+        1837,
+        "pairs"
+      ],
+      [
+        "Four through seven days combined",
+        11268,
+        "pairs"
+      ]
+    ],
+    "sample": "Class P OpenESM 0072, previously released T52 daily roster. connected and parent_happy."
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_calendar.py": "7fc5de6780c47866f05b844e1ff0230cda67f55563bf3444b7e66dae1d3f6cbc",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_calendars.py": "be1e9205c1a5c103e5d686c97590cd7b6819a00ab4ef258a234f9625cc3c0bfe",
+    "week14_checks.py": "d8c1bec80c09f99856e7cf905a5fcbcc3334a8d89d14d60d0fed35821f427b70",
+    "week14_look_block.py": "c16ae79e6079c28ffe4512a9070ca487b0b7d25efec8a3862a9898158361011d",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831",
+    "week14_policy_block.py": "7c85fb7a102c2c29cdf3db6f5d81811d61a97f4ae5f1d6608ccf4738d7ba5574",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_two_block.py": "9664a00aa104a673834111b6ccd5213fe330110a6a61f49319e207ab48fda615",
+    "week14_verification.py": "e6f978bb0ccbc60a502e88189aedb7e6dde302935ef3ec16f962b1af56a47e3d"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DAILY_CLOCKS.md": "91eab6c3afcb5de16104a1a2c97864233e138886fd90989a5e288a640dcc8079",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}
