@@ -359,3 +359,9 @@ The [0056 simplex comparison](../../../docs/exchange/r48/W14-PARAGON-separated-s
 Two provisional factor entries returned to waiting during the handoff. Neither obtained a reservation. The live lease and fresh output confirmed the 0056 center job held the slot. The three 0057 center jobs that missed the 09:59 UTC deadline remain unstarted. The earlier 0057 center stress test kept its slot.
 
 At 10:06 UTC, five Gear 2 workers held live leases and had fresh output. The [25 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) awaited capacity. Twelve further jobs were outside their start window. Charges and reservations totaled 381,580.52 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 54.2, 40.0 and 628.7 GiB. No new failure, stale lease or delivery error required intervention. Spark had no shared allocation for this queue.
+
+## December 20 · First comparison on overlapping profiles
+
+The [0057 ordinal comparison for overlapping profiles](../../../docs/exchange/r48/W14-PARAGON-overlap-ordinal-0057.md) used 1,178.641 CPU-seconds. Its slot went to PARAGON-stress1-factors-0057 after 5.2 seconds (0.0014 slot-hours). Source pins, fixture, ten-set pilot, native exit and charge matched the reviewed plan. All 200 checkpoint identities and digests passed verification. The rebuilt summary matched the terminal.
+
+At 10:14 UTC, five Gear 2 workers held live leases and had fresh output. The [24 ready jobs](../../../docs/exchange/WEEK14_COVERAGE.md) awaited capacity. Twelve further jobs were outside their start window. Charges and reservations totaled 391,759.16 CPU-seconds against 900,000 with 135,000 protected for checks. Available RAM, commit headroom and disk measured 54.6, 40.2 and 628.7 GiB. No new failure, stale lease or delivery error required intervention. Spark had no shared allocation for this queue.

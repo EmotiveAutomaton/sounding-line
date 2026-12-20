@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3518 legacy records retained; 12 reviewed annotations; 3506 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3519 legacy records retained; 12 reviewed annotations; 3507 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Sensitivity calibrations are included even when their original outcome is infrastructure. Also inspect [unclassified records](UNCLASSIFIED.md); unknown does not mean uninformative.
 
