@@ -1,8 +1,8 @@
-65 reviewed units waiting, longest queued 2.33 h. 5 running. 92/162 registered units complete locally (56.8%). 13.83 hours to Sunday handoff.
+64 reviewed units waiting, longest queued 2.62 h. 5 running. 93/162 registered units complete locally (57.4%). 13.54 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T03:10:06.322866+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T03:27:44.209740+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 [Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
 
@@ -123,8 +123,10 @@ Each completed control uses 20 generated panels of 2,500 task schedules. Positiv
 | [LOOK-policy-flex-fixed](r48/W14-LOOK-policy-flex-fixed.md) | First lead | -0.0006101 [-0.0011751, -0.0000952] | -0.0002530 [-0.0007829, 0.0003095] | 0/20 | 0/20 |
 | [LOOK-policy-direct-path](r48/W14-LOOK-policy-direct-path.md) | After a reveal | 0.0000117 [-0.0000547, 0.0000834] | 0.0000041 [-0.0000551, 0.0000700] | 0/20 | 0/20 |
 | [LOOK-policy-direct-path](r48/W14-LOOK-policy-direct-path.md) | First lead | -0.0004492 [-0.0009878, 0.0001220] | -0.0004375 [-0.0009836, 0.0002284] | 0/20 | 0/20 |
+| [LOOK-policy-direct-fixed](r48/W14-LOOK-policy-direct-fixed.md) | After a reveal | -0.0000748 [-0.0001463, -0.0000048] | -0.0001428 [-0.0002317, -0.0000517] | 0/20 | 0/20 |
+| [LOOK-policy-direct-fixed](r48/W14-LOOK-policy-direct-fixed.md) | First lead | -0.0008319 [-0.0013611, -0.0003004] | -0.0010458 [-0.0014044, -0.0006890] | 0/20 | 0/20 |
 
-3 of four controls complete. Any pass under the cheap rule shows a possible false alarm. Twenty draws cannot establish specificity. Compare matched conditions within each generator. The task schedules were previously examined and the decisions here are simulated. The earlier transfer remains void. PRELIMINARY · SIMULATION ONLY.
+4 of four controls complete. Any pass under the cheap rule shows a possible false alarm. Twenty draws cannot establish specificity. Compare matched conditions within each generator. The task schedules were previously examined and the decisions here are simulated. The earlier transfer remains void. PRELIMINARY · SIMULATION ONLY.
 
 
 ## Repeat cues and unfamiliar settings
@@ -155,12 +157,12 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 
 ## Reserve work
 
-The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 4 running, 62 in live plans and 4 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
+The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 5 running, 61 in live plans and 4 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
 
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 204377.969 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 68,220.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 208786.281 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 66,900.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -237,7 +239,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | LOOK-policy-flex-path | [report](r48/W14-LOOK-policy-flex-path.md) | complete 2943.7656 | 7100 | 18000 |
 | LOOK-policy-flex-fixed | [report](r48/W14-LOOK-policy-flex-fixed.md) | complete 3149.2812 | 7100 | 18000 |
 | LOOK-policy-direct-path | [report](r48/W14-LOOK-policy-direct-path.md) | complete 3932.9844 | 7100 | 18000 |
-| LOOK-policy-direct-fixed | running | reserved 18000 | 7100 | 18000 |
+| LOOK-policy-direct-fixed | [report](r48/W14-LOOK-policy-direct-fixed.md) | complete 4408.3125 | 7100 | 18000 |
 | REPAIR-paired0039 | ready | — | 90 | 600 |
 | REPAIR-paired0072 | ready | — | 90 | 600 |
 | PARAGON-ordinal-0057 | [report](r48/W14-PARAGON-ordinal-0057.md) | complete 10.4844 | 1250 | 10800 |
@@ -260,7 +262,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-rank1-centers-0056 | running | reserved 10305 | 6870 | 10305 |
 | PARAGON-rank1-factors-0057 | ready | — | 8870 | 13305 |
 | PARAGON-rank1-factors-0056 | ready | — | 5870 | 8805 |
-| PARAGON-rank1-simplex-0057 | ready | — | 11120 | 16680 |
+| PARAGON-rank1-simplex-0057 | running | reserved 16680 | 11120 | 16680 |
 | PARAGON-rank1-simplex-0056 | ready | — | 7620 | 11430 |
 | PARAGON-rank1-mixture-0057 | ready | — | 11870 | 17805 |
 | PARAGON-rank1-mixture-0056 | ready | — | 8620 | 12930 |

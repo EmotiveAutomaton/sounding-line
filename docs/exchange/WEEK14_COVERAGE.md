@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the first matched crossover comparison. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the fourth LOOK policy control. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -25,8 +25,8 @@ This is an estimate of scope through the first matched crossover comparison. The
 | REPAIR-certainty | 2 | Compare variance-matched histories and verify whether expectation or resolution was observed. |
 | SPOTLIGHT-coauthor | 1 | Resolve menu eligibility before the pause and manual effort comparison. |
 | SPOTLIGHT-monotropy | 0 | Bind manual spans and compare matched real and pseudo-boundaries with fixed token windows. |
-| LOOK-postlead | 2 | Complete the matched path controls, support and censoring bounds. Verify the decision reconstruction independently. |
-| LOOK-switch | 2 | Compare generated stopping and switching with fixed opportunities, retaining people and tasks separately. |
+| LOOK-postlead | 2 | The four generated controls are filed. Check support and censoring bounds and verify decision reconstruction independently. |
+| LOOK-switch | 2 | The [last fixed-screen control](r48/W14-LOOK-policy-direct-fixed.md) completes the four policy comparisons. Verify the switch opportunities and task support independently before closure. |
 | DYAD-casino | 2 | Add feasible deal frontiers, disagreement and welfare comparisons, with repeated-actor scope checked. |
 | MEANING-persist | 0 | Establish visible acceptance, reward, authorship and follow-up clocks before comparing persistence. |
 | BST2009 | 1 | Verify the original geometry and stimulus mapping independently or document the registered fallback. |
@@ -48,3 +48,9 @@ Sunday's science cutoff is 14:00 UTC. The available five-worker time at the chec
 ## December 20 at 03:05 UTC
 
 Five workers held the five local slots. Of 65 waiting jobs, 63 could take a shared slot and two depended on the fourth policy control. The 63 account for 486,530 forecast CPU-seconds. Including the two calendar checks gives 486,710 seconds against a threefold target of 500,304, a shortfall of 3.8 CPU-hours. The forecast queue still exceeds the time through Sunday's cutoff. Estimates for the two ranks of the ordinal method can now use all four observed times. Other methods need their own timing evidence.
+
+## December 20 at 03:26 UTC
+
+All four policy controls have a complete set of 20 panels each. Together they used 14,434.344 CPU-seconds. These controls extend two existing LOOK comparisons. Neither has a full-scope disposition yet, so the estimate stays at 31 of 75. The two daily calendars have cleared the policy prerequisite and can start when a slot is available.
+
+Five simulation jobs were running. The 64 reviewed jobs waiting for a shared slot represented 132.1 forecast CPU-hours against 134.5 hours for three times the remaining usable capacity. The gap was 2.4 hours. The queue still covered the remaining Sunday window at these rates. No Spark allocation or unqualified source contributes to this estimate.

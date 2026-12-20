@@ -1,0 +1,346 @@
+{
+  "unit": "LOOK-policy-direct-fixed",
+  "attempt": "LOOK-policy-direct-fixed",
+  "completed": "2026-12-20T03:24:47.954185+00:00",
+  "terminal_sha256": "eb8fea44d77cd3e5dbecc78035ff83e1ea43196c8ce49362459d76138e300a6e",
+  "result_sha256": "010356c0b6312516e40c854388e34793800f2a458bfe265332a5518b281012a9",
+  "review_sha256": "bb5d1eb4e594543bb1cc217110c85584425d2c6fae7db9ec8837d24c9fa96297",
+  "cost_cpu_seconds": 4408.3125,
+  "scope": "synthetic",
+  "aggregate": {
+    "headline": "revealed action person gain",
+    "intervals": {
+      "leader action person gain": [
+        -0.0013610799373647126,
+        -0.00030043692757740416
+      ],
+      "leader action task gain": [
+        -0.0014043687702258076,
+        -0.0006890373246613094
+      ],
+      "leader switch person gain": [
+        -0.00044483837398703207,
+        -0.00010978212460714416
+      ],
+      "leader switch task gain": [
+        -0.0004248388879589545,
+        -0.00011282705847912913
+      ],
+      "revealed action person gain": [
+        -0.000146282512168346,
+        -4.818879355802085e-06
+      ],
+      "revealed action task gain": [
+        -0.0002317154280648362,
+        -5.169447753933849e-05
+      ],
+      "revealed switch person gain": [
+        -8.868040691968978e-05,
+        3.1750272897683977e-06
+      ],
+      "revealed switch task gain": [
+        -0.0001100776332189514,
+        -2.5385905156596003e-05
+      ]
+    },
+    "limit": "Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.",
+    "method": "Simulate fixed choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels.",
+    "question": "Does a fitted cheap search generate one-look advantages under fixed selection?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Completed panels",
+        20,
+        "panels"
+      ],
+      [
+        "Source trials per panel",
+        2500,
+        "trials"
+      ],
+      [
+        "Missing terminal times per original panel",
+        0,
+        "trials"
+      ],
+      [
+        "Exchangeable states",
+        0,
+        "states"
+      ],
+      [
+        "Mean opportunities",
+        14561.0,
+        "decisions"
+      ],
+      [
+        "Mean stops",
+        2493.7,
+        "decisions"
+      ],
+      [
+        "revealed mean trials",
+        1535.0,
+        "trials"
+      ],
+      [
+        "revealed mean actions",
+        11524.0,
+        "actions"
+      ],
+      [
+        "revealed mean continued",
+        9882.8,
+        "continued"
+      ],
+      [
+        "revealed mean people",
+        183.0,
+        "people"
+      ],
+      [
+        "revealed mean tasks",
+        776.0,
+        "tasks"
+      ],
+      [
+        "revealed action person direct",
+        1.397031160951427,
+        "nats per decision"
+      ],
+      [
+        "revealed action person augmented",
+        1.3971059427695385,
+        "nats per decision"
+      ],
+      [
+        "revealed action person gain",
+        -7.478181811173996e-05,
+        "nats per decision"
+      ],
+      [
+        "revealed action person screens",
+        0,
+        "panels"
+      ],
+      [
+        "revealed action task direct",
+        1.4936321203762106,
+        "nats per decision"
+      ],
+      [
+        "revealed action task augmented",
+        1.4937749674276566,
+        "nats per decision"
+      ],
+      [
+        "revealed action task gain",
+        -0.00014284705144563837,
+        "nats per decision"
+      ],
+      [
+        "revealed action task screens",
+        0,
+        "panels"
+      ],
+      [
+        "revealed switch person direct",
+        0.24891754775534064,
+        "nats per decision"
+      ],
+      [
+        "revealed switch person augmented",
+        0.24895992146827903,
+        "nats per decision"
+      ],
+      [
+        "revealed switch person gain",
+        -4.237371293837512e-05,
+        "nats per decision"
+      ],
+      [
+        "revealed switch person screens",
+        0,
+        "panels"
+      ],
+      [
+        "revealed switch task direct",
+        0.2510258473503425,
+        "nats per decision"
+      ],
+      [
+        "revealed switch task augmented",
+        0.25109224731394364,
+        "nats per decision"
+      ],
+      [
+        "revealed switch task gain",
+        -6.639996360113745e-05,
+        "nats per decision"
+      ],
+      [
+        "revealed switch task screens",
+        0,
+        "panels"
+      ],
+      [
+        "leader mean trials",
+        1287.0,
+        "trials"
+      ],
+      [
+        "leader mean actions",
+        1287.0,
+        "actions"
+      ],
+      [
+        "leader mean continued",
+        954.5,
+        "continued"
+      ],
+      [
+        "leader mean people",
+        175.0,
+        "people"
+      ],
+      [
+        "leader mean tasks",
+        701.0,
+        "tasks"
+      ],
+      [
+        "leader action person direct",
+        1.9563631255248062,
+        "nats per decision"
+      ],
+      [
+        "leader action person augmented",
+        1.957194991703941,
+        "nats per decision"
+      ],
+      [
+        "leader action person gain",
+        -0.0008318661791355229,
+        "nats per decision"
+      ],
+      [
+        "leader action person screens",
+        0,
+        "panels"
+      ],
+      [
+        "leader action task direct",
+        2.060068249076339,
+        "nats per decision"
+      ],
+      [
+        "leader action task augmented",
+        2.0611140364053426,
+        "nats per decision"
+      ],
+      [
+        "leader action task gain",
+        -0.0010457873290033166,
+        "nats per decision"
+      ],
+      [
+        "leader action task screens",
+        0,
+        "panels"
+      ],
+      [
+        "leader switch person direct",
+        0.3487300039025282,
+        "nats per decision"
+      ],
+      [
+        "leader switch person augmented",
+        0.34900422017157184,
+        "nats per decision"
+      ],
+      [
+        "leader switch person gain",
+        -0.0002742162690436433,
+        "nats per decision"
+      ],
+      [
+        "leader switch person screens",
+        0,
+        "panels"
+      ],
+      [
+        "leader switch task direct",
+        0.3613810002988265,
+        "nats per decision"
+      ],
+      [
+        "leader switch task augmented",
+        0.36164379334348473,
+        "nats per decision"
+      ],
+      [
+        "leader switch task gain",
+        -0.00026279304465818057,
+        "nats per decision"
+      ],
+      [
+        "leader switch task screens",
+        0,
+        "panels"
+      ]
+    ],
+    "sample": "Twenty generated panels on exposed Experiment 5 random-price schedules. Generator direct.",
+    "sizes": {
+      "leader action person augmented": 20,
+      "leader action person direct": 20,
+      "leader action person gain": 20,
+      "leader action task augmented": 20,
+      "leader action task direct": 20,
+      "leader action task gain": 20,
+      "leader switch person augmented": 20,
+      "leader switch person direct": 20,
+      "leader switch person gain": 20,
+      "leader switch task augmented": 20,
+      "leader switch task direct": 20,
+      "leader switch task gain": 20,
+      "revealed action person augmented": 20,
+      "revealed action person direct": 20,
+      "revealed action person gain": 20,
+      "revealed action task augmented": 20,
+      "revealed action task direct": 20,
+      "revealed action task gain": 20,
+      "revealed switch person augmented": 20,
+      "revealed switch person direct": 20,
+      "revealed switch person gain": 20,
+      "revealed switch task augmented": 20,
+      "revealed switch task direct": 20,
+      "revealed switch task gain": 20
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_flex.py": "bf5e41d491cdb82069f8411fb7410f3880885647d306d1021e28f8b0b72f8833",
+    "week14_look.py": "b40c71d23bda8ba4bc328bc399515c801381a431776930df2a8aed21e4207c90",
+    "week14_policy.py": "4c9a486558e122835a2d8d17f4d1b06ea6e60d5d2ec4a2ce165bc6ca766d9e78",
+    "week14_switch.py": "2e71aed65f65e918c1e7be6c92dafa4333151148bef2d5352425ed528642e69f",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_checks.py": "d8c1bec80c09f99856e7cf905a5fcbcc3334a8d89d14d60d0fed35821f427b70",
+    "week14_look_block.py": "c16ae79e6079c28ffe4512a9070ca487b0b7d25efec8a3862a9898158361011d",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831",
+    "week14_policy_block.py": "7c85fb7a102c2c29cdf3db6f5d81811d61a97f4ae5f1d6608ccf4738d7ba5574",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_two_block.py": "9664a00aa104a673834111b6ccd5213fe330110a6a61f49319e207ab48fda615",
+    "week14_verification.py": "e6f978bb0ccbc60a502e88189aedb7e6dde302935ef3ec16f962b1af56a47e3d"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DEPTH.md": "93171e6fee4fe54063abc675a27d1b6efef97ccd3136825ea9bbf108123f4ed9",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "LOOK_FLEX.md": "806938b99550b7519e87a25637f3ebfaf92b45f31022725c247239af08b924b6",
+    "LOOK_POLICY.md": "55c7a4382af42c46abe5f58966b45f072f82aeb63b4c768ed74cb4509d828cb7",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

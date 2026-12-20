@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Fourth LOOK control filed
+
+The [last fixed-screen control](exchange/r48/W14-LOOK-policy-direct-fixed.md) completes the four generated policy checks. At 03:26 UTC, 93 of 162 jobs had verified local receipts. Five PARAGON workers occupied the shared slots. The 64 waiting jobs include both calendar checks, now free of the policy prerequisite. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 31 of 75 milestones. The Sunday returns keep their original deadlines.
+
 ## December 20 · First matched crossover and complete ordinal controls
 
 The [Week 14 return](exchange/WEEK14_RETURN.md) includes the first matched diary comparison and three more simulation banks, bringing the local count to 92 of 162. At 03:05 UTC four center searches and the last fixed-screen policy control held the five workstation slots. Two calendar checks depend on the policy control. See [scope and capacity](exchange/WEEK14_COVERAGE.md) for the remaining comparisons and the separate Sunday duties.

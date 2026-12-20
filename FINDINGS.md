@@ -104465,4 +104465,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Simultaneous within-person contrast only. Conditioning on a consequence can create opposite differences. Replication and nonlinear rivals are outstanding. Pleasure is simultaneous and may follow the encounter. Matching it can induce a crossing. Sadness differs from loneliness. There is no independent sample or test of the full nonlinear rivals here.
 
 PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-crossover-0056.md).
+
+### S15-W14-LOOK-policy-direct-fixed
+
+Does a fitted cheap search generate one-look advantages under fixed selection? A fitted low-cost policy should rarely produce a one-look gain above .005 nats per action with a positive lower bound.
+
+**Method.** Simulate fixed choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Completed panels | 20 |  panels |
+| Source trials per panel | 2500 |  trials |
+| Missing terminal times per original panel | 0 |  trials |
+| Exchangeable states | 0 |  states |
+
+Description. Generated targets on exposed task schedules. Compare the fixed and regenerated panels under the same fitted generator. No permutation claim or human reading. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-policy-direct-fixed.md).
 <!-- End Week 14 evidence -->

@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3490 legacy records retained; 12 reviewed annotations; 3478 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3491 legacy records retained; 12 reviewed annotations; 3479 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2429,6 +2429,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-LOOK-flex-revealed-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L419) |
 | [S15-W14-LOOK-flex-revealed-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L427) |
 | [S15-W14-LOOK-flex-revealed-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L435) |
+| [S15-W14-LOOK-policy-direct-fixed](../../results/phase_2_4_stage_15/WEEK14/LOOK-policy-direct-fixed.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L739) |
 | [S15-W14-LOOK-policy-direct-path](../../results/phase_2_4_stage_15/WEEK14/LOOK-policy-direct-path.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L691) |
 | [S15-W14-LOOK-policy-flex-fixed](../../results/phase_2_4_stage_15/WEEK14/LOOK-policy-flex-fixed.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L571) |
 | [S15-W14-LOOK-policy-flex-path](../../results/phase_2_4_stage_15/WEEK14/LOOK-policy-flex-path.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L563) |

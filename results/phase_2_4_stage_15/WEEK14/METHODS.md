@@ -735,3 +735,11 @@ Do reported feelings differ between equally intense contexts within the same per
 Subtract ignored or sidelined from criticised or upstaged. In 0057 also subtract comfort from respect. Match the high side by maximum rating within person, first alone and then within pleasure bins. Weight a cell by the smaller count. Average people equally. Joint intervals use the maximum deviation across four outcomes in 2,000 person resamples. [Operator](../../../runners/drive/cards/week14_selection.py). Pleasure is simultaneous and may follow the encounter. Matching it can induce a crossing. Sadness differs from loneliness. There is no independent sample or test of the full nonlinear rivals here.
 
 [Report and table](../../../docs/exchange/r48/W14-PARAGON-crossover-0056.md) · [Receipt](PARAGON-crossover-0056.json)
+
+### S15-W14-LOOK-policy-direct-fixed
+
+Does a fitted cheap search generate one-look advantages under fixed selection? A fitted low-cost policy should rarely produce a one-look gain above .005 nats per action with a positive lower bound.
+
+Simulate fixed choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-policy-direct-fixed.md) · [Receipt](LOOK-policy-direct-fixed.json)

@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · LOOK policy bank and calendar release
+
+Close the four registered [LOOK policy simulations](docs/design/stage-15/week14/LOOK_POLICY.md) at 80 checked panels. Keep support, censoring and independent reconstruction open. The [two daily calendar checks](docs/design/stage-15/week14/DAILY_CLOCKS.md) can proceed under their existing reviews as slots open. Compare both calendars with T52 and retain missing intervening days before considering any daily fit.
+
 ## December 20 · Crossover replication and competing explanations
 
 The [0056 support and comparison](docs/exchange/r48/W14-PARAGON-crossover-0056.md) and both ranks of the ordinary ordinal controls in both diaries are filed here. Check the 0057 companion on the registered common fields. Keep the flexible rival, separate missingness challenge and replication requirements open. Confirm the fourth policy control before releasing the two calendar checks.
