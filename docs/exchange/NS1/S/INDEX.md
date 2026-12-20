@@ -16,3 +16,5 @@ The SOURCE harness randomizes which location carries the independent record. In 
 | G | [to-G.jsonl](to-G.jsonl) | 40 |
 
 [Week 14 first binding and permission fixture](dec19c/01-bind/INDEX.md)
+
+[Sunday checked comparisons and failure register](dec19c/02-sunday/INDEX.md) · [Original Week 13 index covered by the NS1.1 manifest](https://github.com/EmotiveAutomaton/sounding-line/blob/460e535f9f8c83bb80948dd07395b4720ca8750b/docs/exchange/NS1/S/INDEX.md)
