@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Two completed pairs in the stability checks
+
+At 09:53 UTC, 119 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 29 ready and nine outside the start window. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) remains 33 of 75 milestones. Both Sunday handoffs remain due.
+
 ## December 20 · Both daily calendars and the first ordinal stress test
 
 At 09:41 UTC, 117 of 162 jobs had verified local receipts in the [Week 14 return](exchange/WEEK14_RETURN.md). Five were running, 31 ready and nine outside the start window. [Whole-sheet coverage](exchange/WEEK14_COVERAGE.md) reached 33 of 75 milestones. Both Sunday handoffs remain due.

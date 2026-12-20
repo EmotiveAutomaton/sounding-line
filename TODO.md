@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Two completed pairs in the stability checks
+
+Check the new 0057 center stress test and ordinal overlap comparison alongside the simplex pair and 0056 mixture. Check the three remaining 0057 center starts at 09:59 UTC and the four 0057 factor starts at 10:32:20 UTC. Preserve each expired ID without charging a start. Both daily calendars are filed. A daily fit still requires qualified event and reference clocks.
+
 ## December 20 · Both daily calendars and the first ordinal stress test
 
 Both calendar checks matched T52 and preserved gaps. Before any daily fit, qualify the event and reference clocks for each diary separately. Check the 0056 ordinal stress test, 0057 factor run, both simplex runs and 0056 mixture as each finishes. Recheck all waiting jobs against their latest start, including the four 0057 center comparisons at 09:59 UTC. Preserve the nine unstarted IDs for a later authorized window.

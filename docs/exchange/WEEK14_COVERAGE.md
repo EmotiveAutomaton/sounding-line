@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the two daily calendar checks and the first 0057 ordinal stress test. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the separated factor and first ordinal stress comparisons on both diaries. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -189,3 +189,15 @@ Four more 0057 jobs needed a start before 09:17:20 UTC. All five workers were oc
 Both daily calendars reproduce the earlier T52 counts. Each contributes a clock check. Neither supplies an event time or establishes recovery. The [0057 ordinal stress test](r48/W14-PARAGON-stress1-ordinal-0057.md) contributes to the existing PARAGON stability comparison. The corresponding check on 0056 is running.
 
 Five jobs are running and 31 are ready. Thirty have timings for the same method and diary. The 0057 crossover retains its registered estimate. At 09:41 UTC their estimated duration was 33.2 to 43.6 CPU-hours against 18.3 usable before the Sunday cutoff. The threefold target was 54.9 CPU-hours, leaving a shortfall of 11.2 to 21.7 hours. The nine unstarted jobs above remain excluded. Four 0057 center comparisons need a slot before 09:59 UTC.
+
+## December 20 at 09:53 UTC
+
+The [0057 factor comparison for separated profiles](r48/W14-PARAGON-separated-factors-0057.md) and the [0056 ordinal stress test](r48/W14-PARAGON-stress1-ordinal-0056.md) complete their respective pairs across the two diaries. They extend the PARAGON stability checks. Overlapping profiles, further checks under uneven reporting and independent verification remain open. Coverage stays at 33 of 75 milestones.
+
+Five jobs were running and 29 ready. Of those waiting, 28 have measured timings for the same method and diary. The 0057 crossover retains its original estimate. The queue represents 31.2 to 41.7 CPU-hours against 17.5 usable hours before the Sunday cutoff. The threefold target of 52.4 CPU-hours exceeds this range by 10.7 to 21.2 hours.
+
+The first 0057 center stress test secured a slot before its deadline. The following three still need to start before 09:59 UTC. Exclude each that misses the deadline from subsequent reserve estimates. The nine earlier holds remain outside the count.
+
+- PARAGON-curved-centers-0057
+- PARAGON-overlap-centers-0057
+- PARAGON-stress2-centers-0057
