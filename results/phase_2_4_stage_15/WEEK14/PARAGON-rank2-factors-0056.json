@@ -1,0 +1,233 @@
+{
+  "unit": "PARAGON-rank2-factors-0056",
+  "attempt": "PARAGON-rank2-factors-0056",
+  "completed": "2026-12-20T06:59:16.521555+00:00",
+  "terminal_sha256": "ffb8cbbc8dd389442097c9acb5bf455d01f4185cf2cb39ca9a3fa517bb86570e",
+  "result_sha256": "43b0f4222309ea6eeac6af695b954f579fc47ab93ab6affe2b5baa764952e480",
+  "review_sha256": "4486cef08bf36e653534477015203351bee808eab5356fc9f6994af223785831",
+  "cost_cpu_seconds": 3421.28125,
+  "scope": "synthetic",
+  "aggregate": {
+    "intervals": {
+      "Size 1 increment": [
+        -0.0032706628524392656,
+        -0.002894563300457821
+      ],
+      "Size 10 increment": [
+        -0.009301393611971015,
+        -0.006444276269848975
+      ],
+      "Size 12 increment": [
+        -0.0007991830263623571,
+        0.0026834581183518016
+      ],
+      "Size 2 increment": [
+        -0.00013052265063373384,
+        -2.8136833018121472e-05
+      ],
+      "Size 3 increment": [
+        0.0030444602267105506,
+        0.005312941277136323
+      ],
+      "Size 4 increment": [
+        -0.010003637483553526,
+        -0.007778532974458561
+      ],
+      "Size 5 increment": [
+        0.01219841903228447,
+        0.013967920084743167
+      ],
+      "Size 6 increment": [
+        0.014414434299661764,
+        0.01536371191069008
+      ],
+      "Size 8 increment": [
+        -0.013199688793598133,
+        -0.011136832863766634
+      ]
+    },
+    "limit": "Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.",
+    "method": "Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times.",
+    "question": "Does factors select an additional direction under rank2 on the 0056 schedule?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Flagged searches",
+        0,
+        "worlds"
+      ],
+      [
+        "Complete searches",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 1 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 1 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 1 increment",
+        -0.003082571994404658,
+        "nats per item"
+      ],
+      [
+        "Size 2 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 2 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 2 increment",
+        -7.318769161842501e-05,
+        "nats per item"
+      ],
+      [
+        "Size 3 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 3 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 3 increment",
+        0.004254853732666636,
+        "nats per item"
+      ],
+      [
+        "Size 4 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 4 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 4 increment",
+        -0.008891234038533568,
+        "nats per item"
+      ],
+      [
+        "Size 5 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 5 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 5 increment",
+        0.01312038379943951,
+        "nats per item"
+      ],
+      [
+        "Size 6 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 6 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 6 increment",
+        0.01488102455770383,
+        "nats per item"
+      ],
+      [
+        "Size 8 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 8 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 8 increment",
+        -0.012153139763152392,
+        "nats per item"
+      ],
+      [
+        "Size 10 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 10 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 10 increment",
+        -0.007938279123257022,
+        "nats per item"
+      ],
+      [
+        "Size 12 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 12 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 12 increment",
+        0.0010205747306643428,
+        "nats per item"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Generated items on 17969 eligible forms from 296 contributors to 0056.",
+    "sizes": {
+      "Size 1 increment": 200,
+      "Size 10 increment": 200,
+      "Size 12 increment": 200,
+      "Size 2 increment": 200,
+      "Size 3 increment": 200,
+      "Size 4 increment": 200,
+      "Size 5 increment": 200,
+      "Size 6 increment": 200,
+      "Size 8 increment": 200
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_geometry.py": "d3ffc5bce9389c57fb96ca4aec3ce457069f31e2b1dcee7e85bdb155ccc6d505",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_worlds.py": "fb70bb7cd2512f55b62b49aa88e6a20f49ae115e0796498d79edc8056d0e3aa1",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RESERVE.md": "bd39375b272489411c9bcef7d86a9119cc1321bfc24022d82eac50574fc171b6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WORLDS.md": "15ed345baec8c7f4c078548529b204b591383232fa76abf487aac3497bda892a"
+  }
+}

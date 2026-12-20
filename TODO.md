@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Four factor controls on two diaries
+
+The [0056 two-index factor run](docs/exchange/r48/W14-PARAGON-rank2-factors-0056.md) is filed. Verify the four mixture jobs and the 0057 center comparison for separated profiles as each finishes. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.
+
 ## December 20 · Two-index factor control on diary 0057
 
 The [0057 two-index factor run](docs/exchange/r48/W14-PARAGON-rank2-factors-0057.md) is filed. Verify the 0056 two-index companion and the four mixture jobs as they finish. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.
