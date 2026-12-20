@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · One-index factor controls on both diaries
+
+The [0056 one-index factor run](docs/exchange/r48/W14-PARAGON-rank1-factors-0056.md) joins its 0057 companion. Check the two-index factor runs and the mixture runs against their own admissions and checkpoint records. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.
+
 ## December 20 · First factor control on diary 0057
 
 The [0057 one-index factor run](docs/exchange/r48/W14-PARAGON-rank1-factors-0057.md) is filed. Verify the 0056 companion, both two-index factor jobs and both 0057 mixture jobs as they finish. Update the timing forecast separately for each method and diary. Keep the two daily calendar checks ready for shared capacity.

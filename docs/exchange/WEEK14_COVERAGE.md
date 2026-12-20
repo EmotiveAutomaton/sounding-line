@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the first 0057 factor control. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the one-index factor controls on both diaries. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -108,3 +108,9 @@ Of the 54 ready jobs, 28 now have timings from the same method and diary. The ot
 The [0057 one-index factor run](r48/W14-PARAGON-rank1-factors-0057.md) checks the same stability question as the simplex controls. The other factor and mixture comparisons remain open. Coverage remains 31 of 75 milestones.
 
 Of the 53 ready jobs, 33 now have timings from the same method and diary. The others retain their original estimates. The queue represents 80.2 CPU-hours at the faster rate and 92.4 with the release margin. At this inspection the threefold target was 96.5 hours, leaving a shortfall of 4.1 to 16.3 hours. Both estimates cover the 32.2 usable CPU-hours before Sunday's start cutoff. The first 0057 factor timing applies to five waiting jobs.
+
+## December 20 · The 0056 factor run
+
+The [0056 one-index factor run](r48/W14-PARAGON-rank1-factors-0056.md) completes the pair with [0057](r48/W14-PARAGON-rank1-factors-0057.md). Both address stability. The two-index comparisons remain open. Coverage remains 31 of 75 milestones.
+
+Of the 52 ready jobs, 38 now have timings from the same method and diary. The others retain their original estimates. The queue represents 74.4 CPU-hours at the faster rate and 87.9 with the release margin. At this inspection the threefold target was 95.6 hours, leaving a shortfall of 7.7 to 21.2 hours. Both estimates cover the 31.9 usable CPU-hours before Sunday's start cutoff. Five waiting jobs now use the 0056 factor timing. The two diaries retain separate estimates.

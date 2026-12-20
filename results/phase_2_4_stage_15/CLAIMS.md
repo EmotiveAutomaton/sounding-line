@@ -3613,4 +3613,5 @@ One line per released estimate, check or inventory.
 | [S15-W14-PARAGON-rank2-simplex-0057](../../docs/exchange/r48/W14-PARAGON-rank2-simplex-0057.md) | description |
 | [S15-W14-PARAGON-rank2-simplex-0056](../../docs/exchange/r48/W14-PARAGON-rank2-simplex-0056.md) | description |
 | [S15-W14-PARAGON-rank1-factors-0057](../../docs/exchange/r48/W14-PARAGON-rank1-factors-0057.md) | description |
+| [S15-W14-PARAGON-rank1-factors-0056](../../docs/exchange/r48/W14-PARAGON-rank1-factors-0056.md) | description |
 <!-- End Week 14 evidence -->

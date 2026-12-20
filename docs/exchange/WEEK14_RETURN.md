@@ -1,8 +1,8 @@
-53 reviewed units waiting, longest queued 5.62 h. 5 running. 104/162 registered units complete locally (64.2%). 10.54 hours to Sunday handoff.
+52 reviewed units waiting, longest queued 5.68 h. 5 running. 105/162 registered units complete locally (64.8%). 10.48 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T06:27:33.416128+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T06:31:22.933363+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 [Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
 
@@ -154,6 +154,7 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 - [PARAGON-rank1-centers-0057](r48/W14-PARAGON-rank1-centers-0057.md) · 6141.38 CPU-seconds.
 - [PARAGON-rank1-centers-0056](r48/W14-PARAGON-rank1-centers-0056.md) · 4085.59 CPU-seconds.
 - [PARAGON-rank1-factors-0057](r48/W14-PARAGON-rank1-factors-0057.md) · 5194.98 CPU-seconds.
+- [PARAGON-rank1-factors-0056](r48/W14-PARAGON-rank1-factors-0056.md) · 3394.89 CPU-seconds.
 - [PARAGON-rank1-simplex-0057](r48/W14-PARAGON-rank1-simplex-0057.md) · 6906.59 CPU-seconds.
 - [PARAGON-rank1-simplex-0056](r48/W14-PARAGON-rank1-simplex-0056.md) · 4662.92 CPU-seconds.
 - [PARAGON-rank2-ordinal-0057](r48/W14-PARAGON-rank2-ordinal-0057.md) · 1316.95 CPU-seconds.
@@ -168,12 +169,12 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 
 ## Reserve work
 
-The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 5 running, 50 in live plans and 15 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
+The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 5 running, 49 in live plans and 16 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
 
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 258810.016 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 66,525.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 262204.906 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 70,650.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -272,11 +273,11 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-rank1-centers-0057 | [report](r48/W14-PARAGON-rank1-centers-0057.md) | complete 6141.3750 | 9870 | 14805 |
 | PARAGON-rank1-centers-0056 | [report](r48/W14-PARAGON-rank1-centers-0056.md) | complete 4085.5938 | 6870 | 10305 |
 | PARAGON-rank1-factors-0057 | [report](r48/W14-PARAGON-rank1-factors-0057.md) | complete 5194.9844 | 8870 | 13305 |
-| PARAGON-rank1-factors-0056 | running | reserved 8805 | 5870 | 8805 |
+| PARAGON-rank1-factors-0056 | [report](r48/W14-PARAGON-rank1-factors-0056.md) | complete 3394.8906 | 5870 | 8805 |
 | PARAGON-rank1-simplex-0057 | [report](r48/W14-PARAGON-rank1-simplex-0057.md) | complete 6906.5938 | 11120 | 16680 |
 | PARAGON-rank1-simplex-0056 | [report](r48/W14-PARAGON-rank1-simplex-0056.md) | complete 4662.9219 | 7620 | 11430 |
 | PARAGON-rank1-mixture-0057 | running | reserved 17805 | 11870 | 17805 |
-| PARAGON-rank1-mixture-0056 | ready | — | 8620 | 12930 |
+| PARAGON-rank1-mixture-0056 | running | reserved 12930 | 8620 | 12930 |
 | PARAGON-rank2-ordinal-0057 | [report](r48/W14-PARAGON-rank2-ordinal-0057.md) | complete 1316.9531 | 2870 | 4305 |
 | PARAGON-rank2-ordinal-0056 | [report](r48/W14-PARAGON-rank2-ordinal-0056.md) | complete 716.3594 | 2120 | 3180 |
 | PARAGON-rank2-centers-0057 | [report](r48/W14-PARAGON-rank2-centers-0057.md) | complete 6100.9531 | 9870 | 14805 |
