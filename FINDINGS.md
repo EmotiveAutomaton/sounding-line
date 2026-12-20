@@ -103705,4 +103705,175 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Technical agreement on the same players only. Technical agreement only. The same people contribute to both fits.
 
 CHECK14 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-CHECK14-sham-middle.md).
+
+### S15-W14-LOOK-flex-revealed-joint
+
+Does exact reveal value add to flexible visible clues on the revealed view with joint exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-revealed-joint.md).
+
+### S15-W14-LOOK-flex-revealed-person
+
+Does exact reveal value add to flexible visible clues on the revealed view with person exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-revealed-person.md).
+
+### S15-W14-LOOK-flex-revealed-task
+
+Does exact reveal value add to flexible visible clues on the revealed view with task exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-revealed-task.md).
+
+### S15-W14-LOOK-flex-resolved-joint
+
+Does exact reveal value add to flexible visible clues on the resolved view with joint exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-resolved-joint.md).
+
+### S15-W14-LOOK-flex-resolved-person
+
+Does exact reveal value add to flexible visible clues on the resolved view with person exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-resolved-person.md).
+
+### S15-W14-LOOK-flex-resolved-task
+
+Does exact reveal value add to flexible visible clues on the resolved view with task exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1535 |  trials |
+| Trial coverage | 0.614 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-resolved-task.md).
+
+### S15-W14-LOOK-flex-leader-joint
+
+Does exact reveal value add to flexible visible clues on the leader view with joint exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1287 |  trials |
+| Trial coverage | 0.5148 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-leader-joint.md).
+
+### S15-W14-LOOK-flex-leader-person
+
+Does exact reveal value add to flexible visible clues on the leader view with person exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1287 |  trials |
+| Trial coverage | 0.5148 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-leader-person.md).
+
+### S15-W14-LOOK-flex-leader-task
+
+Does exact reveal value add to flexible visible clues on the leader view with task exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+**Method.** Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All trials | 2500 |  trials |
+| Trials reaching view | 1287 |  trials |
+| Trial coverage | 0.5148 |  fraction |
+| Trials without timed stop | 0 |  trials |
+
+Description. Exploratory on previously examined choices. The legal-action score includes stop. Switching is conditional on continuation. A deterministic screen value supplies no exchangeable perturbation. The original transfer remains void. Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-flex-leader-task.md).
 <!-- End Week 14 evidence -->

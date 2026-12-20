@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 19 · Week 14 optional second reveal
+
+The [visible-clue comparisons](exchange/WEEK14_RETURN.md#what-one-more-clue-buys) finished at 23:49 UTC. The first 61 units now have terminal receipts. At 23:58 UTC the first of nine optional second-reveal comparisons entered the one Gear 1 workstation slot. Both Sunday handoffs remain due.
+
 ## December 19 · Week 14 visible clues
 
 The [independent timing checks](exchange/WEEK14_RETURN.md#independent-verification-of-the-ten-clocks) completed at 23:36 UTC. All 52 earlier units now have terminal receipts. Nine further comparisons from section 8 took the roster to 61. At 23:42 UTC the joint after-reveal comparison held the Gear 1 slot, with eight units waiting. Sunday deadlines stand.

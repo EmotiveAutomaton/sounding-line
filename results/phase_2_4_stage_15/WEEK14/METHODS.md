@@ -415,3 +415,75 @@ Does the independent sham middle clock refit agree? The independent model should
 Rebuild from counters and raw fields, enumerate donor distances and fit penalized logistic models by IRLS. Compare the full panel only after saving the reconstruction. [Operator](../../../runners/drive/cards/week14_check_scaled.py). Technical agreement only. The same people contribute to both fits.
 
 [Report and table](../../../docs/exchange/r48/W14-CHECK14-sham-middle.md) · [Receipt](CHECK14-sham-middle.json)
+
+### S15-W14-LOOK-flex-revealed-joint
+
+Does exact reveal value add to flexible visible clues on the revealed view with joint exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-revealed-joint.md) · [Receipt](LOOK-flex-revealed-joint.json)
+
+### S15-W14-LOOK-flex-revealed-person
+
+Does exact reveal value add to flexible visible clues on the revealed view with person exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-revealed-person.md) · [Receipt](LOOK-flex-revealed-person.json)
+
+### S15-W14-LOOK-flex-revealed-task
+
+Does exact reveal value add to flexible visible clues on the revealed view with task exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-revealed-task.md) · [Receipt](LOOK-flex-revealed-task.json)
+
+### S15-W14-LOOK-flex-resolved-joint
+
+Does exact reveal value add to flexible visible clues on the resolved view with joint exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-resolved-joint.md) · [Receipt](LOOK-flex-resolved-joint.json)
+
+### S15-W14-LOOK-flex-resolved-person
+
+Does exact reveal value add to flexible visible clues on the resolved view with person exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-resolved-person.md) · [Receipt](LOOK-flex-resolved-person.json)
+
+### S15-W14-LOOK-flex-resolved-task
+
+Does exact reveal value add to flexible visible clues on the resolved view with task exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-resolved-task.md) · [Receipt](LOOK-flex-resolved-task.json)
+
+### S15-W14-LOOK-flex-leader-joint
+
+Does exact reveal value add to flexible visible clues on the leader view with joint exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude joint folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-leader-joint.md) · [Receipt](LOOK-flex-leader-joint.json)
+
+### S15-W14-LOOK-flex-leader-person
+
+Does exact reveal value add to flexible visible clues on the leader view with person exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-leader-person.md) · [Receipt](LOOK-flex-leader-person.json)
+
+### S15-W14-LOOK-flex-leader-task
+
+Does exact reveal value add to flexible visible clues on the leader view with task exclusion? On held legal actions the residual one-look value may cut mean log loss by more than .005 nats relative to the flexible visible-state rival.
+
+Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude task folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each. [Operator](../../../runners/drive/cards/week14_flex.py). Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-flex-leader-task.md) · [Receipt](LOOK-flex-leader-task.json)

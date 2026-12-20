@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3450 legacy records retained; 12 reviewed annotations; 3438 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3459 legacy records retained; 12 reviewed annotations; 3447 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2420,6 +2420,15 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-CHECK14-short](../../results/phase_2_4_stage_15/WEEK14/CHECK14-short.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L179) |
 | [S15-W14-CLOCK](../../results/phase_2_4_stage_15/WEEK14/CLOCK.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L11) |
 | [S15-W14-DYAD-casino](../../results/phase_2_4_stage_15/WEEK14/DYAD-casino.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L115) |
+| [S15-W14-LOOK-flex-leader-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-leader-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L467) |
+| [S15-W14-LOOK-flex-leader-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-leader-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L475) |
+| [S15-W14-LOOK-flex-leader-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-leader-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L483) |
+| [S15-W14-LOOK-flex-resolved-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-resolved-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L443) |
+| [S15-W14-LOOK-flex-resolved-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-resolved-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L451) |
+| [S15-W14-LOOK-flex-resolved-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-resolved-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L459) |
+| [S15-W14-LOOK-flex-revealed-joint](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-joint.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L419) |
+| [S15-W14-LOOK-flex-revealed-person](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-person.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L427) |
+| [S15-W14-LOOK-flex-revealed-task](../../results/phase_2_4_stage_15/WEEK14/LOOK-flex-revealed-task.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L435) |
 | [S15-W14-LOOK-postlead](../../results/phase_2_4_stage_15/WEEK14/LOOK-postlead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L51) |
 | [S15-W14-LOOK-switch](../../results/phase_2_4_stage_15/WEEK14/LOOK-switch.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L91) |
 | [S15-W14-OVERLAY-common](../../results/phase_2_4_stage_15/WEEK14/OVERLAY-common.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L227) |

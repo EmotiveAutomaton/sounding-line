@@ -1,0 +1,194 @@
+{
+  "unit": "LOOK-flex-resolved-person",
+  "attempt": "LOOK-flex-resolved-person",
+  "completed": "2026-12-19T23:48:43.170495+00:00",
+  "terminal_sha256": "b6a7b7539ee09920dd7b2ff2c904111b88f05215da0f8f1b041692a2de4090d8",
+  "result_sha256": "0da0ff25fa3c703baf8695540448588735a74e929fa30d964f31998a1d4c33d2",
+  "review_sha256": "ae6a723aea77b8bd8d2331aa6817babb131c4bb1cddd09d081b841c63c08e964",
+  "cost_cpu_seconds": 26.984375,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Action by person gain",
+    "intervals": {
+      "Action by person gain": [
+        -0.001389155854182431,
+        0.002340272480230168
+      ],
+      "Action by task gain": [
+        -0.0011327002018745595,
+        0.0027962698471428768
+      ],
+      "Switch given continuation by person gain": [
+        -0.0018432825865956708,
+        0.000723013554147482
+      ],
+      "Switch given continuation by task gain": [
+        -0.0018643311747642366,
+        5.996847960626524e-05
+      ]
+    },
+    "limit": "Descriptive only. Conditioning selects paths. No exchangeable perturbation, regenerated trajectory or mechanism claim. The prior transfer stays void.",
+    "method": "Compare conditional logit to the same fit plus the training-projected residual of discrete expected improvement. Exclude person folds. Score legal actions first and switches conditional on continuing separately. Resample people and tasks 2,000 times each.",
+    "question": "Does exact reveal value add to flexible visible clues on the resolved view with person exclusion?",
+    "reading": "Description",
+    "rows": [
+      [
+        "All trials",
+        2500,
+        "trials"
+      ],
+      [
+        "Trials reaching view",
+        1535,
+        "trials"
+      ],
+      [
+        "Trial coverage",
+        0.614,
+        "fraction"
+      ],
+      [
+        "Trials without timed stop",
+        0,
+        "trials"
+      ],
+      [
+        "Held actions",
+        6820,
+        "decisions"
+      ],
+      [
+        "Test groups",
+        5,
+        "folds"
+      ],
+      [
+        "Held residual variance",
+        0.3136711273489054,
+        "squared payoff units"
+      ],
+      [
+        "Eligible exchanges",
+        0,
+        "states"
+      ],
+      [
+        "Stop",
+        1519,
+        "choices"
+      ],
+      [
+        "Repeat payment",
+        0,
+        "choices"
+      ],
+      [
+        "Other cell same option",
+        1333,
+        "choices"
+      ],
+      [
+        "Other option",
+        3968,
+        "choices"
+      ],
+      [
+        "Action by person direct",
+        2.041757525174718,
+        "nats per decision"
+      ],
+      [
+        "Action by person augmented",
+        2.041260901790607,
+        "nats per decision"
+      ],
+      [
+        "Action by person gain",
+        0.000496623384110714,
+        "nats per decision"
+      ],
+      [
+        "Action by task direct",
+        1.984162547007717,
+        "nats per decision"
+      ],
+      [
+        "Action by task augmented",
+        1.983416900972015,
+        "nats per decision"
+      ],
+      [
+        "Action by task gain",
+        0.0007456460357017939,
+        "nats per decision"
+      ],
+      [
+        "Switch given continuation by person direct",
+        0.5635555783367028,
+        "nats per decision"
+      ],
+      [
+        "Switch given continuation by person augmented",
+        0.5641319170229341,
+        "nats per decision"
+      ],
+      [
+        "Switch given continuation by person gain",
+        -0.0005763386862312288,
+        "nats per decision"
+      ],
+      [
+        "Switch given continuation by task direct",
+        0.5365816183422081,
+        "nats per decision"
+      ],
+      [
+        "Switch given continuation by task augmented",
+        0.537475940489331,
+        "nats per decision"
+      ],
+      [
+        "Switch given continuation by task gain",
+        -0.0008943221471230295,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Callaway Experiment 5, random-price trials on exposed paths. Timed stops retained. View resolved.",
+    "sizes": {
+      "Action by person augmented": 183,
+      "Action by person direct": 183,
+      "Action by person gain": 183,
+      "Action by task augmented": 776,
+      "Action by task direct": 776,
+      "Action by task gain": 776,
+      "Switch given continuation by person augmented": 175,
+      "Switch given continuation by person direct": 175,
+      "Switch given continuation by person gain": 175,
+      "Switch given continuation by task augmented": 726,
+      "Switch given continuation by task direct": 726,
+      "Switch given continuation by task gain": 726
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_flex.py": "bf5e41d491cdb82069f8411fb7410f3880885647d306d1021e28f8b0b72f8833",
+    "week14_look.py": "b40c71d23bda8ba4bc328bc399515c801381a431776930df2a8aed21e4207c90",
+    "week14_switch.py": "2e71aed65f65e918c1e7be6c92dafa4333151148bef2d5352425ed528642e69f",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_checks.py": "d8c1bec80c09f99856e7cf905a5fcbcc3334a8d89d14d60d0fed35821f427b70",
+    "week14_look_block.py": "c16ae79e6079c28ffe4512a9070ca487b0b7d25efec8a3862a9898158361011d",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_verification.py": "e6f978bb0ccbc60a502e88189aedb7e6dde302935ef3ec16f962b1af56a47e3d"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DEPTH.md": "93171e6fee4fe54063abc675a27d1b6efef97ccd3136825ea9bbf108123f4ed9",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "LOOK_FLEX.md": "806938b99550b7519e87a25637f3ebfaf92b45f31022725c247239af08b924b6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 19 · Week 14 optional second reveal
+
+All nine visible-clue comparisons reconciled across 105 held folds. Verify the [two-look comparisons](docs/design/stage-15/week14/LOOK_TWO.md) against their one-look parents. Check the first two costs, then the separate control that regenerates decisions, stopping and access to a first lead. Keep the void transfer and Sunday handoffs in view.
+
 ## December 19 · Week 14 visible clues
 
 All ten independent timing checks reconciled. Finish the [nine LOOK comparisons](docs/design/stage-15/week14/LOOK_FLEX.md), verifying the full held union and restart receipts. Check depletion against the first two measured costs. The affordable two-look comparison and policy-generated paths remain separate. Preserve the earlier void transfer and both Sunday duties.

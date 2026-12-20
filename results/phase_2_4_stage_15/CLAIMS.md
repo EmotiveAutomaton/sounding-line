@@ -3561,4 +3561,13 @@ One line per released estimate, check or inventory.
 | [S15-W14-CHECK14-sham-short](../../docs/exchange/r48/W14-CHECK14-sham-short.md) | description |
 | [S15-W14-CHECK14-scaled-middle](../../docs/exchange/r48/W14-CHECK14-scaled-middle.md) | description |
 | [S15-W14-CHECK14-sham-middle](../../docs/exchange/r48/W14-CHECK14-sham-middle.md) | description |
+| [S15-W14-LOOK-flex-revealed-joint](../../docs/exchange/r48/W14-LOOK-flex-revealed-joint.md) | description |
+| [S15-W14-LOOK-flex-revealed-person](../../docs/exchange/r48/W14-LOOK-flex-revealed-person.md) | description |
+| [S15-W14-LOOK-flex-revealed-task](../../docs/exchange/r48/W14-LOOK-flex-revealed-task.md) | description |
+| [S15-W14-LOOK-flex-resolved-joint](../../docs/exchange/r48/W14-LOOK-flex-resolved-joint.md) | description |
+| [S15-W14-LOOK-flex-resolved-person](../../docs/exchange/r48/W14-LOOK-flex-resolved-person.md) | description |
+| [S15-W14-LOOK-flex-resolved-task](../../docs/exchange/r48/W14-LOOK-flex-resolved-task.md) | description |
+| [S15-W14-LOOK-flex-leader-joint](../../docs/exchange/r48/W14-LOOK-flex-leader-joint.md) | description |
+| [S15-W14-LOOK-flex-leader-person](../../docs/exchange/r48/W14-LOOK-flex-leader-person.md) | description |
+| [S15-W14-LOOK-flex-leader-task](../../docs/exchange/r48/W14-LOOK-flex-leader-task.md) | description |
 <!-- End Week 14 evidence -->
