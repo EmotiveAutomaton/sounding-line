@@ -1,10 +1,12 @@
-Ready list empty since 2026-12-20T20:21:20 UTC. Snapshot at 2026-12-20T20:22:48 UTC. No eligible unit waiting. 4 running. 203/207 registered units complete locally (98.1%).
+Ready list empty since 2026-12-20T20:21:20 UTC. Snapshot at 2026-12-20T21:39:18 UTC. No eligible unit waiting. 0 running. 207/207 registered units complete locally (100.0%).
 
-# Week 14 · Player timing return
+# Week 14 · Player timing and simulation return
 
-Snapshot 2026-12-20T20:22:48.947641+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T21:39:18.470380+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
-[Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
+[Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md) · [All 70 simulation banks](WEEK14_COVERAGE.md#december-20--simulation-extension-complete)
+
+**The 24-run extension is complete.** The Sunday snapshot contains 183 runs. All 207 registered runs have now finished, covering an estimated **46 of 75 milestones (61.3%)** across the full sheet. On generated diaries, 13 of 40 one- and two-input control banks exceeded the false-alarm limit. None of the ten overlapping-profile banks flagged a search. The extra-direction claim stays on hold pending independent review.
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts registered units once across retries. The full sheet uses named rows, which can require many such units. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -236,6 +238,7 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 - [PARAGON-overlap-factors-0057](r48/W14-PARAGON-overlap-factors-0057.md) · 5544.80 CPU-seconds.
 - [PARAGON-overlap-factors-0056](r48/W14-PARAGON-overlap-factors-0056.md) · 3363.38 CPU-seconds.
 - [PARAGON-overlap-simplex-0057](r48/W14-PARAGON-overlap-simplex-0057.md) · 6435.73 CPU-seconds.
+- [PARAGON-overlap-simplex-0056](r48/W14-PARAGON-overlap-simplex-0056.md) · 4651.75 CPU-seconds.
 - [PARAGON-overlap-mixture-0057](r48/W14-PARAGON-overlap-mixture-0057.md) · 6623.42 CPU-seconds.
 - [PARAGON-overlap-mixture-0056](r48/W14-PARAGON-overlap-mixture-0056.md) · 5541.73 CPU-seconds.
 - [PARAGON-curved-ordinal-0057](r48/W14-PARAGON-curved-ordinal-0057.md) · 1194.89 CPU-seconds.
@@ -257,27 +260,30 @@ The [history comparison](../design/stage-15/week14/TRACES.md) asks whether the s
 - [PARAGON-stress1-factors-0057](r48/W14-PARAGON-stress1-factors-0057.md) · 4941.86 CPU-seconds.
 - [PARAGON-stress1-factors-0056](r48/W14-PARAGON-stress1-factors-0056.md) · 3246.77 CPU-seconds.
 - [PARAGON-stress1-simplex-0057](r48/W14-PARAGON-stress1-simplex-0057.md) · 6164.39 CPU-seconds.
+- [PARAGON-stress1-simplex-0056](r48/W14-PARAGON-stress1-simplex-0056.md) · 4499.94 CPU-seconds.
 - [PARAGON-stress1-mixture-0057](r48/W14-PARAGON-stress1-mixture-0057.md) · 6198.31 CPU-seconds.
 - [PARAGON-stress1-mixture-0056](r48/W14-PARAGON-stress1-mixture-0056.md) · 5351.95 CPU-seconds.
 - [PARAGON-stress2-ordinal-0057](r48/W14-PARAGON-stress2-ordinal-0057.md) · 1086.75 CPU-seconds.
 - [PARAGON-stress2-ordinal-0056](r48/W14-PARAGON-stress2-ordinal-0056.md) · 614.59 CPU-seconds.
 - [PARAGON-stress2-centers-0057](r48/W14-PARAGON-stress2-centers-0057.md) · 5631.19 CPU-seconds.
+- [PARAGON-stress2-centers-0056](r48/W14-PARAGON-stress2-centers-0056.md) · 3558.59 CPU-seconds.
 - [PARAGON-stress2-factors-0057](r48/W14-PARAGON-stress2-factors-0057.md) · 5198.97 CPU-seconds.
 - [PARAGON-stress2-factors-0056](r48/W14-PARAGON-stress2-factors-0056.md) · 3059.33 CPU-seconds.
 - [PARAGON-stress2-simplex-0057](r48/W14-PARAGON-stress2-simplex-0057.md) · 6213.92 CPU-seconds.
+- [PARAGON-stress2-simplex-0056](r48/W14-PARAGON-stress2-simplex-0056.md) · 4604.17 CPU-seconds.
 - [PARAGON-stress2-mixture-0057](r48/W14-PARAGON-stress2-mixture-0057.md) · 6384.56 CPU-seconds.
 - [PARAGON-stress2-mixture-0056](r48/W14-PARAGON-stress2-mixture-0056.md) · 5347.09 CPU-seconds.
 
 ## Reserve work
 
-The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 4 running, 0 in live plans and 66 complete. The roster is larger than the available window. A forecast does not reserve CPU time. Banks that miss admission stay outside the evidence.
+The [generated controls](../design/stage-15/week14/WORLDS.md) and [observation stress comparisons](../design/stage-15/week14/SELECTION.md) include 70 individual banks of 200 searches, with 0 running, 0 in live plans and 70 complete. The [final comparison](WEEK14_COVERAGE.md#december-20--simulation-extension-complete) separates the two observation schedules and links every count to its report.
 
 
 ## Admission and accounting
 
-The [Sunday analysis snapshot](https://github.com/EmotiveAutomaton/sounding-line/blob/574da30657023623f4c2f38e8e33b21bb995e06a/docs/exchange/WEEK14_RETURN.md) contains 183 registered results. The [24 additional simulations](../design/stage-15/week14/EXTENSION.md) retain the original CPU account. Their start window closes Monday at 14:00 UTC and work stops by 15:30 UTC. All other Sunday deadlines stand.
+The [Sunday analysis snapshot](https://github.com/EmotiveAutomaton/sounding-line/blob/574da30657023623f4c2f38e8e33b21bb995e06a/docs/exchange/WEEK14_RETURN.md) contains 183 registered results. The [24 additional simulations](../design/stage-15/week14/EXTENSION.md) retain the original CPU account. They used 134,936.453 CPU-seconds and finished December 20 at 21:38:30 UTC. The [Sunday handoff](NS1/S/dec19c/02-sunday/INDEX.md) remains unchanged.
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 497382.844 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 44,595.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The Sunday handoff has its own schedule. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 514697.297 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 0.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The [operations log](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#december-20--simulation-extension-complete) reconciles the four unsuccessful attempts, the 207 completed units and the extension charges.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -408,7 +414,7 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-overlap-factors-0057 | [report](r48/W14-PARAGON-overlap-factors-0057.md) | complete 5544.7969 | 8870 | 13305 |
 | PARAGON-overlap-factors-0056 | [report](r48/W14-PARAGON-overlap-factors-0056.md) | complete 3363.3750 | 5870 | 8805 |
 | PARAGON-overlap-simplex-0057 | [report](r48/W14-PARAGON-overlap-simplex-0057.md) | complete 6435.7344 | 11120 | 16680 |
-| PARAGON-overlap-simplex-0056 | running | reserved 11430 | 7620 | 11430 |
+| PARAGON-overlap-simplex-0056 | [report](r48/W14-PARAGON-overlap-simplex-0056.md) | complete 4651.7500 | 7620 | 11430 |
 | PARAGON-overlap-mixture-0057 | [report](r48/W14-PARAGON-overlap-mixture-0057.md) | complete 6623.4219 | 11870 | 17805 |
 | PARAGON-overlap-mixture-0056 | [report](r48/W14-PARAGON-overlap-mixture-0056.md) | complete 5541.7344 | 8620 | 12930 |
 | PARAGON-curved-ordinal-0057 | [report](r48/W14-PARAGON-curved-ordinal-0057.md) | complete 1194.8906 | 2870 | 4305 |
@@ -430,17 +436,17 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | PARAGON-stress1-factors-0057 | [report](r48/W14-PARAGON-stress1-factors-0057.md) | complete 4941.8594 | 8870 | 13305 |
 | PARAGON-stress1-factors-0056 | [report](r48/W14-PARAGON-stress1-factors-0056.md) | complete 3246.7656 | 5870 | 8805 |
 | PARAGON-stress1-simplex-0057 | [report](r48/W14-PARAGON-stress1-simplex-0057.md) | complete 6164.3906 | 11120 | 16680 |
-| PARAGON-stress1-simplex-0056 | running | reserved 11430 | 7620 | 11430 |
+| PARAGON-stress1-simplex-0056 | [report](r48/W14-PARAGON-stress1-simplex-0056.md) | complete 4499.9375 | 7620 | 11430 |
 | PARAGON-stress1-mixture-0057 | [report](r48/W14-PARAGON-stress1-mixture-0057.md) | complete 6198.3125 | 11870 | 17805 |
 | PARAGON-stress1-mixture-0056 | [report](r48/W14-PARAGON-stress1-mixture-0056.md) | complete 5351.9531 | 8620 | 12930 |
 | PARAGON-stress2-ordinal-0057 | [report](r48/W14-PARAGON-stress2-ordinal-0057.md) | complete 1086.7500 | 2870 | 4305 |
 | PARAGON-stress2-ordinal-0056 | [report](r48/W14-PARAGON-stress2-ordinal-0056.md) | complete 614.5938 | 2120 | 3180 |
 | PARAGON-stress2-centers-0057 | [report](r48/W14-PARAGON-stress2-centers-0057.md) | complete 5631.1875 | 9870 | 14805 |
-| PARAGON-stress2-centers-0056 | running | reserved 10305 | 6870 | 10305 |
+| PARAGON-stress2-centers-0056 | [report](r48/W14-PARAGON-stress2-centers-0056.md) | complete 3558.5938 | 6870 | 10305 |
 | PARAGON-stress2-factors-0057 | [report](r48/W14-PARAGON-stress2-factors-0057.md) | complete 5198.9688 | 8870 | 13305 |
 | PARAGON-stress2-factors-0056 | [report](r48/W14-PARAGON-stress2-factors-0056.md) | complete 3059.3281 | 5870 | 8805 |
 | PARAGON-stress2-simplex-0057 | [report](r48/W14-PARAGON-stress2-simplex-0057.md) | complete 6213.9219 | 11120 | 16680 |
-| PARAGON-stress2-simplex-0056 | running | reserved 11430 | 7620 | 11430 |
+| PARAGON-stress2-simplex-0056 | [report](r48/W14-PARAGON-stress2-simplex-0056.md) | complete 4604.1719 | 7620 | 11430 |
 | PARAGON-stress2-mixture-0057 | [report](r48/W14-PARAGON-stress2-mixture-0057.md) | complete 6384.5625 | 11870 | 17805 |
 | PARAGON-stress2-mixture-0056 | [report](r48/W14-PARAGON-stress2-mixture-0056.md) | complete 5347.0938 | 8620 | 12930 |
 | DYAD-frontier | [report](r48/W14-DYAD-frontier.md) | complete 1.9219 | 90 | 360 |
@@ -500,4 +506,4 @@ The table links each completed unit to the prediction, population, paired result
 - DYAD and MEANING. The settlement frontier is filed. Connect disagreement to the sequence of formal proposals next. The volume comparison has site follow-up. Require a pre-edit reward history before interpreting persistence. A dialogue role cannot identify repeat negotiators.
 - HARD14 and CHECK14. BST lacks the original paths. Independent fitting, source reconstructions and disclosure checks remain separate from the roster count. Protect them before extending secondary grids.
 
-At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine two-look comparisons took 379.297 CPU-seconds against 3,240 forecast. The four [policy controls](../design/stage-15/week14/LOOK_POLICY.md) cover 80 generated panels. At launch they represented 7.89 forecast CPU-hours. The first 20-panel control used 2,943.766 CPU-seconds in 49.5 elapsed minutes. The median panel took 149.6 seconds. The other policies may run at different rates. The two daily checks add 180 forecast CPU-seconds. The threefold buffer remains short. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. Sunday starts close at 14:00 UTC, drain at 15:30, seal at 16:15 and handoff at 17:00. Tuesday remains a reserve horizon only.
+At the original five-slot capacity the requested threefold buffer would require up to 360 worker-hours. It is not met. Do not count missing sources, proposed comparisons or unused ceilings as ready hours. The [five temporal contrasts](../design/stage-15/week14/WINDOWS.md) have completed. All five original timing checks have finished. The [ten independent scaled and sham checks](../design/stage-15/week14/CHECK_SCALED.md) are complete. The nine flexible LOOK comparisons took 393.344 CPU-seconds against 6,480 forecast. The nine two-look comparisons took 379.297 CPU-seconds against 3,240 forecast. The four [policy controls](../design/stage-15/week14/LOOK_POLICY.md) cover 80 generated panels. At launch they represented 7.89 forecast CPU-hours. The first 20-panel control used 2,943.766 CPU-seconds in 49.5 elapsed minutes. The median panel took 149.6 seconds. The other policies may run at different rates. The two daily checks add 180 forecast CPU-seconds. The threefold buffer remains short. The [paired simulation controls](../design/stage-15/week14/RECOVERY_CONTROLS.md) share schedules and have separate limits. The ten original [offer-scaled and sham checks](../design/stage-15/week14/SCALED_CLOCKS.md) are complete. The [common diary comparison](../design/stage-15/week14/COMMON_FIELDS.md) and its independent check are complete. The comparison fits the source before loading the second diary and reports local calibration separately. See the [Saturday operating check](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#saturday-throughput-and-reserve) for the measured rates and the shortfall. Additional sources still require qualification. The Sunday deadlines applied to the original run. The one-day extension covered only the 24 outstanding simulations. No further job is queued.

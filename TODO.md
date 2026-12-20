@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Simulation extension complete
+
+The [24 additional PARAGON-stability simulations](docs/exchange/WEEK14_COVERAGE.md#december-20--simulation-extension-complete) are complete. Both observation schedules, all 70 control banks and the [charge reconciliation](results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#december-20--simulation-extension-complete) are filed. No extension job remains. Reopen the interpretation only after an independent check of the fitting and model selection steps accounts for false alarms and tests sensitivity to overlapping profiles. The [other open milestones](docs/exchange/WEEK14_COVERAGE.md) remain outside this extension.
+
 ## December 20 · First five controls on the 0056 schedule
 
 [PARAGON-stability](docs/exchange/WEEK14_COVERAGE.md#december-20--first-five-controls-on-the-0056-schedule) has four controls in progress on the 0056 schedule. The simplex fits cover overlapping profiles and both adverse reporting conditions. The center fit covers the second adverse reporting condition. No further simulation awaits a slot. Verify their saved searches, reconcile both schedules and close the charges and publication receipts. Independent review of the fitting method remains open.

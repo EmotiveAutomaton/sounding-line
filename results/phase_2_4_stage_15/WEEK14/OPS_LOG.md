@@ -535,3 +535,20 @@ The ready list emptied at 20:21:20 UTC on December 20 when the dispatcher reserv
 Four slots refilled automatically in a combined 21.28 slot-seconds (0.0059 slot-hours), including admission. All 24 [authorized simulations](../../../docs/design/stage-15/week14/EXTENSION.md) have started. The fifth slot has no further eligible work. The ready reserve is zero, 672,590 CPU-seconds below the threefold target.
 
 The five completed runs used 27,059.953 CPU-seconds. At 2026-12-20 20:23:18 UTC settled charges reached 497,382.844 CPU-seconds including 1,174.578 for checks. The final four jobs reserved 44,595 CPU-seconds under the original 900,000 ceiling and 135,000 check allocation.
+
+## December 20 · Simulation extension complete
+
+The last reservation emptied the ready list on December 20 at 20:21:20 UTC. The dispatcher finished at 21:38:30 UTC. Each of the last four fits used the 0056 observation schedule. Checks covered the reviews, ten-world pilots, 800 saved searches and their aggregate tables, single-thread limits, exit records and measured costs.
+
+| Final simulation | Released quantities | End in UTC | CPU-seconds |
+|---|---|---|---:|
+| [PARAGON-stress2-centers-0056](../../../docs/exchange/r48/W14-PARAGON-stress2-centers-0056.md) | [Table](../../../docs/exchange/r48/W14-PARAGON-stress2-centers-0056.csv) | 21:21:03 | 3,558.594 |
+| [PARAGON-stress1-simplex-0056](../../../docs/exchange/r48/W14-PARAGON-stress1-simplex-0056.md) | [Table](../../../docs/exchange/r48/W14-PARAGON-stress1-simplex-0056.csv) | 21:34:48 | 4,499.938 |
+| [PARAGON-overlap-simplex-0056](../../../docs/exchange/r48/W14-PARAGON-overlap-simplex-0056.md) | [Table](../../../docs/exchange/r48/W14-PARAGON-overlap-simplex-0056.csv) | 21:36:18 | 4,651.750 |
+| [PARAGON-stress2-simplex-0056](../../../docs/exchange/r48/W14-PARAGON-stress2-simplex-0056.md) | [Table](../../../docs/exchange/r48/W14-PARAGON-stress2-simplex-0056.csv) | 21:38:29 | 4,604.172 |
+
+The [24-run extension](../../../docs/design/stage-15/week14/EXTENSION.md) used 134,936.453 CPU-seconds against 347,820 in individual caps. The 15 runs on the 0057 schedule used 90,562.047 and the nine on 0056 used 44,374.406. Each run stayed within its own reservation. No extension attempt failed.
+
+Across Week 14, 207 completed runs and four earlier failed attempts used 514,697.297 CPU-seconds. This includes 42,013.938 for the failed attempts and 1,174.578 for checks. The 900,000 ceiling and 135,000 check allocation held. All worker leases were released, the dispatcher exited and zero CPU-seconds remain reserved.
+
+Across the five possible slots from plan creation to block closure, 1.7216 slot-hours were outside reservations. Of these, 1.6742 came after the final reservation, when no successor remained. The other 0.0474 cover startup and turnover while work was available. Times measure reservation occupancy. The [Sunday release](../../../docs/exchange/NS1/S/dec19c/02-sunday/INDEX.md) remains fixed.

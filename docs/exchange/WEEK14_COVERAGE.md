@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This estimate includes [20 of 24 extension simulations](#december-20--first-five-controls-on-the-0056-schedule). The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This estimate includes [all 24 extension simulations](#december-20--simulation-extension-complete). The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 46 of 75 milestones, or 61.3%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 21 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
 
@@ -10,7 +10,7 @@ This estimate includes [20 of 24 extension simulations](#december-20--first-five
 | CLOCK | 1 | Verify permissible changes and withheld suffix invariance on the remaining real streams. |
 | PARAGON-discover | 2 | Extend the common-field ordinal fits to the richer role and activity design, with past-only personal history and additional observation models. |
 | PARAGON-acts | 2 | [Next help report](r48/W14-PARAGON-next-help.md) separates availability and reported category. The episode onset is unknown. Add other action families and richer history rivals. |
-| PARAGON-stability | 2 | Complete the matched low-dimensional searches, distinguish overlapping profiles and independently check the fitting route. |
+| PARAGON-stability | 2 | The [70 simulation banks](#december-20--simulation-extension-complete) are complete. Independently check the fitting method and explain why it misses overlapping profiles before interpreting extra directions. |
 | PARAGON-transfer | 2 | The [frozen diary maps](r48/W14-PARAGON-bridge-ordinal.md) cover five families with separate context exclusion and recalibration. Extend to eligible time-use years and held activities using the survey weights. |
 | PARAGON-crossover | 2 | The [0056](r48/W14-PARAGON-crossover-0056.md) and [0057](r48/W14-PARAGON-crossover-0057.md) checks cover the shared adverse items. Only 0057 adds respect and comfort. Flexible rivals and replication remain open. |
 | OVERLAY-game | 2 | The [history comparison](r48/W14-OVERLAY-history-immediate.md), [fixed sham](r48/W14-OVERLAY-placebo-immediate.md), [split estimate](r48/W14-OVERLAY-displacement-immediate.md) and [return weights](r48/W14-OVERLAY-retention-immediate.md) cover five clocks. A full stationary refit and the fading subset remain open. Keep measured effort separate from choice. |
@@ -369,3 +369,34 @@ Four mixture fits and one simplex fit used the 0056 diary's observation schedule
 | Two inputs under adverse reporting | Mixture | [Report](r48/W14-PARAGON-stress2-mixture-0056.md) | [Table](r48/W14-PARAGON-stress2-mixture-0056.csv) |
 
 The [extension](../design/stage-15/week14/EXTENSION.md) now covers **20 of 24 simulations (83.3%)**, including all 15 on the 0057 schedule and five of nine on 0056. The [registered count](WEEK14_RETURN.md) is **203 of 207 (98.1%)**. The four remaining simulations are running. These controls contribute to the existing PARAGON-stability comparison. Whole-sheet coverage remains **46 of 75 milestones (61.3%)** pending independent review of the fitting method and the other open questions.
+
+## December 20 · Simulation extension complete
+
+The [extension](../design/stage-15/week14/EXTENSION.md) finished at 21:38:30 UTC on December 20. All **24 of 24** additional runs are complete, with 15 on the 0057 schedule and nine on 0056. That brings the [registered count](WEEK14_RETURN.md) to **207 of 207 (100%)**. The sheet remains at **46 of 75 milestones (61.3%)**. These runs test the existing PARAGON-stability method. Independent review remains open.
+
+### Can the method tell a new direction from a false alarm?
+
+Imagine a diary in which just one hidden input shapes the answers. A method can still find a second direction that looks stable and improves prediction. We checked how often that happened using generated answers on the two diaries’ observation schedules. The positive controls gave the method three profiles to distinguish, first clearly separated and then overlapping.
+
+Each linked number counts **flagged searches out of 200** for one method, condition and schedule. A flag requires a larger model to improve held prediction by more than 0.005 nats per item, with a positive lower interval bound and a median match of at least 0.85 over at least 90 of 100 splits. The same generated cases are shared across methods within a condition. Counts across columns are dependent.
+
+| Generated condition | Schedule | Ordinal | Centers | Simplex | Mixture | Factors |
+|---|---|---:|---:|---:|---:|---:|
+| One input | 0057 | **[197](r48/W14-PARAGON-rank1-ordinal-0057.md)** | [5](r48/W14-PARAGON-rank1-centers-0057.md) | [0](r48/W14-PARAGON-rank1-simplex-0057.md) | **[196](r48/W14-PARAGON-rank1-mixture-0057.md)** | [0](r48/W14-PARAGON-rank1-factors-0057.md) |
+| One input | 0056 | [0](r48/W14-PARAGON-rank1-ordinal-0056.md) | [1](r48/W14-PARAGON-rank1-centers-0056.md) | [0](r48/W14-PARAGON-rank1-simplex-0056.md) | **[33](r48/W14-PARAGON-rank1-mixture-0056.md)** | [0](r48/W14-PARAGON-rank1-factors-0056.md) |
+| Two inputs | 0057 | [10](r48/W14-PARAGON-rank2-ordinal-0057.md) | [0](r48/W14-PARAGON-rank2-centers-0057.md) | [0](r48/W14-PARAGON-rank2-simplex-0057.md) | **[111](r48/W14-PARAGON-rank2-mixture-0057.md)** | [0](r48/W14-PARAGON-rank2-factors-0057.md) |
+| Two inputs | 0056 | **[38](r48/W14-PARAGON-rank2-ordinal-0056.md)** | [0](r48/W14-PARAGON-rank2-centers-0056.md) | [0](r48/W14-PARAGON-rank2-simplex-0056.md) | **[28](r48/W14-PARAGON-rank2-mixture-0056.md)** | [0](r48/W14-PARAGON-rank2-factors-0056.md) |
+| One input, adverse reporting | 0057 | **[84](r48/W14-PARAGON-stress1-ordinal-0057.md)** | **[13](r48/W14-PARAGON-stress1-centers-0057.md)** | [0](r48/W14-PARAGON-stress1-simplex-0057.md) | **[88](r48/W14-PARAGON-stress1-mixture-0057.md)** | [0](r48/W14-PARAGON-stress1-factors-0057.md) |
+| One input, adverse reporting | 0056 | [0](r48/W14-PARAGON-stress1-ordinal-0056.md) | [0](r48/W14-PARAGON-stress1-centers-0056.md) | [0](r48/W14-PARAGON-stress1-simplex-0056.md) | **[38](r48/W14-PARAGON-stress1-mixture-0056.md)** | [0](r48/W14-PARAGON-stress1-factors-0056.md) |
+| Two inputs, adverse reporting | 0057 | [1](r48/W14-PARAGON-stress2-ordinal-0057.md) | [0](r48/W14-PARAGON-stress2-centers-0057.md) | [0](r48/W14-PARAGON-stress2-simplex-0057.md) | **[55](r48/W14-PARAGON-stress2-mixture-0057.md)** | [0](r48/W14-PARAGON-stress2-factors-0057.md) |
+| Two inputs, adverse reporting | 0056 | **[64](r48/W14-PARAGON-stress2-ordinal-0056.md)** | [0](r48/W14-PARAGON-stress2-centers-0056.md) | [0](r48/W14-PARAGON-stress2-simplex-0056.md) | **[45](r48/W14-PARAGON-stress2-mixture-0056.md)** | [0](r48/W14-PARAGON-stress2-factors-0056.md) |
+| One curved input | 0057 | [0](r48/W14-PARAGON-curved-ordinal-0057.md) | [0](r48/W14-PARAGON-curved-centers-0057.md) | [0](r48/W14-PARAGON-curved-simplex-0057.md) | [6](r48/W14-PARAGON-curved-mixture-0057.md) | [0](r48/W14-PARAGON-curved-factors-0057.md) |
+| One curved input | 0056 | [0](r48/W14-PARAGON-curved-ordinal-0056.md) | [1](r48/W14-PARAGON-curved-centers-0056.md) | [0](r48/W14-PARAGON-curved-simplex-0056.md) | [17](r48/W14-PARAGON-curved-mixture-0056.md) | [0](r48/W14-PARAGON-curved-factors-0056.md) |
+| Three separated profiles | 0057 | [0](r48/W14-PARAGON-separated-ordinal-0057.md) | [0](r48/W14-PARAGON-separated-centers-0057.md) | [0](r48/W14-PARAGON-separated-simplex-0057.md) | [200](r48/W14-PARAGON-separated-mixture-0057.md) | [200](r48/W14-PARAGON-separated-factors-0057.md) |
+| Three separated profiles | 0056 | [0](r48/W14-PARAGON-separated-ordinal-0056.md) | [147](r48/W14-PARAGON-separated-centers-0056.md) | [0](r48/W14-PARAGON-separated-simplex-0056.md) | [200](r48/W14-PARAGON-separated-mixture-0056.md) | [0](r48/W14-PARAGON-separated-factors-0056.md) |
+| Three overlapping profiles | 0057 | [0](r48/W14-PARAGON-overlap-ordinal-0057.md) | [0](r48/W14-PARAGON-overlap-centers-0057.md) | [0](r48/W14-PARAGON-overlap-simplex-0057.md) | [0](r48/W14-PARAGON-overlap-mixture-0057.md) | [0](r48/W14-PARAGON-overlap-factors-0057.md) |
+| Three overlapping profiles | 0056 | [0](r48/W14-PARAGON-overlap-ordinal-0056.md) | [0](r48/W14-PARAGON-overlap-centers-0056.md) | [0](r48/W14-PARAGON-overlap-simplex-0056.md) | [0](r48/W14-PARAGON-overlap-mixture-0056.md) | [0](r48/W14-PARAGON-overlap-factors-0056.md) |
+
+**The extra-direction claim stays on hold.** Bold counts exceed the [registered limit](../design/stage-15/week14/WORLDS.md) of 10 flags per 200 searches in the one- and two-input controls. This happened in 13 of 40 banks across ordinary and [adverse reporting](../design/stage-15/week14/SELECTION.md). The adverse conditions change both missingness and use of the lowest response category. The curved case is shown separately.
+
+A method that rarely raises a false alarm can also miss real differences. With three separated profiles, 4 of 10 banks flagged at least one search. With overlapping profiles, 0 of 10 did. A method would need to keep false alarms low and detect the planted differences before a stable extra direction could support a claim about people. The table measures how these fitting methods behaved on generated answers. It cannot count human feelings.
