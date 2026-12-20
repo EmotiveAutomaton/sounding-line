@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · First five controls on the 0056 schedule
+
+The ready list emptied at 20:21:20 UTC on December 20. The final four simulations are running in Gear 2. The [five new reports](exchange/WEEK14_COVERAGE.md#december-20--first-five-controls-on-the-0056-schedule) bring the [Week 14 return](exchange/WEEK14_RETURN.md) to 203 of 207 runs (98.1%). These simulations cover the first five of nine controls on the 0056 observation schedule. All 15 on the 0057 schedule are complete. The [Sunday handoff](exchange/NS1/S/dec19c/02-sunday/INDEX.md) stays fixed. The [extension](design/stage-15/week14/EXTENSION.md) drains December 21 at 15:30 UTC.
+
 ## December 20 · Last five controls on the 0057 schedule
 
 All 15 extension simulations using the 0057 observation schedule are complete. The [five new reports](exchange/WEEK14_COVERAGE.md#december-20--last-five-controls-on-the-0057-schedule) bring the [Week 14 return](exchange/WEEK14_RETURN.md) to 198 of 207 runs (95.7%). The nine remaining simulations use the 0056 schedule. Five are running in Gear 2 and four are ready. The [Sunday handoff](exchange/NS1/S/dec19c/02-sunday/INDEX.md) stays fixed. The [extension](design/stage-15/week14/EXTENSION.md) closes to new starts on December 21 at 14:00 UTC and drains at 15:30 UTC.

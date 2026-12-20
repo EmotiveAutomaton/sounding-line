@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · First five controls on the 0056 schedule
+
+[PARAGON-stability](docs/exchange/WEEK14_COVERAGE.md#december-20--first-five-controls-on-the-0056-schedule) has four controls in progress on the 0056 schedule. The simplex fits cover overlapping profiles and both adverse reporting conditions. The center fit covers the second adverse reporting condition. No further simulation awaits a slot. Verify their saved searches, reconcile both schedules and close the charges and publication receipts. Independent review of the fitting method remains open.
+
 ## December 20 · Last five controls on the 0057 schedule
 
 [PARAGON-stability](docs/exchange/WEEK14_COVERAGE.md#december-20--last-five-controls-on-the-0057-schedule) has all 15 extension checks on diary 0057. On the 0056 schedule, four mixture fits and one simplex fit are running. Three more simplex fits and the center fit under adverse reporting await slots. Reconcile the two schedules separately, then check the final charges and publication receipts. Independent review of the fitting method remains open.

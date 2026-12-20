@@ -519,3 +519,19 @@ The five turnovers took 32.76 slot-seconds (0.0091 slot-hours), including admiss
 The four ready jobs account for 29,730 forecast CPU-seconds, with no reservation. Their combined caps of 44,595 CPU-seconds fit the remaining research allocation. The reserve at inspection was 668,375 CPU-seconds short of the threefold target. All 24 [authorized simulations](../../../docs/design/stage-15/week14/EXTENSION.md) are built. None needs an external delivery.
 
 The first attempt to save the next check met a temporary database lock. The inspection was already recorded and its deadline receipt acknowledged. A retry saved one check for 19:53 UTC. The workers continued throughout.
+
+## December 20 · First five controls on the 0056 schedule
+
+The ready list emptied at 20:21:20 UTC on December 20 when the dispatcher reserved the last eligible job. Four jobs are running. Times below are UTC on December 20. Each row tracks one workstation slot. Checks covered all five reviews, the ten-world pilot for each job, 1,000 saved searches, reconstructed aggregates, numerical thread counts, exits and measured charges.
+
+| Completed simulation | End | CPU-seconds | Next reservation | Start | Gap in seconds |
+|---|---|---:|---|---|---:|
+| [PARAGON-curved-mixture-0056](../../../docs/exchange/r48/W14-PARAGON-curved-mixture-0056.md) | 20:18:13 | 5,548.406 | PARAGON-overlap-simplex-0056 | 20:18:17 | 4.97 |
+| [PARAGON-stress1-mixture-0056](../../../docs/exchange/r48/W14-PARAGON-stress1-mixture-0056.md) | 20:19:16 | 5,351.953 | PARAGON-stress1-simplex-0056 | 20:19:22 | 5.37 |
+| [PARAGON-stress2-mixture-0056](../../../docs/exchange/r48/W14-PARAGON-stress2-mixture-0056.md) | 20:21:08 | 5,347.094 | PARAGON-stress2-simplex-0056 | 20:21:14 | 5.95 |
+| [PARAGON-overlap-mixture-0056](../../../docs/exchange/r48/W14-PARAGON-overlap-mixture-0056.md) | 20:21:15 | 5,541.734 | PARAGON-stress2-centers-0056 | 20:21:20 | 5.00 |
+| [PARAGON-curved-simplex-0056](../../../docs/exchange/r48/W14-PARAGON-curved-simplex-0056.md) | 20:21:23 | 5,270.766 | No remaining unit | — | — |
+
+Four slots refilled automatically in a combined 21.28 slot-seconds (0.0059 slot-hours), including admission. All 24 [authorized simulations](../../../docs/design/stage-15/week14/EXTENSION.md) have started. The fifth slot has no further eligible work. The ready reserve is zero, 672,590 CPU-seconds below the threefold target.
+
+The five completed runs used 27,059.953 CPU-seconds. At 2026-12-20 20:23:18 UTC settled charges reached 497,382.844 CPU-seconds including 1,174.578 for checks. The final four jobs reserved 44,595 CPU-seconds under the original 900,000 ceiling and 135,000 check allocation.
