@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Crossover replication and competing explanations
+
+The [0056 support and comparison](docs/exchange/r48/W14-PARAGON-crossover-0056.md) and both ranks of the ordinary ordinal controls in both diaries are filed here. Check the 0057 companion on the registered common fields. Keep the flexible rival, separate missingness challenge and replication requirements open. Confirm the fourth policy control before releasing the two calendar checks.
+
 ## December 20 · Opportunity and response checks
 
 Verify the [matched exposure contrasts](docs/design/stage-15/week14/SELECTION.md) and retain the ordinary and adverse schedule controls separately. Check the paired support and joint intervals before interpreting any crossing. Reprice the large banks on actual measurements. Use the [source inventory](docs/exchange/WEEK14_COVERAGE.md) to carry unbuilt comparisons to the next available window.

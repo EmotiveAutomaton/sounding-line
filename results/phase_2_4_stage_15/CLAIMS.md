@@ -3597,4 +3597,8 @@ One line per released estimate, check or inventory.
 | [S15-W14-REPAIR-certainty-0056](../../docs/exchange/r48/W14-REPAIR-certainty-0056.md) | description |
 | [S15-W14-LOOK-policy-direct-path](../../docs/exchange/r48/W14-LOOK-policy-direct-path.md) | description |
 | [S15-W14-PARAGON-rank1-ordinal-0056](../../docs/exchange/r48/W14-PARAGON-rank1-ordinal-0056.md) | description |
+| [S15-W14-PARAGON-rank1-ordinal-0057](../../docs/exchange/r48/W14-PARAGON-rank1-ordinal-0057.md) | description |
+| [S15-W14-PARAGON-rank2-ordinal-0057](../../docs/exchange/r48/W14-PARAGON-rank2-ordinal-0057.md) | description |
+| [S15-W14-PARAGON-rank2-ordinal-0056](../../docs/exchange/r48/W14-PARAGON-rank2-ordinal-0056.md) | description |
+| [S15-W14-PARAGON-crossover-0056](../../docs/exchange/r48/W14-PARAGON-crossover-0056.md) | description |
 <!-- End Week 14 evidence -->

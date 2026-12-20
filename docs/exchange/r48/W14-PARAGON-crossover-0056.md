@@ -1,0 +1,34 @@
+# W14-PARAGON-crossover-0056 · Do reported feelings differ between equally intense contexts within the same person in 0056?
+
+**Registered prediction.** Matched contexts may give opposite differences for two of the four feelings. Concurrent pleasantness may also create a crossing.
+
+**Source and sample.** Class P. [Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Common support and adverse observation](../../design/stage-15/week14/SELECTION.md). OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Diary 0056. Complete interactions for each comparison and contributors with both kinds of report.
+
+**Registered quantities.** Subtract ignored or sidelined from criticised or upstaged. In 0057 also subtract comfort from respect. Match the high side by maximum rating within person, first alone and then within pleasure bins. Weight a cell by the smaller count. Average people equally. Joint intervals use the maximum deviation across four outcomes in 2,000 person resamples. [Operator](../../../runners/drive/cards/week14_selection.py).
+
+| Quantity | Estimate [interval] | Size and unit | Observations | Reading |
+|---|---:|---|---:|---|
+| All interactions | 18034 |  reports | — | Descriptive |
+| Adverse complete | 18034 |  reports | — | Descriptive |
+| Adverse exposure matched contributors | 119 |  people | — | Descriptive |
+| Adverse exposure matched weight per side | 317 |  reports | — | Descriptive |
+| Adverse exposure matched unmatched mass | 17400 |  reports | — | Descriptive |
+| Adverse exposure matched angry | 0.270196 [-0.0434643, 0.583856] | 119 rating steps | — | Descriptive |
+| Adverse exposure matched sad | 0.00313812 [-0.310522, 0.316798] | 119 rating steps | — | Descriptive |
+| Adverse exposure matched proud | 0.429946 [0.116286, 0.743606] | 119 rating steps | — | Descriptive |
+| Adverse exposure matched relaxed | -0.283003 [-0.596663, 0.0306567] | 119 rating steps | — | Descriptive |
+| Adverse pleasure matched contributors | 74 |  people | — | Descriptive |
+| Adverse pleasure matched weight per side | 164 |  reports | — | Descriptive |
+| Adverse pleasure matched unmatched mass | 17706 |  reports | — | Descriptive |
+| Adverse pleasure matched angry | 0.223707 [-0.14454, 0.591953] | 74 rating steps | — | Descriptive |
+| Adverse pleasure matched sad | -0.196634 [-0.564881, 0.171612] | 74 rating steps | — | Descriptive |
+| Adverse pleasure matched proud | 0.346179 [-0.0220678, 0.714425] | 74 rating steps | — | Descriptive |
+| Adverse pleasure matched relaxed | -0.346303 [-0.714549, 0.021944] | 74 rating steps | — | Descriptive |
+
+**Verdict — description.** Simultaneous within-person contrast only. Conditioning on a consequence can create opposite differences. Replication and nonlinear rivals are outstanding.
+
+**Limit.** Pleasure is simultaneous and may follow the encounter. Matching it can induce a crossing. Sadness differs from loneliness. There is no independent sample or test of the full nonlinear rivals here.
+
+**Withholding and release condition.** No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.
+
+[Released table](W14-PARAGON-crossover-0056.csv) · [Report generator](../../../tools/r48_reports.py) · [Original record](../../../results/phase_2_4_stage_15/WEEK14/PARAGON-crossover-0056.json)

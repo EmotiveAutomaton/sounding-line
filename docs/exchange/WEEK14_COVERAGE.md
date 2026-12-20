@@ -1,8 +1,8 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope at the first common-field reserve return. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the first matched crossover comparison. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
-**Estimated scope covered is 29 of 75 milestones, or 38.7%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 17 rows have evidence, 12 have reached a first comparison and none is credited for final closure. Eight rows have no filed unit. The two calendar jobs are included in those eight until filed. Larger simulation banks may consume much of the available time without changing this count.
+**Estimated scope covered is 31 of 75 milestones, or 41.3%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 18 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Seven rows have no filed unit. The two calendar jobs are included in those seven until filed. Larger simulation banks may consume much of the available time without changing this count.
 
 | Named row | Milestones | What would advance it |
 |---|---:|---|
@@ -12,7 +12,7 @@ This is an estimate of scope at the first common-field reserve return. The [work
 | PARAGON-acts | 2 | Go beyond form routing to next actions and a separate observation model, with availability checked before the target. |
 | PARAGON-stability | 2 | Complete the matched low-dimensional searches, distinguish overlapping profiles and independently check the fitting route. |
 | PARAGON-transfer | 2 | Extend the frozen diary reference to eligible time-use years and held activity families. |
-| PARAGON-crossover | 0 | Freeze common-support contrasts. The common items omit loneliness and comfort. Keep any substitute contrast separate. |
+| PARAGON-crossover | 2 | The [0056 comparison](r48/W14-PARAGON-crossover-0056.md) checks matched exposure and pleasure. Verify the companion 0057 contrast, flexible rivals and replication. The common fields omit loneliness and comfort. |
 | OVERLAY-game | 2 | Add the full history rival, timing and personal opposition comparisons. Keep measured effort separate from choice. |
 | OVERLAY-stack | 0 | Check reuse terms and the editor, opportunity and revision order before constructing histories. |
 | OVERLAY-coauthor | 0 | Verify same-writer chronology, a baseline, a replacement and a later opportunity. Keep within-session estimates separate. |
@@ -44,3 +44,7 @@ The operator owns the remaining implementation and source checks. Unverifiable e
 At 02:52 UTC on December 20, 71 reviewed jobs waited beside five live CPU workers. They represented 522,400 forecast CPU-seconds including the two calendar checks. The threefold planning target at that time was 510,965 seconds, allowing 15 percent for checks and the returns. The two calendar checks alone account for 180 forecast seconds behind an earlier dispatcher. Excluding both still leaves 145.1 forecast CPU-hours. This is an upper planning estimate. The first smaller-diary 200-world search completed in 793.56 CPU-seconds against 2,120 forecast. The actual queue may therefore deplete faster. Reprice the other methods from their own runs.
 
 Sunday's science cutoff is 14:00 UTC. The available five-worker time at the check was only about 55.7 CPU-hours before protection. The queue is deliberately deeper than this window. Its size cannot establish that the whole sheet will finish by the handoff.
+
+## December 20 at 03:05 UTC
+
+Five workers held the five local slots. Of 65 waiting jobs, 63 could take a shared slot and two depended on the fourth policy control. The 63 account for 486,530 forecast CPU-seconds. Including the two calendar checks gives 486,710 seconds against a threefold target of 500,304, a shortfall of 3.8 CPU-hours. The forecast queue still exceeds the time through Sunday's cutoff. Estimates for the two ranks of the ordinal method can now use all four observed times. Other methods need their own timing evidence.

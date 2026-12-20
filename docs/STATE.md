@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · First matched crossover and complete ordinal controls
+
+The [Week 14 return](exchange/WEEK14_RETURN.md) includes the first matched diary comparison and three more simulation banks, bringing the local count to 92 of 162. At 03:05 UTC four center searches and the last fixed-screen policy control held the five workstation slots. Two calendar checks depend on the policy control. See [scope and capacity](exchange/WEEK14_COVERAGE.md) for the remaining comparisons and the separate Sunday duties.
+
 ## December 20 · Evening reserve depth
 
 The [Week 14 inventory](exchange/WEEK14_COVERAGE.md) counts 25 named rows. At 02:52 UTC the added exposure checks and simulated controls brought the registry to 162 jobs across the same five local CPU slots. The first 200-world search settled and another job took the slot. Use the [return](exchange/WEEK14_RETURN.md) for the latest snapshot and separate reports. The two Sunday returns keep their original appointments.

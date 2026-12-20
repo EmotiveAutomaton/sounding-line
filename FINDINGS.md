@@ -104389,4 +104389,80 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
 
 PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-rank1-ordinal-0056.md).
+
+### S15-W14-PARAGON-rank1-ordinal-0057
+
+Does ordinal select an additional direction under rank1 on the 0057 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 197 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-rank1-ordinal-0057.md).
+
+### S15-W14-PARAGON-rank2-ordinal-0057
+
+Does ordinal select an additional direction under rank2 on the 0057 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 10 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-rank2-ordinal-0057.md).
+
+### S15-W14-PARAGON-rank2-ordinal-0056
+
+Does ordinal select an additional direction under rank2 on the 0056 schedule? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Fit every supported size anew in 200 worlds. Hold out both people and situations and compare half-sample profiles on 100 splits. Flag any extra dimension with median match at least .85 on at least 90 splits, paired gain above .005 nats and positive lower bound. Resample contributors inside worlds and worlds across searches 2,000 times. [Operator](../../../runners/drive/cards/week14_worlds.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 38 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-rank2-ordinal-0056.md).
+
+### S15-W14-PARAGON-crossover-0056
+
+Do reported feelings differ between equally intense contexts within the same person in 0056? Matched contexts may give opposite differences for two of the four feelings. Concurrent pleasantness may also create a crossing.
+
+**Method.** Subtract ignored or sidelined from criticised or upstaged. In 0057 also subtract comfort from respect. Match the high side by maximum rating within person, first alone and then within pleasure bins. Weight a cell by the smaller count. Average people equally. Joint intervals use the maximum deviation across four outcomes in 2,000 person resamples. [Operator](../../../runners/drive/cards/week14_selection.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All interactions | 18034 |  reports |
+| Adverse complete | 18034 |  reports |
+| Adverse exposure matched contributors | 119 |  people |
+| Adverse exposure matched weight per side | 317 |  reports |
+
+Description. Simultaneous within-person contrast only. Conditioning on a consequence can create opposite differences. Replication and nonlinear rivals are outstanding. Pleasure is simultaneous and may follow the encounter. Matching it can induce a crossing. Sadness differs from loneliness. There is no independent sample or test of the full nonlinear rivals here.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-crossover-0056.md).
 <!-- End Week 14 evidence -->

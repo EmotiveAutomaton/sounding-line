@@ -1,0 +1,163 @@
+{
+  "unit": "PARAGON-crossover-0056",
+  "attempt": "PARAGON-crossover-0056",
+  "completed": "2026-12-20T03:01:45.935092+00:00",
+  "terminal_sha256": "70cc39855f45238e4df4af087f23b98170dfbdfa6fead8e931b7f87eee4936ab",
+  "result_sha256": "fb14340a90d87cf74ddc4294e1fcf41b3d686ee47798c3cd3ee5b9b06e18f92f",
+  "review_sha256": "222f151b30bef75974e7c9de644a19c6e4a20db777e7ca4d32b463ae4bd1db43",
+  "cost_cpu_seconds": 2.390625,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Adverse exposure matched angry": [
+        -0.043464305415046256,
+        0.5838556128397461
+      ],
+      "Adverse exposure matched proud": [
+        0.11628570508684388,
+        0.7436056233416362
+      ],
+      "Adverse exposure matched relaxed": [
+        -0.5966632634017088,
+        0.030656654853083498
+      ],
+      "Adverse exposure matched sad": [
+        -0.31052184235040275,
+        0.3167980759043895
+      ],
+      "Adverse pleasure matched angry": [
+        -0.14453980766480756,
+        0.5919532925782924
+      ],
+      "Adverse pleasure matched proud": [
+        -0.022067782067781927,
+        0.7144253181753181
+      ],
+      "Adverse pleasure matched relaxed": [
+        -0.7145491026741025,
+        0.021943997568997453
+      ],
+      "Adverse pleasure matched sad": [
+        -0.5648806842556842,
+        0.17161241598741583
+      ]
+    },
+    "limit": "Pleasure is simultaneous and may follow the encounter. Matching it can induce a crossing. Sadness differs from loneliness. There is no independent sample or test of the full nonlinear rivals here.",
+    "method": "Subtract ignored or sidelined from criticised or upstaged. In 0057 also subtract comfort from respect. Match the high side by maximum rating within person, first alone and then within pleasure bins. Weight a cell by the smaller count. Average people equally. Joint intervals use the maximum deviation across four outcomes in 2,000 person resamples.",
+    "question": "Do reported feelings differ between equally intense contexts within the same person in 0056?",
+    "reading": "Description",
+    "rows": [
+      [
+        "All interactions",
+        18034,
+        "reports"
+      ],
+      [
+        "Adverse complete",
+        18034,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched contributors",
+        119,
+        "people"
+      ],
+      [
+        "Adverse exposure matched weight per side",
+        317,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched unmatched mass",
+        17400,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched angry",
+        0.2701956537123499,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched sad",
+        0.0031381167769933957,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched proud",
+        0.42994566421424,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched relaxed",
+        -0.28300330427431264,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched contributors",
+        74,
+        "people"
+      ],
+      [
+        "Adverse pleasure matched weight per side",
+        164,
+        "reports"
+      ],
+      [
+        "Adverse pleasure matched unmatched mass",
+        17706,
+        "reports"
+      ],
+      [
+        "Adverse pleasure matched angry",
+        0.22370674245674244,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched sad",
+        -0.19663413413413416,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched proud",
+        0.34617876805376807,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched relaxed",
+        -0.34630255255255254,
+        "rating steps"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Diary 0056. Complete interactions for each comparison and contributors with both kinds of report.",
+    "sizes": {
+      "Adverse exposure matched angry": 119,
+      "Adverse exposure matched proud": 119,
+      "Adverse exposure matched relaxed": 119,
+      "Adverse exposure matched sad": 119,
+      "Adverse pleasure matched angry": 74,
+      "Adverse pleasure matched proud": 74,
+      "Adverse pleasure matched relaxed": 74,
+      "Adverse pleasure matched sad": 74
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_selection.py": "4d516202514abd79662caa142f39da22409b845cb2aadfaad5d855609961bb47",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_worlds.py": "ecfffb82c2646ca65c078a2af053799141a2a2e44f3b2422b59f47cc4049e2fa",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RESERVE.md": "bd39375b272489411c9bcef7d86a9119cc1321bfc24022d82eac50574fc171b6",
+    "SELECTION.md": "6483170750f76eb77e12bc03071454eeb2a541b8fb59a364d9966ccc41231940",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}
