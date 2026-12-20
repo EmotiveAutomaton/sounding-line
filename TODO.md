@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Week 14 fixed screens
+
+Verified the two [flexible search controls](docs/exchange/WEEK14_RETURN.md#search-decisions-under-a-fitted-rule) against their separate schedules and all 40 panel receipts. For the direct rule, check generated stopping on regenerated paths and unchanged opportunity counts on fixed screens. Keep the four controls separate. The [daily checks](docs/design/stage-15/week14/DAILY_CLOCKS.md) need exact T52 day and contributor counts before a daily fit. Review the next independent comparison against the Sunday cutoff and preserve time for both returns.
+
 ## December 20 · Week 14 first search control
 
 Verified all 20 regenerated panels of the flexible rule and their 48 summary rows. Check the fixed-screen control against the same [plan](docs/design/stage-15/week14/LOOK_POLICY.md), then repeat for the direct rule. Compare conditions only after both banks finish. The two [calendar checks](docs/design/stage-15/week14/DAILY_CLOCKS.md) follow on the same slot. Preserve the Sunday verification reserve and the earlier void transfer.

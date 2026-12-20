@@ -22723,5 +22723,22 @@
     "status": "Aggregate release",
     "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
     "class": "P"
+  },
+  "W14-LOOK-policy-flex-fixed": {
+    "week": 14,
+    "question": "Does a fitted cheap search generate one-look advantages under fixed selection?",
+    "short": "Does a fitted cheap search generate one-look advantages under fixed selection?",
+    "record": "results/phase_2_4_stage_15/WEEK14/LOOK-policy-flex-fixed.json",
+    "prediction": "A fitted low-cost policy should rarely produce a one-look gain above .005 nats per action with a positive lower bound.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Regenerated searches](../../design/stage-15/week14/LOOK_POLICY.md).",
+    "sample": "Twenty generated panels on exposed Experiment 5 random-price schedules. Generator flex.",
+    "method": "Simulate fixed choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation.",
+    "verdict": "description",
+    "basis": "Generated targets on exposed task schedules. Compare the fixed and regenerated panels under the same fitted generator. No permutation claim or human reading.",
+    "limit": "Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.",
+    "headline": "revealed action person gain",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
   }
 }

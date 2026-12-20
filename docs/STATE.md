@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Week 14 fixed screens
+
+At 01:48 UTC the [fixed-screen control](exchange/r48/W14-LOOK-policy-flex-fixed.md) completed the first pair of simulated searches. Of 76 built units, 72 had settled. The direct rule began regenerating paths in the single Gear 1 slot. Three units remained ready, the direct fixed-screen comparison and two daily calendar checks. Sunday verification and both handoffs remain due.
+
 ## December 20 · Week 14 first search control
 
 The first [simulated search control](exchange/WEEK14_RETURN.md#search-decisions-under-a-fitted-rule) finished at 00:55 UTC. The fixed-screen comparison took the one Gear 1 slot 2.8 seconds later. Of 76 built units, 71 finished and four were ready behind the active job. The count excludes unbuilt comparisons and both Sunday handoffs.

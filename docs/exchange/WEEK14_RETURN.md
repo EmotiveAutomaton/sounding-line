@@ -1,8 +1,8 @@
-4 reviewed units waiting, longest queued 0.96 h. 1 running. 71/76 built units complete locally (93.4%). 15.96 hours to Sunday handoff.
+3 reviewed units waiting, longest queued 1.73 h. 1 running. 72/76 built units complete locally (94.7%). 15.18 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T01:02:29.547238+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T01:49:06.256466+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 The opening wave accounts for 11/11 locally complete. The denominator above counts executable units once across retries. The deeper comparisons listed below remain outside it. Local completion requires a verified receipt. Publication requires a separate remote check.
 
@@ -117,13 +117,15 @@ Each completed control uses 20 generated panels of 2,500 task schedules. Positiv
 |---|---|---:|---:|---:|---:|
 | [LOOK-policy-flex-path](r48/W14-LOOK-policy-flex-path.md) | After a reveal | -0.0000376 [-0.0000971, 0.0000194] | -0.0000693 [-0.0001694, 0.0000385] | 0/20 | 0/20 |
 | [LOOK-policy-flex-path](r48/W14-LOOK-policy-flex-path.md) | First lead | -0.0011369 [-0.0018999, -0.0005153] | -0.0015293 [-0.0024503, -0.0008137] | 0/20 | 0/20 |
+| [LOOK-policy-flex-fixed](r48/W14-LOOK-policy-flex-fixed.md) | After a reveal | -0.0001818 [-0.0002734, -0.0000942] | -0.0001741 [-0.0002886, -0.0000665] | 0/20 | 0/20 |
+| [LOOK-policy-flex-fixed](r48/W14-LOOK-policy-flex-fixed.md) | First lead | -0.0006101 [-0.0011751, -0.0000952] | -0.0002530 [-0.0007829, 0.0003095] | 0/20 | 0/20 |
 
-1 of four controls complete. Any pass under the cheap rule shows a possible false alarm. Twenty draws cannot establish specificity. Compare matched conditions within each generator. The task schedules were previously examined and the decisions here are simulated. The earlier transfer remains void. PRELIMINARY · SIMULATION ONLY.
+2 of four controls complete. Any pass under the cheap rule shows a possible false alarm. Twenty draws cannot establish specificity. Compare matched conditions within each generator. The task schedules were previously examined and the decisions here are simulated. The earlier transfer remains void. PRELIMINARY · SIMULATION ONLY.
 
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 192821.469 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 18,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing workers share two logical CPUs while they finish. No GPU loan. Settled attempts used 195970.750 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 18,000.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -198,8 +200,8 @@ Started 2026-12-19 10:53:55 UTC. Gear 1 limits new work to one job. Existing wor
 | LOOK-two-leader-person | [report](r48/W14-LOOK-two-leader-person.md) | complete 5.4688 | 240 | 960 |
 | LOOK-two-leader-task | [report](r48/W14-LOOK-two-leader-task.md) | complete 6.2969 | 240 | 960 |
 | LOOK-policy-flex-path | [report](r48/W14-LOOK-policy-flex-path.md) | complete 2943.7656 | 7100 | 18000 |
-| LOOK-policy-flex-fixed | running | reserved 18000 | 7100 | 18000 |
-| LOOK-policy-direct-path | ready | — | 7100 | 18000 |
+| LOOK-policy-flex-fixed | [report](r48/W14-LOOK-policy-flex-fixed.md) | complete 3149.2812 | 7100 | 18000 |
+| LOOK-policy-direct-path | running | reserved 18000 | 7100 | 18000 |
 | LOOK-policy-direct-fixed | ready | — | 7100 | 18000 |
 | REPAIR-paired0039 | ready | — | 90 | 600 |
 | REPAIR-paired0072 | ready | — | 90 | 600 |

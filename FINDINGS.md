@@ -104066,4 +104066,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Generated targets on exposed task schedules. Compare the fixed and regenerated panels under the same fitted generator. No permutation claim or human reading. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
 
 LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-policy-flex-path.md).
+
+### S15-W14-LOOK-policy-flex-fixed
+
+Does a fitted cheap search generate one-look advantages under fixed selection? A fitted low-cost policy should rarely produce a one-look gain above .005 nats per action with a positive lower bound.
+
+**Method.** Simulate fixed choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Completed panels | 20 |  panels |
+| Source trials per panel | 2500 |  trials |
+| Missing terminal times per original panel | 0 |  trials |
+| Exchangeable states | 0 |  states |
+
+Description. Generated targets on exposed task schedules. Compare the fixed and regenerated panels under the same fitted generator. No permutation claim or human reading. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
+
+LOOK · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-LOOK-policy-flex-fixed.md).
 <!-- End Week 14 evidence -->

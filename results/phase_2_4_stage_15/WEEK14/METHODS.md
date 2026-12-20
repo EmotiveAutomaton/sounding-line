@@ -567,3 +567,11 @@ Does a fitted cheap search generate one-look advantages under path selection? A 
 Simulate path choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
 
 [Report and table](../../../docs/exchange/r48/W14-LOOK-policy-flex-path.md) · [Receipt](LOOK-policy-flex-path.json)
+
+### S15-W14-LOOK-policy-flex-fixed
+
+Does a fitted cheap search generate one-look advantages under fixed selection? A fitted low-cost policy should rarely produce a one-look gain above .005 nats per action with a positive lower bound.
+
+Simulate fixed choices. Refit all 25 joint intersections per view and panel. Test the .005-nat screen with positive fitted-cluster lower limits. Outer intervals resample panels. [Operator](../../../runners/drive/cards/week14_policy.py). Losses and gains are in nats per decision. Size counts simulated panels. Each uses the same 2,500 exposed task schedules. Action includes stopping. Switch is conditional on continuation. Limited simulator assay. Conditional on fitted generator and task bank. No exchangeable permutation or human mechanism inference.
+
+[Report and table](../../../docs/exchange/r48/W14-LOOK-policy-flex-fixed.md) · [Receipt](LOOK-policy-flex-fixed.json)
