@@ -1,0 +1,311 @@
+{
+  "unit": "OVERLAY-displacement-immediate",
+  "attempt": "OVERLAY-displacement-immediate",
+  "completed": "2026-12-20T13:10:11.930526+00:00",
+  "terminal_sha256": "5732225f02d758fb30af8e591560febf7faf20654d7dad8911113ae6a50d3117",
+  "result_sha256": "89826f197af3856e29b2d8a344b966133298991b46a2f4fa1a8f1f25ca23ed0c",
+  "review_sha256": "cdef00b248abcbd486d828cff0330bbb2a4d6b5aa4bd27293be5c0dce3587c15",
+  "cost_cpu_seconds": 19.140625,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Favourable adjusted own minus donor": [
+        -0.001439984551408426,
+        0.0009896027619312865
+      ],
+      "Favourable adjusted shared": [
+        -0.00038024336540882966,
+        0.0019255352881202084
+      ],
+      "Favourable adjusted split": [
+        -0.0007074499368087354,
+        0.0019120884200794239
+      ],
+      "Favourable adjusted split own minus donor": [
+        -0.0014682218541912486,
+        0.0009347974936759075
+      ],
+      "Favourable adjusted swapped": [
+        -0.0006302649815869341,
+        0.0017174871272068474
+      ],
+      "Favourable raw own minus donor": [
+        -0.0014361088773615731,
+        0.0009248614466866581
+      ],
+      "Favourable raw shared": [
+        -0.00036497246831553314,
+        0.0018541217201869687
+      ],
+      "Favourable raw split": [
+        -0.0008422150048038467,
+        0.0018923316759223811
+      ],
+      "Favourable raw split own minus donor": [
+        -0.001486708462062978,
+        0.0009591597609572178
+      ],
+      "Favourable raw swapped": [
+        -0.0006636068506861972,
+        0.0016629315403327524
+      ],
+      "Zero adjusted own minus donor": [
+        -0.0013309829251910998,
+        0.0015950663212718015
+      ],
+      "Zero adjusted shared": [
+        0.0014803636034131879,
+        0.004276708014130736
+      ],
+      "Zero adjusted split": [
+        0.0012308678776760849,
+        0.004397267854856661
+      ],
+      "Zero adjusted split own minus donor": [
+        -0.001354623696367977,
+        0.0017489091920365068
+      ],
+      "Zero adjusted swapped": [
+        0.0014782371395555207,
+        0.0041882882637599905
+      ],
+      "Zero raw own minus donor": [
+        -0.0014953743405851328,
+        0.0014759418607805195
+      ],
+      "Zero raw shared": [
+        0.0012088649617415608,
+        0.0038873754316173332
+      ],
+      "Zero raw split": [
+        0.0008808568412187913,
+        0.004136890172723614
+      ],
+      "Zero raw split own minus donor": [
+        -0.0015264305896181137,
+        0.0015037833539627453
+      ],
+      "Zero raw swapped": [
+        0.0011146288526536466,
+        0.003860122414982077
+      ]
+    },
+    "limit": "Zero includes safe choices and cancellation. Adverse and favourable opportunities differ. Shared shrinkage, dependence and selection survive splitting. The product is descriptive. No assigned shock, causal or mechanism claim.",
+    "method": "Freeze early and recent response surfaces by held player. Separate plays two and three for the split products. Use both orders and the matched donor. Adjust products on training players for current and previous offers, practice and policies. Average within-player differences with 2,000 player resamples.",
+    "question": "Does the adverse-minus-reference displacement change when the recent estimate is split on the immediate clock?",
+    "reading": "Description",
+    "rows": [
+      [
+        "People",
+        4240,
+        "players"
+      ],
+      [
+        "Decisions",
+        359227,
+        "decisions"
+      ],
+      [
+        "Adverse",
+        97812,
+        "decisions"
+      ],
+      [
+        "Zero",
+        159947,
+        "decisions"
+      ],
+      [
+        "Favourable",
+        101468,
+        "decisions"
+      ],
+      [
+        "Zero without a gamble",
+        159947,
+        "decisions"
+      ],
+      [
+        "Zero comparison",
+        4040,
+        "players"
+      ],
+      [
+        "Zero adverse decision count",
+        96176,
+        "decisions"
+      ],
+      [
+        "Zero reference decision count",
+        158952,
+        "decisions"
+      ],
+      [
+        "Zero raw shared",
+        0.002550172372383066,
+        "probability product"
+      ],
+      [
+        "Zero raw split",
+        0.0024832919868064637,
+        "probability product"
+      ],
+      [
+        "Zero raw swapped",
+        0.0025008034422584276,
+        "probability product"
+      ],
+      [
+        "Zero raw own minus donor",
+        1.40097401514887e-06,
+        "probability product"
+      ],
+      [
+        "Zero raw split own minus donor",
+        -1.2594619727429124e-05,
+        "probability product"
+      ],
+      [
+        "Zero adjusted shared",
+        0.002843457520151903,
+        "probability product"
+      ],
+      [
+        "Zero adjusted split",
+        0.0028458456962894606,
+        "probability product"
+      ],
+      [
+        "Zero adjusted swapped",
+        0.002833756696582971,
+        "probability product"
+      ],
+      [
+        "Zero adjusted own minus donor",
+        0.00022426440065677775,
+        "probability product"
+      ],
+      [
+        "Zero adjusted split own minus donor",
+        0.00020165824047288484,
+        "probability product"
+      ],
+      [
+        "Favourable comparison",
+        4157,
+        "players"
+      ],
+      [
+        "Favourable adverse decision count",
+        97746,
+        "decisions"
+      ],
+      [
+        "Favourable reference decision count",
+        101375,
+        "decisions"
+      ],
+      [
+        "Favourable raw shared",
+        0.0007439095499148756,
+        "probability product"
+      ],
+      [
+        "Favourable raw split",
+        0.0005788172375184106,
+        "probability product"
+      ],
+      [
+        "Favourable raw swapped",
+        0.0004933138282974672,
+        "probability product"
+      ],
+      [
+        "Favourable raw own minus donor",
+        -0.00023201966927689516,
+        "probability product"
+      ],
+      [
+        "Favourable raw split own minus donor",
+        -0.00025290867053322095,
+        "probability product"
+      ],
+      [
+        "Favourable adjusted shared",
+        0.0007629780412055159,
+        "probability product"
+      ],
+      [
+        "Favourable adjusted split",
+        0.0006199274553166655,
+        "probability product"
+      ],
+      [
+        "Favourable adjusted swapped",
+        0.0005146009317213081,
+        "probability product"
+      ],
+      [
+        "Favourable adjusted own minus donor",
+        -0.0002433022538709896,
+        "probability product"
+      ],
+      [
+        "Favourable adjusted split own minus donor",
+        -0.00026327592209953533,
+        "probability product"
+      ]
+    ],
+    "sample": "Game returners with at least four plays. Trials 13 through 29 starting with play four. Each contrast requires both types of decisions within a player.",
+    "sizes": {
+      "Favourable adjusted own minus donor": 4157,
+      "Favourable adjusted shared": 4157,
+      "Favourable adjusted split": 4157,
+      "Favourable adjusted split own minus donor": 4157,
+      "Favourable adjusted swapped": 4157,
+      "Favourable raw own minus donor": 4157,
+      "Favourable raw shared": 4157,
+      "Favourable raw split": 4157,
+      "Favourable raw split own minus donor": 4157,
+      "Favourable raw swapped": 4157,
+      "Zero adjusted own minus donor": 4040,
+      "Zero adjusted shared": 4040,
+      "Zero adjusted split": 4040,
+      "Zero adjusted split own minus donor": 4040,
+      "Zero adjusted swapped": 4040,
+      "Zero raw own minus donor": 4040,
+      "Zero raw shared": 4040,
+      "Zero raw split": 4040,
+      "Zero raw split own minus donor": 4040,
+      "Zero raw swapped": 4040
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_displacement.py": "3e930ffdea4e0f63e1ced6e8bb06e143970b0b1be3ef5127f7ac3401da2cafa2",
+    "week14_game.py": "86b175c737ec6c1447fdd9d0ca7ec5a82d982cbbcdfd8b5104bb02e52eb185a8",
+    "week14_history.py": "4877fd6db41f483c1918b8397b1dac5ab5d90dce216b173ab4ec4b9b3e5fcb86",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_windows.py": "9fa2f95f8bffb973a55daf499a462829d37c7d97cc57f29ed2d8f262ef41569e",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_decisions.py": "1e577a08670b13960358eda4e735e012784d2eb4082f1af09c0c92082486279d",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831",
+    "week14_paired.py": "a66d881604a6ca99b222897cb2c76b9ca2fcd99d9c5602ca2901c46c9c033a9e",
+    "week14_placebo.py": "20084e2839410fc43c391ac55b3d0386d45915f94e337165b08b45c4e8fe4d3f",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_spans.py": "0db8b69893bc418340e7c07795556c0ce5290a553d0a5180e69a68769b73cf3d",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "DISPLACEMENT.md": "986a205576ed79b32ce90819f8e7d42d7289135c4b0486543caf0669e5e0f45c",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "HISTORY.md": "994d6c63bdfd3fa1b0aea16ca5cf178f83bc1fa626469a7aacbf83d75ceebf18",
+    "SCALED_CLOCKS.md": "dab1c4b44a539d5660d39e76ff57ce0e93b623eef64dea262f2f7eea285871fe",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WINDOWS.md": "62c47f1793ded490ac573c8ac3ba1e5f7b4201532e0f1cf659b9e64cfe8633b6"
+  }
+}

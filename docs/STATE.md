@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 20 · Player histories, diary transfer and the published benchmark
+
+The final admission emptied the ready list at 13:20:21 UTC. All six blocks finished by 13:20:25 UTC in Gear 2. [Week 14](exchange/WEEK14_RETURN.md) has 179 completed jobs out of 203. The 24 longer simulations missed their registered start times and used no allowance. The [whole sheet](exchange/WEEK14_COVERAGE.md) is at 45 of 75 milestones after the benchmark comparison. No full row is counted as closed. The Sunday handoffs remain due at 17:00 UTC. Use the Sunday publisher and its remote confirmation check.
+
 ## December 20 · Sunday comparisons on recorded choices and timing controls
 
 All 15 added comparisons and three remaining 0056 banks finished in Gear 2. The last start emptied the ready list at 12:46:59 UTC. The last simulation block closed at 12:48:10. The [return](exchange/WEEK14_RETURN.md) covers 153 of 177 jobs. The [sheet estimate](exchange/WEEK14_COVERAGE.md) is 44 of 75 milestones. The 24 late starts remain uncharged. Use `python -m tools.week14_sunday_return` for the expanded registry and its `--confirm` option for remote verification.

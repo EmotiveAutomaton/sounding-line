@@ -441,3 +441,20 @@ Gear 2 retained its five shared local CPU slots. The last long bank started at 1
 The five blocks used 214.797 CPU-seconds. The three longer 0056 banks contributed another 10,148.719 CPU-seconds. The combined charge is 10,363.516 CPU-seconds. Each bank supplied 200 checked simulations. The new jobs passed the frozen source and fixture checks, settled their native job charges and left no new failures. The final admission at 12:46:59 UTC emptied the list. The last active block closed at 12:48:10 UTC. The 24 missed starts remain outside the evidence.
 
 Use the [expanded return](../../../docs/exchange/WEEK14_RETURN.md) and [coverage table](../../../docs/exchange/WEEK14_COVERAGE.md) together. The [Sunday publisher](../../../tools/week14_sunday_return.py) includes all five new blocks. The two handoffs remain separate from job completion.
+
+## December 20 · Player histories, diary transfer and the published benchmark
+
+| Block | Family | Jobs | First start UTC | Closed UTC | CPU-seconds |
+|---|---|---:|---|---|---:|
+| 1797771511281172700 | OVERLAY-history | 5 | 12:58:34 | 13:04:10 | 1583.047 |
+| 1797771864374136500 | OVERLAY-placebo | 5 | 13:04:27 | 13:10:02 | 1576.250 |
+| 1797772095395598300 | OVERLAY-displacement | 5 | 13:09:50 | 13:10:33 | 95.703 |
+| 1797772300505800500 | OVERLAY-retention | 5 | 13:11:44 | 13:14:36 | 779.781 |
+| 1797772582409867400 | PARAGON-bridge | 5 | 13:16:26 | 13:19:59 | 803.219 |
+| 1797772818613540200 | BST2009-aggregate | 1 | 13:20:21 | 13:20:25 | 2.016 |
+
+All 26 terminals and their measured child charges agree. The six blocks used 4,840.016 CPU-seconds within the original limits. Week 14 charges total 379,749.906 CPU-seconds, including 1,174.578 in the verification account. All earlier failures retain their original charges. The total includes no charge for late starts. The 24 unstarted banks retain their original IDs.
+
+The five transfer workers each saved 101 batches with a full-source fit and 100 partition pairs. Each group includes five held situation sets in addition to the full context fit. The game comparisons preserve the original timing support and the explicit exception for future information. Retention restricts the horizon to the fourth play. The benchmark uses the aggregate fallback. No source rows or fit files are part of the release.
+
+At 13:20:21 UTC no reviewed work remained in the queue. The final block closed at 13:20:25 UTC. Earlier gaps include time spent writing and qualifying successors. The full recorded completion count, the clock holds and [whole-sheet coverage](../../../docs/exchange/WEEK14_COVERAGE.md) have separate denominators.

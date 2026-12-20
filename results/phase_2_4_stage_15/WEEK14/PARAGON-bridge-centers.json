@@ -1,0 +1,354 @@
+{
+  "unit": "PARAGON-bridge-centers",
+  "attempt": "PARAGON-bridge-centers",
+  "completed": "2026-12-20T13:19:29.483985+00:00",
+  "terminal_sha256": "16a2645e1e3f6ce315aac4433c80d37f09408bfbf2602c62470b921a302d4dfc",
+  "result_sha256": "efab52fa6eb9908ccc21b826fb5f5369c7f2a56db627f67d3ec03feb0a5f4fa0",
+  "review_sha256": "422bcf0663887dcd0b112548b93bd90ab8adecb9b1bdb4195d664ef4af9aa563",
+  "cost_cpu_seconds": 171.65625,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Frozen gain over Direct": [
+        0.00010076952260932205,
+        0.0016210533429941618
+      ],
+      "Frozen gain over Marginal": [
+        0.021903273057520153,
+        0.02890530379921042
+      ],
+      "Frozen gain over Quadratic 1": [
+        0.005336596262540542,
+        0.00914807721449281
+      ],
+      "Frozen gain over Quadratic 2": [
+        0.0006749968222314952,
+        0.0026004640642209964
+      ],
+      "Local calibration gain over Direct": [
+        6.088389819551854e-05,
+        0.0016136500248664992
+      ],
+      "Local calibration gain over Marginal": [
+        0.018113895159178273,
+        0.025142112997594883
+      ],
+      "Local calibration gain over Quadratic 1": [
+        0.005166813284741666,
+        0.009030688891854478
+      ],
+      "Local calibration gain over Quadratic 2": [
+        0.00043222627121842274,
+        0.0024790182586302964
+      ],
+      "Unseen situation gain over Direct": [
+        0.015906434728723863,
+        0.03585937901908509
+      ],
+      "Unseen situation gain over Marginal": [
+        0.0478961287573103,
+        0.060007065289743824
+      ],
+      "Unseen situation gain over Quadratic 1": [
+        0.07562446578951183,
+        0.0996447776386358
+      ],
+      "Unseen situation gain over Quadratic 2": [
+        0.03467111397150649,
+        0.056343953001843326
+      ]
+    },
+    "limit": "Previously examined diaries with possible participant overlap. Only the local adjustment uses target outcomes in fitting. Split ranges describe sensitivity and are not independent replications. No inference of a unique number of emotional dimensions.",
+    "method": "Choose size and initialization on separate 0057 people. Lock all maps first. Test on 0056 with all source contexts, then exclude matching context groups throughout fitting. Compare a separate adjustment using other target people. Resample target people 2,000 times. Half-fit quantiles vary the source halves while holding target reports fixed.",
+    "question": "Does the centers response map transfer from diary 0057 to diary 0056 beyond a direct forecast?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Source people",
+        1429,
+        "people"
+      ],
+      [
+        "Source reports",
+        37997,
+        "reports"
+      ],
+      [
+        "Excluded source reports",
+        1876,
+        "reports"
+      ],
+      [
+        "Target people",
+        296,
+        "people"
+      ],
+      [
+        "Target reports",
+        17969,
+        "reports"
+      ],
+      [
+        "Excluded target reports",
+        65,
+        "reports"
+      ],
+      [
+        "Source half pairs",
+        100,
+        "partitions"
+      ],
+      [
+        "Smallest source context count",
+        25,
+        "contexts"
+      ],
+      [
+        "Whole selected size",
+        10,
+        "components"
+      ],
+      [
+        "Exclusion 1 selected size",
+        12,
+        "components"
+      ],
+      [
+        "Exclusion 2 selected size",
+        8,
+        "components"
+      ],
+      [
+        "Exclusion 3 selected size",
+        12,
+        "components"
+      ],
+      [
+        "Exclusion 4 selected size",
+        10,
+        "components"
+      ],
+      [
+        "Exclusion 5 selected size",
+        12,
+        "components"
+      ],
+      [
+        "Frozen Marginal loss",
+        1.0605818415713522,
+        "nats per item"
+      ],
+      [
+        "Frozen gain over Marginal",
+        0.02550567253696822,
+        "nats per item"
+      ],
+      [
+        "Frozen Direct loss",
+        1.035856004679878,
+        "nats per item"
+      ],
+      [
+        "Frozen gain over Direct",
+        0.0007798356454941451,
+        "nats per item"
+      ],
+      [
+        "Frozen Quadratic 1 loss",
+        1.0421770764600027,
+        "nats per item"
+      ],
+      [
+        "Frozen gain over Quadratic 1",
+        0.007100907425618695,
+        "nats per item"
+      ],
+      [
+        "Frozen Quadratic 2 loss",
+        1.0366211082143912,
+        "nats per item"
+      ],
+      [
+        "Frozen gain over Quadratic 2",
+        0.0015449391800073382,
+        "nats per item"
+      ],
+      [
+        "Frozen Selected loss",
+        1.0350761690343837,
+        "nats per item"
+      ],
+      [
+        "Unseen situation Marginal loss",
+        1.1277418436142743,
+        "nats per item"
+      ],
+      [
+        "Unseen situation gain over Marginal",
+        0.05393981424157533,
+        "nats per item"
+      ],
+      [
+        "Unseen situation Direct loss",
+        1.0990940498161923,
+        "nats per item"
+      ],
+      [
+        "Unseen situation gain over Direct",
+        0.025292020443493397,
+        "nats per item"
+      ],
+      [
+        "Unseen situation Quadratic 1 loss",
+        1.1613337506952222,
+        "nats per item"
+      ],
+      [
+        "Unseen situation gain over Quadratic 1",
+        0.08753172132252333,
+        "nats per item"
+      ],
+      [
+        "Unseen situation Quadratic 2 loss",
+        1.1189115813018178,
+        "nats per item"
+      ],
+      [
+        "Unseen situation gain over Quadratic 2",
+        0.0451095519291189,
+        "nats per item"
+      ],
+      [
+        "Unseen situation Selected loss",
+        1.0738020293726989,
+        "nats per item"
+      ],
+      [
+        "Local calibration Marginal loss",
+        1.0477277471426902,
+        "nats per item"
+      ],
+      [
+        "Local calibration gain over Marginal",
+        0.021553307794290398,
+        "nats per item"
+      ],
+      [
+        "Local calibration Direct loss",
+        1.0269559093265441,
+        "nats per item"
+      ],
+      [
+        "Local calibration gain over Direct",
+        0.0007814699781443573,
+        "nats per item"
+      ],
+      [
+        "Local calibration Quadratic 1 loss",
+        1.0330892467938746,
+        "nats per item"
+      ],
+      [
+        "Local calibration gain over Quadratic 1",
+        0.006914807445474731,
+        "nats per item"
+      ],
+      [
+        "Local calibration Quadratic 2 loss",
+        1.027521667204567,
+        "nats per item"
+      ],
+      [
+        "Local calibration gain over Quadratic 2",
+        0.0013472278561671928,
+        "nats per item"
+      ],
+      [
+        "Local calibration Selected loss",
+        1.0261744393483998,
+        "nats per item"
+      ],
+      [
+        "Frozen half-fit low",
+        -0.0004601154957427953,
+        "nats per item"
+      ],
+      [
+        "Frozen half-fit median",
+        0.0004972450514249321,
+        "nats per item"
+      ],
+      [
+        "Frozen half-fit high",
+        0.0016014308705616137,
+        "nats per item"
+      ],
+      [
+        "Unseen situation half-fit low",
+        -0.05835724474357664,
+        "nats per item"
+      ],
+      [
+        "Unseen situation half-fit median",
+        -0.018837350915011465,
+        "nats per item"
+      ],
+      [
+        "Unseen situation half-fit high",
+        0.03410530315629169,
+        "nats per item"
+      ],
+      [
+        "Paired halves selecting same full size",
+        34,
+        "partitions"
+      ]
+    ],
+    "sample": "The five common interaction ratings and twelve simultaneous items. Restrict each diary to complete forms from people with at least six forms.",
+    "sizes": {
+      "Frozen gain over Direct": 296,
+      "Frozen gain over Marginal": 296,
+      "Frozen gain over Quadratic 1": 296,
+      "Frozen gain over Quadratic 2": 296,
+      "Local calibration gain over Direct": 296,
+      "Local calibration gain over Marginal": 296,
+      "Local calibration gain over Quadratic 1": 296,
+      "Local calibration gain over Quadratic 2": 296,
+      "Unseen situation gain over Direct": 296,
+      "Unseen situation gain over Marginal": 296,
+      "Unseen situation gain over Quadratic 1": 296,
+      "Unseen situation gain over Quadratic 2": 296
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_bridge.py": "779be583009a704bfbb03cd089463aaf88156c72eac19cdb0c508a92c022eb7f",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_geometry.py": "d3ffc5bce9389c57fb96ca4aec3ce457069f31e2b1dcee7e85bdb155ccc6d505",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_decisions.py": "1e577a08670b13960358eda4e735e012784d2eb4082f1af09c0c92082486279d",
+    "week14_displacement.py": "3e930ffdea4e0f63e1ced6e8bb06e143970b0b1be3ef5127f7ac3401da2cafa2",
+    "week14_history.py": "4877fd6db41f483c1918b8397b1dac5ab5d90dce216b173ab4ec4b9b3e5fcb86",
+    "week14_paired.py": "a66d881604a6ca99b222897cb2c76b9ca2fcd99d9c5602ca2901c46c9c033a9e",
+    "week14_placebo.py": "20084e2839410fc43c391ac55b3d0386d45915f94e337165b08b45c4e8fe4d3f",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_retention.py": "266a6a2216e41b7653182a38d6a54b5dc3dd41999981d5e7f0100b63d82dba82",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_selection.py": "4d516202514abd79662caa142f39da22409b845cb2aadfaad5d855609961bb47",
+    "week14_spans.py": "0db8b69893bc418340e7c07795556c0ce5290a553d0a5180e69a68769b73cf3d",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e",
+    "week14_worlds.py": "fb70bb7cd2512f55b62b49aa88e6a20f49ae115e0796498d79edc8056d0e3aa1"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "DIARY_TRANSFER.md": "e6225ed6084ff9e52cabd312f50173b8e650d9b7d73ed20546f5c7d302fc6e54",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RESERVE.md": "bd39375b272489411c9bcef7d86a9119cc1321bfc24022d82eac50574fc171b6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

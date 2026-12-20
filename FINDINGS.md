@@ -105624,4 +105624,498 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Generated calibration only. No human outcome or scientific verdict. The reporting twin is observationally identical. Observed dates alone cannot identify a real event, its onset or an unaffected item.
 
 REPAIR · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-REPAIR-calendar-0072.md).
+
+### S15-W14-OVERLAY-history-immediate
+
+Does a personal feedback interaction beat a selected history rival on the immediate clock? The signed personal interaction could improve held loss beyond the selected history model and a matched donor.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the signed draw. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_history.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 27260 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Decisions after return are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-history-immediate.md).
+
+### S15-W14-OVERLAY-history-lead
+
+Does a personal feedback interaction beat a selected history rival on the lead clock? Future draws cannot support a forecast. Similar improvement would weaken timing specificity.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the signed draw. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_history.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 27331 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The future draw is unavailable at choice time. This is a timing falsification only. Decisions after return are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-history-lead.md).
+
+### S15-W14-OVERLAY-history-recovery
+
+Does a personal feedback interaction beat a selected history rival on the recovery clock? The signed personal interaction could improve held loss beyond the selected history model and a matched donor.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the signed draw. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_history.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 33836 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Decisions after return are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-history-recovery.md).
+
+### S15-W14-OVERLAY-history-short
+
+Does a personal feedback interaction beat a selected history rival on the short clock? The signed personal interaction could improve held loss beyond the selected history model and a matched donor.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the signed draw. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_history.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 28084 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Decisions after return are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-history-short.md).
+
+### S15-W14-OVERLAY-history-middle
+
+Does a personal feedback interaction beat a selected history rival on the middle clock? The signed personal interaction could improve held loss beyond the selected history model and a matched donor.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the signed draw. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_history.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 36783 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Decisions after return are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-history-middle.md).
+
+### S15-W14-OVERLAY-placebo-immediate
+
+Can a fixed sham draw mimic personal improvement against selected history on the immediate clock? A fixed independent sign should add no information after the history comparison. A gain would challenge specificity.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the fixed independent sign on each played, nonconstant gamble. Keep the observed payoff history. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_placebo.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 27260 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. One sham schedule is a falsification check only. Observed return and gamble decisions are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-placebo-immediate.md).
+
+### S15-W14-OVERLAY-placebo-lead
+
+Can a fixed sham draw mimic personal improvement against selected history on the lead clock? A fixed independent sign should add no information after the history comparison. A gain would challenge specificity.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the fixed independent sign on each played, nonconstant gamble. Keep the observed payoff history. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_placebo.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 27331 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The future draw is unavailable at choice time. This is a timing falsification only. One sham schedule is a falsification check only. Observed return and gamble decisions are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-placebo-lead.md).
+
+### S15-W14-OVERLAY-placebo-recovery
+
+Can a fixed sham draw mimic personal improvement against selected history on the recovery clock? A fixed independent sign should add no information after the history comparison. A gain would challenge specificity.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the fixed independent sign on each played, nonconstant gamble. Keep the observed payoff history. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_placebo.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 33747 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. One sham schedule is a falsification check only. Observed return and gamble decisions are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-placebo-recovery.md).
+
+### S15-W14-OVERLAY-placebo-short
+
+Can a fixed sham draw mimic personal improvement against selected history on the short clock? A fixed independent sign should add no information after the history comparison. A gain would challenge specificity.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the fixed independent sign on each played, nonconstant gamble. Keep the observed payoff history. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_placebo.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 28061 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. One sham schedule is a falsification check only. Observed return and gamble decisions are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-placebo-short.md).
+
+### S15-W14-OVERLAY-placebo-middle
+
+Can a fixed sham draw mimic personal improvement against selected history on the middle clock? A fixed independent sign should add no information after the history comparison. A gain would challenge specificity.
+
+**Method.** Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the fixed independent sign on each played, nonconstant gamble. Keep the observed payoff history. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor. [Operator](../../../runners/drive/cards/week14_placebo.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Prior to filter | 15463 |  players |
+| Opposed nonzero shocks | 36806 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. One sham schedule is a falsification check only. Observed return and gamble decisions are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-placebo-middle.md).
+
+### S15-W14-OVERLAY-displacement-immediate
+
+Does the adverse-minus-reference displacement change when the recent estimate is split on the immediate clock? A common noisy estimate can inflate apparent movement. Splitting the estimate should reduce that source of agreement.
+
+**Method.** Freeze early and recent response surfaces by held player. Separate plays two and three for the split products. Use both orders and the matched donor. Adjust products on training players for current and previous offers, practice and policies. Average within-player differences with 2,000 player resamples. [Operator](../../../runners/drive/cards/week14_displacement.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 97812 |  decisions |
+| Zero | 159947 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Zero includes safe choices and cancellation. Adverse and favourable opportunities differ. Shared shrinkage, dependence and selection survive splitting. The product is descriptive. No assigned shock, causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-displacement-immediate.md).
+
+### S15-W14-OVERLAY-displacement-lead
+
+Does the adverse-minus-reference displacement change when the recent estimate is split on the lead clock? A common noisy estimate can inflate apparent movement. Splitting the estimate should reduce that source of agreement.
+
+**Method.** Freeze early and recent response surfaces by held player. Separate plays two and three for the split products. Use both orders and the matched donor. Adjust products on training players for current and previous offers, practice and policies. Average within-player differences with 2,000 player resamples. [Operator](../../../runners/drive/cards/week14_displacement.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 97787 |  decisions |
+| Zero | 160217 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Lead uses unavailable future information. Zero includes safe choices and cancellation. Adverse and favourable opportunities differ. Shared shrinkage, dependence and selection survive splitting. The product is descriptive. No assigned shock, causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-displacement-lead.md).
+
+### S15-W14-OVERLAY-displacement-recovery
+
+Does the adverse-minus-reference displacement change when the recent estimate is split on the recovery clock? A common noisy estimate can inflate apparent movement. Splitting the estimate should reduce that source of agreement.
+
+**Method.** Freeze early and recent response surfaces by held player. Separate plays two and three for the split products. Use both orders and the matched donor. Adjust products on training players for current and previous offers, practice and policies. Average within-player differences with 2,000 player resamples. [Operator](../../../runners/drive/cards/week14_displacement.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 117807 |  decisions |
+| Zero | 108962 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Zero includes safe choices and cancellation. Adverse and favourable opportunities differ. Shared shrinkage, dependence and selection survive splitting. The product is descriptive. No assigned shock, causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-displacement-recovery.md).
+
+### S15-W14-OVERLAY-displacement-short
+
+Does the adverse-minus-reference displacement change when the recent estimate is split on the short clock? A common noisy estimate can inflate apparent movement. Splitting the estimate should reduce that source of agreement.
+
+**Method.** Freeze early and recent response surfaces by held player. Separate plays two and three for the split products. Use both orders and the matched donor. Adjust products on training players for current and previous offers, practice and policies. Average within-player differences with 2,000 player resamples. [Operator](../../../runners/drive/cards/week14_displacement.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 99599 |  decisions |
+| Zero | 153296 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Zero includes safe choices and cancellation. Adverse and favourable opportunities differ. Shared shrinkage, dependence and selection survive splitting. The product is descriptive. No assigned shock, causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-displacement-short.md).
+
+### S15-W14-OVERLAY-displacement-middle
+
+Does the adverse-minus-reference displacement change when the recent estimate is split on the middle clock? A common noisy estimate can inflate apparent movement. Splitting the estimate should reduce that source of agreement.
+
+**Method.** Freeze early and recent response surfaces by held player. Separate plays two and three for the split products. Use both orders and the matched donor. Adjust products on training players for current and previous offers, practice and policies. Average within-player differences with 2,000 player resamples. [Operator](../../../runners/drive/cards/week14_displacement.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 129225 |  decisions |
+| Zero | 88311 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Zero includes safe choices and cancellation. Adverse and favourable opportunities differ. Shared shrinkage, dependence and selection survive splitting. The product is descriptive. No assigned shock, causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-displacement-middle.md).
+
+### S15-W14-OVERLAY-retention-immediate
+
+How sensitive is the personal interaction on the immediate clock to selective return? Selective return could change the estimated personal improvement at a fixed fourth play. Include worst-case bounds for everyone who stopped after three plays.
+
+**Method.** Train a return model on the first three plays of other people. Choose one of eight penalties inside each training set. Compare a full choice history with added own and matched donor interactions. Clip probabilities to [.01, .99]. Resample 2,000 paired player averages with and without capped inverse return weights. [Operator](../../../runners/drive/cards/week14_retention.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Three plays available | 7234 |  players |
+| Returned | 4240 |  players |
+| Observed return fraction | 0.586121 |  fraction |
+| Fourth play decisions | 72080 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Weights require observed predictors to explain absence. Bounds allow any clipped loss difference for each missing fourth play. They are identification limits, not confidence intervals. This sensitivity uses a shorter horizon. No causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-retention-immediate.md).
+
+### S15-W14-OVERLAY-retention-lead
+
+How sensitive is the personal interaction on the lead clock to selective return? Selective return could change the estimated personal improvement at a fixed fourth play. Include worst-case bounds for everyone who stopped after three plays.
+
+**Method.** Train a return model on the first three plays of other people. Choose one of eight penalties inside each training set. Compare a full choice history with added own and matched donor interactions. Clip probabilities to [.01, .99]. Resample 2,000 paired player averages with and without capped inverse return weights. [Operator](../../../runners/drive/cards/week14_retention.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Three plays available | 7234 |  players |
+| Returned | 4240 |  players |
+| Observed return fraction | 0.586121 |  fraction |
+| Fourth play decisions | 72080 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The future window is a timing check only. Weights require observed predictors to explain absence. Bounds allow any clipped loss difference for each missing fourth play. They are identification limits, not confidence intervals. This sensitivity uses a shorter horizon. No causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-retention-lead.md).
+
+### S15-W14-OVERLAY-retention-recovery
+
+How sensitive is the personal interaction on the recovery clock to selective return? Selective return could change the estimated personal improvement at a fixed fourth play. Include worst-case bounds for everyone who stopped after three plays.
+
+**Method.** Train a return model on the first three plays of other people. Choose one of eight penalties inside each training set. Compare a full choice history with added own and matched donor interactions. Clip probabilities to [.01, .99]. Resample 2,000 paired player averages with and without capped inverse return weights. [Operator](../../../runners/drive/cards/week14_retention.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Three plays available | 7234 |  players |
+| Returned | 4240 |  players |
+| Observed return fraction | 0.586121 |  fraction |
+| Fourth play decisions | 72080 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Weights require observed predictors to explain absence. Bounds allow any clipped loss difference for each missing fourth play. They are identification limits, not confidence intervals. This sensitivity uses a shorter horizon. No causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-retention-recovery.md).
+
+### S15-W14-OVERLAY-retention-short
+
+How sensitive is the personal interaction on the short clock to selective return? Selective return could change the estimated personal improvement at a fixed fourth play. Include worst-case bounds for everyone who stopped after three plays.
+
+**Method.** Train a return model on the first three plays of other people. Choose one of eight penalties inside each training set. Compare a full choice history with added own and matched donor interactions. Clip probabilities to [.01, .99]. Resample 2,000 paired player averages with and without capped inverse return weights. [Operator](../../../runners/drive/cards/week14_retention.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Three plays available | 7234 |  players |
+| Returned | 4240 |  players |
+| Observed return fraction | 0.586121 |  fraction |
+| Fourth play decisions | 72080 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Weights require observed predictors to explain absence. Bounds allow any clipped loss difference for each missing fourth play. They are identification limits, not confidence intervals. This sensitivity uses a shorter horizon. No causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-retention-short.md).
+
+### S15-W14-OVERLAY-retention-middle
+
+How sensitive is the personal interaction on the middle clock to selective return? Selective return could change the estimated personal improvement at a fixed fourth play. Include worst-case bounds for everyone who stopped after three plays.
+
+**Method.** Train a return model on the first three plays of other people. Choose one of eight penalties inside each training set. Compare a full choice history with added own and matched donor interactions. Clip probabilities to [.01, .99]. Resample 2,000 paired player averages with and without capped inverse return weights. [Operator](../../../runners/drive/cards/week14_retention.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Three plays available | 7234 |  players |
+| Returned | 4240 |  players |
+| Observed return fraction | 0.586121 |  fraction |
+| Fourth play decisions | 72080 |  decisions |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Weights require observed predictors to explain absence. Bounds allow any clipped loss difference for each missing fourth play. They are identification limits, not confidence intervals. This sensitivity uses a shorter horizon. No causal or mechanism claim.
+
+OVERLAY · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-OVERLAY-retention-middle.md).
+
+### S15-W14-PARAGON-bridge-mixture
+
+Does the mixture response map transfer from diary 0057 to diary 0056 beyond a direct forecast? A source-selected component map could improve target item log loss beyond the direct forecast, even after excluding matching situations.
+
+**Method.** Choose size and initialization on separate 0057 people. Lock all maps first. Test on 0056 with all source contexts, then exclude matching context groups throughout fitting. Compare a separate adjustment using other target people. Resample target people 2,000 times. Half-fit quantiles vary the source halves while holding target reports fixed. [Operator](../../../runners/drive/cards/week14_bridge.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source people | 1429 |  people |
+| Source reports | 37997 |  reports |
+| Excluded source reports | 1876 |  reports |
+| Target people | 296 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Previously examined diaries with possible participant overlap. Only the local adjustment uses target outcomes in fitting. Split ranges describe sensitivity and are not independent replications. No inference of a unique number of emotional dimensions.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-bridge-mixture.md).
+
+### S15-W14-PARAGON-bridge-simplex
+
+Does the simplex response map transfer from diary 0057 to diary 0056 beyond a direct forecast? A source-selected component map could improve target item log loss beyond the direct forecast, even after excluding matching situations.
+
+**Method.** Choose size and initialization on separate 0057 people. Lock all maps first. Test on 0056 with all source contexts, then exclude matching context groups throughout fitting. Compare a separate adjustment using other target people. Resample target people 2,000 times. Half-fit quantiles vary the source halves while holding target reports fixed. [Operator](../../../runners/drive/cards/week14_bridge.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source people | 1429 |  people |
+| Source reports | 37997 |  reports |
+| Excluded source reports | 1876 |  reports |
+| Target people | 296 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Previously examined diaries with possible participant overlap. Only the local adjustment uses target outcomes in fitting. Split ranges describe sensitivity and are not independent replications. No inference of a unique number of emotional dimensions.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-bridge-simplex.md).
+
+### S15-W14-PARAGON-bridge-centers
+
+Does the centers response map transfer from diary 0057 to diary 0056 beyond a direct forecast? A source-selected component map could improve target item log loss beyond the direct forecast, even after excluding matching situations.
+
+**Method.** Choose size and initialization on separate 0057 people. Lock all maps first. Test on 0056 with all source contexts, then exclude matching context groups throughout fitting. Compare a separate adjustment using other target people. Resample target people 2,000 times. Half-fit quantiles vary the source halves while holding target reports fixed. [Operator](../../../runners/drive/cards/week14_bridge.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source people | 1429 |  people |
+| Source reports | 37997 |  reports |
+| Excluded source reports | 1876 |  reports |
+| Target people | 296 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Previously examined diaries with possible participant overlap. Only the local adjustment uses target outcomes in fitting. Split ranges describe sensitivity and are not independent replications. No inference of a unique number of emotional dimensions.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-bridge-centers.md).
+
+### S15-W14-PARAGON-bridge-factors
+
+Does the factors response map transfer from diary 0057 to diary 0056 beyond a direct forecast? A source-selected component map could improve target item log loss beyond the direct forecast, even after excluding matching situations.
+
+**Method.** Choose size and initialization on separate 0057 people. Lock all maps first. Test on 0056 with all source contexts, then exclude matching context groups throughout fitting. Compare a separate adjustment using other target people. Resample target people 2,000 times. Half-fit quantiles vary the source halves while holding target reports fixed. [Operator](../../../runners/drive/cards/week14_bridge.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source people | 1429 |  people |
+| Source reports | 37997 |  reports |
+| Excluded source reports | 1876 |  reports |
+| Target people | 296 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Previously examined diaries with possible participant overlap. Only the local adjustment uses target outcomes in fitting. Split ranges describe sensitivity and are not independent replications. No inference of a unique number of emotional dimensions.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-bridge-factors.md).
+
+### S15-W14-PARAGON-bridge-ordinal
+
+Does the ordinal response map transfer from diary 0057 to diary 0056 beyond a direct forecast? A source-selected component map could improve target item log loss beyond the direct forecast, even after excluding matching situations.
+
+**Method.** Choose size and initialization on separate 0057 people. Lock all maps first. Test on 0056 with all source contexts, then exclude matching context groups throughout fitting. Compare a separate adjustment using other target people. Resample target people 2,000 times. Half-fit quantiles vary the source halves while holding target reports fixed. [Operator](../../../runners/drive/cards/week14_bridge.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source people | 1429 |  people |
+| Source reports | 37997 |  reports |
+| Excluded source reports | 1876 |  reports |
+| Target people | 296 |  people |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. Previously examined diaries with possible participant overlap. Only the local adjustment uses target outcomes in fitting. Split ranges describe sensitivity and are not independent replications. No inference of a unique number of emotional dimensions.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-bridge-ordinal.md).
+
+### S15-W14-BST2009-aggregate
+
+How closely do the published model markers match the digitized judgments without a path mapping? The available points allow a direct comparison and bounds. Missing path labels prevent individual reconstruction.
+
+**Method.** Read blocks of 95. For distances only, clip to unit support and normalize each triple. Preserve original coordinates for correlation. Bound absolute error over all 32 later markers by allowing any probability for the twelve gaps. Test path reversal and a closed passage on an invented grid. [Operator](../../../runners/drive/cards/week14_benchmark.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Published triples | 95 |  triples |
+| Synthetic forward | 8 |  moves |
+| Synthetic reverse | 8 |  moves |
+| Synthetic barrier | 1 |  blocked |
+
+Description. Coverage or exploratory comparison only. No confirmatory conclusion. The original retrospective query-to-point key, independent Figure 9 path coding, and participant judgments are unavailable in these inputs. No guessed stimulus labels, path fits, independent participant validation or reconstructed predictions. The reversal check is synthetic.
+
+BST2009 · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-BST2009-aggregate.md).
 <!-- End Week 14 evidence -->

@@ -1,0 +1,144 @@
+{
+  "unit": "BST2009-aggregate",
+  "attempt": "BST2009-aggregate",
+  "completed": "2026-12-20T13:20:24.386012+00:00",
+  "terminal_sha256": "e2edb8335b6965efa67bb1d7e0d3806fe638201570054068c2f742b45cdc7f5e",
+  "result_sha256": "700466290e81955ab83a258aa40b4e1279a14726da4025c92f1b062c66cda902",
+  "review_sha256": "e52de905e74322f3d8ef2e27dc5ad3c044c52237d7820b4affb8816806db96bb",
+  "cost_cpu_seconds": 2.015625,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "The original retrospective query-to-point key, independent Figure 9 path coding, and participant judgments are unavailable in these inputs. No guessed stimulus labels, path fits, independent participant validation or reconstructed predictions. The reversal check is synthetic.",
+    "method": "Read blocks of 95. For distances only, clip to unit support and normalize each triple. Preserve original coordinates for correlation. Bound absolute error over all 32 later markers by allowing any probability for the twelve gaps. Test path reversal and a closed passage on an invented grid.",
+    "question": "How closely do the published model markers match the digitized judgments without a path mapping?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Published triples",
+        95,
+        "triples"
+      ],
+      [
+        "Synthetic forward",
+        8,
+        "moves"
+      ],
+      [
+        "Synthetic reverse",
+        8,
+        "moves"
+      ],
+      [
+        "Synthetic barrier",
+        1,
+        "blocked"
+      ],
+      [
+        "M1_b0.5 mean distance",
+        0.2546252878512328,
+        "total variation"
+      ],
+      [
+        "M1_b0.5 median distance",
+        0.2421269162352689,
+        "total variation"
+      ],
+      [
+        "M1_b0.5 pooled correlation",
+        0.5804422443650789,
+        "Pearson r"
+      ],
+      [
+        "M2_b0.5_g0.65 mean distance",
+        0.05776020147747552,
+        "total variation"
+      ],
+      [
+        "M2_b0.5_g0.65 median distance",
+        0.05021483884772718,
+        "total variation"
+      ],
+      [
+        "M2_b0.5_g0.65 pooled correlation",
+        0.9501479061991811,
+        "Pearson r"
+      ],
+      [
+        "M3_b1.0_k0.95 mean distance",
+        0.14223779949685764,
+        "total variation"
+      ],
+      [
+        "M3_b1.0_k0.95 median distance",
+        0.12799801184128462,
+        "total variation"
+      ],
+      [
+        "M3_b1.0_k0.95 pooled correlation",
+        0.5891734708268084,
+        "Pearson r"
+      ],
+      [
+        "H_b2.5 mean distance",
+        0.07146224547699727,
+        "total variation"
+      ],
+      [
+        "H_b2.5 median distance",
+        0.06617094050375352,
+        "total variation"
+      ],
+      [
+        "H_b2.5 pooled correlation",
+        0.9178033711785292,
+        "Pearson r"
+      ],
+      [
+        "Third experiment panels",
+        8,
+        "panels"
+      ],
+      [
+        "Paired reference points",
+        20,
+        "points"
+      ],
+      [
+        "Missing printed predictions",
+        12,
+        "points"
+      ],
+      [
+        "Paired absolute error",
+        0.06859000000000001,
+        "probability"
+      ],
+      [
+        "All point error lower",
+        0.04286875000000001,
+        "probability"
+      ],
+      [
+        "All point error upper",
+        0.35557187500000004,
+        "probability"
+      ]
+    ],
+    "sample": "Baker, Saxe and Tenenbaum (2009), digitized reference markers and Experiment 1 stimuli. Use the published point order only. No participant records."
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_benchmark.py": "2e63ecfba96f351c96eb3c26dbfb85b0edcc3669e6bdd30f22876eda0267a1ee",
+    "week14_bst.py": "b049375c0e96af3cb7d610738c9742e68c656683182daab4e391924556c3b89a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_bridge.py": "779be583009a704bfbb03cd089463aaf88156c72eac19cdb0c508a92c022eb7f"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "BENCHMARK.md": "12051dfc9791be677e6b19a0f7904940bd0d6006447615db3fe92d70e764b21d",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}

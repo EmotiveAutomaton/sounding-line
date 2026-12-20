@@ -1,8 +1,8 @@
 # Week 14 · How much of the sheet has been done?
 
-This estimate includes the Sunday shorter comparisons and final admitted 0056 banks. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This estimate includes the Sunday additions through the benchmark fallback. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
-**Estimated scope covered is 44 of 75 milestones, or 58.7%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 19 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
+**Estimated scope covered is 45 of 75 milestones, or 60.0%.** Each of 25 rows earns one point for a filed source or clock check, a second for a substantive comparison and a third for review of the full requested scope. All 25 have evidence, 20 have a comparison and none is credited for final closure. The two daily clock simulations receive no additional credit toward empirical comparisons. The activity comparison earns credit only for a baseline. Repetitions do not increase this estimate.
 
 | Named row | Milestones | What would advance it |
 |---|---:|---|
@@ -11,9 +11,9 @@ This estimate includes the Sunday shorter comparisons and final admitted 0056 ba
 | PARAGON-discover | 2 | Extend the common-field ordinal fits to the richer role and activity design, with past-only personal history and additional observation models. |
 | PARAGON-acts | 2 | [Next help report](r48/W14-PARAGON-next-help.md) separates availability and reported category. The episode onset is unknown. Add other action families and richer history rivals. |
 | PARAGON-stability | 2 | Complete the matched low-dimensional searches, distinguish overlapping profiles and independently check the fitting route. |
-| PARAGON-transfer | 2 | Extend the frozen diary reference to eligible time-use years and held activity families. |
+| PARAGON-transfer | 2 | The [frozen diary maps](r48/W14-PARAGON-bridge-ordinal.md) cover five families with separate context exclusion and recalibration. Extend to eligible time-use years and held activities using the survey weights. |
 | PARAGON-crossover | 2 | The [0056](r48/W14-PARAGON-crossover-0056.md) and [0057](r48/W14-PARAGON-crossover-0057.md) checks cover the shared adverse items. Only 0057 adds respect and comfort. Flexible rivals and replication remain open. |
-| OVERLAY-game | 2 | Add the full history rival, timing and personal opposition comparisons. Keep measured effort separate from choice. |
+| OVERLAY-game | 2 | The [history comparison](r48/W14-OVERLAY-history-immediate.md), [fixed sham](r48/W14-OVERLAY-placebo-immediate.md), [split estimate](r48/W14-OVERLAY-displacement-immediate.md) and [return weights](r48/W14-OVERLAY-retention-immediate.md) cover five clocks. A full stationary refit and the fading subset remain open. Keep measured effort separate from choice. |
 | OVERLAY-stack | 2 | [Five sites](r48/W14-OVERLAY-stack-edits.md) have a comparison on distinct posts. Resolve the proposed population against the broader edit census and measure exposure to editable posts. |
 | OVERLAY-coauthor | 2 | [Spaced openings](r48/W14-OVERLAY-writing-spaced.md) follow an [insufficient consecutive sample](r48/W14-OVERLAY-writing-return.md). Separate physical editing costs from suggestion handling and retention. |
 | OVERLAY-schola | 2 | [Continuous triples](r48/W14-OVERLAY-schola-edits.md) compare insertions and deletions within project and author. Manual versus automatic operations and long-term retention are unresolved. |
@@ -29,7 +29,7 @@ This estimate includes the Sunday shorter comparisons and final admitted 0056 ba
 | LOOK-switch | 2 | [Payment and disclosure paths](r48/W14-CHECK14-look-path.md) use different denominators. Carry both into the remaining model comparisons. |
 | DYAD-casino | 2 | [Offer prefixes](r48/W14-DYAD-live-offers.md) and the [settlement frontier](r48/W14-DYAD-frontier.md) are separate. Independent move coding and repeat-player identification remain open. |
 | MEANING-persist | 2 | [Return by earlier volume](r48/W14-MEANING-edit-clock.md) covers five sites. The projection lacks acceptance, post age and reward clocks. A volume reference alone cannot establish motivation. |
-| BST2009 | 1 | Verify the original geometry and stimulus mapping independently or document the registered fallback. |
+| BST2009 | 2 | The [registered fallback](r48/W14-BST2009-aggregate.md) compares digitized judgments and predictions with bounds. An independent path key, coded geometry and individual ratings would reopen the path models. |
 | CHECK14 | 2 | [Earlier pulse replay](r48/W14-CHECK14-pair-replay.md) and the independent click reconstruction are filed. Independent principal fits remain open. |
 
 ## Capacity and release
@@ -298,3 +298,11 @@ These 24 comparisons passed the source, review, fixture and prerequisite checks.
 At 11:56:22 UTC the last eligible generated bank started. The 24 remaining long comparisons had missed the individual start times above. Ten shorter checks and five additional diary and calibration units fit the remaining clock using the existing roster limits. All 15 started and finished in five new blocks, consuming 214.797 CPU-seconds. Three longer banks already under way finished alongside them. The last start at 12:46:59 UTC left no reviewed work waiting. There is no extra capacity credit for an expired review or an unbuilt analysis.
 
 The [Sunday design](../design/stage-15/week14/SUNDAY.md), [revision rules](../design/stage-15/week14/REVISIONS.md), [typed spans](../design/stage-15/week14/SPANS.md), [decisions](../design/stage-15/week14/DECISIONS.md) and [calendar checks](../design/stage-15/week14/PAIRED_SUNDAY.md) distinguish the support of each comparison. No additional allowance or change to the Sunday clocks was required.
+
+## Sunday comparison blocks after the shorter checks
+
+The final start emptied the list at 13:20:21 UTC. Twenty game comparisons, five tests of frozen diary maps and one aggregate benchmark comparison brought the registered count to 179 of 203 (88.2%). The six blocks used 4,840.016 CPU-seconds. Of these comparisons only the benchmark added a first substantive comparison to a row. The remaining work includes independent reviews and controls that a job counter does not measure.
+
+The game analysis now compares [play histories](../design/stage-15/week14/HISTORY.md) with [one fixed sham schedule](../design/stage-15/week14/HISTORY_PLACEBO.md), checks [shared estimation error](../design/stage-15/week14/DISPLACEMENT.md) and changes the observation horizon for [selective return](../design/stage-15/week14/RETURN_SELECTION.md). A stationary refit at the measured mean of 316.6 CPU-seconds per history fit would need about 63,300 CPU-seconds for 200 panels on one clock alone. No complete bank fits the remaining Sunday window. A single sham cannot replace it.
+
+The [diary transfer](../design/stage-15/week14/DIARY_TRANSFER.md) uses the same five predictors in both sources. It cannot establish disjoint membership. The [benchmark](../design/stage-15/week14/BENCHMARK.md) leaves the absent forecasts missing. The 24 original start holds, the earlier budgets and the Sunday appointments stand.

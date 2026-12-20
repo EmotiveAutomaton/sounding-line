@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Player histories, diary transfer and the published benchmark
+
+Preserve the six completed blocks and the 24 uncharged comparison IDs. The remaining game interpretation depends on a full stationary refit with the same model search. Keep actual and generated evidence separate. Finish the Sunday snapshot, independent checks and separate Week 13 and Week 14 handoffs. No rollover of the old clock. See [remaining work](docs/exchange/WEEK14_COVERAGE.md).
+
 ## December 20 · Sunday comparisons on recorded choices and timing controls
 
 Review remaining explanations and the source-specific exclusions in [Week 14 coverage](docs/exchange/WEEK14_COVERAGE.md). Preserve the 24 missed starts under their original IDs. Reconcile the costs, verify the evidence seal and prepare both Sunday handoffs. Keep the 14:00 UTC freeze, 15:30 drain, 16:15 seal and 17:00 delivery.

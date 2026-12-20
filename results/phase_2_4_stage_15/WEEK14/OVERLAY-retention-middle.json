@@ -1,0 +1,187 @@
+{
+  "unit": "OVERLAY-retention-middle",
+  "attempt": "OVERLAY-retention-middle",
+  "completed": "2026-12-20T13:14:34.887361+00:00",
+  "terminal_sha256": "6b3f510a5fcb650fa3a0d53c512cbaee48b1a2f2541708d67be2a18b0837466a",
+  "result_sha256": "8e6a25a89207c8f4caf30a9ca7ae221b96d2cfe71b4a0625d6100b8d9a826e50",
+  "review_sha256": "b6421aaaa7369ccf24032e6fa93c68f62d281f17e88432947a7aec1b652adffd",
+  "cost_cpu_seconds": 158.203125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Advantage over donor observed": [
+        -3.6594675223732385e-05,
+        9.420704389073724e-05
+      ],
+      "Advantage over donor weighted": [
+        -4.075971344401238e-05,
+        9.330730103798681e-05
+      ],
+      "Personal gain observed": [
+        -5.155228281943026e-05,
+        4.703505574999975e-05
+      ],
+      "Personal gain weighted": [
+        -5.551403617306977e-05,
+        4.635512136783042e-05
+      ]
+    },
+    "limit": "Weights require observed predictors to explain absence. Bounds allow any clipped loss difference for each missing fourth play. They are identification limits, not confidence intervals. This sensitivity uses a shorter horizon. No causal or mechanism claim.",
+    "method": "Train a return model on the first three plays of other people. Choose one of eight penalties inside each training set. Compare a full choice history with added own and matched donor interactions. Clip probabilities to [.01, .99]. Resample 2,000 paired player averages with and without capped inverse return weights.",
+    "question": "How sensitive is the personal interaction on the middle clock to selective return?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Three plays available",
+        7234,
+        "players"
+      ],
+      [
+        "Returned",
+        4240,
+        "players"
+      ],
+      [
+        "Observed return fraction",
+        0.5861210948299695,
+        "fraction"
+      ],
+      [
+        "Fourth play decisions",
+        72080,
+        "decisions"
+      ],
+      [
+        "Adverse windows",
+        25684,
+        "decisions"
+      ],
+      [
+        "Nonzero signals",
+        53987,
+        "decisions"
+      ],
+      [
+        "Effective players",
+        4114.202121725565,
+        "players"
+      ],
+      [
+        "Fold 1 penalty",
+        100.0,
+        "inverse C"
+      ],
+      [
+        "Fold 2 penalty",
+        0.0001,
+        "inverse C"
+      ],
+      [
+        "Fold 3 penalty",
+        0.0001,
+        "inverse C"
+      ],
+      [
+        "Fold 4 penalty",
+        0.0001,
+        "inverse C"
+      ],
+      [
+        "Fold 5 penalty",
+        10.0,
+        "inverse C"
+      ],
+      [
+        "Rival loss",
+        0.45431005394452356,
+        "clipped nats per decision"
+      ],
+      [
+        "Personal loss",
+        0.45431309473627157,
+        "clipped nats per decision"
+      ],
+      [
+        "Donor loss",
+        0.4543433224619052,
+        "clipped nats per decision"
+      ],
+      [
+        "Personal gain observed",
+        -3.0407917479952485e-06,
+        "clipped nats per decision"
+      ],
+      [
+        "Personal gain weighted",
+        -2.8973812554949585e-06,
+        "clipped nats per decision"
+      ],
+      [
+        "Personal gain lower",
+        -1.9018249549709667,
+        "worst case nats per decision"
+      ],
+      [
+        "Personal gain upper",
+        1.9018213904265897,
+        "worst case nats per decision"
+      ],
+      [
+        "Advantage over donor observed",
+        3.022772563361654e-05,
+        "clipped nats per decision"
+      ],
+      [
+        "Advantage over donor weighted",
+        2.435693334942016e-05,
+        "clipped nats per decision"
+      ],
+      [
+        "Advantage over donor lower",
+        -1.9018054555911355,
+        "worst case nats per decision"
+      ],
+      [
+        "Advantage over donor upper",
+        1.901840889806421,
+        "worst case nats per decision"
+      ]
+    ],
+    "sample": "Players observed through play three. Predictions cover decisions 13 through 29 of the fourth play for every returner.",
+    "sizes": {
+      "Advantage over donor observed": 4240,
+      "Advantage over donor weighted": 4240,
+      "Personal gain observed": 4240,
+      "Personal gain weighted": 4240
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_game.py": "86b175c737ec6c1447fdd9d0ca7ec5a82d982cbbcdfd8b5104bb02e52eb185a8",
+    "week14_history.py": "4877fd6db41f483c1918b8397b1dac5ab5d90dce216b173ab4ec4b9b3e5fcb86",
+    "week14_retention.py": "266a6a2216e41b7653182a38d6a54b5dc3dd41999981d5e7f0100b63d82dba82",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_windows.py": "9fa2f95f8bffb973a55daf499a462829d37c7d97cc57f29ed2d8f262ef41569e",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_decisions.py": "1e577a08670b13960358eda4e735e012784d2eb4082f1af09c0c92082486279d",
+    "week14_displacement.py": "3e930ffdea4e0f63e1ced6e8bb06e143970b0b1be3ef5127f7ac3401da2cafa2",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831",
+    "week14_paired.py": "a66d881604a6ca99b222897cb2c76b9ca2fcd99d9c5602ca2901c46c9c033a9e",
+    "week14_placebo.py": "20084e2839410fc43c391ac55b3d0386d45915f94e337165b08b45c4e8fe4d3f",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_spans.py": "0db8b69893bc418340e7c07795556c0ce5290a553d0a5180e69a68769b73cf3d",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "HISTORY.md": "994d6c63bdfd3fa1b0aea16ca5cf178f83bc1fa626469a7aacbf83d75ceebf18",
+    "RETURN_SELECTION.md": "4858038b00af2ee67a8165b4303ae137462129a452033e7691b9b0b821d081d3",
+    "SCALED_CLOCKS.md": "dab1c4b44a539d5660d39e76ff57ce0e93b623eef64dea262f2f7eea285871fe",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WINDOWS.md": "62c47f1793ded490ac573c8ac3ba1e5f7b4201532e0f1cf659b9e64cfe8633b6"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "unit": "OVERLAY-placebo-recovery",
+  "attempt": "OVERLAY-placebo-recovery",
+  "completed": "2026-12-20T13:10:00.703140+00:00",
+  "terminal_sha256": "3e98566ffa2c63c101ca8facf66c1f77cb8b3d5c90279ee9b6f440e46966eda5",
+  "result_sha256": "3a29d1ab3ba9f8433051accbd00accb0c60d4af7ac5a695dfe25916e6c43fcfe",
+  "review_sha256": "332163a3e3289116384aa6422fa1728275f8c99d7faf66eae0e9c27670383f28",
+  "cost_cpu_seconds": 317.3125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "All advantage over donor": [
+        -1.0760414261021417e-05,
+        3.66206396189084e-05
+      ],
+      "All personal gain": [
+        -2.1425301870021204e-05,
+        1.3737500938277837e-05
+      ],
+      "Opposed advantage over donor": [
+        -0.00014946088259168674,
+        6.445885053260513e-05
+      ],
+      "Opposed personal gain": [
+        -0.00013013355469056775,
+        5.0905505315300096e-05
+      ]
+    },
+    "limit": "One sham schedule is a falsification check only. Observed return and gamble decisions are selected. Donors share a training pool. Intervals describe the evaluated players conditional on the fitted policies. No causal, effort or retrieval claim.",
+    "method": "Use earlier offers and choices to estimate early and replacement policies. Choose a short or fuller history model and penalty in an inner person fold. Rebuild using the other four folds. Compare personal and donor displacements interacted with the fixed independent sign on each played, nonconstant gamble. Keep the observed payoff history. Resample 2,000 player means. Opposed requires a nonzero shock and disagreement with population, chance and donor.",
+    "question": "Can a fixed sham draw mimic personal improvement against selected history on the recovery clock?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Players",
+        4240,
+        "players"
+      ],
+      [
+        "Decisions",
+        359227,
+        "decisions"
+      ],
+      [
+        "Prior to filter",
+        15463,
+        "players"
+      ],
+      [
+        "Opposed nonzero shocks",
+        33747,
+        "decisions"
+      ],
+      [
+        "Full history selected",
+        5,
+        "folds"
+      ],
+      [
+        "All contributors",
+        4240,
+        "players"
+      ],
+      [
+        "All rival loss",
+        0.45153756507114023,
+        "nats per decision"
+      ],
+      [
+        "All personal loss",
+        0.4515414594647414,
+        "nats per decision"
+      ],
+      [
+        "All donor loss",
+        0.4515548648620582,
+        "nats per decision"
+      ],
+      [
+        "All personal gain",
+        -3.894393601209673e-06,
+        "nats per decision"
+      ],
+      [
+        "All advantage over donor",
+        1.340539731677501e-05,
+        "nats per decision"
+      ],
+      [
+        "Opposed contributors",
+        784,
+        "players"
+      ],
+      [
+        "Opposed rival loss",
+        0.4543546034045513,
+        "nats per decision"
+      ],
+      [
+        "Opposed personal loss",
+        0.4543923248302932,
+        "nats per decision"
+      ],
+      [
+        "Opposed donor loss",
+        0.4543509916958039,
+        "nats per decision"
+      ],
+      [
+        "Opposed personal gain",
+        -3.772142574179014e-05,
+        "nats per decision"
+      ],
+      [
+        "Opposed advantage over donor",
+        -4.1333134489314764e-05,
+        "nats per decision"
+      ],
+      [
+        "Fold 1 model",
+        1,
+        "full history indicator"
+      ],
+      [
+        "Fold 1 c",
+        0.003,
+        "ridge C"
+      ],
+      [
+        "Fold 2 model",
+        1,
+        "full history indicator"
+      ],
+      [
+        "Fold 2 c",
+        0.3,
+        "ridge C"
+      ],
+      [
+        "Fold 3 model",
+        1,
+        "full history indicator"
+      ],
+      [
+        "Fold 3 c",
+        0.003,
+        "ridge C"
+      ],
+      [
+        "Fold 4 model",
+        1,
+        "full history indicator"
+      ],
+      [
+        "Fold 4 c",
+        0.3,
+        "ridge C"
+      ],
+      [
+        "Fold 5 model",
+        1,
+        "full history indicator"
+      ],
+      [
+        "Fold 5 c",
+        0.3,
+        "ridge C"
+      ]
+    ],
+    "sample": "Returning game players with at least four plays. Hold out people. Evaluate trials 13 through 29 from play four onward on the original scaled panel.",
+    "sizes": {
+      "All advantage over donor": 4240,
+      "All personal gain": 4240,
+      "Opposed advantage over donor": 784,
+      "Opposed personal gain": 784
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_game.py": "86b175c737ec6c1447fdd9d0ca7ec5a82d982cbbcdfd8b5104bb02e52eb185a8",
+    "week14_history.py": "4877fd6db41f483c1918b8397b1dac5ab5d90dce216b173ab4ec4b9b3e5fcb86",
+    "week14_placebo.py": "20084e2839410fc43c391ac55b3d0386d45915f94e337165b08b45c4e8fe4d3f",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd",
+    "week14_windows.py": "9fa2f95f8bffb973a55daf499a462829d37c7d97cc57f29ed2d8f262ef41569e",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_decisions.py": "1e577a08670b13960358eda4e735e012784d2eb4082f1af09c0c92082486279d",
+    "week14_next.py": "4860405112b4d18ed777a0cc35bc7226f0dc8deea1e1ee8c0c699bb1f9f66831",
+    "week14_paired.py": "a66d881604a6ca99b222897cb2c76b9ca2fcd99d9c5602ca2901c46c9c033a9e",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_revisions.py": "026788165b9d7c887ea106802a07d1bc9142aef55fc5217b242d88b0de1c0a08",
+    "week14_spans.py": "0db8b69893bc418340e7c07795556c0ce5290a553d0a5180e69a68769b73cf3d",
+    "week14_sunday.py": "4feaabfd0988d642be3a1e9548fe453d38a0ee1571e6a359f932a4d2276cc55e"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "HISTORY.md": "994d6c63bdfd3fa1b0aea16ca5cf178f83bc1fa626469a7aacbf83d75ceebf18",
+    "HISTORY_PLACEBO.md": "1142ff5d10d3f11be5ed554223acad68606eb73bd4002eb3509e9689457e1317",
+    "SCALED_CLOCKS.md": "dab1c4b44a539d5660d39e76ff57ce0e93b623eef64dea262f2f7eea285871fe",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d",
+    "WINDOWS.md": "62c47f1793ded490ac573c8ac3ba1e5f7b4201532e0f1cf659b9e64cfe8633b6"
+  }
+}

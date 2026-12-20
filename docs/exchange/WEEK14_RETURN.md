@@ -1,8 +1,8 @@
-Ready list empty since 2026-12-20T12:46:59 UTC. Snapshot at 2026-12-20T12:49:10 UTC. No eligible unit waiting. 24 outside the start window. 0 running. 153/177 registered units complete locally (86.4%). 4.18 hours to Sunday handoff.
+Ready list empty since 2026-12-20T13:20:21 UTC. Snapshot at 2026-12-20T13:22:55 UTC. No eligible unit waiting. 24 outside the start window. 0 running. 179/203 registered units complete locally (88.2%). 3.62 hours to Sunday handoff.
 
 # Week 14 · Player timing return
 
-Snapshot 2026-12-20T12:49:10.626454+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
+Snapshot 2026-12-20T13:22:55.057525+00:00. [Sheet](../design/stage-15/week14/SHEET_2026-12-19.md) · [Methods and evidence](../../results/phase_2_4_stage_15/WEEK14/METHODS.md) · [Operations](../../results/phase_2_4_stage_15/WEEK14/OPS_LOG.md) · [First exchange](NS1/S/dec19c/01-bind/INDEX.md)
 
 [Full sheet coverage and reopening conditions](WEEK14_COVERAGE.md)
 
@@ -27,6 +27,32 @@ Each report links to its contrasts, exclusions and numerical table. The first me
 - [OVERLAY-schola-edits](r48/W14-OVERLAY-schola-edits.md) · Does the first operation recur after the opposite change in continuous editor views? 11.109 CPU-seconds.
 - [SPOTLIGHT-manual](r48/W14-SPOTLIGHT-manual.md) · Are adjacent typed word windows less alike across a long pause? 9.656 CPU-seconds.
 - [OVERLAY-writing-spaced](r48/W14-OVERLAY-writing-spaced.md) · Does the earlier action recur when tied menu openings are skipped? 4.953 CPU-seconds.
+- [OVERLAY-history-immediate](r48/W14-OVERLAY-history-immediate.md) · Does a personal feedback interaction beat a selected history rival on the immediate clock? 313.625 CPU-seconds.
+- [OVERLAY-history-lead](r48/W14-OVERLAY-history-lead.md) · Does a personal feedback interaction beat a selected history rival on the lead clock? 322.969 CPU-seconds.
+- [OVERLAY-history-recovery](r48/W14-OVERLAY-history-recovery.md) · Does a personal feedback interaction beat a selected history rival on the recovery clock? 317.875 CPU-seconds.
+- [OVERLAY-history-short](r48/W14-OVERLAY-history-short.md) · Does a personal feedback interaction beat a selected history rival on the short clock? 312.656 CPU-seconds.
+- [OVERLAY-history-middle](r48/W14-OVERLAY-history-middle.md) · Does a personal feedback interaction beat a selected history rival on the middle clock? 315.922 CPU-seconds.
+- [OVERLAY-placebo-immediate](r48/W14-OVERLAY-placebo-immediate.md) · Can a fixed sham draw mimic personal improvement against selected history on the immediate clock? 319.484 CPU-seconds.
+- [OVERLAY-placebo-lead](r48/W14-OVERLAY-placebo-lead.md) · Can a fixed sham draw mimic personal improvement against selected history on the lead clock? 307.875 CPU-seconds.
+- [OVERLAY-placebo-recovery](r48/W14-OVERLAY-placebo-recovery.md) · Can a fixed sham draw mimic personal improvement against selected history on the recovery clock? 317.312 CPU-seconds.
+- [OVERLAY-placebo-short](r48/W14-OVERLAY-placebo-short.md) · Can a fixed sham draw mimic personal improvement against selected history on the short clock? 316.688 CPU-seconds.
+- [OVERLAY-placebo-middle](r48/W14-OVERLAY-placebo-middle.md) · Can a fixed sham draw mimic personal improvement against selected history on the middle clock? 314.891 CPU-seconds.
+- [OVERLAY-displacement-immediate](r48/W14-OVERLAY-displacement-immediate.md) · Does the adverse-minus-reference displacement change when the recent estimate is split on the immediate clock? 19.141 CPU-seconds.
+- [OVERLAY-displacement-lead](r48/W14-OVERLAY-displacement-lead.md) · Does the adverse-minus-reference displacement change when the recent estimate is split on the lead clock? 19.672 CPU-seconds.
+- [OVERLAY-displacement-recovery](r48/W14-OVERLAY-displacement-recovery.md) · Does the adverse-minus-reference displacement change when the recent estimate is split on the recovery clock? 18.328 CPU-seconds.
+- [OVERLAY-displacement-short](r48/W14-OVERLAY-displacement-short.md) · Does the adverse-minus-reference displacement change when the recent estimate is split on the short clock? 19.672 CPU-seconds.
+- [OVERLAY-displacement-middle](r48/W14-OVERLAY-displacement-middle.md) · Does the adverse-minus-reference displacement change when the recent estimate is split on the middle clock? 18.891 CPU-seconds.
+- [OVERLAY-retention-immediate](r48/W14-OVERLAY-retention-immediate.md) · How sensitive is the personal interaction on the immediate clock to selective return? 155.703 CPU-seconds.
+- [OVERLAY-retention-lead](r48/W14-OVERLAY-retention-lead.md) · How sensitive is the personal interaction on the lead clock to selective return? 153.891 CPU-seconds.
+- [OVERLAY-retention-recovery](r48/W14-OVERLAY-retention-recovery.md) · How sensitive is the personal interaction on the recovery clock to selective return? 157.609 CPU-seconds.
+- [OVERLAY-retention-short](r48/W14-OVERLAY-retention-short.md) · How sensitive is the personal interaction on the short clock to selective return? 154.375 CPU-seconds.
+- [OVERLAY-retention-middle](r48/W14-OVERLAY-retention-middle.md) · How sensitive is the personal interaction on the middle clock to selective return? 158.203 CPU-seconds.
+- [PARAGON-bridge-mixture](r48/W14-PARAGON-bridge-mixture.md) · Does the mixture response map transfer from diary 0057 to diary 0056 beyond a direct forecast? 206.375 CPU-seconds.
+- [PARAGON-bridge-simplex](r48/W14-PARAGON-bridge-simplex.md) · Does the simplex response map transfer from diary 0057 to diary 0056 beyond a direct forecast? 199.938 CPU-seconds.
+- [PARAGON-bridge-centers](r48/W14-PARAGON-bridge-centers.md) · Does the centers response map transfer from diary 0057 to diary 0056 beyond a direct forecast? 171.656 CPU-seconds.
+- [PARAGON-bridge-factors](r48/W14-PARAGON-bridge-factors.md) · Does the factors response map transfer from diary 0057 to diary 0056 beyond a direct forecast? 163.094 CPU-seconds.
+- [PARAGON-bridge-ordinal](r48/W14-PARAGON-bridge-ordinal.md) · Does the ordinal response map transfer from diary 0057 to diary 0056 beyond a direct forecast? 62.156 CPU-seconds.
+- [BST2009-aggregate](r48/W14-BST2009-aggregate.md) · How closely do the published model markers match the digitized judgments without a path mapping? 2.016 CPU-seconds.
 
 ## Three decisions worth checking
 
@@ -252,7 +278,7 @@ The start window closed for the following jobs before a slot opened. Admission r
 
 ## Admission and accounting
 
-Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 374909.891 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 0.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
+Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CPU jobs. No GPU loan. Settled attempts used 379749.906 CPU-seconds including all unsuccessful attempts. The exchange retry preserved 194 verified panels. Its forecast covers only the six missing panels. The original charge and the per-attempt limit remain in the table. Open reservations total 0.0. Protect 135,000 of 900,000 for checking and respect the smaller shared allowance. The prior Sunday return remains due. Three rival banks and two paired controls each target 200 panels. The two added controls share seeds and fit predictions separately. Preserve the checkpoints even if a bank cannot finish.
 
 | Registered unit | Status or report | Attempts in CPU-seconds | Planning seconds | Cap |
 |---|---|---|---:|---:|
@@ -433,6 +459,32 @@ Started 2026-12-19 10:53:55 UTC. Gear 2 permits up to five shared workstation CP
 | REPAIR-role-within | [report](r48/W14-REPAIR-role-within.md) | complete 2.7969 | 120 | 600 |
 | REPAIR-calendar-0039 | [report](r48/W14-REPAIR-calendar-0039.md) | complete 3.7656 | 120 | 600 |
 | REPAIR-calendar-0072 | [report](r48/W14-REPAIR-calendar-0072.md) | complete 4.1562 | 120 | 600 |
+| OVERLAY-history-immediate | [report](r48/W14-OVERLAY-history-immediate.md) | complete 313.6250 | 2200 | 3900 |
+| OVERLAY-history-lead | [report](r48/W14-OVERLAY-history-lead.md) | complete 322.9688 | 2200 | 3900 |
+| OVERLAY-history-recovery | [report](r48/W14-OVERLAY-history-recovery.md) | complete 317.8750 | 2200 | 3900 |
+| OVERLAY-history-short | [report](r48/W14-OVERLAY-history-short.md) | complete 312.6562 | 2200 | 3900 |
+| OVERLAY-history-middle | [report](r48/W14-OVERLAY-history-middle.md) | complete 315.9219 | 2200 | 3900 |
+| OVERLAY-placebo-immediate | [report](r48/W14-OVERLAY-placebo-immediate.md) | complete 319.4844 | 650 | 1600 |
+| OVERLAY-placebo-lead | [report](r48/W14-OVERLAY-placebo-lead.md) | complete 307.8750 | 650 | 1600 |
+| OVERLAY-placebo-recovery | [report](r48/W14-OVERLAY-placebo-recovery.md) | complete 317.3125 | 650 | 1600 |
+| OVERLAY-placebo-short | [report](r48/W14-OVERLAY-placebo-short.md) | complete 316.6875 | 650 | 1600 |
+| OVERLAY-placebo-middle | [report](r48/W14-OVERLAY-placebo-middle.md) | complete 314.8906 | 650 | 1600 |
+| OVERLAY-displacement-immediate | [report](r48/W14-OVERLAY-displacement-immediate.md) | complete 19.1406 | 360 | 900 |
+| OVERLAY-displacement-lead | [report](r48/W14-OVERLAY-displacement-lead.md) | complete 19.6719 | 360 | 900 |
+| OVERLAY-displacement-recovery | [report](r48/W14-OVERLAY-displacement-recovery.md) | complete 18.3281 | 360 | 900 |
+| OVERLAY-displacement-short | [report](r48/W14-OVERLAY-displacement-short.md) | complete 19.6719 | 360 | 900 |
+| OVERLAY-displacement-middle | [report](r48/W14-OVERLAY-displacement-middle.md) | complete 18.8906 | 360 | 900 |
+| OVERLAY-retention-immediate | [report](r48/W14-OVERLAY-retention-immediate.md) | complete 155.7031 | 700 | 1800 |
+| OVERLAY-retention-lead | [report](r48/W14-OVERLAY-retention-lead.md) | complete 153.8906 | 700 | 1800 |
+| OVERLAY-retention-recovery | [report](r48/W14-OVERLAY-retention-recovery.md) | complete 157.6094 | 700 | 1800 |
+| OVERLAY-retention-short | [report](r48/W14-OVERLAY-retention-short.md) | complete 154.3750 | 700 | 1800 |
+| OVERLAY-retention-middle | [report](r48/W14-OVERLAY-retention-middle.md) | complete 158.2031 | 700 | 1800 |
+| PARAGON-bridge-mixture | [report](r48/W14-PARAGON-bridge-mixture.md) | complete 206.3750 | 1100 | 2400 |
+| PARAGON-bridge-simplex | [report](r48/W14-PARAGON-bridge-simplex.md) | complete 199.9375 | 1100 | 2400 |
+| PARAGON-bridge-centers | [report](r48/W14-PARAGON-bridge-centers.md) | complete 171.6562 | 1100 | 2400 |
+| PARAGON-bridge-factors | [report](r48/W14-PARAGON-bridge-factors.md) | complete 163.0938 | 1100 | 2400 |
+| PARAGON-bridge-ordinal | [report](r48/W14-PARAGON-bridge-ordinal.md) | complete 62.1562 | 1100 | 2400 |
+| BST2009-aggregate | [report](r48/W14-BST2009-aggregate.md) | complete 2.0156 | 50 | 240 |
 
 ## Coverage and reopening conditions
 
