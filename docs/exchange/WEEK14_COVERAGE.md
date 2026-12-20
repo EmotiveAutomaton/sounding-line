@@ -1,6 +1,6 @@
 # Week 14 · How much of the sheet has been done?
 
-This is an estimate of scope through the paired ordinal checks for overlapping profiles and the 0056 mixture check for separated profiles. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
+This is an estimate of scope through the two diary crossover comparisons and the 0056 center stress check. The [work sheet](../design/stage-15/week14/SHEET_2026-12-19.md) names 25 distinct rows. The two family headings OVERLAY and SPOTLIGHT introduce their respective rows. Repeated simulations, reruns and repairs do not create additional rows. The [live return](WEEK14_RETURN.md) counts individual units and links to their receipts.
 
 **Estimated scope covered is 33 of 75 milestones, or 44.0%.** Each row has equal weight. The first milestone is a filed source or clock check, the second a first substantive comparison, and the third a reviewed disposition for the full requested scope, including the required rivals, checks or documented fallback. A comparison includes its input check. This is a planning convention, not a percentage of CPU time. At this snapshot 20 rows have evidence, 13 have reached a first comparison and none is credited for final closure. Five rows have no filed unit. The two daily calendars each earn one milestone for the clock check. Larger simulation banks may consume much of the available time without changing this count.
 
@@ -12,7 +12,7 @@ This is an estimate of scope through the paired ordinal checks for overlapping p
 | PARAGON-acts | 2 | Go beyond form routing to next actions and a separate observation model, with availability checked before the target. |
 | PARAGON-stability | 2 | Complete the matched low-dimensional searches, distinguish overlapping profiles and independently check the fitting route. |
 | PARAGON-transfer | 2 | Extend the frozen diary reference to eligible time-use years and held activity families. |
-| PARAGON-crossover | 2 | The [0056 comparison](r48/W14-PARAGON-crossover-0056.md) checks matched exposure and pleasure. Verify the companion 0057 contrast, flexible rivals and replication. The common fields omit loneliness and comfort. |
+| PARAGON-crossover | 2 | The [0056](r48/W14-PARAGON-crossover-0056.md) and [0057](r48/W14-PARAGON-crossover-0057.md) checks cover the shared adverse items. Only 0057 adds respect and comfort. Flexible rivals and replication remain open. |
 | OVERLAY-game | 2 | Add the full history rival, timing and personal opposition comparisons. Keep measured effort separate from choice. |
 | OVERLAY-stack | 0 | Check reuse terms and the editor, opportunity and revision order before constructing histories. |
 | OVERLAY-coauthor | 0 | Verify same-writer chronology, a baseline, a replacement and a later opportunity. Keep within-session estimates separate. |
@@ -225,3 +225,9 @@ Five jobs were running and 23 ready. The 0057 crossover retains its original est
 The [0056 ordinal check](r48/W14-PARAGON-overlap-ordinal-0056.md) completes the comparison for overlapping profiles alongside [0057](r48/W14-PARAGON-overlap-ordinal-0057.md). The [0056 mixture check](r48/W14-PARAGON-separated-mixture-0056.md) brings the count for separated profiles to nine of ten. Its 0057 counterpart missed the start deadline. Both checks extend the existing stability comparison. A full assessment still requires the remaining profile checks and an independent review of the fits.
 
 Five workers were busy, 14 jobs ready and 19 outside their start windows. Three 0057 factor jobs passed their deadline at 10:32:20 UTC. Four 0056 mixture jobs also passed their start deadline at 10:40:40 UTC. The ready work represents 11.2 to 15.6 CPU-hours using measured timings for the same method and diary. Only the 0057 crossover retains its original estimate. The usable time to the Sunday cutoff was 14.1 CPU-hours. The threefold reserve target was 42.3 hours, leaving a deficit of 26.8 to 31.2 CPU-hours. The 162 registered jobs are built. Unbuilt comparisons and external dependencies contribute no ready hours. Further start deadlines can reduce the usable queue.
+
+## December 20 at 11:07 UTC
+
+The [0056 center check](r48/W14-PARAGON-stress1-centers-0056.md) tests how the fitted profiles respond to missing reports and a heavier concentration at the bottom of the scale. Its 0057 counterpart is running. The [0057 crossover](r48/W14-PARAGON-crossover-0057.md) completes the two registered diary comparisons. The extra respect and comfort comparison uses fields available in 0057 only. Both diaries were previously examined. Neither comparison closes the full row.
+
+Five workers were active, 12 jobs ready and 19 outside their start windows. All 12 have observed timings for the same method and diary. They represent 9.9 to 14.3 CPU-hours against 12.2 usable hours before the Sunday cutoff. The threefold reserve target was 36.7 hours, a shortfall of 22.4 to 26.8 CPU-hours. Four 0056 simplex jobs need a slot before 11:14 UTC.

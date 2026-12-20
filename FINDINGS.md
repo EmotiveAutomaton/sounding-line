@@ -105073,4 +105073,42 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. Simulated item responses on exposed schedules. The generators share opportunity counts and ordinal thresholds with the source. They cannot establish the real number of feelings. A duplicate vertex leaves predictions unchanged.
 
 PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-overlap-ordinal-0056.md).
+
+### S15-W14-PARAGON-crossover-0057
+
+Do reported feelings differ between equally intense contexts within the same person in 0057? Matched contexts may give opposite differences for two of the four feelings. Concurrent pleasantness may also create a crossing.
+
+**Method.** Subtract ignored or sidelined from criticised or upstaged. In 0057 also subtract comfort from respect. Match the high side by maximum rating within person, first alone and then within pleasure bins. Weight a cell by the smaller count. Average people equally. Joint intervals use the maximum deviation across four outcomes in 2,000 person resamples. [Operator](../../../runners/drive/cards/week14_selection.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All interactions | 39873 |  reports |
+| Adverse complete | 39873 |  reports |
+| Adverse exposure matched contributors | 257 |  people |
+| Adverse exposure matched weight per side | 400 |  reports |
+
+Description. Simultaneous within-person contrast only. Conditioning on a consequence can create opposite differences. Replication and nonlinear rivals are outstanding. Pleasure is simultaneous and may follow the encounter. Matching it can induce a crossing. Sadness differs from loneliness. There is no independent sample or test of the full nonlinear rivals here.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-crossover-0057.md).
+
+### S15-W14-PARAGON-stress1-centers-0056
+
+How often does centers flag an extra direction under adverse observation in 0056 and rank1? Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.
+
+**Method.** Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+| Size 1 flagged | 0 |  worlds |
+
+Description. Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient. The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.
+
+PARAGON · Infrastructure. No new theoretical claim. Keep the primary outcome separate from coverage. Complete the independent rival and clock checks. No curator decision is needed. [Report](docs/exchange/r48/W14-PARAGON-stress1-centers-0056.md).
 <!-- End Week 14 evidence -->

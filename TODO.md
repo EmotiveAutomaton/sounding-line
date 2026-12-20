@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Both diary crossover checks and the 0056 center stress check
+
+The 0057 crossover completed its block. Retain the shared diary contrasts separately from the 0057-only comparison. Check the remaining 0057 center run, both factor stress tests and both 0056 overlap runs on completion. Reconcile four simplex starts against 11:14 UTC and two center starts against 11:39 UTC. Keep unstarted IDs without charge.
+
 ## December 20 · Ordinal checks for overlapping profiles on both diaries
 
 The 0056 overlap checks using centers and factors now have workers. Check their receipts and the three stress tests as they finish. Four 0056 mixture jobs also passed their start deadline at 10:40:40 UTC. Four 0056 simplex jobs need to start before 11:14 UTC. Retain unstarted IDs and charges separately for both Sunday handoffs.

@@ -23624,5 +23624,39 @@
     "status": "Aggregate release",
     "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
     "class": "P"
+  },
+  "W14-PARAGON-crossover-0057": {
+    "week": 14,
+    "question": "Do reported feelings differ between equally intense contexts within the same person in 0057?",
+    "short": "Do reported feelings differ between equally intense contexts within the same person in 0057?",
+    "record": "results/phase_2_4_stage_15/WEEK14/PARAGON-crossover-0057.json",
+    "prediction": "Matched contexts may give opposite differences for two of the four feelings. Concurrent pleasantness may also create a crossing.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Common support and adverse observation](../../design/stage-15/week14/SELECTION.md).",
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Diary 0057. Complete interactions for each comparison and contributors with both kinds of report.",
+    "method": "Subtract ignored or sidelined from criticised or upstaged. In 0057 also subtract comfort from respect. Match the high side by maximum rating within person, first alone and then within pleasure bins. Weight a cell by the smaller count. Average people equally. Joint intervals use the maximum deviation across four outcomes in 2,000 person resamples. [Operator](../../../runners/drive/cards/week14_selection.py).",
+    "verdict": "description",
+    "basis": "Simultaneous within-person contrast only. Conditioning on a consequence can create opposite differences. Replication and nonlinear rivals are outstanding.",
+    "limit": "Pleasure is simultaneous and may follow the encounter. Matching it can induce a crossing. Sadness differs from loneliness. There is no independent sample or test of the full nonlinear rivals here.",
+    "headline": "All interactions",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
+  },
+  "W14-PARAGON-stress1-centers-0056": {
+    "week": 14,
+    "question": "How often does centers flag an extra direction under adverse observation in 0056 and rank1?",
+    "short": "How often does centers flag an extra direction under adverse observation in 0056 and rank1?",
+    "record": "results/phase_2_4_stage_15/WEEK14/PARAGON-stress1-centers-0056.json",
+    "prediction": "Stable additional directions should be infrequent in one- and two-index worlds. Three well-separated profiles may support a second direction.",
+    "source": "[Design](../../design/stage-15/week14/DESIGN.md) and [source dictionary](../../design/stage-15/week14/FIELDS.md). [Common support and adverse observation](../../design/stage-15/week14/SELECTION.md). [Generated comparison](../../design/stage-15/week14/WORLDS.md).",
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Simulated ordinal reports on 16580 of 17969 eligible schedules from 294 people in 0056.",
+    "method": "Thin reports by cue and increase bottom-category mass. Fit every supported size in 200 generated sets. Cross people with withheld situations. Flag a larger size for gain above .005 nats with positive lower bound and median match at least .85 on at least 90 of 100 splits. Use 2,000 resamples within and between worlds. [Operator](../../../runners/drive/cards/week14_selection.py).",
+    "verdict": "description",
+    "basis": "Generated responses on the original opportunity grid. Over ten flags in a rank bank of 200 prevents interpretation. Passing one bank is insufficient.",
+    "limit": "The stress changes both the opportunity mix and the response floor. Neither is an observed cause. These screens cannot establish a number of feelings.",
+    "headline": "Flagged searches",
+    "status": "Aggregate release",
+    "withheld": "No source records, keys, fitted weights or individual forecasts are released. A separate source review would be required.",
+    "class": "P"
   }
 }

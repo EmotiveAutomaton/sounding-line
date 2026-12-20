@@ -1,0 +1,278 @@
+{
+  "unit": "PARAGON-crossover-0057",
+  "attempt": "PARAGON-crossover-0057",
+  "completed": "2026-12-20T11:06:30.171843+00:00",
+  "terminal_sha256": "f3792a0f7c0953b688cf94c673833a30e9f9b349f3c9f5977784e80f721c2ad6",
+  "result_sha256": "83b294ea449552cde905d80da73ed20e861ba231cb20a971bb414eeb1b99b82e",
+  "review_sha256": "7ea99fd084cd2cc8cdfb4deece4a1f9f52e81862b97b26bb742b3e4aaac8e49f",
+  "cost_cpu_seconds": 2.21875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Adverse exposure matched angry": [
+        0.24119816564758212,
+        0.7256293928725834
+      ],
+      "Adverse exposure matched proud": [
+        0.008112114755110977,
+        0.4925433419801123
+      ],
+      "Adverse exposure matched relaxed": [
+        -0.5641922459295999,
+        -0.07976101870459862
+      ],
+      "Adverse exposure matched sad": [
+        -0.08041976786723853,
+        0.4040114593577628
+      ],
+      "Adverse pleasure matched angry": [
+        0.09512914230019504,
+        0.7181749512670565
+      ],
+      "Adverse pleasure matched proud": [
+        -0.10255604288499018,
+        0.5204897660818713
+      ],
+      "Adverse pleasure matched relaxed": [
+        -0.5638133528265106,
+        0.05923245614035083
+      ],
+      "Adverse pleasure matched sad": [
+        -0.29115253411306036,
+        0.3318932748538011
+      ],
+      "Positive exposure matched angry": [
+        -0.12478351325149208,
+        0.16523055502088174
+      ],
+      "Positive exposure matched proud": [
+        0.02776511598768075,
+        0.3177791842600546
+      ],
+      "Positive exposure matched relaxed": [
+        -0.18872632532691663,
+        0.10128774294545718
+      ],
+      "Positive exposure matched sad": [
+        -0.23609565376980368,
+        0.05391841450257012
+      ],
+      "Positive pleasure matched angry": [
+        -0.19644971067292508,
+        0.14345406676656688
+      ],
+      "Positive pleasure matched proud": [
+        -0.04274711333639916,
+        0.2971566641030928
+      ],
+      "Positive pleasure matched relaxed": [
+        -0.2558834287405717,
+        0.08402034869892025
+      ],
+      "Positive pleasure matched sad": [
+        -0.2456103539317826,
+        0.09429342350770935
+      ]
+    },
+    "limit": "Pleasure is simultaneous and may follow the encounter. Matching it can induce a crossing. Sadness differs from loneliness. There is no independent sample or test of the full nonlinear rivals here.",
+    "method": "Subtract ignored or sidelined from criticised or upstaged. In 0057 also subtract comfort from respect. Match the high side by maximum rating within person, first alone and then within pleasure bins. Weight a cell by the smaller count. Average people equally. Joint intervals use the maximum deviation across four outcomes in 2,000 person resamples.",
+    "question": "Do reported feelings differ between equally intense contexts within the same person in 0057?",
+    "reading": "Description",
+    "rows": [
+      [
+        "All interactions",
+        39873,
+        "reports"
+      ],
+      [
+        "Adverse complete",
+        39873,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched contributors",
+        257,
+        "people"
+      ],
+      [
+        "Adverse exposure matched weight per side",
+        400,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched unmatched mass",
+        39073,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched angry",
+        0.4834137792600828,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched sad",
+        0.16179584574526212,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched proud",
+        0.25032772836761163,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched relaxed",
+        -0.3219766323170993,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched contributors",
+        114,
+        "people"
+      ],
+      [
+        "Adverse pleasure matched weight per side",
+        152,
+        "reports"
+      ],
+      [
+        "Adverse pleasure matched unmatched mass",
+        39569,
+        "reports"
+      ],
+      [
+        "Adverse pleasure matched angry",
+        0.40665204678362576,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched sad",
+        0.02037037037037037,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched proud",
+        0.20896686159844055,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched relaxed",
+        -0.2522904483430799,
+        "rating steps"
+      ],
+      [
+        "Positive complete",
+        39873,
+        "reports"
+      ],
+      [
+        "Positive exposure matched contributors",
+        428,
+        "people"
+      ],
+      [
+        "Positive exposure matched weight per side",
+        812,
+        "reports"
+      ],
+      [
+        "Positive exposure matched unmatched mass",
+        38249,
+        "reports"
+      ],
+      [
+        "Positive exposure matched angry",
+        0.02022352088469483,
+        "rating steps"
+      ],
+      [
+        "Positive exposure matched sad",
+        -0.09108861963361678,
+        "rating steps"
+      ],
+      [
+        "Positive exposure matched proud",
+        0.17277215012386765,
+        "rating steps"
+      ],
+      [
+        "Positive exposure matched relaxed",
+        -0.04371929119072972,
+        "rating steps"
+      ],
+      [
+        "Positive pleasure matched contributors",
+        280,
+        "people"
+      ],
+      [
+        "Positive pleasure matched weight per side",
+        506,
+        "reports"
+      ],
+      [
+        "Positive pleasure matched unmatched mass",
+        38861,
+        "reports"
+      ],
+      [
+        "Positive pleasure matched angry",
+        -0.0264978219531791,
+        "rating steps"
+      ],
+      [
+        "Positive pleasure matched sad",
+        -0.07565846521203663,
+        "rating steps"
+      ],
+      [
+        "Positive pleasure matched proud",
+        0.12720477538334682,
+        "rating steps"
+      ],
+      [
+        "Positive pleasure matched relaxed",
+        -0.08593154002082573,
+        "rating steps"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases. Diary 0057. Complete interactions for each comparison and contributors with both kinds of report.",
+    "sizes": {
+      "Adverse exposure matched angry": 257,
+      "Adverse exposure matched proud": 257,
+      "Adverse exposure matched relaxed": 257,
+      "Adverse exposure matched sad": 257,
+      "Adverse pleasure matched angry": 114,
+      "Adverse pleasure matched proud": 114,
+      "Adverse pleasure matched relaxed": 114,
+      "Adverse pleasure matched sad": 114,
+      "Positive exposure matched angry": 428,
+      "Positive exposure matched proud": 428,
+      "Positive exposure matched relaxed": 428,
+      "Positive exposure matched sad": 428,
+      "Positive pleasure matched angry": 280,
+      "Positive pleasure matched proud": 280,
+      "Positive pleasure matched relaxed": 280,
+      "Positive pleasure matched sad": 280
+    }
+  },
+  "operator_pins": {
+    "week14.py": "f75130e41ffe714b0976d8d4ecb033e4efbb3402187ee496104e6dc1895d4a9a",
+    "week14_common.py": "6b8492a3e8566e627cb25d71dc5c3f5894a709388ad85acd974087a1a54bbc84",
+    "week14_diary.py": "442ae2414bee070293b2e5a99d3dc7bea655544c64e0674c131009302f9571c8",
+    "week14_selection.py": "4d516202514abd79662caa142f39da22409b845cb2aadfaad5d855609961bb47",
+    "week14_transport.py": "3c851dec5750e4951ce399f26062d5d731bb564a4e24df8d1d40aebc25564385",
+    "week14_worlds.py": "ecfffb82c2646ca65c078a2af053799141a2a2e44f3b2422b59f47cc4049e2fa",
+    "week14_block.py": "ab1d579c81108ac2deb46093f64b524505a60abd0f6fc25672bdfd49ea279736",
+    "week14_reserve.py": "7e39f6c6021b7310d3d263c1ea04f2b70006418cb68042156cd7dc536efffd75",
+    "week14_scaled.py": "33f82d4bfdc0bc5507430c22d2433d8f538b5f7f7f566f8aaea18fb7597270dd"
+  },
+  "design": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+  "additional_design_pins": {
+    "COMMON_FIELDS.md": "22672627a0000236d2c66cba92104dc8c08fbe30515ce29feaec928ae7b59e06",
+    "DESIGN.md": "930803c53c45d5ece94bee4bcf42eeca833210052e0912fa6edec251af2d3219",
+    "FIELDS.md": "221e8f5c54965e052afbc2790c2590016abcff3fab3d973af1bb23b0b13be6a6",
+    "RESERVE.md": "bd39375b272489411c9bcef7d86a9119cc1321bfc24022d82eac50574fc171b6",
+    "SELECTION.md": "6483170750f76eb77e12bc03071454eeb2a541b8fb59a364d9966ccc41231940",
+    "SHEET_2026-12-19.md": "c8279460756a18bccb51cedb12f820f0dbb79323cdb60baa4be243584101d91d"
+  }
+}
