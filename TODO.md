@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 20 · Overlapping centers and a curved ordinal comparison
+
+Verify the remaining curved comparisons and stress checks as they finish. Check admission for the last 0056 factor run before 12:12:20 UTC. Keep the 24 missed starts separate from completed comparisons for both Sunday returns.
+
 ## December 20 · Factor checks for overlapping profiles and uneven reporting
 
 Verify the 0056 overlap center and factor stress runs, both curved ordinal checks and the 0056 curved center check as they finish. Reconcile the 0056 rank-two center stress start against 11:39 UTC and the two 0056 factor starts against 12:12:20 UTC. Retain the original IDs for missed starts without charge.
