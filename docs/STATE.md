@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 21 · Issue B
+
+The [current registration](design/stage-15/week15/REGISTRATION_B.md) supersedes the first issue. No closing time, stop ladder, thinning or CPU ceiling applies. Keep the original T0, verified binds and completed controls. [The return](exchange/WEEK15_RETURN.md) lists the full roster and all six lead dispositions. The [operating record](../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) distinguishes reservations from starts. Use the issue B supervisor for all new attempts. Publish each checked lead as it lands, then close the exchange once the ordered reserve is exhausted.
+
 ## December 21 · Main comparisons and named reserves
 
 The [return](exchange/WEEK15_RETURN.md) records the six protected comparisons, closure counts and independent checks. The observed bargaining and revision comparisons have separate implementations. The lag and preemption screens did not open a protected diary contrast. The [operating record](../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) lists each failed attempt, cost and repair. The last main job is a single CPU worker refitting the fourteen original tables over 200 joint permutations. Continue the registered [independent replay reserve](design/stage-15/week15/R4.csv) within the same clock. No changes to previous releases.

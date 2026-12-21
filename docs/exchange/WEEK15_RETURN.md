@@ -1,8 +1,8 @@
 # Week 15 · Bargaining, marked choices and diary timing
 
-The work list remains open. 65 qualified units waiting and 5 active at the filing snapshot. The independent replay reserve is still being built.
+Issue B · 96 qualified units waiting and 5 active at the filing snapshot. Reserve work remains.
 
-2026-12-21T13:43:31.598971+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
+2026-12-21T14:02:55.528222+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
 
 **46/47 main units (97.9%)** with this release. Including 17 named reserve runs and 128 independent replays gives **77/192 (40.1%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
 
@@ -77,23 +77,23 @@ The work list remains open. 65 qualified units waiting and 5 active at the filin
 
 ### R4 independent replays
 
-The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 14 reports with an interval excluding zero. Fifteen had independent clock refits. Count-only checks leave the fitted comparison outstanding. Each remaining replay requires separate code and is subject to the reserve cutoff.
+The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 14 reports with an interval excluding zero. Fifteen had independent clock refits. Count-only checks leave the fitted comparison outstanding. Every remaining replay requires separate code. Keep discrepancies in the table until diagnosed.
 
 | Unit | State | Owner and opening condition |
 |---|---|---|
 | W15-R4-DYAD-casino | Landed with this release | [Matched](r48/W15-R4-DYAD-casino.md) |
 | W15-R4-DYAD-frontier | Landed with this release | [Matched](r48/W15-R4-DYAD-frontier.md) |
 | W15-R4-DYAD-live-offers | Landed with this release | [Matched](r48/W15-R4-DYAD-live-offers.md) |
-| W15-R4-LOOK-policy-direct-fixed | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-policy-flex-fixed | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-policy-flex-path | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-switch | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-two-resolved-joint | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-two-resolved-person | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-two-resolved-task | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-two-revealed-joint | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-two-revealed-person | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-LOOK-two-revealed-task | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-policy-direct-fixed | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-policy-flex-fixed | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-policy-flex-path | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-switch | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-two-resolved-joint | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-two-resolved-person | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-two-resolved-task | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-two-revealed-joint | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-two-revealed-person | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-two-revealed-task | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-MEANING-edit-clock | Blocked | Sounding Line · Independent source reconstruction and native qualification |
 | W15-R4-OVERLAY-displacement-immediate | Blocked | Sounding Line · Independent source reconstruction and native qualification |
 | W15-R4-OVERLAY-displacement-lead | Blocked | Sounding Line · Independent source reconstruction and native qualification |
@@ -107,17 +107,17 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-OVERLAY-retention-lead | Blocked | Sounding Line · Independent source reconstruction and native qualification |
 | W15-R4-OVERLAY-stack-edits | Blocked | Sounding Line · Independent source reconstruction and native qualification |
 | W15-R4-OVERLAY-writing-spaced | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-PARAGON-acts | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-PARAGON-bridge-centers | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-PARAGON-bridge-factors | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-PARAGON-bridge-mixture | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-PARAGON-bridge-ordinal | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-PARAGON-bridge-simplex | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-acts | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-bridge-centers | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-bridge-factors | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-bridge-mixture | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-bridge-ordinal | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-bridge-simplex | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-centers-0056.md) |
 | W15-R4-PARAGON-centers-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-centers-0057.md) |
-| W15-R4-PARAGON-common | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-PARAGON-crossover-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-PARAGON-crossover-0057 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-common | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-crossover-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-crossover-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-curved-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-curved-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-curved-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
@@ -128,7 +128,7 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-curved-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-curved-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-curved-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-discover | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-discover | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-factors-0056.md) |
 | W15-R4-PARAGON-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-factors-0057.md) |
 | W15-R4-PARAGON-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-mixture-0056.md) |
@@ -197,22 +197,22 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-stress2-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-stress2-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-stress2-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-transfer | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-adjacent-criticism-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-adjacent-criticism-0057 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-adjacent-disregard-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-adjacent-disregard-0057 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-calendar-0039 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-calendar-0072 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-certainty-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-certainty-0057 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-reactivation-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
-| W15-R4-REPAIR-role-within | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-transfer | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-adjacent-criticism-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-adjacent-criticism-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-adjacent-disregard-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-adjacent-disregard-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-calendar-0039 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-calendar-0072 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-certainty-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-certainty-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-reactivation-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-REPAIR-role-within | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-SPOTLIGHT-writing-history | Blocked | Sounding Line · Independent source reconstruction and native qualification |
 
 ## Six protected contrasts
 
-All six reuse inspected sources. Keep ineligible tests at one. Order the tails from smallest to largest and compare each to 0.05 divided by the number left. The first tail, 26/201, exceeds 0.05/6, so no test clears the family threshold. Later thresholds are printed for audit. The two observed comparisons have independent checks. A held comparison has no observed estimate or interval.
+All six reuse inspected sources. Keep ineligible tests at one. Order the tails from smallest to largest and compare each to 0.05 divided by the number left. The first tail, 26/201, exceeds 0.05/6, so no test clears the family threshold. Later thresholds are printed for audit. The two observed comparisons have independent [bargaining](r48/W15-CHECK15-mediator.md) and [revision](r48/W15-CHECK15-stack.md) checks. A held comparison has no observed estimate or interval.
 
 | Test | Estimate [95% interval] | Bank | Holm step, tail and threshold | Reading | Exposure | Pursuit | Warrant |
 |---|---|---|---|---|---|---|---|
@@ -265,10 +265,10 @@ The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted gen
 
 ## Capacity and next work
 
-T0 was 12:20:18 UTC on December 21. The first 66 completed runs took 1.39 elapsed hours including implementation, or 47.6 units per hour. Admission accounting through this snapshot includes 112953.42 CPU-seconds charged or reserved, including 7250.42 for checks. The latter includes a conservative 7,200-second allowance for external consistency checks and report validation. This allowance is reserved, not a measurement. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.
+T0 was 12:20:18 UTC on December 21. The first 66 completed runs took 1.71 elapsed hours including implementation, or 38.6 units per hour. Settled attempts and recorded overhead total 1760.97 CPU-seconds, including 613.83 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
 
 The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. The independent replays cover bargaining and crossed diary predictions first, followed by 70 complete simulated searches. Additional work includes the diary transfers and choice models. Treat a discrepancy as unresolved even where the independent audit is filed.
 
-Five available slots would require 360 CPU-hours for three times the next day. The entire unspent scientific allowance is smaller. No unqualified builder, exclusive alternative or outside request contributes ready hours. The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21.md#4-opens-when) have no committed hours.
+The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21_B.md#4-opens-when) remain separate from the registered roster. The five CPU workers share slots with other projects.
 
-The lead cutoff is December 25 at 02:00 UTC. New starts stop at 14:00 UTC, workers park at 15:30, results freeze at 16:15 and the verified return is due at 17:00 UTC.
+File each protected contrast with its control and independent check. The closing exchange follows the last recorded disposition and the end of the ordered reserve.

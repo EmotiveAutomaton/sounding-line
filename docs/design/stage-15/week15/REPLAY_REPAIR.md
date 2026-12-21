@@ -1,0 +1,5 @@
+# Independent checks of the timing comparisons
+
+Rebuild the original observation masks with no interpolation. For the generated pulse checks, use only item presence on the two 13-day schedules, keep day gaps, generate responses on the original rating grids and take exact binomial limits across 200 simulations. Verify the detrending by testing the contrast against both constant and time.
+
+For observed comparisons take same-day neighbors before exclusions. Require strictly positive gaps and complete values. Preserve the original role-category criteria, the direction reversal, grade bands, training-only reference fit, decay grid and penalty grid. Use respondents as the sampling unit. Check a constructed sequence crossing a day gap and respondent boundary, then check the six-level forecast on balanced answers with no predictors. Neither the clock nor a role code establishes the timing of an event or the identity of the other person. The original references and the independent estimates are both retained if they disagree. Each comparison has a 7,200 CPU-second ceiling.

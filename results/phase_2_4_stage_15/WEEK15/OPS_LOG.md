@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-21T13:43:31.598971+00:00 · Opening registration 12:20:18 UTC on December 21. The new allowance is independent of Week 14. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-21T14:02:55.528222+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 

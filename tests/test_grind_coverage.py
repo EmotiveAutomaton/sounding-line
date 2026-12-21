@@ -68,6 +68,19 @@ def test_evidence_expires_and_held_lanes_do_not_block_independent_work(roster):
     assert actionable(state, "owner", now=now + timedelta(days=2)) == []
 
 
+def test_open_registration_still_checks_review_dates(roster):
+    _, state, data = roster
+    data["until"] = None
+    path = state / "work-coverage.json"
+    path.write_text(json.dumps(data))
+    later = datetime.now(timezone.utc) + timedelta(days=60)
+    assert actionable(state, "owner", now=later) == [
+        "Spark SM1: build", "local KP1: verify the expired running disposition"]
+    data["active"] = False
+    path.write_text(json.dumps(data))
+    assert actionable(state, "owner", now=later) == []
+
+
 def test_explicit_pause_and_ordinary_completed_handoffs(roster):
     _, state, data = roster
     data["active"] = False

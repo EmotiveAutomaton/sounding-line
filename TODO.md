@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 21 · Issue B
+
+Use [the amended registration](docs/design/stage-15/week15/REGISTRATION_B.md) for every remaining study. Finish the joint tally and the independent R4 replays. A frozen comparison with a discrepancy needs a diagnosis, with both versions retained. Keep the roster and lead checks current in [the return](docs/exchange/WEEK15_RETURN.md). Complete the second exchange leaf when all entries have a recorded disposition. No scheduled stop.
+
 ## December 21 · Week 15
 
 Use the [full unit roster](docs/exchange/WEEK15_RETURN.md) and [independent replay inventory](docs/design/stage-15/week15/R4.csv). Check the joint trait tally against the fourteen original ordinal tables. The first three reserve tiers have a disposition. Reconstruct the outstanding Week 14 comparisons independently, keeping the first mismatch and both receipts. Maintain the lag, preemption, route and re-acceptance closures. See [the registration](docs/design/stage-15/week15/SHEET_2026-12-21.md) for the stops and external inputs.

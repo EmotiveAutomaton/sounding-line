@@ -65,7 +65,11 @@ qualified-event primaries from the separately labelled all-report preflight
 reference. New runtime admission requires its own verified transition. No
 theory text changes merely on packet arrival. Wake policy remains unchanged.
 
-**Current sheet: [Week 15, December 21](docs/design/stage-15/week15/SHEET_2026-12-21.md).** This is a fresh CPU-only registration. Keep the [Week 14 sheet](docs/design/stage-15/week14/SHEET_2026-12-19.md) and [Week 13 Sunday handoff](docs/design/stage-15/week13/SHEET_2026-12-18.md) beside it, with earlier receipts and clocks intact. Gear 2 permits at most five local CPU workers subject to live controls and peer reservations. No GPU.
+**Current sheet: [Week 15, December 21, issue B](docs/design/stage-15/week15/SHEET_2026-12-21_B.md).** This is a fresh CPU-only registration. Keep the [Week 14 sheet](docs/design/stage-15/week14/SHEET_2026-12-19.md) and [Week 13 Sunday handoff](docs/design/stage-15/week13/SHEET_2026-12-18.md) beside it. Gear 2 admits at most five local CPU workers under live controls and peer reservations, with one numerical thread each. No GPU.
+
+**Standing rule, December 21, amendment JA.** Current and future Sounding Line sheets, registrations and permits have no closing time, stop ladder, hour limit or CPU ceiling. Record none where earlier templates ask for one. Never stop, park, thin or drop a study on those grounds. Historical receipts stay as filed. Run a ready unit as soon as its scientific prerequisites, authorization, live equipment, source and privacy checks permit. Retain resource safety, fault recovery, actual CPU accounting, full checks and filing for each unit. Document a run beyond ten times its timed projection and investigate faults. A forecast alone cannot stop a run. Wake times are for inspection only.
+
+File the roster when the binds finish. Refresh it and report each lead with its control and independent check as it lands. No final-packet hold. Work through the ordered reserve. Record the empty time and issue the closing return and exchange when every unit is landed or closed with its count and the reserve is complete. This rule supersedes older calendar, cost and batching defaults below.
 
 Historical Week 5 packet. Its sections 2 and 4 add table-card admission, packet fixtures,
 the activation log and a fixed review order with three explicitly commissioned

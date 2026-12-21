@@ -19,8 +19,9 @@ def actionable(state, owner, *, now=None, include_in_progress=False):
         if payload["owner"] != owner or not payload["active"]:
             return []
         instant = now or datetime.now(timezone.utc)
-        deadline = datetime.fromisoformat(payload["until"])
-        if instant >= deadline:
+        # An explicit null keeps dependency-driven commissions visible.
+        # Review dates still bring stale evidence back to the owner.
+        if payload["until"] is not None and instant >= datetime.fromisoformat(payload["until"]):
             return []
         actions = []
         for row in payload["work"]:

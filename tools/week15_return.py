@@ -4,10 +4,10 @@ from datetime import datetime,timezone
 from pathlib import Path
 from runners.drive.cards import week15 as w
 from runners.stage14.common import read,freeze,atomic,REPO,now,filehash
-from tools import week15_block as q,week15_index as index,r48_reports as rr
+from tools import week15_follow as q,week15_index as index,r48_reports as rr
 from tools.week11_reports import field,save
 
-from tools.week15_replay import register as register_replays
+from tools.week15_follow import register as register_replays
 NAMED=tuple(w.UNITS)[:64]
 REPLAYS=register_replays()
 w.require(len(NAMED)==64 and len(set(REPLAYS)|set(NAMED))==192,'Scope changed')
@@ -26,10 +26,17 @@ def verify(u):
     p=w.STATE/'reviews'/r['review']['review']
     review=read(p)
     job=read(d/'EXECUTE_JOB_USAGE.json')
+    if r.get('edition')=='B':
+        slot=read(d/'START.json')
+        w.require(slot['reservation_sha256']==filehash(d/'RESERVATION.json') and slot['review']==r['review']
+                  and slot['unit']==u and slot['threads']==1 and slot['cap'] is slot['deadline'] is None
+                  and review['pins'][str(q.SHEET)]==q.SHA and review['pins'][str(q.REGISTER)]==filehash(q.REGISTER)
+                  and review['edition']=='B' and r['cap'] is r['deadline'] is None,
+                  'Issue B admission mismatch')
     w.require(t['review']==filehash(p)==r['review']['hash'] and c['reservation_sha256']==filehash(d/'RESERVATION.json')
-        and job['exit_code']==0 and job['cpu_seconds']==c['cpu_seconds']<=r['cap'] and
+        and job['exit_code']==0 and 0<=job['cpu_seconds']==c['cpu_seconds'] and
         r['unit']==review['unit']==u and review['attempt']==d.name and review['pins'][str(w.SHEET)]==w.SHA
-        and r['campaign']=='W15' and r['threads']==1 and r['deadline']>=datetime.fromisoformat(t['at']).timestamp(),
+        and r['campaign']=='W15' and r['threads']==1 and datetime.fromisoformat(t['at'])>=datetime.fromisoformat(r['at']),
         'Invalid receipt '+u)
     w.require(all(n==1 for _,n in read(d/'THREADS.json')['pools']),'Threads')
     if u in ('PARETO-mediator-cal','CALLOUT-stack-cal','PARETO-separate-null','ARROW-place-cal','PREEMPT-cal','ARROW-lag-cal'):
@@ -47,6 +54,11 @@ def verify(u):
                 z=read(d/f'world-{i:03}.json')
                 w.require(z['world']['index']==i and z['review']==t['review'] and z['unit']==u and
                     z['digest']==hashlib.sha256(json.dumps(z['world'],sort_keys=True).encode()).hexdigest(),'Invalid checkpoint')
+    if u.startswith('R4-LOOK-policy'):
+        w.require(read(d/'PANELS.json')['done']==20,'Policy bank')
+        for i in range(20):
+            z=read(d/f'panel-{i:02}.json')
+            w.require(z['pins']==w.digest(review['pins']) and z['checksum']==w.digest(z['stats']),'Policy receipt')
     scope=('synthetic' if u=='PARETO-ask' else 'replay' if u.startswith(('CHECK15','R4-')) or u=='PARETO-anchor' else 'support' if u=='BIND' or u.endswith('-bind')
            else 'synthetic' if u.endswith(('-cal','-null')) else 'exposed')
     return dict(unit=u,attempt=d.name,completed=t['at'],terminal_sha256=filehash(d/'COMPLETE.json'),
@@ -118,7 +130,7 @@ def register(u,r):
         basis='The interval includes zero. The paired comparison cannot settle which regime predicts better.'
     return dict(week=15,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
           prediction=PRED.get(u,'Independent reconstruction must preserve the denominator, sign and three-place estimates.' if u.startswith(('CHECK','R4-')) else 'The registered comparison is described on its eligible panel.'),
-          source='[Registered design](../../design/stage-15/week15/SHEET_2026-12-21.md).',sample=x['sample'],method=x['method'],verdict='description',
+          source='[Registered design](../../design/stage-15/week15/SHEET_2026-12-21_B.md).',sample=x['sample'],method=x['method'],verdict='description',
           basis=basis+' Pursuit '+label+'. Warrant '+warrant+'.',limit=x['limit'],headline=x.get('headline',rows[0]['quantity']),status='Aggregate release',
           withheld='Only aggregates across the eligible contributors are released. Source records, text, grouping keys and fitted weights stay local.',
           **{'class':'P'})
@@ -215,7 +227,7 @@ def protected(recs):
         row[3]=f'{j+1}. {p:.5f} vs {alpha:.5f}, adjusted {adj:.5f}'
         w.require(adj>.05,'Review Holm decision')
     return ['','## Six protected contrasts','',
-        'All six reuse inspected sources. Keep ineligible tests at one. Order the tails from smallest to largest and compare each to 0.05 divided by the number left. The first tail, 26/201, exceeds 0.05/6, so no test clears the family threshold. Later thresholds are printed for audit. The two observed comparisons have independent checks. A held comparison has no observed estimate or interval.',
+        'All six reuse inspected sources. Keep ineligible tests at one. Order the tails from smallest to largest and compare each to 0.05 divided by the number left. The first tail, 26/201, exceeds 0.05/6, so no test clears the family threshold. Later thresholds are printed for audit. The two observed comparisons have independent [bargaining](r48/W15-CHECK15-mediator.md) and [revision](r48/W15-CHECK15-stack.md) checks. A held comparison has no observed estimate or interval.',
         '', '| Test | Estimate [95% interval] | Bank | Holm step, tail and threshold | Reading | Exposure | Pursuit | Warrant |','|---|---|---|---|---|---|---|---|',
         *['| '+' | '.join(v)+' |' for v in rows],'',
         'The [lag screen](r48/W15-ARROW-lag-base.md) admitted none of four arrows. The [sensitivity map](r48/W15-ARROW-lag-cal.md) found no detectable size at this layout. It cannot identify a sufficient diary length from one observed layout. The [sixteen-cell table](r48/W15-PREEMPT-table.md) remains descriptive.']
@@ -313,13 +325,21 @@ def roster(recs):
     total=len(recs)+len(closed_rows)
     elapsed=(end-q.REG['start_epoch'])/3600
     cost,checks=q.usage()
+    notices={}
+    for p in w.RAW.glob('*/FORECAST.json'):
+        r=read(p)
+        notices[read(p.parent/'RESERVATION.json')['unit']]=f"Measured {r['cpu']:.1f} CPU seconds. This exceeded ten times the {r['forecast']:.1f} second projection. {r['reason']}"
+    for v in (table,replay_table):
+        for i,line in enumerate(v):
+            unit=line.split('|')[1].strip().removeprefix('W15-')
+            if unit in notices:v[i]=line[:-1]+' '+notices[unit]+' |'
     lines=['# Week 15 · Bargaining, marked choices and diary timing','',
-       'The work list remains open. '+str(len(ready))+' qualified units waiting and '+str(len(active))+' active at the filing snapshot. The independent replay reserve is still being built.',
-       '',f'{stamp} · [Registration](../design/stage-15/week15/SHEET_2026-12-21.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)',
+       'Issue B · '+str(len(ready))+' qualified units waiting and '+str(len(active))+' active at the filing snapshot. '+('The ready list and reserve are empty as of '+stamp+'.' if total==alln else 'Reserve work remains.'),
+       '',f'{stamp} · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)',
        '',f'**{main}/{len(w.MAIN)} main units ({100*main/len(w.MAIN):.1f}%)** with this release. Including {len(rs)} named reserve runs and {len(r4)} independent replays gives **{total}/{alln} ({100*total/alln:.1f}%)**. These counts include {len(closed_rows)} formal closures. Only a verified remote report counts as a published result.',
        '', '## Unit status','', '| Unit | State | Evidence or owner and next action |','|---|---|---|',*table,
        '', '### R4 independent replays','',
-       'The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 14 reports with an interval excluding zero. Fifteen had independent clock refits. Count-only checks leave the fitted comparison outstanding. Each remaining replay requires separate code and is subject to the reserve cutoff.','',
+       'The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 14 reports with an interval excluding zero. Fifteen had independent clock refits. Count-only checks leave the fitted comparison outstanding. Every remaining replay requires separate code. Keep discrepancies in the table until diagnosed.','',
        '| Unit | State | Owner and opening condition |','|---|---|---|']
     lines.extend(replay_table)
     lines+=protected(recs)
@@ -335,12 +355,14 @@ def roster(recs):
     lines+=['| '+t+' | Held | Held | Held |' for t in ['Extraversion','Agreeableness','Neuroticism','Conscientiousness','Openness']]
     lines+=['','## Closed units','']+['- **'+k+'**. '+v for k,v in closed_rows.items()]
     lines+=['','## Capacity and next work','',
-       f'T0 was 12:20:18 UTC on December 21. The first {len(recs)} completed runs took {elapsed:.2f} elapsed hours including implementation, or {len(recs)/elapsed:.1f} units per hour. Admission accounting through this snapshot includes {cost:.2f} CPU-seconds charged or reserved, including {checks:.2f} for checks. The latter includes a conservative 7,200-second allowance for external consistency checks and report validation. This allowance is reserved, not a measurement. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.',
+       f'T0 was 12:20:18 UTC on December 21. The first {len(recs)} completed runs took {elapsed:.2f} elapsed hours including implementation, or {len(recs)/elapsed:.1f} units per hour. Settled attempts and recorded overhead total {cost:.2f} CPU-seconds, including {checks:.2f} for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.',
        '', 'The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. The independent replays cover bargaining and crossed diary predictions first, followed by 70 complete simulated searches. Additional work includes the diary transfers and choice models. Treat a discrepancy as unresolved even where the independent audit is filed.',
-       '', 'Five available slots would require 360 CPU-hours for three times the next day. The entire unspent scientific allowance is smaller. No unqualified builder, exclusive alternative or outside request contributes ready hours. The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21.md#4-opens-when) have no committed hours.',
-       '', 'The lead cutoff is December 25 at 02:00 UTC. New starts stop at 14:00 UTC, workers park at 15:30, results freeze at 16:15 and the verified return is due at 17:00 UTC.']
+       '', 'The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21_B.md#4-opens-when) remain separate from the registered roster. The five CPU workers share slots with other projects.',
+       '', 'File each protected contrast with its control and independent check. The closing exchange follows the last recorded disposition and the end of the ordered reserve.']
+    if 'ARROW-tally' in recs:
+        lines.extend(['','The [joint trait tally](r48/W15-ARROW-tally.md) covers fourteen fitted tables and 200 joint shuffles. It is a description outside the six protected contrasts.'])
     write(RELEASE,lines)
-    ops=['# Week 15 operating record','',stamp+' · Opening registration 12:20:18 UTC on December 21. The new allowance is independent of Week 14. One thread per worker, maximum five under the live Gear 2 controls. No GPU.',
+    ops=['# Week 15 operating record','',stamp+' · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.',
         '', '## Completed attempts','', '| Unit | Native completion UTC | CPU seconds | Review SHA-256 |','|---|---|---:|---|']
     for u,r in recs.items():
         ops.append(f"| {u} | {r['completed']} | {r['cost_cpu_seconds']:.4f} | {r['review_sha256']} |")
@@ -354,6 +376,10 @@ def roster(recs):
         for item in plan['items']:
             p=w.RAW/item['attempt']/'RESERVATION.json'
             if not p.exists():continue
+            if read(p).get('edition')=='B':
+                if read(p)['block']!=block.parent.name:continue
+                p=p.parent/'START.json'
+                if not p.is_file():continue
             delta=(datetime.fromisoformat(read(p)['at'])-datetime.fromisoformat(plan['at'])).total_seconds()
             upper+=delta
             ops.append(f"| {item['attempt']} | {delta:.3f} |")
@@ -384,7 +410,7 @@ def confirm():
     head=git('ls-remote','origin','refs/heads/main').split()[0]
     w.require(head==git('rev-parse','HEAD')==git('rev-parse','origin/main'),'Remote head changed')
     status=read(w.STATE/'CURRENT.json')
-    paths=[rr.SPECS,rr.DIGEST,RELEASE,*NS.glob('*'),OPS,w.PUB/'METHODS.md',w.SHEET,w.DESIGN/'R4.csv']
+    paths=[rr.SPECS,rr.DIGEST,RELEASE,*NS.glob('*'),OPS,w.PUB/'METHODS.md',w.SHEET,q.SHEET,w.DESIGN/'REGISTRATION_B.md',w.DESIGN/'R4.csv']
     for u in status['verified_local']:
         p=w.PUB/(u+'.json')
         w.require(verify(u)==read(p),'Changed aggregate')
