@@ -1,0 +1,134 @@
+{
+  "unit": "ARROW-persist",
+  "attempt": "ARROW-persist",
+  "completed": "2026-12-21T13:11:01.297273+00:00",
+  "terminal_sha256": "f82f67fabb2b933689c6707f91f97db8e50efdeaa63393dda862254c0da096f9",
+  "result_sha256": "d1e8a16b3f5c84832c6e787244942fa75a80a403866ea1264590e3c183a8b72d",
+  "review_sha256": "50b17581f8939755615035eb2e92b913999e75e815573c31da668e4e4e72cf41",
+  "cost_cpu_seconds": 3.171875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Agreeableness carry on low days": [
+        -0.05125811331839754,
+        0.06991984734822919
+      ],
+      "Agreeableness low pleasant additional carry": [
+        -0.05432663110822995,
+        0.10501230224341447
+      ],
+      "Conscientiousness carry on low days": [
+        -0.07827408410941852,
+        0.029609622456267255
+      ],
+      "Conscientiousness low pleasant additional carry": [
+        -0.10874412569385553,
+        0.042847116031979764
+      ],
+      "Extraversion carry on low days": [
+        -0.046297621260957884,
+        0.0652068870465837
+      ],
+      "Extraversion low pleasant additional carry": [
+        -0.11218820052872464,
+        0.0618446555553664
+      ],
+      "Neuroticism carry on low days": [
+        -0.02975006058824484,
+        0.07986022246717754
+      ],
+      "Neuroticism low pleasant additional carry": [
+        -0.0175231220169092,
+        0.14285822803747447
+      ],
+      "Openness carry on low days": [
+        -0.0426925607693934,
+        0.07091938448446586
+      ],
+      "Openness low pleasant additional carry": [
+        -0.03150266546303427,
+        0.12708493008815558
+      ]
+    },
+    "limit": "The diary records a rating. Serial dependence and a short observation span can distort within-person slopes.",
+    "method": "For people with at least ten consecutive-day pairs, define low as below personal mean pleasant. Center motivation within person. Regress next-day motivation on today’s, low, their product and interactions with one standardized trait at a time, person intercepts and person-clustered intervals.",
+    "question": "Does motivation persist differently by trait after a less pleasant day?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Consecutive pairs",
+        3626,
+        "day pairs"
+      ],
+      [
+        "Participants",
+        243,
+        "people"
+      ],
+      [
+        "Openness low pleasant additional carry",
+        0.04779113231256065,
+        "slope change per SD"
+      ],
+      [
+        "Openness carry on low days",
+        0.014113411857536229,
+        "slope change per SD"
+      ],
+      [
+        "Extraversion low pleasant additional carry",
+        -0.025171772486679116,
+        "slope change per SD"
+      ],
+      [
+        "Extraversion carry on low days",
+        0.009454632892812911,
+        "slope change per SD"
+      ],
+      [
+        "Agreeableness low pleasant additional carry",
+        0.02534283556759226,
+        "slope change per SD"
+      ],
+      [
+        "Agreeableness carry on low days",
+        0.009330867014915825,
+        "slope change per SD"
+      ],
+      [
+        "Neuroticism low pleasant additional carry",
+        0.06266755301028264,
+        "slope change per SD"
+      ],
+      [
+        "Neuroticism carry on low days",
+        0.02505508093946635,
+        "slope change per SD"
+      ],
+      [
+        "Conscientiousness low pleasant additional carry",
+        -0.032948504830937884,
+        "slope change per SD"
+      ],
+      [
+        "Conscientiousness carry on low days",
+        -0.024332230826575638,
+        "slope change per SD"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases · 0057."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_diary.py": "8b6cde8029d2fa82511c000ae2815510739fcbba9003b2e144eeda439ce898fe",
+    "week15_lag.py": "7c18c559f5a01ef0181695139bc3cc7d515b7cbbe2c121e172d83d3f1c5ef092",
+    "week15_preempt.py": "28c6e94840dfd20c07472df6d827970ded01b537838d5355d9611278ffb2c33f",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "DIARY.md": "e2e43582be529cbcb1951824ef1e10af966428e4f2c6bff1f16223c89f82701c",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

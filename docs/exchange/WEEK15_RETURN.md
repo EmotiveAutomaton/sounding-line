@@ -1,10 +1,10 @@
 # Week 15 · Bargaining, marked choices and diary timing
 
-The work list remains open. 0 reviewed successor candidates and 0 live units at the filing snapshot. The reserve has not run dry.
+The work list remains open. 0 qualified units waiting and 1 active at the filing snapshot. The independent replay reserve is still being built.
 
-2026-12-21T12:51:54.461154+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
+2026-12-21T13:23:09.042718+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
 
-**25/47 main units (53.2%)** with this release. Including 17 named reserve runs and 128 independent replays gives **25/192 (13.0%)**. These counts include 3 formal closures. Only a verified remote report counts as a published result.
+**46/47 main units (97.9%)** with this release. Including 17 named reserve runs and 128 independent replays gives **63/192 (32.8%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
 
 ## Unit status
 
@@ -29,51 +29,51 @@ The work list remains open. 0 reviewed successor candidates and 0 live units at 
 | W15-CALLOUT-stack-null | Landed with this release | [Report](r48/W15-CALLOUT-stack-null.md) |
 | W15-PARETO-separate | Landed with this release | [Report](r48/W15-PARETO-separate.md) |
 | W15-PARETO-separate-null | Landed with this release | [Report](r48/W15-PARETO-separate-null.md) |
-| W15-ARROW-lag-base | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-ARROW-lag-cal | Blocked | Sounding Line · Requires ARROW-lag-base |
-| W15-PREEMPT-cal | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-ARROW-lag | Blocked | Sounding Line · Requires ARROW-lag-cal |
-| W15-PREEMPT-table | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-PREEMPT-diary | Blocked | Sounding Line · Requires PREEMPT-table, PREEMPT-cal |
-| W15-CALLOUT-revert | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-COOL-edits | Blocked | Sounding Line · Build and qualify the registered runner |
+| W15-ARROW-lag-base | Landed with this release | [Report](r48/W15-ARROW-lag-base.md) |
+| W15-ARROW-lag-cal | Landed with this release | [Report](r48/W15-ARROW-lag-cal.md) |
+| W15-PREEMPT-cal | Landed with this release | [Report](r48/W15-PREEMPT-cal.md) |
+| W15-ARROW-lag | Landed by closure | Zero of four forward coefficients cleared five standard errors in 15,232 pairs. No lagged arrow to moderate. No planted size reached the sensitivity criterion. |
+| W15-PREEMPT-table | Landed with this release | [Report](r48/W15-PREEMPT-table.md) |
+| W15-PREEMPT-diary | Landed by closure | The largest plant was recovered in 21 of 200 diaries. At least 160 were required. |
+| W15-CALLOUT-revert | Landed with this release | [Report](r48/W15-CALLOUT-revert.md) |
+| W15-COOL-edits | Landed with this release | [Report](r48/W15-COOL-edits.md) |
 | W15-CHECK15-mediator | Landed with this release | [Report](r48/W15-CHECK15-mediator.md) |
 | W15-CHECK15-stack | Landed with this release | [Report](r48/W15-CHECK15-stack.md) |
-| W15-CHECK15-lag | Blocked | Sounding Line · Requires ARROW-lag |
-| W15-CHECK15-preempt | Blocked | Sounding Line · Requires PREEMPT-diary |
+| W15-CHECK15-lag | Landed by closure | Zero of three target estimates eligible for a second implementation. |
+| W15-CHECK15-preempt | Landed by closure | Zero observed lead contrasts opened after the recovery screen. |
 | W15-CHECK15-separate | Landed with this release | [Report](r48/W15-CHECK15-separate.md) |
 | W15-CHECK15-place | Landed by closure | No observed route table after the failed calibration. |
 | W15-CHECK15-ceiling | Landed with this release | [Report](r48/W15-CHECK15-ceiling.md) |
-| W15-PARETO-advocate | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-PARETO-ask | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-PARETO-accept | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-PARETO-reject | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-PARETO-misdirect | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-CALLOUT-reject-talk | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-CALLOUT-menu | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-CALLOUT-horizon | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-ARROW-persist | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-ARROW-lag-0056 | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-PREEMPT-0056 | Blocked | Sounding Line · Build and qualify the registered runner |
+| W15-PARETO-advocate | Landed with this release | [Report](r48/W15-PARETO-advocate.md) |
+| W15-PARETO-ask | Landed with this release | [Report](r48/W15-PARETO-ask.md) |
+| W15-PARETO-accept | Landed with this release | [Report](r48/W15-PARETO-accept.md) |
+| W15-PARETO-reject | Landed with this release | [Report](r48/W15-PARETO-reject.md) |
+| W15-PARETO-misdirect | Landed with this release | [Report](r48/W15-PARETO-misdirect.md) |
+| W15-CALLOUT-reject-talk | Landed with this release | [Report](r48/W15-CALLOUT-reject-talk.md) |
+| W15-CALLOUT-menu | Landed with this release | [Report](r48/W15-CALLOUT-menu.md) |
+| W15-CALLOUT-horizon | Landed with this release | [Report](r48/W15-CALLOUT-horizon.md) |
+| W15-ARROW-persist | Landed with this release | [Report](r48/W15-ARROW-persist.md) |
+| W15-ARROW-lag-0056 | Landed with this release | [Report](r48/W15-ARROW-lag-0056.md) |
+| W15-PREEMPT-0056 | Landed with this release | [Report](r48/W15-PREEMPT-0056.md) |
 | W15-COOL-reaccept | Landed by closure | 84 exact prompted reverts by 78 owners. Requires 150 and 80. |
-| W15-ARROW-tally | Blocked | Sounding Line · Build and qualify the registered runner |
-| W15-PARETO-mediator-half-A | Blocked | Sounding Line · Reserve order after the main work |
-| W15-PARETO-mediator-half-B | Blocked | Sounding Line · Reserve order after the main work |
-| W15-CALLOUT-stack-half-A | Blocked | Sounding Line · Reserve order after the main work |
-| W15-CALLOUT-stack-half-B | Blocked | Sounding Line · Reserve order after the main work |
-| W15-ARROW-lag-half-A | Blocked | Sounding Line · Reserve order after the main work |
-| W15-ARROW-lag-half-B | Blocked | Sounding Line · Reserve order after the main work |
-| W15-PREEMPT-diary-half-A | Blocked | Sounding Line · Reserve order after the main work |
-| W15-PREEMPT-diary-half-B | Blocked | Sounding Line · Reserve order after the main work |
-| W15-CALLOUT-menu-grid | Blocked | Sounding Line · Reserve order after the main work |
-| W15-CALLOUT-stack-k2 | Blocked | Sounding Line · Reserve order after the main work |
-| W15-CALLOUT-stack-k8 | Blocked | Sounding Line · Reserve order after the main work |
-| W15-PARETO-mediator-sum | Blocked | Sounding Line · Reserve order after the main work |
-| W15-PARETO-mediator-proportional | Blocked | Sounding Line · Reserve order after the main work |
-| W15-COOL-edits-half | Blocked | Sounding Line · Reserve order after the main work |
-| W15-COOL-edits-double | Blocked | Sounding Line · Reserve order after the main work |
-| W15-PREEMPT-tempo | Blocked | Sounding Line · Reserve order after the main work |
-| W15-COOL-schola | Blocked | Sounding Line · Reserve order after the main work |
+| W15-ARROW-tally | Running | Workstation. Native receipt pending. |
+| W15-PARETO-mediator-half-A | Landed with this release | [Report](r48/W15-PARETO-mediator-half-A.md) |
+| W15-PARETO-mediator-half-B | Landed with this release | [Report](r48/W15-PARETO-mediator-half-B.md) |
+| W15-CALLOUT-stack-half-A | Landed with this release | [Report](r48/W15-CALLOUT-stack-half-A.md) |
+| W15-CALLOUT-stack-half-B | Landed with this release | [Report](r48/W15-CALLOUT-stack-half-B.md) |
+| W15-ARROW-lag-half-A | Landed by closure | Zero eligible parent contrasts. A half-sample sign would bypass the failed screen. |
+| W15-ARROW-lag-half-B | Landed by closure | Zero eligible parent contrasts. A half-sample sign would bypass the failed screen. |
+| W15-PREEMPT-diary-half-A | Landed by closure | Zero eligible parent contrasts. A half-sample sign would bypass the failed screen. |
+| W15-PREEMPT-diary-half-B | Landed by closure | Zero eligible parent contrasts. A half-sample sign would bypass the failed screen. |
+| W15-CALLOUT-menu-grid | Landed with this release | [Report](r48/W15-CALLOUT-menu-grid.md) |
+| W15-CALLOUT-stack-k2 | Landed with this release | [Report](r48/W15-CALLOUT-stack-k2.md) |
+| W15-CALLOUT-stack-k8 | Landed with this release | [Report](r48/W15-CALLOUT-stack-k8.md) |
+| W15-PARETO-mediator-sum | Landed with this release | [Report](r48/W15-PARETO-mediator-sum.md) |
+| W15-PARETO-mediator-proportional | Landed with this release | [Report](r48/W15-PARETO-mediator-proportional.md) |
+| W15-COOL-edits-half | Landed with this release | [Report](r48/W15-COOL-edits-half.md) |
+| W15-COOL-edits-double | Landed with this release | [Report](r48/W15-COOL-edits-double.md) |
+| W15-PREEMPT-tempo | Landed with this release | [Report](r48/W15-PREEMPT-tempo.md) |
+| W15-COOL-schola | Landed with this release | [Report](r48/W15-COOL-schola.md) |
 
 ### R4 independent replays
 
@@ -212,16 +212,18 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 
 ## Six protected contrasts
 
-All six use previously inspected sources. A missing or ineligible contrast keeps its place. The final Holm step uses all six tails at 0.05. No pending comparison has a reading.
+All six reuse inspected sources. Keep ineligible tests at one. Order the tails from smallest to largest and compare each to 0.05 divided by the number left. The first tail, 26/201, exceeds 0.05/6, so no test clears the family threshold. Later thresholds are printed for audit. The two observed comparisons have independent checks. A held comparison has no observed estimate or interval.
 
-| Test | Estimate [95% interval] | Bank | Holm | Reading | Exposure | Pursuit | Warrant |
+| Test | Estimate [95% interval] | Bank | Holm step, tail and threshold | Reading | Exposure | Pursuit | Warrant |
 |---|---|---|---|---|---|---|---|
-| Pre-offer mediator minus agreement | −1.431 [−1.622, −1.246] points | 0/200 null controls, 200/200 strong plants | Ineligible, tail 1 | Void. The control failed. | Existing payoffs, new proposal | STALLED | VOID |
-| Prompted minus routine | −0.00948 [−0.02428, 0.00475] nats per edit | 25/200 as low | Pending, 26/201 | Could not say | Existing histories, new comparison | OPENED | DESCRIPTIVE ONLY |
-| Extraversion and success | Pending | Pending | Pending | Pending | Existing diary, new contrast | OPENED | Pending |
-| Agreeableness and exclusion | Pending | Pending | Pending | Pending | Existing diary, new contrast | OPENED | Pending |
-| Neuroticism and anxiety | Pending | Pending | Pending | Pending | Existing diary, new contrast | OPENED | Pending |
-| Preemption | Pending | Pending | Pending | Pending | Existing diary, new contrast | OPENED | Pending |
+| Pre-offer mediator minus agreement | -1.43085 [-1.62189, -1.24577] points | 0/200 null controls, 200/200 strong plants | 2. 1.00000 vs 0.01000, adjusted 1.00000 | Void. Even-split control failed. | Existing payoffs, new proposal | STALLED | VOID |
+| Prompted minus routine | -0.00948 [-0.02428, 0.00475] nats per edit | 25/200 as low | 1. 0.12935 vs 0.00833, adjusted 0.77612 | Could not say | Existing histories, new comparison | OPENED | DESCRIPTIVE ONLY |
+| Extraversion and success and pride | Held at base screen | 12/200 at full size | 3. 1.00000 vs 0.01250, adjusted 1.00000 | Could not say | Existing diary, new lag | STALLED | INSTRUMENT FAILED |
+| Agreeableness and exclusion and loneliness | Held at base screen | 25/200 at full size | 4. 1.00000 vs 0.01667, adjusted 1.00000 | Could not say | Existing diary, new lag | STALLED | INSTRUMENT FAILED |
+| Neuroticism and anxiety | Held at base screen | 16/200 at full size | 5. 1.00000 vs 0.02500, adjusted 1.00000 | Could not say | Existing diary, new lag | STALLED | INSTRUMENT FAILED |
+| Preemption | Held at recovery screen | 21/200 at 0.4 SD | 6. 1.00000 vs 0.05000, adjusted 1.00000 | Could not say | Existing diary, new contrast | STALLED | INSTRUMENT FAILED |
+
+The [lag screen](r48/W15-ARROW-lag-base.md) admitted none of four arrows. The [sensitivity map](r48/W15-ARROW-lag-cal.md) found no detectable size at this layout. It cannot identify a sufficient diary length from one observed layout. The [sixteen-cell table](r48/W15-PREEMPT-table.md) remains descriptive.
 
 ## Bargaining ceiling
 
@@ -252,12 +254,20 @@ The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted gen
 - **COOL-reaccept**. 84 exact prompted reverts by 78 owners. Requires 150 and 80.
 - **ARROW-place**. General slope recovery 3/200, below 160/200.
 - **CHECK15-place**. No observed route table after the failed calibration.
+- **ARROW-lag**. Zero of four forward coefficients cleared five standard errors in 15,232 pairs. No lagged arrow to moderate. No planted size reached the sensitivity criterion.
+- **CHECK15-lag**. Zero of three target estimates eligible for a second implementation.
+- **PREEMPT-diary**. The largest plant was recovered in 21 of 200 diaries. At least 160 were required.
+- **CHECK15-preempt**. Zero observed lead contrasts opened after the recovery screen.
+- **ARROW-lag-half-A**. Zero eligible parent contrasts. A half-sample sign would bypass the failed screen.
+- **ARROW-lag-half-B**. Zero eligible parent contrasts. A half-sample sign would bypass the failed screen.
+- **PREEMPT-diary-half-A**. Zero eligible parent contrasts. A half-sample sign would bypass the failed screen.
+- **PREEMPT-diary-half-B**. Zero eligible parent contrasts. A half-sample sign would bypass the failed screen.
 
 ## Capacity and next work
 
-T0 was 12:20:18 UTC on December 21. The first 22 completed runs took 0.53 elapsed hours including implementation, or 41.8 units per hour. Admission accounting through this snapshot includes 562.91 CPU-seconds charged or reserved, including 39.59 for checks. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.
+T0 was 12:20:18 UTC on December 21. The first 52 completed runs took 1.05 elapsed hours including implementation, or 49.6 units per hour. Admission accounting through this snapshot includes 41177.48 CPU-seconds charged or reserved, including 43.88 for checks. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.
 
-The next block screens the four lagged arrows and builds the one-coordinate diary rival. The following block tests supported contrasts and independently checks them alongside the owner-reversal descriptions. A failed screen retires only its dependent comparison.
+The joint trait tally uses 200 shuffles of all 70 models. The named reserves are settled. Next come independent reconstructions of the original bargaining and planning comparisons and the larger simulated geometry banks. Replays with a different estimator remain separate from exact confirmations.
 
 Five available slots would require 360 CPU-hours for three times the next day. The entire unspent scientific allowance is smaller. No unqualified builder, exclusive alternative or outside request contributes ready hours. The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21.md#4-opens-when) have no committed hours.
 

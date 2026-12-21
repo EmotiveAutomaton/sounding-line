@@ -1,0 +1,3 @@
+# Diary descriptions
+
+Count later reports strictly after the previous answer. Use the same item centers and 2,000 paired resamples as the main table for 0056, dropping comfort. For Neuroticism use the available lag pairing and show respect separately. Exclude missing items instead of imputing the other comparisons. Model motivation across adjacent days only in 0057 among complete questionnaires with at least ten such pairs. Define low pleasant relative to each respondent’s daily mean. Estimate a person intercept and all lower order terms. Use person-clustered intervals. Cap each unit at 900 CPU seconds.

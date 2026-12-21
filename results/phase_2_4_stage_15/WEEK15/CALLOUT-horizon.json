@@ -1,0 +1,98 @@
+{
+  "unit": "CALLOUT-horizon",
+  "attempt": "CALLOUT-horizon-repair1",
+  "completed": "2026-12-21T13:11:42.067249+00:00",
+  "terminal_sha256": "9d33c9d9c888afb8469fbcd4857df8601a573a4ea6fdda9b691957403d92e342",
+  "result_sha256": "4ab955e1e959761d09f957312caf44e56e78ab0f032691728917c68438202e58",
+  "review_sha256": "139edbe30f4147eaae4ccc1029e3b5039decb1aa5b9dcbf241b58d693a6710d3",
+  "cost_cpu_seconds": 3.53125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Hidden count gain": [
+        -0.007044687591579527,
+        0.0021593665083349395
+      ],
+      "Hidden count given surprise gain": [
+        -0.006895263885106558,
+        0.0026708162025910675
+      ],
+      "Joint gain": [
+        0.0015978088451513274,
+        0.011531222534695846
+      ],
+      "Surprise gain": [
+        0.004414334425214873,
+        0.012383162213624312
+      ]
+    },
+    "limit": "Conditional on paying again, including partial payments. The extra count did not pay for itself given surprise by the .005 nat rule. A cell count cannot establish planning depth.",
+    "method": "After a reveal, predict whether the next paid choice changes option column relative to the last revealed one. Use the exact best improvement inside and outside that option, availability and absolute prize departure from five for surprise. Hold out people in five folds and resample their mean gains 2,000 times.",
+    "question": "Does the number of hidden cells improve forecasts of changing targets?",
+    "reading": "Description",
+    "rows": [
+      [
+        "People",
+        175,
+        "people"
+      ],
+      [
+        "Continuing choices",
+        9989,
+        "choices"
+      ],
+      [
+        "Improvement alone loss",
+        0.5371422603412882,
+        "nats per choice"
+      ],
+      [
+        "Plus surprise loss",
+        0.5288436939302283,
+        "nats per choice"
+      ],
+      [
+        "Plus hidden count loss",
+        0.5393575577170259,
+        "nats per choice"
+      ],
+      [
+        "Both loss",
+        0.5306553049053494,
+        "nats per choice"
+      ],
+      [
+        "Surprise gain",
+        0.008298566411059862,
+        "nats per choice"
+      ],
+      [
+        "Hidden count gain",
+        -0.0022152973757377462,
+        "nats per choice"
+      ],
+      [
+        "Joint gain",
+        0.006486955435938768,
+        "nats per choice"
+      ],
+      [
+        "Hidden count given surprise gain",
+        -0.0018116109751210936,
+        "nats per choice"
+      ]
+    ],
+    "sample": "Callaway Experiment 5, random prices."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_horizon.py": "bd4f35c1d323089e149cc47f075763d64f128db2080696908170c016b900ac46",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "HORIZON.md": "800fb8dd57d2fd910fb21511f146988be4cd27902510b5e65a7c4338612bee03",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

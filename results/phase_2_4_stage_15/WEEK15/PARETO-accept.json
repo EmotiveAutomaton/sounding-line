@@ -1,0 +1,122 @@
+{
+  "unit": "PARETO-accept",
+  "attempt": "PARETO-accept",
+  "completed": "2026-12-21T13:08:46.026070+00:00",
+  "terminal_sha256": "a8e0e464378555e25ea124a7b09f827f848ac04af05e68467062f511a00b6ce1",
+  "result_sha256": "afd03240071d93f43cee8310102a580c9616b7f4bf29b7dac60519f4afa9bf1e",
+  "review_sha256": "da390655c76016454b7375405485ec1c9713b0dab3a658b9997ae11986ca9c0c",
+  "cost_cpu_seconds": 3.671875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Both at 18": [
+        1.5175134391874032,
+        2.244533759470907
+      ],
+      "Proposer": [
+        -0.1780832842554738,
+        0.1593364450164689
+      ],
+      "Receiver": [
+        0.1054350577952882,
+        0.3955683802822346
+      ]
+    },
+    "limit": "A descriptive extrapolation cannot establish whether an unseen proposal would be accepted.",
+    "method": "Logistic model of immediate acceptance, both scores centered at 18, sandwich intervals clustered by dialogue. Apply each orientation to the hypothetical proposals.",
+    "question": "Which offered payoffs accompany acceptance?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Formal offers",
+        1181,
+        "offers"
+      ],
+      [
+        "Refused",
+        167,
+        "offers"
+      ],
+      [
+        "Both at 18",
+        1.881023599329155,
+        "log odds"
+      ],
+      [
+        "Receiver",
+        0.2505017190387614,
+        "log odds"
+      ],
+      [
+        "Proposer",
+        -0.00937341961950245,
+        "log odds"
+      ],
+      [
+        "4 receiver 1",
+        0.8590136227403647,
+        "predicted probability"
+      ],
+      [
+        "4 receiver 2",
+        0.869508297218863,
+        "predicted probability"
+      ],
+      [
+        "6 receiver 1",
+        0.8607551894034372,
+        "predicted probability"
+      ],
+      [
+        "6 receiver 2",
+        0.865953818948148,
+        "predicted probability"
+      ],
+      [
+        "8 receiver 1",
+        0.8609760143791388,
+        "predicted probability"
+      ],
+      [
+        "8 receiver 2",
+        0.8597914127119436,
+        "predicted probability"
+      ],
+      [
+        "10 receiver 1",
+        0.859645578554422,
+        "predicted probability"
+      ],
+      [
+        "10 receiver 2",
+        0.8588939174615806,
+        "predicted probability"
+      ],
+      [
+        "pre-offer receiver 1",
+        0.8563382593501566,
+        "predicted probability"
+      ],
+      [
+        "pre-offer receiver 2",
+        0.8594186534230062,
+        "predicted probability"
+      ]
+    ],
+    "sample": "CaSiNo, Chawla and colleagues, CC BY 4.0. Assigned priorities and logged deals. The same dialogues were studied in Week 14."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_mediate.py": "033a235bb6607a591071d894e41f0d55653b33d71308aae3c34cca355ac7601e",
+    "week15_offers.py": "a9786a5e6de54eb3a0710c6119e004321225c848b845535c947f69640af13135",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "MEDIATOR.md": "43903d495b9898c29917ec4dd29e915c277b10855afcae42bdec9eeb8dea46f7",
+    "OFFERS.md": "3a5aa81081edc057235dcf799a1fc06288c200c00b7f529065acdab543a5e9d2",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

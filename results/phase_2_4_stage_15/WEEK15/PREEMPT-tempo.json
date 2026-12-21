@@ -1,0 +1,90 @@
+{
+  "unit": "PREEMPT-tempo",
+  "attempt": "PREEMPT-tempo",
+  "completed": "2026-12-21T13:21:24.892372+00:00",
+  "terminal_sha256": "1f9e0e78da1d702ac1952f5d848e6c1b2fff8a469e030607380329c7cf1cda05",
+  "result_sha256": "6ea7cbc276c76735c23ff1572aca766e075afeb0ce68c44e53d781ecd5849045",
+  "review_sha256": "155b7350886e8c4f4607d4a5b8c90cf509010375ac7cfd32a3a238a5187a37e3",
+  "cost_cpu_seconds": 10.796875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "accept pace": [
+        1.2331420485180031,
+        1.6423991392039599
+      ],
+      "accept revised": [
+        0.07469959261086459,
+        0.11561624568770254
+      ],
+      "dismiss pace": [
+        1.2784037597136397,
+        1.6203195364681202
+      ],
+      "dismiss revised": [
+        0.08153224145351817,
+        0.12144011676626161
+      ]
+    },
+    "limit": "Pace can reflect haste or task difficulty. Short pauses have more matches. Sparse control groups are withheld.",
+    "method": "Take ten subsequent typed words. Compute median pause relative to the session median and the share later revised. For each menu, average control windows from the same session after a no-menu pause matching the menu duration to a tenth of a second. Average within writer. Resample writers 2,000 times.",
+    "question": "What follows a dismissal, an acceptance or a pause of similar length?",
+    "reading": "Description",
+    "rows": [
+      [
+        "accept support",
+        8567,
+        "windows"
+      ],
+      [
+        "accept writers",
+        60,
+        "writers"
+      ],
+      [
+        "accept pace",
+        1.3904802819133186,
+        "ratio"
+      ],
+      [
+        "accept revised",
+        0.094461105336441,
+        "share"
+      ],
+      [
+        "dismiss support",
+        3518,
+        "windows"
+      ],
+      [
+        "dismiss writers",
+        55,
+        "writers"
+      ],
+      [
+        "dismiss pace",
+        1.431538814366881,
+        "ratio"
+      ],
+      [
+        "dismiss revised",
+        0.10005541465809399,
+        "share"
+      ]
+    ],
+    "sample": "CoAuthor. Sessions with positive median typed pause."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_reserve.py": "2397db5c7771f317d1bc18765856f492a57f0fac8ed795395724f38ac9d6fec2",
+    "week15_writing.py": "ebb473bcc4074b525ab366ef6bb2218a0dc2a2f2bb246ffff9823f24a5afefc7",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "RESERVE.md": "a20c28908cf7e908303eb37dbe155d41b0bb56eb56ff680758e88ab9210c6223",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "WRITING.md": "c6b27fc0d6507835f1969ab9e461f2535bbfd50232431c6d14b958944b0ed92d"
+  }
+}

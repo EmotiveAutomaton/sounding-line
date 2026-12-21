@@ -1,0 +1,382 @@
+{
+  "unit": "PREEMPT-0056",
+  "attempt": "PREEMPT-0056",
+  "completed": "2026-12-21T13:11:03.496617+00:00",
+  "terminal_sha256": "923558c7ad4642814d5312ddb7879a532a754af799a409db11e2a88742a003bf",
+  "result_sha256": "0958dfbfe5c1ff569e9c0fc30e8a52e051e1dc200666210098df8549871e8ed2",
+  "review_sha256": "a5af1a22625a398b2e552a6abc594eb5aaefff40920490e5b145fb3c0482f300",
+  "cost_cpu_seconds": 2.53125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "int_angry with ignored and sidelined fall": [
+        -1.7763707802814328,
+        -0.8425733626421874
+      ],
+      "int_angry with status_criticised fall": [
+        -1.9775885964076212,
+        -1.264726945747152
+      ],
+      "int_angry with status_respected fall": [
+        0.1035291323467739,
+        0.7966576951177209
+      ],
+      "int_anxious with ignored and sidelined fall": [
+        -1.2929501368657381,
+        -0.1725648761703571
+      ],
+      "int_anxious with status_criticised fall": [
+        -1.123718161422025,
+        0.013528996145668777
+      ],
+      "int_anxious with status_respected fall": [
+        -0.42888644839503615,
+        0.6187964009292877
+      ],
+      "int_enthusiastic with ignored and sidelined fall": [
+        0.49112302676469194,
+        1.0151178804285166
+      ],
+      "int_enthusiastic with status_criticised fall": [
+        0.36440020226053554,
+        0.6775415198658536
+      ],
+      "int_enthusiastic with status_respected fall": [
+        -0.5610391517428827,
+        -0.17629547084511546
+      ],
+      "int_sad with ignored and sidelined fall": [
+        -1.3083079381099878,
+        -0.2942233324180475
+      ],
+      "int_sad with status_criticised fall": [
+        -1.4035820689783225,
+        -0.4800112504763721
+      ],
+      "int_sad with status_respected fall": [
+        -0.0629611695527261,
+        0.8593219216812428
+      ]
+    },
+    "limit": "No comfort item on this form. Same-report ratings cannot identify the cause of a change.",
+    "method": "Compare four elevated start items against three arriving cues after removing personal means. Subtract the mean fall without an arrival, using 2,000 draws of people. Mark small cells as excluded from contrasts.",
+    "question": "What falls follow three types of cue arrival in the other diary?",
+    "reading": "Description",
+    "rows": [
+      [
+        "int_enthusiastic with status_criticised pairs",
+        213,
+        "pairs"
+      ],
+      [
+        "int_enthusiastic with status_criticised people",
+        118,
+        "people"
+      ],
+      [
+        "int_enthusiastic with status_criticised reference pairs",
+        2075,
+        "pairs"
+      ],
+      [
+        "int_enthusiastic with status_criticised included",
+        1,
+        "indicator"
+      ],
+      [
+        "int_enthusiastic with status_criticised fall",
+        0.5152654807917982,
+        "within-person SD"
+      ],
+      [
+        "int_enthusiastic with ignored and sidelined pairs",
+        104,
+        "pairs"
+      ],
+      [
+        "int_enthusiastic with ignored and sidelined people",
+        69,
+        "people"
+      ],
+      [
+        "int_enthusiastic with ignored and sidelined reference pairs",
+        2075,
+        "pairs"
+      ],
+      [
+        "int_enthusiastic with ignored and sidelined included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_enthusiastic with ignored and sidelined fall",
+        0.7504363826736484,
+        "within-person SD"
+      ],
+      [
+        "int_enthusiastic with status_respected pairs",
+        116,
+        "pairs"
+      ],
+      [
+        "int_enthusiastic with status_respected people",
+        77,
+        "people"
+      ],
+      [
+        "int_enthusiastic with status_respected reference pairs",
+        2075,
+        "pairs"
+      ],
+      [
+        "int_enthusiastic with status_respected included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_enthusiastic with status_respected fall",
+        -0.37598846931648844,
+        "within-person SD"
+      ],
+      [
+        "int_angry with status_criticised pairs",
+        107,
+        "pairs"
+      ],
+      [
+        "int_angry with status_criticised people",
+        73,
+        "people"
+      ],
+      [
+        "int_angry with status_criticised reference pairs",
+        860,
+        "pairs"
+      ],
+      [
+        "int_angry with status_criticised included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_angry with status_criticised fall",
+        -1.612555118701966,
+        "within-person SD"
+      ],
+      [
+        "int_angry with ignored and sidelined pairs",
+        73,
+        "pairs"
+      ],
+      [
+        "int_angry with ignored and sidelined people",
+        47,
+        "people"
+      ],
+      [
+        "int_angry with ignored and sidelined reference pairs",
+        860,
+        "pairs"
+      ],
+      [
+        "int_angry with ignored and sidelined included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_angry with ignored and sidelined fall",
+        -1.2876151721257392,
+        "within-person SD"
+      ],
+      [
+        "int_angry with status_respected pairs",
+        98,
+        "pairs"
+      ],
+      [
+        "int_angry with status_respected people",
+        58,
+        "people"
+      ],
+      [
+        "int_angry with status_respected reference pairs",
+        860,
+        "pairs"
+      ],
+      [
+        "int_angry with status_respected included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_angry with status_respected fall",
+        0.457789859519552,
+        "within-person SD"
+      ],
+      [
+        "int_anxious with status_criticised pairs",
+        91,
+        "pairs"
+      ],
+      [
+        "int_anxious with status_criticised people",
+        58,
+        "people"
+      ],
+      [
+        "int_anxious with status_criticised reference pairs",
+        613,
+        "pairs"
+      ],
+      [
+        "int_anxious with status_criticised included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_anxious with status_criticised fall",
+        -0.53313639232352,
+        "within-person SD"
+      ],
+      [
+        "int_anxious with ignored and sidelined pairs",
+        63,
+        "pairs"
+      ],
+      [
+        "int_anxious with ignored and sidelined people",
+        40,
+        "people"
+      ],
+      [
+        "int_anxious with ignored and sidelined reference pairs",
+        613,
+        "pairs"
+      ],
+      [
+        "int_anxious with ignored and sidelined included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_anxious with ignored and sidelined fall",
+        -0.7370581626349424,
+        "within-person SD"
+      ],
+      [
+        "int_anxious with status_respected pairs",
+        68,
+        "pairs"
+      ],
+      [
+        "int_anxious with status_respected people",
+        41,
+        "people"
+      ],
+      [
+        "int_anxious with status_respected reference pairs",
+        613,
+        "pairs"
+      ],
+      [
+        "int_anxious with status_respected included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_anxious with status_respected fall",
+        0.09335778151064655,
+        "within-person SD"
+      ],
+      [
+        "int_sad with status_criticised pairs",
+        112,
+        "pairs"
+      ],
+      [
+        "int_sad with status_criticised people",
+        62,
+        "people"
+      ],
+      [
+        "int_sad with status_criticised reference pairs",
+        716,
+        "pairs"
+      ],
+      [
+        "int_sad with status_criticised included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_sad with status_criticised fall",
+        -0.8969010280722756,
+        "within-person SD"
+      ],
+      [
+        "int_sad with ignored and sidelined pairs",
+        55,
+        "pairs"
+      ],
+      [
+        "int_sad with ignored and sidelined people",
+        41,
+        "people"
+      ],
+      [
+        "int_sad with ignored and sidelined reference pairs",
+        716,
+        "pairs"
+      ],
+      [
+        "int_sad with ignored and sidelined included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_sad with ignored and sidelined fall",
+        -0.7836795014796094,
+        "within-person SD"
+      ],
+      [
+        "int_sad with status_respected pairs",
+        83,
+        "pairs"
+      ],
+      [
+        "int_sad with status_respected people",
+        45,
+        "people"
+      ],
+      [
+        "int_sad with status_respected reference pairs",
+        716,
+        "pairs"
+      ],
+      [
+        "int_sad with status_respected included",
+        0,
+        "indicator"
+      ],
+      [
+        "int_sad with status_respected fall",
+        0.43555553083718035,
+        "within-person SD"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases · 0056."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_diary.py": "8b6cde8029d2fa82511c000ae2815510739fcbba9003b2e144eeda439ce898fe",
+    "week15_lag.py": "7c18c559f5a01ef0181695139bc3cc7d515b7cbbe2c121e172d83d3f1c5ef092",
+    "week15_preempt.py": "28c6e94840dfd20c07472df6d827970ded01b537838d5355d9611278ffb2c33f",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "DIARY.md": "e2e43582be529cbcb1951824ef1e10af966428e4f2c6bff1f16223c89f82701c",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

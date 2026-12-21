@@ -107067,4 +107067,566 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Both calculations share the recorded point sheets.
 
 CHECK15 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CHECK15-ceiling.md).
+
+### S15-W15-ARROW-lag-base
+
+Which earlier cues predict a later rating within a day? The registered comparison is described on its eligible panel.
+
+**Method.** Require ten interactions and complete trait scores. Drop overlapping clocks. Within person regress the later rating on earlier cue, earlier rating, current cue and log of one plus gap minutes. Reverse both endpoints as a diagnostic. Require five person-cluster standard errors. Refit in 2,000 person draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| respect to success and pride forward pairs | 15232 |  pairs |
+| respect to success and pride forward people | 815 |  people |
+| respect to success and pride forward coefficient | -0.00972412 [-0.0292155, 0.00972919] |  rating per step |
+| respect to success and pride forward cluster SE | 0.0100566 |  rating per step |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Short centered series may bias lagged regression. Shared response patterns and selection can generate time asymmetries.
+
+ARROW · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-ARROW-lag-base.md).
+
+### S15-W15-ARROW-lag-cal
+
+Can this diary detect trait changes in lagged slopes? The registered comparison is described on its eligible panel.
+
+**Method.** Keep every measured cue pair and regenerate ratings recursively within uninterrupted days. Fit centered target minus other proportional changes. Use a one-sided 95th percentile of NOTHING. Require increasing recovery, at most 20 false calls per rival and 160 detections. Rising recovery in 1 of three series.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Simulated panels | 1600 |  diaries |
+| Observed pairs | 15232 |  pairs |
+| Observed people | 815 |  people |
+| Extraversion NOTHING | 10 |  of 200 |
+
+Description. The required screen failed. Hold the dependent interpretation. Pursuit STALLED. Warrant INSTRUMENT FAILED. No target passed the five-standard-error base screen. Ratios of weak slopes are unstable. This map measures sensitivity at the observed length only and cannot identify the necessary length of a longer diary.
+
+ARROW · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-ARROW-lag-cal.md).
+
+### S15-W15-PREEMPT-cal
+
+Does a one-coordinate rival separate planted interference from asymmetric cue responses? The registered comparison is described on its eligible panel.
+
+**Method.** Fit one oriented coordinate, separate effects above and below personal cue means, a person intercept, one within-day carry and ordinal thresholds. Reduce enthusiasm at raised anger by 0, .1, .2 and .4 SD. Count positive contrasts reached by at most ten null diaries. Recovery rose.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Residual carry | 0.168409 |  per interaction |
+| Rising recovery | 1 |  indicator |
+| Term 0 detected | 10 |  of 200 |
+| Term 0.1 detected | 14 |  of 200 |
+
+Description. The required screen failed. Hold the dependent interpretation. Pursuit STALLED. Warrant INSTRUMENT FAILED. A single latent dimension and item-specific noise do not exhaust possible rivals. The detector must recover .4 in 160 of 200 diaries.
+
+PREEMPT · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PREEMPT-cal.md).
+
+### S15-W15-PREEMPT-table
+
+Which ratings fall when an elevated cue arrives? The registered comparison is described on its eligible panel.
+
+**Method.** Subtract the mean fall for the same start without any arrival. Standardize by the pooled within-person deviation. Use 2,000 paired draws of people. Mark cells below 150 pairs or 80 people as excluded.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| int_enthusiastic with status_criticised pairs | 365 |  pairs |
+| int_enthusiastic with status_criticised people | 252 |  people |
+| int_enthusiastic with status_criticised reference pairs | 3157 |  pairs |
+| int_enthusiastic with status_criticised included | 1 |  indicator |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. A report hours later cannot date when a feeling ended.
+
+PREEMPT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PREEMPT-table.md).
+
+### S15-W15-CALLOUT-revert
+
+How often does the owner restore the exact text before another editor intervened? The registered comparison is described on its eligible panel.
+
+**Method.** Owner revisions within 30 days of another editor on that post. Group by unchanged lower-case alphanumerics and a classified reason on the preceding revision. Quartiles refer to all response times in that cell.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Surface 0 coded reason 1 prompted | 10539 |  edits |
+| Surface 0 coded reason 1 owners | 6720 |  site editors |
+| Surface 0 coded reason 1 exact | 0.00408008 |  share |
+| Surface 0 coded reason 1 p25 | 21.0902 |  minutes |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. An uncategorized reason and a missing one both enter the other category. An exact restore cannot establish motive.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-revert.md).
+
+### S15-W15-COOL-edits
+
+How often is an owner edit later reversed by that owner, by time since the preceding edit? The registered comparison is described on its eligible panel.
+
+**Method.** Bands start at the observed positive gap and end at 30, 120, 720, 1440, 4320 minutes, then longer. A later owner edit must restore this edit’s exact before text. Compare raw shares and equal regime mass within site, quarter and log2 length bands. Fixed overlap weights. Intervals use 2,000 editor resamples within cell.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Pooled matched routine band 1 owners | 11916 |  site editors |
+| Pooled matched routine band 1 support | 6179.02 |  effective edits |
+| Pooled matched routine band 1 | 0.001106 [0.00065992, 0.0016266] |  share |
+| Pooled matched routine band 2 owners | 6168 |  site editors |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Tied revisions are excluded. Later changes are censored at the archive boundary. The gap measures neither stress nor retrospective endorsement.
+
+COOL · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-COOL-edits.md).
+
+### S15-W15-PARETO-advocate
+
+What does an advocate obtain when the other seat must expect at least 18 points? The registered comparison is described on its eligible panel.
+
+**Method.** Each seat knows its own assignment in turn. Maximize its score under the expected partner floor. Break ties in allocation order. Compare the same cutoffs on 1,005 agreements.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 4 principal 1 advocate own | 19.0229 |  points |
+| 4 principal 1 advocate partner | 19.393 |  points |
+| 4 principal 1 mediator own | 18.2687 |  points |
+| 4 principal 1 mediator partner | 18.6199 |  points |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Offline allocations evaluated on assigned priorities. No participant saw a recommendation and acceptance is unknown.
+
+PARETO · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-advocate.md).
+
+### S15-W15-PARETO-ask
+
+Simulation. How much would one noisy answer change the four-record proposal? The registered comparison is described on its eligible panel.
+
+**Method.** Compare each pair of issues in either role. Choose the question maximizing posterior expected product above disagreement. Integrate both possible replies at the stated truth rates on 1,005 agreements. Divide mean points above 36 by mean attainable excess.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| No question | 0.260198 |  fraction |
+| Best question 0.5 | 0.260198 |  fraction |
+| Uniform question 0.5 | 0.260198 |  fraction |
+| Best question 0.65 | 0.331629 |  fraction |
+
+Description. The registered control ran on the stated layout. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The answer is simulated from assigned priorities. No person was questioned.
+
+PARETO · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-ask.md).
+
+### S15-W15-PARETO-accept
+
+Which offered payoffs accompany acceptance? The registered comparison is described on its eligible panel.
+
+**Method.** Logistic model of immediate acceptance, both scores centered at 18, sandwich intervals clustered by dialogue. Apply each orientation to the hypothetical proposals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Formal offers | 1181 |  offers |
+| Refused | 167 |  offers |
+| Both at 18 | 1.88102 [1.51751, 2.24453] |  log odds |
+| Receiver | 0.250502 [0.105435, 0.395568] |  log odds |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. A descriptive extrapolation cannot establish whether an unseen proposal would be accepted.
+
+PARETO · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-accept.md).
+
+### S15-W15-PARETO-reject
+
+After refusal, what changes in the next offer? The registered comparison is described on its eligible panel.
+
+**Method.** Classify the original proposer’s next action. Compare the next formal offer by either seat with the refused one. Measure distance as the largest additional sum available with neither seat losing.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Formal offers | 1181 |  offers |
+| Refused | 167 |  offers |
+| Next accept | 0.233533 |  share of refusals |
+| Next offer | 0.161677 |  share of refusals |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. An intervening conversation or change of proposer can explain the change. These are events in repeated dialogues.
+
+PARETO · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-reject.md).
+
+### S15-W15-PARETO-misdirect
+
+Does the mediator behave differently when a role names its lowest priority most? The registered comparison is described on its eligible panel.
+
+**Method.** At each cutoff require a unique most-mentioned issue. Group agreed pairs by either role meeting the condition. Retain the original mediator and 2,000 dialogue draws. Walk-away subgroups require eleven dialogues.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 4 uniquely most mentioned lowest | 110 |  roles |
+| 4 with support | 106 |  agreements |
+| 4 with proposed sum | 34.8396 |  points |
+| 4 with own sum | 38.1698 |  points |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. A mention can refer to the partner. Nothing establishes intentional deception. Proposals were never shown.
+
+PARETO · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-misdirect.md).
+
+### S15-W15-CALLOUT-reject-talk
+
+How much does the next record reveal about a refused proposer’s top issue? The registered comparison is described on its eligible panel.
+
+**Method.** Use the full Week 14 prefix forecaster with two sets of five held-out dialogue folds. Take the change in log probability before and after one extra nonterminal record. Weight controls to the same position distribution. Resample dialogue totals 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Refused proposer dialogues | 90 |  dialogues |
+| Refused proposer records | 167 |  records |
+| Refused proposer | -0.00334005 [-0.00576921, -0.000822048] |  nats |
+| Same position without refusal dialogues | 369 |  dialogues |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Only a small fraction of offers are refused. Terminal responses are excluded and the record may come from either seat. The estimates have limited precision.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-reject-talk.md).
+
+### S15-W15-CALLOUT-menu
+
+Do handling histories forecast differently after a pause or revision? The registered comparison is described on its eligible panel.
+
+**Method.** Replay the Week 14 held-writer cold and history forecasts. Compare writer means on complete five-word prefixes. In archive order use disjoint first regime menus for the four-action profile, later menus after both prefixes and training-writer smoothing in five folds. Intervals use 2,000 writer draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 2s paired writers | 59 |  writers |
+| 2s streak menus | 10643 |  menus |
+| 2s streak cold | 1.02382 [0.960367, 1.08796] |  nats per menu |
+| 2s streak gain | 0.0347625 [0.0205704, 0.0498763] |  nats per menu |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The revised flag can refer to later changes. Archive order between sessions need not be calendar order. Markers are descriptive and do not identify attention.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-menu.md).
+
+### S15-W15-CALLOUT-horizon
+
+Does the number of hidden cells improve forecasts of changing targets? The registered comparison is described on its eligible panel.
+
+**Method.** After a reveal, predict whether the next paid choice changes option column relative to the last revealed one. Use the exact best improvement inside and outside that option, availability and absolute prize departure from five for surprise. Hold out people in five folds and resample their mean gains 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| People | 175 |  people |
+| Continuing choices | 9989 |  choices |
+| Improvement alone loss | 0.537142 |  nats per choice |
+| Plus surprise loss | 0.528844 |  nats per choice |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Conditional on paying again, including partial payments. The extra count did not pay for itself given surprise by the .005 nat rule. A cell count cannot establish planning depth.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-horizon.md).
+
+### S15-W15-ARROW-persist
+
+Does motivation persist differently by trait after a less pleasant day? The registered comparison is described on its eligible panel.
+
+**Method.** For people with at least ten consecutive-day pairs, define low as below personal mean pleasant. Center motivation within person. Regress next-day motivation on today’s, low, their product and interactions with one standardized trait at a time, person intercepts and person-clustered intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Consecutive pairs | 3626 |  day pairs |
+| Participants | 243 |  people |
+| Openness low pleasant additional carry | 0.0477911 [-0.0315027, 0.127085] |  slope change per SD |
+| Openness carry on low days | 0.0141134 [-0.0426926, 0.0709194] |  slope change per SD |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The diary records a rating. Serial dependence and a short observation span can distort within-person slopes.
+
+ARROW · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-ARROW-persist.md).
+
+### S15-W15-ARROW-lag-0056
+
+Does Neuroticism accompany the lag from criticism and ignoring to anxiety in the other diary? The registered comparison is described on its eligible panel.
+
+**Method.** Within-person adjacent same-day reports after ten interactions. Regress later feeling on earlier cue and feeling, current cue and log gap. Interact each with standardized Neuroticism. Person-clustered intervals. Show the available comparison separately.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| criticism and ignoring to anxiety participants | 266 |  people |
+| criticism and ignoring to anxiety pairs | 11309 |  pairs |
+| criticism and ignoring to anxiety base | 0.0111575 [-0.0190622, 0.0413772] |  slope |
+| criticism and ignoring to anxiety Neuroticism | 0.0047921 [-0.0241663, 0.0337505] |  slope per SD |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The different questionnaire and missing comfort, exclusion and loneliness preclude the full common-shift comparison. No reading word.
+
+ARROW · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-ARROW-lag-0056.md).
+
+### S15-W15-PREEMPT-0056
+
+What falls follow three types of cue arrival in the other diary? The registered comparison is described on its eligible panel.
+
+**Method.** Compare four elevated start items against three arriving cues after removing personal means. Subtract the mean fall without an arrival, using 2,000 draws of people. Mark small cells as excluded from contrasts.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| int_enthusiastic with status_criticised pairs | 213 |  pairs |
+| int_enthusiastic with status_criticised people | 118 |  people |
+| int_enthusiastic with status_criticised reference pairs | 2075 |  pairs |
+| int_enthusiastic with status_criticised included | 1 |  indicator |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. No comfort item on this form. Same-report ratings cannot identify the cause of a change.
+
+PREEMPT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PREEMPT-0056.md).
+
+### S15-W15-PARETO-mediator-half-A
+
+What sign does the registered difference have in half A? The registered comparison is described on its eligible panel.
+
+**Method.** Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the dialogue ID. Refit within this half with the original target-key folds. Use the pre-offer proposed sum less agreement.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Support | 533 |  agreed dialogues |
+| Sign | -1 |  signed direction |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Repeat negotiators can appear across dialogue halves. The original control failed. Splitting cannot restore eligibility.
+
+PARETO · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-mediator-half-A.md).
+
+### S15-W15-PARETO-mediator-half-B
+
+What sign does the registered difference have in half B? The registered comparison is described on its eligible panel.
+
+**Method.** Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the dialogue ID. Refit within this half with the original target-key folds. Use the pre-offer proposed sum less agreement.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Support | 472 |  agreed dialogues |
+| Sign | -1 |  signed direction |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Repeat negotiators can appear across dialogue halves. The original control failed. Splitting cannot restore eligibility.
+
+PARETO · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-mediator-half-B.md).
+
+### S15-W15-CALLOUT-stack-half-A
+
+What sign does the registered difference have in half A? The registered comparison is described on its eligible panel.
+
+**Method.** Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the zero-based sorted rank of the site and editor token. Match within editor as before. Refit the prompted minus routine gain using only editors from this half.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Support | 48 |  site editors |
+| Sign | 1 |  signed direction |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. A split reduces precision. This sign does not change the full-sample decision.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-stack-half-A.md).
+
+### S15-W15-CALLOUT-stack-half-B
+
+What sign does the registered difference have in half B? The registered comparison is described on its eligible panel.
+
+**Method.** Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the zero-based sorted rank of the site and editor token. Match within editor as before. Refit the prompted minus routine gain using only editors from this half.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Support | 63 |  site editors |
+| Sign | -1 |  signed direction |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. A split reduces precision. This sign does not change the full-sample decision.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-stack-half-B.md).
+
+### S15-W15-CALLOUT-menu-grid
+
+Do handling histories forecast differently after a pause or revision? The registered comparison is described on its eligible panel.
+
+**Method.** Replay the Week 14 held-writer cold and history forecasts. Compare writer means on complete five-word prefixes. In archive order use disjoint first regime menus for the four-action profile, later menus after both prefixes and training-writer smoothing in five folds. Intervals use 2,000 writer draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 1s paired writers | 59 |  writers |
+| 1s streak menus | 8980 |  menus |
+| 1s streak cold | 1.01467 [0.947064, 1.07996] |  nats per menu |
+| 1s streak gain | 0.0363548 [0.0214274, 0.0527709] |  nats per menu |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The revised flag can refer to later changes. Archive order between sessions need not be calendar order. Markers are descriptive and do not identify attention.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-menu-grid.md).
+
+### S15-W15-CALLOUT-stack-k2
+
+Does the gain pattern persist with 2 matches? The registered comparison is described on its eligible panel.
+
+**Method.** Use 2 matched edits per regime and at least 3 later edits in each. Refit all five folds. Resample editors 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Editors | 246 |  site editors |
+| routine to routine gain | 0.00762437 [0.000425638, 0.0167028] |  nats per edit |
+| routine to routine prior | 1.5931 |  nats per edit |
+| routine to routine fraction | 0.00478586 |  share |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. A different minimum selects a different group. The original bank applies only at the registered size.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-stack-k2.md).
+
+### S15-W15-CALLOUT-stack-k8
+
+Does the gain pattern persist with 8 matches? The registered comparison is described on its eligible panel.
+
+**Method.** Use 8 matched edits per regime and at least 5 later edits in each. Refit all five folds. Resample editors 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Editors | 61 |  site editors |
+| routine to routine gain | 0.0342541 [0.00898534, 0.0681114] |  nats per edit |
+| routine to routine prior | 1.60311 |  nats per edit |
+| routine to routine fraction | 0.0213672 |  share |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. A different minimum selects a different group. The original bank applies only at the registered size.
+
+CALLOUT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-CALLOUT-stack-k8.md).
+
+### S15-W15-PARETO-mediator-sum
+
+How do offline outcomes change under the sum objective? The registered comparison is described on its eligible panel.
+
+**Method.** Maximize the sum subject to both expected payoffs reaching disagreement. Keep the original forecasts and ties. Draw 2,000 agreement samples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Agreed | 1005 |  dialogues |
+| 4 gap | -0.828856 [-1.01592, -0.634776] |  points |
+| 4 captured | 0.329254 [0.278743, 0.380657] |  fraction |
+| 4 total | 37.1244 |  points |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Offline allocations evaluated on assigned priorities. No participant saw a recommendation and acceptance is unknown.
+
+PARETO · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-mediator-sum.md).
+
+### S15-W15-PARETO-mediator-proportional
+
+How do offline outcomes change under the proportional objective? The registered comparison is described on its eligible panel.
+
+**Method.** Maximize the smaller fraction of the attainable gain above disagreement for the two roles subject to both expected payoffs reaching disagreement. Keep the original forecasts and ties. Draw 2,000 agreement samples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Agreed | 1005 |  dialogues |
+| 4 gap | -1.1791 [-1.35726, -1] |  points |
+| 4 captured | 0.22669 [0.179399, 0.273187] |  fraction |
+| 4 total | 36.7741 |  points |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Offline allocations evaluated on assigned priorities. No participant saw a recommendation and acceptance is unknown.
+
+PARETO · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PARETO-mediator-proportional.md).
+
+### S15-W15-COOL-edits-half
+
+How often is an owner edit later reversed by that owner, by time since the preceding edit? The registered comparison is described on its eligible panel.
+
+**Method.** Bands start at the observed positive gap and end at 15, 60, 360, 720, 2160 minutes, then longer. A later owner edit must restore this edit’s exact before text. Compare raw shares and equal regime mass within site, quarter and log2 length bands. Fixed overlap weights. Intervals use 2,000 editor resamples within cell.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Pooled matched routine band 1 owners | 10072 |  site editors |
+| Pooled matched routine band 1 support | 4709.04 |  effective edits |
+| Pooled matched routine band 1 | 0.000973807 [0.000529733, 0.001598] |  share |
+| Pooled matched routine band 2 owners | 7202 |  site editors |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Tied revisions are excluded. Later changes are censored at the archive boundary. The gap measures neither stress nor retrospective endorsement.
+
+COOL · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-COOL-edits-half.md).
+
+### S15-W15-COOL-edits-double
+
+How often is an owner edit later reversed by that owner, by time since the preceding edit? The registered comparison is described on its eligible panel.
+
+**Method.** Bands start at the observed positive gap and end at 60, 240, 1440, 2880, 8640 minutes, then longer. A later owner edit must restore this edit’s exact before text. Compare raw shares and equal regime mass within site, quarter and log2 length bands. Fixed overlap weights. Intervals use 2,000 editor resamples within cell.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Pooled matched routine band 1 owners | 13091 |  site editors |
+| Pooled matched routine band 1 support | 7228.67 |  effective edits |
+| Pooled matched routine band 1 | 0.00108496 [0.000663163, 0.00155676] |  share |
+| Pooled matched routine band 2 owners | 5592 |  site editors |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Tied revisions are excluded. Later changes are censored at the archive boundary. The gap measures neither stress nor retrospective endorsement.
+
+COOL · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-COOL-edits-double.md).
+
+### S15-W15-PREEMPT-tempo
+
+What follows a dismissal, an acceptance or a pause of similar length? The registered comparison is described on its eligible panel.
+
+**Method.** Take ten subsequent typed words. Compute median pause relative to the session median and the share later revised. For each menu, average control windows from the same session after a no-menu pause matching the menu duration to a tenth of a second. Average within writer. Resample writers 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| accept support | 8567 |  windows |
+| accept writers | 60 |  writers |
+| accept pace | 1.39048 [1.23314, 1.6424] |  ratio |
+| accept revised | 0.0944611 [0.0746996, 0.115616] |  share |
+
+Description. No matched control group reached eleven writers. Only the two unmatched descriptions can be released. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Pace can reflect haste or task difficulty. Short pauses have more matches. Sparse control groups are withheld.
+
+PREEMPT · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-PREEMPT-tempo.md).
+
+### S15-W15-COOL-schola
+
+How many writing changes are subsequently reversed across time bands? The registered comparison is described on its eligible panel.
+
+**Method.** Count edits followed by a strict later exact restore in the same stream. Omit ambiguous gap endpoints. Pool successive bands until eleven streams contribute and merge the residual band. Bands are disjoint.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source streams | 12 |  project authors |
+| Through 30 minutes contributing streams | 12 |  streams |
+| Through 30 minutes edits | 51422 |  edits |
+| Through 30 minutes later restores | 1212 |  edits |
+
+Description. Previously inspected observations. The return keeps the protected tests together. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Counts only. These author streams cannot identify distinct writers across projects. A recorded text match need not indicate a changed preference.
+
+COOL · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-COOL-schola.md).
 <!-- End Week 15 evidence -->

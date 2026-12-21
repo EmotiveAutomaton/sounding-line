@@ -1,0 +1,180 @@
+{
+  "unit": "CALLOUT-revert",
+  "attempt": "CALLOUT-revert-repair1",
+  "completed": "2026-12-21T13:06:57.832030+00:00",
+  "terminal_sha256": "082b24ff9a41304dc52e0bd376fac1a0787f5985ebd1c84f21d5faabaa5159aa",
+  "result_sha256": "df28172413cb1ba55fbdd534bf912c77eae90d05d2137c1678041831612fc146",
+  "review_sha256": "83677d2fb7e693fd2e2fb52a9629f1d5028eb9bef43666da5af03bdcb778233a",
+  "cost_cpu_seconds": 18.640625,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "An uncategorized reason and a missing one both enter the other category. An exact restore cannot establish motive.",
+    "method": "Owner revisions within 30 days of another editor on that post. Group by unchanged lower-case alphanumerics and a classified reason on the preceding revision. Quartiles refer to all response times in that cell.",
+    "question": "How often does the owner restore the exact text before another editor intervened?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Surface 0 coded reason 1 prompted",
+        10539,
+        "edits"
+      ],
+      [
+        "Surface 0 coded reason 1 owners",
+        6720,
+        "site editors"
+      ],
+      [
+        "Surface 0 coded reason 1 exact",
+        0.004080083499383243,
+        "share"
+      ],
+      [
+        "Surface 0 coded reason 1 p25",
+        21.09019166666667,
+        "minutes"
+      ],
+      [
+        "Surface 0 coded reason 1 p50",
+        164.26276666666666,
+        "minutes"
+      ],
+      [
+        "Surface 0 coded reason 1 p75",
+        912.1158083333333,
+        "minutes"
+      ],
+      [
+        "All prompted",
+        15938,
+        "edits"
+      ],
+      [
+        "All owners",
+        9412,
+        "site editors"
+      ],
+      [
+        "All exact",
+        0.005270422888693688,
+        "share"
+      ],
+      [
+        "All p25",
+        21.28034166666667,
+        "minutes"
+      ],
+      [
+        "All p50",
+        167.5498,
+        "minutes"
+      ],
+      [
+        "All p75",
+        925.1887750000001,
+        "minutes"
+      ],
+      [
+        "Surface 0 coded reason 0 prompted",
+        2790,
+        "edits"
+      ],
+      [
+        "Surface 0 coded reason 0 owners",
+        2060,
+        "site editors"
+      ],
+      [
+        "Surface 0 coded reason 0 exact",
+        0.008602150537634409,
+        "share"
+      ],
+      [
+        "Surface 0 coded reason 0 p25",
+        26.140375,
+        "minutes"
+      ],
+      [
+        "Surface 0 coded reason 0 p50",
+        229.48044166666665,
+        "minutes"
+      ],
+      [
+        "Surface 0 coded reason 0 p75",
+        1010.7945375,
+        "minutes"
+      ],
+      [
+        "Surface 1 coded reason 1 prompted",
+        1970,
+        "edits"
+      ],
+      [
+        "Surface 1 coded reason 1 owners",
+        1691,
+        "site editors"
+      ],
+      [
+        "Surface 1 coded reason 1 exact",
+        0.006091370558375634,
+        "share"
+      ],
+      [
+        "Surface 1 coded reason 1 p25",
+        17.258683333333334,
+        "minutes"
+      ],
+      [
+        "Surface 1 coded reason 1 p50",
+        119.98814166666668,
+        "minutes"
+      ],
+      [
+        "Surface 1 coded reason 1 p75",
+        791.1315916666667,
+        "minutes"
+      ],
+      [
+        "Surface 1 coded reason 0 prompted",
+        639,
+        "edits"
+      ],
+      [
+        "Surface 1 coded reason 0 owners",
+        567,
+        "site editors"
+      ],
+      [
+        "Surface 1 coded reason 0 exact",
+        0.00782472613458529,
+        "share"
+      ],
+      [
+        "Surface 1 coded reason 0 p25",
+        24.584108333333333,
+        "minutes"
+      ],
+      [
+        "Surface 1 coded reason 0 p50",
+        207.80571666666668,
+        "minutes"
+      ],
+      [
+        "Surface 1 coded reason 0 p75",
+        1087.3530333333333,
+        "minutes"
+      ]
+    ],
+    "sample": "Stack Exchange, five previously projected public revision histories. Site-specific author identifiers."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_edits.py": "5efaf212fe73cbd26cd13cd1af6ca078c71c820fed9cc8335e2ef8d2a709517d",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "EDITS.md": "8e07d5ad6b0f51a0af42f38bf31f0f70d9d51f6780868b09f3ce824fcbd2f143",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "unit": "CALLOUT-reject-talk",
+  "attempt": "CALLOUT-reject-talk",
+  "completed": "2026-12-21T13:08:55.038817+00:00",
+  "terminal_sha256": "13bea89a3d92199ebd792560800accbf3712b3e13ae76d68a17cabac7303ee1f",
+  "result_sha256": "c536562b15a2ee9ca42b91c678780661b650fee6ecff50138982c12ed8f54bdd",
+  "review_sha256": "cfa744a69e64dedefe6bec559ec58f68e8df36b5e3cc6da392ffd6afe9183f38",
+  "cost_cpu_seconds": 4.28125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Refused proposer": [
+        -0.005769213908431867,
+        -0.0008220484635667714
+      ],
+      "Same position without refusal": [
+        -0.03199936517981339,
+        0.013709454053661483
+      ]
+    },
+    "limit": "Only a small fraction of offers are refused. Terminal responses are excluded and the record may come from either seat. The estimates have limited precision.",
+    "method": "Use the full Week 14 prefix forecaster with two sets of five held-out dialogue folds. Take the change in log probability before and after one extra nonterminal record. Weight controls to the same position distribution. Resample dialogue totals 2,000 times.",
+    "question": "How much does the next record reveal about a refused proposer’s top issue?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Refused proposer dialogues",
+        90,
+        "dialogues"
+      ],
+      [
+        "Refused proposer records",
+        167,
+        "records"
+      ],
+      [
+        "Refused proposer",
+        -0.0033400484973997832,
+        "nats"
+      ],
+      [
+        "Same position without refusal dialogues",
+        369,
+        "dialogues"
+      ],
+      [
+        "Same position without refusal records",
+        2376,
+        "records"
+      ],
+      [
+        "Same position without refusal",
+        -0.00825200840711831,
+        "nats"
+      ]
+    ],
+    "sample": "CaSiNo, Chawla and colleagues, CC BY 4.0. Assigned priorities and logged deals. The same dialogues were studied in Week 14."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_mediate.py": "033a235bb6607a591071d894e41f0d55653b33d71308aae3c34cca355ac7601e",
+    "week15_offers.py": "a9786a5e6de54eb3a0710c6119e004321225c848b845535c947f69640af13135",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "MEDIATOR.md": "43903d495b9898c29917ec4dd29e915c277b10855afcae42bdec9eeb8dea46f7",
+    "OFFERS.md": "3a5aa81081edc057235dcf799a1fc06288c200c00b7f529065acdab543a5e9d2",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

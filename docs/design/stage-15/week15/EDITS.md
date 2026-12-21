@@ -1,0 +1,3 @@
+# EDITS
+
+Use the bound type 5 history, strict times and the matched owner definition. An exact revert restores the text immediately before the other editor. A reversal restores the owner’s pre-edit text at any strictly later time on the post. Compare the six registered bands with edges halved and doubled only in reserve. For overlap, weight both regimes to the smaller stratum count within site, quarter and floor log2 previous length. Sample contributing site editors with replacement 2,000 times for marginal intervals. Budget 900 CPU seconds for reversions and 3,600 for the matched bands. Withhold cells below eleven contributors.

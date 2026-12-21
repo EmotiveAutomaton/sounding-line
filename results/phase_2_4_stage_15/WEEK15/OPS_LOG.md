@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-21T12:51:54.461154+00:00 · Opening registration 12:20:18 UTC on December 21. The new allowance is independent of Week 14. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-21T13:23:09.042718+00:00 · Opening registration 12:20:18 UTC on December 21. The new allowance is independent of Week 14. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -24,10 +24,55 @@
 | CALLOUT-stack-null | 2026-12-21T12:47:21.444456+00:00 | 58.7812 | 693c9b5a16c6061d9dd6e81ee40f0e359a19d1cca93f715f69ab01d005d0d534 |
 | PARETO-separate | 2026-12-21T12:46:37.934422+00:00 | 2.3594 | f6b8783f2a350bcdc4803abe85643cc8c82960e4a736ae41488dc05fddfc9d6e |
 | PARETO-separate-null | 2026-12-21T12:47:14.328885+00:00 | 32.3125 | 02b3dd24e73bc825de3fcaf23afabc4f350b1d5365b2484b1b3a4c5403ca8533 |
+| ARROW-lag-base | 2026-12-21T12:54:46.748356+00:00 | 3.4531 | af3d77b7fcf715e02793faf6892df20b4671e2596e8b91f5018d338987101909 |
+| ARROW-lag-cal | 2026-12-21T12:59:25.688187+00:00 | 27.7656 | 3729549de7a4f64ad7640966c2befe88eff966bc3b05a0b517d74fa7a3b8b7a1 |
+| PREEMPT-cal | 2026-12-21T13:03:12.754630+00:00 | 8.5781 | f028850a5ff8b3f1a93bd5906f8c1d0fe133354ae2d10d647a9b0c9d1ff3c988 |
+| PREEMPT-table | 2026-12-21T13:03:43.868883+00:00 | 2.7656 | 8753d4d33cf88659517c1449d691e9c82f838ecfea86a7ceb1d8fcaf6edcad79 |
+| CALLOUT-revert | 2026-12-21T13:06:57.832030+00:00 | 18.6406 | 83677d2fb7e693fd2e2fb52a9629f1d5028eb9bef43666da5af03bdcb778233a |
+| COOL-edits | 2026-12-21T13:07:06.954565+00:00 | 26.8594 | 4ff2e67158ddbaf8546c96a3150555d9d7ccf3382d94c2c015fa4ea392c96fc9 |
 | CHECK15-mediator | 2026-12-21T12:45:24.708062+00:00 | 2.6719 | 64ad03489bee9bb2fc448244366d7618ff8a3727cb474f196d9e076f9c251d5a |
 | CHECK15-stack | 2026-12-21T12:48:30.274668+00:00 | 29.9219 | 891f42bf749d6f3e0ac4a6fd5968ba3ab91ca88e682008dca1a77c02a076b34a |
 | CHECK15-separate | 2026-12-21T12:48:02.945505+00:00 | 2.3906 | 1c639bebdc7306267530e5efc7d09eb346a37031b674f7713c9cba8805e9cd99 |
 | CHECK15-ceiling | 2026-12-21T12:45:23.740167+00:00 | 1.7969 | cfc806a6307c570e6926816beff5a5742919b4433b4f983ebcd732c6d3b8e494 |
+| PARETO-advocate | 2026-12-21T13:08:45.886312+00:00 | 3.6094 | 626ca25c822d05c1145c1dde09f37266c51eee7d52e7ec3b39b65f2a9ec3033e |
+| PARETO-ask | 2026-12-21T13:08:45.960029+00:00 | 3.3906 | f266424e3a5c2bb4b37cfdd6a3343ca1efb47c144aa8682a97d06cd4ae66dda2 |
+| PARETO-accept | 2026-12-21T13:08:46.026070+00:00 | 3.6719 | da390655c76016454b7375405485ec1c9713b0dab3a658b9997ae11986ca9c0c |
+| PARETO-reject | 2026-12-21T13:08:46.113801+00:00 | 3.2656 | 262f0d4ecfdc17aac0aac69f8d96753d3b56baf8f2c18ebeece84fb4805e6a4c |
+| PARETO-misdirect | 2026-12-21T13:08:46.163494+00:00 | 3.9688 | 1447e61fbf90f910bb8553518cf8c1402b2c4e1bdf7ae217e97e3d354612a0b9 |
+| CALLOUT-reject-talk | 2026-12-21T13:08:55.038817+00:00 | 4.2812 | cfa744a69e64dedefe6bec559ec58f68e8df36b5e3cc6da392ffd6afe9183f38 |
+| CALLOUT-menu | 2026-12-21T13:13:21.560722+00:00 | 12.2344 | a69d6cb1888eaa111b7d2cf29cabb4a05aa6804adaf703260ea45936f0d65cdf |
+| CALLOUT-horizon | 2026-12-21T13:11:42.067249+00:00 | 3.5312 | 139edbe30f4147eaae4ccc1029e3b5039decb1aa5b9dcbf241b58d693a6710d3 |
+| ARROW-persist | 2026-12-21T13:11:01.297273+00:00 | 3.1719 | 50b17581f8939755615035eb2e92b913999e75e815573c31da668e4e4e72cf41 |
+| ARROW-lag-0056 | 2026-12-21T13:11:00.327183+00:00 | 3.0312 | ae3e3c7f5fa16795279d447a42102cfc49b5f18f15726eae04b7df1c4817d2f9 |
+| PREEMPT-0056 | 2026-12-21T13:11:03.496617+00:00 | 2.5312 | a5af1a22625a398b2e552a6abc594eb5aaefff40920490e5b145fb3c0482f300 |
+| PARETO-mediator-half-A | 2026-12-21T13:18:24.290520+00:00 | 2.9844 | 3dca954b4faa72e2fdda0858ea98a92175d2ef75207ba2cb3d511e50751b7d97 |
+| PARETO-mediator-half-B | 2026-12-21T13:18:25.411537+00:00 | 2.8438 | c4bc79213b63af8342ad39e3148d9d5d48d457d2bba98abc75da4259e44f6a0a |
+| CALLOUT-stack-half-A | 2026-12-21T13:19:27.073625+00:00 | 63.5469 | ff747d489346f8d62c6ebcd4cec2f02ea3c8d4ce85e472156ae8b94c47664c1c |
+| CALLOUT-stack-half-B | 2026-12-21T13:19:28.241551+00:00 | 63.1875 | 331e9dc6f6d56d66fe3ec8d2bbdf5d10642f47a901e38addaf28910240578ea5 |
+| CALLOUT-menu-grid | 2026-12-21T13:20:24.425600+00:00 | 17.8438 | af3f3a400a46584f2c1293e05f9734a799d11ed122327c177b1ecc016a2b0081 |
+| CALLOUT-stack-k2 | 2026-12-21T13:21:15.942429+00:00 | 67.2969 | 86c3c1919bfc9aa227f768eca0b5a38388aef6b95da91e818525919bc5a2fd8e |
+| CALLOUT-stack-k8 | 2026-12-21T13:21:17.105994+00:00 | 66.9531 | 230575bb98eb5fa906ee25efa1007b546583c391ff41d7ef2c4404f87db6f8ba |
+| PARETO-mediator-sum | 2026-12-21T13:20:15.992248+00:00 | 3.1875 | dad81b4da9e2e194f596a8c8b6c20174cf72d84937dbfd5526326d5c757762b1 |
+| PARETO-mediator-proportional | 2026-12-21T13:20:09.612823+00:00 | 3.2969 | e713b97de1a63e0ef872035211673e4b51c74075da1f318d529c6cb18ccd54b7 |
+| COOL-edits-half | 2026-12-21T13:20:49.899986+00:00 | 28.9375 | 32bc75d0f75da9fa9b21ba61c9f64a17d60db38f5b014b22407d64c613594933 |
+| COOL-edits-double | 2026-12-21T13:20:57.082361+00:00 | 27.9844 | 0364248e723d8ee66f37eb0a798205c33d29c313bf2897ab4b9763ab0da82239 |
+| PREEMPT-tempo | 2026-12-21T13:21:24.892372+00:00 | 10.7969 | 155b7350886e8c4f4607d4a5b8c90cf509010375ac7cfd32a3a238a5187a37e3 |
+| COOL-schola | 2026-12-21T13:21:19.283990+00:00 | 3.8594 | 1d90a3540b01284ced1ce2b10d5c2cac28fdf0937c5c3d45976c8de05c1a5a4d |
+
+## Failed attempts and recoveries
+
+Every failed attempt retains its own cost and terminal. A repair uses a separate review and directory.
+
+| Attempt | CPU seconds | Terminal SHA-256 | Fix | Repair |
+|---|---:|---|---|---|
+| ARROW-tally | 2.3125 | 41559cdb2a2c7e8e0b91935e845b6837082ea55da5d334afac9aa01dcfb1eb9e | Pass the row axis by keyword to the questionnaire check. | Running |
+| CALLOUT-horizon | 4.1719 | 9b07015e503f4a0e976c358deed8e15e5f7269e56e9bde93d590a920d93411dd | Read 9,989 continuing decisions from the bind. The original constant was off by one. | Complete |
+| CALLOUT-revert | 17.8750 | 5da854aab38d9345c2b670148ad99ef6a1aa9fca4bb2b268f7d28ed0520895e7 | Use the site label in the owner key. | Complete |
+| CALLOUT-stack-half-A | 2.4219 | 9741b4b3f8a1c4ce80a02bf4c248374c62a1104242f61801f3f8395e06bb4e47 | Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis. | Complete |
+| CALLOUT-stack-half-B | 2.3438 | c2fa3cc28d7b20f0c2a71e6341d13f06d57478e5cc939ea6cf37ee9ed5116ab3 | Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis. | Complete |
+| COOL-edits | 15.7812 | 9809f8983dcfefa5a12a952a5cb8d91ece822d5d7e0fccac632be259ffa37886 | Use the site label in the owner key. | Complete |
+| PARETO-mediator-half-A | 2.4688 | b2229b135991b2a293ab8fca93e563a1d82d3e3c26bfc467a8f092f73b04a187 | Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis. | Complete |
+| PARETO-mediator-half-B | 2.3125 | 1d0b7fdf5c6763ef9c3d7c9331abcbb1567aaad028ea2fd20a3cf6c64386d9ef | Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis. | Complete |
 
 ## Admission latency
 
@@ -57,5 +102,44 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | PARETO-separate-null | 0.163 |
 | CHECK15-stack | 0.453 |
 | CHECK15-separate | 1.179 |
+| ARROW-lag-base | 1.138 |
+| ARROW-lag-cal | 1.114 |
+| PREEMPT-cal | 1.119 |
+| PREEMPT-table | 1.060 |
+| CALLOUT-revert | 0.553 |
+| COOL-edits | 1.632 |
+| CALLOUT-revert-repair1 | 0.555 |
+| COOL-edits-repair1 | 1.651 |
+| PARETO-advocate | 0.204 |
+| PARETO-ask | 1.273 |
+| PARETO-accept | 0.339 |
+| PARETO-reject | 1.421 |
+| PARETO-misdirect | 0.477 |
+| CALLOUT-reject-talk | 0.179 |
+| CALLOUT-horizon | 0.194 |
+| ARROW-persist | 3.430 |
+| ARROW-lag-0056 | 1.451 |
+| PREEMPT-0056 | 5.632 |
+| CALLOUT-horizon-repair1 | 0.183 |
+| CALLOUT-menu | 0.309 |
+| ARROW-tally | 0.269 |
+| ARROW-tally-repair1 | 0.296 |
+| PARETO-mediator-half-A | 0.281 |
+| PARETO-mediator-half-B | 1.388 |
+| CALLOUT-stack-half-A | 0.911 |
+| CALLOUT-stack-half-B | 3.039 |
+| PARETO-mediator-half-A-repair1 | 0.303 |
+| PARETO-mediator-half-B-repair1 | 1.392 |
+| CALLOUT-stack-half-A-repair1 | 0.943 |
+| CALLOUT-stack-half-B-repair1 | 2.095 |
+| CALLOUT-menu-grid | 0.505 |
+| CALLOUT-stack-k2 | 1.814 |
+| CALLOUT-stack-k8 | 2.954 |
+| PARETO-mediator-sum | 7.034 |
+| PARETO-mediator-proportional | 0.705 |
+| COOL-edits-half | 13.898 |
+| COOL-edits-double | 22.087 |
+| PREEMPT-tempo | 0.491 |
+| COOL-schola | 1.877 |
 
-Potential eligible idle time is bounded by 0.01734 slot hours after plan creation. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Potential eligible idle time is bounded by 0.04129 slot hours after plan creation. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.

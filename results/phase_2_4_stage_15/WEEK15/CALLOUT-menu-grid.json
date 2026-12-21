@@ -1,0 +1,802 @@
+{
+  "unit": "CALLOUT-menu-grid",
+  "attempt": "CALLOUT-menu-grid",
+  "completed": "2026-12-21T13:20:24.425600+00:00",
+  "terminal_sha256": "ade493a5cfb6226827646ff423ec86dc6d248fad064124e6f0b9b6d6ae889b1a",
+  "result_sha256": "7a6fef76edb3ab80dde32438453827fd1291a249e36c00c9e0a78244056b4223",
+  "review_sha256": "af3f3a400a46584f2c1293e05f9734a799d11ed122327c177b1ecc016a2b0081",
+  "cost_cpu_seconds": 17.84375,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "1s marked 2 streak 2 marked to marked": [
+        -0.010581766616735985,
+        0.05229139098290106
+      ],
+      "1s marked 2 streak 2 marked to streak": [
+        -0.018473559243793226,
+        0.019847968708935328
+      ],
+      "1s marked 2 streak 2 streak to marked": [
+        0.002225439846788036,
+        0.03181244765988401
+      ],
+      "1s marked 2 streak 2 streak to streak": [
+        -0.0003077221972992089,
+        0.032081837715676985
+      ],
+      "1s marked 4 streak 4 marked to marked": [
+        0.013022281583252025,
+        0.04322590711097675
+      ],
+      "1s marked 4 streak 4 marked to streak": [
+        0.0019158386429799594,
+        0.03685100690820979
+      ],
+      "1s marked 4 streak 4 streak to marked": [
+        -0.0035233745546170603,
+        0.03694339958079046
+      ],
+      "1s marked 4 streak 4 streak to streak": [
+        -0.011256420473145689,
+        0.01587287022548586
+      ],
+      "1s marked 8 streak 8 marked to marked": [
+        0.014904439197536094,
+        0.06640199511025516
+      ],
+      "1s marked 8 streak 8 marked to streak": [
+        0.0058803635942043485,
+        0.054940255951879104
+      ],
+      "1s marked 8 streak 8 streak to marked": [
+        0.01281330829663007,
+        0.06557729411747572
+      ],
+      "1s marked 8 streak 8 streak to streak": [
+        0.0016141677601293433,
+        0.06049440786482818
+      ],
+      "1s marked cold": [
+        0.9630227156336437,
+        1.0685723310684898
+      ],
+      "1s marked gain": [
+        0.013026286021523623,
+        0.04115909526827382
+      ],
+      "1s marked less streak cold": [
+        -0.06405746353740245,
+        0.06103212724184675
+      ],
+      "1s marked less streak gain": [
+        -0.02582623517019174,
+        0.007369974084098103
+      ],
+      "1s streak cold": [
+        0.9470641235116869,
+        1.0799627300916463
+      ],
+      "1s streak gain": [
+        0.021427400152363427,
+        0.0527708618555567
+      ],
+      "2s marked 2 streak 2 marked to marked": [
+        -0.011849812903839565,
+        0.03319901676732079
+      ],
+      "2s marked 2 streak 2 marked to streak": [
+        0.005704868695791891,
+        0.037690893044195574
+      ],
+      "2s marked 2 streak 2 streak to marked": [
+        0.00022395104586566843,
+        0.028226830387490257
+      ],
+      "2s marked 2 streak 2 streak to streak": [
+        -0.00859245527837666,
+        0.014391456467796306
+      ],
+      "2s marked 4 streak 4 marked to marked": [
+        -0.005163455282240241,
+        0.06120701489147201
+      ],
+      "2s marked 4 streak 4 marked to streak": [
+        0.012427109075321458,
+        0.04050650252840435
+      ],
+      "2s marked 4 streak 4 streak to marked": [
+        -0.014226536327025995,
+        0.028816457187069218
+      ],
+      "2s marked 4 streak 4 streak to streak": [
+        -0.01550864125986329,
+        0.0065401925174533365
+      ],
+      "2s marked 8 streak 8 marked to marked": [
+        -0.007331233562006003,
+        0.05067755445234458
+      ],
+      "2s marked 8 streak 8 marked to streak": [
+        -0.005311989320723623,
+        0.027057270805007257
+      ],
+      "2s marked 8 streak 8 streak to marked": [
+        -0.02023416869696431,
+        0.017539628473744157
+      ],
+      "2s marked 8 streak 8 streak to streak": [
+        -0.004369591516896371,
+        0.03139159465069095
+      ],
+      "2s marked cold": [
+        0.9656740285998484,
+        1.0860592192235605
+      ],
+      "2s marked gain": [
+        0.01422207290394533,
+        0.04754676157947222
+      ],
+      "2s marked less streak cold": [
+        -0.07071236446207788,
+        0.06415733480976188
+      ],
+      "2s marked less streak gain": [
+        -0.02065734614609848,
+        0.011692341697229035
+      ],
+      "2s streak cold": [
+        0.9603667142151004,
+        1.0879585781938348
+      ],
+      "2s streak gain": [
+        0.020570359600684113,
+        0.04987632908072394
+      ],
+      "4s marked 2 streak 2 marked to marked": [
+        -0.0002378990511934363,
+        0.02571053363528269
+      ],
+      "4s marked 2 streak 2 marked to streak": [
+        0.004725579541003581,
+        0.0287099453051005
+      ],
+      "4s marked 2 streak 2 streak to marked": [
+        -0.009029584212686096,
+        0.0142568335984374
+      ],
+      "4s marked 2 streak 2 streak to streak": [
+        -0.012976353607761879,
+        0.002696708313894833
+      ],
+      "4s marked 4 streak 4 marked to marked": [
+        0.007987671189907945,
+        0.059638374140512304
+      ],
+      "4s marked 4 streak 4 marked to streak": [
+        0.009464778909345382,
+        0.03665366044254388
+      ],
+      "4s marked 4 streak 4 streak to marked": [
+        -0.008378667716184594,
+        0.028149636753400254
+      ],
+      "4s marked 4 streak 4 streak to streak": [
+        -0.01208376313602009,
+        0.017985778909919994
+      ],
+      "4s marked 8 streak 8 marked to marked": [
+        0.017744783637355568,
+        0.05409269086636905
+      ],
+      "4s marked 8 streak 8 marked to streak": [
+        -0.0008753010886253602,
+        0.04428196209895554
+      ],
+      "4s marked 8 streak 8 streak to marked": [
+        0.0019439544650598922,
+        0.04947871140941538
+      ],
+      "4s marked 8 streak 8 streak to streak": [
+        -0.006820569534398857,
+        0.04067591628843998
+      ],
+      "4s marked cold": [
+        0.932112271101118,
+        1.050485638748396
+      ],
+      "4s marked gain": [
+        0.012697147310533266,
+        0.04498000040764006
+      ],
+      "4s marked less streak cold": [
+        -0.09892121996525538,
+        0.03272807441946268
+      ],
+      "4s marked less streak gain": [
+        -0.02247149739190362,
+        0.008233581479944142
+      ],
+      "4s streak cold": [
+        0.9619360093363964,
+        1.0833175682100378
+      ],
+      "4s streak gain": [
+        0.022742748361847916,
+        0.051055730996297705
+      ],
+      "8s marked 2 streak 2 marked to marked": [
+        0.00459945799219266,
+        0.031399049036938645
+      ],
+      "8s marked 2 streak 2 marked to streak": [
+        0.003727027037309239,
+        0.02464053692357852
+      ],
+      "8s marked 2 streak 2 streak to marked": [
+        -0.012538215057442851,
+        0.011047690859617048
+      ],
+      "8s marked 2 streak 2 streak to streak": [
+        -0.003360708381697625,
+        0.02131513951641066
+      ],
+      "8s marked 4 streak 4 marked to marked": [
+        0.0009393929574343192,
+        0.035617384381905426
+      ],
+      "8s marked 4 streak 4 marked to streak": [
+        0.0032273564502014215,
+        0.028482359153254352
+      ],
+      "8s marked 4 streak 4 streak to marked": [
+        0.00280133850475083,
+        0.05150129496540399
+      ],
+      "8s marked 4 streak 4 streak to streak": [
+        -0.01019778718768504,
+        0.022351071009120916
+      ],
+      "8s marked 8 streak 8 marked to marked": [
+        0.012696459878674834,
+        0.0554472035606683
+      ],
+      "8s marked 8 streak 8 marked to streak": [
+        -0.0027480955060754813,
+        0.044970158208313814
+      ],
+      "8s marked 8 streak 8 streak to marked": [
+        -0.008532582089615916,
+        0.03180725897490107
+      ],
+      "8s marked 8 streak 8 streak to streak": [
+        -0.007117875160189936,
+        0.03163130306628611
+      ],
+      "8s marked cold": [
+        0.9652728287038496,
+        1.091679914029677
+      ],
+      "8s marked gain": [
+        0.012468022007035099,
+        0.042314725461209006
+      ],
+      "8s marked less streak cold": [
+        -0.06414425312024866,
+        0.06956327269872026
+      ],
+      "8s marked less streak gain": [
+        -0.025514418798102415,
+        0.008604525487843132
+      ],
+      "8s streak cold": [
+        0.9697741238285285,
+        1.0890428198978375
+      ],
+      "8s streak gain": [
+        0.020462507319793124,
+        0.04968807756735233
+      ]
+    },
+    "limit": "The revised flag can refer to later changes. Archive order between sessions need not be calendar order. Markers are descriptive and do not identify attention.",
+    "method": "Replay the Week 14 held-writer cold and history forecasts. Compare writer means on complete five-word prefixes. In archive order use disjoint first regime menus for the four-action profile, later menus after both prefixes and training-writer smoothing in five folds. Intervals use 2,000 writer draws.",
+    "question": "Do handling histories forecast differently after a pause or revision?",
+    "reading": "Description",
+    "rows": [
+      [
+        "1s paired writers",
+        59,
+        "writers"
+      ],
+      [
+        "1s streak menus",
+        8980,
+        "menus"
+      ],
+      [
+        "1s streak cold",
+        1.0146665416650547,
+        "nats per menu"
+      ],
+      [
+        "1s streak gain",
+        0.03635483597609998,
+        "nats per menu"
+      ],
+      [
+        "1s marked menus",
+        6609,
+        "menus"
+      ],
+      [
+        "1s marked cold",
+        1.0145708221917302,
+        "nats per menu"
+      ],
+      [
+        "1s marked gain",
+        0.026838693411478376,
+        "nats per menu"
+      ],
+      [
+        "1s marked less streak cold",
+        -9.57194733245648e-05,
+        "nats per menu"
+      ],
+      [
+        "1s marked less streak gain",
+        -0.009516142564621612,
+        "nats per menu"
+      ],
+      [
+        "1s marked 2 streak 2 writers",
+        52,
+        "writers"
+      ],
+      [
+        "1s marked 2 streak 2 streak to streak",
+        0.014902225816599455,
+        "nats per menu"
+      ],
+      [
+        "1s marked 2 streak 2 streak to marked",
+        0.01606712657826683,
+        "nats per menu"
+      ],
+      [
+        "1s marked 2 streak 2 marked to streak",
+        0.002285866905826264,
+        "nats per menu"
+      ],
+      [
+        "1s marked 2 streak 2 marked to marked",
+        0.021406624464202814,
+        "nats per menu"
+      ],
+      [
+        "1s marked 4 streak 4 writers",
+        48,
+        "writers"
+      ],
+      [
+        "1s marked 4 streak 4 streak to streak",
+        0.0031437480789228054,
+        "nats per menu"
+      ],
+      [
+        "1s marked 4 streak 4 streak to marked",
+        0.01586312787161608,
+        "nats per menu"
+      ],
+      [
+        "1s marked 4 streak 4 marked to streak",
+        0.01931983266806508,
+        "nats per menu"
+      ],
+      [
+        "1s marked 4 streak 4 marked to marked",
+        0.028152632587237176,
+        "nats per menu"
+      ],
+      [
+        "1s marked 8 streak 8 writers",
+        45,
+        "writers"
+      ],
+      [
+        "1s marked 8 streak 8 streak to streak",
+        0.03002084121472219,
+        "nats per menu"
+      ],
+      [
+        "1s marked 8 streak 8 streak to marked",
+        0.03786617353624272,
+        "nats per menu"
+      ],
+      [
+        "1s marked 8 streak 8 marked to streak",
+        0.030195037747256136,
+        "nats per menu"
+      ],
+      [
+        "1s marked 8 streak 8 marked to marked",
+        0.04055429958716543,
+        "nats per menu"
+      ],
+      [
+        "2s paired writers",
+        59,
+        "writers"
+      ],
+      [
+        "2s streak menus",
+        10643,
+        "menus"
+      ],
+      [
+        "2s streak cold",
+        1.0238237866292923,
+        "nats per menu"
+      ],
+      [
+        "2s streak gain",
+        0.03476246711935681,
+        "nats per menu"
+      ],
+      [
+        "2s marked menus",
+        4946,
+        "menus"
+      ],
+      [
+        "2s marked cold",
+        1.0232683159319504,
+        "nats per menu"
+      ],
+      [
+        "2s marked gain",
+        0.030871771017232017,
+        "nats per menu"
+      ],
+      [
+        "2s marked less streak cold",
+        -0.0005554706973415315,
+        "nats per menu"
+      ],
+      [
+        "2s marked less streak gain",
+        -0.0038906961021247894,
+        "nats per menu"
+      ],
+      [
+        "2s marked 2 streak 2 writers",
+        48,
+        "writers"
+      ],
+      [
+        "2s marked 2 streak 2 streak to streak",
+        0.0029493793972142396,
+        "nats per menu"
+      ],
+      [
+        "2s marked 2 streak 2 streak to marked",
+        0.01401622359373336,
+        "nats per menu"
+      ],
+      [
+        "2s marked 2 streak 2 marked to streak",
+        0.020215258421205775,
+        "nats per menu"
+      ],
+      [
+        "2s marked 2 streak 2 marked to marked",
+        0.012252416303616813,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 4 writers",
+        46,
+        "writers"
+      ],
+      [
+        "2s marked 4 streak 4 streak to streak",
+        -0.004754133622701094,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 4 streak to marked",
+        0.007732644666470217,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 4 marked to streak",
+        0.02570018245771914,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 4 marked to marked",
+        0.028529915409512364,
+        "nats per menu"
+      ],
+      [
+        "2s marked 8 streak 8 writers",
+        40,
+        "writers"
+      ],
+      [
+        "2s marked 8 streak 8 streak to streak",
+        0.012667341087613854,
+        "nats per menu"
+      ],
+      [
+        "2s marked 8 streak 8 streak to marked",
+        -0.0006040899791014742,
+        "nats per menu"
+      ],
+      [
+        "2s marked 8 streak 8 marked to streak",
+        0.011432716931124194,
+        "nats per menu"
+      ],
+      [
+        "2s marked 8 streak 8 marked to marked",
+        0.023783004555056473,
+        "nats per menu"
+      ],
+      [
+        "4s paired writers",
+        59,
+        "writers"
+      ],
+      [
+        "4s streak menus",
+        11593,
+        "menus"
+      ],
+      [
+        "4s streak cold",
+        1.023665279837514,
+        "nats per menu"
+      ],
+      [
+        "4s streak gain",
+        0.0358319248770868,
+        "nats per menu"
+      ],
+      [
+        "4s marked menus",
+        3996,
+        "menus"
+      ],
+      [
+        "4s marked cold",
+        0.9905819003227969,
+        "nats per menu"
+      ],
+      [
+        "4s marked gain",
+        0.029099315619790785,
+        "nats per menu"
+      ],
+      [
+        "4s marked less streak cold",
+        -0.033083379514716994,
+        "nats per menu"
+      ],
+      [
+        "4s marked less streak gain",
+        -0.006732609257296019,
+        "nats per menu"
+      ],
+      [
+        "4s marked 2 streak 2 writers",
+        46,
+        "writers"
+      ],
+      [
+        "4s marked 2 streak 2 streak to streak",
+        -0.005070250078762813,
+        "nats per menu"
+      ],
+      [
+        "4s marked 2 streak 2 streak to marked",
+        0.003178759560887238,
+        "nats per menu"
+      ],
+      [
+        "4s marked 2 streak 2 marked to streak",
+        0.016581835882850414,
+        "nats per menu"
+      ],
+      [
+        "4s marked 2 streak 2 marked to marked",
+        0.01288707981770265,
+        "nats per menu"
+      ],
+      [
+        "4s marked 4 streak 4 writers",
+        44,
+        "writers"
+      ],
+      [
+        "4s marked 4 streak 4 streak to streak",
+        0.0022840472114814365,
+        "nats per menu"
+      ],
+      [
+        "4s marked 4 streak 4 streak to marked",
+        0.010178709469970681,
+        "nats per menu"
+      ],
+      [
+        "4s marked 4 streak 4 marked to streak",
+        0.022603283634945442,
+        "nats per menu"
+      ],
+      [
+        "4s marked 4 streak 4 marked to marked",
+        0.03276451225726293,
+        "nats per menu"
+      ],
+      [
+        "4s marked 8 streak 8 writers",
+        41,
+        "writers"
+      ],
+      [
+        "4s marked 8 streak 8 streak to streak",
+        0.016600916518272,
+        "nats per menu"
+      ],
+      [
+        "4s marked 8 streak 8 streak to marked",
+        0.0258598572015211,
+        "nats per menu"
+      ],
+      [
+        "4s marked 8 streak 8 marked to streak",
+        0.02093930088925175,
+        "nats per menu"
+      ],
+      [
+        "4s marked 8 streak 8 marked to marked",
+        0.03573875251955455,
+        "nats per menu"
+      ],
+      [
+        "8s paired writers",
+        56,
+        "writers"
+      ],
+      [
+        "8s streak menus",
+        12207,
+        "menus"
+      ],
+      [
+        "8s streak cold",
+        1.028838454936978,
+        "nats per menu"
+      ],
+      [
+        "8s streak gain",
+        0.03428682662075284,
+        "nats per menu"
+      ],
+      [
+        "8s marked menus",
+        3382,
+        "menus"
+      ],
+      [
+        "8s marked cold",
+        1.0282330075806692,
+        "nats per menu"
+      ],
+      [
+        "8s marked gain",
+        0.026717879206023885,
+        "nats per menu"
+      ],
+      [
+        "8s marked less streak cold",
+        -0.0006054473563087891,
+        "nats per menu"
+      ],
+      [
+        "8s marked less streak gain",
+        -0.007568947414728957,
+        "nats per menu"
+      ],
+      [
+        "8s marked 2 streak 2 writers",
+        45,
+        "writers"
+      ],
+      [
+        "8s marked 2 streak 2 streak to streak",
+        0.008092485651166985,
+        "nats per menu"
+      ],
+      [
+        "8s marked 2 streak 2 streak to marked",
+        0.0002062590088238555,
+        "nats per menu"
+      ],
+      [
+        "8s marked 2 streak 2 marked to streak",
+        0.014447792768627742,
+        "nats per menu"
+      ],
+      [
+        "8s marked 2 streak 2 marked to marked",
+        0.018001129395570026,
+        "nats per menu"
+      ],
+      [
+        "8s marked 4 streak 4 writers",
+        42,
+        "writers"
+      ],
+      [
+        "8s marked 4 streak 4 streak to streak",
+        0.0054472859577993585,
+        "nats per menu"
+      ],
+      [
+        "8s marked 4 streak 4 streak to marked",
+        0.02517720711801575,
+        "nats per menu"
+      ],
+      [
+        "8s marked 4 streak 4 marked to streak",
+        0.01575615035659659,
+        "nats per menu"
+      ],
+      [
+        "8s marked 4 streak 4 marked to marked",
+        0.01913054543415928,
+        "nats per menu"
+      ],
+      [
+        "8s marked 8 streak 8 writers",
+        40,
+        "writers"
+      ],
+      [
+        "8s marked 8 streak 8 streak to streak",
+        0.011882012810858027,
+        "nats per menu"
+      ],
+      [
+        "8s marked 8 streak 8 streak to marked",
+        0.011577228875289421,
+        "nats per menu"
+      ],
+      [
+        "8s marked 8 streak 8 marked to streak",
+        0.02090640546896149,
+        "nats per menu"
+      ],
+      [
+        "8s marked 8 streak 8 marked to marked",
+        0.03356434766872316,
+        "nats per menu"
+      ]
+    ],
+    "sample": "CoAuthor. Observed menu order within archived sessions."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_reserve.py": "2397db5c7771f317d1bc18765856f492a57f0fac8ed795395724f38ac9d6fec2",
+    "week15_writing.py": "ebb473bcc4074b525ab366ef6bb2218a0dc2a2f2bb246ffff9823f24a5afefc7",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "RESERVE.md": "a20c28908cf7e908303eb37dbe155d41b0bb56eb56ff680758e88ab9210c6223",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "WRITING.md": "c6b27fc0d6507835f1969ab9e461f2535bbfd50232431c6d14b958944b0ed92d"
+  }
+}

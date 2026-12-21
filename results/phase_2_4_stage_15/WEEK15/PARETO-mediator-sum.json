@@ -1,0 +1,206 @@
+{
+  "unit": "PARETO-mediator-sum",
+  "attempt": "PARETO-mediator-sum",
+  "completed": "2026-12-21T13:20:15.992248+00:00",
+  "terminal_sha256": "839440f58d95b4df447c20351235c514c973a7ad7b879cdd4bed61ed031437ec",
+  "result_sha256": "a2ce2ea2c55c086f0b0a0336fa195680bffc9fd1127ac15ddd938c2aece0823a",
+  "review_sha256": "dad81b4da9e2e194f596a8c8b6c20174cf72d84937dbfd5526326d5c757762b1",
+  "cost_cpu_seconds": 3.1875,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "10 captured": [
+        0.15180189825511908,
+        0.26202128964731947
+      ],
+      "10 gap": [
+        -1.4448009950248757,
+        -1.035820895522388
+      ],
+      "4 captured": [
+        0.27874258696354476,
+        0.3806570019312073
+      ],
+      "4 gap": [
+        -1.0159203980099503,
+        -0.6347761194029854
+      ],
+      "6 captured": [
+        0.19200941710522829,
+        0.3041483135486042
+      ],
+      "6 gap": [
+        -1.3184577114427862,
+        -0.8905223880597016
+      ],
+      "8 captured": [
+        0.1668097037907033,
+        0.27783118644186944
+      ],
+      "8 gap": [
+        -1.4020149253731344,
+        -0.9741044776119404
+      ],
+      "pre-offer captured": [
+        0.13706863731839666,
+        0.2512735623177049
+      ],
+      "pre-offer gap": [
+        -1.4945522388059702,
+        -1.0875621890547265
+      ]
+    },
+    "limit": "Offline allocations evaluated on assigned priorities. No participant saw a recommendation and acceptance is unknown.",
+    "method": "Maximize the sum subject to both expected payoffs reaching disagreement. Keep the original forecasts and ties. Draw 2,000 agreement samples.",
+    "question": "How do offline outcomes change under the sum objective?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Agreed",
+        1005,
+        "dialogues"
+      ],
+      [
+        "4 gap",
+        -0.8288557213930349,
+        "points"
+      ],
+      [
+        "4 captured",
+        0.32925407925407923,
+        "fraction"
+      ],
+      [
+        "4 total",
+        37.124378109452735,
+        "points"
+      ],
+      [
+        "4 lower",
+        13.030845771144278,
+        "points"
+      ],
+      [
+        "4 product",
+        151.56218905472636,
+        "squared points"
+      ],
+      [
+        "6 gap",
+        -1.1014925373134328,
+        "points"
+      ],
+      [
+        "6 captured",
+        0.2494172494172494,
+        "fraction"
+      ],
+      [
+        "6 total",
+        36.851741293532335,
+        "points"
+      ],
+      [
+        "6 lower",
+        12.843781094527364,
+        "points"
+      ],
+      [
+        "6 product",
+        147.54427860696518,
+        "squared points"
+      ],
+      [
+        "8 gap",
+        -1.1860696517412936,
+        "points"
+      ],
+      [
+        "8 captured",
+        0.22465034965034966,
+        "fraction"
+      ],
+      [
+        "8 total",
+        36.767164179104476,
+        "points"
+      ],
+      [
+        "8 lower",
+        12.611940298507463,
+        "points"
+      ],
+      [
+        "8 product",
+        144.61194029850745,
+        "squared points"
+      ],
+      [
+        "10 gap",
+        -1.2447761194029852,
+        "points"
+      ],
+      [
+        "10 captured",
+        0.20745920745920743,
+        "fraction"
+      ],
+      [
+        "10 total",
+        36.70845771144278,
+        "points"
+      ],
+      [
+        "10 lower",
+        12.524378109452737,
+        "points"
+      ],
+      [
+        "10 product",
+        143.08457711442787,
+        "squared points"
+      ],
+      [
+        "pre-offer gap",
+        -1.2845771144278606,
+        "points"
+      ],
+      [
+        "pre-offer captured",
+        0.1958041958041958,
+        "fraction"
+      ],
+      [
+        "pre-offer total",
+        36.668656716417914,
+        "points"
+      ],
+      [
+        "pre-offer lower",
+        12.454726368159204,
+        "points"
+      ],
+      [
+        "pre-offer product",
+        141.76019900497514,
+        "squared points"
+      ]
+    ],
+    "sample": "CaSiNo, Chawla and colleagues, CC BY 4.0. Assigned priorities and logged deals. The same dialogues were studied in Week 14."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_mediate.py": "033a235bb6607a591071d894e41f0d55653b33d71308aae3c34cca355ac7601e",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_reserve.py": "2397db5c7771f317d1bc18765856f492a57f0fac8ed795395724f38ac9d6fec2",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "MEDIATOR.md": "43903d495b9898c29917ec4dd29e915c277b10855afcae42bdec9eeb8dea46f7",
+    "RESERVE.md": "a20c28908cf7e908303eb37dbe155d41b0bb56eb56ff680758e88ab9210c6223",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

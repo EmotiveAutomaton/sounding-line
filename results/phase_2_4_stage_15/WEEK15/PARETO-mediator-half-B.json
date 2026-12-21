@@ -1,0 +1,43 @@
+{
+  "unit": "PARETO-mediator-half-B",
+  "attempt": "PARETO-mediator-half-B-repair1",
+  "completed": "2026-12-21T13:18:25.411537+00:00",
+  "terminal_sha256": "832b982151dba7e9bf232b436ee8c9167f27a2637aa11041cab882a034f8bb54",
+  "result_sha256": "459f272ddc1daaabcaed76a7890b07a17aa29183a655702c06ac8efcdc5ae28c",
+  "review_sha256": "c4bc79213b63af8342ad39e3148d9d5d48d457d2bba98abc75da4259e44f6a0a",
+  "cost_cpu_seconds": 2.84375,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "Repeat negotiators can appear across dialogue halves. The original control failed. Splitting cannot restore eligibility.",
+    "method": "Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the dialogue ID. Refit within this half with the original target-key folds. Use the pre-offer proposed sum less agreement.",
+    "question": "What sign does the registered difference have in half B?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Support",
+        472,
+        "agreed dialogues"
+      ],
+      [
+        "Sign",
+        -1,
+        "signed direction"
+      ]
+    ],
+    "sample": "CaSiNo, Chawla and colleagues, CC BY 4.0. Assigned priorities and logged deals. The same dialogues were studied in Week 14."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_halves.py": "d3e939ac1de431bf71f11217058b24d3b919aadcd22c0bf0f20a0502787daa29",
+    "week15_mediate.py": "033a235bb6607a591071d894e41f0d55653b33d71308aae3c34cca355ac7601e",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "HALVES.md": "02098e7be71f8c90cda4048eedb0b2643f1b66da85c49bd5f1cd318289b17d17",
+    "MEDIATOR.md": "43903d495b9898c29917ec4dd29e915c277b10855afcae42bdec9eeb8dea46f7",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

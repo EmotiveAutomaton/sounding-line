@@ -1,0 +1,95 @@
+{
+  "unit": "COOL-schola",
+  "attempt": "COOL-schola",
+  "completed": "2026-12-21T13:21:19.283990+00:00",
+  "terminal_sha256": "f3cce38519956efaa6052b47b170bf6aa1df05c75126554bf3bc4b5f39cc0506",
+  "result_sha256": "02af228174f4dff25f16bb2c1700ae7060e7698aeaf51530d6d1ed1864782506",
+  "review_sha256": "1d90a3540b01284ced1ce2b10d5c2cac28fdf0937c5c3d45976c8de05c1a5a4d",
+  "cost_cpu_seconds": 3.859375,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "Counts only. These author streams cannot identify distinct writers across projects. A recorded text match need not indicate a changed preference.",
+    "method": "Count edits followed by a strict later exact restore in the same stream. Omit ambiguous gap endpoints. Pool successive bands until eleven streams contribute and merge the residual band. Bands are disjoint.",
+    "question": "How many writing changes are subsequently reversed across time bands?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Source streams",
+        12,
+        "project authors"
+      ],
+      [
+        "Through 30 minutes contributing streams",
+        12,
+        "streams"
+      ],
+      [
+        "Through 30 minutes edits",
+        51422,
+        "edits"
+      ],
+      [
+        "Through 30 minutes later restores",
+        1212,
+        "edits"
+      ],
+      [
+        "Through 2 hours contributing streams",
+        12,
+        "streams"
+      ],
+      [
+        "Through 2 hours edits",
+        94,
+        "edits"
+      ],
+      [
+        "Through 2 hours later restores",
+        3,
+        "edits"
+      ],
+      [
+        "Through 12 hours contributing streams",
+        11,
+        "streams"
+      ],
+      [
+        "Through 12 hours edits",
+        73,
+        "edits"
+      ],
+      [
+        "Through 12 hours later restores",
+        2,
+        "edits"
+      ],
+      [
+        "Through end contributing streams",
+        11,
+        "streams"
+      ],
+      [
+        "Through end edits",
+        104,
+        "edits"
+      ],
+      [
+        "Through end later restores",
+        0,
+        "edits"
+      ]
+    ],
+    "sample": "ScholaWrite. Twelve project-scoped streams across five projects."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_reserve.py": "2397db5c7771f317d1bc18765856f492a57f0fac8ed795395724f38ac9d6fec2",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "RESERVE.md": "a20c28908cf7e908303eb37dbe155d41b0bb56eb56ff680758e88ab9210c6223",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

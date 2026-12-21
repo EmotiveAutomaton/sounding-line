@@ -1,0 +1,5 @@
+# Second and third reserve
+
+Keep all primary definitions except the specified threshold. Compare k of two with three later edits and eight with five. Keep all eligible owners for this description. Use four pause thresholds crossed with three menu history sizes. Refit the mediator at all cutoffs for the highest total and the largest minimum fraction of available gain, retaining feasibility and tie rules. Scale the five gap boundaries by one half and by two. Use 2,000 cluster draws as in the corresponding descriptions.
+
+After those grids, compare ten subsequent typed words after menu resolution against same-session windows matched on elapsed time rounded to a tenth of a second. Exclude control pauses that overlap a menu. Match the opening-to-resolution interval and average all matches before averaging within writer. Count exact text returns by gap within the twelve ScholaWrite project-author streams. Pool adjacent bands until eleven streams contribute. No person interval for this source. Each reserve attempt is capped at 7,200 CPU seconds.

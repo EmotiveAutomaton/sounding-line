@@ -1,0 +1,89 @@
+{
+  "unit": "PARETO-reject",
+  "attempt": "PARETO-reject",
+  "completed": "2026-12-21T13:08:46.113801+00:00",
+  "terminal_sha256": "13d926c44ba905f82c10c800d67af8000aa4b508c7649dc18a6a7072e34dc726",
+  "result_sha256": "daaeae9e332e34e328347879ec0adc88ba4ea89ab315eca3be2393a5b5bf1454",
+  "review_sha256": "262f0d4ecfdc17aac0aac69f8d96753d3b56baf8f2c18ebeece84fb4805e6a4c",
+  "cost_cpu_seconds": 3.265625,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {},
+    "limit": "An intervening conversation or change of proposer can explain the change. These are events in repeated dialogues.",
+    "method": "Classify the original proposer’s next action. Compare the next formal offer by either seat with the refused one. Measure distance as the largest additional sum available with neither seat losing.",
+    "question": "After refusal, what changes in the next offer?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Formal offers",
+        1181,
+        "offers"
+      ],
+      [
+        "Refused",
+        167,
+        "offers"
+      ],
+      [
+        "Next accept",
+        0.23353293413173654,
+        "share of refusals"
+      ],
+      [
+        "Next offer",
+        0.16167664670658682,
+        "share of refusals"
+      ],
+      [
+        "Next refuse",
+        0.31137724550898205,
+        "share of refusals"
+      ],
+      [
+        "Next talk",
+        0.2634730538922156,
+        "share of refusals"
+      ],
+      [
+        "Next walk",
+        0.029940119760479042,
+        "share of refusals"
+      ],
+      [
+        "Next proposal",
+        165,
+        "pairs of offers"
+      ],
+      [
+        "Original proposer change",
+        -3.963636363636364,
+        "points"
+      ],
+      [
+        "Original receiver change",
+        4.260606060606061,
+        "points"
+      ],
+      [
+        "Remaining joint improvement change",
+        -0.30303030303030304,
+        "points"
+      ]
+    ],
+    "sample": "CaSiNo, Chawla and colleagues, CC BY 4.0. Assigned priorities and logged deals. The same dialogues were studied in Week 14."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_mediate.py": "033a235bb6607a591071d894e41f0d55653b33d71308aae3c34cca355ac7601e",
+    "week15_offers.py": "a9786a5e6de54eb3a0710c6119e004321225c848b845535c947f69640af13135",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "MEDIATOR.md": "43903d495b9898c29917ec4dd29e915c277b10855afcae42bdec9eeb8dea46f7",
+    "OFFERS.md": "3a5aa81081edc057235dcf799a1fc06288c200c00b7f529065acdab543a5e9d2",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

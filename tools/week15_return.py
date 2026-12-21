@@ -31,9 +31,11 @@ def verify(u):
     if u in ('PARETO-mediator-cal','CALLOUT-stack-cal','PARETO-separate-null','ARROW-place-cal','PREEMPT-cal','ARROW-lag-cal'):
         z=read(d/'PANELS.json')
         w.require(z['done']==z['total'] and z['done']>=200,'Unfinished bank')
+    if u=='ARROW-tally':
+        w.require(read(d/'PANELS.json')['done']==200 and len(list(d.glob('panel-*.json')))==200,'Incomplete tally')
     if u=='PARETO-mediator-cal':
         w.require(len(list(d.glob('panel-*.json')))==800,'Missing panels')
-    scope=('replay' if u.startswith('CHECK15') or u=='PARETO-anchor' else 'support' if u=='BIND' or u.endswith('-bind')
+    scope=('synthetic' if u=='PARETO-ask' else 'replay' if u.startswith('CHECK15') or u=='PARETO-anchor' else 'support' if u=='BIND' or u.endswith('-bind')
            else 'synthetic' if u.endswith(('-cal','-null')) else 'exposed')
     return dict(unit=u,attempt=d.name,completed=t['at'],terminal_sha256=filehash(d/'COMPLETE.json'),
          result_sha256=t['result_sha256'],review_sha256=t['review'],cost_cpu_seconds=c['cpu_seconds'],scope=scope,
@@ -87,6 +89,8 @@ def register(u,r):
         basis='The required screen failed. Hold the dependent interpretation.'
         label='STALLED'
         warrant='INSTRUMENT FAILED'
+    if u=='PREEMPT-tempo' and not any('matched' in label for label,_,_ in x['rows']):
+        basis='No matched control group reached eleven writers. Only the two unmatched descriptions can be released.'
     if u=='COOL-bind':
         basis='Only 84 exact prompted reverts by 78 owners qualified. Close COOL-reaccept.'
     if u=='ARROW-place-cal':
@@ -152,10 +156,76 @@ def closed(recs):
 def write(p,lines):
     p.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
 
+def branches(recs):
+    z=closed(recs)
+    a=recs['ARROW-lag-base']['aggregate']
+    v=recs['ARROW-lag-cal']['aggregate']
+    p=recs['PREEMPT-cal']['aggregate']
+    w.require(a['usable']==0 and v['gate']=='closed' and p['gate']=='closed','Re-evaluate dependent contrasts')
+    z['ARROW-lag']='Zero of four forward coefficients cleared five standard errors in 15,232 pairs. No lagged arrow to moderate. No planted size reached the sensitivity criterion.'
+    z['CHECK15-lag']='Zero of three target estimates eligible for a second implementation.'
+    z['PREEMPT-diary']='The largest plant was recovered in 21 of 200 diaries. At least 160 were required.'
+    z['CHECK15-preempt']='Zero observed lead contrasts opened after the recovery screen.'
+    for name in ('ARROW-lag','PREEMPT-diary'):
+        for half in 'AB':z[name+'-half-'+half]='Zero eligible parent contrasts. A half-sample sign would bypass the failed screen.'
+    return z
+
+def protected(recs):
+    def values(u):
+        return {k:v for k,v,_ in recs[u]['aggregate']['rows']}
+    med=recs['PARETO-mediator']['aggregate']['lead']
+    stack=recs['CALLOUT-stack']['aggregate']
+    lag=values('ARROW-lag-cal')
+    pre=values('PREEMPT-cal')
+    w.require(not med['control'] and med['gap']<0,'Mediator eligibility changed')
+    rows=[]
+    def show(v,b):
+        return f'{v:.5f} [{b[0]:.5f}, {b[1]:.5f}]'
+    rows.append(['Pre-offer mediator minus agreement',show(med['gap'],med['interval'])+' points',
+        '0/200 null controls, 200/200 strong plants',1.,'Void. Even-split control failed.','Existing payoffs, new proposal','STALLED','VOID'])
+    k='Diagonal difference'
+    rows.append(['Prompted minus routine',show(values('CALLOUT-stack')[k],stack['intervals'][k])+' nats per edit',
+        str(stack['tail'])+'/200 as low',(stack['tail']+1)/201,'Could not say','Existing histories, new comparison','OPENED','DESCRIPTIVE ONLY'])
+    for trait,arrow in [('Extraversion','success and pride'),('Agreeableness','exclusion and loneliness'),('Neuroticism','anxiety')]:
+        rows.append([trait+' and '+arrow,'Held at base screen',str(lag[trait+' LAG100'])+'/200 at full size',1.,
+            'Could not say','Existing diary, new lag','STALLED','INSTRUMENT FAILED'])
+    rows.append(['Preemption','Held at recovery screen',str(pre['Term 0.4 detected'])+'/200 at 0.4 SD',1.,'Could not say',
+                 'Existing diary, new contrast','STALLED','INSTRUMENT FAILED'])
+    # Holm step-down. Ineligible contrasts consume their places with p=1.
+    adj=0.
+    for j,row in enumerate(sorted(rows,key=lambda r:r[3])):
+        p=row[3]
+        alpha=.05/(len(rows)-j)
+        adj=max(adj,min(1.,(len(rows)-j)*p))
+        row[3]=f'{j+1}. {p:.5f} vs {alpha:.5f}, adjusted {adj:.5f}'
+        w.require(adj>.05,'Review Holm decision')
+    return ['','## Six protected contrasts','',
+        'All six reuse inspected sources. Keep ineligible tests at one. Order the tails from smallest to largest and compare each to 0.05 divided by the number left. The first tail, 26/201, exceeds 0.05/6, so no test clears the family threshold. Later thresholds are printed for audit. The two observed comparisons have independent checks. A held comparison has no observed estimate or interval.',
+        '', '| Test | Estimate [95% interval] | Bank | Holm step, tail and threshold | Reading | Exposure | Pursuit | Warrant |','|---|---|---|---|---|---|---|---|',
+        *['| '+' | '.join(v)+' |' for v in rows],'',
+        'The [lag screen](r48/W15-ARROW-lag-base.md) admitted none of four arrows. The [sensitivity map](r48/W15-ARROW-lag-cal.md) found no detectable size at this layout. It cannot identify a sufficient diary length from one observed layout. The [sixteen-cell table](r48/W15-PREEMPT-table.md) remains descriptive.']
+
+def repairs():
+    failed=[]
+    for p in sorted(w.RAW.glob('*/FAILED.json')):
+        t=read(p)
+        u=t['unit']
+        cost=read(p.parent/'COST.json')
+        w.require(t['cost_sha256']==filehash(p.parent/'COST.json') and t['review']==read(p.parent/'RESERVATION.json')['review']['hash'],'Failed receipt')
+        reasons={'CALLOUT-revert':'Use the site label in the owner key.','COOL-edits':'Use the site label in the owner key.',
+            'ARROW-tally':'Pass the row axis by keyword to the questionnaire check.',
+            'CALLOUT-horizon':'Read 9,989 continuing decisions from the bind. The original constant was off by one.'}
+        reason='Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis.' if '-half-' in u else reasons.get(u,'See operator review.')
+        status='Complete' if w.completed(u) else 'Running' if (w.RAW/(u+'-repair1')/'PROGRESS.json').is_file() else 'Held'
+        failed.append(f"| {p.parent.name} | {cost['cpu_seconds']:.4f} | {filehash(p)} | {reason} | {status} |")
+    return ['','## Failed attempts and recoveries','',
+        'Every failed attempt retains its own cost and terminal. A repair uses a separate review and directory.','',
+        '| Attempt | CPU seconds | Terminal SHA-256 | Fix | Repair |','|---|---:|---|---|---|',*failed]
+
 def roster(recs):
     stamp=now()
     end=datetime.fromisoformat(stamp).timestamp()
-    closed_rows=closed(recs)
+    closed_rows=branches(recs)
     r4=[r for r in csv.DictReader((w.DESIGN/'R4.csv').open(encoding='utf8')) if not r['prior_refit']]
     rs=[u for u in w.UNITS if u not in w.MAIN]
     ready=[]
@@ -168,7 +238,7 @@ def roster(recs):
         elif u in closed_rows:
             state='Landed by closure'
             proof=closed_rows[u]
-        elif (w.RAW/u/'RESERVATION.json').exists() and not (w.RAW/u/'FAILED.json').exists():
+        elif any((p/'RESERVATION.json').exists() and not (p/'FAILED.json').exists() for p in (w.RAW/u,w.RAW/(u+'-repair1'))):
             active.append(u)
             state='Running'
             proof='Workstation. Native receipt pending.'
@@ -193,7 +263,7 @@ def roster(recs):
     elapsed=(end-q.REG['start_epoch'])/3600
     cost,checks=q.usage()
     lines=['# Week 15 · Bargaining, marked choices and diary timing','',
-       'The work list remains open. '+str(len(ready))+' reviewed successor candidates and '+str(len(active))+' live units at the filing snapshot. The reserve has not run dry.',
+       'The work list remains open. '+str(len(ready))+' qualified units waiting and '+str(len(active))+' active at the filing snapshot. The independent replay reserve is still being built.',
        '',f'{stamp} · [Registration](../design/stage-15/week15/SHEET_2026-12-21.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)',
        '',f'**{main}/{len(w.MAIN)} main units ({100*main/len(w.MAIN):.1f}%)** with this release. Including {len(rs)} named reserve runs and {len(r4)} independent replays gives **{total}/{alln} ({100*total/alln:.1f}%)**. These counts include {len(closed_rows)} formal closures. Only a verified remote report counts as a published result.',
        '', '## Unit status','', '| Unit | State | Evidence or owner and next action |','|---|---|---|',*table,
@@ -201,13 +271,7 @@ def roster(recs):
        'The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 14 reports with an interval excluding zero. Fifteen had independent clock refits. Count-only checks leave the fitted comparison outstanding. Each remaining replay requires separate code and is subject to the reserve cutoff.','',
        '| Unit | State | Owner and opening condition |','|---|---|---|']
     lines.extend('| W15-R4-'+r['week14'][4:]+' | Blocked | Sounding Line · After R3 and inside the clock |' for r in r4)
-    lines+=['','## Six protected contrasts','',
-        'All six use previously inspected sources. A missing or ineligible contrast keeps its place. The final Holm step uses all six tails at 0.05. No pending comparison has a reading.',
-        '', '| Test | Estimate [95% interval] | Bank | Holm | Reading | Exposure | Pursuit | Warrant |','|---|---|---|---|---|---|---|---|',
-        '| Pre-offer mediator minus agreement | −1.431 [−1.622, −1.246] points | 0/200 null controls, 200/200 strong plants | Ineligible, tail 1 | Void. The control failed. | Existing payoffs, new proposal | STALLED | VOID |',
-        '| Prompted minus routine | −0.00948 [−0.02428, 0.00475] nats per edit | 25/200 as low | Pending, 26/201 | Could not say | Existing histories, new comparison | OPENED | DESCRIPTIVE ONLY |']
-    for tag in ('Extraversion and success','Agreeableness and exclusion','Neuroticism and anxiety','Preemption'):
-        lines.append(f'| {tag} | Pending | Pending | Pending | Pending | Existing diary, new contrast | OPENED | Pending |')
+    lines+=protected(recs)
     lines+=['','## Bargaining ceiling','',
         'The 1,005 agreed games have an even-split reference of 36 points. The disagreement point is 5 per seat. The numbers are offline payoffs, with no evidence of acceptance. [Intervals and calculations](r48/W15-PARETO-ceiling.md).',
         '', '| Allocation | A | B | Sum | Product above disagreement | Frontier distance | Undominated share |','|---|---:|---:|---:|---:|---:|---:|']
@@ -221,7 +285,7 @@ def roster(recs):
     lines+=['','## Closed units','']+['- **'+k+'**. '+v for k,v in closed_rows.items()]
     lines+=['','## Capacity and next work','',
        f'T0 was 12:20:18 UTC on December 21. The first {len(recs)} completed runs took {elapsed:.2f} elapsed hours including implementation, or {len(recs)/elapsed:.1f} units per hour. Admission accounting through this snapshot includes {cost:.2f} CPU-seconds charged or reserved, including {checks:.2f} for checks. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.',
-       '', 'The next block screens the four lagged arrows and builds the one-coordinate diary rival. The following block tests supported contrasts and independently checks them alongside the owner-reversal descriptions. A failed screen retires only its dependent comparison.',
+       '', 'The joint trait tally uses 200 shuffles of all 70 models. The named reserves are settled. Next come independent reconstructions of the original bargaining and planning comparisons and the larger simulated geometry banks. Replays with a different estimator remain separate from exact confirmations.',
        '', 'Five available slots would require 360 CPU-hours for three times the next day. The entire unspent scientific allowance is smaller. No unqualified builder, exclusive alternative or outside request contributes ready hours. The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21.md#4-opens-when) have no committed hours.',
        '', 'The lead cutoff is December 25 at 02:00 UTC. New starts stop at 14:00 UTC, workers park at 15:30, results freeze at 16:15 and the verified return is due at 17:00 UTC.']
     write(RELEASE,lines)
@@ -229,6 +293,7 @@ def roster(recs):
         '', '## Completed attempts','', '| Unit | Native completion UTC | CPU seconds | Review SHA-256 |','|---|---|---:|---|']
     for u,r in recs.items():
         ops.append(f"| {u} | {r['completed']} | {r['cost_cpu_seconds']:.4f} | {r['review_sha256']} |")
+    ops+=repairs()
     ops+=['','## Admission latency','',
         'Each entry starts at the native plan timestamp. The time for attempted admissions includes rechecking identity and pins. The conservative upper bound charges all pre-claim waiting, including capacity waits, as potential idle time.',
         '', '| Unit | Plan to claim, seconds |','|---|---:|']

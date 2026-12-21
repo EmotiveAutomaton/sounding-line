@@ -1,0 +1,183 @@
+{
+  "unit": "CALLOUT-menu",
+  "attempt": "CALLOUT-menu",
+  "completed": "2026-12-21T13:13:21.560722+00:00",
+  "terminal_sha256": "5331f95d99013d176a2661f937208fc4a9ffce514465f2b4177e6ae9aa9cb7a1",
+  "result_sha256": "7002fbb57d66471ace124688c565874b410f227378416d5a1e3686731a39df95",
+  "review_sha256": "a69d6cb1888eaa111b7d2cf29cabb4a05aa6804adaf703260ea45936f0d65cdf",
+  "cost_cpu_seconds": 12.234375,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "2s marked 4 streak 12 marked to marked": [
+        -0.0011392697225808687,
+        0.04739346159215549
+      ],
+      "2s marked 4 streak 12 marked to streak": [
+        0.004783680470941333,
+        0.02962526018673612
+      ],
+      "2s marked 4 streak 12 streak to marked": [
+        0.010675045368244441,
+        0.06176243331256033
+      ],
+      "2s marked 4 streak 12 streak to streak": [
+        0.00011850615549408121,
+        0.06391834131510607
+      ],
+      "2s marked 4 streak 4 marked to marked": [
+        -0.005163455282240241,
+        0.06120701489147201
+      ],
+      "2s marked 4 streak 4 marked to streak": [
+        0.012427109075321458,
+        0.04050650252840435
+      ],
+      "2s marked 4 streak 4 streak to marked": [
+        -0.014226536327025995,
+        0.028816457187069218
+      ],
+      "2s marked 4 streak 4 streak to streak": [
+        -0.01550864125986329,
+        0.0065401925174533365
+      ],
+      "2s marked cold": [
+        0.9656740285998484,
+        1.0860592192235605
+      ],
+      "2s marked gain": [
+        0.01422207290394533,
+        0.04754676157947222
+      ],
+      "2s marked less streak cold": [
+        -0.07071236446207788,
+        0.06415733480976188
+      ],
+      "2s marked less streak gain": [
+        -0.02065734614609848,
+        0.011692341697229035
+      ],
+      "2s streak cold": [
+        0.9603667142151004,
+        1.0879585781938348
+      ],
+      "2s streak gain": [
+        0.020570359600684113,
+        0.04987632908072394
+      ]
+    },
+    "limit": "The revised flag can refer to later changes. Archive order between sessions need not be calendar order. Markers are descriptive and do not identify attention.",
+    "method": "Replay the Week 14 held-writer cold and history forecasts. Compare writer means on complete five-word prefixes. In archive order use disjoint first regime menus for the four-action profile, later menus after both prefixes and training-writer smoothing in five folds. Intervals use 2,000 writer draws.",
+    "question": "Do handling histories forecast differently after a pause or revision?",
+    "reading": "Description",
+    "rows": [
+      [
+        "2s paired writers",
+        59,
+        "writers"
+      ],
+      [
+        "2s streak menus",
+        10643,
+        "menus"
+      ],
+      [
+        "2s streak cold",
+        1.0238237866292923,
+        "nats per menu"
+      ],
+      [
+        "2s streak gain",
+        0.03476246711935681,
+        "nats per menu"
+      ],
+      [
+        "2s marked menus",
+        4946,
+        "menus"
+      ],
+      [
+        "2s marked cold",
+        1.0232683159319504,
+        "nats per menu"
+      ],
+      [
+        "2s marked gain",
+        0.030871771017232017,
+        "nats per menu"
+      ],
+      [
+        "2s marked less streak cold",
+        -0.0005554706973415315,
+        "nats per menu"
+      ],
+      [
+        "2s marked less streak gain",
+        -0.0038906961021247894,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 4 writers",
+        46,
+        "writers"
+      ],
+      [
+        "2s marked 4 streak 4 streak to streak",
+        -0.004754133622701094,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 4 streak to marked",
+        0.007732644666470217,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 4 marked to streak",
+        0.02570018245771914,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 4 marked to marked",
+        0.028529915409512364,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 12 writers",
+        43,
+        "writers"
+      ],
+      [
+        "2s marked 4 streak 12 streak to streak",
+        0.03211990759734873,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 12 streak to marked",
+        0.03581616819119072,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 12 marked to streak",
+        0.017627311005758747,
+        "nats per menu"
+      ],
+      [
+        "2s marked 4 streak 12 marked to marked",
+        0.023617832221363867,
+        "nats per menu"
+      ]
+    ],
+    "sample": "CoAuthor. Observed menu order within archived sessions."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_writing.py": "ebb473bcc4074b525ab366ef6bb2218a0dc2a2f2bb246ffff9823f24a5afefc7",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "WRITING.md": "c6b27fc0d6507835f1969ab9e461f2535bbfd50232431c6d14b958944b0ed92d"
+  }
+}

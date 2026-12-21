@@ -1,0 +1,124 @@
+{
+  "unit": "CALLOUT-stack-k8",
+  "attempt": "CALLOUT-stack-k8",
+  "completed": "2026-12-21T13:21:17.105994+00:00",
+  "terminal_sha256": "c802eb7168d77e0727e128fd19457446c11588cf813448973acfbf0ed8e550ff",
+  "result_sha256": "e84976259e38726374cbb69fc925e8cbbd44a8d39de7c5661818d42110236c1d",
+  "review_sha256": "230575bb98eb5fa906ee25efa1007b546583c391ff41d7ef2c4404f87db6f8ba",
+  "cost_cpu_seconds": 66.953125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Diagonal difference": [
+        -0.05346112838987932,
+        0.009874877730206084
+      ],
+      "prompted to prompted gain": [
+        0.0014865816408586728,
+        0.030877809155424128
+      ],
+      "prompted to routine gain": [
+        0.002672971251234163,
+        0.04750381527903285
+      ],
+      "routine to prompted gain": [
+        -0.0012678950433878395,
+        0.03806649114917083
+      ],
+      "routine to routine gain": [
+        0.008985343198644748,
+        0.06811137644799847
+      ]
+    },
+    "limit": "A different minimum selects a different group. The original bank applies only at the registered size.",
+    "method": "Use 8 matched edits per regime and at least 5 later edits in each. Refit all five folds. Resample editors 2,000 times.",
+    "question": "Does the gain pattern persist with 8 matches?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Editors",
+        61,
+        "site editors"
+      ],
+      [
+        "routine to routine gain",
+        0.03425409433824408,
+        "nats per edit"
+      ],
+      [
+        "routine to routine prior",
+        1.6031122241988645,
+        "nats per edit"
+      ],
+      [
+        "routine to routine fraction",
+        0.021367246672554154,
+        "share"
+      ],
+      [
+        "routine to prompted gain",
+        0.01834786322280746,
+        "nats per edit"
+      ],
+      [
+        "routine to prompted prior",
+        1.5979425700226046,
+        "nats per edit"
+      ],
+      [
+        "routine to prompted fraction",
+        0.011482179376789437,
+        "share"
+      ],
+      [
+        "prompted to routine gain",
+        0.022085697232269656,
+        "nats per edit"
+      ],
+      [
+        "prompted to routine prior",
+        1.6031122241988645,
+        "nats per edit"
+      ],
+      [
+        "prompted to routine fraction",
+        0.01377676303560514,
+        "share"
+      ],
+      [
+        "prompted to prompted gain",
+        0.014787490604437011,
+        "nats per edit"
+      ],
+      [
+        "prompted to prompted prior",
+        1.5979425700226046,
+        "nats per edit"
+      ],
+      [
+        "prompted to prompted fraction",
+        0.009254081393067728,
+        "share"
+      ],
+      [
+        "Diagonal difference",
+        -0.01946660373380706,
+        "nats per edit"
+      ]
+    ],
+    "sample": "Stack Exchange, five previously projected public revision histories. Site-specific author identifiers."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_reserve.py": "2397db5c7771f317d1bc18765856f492a57f0fac8ed795395724f38ac9d6fec2",
+    "week15_stack.py": "75744fc2e8578ecaf107caa26fac45893ae80fc52ae26fe9f7e6376d88b642a2",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "RESERVE.md": "a20c28908cf7e908303eb37dbe155d41b0bb56eb56ff680758e88ab9210c6223",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "STACK.md": "88665a383cadf42220bb11266e3d50499740ac227ef8bbec764b44d5ec9304cf"
+  }
+}

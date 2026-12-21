@@ -1,0 +1,82 @@
+{
+  "unit": "PREEMPT-cal",
+  "attempt": "PREEMPT-cal",
+  "completed": "2026-12-21T13:03:12.754630+00:00",
+  "terminal_sha256": "489ee8b3a7eb9b04dc10299b9df9f4107826e706e118f40d2ad44ad88783f73a",
+  "result_sha256": "dafae175082035a19ffc3f8a8aa92d9eee7b7dcaad192fdf3f78d2bfd20c951a",
+  "review_sha256": "f028850a5ff8b3f1a93bd5906f8c1d0fe133354ae2d10d647a9b0c9d1ff3c988",
+  "cost_cpu_seconds": 8.578125,
+  "scope": "synthetic",
+  "aggregate": {
+    "gate": "closed",
+    "limit": "A single latent dimension and item-specific noise do not exhaust possible rivals. The detector must recover .4 in 160 of 200 diaries.",
+    "method": "Fit one oriented coordinate, separate effects above and below personal cue means, a person intercept, one within-day carry and ordinal thresholds. Reduce enthusiasm at raised anger by 0, .1, .2 and .4 SD. Count positive contrasts reached by at most ten null diaries. Recovery rose.",
+    "question": "Does a one-coordinate rival separate planted interference from asymmetric cue responses?",
+    "reading": "Description",
+    "rising": true,
+    "rows": [
+      [
+        "Residual carry",
+        0.1684092695951361,
+        "per interaction"
+      ],
+      [
+        "Rising recovery",
+        1,
+        "indicator"
+      ],
+      [
+        "Term 0 detected",
+        10,
+        "of 200"
+      ],
+      [
+        "Term 0.1 detected",
+        14,
+        "of 200"
+      ],
+      [
+        "Term 0.2 detected",
+        17,
+        "of 200"
+      ],
+      [
+        "Term 0.4 detected",
+        21,
+        "of 200"
+      ],
+      [
+        "status_criticised below over above",
+        0.28420583352208756,
+        "weight ratio"
+      ],
+      [
+        "ignored and sidelined below over above",
+        1.3682771565515606,
+        "weight ratio"
+      ],
+      [
+        "status_respected below over above",
+        2.317920917928535,
+        "weight ratio"
+      ],
+      [
+        "comfort below over above",
+        -5.464321770208576,
+        "weight ratio"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases · 0057 layout with regenerated ratings."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_preempt.py": "28c6e94840dfd20c07472df6d827970ded01b537838d5355d9611278ffb2c33f",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "PREEMPT.md": "837a609e05f85f836905308ffbb3ac49fed3841c72b12e6dad34e5e2dd73cfa6",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

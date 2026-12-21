@@ -1,0 +1,2768 @@
+{
+  "unit": "COOL-edits",
+  "attempt": "COOL-edits-repair1",
+  "completed": "2026-12-21T13:07:06.954565+00:00",
+  "terminal_sha256": "bcb403919f912191455ed516ce43e97f44d73abafc9fe5cb736c4281d426ba13",
+  "result_sha256": "0fec6497542ddc63515dd712b622ac6cd81a3dea2f863fe49134712a1aa83d67",
+  "review_sha256": "4ff2e67158ddbaf8546c96a3150555d9d7ccf3382d94c2c015fa4ea392c96fc9",
+  "cost_cpu_seconds": 26.859375,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "Pooled matched prompted band 1": [
+        0.0,
+        0.0017548396117252035
+      ],
+      "Pooled matched prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "Pooled matched prompted band 3": [
+        0.0003015665931271002,
+        0.0027156786782021503
+      ],
+      "Pooled matched prompted band 4": [
+        0.0006186198547330567,
+        0.00541275269330686
+      ],
+      "Pooled matched prompted band 5": [
+        0.0008225282783542315,
+        0.008113034542058034
+      ],
+      "Pooled matched prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "Pooled matched routine band 1": [
+        0.0006599195195904329,
+        0.0016266020595519242
+      ],
+      "Pooled matched routine band 2": [
+        0.0004322725927653003,
+        0.0015786884675489652
+      ],
+      "Pooled matched routine band 3": [
+        0.00045270364456222477,
+        0.002230162438936145
+      ],
+      "Pooled matched routine band 4": [
+        0.00015755704515701412,
+        0.0013663262924153564
+      ],
+      "Pooled matched routine band 5": [
+        0.0009944539349976212,
+        0.005077317745838254
+      ],
+      "Pooled matched routine band 6": [
+        0.0004314441633220319,
+        0.004293925122224447
+      ],
+      "Pooled raw prompted band 1": [
+        0.0,
+        0.001505085064463161
+      ],
+      "Pooled raw prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "Pooled raw prompted band 3": [
+        0.00024485049710541815,
+        0.0021219940760974737
+      ],
+      "Pooled raw prompted band 4": [
+        0.00048638132295719845,
+        0.0041154384625175
+      ],
+      "Pooled raw prompted band 5": [
+        0.0006304872638735569,
+        0.0062854539489028294
+      ],
+      "Pooled raw prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "Pooled raw routine band 1": [
+        0.0005549436213190436,
+        0.0010990394033566458
+      ],
+      "Pooled raw routine band 2": [
+        0.0005464872901944047,
+        0.0013056445121177134
+      ],
+      "Pooled raw routine band 3": [
+        0.0005958558678076917,
+        0.0015125089346844916
+      ],
+      "Pooled raw routine band 4": [
+        0.00026865734488416783,
+        0.0012539644215717018
+      ],
+      "Pooled raw routine band 5": [
+        0.0008194299728378422,
+        0.002676985668067001
+      ],
+      "Pooled raw routine band 6": [
+        0.0009710735516709593,
+        0.0024853557570515914
+      ],
+      "academia matched prompted band 1": [
+        0.0,
+        0.0
+      ],
+      "academia matched prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "academia matched prompted band 3": [
+        0.0,
+        0.0
+      ],
+      "academia matched prompted band 4": [
+        0.0,
+        0.0
+      ],
+      "academia matched prompted band 5": [
+        0.0,
+        0.012542549524093555
+      ],
+      "academia matched prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "academia matched routine band 1": [
+        0.00011785744099058566,
+        0.0012167136273126254
+      ],
+      "academia matched routine band 2": [
+        0.00015670779677558005,
+        0.0034235254807787963
+      ],
+      "academia matched routine band 3": [
+        0.0,
+        0.0014570753526952883
+      ],
+      "academia matched routine band 4": [
+        0.0,
+        0.0018925480521456283
+      ],
+      "academia matched routine band 5": [
+        0.0,
+        0.00868794569979597
+      ],
+      "academia matched routine band 6": [
+        0.0,
+        0.0005802052466865675
+      ],
+      "academia raw prompted band 1": [
+        0.0,
+        0.0
+      ],
+      "academia raw prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "academia raw prompted band 3": [
+        0.0,
+        0.0
+      ],
+      "academia raw prompted band 4": [
+        0.0,
+        0.0
+      ],
+      "academia raw prompted band 5": [
+        0.0,
+        0.009202453987730062
+      ],
+      "academia raw prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "academia raw routine band 1": [
+        0.00012331256135643978,
+        0.0011383773569864856
+      ],
+      "academia raw routine band 2": [
+        0.00033645680707421947,
+        0.003214271567532959
+      ],
+      "academia raw routine band 3": [
+        0.0,
+        0.0018343242544337705
+      ],
+      "academia raw routine band 4": [
+        0.0,
+        0.0020579326738747014
+      ],
+      "academia raw routine band 5": [
+        0.0,
+        0.004173622704507512
+      ],
+      "academia raw routine band 6": [
+        0.0,
+        0.0028918249900355907
+      ],
+      "english matched prompted band 1": [
+        0.0,
+        0.002474193938066056
+      ],
+      "english matched prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "english matched prompted band 3": [
+        0.0,
+        0.004002351960639516
+      ],
+      "english matched prompted band 4": [
+        0.0,
+        0.008340297698597607
+      ],
+      "english matched prompted band 5": [
+        0.0,
+        0.01391680271747823
+      ],
+      "english matched prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "english matched routine band 1": [
+        0.000651587273591359,
+        0.0025299944828037937
+      ],
+      "english matched routine band 2": [
+        0.0003505236070722497,
+        0.0024195362073063786
+      ],
+      "english matched routine band 3": [
+        0.0007030454613810018,
+        0.0045221877141753035
+      ],
+      "english matched routine band 4": [
+        0.00010517004433895795,
+        0.003104727780730599
+      ],
+      "english matched routine band 5": [
+        0.0010611215741922698,
+        0.010822659341096693
+      ],
+      "english matched routine band 6": [
+        0.0003277995518607589,
+        0.008056928527182436
+      ],
+      "english raw prompted band 1": [
+        0.0,
+        0.002141350559369088
+      ],
+      "english raw prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "english raw prompted band 3": [
+        0.0,
+        0.0034654257321388216
+      ],
+      "english raw prompted band 4": [
+        0.0,
+        0.007092450435203093
+      ],
+      "english raw prompted band 5": [
+        0.0,
+        0.012133832999113777
+      ],
+      "english raw prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "english raw routine band 1": [
+        0.0006215551359179056,
+        0.0016061161525242928
+      ],
+      "english raw routine band 2": [
+        0.0005892549633546658,
+        0.0019778247175131513
+      ],
+      "english raw routine band 3": [
+        0.0008896698255768874,
+        0.002850103891596487
+      ],
+      "english raw routine band 4": [
+        0.00022521889155747423,
+        0.002177492904861697
+      ],
+      "english raw routine band 5": [
+        0.0007009005327920471,
+        0.0050324866404576375
+      ],
+      "english raw routine band 6": [
+        0.000418095209022893,
+        0.003111684216817806
+      ],
+      "philosophy matched prompted band 1": [
+        0.0,
+        0.02657601931988813
+      ],
+      "philosophy matched prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "philosophy matched prompted band 3": [
+        0.0,
+        0.0
+      ],
+      "philosophy matched prompted band 4": [
+        0.0,
+        0.03458837429836215
+      ],
+      "philosophy matched prompted band 5": [
+        0.0,
+        0.0
+      ],
+      "philosophy matched prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "philosophy matched routine band 1": [
+        9.08660399886805e-05,
+        0.0022468601637416555
+      ],
+      "philosophy matched routine band 2": [
+        0.0,
+        0.0
+      ],
+      "philosophy matched routine band 3": [
+        0.0,
+        0.0
+      ],
+      "philosophy matched routine band 4": [
+        0.0,
+        0.0
+      ],
+      "philosophy matched routine band 5": [
+        0.0,
+        0.0029308966433888198
+      ],
+      "philosophy matched routine band 6": [
+        0.0008951438953375515,
+        0.005768471362392962
+      ],
+      "philosophy raw prompted band 1": [
+        0.0,
+        0.017966777288795886
+      ],
+      "philosophy raw prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "philosophy raw prompted band 3": [
+        0.0,
+        0.0
+      ],
+      "philosophy raw prompted band 4": [
+        0.0,
+        0.02608695652173913
+      ],
+      "philosophy raw prompted band 5": [
+        0.0,
+        0.0
+      ],
+      "philosophy raw prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "philosophy raw routine band 1": [
+        9.534456588760879e-05,
+        0.001058386160781108
+      ],
+      "philosophy raw routine band 2": [
+        0.0,
+        0.0
+      ],
+      "philosophy raw routine band 3": [
+        0.0,
+        0.000960030759371996
+      ],
+      "philosophy raw routine band 4": [
+        0.0,
+        0.002002854727576466
+      ],
+      "philosophy raw routine band 5": [
+        0.0,
+        0.004436206168145331
+      ],
+      "philosophy raw routine band 6": [
+        0.0012683920319236227,
+        0.0058578428442871925
+      ],
+      "worldbuilding matched prompted band 1": [
+        0.0,
+        0.0
+      ],
+      "worldbuilding matched prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "worldbuilding matched prompted band 3": [
+        0.0,
+        0.004746446482079607
+      ],
+      "worldbuilding matched prompted band 4": [
+        0.0,
+        0.005493991499931767
+      ],
+      "worldbuilding matched prompted band 5": [
+        0.0,
+        0.008551437693375514
+      ],
+      "worldbuilding matched prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "worldbuilding matched routine band 1": [
+        0.0002880314726936788,
+        0.00151191990038867
+      ],
+      "worldbuilding matched routine band 2": [
+        1.5311564454394842e-05,
+        0.0004842344846812494
+      ],
+      "worldbuilding matched routine band 3": [
+        0.0,
+        0.000555308976660845
+      ],
+      "worldbuilding matched routine band 4": [
+        0.0,
+        0.0005072447188743476
+      ],
+      "worldbuilding matched routine band 5": [
+        0.0,
+        0.0023921227986769635
+      ],
+      "worldbuilding matched routine band 6": [
+        0.0,
+        0.0009251699200905687
+      ],
+      "worldbuilding raw prompted band 1": [
+        0.0,
+        0.0
+      ],
+      "worldbuilding raw prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "worldbuilding raw prompted band 3": [
+        0.0,
+        0.0037037723416522526
+      ],
+      "worldbuilding raw prompted band 4": [
+        0.0,
+        0.004347826086956522
+      ],
+      "worldbuilding raw prompted band 5": [
+        0.0,
+        0.006211180124223602
+      ],
+      "worldbuilding raw prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "worldbuilding raw routine band 1": [
+        0.00020809884281525426,
+        0.0008128139219366169
+      ],
+      "worldbuilding raw routine band 2": [
+        0.00012995114179205133,
+        0.0012233118914548838
+      ],
+      "worldbuilding raw routine band 3": [
+        0.0,
+        0.001009849702682812
+      ],
+      "worldbuilding raw routine band 4": [
+        0.0,
+        0.001446761003603676
+      ],
+      "worldbuilding raw routine band 5": [
+        0.0,
+        0.002029241376264823
+      ],
+      "worldbuilding raw routine band 6": [
+        0.0,
+        0.0020768509017628513
+      ],
+      "writers matched prompted band 1": [
+        0.0,
+        0.0
+      ],
+      "writers matched prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "writers matched prompted band 3": [
+        0.0,
+        0.0
+      ],
+      "writers matched prompted band 4": [
+        0.0,
+        0.0
+      ],
+      "writers matched prompted band 5": [
+        0.0,
+        0.0
+      ],
+      "writers matched prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "writers matched routine band 1": [
+        0.0,
+        0.0019663018692294555
+      ],
+      "writers matched routine band 2": [
+        0.0,
+        0.009291711207417489
+      ],
+      "writers matched routine band 3": [
+        0.0,
+        0.001956918971538634
+      ],
+      "writers matched routine band 4": [
+        0.0,
+        0.0
+      ],
+      "writers matched routine band 5": [
+        0.0,
+        0.0
+      ],
+      "writers matched routine band 6": [
+        0.0,
+        0.0
+      ],
+      "writers raw prompted band 1": [
+        0.0,
+        0.0
+      ],
+      "writers raw prompted band 2": [
+        0.0,
+        0.0
+      ],
+      "writers raw prompted band 3": [
+        0.0,
+        0.0
+      ],
+      "writers raw prompted band 4": [
+        0.0,
+        0.0
+      ],
+      "writers raw prompted band 5": [
+        0.0,
+        0.0
+      ],
+      "writers raw prompted band 6": [
+        0.0,
+        0.0
+      ],
+      "writers raw routine band 1": [
+        0.0003838587743875983,
+        0.0040841283030419884
+      ],
+      "writers raw routine band 2": [
+        0.0,
+        0.005025125628140704
+      ],
+      "writers raw routine band 3": [
+        0.0,
+        0.0048394951822371135
+      ],
+      "writers raw routine band 4": [
+        0.0,
+        0.0
+      ],
+      "writers raw routine band 5": [
+        0.0,
+        0.0
+      ],
+      "writers raw routine band 6": [
+        0.0,
+        0.006881129389433722
+      ]
+    },
+    "limit": "Tied revisions are excluded. Later changes are censored at the archive boundary. The gap measures neither stress nor retrospective endorsement.",
+    "method": "Bands start at the observed positive gap and end at 30, 120, 720, 1440, 4320 minutes, then longer. A later owner edit must restore this edit’s exact before text. Compare raw shares and equal regime mass within site, quarter and log2 length bands. Fixed overlap weights. Intervals use 2,000 editor resamples within cell.",
+    "question": "How often is an owner edit later reversed by that owner, by time since the preceding edit?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Pooled matched routine band 1 owners",
+        11916,
+        "site editors"
+      ],
+      [
+        "Pooled matched routine band 1 support",
+        6179.015480832006,
+        "effective edits"
+      ],
+      [
+        "Pooled matched routine band 1",
+        0.001106003419193214,
+        "share"
+      ],
+      [
+        "Pooled matched routine band 2 owners",
+        6168,
+        "site editors"
+      ],
+      [
+        "Pooled matched routine band 2 support",
+        1987.3874057312757,
+        "effective edits"
+      ],
+      [
+        "Pooled matched routine band 2",
+        0.0009473926151478466,
+        "share"
+      ],
+      [
+        "Pooled matched routine band 3 owners",
+        5877,
+        "site editors"
+      ],
+      [
+        "Pooled matched routine band 3 support",
+        1983.9888074442936,
+        "effective edits"
+      ],
+      [
+        "Pooled matched routine band 3",
+        0.0012070504461386105,
+        "share"
+      ],
+      [
+        "Pooled matched routine band 4 owners",
+        3977,
+        "site editors"
+      ],
+      [
+        "Pooled matched routine band 4 support",
+        1002.9308230684179,
+        "effective edits"
+      ],
+      [
+        "Pooled matched routine band 4",
+        0.0006598033902046676,
+        "share"
+      ],
+      [
+        "Pooled matched routine band 5 owners",
+        3238,
+        "site editors"
+      ],
+      [
+        "Pooled matched routine band 5 support",
+        713.4918379623921,
+        "effective edits"
+      ],
+      [
+        "Pooled matched routine band 5",
+        0.0027518619247502898,
+        "share"
+      ],
+      [
+        "Pooled matched routine band 6 owners",
+        3626,
+        "site editors"
+      ],
+      [
+        "Pooled matched routine band 6 support",
+        1130.1856449616173,
+        "effective edits"
+      ],
+      [
+        "Pooled matched routine band 6",
+        0.002027753936667804,
+        "share"
+      ],
+      [
+        "Pooled matched prompted band 1 owners",
+        3236,
+        "site editors"
+      ],
+      [
+        "Pooled matched prompted band 1 support",
+        3859.9196291296084,
+        "effective edits"
+      ],
+      [
+        "Pooled matched prompted band 1",
+        0.0007772182553646808,
+        "share"
+      ],
+      [
+        "Pooled matched prompted band 2 owners",
+        2022,
+        "site editors"
+      ],
+      [
+        "Pooled matched prompted band 2 support",
+        2282.713437638079,
+        "effective edits"
+      ],
+      [
+        "Pooled matched prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "Pooled matched prompted band 3 owners",
+        2734,
+        "site editors"
+      ],
+      [
+        "Pooled matched prompted band 3 support",
+        3215.289970034954,
+        "effective edits"
+      ],
+      [
+        "Pooled matched prompted band 3",
+        0.0012440557577320206,
+        "share"
+      ],
+      [
+        "Pooled matched prompted band 4 owners",
+        1595,
+        "site editors"
+      ],
+      [
+        "Pooled matched prompted band 4 support",
+        1580.4823531208112,
+        "effective edits"
+      ],
+      [
+        "Pooled matched prompted band 4",
+        0.002530872927560136,
+        "share"
+      ],
+      [
+        "Pooled matched prompted band 5 owners",
+        1288,
+        "site editors"
+      ],
+      [
+        "Pooled matched prompted band 5 support",
+        1236.4855050960905,
+        "effective edits"
+      ],
+      [
+        "Pooled matched prompted band 5",
+        0.004043719056465152,
+        "share"
+      ],
+      [
+        "Pooled matched prompted band 6 owners",
+        832,
+        "site editors"
+      ],
+      [
+        "Pooled matched prompted band 6 support",
+        822.1091049804566,
+        "effective edits"
+      ],
+      [
+        "Pooled matched prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "Pooled raw routine band 1 owners",
+        12374,
+        "site editors"
+      ],
+      [
+        "Pooled raw routine band 1 support",
+        77731.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw routine band 1",
+        0.0007976225701457591,
+        "share"
+      ],
+      [
+        "Pooled raw routine band 2 owners",
+        6421,
+        "site editors"
+      ],
+      [
+        "Pooled raw routine band 2 support",
+        23214.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw routine band 2",
+        0.0009046265184802275,
+        "share"
+      ],
+      [
+        "Pooled raw routine band 3 owners",
+        6154,
+        "site editors"
+      ],
+      [
+        "Pooled raw routine band 3 support",
+        23144.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw routine band 3",
+        0.0010369858278603526,
+        "share"
+      ],
+      [
+        "Pooled raw routine band 4 owners",
+        4190,
+        "site editors"
+      ],
+      [
+        "Pooled raw routine band 4 support",
+        11287.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw routine band 4",
+        0.0007087800124036503,
+        "share"
+      ],
+      [
+        "Pooled raw routine band 5 owners",
+        3417,
+        "site editors"
+      ],
+      [
+        "Pooled raw routine band 5 support",
+        8325.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw routine band 5",
+        0.0016816816816816818,
+        "share"
+      ],
+      [
+        "Pooled raw routine band 6 owners",
+        3840,
+        "site editors"
+      ],
+      [
+        "Pooled raw routine band 6 support",
+        13859.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw routine band 6",
+        0.001659571397647738,
+        "share"
+      ],
+      [
+        "Pooled raw prompted band 1 owners",
+        3340,
+        "site editors"
+      ],
+      [
+        "Pooled raw prompted band 1 support",
+        4591.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw prompted band 1",
+        0.000653452406883032,
+        "share"
+      ],
+      [
+        "Pooled raw prompted band 2 owners",
+        2081,
+        "site editors"
+      ],
+      [
+        "Pooled raw prompted band 2 support",
+        2685.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "Pooled raw prompted band 3 owners",
+        2835,
+        "site editors"
+      ],
+      [
+        "Pooled raw prompted band 3 support",
+        3998.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw prompted band 3",
+        0.0010005002501250625,
+        "share"
+      ],
+      [
+        "Pooled raw prompted band 4 owners",
+        1667,
+        "site editors"
+      ],
+      [
+        "Pooled raw prompted band 4 support",
+        2002.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw prompted band 4",
+        0.001998001998001998,
+        "share"
+      ],
+      [
+        "Pooled raw prompted band 5 owners",
+        1356,
+        "site editors"
+      ],
+      [
+        "Pooled raw prompted band 5 support",
+        1590.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw prompted band 5",
+        0.0031446540880503146,
+        "share"
+      ],
+      [
+        "Pooled raw prompted band 6 owners",
+        879,
+        "site editors"
+      ],
+      [
+        "Pooled raw prompted band 6 support",
+        1072.0,
+        "effective edits"
+      ],
+      [
+        "Pooled raw prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "academia matched routine band 1 owners",
+        2128,
+        "site editors"
+      ],
+      [
+        "academia matched routine band 1 support",
+        780.3625308457245,
+        "effective edits"
+      ],
+      [
+        "academia matched routine band 1",
+        0.0005774432580995203,
+        "share"
+      ],
+      [
+        "academia matched routine band 2 owners",
+        1134,
+        "site editors"
+      ],
+      [
+        "academia matched routine band 2 support",
+        307.3685901600045,
+        "effective edits"
+      ],
+      [
+        "academia matched routine band 2",
+        0.0015233958718576844,
+        "share"
+      ],
+      [
+        "academia matched routine band 3 owners",
+        1190,
+        "site editors"
+      ],
+      [
+        "academia matched routine band 3 support",
+        339.41005751724265,
+        "effective edits"
+      ],
+      [
+        "academia matched routine band 3",
+        0.0005294507084532111,
+        "share"
+      ],
+      [
+        "academia matched routine band 4 owners",
+        800,
+        "site editors"
+      ],
+      [
+        "academia matched routine band 4 support",
+        186.3871649773685,
+        "effective edits"
+      ],
+      [
+        "academia matched routine band 4",
+        0.0005748403177647271,
+        "share"
+      ],
+      [
+        "academia matched routine band 5 owners",
+        659,
+        "site editors"
+      ],
+      [
+        "academia matched routine band 5 support",
+        145.05937242084792,
+        "effective edits"
+      ],
+      [
+        "academia matched routine band 5",
+        0.003054350736273149,
+        "share"
+      ],
+      [
+        "academia matched routine band 6 owners",
+        774,
+        "site editors"
+      ],
+      [
+        "academia matched routine band 6 support",
+        204.41228407881204,
+        "effective edits"
+      ],
+      [
+        "academia matched routine band 6",
+        0.0001789783134537692,
+        "share"
+      ],
+      [
+        "academia matched prompted band 1 owners",
+        460,
+        "site editors"
+      ],
+      [
+        "academia matched prompted band 1 support",
+        445.08490783345064,
+        "effective edits"
+      ],
+      [
+        "academia matched prompted band 1",
+        0.0,
+        "share"
+      ],
+      [
+        "academia matched prompted band 2 owners",
+        337,
+        "site editors"
+      ],
+      [
+        "academia matched prompted band 2 support",
+        317.75793423814184,
+        "effective edits"
+      ],
+      [
+        "academia matched prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "academia matched prompted band 3 owners",
+        570,
+        "site editors"
+      ],
+      [
+        "academia matched prompted band 3 support",
+        531.6365100522188,
+        "effective edits"
+      ],
+      [
+        "academia matched prompted band 3",
+        0.0,
+        "share"
+      ],
+      [
+        "academia matched prompted band 4 owners",
+        311,
+        "site editors"
+      ],
+      [
+        "academia matched prompted band 4 support",
+        264.9131870995026,
+        "effective edits"
+      ],
+      [
+        "academia matched prompted band 4",
+        0.0,
+        "share"
+      ],
+      [
+        "academia matched prompted band 5 owners",
+        286,
+        "site editors"
+      ],
+      [
+        "academia matched prompted band 5 support",
+        246.56753101266997,
+        "effective edits"
+      ],
+      [
+        "academia matched prompted band 5",
+        0.004055684038741559,
+        "share"
+      ],
+      [
+        "academia matched prompted band 6 owners",
+        188,
+        "site editors"
+      ],
+      [
+        "academia matched prompted band 6 support",
+        157.0399297640161,
+        "effective edits"
+      ],
+      [
+        "academia matched prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "academia raw routine band 1 owners",
+        2194,
+        "site editors"
+      ],
+      [
+        "academia raw routine band 1 support",
+        7417.0,
+        "effective edits"
+      ],
+      [
+        "academia raw routine band 1",
+        0.0005393016044222731,
+        "share"
+      ],
+      [
+        "academia raw routine band 2 owners",
+        1180,
+        "site editors"
+      ],
+      [
+        "academia raw routine band 2 support",
+        2652.0,
+        "effective edits"
+      ],
+      [
+        "academia raw routine band 2",
+        0.0015082956259426848,
+        "share"
+      ],
+      [
+        "academia raw routine band 3 owners",
+        1232,
+        "site editors"
+      ],
+      [
+        "academia raw routine band 3 support",
+        2820.0,
+        "effective edits"
+      ],
+      [
+        "academia raw routine band 3",
+        0.0007092198581560284,
+        "share"
+      ],
+      [
+        "academia raw routine band 4 owners",
+        833,
+        "site editors"
+      ],
+      [
+        "academia raw routine band 4 support",
+        1541.0,
+        "effective edits"
+      ],
+      [
+        "academia raw routine band 4",
+        0.0006489292667099286,
+        "share"
+      ],
+      [
+        "academia raw routine band 5 owners",
+        688,
+        "site editors"
+      ],
+      [
+        "academia raw routine band 5 support",
+        1205.0,
+        "effective edits"
+      ],
+      [
+        "academia raw routine band 5",
+        0.0016597510373443983,
+        "share"
+      ],
+      [
+        "academia raw routine band 6 owners",
+        810,
+        "site editors"
+      ],
+      [
+        "academia raw routine band 6 support",
+        1865.0,
+        "effective edits"
+      ],
+      [
+        "academia raw routine band 6",
+        0.0010723860589812334,
+        "share"
+      ],
+      [
+        "academia raw prompted band 1 owners",
+        476,
+        "site editors"
+      ],
+      [
+        "academia raw prompted band 1 support",
+        560.0,
+        "effective edits"
+      ],
+      [
+        "academia raw prompted band 1",
+        0.0,
+        "share"
+      ],
+      [
+        "academia raw prompted band 2 owners",
+        348,
+        "site editors"
+      ],
+      [
+        "academia raw prompted band 2 support",
+        390.0,
+        "effective edits"
+      ],
+      [
+        "academia raw prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "academia raw prompted band 3 owners",
+        588,
+        "site editors"
+      ],
+      [
+        "academia raw prompted band 3 support",
+        694.0,
+        "effective edits"
+      ],
+      [
+        "academia raw prompted band 3",
+        0.0,
+        "share"
+      ],
+      [
+        "academia raw prompted band 4 owners",
+        324,
+        "site editors"
+      ],
+      [
+        "academia raw prompted band 4 support",
+        354.0,
+        "effective edits"
+      ],
+      [
+        "academia raw prompted band 4",
+        0.0,
+        "share"
+      ],
+      [
+        "academia raw prompted band 5 owners",
+        305,
+        "site editors"
+      ],
+      [
+        "academia raw prompted band 5 support",
+        333.0,
+        "effective edits"
+      ],
+      [
+        "academia raw prompted band 5",
+        0.003003003003003003,
+        "share"
+      ],
+      [
+        "academia raw prompted band 6 owners",
+        198,
+        "site editors"
+      ],
+      [
+        "academia raw prompted band 6 support",
+        220.0,
+        "effective edits"
+      ],
+      [
+        "academia raw prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "english matched routine band 1 owners",
+        5051,
+        "site editors"
+      ],
+      [
+        "english matched routine band 1 support",
+        2975.7943660186015,
+        "effective edits"
+      ],
+      [
+        "english matched routine band 1",
+        0.001467214190073536,
+        "share"
+      ],
+      [
+        "english matched routine band 2 owners",
+        2340,
+        "site editors"
+      ],
+      [
+        "english matched routine band 2 support",
+        878.6890164126187,
+        "effective edits"
+      ],
+      [
+        "english matched routine band 2",
+        0.001219976919297014,
+        "share"
+      ],
+      [
+        "english matched routine band 3 owners",
+        2153,
+        "site editors"
+      ],
+      [
+        "english matched routine band 3 support",
+        860.6147249015162,
+        "effective edits"
+      ],
+      [
+        "english matched routine band 3",
+        0.0023547783469717643,
+        "share"
+      ],
+      [
+        "english matched routine band 4 owners",
+        1339,
+        "site editors"
+      ],
+      [
+        "english matched routine band 4 support",
+        372.07536812520516,
+        "effective edits"
+      ],
+      [
+        "english matched routine band 4",
+        0.0013150069786706097,
+        "share"
+      ],
+      [
+        "english matched routine band 5 owners",
+        1073,
+        "site editors"
+      ],
+      [
+        "english matched routine band 5 support",
+        256.13085634448083,
+        "effective edits"
+      ],
+      [
+        "english matched routine band 5",
+        0.004963302577923504,
+        "share"
+      ],
+      [
+        "english matched routine band 6 owners",
+        1385,
+        "site editors"
+      ],
+      [
+        "english matched routine band 6 support",
+        513.6956681975795,
+        "effective edits"
+      ],
+      [
+        "english matched routine band 6",
+        0.0037402825115874614,
+        "share"
+      ],
+      [
+        "english matched prompted band 1 owners",
+        1727,
+        "site editors"
+      ],
+      [
+        "english matched prompted band 1 support",
+        2025.6735471808884,
+        "effective edits"
+      ],
+      [
+        "english matched prompted band 1",
+        0.0009873259206960479,
+        "share"
+      ],
+      [
+        "english matched prompted band 2 owners",
+        945,
+        "site editors"
+      ],
+      [
+        "english matched prompted band 2 support",
+        1072.9488399271472,
+        "effective edits"
+      ],
+      [
+        "english matched prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "english matched prompted band 3 owners",
+        1083,
+        "site editors"
+      ],
+      [
+        "english matched prompted band 3 support",
+        1317.2966458549938,
+        "effective edits"
+      ],
+      [
+        "english matched prompted band 3",
+        0.0015182609067541475,
+        "share"
+      ],
+      [
+        "english matched prompted band 4 owners",
+        603,
+        "site editors"
+      ],
+      [
+        "english matched prompted band 4 support",
+        607.1691475845314,
+        "effective edits"
+      ],
+      [
+        "english matched prompted band 4",
+        0.0032939750116693068,
+        "share"
+      ],
+      [
+        "english matched prompted band 5 owners",
+        497,
+        "site editors"
+      ],
+      [
+        "english matched prompted band 5 support",
+        490.66447962166046,
+        "effective edits"
+      ],
+      [
+        "english matched prompted band 5",
+        0.006114157687373717,
+        "share"
+      ],
+      [
+        "english matched prompted band 6 owners",
+        330,
+        "site editors"
+      ],
+      [
+        "english matched prompted band 6 support",
+        343.24733983077897,
+        "effective edits"
+      ],
+      [
+        "english matched prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "english raw routine band 1 owners",
+        5080,
+        "site editors"
+      ],
+      [
+        "english raw routine band 1 support",
+        35649.0,
+        "effective edits"
+      ],
+      [
+        "english raw routine band 1",
+        0.0010659485539566327,
+        "share"
+      ],
+      [
+        "english raw routine band 2 owners",
+        2359,
+        "site editors"
+      ],
+      [
+        "english raw routine band 2 support",
+        9584.0,
+        "effective edits"
+      ],
+      [
+        "english raw routine band 2",
+        0.0012520868113522537,
+        "share"
+      ],
+      [
+        "english raw routine band 3 owners",
+        2173,
+        "site editors"
+      ],
+      [
+        "english raw routine band 3 support",
+        9350.0,
+        "effective edits"
+      ],
+      [
+        "english raw routine band 3",
+        0.0018181818181818182,
+        "share"
+      ],
+      [
+        "english raw routine band 4 owners",
+        1347,
+        "site editors"
+      ],
+      [
+        "english raw routine band 4 support",
+        3938.0,
+        "effective edits"
+      ],
+      [
+        "english raw routine band 4",
+        0.001015744032503809,
+        "share"
+      ],
+      [
+        "english raw routine band 5 owners",
+        1093,
+        "site editors"
+      ],
+      [
+        "english raw routine band 5 support",
+        2788.0,
+        "effective edits"
+      ],
+      [
+        "english raw routine band 5",
+        0.002510760401721664,
+        "share"
+      ],
+      [
+        "english raw routine band 6 owners",
+        1399,
+        "site editors"
+      ],
+      [
+        "english raw routine band 6 support",
+        5620.0,
+        "effective edits"
+      ],
+      [
+        "english raw routine band 6",
+        0.001601423487544484,
+        "share"
+      ],
+      [
+        "english raw prompted band 1 owners",
+        1756,
+        "site editors"
+      ],
+      [
+        "english raw prompted band 1 support",
+        2332.0,
+        "effective edits"
+      ],
+      [
+        "english raw prompted band 1",
+        0.0008576329331046312,
+        "share"
+      ],
+      [
+        "english raw prompted band 2 owners",
+        959,
+        "site editors"
+      ],
+      [
+        "english raw prompted band 2 support",
+        1215.0,
+        "effective edits"
+      ],
+      [
+        "english raw prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "english raw prompted band 3 owners",
+        1109,
+        "site editors"
+      ],
+      [
+        "english raw prompted band 3 support",
+        1533.0,
+        "effective edits"
+      ],
+      [
+        "english raw prompted band 3",
+        0.001304631441617743,
+        "share"
+      ],
+      [
+        "english raw prompted band 4 owners",
+        617,
+        "site editors"
+      ],
+      [
+        "english raw prompted band 4 support",
+        723.0,
+        "effective edits"
+      ],
+      [
+        "english raw prompted band 4",
+        0.0027662517289073307,
+        "share"
+      ],
+      [
+        "english raw prompted band 5 owners",
+        506,
+        "site editors"
+      ],
+      [
+        "english raw prompted band 5 support",
+        571.0,
+        "effective edits"
+      ],
+      [
+        "english raw prompted band 5",
+        0.005253940455341506,
+        "share"
+      ],
+      [
+        "english raw prompted band 6 owners",
+        342,
+        "site editors"
+      ],
+      [
+        "english raw prompted band 6 support",
+        408.0,
+        "effective edits"
+      ],
+      [
+        "english raw prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy matched routine band 1 owners",
+        1059,
+        "site editors"
+      ],
+      [
+        "philosophy matched routine band 1 support",
+        247.0562938511429,
+        "effective edits"
+      ],
+      [
+        "philosophy matched routine band 1",
+        0.0009169554253223009,
+        "share"
+      ],
+      [
+        "philosophy matched routine band 2 owners",
+        602,
+        "site editors"
+      ],
+      [
+        "philosophy matched routine band 2 support",
+        92.03388089274293,
+        "effective edits"
+      ],
+      [
+        "philosophy matched routine band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy matched routine band 3 owners",
+        585,
+        "site editors"
+      ],
+      [
+        "philosophy matched routine band 3 support",
+        100.35207456465103,
+        "effective edits"
+      ],
+      [
+        "philosophy matched routine band 3",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy matched routine band 4 owners",
+        408,
+        "site editors"
+      ],
+      [
+        "philosophy matched routine band 4 support",
+        56.32103106464288,
+        "effective edits"
+      ],
+      [
+        "philosophy matched routine band 4",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy matched routine band 5 owners",
+        383,
+        "site editors"
+      ],
+      [
+        "philosophy matched routine band 5 support",
+        45.23092804324101,
+        "effective edits"
+      ],
+      [
+        "philosophy matched routine band 5",
+        0.0012279778507743087,
+        "share"
+      ],
+      [
+        "philosophy matched routine band 6 owners",
+        429,
+        "site editors"
+      ],
+      [
+        "philosophy matched routine band 6 support",
+        79.0057915835792,
+        "effective edits"
+      ],
+      [
+        "philosophy matched routine band 6",
+        0.002899498023752979,
+        "share"
+      ],
+      [
+        "philosophy matched prompted band 1 owners",
+        122,
+        "site editors"
+      ],
+      [
+        "philosophy matched prompted band 1 support",
+        126.4031746031746,
+        "effective edits"
+      ],
+      [
+        "philosophy matched prompted band 1",
+        0.007911193711228871,
+        "share"
+      ],
+      [
+        "philosophy matched prompted band 2 owners",
+        99,
+        "site editors"
+      ],
+      [
+        "philosophy matched prompted band 2 support",
+        104.17142857142856,
+        "effective edits"
+      ],
+      [
+        "philosophy matched prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy matched prompted band 3 owners",
+        157,
+        "site editors"
+      ],
+      [
+        "philosophy matched prompted band 3 support",
+        163.9904761904762,
+        "effective edits"
+      ],
+      [
+        "philosophy matched prompted band 3",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy matched prompted band 4 owners",
+        96,
+        "site editors"
+      ],
+      [
+        "philosophy matched prompted band 4 support",
+        94.02698412698413,
+        "effective edits"
+      ],
+      [
+        "philosophy matched prompted band 4",
+        0.010635244863851983,
+        "share"
+      ],
+      [
+        "philosophy matched prompted band 5 owners",
+        79,
+        "site editors"
+      ],
+      [
+        "philosophy matched prompted band 5 support",
+        72.26190476190474,
+        "effective edits"
+      ],
+      [
+        "philosophy matched prompted band 5",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy matched prompted band 6 owners",
+        64,
+        "site editors"
+      ],
+      [
+        "philosophy matched prompted band 6 support",
+        59.14603174603174,
+        "effective edits"
+      ],
+      [
+        "philosophy matched prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy raw routine band 1 owners",
+        1274,
+        "site editors"
+      ],
+      [
+        "philosophy raw routine band 1 support",
+        9919.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw routine band 1",
+        0.0005040830728904124,
+        "share"
+      ],
+      [
+        "philosophy raw routine band 2 owners",
+        713,
+        "site editors"
+      ],
+      [
+        "philosophy raw routine band 2 support",
+        3271.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw routine band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy raw routine band 3 owners",
+        713,
+        "site editors"
+      ],
+      [
+        "philosophy raw routine band 3 support",
+        3378.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw routine band 3",
+        0.0002960331557134399,
+        "share"
+      ],
+      [
+        "philosophy raw routine band 4 owners",
+        511,
+        "site editors"
+      ],
+      [
+        "philosophy raw routine band 4 support",
+        1661.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw routine band 4",
+        0.0006020469596628537,
+        "share"
+      ],
+      [
+        "philosophy raw routine band 5 owners",
+        466,
+        "site editors"
+      ],
+      [
+        "philosophy raw routine band 5 support",
+        1424.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw routine band 5",
+        0.002106741573033708,
+        "share"
+      ],
+      [
+        "philosophy raw routine band 6 owners",
+        523,
+        "site editors"
+      ],
+      [
+        "philosophy raw routine band 6 support",
+        2551.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw routine band 6",
+        0.0031360250882007056,
+        "share"
+      ],
+      [
+        "philosophy raw prompted band 1 owners",
+        140,
+        "site editors"
+      ],
+      [
+        "philosophy raw prompted band 1 support",
+        180.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw prompted band 1",
+        0.005555555555555556,
+        "share"
+      ],
+      [
+        "philosophy raw prompted band 2 owners",
+        109,
+        "site editors"
+      ],
+      [
+        "philosophy raw prompted band 2 support",
+        123.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy raw prompted band 3 owners",
+        173,
+        "site editors"
+      ],
+      [
+        "philosophy raw prompted band 3 support",
+        203.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw prompted band 3",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy raw prompted band 4 owners",
+        109,
+        "site editors"
+      ],
+      [
+        "philosophy raw prompted band 4 support",
+        122.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw prompted band 4",
+        0.00819672131147541,
+        "share"
+      ],
+      [
+        "philosophy raw prompted band 5 owners",
+        91,
+        "site editors"
+      ],
+      [
+        "philosophy raw prompted band 5 support",
+        101.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw prompted band 5",
+        0.0,
+        "share"
+      ],
+      [
+        "philosophy raw prompted band 6 owners",
+        74,
+        "site editors"
+      ],
+      [
+        "philosophy raw prompted band 6 support",
+        81.0,
+        "effective edits"
+      ],
+      [
+        "philosophy raw prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "worldbuilding matched routine band 1 owners",
+        3280,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched routine band 1 support",
+        1992.206265051336,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched routine band 1",
+        0.000837076344136535,
+        "share"
+      ],
+      [
+        "worldbuilding matched routine band 2 owners",
+        1897,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched routine band 2 support",
+        649.4840689292073,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched routine band 2",
+        0.00021957704245326965,
+        "share"
+      ],
+      [
+        "worldbuilding matched routine band 3 owners",
+        1725,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched routine band 3 support",
+        618.8557807979971,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched routine band 3",
+        0.0002462159793645461,
+        "share"
+      ],
+      [
+        "worldbuilding matched routine band 4 owners",
+        1280,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched routine band 4 support",
+        349.502168172816,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched routine band 4",
+        0.00018687321662069672,
+        "share"
+      ],
+      [
+        "worldbuilding matched routine band 5 owners",
+        987,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched routine band 5 support",
+        238.58466657687083,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched routine band 5",
+        0.0008113317043453915,
+        "share"
+      ],
+      [
+        "worldbuilding matched routine band 6 owners",
+        894,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched routine band 6 support",
+        294.3670504717731,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched routine band 6",
+        0.0003557088475616361,
+        "share"
+      ],
+      [
+        "worldbuilding matched prompted band 1 owners",
+        854,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched prompted band 1 support",
+        1179.4484757025712,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched prompted band 1",
+        0.0,
+        "share"
+      ],
+      [
+        "worldbuilding matched prompted band 2 owners",
+        585,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched prompted band 2 support",
+        727.6923777585041,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "worldbuilding matched prompted band 3 owners",
+        818,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched prompted band 3 support",
+        1083.4710998420273,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched prompted band 3",
+        0.0018459191023107167,
+        "share"
+      ],
+      [
+        "worldbuilding matched prompted band 4 owners",
+        529,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched prompted band 4 support",
+        556.0063676431266,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched prompted band 4",
+        0.0017985405531215988,
+        "share"
+      ],
+      [
+        "worldbuilding matched prompted band 5 owners",
+        364,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched prompted band 5 support",
+        367.84873255699813,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched prompted band 5",
+        0.002718508755076518,
+        "share"
+      ],
+      [
+        "worldbuilding matched prompted band 6 owners",
+        216,
+        "site editors"
+      ],
+      [
+        "worldbuilding matched prompted band 6 support",
+        228.5329464967727,
+        "effective edits"
+      ],
+      [
+        "worldbuilding matched prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "worldbuilding raw routine band 1 owners",
+        3307,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw routine band 1 support",
+        22557.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw routine band 1",
+        0.0004876535000221661,
+        "share"
+      ],
+      [
+        "worldbuilding raw routine band 2 owners",
+        1914,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw routine band 2 support",
+        7089.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw routine band 2",
+        0.0005642544787699252,
+        "share"
+      ],
+      [
+        "worldbuilding raw routine band 3 owners",
+        1736,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw routine band 3 support",
+        6890.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw routine band 3",
+        0.0004354136429608128,
+        "share"
+      ],
+      [
+        "worldbuilding raw routine band 4 owners",
+        1292,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw routine band 4 support",
+        3764.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw routine band 4",
+        0.0005313496280552603,
+        "share"
+      ],
+      [
+        "worldbuilding raw routine band 5 owners",
+        992,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw routine band 5 support",
+        2602.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw routine band 5",
+        0.0007686395080707148,
+        "share"
+      ],
+      [
+        "worldbuilding raw routine band 6 owners",
+        899,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw routine band 6 support",
+        3373.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw routine band 6",
+        0.0008894159501927068,
+        "share"
+      ],
+      [
+        "worldbuilding raw prompted band 1 owners",
+        867,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw prompted band 1 support",
+        1396.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw prompted band 1",
+        0.0,
+        "share"
+      ],
+      [
+        "worldbuilding raw prompted band 2 owners",
+        597,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw prompted band 2 support",
+        882.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "worldbuilding raw prompted band 3 owners",
+        838,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw prompted band 3 support",
+        1414.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw prompted band 3",
+        0.0014144271570014145,
+        "share"
+      ],
+      [
+        "worldbuilding raw prompted band 4 owners",
+        542,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw prompted band 4 support",
+        724.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw prompted band 4",
+        0.0013812154696132596,
+        "share"
+      ],
+      [
+        "worldbuilding raw prompted band 5 owners",
+        378,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw prompted band 5 support",
+        506.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw prompted band 5",
+        0.001976284584980237,
+        "share"
+      ],
+      [
+        "worldbuilding raw prompted band 6 owners",
+        222,
+        "site editors"
+      ],
+      [
+        "worldbuilding raw prompted band 6 support",
+        316.0,
+        "effective edits"
+      ],
+      [
+        "worldbuilding raw prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched routine band 1 owners",
+        398,
+        "site editors"
+      ],
+      [
+        "writers matched routine band 1 support",
+        183.59602506520045,
+        "effective edits"
+      ],
+      [
+        "writers matched routine band 1",
+        0.0006704998107048698,
+        "share"
+      ],
+      [
+        "writers matched routine band 2 owners",
+        195,
+        "site editors"
+      ],
+      [
+        "writers matched routine band 2 support",
+        59.811849336702466,
+        "effective edits"
+      ],
+      [
+        "writers matched routine band 2",
+        0.0033438190294723695,
+        "share"
+      ],
+      [
+        "writers matched routine band 3 owners",
+        224,
+        "site editors"
+      ],
+      [
+        "writers matched routine band 3 support",
+        64.7561696628866,
+        "effective edits"
+      ],
+      [
+        "writers matched routine band 3",
+        0.0005581642413598218,
+        "share"
+      ],
+      [
+        "writers matched routine band 4 owners",
+        150,
+        "site editors"
+      ],
+      [
+        "writers matched routine band 4 support",
+        38.64509072838532,
+        "effective edits"
+      ],
+      [
+        "writers matched routine band 4",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched routine band 5 owners",
+        136,
+        "site editors"
+      ],
+      [
+        "writers matched routine band 5 support",
+        28.48601457695154,
+        "effective edits"
+      ],
+      [
+        "writers matched routine band 5",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched routine band 6 owners",
+        144,
+        "site editors"
+      ],
+      [
+        "writers matched routine band 6 support",
+        38.704850629873626,
+        "effective edits"
+      ],
+      [
+        "writers matched routine band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched prompted band 1 owners",
+        73,
+        "site editors"
+      ],
+      [
+        "writers matched prompted band 1 support",
+        83.3095238095238,
+        "effective edits"
+      ],
+      [
+        "writers matched prompted band 1",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched prompted band 2 owners",
+        56,
+        "site editors"
+      ],
+      [
+        "writers matched prompted band 2 support",
+        60.14285714285714,
+        "effective edits"
+      ],
+      [
+        "writers matched prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched prompted band 3 owners",
+        106,
+        "site editors"
+      ],
+      [
+        "writers matched prompted band 3 support",
+        118.8952380952381,
+        "effective edits"
+      ],
+      [
+        "writers matched prompted band 3",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched prompted band 4 owners",
+        56,
+        "site editors"
+      ],
+      [
+        "writers matched prompted band 4 support",
+        58.36666666666667,
+        "effective edits"
+      ],
+      [
+        "writers matched prompted band 4",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched prompted band 5 owners",
+        62,
+        "site editors"
+      ],
+      [
+        "writers matched prompted band 5 support",
+        59.14285714285714,
+        "effective edits"
+      ],
+      [
+        "writers matched prompted band 5",
+        0.0,
+        "share"
+      ],
+      [
+        "writers matched prompted band 6 owners",
+        34,
+        "site editors"
+      ],
+      [
+        "writers matched prompted band 6 support",
+        34.14285714285714,
+        "effective edits"
+      ],
+      [
+        "writers matched prompted band 6",
+        0.0,
+        "share"
+      ],
+      [
+        "writers raw routine band 1 owners",
+        519,
+        "site editors"
+      ],
+      [
+        "writers raw routine band 1 support",
+        2189.0,
+        "effective edits"
+      ],
+      [
+        "writers raw routine band 1",
+        0.001827318410232983,
+        "share"
+      ],
+      [
+        "writers raw routine band 2 owners",
+        255,
+        "site editors"
+      ],
+      [
+        "writers raw routine band 2 support",
+        618.0,
+        "effective edits"
+      ],
+      [
+        "writers raw routine band 2",
+        0.0016181229773462784,
+        "share"
+      ],
+      [
+        "writers raw routine band 3 owners",
+        300,
+        "site editors"
+      ],
+      [
+        "writers raw routine band 3 support",
+        706.0,
+        "effective edits"
+      ],
+      [
+        "writers raw routine band 3",
+        0.00141643059490085,
+        "share"
+      ],
+      [
+        "writers raw routine band 4 owners",
+        207,
+        "site editors"
+      ],
+      [
+        "writers raw routine band 4 support",
+        383.0,
+        "effective edits"
+      ],
+      [
+        "writers raw routine band 4",
+        0.0,
+        "share"
+      ],
+      [
+        "writers raw routine band 5 owners",
+        178,
+        "site editors"
+      ],
+      [
+        "writers raw routine band 5 support",
+        306.0,
+        "effective edits"
+      ],
+      [
+        "writers raw routine band 5",
+        0.0,
+        "share"
+      ],
+      [
+        "writers raw routine band 6 owners",
+        209,
+        "site editors"
+      ],
+      [
+        "writers raw routine band 6 support",
+        450.0,
+        "effective edits"
+      ],
+      [
+        "writers raw routine band 6",
+        0.0022222222222222222,
+        "share"
+      ],
+      [
+        "writers raw prompted band 1 owners",
+        101,
+        "site editors"
+      ],
+      [
+        "writers raw prompted band 1 support",
+        123.0,
+        "effective edits"
+      ],
+      [
+        "writers raw prompted band 1",
+        0.0,
+        "share"
+      ],
+      [
+        "writers raw prompted band 2 owners",
+        68,
+        "site editors"
+      ],
+      [
+        "writers raw prompted band 2 support",
+        75.0,
+        "effective edits"
+      ],
+      [
+        "writers raw prompted band 2",
+        0.0,
+        "share"
+      ],
+      [
+        "writers raw prompted band 3 owners",
+        127,
+        "site editors"
+      ],
+      [
+        "writers raw prompted band 3 support",
+        154.0,
+        "effective edits"
+      ],
+      [
+        "writers raw prompted band 3",
+        0.0,
+        "share"
+      ],
+      [
+        "writers raw prompted band 4 owners",
+        75,
+        "site editors"
+      ],
+      [
+        "writers raw prompted band 4 support",
+        79.0,
+        "effective edits"
+      ],
+      [
+        "writers raw prompted band 4",
+        0.0,
+        "share"
+      ],
+      [
+        "writers raw prompted band 5 owners",
+        76,
+        "site editors"
+      ],
+      [
+        "writers raw prompted band 5 support",
+        79.0,
+        "effective edits"
+      ],
+      [
+        "writers raw prompted band 5",
+        0.0,
+        "share"
+      ],
+      [
+        "writers raw prompted band 6 owners",
+        43,
+        "site editors"
+      ],
+      [
+        "writers raw prompted band 6 support",
+        47.0,
+        "effective edits"
+      ],
+      [
+        "writers raw prompted band 6",
+        0.0,
+        "share"
+      ]
+    ],
+    "sample": "Stack Exchange, five previously projected public revision histories. Site-specific author identifiers."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_edits.py": "5efaf212fe73cbd26cd13cd1af6ca078c71c820fed9cc8335e2ef8d2a709517d",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "EDITS.md": "8e07d5ad6b0f51a0af42f38bf31f0f70d9d51f6780868b09f3ce824fcbd2f143",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

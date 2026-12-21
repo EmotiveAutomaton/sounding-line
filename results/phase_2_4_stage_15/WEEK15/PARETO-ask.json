@@ -1,0 +1,69 @@
+{
+  "unit": "PARETO-ask",
+  "attempt": "PARETO-ask",
+  "completed": "2026-12-21T13:08:45.960029+00:00",
+  "terminal_sha256": "397beb3ba1f8c1505e3083597822a798a49211425d3bd1f90215fb9ad8ec830b",
+  "result_sha256": "0f2d66c076b65a474e78bc7d42a31b196a1ee9ff9a478b19895392904e52426b",
+  "review_sha256": "f266424e3a5c2bb4b37cfdd6a3343ca1efb47c144aa8682a97d06cd4ae66dda2",
+  "cost_cpu_seconds": 3.390625,
+  "scope": "synthetic",
+  "aggregate": {
+    "intervals": {},
+    "limit": "The answer is simulated from assigned priorities. No person was questioned.",
+    "method": "Compare each pair of issues in either role. Choose the question maximizing posterior expected product above disagreement. Integrate both possible replies at the stated truth rates on 1,005 agreements. Divide mean points above 36 by mean attainable excess.",
+    "question": "Simulation. How much would one noisy answer change the four-record proposal?",
+    "reading": "Description",
+    "rows": [
+      [
+        "No question",
+        0.26019813519813495,
+        "fraction"
+      ],
+      [
+        "Best question 0.5",
+        0.26019813519813495,
+        "fraction"
+      ],
+      [
+        "Uniform question 0.5",
+        0.26019813519813495,
+        "fraction"
+      ],
+      [
+        "Best question 0.65",
+        0.3316287878787875,
+        "fraction"
+      ],
+      [
+        "Uniform question 0.65",
+        0.31574397824397804,
+        "fraction"
+      ],
+      [
+        "Best question 0.9",
+        0.5083041958041954,
+        "fraction"
+      ],
+      [
+        "Uniform question 0.9",
+        0.44624125874125853,
+        "fraction"
+      ]
+    ],
+    "sample": "CaSiNo, Chawla and colleagues, CC BY 4.0. Assigned priorities and logged deals. The same dialogues were studied in Week 14."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_mediate.py": "033a235bb6607a591071d894e41f0d55653b33d71308aae3c34cca355ac7601e",
+    "week15_offers.py": "a9786a5e6de54eb3a0710c6119e004321225c848b845535c947f69640af13135",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "MEDIATOR.md": "43903d495b9898c29917ec4dd29e915c277b10855afcae42bdec9eeb8dea46f7",
+    "OFFERS.md": "3a5aa81081edc057235dcf799a1fc06288c200c00b7f529065acdab543a5e9d2",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

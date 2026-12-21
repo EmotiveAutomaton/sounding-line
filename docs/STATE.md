@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 21 · Main comparisons and named reserves
+
+The [return](exchange/WEEK15_RETURN.md) records the six protected comparisons, closure counts and independent checks. The observed bargaining and revision comparisons have separate implementations. The lag and preemption screens did not open a protected diary contrast. The [operating record](../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) lists each failed attempt, cost and repair. The last main job is a single CPU worker refitting the fourteen original tables over 200 joint permutations. Continue the registered [independent replay reserve](design/stage-15/week15/R4.csv) within the same clock. No changes to previous releases.
+
 ## December 21 · Week 15 opening
 
 The [first return](exchange/WEEK15_RETURN.md) records the seven simultaneous binding requests, their eligibility decisions and the first protected comparisons. The [sheet](design/stage-15/week15/SHEET_2026-12-21.md) starts a fresh registration at 12:20:18 UTC. Earlier handoffs and charges are unchanged. The workstation allows up to five CPU workers. No GPU jobs are assigned. The next work is the lag and preemption calibration block.

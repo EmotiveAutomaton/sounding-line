@@ -1,0 +1,3 @@
+# Handling by marker
+
+Replay the two original models on all menus with the first held-writer split. Reconcile to the original per-writer losses before applying the complete-prefix mask. A revision or a pause of at least two seconds marks a menu. Use equal writer means in paired contrasts. Compare cross-regime forecasts from the first four in each regime, then four marked against twelve streak. Exclude writers without later support in both regimes. Train the shrinkage weight in the training fold. Use archive order across sessions only as an index, not a claim of chronology. In reserve vary the pause and index size as registered. Cap main at 3,600 CPU seconds.

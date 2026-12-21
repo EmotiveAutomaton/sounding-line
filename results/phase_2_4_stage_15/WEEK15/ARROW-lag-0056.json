@@ -1,0 +1,90 @@
+{
+  "unit": "ARROW-lag-0056",
+  "attempt": "ARROW-lag-0056",
+  "completed": "2026-12-21T13:11:00.327183+00:00",
+  "terminal_sha256": "9d3057a45a0075d09a06e36e42cf2f739553791830bea6a4a69f4b83bc2b23d6",
+  "result_sha256": "21757a376e61d70104e0b1a17df6f94c5ff9c2d159f3e32e83f3bf888b996172",
+  "review_sha256": "ae3e3c7f5fa16795279d447a42102cfc49b5f18f15726eae04b7df1c4817d2f9",
+  "cost_cpu_seconds": 3.03125,
+  "scope": "exposed",
+  "aggregate": {
+    "intervals": {
+      "criticism and ignoring to anxiety Neuroticism": [
+        -0.024166286008412877,
+        0.03375047665197524
+      ],
+      "criticism and ignoring to anxiety base": [
+        -0.019062208402691017,
+        0.04137720019813727
+      ],
+      "respect to success and pride Neuroticism": [
+        -0.04526274470743803,
+        0.011363380688484956
+      ],
+      "respect to success and pride base": [
+        -0.07527922413482664,
+        -0.021340802971277408
+      ]
+    },
+    "limit": "The different questionnaire and missing comfort, exclusion and loneliness preclude the full common-shift comparison. No reading word.",
+    "method": "Within-person adjacent same-day reports after ten interactions. Regress later feeling on earlier cue and feeling, current cue and log gap. Interact each with standardized Neuroticism. Person-clustered intervals. Show the available comparison separately.",
+    "question": "Does Neuroticism accompany the lag from criticism and ignoring to anxiety in the other diary?",
+    "reading": "Description",
+    "rows": [
+      [
+        "criticism and ignoring to anxiety participants",
+        266,
+        "people"
+      ],
+      [
+        "criticism and ignoring to anxiety pairs",
+        11309,
+        "pairs"
+      ],
+      [
+        "criticism and ignoring to anxiety base",
+        0.011157495897723128,
+        "slope"
+      ],
+      [
+        "criticism and ignoring to anxiety Neuroticism",
+        0.004792095321781183,
+        "slope per SD"
+      ],
+      [
+        "respect to success and pride participants",
+        266,
+        "people"
+      ],
+      [
+        "respect to success and pride pairs",
+        11309,
+        "pairs"
+      ],
+      [
+        "respect to success and pride base",
+        -0.04831001355305203,
+        "slope"
+      ],
+      [
+        "respect to success and pride Neuroticism",
+        -0.016949682009476538,
+        "slope per SD"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases · 0056."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_diary.py": "8b6cde8029d2fa82511c000ae2815510739fcbba9003b2e144eeda439ce898fe",
+    "week15_lag.py": "7c18c559f5a01ef0181695139bc3cc7d515b7cbbe2c121e172d83d3f1c5ef092",
+    "week15_preempt.py": "28c6e94840dfd20c07472df6d827970ded01b537838d5355d9611278ffb2c33f",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "DIARY.md": "e2e43582be529cbcb1951824ef1e10af966428e4f2c6bff1f16223c89f82701c",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "unit": "ARROW-lag-cal",
+  "attempt": "ARROW-lag-cal",
+  "completed": "2026-12-21T12:59:25.688187+00:00",
+  "terminal_sha256": "560bf2ff017131447a882b41c5f669eea6f0a38491caff0217ad8844e139fcbb",
+  "result_sha256": "752410aa412fa658fd31b195feb40a979aa8717e28e9e68f00fbb4bdd624b1f1",
+  "review_sha256": "3729549de7a4f64ad7640966c2befe88eff966bc3b05a0b517d74fa7a3b8b7a1",
+  "cost_cpu_seconds": 27.765625,
+  "scope": "synthetic",
+  "aggregate": {
+    "gate": "closed",
+    "limit": "No target passed the five-standard-error base screen. Ratios of weak slopes are unstable. This map measures sensitivity at the observed length only and cannot identify the necessary length of a longer diary.",
+    "method": "Keep every measured cue pair and regenerate ratings recursively within uninterrupted days. Fit centered target minus other proportional changes. Use a one-sided 95th percentile of NOTHING. Require increasing recovery, at most 20 false calls per rival and 160 detections. Rising recovery in 1 of three series.",
+    "question": "Can this diary detect trait changes in lagged slopes?",
+    "reading": "Description",
+    "rising": [
+      false,
+      true,
+      false
+    ],
+    "rows": [
+      [
+        "Simulated panels",
+        1600,
+        "diaries"
+      ],
+      [
+        "Observed pairs",
+        15232,
+        "pairs"
+      ],
+      [
+        "Observed people",
+        815,
+        "people"
+      ],
+      [
+        "Extraversion NOTHING",
+        10,
+        "of 200"
+      ],
+      [
+        "Extraversion LEVEL",
+        7,
+        "of 200"
+      ],
+      [
+        "Extraversion XLEVEL",
+        10,
+        "of 200"
+      ],
+      [
+        "Extraversion GENERAL",
+        9,
+        "of 200"
+      ],
+      [
+        "Extraversion CARRY",
+        8,
+        "of 200"
+      ],
+      [
+        "Extraversion LAG25",
+        12,
+        "of 200"
+      ],
+      [
+        "Extraversion LAG50",
+        13,
+        "of 200"
+      ],
+      [
+        "Extraversion LAG100",
+        12,
+        "of 200"
+      ],
+      [
+        "Extraversion increasing",
+        0,
+        "indicator"
+      ],
+      [
+        "Agreeableness NOTHING",
+        10,
+        "of 200"
+      ],
+      [
+        "Agreeableness LEVEL",
+        11,
+        "of 200"
+      ],
+      [
+        "Agreeableness XLEVEL",
+        13,
+        "of 200"
+      ],
+      [
+        "Agreeableness GENERAL",
+        11,
+        "of 200"
+      ],
+      [
+        "Agreeableness CARRY",
+        6,
+        "of 200"
+      ],
+      [
+        "Agreeableness LAG25",
+        11,
+        "of 200"
+      ],
+      [
+        "Agreeableness LAG50",
+        16,
+        "of 200"
+      ],
+      [
+        "Agreeableness LAG100",
+        25,
+        "of 200"
+      ],
+      [
+        "Agreeableness increasing",
+        1,
+        "indicator"
+      ],
+      [
+        "Neuroticism NOTHING",
+        10,
+        "of 200"
+      ],
+      [
+        "Neuroticism LEVEL",
+        11,
+        "of 200"
+      ],
+      [
+        "Neuroticism XLEVEL",
+        11,
+        "of 200"
+      ],
+      [
+        "Neuroticism GENERAL",
+        9,
+        "of 200"
+      ],
+      [
+        "Neuroticism CARRY",
+        10,
+        "of 200"
+      ],
+      [
+        "Neuroticism LAG25",
+        9,
+        "of 200"
+      ],
+      [
+        "Neuroticism LAG50",
+        17,
+        "of 200"
+      ],
+      [
+        "Neuroticism LAG100",
+        16,
+        "of 200"
+      ],
+      [
+        "Neuroticism increasing",
+        0,
+        "indicator"
+      ]
+    ],
+    "sample": "Wave 1 diary 0057 pair layout with generated ratings."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_lag.py": "7c18c559f5a01ef0181695139bc3cc7d515b7cbbe2c121e172d83d3f1c5ef092",
+    "week15_lagbank.py": "0a5619d351dbf630c6336ed2d01e3cfdde9e212cba1d53ff8a51293a8e843ab9",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "LAG.md": "6ca28c7263953e136045fc3b43936e90f704259c886a998aeb80b809fda949ee",
+    "LAG_BANK.md": "f4b7e131e6e61b2a67f1cb83ea8d843e61cfac5d6ed13373aaca296f49d18122",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

@@ -175,3 +175,243 @@ Does a second enumeration recover the bargaining ceiling? Independent reconstruc
 Rebuild allocations by base-four digits. Use a pairwise domination matrix and independent ranking rules. Check every aggregate and support count at three decimals. Both calculations share the recorded point sheets.
 
 [Report and table](../../../docs/exchange/r48/W15-CHECK15-ceiling.md) · [Receipt](CHECK15-ceiling.json)
+
+### S15-W15-ARROW-lag-base
+
+Which earlier cues predict a later rating within a day? The registered comparison is described on its eligible panel.
+
+Require ten interactions and complete trait scores. Drop overlapping clocks. Within person regress the later rating on earlier cue, earlier rating, current cue and log of one plus gap minutes. Reverse both endpoints as a diagnostic. Require five person-cluster standard errors. Refit in 2,000 person draws. Short centered series may bias lagged regression. Shared response patterns and selection can generate time asymmetries.
+
+[Report and table](../../../docs/exchange/r48/W15-ARROW-lag-base.md) · [Receipt](ARROW-lag-base.json)
+
+### S15-W15-ARROW-lag-cal
+
+Can this diary detect trait changes in lagged slopes? The registered comparison is described on its eligible panel.
+
+Keep every measured cue pair and regenerate ratings recursively within uninterrupted days. Fit centered target minus other proportional changes. Use a one-sided 95th percentile of NOTHING. Require increasing recovery, at most 20 false calls per rival and 160 detections. Rising recovery in 1 of three series. No target passed the five-standard-error base screen. Ratios of weak slopes are unstable. This map measures sensitivity at the observed length only and cannot identify the necessary length of a longer diary.
+
+[Report and table](../../../docs/exchange/r48/W15-ARROW-lag-cal.md) · [Receipt](ARROW-lag-cal.json)
+
+### S15-W15-PREEMPT-cal
+
+Does a one-coordinate rival separate planted interference from asymmetric cue responses? The registered comparison is described on its eligible panel.
+
+Fit one oriented coordinate, separate effects above and below personal cue means, a person intercept, one within-day carry and ordinal thresholds. Reduce enthusiasm at raised anger by 0, .1, .2 and .4 SD. Count positive contrasts reached by at most ten null diaries. Recovery rose. A single latent dimension and item-specific noise do not exhaust possible rivals. The detector must recover .4 in 160 of 200 diaries.
+
+[Report and table](../../../docs/exchange/r48/W15-PREEMPT-cal.md) · [Receipt](PREEMPT-cal.json)
+
+### S15-W15-PREEMPT-table
+
+Which ratings fall when an elevated cue arrives? The registered comparison is described on its eligible panel.
+
+Subtract the mean fall for the same start without any arrival. Standardize by the pooled within-person deviation. Use 2,000 paired draws of people. Mark cells below 150 pairs or 80 people as excluded. A report hours later cannot date when a feeling ended.
+
+[Report and table](../../../docs/exchange/r48/W15-PREEMPT-table.md) · [Receipt](PREEMPT-table.json)
+
+### S15-W15-CALLOUT-revert
+
+How often does the owner restore the exact text before another editor intervened? The registered comparison is described on its eligible panel.
+
+Owner revisions within 30 days of another editor on that post. Group by unchanged lower-case alphanumerics and a classified reason on the preceding revision. Quartiles refer to all response times in that cell. An uncategorized reason and a missing one both enter the other category. An exact restore cannot establish motive.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-revert.md) · [Receipt](CALLOUT-revert.json)
+
+### S15-W15-COOL-edits
+
+How often is an owner edit later reversed by that owner, by time since the preceding edit? The registered comparison is described on its eligible panel.
+
+Bands start at the observed positive gap and end at 30, 120, 720, 1440, 4320 minutes, then longer. A later owner edit must restore this edit’s exact before text. Compare raw shares and equal regime mass within site, quarter and log2 length bands. Fixed overlap weights. Intervals use 2,000 editor resamples within cell. Tied revisions are excluded. Later changes are censored at the archive boundary. The gap measures neither stress nor retrospective endorsement.
+
+[Report and table](../../../docs/exchange/r48/W15-COOL-edits.md) · [Receipt](COOL-edits.json)
+
+### S15-W15-PARETO-advocate
+
+What does an advocate obtain when the other seat must expect at least 18 points? The registered comparison is described on its eligible panel.
+
+Each seat knows its own assignment in turn. Maximize its score under the expected partner floor. Break ties in allocation order. Compare the same cutoffs on 1,005 agreements. Offline allocations evaluated on assigned priorities. No participant saw a recommendation and acceptance is unknown.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-advocate.md) · [Receipt](PARETO-advocate.json)
+
+### S15-W15-PARETO-ask
+
+Simulation. How much would one noisy answer change the four-record proposal? The registered comparison is described on its eligible panel.
+
+Compare each pair of issues in either role. Choose the question maximizing posterior expected product above disagreement. Integrate both possible replies at the stated truth rates on 1,005 agreements. Divide mean points above 36 by mean attainable excess. The answer is simulated from assigned priorities. No person was questioned.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-ask.md) · [Receipt](PARETO-ask.json)
+
+### S15-W15-PARETO-accept
+
+Which offered payoffs accompany acceptance? The registered comparison is described on its eligible panel.
+
+Logistic model of immediate acceptance, both scores centered at 18, sandwich intervals clustered by dialogue. Apply each orientation to the hypothetical proposals. A descriptive extrapolation cannot establish whether an unseen proposal would be accepted.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-accept.md) · [Receipt](PARETO-accept.json)
+
+### S15-W15-PARETO-reject
+
+After refusal, what changes in the next offer? The registered comparison is described on its eligible panel.
+
+Classify the original proposer’s next action. Compare the next formal offer by either seat with the refused one. Measure distance as the largest additional sum available with neither seat losing. An intervening conversation or change of proposer can explain the change. These are events in repeated dialogues.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-reject.md) · [Receipt](PARETO-reject.json)
+
+### S15-W15-PARETO-misdirect
+
+Does the mediator behave differently when a role names its lowest priority most? The registered comparison is described on its eligible panel.
+
+At each cutoff require a unique most-mentioned issue. Group agreed pairs by either role meeting the condition. Retain the original mediator and 2,000 dialogue draws. Walk-away subgroups require eleven dialogues. A mention can refer to the partner. Nothing establishes intentional deception. Proposals were never shown.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-misdirect.md) · [Receipt](PARETO-misdirect.json)
+
+### S15-W15-CALLOUT-reject-talk
+
+How much does the next record reveal about a refused proposer’s top issue? The registered comparison is described on its eligible panel.
+
+Use the full Week 14 prefix forecaster with two sets of five held-out dialogue folds. Take the change in log probability before and after one extra nonterminal record. Weight controls to the same position distribution. Resample dialogue totals 2,000 times. Only a small fraction of offers are refused. Terminal responses are excluded and the record may come from either seat. The estimates have limited precision.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-reject-talk.md) · [Receipt](CALLOUT-reject-talk.json)
+
+### S15-W15-CALLOUT-menu
+
+Do handling histories forecast differently after a pause or revision? The registered comparison is described on its eligible panel.
+
+Replay the Week 14 held-writer cold and history forecasts. Compare writer means on complete five-word prefixes. In archive order use disjoint first regime menus for the four-action profile, later menus after both prefixes and training-writer smoothing in five folds. Intervals use 2,000 writer draws. The revised flag can refer to later changes. Archive order between sessions need not be calendar order. Markers are descriptive and do not identify attention.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-menu.md) · [Receipt](CALLOUT-menu.json)
+
+### S15-W15-CALLOUT-horizon
+
+Does the number of hidden cells improve forecasts of changing targets? The registered comparison is described on its eligible panel.
+
+After a reveal, predict whether the next paid choice changes option column relative to the last revealed one. Use the exact best improvement inside and outside that option, availability and absolute prize departure from five for surprise. Hold out people in five folds and resample their mean gains 2,000 times. Conditional on paying again, including partial payments. The extra count did not pay for itself given surprise by the .005 nat rule. A cell count cannot establish planning depth.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-horizon.md) · [Receipt](CALLOUT-horizon.json)
+
+### S15-W15-ARROW-persist
+
+Does motivation persist differently by trait after a less pleasant day? The registered comparison is described on its eligible panel.
+
+For people with at least ten consecutive-day pairs, define low as below personal mean pleasant. Center motivation within person. Regress next-day motivation on today’s, low, their product and interactions with one standardized trait at a time, person intercepts and person-clustered intervals. The diary records a rating. Serial dependence and a short observation span can distort within-person slopes.
+
+[Report and table](../../../docs/exchange/r48/W15-ARROW-persist.md) · [Receipt](ARROW-persist.json)
+
+### S15-W15-ARROW-lag-0056
+
+Does Neuroticism accompany the lag from criticism and ignoring to anxiety in the other diary? The registered comparison is described on its eligible panel.
+
+Within-person adjacent same-day reports after ten interactions. Regress later feeling on earlier cue and feeling, current cue and log gap. Interact each with standardized Neuroticism. Person-clustered intervals. Show the available comparison separately. The different questionnaire and missing comfort, exclusion and loneliness preclude the full common-shift comparison. No reading word.
+
+[Report and table](../../../docs/exchange/r48/W15-ARROW-lag-0056.md) · [Receipt](ARROW-lag-0056.json)
+
+### S15-W15-PREEMPT-0056
+
+What falls follow three types of cue arrival in the other diary? The registered comparison is described on its eligible panel.
+
+Compare four elevated start items against three arriving cues after removing personal means. Subtract the mean fall without an arrival, using 2,000 draws of people. Mark small cells as excluded from contrasts. No comfort item on this form. Same-report ratings cannot identify the cause of a change.
+
+[Report and table](../../../docs/exchange/r48/W15-PREEMPT-0056.md) · [Receipt](PREEMPT-0056.json)
+
+### S15-W15-PARETO-mediator-half-A
+
+What sign does the registered difference have in half A? The registered comparison is described on its eligible panel.
+
+Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the dialogue ID. Refit within this half with the original target-key folds. Use the pre-offer proposed sum less agreement. Repeat negotiators can appear across dialogue halves. The original control failed. Splitting cannot restore eligibility.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-mediator-half-A.md) · [Receipt](PARETO-mediator-half-A.json)
+
+### S15-W15-PARETO-mediator-half-B
+
+What sign does the registered difference have in half B? The registered comparison is described on its eligible panel.
+
+Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the dialogue ID. Refit within this half with the original target-key folds. Use the pre-offer proposed sum less agreement. Repeat negotiators can appear across dialogue halves. The original control failed. Splitting cannot restore eligibility.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-mediator-half-B.md) · [Receipt](PARETO-mediator-half-B.json)
+
+### S15-W15-CALLOUT-stack-half-A
+
+What sign does the registered difference have in half A? The registered comparison is described on its eligible panel.
+
+Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the zero-based sorted rank of the site and editor token. Match within editor as before. Refit the prompted minus routine gain using only editors from this half. A split reduces precision. This sign does not change the full-sample decision.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-stack-half-A.md) · [Receipt](CALLOUT-stack-half-A.json)
+
+### S15-W15-CALLOUT-stack-half-B
+
+What sign does the registered difference have in half B? The registered comparison is described on its eligible panel.
+
+Use parity of the first SHA-256 byte on the decimal integer, as in Week 10. Hash the zero-based sorted rank of the site and editor token. Match within editor as before. Refit the prompted minus routine gain using only editors from this half. A split reduces precision. This sign does not change the full-sample decision.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-stack-half-B.md) · [Receipt](CALLOUT-stack-half-B.json)
+
+### S15-W15-CALLOUT-menu-grid
+
+Do handling histories forecast differently after a pause or revision? The registered comparison is described on its eligible panel.
+
+Replay the Week 14 held-writer cold and history forecasts. Compare writer means on complete five-word prefixes. In archive order use disjoint first regime menus for the four-action profile, later menus after both prefixes and training-writer smoothing in five folds. Intervals use 2,000 writer draws. The revised flag can refer to later changes. Archive order between sessions need not be calendar order. Markers are descriptive and do not identify attention.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-menu-grid.md) · [Receipt](CALLOUT-menu-grid.json)
+
+### S15-W15-CALLOUT-stack-k2
+
+Does the gain pattern persist with 2 matches? The registered comparison is described on its eligible panel.
+
+Use 2 matched edits per regime and at least 3 later edits in each. Refit all five folds. Resample editors 2,000 times. A different minimum selects a different group. The original bank applies only at the registered size.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-stack-k2.md) · [Receipt](CALLOUT-stack-k2.json)
+
+### S15-W15-CALLOUT-stack-k8
+
+Does the gain pattern persist with 8 matches? The registered comparison is described on its eligible panel.
+
+Use 8 matched edits per regime and at least 5 later edits in each. Refit all five folds. Resample editors 2,000 times. A different minimum selects a different group. The original bank applies only at the registered size.
+
+[Report and table](../../../docs/exchange/r48/W15-CALLOUT-stack-k8.md) · [Receipt](CALLOUT-stack-k8.json)
+
+### S15-W15-PARETO-mediator-sum
+
+How do offline outcomes change under the sum objective? The registered comparison is described on its eligible panel.
+
+Maximize the sum subject to both expected payoffs reaching disagreement. Keep the original forecasts and ties. Draw 2,000 agreement samples. Offline allocations evaluated on assigned priorities. No participant saw a recommendation and acceptance is unknown.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-mediator-sum.md) · [Receipt](PARETO-mediator-sum.json)
+
+### S15-W15-PARETO-mediator-proportional
+
+How do offline outcomes change under the proportional objective? The registered comparison is described on its eligible panel.
+
+Maximize the smaller fraction of the attainable gain above disagreement for the two roles subject to both expected payoffs reaching disagreement. Keep the original forecasts and ties. Draw 2,000 agreement samples. Offline allocations evaluated on assigned priorities. No participant saw a recommendation and acceptance is unknown.
+
+[Report and table](../../../docs/exchange/r48/W15-PARETO-mediator-proportional.md) · [Receipt](PARETO-mediator-proportional.json)
+
+### S15-W15-COOL-edits-half
+
+How often is an owner edit later reversed by that owner, by time since the preceding edit? The registered comparison is described on its eligible panel.
+
+Bands start at the observed positive gap and end at 15, 60, 360, 720, 2160 minutes, then longer. A later owner edit must restore this edit’s exact before text. Compare raw shares and equal regime mass within site, quarter and log2 length bands. Fixed overlap weights. Intervals use 2,000 editor resamples within cell. Tied revisions are excluded. Later changes are censored at the archive boundary. The gap measures neither stress nor retrospective endorsement.
+
+[Report and table](../../../docs/exchange/r48/W15-COOL-edits-half.md) · [Receipt](COOL-edits-half.json)
+
+### S15-W15-COOL-edits-double
+
+How often is an owner edit later reversed by that owner, by time since the preceding edit? The registered comparison is described on its eligible panel.
+
+Bands start at the observed positive gap and end at 60, 240, 1440, 2880, 8640 minutes, then longer. A later owner edit must restore this edit’s exact before text. Compare raw shares and equal regime mass within site, quarter and log2 length bands. Fixed overlap weights. Intervals use 2,000 editor resamples within cell. Tied revisions are excluded. Later changes are censored at the archive boundary. The gap measures neither stress nor retrospective endorsement.
+
+[Report and table](../../../docs/exchange/r48/W15-COOL-edits-double.md) · [Receipt](COOL-edits-double.json)
+
+### S15-W15-PREEMPT-tempo
+
+What follows a dismissal, an acceptance or a pause of similar length? The registered comparison is described on its eligible panel.
+
+Take ten subsequent typed words. Compute median pause relative to the session median and the share later revised. For each menu, average control windows from the same session after a no-menu pause matching the menu duration to a tenth of a second. Average within writer. Resample writers 2,000 times. Pace can reflect haste or task difficulty. Short pauses have more matches. Sparse control groups are withheld.
+
+[Report and table](../../../docs/exchange/r48/W15-PREEMPT-tempo.md) · [Receipt](PREEMPT-tempo.json)
+
+### S15-W15-COOL-schola
+
+How many writing changes are subsequently reversed across time bands? The registered comparison is described on its eligible panel.
+
+Count edits followed by a strict later exact restore in the same stream. Omit ambiguous gap endpoints. Pool successive bands until eleven streams contribute and merge the residual band. Bands are disjoint. Counts only. These author streams cannot identify distinct writers across projects. A recorded text match need not indicate a changed preference.
+
+[Report and table](../../../docs/exchange/r48/W15-COOL-schola.md) · [Receipt](COOL-schola.json)

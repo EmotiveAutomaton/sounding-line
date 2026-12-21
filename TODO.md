@@ -2,7 +2,7 @@
 
 ## December 21 · Week 15
 
-Use the [full unit roster](docs/exchange/WEEK15_RETURN.md) and [independent replay inventory](docs/design/stage-15/week15/R4.csv). Test which lagged associations survive the five-standard-error screen. Calibrate a single-coordinate diary rival before reading preemption. Keep the three-route comparison closed after its missed recovery gate and the follow-up on re-acceptance closed for support. See [the registration](docs/design/stage-15/week15/SHEET_2026-12-21.md) for the reserve order and external inputs.
+Use the [full unit roster](docs/exchange/WEEK15_RETURN.md) and [independent replay inventory](docs/design/stage-15/week15/R4.csv). Check the joint trait tally against the fourteen original ordinal tables. The first three reserve tiers have a disposition. Reconstruct the outstanding Week 14 comparisons independently, keeping the first mismatch and both receipts. Maintain the lag, preemption, route and re-acceptance closures. See [the registration](docs/design/stage-15/week15/SHEET_2026-12-21.md) for the stops and external inputs.
 
 ## December 20 · Simulation extension complete
 
