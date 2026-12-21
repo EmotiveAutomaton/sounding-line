@@ -1,0 +1,5 @@
+# Three routes
+
+Use the retained Round 44 maker with the full-precision U11-cal-A settings, original cell indices and open response shape. Keep people with observed trait scores on the maker's own layout. In each of 200 NOTHING diaries compute the maximum absolute contribution across routes after scaling each by its own null standard deviation. Use the 95th percentile to form a simultaneous symmetric band. In LEVEL_1 count exposure or slope as a union. Count any false call in NOTHING as a union. Require a strict increase across the three own-slope sizes and the sheet's other bounds. Stop before the observed table if a screen fails.
+
+For the exposed source take complete interactions on all cues and items from people with ten or more interaction reports and complete scores. The regression uses raw person means, within-person deviations in step one and equal people in step two. Re-standardize traits on every resample. Contributions are in rating units per trait standard deviation. The composite signs, screening criteria and multiplicity family follow the sheet.

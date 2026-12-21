@@ -1,0 +1,48 @@
+{
+  "unit": "CHECK15-mediator",
+  "attempt": "CHECK15-mediator",
+  "completed": "2026-12-21T12:45:24.708062+00:00",
+  "terminal_sha256": "7397fc72e51866970a33758edb7e95a965a1682671313a83a0832a71ce27f294",
+  "result_sha256": "fa03493b3791ccde1ab45e83097c718fe2f94fea4514610c4085c0e4177694f9",
+  "review_sha256": "64ad03489bee9bb2fc448244366d7618ff8a3727cb474f196d9e076f9c251d5a",
+  "cost_cpu_seconds": 2.671875,
+  "scope": "replay",
+  "aggregate": {
+    "differences": [],
+    "gate": "open",
+    "limit": "The held split and fitted model class are common to both implementations.",
+    "method": "Rebuild the public features and standardization. Integrate the product explicitly over all 36 pairs of orders and check signs, agreement denominators and rounding at all five cutoffs.",
+    "question": "Do independently constructed forecasts recover the pre-offer comparison?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Means checked",
+        35,
+        "contrasts"
+      ],
+      [
+        "Mismatches",
+        0,
+        "contrasts"
+      ],
+      [
+        "Agreements",
+        1005,
+        "dialogues"
+      ]
+    ],
+    "sample": "Same bargaining projection, same eligibility and group split."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_check_ceiling.py": "4ba9f42732df85d139d70c10926585834c05434fc2eaaddb48d7519d8a172b4d",
+    "week15_check_mediator.py": "6f510523bdf687cb133df977076b4b78f304da2d61a598ac430d26f89d565678",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "MEDIATOR.md": "43903d495b9898c29917ec4dd29e915c277b10855afcae42bdec9eeb8dea46f7",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

@@ -1,0 +1,3 @@
+# Lagged interactions
+
+Use the same person roster as the ARROW bind and all adjacent interaction pairs within day. Keep positive gaps from earlier submission to next creation. Transform minutes with log1p. Require complete endpoints per line. Transform each pair variable by subtracting its own person's mean before fitting ordinary least squares with no intercept. Use a person cluster sandwich with the group count correction G/(G−1) for the five-standard-error screen. Refit 2,000 resampled panels of people. Reversing time exchanges the earlier and later cues and ratings and retains the physical gap. A failed forward line never enters the trait comparison. All four registered definitions are preserved in their original order.

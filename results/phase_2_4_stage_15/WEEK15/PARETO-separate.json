@@ -1,0 +1,146 @@
+{
+  "unit": "PARETO-separate",
+  "attempt": "PARETO-separate",
+  "completed": "2026-12-21T12:46:37.934422+00:00",
+  "terminal_sha256": "2b9f3fdb0743795131622f8b3e0230f50ca86b5251497d3e6fdade3d135f9cf3",
+  "result_sha256": "1fcccc53398e8a6ea74468bf495f2ba4faacb1bb4ef14c1859aab047800fdc21",
+  "review_sha256": "f6b8783f2a350bcdc4803abe85643cc8c82960e4a736ae41488dc05fddfc9d6e",
+  "cost_cpu_seconds": 2.359375,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Target gain by dialogue",
+    "intervals": {
+      "Both gain by dialogue": [
+        0.1652032247537006,
+        0.22980125615205443
+      ],
+      "Both gain by key": [
+        0.13713040970098161,
+        0.25466402157980206
+      ],
+      "Both paired drop by dialogue": [
+        -0.0007482992602363803,
+        0.003824451398040639
+      ],
+      "Both paired drop by key": [
+        -0.002036669456381423,
+        0.005641461793430901
+      ],
+      "Target gain by dialogue": [
+        0.15841919889296813,
+        0.2124816450546923
+      ],
+      "Target gain by key": [
+        0.13401115379606543,
+        0.23396075464542024
+      ],
+      "Target paired drop by dialogue": [
+        0.0008537407188100332,
+        0.0038608976644943457
+      ],
+      "Target paired drop by key": [
+        -0.00028719952968613146,
+        0.005195946355708649
+      ]
+    },
+    "limit": "Key equality is a proxy for repeated participation. Intervals condition on the ten fitted partitions. The null and independent reconstruction govern any transfer claim.",
+    "method": "Assign whole grouping keys to five folds in ten repeats. Exclude both held keys from training. Score each target and the subset with both roles in the same fold. Pair the baseline by dialogue with the same repeat weights. Use 2,000 dialogue draws and 2,000 key draws with product weights.",
+    "question": "Does early issue information transfer across separated negotiator roles?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Target unique dialogues",
+        1030,
+        "dialogues"
+      ],
+      [
+        "Target role tests",
+        20600,
+        "repeated role tests"
+      ],
+      [
+        "Target prior loss",
+        1.0999294419043995,
+        "nats per role"
+      ],
+      [
+        "Target calibrated loss",
+        0.9142206338647413,
+        "nats per role"
+      ],
+      [
+        "Target gain by dialogue",
+        0.1857088080396581,
+        "nats per role"
+      ],
+      [
+        "Target paired drop by dialogue",
+        0.0023496424683842787,
+        "nats per role"
+      ],
+      [
+        "Both unique dialogues",
+        931,
+        "dialogues"
+      ],
+      [
+        "Both role tests",
+        4216,
+        "repeated role tests"
+      ],
+      [
+        "Both prior loss",
+        1.099671372468281,
+        "nats per role"
+      ],
+      [
+        "Both calibrated loss",
+        0.9023295018920457,
+        "nats per role"
+      ],
+      [
+        "Both gain by dialogue",
+        0.19734187057623512,
+        "nats per role"
+      ],
+      [
+        "Both paired drop by dialogue",
+        0.0015440506493540626,
+        "nats per role"
+      ],
+      [
+        "Target gain by key",
+        0.1857088080396581,
+        "nats per role"
+      ],
+      [
+        "Target paired drop by key",
+        0.0023496424683842787,
+        "nats per role"
+      ],
+      [
+        "Both gain by key",
+        0.19734187057623512,
+        "nats per role"
+      ],
+      [
+        "Both paired drop by key",
+        0.0015440506493540626,
+        "nats per role"
+      ]
+    ],
+    "sample": "CaSiNo, Chawla and colleagues, CC BY 4.0. Assigned priorities and logged deals. The same dialogues were studied in Week 14."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_split.py": "a654b50baadb02ceb4a3e537cd8b1d037d917e51b58f541a6948be5c16badf03",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SEPARATION.md": "4c4fd7e7f8aa6a31d532d7c35b7d0aca5f5d43ef20027efc605379aa4cd12702",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

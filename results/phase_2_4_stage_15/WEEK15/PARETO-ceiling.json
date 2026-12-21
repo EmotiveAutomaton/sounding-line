@@ -1,0 +1,399 @@
+{
+  "unit": "PARETO-ceiling",
+  "attempt": "PARETO-ceiling",
+  "completed": "2026-12-21T12:36:03.192842+00:00",
+  "terminal_sha256": "3ca518d585a1e8322c63bb46c179d5aa60a91b2e3b529b96c6d05c0b58fec260",
+  "result_sha256": "d2fd1940b4d39cd809318a8af5533e29953081a9a7ee339d52ca817ea3aa2ccc",
+  "review_sha256": "5cfedfcd6a72a7880403a6a8baf29d678e0455f836aaa9973547a9398f54b807",
+  "cost_cpu_seconds": 2.28125,
+  "scope": "exposed",
+  "aggregate": {
+    "disagreement": 5.0,
+    "intervals": {
+      "Agreement distance": [
+        0.7532338308457711,
+        0.9253980099502487
+      ],
+      "Agreement lower payoff": [
+        16.782089552238805,
+        17.0228855721393
+      ],
+      "Agreement product": [
+        187.20072139303483,
+        191.5655223880597
+      ],
+      "Agreement role A": [
+        18.80597014925373,
+        19.15823383084577
+      ],
+      "Agreement role B": [
+        18.796019900497512,
+        19.149303482587065
+      ],
+      "Agreement sum": [
+        37.822885572139306,
+        38.07960199004975
+      ],
+      "Agreement undominated": [
+        0.6457711442786069,
+        0.7044776119402985
+      ],
+      "Even split distance": [
+        2.5768656716417913,
+        2.827375621890547
+      ],
+      "Even split lower payoff": [
+        15.0,
+        15.0
+      ],
+      "Even split product": [
+        156.8932773631841,
+        156.93756840796019
+      ],
+      "Even split role A": [
+        18.0,
+        18.0
+      ],
+      "Even split role B": [
+        18.0,
+        18.0
+      ],
+      "Even split sum": [
+        36.0,
+        36.0
+      ],
+      "Even split undominated": [
+        0.21890547263681592,
+        0.2746268656716418
+      ],
+      "Maximum sum distance": [
+        0.0,
+        0.0
+      ],
+      "Maximum sum lower payoff": [
+        17.051691542288555,
+        17.22089552238806
+      ],
+      "Maximum sum product": [
+        204.69440298507462,
+        207.9286069651741
+      ],
+      "Maximum sum role A": [
+        18.383084577114428,
+        18.788059701492536
+      ],
+      "Maximum sum role B": [
+        20.61686567164179,
+        21.048781094527364
+      ],
+      "Maximum sum sum": [
+        39.265671641791045,
+        39.56716417910448
+      ],
+      "Maximum sum undominated": [
+        1.0,
+        1.0
+      ],
+      "Nash distance": [
+        0.0,
+        0.0
+      ],
+      "Nash lower payoff": [
+        18.087562189054726,
+        18.186069651741292
+      ],
+      "Nash product": [
+        208.99385572139303,
+        212.7141791044776
+      ],
+      "Nash role A": [
+        18.410945273631842,
+        18.592064676616914
+      ],
+      "Nash role B": [
+        20.54328358208955,
+        20.788059701492536
+      ],
+      "Nash sum": [
+        39.03380597014925,
+        39.301517412935326
+      ],
+      "Nash undominated": [
+        1.0,
+        1.0
+      ],
+      "Proportional distance": [
+        0.0,
+        0.0
+      ],
+      "Proportional lower payoff": [
+        18.471641791044775,
+        18.535323383084577
+      ],
+      "Proportional product": [
+        205.28131840796019,
+        209.12838308457714
+      ],
+      "Proportional role A": [
+        18.932338308457712,
+        19.088557213930347
+      ],
+      "Proportional role B": [
+        19.67363184079602,
+        19.904477611940298
+      ],
+      "Proportional sum": [
+        38.66268656716418,
+        38.93830845771144
+      ],
+      "Proportional undominated": [
+        1.0,
+        1.0
+      ]
+    },
+    "limit": "Offline allocations evaluated on assigned priorities. No participant saw a recommendation and acceptance is unknown.",
+    "method": "Verify logged points against accepted offers. Walk-away payoffs agree. Enumerate all 64 allocations. Average the eight even splits per dialogue after computing each outcome. Optimize the product, the smaller fraction of ideal gain and the sum separately. Measure Manhattan distance to the undominated set. Resample 2,000 dialogue panels.",
+    "question": "How much of the available bargaining surplus was left?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Agreements",
+        1005,
+        "dialogues"
+      ],
+      [
+        "Walk-aways",
+        25,
+        "dialogues"
+      ],
+      [
+        "Disagreement reference",
+        5.0,
+        "points per role"
+      ],
+      [
+        "Agreement role A",
+        18.980099502487562,
+        "points"
+      ],
+      [
+        "Agreement role B",
+        18.97313432835821,
+        "points"
+      ],
+      [
+        "Agreement sum",
+        37.95323383084577,
+        "points"
+      ],
+      [
+        "Agreement product",
+        189.43084577114428,
+        "squared points"
+      ],
+      [
+        "Agreement lower payoff",
+        16.904477611940298,
+        "points"
+      ],
+      [
+        "Agreement distance",
+        0.8388059701492537,
+        "points"
+      ],
+      [
+        "Agreement undominated",
+        0.6736318407960199,
+        "share"
+      ],
+      [
+        "Even split role A",
+        18.0,
+        "points"
+      ],
+      [
+        "Even split role B",
+        18.0,
+        "points"
+      ],
+      [
+        "Even split sum",
+        36.0,
+        "points"
+      ],
+      [
+        "Even split product",
+        156.91467661691541,
+        "squared points"
+      ],
+      [
+        "Even split lower payoff",
+        15.0,
+        "points"
+      ],
+      [
+        "Even split distance",
+        2.701741293532338,
+        "points"
+      ],
+      [
+        "Even split undominated",
+        0.24676616915422886,
+        "share"
+      ],
+      [
+        "Nash role A",
+        18.496517412935322,
+        "points"
+      ],
+      [
+        "Nash role B",
+        20.66865671641791,
+        "points"
+      ],
+      [
+        "Nash sum",
+        39.16517412935323,
+        "points"
+      ],
+      [
+        "Nash product",
+        210.82388059701492,
+        "squared points"
+      ],
+      [
+        "Nash lower payoff",
+        18.13532338308458,
+        "points"
+      ],
+      [
+        "Nash distance",
+        0.0,
+        "points"
+      ],
+      [
+        "Nash undominated",
+        1.0,
+        "share"
+      ],
+      [
+        "Proportional role A",
+        19.007960199004977,
+        "points"
+      ],
+      [
+        "Proportional role B",
+        19.78905472636816,
+        "points"
+      ],
+      [
+        "Proportional sum",
+        38.797014925373134,
+        "points"
+      ],
+      [
+        "Proportional product",
+        207.15522388059702,
+        "squared points"
+      ],
+      [
+        "Proportional lower payoff",
+        18.503482587064678,
+        "points"
+      ],
+      [
+        "Proportional distance",
+        0.0,
+        "points"
+      ],
+      [
+        "Proportional undominated",
+        1.0,
+        "share"
+      ],
+      [
+        "Maximum sum role A",
+        18.581094527363184,
+        "points"
+      ],
+      [
+        "Maximum sum role B",
+        20.833830845771143,
+        "points"
+      ],
+      [
+        "Maximum sum sum",
+        39.41492537313433,
+        "points"
+      ],
+      [
+        "Maximum sum product",
+        206.32835820895522,
+        "squared points"
+      ],
+      [
+        "Maximum sum lower payoff",
+        17.1363184079602,
+        "points"
+      ],
+      [
+        "Maximum sum distance",
+        0.0,
+        "points"
+      ],
+      [
+        "Maximum sum undominated",
+        1.0,
+        "share"
+      ]
+    ],
+    "sample": "CaSiNo, Chawla and colleagues, CC BY 4.0. Assigned priorities and logged deals. The same dialogues were studied in Week 14.",
+    "sizes": {
+      "Agreement distance": 1005,
+      "Agreement lower payoff": 1005,
+      "Agreement product": 1005,
+      "Agreement role A": 1005,
+      "Agreement role B": 1005,
+      "Agreement sum": 1005,
+      "Agreement undominated": 1005,
+      "Even split distance": 1005,
+      "Even split lower payoff": 1005,
+      "Even split product": 1005,
+      "Even split role A": 1005,
+      "Even split role B": 1005,
+      "Even split sum": 1005,
+      "Even split undominated": 1005,
+      "Maximum sum distance": 1005,
+      "Maximum sum lower payoff": 1005,
+      "Maximum sum product": 1005,
+      "Maximum sum role A": 1005,
+      "Maximum sum role B": 1005,
+      "Maximum sum sum": 1005,
+      "Maximum sum undominated": 1005,
+      "Nash distance": 1005,
+      "Nash lower payoff": 1005,
+      "Nash product": 1005,
+      "Nash role A": 1005,
+      "Nash role B": 1005,
+      "Nash sum": 1005,
+      "Nash undominated": 1005,
+      "Proportional distance": 1005,
+      "Proportional lower payoff": 1005,
+      "Proportional product": 1005,
+      "Proportional role A": 1005,
+      "Proportional role B": 1005,
+      "Proportional sum": 1005,
+      "Proportional undominated": 1005
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

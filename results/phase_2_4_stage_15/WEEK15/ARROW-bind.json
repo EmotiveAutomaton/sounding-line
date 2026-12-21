@@ -1,0 +1,69 @@
+{
+  "unit": "ARROW-bind",
+  "attempt": "ARROW-bind",
+  "completed": "2026-12-21T12:34:08.037787+00:00",
+  "terminal_sha256": "755c64b2d905c158c63a07f2734cdc6a7341ba42f7d93a75bb829194dc36008a",
+  "result_sha256": "86e2dd57f0456447adbdfdfb55db108f6e3bf9c676ecd5ab55f87898e75016fd",
+  "review_sha256": "3c7b80fd496fa89772a0934ca105423980e97a77e28f4c10ae44e844456eb979",
+  "cost_cpu_seconds": 3.5625,
+  "scope": "support",
+  "aggregate": {
+    "limit": "A field and its coverage establish availability only. No inference about attention, intent or endorsement.",
+    "method": "Use complete trait scores. Count adjacent answered interactions among people with ten or more. Average complete no-interaction forms by person and day for persistence. Consecutive dates must differ by exactly one.",
+    "question": "Which trait and timing comparisons are supported?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Complete questionnaires",
+        1645,
+        "people"
+      ],
+      [
+        "At least ten interactions",
+        817,
+        "people"
+      ],
+      [
+        "Interaction reports",
+        26794,
+        "reports"
+      ],
+      [
+        "Adjacent within day",
+        15232,
+        "pairs"
+      ],
+      [
+        "Adjacent contributors",
+        815,
+        "people"
+      ],
+      [
+        "Consecutive days with motivated and pleasant",
+        5925,
+        "day pairs"
+      ],
+      [
+        "Consecutive-day contributors",
+        873,
+        "people"
+      ],
+      [
+        "Ten or more day pairs",
+        243,
+        "people"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases · 0057 only.",
+    "supported": true
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

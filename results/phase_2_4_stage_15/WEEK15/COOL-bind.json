@@ -1,0 +1,59 @@
+{
+  "unit": "COOL-bind",
+  "attempt": "COOL-bind",
+  "completed": "2026-12-21T12:34:22.635427+00:00",
+  "terminal_sha256": "ecad8451a5b48b4ce29a2f459ae223624d0751f7ba3ba0872d38572b061a04f5",
+  "result_sha256": "9ab8c9891e48b4e8033aa4ad0484f35a74f5c721c3b69504b71d63ad9910e44c",
+  "review_sha256": "38a3c227df5c75cf97fa61a15ac332e62cd0f191005304c53831faa9b52cc823",
+  "cost_cpu_seconds": 14.9375,
+  "scope": "support",
+  "aggregate": {
+    "limit": "Exact comparisons miss partial restorations. No private judgement can be read from these counts. Restoration cell withheld under the contributor rule.",
+    "method": "On body edits by known owners compare after with earlier before on the same post by the same owner. For exact prompted reverts look forward for a restoration of the other version. Require 150 exact reverts and 80 owners for follow-up.",
+    "question": "How often is an earlier text exactly restored?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Owner body edits",
+        393331,
+        "edits"
+      ],
+      [
+        "Owners",
+        50462,
+        "site editors"
+      ],
+      [
+        "Shortest positive repeat gap",
+        0.027,
+        "seconds"
+      ],
+      [
+        "Owner edits restoring an earlier before",
+        343,
+        "edits"
+      ],
+      [
+        "Exact prompted reverts",
+        84,
+        "edits"
+      ],
+      [
+        "Reverting owners",
+        78,
+        "site editors"
+      ]
+    ],
+    "sample": "Stack Exchange, five previously projected public revision histories. Site-specific author identifiers.",
+    "supported": false
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

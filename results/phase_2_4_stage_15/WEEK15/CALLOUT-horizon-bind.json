@@ -1,0 +1,53 @@
+{
+  "unit": "CALLOUT-horizon-bind",
+  "attempt": "CALLOUT-horizon-bind",
+  "completed": "2026-12-21T12:34:15.183496+00:00",
+  "terminal_sha256": "545dfa6d955b0d395a53a21bb861d31fe457cc9d0d14e3e644a717d5d40c9c05",
+  "result_sha256": "50f3a22f5c9d22eb3a1793f774bc6e0e4c84be0706d6bad60cf9516d6ab11de8",
+  "review_sha256": "e1bc1bbe712659626af722a708e3c6694400c6e153360a453338518d1b78309f",
+  "cost_cpu_seconds": 5.390625,
+  "scope": "support",
+  "aggregate": {
+    "limit": "A field and its coverage establish availability only. No inference about attention, intent or endorsement.",
+    "method": "Reconstruct paid decisions and the stop option using the original reveal mask. Count states with at least one resolved cell and count remaining paid choices separately.",
+    "question": "Which planning opportunities follow a reveal?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Tasks",
+        2500,
+        "tasks"
+      ],
+      [
+        "Paid-decision opportunities",
+        14561,
+        "states"
+      ],
+      [
+        "After reveal",
+        11524,
+        "states"
+      ],
+      [
+        "After reveal excluding stops",
+        9989,
+        "choices"
+      ],
+      [
+        "Contributors",
+        250,
+        "people"
+      ]
+    ],
+    "sample": "Callaway experiment 5, random prices."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

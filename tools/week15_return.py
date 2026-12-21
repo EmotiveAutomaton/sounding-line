@@ -1,0 +1,291 @@
+"""Week 15 aggregate release, support dispositions and exact remote confirmation."""
+import argparse,csv,hashlib,io,json,subprocess,time
+from datetime import datetime,timezone
+from pathlib import Path
+from runners.drive.cards import week15 as w
+from runners.stage14.common import read,freeze,atomic,REPO,now,filehash
+from tools import week15_block as q,week15_index as index,r48_reports as rr
+from tools.week11_reports import field,save
+
+RELEASE=rr.EXCHANGE/'WEEK15_RETURN.md'
+NS=rr.EXCHANGE/'NS1/S/dec21a/01-bind'
+OPS=w.PUB/'OPS_LOG.md'
+def git(*args):
+    return subprocess.check_output(['git',*args],cwd=REPO).decode('utf8').strip()
+
+def verify(u):
+    d=w.completed(u)
+    x=w.result(u)
+    t=read(d/'COMPLETE.json')
+    r=read(d/'RESERVATION.json')
+    c=read(d/'COST.json')
+    p=w.STATE/'reviews'/r['review']['review']
+    review=read(p)
+    job=read(d/'EXECUTE_JOB_USAGE.json')
+    w.require(t['review']==filehash(p)==r['review']['hash'] and c['reservation_sha256']==filehash(d/'RESERVATION.json')
+        and job['exit_code']==0 and job['cpu_seconds']==c['cpu_seconds']<=r['cap'] and
+        r['unit']==review['unit']==u and review['attempt']==d.name and review['pins'][str(w.SHEET)]==w.SHA
+        and r['campaign']=='W15' and r['threads']==1 and r['deadline']>=datetime.fromisoformat(t['at']).timestamp(),
+        'Invalid receipt '+u)
+    w.require(all(n==1 for _,n in read(d/'THREADS.json')['pools']),'Threads')
+    if u in ('PARETO-mediator-cal','CALLOUT-stack-cal','PARETO-separate-null','ARROW-place-cal','PREEMPT-cal','ARROW-lag-cal'):
+        z=read(d/'PANELS.json')
+        w.require(z['done']==z['total'] and z['done']>=200,'Unfinished bank')
+    if u=='PARETO-mediator-cal':
+        w.require(len(list(d.glob('panel-*.json')))==800,'Missing panels')
+    scope=('replay' if u.startswith('CHECK15') or u=='PARETO-anchor' else 'support' if u=='BIND' or u.endswith('-bind')
+           else 'synthetic' if u.endswith(('-cal','-null')) else 'exposed')
+    return dict(unit=u,attempt=d.name,completed=t['at'],terminal_sha256=filehash(d/'COMPLETE.json'),
+         result_sha256=t['result_sha256'],review_sha256=t['review'],cost_cpu_seconds=c['cpu_seconds'],scope=scope,
+         aggregate=x,operator_pins={Path(k).name:v for k,v in review['pins'].items() if Path(k).name.startswith('week15')},
+         design_pins={Path(k).name:v for k,v in review['pins'].items() if Path(k).parent==w.DESIGN})
+
+PRED={
+'BIND':'Each registered source should resolve to a pinned local input.',
+'PARETO-bind':'The number of distinct groups should fall within five percent of 846 if the local grouping is adequate.',
+'CALLOUT-stack-bind':'At least 80 editors must supply four matched pairs and five later edits in each regime. Otherwise check the smaller design.',
+'CALLOUT-menu-bind':'At least half of the menus must have a usable five-word prefix.',
+'CALLOUT-horizon-bind':'The random price reconstruction should recover 14,561 decisions.',
+'COOL-bind':'The re-acceptance description needs 150 exact reverts by 80 owners.',
+'ARROW-bind':'Persistence needs 80 people with at least ten consecutive-day pairs.',
+'PREEMPT-bind':'Require 150 pairs from 80 people in each selected contrast cell.',
+'PARETO-anchor':'The four-record gain should reproduce 0.188058 to three decimal places.',
+'PARETO-ceiling':'Even division gives 36 points on average. The feasible optimum bounds the room to improve.',
+'PARETO-mediator':'The pre-offer reader must beat even division by two percent before testing a two percent gain over actual agreements.',
+'PARETO-separate':'A lower confidence bound above .005 nats per target role supports transfer under the specified grouping.',
+'PARETO-mediator-cal':'The control should pass at most 10 null panels and at least 160 high-reliability panels, with rising captured share.',
+'ARROW-place-cal':'Every required route must be detected in 160 of 200 diaries, with at most 20 false calls per screen.',
+'CALLOUT-stack-cal':'Both increases in personal variation should be recovered more often at larger sizes and at least 160 times at doubling.',
+'CALLOUT-stack':'The two diagonal gains may differ in either direction. The practical threshold is .005 nats per edit.',
+'PARETO-separate-null':'Permuted mentions should pass the gain threshold in fewer than 21 panels.',
+'CALLOUT-stack-null':'Mixing regime labels preserves personal history but removes its regime assignment.'}
+
+def register(u,r):
+    x=r['aggregate']
+    key='W15-'+u
+    rows=[]
+    for label,v,unit in x['rows']:
+        lo,hi=x.get('intervals',{}).get(label,('',''))
+        rows.append(field(label,v,x.get('sizes',{}).get(label,''),lo,hi,unit=unit,
+            kind='support' if r['scope']=='support' else 'descriptive' if r['scope']=='exposed' else 'control'))
+    w.require(len(rows)==len({v['quantity'] for v in rows}),'Repeated label')
+    dest=w.PUB/(u+'.json')
+    save(dest,r)
+    stream=io.StringIO()
+    writer=csv.DictWriter(stream,fieldnames=rr.FIELDS,lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(rows)
+    (rr.OUT/(key+'.csv')).write_bytes(stream.getvalue().encode())
+    title=x['question']
+    basis={'replay':'The reconstruction agreed on the checked quantities.',
+           'support':'These counts determine eligibility only.',
+           'synthetic':'The registered control ran on the stated layout.',
+           'exposed':'Previously inspected observations. The return keeps the protected tests together.'}[r['scope']]
+    label='OPENED'
+    warrant='DESCRIPTIVE ONLY'
+    if x.get('gate')=='closed':
+        basis='The required screen failed. Hold the dependent interpretation.'
+        label='STALLED'
+        warrant='INSTRUMENT FAILED'
+    if u=='COOL-bind':
+        basis='Only 84 exact prompted reverts by 78 owners qualified. Close COOL-reaccept.'
+    if u=='ARROW-place-cal':
+        basis='The general slope plant was recognized in only 3 of 200 diaries. The required minimum was 160. Withhold the observed route table.'
+    if u=='PARETO-mediator' and not x['lead']['control']:
+        basis='The pre-offer proposal did not clear the even-split control. The protected comparison is void.'
+        warrant='VOID'
+        label='STALLED'
+    if u=='CALLOUT-stack':
+        basis='The interval includes zero. The paired comparison cannot settle which regime predicts better.'
+    return dict(week=15,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
+          prediction=PRED.get(u,'Independent reconstruction must preserve the denominator, sign and three-place estimates.' if u.startswith('CHECK') else 'The registered comparison is described on its eligible panel.'),
+          source='[Registered design](../../design/stage-15/week15/SHEET_2026-12-21.md).',sample=x['sample'],method=x['method'],verdict='description',
+          basis=basis+' Pursuit '+label+'. Warrant '+warrant+'.',limit=x['limit'],headline=x.get('headline',rows[0]['quantity']),status='Aggregate release',
+          withheld='Only aggregates across the eligible contributors are released. Source records, text, grouping keys and fitted weights stay local.',
+          **{'class':'P'})
+
+def exchange(recs):
+    if (NS/'manifest.json').exists():
+        for name,z in read(NS/'manifest.json')['files'].items():
+            w.require(filehash(NS/name)==z['sha256'],'Exchange changed')
+        return
+    NS.mkdir(parents=True,exist_ok=True)
+    text=['# Week 15 opening exchange','',
+          'The [binding reports](../../../../WEEK15_RETURN.md) describe source coverage. The game assigns priorities. The five sites record changes to text. Neither establishes intent.',
+          '','G receives the achievable sum and the captured share by cutoff. T receives the marker denominators and edit gains. Later comparisons travel in the closing exchange. Neither reader owes a reply.']
+    (NS/'INDEX.md').write_text('\n'.join(text)+'\n',encoding='utf8',newline='\n')
+    def stream(peer,items):
+        out=[]
+        for u,keep,unit,pop in items:
+            x=recs[u]['aggregate']
+            for k,v,m in x['rows']:
+                if k not in keep:continue
+                j=dict(schema='NS1.2',id='W15-'+u+'-'+k.replace(' ','-'),revision=1,supersedes=None,consumer=u,
+                   scope='exposed',status='description',population=pop,cutoff=unit,outcome=x['question'],
+                   metric=k,unit=m,direction='descriptive',estimate=v,interval=x.get('intervals',{}).get(k),
+                   n=x.get('sizes',{}).get(k),reason='Aggregate exchange',rival='See the registered comparison',
+                   limit=x['limit'],action='No response required',report='../../../../r48/W15-'+u+'.md',
+                   target=k,horizon='Observed source window',availability=unit,gain_sign='Rival loss minus personal loss, or proposed minus reference utility',
+                   cost={'charged':True},to=peer,**{'from':'S'})
+                out.append(json.dumps(j,ensure_ascii=False,allow_nan=False))
+        w.require(out,'Empty exchange')
+        (NS/('to-'+peer+'.jsonl')).write_text('\n'.join(out)+'\n',encoding='utf8',newline='\n')
+    stream('G',[('PARETO-ceiling',[k+' sum' for k in ['Agreement','Even split','Nash','Proportional','Maximum sum']],'agreement','1005 agreed dialogues'),
+         ('PARETO-mediator',[k+' captured' for k in ['4','6','8','10','pre-offer']],'public prefix','1005 agreed dialogues')])
+    stream('T',[('CALLOUT-stack-bind',['Eligible with k=4 and m=5'],'nearest match within quarter and length band','five sites'),
+        ('CALLOUT-menu-bind',['Menus','Complete pause and revision flags'],'five completed typed words before opening','CoAuthor menus'),
+        ('CALLOUT-stack',[a+' to '+b+' gain' for a in ['routine','prompted'] for b in ['routine','prompted']],'four matched pairs, later posts only','111 eligible site editors')])
+    files={p.name:dict(bytes=p.stat().st_size,sha256=filehash(p),lines=len(p.read_bytes().splitlines())) for p in NS.iterdir()}
+    freeze(NS/'manifest.json',dict(schema='NS1.2',sender='S',release_class='P aggregates',seed=0,utc=now(),
+        registration_commit=q.REG['head'],split='Week 15 first release',source=recs['BIND']['design_pins'],
+        operators={k:v for r in recs.values() for k,v in r['operator_pins'].items()},files=files))
+
+def closed(recs):
+    z={}
+    if 'COOL-bind' in recs and not recs['COOL-bind']['aggregate']['supported']:
+        z['COOL-reaccept']='84 exact prompted reverts by 78 owners. Requires 150 and 80.'
+    if 'ARROW-place-cal' in recs and recs['ARROW-place-cal']['aggregate']['gate']=='closed':
+        z['ARROW-place']='General slope recovery 3/200, below 160/200.'
+        z['CHECK15-place']='No observed route table after the failed calibration.'
+    return z
+
+def write(p,lines):
+    p.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
+
+def roster(recs):
+    stamp=now()
+    end=datetime.fromisoformat(stamp).timestamp()
+    closed_rows=closed(recs)
+    r4=[r for r in csv.DictReader((w.DESIGN/'R4.csv').open(encoding='utf8')) if not r['prior_refit']]
+    rs=[u for u in w.UNITS if u not in w.MAIN]
+    ready=[]
+    active=[]
+    table=[]
+    for u in w.UNITS:
+        if u in recs:
+            proof=f'[Report](r48/W15-{u}.md)'
+            state='Landed with this release'
+        elif u in closed_rows:
+            state='Landed by closure'
+            proof=closed_rows[u]
+        elif (w.RAW/u/'RESERVATION.json').exists() and not (w.RAW/u/'FAILED.json').exists():
+            active.append(u)
+            state='Running'
+            proof='Workstation. Native receipt pending.'
+        else:
+            parents=w.UNITS[u][-1]
+            need=[v for v in parents if v not in recs]
+            state='Blocked'
+            if u in rs:
+                proof='Sounding Line · Reserve order after the main work'
+            elif need:
+                proof='Sounding Line · Requires '+', '.join(need)
+            elif not (Path(w.__file__).with_name('week15_'+w.UNITS[u][0]+'.py')).exists():
+                proof='Sounding Line · Build and qualify the registered runner'
+            else:
+                proof='Sounding Line · Native admission and live capacity'
+                ready.append(u)
+                state='Runnable'
+        table.append(f'| W15-{u} | {state} | {proof} |')
+    main=sum(u in recs or u in closed_rows for u in w.MAIN)
+    alln=len(w.UNITS)+len(r4)
+    total=len(recs)+len(closed_rows)
+    elapsed=(end-q.REG['start_epoch'])/3600
+    cost,checks=q.usage()
+    lines=['# Week 15 · Bargaining, marked choices and diary timing','',
+       'The work list remains open. '+str(len(ready))+' reviewed successor candidates and '+str(len(active))+' live units at the filing snapshot. The reserve has not run dry.',
+       '',f'{stamp} · [Registration](../design/stage-15/week15/SHEET_2026-12-21.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)',
+       '',f'**{main}/{len(w.MAIN)} main units ({100*main/len(w.MAIN):.1f}%)** with this release. Including {len(rs)} named reserve runs and {len(r4)} independent replays gives **{total}/{alln} ({100*total/alln:.1f}%)**. These counts include {len(closed_rows)} formal closures. Only a verified remote report counts as a published result.',
+       '', '## Unit status','', '| Unit | State | Evidence or owner and next action |','|---|---|---|',*table,
+       '', '### R4 independent replays','',
+       'The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 14 reports with an interval excluding zero. Fifteen had independent clock refits. Count-only checks leave the fitted comparison outstanding. Each remaining replay requires separate code and is subject to the reserve cutoff.','',
+       '| Unit | State | Owner and opening condition |','|---|---|---|']
+    lines.extend('| W15-R4-'+r['week14'][4:]+' | Blocked | Sounding Line · After R3 and inside the clock |' for r in r4)
+    lines+=['','## Six protected contrasts','',
+        'All six use previously inspected sources. A missing or ineligible contrast keeps its place. The final Holm step uses all six tails at 0.05. No pending comparison has a reading.',
+        '', '| Test | Estimate [95% interval] | Bank | Holm | Reading | Exposure | Pursuit | Warrant |','|---|---|---|---|---|---|---|---|',
+        '| Pre-offer mediator minus agreement | −1.431 [−1.622, −1.246] points | 0/200 null controls, 200/200 strong plants | Ineligible, tail 1 | Void. The control failed. | Existing payoffs, new proposal | STALLED | VOID |',
+        '| Prompted minus routine | −0.00948 [−0.02428, 0.00475] nats per edit | 25/200 as low | Pending, 26/201 | Could not say | Existing histories, new comparison | OPENED | DESCRIPTIVE ONLY |']
+    for tag in ('Extraversion and success','Agreeableness and exclusion','Neuroticism and anxiety','Preemption'):
+        lines.append(f'| {tag} | Pending | Pending | Pending | Pending | Existing diary, new contrast | OPENED | Pending |')
+    lines+=['','## Bargaining ceiling','',
+        'The 1,005 agreed games have an even-split reference of 36 points. The disagreement point is 5 per seat. The numbers are offline payoffs, with no evidence of acceptance. [Intervals and calculations](r48/W15-PARETO-ceiling.md).',
+        '', '| Allocation | A | B | Sum | Product above disagreement | Frontier distance | Undominated share |','|---|---:|---:|---:|---:|---:|---:|']
+    vals={k:v for k,v,_ in recs['PARETO-ceiling']['aggregate']['rows']}
+    for name in ['Agreement','Even split','Nash','Proportional','Maximum sum']:
+        lines.append('| '+name+' | '+' | '.join(f'{vals[name+" "+col]:.4f}' for col in ['role A','role B','sum','product','distance','undominated'])+' |')
+    lines+=['','## Trait routes','',
+      'The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted general slope in only 3 of 200 worlds. The threshold was 160. The exposure, slope and level shares for all five traits remain unestimated.',
+      '', '| Trait | Exposure | Slope | Level |','|---|---|---|---|']
+    lines+=['| '+t+' | Held | Held | Held |' for t in ['Extraversion','Agreeableness','Neuroticism','Conscientiousness','Openness']]
+    lines+=['','## Closed units','']+['- **'+k+'**. '+v for k,v in closed_rows.items()]
+    lines+=['','## Capacity and next work','',
+       f'T0 was 12:20:18 UTC on December 21. The first {len(recs)} completed runs took {elapsed:.2f} elapsed hours including implementation, or {len(recs)/elapsed:.1f} units per hour. Admission accounting through this snapshot includes {cost:.2f} CPU-seconds charged or reserved, including {checks:.2f} for checks. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.',
+       '', 'The next block screens the four lagged arrows and builds the one-coordinate diary rival. The following block tests supported contrasts and independently checks them alongside the owner-reversal descriptions. A failed screen retires only its dependent comparison.',
+       '', 'Five available slots would require 360 CPU-hours for three times the next day. The entire unspent scientific allowance is smaller. No unqualified builder, exclusive alternative or outside request contributes ready hours. The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21.md#4-opens-when) have no committed hours.',
+       '', 'The lead cutoff is December 25 at 02:00 UTC. New starts stop at 14:00 UTC, workers park at 15:30, results freeze at 16:15 and the verified return is due at 17:00 UTC.']
+    write(RELEASE,lines)
+    ops=['# Week 15 operating record','',stamp+' · Opening registration 12:20:18 UTC on December 21. The new allowance is independent of Week 14. One thread per worker, maximum five under the live Gear 2 controls. No GPU.',
+        '', '## Completed attempts','', '| Unit | Native completion UTC | CPU seconds | Review SHA-256 |','|---|---|---:|---|']
+    for u,r in recs.items():
+        ops.append(f"| {u} | {r['completed']} | {r['cost_cpu_seconds']:.4f} | {r['review_sha256']} |")
+    ops+=['','## Admission latency','',
+        'Each entry starts at the native plan timestamp. The time for attempted admissions includes rechecking identity and pins. The conservative upper bound charges all pre-claim waiting, including capacity waits, as potential idle time.',
+        '', '| Unit | Plan to claim, seconds |','|---|---:|']
+    upper=0
+    for block in sorted((w.STATE/'blocks').glob('*/PLAN.json')):
+        plan=read(block)
+        for item in plan['items']:
+            p=w.RAW/item['attempt']/'RESERVATION.json'
+            if not p.exists():continue
+            delta=(datetime.fromisoformat(read(p)['at'])-datetime.fromisoformat(plan['at'])).total_seconds()
+            upper+=delta
+            ops.append(f"| {item['attempt']} | {delta:.3f} |")
+    ops.extend(['',f'Potential eligible idle time is bounded by {upper/3600:.5f} slot hours after plan creation. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.'])
+    write(OPS,ops)
+    atomic(w.STATE/'CURRENT.json',dict(at=stamp,ready=ready,running=active,verified_local=list(recs),closures=closed_rows,
+        main=len(w.MAIN),total=alln,roster_dry=False,dry_since=None,r4=[r['week14'] for r in r4],pending_publication=True))
+    print('Local',len(recs),'closed',len(closed_rows),'total',alln)
+
+def build():
+    recs={u:verify(u) for u in w.UNITS if w.completed(u)}
+    for name,needed in [('PARETO-mediator','CHECK15-mediator'),('CALLOUT-stack','CHECK15-stack'),('PARETO-ceiling','CHECK15-ceiling'),('PARETO-separate','CHECK15-separate'),('ARROW-lag','CHECK15-lag'),('PREEMPT-diary','CHECK15-preempt')]:
+        if name in recs:
+            w.require(needed in recs and recs[needed]['aggregate']['gate']=='open','Independent check missing '+name)
+    specs=read(rr.SPECS)
+    for u,rec in recs.items():
+        tag='W15-'+u
+        if tag in specs:
+            w.require(read(REPO/specs[tag]['record'])==rec,'Changed terminal')
+        else:specs[tag]=register(u,rec)
+    save(rr.SPECS,specs)
+    rr.build()
+    index.build()
+    exchange(recs)
+    roster(recs)
+
+def confirm():
+    head=git('ls-remote','origin','refs/heads/main').split()[0]
+    w.require(head==git('rev-parse','HEAD')==git('rev-parse','origin/main'),'Remote head changed')
+    status=read(w.STATE/'CURRENT.json')
+    paths=[rr.SPECS,rr.DIGEST,RELEASE,*NS.glob('*'),OPS,w.PUB/'METHODS.md',w.SHEET,w.DESIGN/'R4.csv']
+    for u in status['verified_local']:
+        p=w.PUB/(u+'.json')
+        w.require(verify(u)==read(p),'Changed aggregate')
+        paths.extend([p,rr.OUT/('W15-'+u+'.md'),rr.OUT/('W15-'+u+'.csv')])
+    names=sorted(p.relative_to(REPO).as_posix() for p in paths)
+    ids={l.split('\t')[1]:l.split()[2] for l in git('ls-tree','-r',head,'--',*names).splitlines()}
+    hashes=git('hash-object',*names).splitlines()
+    w.require(len(hashes)==len(names) and all(ids.get(f)==v for f,v in zip(names,hashes)),'Publication byte mismatch')
+    freeze(w.STATE/'published'/(head+'.json'),dict(commit=head,files=ids,units=status['verified_local']))
+    atomic(w.STATE/'CURRENT.json',dict(status,publication=head,pending_publication=False))
+    print(head,len(status['verified_local']),'verified reports',len(names),'files')
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--confirm',action='store_true')
+    try:
+        if p.parse_args().confirm:confirm()
+        else:build()
+    finally:
+        freeze(w.STATE/'overhead'/f'{time.time_ns()}.json',dict(check=True,kind='filing',at=now(),cpu_seconds=time.process_time()))

@@ -1,0 +1,144 @@
+{
+  "unit": "CALLOUT-stack",
+  "attempt": "CALLOUT-stack",
+  "completed": "2026-12-21T12:46:17.182000+00:00",
+  "terminal_sha256": "f972067fe69c610e5b227f4acbc095a95a5684b9c752ebfa14d0d055323d782c",
+  "result_sha256": "8f1dfcb8ff83090ef0fdccb014293b1b6a39788f46690c1bad906e7265b6d234",
+  "review_sha256": "a384da4c1260a09d7c3e5500104c9b6ad8e24dd36434b73576d8cb8a49ee7883",
+  "cost_cpu_seconds": 54.921875,
+  "scope": "exposed",
+  "aggregate": {
+    "headline": "Diagonal difference",
+    "intervals": {
+      "Diagonal difference": [
+        -0.024283829155618355,
+        0.004749597352424551
+      ],
+      "prompted to prompted gain": [
+        -0.00025171772662498483,
+        0.018164692553705793
+      ],
+      "prompted to routine gain": [
+        -0.002470701739498199,
+        0.019750062098801986
+      ],
+      "routine to prompted gain": [
+        -0.002017072792455043,
+        0.02557794823748083
+      ],
+      "routine to routine gain": [
+        0.006049957466619598,
+        0.0328586150078507
+      ]
+    },
+    "limit": "Prompts are selected by owners and are not randomly assigned.",
+    "method": "Withhold editors in five folds. Fit the smoothing strength on training editors. Compare later-edit weighted gains with site-regime rates and bootstrap 2,000 editor panels. Compare own sets with other authors on the same site matched by set size.",
+    "question": "Which edits better predict later behavior by the same owner?",
+    "reading": "Description",
+    "rows": [
+      [
+        "routine to routine prior",
+        1.5839845830537072,
+        "nats per edit"
+      ],
+      [
+        "routine to routine gain",
+        0.01785099314249625,
+        "nats per edit"
+      ],
+      [
+        "routine to routine fraction",
+        0.011269676064701311,
+        "share"
+      ],
+      [
+        "routine to routine prefers own",
+        0.6576576576576577,
+        "share"
+      ],
+      [
+        "routine to prompted prior",
+        1.586553866815004,
+        "nats per edit"
+      ],
+      [
+        "routine to prompted gain",
+        0.011620954559006478,
+        "nats per edit"
+      ],
+      [
+        "routine to prompted fraction",
+        0.007324651751242121,
+        "share"
+      ],
+      [
+        "routine to prompted prefers own",
+        0.6441441441441441,
+        "share"
+      ],
+      [
+        "prompted to routine prior",
+        1.5839845830537072,
+        "nats per edit"
+      ],
+      [
+        "prompted to routine gain",
+        0.008894544837558397,
+        "nats per edit"
+      ],
+      [
+        "prompted to routine fraction",
+        0.005615297606250007,
+        "share"
+      ],
+      [
+        "prompted to routine prefers own",
+        0.7387387387387387,
+        "share"
+      ],
+      [
+        "prompted to prompted prior",
+        1.586553866815004,
+        "nats per edit"
+      ],
+      [
+        "prompted to prompted gain",
+        0.008371973700515619,
+        "nats per edit"
+      ],
+      [
+        "prompted to prompted fraction",
+        0.0052768291550808165,
+        "share"
+      ],
+      [
+        "prompted to prompted prefers own",
+        0.5990990990990991,
+        "share"
+      ],
+      [
+        "Diagonal difference",
+        -0.009479019441980631,
+        "nats per edit"
+      ],
+      [
+        "As extreme in signed direction",
+        25,
+        "of 200"
+      ]
+    ],
+    "sample": "Stack Exchange, five previously projected public revision histories. Site-specific author identifiers.",
+    "tail": 25
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_stack.py": "75744fc2e8578ecaf107caa26fac45893ae80fc52ae26fe9f7e6376d88b642a2",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "STACK.md": "88665a383cadf42220bb11266e3d50499740ac227ef8bbec764b44d5ec9304cf"
+  }
+}

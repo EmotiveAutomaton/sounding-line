@@ -3717,3 +3717,34 @@ One line per released estimate, check or inventory.
 | [S15-W14-PARAGON-stress2-centers-0056](../../docs/exchange/r48/W14-PARAGON-stress2-centers-0056.md) | description |
 | [S15-W14-PARAGON-stress2-simplex-0056](../../docs/exchange/r48/W14-PARAGON-stress2-simplex-0056.md) | description |
 <!-- End Week 14 evidence -->
+
+<!-- Week 15 evidence -->
+## Week 15 · Bargaining, marked choices and diary timing
+
+One line per released estimate, check or inventory.
+
+| Report | Disposition |
+|---|---|
+| [S15-W15-BIND](../../docs/exchange/r48/W15-BIND.md) | description |
+| [S15-W15-PARETO-bind](../../docs/exchange/r48/W15-PARETO-bind.md) | description |
+| [S15-W15-CALLOUT-stack-bind](../../docs/exchange/r48/W15-CALLOUT-stack-bind.md) | description |
+| [S15-W15-CALLOUT-menu-bind](../../docs/exchange/r48/W15-CALLOUT-menu-bind.md) | description |
+| [S15-W15-ARROW-bind](../../docs/exchange/r48/W15-ARROW-bind.md) | description |
+| [S15-W15-PREEMPT-bind](../../docs/exchange/r48/W15-PREEMPT-bind.md) | description |
+| [S15-W15-COOL-bind](../../docs/exchange/r48/W15-COOL-bind.md) | description |
+| [S15-W15-CALLOUT-horizon-bind](../../docs/exchange/r48/W15-CALLOUT-horizon-bind.md) | description |
+| [S15-W15-PARETO-anchor](../../docs/exchange/r48/W15-PARETO-anchor.md) | description |
+| [S15-W15-PARETO-ceiling](../../docs/exchange/r48/W15-PARETO-ceiling.md) | description |
+| [S15-W15-PARETO-mediator-cal](../../docs/exchange/r48/W15-PARETO-mediator-cal.md) | description |
+| [S15-W15-PARETO-mediator](../../docs/exchange/r48/W15-PARETO-mediator.md) | description |
+| [S15-W15-ARROW-place-cal](../../docs/exchange/r48/W15-ARROW-place-cal.md) | description |
+| [S15-W15-CALLOUT-stack-cal](../../docs/exchange/r48/W15-CALLOUT-stack-cal.md) | description |
+| [S15-W15-CALLOUT-stack](../../docs/exchange/r48/W15-CALLOUT-stack.md) | description |
+| [S15-W15-CALLOUT-stack-null](../../docs/exchange/r48/W15-CALLOUT-stack-null.md) | description |
+| [S15-W15-PARETO-separate](../../docs/exchange/r48/W15-PARETO-separate.md) | description |
+| [S15-W15-PARETO-separate-null](../../docs/exchange/r48/W15-PARETO-separate-null.md) | description |
+| [S15-W15-CHECK15-mediator](../../docs/exchange/r48/W15-CHECK15-mediator.md) | description |
+| [S15-W15-CHECK15-stack](../../docs/exchange/r48/W15-CHECK15-stack.md) | description |
+| [S15-W15-CHECK15-separate](../../docs/exchange/r48/W15-CHECK15-separate.md) | description |
+| [S15-W15-CHECK15-ceiling](../../docs/exchange/r48/W15-CHECK15-ceiling.md) | description |
+<!-- End Week 15 evidence -->

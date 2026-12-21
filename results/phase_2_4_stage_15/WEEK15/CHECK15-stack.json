@@ -1,0 +1,50 @@
+{
+  "unit": "CHECK15-stack",
+  "attempt": "CHECK15-stack",
+  "completed": "2026-12-21T12:48:30.274668+00:00",
+  "terminal_sha256": "4cf7f3169575fadfdedcd26aca83f780d62b097abcf4b0b7f5216a25f396330c",
+  "result_sha256": "6bb5037d7b0a03b8243f8319866c34ce0731aa571cbbf6f7e6ee9f4ed9e6b25d",
+  "review_sha256": "891f42bf749d6f3e0ac4a6fd5968ba3ab91ca88e682008dca1a77c02a076b34a",
+  "cost_cpu_seconds": 29.921875,
+  "scope": "replay",
+  "aggregate": {
+    "gate": "open",
+    "limit": "The projection still excludes comments and incomplete histories.",
+    "method": "Recompute profiles, match indices by timestamp, drop repeated posts and refit the log probability ratios with independent code. Compare both diagonal and both transfer gains and their signed contrast.",
+    "question": "Does a fresh owner edit reconstruction give the same comparison?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Matched owners",
+        111,
+        "site editors"
+      ],
+      [
+        "Differences",
+        0,
+        "of five checks"
+      ],
+      [
+        "Later prompted",
+        2072,
+        "edits"
+      ],
+      [
+        "Later routine",
+        33461,
+        "edits"
+      ]
+    ],
+    "sample": "Five original edit projections. Rebuild the owner roster."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_check_stack.py": "8e313c6f8f1c6f0da3c53e8af171126d7f7773fdc73487f61ee51f6c2086c3e9",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "STACK.md": "88665a383cadf42220bb11266e3d50499740ac227ef8bbec764b44d5ec9304cf"
+  }
+}

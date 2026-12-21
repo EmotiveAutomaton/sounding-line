@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3605 legacy records retained; 12 reviewed annotations; 3593 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3627 legacy records retained; 12 reviewed annotations; 3615 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2606,6 +2606,28 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W14-SPOTLIGHT-coauthor](../../results/phase_2_4_stage_15/WEEK14/SPOTLIGHT-coauthor.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L99) |
 | [S15-W14-SPOTLIGHT-manual](../../results/phase_2_4_stage_15/WEEK14/SPOTLIGHT-manual.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1147) |
 | [S15-W14-SPOTLIGHT-writing-history](../../results/phase_2_4_stage_15/WEEK14/SPOTLIGHT-writing-history.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK14/METHODS.md#L1115) |
+| [S15-W15-ARROW-bind](../../results/phase_2_4_stage_15/WEEK15/ARROW-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L35) |
+| [S15-W15-ARROW-place-cal](../../results/phase_2_4_stage_15/WEEK15/ARROW-place-cal.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L99) |
+| [S15-W15-BIND](../../results/phase_2_4_stage_15/WEEK15/BIND.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L3) |
+| [S15-W15-CALLOUT-horizon-bind](../../results/phase_2_4_stage_15/WEEK15/CALLOUT-horizon-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L59) |
+| [S15-W15-CALLOUT-menu-bind](../../results/phase_2_4_stage_15/WEEK15/CALLOUT-menu-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L27) |
+| [S15-W15-CALLOUT-stack](../../results/phase_2_4_stage_15/WEEK15/CALLOUT-stack.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L115) |
+| [S15-W15-CALLOUT-stack-bind](../../results/phase_2_4_stage_15/WEEK15/CALLOUT-stack-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L19) |
+| [S15-W15-CALLOUT-stack-cal](../../results/phase_2_4_stage_15/WEEK15/CALLOUT-stack-cal.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L107) |
+| [S15-W15-CALLOUT-stack-null](../../results/phase_2_4_stage_15/WEEK15/CALLOUT-stack-null.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L123) |
+| [S15-W15-CHECK15-ceiling](../../results/phase_2_4_stage_15/WEEK15/CHECK15-ceiling.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L171) |
+| [S15-W15-CHECK15-mediator](../../results/phase_2_4_stage_15/WEEK15/CHECK15-mediator.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L147) |
+| [S15-W15-CHECK15-separate](../../results/phase_2_4_stage_15/WEEK15/CHECK15-separate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L163) |
+| [S15-W15-CHECK15-stack](../../results/phase_2_4_stage_15/WEEK15/CHECK15-stack.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L155) |
+| [S15-W15-COOL-bind](../../results/phase_2_4_stage_15/WEEK15/COOL-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L51) |
+| [S15-W15-PARETO-anchor](../../results/phase_2_4_stage_15/WEEK15/PARETO-anchor.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L67) |
+| [S15-W15-PARETO-bind](../../results/phase_2_4_stage_15/WEEK15/PARETO-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L11) |
+| [S15-W15-PARETO-ceiling](../../results/phase_2_4_stage_15/WEEK15/PARETO-ceiling.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L75) |
+| [S15-W15-PARETO-mediator](../../results/phase_2_4_stage_15/WEEK15/PARETO-mediator.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L91) |
+| [S15-W15-PARETO-mediator-cal](../../results/phase_2_4_stage_15/WEEK15/PARETO-mediator-cal.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L83) |
+| [S15-W15-PARETO-separate](../../results/phase_2_4_stage_15/WEEK15/PARETO-separate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L131) |
+| [S15-W15-PARETO-separate-null](../../results/phase_2_4_stage_15/WEEK15/PARETO-separate-null.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L139) |
+| [S15-W15-PREEMPT-bind](../../results/phase_2_4_stage_15/WEEK15/PREEMPT-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L43) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |
 | [S15-W4-PP1-FULL-20261103](../../results/phase_2_4_stage_15/DRIVE/WEEK4_PP1_FULL_20261103.md) | unknown / unreviewed | unknown | not detected; sensitivity untested / none recorded | [original](../../FINDINGS.md#L33519) |

@@ -1,0 +1,44 @@
+{
+  "unit": "CHECK15-separate",
+  "attempt": "CHECK15-separate",
+  "completed": "2026-12-21T12:48:02.945505+00:00",
+  "terminal_sha256": "e69406454e01649fee90b8593837c52ff4d4eac9b1dce4459319209626a0b1ee",
+  "result_sha256": "4dfc2cec284e0e5f540d2a64b09d16699410280c74bb0efe344b16aa813b474c",
+  "review_sha256": "1c639bebdc7306267530e5efc7d09eb346a37031b674f7713c9cba8805e9cd99",
+  "cost_cpu_seconds": 2.390625,
+  "scope": "replay",
+  "aggregate": {
+    "gate": "open",
+    "limit": "Agreement does not independently establish participant identity.",
+    "method": "Recount issue tokens, pool individual held predictions and compare test counts and point estimates in both scopes.",
+    "question": "Do held-key scores and paired drops reproduce?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Discrepancies",
+        0,
+        "of eight checks"
+      ],
+      [
+        "Role records",
+        2060,
+        "roles"
+      ]
+    ],
+    "sample": "Original dialogue order and frozen grouping."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_check_ceiling.py": "4ba9f42732df85d139d70c10926585834c05434fc2eaaddb48d7519d8a172b4d",
+    "week15_check_mediator.py": "6f510523bdf687cb133df977076b4b78f304da2d61a598ac430d26f89d565678",
+    "week15_check_separate.py": "b2fd808ee3940973745bb6bb6d054d1b43c36594ee758c0e8ac0f477af9936df",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "MEDIATOR.md": "43903d495b9898c29917ec4dd29e915c277b10855afcae42bdec9eeb8dea46f7",
+    "SEPARATION.md": "4c4fd7e7f8aa6a31d532d7c35b7d0aca5f5d43ef20027efc605379aa4cd12702",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

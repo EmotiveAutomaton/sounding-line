@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 21 · Week 15 opening
+
+The [first return](exchange/WEEK15_RETURN.md) records the seven simultaneous binding requests, their eligibility decisions and the first protected comparisons. The [sheet](design/stage-15/week15/SHEET_2026-12-21.md) starts a fresh registration at 12:20:18 UTC. Earlier handoffs and charges are unchanged. The workstation allows up to five CPU workers. No GPU jobs are assigned. The next work is the lag and preemption calibration block.
+
 ## December 20 · Simulation extension complete
 
 The ready list emptied on December 20 at 20:21:20 UTC. The last of the 24 additional simulations finished at 21:38:30 UTC. The [Week 14 return](exchange/WEEK14_RETURN.md) covers 207 of 207 registered runs, with no active workers or open reservations. The [control table](exchange/WEEK14_COVERAGE.md#december-20--simulation-extension-complete) keeps the extra-direction claim on hold. Whole-sheet coverage remains 46 of 75 milestones. The [Sunday handoff](exchange/NS1/S/dec19c/02-sunday/INDEX.md) remains fixed.

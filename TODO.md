@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 21 · Week 15
+
+Use the [full unit roster](docs/exchange/WEEK15_RETURN.md) and [independent replay inventory](docs/design/stage-15/week15/R4.csv). Test which lagged associations survive the five-standard-error screen. Calibrate a single-coordinate diary rival before reading preemption. Keep the three-route comparison closed after its missed recovery gate and the follow-up on re-acceptance closed for support. See [the registration](docs/design/stage-15/week15/SHEET_2026-12-21.md) for the reserve order and external inputs.
+
 ## December 20 · Simulation extension complete
 
 The [24 additional PARAGON-stability simulations](docs/exchange/WEEK14_COVERAGE.md#december-20--simulation-extension-complete) are complete. Both observation schedules, all 70 control banks and the [charge reconciliation](results/phase_2_4_stage_15/WEEK14/OPS_LOG.md#december-20--simulation-extension-complete) are filed. No extension job remains. Reopen the interpretation only after an independent check of the fitting and model selection steps accounts for false alarms and tests sensitivity to overlapping profiles. The [other open milestones](docs/exchange/WEEK14_COVERAGE.md) remain outside this extension.

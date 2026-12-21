@@ -65,7 +65,7 @@ qualified-event primaries from the separately labelled all-report preflight
 reference. New runtime admission requires its own verified transition. No
 theory text changes merely on packet arrival. Wake policy remains unchanged.
 
-**Current sheet: [Week 14, December 19](docs/design/stage-15/week14/SHEET_2026-12-19.md).** Keep the [Week 13 Sunday handoff](docs/design/stage-15/week13/SHEET_2026-12-18.md), previous charges, shared admission and earlier deadlines. Gear 2 permits at most five local CPU workers subject to live controls and peer reservations. No GPU loan is presumed.
+**Current sheet: [Week 15, December 21](docs/design/stage-15/week15/SHEET_2026-12-21.md).** This is a fresh CPU-only registration. Keep the [Week 14 sheet](docs/design/stage-15/week14/SHEET_2026-12-19.md) and [Week 13 Sunday handoff](docs/design/stage-15/week13/SHEET_2026-12-18.md) beside it, with earlier receipts and clocks intact. Gear 2 permits at most five local CPU workers subject to live controls and peer reservations. No GPU.
 
 Historical Week 5 packet. Its sections 2 and 4 add table-card admission, packet fixtures,
 the activation log and a fixed review order with three explicitly commissioned

@@ -1,0 +1,74 @@
+{
+  "unit": "PARETO-anchor",
+  "attempt": "PARETO-anchor",
+  "completed": "2026-12-21T12:35:56.668301+00:00",
+  "terminal_sha256": "6af11c43f655fe1feee79274997c8997d2b52d00d82bfd689af93a77f90593e6",
+  "result_sha256": "92e3acaaaee2b16e5548f7d77488ef12182cfae32a87e55aea461c3ee9eac140",
+  "review_sha256": "a424237822d9b223092f0720c44de9d8237d56085117869b7cf32d56f512ef84",
+  "cost_cpu_seconds": 2.1875,
+  "scope": "replay",
+  "aggregate": {
+    "gate": "open",
+    "intervals": {
+      "Calibrated mention gain": [
+        0.16130442635407566,
+        0.21486766771438023
+      ]
+    },
+    "limit": "Reproduction on the original dialogue folds checks the implementation. A repeated negotiator can still appear on both sides.",
+    "method": "Count literal food, water and firewood mentions in the role’s own turns through record four. Preserve silence. Predict the role’s high priority from the other side of the table. Compare prior, add-one counts and multinomial logistic calibration in five dialogue folds. Bootstrap 2,000 dialogue means.",
+    "question": "Does the four-record bargaining reference reproduce at three decimals?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Calibrated mention gain",
+        0.18805845050804235,
+        "nats per role"
+      ],
+      [
+        "Dialogues",
+        1030,
+        "dialogues"
+      ],
+      [
+        "Role records",
+        2060,
+        "roles"
+      ],
+      [
+        "No early issue mentions",
+        570,
+        "roles"
+      ],
+      [
+        "Prior loss",
+        1.1007359634164045,
+        "nats per role"
+      ],
+      [
+        "Raw counts loss",
+        0.9648923136412626,
+        "nats per role"
+      ],
+      [
+        "Calibrated counts loss",
+        0.9126775129083623,
+        "nats per role"
+      ]
+    ],
+    "sample": "Chawla et al., CaSiNo, CC BY 4.0. Original full corpus only, both roles per dialogue.",
+    "sizes": {
+      "Calibrated mention gain": 1030
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_pareto.py": "e5279d7bdf84ea33a049eae6aa410e64015d192280063af080b44b12d92b1ae3",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "BARGAIN.md": "740b723382a9e0eacbea8776146411dc1baa7902637f6d652beb02ed8f641b32",
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

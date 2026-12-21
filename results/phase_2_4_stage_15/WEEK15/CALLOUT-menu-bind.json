@@ -1,0 +1,49 @@
+{
+  "unit": "CALLOUT-menu-bind",
+  "attempt": "CALLOUT-menu-bind",
+  "completed": "2026-12-21T12:34:19.284510+00:00",
+  "terminal_sha256": "dff1de0b69368868d524448fcb3031d0ca95c3dd74d54541815884dce2c4c2f1",
+  "result_sha256": "0ac63a7faa09e335049cb579079757980df68091f70363622f3156b70d2c96c5",
+  "review_sha256": "d6c8d0eb4cbde271fef32f2581a75b8fffd9bb3127c16e7642d94e527e5a788d",
+  "cost_cpu_seconds": 9.96875,
+  "scope": "support",
+  "aggregate": {
+    "gate": "open",
+    "limit": "Revision flags can describe later changes. This join cannot supply a real-time signal.",
+    "method": "Verify each source session, writer and score shard. Select the last five typed words completed before the opening ordinal and started before open_at. Check pause_seconds and revised on all five.",
+    "question": "How many menus have a complete five-word history?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Menus",
+        16855,
+        "menus"
+      ],
+      [
+        "Five words before opening",
+        15596,
+        "menus"
+      ],
+      [
+        "Complete pause and revision flags",
+        15589,
+        "menus"
+      ],
+      [
+        "Contributing writers",
+        61,
+        "writers"
+      ]
+    ],
+    "sample": "CoAuthor canonical projection and P6 production records."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

@@ -1,0 +1,3 @@
+# Negotiator holdout
+
+Ten independent seeded key permutations modulo five. Each seat is held exactly once per repeat. Both keys must be outside the test fold for any training dialogue. Pool repeated tests with equal weight and compare the original gain on the same dialogues at the same multiplicities. The dialogue stays intact in resampling. The sensitivity uses the product of the multiplicities of the two keys in each draw. The 200 null shuffles move the three issue counts within role and refit all ten partitions. Keep both scopes separate, require CHECK15 and apply the sheet's two interval screens to target separation.

@@ -1,0 +1,53 @@
+{
+  "unit": "BIND",
+  "attempt": "BIND",
+  "completed": "2026-12-21T12:34:03.452571+00:00",
+  "terminal_sha256": "d1ed489d9ed25b7b9e1561d7acb2810f895cc6c9e939441d0010c54b90c97d18",
+  "result_sha256": "a5fee298ce30f8a3d122bd8cff3ab1d470d9e3d87a717624b9e31e7529d0c62f",
+  "review_sha256": "89c26007644505a941536f56cc9ebcee1204ea192dbb8cbd393b37d851eb2030",
+  "cost_cpu_seconds": 2.890625,
+  "scope": "support",
+  "aggregate": {
+    "limit": "The manifest establishes input identity and resource limits only.",
+    "method": "Lock each upstream source and each importer to its SHA-256. Start 2026-12-21T12:20:18.427428+00:00 UTC. Use the shared CPU slot bank.",
+    "question": "What is registered for Week 15?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Family binds",
+        7,
+        "screens"
+      ],
+      [
+        "Distinct input files",
+        107,
+        "files"
+      ],
+      [
+        "Active worker ceiling",
+        5,
+        "workers"
+      ],
+      [
+        "CPU ceiling",
+        900000,
+        "CPU-seconds"
+      ],
+      [
+        "Protected for checking and return",
+        135000,
+        "CPU-seconds"
+      ]
+    ],
+    "sample": "Local source inventory for the seven binding screens."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_bind.py": "14f4762a29802cee596942730da492a9c36af9b2e1e8788fe9d5a2154072fda7",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}
