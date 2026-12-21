@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3657 legacy records retained; 12 reviewed annotations; 3645 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3671 legacy records retained; 12 reviewed annotations; 3659 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2658,6 +2658,20 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-PREEMPT-cal](../../results/phase_2_4_stage_15/WEEK15/PREEMPT-cal.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L195) |
 | [S15-W15-PREEMPT-table](../../results/phase_2_4_stage_15/WEEK15/PREEMPT-table.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L203) |
 | [S15-W15-PREEMPT-tempo](../../results/phase_2_4_stage_15/WEEK15/PREEMPT-tempo.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L403) |
+| [S15-W15-R4-DYAD-casino](../../results/phase_2_4_stage_15/WEEK15/R4-DYAD-casino.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L419) |
+| [S15-W15-R4-DYAD-frontier](../../results/phase_2_4_stage_15/WEEK15/R4-DYAD-frontier.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L427) |
+| [S15-W15-R4-DYAD-live-offers](../../results/phase_2_4_stage_15/WEEK15/R4-DYAD-live-offers.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L435) |
+| [S15-W15-R4-PARAGON-centers-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L443) |
+| [S15-W15-R4-PARAGON-centers-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L451) |
+| [S15-W15-R4-PARAGON-factors-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L459) |
+| [S15-W15-R4-PARAGON-factors-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-factors-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L467) |
+| [S15-W15-R4-PARAGON-mixture-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-mixture-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L475) |
+| [S15-W15-R4-PARAGON-mixture-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-mixture-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L483) |
+| [S15-W15-R4-PARAGON-ordinal-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L491) |
+| [S15-W15-R4-PARAGON-ordinal-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L499) |
+| [S15-W15-R4-PARAGON-rank1-ordinal-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-rank1-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L507) |
+| [S15-W15-R4-PARAGON-simplex-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-simplex-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L515) |
+| [S15-W15-R4-PARAGON-simplex-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L523) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |
 | [S15-W4-PP1-FULL-20261103](../../results/phase_2_4_stage_15/DRIVE/WEEK4_PP1_FULL_20261103.md) | unknown / unreviewed | unknown | not detected; sensitivity untested / none recorded | [original](../../FINDINGS.md#L33519) |

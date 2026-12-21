@@ -1,0 +1,79 @@
+{
+  "unit": "R4-DYAD-live-offers",
+  "attempt": "R4-DYAD-live-offers-repair1",
+  "completed": "2026-12-21T13:31:29.287404+00:00",
+  "terminal_sha256": "5f3a60a3b1c8b2a8e841ca2ea04f568d899efdfd9e18712ede31d81e80508519",
+  "result_sha256": "e07cf9ebba05f46dabcebb6b9b4d2314b49ee52cd4644bd59246f10b1e13117a",
+  "review_sha256": "49fa8c588109d09f925b7b828e599b82ca94f307f82e37700d9c449df1dee350",
+  "cost_cpu_seconds": 3.0,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "All offer gain": [
+        0.005156212911503223,
+        0.013182779187252835
+      ],
+      "At four offer gain": [
+        0.0023887080511538015,
+        0.0051229325027679195
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.",
+    "method": "Accumulate whole-word counts and proposal state turn by turn. Reconstruct the five dialogue folds and held-out multinomial losses. Average within dialogue before 2,000 resamples.",
+    "question": "Does an independent implementation recover the Week 14 DYAD-live-offers comparison?",
+    "reading": "Description",
+    "reference": "b42a91046cbb490f2aa3b4b4aebc882ebcaebd70eb0bd60a6c2a7d07af1f6ff1",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Dialogues",
+        1030,
+        "dialogues"
+      ],
+      [
+        "Role prefixes",
+        20354,
+        "prefixes"
+      ],
+      [
+        "With own proposal",
+        1768,
+        "prefixes"
+      ],
+      [
+        "All offer gain",
+        0.008990555005957258,
+        "nats per role prefix"
+      ],
+      [
+        "At four offer gain",
+        0.0037714742728442528,
+        "nats per role prefix"
+      ]
+    ],
+    "sample": "CaSiNo. Local binding projection retaining dialogue actions and assigned rankings only.",
+    "sizes": {
+      "All offer gain": 1030,
+      "At four offer gain": 1030
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_dyad.py": "15729e1f814743c287739a0f9d4d8d5ce7f226aec24aa29589a139e61beaacfd",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

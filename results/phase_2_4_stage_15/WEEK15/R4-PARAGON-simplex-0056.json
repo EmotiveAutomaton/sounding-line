@@ -1,0 +1,335 @@
+{
+  "unit": "R4-PARAGON-simplex-0056",
+  "attempt": "R4-PARAGON-simplex-0056",
+  "completed": "2026-12-21T13:34:19.102896+00:00",
+  "terminal_sha256": "ccefb153be256886419984ac4c1eec744b85b9fb0800d3250a0f4159da64bcc0",
+  "result_sha256": "da253aa1a76a1f5949b354f7c23770f4b015b14740805e4e719a51f1dbd93d90",
+  "review_sha256": "606b060cf20d3515f40447ca5e0d695e5dbf53233f8de3c0b924ba6fdba178ae",
+  "cost_cpu_seconds": 21.859375,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Size 1 gain": [
+        -0.05072950096462961,
+        -0.040245362016770946
+      ],
+      "Size 1 median match": [
+        0.0,
+        0.0
+      ],
+      "Size 10 gain": [
+        -0.005017207741639609,
+        -0.0017026897465911089
+      ],
+      "Size 10 median match": [
+        0.13762525424596145,
+        0.4715932958696538
+      ],
+      "Size 12 gain": [
+        -0.005793257983211687,
+        -0.0030819319808118644
+      ],
+      "Size 12 median match": [
+        0.17403154500190116,
+        0.47714136956758224
+      ],
+      "Size 2 gain": [
+        -0.012429285211588516,
+        -0.006518473951012725
+      ],
+      "Size 2 median match": [
+        -0.3378240313913708,
+        0.48071585880714107
+      ],
+      "Size 3 gain": [
+        -0.011675529543228175,
+        -0.00833813374340652
+      ],
+      "Size 3 median match": [
+        -0.17958391188330344,
+        0.47454116144872366
+      ],
+      "Size 4 gain": [
+        -0.00762174238853303,
+        -0.0028126569288764846
+      ],
+      "Size 4 median match": [
+        -0.05473324327216127,
+        0.3651542922620378
+      ],
+      "Size 5 gain": [
+        -0.010265901907463487,
+        -0.007522910354091506
+      ],
+      "Size 5 median match": [
+        -0.004535195951027766,
+        0.48073449747231795
+      ],
+      "Size 6 gain": [
+        -0.010521261943179441,
+        -0.006079920721265521
+      ],
+      "Size 6 median match": [
+        0.05800282789963585,
+        0.4119548804271922
+      ],
+      "Size 8 gain": [
+        -0.004154509986849074,
+        -0.0005563902175457165
+      ],
+      "Size 8 median match": [
+        0.11721284154800014,
+        0.47595027235071063
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.",
+    "method": "Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability.",
+    "question": "Does an independent implementation recover the Week 14 PARAGON-simplex-0056 comparison?",
+    "reading": "Description",
+    "reference": "2e6c65803ac497a824a76ed68ed8a006548376ba382116b334610322c8d05170",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Contributors",
+        296,
+        "people"
+      ],
+      [
+        "Complete forms",
+        17969,
+        "reports"
+      ],
+      [
+        "Excluded forms",
+        65,
+        "reports"
+      ],
+      [
+        "Empty intersections",
+        0,
+        "folds"
+      ],
+      [
+        "Size 1 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 2 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 3 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 4 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 5 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 6 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 8 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 10 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 12 scored",
+        17969,
+        "reports"
+      ],
+      [
+        "Size 1 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 2 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 3 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 4 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 5 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 6 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 8 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 10 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 12 paired fits",
+        100,
+        "splits"
+      ],
+      [
+        "Size 1 gain",
+        -0.04543499419038122,
+        "nats per item"
+      ],
+      [
+        "Size 2 gain",
+        -0.009389180273299545,
+        "nats per item"
+      ],
+      [
+        "Size 3 gain",
+        -0.010071209097546992,
+        "nats per item"
+      ],
+      [
+        "Size 4 gain",
+        -0.005265912429623836,
+        "nats per item"
+      ],
+      [
+        "Size 5 gain",
+        -0.008913556249222004,
+        "nats per item"
+      ],
+      [
+        "Size 6 gain",
+        -0.00829576602178444,
+        "nats per item"
+      ],
+      [
+        "Size 8 gain",
+        -0.0023341519946063383,
+        "nats per item"
+      ],
+      [
+        "Size 10 gain",
+        -0.0033888411123487966,
+        "nats per item"
+      ],
+      [
+        "Size 12 gain",
+        -0.004461065644545664,
+        "nats per item"
+      ],
+      [
+        "Size 1 median match",
+        0.0,
+        "cosine"
+      ],
+      [
+        "Size 2 median match",
+        0.021733930455944777,
+        "cosine"
+      ],
+      [
+        "Size 3 median match",
+        0.07422299980171534,
+        "cosine"
+      ],
+      [
+        "Size 4 median match",
+        0.11930560011592971,
+        "cosine"
+      ],
+      [
+        "Size 5 median match",
+        0.18059741626358833,
+        "cosine"
+      ],
+      [
+        "Size 6 median match",
+        0.21584648241508608,
+        "cosine"
+      ],
+      [
+        "Size 8 median match",
+        0.24286254679269503,
+        "cosine"
+      ],
+      [
+        "Size 10 median match",
+        0.27047196916159166,
+        "cosine"
+      ],
+      [
+        "Size 12 median match",
+        0.299916985918424,
+        "cosine"
+      ]
+    ],
+    "sample": "OpenESM 0056 on the registered five cues and twelve items.",
+    "sizes": {
+      "Size 1 gain": 296,
+      "Size 1 median match": 100,
+      "Size 10 gain": 296,
+      "Size 10 median match": 100,
+      "Size 12 gain": 296,
+      "Size 12 median match": 100,
+      "Size 2 gain": 296,
+      "Size 2 median match": 100,
+      "Size 3 gain": 296,
+      "Size 3 median match": 100,
+      "Size 4 gain": 296,
+      "Size 4 median match": 100,
+      "Size 5 gain": 296,
+      "Size 5 median match": 100,
+      "Size 6 gain": 296,
+      "Size 6 median match": 100,
+      "Size 8 gain": 296,
+      "Size 8 median match": 100
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_paragon.py": "4b0b13af3e40e2d8c708df06af859b1d791240ec2dba6dc158cdd1205f1ab6e6",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_GEOMETRY.md": "0a77e66be40f81bfa27952e6c2bfed3ce10163c1d5b2a746b182845c8c82bffa",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

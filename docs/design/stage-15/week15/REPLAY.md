@@ -1,0 +1,5 @@
+# Independent replays
+
+Eligibility is fixed in R4.csv. An independent script may use the common data projection, numerical libraries and original fold and seed definitions. Import no primary operator. Reconstruct the roster and comparisons before reading any reference quantities. For the three bargaining reports use only the bind's sanitized local game projection. Accumulate offers sequentially, verify the accepted payoff by recipient, reconstruct the frontier by intersecting payoff envelopes and refit both dialogue predictors.
+
+Pin the source, the reference table hash, the review, independent script and shared CPU entry point. Count a replay only after all eligible interval estimates on the reference table have a disposition. Check exact support, direction and three-decimal estimates and bounds. Quarantine mismatches and preserve both records. Do not select a new estimator to repair a failed sign. This is technical verification on the same records. Charge reviews and every attempt to Week 15. Cap ordinary replays at 7,200 CPU seconds and the 200-world banks at 16,000, with a single separately reviewed repair for an execution error.

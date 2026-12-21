@@ -1,10 +1,10 @@
 # Week 15 · Bargaining, marked choices and diary timing
 
-The work list remains open. 0 qualified units waiting and 1 active at the filing snapshot. The independent replay reserve is still being built.
+The work list remains open. 65 qualified units waiting and 5 active at the filing snapshot. The independent replay reserve is still being built.
 
-2026-12-21T13:23:09.042718+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
+2026-12-21T13:43:31.598971+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
 
-**46/47 main units (97.9%)** with this release. Including 17 named reserve runs and 128 independent replays gives **63/192 (32.8%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
+**46/47 main units (97.9%)** with this release. Including 17 named reserve runs and 128 independent replays gives **77/192 (40.1%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
 
 ## Unit status
 
@@ -81,134 +81,134 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 
 | Unit | State | Owner and opening condition |
 |---|---|---|
-| W15-R4-DYAD-casino | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-DYAD-frontier | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-DYAD-live-offers | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-policy-direct-fixed | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-policy-flex-fixed | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-policy-flex-path | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-switch | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-two-resolved-joint | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-two-resolved-person | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-two-resolved-task | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-two-revealed-joint | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-two-revealed-person | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-LOOK-two-revealed-task | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-MEANING-edit-clock | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-displacement-immediate | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-displacement-lead | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-displacement-middle | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-displacement-recovery | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-displacement-short | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-game | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-history-lead | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-history-short | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-placebo-lead | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-retention-lead | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-stack-edits | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-OVERLAY-writing-spaced | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-acts | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-bridge-centers | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-bridge-factors | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-bridge-mixture | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-bridge-ordinal | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-bridge-simplex | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-centers-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-centers-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-common | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-crossover-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-crossover-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-centers-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-centers-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-factors-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-factors-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-mixture-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-mixture-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-ordinal-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-ordinal-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-simplex-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-curved-simplex-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-discover | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-factors-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-factors-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-mixture-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-mixture-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-ordinal-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-ordinal-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-centers-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-centers-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-factors-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-factors-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-mixture-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-mixture-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-ordinal-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-ordinal-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-simplex-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-overlap-simplex-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-centers-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-centers-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-factors-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-factors-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-mixture-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-mixture-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-ordinal-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-ordinal-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-simplex-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank1-simplex-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-centers-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-centers-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-factors-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-factors-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-mixture-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-mixture-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-ordinal-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-ordinal-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-simplex-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-rank2-simplex-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-centers-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-centers-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-factors-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-factors-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-mixture-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-mixture-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-ordinal-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-ordinal-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-simplex-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-separated-simplex-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-simplex-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-simplex-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-centers-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-centers-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-factors-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-factors-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-mixture-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-mixture-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-ordinal-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-ordinal-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-simplex-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress1-simplex-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-centers-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-centers-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-factors-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-factors-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-mixture-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-mixture-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-ordinal-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-ordinal-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-simplex-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-stress2-simplex-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-PARAGON-transfer | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-adjacent-criticism-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-adjacent-criticism-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-adjacent-disregard-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-adjacent-disregard-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-calendar-0039 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-calendar-0072 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-certainty-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-certainty-0057 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-reactivation-0056 | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-REPAIR-role-within | Blocked | Sounding Line · After R3 and inside the clock |
-| W15-R4-SPOTLIGHT-writing-history | Blocked | Sounding Line · After R3 and inside the clock |
+| W15-R4-DYAD-casino | Landed with this release | [Matched](r48/W15-R4-DYAD-casino.md) |
+| W15-R4-DYAD-frontier | Landed with this release | [Matched](r48/W15-R4-DYAD-frontier.md) |
+| W15-R4-DYAD-live-offers | Landed with this release | [Matched](r48/W15-R4-DYAD-live-offers.md) |
+| W15-R4-LOOK-policy-direct-fixed | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-policy-flex-fixed | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-policy-flex-path | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-switch | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-two-resolved-joint | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-two-resolved-person | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-two-resolved-task | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-two-revealed-joint | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-two-revealed-person | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-LOOK-two-revealed-task | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-MEANING-edit-clock | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-displacement-immediate | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-displacement-lead | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-displacement-middle | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-displacement-recovery | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-displacement-short | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-game | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-history-lead | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-history-short | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-placebo-lead | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-retention-lead | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-stack-edits | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-OVERLAY-writing-spaced | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-acts | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-bridge-centers | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-bridge-factors | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-bridge-mixture | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-bridge-ordinal | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-bridge-simplex | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-centers-0056.md) |
+| W15-R4-PARAGON-centers-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-centers-0057.md) |
+| W15-R4-PARAGON-common | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-crossover-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-crossover-0057 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-curved-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-discover | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-PARAGON-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-factors-0056.md) |
+| W15-R4-PARAGON-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-factors-0057.md) |
+| W15-R4-PARAGON-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-mixture-0056.md) |
+| W15-R4-PARAGON-mixture-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-mixture-0057.md) |
+| W15-R4-PARAGON-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-ordinal-0056.md) |
+| W15-R4-PARAGON-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-ordinal-0057.md) |
+| W15-R4-PARAGON-overlap-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank1-centers-0056 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-rank1-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank1-factors-0056 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-rank1-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank1-mixture-0056 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-rank1-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank1-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-ordinal-0056.md) |
+| W15-R4-PARAGON-rank1-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank1-simplex-0056 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-rank1-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank2-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-separated-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-simplex-0056.md) |
+| W15-R4-PARAGON-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-simplex-0057.md) |
+| W15-R4-PARAGON-stress1-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress2-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-transfer | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-adjacent-criticism-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-adjacent-criticism-0057 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-adjacent-disregard-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-adjacent-disregard-0057 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-calendar-0039 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-calendar-0072 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-certainty-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-certainty-0057 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-reactivation-0056 | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-REPAIR-role-within | Blocked | Sounding Line · Independent source reconstruction and native qualification |
+| W15-R4-SPOTLIGHT-writing-history | Blocked | Sounding Line · Independent source reconstruction and native qualification |
 
 ## Six protected contrasts
 
@@ -265,9 +265,9 @@ The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted gen
 
 ## Capacity and next work
 
-T0 was 12:20:18 UTC on December 21. The first 52 completed runs took 1.05 elapsed hours including implementation, or 49.6 units per hour. Admission accounting through this snapshot includes 41177.48 CPU-seconds charged or reserved, including 43.88 for checks. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.
+T0 was 12:20:18 UTC on December 21. The first 66 completed runs took 1.39 elapsed hours including implementation, or 47.6 units per hour. Admission accounting through this snapshot includes 112953.42 CPU-seconds charged or reserved, including 7250.42 for checks. The latter includes a conservative 7,200-second allowance for external consistency checks and report validation. This allowance is reserved, not a measurement. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.
 
-The joint trait tally uses 200 shuffles of all 70 models. The named reserves are settled. Next come independent reconstructions of the original bargaining and planning comparisons and the larger simulated geometry banks. Replays with a different estimator remain separate from exact confirmations.
+The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. The independent replays cover bargaining and crossed diary predictions first, followed by 70 complete simulated searches. Additional work includes the diary transfers and choice models. Treat a discrepancy as unresolved even where the independent audit is filed.
 
 Five available slots would require 360 CPU-hours for three times the next day. The entire unspent scientific allowance is smaller. No unqualified builder, exclusive alternative or outside request contributes ready hours. The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21.md#4-opens-when) have no committed hours.
 

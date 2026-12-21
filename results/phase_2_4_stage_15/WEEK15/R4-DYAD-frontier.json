@@ -1,0 +1,84 @@
+{
+  "unit": "R4-DYAD-frontier",
+  "attempt": "R4-DYAD-frontier-repair1",
+  "completed": "2026-12-21T13:31:30.201776+00:00",
+  "terminal_sha256": "277d2790cd6a49e5a76b0afab69bc9eab1c9d92cd2953a9463f521f0979a2537",
+  "result_sha256": "a0a07ce8527e9a898a1a1ef3b86e1a0f6a2246996769e1aba5a502f04dbc8e83",
+  "review_sha256": "9494fb4812be3e8a527d12a8f538edf2a42030d5b0da8474cbf0dcbe2102fef5",
+  "cost_cpu_seconds": 2.84375,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Mean distance to frontier": [
+        0.7562189054726368,
+        0.925422885572139
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.",
+    "method": "Enumerate all 64 integer allocations and find the two payoff envelopes. Reconstruct accepted submissions, Manhattan distance and 2,000 dialogue draws.",
+    "question": "Does an independent implementation recover the Week 14 DYAD-frontier comparison?",
+    "reading": "Description",
+    "reference": "6857e9e0dc1ad88fc5ea8a09de6896eba0f9575ead9bb57b7a617d965b1be695",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Dialogues",
+        1030,
+        "dialogues"
+      ],
+      [
+        "Formal offers",
+        1181,
+        "offers"
+      ],
+      [
+        "Walkaways",
+        25,
+        "dialogues"
+      ],
+      [
+        "Agreements",
+        1005,
+        "dialogues"
+      ],
+      [
+        "Nondominated",
+        677,
+        "agreements"
+      ],
+      [
+        "Maximum total",
+        396,
+        "agreements"
+      ],
+      [
+        "Mean distance to frontier",
+        0.8388059701492537,
+        "points per agreement"
+      ]
+    ],
+    "sample": "CaSiNo. Local binding projection retaining dialogue actions and assigned rankings only.",
+    "sizes": {
+      "Mean distance to frontier": 1005
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_dyad.py": "15729e1f814743c287739a0f9d4d8d5ce7f226aec24aa29589a139e61beaacfd",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

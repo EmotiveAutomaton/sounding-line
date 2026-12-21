@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-21T13:23:09.042718+00:00 · Opening registration 12:20:18 UTC on December 21. The new allowance is independent of Week 14. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-21T13:43:31.598971+00:00 · Opening registration 12:20:18 UTC on December 21. The new allowance is independent of Week 14. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -58,6 +58,20 @@
 | COOL-edits-double | 2026-12-21T13:20:57.082361+00:00 | 27.9844 | 0364248e723d8ee66f37eb0a798205c33d29c313bf2897ab4b9763ab0da82239 |
 | PREEMPT-tempo | 2026-12-21T13:21:24.892372+00:00 | 10.7969 | 155b7350886e8c4f4607d4a5b8c90cf509010375ac7cfd32a3a238a5187a37e3 |
 | COOL-schola | 2026-12-21T13:21:19.283990+00:00 | 3.8594 | 1d90a3540b01284ced1ce2b10d5c2cac28fdf0937c5c3d45976c8de05c1a5a4d |
+| R4-DYAD-casino | 2026-12-21T13:31:28.038946+00:00 | 2.2344 | 44f2cf34cf1dde5d33ecb7afc5d93fa982aa4ba4678af4155af02fde9e9d6794 |
+| R4-DYAD-frontier | 2026-12-21T13:31:30.201776+00:00 | 2.8438 | 9494fb4812be3e8a527d12a8f538edf2a42030d5b0da8474cbf0dcbe2102fef5 |
+| R4-DYAD-live-offers | 2026-12-21T13:31:29.287404+00:00 | 3.0000 | 49fa8c588109d09f925b7b828e599b82ca94f307f82e37700d9c449df1dee350 |
+| R4-PARAGON-centers-0056 | 2026-12-21T13:33:55.405163+00:00 | 14.1094 | 414a2740341f850cfbafc99398f40a2d4dfdf3f00563e7b8d87ac196fa88360b |
+| R4-PARAGON-centers-0057 | 2026-12-21T13:34:05.092331+00:00 | 18.6250 | d6027914f3d4acf9142e570e574708182e61c54d31603e462e7ffda952c8a89b |
+| R4-PARAGON-factors-0056 | 2026-12-21T13:33:54.725920+00:00 | 12.7344 | 625e68a33c5bd68ef55638a869b746df9be585d4e63d876a2c1f51595f92c690 |
+| R4-PARAGON-factors-0057 | 2026-12-21T13:34:08.597534+00:00 | 17.4219 | 306fc3642e6f0c7c5ade842fd2fb6d60716587959a48b13a64dafddba3bb6583 |
+| R4-PARAGON-mixture-0056 | 2026-12-21T13:34:13.439519+00:00 | 15.9531 | db72de87763f62755823552dfeacf3c3098b6ba2f71af00e0b6f86e39e83d678 |
+| R4-PARAGON-mixture-0057 | 2026-12-21T13:34:33.085812+00:00 | 20.3125 | 35d54da1b3b873ff52c7f0e97e1533e78e214196d05afd941a63cec05d057a9a |
+| R4-PARAGON-ordinal-0056 | 2026-12-21T13:33:44.016346+00:00 | 3.5469 | 37f4264a27299d3ba7bcf21828810c24c389175a7884375ee1d6a089ade2bf53 |
+| R4-PARAGON-ordinal-0057 | 2026-12-21T13:33:48.210494+00:00 | 5.8594 | b89f2d28d61bcc4c35568f9c2afdbdb0e4b560434913f63b7917099a7deb8a5f |
+| R4-PARAGON-rank1-ordinal-0056 | 2026-12-21T13:41:39.384724+00:00 | 383.9219 | 71632aaf74aceb06dc380ef1db144daeafc74a98dd59593438867afac01dfa45 |
+| R4-PARAGON-simplex-0056 | 2026-12-21T13:34:19.102896+00:00 | 21.8594 | 606b060cf20d3515f40447ca5e0d695e5dbf53233f8de3c0b924ba6fdba178ae |
+| R4-PARAGON-simplex-0057 | 2026-12-21T13:34:33.773049+00:00 | 25.8125 | c42df23eb6b0eeb7584c35b62da42a1aa902154d988f52e783ff3a78acfec2e0 |
 
 ## Failed attempts and recoveries
 
@@ -73,6 +87,9 @@ Every failed attempt retains its own cost and terminal. A repair uses a separate
 | COOL-edits | 15.7812 | 9809f8983dcfefa5a12a952a5cb8d91ece822d5d7e0fccac632be259ffa37886 | Use the site label in the owner key. | Complete |
 | PARETO-mediator-half-A | 2.4688 | b2229b135991b2a293ab8fca93e563a1d82d3e3c26bfc467a8f092f73b04a187 | Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis. | Complete |
 | PARETO-mediator-half-B | 2.3125 | 1d0b7fdf5c6763ef9c3d7c9331abcbb1567aaad028ea2fd20a3cf6c64386d9ef | Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis. | Complete |
+| R4-DYAD-casino | 2.0781 | 946fd19fca715573db8acef2ec2d46cf4f466a0866b33dbe56d82107d4322697 | The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt. | Complete |
+| R4-DYAD-frontier | 2.6250 | 16ec3a9c651205ceb8a637d6ce30772a70c0a7837cca657589393c3c8b32a05c | The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt. | Complete |
+| R4-DYAD-live-offers | 2.9219 | 858968a6074ceac72a317a16daa7c177b4d12cf406b58f823d89892c4694dccf | The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt. | Complete |
 
 ## Admission latency
 
@@ -141,5 +158,26 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | COOL-edits-double | 22.087 |
 | PREEMPT-tempo | 0.491 |
 | COOL-schola | 1.877 |
+| R4-DYAD-casino | 0.314 |
+| R4-DYAD-frontier | 1.422 |
+| R4-DYAD-live-offers | 0.531 |
+| R4-DYAD-casino-repair1 | 0.342 |
+| R4-DYAD-frontier-repair1 | 1.439 |
+| R4-DYAD-live-offers-repair1 | 0.565 |
+| R4-PARAGON-ordinal-0056 | 0.359 |
+| R4-PARAGON-ordinal-0057 | 1.488 |
+| R4-PARAGON-centers-0056 | 0.716 |
+| R4-PARAGON-centers-0057 | 5.351 |
+| R4-PARAGON-factors-0056 | 0.987 |
+| R4-PARAGON-factors-0057 | 9.846 |
+| R4-PARAGON-simplex-0056 | 16.364 |
+| R4-PARAGON-simplex-0057 | 27.019 |
+| R4-PARAGON-mixture-0056 | 16.693 |
+| R4-PARAGON-mixture-0057 | 31.339 |
+| R4-PARAGON-rank1-ordinal-0056 | 0.418 |
+| R4-PARAGON-rank1-centers-0056 | 1.576 |
+| R4-PARAGON-rank1-factors-0056 | 0.793 |
+| R4-PARAGON-rank1-mixture-0056 | 395.324 |
+| R4-PARAGON-rank1-simplex-0056 | 1.128 |
 
-Potential eligible idle time is bounded by 0.04129 slot hours after plan creation. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Potential eligible idle time is bounded by 0.18407 slot hours after plan creation. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.

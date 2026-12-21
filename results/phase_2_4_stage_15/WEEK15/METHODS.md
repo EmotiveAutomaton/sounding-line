@@ -415,3 +415,115 @@ How many writing changes are subsequently reversed across time bands? The regist
 Count edits followed by a strict later exact restore in the same stream. Omit ambiguous gap endpoints. Pool successive bands until eleven streams contribute and merge the residual band. Bands are disjoint. Counts only. These author streams cannot identify distinct writers across projects. A recorded text match need not indicate a changed preference.
 
 [Report and table](../../../docs/exchange/r48/W15-COOL-schola.md) · [Receipt](COOL-schola.json)
+
+### S15-W15-R4-DYAD-casino
+
+Does an independent implementation recover the Week 14 DYAD-casino comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Accumulate whole-word counts and proposal state turn by turn. Reconstruct the five dialogue folds and held-out multinomial losses. Average within dialogue before 2,000 resamples. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-DYAD-casino.md) · [Receipt](R4-DYAD-casino.json)
+
+### S15-W15-R4-DYAD-frontier
+
+Does an independent implementation recover the Week 14 DYAD-frontier comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Enumerate all 64 integer allocations and find the two payoff envelopes. Reconstruct accepted submissions, Manhattan distance and 2,000 dialogue draws. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-DYAD-frontier.md) · [Receipt](R4-DYAD-frontier.json)
+
+### S15-W15-R4-DYAD-live-offers
+
+Does an independent implementation recover the Week 14 DYAD-live-offers comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Accumulate whole-word counts and proposal state turn by turn. Reconstruct the five dialogue folds and held-out multinomial losses. Average within dialogue before 2,000 resamples. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-DYAD-live-offers.md) · [Receipt](R4-DYAD-live-offers.json)
+
+### S15-W15-R4-PARAGON-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-centers-0056.md) · [Receipt](R4-PARAGON-centers-0056.json)
+
+### S15-W15-R4-PARAGON-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-centers-0057.md) · [Receipt](R4-PARAGON-centers-0057.json)
+
+### S15-W15-R4-PARAGON-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-factors-0056.md) · [Receipt](R4-PARAGON-factors-0056.json)
+
+### S15-W15-R4-PARAGON-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-factors-0057.md) · [Receipt](R4-PARAGON-factors-0057.json)
+
+### S15-W15-R4-PARAGON-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-mixture-0056.md) · [Receipt](R4-PARAGON-mixture-0056.json)
+
+### S15-W15-R4-PARAGON-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-mixture-0057.md) · [Receipt](R4-PARAGON-mixture-0057.json)
+
+### S15-W15-R4-PARAGON-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-ordinal-0056.md) · [Receipt](R4-PARAGON-ordinal-0056.json)
+
+### S15-W15-R4-PARAGON-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-ordinal-0057.md) · [Receipt](R4-PARAGON-ordinal-0057.json)
+
+### S15-W15-R4-PARAGON-rank1-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-ordinal-0056.md) · [Receipt](R4-PARAGON-rank1-ordinal-0056.json)
+
+### S15-W15-R4-PARAGON-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-simplex-0056.md) · [Receipt](R4-PARAGON-simplex-0056.json)
+
+### S15-W15-R4-PARAGON-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-simplex-0057.md) · [Receipt](R4-PARAGON-simplex-0057.json)

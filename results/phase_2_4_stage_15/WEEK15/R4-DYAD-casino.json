@@ -1,0 +1,69 @@
+{
+  "unit": "R4-DYAD-casino",
+  "attempt": "R4-DYAD-casino-repair1",
+  "completed": "2026-12-21T13:31:28.038946+00:00",
+  "terminal_sha256": "ab3df304c2b69e13de74e2c8df2564446ae474fc873c6120fb758b0c41f8b4a6",
+  "result_sha256": "b949a96102a1ba407048cf46b1fc16bc919d279a31f2d05e26f5d5cb3147f1d0",
+  "review_sha256": "44f2cf34cf1dde5d33ecb7afc5d93fa982aa4ba4678af4155af02fde9e9d6794",
+  "cost_cpu_seconds": 2.234375,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Calibrated mention gain": [
+        0.16130442635407566,
+        0.21486766771438023
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.",
+    "method": "Accumulate whole-word counts and proposal state turn by turn. Reconstruct the five dialogue folds and held-out multinomial losses. Average within dialogue before 2,000 resamples.",
+    "question": "Does an independent implementation recover the Week 14 DYAD-casino comparison?",
+    "reading": "Description",
+    "reference": "fcce69e6d7219680f12244a096e54141b825088c242f459b053269d660bc025d",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Dialogues",
+        1030,
+        "dialogues"
+      ],
+      [
+        "Role records",
+        2060,
+        "roles"
+      ],
+      [
+        "No early issue mentions",
+        570,
+        "roles"
+      ],
+      [
+        "Calibrated mention gain",
+        0.18805845050804235,
+        "nats per role"
+      ]
+    ],
+    "sample": "CaSiNo. Local binding projection retaining dialogue actions and assigned rankings only.",
+    "sizes": {
+      "Calibrated mention gain": 1030
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_dyad.py": "15729e1f814743c287739a0f9d4d8d5ce7f226aec24aa29589a139e61beaacfd",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

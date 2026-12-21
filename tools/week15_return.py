@@ -7,6 +7,10 @@ from runners.stage14.common import read,freeze,atomic,REPO,now,filehash
 from tools import week15_block as q,week15_index as index,r48_reports as rr
 from tools.week11_reports import field,save
 
+from tools.week15_replay import register as register_replays
+NAMED=tuple(w.UNITS)[:64]
+REPLAYS=register_replays()
+w.require(len(NAMED)==64 and len(set(REPLAYS)|set(NAMED))==192,'Scope changed')
 RELEASE=rr.EXCHANGE/'WEEK15_RETURN.md'
 NS=rr.EXCHANGE/'NS1/S/dec21a/01-bind'
 OPS=w.PUB/'OPS_LOG.md'
@@ -35,7 +39,15 @@ def verify(u):
         w.require(read(d/'PANELS.json')['done']==200 and len(list(d.glob('panel-*.json')))==200,'Incomplete tally')
     if u=='PARETO-mediator-cal':
         w.require(len(list(d.glob('panel-*.json')))==800,'Missing panels')
-    scope=('synthetic' if u=='PARETO-ask' else 'replay' if u.startswith('CHECK15') or u=='PARETO-anchor' else 'support' if u=='BIND' or u.endswith('-bind')
+    if u in REPLAYS:
+        w.require(x.get('gate') in ('open','closed') and x['reference']==filehash(rr.OUT/('W14-'+u[3:]+'.csv')),'Stale reference')
+        if w.UNITS[u][0]=='r4_worlds':
+            w.require(read(d/'PANELS.json')['done']==200 and len(list(d.glob('world-*.json')))==200,'Incomplete world search')
+            for i in range(200):
+                z=read(d/f'world-{i:03}.json')
+                w.require(z['world']['index']==i and z['review']==t['review'] and z['unit']==u and
+                    z['digest']==hashlib.sha256(json.dumps(z['world'],sort_keys=True).encode()).hexdigest(),'Invalid checkpoint')
+    scope=('synthetic' if u=='PARETO-ask' else 'replay' if u.startswith(('CHECK15','R4-')) or u=='PARETO-anchor' else 'support' if u=='BIND' or u.endswith('-bind')
            else 'synthetic' if u.endswith(('-cal','-null')) else 'exposed')
     return dict(unit=u,attempt=d.name,completed=t['at'],terminal_sha256=filehash(d/'COMPLETE.json'),
          result_sha256=t['result_sha256'],review_sha256=t['review'],cost_cpu_seconds=c['cpu_seconds'],scope=scope,
@@ -89,6 +101,9 @@ def register(u,r):
         basis='The required screen failed. Hold the dependent interpretation.'
         label='STALLED'
         warrant='INSTRUMENT FAILED'
+    if u in REPLAYS and x['gate']=='closed':
+        basis='Independent reconstruction differs from the original. Both records are retained and the comparison is held for diagnosis.'
+        warrant='DESCRIPTIVE ONLY'
     if u=='PREEMPT-tempo' and not any('matched' in label for label,_,_ in x['rows']):
         basis='No matched control group reached eleven writers. Only the two unmatched descriptions can be released.'
     if u=='COOL-bind':
@@ -102,7 +117,7 @@ def register(u,r):
     if u=='CALLOUT-stack':
         basis='The interval includes zero. The paired comparison cannot settle which regime predicts better.'
     return dict(week=15,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
-          prediction=PRED.get(u,'Independent reconstruction must preserve the denominator, sign and three-place estimates.' if u.startswith('CHECK') else 'The registered comparison is described on its eligible panel.'),
+          prediction=PRED.get(u,'Independent reconstruction must preserve the denominator, sign and three-place estimates.' if u.startswith(('CHECK','R4-')) else 'The registered comparison is described on its eligible panel.'),
           source='[Registered design](../../design/stage-15/week15/SHEET_2026-12-21.md).',sample=x['sample'],method=x['method'],verdict='description',
           basis=basis+' Pursuit '+label+'. Warrant '+warrant+'.',limit=x['limit'],headline=x.get('headline',rows[0]['quantity']),status='Aggregate release',
           withheld='Only aggregates across the eligible contributors are released. Source records, text, grouping keys and fitted weights stay local.',
@@ -216,22 +231,57 @@ def repairs():
             'ARROW-tally':'Pass the row axis by keyword to the questionnaire check.',
             'CALLOUT-horizon':'Read 9,989 continuing decisions from the bind. The original constant was off by one.'}
         reason='Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis.' if '-half-' in u else reasons.get(u,'See operator review.')
+        if u.startswith('R4-DYAD'):reason='The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt.'
         status='Complete' if w.completed(u) else 'Running' if (w.RAW/(u+'-repair1')/'PROGRESS.json').is_file() else 'Held'
         failed.append(f"| {p.parent.name} | {cost['cpu_seconds']:.4f} | {filehash(p)} | {reason} | {status} |")
     return ['','## Failed attempts and recoveries','',
         'Every failed attempt retains its own cost and terminal. A repair uses a separate review and directory.','',
         '| Attempt | CPU seconds | Terminal SHA-256 | Fix | Repair |','|---|---:|---|---|---|',*failed]
 
+def running_replays():
+    states={}
+    for folder in sorted((w.STATE/'blocks').iterdir()):
+        if not (folder/'STATUS.json').is_file():continue
+        status=read(folder/'STATUS.json')['states']
+        for u,s in status.items():
+            if u in REPLAYS:states[u]=s
+    return states
+
+def replay_lines(recs,active,ready):
+    table=[]
+    s=running_replays()
+    for u in REPLAYS:
+        if u in recs:
+            state='Landed with this release'
+            check='Matched' if recs[u]['aggregate']['gate']=='open' else 'Discrepancy held'
+            proof=f'[{check}](r48/W15-{u}.md)'
+        elif w.completed(u):
+            state='Blocked'
+            proof='Sounding Line · Completed after this snapshot. Validate and file with the next return.'
+        elif s.get(u)=='running':
+            active.append(u)
+            state='Running'
+            proof='Workstation · Independent refit'
+        elif s.get(u)=='ready':
+            ready.append(u)
+            state='Runnable'
+            proof='Workstation · Reviewed and waiting for a shared slot'
+        else:
+            state='Blocked'
+            proof='Sounding Line · Independent source reconstruction and native qualification' if s.get(u) is None else 'Sounding Line · Reconcile '+s[u]
+        table.append('| W15-'+u+' | '+state+' | '+proof+' |')
+    return table
+
 def roster(recs):
     stamp=now()
     end=datetime.fromisoformat(stamp).timestamp()
     closed_rows=branches(recs)
     r4=[r for r in csv.DictReader((w.DESIGN/'R4.csv').open(encoding='utf8')) if not r['prior_refit']]
-    rs=[u for u in w.UNITS if u not in w.MAIN]
+    rs=[u for u in NAMED if u not in w.MAIN]
     ready=[]
     active=[]
     table=[]
-    for u in w.UNITS:
+    for u in NAMED:
         if u in recs:
             proof=f'[Report](r48/W15-{u}.md)'
             state='Landed with this release'
@@ -258,7 +308,8 @@ def roster(recs):
                 state='Runnable'
         table.append(f'| W15-{u} | {state} | {proof} |')
     main=sum(u in recs or u in closed_rows for u in w.MAIN)
-    alln=len(w.UNITS)+len(r4)
+    replay_table=replay_lines(recs,active,ready)
+    alln=len(NAMED)+len(r4)
     total=len(recs)+len(closed_rows)
     elapsed=(end-q.REG['start_epoch'])/3600
     cost,checks=q.usage()
@@ -270,7 +321,7 @@ def roster(recs):
        '', '### R4 independent replays','',
        'The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 14 reports with an interval excluding zero. Fifteen had independent clock refits. Count-only checks leave the fitted comparison outstanding. Each remaining replay requires separate code and is subject to the reserve cutoff.','',
        '| Unit | State | Owner and opening condition |','|---|---|---|']
-    lines.extend('| W15-R4-'+r['week14'][4:]+' | Blocked | Sounding Line · After R3 and inside the clock |' for r in r4)
+    lines.extend(replay_table)
     lines+=protected(recs)
     lines+=['','## Bargaining ceiling','',
         'The 1,005 agreed games have an even-split reference of 36 points. The disagreement point is 5 per seat. The numbers are offline payoffs, with no evidence of acceptance. [Intervals and calculations](r48/W15-PARETO-ceiling.md).',
@@ -284,8 +335,8 @@ def roster(recs):
     lines+=['| '+t+' | Held | Held | Held |' for t in ['Extraversion','Agreeableness','Neuroticism','Conscientiousness','Openness']]
     lines+=['','## Closed units','']+['- **'+k+'**. '+v for k,v in closed_rows.items()]
     lines+=['','## Capacity and next work','',
-       f'T0 was 12:20:18 UTC on December 21. The first {len(recs)} completed runs took {elapsed:.2f} elapsed hours including implementation, or {len(recs)/elapsed:.1f} units per hour. Admission accounting through this snapshot includes {cost:.2f} CPU-seconds charged or reserved, including {checks:.2f} for checks. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.',
-       '', 'The joint trait tally uses 200 shuffles of all 70 models. The named reserves are settled. Next come independent reconstructions of the original bargaining and planning comparisons and the larger simulated geometry banks. Replays with a different estimator remain separate from exact confirmations.',
+       f'T0 was 12:20:18 UTC on December 21. The first {len(recs)} completed runs took {elapsed:.2f} elapsed hours including implementation, or {len(recs)/elapsed:.1f} units per hour. Admission accounting through this snapshot includes {cost:.2f} CPU-seconds charged or reserved, including {checks:.2f} for checks. The latter includes a conservative 7,200-second allowance for external consistency checks and report validation. This allowance is reserved, not a measurement. The ceiling is 900,000, with 135,000 protected. No GPU or other host is assigned.',
+       '', 'The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. The independent replays cover bargaining and crossed diary predictions first, followed by 70 complete simulated searches. Additional work includes the diary transfers and choice models. Treat a discrepancy as unresolved even where the independent audit is filed.',
        '', 'Five available slots would require 360 CPU-hours for three times the next day. The entire unspent scientific allowance is smaller. No unqualified builder, exclusive alternative or outside request contributes ready hours. The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21.md#4-opens-when) have no committed hours.',
        '', 'The lead cutoff is December 25 at 02:00 UTC. New starts stop at 14:00 UTC, workers park at 15:30, results freeze at 16:15 and the verified return is due at 17:00 UTC.']
     write(RELEASE,lines)
@@ -309,7 +360,7 @@ def roster(recs):
     ops.extend(['',f'Potential eligible idle time is bounded by {upper/3600:.5f} slot hours after plan creation. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.'])
     write(OPS,ops)
     atomic(w.STATE/'CURRENT.json',dict(at=stamp,ready=ready,running=active,verified_local=list(recs),closures=closed_rows,
-        main=len(w.MAIN),total=alln,roster_dry=False,dry_since=None,r4=[r['week14'] for r in r4],pending_publication=True))
+        main=len(w.MAIN),main_resolved=main,total=alln,roster_dry=total==alln,dry_since=stamp if total==alln else None,r4=[r['week14'] for r in r4],pending_publication=True))
     print('Local',len(recs),'closed',len(closed_rows),'total',alln)
 
 def build():

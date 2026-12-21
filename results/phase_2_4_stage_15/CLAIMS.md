@@ -3777,4 +3777,18 @@ One line per released estimate, check or inventory.
 | [S15-W15-COOL-edits-double](../../docs/exchange/r48/W15-COOL-edits-double.md) | description |
 | [S15-W15-PREEMPT-tempo](../../docs/exchange/r48/W15-PREEMPT-tempo.md) | description |
 | [S15-W15-COOL-schola](../../docs/exchange/r48/W15-COOL-schola.md) | description |
+| [S15-W15-R4-DYAD-casino](../../docs/exchange/r48/W15-R4-DYAD-casino.md) | description |
+| [S15-W15-R4-DYAD-frontier](../../docs/exchange/r48/W15-R4-DYAD-frontier.md) | description |
+| [S15-W15-R4-DYAD-live-offers](../../docs/exchange/r48/W15-R4-DYAD-live-offers.md) | description |
+| [S15-W15-R4-PARAGON-centers-0056](../../docs/exchange/r48/W15-R4-PARAGON-centers-0056.md) | description |
+| [S15-W15-R4-PARAGON-centers-0057](../../docs/exchange/r48/W15-R4-PARAGON-centers-0057.md) | description |
+| [S15-W15-R4-PARAGON-factors-0056](../../docs/exchange/r48/W15-R4-PARAGON-factors-0056.md) | description |
+| [S15-W15-R4-PARAGON-factors-0057](../../docs/exchange/r48/W15-R4-PARAGON-factors-0057.md) | description |
+| [S15-W15-R4-PARAGON-mixture-0056](../../docs/exchange/r48/W15-R4-PARAGON-mixture-0056.md) | description |
+| [S15-W15-R4-PARAGON-mixture-0057](../../docs/exchange/r48/W15-R4-PARAGON-mixture-0057.md) | description |
+| [S15-W15-R4-PARAGON-ordinal-0056](../../docs/exchange/r48/W15-R4-PARAGON-ordinal-0056.md) | description |
+| [S15-W15-R4-PARAGON-ordinal-0057](../../docs/exchange/r48/W15-R4-PARAGON-ordinal-0057.md) | description |
+| [S15-W15-R4-PARAGON-rank1-ordinal-0056](../../docs/exchange/r48/W15-R4-PARAGON-rank1-ordinal-0056.md) | description |
+| [S15-W15-R4-PARAGON-simplex-0056](../../docs/exchange/r48/W15-R4-PARAGON-simplex-0056.md) | description |
+| [S15-W15-R4-PARAGON-simplex-0057](../../docs/exchange/r48/W15-R4-PARAGON-simplex-0057.md) | description |
 <!-- End Week 15 evidence -->
