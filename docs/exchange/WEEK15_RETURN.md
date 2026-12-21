@@ -1,10 +1,10 @@
 # Week 15 · Bargaining, marked choices and diary timing
 
-Issue B · 103 qualified units waiting and 5 active at the filing snapshot. Reserve work remains.
+Issue B · 102 qualified units waiting and 5 active at the filing snapshot. Reserve work remains.
 
-2026-12-21T14:18:57.218916+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
+2026-12-21T14:23:03.343521+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
 
-**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **84/192 (43.8%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
+**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **85/192 (44.3%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
 
 ## Unit status
 
@@ -98,7 +98,7 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-OVERLAY-displacement-immediate | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-immediate.md) |
 | W15-R4-OVERLAY-displacement-lead | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-lead.md) |
 | W15-R4-OVERLAY-displacement-middle | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-middle.md) |
-| W15-R4-OVERLAY-displacement-recovery | Running | Workstation · Independent refit |
+| W15-R4-OVERLAY-displacement-recovery | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-recovery.md) |
 | W15-R4-OVERLAY-displacement-short | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-OVERLAY-game | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-OVERLAY-history-lead | Runnable | Workstation · Reviewed and waiting for a shared slot |
@@ -146,7 +146,7 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-overlap-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-overlap-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-rank1-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-centers-0056.md) |
-| W15-R4-PARAGON-rank1-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank1-centers-0057 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-rank1-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-factors-0056.md) |
 | W15-R4-PARAGON-rank1-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-rank1-mixture-0056 | Running | Workstation · Independent refit |
@@ -265,7 +265,7 @@ The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted gen
 
 ## Capacity and next work
 
-T0 was 12:20:18 UTC on December 21. The first 73 completed runs took 1.98 elapsed hours including implementation, or 36.9 units per hour. Settled attempts and recorded overhead total 10316.94 CPU-seconds, including 5446.12 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
+T0 was 12:20:18 UTC on December 21. The first 74 completed runs took 2.05 elapsed hours including implementation, or 36.2 units per hour. Settled attempts and recorded overhead total 10344.02 CPU-seconds, including 5473.20 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
 
 The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. All 128 independent replays have passed their constructed checks. Their scope includes 70 simulated searches, bargaining, diary transfers, choice models, game histories and writing. A disagreement with the frozen table requires diagnosis even after the audit is filed.
 

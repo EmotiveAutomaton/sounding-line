@@ -583,3 +583,11 @@ Does an independent implementation recover the Week 14 PARAGON-rank1-factors-005
 Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
 
 [Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-factors-0056.md) · [Receipt](R4-PARAGON-rank1-factors-0056.json)
+
+### S15-W15-R4-OVERLAY-displacement-recovery
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-recovery comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the recovery window. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-displacement-recovery.md) · [Receipt](R4-OVERLAY-displacement-recovery.json)

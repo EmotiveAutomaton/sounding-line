@@ -3798,4 +3798,5 @@ One line per released estimate, check or inventory.
 | [S15-W15-R4-OVERLAY-displacement-middle](../../docs/exchange/r48/W15-R4-OVERLAY-displacement-middle.md) | description |
 | [S15-W15-R4-PARAGON-rank1-centers-0056](../../docs/exchange/r48/W15-R4-PARAGON-rank1-centers-0056.md) | description |
 | [S15-W15-R4-PARAGON-rank1-factors-0056](../../docs/exchange/r48/W15-R4-PARAGON-rank1-factors-0056.md) | description |
+| [S15-W15-R4-OVERLAY-displacement-recovery](../../docs/exchange/r48/W15-R4-OVERLAY-displacement-recovery.md) | description |
 <!-- End Week 15 evidence -->

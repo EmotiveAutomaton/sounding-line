@@ -108028,4 +108028,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
 
 R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-factors-0056.md).
+
+### S15-W15-R4-OVERLAY-displacement-recovery
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-recovery comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the recovery window. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 117807 |  decisions |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-displacement-recovery.md).
 <!-- End Week 15 evidence -->

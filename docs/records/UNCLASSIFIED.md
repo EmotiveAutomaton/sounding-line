@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3678 legacy records retained; 12 reviewed annotations; 3666 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3679 legacy records retained; 12 reviewed annotations; 3667 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2666,6 +2666,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-R4-OVERLAY-displacement-immediate](../../results/phase_2_4_stage_15/WEEK15/R4-OVERLAY-displacement-immediate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L547) |
 | [S15-W15-R4-OVERLAY-displacement-lead](../../results/phase_2_4_stage_15/WEEK15/R4-OVERLAY-displacement-lead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L555) |
 | [S15-W15-R4-OVERLAY-displacement-middle](../../results/phase_2_4_stage_15/WEEK15/R4-OVERLAY-displacement-middle.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L563) |
+| [S15-W15-R4-OVERLAY-displacement-recovery](../../results/phase_2_4_stage_15/WEEK15/R4-OVERLAY-displacement-recovery.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L587) |
 | [S15-W15-R4-PARAGON-centers-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L443) |
 | [S15-W15-R4-PARAGON-centers-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L451) |
 | [S15-W15-R4-PARAGON-factors-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L459) |
