@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3671 legacy records retained; 12 reviewed annotations; 3659 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3678 legacy records retained; 12 reviewed annotations; 3666 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2612,6 +2612,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-ARROW-lag-cal](../../results/phase_2_4_stage_15/WEEK15/ARROW-lag-cal.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L187) |
 | [S15-W15-ARROW-persist](../../results/phase_2_4_stage_15/WEEK15/ARROW-persist.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L291) |
 | [S15-W15-ARROW-place-cal](../../results/phase_2_4_stage_15/WEEK15/ARROW-place-cal.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L99) |
+| [S15-W15-ARROW-tally](../../results/phase_2_4_stage_15/WEEK15/ARROW-tally.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L531) |
 | [S15-W15-BIND](../../results/phase_2_4_stage_15/WEEK15/BIND.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L3) |
 | [S15-W15-CALLOUT-horizon](../../results/phase_2_4_stage_15/WEEK15/CALLOUT-horizon.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L283) |
 | [S15-W15-CALLOUT-horizon-bind](../../results/phase_2_4_stage_15/WEEK15/CALLOUT-horizon-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L59) |
@@ -2661,6 +2662,10 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-R4-DYAD-casino](../../results/phase_2_4_stage_15/WEEK15/R4-DYAD-casino.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L419) |
 | [S15-W15-R4-DYAD-frontier](../../results/phase_2_4_stage_15/WEEK15/R4-DYAD-frontier.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L427) |
 | [S15-W15-R4-DYAD-live-offers](../../results/phase_2_4_stage_15/WEEK15/R4-DYAD-live-offers.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L435) |
+| [S15-W15-R4-MEANING-edit-clock](../../results/phase_2_4_stage_15/WEEK15/R4-MEANING-edit-clock.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L539) |
+| [S15-W15-R4-OVERLAY-displacement-immediate](../../results/phase_2_4_stage_15/WEEK15/R4-OVERLAY-displacement-immediate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L547) |
+| [S15-W15-R4-OVERLAY-displacement-lead](../../results/phase_2_4_stage_15/WEEK15/R4-OVERLAY-displacement-lead.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L555) |
+| [S15-W15-R4-OVERLAY-displacement-middle](../../results/phase_2_4_stage_15/WEEK15/R4-OVERLAY-displacement-middle.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L563) |
 | [S15-W15-R4-PARAGON-centers-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L443) |
 | [S15-W15-R4-PARAGON-centers-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-centers-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L451) |
 | [S15-W15-R4-PARAGON-factors-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L459) |
@@ -2669,6 +2674,8 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-R4-PARAGON-mixture-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-mixture-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L483) |
 | [S15-W15-R4-PARAGON-ordinal-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L491) |
 | [S15-W15-R4-PARAGON-ordinal-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-ordinal-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L499) |
+| [S15-W15-R4-PARAGON-rank1-centers-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-rank1-centers-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L571) |
+| [S15-W15-R4-PARAGON-rank1-factors-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-rank1-factors-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L579) |
 | [S15-W15-R4-PARAGON-rank1-ordinal-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-rank1-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L507) |
 | [S15-W15-R4-PARAGON-simplex-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-simplex-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L515) |
 | [S15-W15-R4-PARAGON-simplex-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L523) |

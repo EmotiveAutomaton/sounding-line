@@ -3791,4 +3791,11 @@ One line per released estimate, check or inventory.
 | [S15-W15-R4-PARAGON-rank1-ordinal-0056](../../docs/exchange/r48/W15-R4-PARAGON-rank1-ordinal-0056.md) | description |
 | [S15-W15-R4-PARAGON-simplex-0056](../../docs/exchange/r48/W15-R4-PARAGON-simplex-0056.md) | description |
 | [S15-W15-R4-PARAGON-simplex-0057](../../docs/exchange/r48/W15-R4-PARAGON-simplex-0057.md) | description |
+| [S15-W15-ARROW-tally](../../docs/exchange/r48/W15-ARROW-tally.md) | description |
+| [S15-W15-R4-MEANING-edit-clock](../../docs/exchange/r48/W15-R4-MEANING-edit-clock.md) | description |
+| [S15-W15-R4-OVERLAY-displacement-immediate](../../docs/exchange/r48/W15-R4-OVERLAY-displacement-immediate.md) | description |
+| [S15-W15-R4-OVERLAY-displacement-lead](../../docs/exchange/r48/W15-R4-OVERLAY-displacement-lead.md) | description |
+| [S15-W15-R4-OVERLAY-displacement-middle](../../docs/exchange/r48/W15-R4-OVERLAY-displacement-middle.md) | description |
+| [S15-W15-R4-PARAGON-rank1-centers-0056](../../docs/exchange/r48/W15-R4-PARAGON-rank1-centers-0056.md) | description |
+| [S15-W15-R4-PARAGON-rank1-factors-0056](../../docs/exchange/r48/W15-R4-PARAGON-rank1-factors-0056.md) | description |
 <!-- End Week 15 evidence -->

@@ -44,6 +44,18 @@ def verify(u):
         w.require(z['done']==z['total'] and z['done']>=200,'Unfinished bank')
     if u=='ARROW-tally':
         w.require(read(d/'PANELS.json')['done']==200 and len(list(d.glob('panel-*.json')))==200,'Incomplete tally')
+        bank=[]
+        for i in range(200):
+            panel=read(d/f'panel-{i:03}.json')
+            w.require(panel['index']==i and panel['review']==t['review'] and len(panel['counts'])==14
+                      and all(type(n) is int and n>=0 for n in panel['counts']),'Invalid tally checkpoint')
+            bank.append(sum(panel['counts']))
+        values={k:v for k,v,_ in x['rows']}
+        ordered=sorted(bank)
+        w.require(values['At least observed']==sum(n>=values['Observed outside zero'] for n in bank)
+                  and abs(values['Null mean']-sum(bank)/200)<1e-9
+                  and abs(values['Null 95th percentile']-(ordered[189]*.95+ordered[190]*.05))<1e-9,
+                  'Tally does not reproduce from checkpoints')
     if u=='PARETO-mediator-cal':
         w.require(len(list(d.glob('panel-*.json')))==800,'Missing panels')
     if u in REPLAYS:
@@ -81,6 +93,7 @@ PRED={
 'PARETO-separate':'A lower confidence bound above .005 nats per target role supports transfer under the specified grouping.',
 'PARETO-mediator-cal':'The control should pass at most 10 null panels and at least 160 high-reliability panels, with rising captured share.',
 'ARROW-place-cal':'Every required route must be detected in 160 of 200 diaries, with at most 20 false calls per screen.',
+'ARROW-tally':'Compare the count of intervals that exclude zero across 14 feelings, six cues and five traits with the same count after jointly shuffling trait scores. No directional prediction was registered.',
 'CALLOUT-stack-cal':'Both increases in personal variation should be recovered more often at larger sizes and at least 160 times at doubling.',
 'CALLOUT-stack':'The two diagonal gains may differ in either direction. The practical threshold is .005 nats per edit.',
 'PARETO-separate-null':'Permuted mentions should pass the gain threshold in fewer than 21 panels.',
@@ -126,6 +139,11 @@ def register(u,r):
         basis='The pre-offer proposal did not clear the even-split control. The protected comparison is void.'
         warrant='VOID'
         label='STALLED'
+    if u=='ARROW-tally':
+        vals={k:v for k,v,_ in x['rows']}
+        w.require(vals['Terms']==420 and vals['Observed outside zero']==sum(v for _,v,_ in x['rows'][6:]),'Interaction count')
+        basis=(f"{vals['Observed outside zero']} of 420 intervals excluded zero. "
+               f"{vals['At least observed']} of 200 joint shuffles reached at least that count. This is a descriptive comparison.")
     if u=='CALLOUT-stack':
         basis='The interval includes zero. The paired comparison cannot settle which regime predicts better.'
     return dict(week=15,question=title,short=' '.join(title.split()[:15]),record=dest.relative_to(REPO).as_posix(),
@@ -284,6 +302,42 @@ def replay_lines(recs,active,ready):
         table.append('| W15-'+u+' | '+state+' | '+proof+' |')
     return table
 
+def slot_bound(periods,capacity):
+    """Sum only ready-worker overlaps with unclaimed slots, in slot hours."""
+    changes=[]
+    for queued,claim,exit_time in periods:
+        w.require(queued<=claim<=exit_time,'Noncausal slot timeline')
+        changes.extend(((queued,1,0),(claim,-1,1),(exit_time,0,-1)))
+    waiting=busy=seconds=0
+    prev=None
+    for stamp,queue_delta,busy_delta in sorted(changes):
+        if prev is not None:
+            seconds+=(stamp-prev)*min(waiting,max(0,capacity-busy))
+        waiting+=queue_delta
+        busy+=busy_delta
+        prev=stamp
+    return seconds/3600
+
+def idle_bound(end):
+    # Use the earliest review when a reservation migrated before starting.
+    plans={}
+    def instant(z):return datetime.fromisoformat(z['at']).timestamp()
+    for path in sorted((w.STATE/'blocks').glob('*/PLAN.json')):
+        plan=read(path)
+        for item in plan['items']:
+            plans.setdefault(item['attempt'],instant(plan))
+    periods=[]
+    for attempt,queued in plans.items():
+        root=w.RAW/attempt
+        reserv=root/'RESERVATION.json'
+        if queued>end or not reserv.exists():continue
+        start=root/'START.json' if read(reserv).get('edition')=='B' else reserv
+        cost=root/'COST.json'
+        claim=min(end,instant(read(start))) if start.exists() else end
+        finish=min(end,instant(read(cost))) if cost.exists() else end
+        periods.append((queued,claim,finish))
+    return slot_bound(periods,q.REG['max_workers'])
+
 def roster(recs):
     stamp=now()
     end=datetime.fromisoformat(stamp).timestamp()
@@ -356,7 +410,7 @@ def roster(recs):
     lines+=['','## Closed units','']+['- **'+k+'**. '+v for k,v in closed_rows.items()]
     lines+=['','## Capacity and next work','',
        f'T0 was 12:20:18 UTC on December 21. The first {len(recs)} completed runs took {elapsed:.2f} elapsed hours including implementation, or {len(recs)/elapsed:.1f} units per hour. Settled attempts and recorded overhead total {cost:.2f} CPU-seconds, including {checks:.2f} for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.',
-       '', 'The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. The independent replays cover bargaining and crossed diary predictions first, followed by 70 complete simulated searches. Additional work includes the diary transfers and choice models. Treat a discrepancy as unresolved even where the independent audit is filed.',
+       '', 'The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. All 128 independent replays have passed their constructed checks. Their scope includes 70 simulated searches, bargaining, diary transfers, choice models, game histories and writing. A disagreement with the frozen table requires diagnosis even after the audit is filed.',
        '', 'The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21_B.md#4-opens-when) remain separate from the registered roster. The five CPU workers share slots with other projects.',
        '', 'File each protected contrast with its control and independent check. The closing exchange follows the last recorded disposition and the end of the ordered reserve.']
     if 'ARROW-tally' in recs:
@@ -383,7 +437,8 @@ def roster(recs):
             delta=(datetime.fromisoformat(read(p)['at'])-datetime.fromisoformat(plan['at'])).total_seconds()
             upper+=delta
             ops.append(f"| {item['attempt']} | {delta:.3f} |")
-    ops.extend(['',f'Potential eligible idle time is bounded by {upper/3600:.5f} slot hours after plan creation. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.'])
+    idle=idle_bound(end)
+    ops.extend(['',f'Plan-to-claim waiting sums to {upper/3600:.5f} hours across started attempts. The upper bound on eligible idle time is **{idle:.5f} slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.'])
     write(OPS,ops)
     atomic(w.STATE/'CURRENT.json',dict(at=stamp,ready=ready,running=active,verified_local=list(recs),closures=closed_rows,
         main=len(w.MAIN),main_resolved=main,total=alln,roster_dry=total==alln,dry_since=stamp if total==alln else None,r4=[r['week14'] for r in r4],pending_publication=True))

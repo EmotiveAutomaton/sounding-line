@@ -107895,4 +107895,137 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
 
 R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-simplex-0057.md).
+
+### S15-W15-ARROW-tally
+
+How many simultaneous trait and cue terms have intervals excluding zero? Compare the count of intervals that exclude zero across 14 feelings, six cues and five traits with the same count after jointly shuffling trait scores. No directional prediction was registered.
+
+**Method.** Reconcile every original ordinal pair coefficient and bound. In each of 200 shuffles, move a whole five-trait record between participants once and refit all seventy ordinal models. Count only cue by trait intervals. Omit auxiliary linear and split diagnostics that do not enter these intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Terms | 420 |  coefficients |
+| Observed outside zero | 36 |  intervals |
+| First full shuffle | 16.5938 |  CPU seconds |
+| Null mean | 24.01 |  intervals |
+
+Description. 36 of 420 intervals excluded zero. 10 of 200 joint shuffles reached at least that count. This is a descriptive comparison. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. This count describes the set of simultaneous associations. It does not establish a particular pathway or direction.
+
+ARROW · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-ARROW-tally.md).
+
+### S15-W15-R4-MEANING-edit-clock
+
+Does an independent implementation recover the Week 14 MEANING-edit-clock comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Use the 90 days before January 2022 for volume. Estimate later return through days 30, 90 and 365, respecting site observation end and drawing separately within volume groups. Use 2,000 editor resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| All retained edits | 759354 |  edits |
+| Type five revisions | 604398 |  edits |
+| Type five editors | 54074 |  site editors |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. These logs cannot recover the reason for an edit or identify unchosen opportunities. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-MEANING-edit-clock.md).
+
+### S15-W15-R4-OVERLAY-displacement-immediate
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-immediate comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the immediate window. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 97812 |  decisions |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-displacement-immediate.md).
+
+### S15-W15-R4-OVERLAY-displacement-lead
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-lead comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the lead window. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 97787 |  decisions |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-displacement-lead.md).
+
+### S15-W15-R4-OVERLAY-displacement-middle
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-middle comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the middle window. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 129225 |  decisions |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-displacement-middle.md).
+
+### S15-W15-R4-PARAGON-rank1-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 1 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-centers-0056.md).
+
+### S15-W15-R4-PARAGON-rank1-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-factors-0056.md).
 <!-- End Week 15 evidence -->

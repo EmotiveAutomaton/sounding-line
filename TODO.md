@@ -2,7 +2,7 @@
 
 ## December 21 · Issue B
 
-Use [the amended registration](docs/design/stage-15/week15/REGISTRATION_B.md) for every remaining study. Finish the joint tally and the independent R4 replays. A frozen comparison with a discrepancy needs a diagnosis, with both versions retained. Keep the roster and lead checks current in [the return](docs/exchange/WEEK15_RETURN.md). Complete the second exchange leaf when all entries have a recorded disposition. No scheduled stop.
+The main roster and first three reserve tiers have a disposition. The [joint tally](docs/exchange/r48/W15-ARROW-tally.md) has 200 joint shuffles and a reconstruction check. All 128 R4 replays have passed their constructed checks. Finish the independent refits under [issue B](docs/design/stage-15/week15/REGISTRATION_B.md). Diagnose any discrepancy, preserving both versions. Keep [the return](docs/exchange/WEEK15_RETURN.md) current and file the closing exchange when the reserve is complete. No scheduled stop.
 
 ## December 21 · Week 15
 

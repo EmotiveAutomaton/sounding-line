@@ -1,0 +1,236 @@
+{
+  "unit": "R4-PARAGON-rank1-factors-0056",
+  "attempt": "R4-PARAGON-rank1-factors-0056",
+  "completed": "2026-12-21T14:13:35.517178+00:00",
+  "terminal_sha256": "c23c7c2485c01d6091f4cbe7a06e67d6d010e0054305b908ceb8aa0c977f28f3",
+  "result_sha256": "c6a531df6aecbe9c7e183b2bd58e2dcd27fb70eae679ba22825c7c35f9af41b1",
+  "review_sha256": "2731768768d72ea9f7889a5caf3556081aaf7c0281e4b45ecbd77540449c887a",
+  "cost_cpu_seconds": 2273.546875,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Size 1 increment": [
+        0.0,
+        0.0
+      ],
+      "Size 10 increment": [
+        0.001105507422005283,
+        0.004351141132479286
+      ],
+      "Size 12 increment": [
+        0.01835812018972817,
+        0.020757343322932807
+      ],
+      "Size 2 increment": [
+        0.014486544215403968,
+        0.015599581697711648
+      ],
+      "Size 3 increment": [
+        0.009347524413593267,
+        0.0146492447352747
+      ],
+      "Size 4 increment": [
+        -0.01688714587662546,
+        -0.012475486172562883
+      ],
+      "Size 5 increment": [
+        0.012709507976415112,
+        0.017214226014598474
+      ],
+      "Size 6 increment": [
+        0.02717667086378029,
+        0.028685263254899892
+      ],
+      "Size 8 increment": [
+        0.000939828255535252,
+        0.003509998842202325
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.",
+    "method": "Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.",
+    "question": "Does an independent implementation recover the Week 14 PARAGON-rank1-factors-0056 comparison?",
+    "reading": "Description",
+    "reference": "b9903db4cda81086d241fa6537a5bb59a789d3308d0f04f6c71115cbf08db0cc",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Flagged searches",
+        0,
+        "worlds"
+      ],
+      [
+        "Complete searches",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 1 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 1 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 2 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 2 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 3 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 3 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 4 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 4 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 5 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 5 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 6 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 6 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 8 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 8 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 10 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 10 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 12 supported",
+        200,
+        "worlds"
+      ],
+      [
+        "Size 12 flagged",
+        0,
+        "worlds"
+      ],
+      [
+        "Size 1 increment",
+        0.0,
+        "nats per item"
+      ],
+      [
+        "Size 2 increment",
+        0.015039755322534295,
+        "nats per item"
+      ],
+      [
+        "Size 3 increment",
+        0.012109987630765495,
+        "nats per item"
+      ],
+      [
+        "Size 4 increment",
+        -0.014626513822376518,
+        "nats per item"
+      ],
+      [
+        "Size 5 increment",
+        0.014954219894916264,
+        "nats per item"
+      ],
+      [
+        "Size 6 increment",
+        0.027912733022812067,
+        "nats per item"
+      ],
+      [
+        "Size 8 increment",
+        0.0022673290241237713,
+        "nats per item"
+      ],
+      [
+        "Size 10 increment",
+        0.002766941321373086,
+        "nats per item"
+      ],
+      [
+        "Size 12 increment",
+        0.019587018474555414,
+        "nats per item"
+      ]
+    ],
+    "sample": "Generated rank1 worlds on the 0056 schedule. 17969 forms, 296 contributors.",
+    "sizes": {
+      "Size 1 increment": 200,
+      "Size 10 increment": 200,
+      "Size 12 increment": 200,
+      "Size 2 increment": 200,
+      "Size 3 increment": 200,
+      "Size 4 increment": 200,
+      "Size 5 increment": 200,
+      "Size 6 increment": 200,
+      "Size 8 increment": 200
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_paragon.py": "4b0b13af3e40e2d8c708df06af859b1d791240ec2dba6dc158cdd1205f1ab6e6",
+    "week15_r4_worlds.py": "dee44fcdf0aae0e007613dad5d8ff79558422c646fc85670a1b67ad8cce2e12a",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_GEOMETRY.md": "0a77e66be40f81bfa27952e6c2bfed3ce10163c1d5b2a746b182845c8c82bffa",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0"
+  }
+}

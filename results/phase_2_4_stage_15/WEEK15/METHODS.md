@@ -527,3 +527,59 @@ Does an independent implementation recover the Week 14 PARAGON-simplex-0057 comp
 Reconstruct eligible forms, crossed masks and development people. Refit the size grid from the specified seeds. Use person draws for gain intervals and factorized cosine assignment on 100 split pairs for stability. Support, signs and rounded interval estimates agree. Nonconvex restart selection can amplify numerical differences. This is a technical check on a reused source.
 
 [Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-simplex-0057.md) · [Receipt](R4-PARAGON-simplex-0057.json)
+
+### S15-W15-ARROW-tally
+
+How many simultaneous trait and cue terms have intervals excluding zero? Compare the count of intervals that exclude zero across 14 feelings, six cues and five traits with the same count after jointly shuffling trait scores. No directional prediction was registered.
+
+Reconcile every original ordinal pair coefficient and bound. In each of 200 shuffles, move a whole five-trait record between participants once and refit all seventy ordinal models. Count only cue by trait intervals. Omit auxiliary linear and split diagnostics that do not enter these intervals. This count describes the set of simultaneous associations. It does not establish a particular pathway or direction.
+
+[Report and table](../../../docs/exchange/r48/W15-ARROW-tally.md) · [Receipt](ARROW-tally.json)
+
+### S15-W15-R4-MEANING-edit-clock
+
+Does an independent implementation recover the Week 14 MEANING-edit-clock comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Use the 90 days before January 2022 for volume. Estimate later return through days 30, 90 and 365, respecting site observation end and drawing separately within volume groups. Use 2,000 editor resamples. Support, signs and rounded interval estimates agree. These logs cannot recover the reason for an edit or identify unchosen opportunities. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-MEANING-edit-clock.md) · [Receipt](R4-MEANING-edit-clock.json)
+
+### S15-W15-R4-OVERLAY-displacement-immediate
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-immediate comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the immediate window. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-displacement-immediate.md) · [Receipt](R4-OVERLAY-displacement-immediate.json)
+
+### S15-W15-R4-OVERLAY-displacement-lead
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-lead comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the lead window. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-displacement-lead.md) · [Receipt](R4-OVERLAY-displacement-lead.json)
+
+### S15-W15-R4-OVERLAY-displacement-middle
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-middle comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the middle window. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-displacement-middle.md) · [Receipt](R4-OVERLAY-displacement-middle.json)
+
+### S15-W15-R4-PARAGON-rank1-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-centers-0056.md) · [Receipt](R4-PARAGON-rank1-centers-0056.json)
+
+### S15-W15-R4-PARAGON-rank1-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-factors-0056.md) · [Receipt](R4-PARAGON-rank1-factors-0056.json)

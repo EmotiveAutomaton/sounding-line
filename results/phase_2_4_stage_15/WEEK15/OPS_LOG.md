@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-21T14:02:55.528222+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-21T14:18:57.218916+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -45,6 +45,7 @@
 | ARROW-persist | 2026-12-21T13:11:01.297273+00:00 | 3.1719 | 50b17581f8939755615035eb2e92b913999e75e815573c31da668e4e4e72cf41 |
 | ARROW-lag-0056 | 2026-12-21T13:11:00.327183+00:00 | 3.0312 | ae3e3c7f5fa16795279d447a42102cfc49b5f18f15726eae04b7df1c4817d2f9 |
 | PREEMPT-0056 | 2026-12-21T13:11:03.496617+00:00 | 2.5312 | a5af1a22625a398b2e552a6abc594eb5aaefff40920490e5b145fb3c0482f300 |
+| ARROW-tally | 2026-12-21T14:18:25.448862+00:00 | 3713.8438 | 3dba123f5f270ec4c133b9b1a295111a35332708eff69df8e483139b7ae8e5a0 |
 | PARETO-mediator-half-A | 2026-12-21T13:18:24.290520+00:00 | 2.9844 | 3dca954b4faa72e2fdda0858ea98a92175d2ef75207ba2cb3d511e50751b7d97 |
 | PARETO-mediator-half-B | 2026-12-21T13:18:25.411537+00:00 | 2.8438 | c4bc79213b63af8342ad39e3148d9d5d48d457d2bba98abc75da4259e44f6a0a |
 | CALLOUT-stack-half-A | 2026-12-21T13:19:27.073625+00:00 | 63.5469 | ff747d489346f8d62c6ebcd4cec2f02ea3c8d4ce85e472156ae8b94c47664c1c |
@@ -61,6 +62,10 @@
 | R4-DYAD-casino | 2026-12-21T13:31:28.038946+00:00 | 2.2344 | 44f2cf34cf1dde5d33ecb7afc5d93fa982aa4ba4678af4155af02fde9e9d6794 |
 | R4-DYAD-frontier | 2026-12-21T13:31:30.201776+00:00 | 2.8438 | 9494fb4812be3e8a527d12a8f538edf2a42030d5b0da8474cbf0dcbe2102fef5 |
 | R4-DYAD-live-offers | 2026-12-21T13:31:29.287404+00:00 | 3.0000 | 49fa8c588109d09f925b7b828e599b82ca94f307f82e37700d9c449df1dee350 |
+| R4-MEANING-edit-clock | 2026-12-21T14:13:48.257709+00:00 | 7.5156 | 3e57a6445503021206c6c0ae1e9b11453d250854b525e0d384c1ddb198cad44f |
+| R4-OVERLAY-displacement-immediate | 2026-12-21T14:14:08.558134+00:00 | 17.5781 | b6b0a70e228d646c63b22a2283ab49525cf5f6add3363a2beaa1541198e0040f |
+| R4-OVERLAY-displacement-lead | 2026-12-21T14:14:28.150997+00:00 | 16.4062 | 646889e2c3f9b59d750c20889d9d536d0ce07f4f7120996c1374f045fe67ab65 |
+| R4-OVERLAY-displacement-middle | 2026-12-21T14:18:46.793551+00:00 | 18.0000 | cec0b252b862fc8dd291e36698704b60a17c922e57669facbef755d9e175c528 |
 | R4-PARAGON-centers-0056 | 2026-12-21T13:33:55.405163+00:00 | 14.1094 | 414a2740341f850cfbafc99398f40a2d4dfdf3f00563e7b8d87ac196fa88360b |
 | R4-PARAGON-centers-0057 | 2026-12-21T13:34:05.092331+00:00 | 18.6250 | d6027914f3d4acf9142e570e574708182e61c54d31603e462e7ffda952c8a89b |
 | R4-PARAGON-factors-0056 | 2026-12-21T13:33:54.725920+00:00 | 12.7344 | 625e68a33c5bd68ef55638a869b746df9be585d4e63d876a2c1f51595f92c690 |
@@ -69,6 +74,8 @@
 | R4-PARAGON-mixture-0057 | 2026-12-21T13:34:33.085812+00:00 | 20.3125 | 35d54da1b3b873ff52c7f0e97e1533e78e214196d05afd941a63cec05d057a9a |
 | R4-PARAGON-ordinal-0056 | 2026-12-21T13:33:44.016346+00:00 | 3.5469 | 37f4264a27299d3ba7bcf21828810c24c389175a7884375ee1d6a089ade2bf53 |
 | R4-PARAGON-ordinal-0057 | 2026-12-21T13:33:48.210494+00:00 | 5.8594 | b89f2d28d61bcc4c35568f9c2afdbdb0e4b560434913f63b7917099a7deb8a5f |
+| R4-PARAGON-rank1-centers-0056 | 2026-12-21T14:17:25.927765+00:00 | 2498.6406 | 43fcff99853a18a3292d880b7b3236cf93d9132f92e274d60951cd541adeaf70 |
+| R4-PARAGON-rank1-factors-0056 | 2026-12-21T14:13:35.517178+00:00 | 2273.5469 | 2731768768d72ea9f7889a5caf3556081aaf7c0281e4b45ecbd77540449c887a |
 | R4-PARAGON-rank1-ordinal-0056 | 2026-12-21T13:41:39.384724+00:00 | 383.9219 | 71632aaf74aceb06dc380ef1db144daeafc74a98dd59593438867afac01dfa45 |
 | R4-PARAGON-simplex-0056 | 2026-12-21T13:34:19.102896+00:00 | 21.8594 | 606b060cf20d3515f40447ca5e0d695e5dbf53233f8de3c0b924ba6fdba178ae |
 | R4-PARAGON-simplex-0057 | 2026-12-21T13:34:33.773049+00:00 | 25.8125 | c42df23eb6b0eeb7584c35b62da42a1aa902154d988f52e783ff3a78acfec2e0 |
@@ -79,7 +86,7 @@ Every failed attempt retains its own cost and terminal. A repair uses a separate
 
 | Attempt | CPU seconds | Terminal SHA-256 | Fix | Repair |
 |---|---:|---|---|---|
-| ARROW-tally | 2.3125 | 41559cdb2a2c7e8e0b91935e845b6837082ea55da5d334afac9aa01dcfb1eb9e | Pass the row axis by keyword to the questionnaire check. | Running |
+| ARROW-tally | 2.3125 | 41559cdb2a2c7e8e0b91935e845b6837082ea55da5d334afac9aa01dcfb1eb9e | Pass the row axis by keyword to the questionnaire check. | Complete |
 | CALLOUT-horizon | 4.1719 | 9b07015e503f4a0e976c358deed8e15e5f7269e56e9bde93d590a920d93411dd | Read 9,989 continuing decisions from the bind. The original constant was off by one. | Complete |
 | CALLOUT-revert | 17.8750 | 5da854aab38d9345c2b670148ad99ef6a1aa9fca4bb2b268f7d28ed0520895e7 | Use the site label in the owner key. | Complete |
 | CALLOUT-stack-half-A | 2.4219 | 9741b4b3f8a1c4ce80a02bf4c248374c62a1104242f61801f3f8395e06bb4e47 | Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis. | Complete |
@@ -179,5 +186,12 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-rank1-factors-0056 | 0.793 |
 | R4-PARAGON-rank1-mixture-0056 | 395.324 |
 | R4-PARAGON-rank1-simplex-0056 | 1.128 |
+| R4-PARAGON-rank1-ordinal-0057 | 784.549 |
+| R4-LOOK-policy-direct-fixed | 928.432 |
+| R4-MEANING-edit-clock | 127.277 |
+| R4-OVERLAY-displacement-immediate | 137.530 |
+| R4-OVERLAY-displacement-lead | 158.144 |
+| R4-OVERLAY-displacement-middle | 415.788 |
+| R4-OVERLAY-displacement-recovery | 436.373 |
 
-Potential eligible idle time is bounded by 0.18407 slot hours after plan creation. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Plan-to-claim waiting sums to 1.01409 hours across started attempts. The upper bound on eligible idle time is **0.03321 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.

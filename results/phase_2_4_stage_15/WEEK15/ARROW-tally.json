@@ -1,0 +1,129 @@
+{
+  "unit": "ARROW-tally",
+  "attempt": "ARROW-tally-repair1",
+  "completed": "2026-12-21T14:18:25.448862+00:00",
+  "terminal_sha256": "84363e4c2d1ebda15aff392dbbfcab07f9e6fbcdd517f86a943245db3df4584a",
+  "result_sha256": "69581f50c4ebe4b7cdb1b993ab4b6ff7f257ff8254709b8290c928db7156ff4e",
+  "review_sha256": "3dba123f5f270ec4c133b9b1a295111a35332708eff69df8e483139b7ae8e5a0",
+  "cost_cpu_seconds": 3713.84375,
+  "scope": "exposed",
+  "aggregate": {
+    "limit": "This count describes the set of simultaneous associations. It does not establish a particular pathway or direction.",
+    "method": "Reconcile every original ordinal pair coefficient and bound. In each of 200 shuffles, move a whole five-trait record between participants once and refit all seventy ordinal models. Count only cue by trait intervals. Omit auxiliary linear and split diagnostics that do not enter these intervals.",
+    "question": "How many simultaneous trait and cue terms have intervals excluding zero?",
+    "reading": "Description",
+    "rows": [
+      [
+        "Terms",
+        420,
+        "coefficients"
+      ],
+      [
+        "Observed outside zero",
+        36,
+        "intervals"
+      ],
+      [
+        "First full shuffle",
+        16.59375,
+        "CPU seconds"
+      ],
+      [
+        "Null mean",
+        24.01,
+        "intervals"
+      ],
+      [
+        "Null 95th percentile",
+        35.04999999999998,
+        "intervals"
+      ],
+      [
+        "At least observed",
+        10,
+        "of 200"
+      ],
+      [
+        "int_proud",
+        2,
+        "intervals"
+      ],
+      [
+        "int_success",
+        5,
+        "intervals"
+      ],
+      [
+        "int_superior",
+        4,
+        "intervals"
+      ],
+      [
+        "int_angry",
+        3,
+        "intervals"
+      ],
+      [
+        "int_excluded",
+        1,
+        "intervals"
+      ],
+      [
+        "int_envious",
+        3,
+        "intervals"
+      ],
+      [
+        "int_resentful",
+        2,
+        "intervals"
+      ],
+      [
+        "int_ashamed",
+        2,
+        "intervals"
+      ],
+      [
+        "int_insecure",
+        2,
+        "intervals"
+      ],
+      [
+        "int_enthusiastic",
+        3,
+        "intervals"
+      ],
+      [
+        "int_relaxed",
+        4,
+        "intervals"
+      ],
+      [
+        "int_anxious",
+        3,
+        "intervals"
+      ],
+      [
+        "int_sad",
+        1,
+        "intervals"
+      ],
+      [
+        "int_lonely",
+        1,
+        "intervals"
+      ]
+    ],
+    "sample": "OpenESM 0057 and 0056, provider Wave 1 codebooks and item releases · 0057. All fourteen Week 11 tables."
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_tally.py": "12a0899eedbd2d2c65ec35c8354162cdc91c29c55544cf4149e48c30c2c72e60",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "TALLY.md": "56f66e22bb732708beebb4b1f76380d32fb0c69a6cd653d0df963a32506373b8"
+  }
+}
