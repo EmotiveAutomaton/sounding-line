@@ -27330,5 +27330,39 @@
     "status": "Aggregate release",
     "withheld": "Only aggregates across the eligible contributors are released. Source records, text, grouping keys and fitted weights stay local.",
     "class": "P"
+  },
+  "W15-R4-PARAGON-curved-mixture-0056": {
+    "week": 15,
+    "question": "Does an independent implementation recover the Week 14 PARAGON-curved-mixture-0056 comparison?",
+    "short": "Does an independent implementation recover the Week 14 PARAGON-curved-mixture-0056 comparison?",
+    "record": "results/phase_2_4_stage_15/WEEK15/R4-PARAGON-curved-mixture-0056.json",
+    "prediction": "Independent reconstruction must preserve the denominator, sign and three-place estimates.",
+    "source": "[Registered design](../../design/stage-15/week15/SHEET_2026-12-21_B.md).",
+    "sample": "Generated curved worlds on the 0056 schedule. 17969 forms, 296 contributors.",
+    "method": "Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.",
+    "verdict": "description",
+    "basis": "The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY.",
+    "limit": "Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.",
+    "headline": "Quantities differing at registered precision",
+    "status": "Aggregate release",
+    "withheld": "Only aggregates across the eligible contributors are released. Source records, text, grouping keys and fitted weights stay local.",
+    "class": "P"
+  },
+  "W15-R4-PARAGON-curved-ordinal-0057": {
+    "week": 15,
+    "question": "Does an independent implementation recover the Week 14 PARAGON-curved-ordinal-0057 comparison?",
+    "short": "Does an independent implementation recover the Week 14 PARAGON-curved-ordinal-0057 comparison?",
+    "record": "results/phase_2_4_stage_15/WEEK15/R4-PARAGON-curved-ordinal-0057.json",
+    "prediction": "Independent reconstruction must preserve the denominator, sign and three-place estimates.",
+    "source": "[Registered design](../../design/stage-15/week15/SHEET_2026-12-21_B.md).",
+    "sample": "Generated curved worlds on the 0057 schedule. 37997 forms, 1429 contributors.",
+    "method": "Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.",
+    "verdict": "description",
+    "basis": "The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY.",
+    "limit": "Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.",
+    "headline": "Quantities differing at registered precision",
+    "status": "Aggregate release",
+    "withheld": "Only aggregates across the eligible contributors are released. Source records, text, grouping keys and fitted weights stay local.",
+    "class": "P"
   }
 }

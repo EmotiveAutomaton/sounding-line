@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-22T03:02:24.411041+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-22T03:18:07.991610+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -90,7 +90,9 @@
 | R4-PARAGON-centers-0057 | 2026-12-21T13:34:05.092331+00:00 | 18.6250 | d6027914f3d4acf9142e570e574708182e61c54d31603e462e7ffda952c8a89b |
 | R4-PARAGON-curved-centers-0056 | 2026-12-22T02:59:51.568494+00:00 | 1728.2969 | 961fb4bdaf39f79446602252eb3a9d0c56cd7a09f8a211989dca1b5c6aaca17f |
 | R4-PARAGON-curved-factors-0056 | 2026-12-22T02:57:37.055540+00:00 | 1594.9531 | ae2cec7b264dc844ac371e54fb4002d15cfb44d40e7fbc78e63f73c57abf8611 |
+| R4-PARAGON-curved-mixture-0056 | 2026-12-22T03:17:55.780041+00:00 | 2803.9375 | 96624f313ddd8166b4f0a2016f809ce21f1eb112d2b316a9342e5094f932e563 |
 | R4-PARAGON-curved-ordinal-0056 | 2026-12-21T21:18:49.208507+00:00 | 414.8438 | 7689db77113784923f5894b7a481df41f3255e05c108d62a68d4bc49a02c273f |
+| R4-PARAGON-curved-ordinal-0057 | 2026-12-22T03:12:24.919956+00:00 | 776.2500 | 01ada724cd1bdf7617f7534234916ccd7c1b0994d4cb2de9837da1a2c6b5e7d8 |
 | R4-PARAGON-curved-simplex-0056 | 2026-12-22T03:02:00.184730+00:00 | 1849.8750 | c55dd6925b440c46b7190ca75d14e86f92c8ee6935249030a2c126989d8e880b |
 | R4-PARAGON-factors-0056 | 2026-12-21T13:33:54.725920+00:00 | 12.7344 | 625e68a33c5bd68ef55638a869b746df9be585d4e63d876a2c1f51595f92c690 |
 | R4-PARAGON-factors-0057 | 2026-12-21T13:34:08.597534+00:00 | 17.4219 | 306fc3642e6f0c7c5ade842fd2fb6d60716587959a48b13a64dafddba3bb6583 |
@@ -167,7 +169,7 @@ Every failed attempt retains its own cost and terminal. A repair uses a separate
 | R4-DYAD-live-offers | 2.9219 | 858968a6074ceac72a317a16daa7c177b4d12cf406b58f823d89892c4694dccf | The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt. | Complete |
 | R4-PARAGON-curved-centers-0056 | ≥ 187.5000 | 93e118fc10381beb5c15c08b5a1d3bf9b39dbaac4e1b60e44e825248bc14789c | Power interruption. Reuse 67 validated simulations. Quarantined 3 zero-filled files. | Complete |
 | R4-PARAGON-curved-factors-0056 | ≥ 31.1406 | 5182fd2675c00eda53ae362e45c0e2aa14f99746ed36af964bd3400bacd7def8 | Power interruption. Reuse 63 validated simulations. Quarantined 2 zero-filled files. | Complete |
-| R4-PARAGON-curved-mixture-0056 | Unknown | 045d16a8140d2f84ee5a3bf43ad347638a89a6aa9839345a4c1881aedcb4d164 | Power interruption. Reuse 8 validated simulations. Quarantined 3 zero-filled files. | Running |
+| R4-PARAGON-curved-mixture-0056 | Unknown | 045d16a8140d2f84ee5a3bf43ad347638a89a6aa9839345a4c1881aedcb4d164 | Power interruption. Reuse 8 validated simulations. Quarantined 3 zero-filled files. | Complete |
 | R4-PARAGON-curved-simplex-0056 | ≥ 1696.6250 | dbbd3d99e42bacfbc4bf6f918e0090647385e74a82aa16340c3c3097abf45725 | Power interruption. Reuse 114 validated simulations. Quarantined 2 zero-filled files. | Complete |
 | R4-PARAGON-overlap-centers-0057 | 2138.9219 | 7fc51139fd07a8d333fe04f848d5ecacf3b4286d5acf7f2a43e28702c306985f | Windows denied replacement of the progress file. All 128 saved worlds passed the input, index and checksum checks. Reuse them and compute the remaining 72. | Complete |
 | R4-PARAGON-overlap-simplex-0057 | ≥ 4676.0938 | ff0b0424c0fb13c0c4dcef22cf2b30b700a4f6a3447efb7bc313d4ef0b45592f | Power interruption. Reuse 182 validated simulations. Quarantined 2 zero-filled files. | Complete |
@@ -304,6 +306,8 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-curved-ordinal-0057 | 46678.048 |
 | R4-PARAGON-curved-centers-0057 | 46708.439 |
 | R4-PARAGON-curved-factors-0057 | 46835.179 |
+| R4-PARAGON-curved-mixture-0057 | 47459.919 |
+| R4-PARAGON-stress1-ordinal-0056 | 47791.327 |
 | R4-LOOK-policy-direct-fixed | 928.432 |
 | R4-LOOK-policy-flex-fixed | 1503.222 |
 | R4-LOOK-policy-flex-path | 5313.072 |
@@ -336,4 +340,4 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-curved-simplex-0056-repair1 | 3.231 |
 | R4-PARAGON-curved-mixture-0056-repair1 | 4.259 |
 
-Plan-to-claim waiting sums to 312.45013 hours across started attempts. The upper bound on eligible idle time is **1.10627 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Plan-to-claim waiting sums to 338.90881 hours across started attempts. The upper bound on eligible idle time is **1.10667 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
