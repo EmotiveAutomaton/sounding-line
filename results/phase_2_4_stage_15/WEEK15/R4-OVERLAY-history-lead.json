@@ -1,0 +1,118 @@
+{
+  "unit": "R4-OVERLAY-history-lead",
+  "attempt": "R4-OVERLAY-history-lead",
+  "completed": "2026-12-21T18:38:29.092389+00:00",
+  "terminal_sha256": "faa61b9f1ba3de23e9eebfefb8bfe46ebedcb85da56c11cba2ec696a118ea8b2",
+  "result_sha256": "b80913092c33c71532fc4d519fd5a122dbf9e9ff6550071ced03046133a549ae",
+  "review_sha256": "45a0abacce6224aaa51cf65b03fd56637762bc5c5461d5bdcedec6946d2667ec",
+  "cost_cpu_seconds": 211.421875,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "All advantage over donor": [
+        -1.1816348661001168e-05,
+        1.0427587503231027e-05
+      ],
+      "All personal gain": [
+        -8.934363405684739e-06,
+        1.8740175957011651e-06
+      ],
+      "Opposed advantage over donor": [
+        -0.00012094311006984493,
+        1.3535537999904538e-05
+      ],
+      "Opposed personal gain": [
+        -6.925262051755866e-05,
+        -2.9117614297136396e-06
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.",
+    "method": "Select short or long history and regularization in nested player folds. Refit the donor pool and compare all and opposed decisions on the lead window. Recompute 2,000 player resamples.",
+    "question": "Does an independent implementation recover the Week 14 OVERLAY-history-lead comparison?",
+    "reading": "Description",
+    "reference": "ec952830b5c6eb62768f0d9dcd8027f7be25a33aa743c35f14bfaa4cf99f7400",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Players",
+        4240,
+        "players"
+      ],
+      [
+        "Decisions",
+        359227,
+        "decisions"
+      ],
+      [
+        "Opposed nonzero shocks",
+        27331,
+        "decisions"
+      ],
+      [
+        "Full history selected",
+        5,
+        "folds"
+      ],
+      [
+        "All contributors",
+        4240,
+        "players"
+      ],
+      [
+        "Opposed contributors",
+        777,
+        "players"
+      ],
+      [
+        "All personal gain",
+        -3.558661430262137e-06,
+        "nats per decision"
+      ],
+      [
+        "All advantage over donor",
+        -5.136159256662633e-07,
+        "nats per decision"
+      ],
+      [
+        "Opposed personal gain",
+        -3.567368407321651e-05,
+        "nats per decision"
+      ],
+      [
+        "Opposed advantage over donor",
+        -5.399366974612281e-05,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Returning players with at least four plays in the archived game projection.",
+    "sizes": {
+      "All advantage over donor": 4240,
+      "All personal gain": 4240,
+      "Opposed advantage over donor": 777,
+      "Opposed personal gain": 777
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_overlay.py": "f701430eedb33ab43cd9d625690f5059748f09deb47d6b7e357fac45191f8aba",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_FEEDBACK.md": "7e433dec8459937aee35ce0eb872bc4e3ef899bad4ca24b9b127083366c6cfad",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

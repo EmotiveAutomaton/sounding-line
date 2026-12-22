@@ -108047,4 +108047,1087 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
 
 R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-displacement-recovery.md).
+
+### S15-W15-R4-PARAGON-rank1-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 197 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-ordinal-0057.md).
+
+### S15-W15-R4-PARAGON-rank1-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 33 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-mixture-0056.md).
+
+### S15-W15-R4-PARAGON-rank1-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-simplex-0056.md).
+
+### S15-W15-R4-PARAGON-rank1-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 5 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-centers-0057.md).
+
+### S15-W15-R4-PARAGON-rank1-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-factors-0057.md).
+
+### S15-W15-R4-LOOK-policy-direct-fixed
+
+Does an independent implementation recover the Week 14 LOOK-policy-direct-fixed comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Recreate 20 panels by the direct policy on fixed paths. Refit the two views at 25 crossed folds. Check within-panel calls and panel-level intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Completed panels | 20 |  panels |
+| Source trials per panel | 2500 |  trials |
+| revealed action person screens | 0 |  panels |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-policy-direct-fixed.md).
+
+### S15-W15-R4-LOOK-policy-flex-fixed
+
+Does an independent implementation recover the Week 14 LOOK-policy-flex-fixed comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Recreate 20 panels by the flex policy on fixed paths. Refit the two views at 25 crossed folds. Check within-panel calls and panel-level intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Completed panels | 20 |  panels |
+| Source trials per panel | 2500 |  trials |
+| revealed action person screens | 0 |  panels |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-policy-flex-fixed.md).
+
+### S15-W15-R4-PARAGON-rank1-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 196 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-mixture-0057.md).
+
+### S15-W15-R4-PARAGON-rank2-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-centers-0056.md).
+
+### S15-W15-R4-PARAGON-rank2-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-factors-0056.md).
+
+### S15-W15-R4-PARAGON-rank2-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 38 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-ordinal-0056.md).
+
+### S15-W15-R4-LOOK-policy-flex-path
+
+Does an independent implementation recover the Week 14 LOOK-policy-flex-path comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Recreate 20 panels by the flex policy on path paths. Refit the two views at 25 crossed folds. Check within-panel calls and panel-level intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Completed panels | 20 |  panels |
+| Source trials per panel | 2500 |  trials |
+| revealed action person screens | 0 |  panels |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-policy-flex-path.md).
+
+### S15-W15-R4-PARAGON-rank1-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank1-simplex-0057.md).
+
+### S15-W15-R4-PARAGON-rank2-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 28 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-mixture-0056.md).
+
+### S15-W15-R4-PARAGON-rank2-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-centers-0057.md).
+
+### S15-W15-R4-PARAGON-rank2-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-factors-0057.md).
+
+### S15-W15-R4-PARAGON-rank2-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 10 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-ordinal-0057.md).
+
+### S15-W15-R4-PARAGON-rank2-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-simplex-0056.md).
+
+### S15-W15-R4-PARAGON-rank2-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 111 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-mixture-0057.md).
+
+### S15-W15-R4-PARAGON-separated-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-ordinal-0056.md).
+
+### S15-W15-R4-LOOK-switch
+
+Does an independent implementation recover the Week 14 LOOK-switch comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Check revealed decisions under joint exclusion. Compare masked conditional logits, with separate participant and task draws. Add one disclosure value.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Stop | 1535 |  choices |
+| Same cell | 4602 |  choices |
+| Other cell in same option | 1366 |  choices |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-switch.md).
+
+### S15-W15-R4-OVERLAY-displacement-short
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-short comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the short window. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| People | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Adverse | 99599 |  decisions |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-displacement-short.md).
+
+### S15-W15-R4-OVERLAY-game
+
+Does an independent implementation recover the Week 14 OVERLAY-game comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Reconstruct the early and replacement intercepts separately within each split. Compare the shared, personal and matched interaction across all but the opening choice of each later play. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Returning players evaluated | 4240 |  players |
+| Plays from fourth onward | 21131 |  plays |
+| Within-play lag-one evaluations | 612799 |  choices |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-game.md).
+
+### S15-W15-R4-OVERLAY-history-lead
+
+Does an independent implementation recover the Week 14 OVERLAY-history-lead comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Select short or long history and regularization in nested player folds. Refit the donor pool and compare all and opposed decisions on the lead window. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Opposed nonzero shocks | 27331 |  decisions |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-history-lead.md).
+
+### S15-W15-R4-PARAGON-rank2-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-rank2-simplex-0057.md).
+
+### S15-W15-R4-PARAGON-separated-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-factors-0056.md).
+
+### S15-W15-R4-PARAGON-separated-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 200 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-mixture-0056.md).
+
+### S15-W15-R4-LOOK-two-resolved-joint
+
+Does an independent implementation recover the Week 14 LOOK-two-resolved-joint comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Check resolved decisions under joint exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Stop | 1519 |  choices |
+| Repeat payment | 0 |  choices |
+| Other cell same option | 1333 |  choices |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-two-resolved-joint.md).
+
+### S15-W15-R4-LOOK-two-resolved-person
+
+Does an independent implementation recover the Week 14 LOOK-two-resolved-person comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Check resolved decisions under person exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Stop | 1519 |  choices |
+| Repeat payment | 0 |  choices |
+| Other cell same option | 1333 |  choices |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-two-resolved-person.md).
+
+### S15-W15-R4-LOOK-two-resolved-task
+
+Does an independent implementation recover the Week 14 LOOK-two-resolved-task comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Check resolved decisions under task exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Stop | 1519 |  choices |
+| Repeat payment | 0 |  choices |
+| Other cell same option | 1333 |  choices |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-two-resolved-task.md).
+
+### S15-W15-R4-LOOK-two-revealed-joint
+
+Does an independent implementation recover the Week 14 LOOK-two-revealed-joint comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Check revealed decisions under joint exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Stop | 1535 |  choices |
+| Repeat payment | 4602 |  choices |
+| Other cell same option | 1366 |  choices |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-two-revealed-joint.md).
+
+### S15-W15-R4-LOOK-two-revealed-person
+
+Does an independent implementation recover the Week 14 LOOK-two-revealed-person comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Check revealed decisions under person exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Stop | 1535 |  choices |
+| Repeat payment | 4602 |  choices |
+| Other cell same option | 1366 |  choices |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-two-revealed-person.md).
+
+### S15-W15-R4-OVERLAY-history-short
+
+Does an independent implementation recover the Week 14 OVERLAY-history-short comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Select short or long history and regularization in nested player folds. Refit the donor pool and compare all and opposed decisions on the short window. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 1 |  quantities |
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Opposed nonzero shocks | 28084 |  decisions |
+
+Description. Independent reconstruction differs from the original. Both records are retained and the comparison is held for diagnosis. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Quarantine. First discrepancy at Opposed advantage over donor. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-history-short.md).
+
+### S15-W15-R4-PARAGON-separated-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 147 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-centers-0056.md).
+
+### S15-W15-R4-PARAGON-separated-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-simplex-0056.md).
+
+### S15-W15-R4-LOOK-two-revealed-task
+
+Does an independent implementation recover the Week 14 LOOK-two-revealed-task comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Check revealed decisions under task exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Stop | 1535 |  choices |
+| Repeat payment | 4602 |  choices |
+| Other cell same option | 1366 |  choices |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-LOOK-two-revealed-task.md).
+
+### S15-W15-R4-OVERLAY-placebo-lead
+
+Does an independent implementation recover the Week 14 OVERLAY-placebo-lead comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Select short or long history and regularization in nested player folds. Refit the donor pool and compare all and opposed decisions on the lead window. Use independent seeded signs on eligible gambles. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Players | 4240 |  players |
+| Decisions | 359227 |  decisions |
+| Opposed nonzero shocks | 27331 |  decisions |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-placebo-lead.md).
+
+### S15-W15-R4-OVERLAY-retention-lead
+
+Does an independent implementation recover the Week 14 OVERLAY-retention-lead comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Choose a penalty on training players, predict fourth-play return from the first three plays, and bootstrap both the observed and inverse-probability weighted contrasts. Recompute 2,000 player resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Three plays available | 7234 |  players |
+| Returned | 4240 |  players |
+| Fourth play decisions | 72080 |  decisions |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-retention-lead.md).
+
+### S15-W15-R4-PARAGON-separated-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 200 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-factors-0057.md).
+
+### S15-W15-R4-PARAGON-separated-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-ordinal-0057.md).
+
+### S15-W15-R4-PARAGON-overlap-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-ordinal-0056.md).
+
+### S15-W15-R4-PARAGON-separated-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 200 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-mixture-0057.md).
+
+### S15-W15-R4-OVERLAY-stack-edits
+
+Does an independent implementation recover the Week 14 OVERLAY-stack-edits comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Take the first untied body revision per post and split each history in thirds. After opposite majorities measure the return to the first style, also within calendar quarter and length band. Use 2,000 editor resamples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| All retained edits | 759354 |  edits |
+| Type five revisions | 604398 |  edits |
+| Type five editors | 54074 |  site editors |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. These logs cannot recover the reason for an edit or identify unchosen opportunities. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-stack-edits.md).
+
+### S15-W15-R4-OVERLAY-writing-spaced
+
+Does an independent implementation recover the Week 14 OVERLAY-writing-spaced comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Select strictly disjoint openings within and between sessions, preserving only unique session times across sessions. Average returns after a reversal by writer and match on option count and draft length. Use 2,000 writer draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Original menus | 16855 |  menus |
+| Spaced menus | 8793 |  menus |
+| Bypassed menus | 8062 |  menus |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Uptake need not imply endorsement. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-OVERLAY-writing-spaced.md).
+
+### S15-W15-R4-PARAGON-overlap-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-mixture-0056.md).
+
+### S15-W15-R4-PARAGON-separated-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-centers-0057.md).
+
+### S15-W15-R4-PARAGON-separated-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-separated-simplex-0057.md).
+
+### S15-W15-R4-SPOTLIGHT-writing-history
+
+Does an independent implementation recover the Week 14 SPOTLIGHT-writing-history comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Exclude any resolution at or after the opening. Compare the visible terms with a four-class model adding earlier handling counts and last response in two five-fold writer splits. Resample the first split. Use 2,000 writer draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Menus | 16855 |  menus |
+| Sessions | 1399 |  sessions |
+| Writers | 61 |  writers |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. Uptake need not imply endorsement. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-SPOTLIGHT-writing-history.md).
+
+### S15-W15-R4-PARAGON-overlap-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-centers-0056.md).
+
+### S15-W15-R4-PARAGON-overlap-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-ordinal-0057.md).
+
+### S15-W15-R4-PARAGON-overlap-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-simplex-0056.md).
+
+### S15-W15-R4-PARAGON-overlap-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-factors-0056.md).
+
+### S15-W15-R4-PARAGON-overlap-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-mixture-0057.md).
+
+### S15-W15-R4-PARAGON-acts
+
+Does an independent implementation recover the Week 14 PARAGON-acts comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Reconstruct UTC submission order. Predict the next interaction with and without activity, relationship and help categories. Draw held-participant means 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Eligible | 25430 |  prompts |
+| Respondents | 1787 |  people |
+| Next interaction | 16990 |  reports |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-acts.md).
+
+### S15-W15-R4-PARAGON-curved-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-curved-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-curved-ordinal-0056.md).
+
+### S15-W15-R4-PARAGON-overlap-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-factors-0057.md).
+
+### S15-W15-R4-PARAGON-overlap-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-overlap-simplex-0057.md).
 <!-- End Week 15 evidence -->

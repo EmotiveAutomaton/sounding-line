@@ -1,0 +1,128 @@
+{
+  "unit": "R4-LOOK-two-resolved-task",
+  "attempt": "R4-LOOK-two-resolved-task",
+  "completed": "2026-12-21T18:56:41.053968+00:00",
+  "terminal_sha256": "d6a71b3ece3df2c4563becf32c7c7617c7e4c40271f5eb7dc80a0ff8f793b9ce",
+  "result_sha256": "c4cfc4696dde41e42454d255a318fdf67a5aa18171704c56d78f78e67877fff6",
+  "review_sha256": "309b1568b5d586643fc1e73249d99eb3b38cc0436638bd837ca7c202cafcef0b",
+  "cost_cpu_seconds": 35.328125,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Action by person gain": [
+        -0.0003963237725113825,
+        0.0028518443971899945
+      ],
+      "Action by task gain": [
+        -0.001318980382104676,
+        0.0008939718694866269
+      ],
+      "Switch given continuation by person gain": [
+        -0.00011345262560037327,
+        0.000489116585289116
+      ],
+      "Switch given continuation by task gain": [
+        1.3649628704135437e-05,
+        0.0005714318907177385
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.",
+    "method": "Check resolved decisions under task exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design.",
+    "question": "Does an independent implementation recover the Week 14 LOOK-two-resolved-task comparison?",
+    "reading": "Description",
+    "reference": "6a7dcc5b2ee2391578f2e679f3b657839f6300a8a758206e1a7b434bb81f77c7",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Stop",
+        1519,
+        "choices"
+      ],
+      [
+        "Repeat payment",
+        0,
+        "choices"
+      ],
+      [
+        "Other cell same option",
+        1333,
+        "choices"
+      ],
+      [
+        "Other option",
+        3968,
+        "choices"
+      ],
+      [
+        "All trials",
+        2500,
+        "trials"
+      ],
+      [
+        "Trials reaching view",
+        1535,
+        "trials"
+      ],
+      [
+        "Held actions",
+        6820,
+        "decisions"
+      ],
+      [
+        "Test groups",
+        5,
+        "folds"
+      ],
+      [
+        "Action by person gain",
+        0.0010354645318145274,
+        "nats per decision"
+      ],
+      [
+        "Action by task gain",
+        -0.0003040875840729485,
+        "nats per decision"
+      ],
+      [
+        "Switch given continuation by person gain",
+        0.00019763099589093598,
+        "nats per decision"
+      ],
+      [
+        "Switch given continuation by task gain",
+        0.000284566726063671,
+        "nats per decision"
+      ]
+    ],
+    "sample": "Experiment 5. Reconstruct random-price trials and all earlier payment history from the source archive.",
+    "sizes": {
+      "Action by person gain": 183,
+      "Action by task gain": 776,
+      "Switch given continuation by person gain": 175,
+      "Switch given continuation by task gain": 726
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_look.py": "7b0baea46ad2498d634f37dac6174283d5664b3e8bbbd7d093f16571b5077e5b",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_SEARCH.md": "031e4a0af88c3fe6a9595e7eeda05c39abafca214494eb10a040a00eaa87a21f",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

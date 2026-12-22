@@ -591,3 +591,459 @@ Does an independent implementation recover the Week 14 OVERLAY-displacement-reco
 Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the recovery window. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
 
 [Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-displacement-recovery.md) · [Receipt](R4-OVERLAY-displacement-recovery.json)
+
+### S15-W15-R4-PARAGON-rank1-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-ordinal-0057.md) · [Receipt](R4-PARAGON-rank1-ordinal-0057.json)
+
+### S15-W15-R4-PARAGON-rank1-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-mixture-0056.md) · [Receipt](R4-PARAGON-rank1-mixture-0056.json)
+
+### S15-W15-R4-PARAGON-rank1-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-simplex-0056.md) · [Receipt](R4-PARAGON-rank1-simplex-0056.json)
+
+### S15-W15-R4-PARAGON-rank1-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-centers-0057.md) · [Receipt](R4-PARAGON-rank1-centers-0057.json)
+
+### S15-W15-R4-PARAGON-rank1-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-factors-0057.md) · [Receipt](R4-PARAGON-rank1-factors-0057.json)
+
+### S15-W15-R4-LOOK-policy-direct-fixed
+
+Does an independent implementation recover the Week 14 LOOK-policy-direct-fixed comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Recreate 20 panels by the direct policy on fixed paths. Refit the two views at 25 crossed folds. Check within-panel calls and panel-level intervals. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-policy-direct-fixed.md) · [Receipt](R4-LOOK-policy-direct-fixed.json)
+
+### S15-W15-R4-LOOK-policy-flex-fixed
+
+Does an independent implementation recover the Week 14 LOOK-policy-flex-fixed comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Recreate 20 panels by the flex policy on fixed paths. Refit the two views at 25 crossed folds. Check within-panel calls and panel-level intervals. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-policy-flex-fixed.md) · [Receipt](R4-LOOK-policy-flex-fixed.json)
+
+### S15-W15-R4-PARAGON-rank1-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-mixture-0057.md) · [Receipt](R4-PARAGON-rank1-mixture-0057.json)
+
+### S15-W15-R4-PARAGON-rank2-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-centers-0056.md) · [Receipt](R4-PARAGON-rank2-centers-0056.json)
+
+### S15-W15-R4-PARAGON-rank2-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-factors-0056.md) · [Receipt](R4-PARAGON-rank2-factors-0056.json)
+
+### S15-W15-R4-PARAGON-rank2-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-ordinal-0056.md) · [Receipt](R4-PARAGON-rank2-ordinal-0056.json)
+
+### S15-W15-R4-LOOK-policy-flex-path
+
+Does an independent implementation recover the Week 14 LOOK-policy-flex-path comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Recreate 20 panels by the flex policy on path paths. Refit the two views at 25 crossed folds. Check within-panel calls and panel-level intervals. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-policy-flex-path.md) · [Receipt](R4-LOOK-policy-flex-path.json)
+
+### S15-W15-R4-PARAGON-rank1-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank1-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank1-simplex-0057.md) · [Receipt](R4-PARAGON-rank1-simplex-0057.json)
+
+### S15-W15-R4-PARAGON-rank2-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-mixture-0056.md) · [Receipt](R4-PARAGON-rank2-mixture-0056.json)
+
+### S15-W15-R4-PARAGON-rank2-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-centers-0057.md) · [Receipt](R4-PARAGON-rank2-centers-0057.json)
+
+### S15-W15-R4-PARAGON-rank2-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-factors-0057.md) · [Receipt](R4-PARAGON-rank2-factors-0057.json)
+
+### S15-W15-R4-PARAGON-rank2-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-ordinal-0057.md) · [Receipt](R4-PARAGON-rank2-ordinal-0057.json)
+
+### S15-W15-R4-PARAGON-rank2-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-simplex-0056.md) · [Receipt](R4-PARAGON-rank2-simplex-0056.json)
+
+### S15-W15-R4-PARAGON-rank2-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-mixture-0057.md) · [Receipt](R4-PARAGON-rank2-mixture-0057.json)
+
+### S15-W15-R4-PARAGON-separated-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-ordinal-0056.md) · [Receipt](R4-PARAGON-separated-ordinal-0056.json)
+
+### S15-W15-R4-LOOK-switch
+
+Does an independent implementation recover the Week 14 LOOK-switch comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Check revealed decisions under joint exclusion. Compare masked conditional logits, with separate participant and task draws. Add one disclosure value. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-switch.md) · [Receipt](R4-LOOK-switch.json)
+
+### S15-W15-R4-OVERLAY-displacement-short
+
+Does an independent implementation recover the Week 14 OVERLAY-displacement-short comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Estimate recent policies from both plays and from each in turn. Compute five products before and after training-only adjustment. Contrast signs within player at the short window. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-displacement-short.md) · [Receipt](R4-OVERLAY-displacement-short.json)
+
+### S15-W15-R4-OVERLAY-game
+
+Does an independent implementation recover the Week 14 OVERLAY-game comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct the early and replacement intercepts separately within each split. Compare the shared, personal and matched interaction across all but the opening choice of each later play. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-game.md) · [Receipt](R4-OVERLAY-game.json)
+
+### S15-W15-R4-OVERLAY-history-lead
+
+Does an independent implementation recover the Week 14 OVERLAY-history-lead comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Select short or long history and regularization in nested player folds. Refit the donor pool and compare all and opposed decisions on the lead window. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-history-lead.md) · [Receipt](R4-OVERLAY-history-lead.json)
+
+### S15-W15-R4-PARAGON-rank2-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-rank2-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-rank2-simplex-0057.md) · [Receipt](R4-PARAGON-rank2-simplex-0057.json)
+
+### S15-W15-R4-PARAGON-separated-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-factors-0056.md) · [Receipt](R4-PARAGON-separated-factors-0056.json)
+
+### S15-W15-R4-PARAGON-separated-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-mixture-0056.md) · [Receipt](R4-PARAGON-separated-mixture-0056.json)
+
+### S15-W15-R4-LOOK-two-resolved-joint
+
+Does an independent implementation recover the Week 14 LOOK-two-resolved-joint comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Check resolved decisions under joint exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-two-resolved-joint.md) · [Receipt](R4-LOOK-two-resolved-joint.json)
+
+### S15-W15-R4-LOOK-two-resolved-person
+
+Does an independent implementation recover the Week 14 LOOK-two-resolved-person comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Check resolved decisions under person exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-two-resolved-person.md) · [Receipt](R4-LOOK-two-resolved-person.json)
+
+### S15-W15-R4-LOOK-two-resolved-task
+
+Does an independent implementation recover the Week 14 LOOK-two-resolved-task comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Check resolved decisions under task exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-two-resolved-task.md) · [Receipt](R4-LOOK-two-resolved-task.json)
+
+### S15-W15-R4-LOOK-two-revealed-joint
+
+Does an independent implementation recover the Week 14 LOOK-two-revealed-joint comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Check revealed decisions under joint exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-two-revealed-joint.md) · [Receipt](R4-LOOK-two-revealed-joint.json)
+
+### S15-W15-R4-LOOK-two-revealed-person
+
+Does an independent implementation recover the Week 14 LOOK-two-revealed-person comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Check revealed decisions under person exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-two-revealed-person.md) · [Receipt](R4-LOOK-two-revealed-person.json)
+
+### S15-W15-R4-OVERLAY-history-short
+
+Does an independent implementation recover the Week 14 OVERLAY-history-short comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Select short or long history and regularization in nested player folds. Refit the donor pool and compare all and opposed decisions on the short window. Recompute 2,000 player resamples. Quarantine. First discrepancy at Opposed advantage over donor. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-history-short.md) · [Receipt](R4-OVERLAY-history-short.json)
+
+### S15-W15-R4-PARAGON-separated-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-centers-0056.md) · [Receipt](R4-PARAGON-separated-centers-0056.json)
+
+### S15-W15-R4-PARAGON-separated-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-separated-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-simplex-0056.md) · [Receipt](R4-PARAGON-separated-simplex-0056.json)
+
+### S15-W15-R4-LOOK-two-revealed-task
+
+Does an independent implementation recover the Week 14 LOOK-two-revealed-task comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Check revealed decisions under task exclusion. Compare masked conditional logits, with separate participant and task draws. Add the independently enumerated premium of an optional second disclosure after projecting on the training design. Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-LOOK-two-revealed-task.md) · [Receipt](R4-LOOK-two-revealed-task.json)
+
+### S15-W15-R4-OVERLAY-placebo-lead
+
+Does an independent implementation recover the Week 14 OVERLAY-placebo-lead comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Select short or long history and regularization in nested player folds. Refit the donor pool and compare all and opposed decisions on the lead window. Use independent seeded signs on eligible gambles. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-placebo-lead.md) · [Receipt](R4-OVERLAY-placebo-lead.json)
+
+### S15-W15-R4-OVERLAY-retention-lead
+
+Does an independent implementation recover the Week 14 OVERLAY-retention-lead comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Choose a penalty on training players, predict fourth-play return from the first three plays, and bootstrap both the observed and inverse-probability weighted contrasts. Recompute 2,000 player resamples. Support, signs and rounded interval estimates agree. Return is selective and donor fits share players. A lead uses information unavailable at choice time. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-retention-lead.md) · [Receipt](R4-OVERLAY-retention-lead.json)
+
+### S15-W15-R4-PARAGON-separated-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-factors-0057.md) · [Receipt](R4-PARAGON-separated-factors-0057.json)
+
+### S15-W15-R4-PARAGON-separated-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-ordinal-0057.md) · [Receipt](R4-PARAGON-separated-ordinal-0057.json)
+
+### S15-W15-R4-PARAGON-overlap-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-ordinal-0056.md) · [Receipt](R4-PARAGON-overlap-ordinal-0056.json)
+
+### S15-W15-R4-PARAGON-separated-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-mixture-0057.md) · [Receipt](R4-PARAGON-separated-mixture-0057.json)
+
+### S15-W15-R4-OVERLAY-stack-edits
+
+Does an independent implementation recover the Week 14 OVERLAY-stack-edits comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Take the first untied body revision per post and split each history in thirds. After opposite majorities measure the return to the first style, also within calendar quarter and length band. Use 2,000 editor resamples. Support, signs and rounded interval estimates agree. These logs cannot recover the reason for an edit or identify unchosen opportunities. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-stack-edits.md) · [Receipt](R4-OVERLAY-stack-edits.json)
+
+### S15-W15-R4-OVERLAY-writing-spaced
+
+Does an independent implementation recover the Week 14 OVERLAY-writing-spaced comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Select strictly disjoint openings within and between sessions, preserving only unique session times across sessions. Average returns after a reversal by writer and match on option count and draft length. Use 2,000 writer draws. Support, signs and rounded interval estimates agree. Uptake need not imply endorsement. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-OVERLAY-writing-spaced.md) · [Receipt](R4-OVERLAY-writing-spaced.json)
+
+### S15-W15-R4-PARAGON-overlap-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-mixture-0056.md) · [Receipt](R4-PARAGON-overlap-mixture-0056.json)
+
+### S15-W15-R4-PARAGON-separated-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-centers-0057.md) · [Receipt](R4-PARAGON-separated-centers-0057.json)
+
+### S15-W15-R4-PARAGON-separated-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-separated-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-separated-simplex-0057.md) · [Receipt](R4-PARAGON-separated-simplex-0057.json)
+
+### S15-W15-R4-SPOTLIGHT-writing-history
+
+Does an independent implementation recover the Week 14 SPOTLIGHT-writing-history comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Exclude any resolution at or after the opening. Compare the visible terms with a four-class model adding earlier handling counts and last response in two five-fold writer splits. Resample the first split. Use 2,000 writer draws. Support, signs and rounded interval estimates agree. Uptake need not imply endorsement. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-SPOTLIGHT-writing-history.md) · [Receipt](R4-SPOTLIGHT-writing-history.json)
+
+### S15-W15-R4-PARAGON-overlap-centers-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-centers-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-centers-0056.md) · [Receipt](R4-PARAGON-overlap-centers-0056.json)
+
+### S15-W15-R4-PARAGON-overlap-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-ordinal-0057.md) · [Receipt](R4-PARAGON-overlap-ordinal-0057.json)
+
+### S15-W15-R4-PARAGON-overlap-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-simplex-0056.md) · [Receipt](R4-PARAGON-overlap-simplex-0056.json)
+
+### S15-W15-R4-PARAGON-overlap-factors-0056
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-factors-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-factors-0056.md) · [Receipt](R4-PARAGON-overlap-factors-0056.json)
+
+### S15-W15-R4-PARAGON-overlap-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-mixture-0057.md) · [Receipt](R4-PARAGON-overlap-mixture-0057.json)
+
+### S15-W15-R4-PARAGON-acts
+
+Does an independent implementation recover the Week 14 PARAGON-acts comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Reconstruct UTC submission order. Predict the next interaction with and without activity, relationship and help categories. Draw held-participant means 2,000 times. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-acts.md) · [Receipt](R4-PARAGON-acts.json)
+
+### S15-W15-R4-PARAGON-curved-ordinal-0056
+
+Does an independent implementation recover the Week 14 PARAGON-curved-ordinal-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-curved-ordinal-0056.md) · [Receipt](R4-PARAGON-curved-ordinal-0056.json)
+
+### S15-W15-R4-PARAGON-overlap-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-factors-0057.md) · [Receipt](R4-PARAGON-overlap-factors-0057.json)
+
+### S15-W15-R4-PARAGON-overlap-simplex-0057
+
+Does an independent implementation recover the Week 14 PARAGON-overlap-simplex-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-overlap-simplex-0057.md) · [Receipt](R4-PARAGON-overlap-simplex-0057.json)

@@ -259,14 +259,55 @@ def repairs():
         w.require(t['cost_sha256']==filehash(p.parent/'COST.json') and t['review']==read(p.parent/'RESERVATION.json')['review']['hash'],'Failed receipt')
         reasons={'CALLOUT-revert':'Use the site label in the owner key.','COOL-edits':'Use the site label in the owner key.',
             'ARROW-tally':'Pass the row axis by keyword to the questionnaire check.',
+            'R4-PARAGON-overlap-centers-0057':(
+                'Windows denied replacement of the progress file. All 128 saved worlds passed '
+                'the input, index and checksum checks. Reuse them and compute the remaining 72.'),
             'CALLOUT-horizon':'Read 9,989 continuing decisions from the bind. The original constant was off by one.'}
         reason='Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis.' if '-half-' in u else reasons.get(u,'See operator review.')
         if u.startswith('R4-DYAD'):reason='The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt.'
-        status='Complete' if w.completed(u) else 'Running' if (w.RAW/(u+'-repair1')/'PROGRESS.json').is_file() else 'Held'
-        failed.append(f"| {p.parent.name} | {cost['cpu_seconds']:.4f} | {filehash(p)} | {reason} | {status} |")
+        repair=w.RAW/(u+'-repair1')
+        if w.completed(u):
+            status='Complete'
+        elif (repair/'FAILED.json').is_file():
+            status='Held'
+        elif (repair/'START.json').is_file() or (repair/'PROGRESS.json').is_file():
+            status='Running'
+        elif (repair/'RESERVATION.json').is_file():
+            status='Queued'
+        else:
+            status='Held'
+        charge=f"{cost['cpu_seconds']:.4f}"
+        if cost.get('incident')=='outage-20261221':
+            w.require(t.get('environmental') and cost.get('lower_bound') and not cost['native_exit_meter'],'Outage receipt')
+            charge='≥ '+charge if cost['cpu_seconds'] else 'Unknown'
+            reason=(f"Power interruption. Reuse {cost['checkpoint_count']} validated simulations. "
+                    f"Quarantined {cost['quarantined']} zero-filled files.")
+        failed.append(f"| {p.parent.name} | {charge} | {filehash(p)} | {reason} | {status} |")
     return ['','## Failed attempts and recoveries','',
         'Every failed attempt retains its own cost and terminal. A repair uses a separate review and directory.','',
         '| Attempt | CPU seconds | Terminal SHA-256 | Fix | Repair |','|---|---:|---|---|---|',*failed]
+
+def interruption_note():
+    rows=[read(p) for p in w.RAW.glob('*/COST.json')]
+    rows=[z for z in rows if z.get('incident')=='outage-20261221']
+    if not rows:return []
+    retained=sum(z['checkpoint_count'] for z in rows)
+    damaged=sum(z['quarantined'] for z in rows)
+    known=sum(z['cpu_seconds'] for z in rows)
+    w.require((len(rows),retained,damaged)==(5,434,12),'Check outage inventory')
+    return ['','## December 21 power interruption','',
+        'The last surviving worker update was at 13:31:35 Pacific. Windows restarted at 18:18:15. '
+        'The exact shutdown time is unknown. All 130 completed runs passed receipt checks. '
+        'The five interrupted attempts resumed under separate reviews at 18:30:49 to 18:30:53 Pacific. '
+        'All 434 intact checkpoints matched the originals after transfer. Three zero-filled checkpoints '
+        'were regenerated from the original inputs and seeds. Nine zero-filled progress files were also '
+        'quarantined. The original files and interruption receipts remain local. These are continuations '
+        'of the same five units. They add no comparisons.','',
+        f'The interrupted workers had used at least {known:.4f} CPU seconds. Four retained a CPU sample. '
+        'One retained none. No exit meter survived for these workers or their supervisors. '
+        'The totals include the surviving lower bounds and separate charges for the new attempts. '
+        'Power loss left the remaining CPU use unknown. The idle estimate counts the full interval '
+        'from reboot through each new slot claim as potential idle time.']
 
 def running_replays():
     states={}
@@ -334,7 +375,12 @@ def idle_bound(end):
         start=root/'START.json' if read(reserv).get('edition')=='B' else reserv
         cost=root/'COST.json'
         claim=min(end,instant(read(start))) if start.exists() else end
-        finish=min(end,instant(read(cost))) if cost.exists() else end
+        # For an interrupted lease, count possible idle time from boot, not
+        # from the later manual settlement or an invented process exit.
+        receipt=read(cost) if cost.exists() else {}
+        finish=min(end,instant(receipt)) if receipt else end
+        if receipt.get('incident')=='outage-20261221':
+            finish=min(finish,datetime.fromisoformat(receipt['boot_utc']).timestamp())
         periods.append((queued,claim,finish))
     return slot_bound(periods,q.REG['max_workers'])
 
@@ -377,6 +423,15 @@ def roster(recs):
     replay_table=replay_lines(recs,active,ready)
     alln=len(NAMED)+len(r4)
     total=len(recs)+len(closed_rows)
+    dry_since=None
+    if total==alln:
+        from tools import week15_exchange as exchange_close
+        previous=w.STATE/'CURRENT.json'
+        prior=read(previous) if previous.is_file() else {}
+        dry_since=prior.get('dry_since') or stamp
+        manifest=exchange_close.OUT/'manifest.json'
+        if manifest.is_file():dry_since=read(manifest)['utc']
+        exchange_close.file_close(dry_since,tuple(NAMED)+tuple(REPLAYS),recs,closed_rows,REPLAYS,q.REG['head'])
     elapsed=(end-q.REG['start_epoch'])/3600
     cost,checks=q.usage()
     notices={}
@@ -388,7 +443,7 @@ def roster(recs):
             unit=line.split('|')[1].strip().removeprefix('W15-')
             if unit in notices:v[i]=line[:-1]+' '+notices[unit]+' |'
     lines=['# Week 15 · Bargaining, marked choices and diary timing','',
-       'Issue B · '+str(len(ready))+' qualified units waiting and '+str(len(active))+' active at the filing snapshot. '+('The ready list and reserve are empty as of '+stamp+'.' if total==alln else 'Reserve work remains.'),
+       'Issue B · '+str(len(ready))+' qualified units waiting and '+str(len(active))+' active at the filing snapshot. '+('The ready list and reserve are empty as of '+dry_since+'.' if total==alln else 'Reserve work remains.'),
        '',f'{stamp} · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)',
        '',f'**{main}/{len(w.MAIN)} main units ({100*main/len(w.MAIN):.1f}%)** with this release. Including {len(rs)} named reserve runs and {len(r4)} independent replays gives **{total}/{alln} ({100*total/alln:.1f}%)**. These counts include {len(closed_rows)} formal closures. Only a verified remote report counts as a published result.',
        '', '## Unit status','', '| Unit | State | Evidence or owner and next action |','|---|---|---|',*table,
@@ -412,15 +467,20 @@ def roster(recs):
        f'T0 was 12:20:18 UTC on December 21. The first {len(recs)} completed runs took {elapsed:.2f} elapsed hours including implementation, or {len(recs)/elapsed:.1f} units per hour. Settled attempts and recorded overhead total {cost:.2f} CPU-seconds, including {checks:.2f} for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.',
        '', 'The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. All 128 independent replays have passed their constructed checks. Their scope includes 70 simulated searches, bargaining, diary transfers, choice models, game histories and writing. A disagreement with the frozen table requires diagnosis even after the audit is filed.',
        '', 'The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21_B.md#4-opens-when) remain separate from the registered roster. The five CPU workers share slots with other projects.',
-       '', 'File each protected contrast with its control and independent check. The closing exchange follows the last recorded disposition and the end of the ordered reserve.']
+       '', ('[Closing exchange](NS1/S/dec21a/02-close/INDEX.md) · The reserve is complete.' if dry_since else
+            'File each protected contrast with its control and independent check. The closing exchange follows the last recorded disposition and the end of the ordered reserve.')]
     if 'ARROW-tally' in recs:
         lines.extend(['','The [joint trait tally](r48/W15-ARROW-tally.md) covers fourteen fitted tables and 200 joint shuffles. It is a description outside the six protected contrasts.'])
+    incident=interruption_note()
+    if incident:
+        lines.extend(['','The power interruption left gaps in the CPU meters. Both totals are lower bounds. '
+                     'See the [recovery record](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md#december-21-power-interruption).'])
     write(RELEASE,lines)
     ops=['# Week 15 operating record','',stamp+' · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.',
         '', '## Completed attempts','', '| Unit | Native completion UTC | CPU seconds | Review SHA-256 |','|---|---|---:|---|']
     for u,r in recs.items():
         ops.append(f"| {u} | {r['completed']} | {r['cost_cpu_seconds']:.4f} | {r['review_sha256']} |")
-    ops+=repairs()
+    ops+=incident+repairs()
     ops+=['','## Admission latency','',
         'Each entry starts at the native plan timestamp. The time for attempted admissions includes rechecking identity and pins. The conservative upper bound charges all pre-claim waiting, including capacity waits, as potential idle time.',
         '', '| Unit | Plan to claim, seconds |','|---|---:|']
@@ -441,7 +501,7 @@ def roster(recs):
     ops.extend(['',f'Plan-to-claim waiting sums to {upper/3600:.5f} hours across started attempts. The upper bound on eligible idle time is **{idle:.5f} slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.'])
     write(OPS,ops)
     atomic(w.STATE/'CURRENT.json',dict(at=stamp,ready=ready,running=active,verified_local=list(recs),closures=closed_rows,
-        main=len(w.MAIN),main_resolved=main,total=alln,roster_dry=total==alln,dry_since=stamp if total==alln else None,r4=[r['week14'] for r in r4],pending_publication=True))
+        main=len(w.MAIN),main_resolved=main,total=alln,roster_dry=total==alln,dry_since=dry_since,r4=[r['week14'] for r in r4],pending_publication=True))
     print('Local',len(recs),'closed',len(closed_rows),'total',alln)
 
 def build():
@@ -466,6 +526,13 @@ def confirm():
     w.require(head==git('rev-parse','HEAD')==git('rev-parse','origin/main'),'Remote head changed')
     status=read(w.STATE/'CURRENT.json')
     paths=[rr.SPECS,rr.DIGEST,RELEASE,*NS.glob('*'),OPS,w.PUB/'METHODS.md',w.SHEET,q.SHEET,w.DESIGN/'REGISTRATION_B.md',w.DESIGN/'R4.csv']
+    if status['roster_dry']:
+        from tools import week15_exchange as exchange_close
+        payload=exchange_close.closing_bytes(status['dry_since'],status['closures'],q.REG['head'])
+        for name,data in payload.items():
+            path=exchange_close.OUT/name
+            w.require(path.read_bytes()==data,'Closing exchange changed')
+            paths.append(path)
     for u in status['verified_local']:
         p=w.PUB/(u+'.json')
         w.require(verify(u)==read(p),'Changed aggregate')

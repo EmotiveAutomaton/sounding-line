@@ -1,10 +1,10 @@
 # Week 15 · Bargaining, marked choices and diary timing
 
-Issue B · 102 qualified units waiting and 5 active at the filing snapshot. Reserve work remains.
+Issue B · 45 qualified units waiting and 5 active at the filing snapshot. Reserve work remains.
 
-2026-12-21T14:23:03.343521+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
+2026-12-22T02:39:57.898257+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
 
-**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **85/192 (44.3%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
+**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **142/192 (74.0%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
 
 ## Unit status
 
@@ -84,30 +84,30 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-DYAD-casino | Landed with this release | [Matched](r48/W15-R4-DYAD-casino.md) |
 | W15-R4-DYAD-frontier | Landed with this release | [Matched](r48/W15-R4-DYAD-frontier.md) |
 | W15-R4-DYAD-live-offers | Landed with this release | [Matched](r48/W15-R4-DYAD-live-offers.md) |
-| W15-R4-LOOK-policy-direct-fixed | Running | Workstation · Independent refit |
-| W15-R4-LOOK-policy-flex-fixed | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-LOOK-policy-flex-path | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-LOOK-switch | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-LOOK-two-resolved-joint | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-LOOK-two-resolved-person | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-LOOK-two-resolved-task | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-LOOK-two-revealed-joint | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-LOOK-two-revealed-person | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-LOOK-two-revealed-task | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-LOOK-policy-direct-fixed | Landed with this release | [Matched](r48/W15-R4-LOOK-policy-direct-fixed.md) |
+| W15-R4-LOOK-policy-flex-fixed | Landed with this release | [Matched](r48/W15-R4-LOOK-policy-flex-fixed.md) |
+| W15-R4-LOOK-policy-flex-path | Landed with this release | [Matched](r48/W15-R4-LOOK-policy-flex-path.md) |
+| W15-R4-LOOK-switch | Landed with this release | [Matched](r48/W15-R4-LOOK-switch.md) |
+| W15-R4-LOOK-two-resolved-joint | Landed with this release | [Matched](r48/W15-R4-LOOK-two-resolved-joint.md) |
+| W15-R4-LOOK-two-resolved-person | Landed with this release | [Matched](r48/W15-R4-LOOK-two-resolved-person.md) |
+| W15-R4-LOOK-two-resolved-task | Landed with this release | [Matched](r48/W15-R4-LOOK-two-resolved-task.md) |
+| W15-R4-LOOK-two-revealed-joint | Landed with this release | [Matched](r48/W15-R4-LOOK-two-revealed-joint.md) |
+| W15-R4-LOOK-two-revealed-person | Landed with this release | [Matched](r48/W15-R4-LOOK-two-revealed-person.md) |
+| W15-R4-LOOK-two-revealed-task | Landed with this release | [Matched](r48/W15-R4-LOOK-two-revealed-task.md) |
 | W15-R4-MEANING-edit-clock | Landed with this release | [Matched](r48/W15-R4-MEANING-edit-clock.md) |
 | W15-R4-OVERLAY-displacement-immediate | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-immediate.md) |
 | W15-R4-OVERLAY-displacement-lead | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-lead.md) |
 | W15-R4-OVERLAY-displacement-middle | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-middle.md) |
 | W15-R4-OVERLAY-displacement-recovery | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-recovery.md) |
-| W15-R4-OVERLAY-displacement-short | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-OVERLAY-game | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-OVERLAY-history-lead | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-OVERLAY-history-short | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-OVERLAY-placebo-lead | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-OVERLAY-retention-lead | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-OVERLAY-stack-edits | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-OVERLAY-writing-spaced | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-acts | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-OVERLAY-displacement-short | Landed with this release | [Matched](r48/W15-R4-OVERLAY-displacement-short.md) |
+| W15-R4-OVERLAY-game | Landed with this release | [Matched](r48/W15-R4-OVERLAY-game.md) |
+| W15-R4-OVERLAY-history-lead | Landed with this release | [Matched](r48/W15-R4-OVERLAY-history-lead.md) |
+| W15-R4-OVERLAY-history-short | Landed with this release | [Discrepancy held](r48/W15-R4-OVERLAY-history-short.md) |
+| W15-R4-OVERLAY-placebo-lead | Landed with this release | [Matched](r48/W15-R4-OVERLAY-placebo-lead.md) |
+| W15-R4-OVERLAY-retention-lead | Landed with this release | [Matched](r48/W15-R4-OVERLAY-retention-lead.md) |
+| W15-R4-OVERLAY-stack-edits | Landed with this release | [Matched](r48/W15-R4-OVERLAY-stack-edits.md) |
+| W15-R4-OVERLAY-writing-spaced | Landed with this release | [Matched](r48/W15-R4-OVERLAY-writing-spaced.md) |
+| W15-R4-PARAGON-acts | Landed with this release | [Matched](r48/W15-R4-PARAGON-acts.md) |
 | W15-R4-PARAGON-bridge-centers | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-bridge-factors | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-bridge-mixture | Runnable | Workstation · Reviewed and waiting for a shared slot |
@@ -118,15 +118,15 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-common | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-crossover-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-crossover-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-curved-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-centers-0056 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-curved-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-curved-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-factors-0056 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-curved-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-curved-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-mixture-0056 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-curved-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-curved-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-curved-ordinal-0056.md) |
 | W15-R4-PARAGON-curved-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-curved-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-curved-simplex-0056 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-curved-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-discover | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-factors-0056.md) |
@@ -135,46 +135,46 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-mixture-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-mixture-0057.md) |
 | W15-R4-PARAGON-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-ordinal-0056.md) |
 | W15-R4-PARAGON-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-ordinal-0057.md) |
-| W15-R4-PARAGON-overlap-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-overlap-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-overlap-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-centers-0056.md) |
+| W15-R4-PARAGON-overlap-centers-0057 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-overlap-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-factors-0056.md) |
+| W15-R4-PARAGON-overlap-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-factors-0057.md) |
+| W15-R4-PARAGON-overlap-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-mixture-0056.md) |
+| W15-R4-PARAGON-overlap-mixture-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-mixture-0057.md) |
+| W15-R4-PARAGON-overlap-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-ordinal-0056.md) |
+| W15-R4-PARAGON-overlap-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-ordinal-0057.md) |
+| W15-R4-PARAGON-overlap-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-simplex-0056.md) |
+| W15-R4-PARAGON-overlap-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-overlap-simplex-0057.md) |
 | W15-R4-PARAGON-rank1-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-centers-0056.md) |
-| W15-R4-PARAGON-rank1-centers-0057 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-rank1-centers-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-centers-0057.md) |
 | W15-R4-PARAGON-rank1-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-factors-0056.md) |
-| W15-R4-PARAGON-rank1-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank1-mixture-0056 | Running | Workstation · Independent refit |
-| W15-R4-PARAGON-rank1-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank1-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-factors-0057.md) |
+| W15-R4-PARAGON-rank1-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-mixture-0056.md) |
+| W15-R4-PARAGON-rank1-mixture-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-mixture-0057.md) |
 | W15-R4-PARAGON-rank1-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-ordinal-0056.md) |
-| W15-R4-PARAGON-rank1-ordinal-0057 | Running | Workstation · Independent refit |
-| W15-R4-PARAGON-rank1-simplex-0056 | Running | Workstation · Independent refit |
-| W15-R4-PARAGON-rank1-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-rank2-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-factors-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-mixture-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-mixture-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-ordinal-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-simplex-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-separated-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-rank1-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-ordinal-0057.md) |
+| W15-R4-PARAGON-rank1-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-simplex-0056.md) |
+| W15-R4-PARAGON-rank1-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank1-simplex-0057.md) |
+| W15-R4-PARAGON-rank2-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-centers-0056.md) |
+| W15-R4-PARAGON-rank2-centers-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-centers-0057.md) |
+| W15-R4-PARAGON-rank2-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-factors-0056.md) |
+| W15-R4-PARAGON-rank2-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-factors-0057.md) |
+| W15-R4-PARAGON-rank2-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-mixture-0056.md) |
+| W15-R4-PARAGON-rank2-mixture-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-mixture-0057.md) |
+| W15-R4-PARAGON-rank2-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-ordinal-0056.md) |
+| W15-R4-PARAGON-rank2-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-ordinal-0057.md) |
+| W15-R4-PARAGON-rank2-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-simplex-0056.md) |
+| W15-R4-PARAGON-rank2-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-rank2-simplex-0057.md) |
+| W15-R4-PARAGON-separated-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-centers-0056.md) |
+| W15-R4-PARAGON-separated-centers-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-centers-0057.md) |
+| W15-R4-PARAGON-separated-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-factors-0056.md) |
+| W15-R4-PARAGON-separated-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-factors-0057.md) |
+| W15-R4-PARAGON-separated-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-mixture-0056.md) |
+| W15-R4-PARAGON-separated-mixture-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-mixture-0057.md) |
+| W15-R4-PARAGON-separated-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-ordinal-0056.md) |
+| W15-R4-PARAGON-separated-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-ordinal-0057.md) |
+| W15-R4-PARAGON-separated-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-simplex-0056.md) |
+| W15-R4-PARAGON-separated-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-separated-simplex-0057.md) |
 | W15-R4-PARAGON-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-simplex-0056.md) |
 | W15-R4-PARAGON-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-simplex-0057.md) |
 | W15-R4-PARAGON-stress1-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
@@ -208,7 +208,7 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-REPAIR-certainty-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-REPAIR-reactivation-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-REPAIR-role-within | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-SPOTLIGHT-writing-history | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-SPOTLIGHT-writing-history | Landed with this release | [Matched](r48/W15-R4-SPOTLIGHT-writing-history.md) |
 
 ## Six protected contrasts
 
@@ -265,7 +265,7 @@ The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted gen
 
 ## Capacity and next work
 
-T0 was 12:20:18 UTC on December 21. The first 74 completed runs took 2.05 elapsed hours including implementation, or 36.2 units per hour. Settled attempts and recorded overhead total 10344.02 CPU-seconds, including 5473.20 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
+T0 was 12:20:18 UTC on December 21. The first 131 completed runs took 14.33 elapsed hours including implementation, or 9.1 units per hour. Settled attempts and recorded overhead total 141739.00 CPU-seconds, including 136487.44 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
 
 The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. All 128 independent replays have passed their constructed checks. Their scope includes 70 simulated searches, bargaining, diary transfers, choice models, game histories and writing. A disagreement with the frozen table requires diagnosis even after the audit is filed.
 
@@ -274,3 +274,5 @@ The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21_B.md#4-op
 File each protected contrast with its control and independent check. The closing exchange follows the last recorded disposition and the end of the ordered reserve.
 
 The [joint trait tally](r48/W15-ARROW-tally.md) covers fourteen fitted tables and 200 joint shuffles. It is a description outside the six protected contrasts.
+
+The power interruption left gaps in the CPU meters. Both totals are lower bounds. See the [recovery record](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md#december-21-power-interruption).

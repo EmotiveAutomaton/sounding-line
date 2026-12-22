@@ -1,0 +1,79 @@
+{
+  "unit": "R4-PARAGON-acts",
+  "attempt": "R4-PARAGON-acts",
+  "completed": "2026-12-21T21:18:54.318249+00:00",
+  "terminal_sha256": "5f2eefa34c98533fd2fbe2cf86caaadcd134745fb0be458108e28d6a3677ddcb",
+  "result_sha256": "9d11955c730b1c309714d1d2ec6b13e30a7fdf048ab10286203c71fedd067266",
+  "review_sha256": "6ab5471884551970355fd7d01379fafb32f8d35a042c43f2cd146dd143ed6c34",
+  "cost_cpu_seconds": 3.421875,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Context gain": [
+        0.0035029015565743032,
+        0.00912346509226225
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.",
+    "method": "Reconstruct UTC submission order. Predict the next interaction with and without activity, relationship and help categories. Draw held-participant means 2,000 times.",
+    "question": "Does an independent implementation recover the Week 14 PARAGON-acts comparison?",
+    "reading": "Description",
+    "reference": "960c01cfae72afda5c195d09cf6b741d0e8712a2172a2be38096867f25d16109",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Eligible",
+        25430,
+        "prompts"
+      ],
+      [
+        "Respondents",
+        1787,
+        "people"
+      ],
+      [
+        "Next interaction",
+        16990,
+        "reports"
+      ],
+      [
+        "Excluded",
+        13028,
+        "prompts"
+      ],
+      [
+        "Context gain",
+        0.006268313531647246,
+        "nats per prompt"
+      ]
+    ],
+    "sample": "OpenESM 0057, valid consecutive answered forms.",
+    "sizes": {
+      "Context gain": 1787
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_diary.py": "5e3ee3d5704772c464f4ee4c7799603a52a96325a8d5bc880e46daed2e86ba63",
+    "week15_r4_paragon.py": "4b0b13af3e40e2d8c708df06af859b1d791240ec2dba6dc158cdd1205f1ab6e6",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_DIARY.md": "19d719dd5ba77bafa8c4cb05e8d0ef528519c8baae9260cbf6c3fb1df3ce4631",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

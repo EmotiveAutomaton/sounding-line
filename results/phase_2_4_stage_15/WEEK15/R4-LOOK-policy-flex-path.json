@@ -1,0 +1,178 @@
+{
+  "unit": "R4-LOOK-policy-flex-path",
+  "attempt": "R4-LOOK-policy-flex-path",
+  "completed": "2026-12-21T16:42:55.334498+00:00",
+  "terminal_sha256": "6b861c01fe210dfa19eda27c08fb39e3bf92138415efad66ca54b4dacde4c78d",
+  "result_sha256": "6f42ce0fb87155b179f5aba36a4758340b30c6f5e9d3c7bbf404e5370acac9da",
+  "review_sha256": "49530379499c31eb7f00f387116404a3ee84f0a792f22bde533aae0891f18560",
+  "cost_cpu_seconds": 4317.546875,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "leader action person gain": [
+        -0.001899937601058886,
+        -0.0005152629259737748
+      ],
+      "leader action task gain": [
+        -0.0024502762099280102,
+        -0.000813679073082357
+      ],
+      "leader switch person gain": [
+        -0.00043378434423040074,
+        -8.29766497268063e-05
+      ],
+      "leader switch task gain": [
+        -0.0006457233584726582,
+        -9.531313970837157e-05
+      ],
+      "revealed action person gain": [
+        -9.714925351546692e-05,
+        1.9407393693786138e-05
+      ],
+      "revealed action task gain": [
+        -0.00016943056963295662,
+        3.84792829438546e-05
+      ],
+      "revealed switch person gain": [
+        -4.824509867321159e-05,
+        3.474818168002988e-05
+      ],
+      "revealed switch task gain": [
+        -5.945108414138027e-05,
+        1.0963966262184962e-05
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree. Selected paths and repeated tasks limit generalization. This is a technical check on a reused source.",
+    "method": "Recreate 20 panels by the flex policy on path paths. Refit the two views at 25 crossed folds. Check within-panel calls and panel-level intervals.",
+    "question": "Does an independent implementation recover the Week 14 LOOK-policy-flex-path comparison?",
+    "reading": "Description",
+    "reference": "c7d70dd99ef37e7c550cc287b8a8f223a7e467decefc81d4e49e5a44ca2d7422",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Completed panels",
+        20,
+        "panels"
+      ],
+      [
+        "Source trials per panel",
+        2500,
+        "trials"
+      ],
+      [
+        "revealed action person screens",
+        0,
+        "panels"
+      ],
+      [
+        "revealed action task screens",
+        0,
+        "panels"
+      ],
+      [
+        "revealed switch person screens",
+        0,
+        "panels"
+      ],
+      [
+        "revealed switch task screens",
+        0,
+        "panels"
+      ],
+      [
+        "leader action person screens",
+        0,
+        "panels"
+      ],
+      [
+        "leader action task screens",
+        0,
+        "panels"
+      ],
+      [
+        "leader switch person screens",
+        0,
+        "panels"
+      ],
+      [
+        "leader switch task screens",
+        0,
+        "panels"
+      ],
+      [
+        "revealed action person gain",
+        -3.764213135065946e-05,
+        "panels"
+      ],
+      [
+        "revealed action task gain",
+        -6.929821631017997e-05,
+        "panels"
+      ],
+      [
+        "revealed switch person gain",
+        -6.229466661671209e-06,
+        "panels"
+      ],
+      [
+        "revealed switch task gain",
+        -2.4651816898902064e-05,
+        "panels"
+      ],
+      [
+        "leader action person gain",
+        -0.001136894904251901,
+        "panels"
+      ],
+      [
+        "leader action task gain",
+        -0.0015293471326290916,
+        "panels"
+      ],
+      [
+        "leader switch person gain",
+        -0.0002638091098286936,
+        "panels"
+      ],
+      [
+        "leader switch task gain",
+        -0.00034027646125696554,
+        "panels"
+      ]
+    ],
+    "sample": "Experiment 5. Reconstruct random-price trials and all earlier payment history from the source archive.",
+    "sizes": {
+      "leader action person gain": 20,
+      "leader action task gain": 20,
+      "leader switch person gain": 20,
+      "leader switch task gain": 20,
+      "revealed action person gain": 20,
+      "revealed action task gain": 20,
+      "revealed switch person gain": 20,
+      "revealed switch task gain": 20
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_look.py": "7b0baea46ad2498d634f37dac6174283d5664b3e8bbbd7d093f16571b5077e5b",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_SEARCH.md": "031e4a0af88c3fe6a9595e7eeda05c39abafca214494eb10a040a00eaa87a21f",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

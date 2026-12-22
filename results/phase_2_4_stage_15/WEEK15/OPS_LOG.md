@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-21T14:23:03.343521+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-22T02:39:57.898257+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -62,24 +62,87 @@
 | R4-DYAD-casino | 2026-12-21T13:31:28.038946+00:00 | 2.2344 | 44f2cf34cf1dde5d33ecb7afc5d93fa982aa4ba4678af4155af02fde9e9d6794 |
 | R4-DYAD-frontier | 2026-12-21T13:31:30.201776+00:00 | 2.8438 | 9494fb4812be3e8a527d12a8f538edf2a42030d5b0da8474cbf0dcbe2102fef5 |
 | R4-DYAD-live-offers | 2026-12-21T13:31:29.287404+00:00 | 3.0000 | 49fa8c588109d09f925b7b828e599b82ca94f307f82e37700d9c449df1dee350 |
+| R4-LOOK-policy-direct-fixed | 2026-12-21T15:36:59.346523+00:00 | 4721.1719 | 2e329976212ef3a49df1a5b7cf766c30b8cac2352cb39affb32f565217eb585a |
+| R4-LOOK-policy-flex-fixed | 2026-12-21T15:48:39.881881+00:00 | 4847.9219 | 2a566cf293d637e519113ef1d486dbddcbb915c1d214164a67c237de474c0e24 |
+| R4-LOOK-policy-flex-path | 2026-12-21T16:42:55.334498+00:00 | 4317.5469 | 49530379499c31eb7f00f387116404a3ee84f0a792f22bde533aae0891f18560 |
+| R4-LOOK-switch | 2026-12-21T18:20:00.979213+00:00 | 123.6094 | 6fa7a0209cdb5ee71d157195281b86a64a680f9ecb3d96e2567aa06e37e167c6 |
+| R4-LOOK-two-resolved-joint | 2026-12-21T18:51:55.457031+00:00 | 118.9062 | 8da7ac8d29ad039a46e0a728f365df0b25763daf0c750f490f69eaa3cb0726bb |
+| R4-LOOK-two-resolved-person | 2026-12-21T18:52:34.644855+00:00 | 35.8438 | 71fd3e096f2974f68ba89097da2fbb5d1d66def1b4c735ebd3f20fd1e46fc375 |
+| R4-LOOK-two-resolved-task | 2026-12-21T18:56:41.053968+00:00 | 35.3281 | 309b1568b5d586643fc1e73249d99eb3b38cc0436638bd837ca7c202cafcef0b |
+| R4-LOOK-two-revealed-joint | 2026-12-21T19:00:16.276499+00:00 | 211.0000 | 2b5fd6016fda7d5cf1704a94214efdf1a4aa3500363a1e97cdfa7dda891f2570 |
+| R4-LOOK-two-revealed-person | 2026-12-21T19:01:16.873081+00:00 | 57.7812 | c22336a3a8263366bbae3bbb3c44494a64d6c7c4cb6844564a7e13eee793d825 |
+| R4-LOOK-two-revealed-task | 2026-12-21T19:14:44.339606+00:00 | 57.2188 | 0dd43d4ed951d5c443e7073902503846110381e5fec687b34821c444d2d99765 |
 | R4-MEANING-edit-clock | 2026-12-21T14:13:48.257709+00:00 | 7.5156 | 3e57a6445503021206c6c0ae1e9b11453d250854b525e0d384c1ddb198cad44f |
 | R4-OVERLAY-displacement-immediate | 2026-12-21T14:14:08.558134+00:00 | 17.5781 | b6b0a70e228d646c63b22a2283ab49525cf5f6add3363a2beaa1541198e0040f |
 | R4-OVERLAY-displacement-lead | 2026-12-21T14:14:28.150997+00:00 | 16.4062 | 646889e2c3f9b59d750c20889d9d536d0ce07f4f7120996c1374f045fe67ab65 |
 | R4-OVERLAY-displacement-middle | 2026-12-21T14:18:46.793551+00:00 | 18.0000 | cec0b252b862fc8dd291e36698704b60a17c922e57669facbef755d9e175c528 |
 | R4-OVERLAY-displacement-recovery | 2026-12-21T14:19:08.379114+00:00 | 19.0625 | 89e5ee698db4aed9f070be4c1f12388a787b3a8e380b45c520ebacca1c318a3d |
+| R4-OVERLAY-displacement-short | 2026-12-21T18:32:31.690670+00:00 | 17.6250 | d30997ff94a3c100377e4a1c322609ea3215d51df124ff2a328021f7d5a2fdcb |
+| R4-OVERLAY-game | 2026-12-21T18:34:53.719620+00:00 | 138.6250 | 8eb8b4685d732466de507bf2b304f07da68f292183df2b46d87a9d5510910f0b |
+| R4-OVERLAY-history-lead | 2026-12-21T18:38:29.092389+00:00 | 211.4219 | 45a0abacce6224aaa51cf65b03fd56637762bc5c5461d5bdcedec6946d2667ec |
+| R4-OVERLAY-history-short | 2026-12-21T18:56:03.275301+00:00 | 203.8750 | a1a368c6d733b8411661ff791347f9b03d62184c0f7aed5625d4b09ecf0c4b8a |
+| R4-OVERLAY-placebo-lead | 2026-12-21T19:18:08.595474+00:00 | 200.3750 | cdc5643ae010072a0137fa97cd90af2694ac4f3ac2b6e1427a66a18c572515a5 |
+| R4-OVERLAY-retention-lead | 2026-12-21T19:17:40.254382+00:00 | 110.5000 | a57169f6db95eb0eb4542f65a040dabbbfef1f2f94acf4d962ab912682fcf0d9 |
+| R4-OVERLAY-stack-edits | 2026-12-21T20:09:46.507930+00:00 | 150.1406 | a5bab2af410bb67f0c691b6b9c2096e4e9f98bbe97243f6572e4c5c943ffae85 |
+| R4-OVERLAY-writing-spaced | 2026-12-21T20:09:39.648593+00:00 | 2.8750 | 2ace7b51ec6106e09ee7b5534ab11004f6d34e79d4da6e3187ea832b75b90a10 |
+| R4-PARAGON-acts | 2026-12-21T21:18:54.318249+00:00 | 3.4219 | 6ab5471884551970355fd7d01379fafb32f8d35a042c43f2cd146dd143ed6c34 |
 | R4-PARAGON-centers-0056 | 2026-12-21T13:33:55.405163+00:00 | 14.1094 | 414a2740341f850cfbafc99398f40a2d4dfdf3f00563e7b8d87ac196fa88360b |
 | R4-PARAGON-centers-0057 | 2026-12-21T13:34:05.092331+00:00 | 18.6250 | d6027914f3d4acf9142e570e574708182e61c54d31603e462e7ffda952c8a89b |
+| R4-PARAGON-curved-ordinal-0056 | 2026-12-21T21:18:49.208507+00:00 | 414.8438 | 7689db77113784923f5894b7a481df41f3255e05c108d62a68d4bc49a02c273f |
 | R4-PARAGON-factors-0056 | 2026-12-21T13:33:54.725920+00:00 | 12.7344 | 625e68a33c5bd68ef55638a869b746df9be585d4e63d876a2c1f51595f92c690 |
 | R4-PARAGON-factors-0057 | 2026-12-21T13:34:08.597534+00:00 | 17.4219 | 306fc3642e6f0c7c5ade842fd2fb6d60716587959a48b13a64dafddba3bb6583 |
 | R4-PARAGON-mixture-0056 | 2026-12-21T13:34:13.439519+00:00 | 15.9531 | db72de87763f62755823552dfeacf3c3098b6ba2f71af00e0b6f86e39e83d678 |
 | R4-PARAGON-mixture-0057 | 2026-12-21T13:34:33.085812+00:00 | 20.3125 | 35d54da1b3b873ff52c7f0e97e1533e78e214196d05afd941a63cec05d057a9a |
 | R4-PARAGON-ordinal-0056 | 2026-12-21T13:33:44.016346+00:00 | 3.5469 | 37f4264a27299d3ba7bcf21828810c24c389175a7884375ee1d6a089ade2bf53 |
 | R4-PARAGON-ordinal-0057 | 2026-12-21T13:33:48.210494+00:00 | 5.8594 | b89f2d28d61bcc4c35568f9c2afdbdb0e4b560434913f63b7917099a7deb8a5f |
+| R4-PARAGON-overlap-centers-0056 | 2026-12-21T20:22:29.848318+00:00 | 2794.0938 | c296cc6078c32be2664ccce9650512bcbd23074bf95b7955d16f6ac59eaa9ca6 |
+| R4-PARAGON-overlap-factors-0056 | 2026-12-21T20:50:15.157525+00:00 | 2393.8438 | 32f5af075d17402f62203dcd1890cee0c70e1746bfde34638723a08399257a7f |
+| R4-PARAGON-overlap-factors-0057 | 2026-12-21T21:29:14.709294+00:00 | 3114.9375 | 80c3957752b45f02e74b968a5ded082486334015dc98f8b1a2aea85f7efbe6e0 |
+| R4-PARAGON-overlap-mixture-0056 | 2026-12-21T20:11:59.047311+00:00 | 3222.3906 | d16dda6961d31b58bfbdeac2f58133987723bb92f4e9b8efba385d5f603fc106 |
+| R4-PARAGON-overlap-mixture-0057 | 2026-12-21T21:16:15.909697+00:00 | 3889.2812 | 06099dacc126b2141ffe48782e76d0612ef1f68495ed6ba85d840fa93542c755 |
+| R4-PARAGON-overlap-ordinal-0056 | 2026-12-21T19:35:31.153563+00:00 | 386.4219 | 172d0c3226a298919309a3f9d89134b52f581eda3527af4d8682a835640f31e7 |
+| R4-PARAGON-overlap-ordinal-0057 | 2026-12-21T20:35:53.429457+00:00 | 789.2344 | a6a2b0315494770e36ca968ef2636089b322d6aa290097e4dc98b44e2538fb1c |
+| R4-PARAGON-overlap-simplex-0056 | 2026-12-21T20:34:48.604522+00:00 | 4553.5938 | aa18210fa28291c8ca480239e2c08d24b8a4476bcce3385837e652123b9bfd4e |
+| R4-PARAGON-overlap-simplex-0057 | 2026-12-22T02:38:19.934048+00:00 | 445.2969 | e3053d6538f5b6eeeccc2bfdbc62256ab43813fb477c84e64a7cc68b56873ab0 |
 | R4-PARAGON-rank1-centers-0056 | 2026-12-21T14:17:25.927765+00:00 | 2498.6406 | 43fcff99853a18a3292d880b7b3236cf93d9132f92e274d60951cd541adeaf70 |
+| R4-PARAGON-rank1-centers-0057 | 2026-12-21T15:24:12.759993+00:00 | 3851.7656 | 616771d87b04173fb6963b69f9a818bc283fc097ce2a8a6811dab356d3da5a2f |
 | R4-PARAGON-rank1-factors-0056 | 2026-12-21T14:13:35.517178+00:00 | 2273.5469 | 2731768768d72ea9f7889a5caf3556081aaf7c0281e4b45ecbd77540449c887a |
+| R4-PARAGON-rank1-factors-0057 | 2026-12-21T15:30:29.659920+00:00 | 3494.3438 | ad961cb4758a3e3016aa580fac49007dbdfa22357e6d490de5b3644333e51d00 |
+| R4-PARAGON-rank1-mixture-0056 | 2026-12-21T14:31:24.336319+00:00 | 2941.3125 | a20c9ae6142fe8e954fe477b511f3caf64371c29398c5146f152ce6d98368c3c |
+| R4-PARAGON-rank1-mixture-0057 | 2026-12-21T15:56:35.201373+00:00 | 4111.8438 | 9b268bf1545c4bb585c0dc32b8550086846e8c0ac899ad571f01e6381d73926b |
 | R4-PARAGON-rank1-ordinal-0056 | 2026-12-21T13:41:39.384724+00:00 | 383.9219 | 71632aaf74aceb06dc380ef1db144daeafc74a98dd59593438867afac01dfa45 |
+| R4-PARAGON-rank1-ordinal-0057 | 2026-12-21T14:26:59.604013+00:00 | 737.2812 | d4e04dbfd7cce4b5647e1ba100442afa9c71089eaf57d46c154cdc965289cae4 |
+| R4-PARAGON-rank1-simplex-0056 | 2026-12-21T14:47:06.811332+00:00 | 4257.1719 | 12151ecfc276cb4af0f3ab9d6625aeab014eb6fa92282318a0f291841965c2d7 |
+| R4-PARAGON-rank1-simplex-0057 | 2026-12-21T16:47:40.793675+00:00 | 4961.1562 | 845a7de9057623d4a46a3ed49d159951fa4677862c3addf9b8722074db439736 |
+| R4-PARAGON-rank2-centers-0056 | 2026-12-21T16:21:20.424119+00:00 | 2635.8281 | 8013aa059fd300be199a0dcae24805f83db98f599cdf13708b703f53a899e697 |
+| R4-PARAGON-rank2-centers-0057 | 2026-12-21T17:38:30.054302+00:00 | 3671.7188 | 138c635d5bd224b522c9bdde5367c5b1c6a15415db9d6999b7124b17fd8b4ea8 |
+| R4-PARAGON-rank2-factors-0056 | 2026-12-21T16:27:44.445921+00:00 | 2321.2500 | 6e4404bce110f1d6abcbc5211e9e45d04187139321ba71a1729c718dcefe23ce |
+| R4-PARAGON-rank2-factors-0057 | 2026-12-21T17:41:08.405024+00:00 | 3332.7031 | 76e1a1d507c05fd74e5e8475f71c00dc00bca2d389058997793e494bb79e6c42 |
+| R4-PARAGON-rank2-mixture-0056 | 2026-12-21T16:47:06.055426+00:00 | 3011.1406 | c14319a1ae4ab73ff7e9557d1495986b13ee65a4997c07751a99d52cb5b61943 |
+| R4-PARAGON-rank2-mixture-0057 | 2026-12-21T17:58:24.994604+00:00 | 4109.0000 | 6784c6ad8c41c3883266fc522dd918e65b6d91fe679082888663b6a1fad939d5 |
+| R4-PARAGON-rank2-ordinal-0056 | 2026-12-21T16:34:38.541494+00:00 | 409.0625 | eaae2af3cd037c2ef863db8d31234ae8f51ff19cc53130113f58b4ddba956dba |
+| R4-PARAGON-rank2-ordinal-0057 | 2026-12-21T17:51:36.406972+00:00 | 778.7031 | 956d0ef8c4cff6f2cc848b8a24cd6993cf24c70abd8a5abecd86848b56ddb4f4 |
+| R4-PARAGON-rank2-simplex-0056 | 2026-12-21T17:38:41.078864+00:00 | 4474.6406 | de1597da770b9e028d3b65074477f7c36e1dda9076bc4a0ba69fb2352ee1d093 |
+| R4-PARAGON-rank2-simplex-0057 | 2026-12-21T18:17:54.370821+00:00 | 5232.4531 | 82c13170184164e3dcf090f87c3c7f2ddfac87d0998328e39b196427226120f9 |
+| R4-PARAGON-separated-centers-0056 | 2026-12-21T18:49:52.860661+00:00 | 2654.7812 | 0934948758269a8ee29f664eda7482da01a098faf80512ee5d99a728fcda4a39 |
+| R4-PARAGON-separated-centers-0057 | 2026-12-21T20:07:14.207130+00:00 | 3619.0312 | e9c98e86665db33adfcb5cd886c13617eea640fbf720f9fee3489a7b3b05cbf9 |
+| R4-PARAGON-separated-factors-0056 | 2026-12-21T18:18:22.654720+00:00 | 2362.0938 | 13aee7b7358e0bd60ada65c65c177f19e5ec39a2c90dc864a0c5c658f2c6a21d |
+| R4-PARAGON-separated-factors-0057 | 2026-12-21T19:13:45.360812+00:00 | 3284.7031 | e159b18ca4951aa00d3a23e313906f250f5ee1b9350db18ffd8c7dbe2a3b47c9 |
+| R4-PARAGON-separated-mixture-0056 | 2026-12-21T18:32:11.408488+00:00 | 3040.4688 | afdc55db0e574069920eb1f04a207cb73c48bed3afea754c6663fd9f37eb9508 |
+| R4-PARAGON-separated-mixture-0057 | 2026-12-21T19:28:54.862951+00:00 | 4090.9375 | 214fc1ca44840dbd7e55a427a6ac977970baaa9b8f30d9dc03c4d70b40e25ca3 |
+| R4-PARAGON-separated-ordinal-0056 | 2026-12-21T18:05:15.938736+00:00 | 404.6875 | 649d7de8fc0bd6d23e3436c2af2f012db563ac3fdd06249c077d0693fac3d825 |
+| R4-PARAGON-separated-ordinal-0057 | 2026-12-21T19:15:46.989660+00:00 | 859.0469 | b45be0669f09208c83c131fc0685811873f59be5d2d8a731b9ce932a4bd11c8f |
+| R4-PARAGON-separated-simplex-0056 | 2026-12-21T19:06:16.421189+00:00 | 4438.5312 | 140ca93b19223211f7cba8d3d5df18cbf3aea508773edb06ab7a32dfcda6facd |
+| R4-PARAGON-separated-simplex-0057 | 2026-12-21T20:09:34.156249+00:00 | 5406.5312 | 9f7521c1db665a433cf3b6569940ecc3335b39a6ff662b06c7469b8dbc1fedaf |
 | R4-PARAGON-simplex-0056 | 2026-12-21T13:34:19.102896+00:00 | 21.8594 | 606b060cf20d3515f40447ca5e0d695e5dbf53233f8de3c0b924ba6fdba178ae |
 | R4-PARAGON-simplex-0057 | 2026-12-21T13:34:33.773049+00:00 | 25.8125 | c42df23eb6b0eeb7584c35b62da42a1aa902154d988f52e783ff3a78acfec2e0 |
+| R4-SPOTLIGHT-writing-history | 2026-12-21T20:09:52.806976+00:00 | 4.1875 | ba66cb8176bce9c94e544add4f22702d7df1d9ebeadefb05347591aeec8ae820 |
+
+## December 21 power interruption
+
+The last surviving worker update was at 13:31:35 Pacific. Windows restarted at 18:18:15. The exact shutdown time is unknown. All 130 completed runs passed receipt checks. The five interrupted attempts resumed under separate reviews at 18:30:49 to 18:30:53 Pacific. All 434 intact checkpoints matched the originals after transfer. Three zero-filled checkpoints were regenerated from the original inputs and seeds. Nine zero-filled progress files were also quarantined. The original files and interruption receipts remain local. These are continuations of the same five units. They add no comparisons.
+
+The interrupted workers had used at least 6591.3594 CPU seconds. Four retained a CPU sample. One retained none. No exit meter survived for these workers or their supervisors. The totals include the surviving lower bounds and separate charges for the new attempts. Power loss left the remaining CPU use unknown. The idle estimate counts the full interval from reboot through each new slot claim as potential idle time.
 
 ## Failed attempts and recoveries
 
@@ -98,6 +161,12 @@ Every failed attempt retains its own cost and terminal. A repair uses a separate
 | R4-DYAD-casino | 2.0781 | 946fd19fca715573db8acef2ec2d46cf4f466a0866b33dbe56d82107d4322697 | The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt. | Complete |
 | R4-DYAD-frontier | 2.6250 | 16ec3a9c651205ceb8a637d6ce30772a70c0a7837cca657589393c3c8b32a05c | The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt. | Complete |
 | R4-DYAD-live-offers | 2.9219 | 858968a6074ceac72a317a16daa7c177b4d12cf406b58f823d89892c4694dccf | The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt. | Complete |
+| R4-PARAGON-curved-centers-0056 | ≥ 187.5000 | 93e118fc10381beb5c15c08b5a1d3bf9b39dbaac4e1b60e44e825248bc14789c | Power interruption. Reuse 67 validated simulations. Quarantined 3 zero-filled files. | Running |
+| R4-PARAGON-curved-factors-0056 | ≥ 31.1406 | 5182fd2675c00eda53ae362e45c0e2aa14f99746ed36af964bd3400bacd7def8 | Power interruption. Reuse 63 validated simulations. Quarantined 2 zero-filled files. | Running |
+| R4-PARAGON-curved-mixture-0056 | Unknown | 045d16a8140d2f84ee5a3bf43ad347638a89a6aa9839345a4c1881aedcb4d164 | Power interruption. Reuse 8 validated simulations. Quarantined 3 zero-filled files. | Running |
+| R4-PARAGON-curved-simplex-0056 | ≥ 1696.6250 | dbbd3d99e42bacfbc4bf6f918e0090647385e74a82aa16340c3c3097abf45725 | Power interruption. Reuse 114 validated simulations. Quarantined 2 zero-filled files. | Running |
+| R4-PARAGON-overlap-centers-0057 | 2138.9219 | 7fc51139fd07a8d333fe04f848d5ecacf3b4286d5acf7f2a43e28702c306985f | Windows denied replacement of the progress file. All 128 saved worlds passed the input, index and checksum checks. Reuse them and compute the remaining 72. | Running |
+| R4-PARAGON-overlap-simplex-0057 | ≥ 4676.0938 | ff0b0424c0fb13c0c4dcef22cf2b30b700a4f6a3447efb7bc313d4ef0b45592f | Power interruption. Reuse 182 validated simulations. Quarantined 2 zero-filled files. | Complete |
 
 ## Admission latency
 
@@ -189,11 +258,74 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-rank1-simplex-0056 | 1.128 |
 | R4-PARAGON-rank1-ordinal-0057 | 784.549 |
 | R4-PARAGON-rank1-centers-0057 | 1065.445 |
+| R4-PARAGON-rank1-factors-0057 | 1800.103 |
+| R4-PARAGON-rank1-mixture-0057 | 2743.739 |
+| R4-PARAGON-rank1-simplex-0057 | 4969.647 |
+| R4-PARAGON-rank2-centers-0056 | 5734.569 |
+| R4-PARAGON-rank2-factors-0056 | 6436.589 |
+| R4-PARAGON-rank2-mixture-0056 | 6911.153 |
+| R4-PARAGON-rank2-simplex-0056 | 8395.860 |
+| R4-PARAGON-rank2-ordinal-0056 | 8779.832 |
+| R4-PARAGON-rank2-centers-0057 | 9194.049 |
+| R4-PARAGON-rank2-factors-0057 | 9690.443 |
+| R4-PARAGON-rank2-mixture-0057 | 9942.159 |
+| R4-PARAGON-rank2-simplex-0057 | 9977.264 |
+| R4-PARAGON-rank2-ordinal-0057 | 13025.294 |
+| R4-PARAGON-separated-factors-0056 | 13037.671 |
+| R4-PARAGON-separated-mixture-0056 | 13183.789 |
+| R4-PARAGON-separated-simplex-0056 | 13813.197 |
+| R4-PARAGON-separated-ordinal-0056 | 14220.573 |
+| R4-PARAGON-separated-centers-0056 | 14631.658 |
+| R4-PARAGON-separated-factors-0057 | 15418.883 |
+| R4-PARAGON-separated-mixture-0057 | 15517.223 |
+| R4-PARAGON-separated-simplex-0057 | 16624.685 |
+| R4-PARAGON-separated-ordinal-0057 | 17992.941 |
+| R4-PARAGON-separated-centers-0057 | 18292.238 |
+| R4-PARAGON-overlap-mixture-0056 | 18975.970 |
+| R4-PARAGON-overlap-simplex-0056 | 19004.233 |
+| R4-PARAGON-overlap-ordinal-0056 | 19650.831 |
+| R4-PARAGON-overlap-centers-0056 | 20047.591 |
+| R4-PARAGON-overlap-factors-0056 | 22094.782 |
+| R4-PARAGON-overlap-mixture-0057 | 22108.953 |
+| R4-PARAGON-overlap-simplex-0057 | 22235.779 |
+| R4-PARAGON-overlap-ordinal-0057 | 22866.046 |
+| R4-PARAGON-overlap-centers-0057 | 23604.112 |
+| R4-PARAGON-overlap-factors-0057 | 23669.387 |
+| R4-PARAGON-curved-simplex-0056 | 24530.439 |
+| R4-PARAGON-curved-ordinal-0056 | 25818.774 |
+| R4-PARAGON-curved-centers-0056 | 26091.594 |
+| R4-PARAGON-curved-factors-0056 | 26250.397 |
+| R4-PARAGON-curved-mixture-0056 | 26869.957 |
 | R4-LOOK-policy-direct-fixed | 928.432 |
+| R4-LOOK-policy-flex-fixed | 1503.222 |
+| R4-LOOK-policy-flex-path | 5313.072 |
+| R4-LOOK-switch | 15357.168 |
+| R4-LOOK-two-resolved-joint | 17275.615 |
+| R4-LOOK-two-resolved-person | 17398.991 |
+| R4-LOOK-two-resolved-task | 17646.412 |
+| R4-LOOK-two-revealed-joint | 17683.399 |
+| R4-LOOK-two-revealed-person | 17899.151 |
+| R4-LOOK-two-revealed-task | 18707.737 |
+| R4-PARAGON-acts | 26211.818 |
 | R4-MEANING-edit-clock | 127.277 |
 | R4-OVERLAY-displacement-immediate | 137.530 |
 | R4-OVERLAY-displacement-lead | 158.144 |
 | R4-OVERLAY-displacement-middle | 415.788 |
 | R4-OVERLAY-displacement-recovery | 436.373 |
+| R4-OVERLAY-displacement-short | 15640.666 |
+| R4-OVERLAY-game | 15661.424 |
+| R4-OVERLAY-history-lead | 15802.673 |
+| R4-OVERLAY-history-short | 16863.924 |
+| R4-OVERLAY-placebo-lead | 18193.221 |
+| R4-OVERLAY-retention-lead | 18256.033 |
+| R4-OVERLAY-stack-edits | 21343.244 |
+| R4-OVERLAY-writing-spaced | 21483.650 |
+| R4-SPOTLIGHT-writing-history | 21495.810 |
+| R4-PARAGON-overlap-centers-0057-repair1 | 19408.806 |
+| R4-PARAGON-overlap-simplex-0057-repair1 | 0.126 |
+| R4-PARAGON-curved-centers-0056-repair1 | 2.177 |
+| R4-PARAGON-curved-factors-0056-repair1 | 1.158 |
+| R4-PARAGON-curved-simplex-0056-repair1 | 3.231 |
+| R4-PARAGON-curved-mixture-0056-repair1 | 4.259 |
 
-Plan-to-claim waiting sums to 1.31005 hours across started attempts. The upper bound on eligible idle time is **0.03391 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Plan-to-claim waiting sums to 260.56266 hours across started attempts. The upper bound on eligible idle time is **1.10472 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
