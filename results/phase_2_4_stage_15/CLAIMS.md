@@ -3856,4 +3856,8 @@ One line per released estimate, check or inventory.
 | [S15-W15-R4-PARAGON-curved-ordinal-0056](../../docs/exchange/r48/W15-R4-PARAGON-curved-ordinal-0056.md) | description |
 | [S15-W15-R4-PARAGON-overlap-factors-0057](../../docs/exchange/r48/W15-R4-PARAGON-overlap-factors-0057.md) | description |
 | [S15-W15-R4-PARAGON-overlap-simplex-0057](../../docs/exchange/r48/W15-R4-PARAGON-overlap-simplex-0057.md) | description |
+| [S15-W15-R4-PARAGON-curved-centers-0056](../../docs/exchange/r48/W15-R4-PARAGON-curved-centers-0056.md) | description |
+| [S15-W15-R4-PARAGON-curved-factors-0056](../../docs/exchange/r48/W15-R4-PARAGON-curved-factors-0056.md) | description |
+| [S15-W15-R4-PARAGON-curved-simplex-0056](../../docs/exchange/r48/W15-R4-PARAGON-curved-simplex-0056.md) | description |
+| [S15-W15-R4-PARAGON-overlap-centers-0057](../../docs/exchange/r48/W15-R4-PARAGON-overlap-centers-0057.md) | description |
 <!-- End Week 15 evidence -->
