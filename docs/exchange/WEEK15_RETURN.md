@@ -1,10 +1,10 @@
 # Week 15 · Bargaining, marked choices and diary timing
 
-Issue B · 30 qualified units waiting and 5 active at the filing snapshot. Reserve work remains.
+Issue B · 28 qualified units waiting and 5 active at the filing snapshot. Reserve work remains.
 
-2026-12-22T04:26:59.745617+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
+2026-12-22T04:57:20.620938+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
 
-**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **157/192 (81.8%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
+**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **159/192 (82.8%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
 
 ## Unit status
 
@@ -109,7 +109,7 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-OVERLAY-writing-spaced | Landed with this release | [Matched](r48/W15-R4-OVERLAY-writing-spaced.md) |
 | W15-R4-PARAGON-acts | Landed with this release | [Matched](r48/W15-R4-PARAGON-acts.md) |
 | W15-R4-PARAGON-bridge-centers | Landed with this release | [Matched](r48/W15-R4-PARAGON-bridge-centers.md) |
-| W15-R4-PARAGON-bridge-factors | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-bridge-factors | Landed with this release | [Matched](r48/W15-R4-PARAGON-bridge-factors.md) |
 | W15-R4-PARAGON-bridge-mixture | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-bridge-ordinal | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-bridge-simplex | Runnable | Workstation · Reviewed and waiting for a shared slot |
@@ -181,12 +181,12 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-stress1-centers-0057 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-stress1-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress1-factors-0056.md) |
 | W15-R4-PARAGON-stress1-factors-0057 | Running | Workstation · Independent refit |
-| W15-R4-PARAGON-stress1-mixture-0056 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-stress1-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress1-mixture-0056.md) |
 | W15-R4-PARAGON-stress1-mixture-0057 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-stress1-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress1-ordinal-0056.md) |
 | W15-R4-PARAGON-stress1-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress1-ordinal-0057.md) |
 | W15-R4-PARAGON-stress1-simplex-0056 | Running | Workstation · Independent refit |
-| W15-R4-PARAGON-stress1-simplex-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-stress1-simplex-0057 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-stress2-centers-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-stress2-centers-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
 | W15-R4-PARAGON-stress2-factors-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
@@ -265,7 +265,7 @@ The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted gen
 
 ## Capacity and next work
 
-T0 was 12:20:18 UTC on December 21. The first 146 completed runs took 16.11 elapsed hours including implementation, or 9.1 units per hour. Settled attempts and recorded overhead total 171680.09 CPU-seconds, including 166408.97 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
+T0 was 12:20:18 UTC on December 21. The first 148 completed runs took 16.62 elapsed hours including implementation, or 8.9 units per hour. Settled attempts and recorded overhead total 174475.27 CPU-seconds, including 169204.14 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
 
 The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. All 128 independent replays have passed their constructed checks. Their scope includes 70 simulated searches, bargaining, diary transfers, choice models, game histories and writing. A disagreement with the frozen table requires diagnosis even after the audit is filed.
 

@@ -1167,3 +1167,19 @@ Does an independent implementation recover the Week 14 PARAGON-stress1-ordinal-0
 Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
 
 [Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress1-ordinal-0057.md) · [Receipt](R4-PARAGON-stress1-ordinal-0057.json)
+
+### S15-W15-R4-PARAGON-bridge-factors
+
+Does an independent implementation recover the Week 14 PARAGON-bridge-factors comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Select the source size on separate development respondents. Refit the full source and 100 pairs of halves, each with five additional context exclusions. Apply the fixed scoring maps to the target, then adjust the marginal on training people only. Check all twelve paired intervals. Support, signs and rounded interval estimates agree. The transfer uses overlapping instruments and exposed records. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-bridge-factors.md) · [Receipt](R4-PARAGON-bridge-factors.json)
+
+### S15-W15-R4-PARAGON-stress1-mixture-0056
+
+Does an independent implementation recover the Week 14 PARAGON-stress1-mixture-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress1-mixture-0056.md) · [Receipt](R4-PARAGON-stress1-mixture-0056.json)
