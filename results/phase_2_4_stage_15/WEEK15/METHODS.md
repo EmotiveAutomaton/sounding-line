@@ -1207,3 +1207,11 @@ Does an independent implementation recover the Week 14 PARAGON-stress1-simplex-0
 Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
 
 [Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress1-simplex-0056.md) · [Receipt](R4-PARAGON-stress1-simplex-0056.json)
+
+### S15-W15-R4-PARAGON-stress1-mixture-0057
+
+Does an independent implementation recover the Week 14 PARAGON-stress1-mixture-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress1-mixture-0057.md) · [Receipt](R4-PARAGON-stress1-mixture-0057.json)
