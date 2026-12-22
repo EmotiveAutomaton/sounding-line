@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 21 Pacific · Week 15 closed
+
+The [return](docs/exchange/WEEK15_RETURN.md) and [closing exchange](docs/exchange/NS1/S/dec21a/02-close/INDEX.md) cover the full sheet and ordered reserve. No unit remains to run. Keep the [short-history discrepancy](docs/exchange/r48/W15-R4-OVERLAY-history-short.md) separate from matched replays. Any later diagnosis must preserve the original and replay receipts.
+
 ## December 21 · Issue B
 
 The main roster and first three reserve tiers have a disposition. The [joint tally](docs/exchange/r48/W15-ARROW-tally.md) has 200 joint shuffles and a reconstruction check. All 128 R4 replays have passed their constructed checks. Finish the independent refits under [issue B](docs/design/stage-15/week15/REGISTRATION_B.md). Diagnose any discrepancy, preserving both versions. Keep [the return](docs/exchange/WEEK15_RETURN.md) current and file the closing exchange when the reserve is complete. No scheduled stop.

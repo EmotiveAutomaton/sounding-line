@@ -431,7 +431,8 @@ def roster(recs):
         from tools import week15_exchange as exchange_close
         previous=w.STATE/'CURRENT.json'
         prior=read(previous) if previous.is_file() else {}
-        dry_since=prior.get('dry_since') or stamp
+        # The final reserve worker can finish before the filing process starts.
+        dry_since=prior.get('dry_since') or max((rec['completed'] for rec in recs.values()),key=datetime.fromisoformat)
         manifest=exchange_close.OUT/'manifest.json'
         if manifest.is_file():dry_since=read(manifest)['utc']
         exchange_close.file_close(dry_since,tuple(NAMED)+tuple(REPLAYS),recs,closed_rows,REPLAYS,q.REG['head'])

@@ -3904,4 +3904,6 @@ One line per released estimate, check or inventory.
 | [S15-W15-R4-REPAIR-certainty-0057](../../docs/exchange/r48/W15-R4-REPAIR-certainty-0057.md) | description |
 | [S15-W15-R4-REPAIR-reactivation-0056](../../docs/exchange/r48/W15-R4-REPAIR-reactivation-0056.md) | description |
 | [S15-W15-R4-REPAIR-role-within](../../docs/exchange/r48/W15-R4-REPAIR-role-within.md) | description |
+| [S15-W15-R4-PARAGON-stress2-mixture-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress2-mixture-0057.md) | description |
+| [S15-W15-R4-PARAGON-stress2-simplex-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress2-simplex-0057.md) | description |
 <!-- End Week 15 evidence -->

@@ -1,0 +1,83 @@
+{
+  "files": {
+    "INDEX.md": {
+      "bytes": 1911,
+      "lines": 21,
+      "sha256": "2485c37575a25c9c298f8c37a8184db11251341300080303eeb4d892285e2d38"
+    },
+    "to-G.jsonl": {
+      "bytes": 281014,
+      "lines": 204,
+      "sha256": "62e95c9801c673abe8f9bc0e9cea63214778f46b67bc197766e5be940695a55c"
+    },
+    "to-T.jsonl": {
+      "bytes": 123412,
+      "lines": 93,
+      "sha256": "b73e8e611a714b24d54f2e8efa548be17adcc1d04fe299fb22eb4a2a10cc01d2"
+    }
+  },
+  "operators": {
+    "week15_exchange.py": "9b7363e273af1121605efc363fdca93c7356cd4e05cbbc8b23dd3c6db1fe8402"
+  },
+  "registration_commit": "e050d6161ce8ee1e045b291bb7a1838e419e434b",
+  "release_class": "P aggregates",
+  "schema": "NS1.2",
+  "seed": 0,
+  "sender": "S",
+  "sheet": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241",
+  "source": {
+    "docs/exchange/r48/W15-ARROW-lag-base.csv": "2b887442f599070d78d145a55b26c9dfd8e59c30c82330cb4c29e5a48ee5b19a",
+    "docs/exchange/r48/W15-ARROW-lag-base.md": "8118dddd493fee156bb5fceb63e67cadc9d9f5539b61f666e5d958a15bd2d750",
+    "docs/exchange/r48/W15-ARROW-lag-cal.csv": "add260d83f7dd66df9d4e722ef4aab14cae2e2f20eba090e642dc523e7bb1346",
+    "docs/exchange/r48/W15-ARROW-lag-cal.md": "3fd870c39cba1034088bcb93ed6362c370f85ba9f124099c1f12f6ee268c6a85",
+    "docs/exchange/r48/W15-CALLOUT-horizon-bind.csv": "f623ff60042d3565962271008f183c9b1c89f6817c5a640c62e33f634cd0cf13",
+    "docs/exchange/r48/W15-CALLOUT-horizon-bind.md": "e97a031440699116bcce9b8c2d21cd0c111ec0ea096830a2205beed9e1bf02ef",
+    "docs/exchange/r48/W15-CALLOUT-horizon.csv": "f42d648a13cc6df5b92927c87257f066ffdc514ab6582c3ab391999160820a26",
+    "docs/exchange/r48/W15-CALLOUT-horizon.md": "7d2c4b7919aefdbcb3a83af66b401574d521ac57d949a4d43d131f1b53dd6bab",
+    "docs/exchange/r48/W15-CALLOUT-menu-bind.csv": "e3391d9a23bd500908a8813349f8cce54e9893dd03005889f90d25fab181fe90",
+    "docs/exchange/r48/W15-CALLOUT-menu-bind.md": "759f9f25d58ee99c827654fc365ee46241d19a33623262a215bdedc14cb938c8",
+    "docs/exchange/r48/W15-CALLOUT-menu.csv": "031ca1bc9e0b1f39c528385a03c0d5cf71df5e8ec913573ff37c53df39484a02",
+    "docs/exchange/r48/W15-CALLOUT-menu.md": "2ab5e735bd2397f33abc3994b9163f85350d607e6e8aeee9f9641e1bca47d080",
+    "docs/exchange/r48/W15-CALLOUT-reject-talk.csv": "d025df0807185eb146779dd50a1f793c76efc8ba74c16b17ebce937f620f059c",
+    "docs/exchange/r48/W15-CALLOUT-reject-talk.md": "856d64eded000fe8467dcd5fcac0551f71af9b98df72af660fc21a2db723f9f9",
+    "docs/exchange/r48/W15-CALLOUT-revert.csv": "4f88e13103a58c9afbe6415e6416b5ee493cc277390f8e89cf7442c6f798067a",
+    "docs/exchange/r48/W15-CALLOUT-revert.md": "6eb522ff24b7debfe85d91d029ea7a08c10b0712276dd3008620df5d38c1f898",
+    "docs/exchange/r48/W15-CALLOUT-stack-bind.csv": "a4e941d8205409563d732b430c15842dcdc7c13121dc90b7d7d28fe94552538e",
+    "docs/exchange/r48/W15-CALLOUT-stack-bind.md": "1016385f1bc9f291bb2f5466ddc78b75ea428e711f5fc7e9e61e5d50b21cf90e",
+    "docs/exchange/r48/W15-CALLOUT-stack.csv": "f5a0caa2e8d618eb12b8428118d04ff6e8fc9d0c4724ac78ea00f35ca6d88d56",
+    "docs/exchange/r48/W15-CALLOUT-stack.md": "fec0b9438e2b83a572b578ad55c0a2817977e02dc2e7a0f2c88b9e046ac5cd7b",
+    "docs/exchange/r48/W15-COOL-bind.csv": "b8903b4a37e5dbeea0376ef0315d46882fd78a0b022083b256df463188297198",
+    "docs/exchange/r48/W15-COOL-bind.md": "851e545d79d6a3929b51f605794c83d5782642c2f8b440f8f1cafe9638da8ed9",
+    "docs/exchange/r48/W15-COOL-edits.csv": "64a7d5f7596d75a533f92c4a0fcb9fe7263ad57db43f6f76a7ae92f91d16b35d",
+    "docs/exchange/r48/W15-COOL-edits.md": "5bc0e98ff7715ca6bea61a1db7e15223610e0040f26786bf9bd2a5e5bc9ae6ca",
+    "docs/exchange/r48/W15-PARETO-accept.csv": "fa361f958e6c6a762d6b2ce25a8df03c9d4302298fbe7ae2cde132a1a85d91e4",
+    "docs/exchange/r48/W15-PARETO-accept.md": "c85e5d1a576f2acd56e1728fb2c2c4ff80e0095e079aef73255e7310144a3b7b",
+    "docs/exchange/r48/W15-PARETO-ceiling.csv": "75902d795ddbcb20500ab2d1fefcae7e1aa1b96f7c83bf21f050b95440358be8",
+    "docs/exchange/r48/W15-PARETO-ceiling.md": "02af2c5c38bd60c12fc17fc0588a2bf3b5ba32274dc7937fd85e3860f345d35c",
+    "docs/exchange/r48/W15-PARETO-mediator.csv": "1e61f3971cb0cfc3d5ba16e58aa2df7181e3226a2e1e00f15786e0a8e920ac60",
+    "docs/exchange/r48/W15-PARETO-mediator.md": "226342b6969c7eb61e299b6370ea5b977d36bc91ce91f2ea9abf6a6c30512bcc",
+    "docs/exchange/r48/W15-PARETO-reject.csv": "f1baa88654f3ebaf9bf7c22d02e8c1bbb5ea8b1c02f73072a03f47f7fa1f2a39",
+    "docs/exchange/r48/W15-PARETO-reject.md": "6b9e52ac8fed97439c732b6b68ce4ccedb4cd23a4f14b549071a9ee7cf20e6f3",
+    "docs/exchange/r48/W15-PREEMPT-cal.csv": "330f46f55615faface9764a631567d7fb7b9a1d422ffd72a76629824f84d9e34",
+    "docs/exchange/r48/W15-PREEMPT-cal.md": "8b446586fcfc14cd3db758f7ea802a85b3b89a673ae00a37ac0f00997c4ba7d1",
+    "results/phase_2_4_stage_15/WEEK15/ARROW-lag-base.json": "ad728f1f4ab4f7f0da11c2e8a2e88557911c4be5d1a8ed9c360b9a227ef5da71",
+    "results/phase_2_4_stage_15/WEEK15/ARROW-lag-cal.json": "552e86552c32c57dc0e72b743a12ea14e8a92d5b6bb70c333f48a5dc2403e3ae",
+    "results/phase_2_4_stage_15/WEEK15/CALLOUT-horizon-bind.json": "a26e09bfdc9532286ce92269c1644bc1632b6e85ae7576c3c1eb9e1332474782",
+    "results/phase_2_4_stage_15/WEEK15/CALLOUT-horizon.json": "c5b894c805a950a40cc03ff16310fcda697ed9698546f99b09a058844130e9c7",
+    "results/phase_2_4_stage_15/WEEK15/CALLOUT-menu-bind.json": "2184c956f11de695e260e2bbdf88d50033bd353370e35509e9014c38deb5d2d8",
+    "results/phase_2_4_stage_15/WEEK15/CALLOUT-menu.json": "e013fa4f05bf027be2c7900fdda88de54eba09d3bfc116c367e1266c61ee3fe5",
+    "results/phase_2_4_stage_15/WEEK15/CALLOUT-reject-talk.json": "6843042cce87f53879697a24b8de160ad754036e4e35f5431c395a709ed2d220",
+    "results/phase_2_4_stage_15/WEEK15/CALLOUT-revert.json": "da0dcf9139bea9c83d50e5ba167040d67febbd71970030cd62b07a3fa84d7295",
+    "results/phase_2_4_stage_15/WEEK15/CALLOUT-stack-bind.json": "01b5617fd4ac5881d2c23e09a5fe147bc0718b55100a15b33197f182fc0cb263",
+    "results/phase_2_4_stage_15/WEEK15/CALLOUT-stack.json": "6e2b3f2230f90e1d996b8ff928281f1c67d7df09b5d6aaf2511d3aff5ff4e337",
+    "results/phase_2_4_stage_15/WEEK15/COOL-bind.json": "7c763e15205ac94049957d052c01168fe2e99a95feb82626209c6d38946e3f5b",
+    "results/phase_2_4_stage_15/WEEK15/COOL-edits.json": "998798fc7d441994330d10a806477734345398a6e5b9ebeee2b3918cc3c9f664",
+    "results/phase_2_4_stage_15/WEEK15/PARETO-accept.json": "0414264e8a98d78d2bde5bfc3515eec8c0d5ce2acd53a40b61607d756e8cf25c",
+    "results/phase_2_4_stage_15/WEEK15/PARETO-ceiling.json": "55350b9b8f77f55badeff3ce515e4adbe90b331f750bc54304aface26208c7f6",
+    "results/phase_2_4_stage_15/WEEK15/PARETO-mediator.json": "524e2d3280f4bbd9d8c5ea27be415596d146ce06fb276d56c95643f5ce0fc91e",
+    "results/phase_2_4_stage_15/WEEK15/PARETO-reject.json": "506c18a33fd73a2292d5852f3b719e18fd262ebec8b940ee48cc872bcebffe4f",
+    "results/phase_2_4_stage_15/WEEK15/PREEMPT-cal.json": "41212f6fcd3e5f2ddd6dd982b4a6748474b9b538f48846e81ff59b6b46d523d4"
+  },
+  "split": "Week 15 closure",
+  "utc": "2026-12-22T07:19:28.070839+00:00"
+}

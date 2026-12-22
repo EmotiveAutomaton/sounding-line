@@ -1,10 +1,10 @@
 # Week 15 · Bargaining, marked choices and diary timing
 
-Issue B · 0 qualified units waiting and 2 active at the filing snapshot. Reserve work remains.
+Issue B · 0 qualified units waiting and 0 active at the filing snapshot. The ready list and reserve are empty as of 2026-12-22T07:19:28.070839+00:00.
 
-2026-12-22T06:55:17.295460+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
+2026-12-22T07:22:47.307024+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
 
-**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **190/192 (99.0%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
+**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **192/192 (100.0%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
 
 ## Unit status
 
@@ -192,11 +192,11 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-stress2-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-factors-0056.md) |
 | W15-R4-PARAGON-stress2-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-factors-0057.md) |
 | W15-R4-PARAGON-stress2-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-mixture-0056.md) |
-| W15-R4-PARAGON-stress2-mixture-0057 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-stress2-mixture-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-mixture-0057.md) |
 | W15-R4-PARAGON-stress2-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-ordinal-0056.md) |
 | W15-R4-PARAGON-stress2-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-ordinal-0057.md) |
 | W15-R4-PARAGON-stress2-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-simplex-0056.md) |
-| W15-R4-PARAGON-stress2-simplex-0057 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-stress2-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-simplex-0057.md) |
 | W15-R4-PARAGON-transfer | Landed with this release | [Matched](r48/W15-R4-PARAGON-transfer.md) |
 | W15-R4-REPAIR-adjacent-criticism-0056 | Landed with this release | [Matched](r48/W15-R4-REPAIR-adjacent-criticism-0056.md) |
 | W15-R4-REPAIR-adjacent-criticism-0057 | Landed with this release | [Matched](r48/W15-R4-REPAIR-adjacent-criticism-0057.md) |
@@ -265,13 +265,13 @@ The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted gen
 
 ## Capacity and next work
 
-T0 was 12:20:18 UTC on December 21. The first 179 completed runs took 18.58 elapsed hours including implementation, or 9.6 units per hour. Settled attempts and recorded overhead total 212875.38 CPU-seconds, including 207559.23 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
+T0 was 12:20:18 UTC on December 21. The first 181 completed runs took 19.04 elapsed hours including implementation, or 9.5 units per hour. Settled attempts and recorded overhead total 221219.16 CPU-seconds, including 215714.70 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
 
 The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. All 128 independent replays have passed their constructed checks. Their scope includes 70 simulated searches, bargaining, diary transfers, choice models, game histories and writing. A disagreement with the frozen table requires diagnosis even after the audit is filed.
 
 The [external dependencies](../design/stage-15/week15/SHEET_2026-12-21_B.md#4-opens-when) remain separate from the registered roster. The five CPU workers share slots with other projects.
 
-File each protected contrast with its control and independent check. The closing exchange follows the last recorded disposition and the end of the ordered reserve.
+[Closing exchange](NS1/S/dec21a/02-close/INDEX.md) · The reserve is complete.
 
 The [joint trait tally](r48/W15-ARROW-tally.md) covers fourteen fitted tables and 200 joint shuffles. It is a description outside the six protected contrasts.
 

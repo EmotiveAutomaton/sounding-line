@@ -1,5 +1,11 @@
 # STATE: the agent's operational file
 
+## December 21 Pacific · Week 15 closed
+
+The [issue B return](exchange/WEEK15_RETURN.md) accounts for all 192 units. There are 181 reports and 11 closures. The last waiting unit started at 22:53:52 Pacific. The last reserve replay finished at 23:19:28 Pacific (07:19:28 UTC on December 22). No Week 15 job remains. The [closing exchange](exchange/NS1/S/dec21a/02-close/INDEX.md) uses released aggregates.
+
+Of 128 independent replays, 127 matched. The [short-history comparison](exchange/r48/W15-R4-OVERLAY-history-short.md) remains on hold because the advantage over the donor for opposed decisions differed. Both records stand. The [operating record](../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) retains the failed attempts and the gaps in CPU accounting during the power outage.
+
 ## December 21 · Issue B
 
 The [current registration](design/stage-15/week15/REGISTRATION_B.md) supersedes the first issue. No closing time, stop ladder, thinning or CPU ceiling applies. Keep the original T0, verified binds and completed controls. [The return](exchange/WEEK15_RETURN.md) lists the full roster and all six lead dispositions. The [operating record](../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) distinguishes reservations from starts. Use the issue B supervisor for all new attempts. Publish each checked lead as it lands, then close the exchange once the ordered reserve is exhausted.

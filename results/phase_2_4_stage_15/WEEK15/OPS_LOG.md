@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-22T06:55:17.295460+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-22T07:22:47.307024+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -170,9 +170,11 @@
 | R4-PARAGON-stress2-factors-0056 | 2026-12-22T05:51:01.843988+00:00 | 2371.5625 | 636d68cbd44e68c559ef7a1e33036d67e0a7dfb2d6cc483ade5f1c10da4cf491 |
 | R4-PARAGON-stress2-factors-0057 | 2026-12-22T06:45:22.658745+00:00 | 2932.6406 | 44a534d2b8c436ace0464de402ec61a4617de7d351c09c543479d3a291f8e7f8 |
 | R4-PARAGON-stress2-mixture-0056 | 2026-12-22T06:04:07.317688+00:00 | 3020.4688 | bf6c3ba9b8d998b33cb074df9a21514c2b029ae5a621a82474ca19d6f264e523 |
+| R4-PARAGON-stress2-mixture-0057 | 2026-12-22T07:03:53.383780+00:00 | 3657.7656 | a30335c077f57e8e0e9048117776daa9b0260df26b5e29ecce3b09a7a4f15715 |
 | R4-PARAGON-stress2-ordinal-0056 | 2026-12-22T05:56:11.558965+00:00 | 390.0469 | fd46f818ebdb8bf2b0e58976f930605276dc1767613db0e03ab68fe95bbb29f5 |
 | R4-PARAGON-stress2-ordinal-0057 | 2026-12-22T06:48:27.022613+00:00 | 766.2812 | e51e75dca96fc3c6b7dcfc04e5c770da7e01f1114dfc72ff0abacfc281d6488a |
 | R4-PARAGON-stress2-simplex-0056 | 2026-12-22T06:35:33.498998+00:00 | 4099.2500 | d7fd0c03a2810f89562513eeb0648cdad3dc5b92210310e0260b14b7232dfdc9 |
+| R4-PARAGON-stress2-simplex-0057 | 2026-12-22T07:19:28.070839+00:00 | 4482.0000 | 6272ff6c5964a618b4485bd5c5d7e96f70dd58a3bf466b00f586a40e2ce42dca |
 | R4-PARAGON-transfer | 2026-12-22T06:47:39.734154+00:00 | 2.0000 | 20974c358aaf06f52444befc3e54873181c611933a4fde99020231026309ca72 |
 | R4-REPAIR-adjacent-criticism-0056 | 2026-12-22T06:47:45.161807+00:00 | 2.7344 | 39d5d786827d88627c843543cff37ecf116209859acc74e70fcb58d34d107d0c |
 | R4-REPAIR-adjacent-criticism-0057 | 2026-12-22T06:47:51.518028+00:00 | 3.4844 | 38e81659fc09d9d6d41840a0efecdb7afc37a4e4ce6de4d7b4ef329ba4424f59 |
