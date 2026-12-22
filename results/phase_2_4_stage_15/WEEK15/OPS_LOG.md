@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-22T03:46:09.857169+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-22T04:00:30.626075+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -86,10 +86,13 @@
 | R4-OVERLAY-stack-edits | 2026-12-21T20:09:46.507930+00:00 | 150.1406 | a5bab2af410bb67f0c691b6b9c2096e4e9f98bbe97243f6572e4c5c943ffae85 |
 | R4-OVERLAY-writing-spaced | 2026-12-21T20:09:39.648593+00:00 | 2.8750 | 2ace7b51ec6106e09ee7b5534ab11004f6d34e79d4da6e3187ea832b75b90a10 |
 | R4-PARAGON-acts | 2026-12-21T21:18:54.318249+00:00 | 3.4219 | 6ab5471884551970355fd7d01379fafb32f8d35a042c43f2cd146dd143ed6c34 |
+| R4-PARAGON-bridge-centers | 2026-12-22T03:53:33.302966+00:00 | 83.4219 | 8d78055475a9aa3d33c12dad18125d54f21b1b046d0e8456e57f03ebfb96549e |
 | R4-PARAGON-centers-0056 | 2026-12-21T13:33:55.405163+00:00 | 14.1094 | 414a2740341f850cfbafc99398f40a2d4dfdf3f00563e7b8d87ac196fa88360b |
 | R4-PARAGON-centers-0057 | 2026-12-21T13:34:05.092331+00:00 | 18.6250 | d6027914f3d4acf9142e570e574708182e61c54d31603e462e7ffda952c8a89b |
 | R4-PARAGON-curved-centers-0056 | 2026-12-22T02:59:51.568494+00:00 | 1728.2969 | 961fb4bdaf39f79446602252eb3a9d0c56cd7a09f8a211989dca1b5c6aaca17f |
+| R4-PARAGON-curved-centers-0057 | 2026-12-22T03:54:40.383263+00:00 | 3261.6406 | af3e635891cf253bdac1a8ce4e804a1c53bf633632bb59bbd0c5c052f25361b5 |
 | R4-PARAGON-curved-factors-0056 | 2026-12-22T02:57:37.055540+00:00 | 1594.9531 | ae2cec7b264dc844ac371e54fb4002d15cfb44d40e7fbc78e63f73c57abf8611 |
+| R4-PARAGON-curved-factors-0057 | 2026-12-22T03:52:05.869435+00:00 | 2981.0781 | 0e12cbac1ae574fbe8c8a748330b34a5941d2ac25c8f4c8c54fd34b68231fb1c |
 | R4-PARAGON-curved-mixture-0056 | 2026-12-22T03:17:55.780041+00:00 | 2803.9375 | 96624f313ddd8166b4f0a2016f809ce21f1eb112d2b316a9342e5094f932e563 |
 | R4-PARAGON-curved-ordinal-0056 | 2026-12-21T21:18:49.208507+00:00 | 414.8438 | 7689db77113784923f5894b7a481df41f3255e05c108d62a68d4bc49a02c273f |
 | R4-PARAGON-curved-ordinal-0057 | 2026-12-22T03:12:24.919956+00:00 | 776.2500 | 01ada724cd1bdf7617f7534234916ccd7c1b0994d4cb2de9837da1a2c6b5e7d8 |
@@ -142,6 +145,7 @@
 | R4-PARAGON-separated-simplex-0057 | 2026-12-21T20:09:34.156249+00:00 | 5406.5312 | 9f7521c1db665a433cf3b6569940ecc3335b39a6ff662b06c7469b8dbc1fedaf |
 | R4-PARAGON-simplex-0056 | 2026-12-21T13:34:19.102896+00:00 | 21.8594 | 606b060cf20d3515f40447ca5e0d695e5dbf53233f8de3c0b924ba6fdba178ae |
 | R4-PARAGON-simplex-0057 | 2026-12-21T13:34:33.773049+00:00 | 25.8125 | c42df23eb6b0eeb7584c35b62da42a1aa902154d988f52e783ff3a78acfec2e0 |
+| R4-PARAGON-stress1-centers-0056 | 2026-12-22T04:00:18.916608+00:00 | 2196.2031 | 759489c6457d584125334c50eaf9e36875eaf9d74a13d957cdd67be19e597cda |
 | R4-PARAGON-stress1-ordinal-0056 | 2026-12-22T03:23:28.464133+00:00 | 327.5625 | 4063e47d610c555b219dad212d951253856bf7d4a97e4d93e48cf8ca383465fb |
 | R4-SPOTLIGHT-writing-history | 2026-12-21T20:09:52.806976+00:00 | 4.1875 | ba66cb8176bce9c94e544add4f22702d7df1d9ebeadefb05347591aeec8ae820 |
 
@@ -310,6 +314,9 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-curved-mixture-0057 | 47459.919 |
 | R4-PARAGON-stress1-ordinal-0056 | 47791.327 |
 | R4-PARAGON-stress1-centers-0056 | 48123.301 |
+| R4-PARAGON-stress1-factors-0056 | 49928.711 |
+| R4-PARAGON-stress1-mixture-0056 | 49995.561 |
+| R4-PARAGON-stress1-simplex-0056 | 50334.924 |
 | R4-LOOK-policy-direct-fixed | 928.432 |
 | R4-LOOK-policy-flex-fixed | 1503.222 |
 | R4-LOOK-policy-flex-path | 5313.072 |
@@ -321,6 +328,7 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-LOOK-two-revealed-person | 17899.151 |
 | R4-LOOK-two-revealed-task | 18707.737 |
 | R4-PARAGON-acts | 26211.818 |
+| R4-PARAGON-bridge-centers | 49809.714 |
 | R4-MEANING-edit-clock | 127.277 |
 | R4-OVERLAY-displacement-immediate | 137.530 |
 | R4-OVERLAY-displacement-lead | 158.144 |
@@ -342,4 +350,4 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-curved-simplex-0056-repair1 | 3.231 |
 | R4-PARAGON-curved-mixture-0056-repair1 | 4.259 |
 
-Plan-to-claim waiting sums to 352.27639 hours across started attempts. The upper bound on eligible idle time is **1.10675 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Plan-to-claim waiting sums to 407.85109 hours across started attempts. The upper bound on eligible idle time is **1.10817 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
