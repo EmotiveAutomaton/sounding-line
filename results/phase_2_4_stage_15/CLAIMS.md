@@ -3877,4 +3877,9 @@ One line per released estimate, check or inventory.
 | [S15-W15-R4-PARAGON-stress1-factors-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress1-factors-0057.md) | description |
 | [S15-W15-R4-PARAGON-stress1-simplex-0056](../../docs/exchange/r48/W15-R4-PARAGON-stress1-simplex-0056.md) | description |
 | [S15-W15-R4-PARAGON-stress1-mixture-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress1-mixture-0057.md) | description |
+| [S15-W15-R4-PARAGON-stress2-centers-0056](../../docs/exchange/r48/W15-R4-PARAGON-stress2-centers-0056.md) | description |
+| [S15-W15-R4-PARAGON-stress2-factors-0056](../../docs/exchange/r48/W15-R4-PARAGON-stress2-factors-0056.md) | description |
+| [S15-W15-R4-PARAGON-stress2-ordinal-0056](../../docs/exchange/r48/W15-R4-PARAGON-stress2-ordinal-0056.md) | description |
+| [S15-W15-R4-PARAGON-stress1-simplex-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress1-simplex-0057.md) | description |
+| [S15-W15-R4-PARAGON-stress2-mixture-0056](../../docs/exchange/r48/W15-R4-PARAGON-stress2-mixture-0056.md) | description |
 <!-- End Week 15 evidence -->

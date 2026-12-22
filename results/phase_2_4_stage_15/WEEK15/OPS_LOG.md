@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-22T05:44:39.638552+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-22T06:04:22.543686+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -157,6 +157,11 @@
 | R4-PARAGON-stress1-ordinal-0056 | 2026-12-22T03:23:28.464133+00:00 | 327.5625 | 4063e47d610c555b219dad212d951253856bf7d4a97e4d93e48cf8ca383465fb |
 | R4-PARAGON-stress1-ordinal-0057 | 2026-12-22T04:24:15.846048+00:00 | 677.5469 | a03ed96d0bcc8b5535f5c85989b37e4110f992a818f8f1f13b0625ef52be9019 |
 | R4-PARAGON-stress1-simplex-0056 | 2026-12-22T05:05:57.314484+00:00 | 3909.7812 | 09399cedc746c87f53de33a3fb5f6fef8adf66cfead57fd51a9f590703c42b78 |
+| R4-PARAGON-stress1-simplex-0057 | 2026-12-22T06:02:32.297473+00:00 | 4835.9531 | 91ef08397356f7c9faca6d7f95bd9c70d398ed4b3d90608cb3d7479bb6712f04 |
+| R4-PARAGON-stress2-centers-0056 | 2026-12-22T05:49:37.113262+00:00 | 2601.0000 | ceab18912de5b90ffc1e686da45fe2bd47b4d377d1ac5f3e061cf3a435f2f4f9 |
+| R4-PARAGON-stress2-factors-0056 | 2026-12-22T05:51:01.843988+00:00 | 2371.5625 | 636d68cbd44e68c559ef7a1e33036d67e0a7dfb2d6cc483ade5f1c10da4cf491 |
+| R4-PARAGON-stress2-mixture-0056 | 2026-12-22T06:04:07.317688+00:00 | 3020.4688 | bf6c3ba9b8d998b33cb074df9a21514c2b029ae5a621a82474ca19d6f264e523 |
+| R4-PARAGON-stress2-ordinal-0056 | 2026-12-22T05:56:11.558965+00:00 | 390.0469 | fd46f818ebdb8bf2b0e58976f930605276dc1767613db0e03ab68fe95bbb29f5 |
 | R4-SPOTLIGHT-writing-history | 2026-12-21T20:09:52.806976+00:00 | 4.1875 | ba66cb8176bce9c94e544add4f22702d7df1d9ebeadefb05347591aeec8ae820 |
 
 ## December 21 power interruption
@@ -336,6 +341,11 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-stress2-factors-0056 | 54589.602 |
 | R4-PARAGON-stress2-mixture-0056 | 54722.396 |
 | R4-PARAGON-stress2-simplex-0056 | 55524.405 |
+| R4-PARAGON-stress2-ordinal-0056 | 56892.332 |
+| R4-PARAGON-stress2-centers-0057 | 56976.815 |
+| R4-PARAGON-stress2-factors-0057 | 57288.470 |
+| R4-PARAGON-stress2-mixture-0057 | 57669.013 |
+| R4-PARAGON-stress2-simplex-0057 | 57763.253 |
 | R4-LOOK-policy-direct-fixed | 928.432 |
 | R4-LOOK-policy-flex-fixed | 1503.222 |
 | R4-LOOK-policy-flex-path | 5313.072 |
@@ -370,4 +380,4 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-curved-simplex-0056-repair1 | 3.231 |
 | R4-PARAGON-curved-mixture-0056-repair1 | 4.259 |
 
-Plan-to-claim waiting sums to 555.27983 hours across started attempts. The upper bound on eligible idle time is **1.11273 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Plan-to-claim waiting sums to 634.88813 hours across started attempts. The upper bound on eligible idle time is **1.11468 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
