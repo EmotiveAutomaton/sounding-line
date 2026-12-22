@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3742 legacy records retained; 12 reviewed annotations; 3730 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3743 legacy records retained; 12 reviewed annotations; 3731 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2742,6 +2742,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-R4-PARAGON-separated-simplex-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-separated-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L963) |
 | [S15-W15-R4-PARAGON-simplex-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-simplex-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L515) |
 | [S15-W15-R4-PARAGON-simplex-0057](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-simplex-0057.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L523) |
+| [S15-W15-R4-PARAGON-stress1-ordinal-0056](../../results/phase_2_4_stage_15/WEEK15/R4-PARAGON-stress1-ordinal-0056.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1099) |
 | [S15-W15-R4-SPOTLIGHT-writing-history](../../results/phase_2_4_stage_15/WEEK15/R4-SPOTLIGHT-writing-history.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L971) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |

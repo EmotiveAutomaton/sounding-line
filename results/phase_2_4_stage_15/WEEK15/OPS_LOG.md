@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-22T03:18:07.991610+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-22T03:46:09.857169+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -142,6 +142,7 @@
 | R4-PARAGON-separated-simplex-0057 | 2026-12-21T20:09:34.156249+00:00 | 5406.5312 | 9f7521c1db665a433cf3b6569940ecc3335b39a6ff662b06c7469b8dbc1fedaf |
 | R4-PARAGON-simplex-0056 | 2026-12-21T13:34:19.102896+00:00 | 21.8594 | 606b060cf20d3515f40447ca5e0d695e5dbf53233f8de3c0b924ba6fdba178ae |
 | R4-PARAGON-simplex-0057 | 2026-12-21T13:34:33.773049+00:00 | 25.8125 | c42df23eb6b0eeb7584c35b62da42a1aa902154d988f52e783ff3a78acfec2e0 |
+| R4-PARAGON-stress1-ordinal-0056 | 2026-12-22T03:23:28.464133+00:00 | 327.5625 | 4063e47d610c555b219dad212d951253856bf7d4a97e4d93e48cf8ca383465fb |
 | R4-SPOTLIGHT-writing-history | 2026-12-21T20:09:52.806976+00:00 | 4.1875 | ba66cb8176bce9c94e544add4f22702d7df1d9ebeadefb05347591aeec8ae820 |
 
 ## December 21 power interruption
@@ -308,6 +309,7 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-curved-factors-0057 | 46835.179 |
 | R4-PARAGON-curved-mixture-0057 | 47459.919 |
 | R4-PARAGON-stress1-ordinal-0056 | 47791.327 |
+| R4-PARAGON-stress1-centers-0056 | 48123.301 |
 | R4-LOOK-policy-direct-fixed | 928.432 |
 | R4-LOOK-policy-flex-fixed | 1503.222 |
 | R4-LOOK-policy-flex-path | 5313.072 |
@@ -340,4 +342,4 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-curved-simplex-0056-repair1 | 3.231 |
 | R4-PARAGON-curved-mixture-0056-repair1 | 4.259 |
 
-Plan-to-claim waiting sums to 338.90881 hours across started attempts. The upper bound on eligible idle time is **1.10667 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Plan-to-claim waiting sums to 352.27639 hours across started attempts. The upper bound on eligible idle time is **1.10675 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
