@@ -1,0 +1,436 @@
+{
+  "unit": "R4-REPAIR-adjacent-criticism-0057",
+  "attempt": "R4-REPAIR-adjacent-criticism-0057",
+  "completed": "2026-12-22T06:47:51.518028+00:00",
+  "terminal_sha256": "8696944498f72313b96d67d35eeb7b0482fd605b6f623508255ca68604dcb19c",
+  "result_sha256": "98367bb5f19e7e090152410639760f0aef363e7b025d7c3d6b20dff9df0846e3",
+  "review_sha256": "38e81659fc09d9d6d41840a0efecdb7afc37a4e4ce6de4d7b4ef329ba4424f59",
+  "cost_cpu_seconds": 3.484375,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Binned gain": [
+        -0.016895236193623136,
+        -0.001413314981821196
+      ],
+      "Direct loss": [
+        0.810094444277223,
+        0.8844639014859149
+      ],
+      "Shift -1 band 1 loading 0.0": [
+        -1.6878034853591362,
+        -1.3791115142784665
+      ],
+      "Shift -1 band 1 loading 0.8": [
+        -1.546643506362031,
+        -1.2557966737437427
+      ],
+      "Shift -1 band 1 loading 1.0": [
+        -1.516322311402504,
+        -1.2166086853783693
+      ],
+      "Shift -1 band 1 loading 1.2": [
+        -1.4698960479420498,
+        -1.1861963474053845
+      ],
+      "Shift -1 band 2 loading 0.0": [
+        -1.713941885964912,
+        -1.2557879072681706
+      ],
+      "Shift -1 band 2 loading 0.8": [
+        -1.5661557915703916,
+        -1.136995422587882
+      ],
+      "Shift -1 band 2 loading 1.0": [
+        -1.5232743533548445,
+        -1.1034298773098583
+      ],
+      "Shift -1 band 2 loading 1.2": [
+        -1.494354864002148,
+        -1.066270996444502
+      ],
+      "Shift 0 band 1 loading 0.0": [
+        -1.7320189701897017,
+        -1.0976693766937677
+      ],
+      "Shift 0 band 1 loading 0.8": [
+        -1.6197319746720433,
+        -0.995922106594857
+      ],
+      "Shift 0 band 1 loading 1.0": [
+        -1.5747020282491602,
+        -0.9776236953809074
+      ],
+      "Shift 0 band 1 loading 1.2": [
+        -1.5650835456802599,
+        -0.9212573453247216
+      ],
+      "Shift 0 band 2 loading 0.0": [
+        -1.6931322709463532,
+        -1.3403316988918257
+      ],
+      "Shift 0 band 2 loading 0.8": [
+        -1.539040289433751,
+        -1.198738884067049
+      ],
+      "Shift 0 band 2 loading 1.0": [
+        -1.508363989217496,
+        -1.1733849167009662
+      ],
+      "Shift 0 band 2 loading 1.2": [
+        -1.4692221123691125,
+        -1.1432896294819364
+      ],
+      "Shift 0 band 3 loading 0.0": [
+        -1.7182283834586467,
+        -1.2461333020050125
+      ],
+      "Shift 0 band 3 loading 0.8": [
+        -1.5617589053207095,
+        -1.1332683490584532
+      ],
+      "Shift 0 band 3 loading 1.0": [
+        -1.5360312040403137,
+        -1.1006561041064595
+      ],
+      "Shift 0 band 3 loading 1.2": [
+        -1.4951176793834962,
+        -1.0763889379407636
+      ],
+      "Shift 1 band 2 loading 0.0": [
+        -1.730921409214092,
+        -1.0947560975609762
+      ],
+      "Shift 1 band 2 loading 0.8": [
+        -1.6094990947256038,
+        -1.0055010696519213
+      ],
+      "Shift 1 band 2 loading 1.0": [
+        -1.5629343253968417,
+        -0.9803932165297737
+      ],
+      "Shift 1 band 2 loading 1.2": [
+        -1.548267037863161,
+        -0.9348544820351559
+      ],
+      "Shift 1 band 3 loading 0.0": [
+        -1.6826337025316453,
+        -1.3516843093615247
+      ],
+      "Shift 1 band 3 loading 0.8": [
+        -1.5430494128679448,
+        -1.2129981435681323
+      ],
+      "Shift 1 band 3 loading 1.0": [
+        -1.5029003083497248,
+        -1.1716986752191263
+      ],
+      "Shift 1 band 3 loading 1.2": [
+        -1.4730194825219662,
+        -1.1463080783166948
+      ],
+      "Shift 1 band 4 loading 0.0": [
+        -1.7177036516853934,
+        -1.2566666666666666
+      ],
+      "Shift 1 band 4 loading 0.8": [
+        -1.5661619554739856,
+        -1.138875447866946
+      ],
+      "Shift 1 band 4 loading 1.0": [
+        -1.5163969174113354,
+        -1.1006329825237184
+      ],
+      "Shift 1 band 4 loading 1.2": [
+        -1.480090231004332,
+        -1.0651661246329713
+      ],
+      "Smooth gain": [
+        -0.01122407447118154,
+        -0.00037986565910760786
+      ],
+      "Smooth over binned": [
+        -0.0060868132967130265,
+        0.013009277172175378
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.",
+    "method": "Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings.",
+    "question": "Does an independent implementation recover the Week 14 REPAIR-adjacent-criticism-0057 comparison?",
+    "reading": "Description",
+    "reference": "c726f91d262946591372b3441ae0d8cdef879f693707d9a50c1c59f03991a21e",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Adjacent pairs",
+        20905,
+        "pairs"
+      ],
+      [
+        "Ordered within one day",
+        20905,
+        "pairs"
+      ],
+      [
+        "Complete pairs",
+        20905,
+        "pairs"
+      ],
+      [
+        "Contributors",
+        1678,
+        "people"
+      ],
+      [
+        "Earlier high cue",
+        1225,
+        "pairs"
+      ],
+      [
+        "Direct loss",
+        0.8455479447582968,
+        "nats per item"
+      ],
+      [
+        "Smooth gain",
+        -0.004943256953842478,
+        "nats per item"
+      ],
+      [
+        "Binned gain",
+        -0.007529676931171046,
+        "nats per item"
+      ],
+      [
+        "Smooth over binned",
+        0.002586419977328571,
+        "nats per item"
+      ],
+      [
+        "Shift -1 band 1 loading 0.0",
+        -1.537313365224324,
+        "rating steps"
+      ],
+      [
+        "Shift -1 band 1 loading 0.8",
+        -1.3983524176847577,
+        "rating steps"
+      ],
+      [
+        "Shift -1 band 1 loading 1.0",
+        -1.3636121807998665,
+        "rating steps"
+      ],
+      [
+        "Shift -1 band 1 loading 1.2",
+        -1.328871943914975,
+        "rating steps"
+      ],
+      [
+        "Shift -1 band 2 loading 0.0",
+        -1.4844611528822054,
+        "rating steps"
+      ],
+      [
+        "Shift -1 band 2 loading 0.8",
+        -1.351253463360873,
+        "rating steps"
+      ],
+      [
+        "Shift -1 band 2 loading 1.0",
+        -1.31795154098054,
+        "rating steps"
+      ],
+      [
+        "Shift -1 band 2 loading 1.2",
+        -1.2846496186002068,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 1 loading 0.0",
+        -1.4176151761517615,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 1 loading 0.8",
+        -1.3063804858942587,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 1 loading 1.0",
+        -1.2785718133298827,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 1 loading 1.2",
+        -1.2507631407655069,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 2 loading 0.0",
+        -1.5190315064682152,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 2 loading 0.8",
+        -1.3747516248199172,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 2 loading 1.0",
+        -1.338681654407843,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 2 loading 1.2",
+        -1.3026116839957687,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 3 loading 0.0",
+        -1.4844611528822054,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 3 loading 0.8",
+        -1.351253463360873,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 3 loading 1.0",
+        -1.31795154098054,
+        "rating steps"
+      ],
+      [
+        "Shift 0 band 3 loading 1.2",
+        -1.2846496186002068,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 2 loading 0.0",
+        -1.4176151761517615,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 2 loading 0.8",
+        -1.3063804858942587,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 2 loading 1.0",
+        -1.2785718133298827,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 2 loading 1.2",
+        -1.2507631407655069,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 3 loading 0.0",
+        -1.5190315064682152,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 3 loading 0.8",
+        -1.3747516248199172,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 3 loading 1.0",
+        -1.338681654407843,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 3 loading 1.2",
+        -1.3026116839957687,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 4 loading 0.0",
+        -1.4789013732833955,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 4 loading 0.8",
+        -1.346192588966263,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 4 loading 1.0",
+        -1.3130153928869799,
+        "rating steps"
+      ],
+      [
+        "Shift 1 band 4 loading 1.2",
+        -1.2798381968076966,
+        "rating steps"
+      ]
+    ],
+    "sample": "Paired same-day interactions in 0057 with a positive gap under one day.",
+    "sizes": {
+      "Binned gain": 1678,
+      "Direct loss": 1678,
+      "Shift -1 band 1 loading 0.0": 438,
+      "Shift -1 band 1 loading 0.8": 438,
+      "Shift -1 band 1 loading 1.0": 438,
+      "Shift -1 band 1 loading 1.2": 438,
+      "Shift -1 band 2 loading 0.0": 266,
+      "Shift -1 band 2 loading 0.8": 266,
+      "Shift -1 band 2 loading 1.0": 266,
+      "Shift -1 band 2 loading 1.2": 266,
+      "Shift 0 band 1 loading 0.0": 123,
+      "Shift 0 band 1 loading 0.8": 123,
+      "Shift 0 band 1 loading 1.0": 123,
+      "Shift 0 band 1 loading 1.2": 123,
+      "Shift 0 band 2 loading 0.0": 395,
+      "Shift 0 band 2 loading 0.8": 395,
+      "Shift 0 band 2 loading 1.0": 395,
+      "Shift 0 band 2 loading 1.2": 395,
+      "Shift 0 band 3 loading 0.0": 266,
+      "Shift 0 band 3 loading 0.8": 266,
+      "Shift 0 band 3 loading 1.0": 266,
+      "Shift 0 band 3 loading 1.2": 266,
+      "Shift 1 band 2 loading 0.0": 123,
+      "Shift 1 band 2 loading 0.8": 123,
+      "Shift 1 band 2 loading 1.0": 123,
+      "Shift 1 band 2 loading 1.2": 123,
+      "Shift 1 band 3 loading 0.0": 395,
+      "Shift 1 band 3 loading 0.8": 395,
+      "Shift 1 band 3 loading 1.0": 395,
+      "Shift 1 band 3 loading 1.2": 395,
+      "Shift 1 band 4 loading 0.0": 267,
+      "Shift 1 band 4 loading 0.8": 267,
+      "Shift 1 band 4 loading 1.0": 267,
+      "Shift 1 band 4 loading 1.2": 267,
+      "Smooth gain": 1678,
+      "Smooth over binned": 1678
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_diary.py": "5e3ee3d5704772c464f4ee4c7799603a52a96325a8d5bc880e46daed2e86ba63",
+    "week15_r4_paragon.py": "4b0b13af3e40e2d8c708df06af859b1d791240ec2dba6dc158cdd1205f1ab6e6",
+    "week15_r4_repair.py": "d40be96b44c8ae9aa83fdd1c76f01ddc0d126e0a700a7120f53605a017b1b600",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_DIARY.md": "19d719dd5ba77bafa8c4cb05e8d0ef528519c8baae9260cbf6c3fb1df3ce4631",
+    "REPLAY_REPAIR.md": "53cd6fc607105defdd3be4614106ff5dd32f071f416ad80a26919a0bf1f61a00",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

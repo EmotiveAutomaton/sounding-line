@@ -1,0 +1,74 @@
+{
+  "unit": "R4-PARAGON-transfer",
+  "attempt": "R4-PARAGON-transfer",
+  "completed": "2026-12-22T06:47:39.734154+00:00",
+  "terminal_sha256": "3bc9e6e5edcd5eb847fa0f2165aa9e4a79d1f4ab9c6908f8c8ecb90853f2e8c1",
+  "result_sha256": "02a4594fdc2d0986da8e1876dcbe53e21e49da022a3fe1d40084e30c7fcf3ba8",
+  "review_sha256": "20974c358aaf06f52444befc3e54873181c611933a4fde99020231026309ca72",
+  "cost_cpu_seconds": 2.0,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Third direction gain": [
+        0.0002213344929112591,
+        0.002208867749753858
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.",
+    "method": "Use an augmented least squares ridge fit with training-only eigendirections. Score rank two less rank three within person and resample held-person means.",
+    "question": "Does an independent implementation recover the Week 14 PARAGON-transfer comparison?",
+    "reading": "Description",
+    "reference": "f075d7b4bae63e71b6df2e3e11681199ee7c911aef296e9ce992dcaacf1bc1dd",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Respondents",
+        296,
+        "people"
+      ],
+      [
+        "Complete interactions",
+        17969,
+        "reports"
+      ],
+      [
+        "Anonymous targets",
+        12,
+        "items"
+      ],
+      [
+        "Third direction gain",
+        0.0012251987682360265,
+        "squared rating units"
+      ]
+    ],
+    "sample": "OpenESM 0056 with six complete forms per person or more.",
+    "sizes": {
+      "Third direction gain": 296
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_diary.py": "5e3ee3d5704772c464f4ee4c7799603a52a96325a8d5bc880e46daed2e86ba63",
+    "week15_r4_paragon.py": "4b0b13af3e40e2d8c708df06af859b1d791240ec2dba6dc158cdd1205f1ab6e6",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_DIARY.md": "19d719dd5ba77bafa8c4cb05e8d0ef528519c8baae9260cbf6c3fb1df3ce4631",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

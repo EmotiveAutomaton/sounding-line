@@ -1,0 +1,245 @@
+{
+  "unit": "R4-PARAGON-bridge-ordinal",
+  "attempt": "R4-PARAGON-bridge-ordinal",
+  "completed": "2026-12-22T06:47:09.158661+00:00",
+  "terminal_sha256": "779423a2742ab999f89a5902e8c13e96453026142ce2868fc8d41fc2d7522a1d",
+  "result_sha256": "eeaaaa06ead7f24da211624c1b4171b2548191eaaf12a0c74c4ccb3a05316345",
+  "review_sha256": "493b7ebfaef44700e86568f1f5d9be58099e1eabc09fdc935c1c98c182723dd0",
+  "cost_cpu_seconds": 29.046875,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Frozen gain over Direct": [
+        1.737960597450547e-05,
+        0.0006890241727591222
+      ],
+      "Frozen gain over Marginal": [
+        0.02162307979660374,
+        0.028356036740695013
+      ],
+      "Frozen gain over Quadratic 1": [
+        0.005047414726906124,
+        0.008623339435616046
+      ],
+      "Frozen gain over Quadratic 2": [
+        0.0005002373943813642,
+        0.00181831651568581
+      ],
+      "Local calibration gain over Direct": [
+        -0.00019955811083516273,
+        0.0004998581841874897
+      ],
+      "Local calibration gain over Marginal": [
+        0.017493271774969038,
+        0.024537077911304096
+      ],
+      "Local calibration gain over Quadratic 1": [
+        0.004600610424300443,
+        0.008203979159973077
+      ],
+      "Local calibration gain over Quadratic 2": [
+        0.00012153784577290901,
+        0.0014354085246856105
+      ],
+      "Unseen situation gain over Direct": [
+        0.029779196480515475,
+        0.043522885613717886
+      ],
+      "Unseen situation gain over Marginal": [
+        0.05457398354585981,
+        0.07503140960673269
+      ],
+      "Unseen situation gain over Quadratic 1": [
+        0.08450877341153884,
+        0.11361551592378628
+      ],
+      "Unseen situation gain over Quadratic 2": [
+        0.04678099388797865,
+        0.06678175500614879
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree. The transfer uses overlapping instruments and exposed records. This is a technical check on a reused source.",
+    "method": "Select the source size on separate development respondents. Refit the full source and 100 pairs of halves, each with five additional context exclusions. Apply the fixed scoring maps to the target, then adjust the marginal on training people only. Check all twelve paired intervals.",
+    "question": "Does an independent implementation recover the Week 14 PARAGON-bridge-ordinal comparison?",
+    "reading": "Description",
+    "reference": "bea545105f92b3af44872696422d873f955e7affdb31253a91983edf833317ff",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Source people",
+        1429,
+        "people"
+      ],
+      [
+        "Source reports",
+        37997,
+        "reports"
+      ],
+      [
+        "Excluded source reports",
+        1876,
+        "reports"
+      ],
+      [
+        "Target people",
+        296,
+        "people"
+      ],
+      [
+        "Target reports",
+        17969,
+        "reports"
+      ],
+      [
+        "Excluded target reports",
+        65,
+        "reports"
+      ],
+      [
+        "Source half pairs",
+        100,
+        "partitions"
+      ],
+      [
+        "Smallest source context count",
+        25,
+        "contexts"
+      ],
+      [
+        "Paired halves selecting same full size",
+        13,
+        "partitions"
+      ],
+      [
+        "Whole selected size",
+        5,
+        "components"
+      ],
+      [
+        "Exclusion 1 selected size",
+        4,
+        "components"
+      ],
+      [
+        "Exclusion 2 selected size",
+        6,
+        "components"
+      ],
+      [
+        "Exclusion 3 selected size",
+        8,
+        "components"
+      ],
+      [
+        "Exclusion 4 selected size",
+        8,
+        "components"
+      ],
+      [
+        "Exclusion 5 selected size",
+        3,
+        "components"
+      ],
+      [
+        "Frozen gain over Marginal",
+        0.02506326093523418,
+        "nats per item"
+      ],
+      [
+        "Frozen gain over Direct",
+        0.00033742404376006655,
+        "nats per item"
+      ],
+      [
+        "Frozen gain over Quadratic 1",
+        0.006658495823884623,
+        "nats per item"
+      ],
+      [
+        "Frozen gain over Quadratic 2",
+        0.001102527578273004,
+        "nats per item"
+      ],
+      [
+        "Unseen situation gain over Marginal",
+        0.06518542788841993,
+        "nats per item"
+      ],
+      [
+        "Unseen situation gain over Direct",
+        0.036537634090337515,
+        "nats per item"
+      ],
+      [
+        "Unseen situation gain over Quadratic 1",
+        0.09877733496934114,
+        "nats per item"
+      ],
+      [
+        "Unseen situation gain over Quadratic 2",
+        0.05635516557596126,
+        "nats per item"
+      ],
+      [
+        "Local calibration gain over Marginal",
+        0.02090370027354479,
+        "nats per item"
+      ],
+      [
+        "Local calibration gain over Direct",
+        0.00013186245739870846,
+        "nats per item"
+      ],
+      [
+        "Local calibration gain over Quadratic 1",
+        0.006265199924729031,
+        "nats per item"
+      ],
+      [
+        "Local calibration gain over Quadratic 2",
+        0.0006976203354212812,
+        "nats per item"
+      ]
+    ],
+    "sample": "OpenESM. Train on 0057 and score on 0056.",
+    "sizes": {
+      "Frozen gain over Direct": 296,
+      "Frozen gain over Marginal": 296,
+      "Frozen gain over Quadratic 1": 296,
+      "Frozen gain over Quadratic 2": 296,
+      "Local calibration gain over Direct": 296,
+      "Local calibration gain over Marginal": 296,
+      "Local calibration gain over Quadratic 1": 296,
+      "Local calibration gain over Quadratic 2": 296,
+      "Unseen situation gain over Direct": 296,
+      "Unseen situation gain over Marginal": 296,
+      "Unseen situation gain over Quadratic 1": 296,
+      "Unseen situation gain over Quadratic 2": 296
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_bridge.py": "d91706763a27c1fc19d4ab22300e85da8300c599be937793d5df1282eb374166",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_diary.py": "5e3ee3d5704772c464f4ee4c7799603a52a96325a8d5bc880e46daed2e86ba63",
+    "week15_r4_paragon.py": "4b0b13af3e40e2d8c708df06af859b1d791240ec2dba6dc158cdd1205f1ab6e6",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_DIARY.md": "19d719dd5ba77bafa8c4cb05e8d0ef528519c8baae9260cbf6c3fb1df3ce4631",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

@@ -1255,3 +1255,179 @@ Does an independent implementation recover the Week 14 PARAGON-stress2-mixture-0
 Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
 
 [Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress2-mixture-0056.md) · [Receipt](R4-PARAGON-stress2-mixture-0056.json)
+
+### S15-W15-R4-PARAGON-bridge-mixture
+
+Does an independent implementation recover the Week 14 PARAGON-bridge-mixture comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Select the source size on separate development respondents. Refit the full source and 100 pairs of halves, each with five additional context exclusions. Apply the fixed scoring maps to the target, then adjust the marginal on training people only. Check all twelve paired intervals. Support, signs and rounded interval estimates agree. The transfer uses overlapping instruments and exposed records. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-bridge-mixture.md) · [Receipt](R4-PARAGON-bridge-mixture.json)
+
+### S15-W15-R4-PARAGON-bridge-ordinal
+
+Does an independent implementation recover the Week 14 PARAGON-bridge-ordinal comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Select the source size on separate development respondents. Refit the full source and 100 pairs of halves, each with five additional context exclusions. Apply the fixed scoring maps to the target, then adjust the marginal on training people only. Check all twelve paired intervals. Support, signs and rounded interval estimates agree. The transfer uses overlapping instruments and exposed records. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-bridge-ordinal.md) · [Receipt](R4-PARAGON-bridge-ordinal.json)
+
+### S15-W15-R4-PARAGON-bridge-simplex
+
+Does an independent implementation recover the Week 14 PARAGON-bridge-simplex comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Select the source size on separate development respondents. Refit the full source and 100 pairs of halves, each with five additional context exclusions. Apply the fixed scoring maps to the target, then adjust the marginal on training people only. Check all twelve paired intervals. Support, signs and rounded interval estimates agree. The transfer uses overlapping instruments and exposed records. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-bridge-simplex.md) · [Receipt](R4-PARAGON-bridge-simplex.json)
+
+### S15-W15-R4-PARAGON-common
+
+Does an independent implementation recover the Week 14 PARAGON-common comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Fit person-weighted smoothing tables on 0057 before opening 0056. Use five held-person folds for target adjustment and resample people. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-common.md) · [Receipt](R4-PARAGON-common.json)
+
+### S15-W15-R4-PARAGON-crossover-0056
+
+Does an independent implementation recover the Week 14 PARAGON-crossover-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Intersect opposite-side cells by participant and maximum cue rating, with and without pleasure bins. Weight by overlap. Use the joint maximum error of 2,000 person draws. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-crossover-0056.md) · [Receipt](R4-PARAGON-crossover-0056.json)
+
+### S15-W15-R4-PARAGON-crossover-0057
+
+Does an independent implementation recover the Week 14 PARAGON-crossover-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Intersect opposite-side cells by participant and maximum cue rating, with and without pleasure bins. Weight by overlap. Use the joint maximum error of 2,000 person draws. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-crossover-0057.md) · [Receipt](R4-PARAGON-crossover-0057.json)
+
+### S15-W15-R4-PARAGON-discover
+
+Does an independent implementation recover the Week 14 PARAGON-discover comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Use an augmented least squares ridge fit with training-only eigendirections. Score rank two less rank three within person and resample held-person means. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-discover.md) · [Receipt](R4-PARAGON-discover.json)
+
+### S15-W15-R4-PARAGON-stress2-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-stress2-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress2-centers-0057.md) · [Receipt](R4-PARAGON-stress2-centers-0057.json)
+
+### S15-W15-R4-PARAGON-stress2-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-stress2-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress2-factors-0057.md) · [Receipt](R4-PARAGON-stress2-factors-0057.json)
+
+### S15-W15-R4-PARAGON-stress2-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-stress2-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress2-ordinal-0057.md) · [Receipt](R4-PARAGON-stress2-ordinal-0057.json)
+
+### S15-W15-R4-PARAGON-stress2-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-stress2-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress2-simplex-0056.md) · [Receipt](R4-PARAGON-stress2-simplex-0056.json)
+
+### S15-W15-R4-PARAGON-transfer
+
+Does an independent implementation recover the Week 14 PARAGON-transfer comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Use an augmented least squares ridge fit with training-only eigendirections. Score rank two less rank three within person and resample held-person means. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-transfer.md) · [Receipt](R4-PARAGON-transfer.json)
+
+### S15-W15-R4-REPAIR-adjacent-criticism-0056
+
+Does an independent implementation recover the Week 14 REPAIR-adjacent-criticism-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-adjacent-criticism-0056.md) · [Receipt](R4-REPAIR-adjacent-criticism-0056.json)
+
+### S15-W15-R4-REPAIR-adjacent-criticism-0057
+
+Does an independent implementation recover the Week 14 REPAIR-adjacent-criticism-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-adjacent-criticism-0057.md) · [Receipt](R4-REPAIR-adjacent-criticism-0057.json)
+
+### S15-W15-R4-REPAIR-adjacent-disregard-0056
+
+Does an independent implementation recover the Week 14 REPAIR-adjacent-disregard-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-adjacent-disregard-0056.md) · [Receipt](R4-REPAIR-adjacent-disregard-0056.json)
+
+### S15-W15-R4-REPAIR-adjacent-disregard-0057
+
+Does an independent implementation recover the Week 14 REPAIR-adjacent-disregard-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-adjacent-disregard-0057.md) · [Receipt](R4-REPAIR-adjacent-disregard-0057.json)
+
+### S15-W15-R4-REPAIR-calendar-0039
+
+Does an independent implementation recover the Week 14 REPAIR-calendar-0039 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Rebuild the calendar from item presence. Project exponential decay away from level and linear trend. Compare 200 rounded correlated response panels per condition with a fresh stable calibration. Recompute exact binomial limits. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-calendar-0039.md) · [Receipt](R4-REPAIR-calendar-0039.json)
+
+### S15-W15-R4-REPAIR-calendar-0072
+
+Does an independent implementation recover the Week 14 REPAIR-calendar-0072 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Rebuild the calendar from item presence. Project exponential decay away from level and linear trend. Compare 200 rounded correlated response panels per condition with a fresh stable calibration. Recompute exact binomial limits. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-calendar-0072.md) · [Receipt](R4-REPAIR-calendar-0072.json)
+
+### S15-W15-R4-REPAIR-certainty-0056
+
+Does an independent implementation recover the Week 14 REPAIR-certainty-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Construct complete histories in submission order, with current cues but no current feelings in the design. Tune decay and ordinal penalty on development respondents only. Refit on all training respondents. Reverse earlier observations for the diagnostic. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-certainty-0056.md) · [Receipt](R4-REPAIR-certainty-0056.json)
+
+### S15-W15-R4-REPAIR-certainty-0057
+
+Does an independent implementation recover the Week 14 REPAIR-certainty-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Construct complete histories in submission order, with current cues but no current feelings in the design. Tune decay and ordinal penalty on development respondents only. Refit on all training respondents. Reverse earlier observations for the diagnostic. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-certainty-0057.md) · [Receipt](R4-REPAIR-certainty-0057.json)
+
+### S15-W15-R4-REPAIR-reactivation-0056
+
+Does an independent implementation recover the Week 14 REPAIR-reactivation-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Construct complete histories in submission order, with current cues but no current feelings in the design. Tune decay and ordinal penalty on development respondents only. Refit on all training respondents. Reverse earlier observations for the diagnostic. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-reactivation-0056.md) · [Receipt](R4-REPAIR-reactivation-0056.json)
+
+### S15-W15-R4-REPAIR-role-within
+
+Does an independent implementation recover the Week 14 REPAIR-role-within comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+Remove the person mean from outcomes and predictors, including interactions. Accumulate respondent cross-products and resample 2,000 times in both time directions. Support, signs and rounded interval estimates agree. A category can refer to more than one partner. This is a technical check on a reused source.
+
+[Report and table](../../../docs/exchange/r48/W15-R4-REPAIR-role-within.md) · [Receipt](R4-REPAIR-role-within.json)

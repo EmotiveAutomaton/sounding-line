@@ -1,0 +1,206 @@
+{
+  "unit": "R4-REPAIR-certainty-0056",
+  "attempt": "R4-REPAIR-certainty-0056-repair1",
+  "completed": "2026-12-22T06:53:56.185300+00:00",
+  "terminal_sha256": "524c3a59b2df7784363a2702a57ee907d5def71eb86b46b2be0f2b5e3d491832",
+  "result_sha256": "960aec617bff85be583c69dee1d1b96d8eea5c0dc6c9a00161448c99812e0371",
+  "review_sha256": "1240a995514cffba2a1d3359ac3a2b5fe8371f6b64e384d3afa21b45cc31d55e",
+  "cost_cpu_seconds": 5.03125,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Criticism precision over base": [
+        -0.009470312171550822,
+        0.008852030708604564
+      ],
+      "Criticism precision over base 0 to under 90": [
+        -0.015172631931844541,
+        0.017368153795255137
+      ],
+      "Criticism precision over base 240 to under 720": [
+        -0.02153697817568345,
+        0.01640412992397566
+      ],
+      "Criticism precision over base 90 to under 240": [
+        -0.014510888443756552,
+        0.007775807090421761
+      ],
+      "Criticism precision over surprise": [
+        -0.011371814342818766,
+        0.007715667972884558
+      ],
+      "Criticism reverse over reverse base": [
+        -0.011776762350710564,
+        0.009255902914642821
+      ],
+      "Criticism surprise over base": [
+        -0.0007374781616862321,
+        0.0026617864260633224
+      ],
+      "Disregard precision over base": [
+        -0.007241349548839254,
+        0.0003562500743523444
+      ],
+      "Disregard precision over base 0 to under 90": [
+        -0.0017579672516261277,
+        0.003155806430957496
+      ],
+      "Disregard precision over base 240 to under 720": [
+        -0.015667721053986734,
+        0.007123610533677942
+      ],
+      "Disregard precision over base 90 to under 240": [
+        -0.006423962962029136,
+        -0.00034275274072099153
+      ],
+      "Disregard precision over surprise": [
+        -0.006709294542004808,
+        0.0009664692562891969
+      ],
+      "Disregard reverse over reverse base": [
+        -0.0032209848618374557,
+        0.0009569928395425655
+      ],
+      "Disregard surprise over base": [
+        -0.001651764381676701,
+        0.0007846381819807501
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.",
+    "method": "Construct complete histories in submission order, with current cues but no current feelings in the design. Tune decay and ordinal penalty on development respondents only. Refit on all training respondents. Reverse earlier observations for the diagnostic.",
+    "question": "Does an independent implementation recover the Week 14 REPAIR-certainty-0056 comparison?",
+    "reading": "Description",
+    "reference": "f3d5e72dc863061fbb2df2b59dbf2e5c7ead31da105e64b864c95329f4a12ab8",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "Interaction reports",
+        17538,
+        "reports"
+      ],
+      [
+        "Eligible histories",
+        3438,
+        "reports"
+      ],
+      [
+        "Distinct contributors",
+        256,
+        "people"
+      ],
+      [
+        "Criticism surprise over base",
+        0.0008386187473372707,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over base",
+        -0.000880120054132683,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over base 0 to under 90",
+        -0.0008864675626143971,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over base 90 to under 240",
+        -0.0027487027681077757,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over base 240 to under 720",
+        -0.0042431902350179304,
+        "nats per report"
+      ],
+      [
+        "Criticism precision over surprise",
+        -0.0017187388014699538,
+        "nats per report"
+      ],
+      [
+        "Criticism reverse over reverse base",
+        -0.001917767628609166,
+        "nats per report"
+      ],
+      [
+        "Disregard surprise over base",
+        -0.00034920100714838057,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over base",
+        -0.0029322896496593574,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over base 0 to under 90",
+        0.000644286334403956,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over base 90 to under 240",
+        -0.0031349764789021604,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over base 240 to under 720",
+        -0.0030309800707875555,
+        "nats per report"
+      ],
+      [
+        "Disregard precision over surprise",
+        -0.002583088642510976,
+        "nats per report"
+      ],
+      [
+        "Disregard reverse over reverse base",
+        -0.0011016532079376612,
+        "nats per report"
+      ]
+    ],
+    "sample": "Earlier nonoverlapping reports on the same day, 0056.",
+    "sizes": {
+      "Criticism precision over base": 256,
+      "Criticism precision over base 0 to under 90": 191,
+      "Criticism precision over base 240 to under 720": 156,
+      "Criticism precision over base 90 to under 240": 248,
+      "Criticism precision over surprise": 256,
+      "Criticism reverse over reverse base": 256,
+      "Criticism surprise over base": 256,
+      "Disregard precision over base": 256,
+      "Disregard precision over base 0 to under 90": 191,
+      "Disregard precision over base 240 to under 720": 156,
+      "Disregard precision over base 90 to under 240": 248,
+      "Disregard precision over surprise": 256,
+      "Disregard reverse over reverse base": 256,
+      "Disregard surprise over base": 256
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_diary.py": "5e3ee3d5704772c464f4ee4c7799603a52a96325a8d5bc880e46daed2e86ba63",
+    "week15_r4_paragon.py": "4b0b13af3e40e2d8c708df06af859b1d791240ec2dba6dc158cdd1205f1ab6e6",
+    "week15_r4_repair.py": "659c040da9ed25a3e20f6522aad6340213f124843750ed2fd6ba3007cddfbad4",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_DIARY.md": "19d719dd5ba77bafa8c4cb05e8d0ef528519c8baae9260cbf6c3fb1df3ce4631",
+    "REPLAY_REPAIR.md": "53cd6fc607105defdd3be4614106ff5dd32f071f416ad80a26919a0bf1f61a00",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

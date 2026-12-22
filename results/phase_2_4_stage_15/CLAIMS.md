@@ -3882,4 +3882,26 @@ One line per released estimate, check or inventory.
 | [S15-W15-R4-PARAGON-stress2-ordinal-0056](../../docs/exchange/r48/W15-R4-PARAGON-stress2-ordinal-0056.md) | description |
 | [S15-W15-R4-PARAGON-stress1-simplex-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress1-simplex-0057.md) | description |
 | [S15-W15-R4-PARAGON-stress2-mixture-0056](../../docs/exchange/r48/W15-R4-PARAGON-stress2-mixture-0056.md) | description |
+| [S15-W15-R4-PARAGON-bridge-mixture](../../docs/exchange/r48/W15-R4-PARAGON-bridge-mixture.md) | description |
+| [S15-W15-R4-PARAGON-bridge-ordinal](../../docs/exchange/r48/W15-R4-PARAGON-bridge-ordinal.md) | description |
+| [S15-W15-R4-PARAGON-bridge-simplex](../../docs/exchange/r48/W15-R4-PARAGON-bridge-simplex.md) | description |
+| [S15-W15-R4-PARAGON-common](../../docs/exchange/r48/W15-R4-PARAGON-common.md) | description |
+| [S15-W15-R4-PARAGON-crossover-0056](../../docs/exchange/r48/W15-R4-PARAGON-crossover-0056.md) | description |
+| [S15-W15-R4-PARAGON-crossover-0057](../../docs/exchange/r48/W15-R4-PARAGON-crossover-0057.md) | description |
+| [S15-W15-R4-PARAGON-discover](../../docs/exchange/r48/W15-R4-PARAGON-discover.md) | description |
+| [S15-W15-R4-PARAGON-stress2-centers-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress2-centers-0057.md) | description |
+| [S15-W15-R4-PARAGON-stress2-factors-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress2-factors-0057.md) | description |
+| [S15-W15-R4-PARAGON-stress2-ordinal-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress2-ordinal-0057.md) | description |
+| [S15-W15-R4-PARAGON-stress2-simplex-0056](../../docs/exchange/r48/W15-R4-PARAGON-stress2-simplex-0056.md) | description |
+| [S15-W15-R4-PARAGON-transfer](../../docs/exchange/r48/W15-R4-PARAGON-transfer.md) | description |
+| [S15-W15-R4-REPAIR-adjacent-criticism-0056](../../docs/exchange/r48/W15-R4-REPAIR-adjacent-criticism-0056.md) | description |
+| [S15-W15-R4-REPAIR-adjacent-criticism-0057](../../docs/exchange/r48/W15-R4-REPAIR-adjacent-criticism-0057.md) | description |
+| [S15-W15-R4-REPAIR-adjacent-disregard-0056](../../docs/exchange/r48/W15-R4-REPAIR-adjacent-disregard-0056.md) | description |
+| [S15-W15-R4-REPAIR-adjacent-disregard-0057](../../docs/exchange/r48/W15-R4-REPAIR-adjacent-disregard-0057.md) | description |
+| [S15-W15-R4-REPAIR-calendar-0039](../../docs/exchange/r48/W15-R4-REPAIR-calendar-0039.md) | description |
+| [S15-W15-R4-REPAIR-calendar-0072](../../docs/exchange/r48/W15-R4-REPAIR-calendar-0072.md) | description |
+| [S15-W15-R4-REPAIR-certainty-0056](../../docs/exchange/r48/W15-R4-REPAIR-certainty-0056.md) | description |
+| [S15-W15-R4-REPAIR-certainty-0057](../../docs/exchange/r48/W15-R4-REPAIR-certainty-0057.md) | description |
+| [S15-W15-R4-REPAIR-reactivation-0056](../../docs/exchange/r48/W15-R4-REPAIR-reactivation-0056.md) | description |
+| [S15-W15-R4-REPAIR-role-within](../../docs/exchange/r48/W15-R4-REPAIR-role-within.md) | description |
 <!-- End Week 15 evidence -->

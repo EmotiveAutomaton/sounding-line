@@ -1,10 +1,10 @@
 # Week 15 · Bargaining, marked choices and diary timing
 
-Issue B · 19 qualified units waiting and 5 active at the filing snapshot. Reserve work remains.
+Issue B · 0 qualified units waiting and 2 active at the filing snapshot. Reserve work remains.
 
-2026-12-22T06:04:22.543686+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
+2026-12-22T06:55:17.295460+00:00 · [Registration](../design/stage-15/week15/SHEET_2026-12-21_B.md) · [Native charges](../../results/phase_2_4_stage_15/WEEK15/OPS_LOG.md) · [Opening exchange](NS1/S/dec21a/01-bind/INDEX.md)
 
-**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **168/192 (87.5%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
+**47/47 main units (100.0%)** with this release. Including 17 named reserve runs and 128 independent replays gives **190/192 (99.0%)**. These counts include 11 formal closures. Only a verified remote report counts as a published result.
 
 ## Unit status
 
@@ -110,14 +110,14 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-acts | Landed with this release | [Matched](r48/W15-R4-PARAGON-acts.md) |
 | W15-R4-PARAGON-bridge-centers | Landed with this release | [Matched](r48/W15-R4-PARAGON-bridge-centers.md) |
 | W15-R4-PARAGON-bridge-factors | Landed with this release | [Matched](r48/W15-R4-PARAGON-bridge-factors.md) |
-| W15-R4-PARAGON-bridge-mixture | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-bridge-ordinal | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-bridge-simplex | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-bridge-mixture | Landed with this release | [Matched](r48/W15-R4-PARAGON-bridge-mixture.md) |
+| W15-R4-PARAGON-bridge-ordinal | Landed with this release | [Matched](r48/W15-R4-PARAGON-bridge-ordinal.md) |
+| W15-R4-PARAGON-bridge-simplex | Landed with this release | [Matched](r48/W15-R4-PARAGON-bridge-simplex.md) |
 | W15-R4-PARAGON-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-centers-0056.md) |
 | W15-R4-PARAGON-centers-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-centers-0057.md) |
-| W15-R4-PARAGON-common | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-crossover-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-crossover-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-common | Landed with this release | [Matched](r48/W15-R4-PARAGON-common.md) |
+| W15-R4-PARAGON-crossover-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-crossover-0056.md) |
+| W15-R4-PARAGON-crossover-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-crossover-0057.md) |
 | W15-R4-PARAGON-curved-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-curved-centers-0056.md) |
 | W15-R4-PARAGON-curved-centers-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-curved-centers-0057.md) |
 | W15-R4-PARAGON-curved-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-curved-factors-0056.md) |
@@ -128,7 +128,7 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-curved-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-curved-ordinal-0057.md) |
 | W15-R4-PARAGON-curved-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-curved-simplex-0056.md) |
 | W15-R4-PARAGON-curved-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-curved-simplex-0057.md) |
-| W15-R4-PARAGON-discover | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-discover | Landed with this release | [Matched](r48/W15-R4-PARAGON-discover.md) |
 | W15-R4-PARAGON-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-factors-0056.md) |
 | W15-R4-PARAGON-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-factors-0057.md) |
 | W15-R4-PARAGON-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-mixture-0056.md) |
@@ -188,26 +188,26 @@ The [interval inventory](../design/stage-15/week15/R4.csv) identifies 143 Week 1
 | W15-R4-PARAGON-stress1-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress1-simplex-0056.md) |
 | W15-R4-PARAGON-stress1-simplex-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress1-simplex-0057.md) |
 | W15-R4-PARAGON-stress2-centers-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-centers-0056.md) |
-| W15-R4-PARAGON-stress2-centers-0057 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-stress2-centers-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-centers-0057.md) |
 | W15-R4-PARAGON-stress2-factors-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-factors-0056.md) |
-| W15-R4-PARAGON-stress2-factors-0057 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-stress2-factors-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-factors-0057.md) |
 | W15-R4-PARAGON-stress2-mixture-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-mixture-0056.md) |
 | W15-R4-PARAGON-stress2-mixture-0057 | Running | Workstation · Independent refit |
 | W15-R4-PARAGON-stress2-ordinal-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-ordinal-0056.md) |
-| W15-R4-PARAGON-stress2-ordinal-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-PARAGON-stress2-simplex-0056 | Running | Workstation · Independent refit |
+| W15-R4-PARAGON-stress2-ordinal-0057 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-ordinal-0057.md) |
+| W15-R4-PARAGON-stress2-simplex-0056 | Landed with this release | [Matched](r48/W15-R4-PARAGON-stress2-simplex-0056.md) |
 | W15-R4-PARAGON-stress2-simplex-0057 | Running | Workstation · Independent refit |
-| W15-R4-PARAGON-transfer | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-adjacent-criticism-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-adjacent-criticism-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-adjacent-disregard-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-adjacent-disregard-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-calendar-0039 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-calendar-0072 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-certainty-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-certainty-0057 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-reactivation-0056 | Runnable | Workstation · Reviewed and waiting for a shared slot |
-| W15-R4-REPAIR-role-within | Runnable | Workstation · Reviewed and waiting for a shared slot |
+| W15-R4-PARAGON-transfer | Landed with this release | [Matched](r48/W15-R4-PARAGON-transfer.md) |
+| W15-R4-REPAIR-adjacent-criticism-0056 | Landed with this release | [Matched](r48/W15-R4-REPAIR-adjacent-criticism-0056.md) |
+| W15-R4-REPAIR-adjacent-criticism-0057 | Landed with this release | [Matched](r48/W15-R4-REPAIR-adjacent-criticism-0057.md) |
+| W15-R4-REPAIR-adjacent-disregard-0056 | Landed with this release | [Matched](r48/W15-R4-REPAIR-adjacent-disregard-0056.md) |
+| W15-R4-REPAIR-adjacent-disregard-0057 | Landed with this release | [Matched](r48/W15-R4-REPAIR-adjacent-disregard-0057.md) |
+| W15-R4-REPAIR-calendar-0039 | Landed with this release | [Matched](r48/W15-R4-REPAIR-calendar-0039.md) |
+| W15-R4-REPAIR-calendar-0072 | Landed with this release | [Matched](r48/W15-R4-REPAIR-calendar-0072.md) |
+| W15-R4-REPAIR-certainty-0056 | Landed with this release | [Matched](r48/W15-R4-REPAIR-certainty-0056.md) |
+| W15-R4-REPAIR-certainty-0057 | Landed with this release | [Matched](r48/W15-R4-REPAIR-certainty-0057.md) |
+| W15-R4-REPAIR-reactivation-0056 | Landed with this release | [Matched](r48/W15-R4-REPAIR-reactivation-0056.md) |
+| W15-R4-REPAIR-role-within | Landed with this release | [Matched](r48/W15-R4-REPAIR-role-within.md) |
 | W15-R4-SPOTLIGHT-writing-history | Landed with this release | [Matched](r48/W15-R4-SPOTLIGHT-writing-history.md) |
 
 ## Six protected contrasts
@@ -265,7 +265,7 @@ The [constructed diary check](r48/W15-ARROW-place-cal.md) caught the planted gen
 
 ## Capacity and next work
 
-T0 was 12:20:18 UTC on December 21. The first 157 completed runs took 17.73 elapsed hours including implementation, or 8.9 units per hour. Settled attempts and recorded overhead total 201367.41 CPU-seconds, including 196096.28 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
+T0 was 12:20:18 UTC on December 21. The first 179 completed runs took 18.58 elapsed hours including implementation, or 9.6 units per hour. Settled attempts and recorded overhead total 212875.38 CPU-seconds, including 207559.23 for checks and independent replays. Live workers are metered separately until exit. The [issue B registration](../design/stage-15/week15/REGISTRATION_B.md) sets no closing time, stop ladder or CPU ceiling. No GPU or other host is assigned.
 
 The joint tally refits 70 models in each of 200 shuffles. The first three reserve tiers are settled. All 128 independent replays have passed their constructed checks. Their scope includes 70 simulated searches, bargaining, diary transfers, choice models, game histories and writing. A disagreement with the frozen table requires diagnosis even after the audit is filed.
 

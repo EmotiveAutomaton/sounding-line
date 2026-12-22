@@ -1,6 +1,6 @@
 # Week 15 operating record
 
-2026-12-22T06:04:22.543686+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
+2026-12-22T06:55:17.295460+00:00 · Opening registration 12:20:18 UTC on December 21. Issue B supersedes the first registration, independently of Week 14. No time or CPU limit. The first 65 unstarted simulation checks moved under new reservations. The completed bindings and existing workers keep their original receipts. Queued reservations are separate from CPU starts. One thread per worker, maximum five under the live Gear 2 controls. No GPU.
 
 ## Completed attempts
 
@@ -88,8 +88,14 @@
 | R4-PARAGON-acts | 2026-12-21T21:18:54.318249+00:00 | 3.4219 | 6ab5471884551970355fd7d01379fafb32f8d35a042c43f2cd146dd143ed6c34 |
 | R4-PARAGON-bridge-centers | 2026-12-22T03:53:33.302966+00:00 | 83.4219 | 8d78055475a9aa3d33c12dad18125d54f21b1b046d0e8456e57f03ebfb96549e |
 | R4-PARAGON-bridge-factors | 2026-12-22T04:41:25.417553+00:00 | 74.6719 | e596271a81717e6e5d0ce022423ba9115a1533d3d3b971ce3bfa8fe1cca0ec5d |
+| R4-PARAGON-bridge-mixture | 2026-12-22T06:47:15.063158+00:00 | 104.3750 | 6c8c83f559d1b449fa1148808d7478fe60cda9716908aeeb59cd73dfc8a2132c |
+| R4-PARAGON-bridge-ordinal | 2026-12-22T06:47:09.158661+00:00 | 29.0469 | 493b7ebfaef44700e86568f1f5d9be58099e1eabc09fdc935c1c98c182723dd0 |
+| R4-PARAGON-bridge-simplex | 2026-12-22T06:49:26.758958+00:00 | 134.5469 | 6573cc58dd20939d10424ef4d78ab8d6539abb69dbcc0632538c7927ab58e198 |
 | R4-PARAGON-centers-0056 | 2026-12-21T13:33:55.405163+00:00 | 14.1094 | 414a2740341f850cfbafc99398f40a2d4dfdf3f00563e7b8d87ac196fa88360b |
 | R4-PARAGON-centers-0057 | 2026-12-21T13:34:05.092331+00:00 | 18.6250 | d6027914f3d4acf9142e570e574708182e61c54d31603e462e7ffda952c8a89b |
+| R4-PARAGON-common | 2026-12-22T06:47:22.480334+00:00 | 3.9531 | 4019ffdfd1138b1de9463701d239f3bd610aca3321d703b6c19fdf46438b0980 |
+| R4-PARAGON-crossover-0056 | 2026-12-22T06:47:26.765539+00:00 | 2.1875 | 4bcd8ddc6b52c96ae990147b79ea1b095cd204c3d84139df019ada578ff2d9bc |
+| R4-PARAGON-crossover-0057 | 2026-12-22T06:47:31.126677+00:00 | 2.5625 | 11e19a6fefb80257bcfe6ffee67da2235916a9337abf7872f01eda700d3fa46e |
 | R4-PARAGON-curved-centers-0056 | 2026-12-22T02:59:51.568494+00:00 | 1728.2969 | 961fb4bdaf39f79446602252eb3a9d0c56cd7a09f8a211989dca1b5c6aaca17f |
 | R4-PARAGON-curved-centers-0057 | 2026-12-22T03:54:40.383263+00:00 | 3261.6406 | af3e635891cf253bdac1a8ce4e804a1c53bf633632bb59bbd0c5c052f25361b5 |
 | R4-PARAGON-curved-factors-0056 | 2026-12-22T02:57:37.055540+00:00 | 1594.9531 | ae2cec7b264dc844ac371e54fb4002d15cfb44d40e7fbc78e63f73c57abf8611 |
@@ -100,6 +106,7 @@
 | R4-PARAGON-curved-ordinal-0057 | 2026-12-22T03:12:24.919956+00:00 | 776.2500 | 01ada724cd1bdf7617f7534234916ccd7c1b0994d4cb2de9837da1a2c6b5e7d8 |
 | R4-PARAGON-curved-simplex-0056 | 2026-12-22T03:02:00.184730+00:00 | 1849.8750 | c55dd6925b440c46b7190ca75d14e86f92c8ee6935249030a2c126989d8e880b |
 | R4-PARAGON-curved-simplex-0057 | 2026-12-22T04:17:39.504096+00:00 | 4765.9062 | 3dfd5349bcf9d9ee60ab08c5e2764332eeac3853f650724d9c4b2b2cf1a6774b |
+| R4-PARAGON-discover | 2026-12-22T06:47:35.507789+00:00 | 2.2656 | c664ef59fe0ff75d6d46516f4a656045e583af1f12348c6e0ba42a9409ae3c7b |
 | R4-PARAGON-factors-0056 | 2026-12-21T13:33:54.725920+00:00 | 12.7344 | 625e68a33c5bd68ef55638a869b746df9be585d4e63d876a2c1f51595f92c690 |
 | R4-PARAGON-factors-0057 | 2026-12-21T13:34:08.597534+00:00 | 17.4219 | 306fc3642e6f0c7c5ade842fd2fb6d60716587959a48b13a64dafddba3bb6583 |
 | R4-PARAGON-mixture-0056 | 2026-12-21T13:34:13.439519+00:00 | 15.9531 | db72de87763f62755823552dfeacf3c3098b6ba2f71af00e0b6f86e39e83d678 |
@@ -159,9 +166,24 @@
 | R4-PARAGON-stress1-simplex-0056 | 2026-12-22T05:05:57.314484+00:00 | 3909.7812 | 09399cedc746c87f53de33a3fb5f6fef8adf66cfead57fd51a9f590703c42b78 |
 | R4-PARAGON-stress1-simplex-0057 | 2026-12-22T06:02:32.297473+00:00 | 4835.9531 | 91ef08397356f7c9faca6d7f95bd9c70d398ed4b3d90608cb3d7479bb6712f04 |
 | R4-PARAGON-stress2-centers-0056 | 2026-12-22T05:49:37.113262+00:00 | 2601.0000 | ceab18912de5b90ffc1e686da45fe2bd47b4d377d1ac5f3e061cf3a435f2f4f9 |
+| R4-PARAGON-stress2-centers-0057 | 2026-12-22T06:46:37.694894+00:00 | 3315.6719 | b0534a415cc210e7ea1a331b108c73c2f21781a997be9bb010d9fc306180abad |
 | R4-PARAGON-stress2-factors-0056 | 2026-12-22T05:51:01.843988+00:00 | 2371.5625 | 636d68cbd44e68c559ef7a1e33036d67e0a7dfb2d6cc483ade5f1c10da4cf491 |
+| R4-PARAGON-stress2-factors-0057 | 2026-12-22T06:45:22.658745+00:00 | 2932.6406 | 44a534d2b8c436ace0464de402ec61a4617de7d351c09c543479d3a291f8e7f8 |
 | R4-PARAGON-stress2-mixture-0056 | 2026-12-22T06:04:07.317688+00:00 | 3020.4688 | bf6c3ba9b8d998b33cb074df9a21514c2b029ae5a621a82474ca19d6f264e523 |
 | R4-PARAGON-stress2-ordinal-0056 | 2026-12-22T05:56:11.558965+00:00 | 390.0469 | fd46f818ebdb8bf2b0e58976f930605276dc1767613db0e03ab68fe95bbb29f5 |
+| R4-PARAGON-stress2-ordinal-0057 | 2026-12-22T06:48:27.022613+00:00 | 766.2812 | e51e75dca96fc3c6b7dcfc04e5c770da7e01f1114dfc72ff0abacfc281d6488a |
+| R4-PARAGON-stress2-simplex-0056 | 2026-12-22T06:35:33.498998+00:00 | 4099.2500 | d7fd0c03a2810f89562513eeb0648cdad3dc5b92210310e0260b14b7232dfdc9 |
+| R4-PARAGON-transfer | 2026-12-22T06:47:39.734154+00:00 | 2.0000 | 20974c358aaf06f52444befc3e54873181c611933a4fde99020231026309ca72 |
+| R4-REPAIR-adjacent-criticism-0056 | 2026-12-22T06:47:45.161807+00:00 | 2.7344 | 39d5d786827d88627c843543cff37ecf116209859acc74e70fcb58d34d107d0c |
+| R4-REPAIR-adjacent-criticism-0057 | 2026-12-22T06:47:51.518028+00:00 | 3.4844 | 38e81659fc09d9d6d41840a0efecdb7afc37a4e4ce6de4d7b4ef329ba4424f59 |
+| R4-REPAIR-adjacent-disregard-0056 | 2026-12-22T06:47:57.965340+00:00 | 2.5781 | 2d77275e8ae68d2bb2342597e11fafa05701f23415ee4d4ab9486fc980005e56 |
+| R4-REPAIR-adjacent-disregard-0057 | 2026-12-22T06:48:04.218976+00:00 | 3.2188 | 77fff2b6794cdca432d1ff38c008677d9d6b2c4e79f3b1afc6edcaf6d1cb081c |
+| R4-REPAIR-calendar-0039 | 2026-12-22T06:48:11.525615+00:00 | 4.0312 | beb5f0f16a63cec6b1cbfc350cd2e54639e20dd073c3cdfad9f1e480483e13b5 |
+| R4-REPAIR-calendar-0072 | 2026-12-22T06:48:17.927480+00:00 | 4.1875 | d78250fe081632ca45e3a14153e2806d764d02cac861bbb9cf7925a5ac3ff13c |
+| R4-REPAIR-certainty-0056 | 2026-12-22T06:53:56.185300+00:00 | 5.0312 | 1240a995514cffba2a1d3359ac3a2b5fe8371f6b64e384d3afa21b45cc31d55e |
+| R4-REPAIR-certainty-0057 | 2026-12-22T06:53:58.188921+00:00 | 6.2031 | 16022fca19a7dbd02afc96f7c6f7961627d88134ea7e5b4cb036892268091125 |
+| R4-REPAIR-reactivation-0056 | 2026-12-22T06:53:58.235506+00:00 | 5.2344 | f576e825ef403cd496306d98d720dda105e5f121ad3ed692f74a0c8e02412c84 |
+| R4-REPAIR-role-within | 2026-12-22T06:48:37.717221+00:00 | 2.9844 | a7f56ae90f685b07b63ba008ef32bb73b0778549999b646493483eb6bde6b5d4 |
 | R4-SPOTLIGHT-writing-history | 2026-12-21T20:09:52.806976+00:00 | 4.1875 | ba66cb8176bce9c94e544add4f22702d7df1d9ebeadefb05347591aeec8ae820 |
 
 ## December 21 power interruption
@@ -193,6 +215,9 @@ Every failed attempt retains its own cost and terminal. A repair uses a separate
 | R4-PARAGON-curved-simplex-0056 | ≥ 1696.6250 | dbbd3d99e42bacfbc4bf6f918e0090647385e74a82aa16340c3c3097abf45725 | Power interruption. Reuse 114 validated simulations. Quarantined 2 zero-filled files. | Complete |
 | R4-PARAGON-overlap-centers-0057 | 2138.9219 | 7fc51139fd07a8d333fe04f848d5ecacf3b4286d5acf7f2a43e28702c306985f | Windows denied replacement of the progress file. All 128 saved worlds passed the input, index and checksum checks. Reuse them and compute the remaining 72. | Complete |
 | R4-PARAGON-overlap-simplex-0057 | ≥ 4676.0938 | ff0b0424c0fb13c0c4dcef22cf2b30b700a4f6a3447efb7bc313d4ef0b45592f | Power interruption. Reuse 182 validated simulations. Quarantined 2 zero-filled files. | Complete |
+| R4-REPAIR-certainty-0056 | 3.8281 | 6c2755bf88978f2eae1c9f423d80f3ae57bed546971be95030c19cdf80188971 | Engineering. Pandas rejected a list of respondent IDs before fitting. Pass an object array and verify first-seen order and repeated IDs before retrying with the same folds and seeds. | Complete |
+| R4-REPAIR-certainty-0057 | 5.0625 | 6a0d527736ef8e8663058b37065c626cb1663dec8dbf69e1ec2269bbc39533f4 | Engineering. Pandas rejected a list of respondent IDs before fitting. Pass an object array and verify first-seen order and repeated IDs before retrying with the same folds and seeds. | Complete |
+| R4-REPAIR-reactivation-0056 | 3.7031 | cf77ae798dc590137bf74ac0d2f88b2e0d9d76e06a7da3adbc609f9c16cb3e21 | Engineering. Pandas rejected a list of respondent IDs before fitting. Pass an object array and verify first-seen order and repeated IDs before retrying with the same folds and seeds. | Complete |
 
 ## Admission latency
 
@@ -346,6 +371,7 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-stress2-factors-0057 | 57288.470 |
 | R4-PARAGON-stress2-mixture-0057 | 57669.013 |
 | R4-PARAGON-stress2-simplex-0057 | 57763.253 |
+| R4-PARAGON-stress2-ordinal-0057 | 59649.998 |
 | R4-LOOK-policy-direct-fixed | 928.432 |
 | R4-LOOK-policy-flex-fixed | 1503.222 |
 | R4-LOOK-policy-flex-path | 5313.072 |
@@ -359,6 +385,24 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-acts | 26211.818 |
 | R4-PARAGON-bridge-centers | 49809.714 |
 | R4-PARAGON-bridge-factors | 52690.707 |
+| R4-PARAGON-bridge-mixture | 60210.384 |
+| R4-PARAGON-bridge-ordinal | 60280.660 |
+| R4-PARAGON-bridge-simplex | 60312.830 |
+| R4-PARAGON-common | 60318.990 |
+| R4-PARAGON-crossover-0056 | 60325.333 |
+| R4-PARAGON-crossover-0057 | 60329.670 |
+| R4-PARAGON-discover | 60334.062 |
+| R4-PARAGON-transfer | 60338.304 |
+| R4-REPAIR-adjacent-criticism-0056 | 60342.701 |
+| R4-REPAIR-adjacent-criticism-0057 | 60349.070 |
+| R4-REPAIR-adjacent-disregard-0056 | 60355.505 |
+| R4-REPAIR-adjacent-disregard-0057 | 60361.763 |
+| R4-REPAIR-calendar-0039 | 60368.076 |
+| R4-REPAIR-calendar-0072 | 60374.447 |
+| R4-REPAIR-certainty-0056 | 60380.782 |
+| R4-REPAIR-certainty-0057 | 60387.053 |
+| R4-REPAIR-reactivation-0056 | 60389.221 |
+| R4-REPAIR-role-within | 60395.294 |
 | R4-MEANING-edit-clock | 127.277 |
 | R4-OVERLAY-displacement-immediate | 137.530 |
 | R4-OVERLAY-displacement-lead | 158.144 |
@@ -379,5 +423,8 @@ Each entry starts at the native plan timestamp. The time for attempted admission
 | R4-PARAGON-curved-factors-0056-repair1 | 1.158 |
 | R4-PARAGON-curved-simplex-0056-repair1 | 3.231 |
 | R4-PARAGON-curved-mixture-0056-repair1 | 4.259 |
+| R4-REPAIR-certainty-0056-repair1 | 0.330 |
+| R4-REPAIR-certainty-0057-repair1 | 1.320 |
+| R4-REPAIR-reactivation-0056-repair1 | 2.390 |
 
-Plan-to-claim waiting sums to 634.88813 hours across started attempts. The upper bound on eligible idle time is **1.11468 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.
+Plan-to-claim waiting sums to 953.16818 hours across started attempts. The upper bound on eligible idle time is **1.12544 slot hours**. Count each free slot only once while a reviewed worker waits. Include checks at launch, handover delays and possible peer or memory holds as potential faults. Exclude time when all five slots are claimed. No free slot was deliberately held for a wake. Time before qualification is build time. The interruption test preserved the valid checkpoint and rejected changed bytes.

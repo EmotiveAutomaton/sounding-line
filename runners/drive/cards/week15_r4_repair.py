@@ -207,6 +207,11 @@ def adjacent(u):
     return compare(u,'Paired same-day interactions in '+key+' with a positive gap under one day.',
         'Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings.',estimates,counts)
 
+def history_codes(records):
+    # Keep the first-seen order used by the seeded respondent folds.
+    ids = np.asarray([row[0] for row in records], dtype=object)
+    return pd.factorize(ids, sort=False)[0]
+
 def histories(u):
     k=u[-4:]
     react='reactivation' in u
@@ -223,7 +228,7 @@ def histories(u):
             if elapsed[0]>1440:continue
             r=a[i-1:i+1,6]
             records.append((person,block[:,:4]-1,elapsed,int((r>=0).all() and r[0]==r[1]),int(r.min()<0)))
-    p=pd.factorize([row[0] for row in records])[0]
+    p=history_codes(records)
     fold=gen('history',k).permutation(p.max()+1)[p]%5
     band=np.digitize([r[2][-1] for r in records],[90,240,720])
     counts={'Interaction reports':len(f),'Eligible histories':len(p),'Distinct contributors':p.max()+1}
@@ -275,6 +280,10 @@ def fixture(u):
     p=np.arange(30)
     z=losses([np.zeros((30,2))],p%6,p,p%5)
     check(np.allclose(z,np.log(6)),'Uniform')
+    if 'certainty' in u or 'reactivation' in u:
+        codes=history_codes([('z',),('02',),('z',),('2',),('02',)])
+        check(codes.tolist()==[0,1,0,2,1],'First-seen history IDs')
+        return dict(gap=True,trend=True,held_people=True,history_codes=True)
     return dict(gap=True,trend=True,held_people=True)
 
 def run(u,d):

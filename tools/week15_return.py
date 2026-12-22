@@ -265,6 +265,9 @@ def repairs():
             'CALLOUT-horizon':'Read 9,989 continuing decisions from the bind. The original constant was off by one.'}
         reason='Isolate the historical hash function from device settings. The profile check stopped the first attempt before analysis.' if '-half-' in u else reasons.get(u,'See operator review.')
         if u.startswith('R4-DYAD'):reason='The supervisor lacked its resource import after the child exited. Reconcile metered use under lock and run a new attempt.'
+        if p.parent.name in ('R4-REPAIR-certainty-0056','R4-REPAIR-certainty-0057','R4-REPAIR-reactivation-0056'):
+            reason=('Engineering. Pandas rejected a list of respondent IDs before fitting. '
+                    'Pass an object array and verify first-seen order and repeated IDs before retrying with the same folds and seeds.')
         repair=w.RAW/(u+'-repair1')
         if w.completed(u):
             status='Complete'

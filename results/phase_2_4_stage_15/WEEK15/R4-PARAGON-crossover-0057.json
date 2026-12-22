@@ -1,0 +1,284 @@
+{
+  "unit": "R4-PARAGON-crossover-0057",
+  "attempt": "R4-PARAGON-crossover-0057",
+  "completed": "2026-12-22T06:47:31.126677+00:00",
+  "terminal_sha256": "577e1b16963f9ed9d4377c61065819db3f63062e7acec8b966a2cc3102b2ca7f",
+  "result_sha256": "5e3595288170e6e39df3a493b72452c3e1f3c0adceefef9d1571109dd69dc507",
+  "review_sha256": "11e19a6fefb80257bcfe6ffee67da2235916a9337abf7872f01eda700d3fa46e",
+  "cost_cpu_seconds": 2.5625,
+  "scope": "replay",
+  "aggregate": {
+    "discrepancies": [],
+    "gate": "open",
+    "intervals": {
+      "Adverse exposure matched angry": [
+        0.24119816564758212,
+        0.7256293928725834
+      ],
+      "Adverse exposure matched proud": [
+        0.008112114755110977,
+        0.4925433419801123
+      ],
+      "Adverse exposure matched relaxed": [
+        -0.5641922459295999,
+        -0.07976101870459862
+      ],
+      "Adverse exposure matched sad": [
+        -0.08041976786723853,
+        0.4040114593577628
+      ],
+      "Adverse pleasure matched angry": [
+        0.09512914230019504,
+        0.7181749512670565
+      ],
+      "Adverse pleasure matched proud": [
+        -0.10255604288499018,
+        0.5204897660818713
+      ],
+      "Adverse pleasure matched relaxed": [
+        -0.5638133528265106,
+        0.05923245614035083
+      ],
+      "Adverse pleasure matched sad": [
+        -0.29115253411306036,
+        0.3318932748538011
+      ],
+      "Positive exposure matched angry": [
+        -0.12478351325149208,
+        0.16523055502088174
+      ],
+      "Positive exposure matched proud": [
+        0.02776511598768075,
+        0.3177791842600546
+      ],
+      "Positive exposure matched relaxed": [
+        -0.18872632532691663,
+        0.10128774294545718
+      ],
+      "Positive exposure matched sad": [
+        -0.23609565376980368,
+        0.05391841450257012
+      ],
+      "Positive pleasure matched angry": [
+        -0.19644971067292508,
+        0.14345406676656688
+      ],
+      "Positive pleasure matched proud": [
+        -0.04274711333639916,
+        0.2971566641030928
+      ],
+      "Positive pleasure matched relaxed": [
+        -0.2558834287405717,
+        0.08402034869892025
+      ],
+      "Positive pleasure matched sad": [
+        -0.2456103539317826,
+        0.09429342350770935
+      ]
+    },
+    "limit": "Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.",
+    "method": "Intersect opposite-side cells by participant and maximum cue rating, with and without pleasure bins. Weight by overlap. Use the joint maximum error of 2,000 person draws.",
+    "question": "Does an independent implementation recover the Week 14 PARAGON-crossover-0057 comparison?",
+    "reading": "Description",
+    "reference": "ca01a92ec98de958ae43f4779857447730d1496d6414ca158313fc46c1fc79df",
+    "rows": [
+      [
+        "Quantities differing at registered precision",
+        0,
+        "quantities"
+      ],
+      [
+        "All interactions",
+        39873,
+        "reports"
+      ],
+      [
+        "Adverse complete",
+        39873,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched contributors",
+        257,
+        "people"
+      ],
+      [
+        "Adverse exposure matched weight per side",
+        400,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched unmatched mass",
+        39073,
+        "reports"
+      ],
+      [
+        "Adverse pleasure matched contributors",
+        114,
+        "people"
+      ],
+      [
+        "Adverse pleasure matched weight per side",
+        152,
+        "reports"
+      ],
+      [
+        "Adverse pleasure matched unmatched mass",
+        39569,
+        "reports"
+      ],
+      [
+        "Positive complete",
+        39873,
+        "reports"
+      ],
+      [
+        "Positive exposure matched contributors",
+        428,
+        "people"
+      ],
+      [
+        "Positive exposure matched weight per side",
+        812,
+        "reports"
+      ],
+      [
+        "Positive exposure matched unmatched mass",
+        38249,
+        "reports"
+      ],
+      [
+        "Positive pleasure matched contributors",
+        280,
+        "people"
+      ],
+      [
+        "Positive pleasure matched weight per side",
+        506,
+        "reports"
+      ],
+      [
+        "Positive pleasure matched unmatched mass",
+        38861,
+        "reports"
+      ],
+      [
+        "Adverse exposure matched angry",
+        0.4834137792600828,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched sad",
+        0.16179584574526212,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched proud",
+        0.25032772836761163,
+        "rating steps"
+      ],
+      [
+        "Adverse exposure matched relaxed",
+        -0.3219766323170993,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched angry",
+        0.40665204678362576,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched sad",
+        0.02037037037037037,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched proud",
+        0.20896686159844055,
+        "rating steps"
+      ],
+      [
+        "Adverse pleasure matched relaxed",
+        -0.2522904483430799,
+        "rating steps"
+      ],
+      [
+        "Positive exposure matched angry",
+        0.02022352088469483,
+        "rating steps"
+      ],
+      [
+        "Positive exposure matched sad",
+        -0.09108861963361678,
+        "rating steps"
+      ],
+      [
+        "Positive exposure matched proud",
+        0.17277215012386765,
+        "rating steps"
+      ],
+      [
+        "Positive exposure matched relaxed",
+        -0.04371929119072972,
+        "rating steps"
+      ],
+      [
+        "Positive pleasure matched angry",
+        -0.0264978219531791,
+        "rating steps"
+      ],
+      [
+        "Positive pleasure matched sad",
+        -0.07565846521203663,
+        "rating steps"
+      ],
+      [
+        "Positive pleasure matched proud",
+        0.12720477538334682,
+        "rating steps"
+      ],
+      [
+        "Positive pleasure matched relaxed",
+        -0.08593154002082573,
+        "rating steps"
+      ]
+    ],
+    "sample": "OpenESM 0057 matched within respondent.",
+    "sizes": {
+      "Adverse exposure matched angry": 257,
+      "Adverse exposure matched proud": 257,
+      "Adverse exposure matched relaxed": 257,
+      "Adverse exposure matched sad": 257,
+      "Adverse pleasure matched angry": 114,
+      "Adverse pleasure matched proud": 114,
+      "Adverse pleasure matched relaxed": 114,
+      "Adverse pleasure matched sad": 114,
+      "Positive exposure matched angry": 428,
+      "Positive exposure matched proud": 428,
+      "Positive exposure matched relaxed": 428,
+      "Positive exposure matched sad": 428,
+      "Positive pleasure matched angry": 280,
+      "Positive pleasure matched proud": 280,
+      "Positive pleasure matched relaxed": 280,
+      "Positive pleasure matched sad": 280
+    }
+  },
+  "operator_pins": {
+    "week15.py": "ec6147bbbf0ef1009c828ecc9aa543370fdbaf68115e12ddec237420482fb72d",
+    "week15_r4_common.py": "0d7b3559b8943b55ece81a8cbac41936812a86b493ce8e2851335f38ea659d65",
+    "week15_r4_diary.py": "5e3ee3d5704772c464f4ee4c7799603a52a96325a8d5bc880e46daed2e86ba63",
+    "week15_r4_paragon.py": "4b0b13af3e40e2d8c708df06af859b1d791240ec2dba6dc158cdd1205f1ab6e6",
+    "week15_block.py": "72a1621422e2875a78cfc90cd286ead0b5630ab94badef0597ec10e0b523bf4e",
+    "week15_follow.py": "5b1eb8cf55dd5a217738d532b7dfbfb7ea5005186105f8d0aec9773d31c3de53",
+    "week15_replay.py": "6b6c0e5dd0d060286cfe2c141ca8a2e967777364335af869f6651be685fa60da"
+  },
+  "design_pins": {
+    "DESIGN.md": "d643dcaf4d3a05397eb91331d9f8ed465e85c2bb0706aca2918dc91cfb65caee",
+    "R4.csv": "f3d130a40830fccfca1ececf7971b4cc3f6210acc974fc1027bbd211363990d9",
+    "REGISTRATION_B.md": "95f86fd926e178635d39edafc92f9b88b6ee18c2e43395e082b28b10a8ba83df",
+    "REPLAY.md": "a6383969960924dffbd86121f1f237d227c2d3a697ea3ae1e3e16057fd2e0b2a",
+    "REPLAY_DIARY.md": "19d719dd5ba77bafa8c4cb05e8d0ef528519c8baae9260cbf6c3fb1df3ce4631",
+    "SHEET_2026-12-21.md": "27e119842f64b0ac3383b3068bb50a738db5945954ea1fa2d229cd083bf971d0",
+    "SHEET_2026-12-21_B.md": "a2cb1e9f82726e7c0b1e2cb02dd8eb08ca440cbb197fa4a2f64f421dac90a241"
+  }
+}

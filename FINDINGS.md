@@ -109624,4 +109624,422 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
 
 R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-stress2-mixture-0056.md).
+
+### S15-W15-R4-PARAGON-bridge-mixture
+
+Does an independent implementation recover the Week 14 PARAGON-bridge-mixture comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Select the source size on separate development respondents. Refit the full source and 100 pairs of halves, each with five additional context exclusions. Apply the fixed scoring maps to the target, then adjust the marginal on training people only. Check all twelve paired intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Source people | 1429 |  people |
+| Source reports | 37997 |  reports |
+| Excluded source reports | 1876 |  reports |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. The transfer uses overlapping instruments and exposed records. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-bridge-mixture.md).
+
+### S15-W15-R4-PARAGON-bridge-ordinal
+
+Does an independent implementation recover the Week 14 PARAGON-bridge-ordinal comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Select the source size on separate development respondents. Refit the full source and 100 pairs of halves, each with five additional context exclusions. Apply the fixed scoring maps to the target, then adjust the marginal on training people only. Check all twelve paired intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Source people | 1429 |  people |
+| Source reports | 37997 |  reports |
+| Excluded source reports | 1876 |  reports |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. The transfer uses overlapping instruments and exposed records. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-bridge-ordinal.md).
+
+### S15-W15-R4-PARAGON-bridge-simplex
+
+Does an independent implementation recover the Week 14 PARAGON-bridge-simplex comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Select the source size on separate development respondents. Refit the full source and 100 pairs of halves, each with five additional context exclusions. Apply the fixed scoring maps to the target, then adjust the marginal on training people only. Check all twelve paired intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Source people | 1429 |  people |
+| Source reports | 37997 |  reports |
+| Excluded source reports | 1876 |  reports |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. The transfer uses overlapping instruments and exposed records. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-bridge-simplex.md).
+
+### S15-W15-R4-PARAGON-common
+
+Does an independent implementation recover the Week 14 PARAGON-common comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Fit person-weighted smoothing tables on 0057 before opening 0056. Use five held-person folds for target adjustment and resample people.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| 0057 retained people | 1429 |  people |
+| 0057 retained reports | 37997 |  reports |
+| 0057 other interactions | 1876 |  reports |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-common.md).
+
+### S15-W15-R4-PARAGON-crossover-0056
+
+Does an independent implementation recover the Week 14 PARAGON-crossover-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Intersect opposite-side cells by participant and maximum cue rating, with and without pleasure bins. Weight by overlap. Use the joint maximum error of 2,000 person draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| All interactions | 18034 |  reports |
+| Adverse complete | 18034 |  reports |
+| Adverse exposure matched contributors | 119 |  people |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-crossover-0056.md).
+
+### S15-W15-R4-PARAGON-crossover-0057
+
+Does an independent implementation recover the Week 14 PARAGON-crossover-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Intersect opposite-side cells by participant and maximum cue rating, with and without pleasure bins. Weight by overlap. Use the joint maximum error of 2,000 person draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| All interactions | 39873 |  reports |
+| Adverse complete | 39873 |  reports |
+| Adverse exposure matched contributors | 257 |  people |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-crossover-0057.md).
+
+### S15-W15-R4-PARAGON-discover
+
+Does an independent implementation recover the Week 14 PARAGON-discover comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Use an augmented least squares ridge fit with training-only eigendirections. Score rank two less rank three within person and resample held-person means.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Respondents | 1429 |  people |
+| Complete interactions | 37997 |  reports |
+| Anonymous targets | 14 |  items |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-discover.md).
+
+### S15-W15-R4-PARAGON-stress2-centers-0057
+
+Does an independent implementation recover the Week 14 PARAGON-stress2-centers-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-stress2-centers-0057.md).
+
+### S15-W15-R4-PARAGON-stress2-factors-0057
+
+Does an independent implementation recover the Week 14 PARAGON-stress2-factors-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-stress2-factors-0057.md).
+
+### S15-W15-R4-PARAGON-stress2-ordinal-0057
+
+Does an independent implementation recover the Week 14 PARAGON-stress2-ordinal-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 1 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-stress2-ordinal-0057.md).
+
+### S15-W15-R4-PARAGON-stress2-simplex-0056
+
+Does an independent implementation recover the Week 14 PARAGON-stress2-simplex-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Flagged searches | 0 |  worlds |
+| Complete searches | 200 |  worlds |
+| Size 1 supported | 200 |  worlds |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-stress2-simplex-0056.md).
+
+### S15-W15-R4-PARAGON-transfer
+
+Does an independent implementation recover the Week 14 PARAGON-transfer comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Use an augmented least squares ridge fit with training-only eigendirections. Score rank two less rank three within person and resample held-person means.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Respondents | 296 |  people |
+| Complete interactions | 17969 |  reports |
+| Anonymous targets | 12 |  items |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-transfer.md).
+
+### S15-W15-R4-REPAIR-adjacent-criticism-0056
+
+Does an independent implementation recover the Week 14 REPAIR-adjacent-criticism-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Adjacent pairs | 11755 |  pairs |
+| Ordered within one day | 11755 |  pairs |
+| Complete pairs | 11755 |  pairs |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-adjacent-criticism-0056.md).
+
+### S15-W15-R4-REPAIR-adjacent-criticism-0057
+
+Does an independent implementation recover the Week 14 REPAIR-adjacent-criticism-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Adjacent pairs | 20905 |  pairs |
+| Ordered within one day | 20905 |  pairs |
+| Complete pairs | 20905 |  pairs |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-adjacent-criticism-0057.md).
+
+### S15-W15-R4-REPAIR-adjacent-disregard-0056
+
+Does an independent implementation recover the Week 14 REPAIR-adjacent-disregard-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Adjacent pairs | 11755 |  pairs |
+| Ordered within one day | 11755 |  pairs |
+| Complete pairs | 11755 |  pairs |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-adjacent-disregard-0056.md).
+
+### S15-W15-R4-REPAIR-adjacent-disregard-0057
+
+Does an independent implementation recover the Week 14 REPAIR-adjacent-disregard-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Forecast the next rating from earlier appraisals. Compare smooth and discrete gap features with person-fold ridge tuning. Repeat the high-cue comparison with shifted bins and four training reference loadings.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Adjacent pairs | 20905 |  pairs |
+| Ordered within one day | 20905 |  pairs |
+| Complete pairs | 20905 |  pairs |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-adjacent-disregard-0057.md).
+
+### S15-W15-R4-REPAIR-calendar-0039
+
+Does an independent implementation recover the Week 14 REPAIR-calendar-0039 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Rebuild the calendar from item presence. Project exponential decay away from level and linear trend. Compare 200 rounded correlated response panels per condition with a fresh stable calibration. Recompute exact binomial limits.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| People | 514 |  people |
+| Observed calendar cells | 5671 |  person days |
+| Fewest contributors | 417 |  people |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-calendar-0039.md).
+
+### S15-W15-R4-REPAIR-calendar-0072
+
+Does an independent implementation recover the Week 14 REPAIR-calendar-0072 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Rebuild the calendar from item presence. Project exponential decay away from level and linear trend. Compare 200 rounded correlated response panels per condition with a fresh stable calibration. Recompute exact binomial limits.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| People | 553 |  people |
+| Observed calendar cells | 5121 |  person days |
+| Fewest contributors | 334 |  people |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-calendar-0072.md).
+
+### S15-W15-R4-REPAIR-certainty-0056
+
+Does an independent implementation recover the Week 14 REPAIR-certainty-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Construct complete histories in submission order, with current cues but no current feelings in the design. Tune decay and ordinal penalty on development respondents only. Refit on all training respondents. Reverse earlier observations for the diagnostic.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Interaction reports | 17538 |  reports |
+| Eligible histories | 3438 |  reports |
+| Distinct contributors | 256 |  people |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-certainty-0056.md).
+
+### S15-W15-R4-REPAIR-certainty-0057
+
+Does an independent implementation recover the Week 14 REPAIR-certainty-0057 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Construct complete histories in submission order, with current cues but no current feelings in the design. Tune decay and ordinal penalty on development respondents only. Refit on all training respondents. Reverse earlier observations for the diagnostic.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Interaction reports | 38458 |  reports |
+| Eligible histories | 4090 |  reports |
+| Distinct contributors | 799 |  people |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-certainty-0057.md).
+
+### S15-W15-R4-REPAIR-reactivation-0056
+
+Does an independent implementation recover the Week 14 REPAIR-reactivation-0056 comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Construct complete histories in submission order, with current cues but no current feelings in the design. Tune decay and ordinal penalty on development respondents only. Refit on all training respondents. Reverse earlier observations for the diagnostic.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Interaction reports | 17538 |  reports |
+| Eligible histories | 3438 |  reports |
+| Distinct contributors | 256 |  people |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree.  This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-reactivation-0056.md).
+
+### S15-W15-R4-REPAIR-role-within
+
+Does an independent implementation recover the Week 14 REPAIR-role-within comparison? Independent reconstruction must preserve the denominator, sign and three-place estimates.
+
+**Method.** Remove the person mean from outcomes and predictors, including interactions. Accumulate respondent cross-products and resample 2,000 times in both time directions.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Quantities differing at registered precision | 0 |  quantities |
+| Original pairs | 20905 |  pairs |
+| Strict clock | 20905 |  pairs |
+| Complete pairs | 20905 |  pairs |
+
+Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A category can refer to more than one partner. This is a technical check on a reused source.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-REPAIR-role-within.md).
 <!-- End Week 15 evidence -->
