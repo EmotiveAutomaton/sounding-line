@@ -2,7 +2,9 @@
 
 ## December 23 · Week 16
 
-Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. Costello and R1 through R3 have verified local reports. Monitor the five [R4 partitions](docs/design/stage-15/week16/R4-DEEP-BANKS.md), verify the combined bank and history replay and file one report. Recheck [CANDOR](docs/design/stage-15/week16/SPEECH_CANDOR.md#input-check) when Data Collection supplies the numeric attention key and omission rules. Its acoustic projection passed local review. Recheck Ghost Scale on delivery. Verify reports, tables and digest on GitHub before acknowledging the receipts they cover.
+Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. Costello and R1 through R3 have GitHub verification. The [combined R4 report](docs/exchange/r48/W16-R4-DEEP-BANKS.md) covers all five partitions and the history replay. Keep the earlier history comparisons on hold. Verify the report, table and digest on GitHub before acknowledging its receipts.
+
+The only remaining active unit is [CANDOR](docs/design/stage-15/week16/SPEECH_CANDOR.md#input-check). Data Collection needs the provider's seven numeric codes and omission rules. Recheck the export edition and verify the mapping on invented data before admitting the local comparison. The acoustic projection passed review. Recheck the separate Ghost Scale condition on delivery. File the closing exchange once the roster and publication checks are complete.
 
 ## December 22 · F22 exploratory follow-ups
 

@@ -3971,4 +3971,5 @@ One line per released estimate, check or inventory.
 | [S15-W16-R1-PERSON-aspects](../../docs/exchange/r48/W16-R1-PERSON-aspects.md) | description |
 | [S15-W16-R2-WASH-diurnal-atus](../../docs/exchange/r48/W16-R2-WASH-diurnal-atus.md) | description |
 | [S15-W16-R3-SPEECH-chunk-overwriting](../../docs/exchange/r48/W16-R3-SPEECH-chunk-overwriting.md) | description |
+| [S15-W16-R4-DEEP-BANKS](../../docs/exchange/r48/W16-R4-DEEP-BANKS.md) | description |
 <!-- End Week 16 evidence -->

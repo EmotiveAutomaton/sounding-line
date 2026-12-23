@@ -101,7 +101,8 @@ def register_deep(rec):
     data=rec['data']
     require(data==op.assemble('W16-'+u,home,term['review'],True) and data['retain'] is False and
             data['sample']==6000 and tuple(s['bank'] for s in data['rows'])==op.BANKS,'R4 verification')
-    aggregate=[]
+    passed=sum(int(summary['qualified']) for summary in data['rows'])
+    aggregate=[field('Calibration banks still passing',passed,len(data['rows']),kind='control',unit='banks')]
     for summary in data['rows']:
         name=summary['bank']
         op0=op.module(name)
@@ -130,19 +131,26 @@ def register_deep(rec):
                              for left,right in zip(actual,expected,strict=True)))
         aggregate.append(field('History · '+key,x,size,*interval,kind='control',unit=unit))
     aggregate.append(field('History · mismatches with F22',mismatches,15,kind='control',unit='quantities'))
+    history={label:value for label,value,_ in audit['rows']}
+    require(all(history[k+' signs agree'] in (0,1) for k in ('Default','Tight')),'History comparisons')
+    signs=['agree' if history[k+' signs agree'] else 'disagree' for k in ('Default','Tight')]
+    agreement=(f'All {len(before)} quantities match the earlier precision audit.' if not mismatches else
+               f'{mismatches} of {len(before)} quantities differ from the earlier precision audit.')
     spec=dict(week=16,short='Do the original controls hold over a thousand panels?',
-        question='Do the six passing banks still qualify at one thousand panels, and does the history replay reproduce?',
+        question='Do the six passing controls still qualify at 1,000 panels each, and can we reproduce the earlier game comparison?',
         prediction='The same controls should pass at the larger size. Both numerical paths should reproduce the precision audit.',
         source='[R4 protocol](../../design/stage-15/week16/R4-DEEP-BANKS.md), the '
                '[original simulations](../../design/stage-15/week16/CALIBRATION.md) and '
-               '[archived game comparison](W15-F22-OVERLAY-precision.md).',
-        sample='Six independent banks of 1,000 panels each. The timing probes and the four initially '
-               'failed banks are excluded. The history comparison retains 781 players with opposed decisions.',
+               '[archived game comparison](W15-F22-OVERLAY-precision.md). Public game source, aggregate reporting under R48.',
+        sample='Six sets of 1,000 simulated panels each. The timing probes and the four initially '
+               'failed sets are excluded. The history comparison retains 781 players with opposed decisions.',
         method='Reuse each initial 200 and add 800 new seeds. Retain the original null proportions and '
                'dose rules. Where required, the target dose must reach 800 detections with nondecreasing counts. '
-               'Repeat two game fits at two tolerances. Resample whole players 2,000 times. Flag changes of sign '
+               'Repeat two game fits at tolerances of 1e-7 and 1e-11. Average the difference in log loss '
+               'between donor and personal histories within each player. Resample whole players 2,000 times. Flag changes of sign '
                'or absolute differences above 1e-10 in estimates or interval endpoints versus F22.',
-        basis=f'The precision audit differs on {mismatches} quantities. Keep both original history comparisons '
+        basis=f'{passed} of {len(data["rows"])} controls still qualify. {agreement} The two implementations {signs[0]} in sign '
+              f'at the default tolerance and {signs[1]} at the tighter tolerance. Keep both original history comparisons '
               'on hold. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these calibration tasks. '
               'This diagnostic cannot establish an individual mechanism in Art or ToMpathy.',
         withheld='Only aggregates are released. Keep player predictions, individual records and all panel files local.',

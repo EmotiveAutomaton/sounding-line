@@ -22,6 +22,10 @@ At 03:57 Pacific [R4](design/stage-15/week16/R4-DEEP-BANKS.md) entered block `17
 
 At 04:08 all five workers were advancing after [two convergence recoveries](design/stage-15/week16/R4_RECOVERY.md). Parts four and two retained 807 and 814 completed panels respectively and reproduced the original line search failure before refining it. The [block monitor](../tools/week16_deep_recovery.py) permits a single checked repair per original partition and a joint replay after all five verify. Other faults require inspection.
 
+GitHub verification of `9b9689c7f` covered Costello and R1 through R3. All 14 associated receipts were acknowledged. At 04:53 the archive review confirmed the [CANDOR dependency](design/stage-15/week16/SPEECH_CANDOR.md#input-check). The seven labels still lack a provider map to the stored numbers and rules for absent responses. The smaller acoustic input remains qualified.
+
+All five [R4 partitions](design/stage-15/week16/R4-DEEP-BANKS.md) finished after one recovery each. Block `1798031907409381100` joined them, replayed the original controls and checked the history comparison. The [single report](exchange/r48/W16-R4-DEEP-BANKS.md) and [attempt ledger](../results/phase_2_4_stage_15/WEEK16/OPS_LOG.md) account for all five refusals, five recoveries and the join. Both earlier history comparisons remain on hold. The ready list emptied at 05:18:55.489888 Pacific (13:18:55.489888 UTC). All five workstation leases cleared. Week 16 remains open with 49 of 50 active units verified locally. CANDOR awaits provider documentation. Ghost Scale remains conditional.
+
 ## December 22 Pacific · Week 16
 
 The [new commission](design/stage-15/week16/DESIGN.md) started at 00:35:43 UTC on December 23. [The live return](exchange/WEEK16_RETURN.md) separates local verification from publication and includes all eight conditional entries. Five Gear 2 CPU slots share the workstation with other projects. There is no closing time, stop ladder or CPU ceiling. Keep the six positions in Holm even where support fails. No empirical lead opens during the calibration wave.

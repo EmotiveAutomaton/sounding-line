@@ -30,8 +30,17 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-R3-SPEECH-chunk-overwriting | 5.2031 | Failed |
 | W16-R3-SPEECH-chunk-overwriting-repair1 | 16.2969 | Failed |
 | W16-R3-SPEECH-chunk-overwriting-repair2 | 64.9531 | Complete |
+| W16-R4-DEEP-BANKS | 18.2344 | Complete |
+| W16-R4-DEEP-BANKS-part0 | 742.4062 | Failed |
+| W16-R4-DEEP-BANKS-part0-repair1 | 4036.9219 | Complete |
+| W16-R4-DEEP-BANKS-part1 | 835.8438 | Failed |
+| W16-R4-DEEP-BANKS-part1-repair1 | 3794.1875 | Complete |
 | W16-R4-DEEP-BANKS-part2 | 453.3125 | Failed |
+| W16-R4-DEEP-BANKS-part2-repair1 | 4087.5938 | Complete |
+| W16-R4-DEEP-BANKS-part3 | 800.5156 | Failed |
+| W16-R4-DEEP-BANKS-part3-repair1 | 3774.2188 | Complete |
 | W16-R4-DEEP-BANKS-part4 | 283.5156 | Failed |
+| W16-R4-DEEP-BANKS-part4-repair1 | 4285.9062 | Complete |
 | W16-REPAIR-1 | 14.5156 | Complete |
 | W16-REPAIR-1-cal | 26.8906 | Complete |
 | W16-REPAIR-bind | 4.4219 | Failed |
@@ -67,7 +76,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-WASH-urai | 1.2812 | Failed |
 | W16-WASH-urai-repair1 | 1.6562 | Complete |
 
-Execution CPU seconds total 24492.2656. Supervision and verification CPU seconds total 462.5469.
+Execution CPU seconds total 46868.0938. Supervision and verification CPU seconds total 612.2344.
 
 The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.
 
@@ -85,7 +94,9 @@ The first R3 retry refused a non-text insertion. The second uses the existing 1,
 
 [R4](../../../docs/design/stage-15/week16/R4-DEEP-BANKS.md) partitions the six passing banks by panel ordinal across five ordinary CPU slots. Part zero also replays the history discrepancy. All charged parts and the join count as one roster unit.
 
-The [R4 recovery](../../../docs/design/stage-15/week16/R4_RECOVERY.md) retained 807 and 814 checkpoints in parts four and two. Both reduced fits reproduced line search failures. Training-only refinement passed both derivative checks on the same panels. The five parts and every retry must reconcile before the joined report can land.
+The [R4 recovery](../../../docs/design/stage-15/week16/R4_RECOVERY.md) reused 4,099 verified checkpoints across 5 interrupted partitions. The retries reproduced the original optimizer refusals on the same panels and used 33 training refinements under both derivative checks. The original attempts, retries and combined replay used 23,112.6562 CPU seconds. The join checked all 4,800 additional panels, the original 1,200 and the five history folds.
+
+The ready list emptied on 23 December 2026 at 05:18:55.489888 Pacific (13:18:55.489888 UTC). Week 16 remains open for CANDOR.
 
 SPEECH-2 stopped before the first acted fit. The [format audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#acted-recording-layout-correction) confirmed that every stereo recording carries two identical copies. The retry accepts this layout only after checking every sample for equality. Each attempt retains its own charge.
 

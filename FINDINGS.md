@@ -111128,4 +111128,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Constructed changes verified order, survival of distinctive details, UTF-16 boundaries and opposite slopes. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. Punctuation approximates clauses. Lexical survival also reflects topic and editing. An adjacent phrase and a competing word need not cause compression and interference. The two tasks have different writers. Shared prompts are not resampled.
 
 R3 · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-R3-SPEECH-chunk-overwriting.md).
+
+### S15-W16-R4-DEEP-BANKS
+
+Do the six passing controls still qualify at 1,000 panels each, and can we reproduce the earlier game comparison? The same controls should pass at the larger size. Both numerical paths should reproduce the precision audit.
+
+**Method.** Reuse each initial 200 and add 800 new seeds. Retain the original null proportions and dose rules. Where required, the target dose must reach 800 detections with nondecreasing counts. Repeat two game fits at tolerances of 1e-7 and 1e-11. Average the difference in log loss between donor and personal histories within each player. Resample whole players 2,000 times. Flag changes of sign or absolute differences above 1e-10 in estimates or interval endpoints versus F22.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Calibration banks still passing | 6 | 6 banks |
+| WASH-1-cal · passes at 1000 | 1 | 1000 panels |
+| WASH-1-cal · shared wash · calls | 39 | 1000 panels |
+| WASH-1-cal · shared wash · mean | 0.00102713 | 1000 panels |
+
+Description. 6 of 6 controls still qualify. All 15 quantities match the earlier precision audit. The two implementations disagree in sign at the default tolerance and agree at the tighter tolerance. Keep both original history comparisons on hold. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these calibration tasks. This diagnostic cannot establish an individual mechanism in Art or ToMpathy. Calibration is a property of a particular simulation. The enlarged bank cannot replace a failed initial control or change a registered position. The game rerun holds the original selected models fixed. Both earlier history comparisons remain quarantined.
+
+R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-R4-DEEP-BANKS.md).
 <!-- End Week 16 evidence -->

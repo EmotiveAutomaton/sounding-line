@@ -383,3 +383,11 @@ Do writers keep distinctive details more often after a familiar phrase than afte
 For each ten percentage points of coverage in the prior clause, estimate how often words and adjacent pairs unique to the current clause survive. Distinguish exact phrases from leftover shared words. Include lag three, length, position and unique word fraction. Remove passage or burst means. Refit both outcomes on whole-writer resamples. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. Punctuation approximates clauses. Lexical survival also reflects topic and editing. An adjacent phrase and a competing word need not cause compression and interference. The two tasks have different writers. Shared prompts are not resampled.
 
 [Report and table](../../../docs/exchange/r48/W16-R3-SPEECH-chunk-overwriting.md) · [Receipt](R3-SPEECH-chunk-overwriting.json)
+
+### S15-W16-R4-DEEP-BANKS
+
+Do the six passing controls still qualify at 1,000 panels each, and can we reproduce the earlier game comparison? The same controls should pass at the larger size. Both numerical paths should reproduce the precision audit.
+
+Reuse each initial 200 and add 800 new seeds. Retain the original null proportions and dose rules. Where required, the target dose must reach 800 detections with nondecreasing counts. Repeat two game fits at tolerances of 1e-7 and 1e-11. Average the difference in log loss between donor and personal histories within each player. Resample whole players 2,000 times. Flag changes of sign or absolute differences above 1e-10 in estimates or interval endpoints versus F22. Calibration is a property of a particular simulation. The enlarged bank cannot replace a failed initial control or change a registered position. The game rerun holds the original selected models fixed. Both earlier history comparisons remain quarantined.
+
+[Report and table](../../../docs/exchange/r48/W16-R4-DEEP-BANKS.md) · [Receipt](R4-DEEP-BANKS.json)

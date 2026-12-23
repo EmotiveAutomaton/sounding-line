@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3842 legacy records retained; 12 reviewed annotations; 3830 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3843 legacy records retained; 12 reviewed annotations; 3831 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2815,6 +2815,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W16-R1-PERSON-aspects](../../results/phase_2_4_stage_15/WEEK16/R1-PERSON-aspects.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L363) |
 | [S15-W16-R2-WASH-diurnal-atus](../../results/phase_2_4_stage_15/WEEK16/R2-WASH-diurnal-atus.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L371) |
 | [S15-W16-R3-SPEECH-chunk-overwriting](../../results/phase_2_4_stage_15/WEEK16/R3-SPEECH-chunk-overwriting.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L379) |
+| [S15-W16-R4-DEEP-BANKS](../../results/phase_2_4_stage_15/WEEK16/R4-DEEP-BANKS.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L387) |
 | [S15-W16-REPAIR-1](../../results/phase_2_4_stage_15/WEEK16/REPAIR-1.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L299) |
 | [S15-W16-REPAIR-1-cal](../../results/phase_2_4_stage_15/WEEK16/REPAIR-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L99) |
 | [S15-W16-REPAIR-bind](../../results/phase_2_4_stage_15/WEEK16/REPAIR-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L43) |

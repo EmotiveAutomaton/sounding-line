@@ -29064,5 +29064,22 @@
     "class": "P",
     "record": "results/phase_2_4_stage_15/WEEK16/R3-SPEECH-chunk-overwriting.json",
     "headline": "Retell · unique word retention · prior phrase"
+  },
+  "W16-R4-DEEP-BANKS": {
+    "week": 16,
+    "short": "Do the original controls hold over a thousand panels?",
+    "question": "Do the six passing controls still qualify at 1,000 panels each, and can we reproduce the earlier game comparison?",
+    "prediction": "The same controls should pass at the larger size. Both numerical paths should reproduce the precision audit.",
+    "source": "[R4 protocol](../../design/stage-15/week16/R4-DEEP-BANKS.md), the [original simulations](../../design/stage-15/week16/CALIBRATION.md) and [archived game comparison](W15-F22-OVERLAY-precision.md). Public game source, aggregate reporting under R48.",
+    "sample": "Six sets of 1,000 simulated panels each. The timing probes and the four initially failed sets are excluded. The history comparison retains 781 players with opposed decisions.",
+    "method": "Reuse each initial 200 and add 800 new seeds. Retain the original null proportions and dose rules. Where required, the target dose must reach 800 detections with nondecreasing counts. Repeat two game fits at tolerances of 1e-7 and 1e-11. Average the difference in log loss between donor and personal histories within each player. Resample whole players 2,000 times. Flag changes of sign or absolute differences above 1e-10 in estimates or interval endpoints versus F22.",
+    "basis": "6 of 6 controls still qualify. All 15 quantities match the earlier precision audit. The two implementations disagree in sign at the default tolerance and agree at the tighter tolerance. Keep both original history comparisons on hold. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these calibration tasks. This diagnostic cannot establish an individual mechanism in Art or ToMpathy.",
+    "withheld": "Only aggregates are released. Keep player predictions, individual records and all panel files local.",
+    "status": "Calibration and replay",
+    "verdict": "description",
+    "limit": "Calibration is a property of a particular simulation. The enlarged bank cannot replace a failed initial control or change a registered position. The game rerun holds the original selected models fixed. Both earlier history comparisons remain quarantined.",
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK16/R4-DEEP-BANKS.json",
+    "headline": "Calibration banks still passing"
   }
 }

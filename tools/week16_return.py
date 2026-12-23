@@ -2,6 +2,7 @@
 import csv,io,json,sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from . import r48_reports as rr
 from .week11_reports import field, save
 from . import week16_index as index
@@ -993,6 +994,25 @@ def coverage_status(u,status,successful,reports,published=()):
     return status,'build' if status=='build and qualify' else 'waiting'
 
 
+def reserve_drained(active, reports, hold):
+    """Date the empty runnable list from the final block, never from a later rebuild."""
+    unit=w.RESERVE[-1]
+    if not hold or unit not in reports or set(active)-set(reports)!={'SPEECH-candor'}:
+        return None
+    home=w.completed(unit)
+    reservation=read(home/'RESERVATION.json')
+    number=reservation['block']
+    folder=w.STATE/'blocks'/number
+    done=read(folder/'BLOCK_DONE.json')
+    require(reservation['unit']=='W16-'+unit and done['block']==number and done['plan']==filehash(folder/'PLAN.json') and
+            read(folder/'PLAN.json')['items']==[reservation['review']] and
+            done['states']=={'W16-'+unit:'complete'},'Unverified last reserve block')
+    stamp=datetime.fromisoformat(done['at'])
+    require(stamp.tzinfo and stamp>=datetime.fromisoformat(read(home/'COMPLETE.json')['at']),
+            'Invalid reserve completion time')
+    return stamp.astimezone(timezone.utc)
+
+
 def build(file=False):
     w.PUB.mkdir(parents=True,exist_ok=True)
     roster=w.BASE[:-4]+w.CONDITIONAL+w.RESERVE
@@ -1082,8 +1102,16 @@ def build(file=False):
         current=week16_pairs.file_pairs(successful,verified,TERMS,write=False)
         paired={k:v for k,v in current.items() if k in reports and 'CHECK16-'+k in reports}
     n=len(active)
+    hold=candor_input_hold() if 'SPEECH-candor' not in jobs and w.HOLM in successful else None
+    acoustic=acoustic_clearance() if hold else None
+    dry=reserve_drained(active,reports,hold)
+    queue_line='The work list is open.'
+    if dry:
+        pacific=dry.astimezone(ZoneInfo('America/Los_Angeles'))
+        queue_line=(f'The ready list emptied on {pacific:%d %B %Y} at {pacific:%H:%M:%S.%f} Pacific '
+                    f'({dry:%H:%M:%S.%f} UTC). Week 16 remains open for CANDOR.')
     lines=['# Week 16 · Human evidence','',
-       f'The work list is open. {len(local)} of {n} units have verified local terminals ({len(local)/n:.1%}). '
+       f'{queue_line} {len(local)} of {n} units have verified local terminals ({len(local)/n:.1%}). '
        f'{len(reports)} reports are on disk. {len(published)} have matching GitHub verification receipts at assembly.','',
        '## Six protected comparisons','',
        'All six positions remain in Holm. An unsupported contrast has tail share one. The support checks below do not compare outcomes.','',
@@ -1151,6 +1179,9 @@ def build(file=False):
                 'The [reply design](../design/stage-15/week16/REPAIR_1.md) keeps matched conversations, original posts and '
                 'donation dialogues intact in each fold. A second solver checked all 25 estimates. '
                 'The sources cannot isolate anger or resistance before a reply.']
+    if DEEP in reports:
+        lines+=['','## Expanded control checks','',read(rr.SPECS)['W16-'+DEEP]['basis'],
+                'The six protected comparisons and all original qualification decisions remain unchanged.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '
@@ -1172,8 +1203,6 @@ def build(file=False):
     other=[x for x in r['work'] if not x['card'].startswith('W16-')]
     stamp=now()
     review=(datetime.fromisoformat(stamp)+timedelta(hours=8)).isoformat()
-    hold=candor_input_hold() if 'SPEECH-candor' not in jobs and w.HOLM in successful else None
-    acoustic=acoustic_clearance() if hold else None
     for u in roster:
         owner='Sounding Line'
         status=jobs.get(u)
@@ -1243,7 +1272,19 @@ def build(file=False):
         ops+=['','[R4](../../../docs/design/stage-15/week16/R4-DEEP-BANKS.md) partitions the six '
               'passing banks by panel ordinal across five ordinary CPU slots. Part zero also replays '
               'the history discrepancy. All charged parts and the join count as one roster unit.']
-        if any((w.RAW/('W16-'+k)/'FAILED.json').exists() for k in PARTS):
+        if DEEP in reports:
+            recovery_files=[w.completed(k)/'RECOVERY.json' for k in PARTS]
+            parts=[read(p) for p in recovery_files if p.is_file()]
+            seconds=sum(v for k,v in costs.items() if k.startswith('W16-'+DEEP))
+            ops+=['',f'The [R4 recovery](../../../docs/design/stage-15/week16/R4_RECOVERY.md) reused '
+                  f'{sum(x["prefix"] for x in parts):,} verified checkpoints across {len(parts)} interrupted partitions. '
+                  f'The retries reproduced the original optimizer refusals on the same panels and used '
+                  f'{sum(x["refinements"] for x in parts)} training refinements under both derivative checks. '
+                  f'The original attempts, retries and combined replay used {seconds:,.4f} CPU seconds. '
+                  'The join checked all 4,800 additional panels, the original 1,200 and the five history folds.']
+            if dry:
+                ops+=['',queue_line]
+        elif any((w.RAW/('W16-'+k)/'FAILED.json').exists() for k in PARTS):
             ops+=['','The [R4 recovery](../../../docs/design/stage-15/week16/R4_RECOVERY.md) retained '
                   '807 and 814 checkpoints in parts four and two. Both reduced fits reproduced line search '
                   'failures. Training-only refinement passed both derivative checks on the same panels. '
@@ -1321,7 +1362,8 @@ def build(file=False):
     out=dict(r,at=stamp,active=True,campaign='W16',until=None,work=other)
     require(len(json.dumps(out).encode())<65000,'Coverage oversize')
     atomic(prior,out)
-    atomic(w.STATE/'CURRENT.json',dict(at=stamp,roster_dry=False,active=active,local=local,reports=reports,
+    atomic(w.STATE/'CURRENT.json',dict(at=stamp,roster_dry=bool(dry),dry_since=dry.isoformat() if dry else None,
+        active=active,local=local,reports=reports,
         published=published,pending_publication=sorted(set(reports)-set(published)),
         publication=proof.get('commit'),publication_checked=proof.get('verified_at'),
         attempts=costs,overhead=overhead,return_sha256=filehash(RETURN)))

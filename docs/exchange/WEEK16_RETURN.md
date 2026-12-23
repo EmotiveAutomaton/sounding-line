@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 48 of 50 units have verified local terminals (96.0%). 48 reports are on disk. 44 have matching GitHub verification receipts at assembly.
+The ready list emptied on 23 December 2026 at 05:18:55.489888 Pacific (13:18:55.489888 UTC). Week 16 remains open for CANDOR. 49 of 50 units have verified local terminals (98.0%). 49 reports are on disk. 48 have matching GitHub verification receipts at assembly.
 
 ## Six protected comparisons
 
@@ -51,6 +51,11 @@ The [meeting comparison](../design/stage-15/week16/ROOM_MEETINGS.md) excludes ti
 
 The [reply design](../design/stage-15/week16/REPAIR_1.md) keeps matched conversations, original posts and donation dialogues intact in each fold. A second solver checked all 25 estimates. The sources cannot isolate anger or resistance before a reply.
 
+## Expanded control checks
+
+6 of 6 controls still qualify. All 15 quantities match the earlier precision audit. The two implementations disagree in sign at the default tolerance and agree at the tighter tolerance. Keep both original history comparisons on hold. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these calibration tasks. This diagnostic cannot establish an individual mechanism in Art or ToMpathy.
+The six protected comparisons and all original qualification decisions remain unchanged.
+
 ## Source checks
 
 See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. The conditional count includes only complete verified dependencies. [ConvoKit](https://convokit.cornell.edu/documentation/deli.html) describes a tracker that updates with submissions and mentions.
@@ -79,6 +84,7 @@ The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six n
 - [W16-R1-PERSON-aspects](r48/W16-R1-PERSON-aspects.md) · Compare held-out log scores for separate and paired moderators with the same main effects. Drop one moderator at a time. Resample the held-out people within sample. In SAPA subtract the average sister correlation from the correlation between alternating signed item halves. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
 - [W16-R2-WASH-diurnal-atus](r48/W16-R2-WASH-diurnal-atus.md) · Use episode weights with equal years. Remove year by activity by company means. Fit 24-hour harmonics and saturating time awake. Resample linearized whole-diary scores. For each film fit standardized rises before and after surprise adjusting for anxiety and drift. Regress log pulse RMSSD on two anxiety blocks, its own preceding value and drift. Report one minus the 30-second lag coefficient. Give each viewer equal weight. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
 - [W16-R3-SPEECH-chunk-overwriting](r48/W16-R3-SPEECH-chunk-overwriting.md) · For each ten percentage points of coverage in the prior clause, estimate how often words and adjacent pairs unique to the current clause survive. Distinguish exact phrases from leftover shared words. Include lag three, length, position and unique word fraction. Remove passage or burst means. Refit both outcomes on whole-writer resamples. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+- [W16-R4-DEEP-BANKS](r48/W16-R4-DEEP-BANKS.md) · Reuse each initial 200 and add 800 new seeds. Retain the original null proportions and dose rules. Where required, the target dose must reach 800 detections with nondecreasing counts. Repeat two game fits at tolerances of 1e-7 and 1e-11. Average the difference in log loss between donor and personal histories within each player. Resample whole players 2,000 times. Flag changes of sign or absolute differences above 1e-10 in estimates or interval endpoints versus F22.
 - [W16-REPAIR-1](r48/W16-REPAIR-1.md) · The [reply design](../../design/stage-15/week16/REPAIR_1.md) holds each pair, original post or dialogue together in five folds. Conditional and ordinary ridge logits use fixed positions and cubic terms for log length and politeness. Offer marks a proposed concrete change without normative terms. Warmth excludes concrete offers. Norm marks moral language. All includes all three indicators. The donation models include five recipient foundation scores and rational.x. The interaction adds their products with norm. Positive gains in nats per pair, challenge or dialogue favor the first model. Positive adjusted log odds favor the offer for the named outcome at average scale values. Intervals use 2,000 whole-cluster draws of held-out scores or approximate one-step changes in full-sample coefficients.
 - [W16-REPAIR-1-cal](r48/W16-REPAIR-1-cal.md) · Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.
 - [W16-REPAIR-bind](r48/W16-REPAIR-bind.md) · Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.
@@ -156,13 +162,13 @@ The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six n
 | W16-WASH-habit-prune | WASH | landed, verified on GitHub | — | Sounding Line |
 | W16-PERSON-0075 | PERSON | landed, verified on GitHub | — | Sounding Line |
 | W16-ROOM-habermas | ROOM | landed, verified on GitHub | — | Sounding Line |
-| W16-COOL-costello | COOL | filed locally, publication pending | — | Sounding Line |
+| W16-COOL-costello | COOL | landed, verified on GitHub | — | Sounding Line |
 | W16-WASH-pharmaco | WASH | landed, verified on GitHub | — | Sounding Line |
 | W16-PERSON-ghost-bounds | PERSON | blocked on NS1.2 | — | Ghost Scale |
-| W16-R1-PERSON-aspects | R1 | filed locally, publication pending | — | Sounding Line |
-| W16-R2-WASH-diurnal-atus | R2 | filed locally, publication pending | — | Sounding Line |
-| W16-R3-SPEECH-chunk-overwriting | R3 | filed locally, publication pending | — | Sounding Line |
-| W16-R4-DEEP-BANKS | R4 | running · 5 workers, 0 of 5 parts complete | — | Sounding Line |
+| W16-R1-PERSON-aspects | R1 | landed, verified on GitHub | — | Sounding Line |
+| W16-R2-WASH-diurnal-atus | R2 | landed, verified on GitHub | — | Sounding Line |
+| W16-R3-SPEECH-chunk-overwriting | R3 | landed, verified on GitHub | — | Sounding Line |
+| W16-R4-DEEP-BANKS | R4 | filed locally, publication pending | — | Sounding Line |
 
 ## Diary timing
 

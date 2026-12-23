@@ -49,6 +49,34 @@ def test_reserve_replay_inputs_and_partitions(tmp_path,monkeypatch):
     assert recover.inspect(part)=='inspect failure'
 
 
+def test_reserve_drained_requires_join_and_only_candor_waiting(tmp_path,monkeypatch):
+    from runners.stage14.common import atomic,filehash
+    unit=runner.DEEP
+    active=[unit,'SPEECH-candor']
+    assert output.reserve_drained(active,[],True) is None
+    assert output.reserve_drained(active,[unit],None) is None
+    assert output.reserve_drained(active+['WASH-1'],[unit],True) is None
+    monkeypatch.setattr(reg,'STATE',tmp_path)
+    home=tmp_path/'raw'
+    folder=tmp_path/'blocks'/'42'
+    home.mkdir()
+    folder.mkdir(parents=True)
+    monkeypatch.setattr(reg,'completed',lambda name:home)
+    item={'unit':'W16-'+unit,'attempt':'W16-'+unit}
+    atomic(home/'RESERVATION.json',dict(unit=item['unit'],block='42',review=item))
+    atomic(home/'COMPLETE.json',dict(at='2026-12-23T13:18:53+00:00'))
+    atomic(folder/'PLAN.json',dict(items=[item]))
+    done=dict(at='2026-12-23T13:18:55+00:00',block='42',plan=filehash(folder/'PLAN.json'),
+              states={item['unit']:'complete'})
+    atomic(folder/'BLOCK_DONE.json',done)
+    assert output.reserve_drained(active,[unit],True).isoformat()==done['at']
+    for bad in (dict(plan='changed'),dict(states={item['unit']:'failed'}),
+                dict(at='2026-12-23T13:18:52+00:00')):
+        atomic(folder/'BLOCK_DONE.json',dict(done,**bad))
+        with pytest.raises(ValueError):
+            output.reserve_drained(active,[unit],True)
+
+
 def test_publication_requires_all_three_unchanged_files(tmp_path,monkeypatch):
     from runners.stage14.common import freeze,filehash
     from tools import r48_reports as rr
