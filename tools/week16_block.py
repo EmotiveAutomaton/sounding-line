@@ -59,11 +59,20 @@ def pins(u):
         local.extend([REG.parent/'CALIBRATION.md',REPO/'runners/drive/cards/week16_bank.py'])
     if u[4:] in reg.CONDITIONAL+reg.RESERVE:
         from tools import week16_handoffs
-        promoted=week16_handoffs.scan()
+        if u[4:] in reg.WHILE_CANDOR:
+            # op.inputs validates every document and payload for this study.
+            # Keep the exact batch receipt pinned without rereading other datasets.
+            promoted=read(STATE/'R46.json')
+            hand=Path(os.environ['SOUNDING_LINE_DATA_ROOT'])/'_handoffs/repo-requests'/week16_handoffs.COMMISSION/'READY.json'
+            require(filehash(hand)==promoted['receipt'],'R46 delivery changed. Verify again.')
+            local.append(hand)
+        else:
+            promoted=week16_handoffs.scan()
         require(not promoted['held'],'Check changed handoff')
         if u[4:] in reg.CONDITIONAL:
             require(u[4:] in promoted['after_wave3'],'Conditional entry not cleared')
-        for unlocked in promoted['after_wave3']:
+        order=reg.WHILE_CANDOR if u[4:] in reg.WHILE_CANDOR else promoted['after_wave3']
+        for unlocked in order:
             if unlocked==u[4:]:
                 break
             local.append(reg.completed(unlocked)/'COMPLETE.json')

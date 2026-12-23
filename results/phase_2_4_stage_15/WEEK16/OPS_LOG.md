@@ -12,6 +12,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-CHECK16-SPEECH-1 | 5.8281 | Complete |
 | W16-CHECK16-WASH-1 | 0.2344 | Complete |
 | W16-CHECK16-WASH-2a | 0.6250 | Complete |
+| W16-PERSON-0075 | 7.2031 | Complete |
 | W16-PERSON-0076 | 1.0625 | Complete |
 | W16-PERSON-1 | 2.8906 | Complete |
 | W16-PERSON-1-cal | 13.9531 | Complete |
@@ -27,9 +28,11 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-REPAIR-bind | 4.4219 | Failed |
 | W16-REPAIR-bind-pairs | 4.1406 | Complete |
 | W16-REPAIR-bind-repair1 | 10.6094 | Complete |
+| W16-REPAIR-cheng | 2.0625 | Complete |
 | W16-ROOM-1 | 1.7812 | Complete |
 | W16-ROOM-1-cal | 10.9844 | Complete |
 | W16-ROOM-bind | 1.4844 | Complete |
+| W16-ROOM-habermas | 3.9688 | Complete |
 | W16-ROOM-meetings | 15.0156 | Complete |
 | W16-SPEECH-1 | 7.7500 | Complete |
 | W16-SPEECH-2 | 19.2656 | Failed |
@@ -50,12 +53,20 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-WASH-3 | 41.6562 | Complete |
 | W16-WASH-3-cal | 6.5000 | Complete |
 | W16-WASH-bind | 4.2500 | Complete |
+| W16-WASH-habit-prune | 5.2656 | Complete |
+| W16-WASH-pharmaco | 2.3281 | Complete |
+| W16-WASH-urai | 1.2812 | Failed |
+| W16-WASH-urai-repair1 | 1.6562 | Complete |
 
-Execution CPU seconds total 23054.6094. Supervision and verification CPU seconds total 409.5781.
+Execution CPU seconds total 23078.3750. Supervision and verification CPU seconds total 432.2031.
 
 The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.
 
 The planning target is 360 CPU-hours. Only timed and qualified work counts toward it. Untimed builds remain a coverage deficit.
+
+The first Urai run refused nonpositive response times before fitting. The [retry](../../../docs/design/stage-15/week16/WASH-urai.md#response-clock-qualification) kept original adjacency and required two positive times. Retain both charges.
+
+The [six authorized studies](../../../docs/design/stage-15/week16/R46.md) completed in order while the CANDOR source request stayed open. A changed handoff stopped the initial source check before reservation. Revalidation added Costello to the roster. It retains the ordinary companion dependency.
 
 SPEECH-2 stopped before the first acted fit. The [format audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#acted-recording-layout-correction) confirmed that every stereo recording carries two identical copies. The retry accepts this layout only after checking every sample for equality. Each attempt retains its own charge.
 

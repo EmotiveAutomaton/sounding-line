@@ -95,7 +95,12 @@ def test_dependencies():
         assert reg.parents('CHECK16-'+k)==[k]
     assert reg.parents(reg.HOLM)==reg.PAIRS
     assert all(reg.parents(k)==[reg.HOLM] for k in reg.WAVE3)
-    assert all(reg.parents(k)==reg.WAVE3 for k in reg.CONDITIONAL)
+    approved=['WASH-urai','REPAIR-cheng','WASH-habit-prune','PERSON-0075','ROOM-habermas','WASH-pharmaco']
+    assert list(reg.WHILE_CANDOR)==approved
+    for i,k in enumerate(approved):
+        assert reg.parents(k)==[s for s in reg.WAVE3 if s!='SPEECH-candor']+approved[:i]
+    assert all(reg.parents(k)==reg.WAVE3 for k in reg.CONDITIONAL if k not in approved)
+    assert all('SPEECH-candor' in reg.parents(k) for k in reg.RESERVE)
     assert reg.parents(reg.RESERVE[-1])==reg.WAVE3+reg.RESERVE[:-1]
 
 
@@ -1292,3 +1297,33 @@ def test_wash2c_projection_enforces_custody_and_common_support():
     for bad in (dict(raw,private={}),dict(raw,retain=True),dict(raw,rows=raw['rows'][:-1])):
         with pytest.raises(ValueError):
             output.wash2c_projection(bad)
+
+
+def test_r46_release_projection():
+    from copy import deepcopy
+    from importlib import import_module
+    from tools import week16_r46_reports as reports
+    from runners.drive.cards import week16 as roster
+
+    assert set(roster.WHILE_CANDOR)==set(reports.TEXT)==set(reports.CELLS)
+    for unit in roster.WHILE_CANDOR:
+        op=import_module('runners.drive.cards.week16_'+unit.lower().replace('-','_'))
+        check=dict(panels=200,grid=[0,.1,.25,.5,1.,2.],recovery=[6,22,85,154,161,199],null=6,s_min=1.)
+        panels={k:check.copy() for k in reports.CELLS[unit]}
+        rows=[dict(label=k,estimate=.5,lower=.4,upper=.6,clusters=11,observations=22) for k in op.LABELS]
+        data=dict(rows=rows,panels=panels,retain=False,sample=2000,limit=op.LIMIT)
+        result=reports.project(op,data)
+        assert len(result)==len(rows)+2*len(panels)-(2 if unit=='REPAIR-cheng' else 0)
+        assert not any('trust_score' in r['quantity'] for r in result)
+        assert all(r['size']>=11 for r in result)
+        if unit=='ROOM-habermas':
+            assert [r['unit'] for r in result[:8]]==['rooms']*4+['people']*4
+        for change in (dict(clusters=10),dict(raw='text'),dict(estimate=np.inf),
+                       dict(label='unapproved'),dict(lower=1.1)):
+            with pytest.raises(ValueError):
+                reports.project(op,dict(data,rows=[dict(rows[0],**change),*rows[1:]]))
+        broken=deepcopy(data)
+        next(iter(broken['panels'].values()))['s_min']=.5
+        for bad in (dict(data,raw=[]),dict(data,retain=True),dict(data,rows=rows[:-1]),broken):
+            with pytest.raises(ValueError):
+                reports.project(op,bad)

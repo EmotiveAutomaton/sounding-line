@@ -1022,6 +1022,10 @@ def build(file=False):
             register_meetings(verified('ROOM-meetings'))
         if 'REPAIR-1' in successful:
             register_repair(verified('REPAIR-1'))
+        from tools import week16_r46_reports as r46
+        for unit in w.WHILE_CANDOR:
+            if unit in successful:
+                r46.register(unit,verified(unit))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -1106,7 +1110,8 @@ def build(file=False):
         '', 'Diary 0057 uses 1 for interaction and 2 for a solitary activity. The zero in the commission does not occur. '
         'The [codebook audit](../design/stage-15/week10/TRD1_BINDING.md) and a fresh scan of the routing column agree. '
         'The [paired comparison plan](../design/stage-15/week16/WAVE2.md) records the interpretation and the independent checks.',
-        '', ('The verified queue after the companion studies includes '+', '.join('W16-'+k for k in ready)+'.'
+        '', ('The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six named studies '
+             'to proceed while CANDOR is pending. Verified promotions include '+', '.join('W16-'+k for k in ready)+'.'
              if ready else 'Conditional entries still await receipt verification.'),'']
     specs=read(rr.SPECS)
     for u in reports:
@@ -1156,6 +1161,15 @@ def build(file=False):
     ops+=['',f'Execution CPU seconds total {sum(costs.values()):.4f}. Supervision and verification CPU seconds total {overhead:.4f}.',
           '', 'The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.',
           '', 'The planning target is 360 CPU-hours. Only timed and qualified work counts toward it. Untimed builds remain a coverage deficit.']
+    if (w.RAW/'W16-WASH-urai'/'FAILED.json').exists():
+        ops+=['', 'The first Urai run refused nonpositive response times before fitting. '
+              'The [retry](../../../docs/design/stage-15/week16/WASH-urai.md#response-clock-qualification) '
+              'kept original adjacency and required two positive times. Retain both charges.']
+    if set(w.WHILE_CANDOR)<=successful:
+        ops+=['', 'The [six authorized studies](../../../docs/design/stage-15/week16/R46.md) '
+              'completed in order while the CANDOR source request stayed open. A changed handoff '
+              'stopped the initial source check before reservation. Revalidation added Costello '
+              'to the roster. It retains the ordinary companion dependency.']
     if (w.RAW/'W16-SPEECH-2'/'FAILED.json').exists():
         ops+=['', 'SPEECH-2 stopped before the first acted fit. The '
               '[format audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#acted-recording-layout-correction) '

@@ -110938,4 +110938,118 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. All three arms passed the [permutation screen](W16-REPAIR-1-cal.md). A second solver reproduced all 25 point estimates with the same features and folds. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers public replies. Art and ToMpathy cannot infer a speaker’s intention from a lexical marker. The hand-built vocabulary and politeness screen are proxies. Authors can recur across clusters, unmarked revisions can remain, and these selected discussions cannot establish causation.
 
 REPAIR · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-REPAIR-1.md).
+
+### S15-W16-WASH-urai
+
+Does a larger pupil response after feedback predict a weaker tendency to repeat or alternate choices? A larger response should predict less repetition in repeaters and more repetition in alternators.
+
+**Method.** Fit repeat probability separately by person and session parity. Adjust for evidence, prior response and accuracy, timing, pupil measures and session. Use the opposite half to orient each slope. A negative oriented slope means weaker history per within-session standard deviation. The last human row gives the fraction with consistent directions. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| feedback_pupil · oriented repeat slope | -0.00666723 [-0.0135986, 0.00108017] | 27 people |
+| feedback_pupil · repeat slope | -0.0116815 [-0.0186018, -0.0044677] | 27 people |
+| feedback_pupil · unadjusted slope | -0.00899749 [-0.0126018, -0.00543783] | 27 people |
+| baseline_pupil · oriented repeat slope | -0.00320553 [-0.0062498, -8.74507e-05] | 27 people |
+
+Description. Residualizing feedback independently checks the regression. Invented choice histories check sign and timing. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. A pupil association in a perceptual task cannot identify norepinephrine, establish a causal reset or measure Meaning.
+
+WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-urai.md).
+
+### S15-W16-REPAIR-cheng
+
+How does randomized affirmation change stated repair intentions and the replies that people receive? Affirmation should reduce stated intentions to repair and the frequency of suggestions for action.
+
+**Method.** Subtract comparison from affirmation on the original score, fractions or count. Weight each scenario by its share of the sample, also stratifying Study 2 by the anthropomorphic condition. Resample people within arm and stratum. Score an action marker in the supplied reply or first assistant turn after submission. Three replies means at least three assistant turns. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Study 2 · affirmation minus comparison · repair_score | -1.44937 [-1.67096, -1.24996] | 804 people |
+| Study 2 · affirmation minus comparison · action suggestion | 0.124378 [0.124378, 0.124378] | 804 people |
+| Study 3 · affirmation minus comparison · repair_score | -0.497279 [-0.755473, -0.242694] | 800 people |
+| Study 3 · affirmation minus comparison · action suggestion | -0.0272831 [-0.069617, 0.0107873] | 800 people |
+
+Description. Two calculations of the standardized difference agree. The reply measures describe exposure after assignment. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. A repair intention does not document behavior, the action dictionary cannot identify motives and a postassignment message cannot establish mediation.
+
+REPAIR · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-REPAIR-cheng.md).
+
+### S15-W16-WASH-habit-prune
+
+Does less preparation favor the old response, and what do separate devaluation and planning tasks measure? With less preparation, expect more old responses on switched targets. Separately expect a relative pleasantness decline after devaluation and a larger win effect on staying after common transitions.
+
+**Method.** Compare the 300–600 ms band with times over 600 ms within person. Report probability differences for buttons, accuracy and on-time responses. Compare change in pleasantness at IfDevalue 1 versus 0 in scale units. Compare win minus no-win stay fractions after common and rare transitions. Average each task separately. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Experiment 2 · old button · short minus long | -0.0516925 [-0.0771364, -0.0277258] | 14 people |
+| Experiment 2 · switched Correct · short minus long | 0.126055 [0.0920718, 0.16463] | 14 people |
+| Experiment 2 · unchanged Correct · short minus long | 0.1575 [0.13117, 0.18511] | 14 people |
+| Experiment 2 · switched minus unchanged accuracy gap | -0.0314452 [-0.0658129, 0.00302536] | 14 people |
+
+Description. Switched and unchanged targets provide a timing comparison. The other tasks have distinct outcomes. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. Preparation time is observed, pleasantness does not establish choice and a win by transition interaction alone cannot distinguish aversive pruning from other forms of planning.
+
+WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-habit-prune.md).
+
+### S15-W16-PERSON-0075
+
+How do satisfaction and frustration move together and predict the next recorded day for each need? Expect negative same-day correlations and negative cross-lag slopes after accounting for persistence.
+
+**Method.** Average centered within-person covariances and regress each next-day measure on both current measures. Slopes use scale points per point. The error rival allows ten percent measurement noise and a same-day error correlation of −0.10. Compare absolute co-fluctuation in squared points against 200 Gaussian panels matched on each person’s linked sample size and covariance. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| needs_autonomy · same-day correlation | -0.328716 [-0.36613, -0.292258] | 607 people |
+| needs_autonomy · satisfied to next frustrated | -0.0844984 [-0.120884, -0.0468226] | 607 people |
+| needs_autonomy · frustrated to next satisfied | -0.035687 [-0.0614258, -0.0119699] | 607 people |
+| needs_autonomy · satisfied persistence | 0.111741 [0.0766432, 0.147012] | 607 people |
+
+Description. A second linear solver checks both cross-lags. Matching covariance makes the linear comparisons insufficient to separate the Gaussian rival. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. Consecutive self-reports among frequent respondents cannot distinguish a causal effect from correlated measurement error, omitted experiences or short-panel bias.
+
+PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-0075.md).
+
+### S15-W16-ROOM-habermas
+
+How well does the ranking made by peers as a group anticipate one member’s pairwise preferences? Compare the other members’ mean ranks with single peers. No directional threshold is set.
+
+**Method.** Exclude the focal member, compare each pair of candidates and give half credit for peer ties. Average within member and then room. The difference subtracts single-peer agreement. Separately average survey indicators within worker before computing worker means. All are fractions. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Peer mean-rank agreement | 0.674578 [0.657432, 0.691518] | 446 rooms |
+| Single-peer agreement | 0.636906 [0.622897, 0.650804] | 446 rooms |
+| Mean-rank minus single-peer agreement | 0.0376719 [0.0303634, 0.0448743] | 446 rooms |
+| Peer tie rate | 0.0779148 [0.0694427, 0.0866265] | 446 rooms |
+
+Description. Aligned candidate IDs and a direct pair count check the ranking. The survey describes self-reports separately. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. Rank agreement describes shared preferences in complete rooms. The separate survey cannot establish that mediation caused consensus, prevented pressure or changed later behavior.
+
+ROOM · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-ROOM-habermas.md).
+
+### S15-W16-WASH-pharmaco
+
+How do classified responses and choice shares differ between each active condition and placebo? Estimate paired differences without a directional decision or a pooled treatment effect.
+
+**Method.** Subtract the person’s placebo proportion from each active proportion in percentage points. For amphetamine use explicit feedback, Go and NoGo outcomes. For cabergoline use labeled choices and feedback. For the bandit task average six block percentages within condition from Figure 5. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| PST correct feedback · 10 mg minus placebo (pp) | 0.668481 [-1.30364, 2.7582] | 23 people |
+| PST correct feedback · 20 mg minus placebo (pp) | -0.776601 [-3.50649, 1.79377] | 23 people |
+| Go hits · 10 mg minus placebo (pp) | 2.66322 [0.96284, 4.49763] | 23 people |
+| Go hits · 20 mg minus placebo (pp) | 2.08377 [0.0562136, 4.54402] | 23 people |
+
+Description. Visit mapping checks include a reversed order. The three Figure 5 choice shares sum to 100 in each block. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. These within-person summaries depend on classified events and recorded assignments. They cannot establish a neurotransmitter mechanism, a time course or a treatment recommendation.
+
+WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-pharmaco.md).
 <!-- End Week 16 evidence -->

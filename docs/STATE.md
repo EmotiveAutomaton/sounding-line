@@ -12,9 +12,9 @@ The [meeting companion](exchange/r48/W16-ROOM-meetings.md) completed block `1798
 
 The [reply comparison](exchange/r48/W16-REPAIR-1.md) completed block `1798018623921257000` at 01:37:20 Pacific. All three checkpoints replayed. A second solver reproduced 25 point estimates with the same feature extraction and folds. The analysis preserves whole conversation pairs, original posts and dialogues. The lexical proxies cannot establish intent or test a subgroup defined by prior anger.
 
-The [return](exchange/WEEK16_RETURN.md) has 38 locally verified reports for 49 units. All 46 attempts account for 23,054.609375 CPU seconds. The nine preceding block receipts reconciled to seven units, including both earlier SPEECH-2 failures and the verified retry. Publication verification remains outstanding.
+The [return](exchange/WEEK16_RETURN.md) has 44 locally verified reports for 50 units (88%). The [six studies authorized during the CANDOR wait](design/stage-15/week16/R46.md) completed on the workstation in Gear 2. The last terminal arrived at 02:40:01 Pacific. The [execution ledger](../results/phase_2_4_stage_15/WEEK16/OPS_LOG.md) accounts for 23,078.375 CPU seconds across 53 attempts, including the first Urai refusal and its verified retry. Publication verification remains outstanding.
 
-The [CANDOR source check](design/stage-15/week16/SPEECH_CANDOR.md#input-check) confirmed the two affect scales. The perceived-attention export key remains undocumented and both acoustic editions exceed the installed reader allowance. No outcome fit was attempted. Keep the unit in the denominator. The ready list has been empty since 01:37 Pacific. CANDOR remains open before the six verified promotions and four reserves.
+The [CANDOR source check](design/stage-15/week16/SPEECH_CANDOR.md#input-check) confirmed the two affect scales. At 02:41 Pacific the attention mapping was still undocumented and both acoustic editions still exceeded the reader allowance. No acoustic value or outcome was read in that check. The ready list emptied again at 02:40 Pacific. A new verified delivery added Costello to the denominator. CANDOR, Costello and the four reserves remain in that order. The separate Ghost Scale dependency awaits its receipt outside the active count.
 
 ## December 22 Pacific · Week 16
 

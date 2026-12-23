@@ -1,0 +1,224 @@
+{
+  "scope": "description",
+  "completed": "2026-12-23T10:31:49.469595+00:00",
+  "terminal_sha256": "cbcd95e84078cd5f78ecdd4dde5fe80cb3ff8a53adfb0ec25b65095d89d3468c",
+  "review": "4251e9f5aa9247f3e125386ef6e6d58d0a1e66aac8b979af079484749fbb8676",
+  "cpu_seconds": 5.265625,
+  "protocol": "ce800670a1653c4d84f0b8ca52df7317bdf6601a1b4546ce1e0095503dd58f8c",
+  "common": "25b4051724331be8b2951f88b0b9550fb633502edcf3fff85f01b7adebd72fa6",
+  "operator": "b24098a3c290ce00757edcf267ad0b051f9b4414e4f94dfbf821028461723dd9",
+  "checks": "6f7ccf85b7e0c414ee5eeb9989027e3808efaa907a5b4e1d298a4d569c24242d",
+  "aggregate": [
+    {
+      "quantity": "Experiment 2 · old button · short minus long",
+      "estimate": -0.05169245555107966,
+      "lower": -0.07713642772387792,
+      "upper": -0.027725816958528406,
+      "size": 14,
+      "unit": "people",
+      "observations": 14731,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Experiment 2 · switched Correct · short minus long",
+      "estimate": 0.12605465919017078,
+      "lower": 0.09207175487260165,
+      "upper": 0.16463024755132197,
+      "size": 14,
+      "unit": "people",
+      "observations": 14731,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Experiment 2 · unchanged Correct · short minus long",
+      "estimate": 0.15749990113694198,
+      "lower": 0.13116968239567858,
+      "upper": 0.1851097407865036,
+      "size": 14,
+      "unit": "people",
+      "observations": 14731,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Experiment 2 · switched minus unchanged accuracy gap",
+      "estimate": -0.031445241946771195,
+      "lower": -0.06581290902777234,
+      "upper": 0.0030253578348257686,
+      "size": 14,
+      "unit": "people",
+      "observations": 14731,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Devaluation · DevtrialOnTime · short minus long",
+      "estimate": -0.13187287862573122,
+      "lower": -0.16376417663463583,
+      "upper": -0.09953464407349928,
+      "size": 30,
+      "unit": "people",
+      "observations": 9884,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Remapping · DevtrialOnTime · short minus long",
+      "estimate": -0.195276340648261,
+      "lower": -0.247720189613118,
+      "upper": -0.14523785642190556,
+      "size": 30,
+      "unit": "people",
+      "observations": 9230,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "NODEAP · Pleasant · change in IfDevalue gap",
+      "estimate": -1.901620370370371,
+      "lower": -2.495931712962963,
+      "upper": -1.2612557870370376,
+      "size": 48,
+      "unit": "people",
+      "observations": 572,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "NODEAP · Pleasant · change at IfDevalue 1",
+      "estimate": -2.124537037037037,
+      "lower": -2.6777777777777776,
+      "upper": -1.5568750000000005,
+      "size": 48,
+      "unit": "people",
+      "observations": 572,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "NODEAP · Pleasant · change at IfDevalue 0",
+      "estimate": -0.22291666666666657,
+      "lower": -0.6521701388888888,
+      "upper": 0.17175925925925914,
+      "size": 48,
+      "unit": "people",
+      "observations": 572,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Two-step · isStay · common minus rare win effect",
+      "estimate": 0.4537438713105588,
+      "lower": 0.3793461131298266,
+      "upper": 0.5306983701154833,
+      "size": 189,
+      "unit": "files",
+      "observations": 46789,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Two-step · isStay · average win effect",
+      "estimate": 0.20627122792044422,
+      "lower": 0.1760689741748733,
+      "upper": 0.23763869558244943,
+      "size": 189,
+      "unit": "files",
+      "observations": 46789,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "forced · null calls",
+      "estimate": 9,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "forced · first shift with at least 160 calls (SD)",
+      "estimate": 1.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "devaluation · null calls",
+      "estimate": 6,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "devaluation · first shift with at least 160 calls (SD)",
+      "estimate": 0.5,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "remapping · null calls",
+      "estimate": 9,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "remapping · first shift with at least 160 calls (SD)",
+      "estimate": 1.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "pleasant · null calls",
+      "estimate": 3,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "pleasant · first shift with at least 160 calls (SD)",
+      "estimate": 0.5,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "twostep · null calls",
+      "estimate": 2,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "twostep · first shift with at least 160 calls (SD)",
+      "estimate": 0.25,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    }
+  ],
+  "table_sha256": "20299823804a5f18763eabdbf14e69938ec0aeb39d3c1dd41dc4278b54796e51"
+}

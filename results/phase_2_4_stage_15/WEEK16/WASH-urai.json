@@ -1,0 +1,84 @@
+{
+  "scope": "description",
+  "completed": "2026-12-23T10:25:24.612314+00:00",
+  "terminal_sha256": "0b8331715dd87a3d2c718e553a4e31b40828d603a2990dfba5ae430f6d2dc870",
+  "review": "392e4b210a28a9e19fa211755efe8045e1032a98354e0d7f9d5ace0d0eacc590",
+  "cpu_seconds": 1.65625,
+  "protocol": "c988e92582613893dd3506ec1449d50794e502a082dc9f8254e4f450c4e9c55b",
+  "common": "25b4051724331be8b2951f88b0b9550fb633502edcf3fff85f01b7adebd72fa6",
+  "operator": "4d23f5e7107ea084f5d99ab6d561a0ae90a14ea3b38d6155cf60fcf24c4186cc",
+  "checks": "1afe7a1c4e8327515b9b3ffbd26e9cbe81cbe6b2d9cee3bc8d4cdbef05211e65",
+  "aggregate": [
+    {
+      "quantity": "feedback_pupil · oriented repeat slope",
+      "estimate": -0.006667227185120078,
+      "lower": -0.013598621214662284,
+      "upper": 0.0010801743896268396,
+      "size": 27,
+      "unit": "people",
+      "observations": 64650,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "feedback_pupil · repeat slope",
+      "estimate": -0.011681464375079907,
+      "lower": -0.018601819815741973,
+      "upper": -0.004467702939285396,
+      "size": 27,
+      "unit": "people",
+      "observations": 64650,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "feedback_pupil · unadjusted slope",
+      "estimate": -0.008997488966602282,
+      "lower": -0.01260182728388938,
+      "upper": -0.005437825904969811,
+      "size": 27,
+      "unit": "people",
+      "observations": 64650,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "baseline_pupil · oriented repeat slope",
+      "estimate": -0.0032055322260190846,
+      "lower": -0.00624979530189761,
+      "upper": -8.745065727410066e-05,
+      "size": 27,
+      "unit": "people",
+      "observations": 64650,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "History direction agrees across halves",
+      "estimate": 0.7777777777777778,
+      "lower": 0.6296296296296297,
+      "upper": 0.9259259259259259,
+      "size": 27,
+      "unit": "people",
+      "observations": 64650,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "history · null calls",
+      "estimate": 5,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "history · first shift with at least 160 calls (SD)",
+      "estimate": 1.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    }
+  ],
+  "table_sha256": "116d252ee73d45a0fd3466302ab60a4733298759a724ab8f5c3c4bee53cece96"
+}

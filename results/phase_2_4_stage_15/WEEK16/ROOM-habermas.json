@@ -1,0 +1,134 @@
+{
+  "scope": "description",
+  "completed": "2026-12-23T10:38:32.672492+00:00",
+  "terminal_sha256": "f13c439bc623752b74dffc18e83d7ec58b84602d435aaee50e3c679528587c54",
+  "review": "b99b60db4f0f84436b0f04b30469fca634bc92fde44caf42abad52c40d9a4d29",
+  "cpu_seconds": 3.96875,
+  "protocol": "54182f6ac26ce6ae80b8be41d7dbca4e872b061b0bfdca76fd08794ece758398",
+  "common": "25b4051724331be8b2951f88b0b9550fb633502edcf3fff85f01b7adebd72fa6",
+  "operator": "4a74c2bc4994cc3512794f589fc0cd6d999e67fe037bb198fe61bc84f83c12a7",
+  "checks": "da79d92dde538e920d891c85abb1f7a71ce47767e17edb5a5159404e8b7495eb",
+  "aggregate": [
+    {
+      "quantity": "Peer mean-rank agreement",
+      "estimate": 0.6745777279521675,
+      "lower": 0.6574320347533631,
+      "upper": 0.6915176569506727,
+      "size": 446,
+      "unit": "rooms",
+      "observations": 2214,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Single-peer agreement",
+      "estimate": 0.6369058295964132,
+      "lower": 0.6228969232685599,
+      "upper": 0.6508041853512704,
+      "size": 446,
+      "unit": "rooms",
+      "observations": 2214,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Mean-rank minus single-peer agreement",
+      "estimate": 0.037671898355754865,
+      "lower": 0.030363431116093666,
+      "upper": 0.044874252615844525,
+      "size": 446,
+      "unit": "rooms",
+      "observations": 2214,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Peer tie rate",
+      "estimate": 0.07791479820627818,
+      "lower": 0.06944273168908814,
+      "upper": 0.08662649476831082,
+      "size": 446,
+      "unit": "rooms",
+      "observations": 2214,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Final consensus preferred",
+      "estimate": 0.6444937220364754,
+      "lower": 0.6346932862668577,
+      "upper": 0.6553666790293762,
+      "size": 3646,
+      "unit": "people",
+      "observations": 15339,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Preferred and no pressure",
+      "estimate": 0.6263367960058921,
+      "lower": 0.6164250705679726,
+      "upper": 0.6372900972736554,
+      "size": 3646,
+      "unit": "people",
+      "observations": 15339,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Reported change",
+      "estimate": 0.1691274996612615,
+      "lower": 0.16196589698498315,
+      "upper": 0.1767681206899414,
+      "size": 3646,
+      "unit": "people",
+      "observations": 15339,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Reported influence",
+      "estimate": 0.6368785263075286,
+      "lower": 0.6258458708428379,
+      "upper": 0.6472799418309525,
+      "size": 3646,
+      "unit": "people",
+      "observations": 15339,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "rank · null calls",
+      "estimate": 6,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "rank · first shift with at least 160 calls (SD)",
+      "estimate": 0.25,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "survey · null calls",
+      "estimate": 5,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "survey · first shift with at least 160 calls (SD)",
+      "estimate": 0.1,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    }
+  ],
+  "table_sha256": "af817036ec92154d107b0d12bed76a5d53f520659047e390375f8a98ab0867c5"
+}

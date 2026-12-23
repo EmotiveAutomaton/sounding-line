@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3832 legacy records retained; 12 reviewed annotations; 3820 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3838 legacy records retained; 12 reviewed annotations; 3826 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2803,6 +2803,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W16-CHECK16-WASH-1](../../results/phase_2_4_stage_15/WEEK16/CHECK16-WASH-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L155) |
 | [S15-W16-CHECK16-WASH-2a](../../results/phase_2_4_stage_15/WEEK16/CHECK16-WASH-2a.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L171) |
 | [S15-W16-CHECK16-holm](../../results/phase_2_4_stage_15/WEEK16/CHECK16-holm.json) | unknown / unreviewed | unknown | control / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L227) |
+| [S15-W16-PERSON-0075](../../results/phase_2_4_stage_15/WEEK16/PERSON-0075.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L331) |
 | [S15-W16-PERSON-0076](../../results/phase_2_4_stage_15/WEEK16/PERSON-0076.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L235) |
 | [S15-W16-PERSON-1](../../results/phase_2_4_stage_15/WEEK16/PERSON-1.json) | unknown / unreviewed | unknown | against / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L179) |
 | [S15-W16-PERSON-1-cal](../../results/phase_2_4_stage_15/WEEK16/PERSON-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L67) |
@@ -2813,9 +2814,11 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W16-REPAIR-1](../../results/phase_2_4_stage_15/WEEK16/REPAIR-1.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L299) |
 | [S15-W16-REPAIR-1-cal](../../results/phase_2_4_stage_15/WEEK16/REPAIR-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L99) |
 | [S15-W16-REPAIR-bind](../../results/phase_2_4_stage_15/WEEK16/REPAIR-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L43) |
+| [S15-W16-REPAIR-cheng](../../results/phase_2_4_stage_15/WEEK16/REPAIR-cheng.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L315) |
 | [S15-W16-ROOM-1](../../results/phase_2_4_stage_15/WEEK16/ROOM-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L195) |
 | [S15-W16-ROOM-1-cal](../../results/phase_2_4_stage_15/WEEK16/ROOM-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L75) |
 | [S15-W16-ROOM-bind](../../results/phase_2_4_stage_15/WEEK16/ROOM-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L35) |
+| [S15-W16-ROOM-habermas](../../results/phase_2_4_stage_15/WEEK16/ROOM-habermas.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L339) |
 | [S15-W16-ROOM-meetings](../../results/phase_2_4_stage_15/WEEK16/ROOM-meetings.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L291) |
 | [S15-W16-SPEECH-1](../../results/phase_2_4_stage_15/WEEK16/SPEECH-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L131) |
 | [S15-W16-SPEECH-2](../../results/phase_2_4_stage_15/WEEK16/SPEECH-2.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L259) |
@@ -2833,6 +2836,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W16-WASH-3](../../results/phase_2_4_stage_15/WEEK16/WASH-3.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L283) |
 | [S15-W16-WASH-3-cal](../../results/phase_2_4_stage_15/WEEK16/WASH-3-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L91) |
 | [S15-W16-WASH-bind](../../results/phase_2_4_stage_15/WEEK16/WASH-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L19) |
+| [S15-W16-WASH-habit-prune](../../results/phase_2_4_stage_15/WEEK16/WASH-habit-prune.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L323) |
+| [S15-W16-WASH-pharmaco](../../results/phase_2_4_stage_15/WEEK16/WASH-pharmaco.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L347) |
+| [S15-W16-WASH-urai](../../results/phase_2_4_stage_15/WEEK16/WASH-urai.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L307) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |
 | [S15-W4-D7-H1-HUMAN-20261104](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D7_H1_HUMAN_20261104.md) | unknown / unreviewed | unknown | negative predictive gain; acceptance descriptive only / none recorded | [original](../../FINDINGS.md#L32022) |
 | [S15-W4-PP1-FULL-20261103](../../results/phase_2_4_stage_15/DRIVE/WEEK4_PP1_FULL_20261103.md) | unknown / unreviewed | unknown | not detected; sensitivity untested / none recorded | [original](../../FINDINGS.md#L33519) |

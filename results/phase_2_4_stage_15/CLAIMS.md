@@ -3961,4 +3961,10 @@ One line per released estimate, check or inventory.
 | [S15-W16-WASH-3](../../docs/exchange/r48/W16-WASH-3.md) | description |
 | [S15-W16-ROOM-meetings](../../docs/exchange/r48/W16-ROOM-meetings.md) | description |
 | [S15-W16-REPAIR-1](../../docs/exchange/r48/W16-REPAIR-1.md) | description |
+| [S15-W16-WASH-urai](../../docs/exchange/r48/W16-WASH-urai.md) | description |
+| [S15-W16-REPAIR-cheng](../../docs/exchange/r48/W16-REPAIR-cheng.md) | description |
+| [S15-W16-WASH-habit-prune](../../docs/exchange/r48/W16-WASH-habit-prune.md) | description |
+| [S15-W16-PERSON-0075](../../docs/exchange/r48/W16-PERSON-0075.md) | description |
+| [S15-W16-ROOM-habermas](../../docs/exchange/r48/W16-ROOM-habermas.md) | description |
+| [S15-W16-WASH-pharmaco](../../docs/exchange/r48/W16-WASH-pharmaco.md) | description |
 <!-- End Week 16 evidence -->

@@ -303,3 +303,51 @@ Does a concrete offer predict which discussion stays civil, which challenge earn
 The [reply design](../../design/stage-15/week16/REPAIR_1.md) holds each pair, original post or dialogue together in five folds. Conditional and ordinary ridge logits use fixed positions and cubic terms for log length and politeness. Offer marks a proposed concrete change without normative terms. Warmth excludes concrete offers. Norm marks moral language. All includes all three indicators. The donation models include five recipient foundation scores and rational.x. The interaction adds their products with norm. Positive gains in nats per pair, challenge or dialogue favor the first model. Positive adjusted log odds favor the offer for the named outcome at average scale values. Intervals use 2,000 whole-cluster draws of held-out scores or approximate one-step changes in full-sample coefficients. The hand-built vocabulary and politeness screen are proxies. Authors can recur across clusters, unmarked revisions can remain, and these selected discussions cannot establish causation.
 
 [Report and table](../../../docs/exchange/r48/W16-REPAIR-1.md) · [Receipt](REPAIR-1.json)
+
+### S15-W16-WASH-urai
+
+Does a larger pupil response after feedback predict a weaker tendency to repeat or alternate choices? A larger response should predict less repetition in repeaters and more repetition in alternators.
+
+Fit repeat probability separately by person and session parity. Adjust for evidence, prior response and accuracy, timing, pupil measures and session. Use the opposite half to orient each slope. A negative oriented slope means weaker history per within-session standard deviation. The last human row gives the fraction with consistent directions. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. A pupil association in a perceptual task cannot identify norepinephrine, establish a causal reset or measure Meaning.
+
+[Report and table](../../../docs/exchange/r48/W16-WASH-urai.md) · [Receipt](WASH-urai.json)
+
+### S15-W16-REPAIR-cheng
+
+How does randomized affirmation change stated repair intentions and the replies that people receive? Affirmation should reduce stated intentions to repair and the frequency of suggestions for action.
+
+Subtract comparison from affirmation on the original score, fractions or count. Weight each scenario by its share of the sample, also stratifying Study 2 by the anthropomorphic condition. Resample people within arm and stratum. Score an action marker in the supplied reply or first assistant turn after submission. Three replies means at least three assistant turns. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. A repair intention does not document behavior, the action dictionary cannot identify motives and a postassignment message cannot establish mediation.
+
+[Report and table](../../../docs/exchange/r48/W16-REPAIR-cheng.md) · [Receipt](REPAIR-cheng.json)
+
+### S15-W16-WASH-habit-prune
+
+Does less preparation favor the old response, and what do separate devaluation and planning tasks measure? With less preparation, expect more old responses on switched targets. Separately expect a relative pleasantness decline after devaluation and a larger win effect on staying after common transitions.
+
+Compare the 300–600 ms band with times over 600 ms within person. Report probability differences for buttons, accuracy and on-time responses. Compare change in pleasantness at IfDevalue 1 versus 0 in scale units. Compare win minus no-win stay fractions after common and rare transitions. Average each task separately. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. Preparation time is observed, pleasantness does not establish choice and a win by transition interaction alone cannot distinguish aversive pruning from other forms of planning.
+
+[Report and table](../../../docs/exchange/r48/W16-WASH-habit-prune.md) · [Receipt](WASH-habit-prune.json)
+
+### S15-W16-PERSON-0075
+
+How do satisfaction and frustration move together and predict the next recorded day for each need? Expect negative same-day correlations and negative cross-lag slopes after accounting for persistence.
+
+Average centered within-person covariances and regress each next-day measure on both current measures. Slopes use scale points per point. The error rival allows ten percent measurement noise and a same-day error correlation of −0.10. Compare absolute co-fluctuation in squared points against 200 Gaussian panels matched on each person’s linked sample size and covariance. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. Consecutive self-reports among frequent respondents cannot distinguish a causal effect from correlated measurement error, omitted experiences or short-panel bias.
+
+[Report and table](../../../docs/exchange/r48/W16-PERSON-0075.md) · [Receipt](PERSON-0075.json)
+
+### S15-W16-ROOM-habermas
+
+How well does the ranking made by peers as a group anticipate one member’s pairwise preferences? Compare the other members’ mean ranks with single peers. No directional threshold is set.
+
+Exclude the focal member, compare each pair of candidates and give half credit for peer ties. Average within member and then room. The difference subtracts single-peer agreement. Separately average survey indicators within worker before computing worker means. All are fractions. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. Rank agreement describes shared preferences in complete rooms. The separate survey cannot establish that mediation caused consensus, prevented pressure or changed later behavior.
+
+[Report and table](../../../docs/exchange/r48/W16-ROOM-habermas.md) · [Receipt](ROOM-habermas.json)
+
+### S15-W16-WASH-pharmaco
+
+How do classified responses and choice shares differ between each active condition and placebo? Estimate paired differences without a directional decision or a pooled treatment effect.
+
+Subtract the person’s placebo proportion from each active proportion in percentage points. For amphetamine use explicit feedback, Go and NoGo outcomes. For cabergoline use labeled choices and feedback. For the bandit task average six block percentages within condition from Figure 5. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. These within-person summaries depend on classified events and recorded assignments. They cannot establish a neurotransmitter mechanism, a time course or a treatment recommendation.
+
+[Report and table](../../../docs/exchange/r48/W16-WASH-pharmaco.md) · [Receipt](WASH-pharmaco.json)

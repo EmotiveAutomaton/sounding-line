@@ -23,6 +23,8 @@ HOLM = 'CHECK16-holm'
 PAIRS = [i for x in LEADS for i in (x,'CHECK16-'+x)]
 WAVE3 = 'SPEECH-2 SPEECH-3 SPEECH-candor WASH-2b WASH-2c WASH-3 PERSON-0076 PERSON-seamless ROOM-meetings REPAIR-1'.split()
 CONDITIONAL = 'WASH-urai REPAIR-cheng WASH-habit-prune PERSON-0075 ROOM-habermas COOL-costello WASH-pharmaco PERSON-ghost-bounds'.split()
+# December 23 curator instruction applies only to the six received sources.
+WHILE_CANDOR = ('WASH-urai','REPAIR-cheng','WASH-habit-prune','PERSON-0075','ROOM-habermas','WASH-pharmaco')
 RESERVE = 'R1-PERSON-aspects R2-WASH-diurnal-atus R3-SPEECH-chunk-overwriting R4-DEEP-BANKS'.split()
 BASE = BINDS + CALS + PAIRS + [HOLM] + WAVE3 + RESERVE
 assert len(set(BASE)) == len(BASE) == 43
@@ -57,6 +59,8 @@ def parents(u):
         return PAIRS
     if u in WAVE3:
         return [HOLM]
+    if u in WHILE_CANDOR:
+        return [k for k in WAVE3 if k!='SPEECH-candor']+list(WHILE_CANDOR[:WHILE_CANDOR.index(u)])
     if u in CONDITIONAL:
         return WAVE3
     if u in RESERVE:
