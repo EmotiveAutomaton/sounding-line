@@ -28826,5 +28826,22 @@
     "class": "P",
     "record": "results/phase_2_4_stage_15/WEEK16/WASH-2b.json",
     "headline": "face · pooled · progesterone · mean personal r"
+  },
+  "W16-WASH-2c": {
+    "week": 16,
+    "question": "Do energy and anxiety change together on coffee days, and do overnight changes in the hormone ratio track changes in beat intervals?",
+    "short": "How do daily ratings and overnight physiological measures vary?",
+    "prediction": "The row predicted higher positive_energy and state_anxiety with coffee. The private case prediction concerned slowing during a taper. The paired diary question lacks support.",
+    "source": "[Jang (2024)](https://doi.org/10.1038/s41597-024-04147-6), openESM 0017 under CC BY 4.0. Rossi et al., [MMASH 1.0.0](https://doi.org/10.13026/cerq-fc86), PhysioNet under ODbL 1.0. The [single-case study](https://osf.io/j4fg8/) under CC BY 4.0 remains local.",
+    "sample": "The diary contains 43 people with dated responses. Use in-range state_anxiety scores only, without carrying answers forward. The MMASH comparisons require both assay samples, sleep, state anxiety and two eligible beat windows for the same person. Size counts distinct people. Observations count paired days in the diary and two sample occasions per person in MMASH.",
+    "method": "The [analysis plan](../../design/stage-15/week16/WASH_2C.md) specifies person-centered standardized slopes, personal correlations and an adjusted coffee check. Coffee compares code 1 with 0. hr_acrophase drift uses consecutive days and assumes hours. MMASH uses wake minus bedtime log cortisol over melatonin and last minus first sleep hour log RMSSD, a measure of beat variation. The change regression allows random slopes and a common waking shift. Intervals use 2,000 whole-person draws. Controls show central ranges over 200 Gaussian or correlated-error panels.",
+    "verdict": "description",
+    "basis": "The [shared calibration](W16-WASH-2-cal.md) failed the two session checks. The stationary lag screen passed. The diary cannot resolve the paired prediction. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Art and ToMpathy cannot infer a causal Stress effect.",
+    "limit": "The coffee wording and rating anchors are unclear. The timing convention and standardized associations cannot establish changes caused by caffeine or a hormonal mechanism.",
+    "status": "Aggregate release",
+    "withheld": "Insufficient within-person support for 0017 menstruation with positive_energy, 0017 coffee with state_anxiety, 0017 menstruation with state_anxiety, 0017 coffee adjusted with state_anxiety. The case was checked on the workstation with 20-prompt mean blocks. No individual measurement, case estimate or phase summary is released. The provider’s study design is the only public case information.",
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK16/WASH-2c.json",
+    "headline": "0017 · positive_energy · coffee · mean personal r"
   }
 }

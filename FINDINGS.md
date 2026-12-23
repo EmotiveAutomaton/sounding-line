@@ -110862,4 +110862,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Both [session shuffles](W16-WASH-2-cal.md) exceeded the allowance. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Art and ToMpathy cannot infer an endocrine mechanism or a person’s motives from these ratings. Both session shuffles exceeded their false-call allowance. Concurrent ratings and hormone assays cannot establish a causal effect, a behavioral mechanism or equivalence.
 
 WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-2b.md).
+
+### S15-W16-WASH-2c
+
+Do energy and anxiety change together on coffee days, and do overnight changes in the hormone ratio track changes in beat intervals? The row predicted higher positive_energy and state_anxiety with coffee. The private case prediction concerned slowing during a taper. The paired diary question lacks support.
+
+**Method.** The [analysis plan](../../design/stage-15/week16/WASH_2C.md) specifies person-centered standardized slopes, personal correlations and an adjusted coffee check. Coffee compares code 1 with 0. hr_acrophase drift uses consecutive days and assumes hours. MMASH uses wake minus bedtime log cortisol over melatonin and last minus first sleep hour log RMSSD, a measure of beat variation. The change regression allows random slopes and a common waking shift. Intervals use 2,000 whole-person draws. Controls show central ranges over 200 Gaussian or correlated-error panels.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0017 · positive_energy · coffee · mean personal r | 0.269547 [0.14121, 0.412041] | 20 people |
+| 0017 · positive_energy · coffee · random slope | 0.248444 [0.127314, 0.387812] | 20 people |
+| 0017 · positive_energy · coffee · mean personal r with three or more dates | 0.269547 [0.146029, 0.405222] | 20 people |
+| 0017 · positive_energy · sleep_duration · mean personal r | -0.0772809 [-0.148031, -0.0154399] | 31 people |
+
+Description. The [shared calibration](W16-WASH-2-cal.md) failed the two session checks. The stationary lag screen passed. The diary cannot resolve the paired prediction. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Art and ToMpathy cannot infer a causal Stress effect. The coffee wording and rating anchors are unclear. The timing convention and standardized associations cannot establish changes caused by caffeine or a hormonal mechanism.
+
+WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-2c.md).
 <!-- End Week 16 evidence -->

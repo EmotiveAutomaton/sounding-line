@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 34 of 49 units have verified local terminals (69.4%). 34 reports are on disk. Remote verification is tracked separately.
+The work list is open. 35 of 49 units have verified local terminals (71.4%). 35 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -34,6 +34,10 @@ The [diary design](../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) uses only 
 ## Hormones and repeated ratings
 
 The [visit comparison](../design/stage-15/week16/WASH_2B.md) counts a sample once per person and date. Both session controls failed. The bounds describe these two sources and cannot establish equivalence.
+
+## Daily ratings and overnight physiology
+
+The [clock and support audit](../design/stage-15/week16/WASH_2C.md) keeps missed assessments out of the comparison. The paired coffee question lacks support. All case estimates stay local.
 
 ## Source checks
 
@@ -75,6 +79,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 - [W16-WASH-2-cal](r48/W16-WASH-2-cal.md) · Permute film labels within the normalization strata, permute session-level hormone blocks within women and simulate stationary autocorrelation over five periods. Resample whole participants for the film interaction.
 - [W16-WASH-2a](r48/W16-WASH-2a.md) · Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-WASH-2b](r48/W16-WASH-2b.md) · The [analysis plan](../../design/stage-15/week16/WASH_2B.md) averages available ratings by date within each task and separately by its original codes. Standardize both measures within person. Compare the equal-person mean correlation with a random slope fitted by restricted maximum likelihood. Intervals use 2,000 whole-person draws. A sensitivity check excludes two-date contributors. Control intervals show the middle 95% of 200 synthetic panels per diagnostic, matching covariance or adding errors correlated at −.10. The sign follows the original rating codes.
+- [W16-WASH-2c](r48/W16-WASH-2c.md) · The [analysis plan](../../design/stage-15/week16/WASH_2C.md) specifies person-centered standardized slopes, personal correlations and an adjusted coffee check. Coffee compares code 1 with 0. hr_acrophase drift uses consecutive days and assumes hours. MMASH uses wake minus bedtime log cortisol over melatonin and last minus first sleep hour log RMSSD, a measure of beat variation. The change regression allows random slopes and a common waking shift. Intervals use 2,000 whole-person draws. Controls show central ranges over 200 Gaussian or correlated-error panels.
 - [W16-WASH-3-cal](r48/W16-WASH-3-cal.md) · The HCP task inventory has no cortical surface or label file. Use the volumetric branch with Schaefer parcels and the public CANlab reward, fear and social maps. Fit a nonnegative mixture of Gaussian variogram ranges. Compare 1,000 surrogate field correlations with a naive parcel shuffle.
 - [W16-WASH-bind](r48/W16-WASH-bind.md) · Use only stable states from the clinical codebook. Verify the film condition against the SPSS labels and source syntax. Require all six assays for the interaction.
 
@@ -115,7 +120,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-SPEECH-3 | SPEECH | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-candor | SPEECH | blocked on [attention key and acoustic input](../design/stage-15/week16/SPEECH_CANDOR.md#input-check) | — | Data Collection and Sounding Line |
 | W16-WASH-2b | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-2c | WASH | build and qualify | — | Sounding Line |
+| W16-WASH-2c | WASH | filed locally, publication pending | — | Sounding Line |
 | W16-WASH-3 | WASH | build and qualify | — | Sounding Line |
 | W16-PERSON-0076 | PERSON | filed locally, publication pending | — | Sounding Line |
 | W16-PERSON-seamless | PERSON | filed locally, publication pending | — | Sounding Line |

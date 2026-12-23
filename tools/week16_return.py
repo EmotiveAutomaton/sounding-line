@@ -586,6 +586,109 @@ def register_wash_2b(rec):
              protocol=filehash(w.DESIGN/'WASH_2B.md')))
 
 
+def wash2c_projection(raw):
+    import math
+    from runners.drive.cards import week16_wash_2c as card
+    require(set(raw)=={'sample','rows','retain','qualified','limit'} and raw['sample']==2000
+            and raw['qualified'] is False and raw['retain'] is False,'Unapproved comparison')
+    grid=[('diary',y,x) for y in card.RATINGS for x in card.EXPOSURES]+[('mmash',y,None) for y in card.MM]
+    require(len(raw['rows'])==len(grid)==15,'Incomplete companion grid')
+    rows=[]
+    controls=[]
+    mm_count=set()
+    held=[]
+    def add(label,interval,n,obs,control='',bounded=False):
+        value,lo,hi=interval
+        require(all(type(v) in (int,float) and math.isfinite(v)
+                    and (not bounded or abs(v)<=1+1e-8) for v in interval)
+                and lo<=hi,'Invalid release interval')
+        target=controls if control else rows
+        target.append(field(label+control,value,n,lo,hi,kind='control' if control else 'descriptive',obs=obs))
+    rivals={'gaussian':' · Gaussian','noise':' · correlated noise'}
+    labels={'correlation':' · mean personal r','slope':' · random slope'}
+    for row,(src,outcome,x) in zip(raw['rows'],grid,strict=True):
+        require((row['source'],row['target'],row.get('exposure'))==(src,outcome,x),'Source or outcome mismatch')
+        keys={'source','target'} if src=='mmash' else {'source','target','exposure'}
+        if row.get('held') is True:
+            require(set(row)==keys|{'held'},'Unscreened field in held comparison')
+            held.append('MMASH '+outcome if src=='mmash' else '0017 '+x+' with '+outcome)
+            continue
+        n=row['people']
+        require(type(n)==int and n>=11,'Unsupported release')
+        if src=='mmash':
+            require(n<=21 and set(row)==keys|{'people','estimate',*rivals},'Unexpected paired fields')
+            mm_count.add(n)
+            bounded=outcome in card.MM[1:4]
+            title='MMASH · '+outcome
+            if bounded:
+                title+=' · correlation with log ratio change'
+            add(title,row['estimate'],n,2*n,bounded=bounded)
+            for tag,suffix in rivals.items():
+                add(title,row[tag],n,2*n,suffix,bounded)
+            continue
+        count=row['dates']
+        base=keys|{'people','dates','controls',*labels}
+        require(n<=43 and type(count)==int and 2*n<=count<=3969 and set(row) in (base,base|{'three'})
+                and set(row['controls'])==set(rivals),'Unexpected diary fields')
+        title='0017 · '+outcome+' · '+x
+        for metric,suffix in labels.items():
+            add(title+suffix,row[metric],n,count,bounded=True)
+            for tag,marker in rivals.items():
+                stats=row['controls'][tag]
+                require(set(stats)==set(labels),'Incomplete diary rival')
+                add(title+suffix,stats[metric],n,count,marker,True)
+        if 'three' in row:
+            r=row['three']
+            require(set(r)=={'people','dates','correlation'} and type(r['people'])==type(r['dates'])==int
+                    and 11<=r['people']<=n and (r['people']==n or n-r['people']>=11)
+                    and 3*r['people']<=r['dates']==count-2*(n-r['people']),'Three-date support')
+            add(title+' · mean personal r with three or more dates',r['correlation'],r['people'],r['dates'],
+                bounded=True)
+    require(len(mm_count)<=1 and sum(s.startswith('MMASH ') for s in held) in (0,5),
+            'MMASH support must be common')
+    require('0017 coffee with state_anxiety' in held,'Paired coffee question requires a new support review')
+    return rows+controls,held
+
+
+def register_wash_2c(rec):
+    rows,held=wash2c_projection(rec['data'])
+    bank=verified('WASH-2-cal')
+    arm,=[r for r in bank['data']['rows'] if r['arm']=='stationary AR']
+    require(arm['calls']<=arm['limit']==10 and arm['panels']==200 and bank['data']['qualified'] is False,
+            'Review changed calibration')
+    spec=dict(week=16,question='Do energy and anxiety change together on coffee days, and do overnight changes '
+              'in the hormone ratio track changes in beat intervals?',
+        short='How do daily ratings and overnight physiological measures vary?',
+        prediction='The row predicted higher positive_energy and state_anxiety with coffee. The private case '
+                   'prediction concerned slowing during a taper. The paired diary question lacks support.',
+        source='[Jang (2024)](https://doi.org/10.1038/s41597-024-04147-6), openESM 0017 under CC BY 4.0. '
+               'Rossi et al., [MMASH 1.0.0](https://doi.org/10.13026/cerq-fc86), PhysioNet under ODbL 1.0. '
+               'The [single-case study](https://osf.io/j4fg8/) under CC BY 4.0 remains local.',
+        sample='The diary contains 43 people with dated responses. Use in-range state_anxiety scores only, without '
+               'carrying answers forward. The MMASH comparisons require both assay samples, sleep, state anxiety and '
+               'two eligible beat windows for the same person. Size counts distinct people. Observations count '
+               'paired days in the diary and two sample occasions per person in MMASH.',
+        method='The [analysis plan](../../design/stage-15/week16/WASH_2C.md) specifies person-centered standardized '
+               'slopes, personal correlations and an adjusted coffee check. Coffee compares code 1 with 0. '
+               'hr_acrophase drift uses consecutive days and assumes hours. MMASH uses wake minus bedtime log '
+               'cortisol over melatonin and last minus first sleep hour log RMSSD, a measure of beat variation. '
+               'The change regression allows random slopes and a common waking shift. Intervals use 2,000 '
+               'whole-person draws. Controls show central ranges over 200 Gaussian or correlated-error panels.',
+        verdict='description',basis='The [shared calibration](W16-WASH-2-cal.md) failed the two session checks. '
+               'The stationary lag screen passed. The diary cannot resolve the paired prediction. '
+               'Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Art and ToMpathy cannot infer a causal Stress effect.',
+        limit='The coffee wording and rating anchors are unclear. The timing convention and standardized '
+              'associations cannot establish changes caused by caffeine or a hormonal mechanism.',
+        status='Aggregate release',
+        withheld='Insufficient within-person support for '+', '.join(held)+'. The case was checked on the '
+                 'workstation with 20-prompt mean blocks. No individual measurement, case estimate or phase summary '
+                 'is released. The provider’s study design is the only public case information.')
+    spec['class']='P'
+    week16_pairs.save_projection('WASH-2c',rec,spec,rows,'description',
+        dict(holm=verified(w.HOLM)['terminal_sha256'],bank=bank['terminal_sha256'],
+             protocol=filehash(w.DESIGN/'WASH_2C.md')))
+
+
 def candor_input_hold():
     """Reflect the last verified source check. New evidence always requires review."""
     path=w.STATE/'inspections'/'candor-input-status.json'
@@ -669,6 +772,8 @@ def build(file=False):
             register_anxiety(verified('SPEECH-3'))
         if 'WASH-2b' in successful:
             register_wash_2b(verified('WASH-2b'))
+        if 'WASH-2c' in successful:
+            register_wash_2c(verified('WASH-2c'))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -727,6 +832,10 @@ def build(file=False):
         lines+=['','## Hormones and repeated ratings','',
                 'The [visit comparison](../design/stage-15/week16/WASH_2B.md) counts a sample once per person and date. '
                 'Both session controls failed. The bounds describe these two sources and cannot establish equivalence.']
+    if 'WASH-2c' in reports:
+        lines+=['','## Daily ratings and overnight physiology','',
+                'The [clock and support audit](../design/stage-15/week16/WASH_2C.md) keeps missed assessments '
+                'out of the comparison. The paired coffee question lacks support. All case estimates stay local.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '

@@ -4,9 +4,11 @@
 
 The [repeated visit study](exchange/r48/W16-WASH-2b.md) completed block `1798013343804951400` at 00:09:17 Pacific. All 36 checkpoints replayed. A second calculation matched contributor and date counts, the personal correlation means, the three-date sensitivity and the random slope estimates. Both failed session controls still apply. The report distinguishes the .06 band in the registered row from .05 in the summary. There is no equivalence decision.
 
-The [return](exchange/WEEK16_RETURN.md) now has 34 local reports for 49 units. All 42 attempts account for 22,973.203125 CPU seconds. No worker or lease remains from this block. Five companions still need implementation. Continue the [CANDOR source and release checks](design/stage-15/week16/SPEECH_CANDOR.md) and the independent companion builds before promotions and reserve. Remote confirmation remains outstanding.
+The [daily and overnight companion](exchange/r48/W16-WASH-2c.md) finished block `1798015205746974400` at 00:40:17 Pacific. A separate reconstruction matched the diary support, personal correlation means and five laboratory estimates. The [clock audit](design/stage-15/week16/WASH_2C.md) retains the original calibration and rejects overnight links. The private calculation replayed locally. The paired coffee question and three other unsupported contrasts have no released estimates.
 
-The [CANDOR source check](design/stage-15/week16/SPEECH_CANDOR.md#input-check) confirmed the two affect scales. The perceived-attention export key remains undocumented and both acoustic editions exceed the installed reader allowance. No outcome fit was attempted. Keep the unit in the denominator. WASH-2c is the next independent build.
+The [return](exchange/WEEK16_RETURN.md) has 35 locally verified reports for 49 units. All 43 attempts account for 22,983.421875 CPU seconds. The nine preceding block receipts reconciled to seven units, including both earlier SPEECH-2 failures and the verified retry. Publication verification remains outstanding.
+
+The [CANDOR source check](design/stage-15/week16/SPEECH_CANDOR.md#input-check) confirmed the two affect scales. The perceived-attention export key remains undocumented and both acoustic editions exceed the installed reader allowance. No outcome fit was attempted. Keep the unit in the denominator. WASH-3 is the next independent build. ROOM-meetings and REPAIR-1 also precede the six verified promotions and four reserves.
 
 ## December 22 Pacific · Week 16
 

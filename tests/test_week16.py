@@ -1192,3 +1192,103 @@ def test_candor_roster_needs_current_proof(tmp_path,monkeypatch):
                     dict(oversize_all=False),dict(attention_key_pending=False)):
         path.write_text(json.dumps(dict(item,**changed)))
         assert output.candor_input_hold() is None
+
+
+def test_wash2c_support_and_calendar():
+    import pandas as pd
+    from runners.drive.cards import week16_wash_2c as m
+    assert m.fixture(None)['case_release'] is False
+    diary=pd.DataFrame(dict(id=[1]*4,date=['2023-02-01','2023-02-02','2023-02-04','2023-02-05'],
+                            coffee=[0,1,0,1],positive_energy=[0,1,2,3],state_anxiety=[0,21,22,0],
+                            hr_acrophase=[23,1,5,2],sleep_duration=[0,1,2,3],menstruation=[0]*4))
+    ready=m.diary_panel(diary)
+    np.testing.assert_allclose(ready['hr_acrophase drift'],[np.nan,2,np.nan,-3],equal_nan=True)
+    assert ready.state_anxiety.notna().sum()==2 and ready.sleep_duration.notna().sum()==3
+    assert ready.positive_energy.notna().all() and ready.coffee.notna().all()
+    with pytest.raises(ValueError):
+        m.diary_panel(pd.concat([diary,diary]))
+    with pytest.raises(ValueError):
+        m.diary_panel(diary.assign(state_anxiety=17))
+    n=48
+    raw=pd.DataFrame(dict(date=['01/01/01']*n,phase=1,beepno=[1]*n,resp_abort=0))
+    with pytest.raises(ValueError):
+        m.transitions(raw)
+
+
+def test_wash2c_no_time_bridges_or_bad_assays():
+    import pandas as pd
+    from runners.drive.cards import week16_wash_2c as m
+    stamps=pd.to_timedelta(np.arange(75),unit='s').astype(str).str.split().str[-1]
+    data=pd.DataFrame(dict(time=stamps,day=1,ibi_s=np.tile([.75,.8,.85],25)))
+    data.loc[34,'ibi_s']=np.nan
+    delta=np.diff(data.ibi_s)
+    assert np.isclose(m.log_rmssd(data,0.,90.),np.log(np.sqrt(np.nanmean(delta**2))))
+    assert np.isnan(m.log_rmssd(data.iloc[::-1],0.,90.))
+    assert np.isnan(m.log_rmssd(data,0.,20.))
+    samples=pd.DataFrame({'SAMPLES':['before sleep','wake up'],'Cortisol NORM':[1,0],'Melatonin NORM':[1,1]})
+    assert np.isnan(m.ratios(samples)).all()
+
+
+def test_wash2c_random_changes_and_stationary_draws():
+    from scipy.optimize import minimize_scalar
+    from runners.drive.cards import week16_wash_2c as m
+    g=np.random.default_rng(123)
+    x=g.normal(size=48)
+    y=1.2+.4*x+.3*g.normal(size=48)+x*g.normal(size=48)
+    design=np.column_stack([np.ones(len(x)),x])
+    def direct(v,coef=False):
+        mat=np.diag(1+v*x**2)
+        normal=design.T@np.linalg.solve(mat,design)
+        beta=np.linalg.solve(normal,design.T@np.linalg.solve(mat,y))
+        if coef:
+            return beta[1]
+        residual=y-design@beta
+        return ((len(x)-2)*np.log(residual@np.linalg.solve(mat,residual)/(len(x)-2))+
+                np.linalg.slogdet(mat)[1]+np.linalg.slogdet(normal)[1])
+    fit=minimize_scalar(direct,bounds=(0.,1e4),method='bounded')
+    assert fit.success
+    actual=m.pair_scores(x[None],y[None],'slope')[0]
+    assert abs(actual-direct(fit.x,True))<1.e-6
+    # A near-zero change with no error anchors the common intercept. The two
+    # symmetric pairs have larger errors at the larger changes.
+    cx=np.tile([-.01,.01,-1,1,-5,5],8)
+    cy=1+.3*cx+np.repeat([-1,1],24)*cx
+    cy[np.abs(cx)<.1]=1+.3*cx[np.abs(cx)<.1]
+    cy[abs(cx)>3]+=.07*cx[abs(cx)>3]
+    a=np.column_stack([np.ones(len(cx)),cx])
+    reference=np.linalg.lstsq(a/abs(cx[:,None]),cy/abs(cx),rcond=None)[0][1]
+    assert abs(reference-np.linalg.lstsq(a,cy,rcond=None)[0][1])>.02
+    assert np.isclose(m.pair_scores(cx[None],cy[None],'slope')[0],reference)
+    check=m.paired(x,y,'test','slope')
+    assert abs(check['estimate'][0]-actual)<1.e-7
+    assert set(check)=={'estimate','gaussian','noise'}
+    x[0]=np.nan
+    mask=np.isfinite(x)
+    p=np.polyfit(x[mask],y[mask],1)
+    lam,nu=m.dynamics(x,y)
+    np.testing.assert_allclose([lam,nu],[1-p[0],np.sum((y[mask]-np.polyval(p,x[mask]))**2)/(mask.sum()-2)])
+    ix=np.column_stack(list(m.stationary(100,g,2000)))
+    assert ix.shape==(2000,100)
+    assert .94<np.mean((np.diff(ix,axis=1)%100)==1)<.96
+
+
+def test_wash2c_projection_enforces_custody_and_common_support():
+    from runners.drive.cards import week16_wash_2c as m
+    rival=dict(correlation=[.1,-.1,.3],slope=[.2,-.2,.4])
+    live=dict(people=17,dates=52,controls=dict(gaussian=rival,noise=rival),**rival)
+    diary=[dict(source='diary',target=y,exposure=x,**(live if y==m.RATINGS[0] else dict(held=True)))
+           for y in m.RATINGS for x in m.EXPOSURES]
+    lab=[dict(source='mmash',target=k,people=19,estimate=[.05,-.1,.2],
+              gaussian=[.1,-.2,.3],noise=[.2,0,.25]) for k in m.MM]
+    raw=dict(sample=2000,rows=diary+lab,limit='allowed',qualified=False,retain=False)
+    released,held=output.wash2c_projection(raw)
+    assert len(released)==45 and len(held)==5
+    assert len({r['quantity'] for r in released})==len(released)
+    for edit in (dict(people=10),dict(people=17),dict(estimate=[np.inf,0,.5]),
+                 dict(private='never'),dict(source='local')):
+        bad=dict(raw,rows=raw['rows'][:-1]+[dict(lab[-1],**edit)])
+        with pytest.raises(ValueError):
+            output.wash2c_projection(bad)
+    for bad in (dict(raw,private={}),dict(raw,retain=True),dict(raw,rows=raw['rows'][:-1])):
+        with pytest.raises(ValueError):
+            output.wash2c_projection(bad)

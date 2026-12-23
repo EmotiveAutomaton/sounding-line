@@ -271,3 +271,11 @@ Do changes in hormone levels accompany changes in the same person’s ratings? T
 The [analysis plan](../../design/stage-15/week16/WASH_2B.md) averages available ratings by date within each task and separately by its original codes. Standardize both measures within person. Compare the equal-person mean correlation with a random slope fitted by restricted maximum likelihood. Intervals use 2,000 whole-person draws. A sensitivity check excludes two-date contributors. Control intervals show the middle 95% of 200 synthetic panels per diagnostic, matching covariance or adding errors correlated at −.10. The sign follows the original rating codes. Both session shuffles exceeded their false-call allowance. Concurrent ratings and hormone assays cannot establish a causal effect, a behavioral mechanism or equivalence.
 
 [Report and table](../../../docs/exchange/r48/W16-WASH-2b.md) · [Receipt](WASH-2b.json)
+
+### S15-W16-WASH-2c
+
+Do energy and anxiety change together on coffee days, and do overnight changes in the hormone ratio track changes in beat intervals? The row predicted higher positive_energy and state_anxiety with coffee. The private case prediction concerned slowing during a taper. The paired diary question lacks support.
+
+The [analysis plan](../../design/stage-15/week16/WASH_2C.md) specifies person-centered standardized slopes, personal correlations and an adjusted coffee check. Coffee compares code 1 with 0. hr_acrophase drift uses consecutive days and assumes hours. MMASH uses wake minus bedtime log cortisol over melatonin and last minus first sleep hour log RMSSD, a measure of beat variation. The change regression allows random slopes and a common waking shift. Intervals use 2,000 whole-person draws. Controls show central ranges over 200 Gaussian or correlated-error panels. The coffee wording and rating anchors are unclear. The timing convention and standardized associations cannot establish changes caused by caffeine or a hormonal mechanism.
+
+[Report and table](../../../docs/exchange/r48/W16-WASH-2c.md) · [Receipt](WASH-2c.json)
