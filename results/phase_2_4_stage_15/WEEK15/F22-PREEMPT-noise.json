@@ -1,0 +1,296 @@
+{
+  "unit": "F22-PREEMPT-noise",
+  "attempt": "F22-PREEMPT-noise",
+  "parent": "F22-PREEMPT-marker",
+  "completed": "2026-12-22T15:12:28.224062+00:00",
+  "terminal_sha256": "0904681c16b9acb212de87fcb3d3ce3200e4a50635718fc0da8160acd96b84b6",
+  "result_sha256": "cf8ba60a4a58c3f42e8ec4c712fa0ec32336d3977c1a617251df7caf92cb2fd5",
+  "review_sha256": "eebd93da68c89235ca6dea99be816bbf996ced1844123899c41702758c82b56a",
+  "cost_cpu_seconds": 14.796875,
+  "scope": "synthetic",
+  "operator_pins": {
+    "week15_f22_noise.py": "61261009ce0f66a6d286326a05cc572a8801d2e34e6856be851c0412c9d6172e",
+    "week15_f22.py": "b28cd5408e6461a8c126459e3163b9f280b1070c8e2a30ecae7f223eb7022ff7",
+    "week15_f22_control.py": "44b51d7aec41743f1b504b0a4381680355484ac59aee3155fe535901487aeaa0",
+    "week15_f22_banks.py": "3b9501e9c68aeb11b8e01cfa9ff9cc28330680add53ce35f8818cf3c113c3a33"
+  },
+  "design_pins": {
+    "FOLLOWUPS_2026-12-22.md": "48f3c53764d98af128e55fdcdd3dfbf6a0ff96bbef86bcd1ab7e514a7b6d6d60",
+    "FOLLOWUP_NOISE_2026-12-22.md": "62261475638607afcb11a4813225c4a79401dc534f121910e4831937a17c689d"
+  },
+  "aggregate": {
+    "question": "Can correlated rating errors alone trigger the direct anger marker?",
+    "sample": "New simulated reports on the same 0057 schedule. No human marker was evaluated.",
+    "method": "Keep the original detection cutoffs. Compare 200 fresh paired panels per arm. Change only enthusiasm error correlation with anger or anxiety. Both uses the stated correlation with each. Plant alone subtracts 0.4 latent SD at raised anger. Require at least 160 planted calls and at most 20 in every unplanted arm. Direct is primary. Cue is diagnostic. Rate intervals are conditional 95% Wilson bounds.",
+    "rows": [
+      [
+        "Cue frozen threshold",
+        0.31828493974225064,
+        "SD"
+      ],
+      [
+        "Cue Independent calls",
+        18,
+        "of 200"
+      ],
+      [
+        "Cue Independent rate",
+        0.09,
+        "panels"
+      ],
+      [
+        "Cue Plant calls",
+        31,
+        "of 200"
+      ],
+      [
+        "Cue Plant rate",
+        0.155,
+        "panels"
+      ],
+      [
+        "Cue Anger -0.10 calls",
+        16,
+        "of 200"
+      ],
+      [
+        "Cue Anger -0.10 rate",
+        0.08,
+        "panels"
+      ],
+      [
+        "Cue Anger -0.25 calls",
+        13,
+        "of 200"
+      ],
+      [
+        "Cue Anger -0.25 rate",
+        0.065,
+        "panels"
+      ],
+      [
+        "Cue Anger -0.40 calls",
+        17,
+        "of 200"
+      ],
+      [
+        "Cue Anger -0.40 rate",
+        0.085,
+        "panels"
+      ],
+      [
+        "Cue Anger +0.25 calls",
+        18,
+        "of 200"
+      ],
+      [
+        "Cue Anger +0.25 rate",
+        0.09,
+        "panels"
+      ],
+      [
+        "Cue Anxiety -0.25 calls",
+        12,
+        "of 200"
+      ],
+      [
+        "Cue Anxiety -0.25 rate",
+        0.06,
+        "panels"
+      ],
+      [
+        "Cue Both -0.25 calls",
+        13,
+        "of 200"
+      ],
+      [
+        "Cue Both -0.25 rate",
+        0.065,
+        "panels"
+      ],
+      [
+        "Cue survived",
+        0,
+        "indicator"
+      ],
+      [
+        "Direct frozen threshold",
+        0.045112647993516546,
+        "SD"
+      ],
+      [
+        "Direct Independent calls",
+        12,
+        "of 200"
+      ],
+      [
+        "Direct Independent rate",
+        0.06,
+        "panels"
+      ],
+      [
+        "Direct Plant calls",
+        200,
+        "of 200"
+      ],
+      [
+        "Direct Plant rate",
+        1.0,
+        "panels"
+      ],
+      [
+        "Direct Anger -0.10 calls",
+        136,
+        "of 200"
+      ],
+      [
+        "Direct Anger -0.10 rate",
+        0.68,
+        "panels"
+      ],
+      [
+        "Direct Anger -0.25 calls",
+        200,
+        "of 200"
+      ],
+      [
+        "Direct Anger -0.25 rate",
+        1.0,
+        "panels"
+      ],
+      [
+        "Direct Anger -0.40 calls",
+        200,
+        "of 200"
+      ],
+      [
+        "Direct Anger -0.40 rate",
+        1.0,
+        "panels"
+      ],
+      [
+        "Direct Anger +0.25 calls",
+        0,
+        "of 200"
+      ],
+      [
+        "Direct Anger +0.25 rate",
+        0.0,
+        "panels"
+      ],
+      [
+        "Direct Anxiety -0.25 calls",
+        0,
+        "of 200"
+      ],
+      [
+        "Direct Anxiety -0.25 rate",
+        0.0,
+        "panels"
+      ],
+      [
+        "Direct Both -0.25 calls",
+        29,
+        "of 200"
+      ],
+      [
+        "Direct Both -0.25 rate",
+        0.145,
+        "panels"
+      ],
+      [
+        "Direct survived",
+        0,
+        "indicator"
+      ]
+    ],
+    "limit": "The correlations are imposed. These simulations do not measure reporting error in people or show a causal effect.",
+    "reading": "Description",
+    "intervals": {
+      "Cue Independent rate": [
+        0.05768744886219316,
+        0.13776571876716542
+      ],
+      "Cue Plant rate": [
+        0.11139636927689314,
+        0.21160690592342077
+      ],
+      "Cue Anger -0.10 rate": [
+        0.049840585889759974,
+        0.12598948826714396
+      ],
+      "Cue Anger -0.25 rate": [
+        0.03837635464915299,
+        0.10801907929906895
+      ],
+      "Cue Anger -0.40 rate": [
+        0.05374575017747561,
+        0.13189587071565567
+      ],
+      "Cue Anger +0.25 rate": [
+        0.05768744886219316,
+        0.13776571876716542
+      ],
+      "Cue Anxiety -0.25 rate": [
+        0.03465219425433187,
+        0.1019316929576627
+      ],
+      "Cue Both -0.25 rate": [
+        0.03837635464915299,
+        0.10801907929906895
+      ],
+      "Direct Independent rate": [
+        0.03465219425433187,
+        0.1019316929576627
+      ],
+      "Direct Plant rate": [
+        0.9811546736227335,
+        1.0
+      ],
+      "Direct Anger -0.10 rate": [
+        0.6124810156588646,
+        0.7407346668453195
+      ],
+      "Direct Anger -0.25 rate": [
+        0.9811546736227335,
+        1.0
+      ],
+      "Direct Anger -0.40 rate": [
+        0.9811546736227335,
+        1.0
+      ],
+      "Direct Anger +0.25 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Direct Anxiety -0.25 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Direct Both -0.25 rate": [
+        0.10289350642004402,
+        0.20048667530781522
+      ]
+    },
+    "sizes": {
+      "Cue Independent rate": 200,
+      "Cue Plant rate": 200,
+      "Cue Anger -0.10 rate": 200,
+      "Cue Anger -0.25 rate": 200,
+      "Cue Anger -0.40 rate": 200,
+      "Cue Anger +0.25 rate": 200,
+      "Cue Anxiety -0.25 rate": 200,
+      "Cue Both -0.25 rate": 200,
+      "Direct Independent rate": 200,
+      "Direct Plant rate": 200,
+      "Direct Anger -0.10 rate": 200,
+      "Direct Anger -0.25 rate": 200,
+      "Direct Anger -0.40 rate": 200,
+      "Direct Anger +0.25 rate": 200,
+      "Direct Anxiety -0.25 rate": 200,
+      "Direct Both -0.25 rate": 200
+    },
+    "basis": "The independent controls passed. Correlated item errors alone exceeded the false-call allowance.",
+    "qualified": []
+  }
+}

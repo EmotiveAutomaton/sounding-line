@@ -1447,3 +1447,67 @@ Does an independent implementation recover the Week 14 PARAGON-stress2-simplex-0
 Regenerate all 200 panels, including any registered thinning. Refit the crossed size grid and 100 participant splits per panel. Test stability and the paired lower bound where the observed increment exceeds the screen. Resample world increments 2,000 times. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
 
 [Report and table](../../../docs/exchange/r48/W15-R4-PARAGON-stress2-simplex-0057.md) · [Receipt](R4-PARAGON-stress2-simplex-0057.json)
+
+### S15-W15-F22-PREEMPT-marker
+
+Does a raised anger marker recover simulated suppression of enthusiasm better than the criticism contrast? A useful marker should recover increasing anger doses and reject anxiety and general negativity.
+
+Compare the original cue contrast with falls after high enthusiasm at anger alone versus anxiety alone. Test no effect, anxiety alone, either negative rating, and three anger doses. Require positive values. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold. Identical response shifts can mimic suppression. The simulated change targets the direct marker by construction.
+
+[Report and table](../../../docs/exchange/r48/W15-F22-PREEMPT-marker.md) · [Receipt](F22-PREEMPT-marker.json)
+
+### S15-W15-F22-ARROW-base
+
+Can the base simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+[Report and table](../../../docs/exchange/r48/W15-F22-ARROW-base.md) · [Receipt](F22-ARROW-base.json)
+
+### S15-W15-F22-ARROW-long4
+
+Can the long4 simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+[Report and table](../../../docs/exchange/r48/W15-F22-ARROW-long4.md) · [Receipt](F22-ARROW-long4.json)
+
+### S15-W15-F22-ARROW-wide4
+
+Can the wide4 simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+[Report and table](../../../docs/exchange/r48/W15-F22-ARROW-wide4.md) · [Receipt](F22-ARROW-wide4.json)
+
+### S15-W15-F22-OVERLAY-precision
+
+Does tighter fitting reconcile the short-history sign discrepancy? A numerical explanation requires both default estimates within 1e-10 of their originals, a smaller absolute gap and agreement in sign under tighter fits.
+
+Compare both feature paths using the five original held folds and their selected penalties. Fit at 1e-7 and 1e-11. Average opposed donor minus personal log loss within player. Draw 2,000 player samples. A fixed-selection comparison cannot rule out selection effects. Donors share a training pool. Both original records remain on hold. This numerical diagnostic cannot establish an effect.
+
+[Report and table](../../../docs/exchange/r48/W15-F22-OVERLAY-precision.md) · [Receipt](F22-OVERLAY-precision.json)
+
+### S15-W15-F22-ARROW-long16
+
+Can the long16 simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+[Report and table](../../../docs/exchange/r48/W15-F22-ARROW-long16.md) · [Receipt](F22-ARROW-long16.json)
+
+### S15-W15-F22-ARROW-wide16
+
+Can the wide16 simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+[Report and table](../../../docs/exchange/r48/W15-F22-ARROW-wide16.md) · [Receipt](F22-ARROW-wide16.json)
+
+### S15-W15-F22-PREEMPT-noise
+
+Can correlated rating errors alone trigger the direct anger marker? A specific marker should detect the plant and reject all seven unplanted arms. Negative same-prompt error correlation with anger could inflate false detections.
+
+Keep the original detection cutoffs. Compare 200 fresh paired panels per arm. Change only enthusiasm error correlation with anger or anxiety. Both uses the stated correlation with each. Plant alone subtracts 0.4 latent SD at raised anger. Require at least 160 planted calls and at most 20 in every unplanted arm. Direct is primary. Cue is diagnostic. Rate intervals are conditional 95% Wilson bounds. The correlations are imposed. These simulations do not measure reporting error in people or show a causal effect.
+
+[Report and table](../../../docs/exchange/r48/W15-F22-PREEMPT-noise.md) · [Receipt](F22-PREEMPT-noise.json)

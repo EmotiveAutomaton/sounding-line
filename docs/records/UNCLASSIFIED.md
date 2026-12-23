@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3786 legacy records retained; 12 reviewed annotations; 3774 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3794 legacy records retained; 12 reviewed annotations; 3782 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2638,6 +2638,14 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-COOL-edits-double](../../results/phase_2_4_stage_15/WEEK15/COOL-edits-double.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L395) |
 | [S15-W15-COOL-edits-half](../../results/phase_2_4_stage_15/WEEK15/COOL-edits-half.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L387) |
 | [S15-W15-COOL-schola](../../results/phase_2_4_stage_15/WEEK15/COOL-schola.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L411) |
+| [S15-W15-F22-ARROW-base](../../results/phase_2_4_stage_15/WEEK15/F22-ARROW-base.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1459) |
+| [S15-W15-F22-ARROW-long16](../../results/phase_2_4_stage_15/WEEK15/F22-ARROW-long16.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1491) |
+| [S15-W15-F22-ARROW-long4](../../results/phase_2_4_stage_15/WEEK15/F22-ARROW-long4.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1467) |
+| [S15-W15-F22-ARROW-wide16](../../results/phase_2_4_stage_15/WEEK15/F22-ARROW-wide16.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1499) |
+| [S15-W15-F22-ARROW-wide4](../../results/phase_2_4_stage_15/WEEK15/F22-ARROW-wide4.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1475) |
+| [S15-W15-F22-OVERLAY-precision](../../results/phase_2_4_stage_15/WEEK15/F22-OVERLAY-precision.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1483) |
+| [S15-W15-F22-PREEMPT-marker](../../results/phase_2_4_stage_15/WEEK15/F22-PREEMPT-marker.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1451) |
+| [S15-W15-F22-PREEMPT-noise](../../results/phase_2_4_stage_15/WEEK15/F22-PREEMPT-noise.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1507) |
 | [S15-W15-PARETO-accept](../../results/phase_2_4_stage_15/WEEK15/PARETO-accept.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L243) |
 | [S15-W15-PARETO-advocate](../../results/phase_2_4_stage_15/WEEK15/PARETO-advocate.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L227) |
 | [S15-W15-PARETO-anchor](../../results/phase_2_4_stage_15/WEEK15/PARETO-anchor.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L67) |

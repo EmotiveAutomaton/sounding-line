@@ -1,5 +1,11 @@
 # STATE: the agent's operational file
 
+## December 22 Pacific · Week 15 exploratory work
+
+The [follow-up return](exchange/WEEK15_FOLLOWUPS_2026-12-22.md) covers seven instrument checks and one further control for simultaneous rating errors. The last job started at 07:12:08 and the final block finished at 07:12:28 Pacific. No study remains to dispatch. These checks leave the 192 issue B dispositions intact. See the [operating record](../results/phase_2_4_stage_15/WEEK15/F22_OPS_LOG.md) for the three local blocks.
+
+Use `python -m tools.week15_f22_return` to reproduce this filing separately from the original return. After a permitted publication, use `python -m tools.week15_f22_return --confirm` to check the aggregate files against the remote revision. A local completion alone leaves the receipt open.
+
 ## December 21 Pacific · Week 15 closed
 
 The [issue B return](exchange/WEEK15_RETURN.md) accounts for all 192 units. There are 181 reports and 11 closures. The last waiting unit started at 22:53:52 Pacific. The last reserve replay finished at 23:19:28 Pacific (07:19:28 UTC on December 22). No Week 15 job remains. The [closing exchange](exchange/NS1/S/dec21a/02-close/INDEX.md) uses released aggregates.

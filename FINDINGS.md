@@ -110080,4 +110080,156 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The reconstruction agreed on the checked quantities. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Support, signs and rounded interval estimates agree. A simulated control cannot identify the number of dimensions in a real population. This is a technical check on a reused source.
 
 R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-R4-PARAGON-stress2-simplex-0057.md).
+
+### S15-W15-F22-PREEMPT-marker
+
+Does a raised anger marker recover simulated suppression of enthusiasm better than the criticism contrast? A useful marker should recover increasing anger doses and reject anxiety and general negativity.
+
+**Method.** Compare the original cue contrast with falls after high enthusiasm at anger alone versus anxiety alone. Test no effect, anxiety alone, either negative rating, and three anger doses. Require positive values. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source people | 2122 |  people |
+| Source pairs | 20905 |  pairs |
+| Cue threshold | 0.318285 |  SD |
+| Cue NONE passes | 11 |  of 200 |
+
+Description. Qualified in this simulation only for Direct. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Identical response shifts can mimic suppression. The simulated change targets the direct marker by construction.
+
+F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-PREEMPT-marker.md).
+
+### S15-W15-F22-ARROW-base
+
+Can the base simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+**Method.** Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Simulated people per panel | 815 |  people |
+| Pairs per panel | 15232 |  pairs |
+| Ratio Extraversion threshold | 5.11777 |  change |
+| Ratio Extraversion NOTHING detections | 14 |  of 200 |
+
+Description. No readout met all simulation requirements. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-ARROW-base.md).
+
+### S15-W15-F22-ARROW-long4
+
+Can the long4 simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+**Method.** Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Simulated people per panel | 815 |  people |
+| Pairs per panel | 60928 |  pairs |
+| Ratio Extraversion threshold | 1.2178 |  change |
+| Ratio Extraversion NOTHING detections | 15 |  of 200 |
+
+Description. Qualified in this simulation only for Ratio Agreeableness, Fixed Agreeableness. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-ARROW-long4.md).
+
+### S15-W15-F22-ARROW-wide4
+
+Can the wide4 simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+**Method.** Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Simulated people per panel | 3260 |  people |
+| Pairs per panel | 60928 |  pairs |
+| Ratio Extraversion threshold | 2.44149 |  change |
+| Ratio Extraversion NOTHING detections | 5 |  of 200 |
+
+Description. Qualified in this simulation only for Fixed Agreeableness. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-ARROW-wide4.md).
+
+### S15-W15-F22-OVERLAY-precision
+
+Does tighter fitting reconcile the short-history sign discrepancy? A numerical explanation requires both default estimates within 1e-10 of their originals, a smaller absolute gap and agreement in sign under tighter fits.
+
+**Method.** Compare both feature paths using the five original held folds and their selected penalties. Fit at 1e-7 and 1e-11. Average opposed donor minus personal log loss within player. Draw 2,000 player samples.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Opposed contributors | 781 |  players |
+| Opposed decisions | 28084 |  decisions |
+| Default paths reproduced | 1 |  indicator |
+| Maximum feature gap | 2.22045e-16 |  input units |
+
+Description. Both default estimates reproduced. Tighter fits contracted the gap and agreed in sign. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. A fixed-selection comparison cannot rule out selection effects. Donors share a training pool. Both original records remain on hold. This numerical diagnostic cannot establish an effect.
+
+F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-OVERLAY-precision.md).
+
+### S15-W15-F22-ARROW-long16
+
+Can the long16 simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+**Method.** Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Simulated people per panel | 815 |  people |
+| Pairs per panel | 243712 |  pairs |
+| Ratio Extraversion threshold | 0.396091 |  change |
+| Ratio Extraversion NOTHING detections | 12 |  of 200 |
+
+Description. Qualified in this simulation only for Ratio Agreeableness, Fixed Agreeableness. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-ARROW-long16.md).
+
+### S15-W15-F22-ARROW-wide16
+
+Can the wide16 simulated schedule detect trait-specific changes to lagged responses? A useful schedule should recover larger targeted changes more often and reject general changes. Fixed slopes provide a simulation reference. No ordering of long and wide was assumed.
+
+**Method.** Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Simulated people per panel | 13040 |  people |
+| Pairs per panel | 243712 |  pairs |
+| Ratio Extraversion threshold | 0.62519 |  change |
+| Ratio Extraversion NOTHING detections | 8 |  of 200 |
+
+Description. Qualified in this simulation only for Ratio Agreeableness, Fixed Agreeableness. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.
+
+F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-ARROW-wide16.md).
+
+### S15-W15-F22-PREEMPT-noise
+
+Can correlated rating errors alone trigger the direct anger marker? A specific marker should detect the plant and reject all seven unplanted arms. Negative same-prompt error correlation with anger could inflate false detections.
+
+**Method.** Keep the original detection cutoffs. Compare 200 fresh paired panels per arm. Change only enthusiasm error correlation with anger or anxiety. Both uses the stated correlation with each. Plant alone subtracts 0.4 latent SD at raised anger. Require at least 160 planted calls and at most 20 in every unplanted arm. Direct is primary. Cue is diagnostic. Rate intervals are conditional 95% Wilson bounds.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Cue frozen threshold | 0.318285 |  SD |
+| Cue Independent calls | 18 |  of 200 |
+| Cue Independent rate | 0.09 [0.0576874, 0.137766] | 200 panels |
+| Cue Plant calls | 31 |  of 200 |
+
+Description. The independent controls passed. Correlated item errors alone exceeded the false-call allowance. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. The correlations are imposed. These simulations do not measure reporting error in people or show a causal effect.
+
+F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-PREEMPT-noise.md).
 <!-- End Week 15 evidence -->

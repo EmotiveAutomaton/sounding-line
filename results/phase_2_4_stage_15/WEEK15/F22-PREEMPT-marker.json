@@ -1,0 +1,246 @@
+{
+  "unit": "F22-PREEMPT-marker",
+  "attempt": "F22-PREEMPT-marker",
+  "parent": "PREEMPT-cal",
+  "completed": "2026-12-22T14:53:37.179487+00:00",
+  "terminal_sha256": "3851b9b83a54355980b6d1d3fba63713701495e69175ca065df9a4e3fbebfe4f",
+  "result_sha256": "8f9e006c3b5ac963f9d7cee80e47d5c327a4f3d8e78eb7d1fed7fb72b0b07b6c",
+  "review_sha256": "c4378efda59466c22f33bb5eee0be4b2967b5a7fb05df103bc0109fcc70cc861",
+  "cost_cpu_seconds": 35.234375,
+  "scope": "synthetic",
+  "operator_pins": {
+    "week15_f22_banks.py": "3b9501e9c68aeb11b8e01cfa9ff9cc28330680add53ce35f8818cf3c113c3a33",
+    "week15_f22.py": "b28cd5408e6461a8c126459e3163b9f280b1070c8e2a30ecae7f223eb7022ff7"
+  },
+  "design_pins": {
+    "FOLLOWUPS_2026-12-22.md": "48f3c53764d98af128e55fdcdd3dfbf6a0ff96bbef86bcd1ab7e514a7b6d6d60"
+  },
+  "aggregate": {
+    "question": "Does a raised anger marker recover simulated suppression of enthusiasm better than the criticism contrast?",
+    "sample": "Regenerated ratings on the 0057 layout. No observed asymmetry was computed.",
+    "method": "Compare the original cue contrast with falls after high enthusiasm at anger alone versus anxiety alone. Test no effect, anxiety alone, either negative rating, and three anger doses. Require positive values. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold.",
+    "rows": [
+      [
+        "Source people",
+        2122,
+        "people"
+      ],
+      [
+        "Source pairs",
+        20905,
+        "pairs"
+      ],
+      [
+        "Cue threshold",
+        0.31828493974225064,
+        "SD"
+      ],
+      [
+        "Cue NONE passes",
+        11,
+        "of 200"
+      ],
+      [
+        "Cue NONE rate",
+        0.055,
+        "proportion"
+      ],
+      [
+        "Cue ANXIETY passes",
+        28,
+        "of 200"
+      ],
+      [
+        "Cue ANXIETY rate",
+        0.14,
+        "proportion"
+      ],
+      [
+        "Cue EITHER passes",
+        30,
+        "of 200"
+      ],
+      [
+        "Cue EITHER rate",
+        0.15,
+        "proportion"
+      ],
+      [
+        "Cue ANGER10 passes",
+        17,
+        "of 200"
+      ],
+      [
+        "Cue ANGER10 rate",
+        0.085,
+        "proportion"
+      ],
+      [
+        "Cue ANGER20 passes",
+        20,
+        "of 200"
+      ],
+      [
+        "Cue ANGER20 rate",
+        0.1,
+        "proportion"
+      ],
+      [
+        "Cue ANGER40 passes",
+        22,
+        "of 200"
+      ],
+      [
+        "Cue ANGER40 rate",
+        0.11,
+        "proportion"
+      ],
+      [
+        "Cue rising",
+        1,
+        "indicator"
+      ],
+      [
+        "Cue qualified",
+        0,
+        "indicator"
+      ],
+      [
+        "Direct threshold",
+        0.045112647993516546,
+        "SD"
+      ],
+      [
+        "Direct NONE passes",
+        11,
+        "of 200"
+      ],
+      [
+        "Direct NONE rate",
+        0.055,
+        "proportion"
+      ],
+      [
+        "Direct ANXIETY passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Direct ANXIETY rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Direct EITHER passes",
+        16,
+        "of 200"
+      ],
+      [
+        "Direct EITHER rate",
+        0.08,
+        "proportion"
+      ],
+      [
+        "Direct ANGER10 passes",
+        66,
+        "of 200"
+      ],
+      [
+        "Direct ANGER10 rate",
+        0.33,
+        "proportion"
+      ],
+      [
+        "Direct ANGER20 passes",
+        153,
+        "of 200"
+      ],
+      [
+        "Direct ANGER20 rate",
+        0.765,
+        "proportion"
+      ],
+      [
+        "Direct ANGER40 passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Direct ANGER40 rate",
+        1.0,
+        "proportion"
+      ],
+      [
+        "Direct rising",
+        1,
+        "indicator"
+      ],
+      [
+        "Direct qualified",
+        1,
+        "indicator"
+      ],
+      [
+        "Direct minimum dose",
+        0.4,
+        "SD"
+      ]
+    ],
+    "limit": "Identical response shifts can mimic suppression. The simulated change targets the direct marker by construction.",
+    "reading": "Description",
+    "intervals": {
+      "Cue NONE rate": [
+        0.03098534170345884,
+        0.0957869987723084
+      ],
+      "Cue ANXIETY rate": [
+        0.09866982633455634,
+        0.1948988086570756
+      ],
+      "Cue EITHER rate": [
+        0.10713593562241995,
+        0.20605579284166659
+      ],
+      "Cue ANGER10 rate": [
+        0.05374575017747561,
+        0.13189587071565567
+      ],
+      "Cue ANGER20 rate": [
+        0.06567044866909588,
+        0.1494058124327174
+      ],
+      "Cue ANGER40 rate": [
+        0.07377244460125304,
+        0.1609269099730149
+      ],
+      "Direct NONE rate": [
+        0.03098534170345884,
+        0.0957869987723084
+      ],
+      "Direct ANXIETY rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Direct EITHER rate": [
+        0.049840585889759974,
+        0.12598948826714396
+      ],
+      "Direct ANGER10 rate": [
+        0.26857425870603957,
+        0.39783315226223115
+      ],
+      "Direct ANGER20 rate": [
+        0.7015863111723746,
+        0.8184256658476741
+      ],
+      "Direct ANGER40 rate": [
+        0.9811546736227335,
+        1.0
+      ]
+    },
+    "qualified": [
+      "Direct"
+    ],
+    "basis": "Qualified in this simulation only for Direct."
+  }
+}

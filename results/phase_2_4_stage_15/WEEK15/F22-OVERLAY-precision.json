@@ -1,0 +1,128 @@
+{
+  "unit": "F22-OVERLAY-precision",
+  "attempt": "F22-OVERLAY-precision",
+  "parent": "R4-OVERLAY-history-short",
+  "completed": "2026-12-22T15:03:43.519866+00:00",
+  "terminal_sha256": "385552f9ce73a8e27dbd3aeb2bdcf13ac8311470a637e6db0fe4bef30f449ecc",
+  "result_sha256": "c9710538eda687eb584060cea3d24e6c11b465be62165b3bd2e41b5ff76d32df",
+  "review_sha256": "bb435c1f2e4a1bb9cf7fa60c85d3e2a562be110515d36c2a3b50b8812dbb9e8a",
+  "cost_cpu_seconds": 467.484375,
+  "scope": "replay",
+  "operator_pins": {
+    "week15_f22_banks.py": "3b9501e9c68aeb11b8e01cfa9ff9cc28330680add53ce35f8818cf3c113c3a33",
+    "week15_f22_precision.py": "0e59b94f46377db17d5173076776e2b73ee77d609f926ff69fe12bb77ff41fa6",
+    "week15_f22.py": "b28cd5408e6461a8c126459e3163b9f280b1070c8e2a30ecae7f223eb7022ff7"
+  },
+  "design_pins": {
+    "FOLLOWUPS_2026-12-22.md": "48f3c53764d98af128e55fdcdd3dfbf6a0ff96bbef86bcd1ab7e514a7b6d6d60"
+  },
+  "aggregate": {
+    "question": "Does tighter fitting reconcile the short-history sign discrepancy?",
+    "sample": "Returning players with at least four plays. The opposition mask and models are fixed.",
+    "method": "Compare both feature paths using the five original held folds and their selected penalties. Fit at 1e-7 and 1e-11. Average opposed donor minus personal log loss within player. Draw 2,000 player samples.",
+    "rows": [
+      [
+        "Opposed contributors",
+        781,
+        "players"
+      ],
+      [
+        "Opposed decisions",
+        28084,
+        "decisions"
+      ],
+      [
+        "Default paths reproduced",
+        1,
+        "indicator"
+      ],
+      [
+        "Maximum feature gap",
+        2.220446049250313e-16,
+        "input units"
+      ],
+      [
+        "Maximum interaction gap",
+        0.0,
+        "input units"
+      ],
+      [
+        "Maximum original held loss gap",
+        0.0,
+        "nats per decision"
+      ],
+      [
+        "Original default",
+        -1.7542310801995675e-08,
+        "nats per decision"
+      ],
+      [
+        "Original tight",
+        -6.3456072147287795e-09,
+        "nats per decision"
+      ],
+      [
+        "Replay default",
+        2.1359774771317732e-08,
+        "nats per decision"
+      ],
+      [
+        "Replay tight",
+        -4.7602513321010374e-09,
+        "nats per decision"
+      ],
+      [
+        "Default absolute path gap",
+        3.890208557331341e-08,
+        "nats per decision"
+      ],
+      [
+        "Default signs agree",
+        0,
+        "indicator"
+      ],
+      [
+        "Tight absolute path gap",
+        1.5853558826277421e-09,
+        "nats per decision"
+      ],
+      [
+        "Tight signs agree",
+        1,
+        "indicator"
+      ],
+      [
+        "Gap contracted",
+        1,
+        "indicator"
+      ]
+    ],
+    "limit": "A fixed-selection comparison cannot rule out selection effects. Donors share a training pool. Both original records remain on hold. This numerical diagnostic cannot establish an effect.",
+    "reading": "Description",
+    "intervals": {
+      "Original default": [
+        -7.776544635120013e-05,
+        8.323607828005891e-05
+      ],
+      "Original tight": [
+        -7.77090941063132e-05,
+        8.321669086732034e-05
+      ],
+      "Replay default": [
+        -7.762386740578127e-05,
+        8.320558950677392e-05
+      ],
+      "Replay tight": [
+        -7.770328281724621e-05,
+        8.321569335249679e-05
+      ]
+    },
+    "sizes": {
+      "Original default": 781,
+      "Original tight": 781,
+      "Replay default": 781,
+      "Replay tight": 781
+    },
+    "basis": "Both default estimates reproduced."
+  }
+}

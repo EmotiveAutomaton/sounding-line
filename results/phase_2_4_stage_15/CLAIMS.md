@@ -3906,4 +3906,12 @@ One line per released estimate, check or inventory.
 | [S15-W15-R4-REPAIR-role-within](../../docs/exchange/r48/W15-R4-REPAIR-role-within.md) | description |
 | [S15-W15-R4-PARAGON-stress2-mixture-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress2-mixture-0057.md) | description |
 | [S15-W15-R4-PARAGON-stress2-simplex-0057](../../docs/exchange/r48/W15-R4-PARAGON-stress2-simplex-0057.md) | description |
+| [S15-W15-F22-PREEMPT-marker](../../docs/exchange/r48/W15-F22-PREEMPT-marker.md) | description |
+| [S15-W15-F22-ARROW-base](../../docs/exchange/r48/W15-F22-ARROW-base.md) | description |
+| [S15-W15-F22-ARROW-long4](../../docs/exchange/r48/W15-F22-ARROW-long4.md) | description |
+| [S15-W15-F22-ARROW-wide4](../../docs/exchange/r48/W15-F22-ARROW-wide4.md) | description |
+| [S15-W15-F22-OVERLAY-precision](../../docs/exchange/r48/W15-F22-OVERLAY-precision.md) | description |
+| [S15-W15-F22-ARROW-long16](../../docs/exchange/r48/W15-F22-ARROW-long16.md) | description |
+| [S15-W15-F22-ARROW-wide16](../../docs/exchange/r48/W15-F22-ARROW-wide16.md) | description |
+| [S15-W15-F22-PREEMPT-noise](../../docs/exchange/r48/W15-F22-PREEMPT-noise.md) | description |
 <!-- End Week 15 evidence -->

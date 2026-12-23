@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 22 · F22 exploratory follow-ups
+
+All [seven registered checks](docs/design/stage-15/week15/FOLLOWUPS_2026-12-22.md) and the additional [correlated error control](docs/design/stage-15/week15/FOLLOWUP_NOISE_2026-12-22.md) finished locally. The [follow-up return](docs/exchange/WEEK15_FOLLOWUPS_2026-12-22.md) tracks their evidence separately. Verify the publication of all eight reports, tables, aggregate records and the digest against the remote revision before acknowledging their receipts. The original Week 15 closures stand.
+
 ## December 21 Pacific · Week 15 closed
 
 The [return](docs/exchange/WEEK15_RETURN.md) and [closing exchange](docs/exchange/NS1/S/dec21a/02-close/INDEX.md) cover the full sheet and ordered reserve. No unit remains to run. Keep the [short-history discrepancy](docs/exchange/r48/W15-R4-OVERLAY-history-short.md) separate from matched replays. Any later diagnosis must preserve the original and replay receipts.

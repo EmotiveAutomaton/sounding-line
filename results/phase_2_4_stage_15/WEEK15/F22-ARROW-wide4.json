@@ -1,0 +1,1290 @@
+{
+  "unit": "F22-ARROW-wide4",
+  "attempt": "F22-ARROW-wide4",
+  "parent": "ARROW-lag-cal",
+  "completed": "2026-12-22T14:57:53.254414+00:00",
+  "terminal_sha256": "6820051cdaa92f936e23b21f05acc863484adc3e3b8564d8f041c55d01a99c7a",
+  "result_sha256": "ecfe6652664a1fadcb35e30710b5066b5fe57e0a4ea6cee8ba1f0ed1ce346d08",
+  "review_sha256": "dcbf99d09c80a4c02243bc9cd7e7997d78b6ccb0f8a45c05ec020886be7915fe",
+  "cost_cpu_seconds": 239.703125,
+  "scope": "synthetic",
+  "operator_pins": {
+    "week15_f22_banks.py": "3b9501e9c68aeb11b8e01cfa9ff9cc28330680add53ce35f8818cf3c113c3a33",
+    "week15_f22.py": "b28cd5408e6461a8c126459e3163b9f280b1070c8e2a30ecae7f223eb7022ff7"
+  },
+  "design_pins": {
+    "FOLLOWUPS_2026-12-22.md": "48f3c53764d98af128e55fdcdd3dfbf6a0ff96bbef86bcd1ab7e514a7b6d6d60"
+  },
+  "aggregate": {
+    "question": "Can the wide4 simulated schedule detect trait-specific changes to lagged responses?",
+    "sample": "Repeated schedules from diary 0057 with newly generated ratings and traits. No new observed moderation test.",
+    "method": "Compare target change minus other proportional changes using fitted ratios and fixed planted slopes. Refit all interactions. Joint passes require the target slope to clear five person-cluster standard errors. Set each threshold at the 95th percentile in 200 independent null panels. Test 200 per arm. Require at most 20 false calls in each rival, strictly rising recovery and at least 160 detections. Rate intervals are 95% Wilson bounds conditional on the threshold.",
+    "rows": [
+      [
+        "Simulated people per panel",
+        3260,
+        "people"
+      ],
+      [
+        "Pairs per panel",
+        60928,
+        "pairs"
+      ],
+      [
+        "Ratio Extraversion threshold",
+        2.4414942605186396,
+        "change"
+      ],
+      [
+        "Ratio Extraversion NOTHING detections",
+        5,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion NOTHING base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion NOTHING passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion NOTHING rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Extraversion LEVEL detections",
+        5,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LEVEL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LEVEL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LEVEL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Extraversion XLEVEL detections",
+        5,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion XLEVEL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion XLEVEL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion XLEVEL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Extraversion GENERAL detections",
+        12,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion GENERAL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion GENERAL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion GENERAL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Extraversion CARRY detections",
+        6,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion CARRY base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion CARRY passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion CARRY rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Extraversion LAG25 detections",
+        13,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG25 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG25 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG25 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Extraversion LAG50 detections",
+        23,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG50 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG50 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG50 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Extraversion LAG100 detections",
+        41,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG100 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG100 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Extraversion LAG100 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Extraversion rising",
+        0,
+        "indicator"
+      ],
+      [
+        "Ratio Extraversion qualified",
+        0,
+        "indicator"
+      ],
+      [
+        "Ratio Agreeableness threshold",
+        0.8968141337009857,
+        "change"
+      ],
+      [
+        "Ratio Agreeableness NOTHING detections",
+        8,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness NOTHING base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness NOTHING passes",
+        8,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness NOTHING rate",
+        0.04,
+        "proportion"
+      ],
+      [
+        "Ratio Agreeableness LEVEL detections",
+        8,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LEVEL base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LEVEL passes",
+        8,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LEVEL rate",
+        0.04,
+        "proportion"
+      ],
+      [
+        "Ratio Agreeableness XLEVEL detections",
+        7,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness XLEVEL base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness XLEVEL passes",
+        7,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness XLEVEL rate",
+        0.035,
+        "proportion"
+      ],
+      [
+        "Ratio Agreeableness GENERAL detections",
+        7,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness GENERAL base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness GENERAL passes",
+        7,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness GENERAL rate",
+        0.035,
+        "proportion"
+      ],
+      [
+        "Ratio Agreeableness CARRY detections",
+        9,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness CARRY base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness CARRY passes",
+        9,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness CARRY rate",
+        0.045,
+        "proportion"
+      ],
+      [
+        "Ratio Agreeableness LAG25 detections",
+        13,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG25 base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG25 passes",
+        13,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG25 rate",
+        0.065,
+        "proportion"
+      ],
+      [
+        "Ratio Agreeableness LAG50 detections",
+        33,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG50 base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG50 passes",
+        33,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG50 rate",
+        0.165,
+        "proportion"
+      ],
+      [
+        "Ratio Agreeableness LAG100 detections",
+        129,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG100 base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG100 passes",
+        129,
+        "of 200"
+      ],
+      [
+        "Ratio Agreeableness LAG100 rate",
+        0.645,
+        "proportion"
+      ],
+      [
+        "Ratio Agreeableness rising",
+        1,
+        "indicator"
+      ],
+      [
+        "Ratio Agreeableness qualified",
+        0,
+        "indicator"
+      ],
+      [
+        "Ratio Neuroticism threshold",
+        1.4499914980153188,
+        "change"
+      ],
+      [
+        "Ratio Neuroticism NOTHING detections",
+        10,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism NOTHING base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism NOTHING passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism NOTHING rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Neuroticism LEVEL detections",
+        10,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LEVEL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LEVEL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LEVEL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Neuroticism XLEVEL detections",
+        10,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism XLEVEL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism XLEVEL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism XLEVEL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Neuroticism GENERAL detections",
+        14,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism GENERAL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism GENERAL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism GENERAL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Neuroticism CARRY detections",
+        5,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism CARRY base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism CARRY passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism CARRY rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Neuroticism LAG25 detections",
+        17,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG25 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG25 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG25 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Neuroticism LAG50 detections",
+        31,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG50 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG50 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG50 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Neuroticism LAG100 detections",
+        55,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG100 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG100 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Ratio Neuroticism LAG100 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Ratio Neuroticism rising",
+        0,
+        "indicator"
+      ],
+      [
+        "Ratio Neuroticism qualified",
+        0,
+        "indicator"
+      ],
+      [
+        "Fixed Extraversion threshold",
+        0.8526378801983509,
+        "change"
+      ],
+      [
+        "Fixed Extraversion NOTHING detections",
+        2,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion NOTHING base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion NOTHING passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion NOTHING rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Extraversion LEVEL detections",
+        2,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LEVEL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LEVEL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LEVEL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Extraversion XLEVEL detections",
+        2,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion XLEVEL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion XLEVEL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion XLEVEL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Extraversion GENERAL detections",
+        2,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion GENERAL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion GENERAL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion GENERAL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Extraversion CARRY detections",
+        2,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion CARRY base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion CARRY passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion CARRY rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Extraversion LAG25 detections",
+        11,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG25 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG25 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG25 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Extraversion LAG50 detections",
+        33,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG50 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG50 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG50 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Extraversion LAG100 detections",
+        124,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG100 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG100 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Extraversion LAG100 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Extraversion rising",
+        0,
+        "indicator"
+      ],
+      [
+        "Fixed Extraversion qualified",
+        0,
+        "indicator"
+      ],
+      [
+        "Fixed Agreeableness threshold",
+        0.3611219370377221,
+        "change"
+      ],
+      [
+        "Fixed Agreeableness NOTHING detections",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness NOTHING base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness NOTHING passes",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness NOTHING rate",
+        0.075,
+        "proportion"
+      ],
+      [
+        "Fixed Agreeableness LEVEL detections",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LEVEL base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LEVEL passes",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LEVEL rate",
+        0.075,
+        "proportion"
+      ],
+      [
+        "Fixed Agreeableness XLEVEL detections",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness XLEVEL base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness XLEVEL passes",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness XLEVEL rate",
+        0.075,
+        "proportion"
+      ],
+      [
+        "Fixed Agreeableness GENERAL detections",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness GENERAL base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness GENERAL passes",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness GENERAL rate",
+        0.075,
+        "proportion"
+      ],
+      [
+        "Fixed Agreeableness CARRY detections",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness CARRY base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness CARRY passes",
+        15,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness CARRY rate",
+        0.075,
+        "proportion"
+      ],
+      [
+        "Fixed Agreeableness LAG25 detections",
+        56,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG25 base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG25 passes",
+        56,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG25 rate",
+        0.28,
+        "proportion"
+      ],
+      [
+        "Fixed Agreeableness LAG50 detections",
+        139,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG50 base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG50 passes",
+        139,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG50 rate",
+        0.695,
+        "proportion"
+      ],
+      [
+        "Fixed Agreeableness LAG100 detections",
+        197,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG100 base passes",
+        200,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG100 passes",
+        197,
+        "of 200"
+      ],
+      [
+        "Fixed Agreeableness LAG100 rate",
+        0.985,
+        "proportion"
+      ],
+      [
+        "Fixed Agreeableness rising",
+        1,
+        "indicator"
+      ],
+      [
+        "Fixed Agreeableness qualified",
+        1,
+        "indicator"
+      ],
+      [
+        "Fixed Agreeableness minimum dose",
+        1.0,
+        "fraction of base"
+      ],
+      [
+        "Fixed Neuroticism threshold",
+        0.8640482251237834,
+        "change"
+      ],
+      [
+        "Fixed Neuroticism NOTHING detections",
+        13,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism NOTHING base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism NOTHING passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism NOTHING rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Neuroticism LEVEL detections",
+        13,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LEVEL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LEVEL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LEVEL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Neuroticism XLEVEL detections",
+        13,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism XLEVEL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism XLEVEL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism XLEVEL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Neuroticism GENERAL detections",
+        13,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism GENERAL base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism GENERAL passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism GENERAL rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Neuroticism CARRY detections",
+        13,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism CARRY base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism CARRY passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism CARRY rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Neuroticism LAG25 detections",
+        35,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG25 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG25 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG25 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Neuroticism LAG50 detections",
+        62,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG50 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG50 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG50 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Neuroticism LAG100 detections",
+        119,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG100 base passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG100 passes",
+        0,
+        "of 200"
+      ],
+      [
+        "Fixed Neuroticism LAG100 rate",
+        0.0,
+        "proportion"
+      ],
+      [
+        "Fixed Neuroticism rising",
+        0,
+        "indicator"
+      ],
+      [
+        "Fixed Neuroticism qualified",
+        0,
+        "indicator"
+      ]
+    ],
+    "limit": "The repeated cues are fixed. The reference uses planted slopes. These conditional scenarios cannot specify how many days real participants need or establish a human mechanism.",
+    "reading": "Description",
+    "intervals": {
+      "Ratio Extraversion NOTHING rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Extraversion LEVEL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Extraversion XLEVEL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Extraversion GENERAL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Extraversion CARRY rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Extraversion LAG25 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Extraversion LAG50 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Extraversion LAG100 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Agreeableness NOTHING rate": [
+        0.020405632066152302,
+        0.07693206820093294
+      ],
+      "Ratio Agreeableness LEVEL rate": [
+        0.020405632066152302,
+        0.07693206820093294
+      ],
+      "Ratio Agreeableness XLEVEL rate": [
+        0.017055542008567192,
+        0.07047061152229073
+      ],
+      "Ratio Agreeableness GENERAL rate": [
+        0.017055542008567192,
+        0.07047061152229073
+      ],
+      "Ratio Agreeableness CARRY rate": [
+        0.023852543001492997,
+        0.0832967040018196
+      ],
+      "Ratio Agreeableness LAG25 rate": [
+        0.03837635464915299,
+        0.10801907929906895
+      ],
+      "Ratio Agreeableness LAG50 rate": [
+        0.11996855328217307,
+        0.2226578153905955
+      ],
+      "Ratio Agreeableness LAG100 rate": [
+        0.5765211307549043,
+        0.7080137245956883
+      ],
+      "Ratio Neuroticism NOTHING rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Neuroticism LEVEL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Neuroticism XLEVEL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Neuroticism GENERAL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Neuroticism CARRY rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Neuroticism LAG25 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Neuroticism LAG50 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Ratio Neuroticism LAG100 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Extraversion NOTHING rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Extraversion LEVEL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Extraversion XLEVEL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Extraversion GENERAL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Extraversion CARRY rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Extraversion LAG25 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Extraversion LAG50 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Extraversion LAG100 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Agreeableness NOTHING rate": [
+        0.04597491718438201,
+        0.12004361023629456
+      ],
+      "Fixed Agreeableness LEVEL rate": [
+        0.04597491718438201,
+        0.12004361023629456
+      ],
+      "Fixed Agreeableness XLEVEL rate": [
+        0.04597491718438201,
+        0.12004361023629456
+      ],
+      "Fixed Agreeableness GENERAL rate": [
+        0.04597491718438201,
+        0.12004361023629456
+      ],
+      "Fixed Agreeableness CARRY rate": [
+        0.04597491718438201,
+        0.12004361023629456
+      ],
+      "Fixed Agreeableness LAG25 rate": [
+        0.22236889773949026,
+        0.3459230458665071
+      ],
+      "Fixed Agreeableness LAG50 rate": [
+        0.6280144790202163,
+        0.7546358436926496
+      ],
+      "Fixed Agreeableness LAG100 rate": [
+        0.9568342712073097,
+        0.9948857622067417
+      ],
+      "Fixed Neuroticism NOTHING rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Neuroticism LEVEL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Neuroticism XLEVEL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Neuroticism GENERAL rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Neuroticism CARRY rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Neuroticism LAG25 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Neuroticism LAG50 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ],
+      "Fixed Neuroticism LAG100 rate": [
+        1.734723475976807e-18,
+        0.018845326377266575
+      ]
+    },
+    "qualified": [
+      "Fixed Agreeableness"
+    ],
+    "basis": "Qualified in this simulation only for Fixed Agreeableness."
+  }
+}
