@@ -17,7 +17,7 @@ All six positions remain in Holm. An unsupported contrast has tail share one. Th
 
 ## Interaction diary
 
-[Bayer diary](r48/W16-PERSON-0076.md) compares three ratings across seven group sizes. The focus question went to different participants, so the two sets of answers cannot be paired.
+The [Bayer diary design](../design/stage-15/week16/PERSON_0076.md) compares three ratings across seven group sizes. The focus question went to different participants, so the two sets of answers cannot be paired.
 
 ## Source checks
 

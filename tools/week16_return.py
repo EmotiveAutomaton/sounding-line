@@ -375,7 +375,7 @@ def build(file=False):
         lines.append(f'| W16-{k} | {summary} | W16-CHECK16-{k} |')
     if 'PERSON-0076' in reports:
         lines+=['','## Interaction diary','',
-                '[Bayer diary](r48/W16-PERSON-0076.md) compares three ratings across seven group sizes. '
+                'The [Bayer diary design](../design/stage-15/week16/PERSON_0076.md) compares three ratings across seven group sizes. '
                 'The focus question went to different participants, so the two sets of answers cannot be paired.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
@@ -482,6 +482,9 @@ def build(file=False):
                 f'and the simple parcel shuffle called {naive}. Only the matched test governs eligibility. '
                 'This comparison measures how often a test reports a relationship between unrelated maps.']
     lines+=['','[Operations and attempts](../../results/phase_2_4_stage_15/WEEK16/OPS_LOG.md)']
+    log='\n'.join(lines)
+    for u in reports:
+        require(log.count(f'(r48/W16-{u}.md)')==1,'Expected one report link for W16-'+u)
     for p,content in [(RETURN,lines),(w.PUB/'OPS_LOG.md',ops)]:
         p.write_text('\n'.join(content)+'\n',encoding='utf8',newline='\n')
     out=dict(r,at=stamp,active=True,campaign='W16',until=None,work=other)
