@@ -136,6 +136,105 @@ def test_channel_rank_matches_calibrated_two_view_path():
     assert min(k for k,v in losses.items() if v.mean()<=best.mean()+best.std(ddof=1)/4)==original
 
 
+def test_ravdess_key_only_join_and_gate(monkeypatch):
+    from runners.drive.cards import week16_ravdess as r
+    meta=[(k,*v) for k,v in r.expected()]
+    assert meta[0]==('03-01-01-01-01-01-01.wav','AO','Speech','Neutral','Normal','Kids','R1','A1')
+    assert meta[-1]==('03-01-08-02-02-02-24.wav','AO','Speech','Surprise','Strong','Dogs','R2','A24')
+    assert len(meta)==1440
+    bound=r.support.count('RAVDESS.actors',[f'{a:02d}' for a in range(1,25) for _ in range(60)])
+    paths=['audio/'+row[0] for row in meta]
+    class Workbook:
+        def iter_rows(self,*,min_row,max_col,values_only,max_row=None):
+            assert values_only
+            if min_row==2:
+                assert max_row==2 and max_col==16
+                return iter([r.FIELDS+r.RATINGS])
+            assert min_row==3 and max_col==8
+            return reversed(meta)
+    class Directory:
+        def namelist(self):
+            return paths+['._ignore.wav','__MACOSX/metadata.wav']
+    assert len(r.key_audit(Directory(),Workbook(),bound))==1440
+    plan=r.actor_plan()
+    with pytest.raises(ValueError,match='assignment'):
+        r.verify_plan(plan|{1:(plan[1]+1)%5},bound)
+    for names,rows,proof in [(paths[:-1],meta,bound),(paths+[paths[0]],meta,bound),
+        (paths,meta[:-1],bound),(paths,meta+[meta[0]],bound),(paths,meta,bound|{'partition':'other'}),
+        (paths,[(*meta[0][:5],'Dogs',*meta[0][6:]),*meta[1:]],bound),
+        (paths,[(*meta[0][:7],'A2'),*meta[1:]],bound)]:
+        with pytest.raises(ValueError):
+            r.join(names,rows,proof)
+    def unavailable(unit):
+        assert unit==r.w.HOLM
+        raise ValueError('No Holm receipt')
+    monkeypatch.setattr(r.w,'completed',unavailable)
+    monkeypatch.setattr(r,'sources',lambda:pytest.fail('Premature lookup'))
+    with pytest.raises(ValueError,match='Holm'):
+        r.describe()
+
+
+def test_ravdess_audio_and_common_support():
+    from runners.drive.cards import week16_ravdess as r
+    from io import BytesIO
+    def wave(samples):
+        file=BytesIO()
+        r.wavfile.write(file,16000,np.array(samples,dtype=np.float32))
+        return r.acoustics(file.getvalue())
+    t=np.arange(16000)/16000
+    low=wave(.25*np.sin(400*np.pi*t))
+    high=wave(.5*np.sin(800*np.pi*t))
+    assert len(low)==len(high)==8 and low[0]==1 and low[3]==1
+    assert high[6]-low[6]==pytest.approx(12,abs=.1)
+    assert high[1]-low[1]==pytest.approx(6.02,abs=.02)
+    assert abs(low[2])<.01 and low[4]>.95 and low[5]>.95
+    for bad in (t*0,np.c_[t,t],t*np.nan):
+        with pytest.raises(ValueError):
+            wave(bad)
+    x=r.centered([low,high,low[:6],high],np.array([1,1,2,2]))
+    assert x.shape==(4,6)
+    np.testing.assert_allclose(x[::2],-x[1::2],atol=1.e-10)
+    row=('example','AO',*range(6),.7,0,777,2.,.1,888,4.,.4)
+    assert r.validation([row])=={'example':(.7,2.,.1,4.,.4)}
+    with pytest.raises(ValueError):
+        r.validation([(*row[:-1],None)])
+
+
+def test_ravdess_complete_actor_manifest_and_separate_scripts():
+    from runners.drive.cards import week16_ravdess as r
+    controls=[dict(arm=k,panels=200,calls=0,limit=rank.NULLS.get(k)) for k in [*rank.NULLS,*rank.DOSES]]
+    rng=np.random.default_rng(234)
+    x={k:rng.normal(size=8) for k,v in r.expected()}
+    y={k:v[:5]+.01*rng.normal(size=5) for k,v in x.items()}
+    plan=r.actor_plan()
+    assert set(plan.values())=={0,1,3,4} and len(plan)==24
+    groups=np.repeat(list(plan),30)
+    f=np.array([plan[g] for g in groups])
+    xx=rng.normal(size=(len(groups),8))
+    yy=xx[:,:5]
+    with pytest.raises(ValueError,match='Invalid grouping'):
+        r.channel.compare(controls,xx,yy,groups,f,groups)
+    bad=f.copy()
+    bad[groups==1]=(plan[1]+1)%5
+    with pytest.raises(ValueError,match='manifest'):
+        r.channel.compare(controls,xx,yy,groups,bad,groups,cluster_plan=plan)
+    with pytest.raises(ValueError,match='manifest'):
+        r.channel.compare(controls,xx[30:],yy[30:],groups[30:],f[30:],groups[30:],cluster_plan=plan)
+    out=r.compare_scripts(controls,x,y)
+    assert set(out)==set(r.SCRIPTS)
+    for script in out.values():
+        assert script['clips']==720 and script['actors']==24 and script['features']==8
+        assert script['supported']==[2,3,4] and script['rank2']['lo']>0
+        assert not script['retain'] and script['valence_arousal']=='unavailable'
+    k=next(iter(x))
+    x[k]=x[k][:6]
+    changed=r.compare_scripts(controls,x,y)
+    assert changed['Kids']['features']==6 and changed['Dogs']==out['Dogs']
+    del x[k]
+    with pytest.raises(ValueError,match='Incomplete'):
+        r.compare_scripts(controls,x,y)
+
+
 def test_tobit_quadrature_and_derivatives():
     x,p,_=diary.diary(-10,100,'level',0.)
     beta=np.array([-1.,0.,.5,.125,.2,.05,np.log(.65)])

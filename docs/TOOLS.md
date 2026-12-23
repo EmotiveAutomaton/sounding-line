@@ -8,6 +8,10 @@ The [timing and derivative checks](design/stage-15/week16/PERSON_2_CLOCK.md) cov
 
 The [canonical comparison](design/stage-15/week16/SPEECH_2_RANK.md) in `runners/drive/cards/week16_channel_rank.py` uses separate calibration gates, nested group folds and paired group draws. `python -m pytest tests/test_week16.py -k rank` checks the original rank grid, leakage and missing support. The synthetic checks passed. Each human source still needs a verified adapter.
 
+## December 22, 2026 - Week 16 acted speech
+
+The [acted speech reader](design/stage-15/week16/SPEECH_2_RANK.md) in `runners/drive/cards/week16_ravdess.py` verifies the complete recording and validation keys before decoding. Run `python -m pytest tests/test_week16.py -k ravdess` for invented recordings, missing keys, fixed actor folds and separation of the two scripts. The source audit uses only metadata. Ratings and recordings stay behind the Wave 3 admission check.
+
 ## December 22, 2026 - Week 16 receipt checks
 
 Run `python -m tools.week16_receipts EVENT_ID ...` to match the watcher's block and terminal receipts to their plans, attempts, costs and [local return](exchange/WEEK16_RETURN.md). Repeated references to one attempt incur one charge. The REPAIR binding requires its reciprocal-pair correction. After publication, add `--remote` to check the report, table, aggregate receipt, digest and shared records against the same revision of GitHub main. The verifier sends no acknowledgments.

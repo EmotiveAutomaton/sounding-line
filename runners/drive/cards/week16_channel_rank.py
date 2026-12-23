@@ -64,11 +64,11 @@ def within(values,group):
     return np.bincount(codes,weights=values)/np.bincount(codes)
 
 
-def choose(x,y,group,fold):
-    """Use only groups in the four outer training folds."""
+def choose(x,y,group,fold,*,inner_count=4):
+    """Use only the occupied folds of the registered outer training split."""
     losses={k:[] for k in rank.GRID}
     splits=np.unique(fold)
-    require(len(splits)==4,'Incomplete inner folds')
+    require(inner_count in (3,4) and len(splits)==inner_count,'Incomplete inner folds')
     for f in splits:
         test=fold==f
         for k,pred in candidates(x,y,~test,test):
@@ -81,10 +81,11 @@ def choose(x,y,group,fold):
     return min(k for k,v in curves.items() if v.mean()<=threshold),tuple(curves)
 
 
-def outer(x,y,group,fold,f,plain=None):
+def outer(x,y,group,fold,f,plain=None,*,inner_count=4):
     test=fold==f
     train=~test
-    k,grid=choose(x[train],y[train],group[train],fold[train])
+    require(test.any(),'No held observations')
+    k,grid=choose(x[train],y[train],group[train],fold[train],inner_count=inner_count)
     predictions=dict(candidates(x,y,train,test))
     require(set(grid)<=predictions.keys(),'Inconsistent outer rank support')
     variance=y[train].var(axis=0)
@@ -101,26 +102,33 @@ def outer(x,y,group,fold,f,plain=None):
     return k,grid,diff
 
 
-def compare(rows,x,y,group,fold,person,plain=None):
+def compare(rows,x,y,group,fold,person,plain=None,*,cluster_plan=None):
     """Unique disjoint groups. Reject crossed designs and ambiguous contributor keys."""
     require(eligible(rows)['canonical views'],'Canonical method did not qualify')
     n=len(x)
     require(all(a.ndim==2 and len(a)==n and np.isfinite(a).all() for a in [x,y])
             and min(x.shape[1],y.shape[1])>=2,'Invalid measurements')
     require(plain is None or (plain.shape==(n,2) and np.isfinite(plain).all()),'Plain shape')
-    require(all(a.shape==(n,) and a.dtype.kind in 'ui' for a in [group,fold,person])
-            and set(fold)==set(range(5)) and min(group.min(),person.min())>=0,'Invalid grouping')
+    require(n>0 and all(a.shape==(n,) and a.dtype.kind in 'ui' for a in [group,fold,person])
+            and set(fold)<=set(range(5)) and min(group.min(),person.min())>=0,'Invalid grouping')
     owners,routed={},{}
     for p,g,f in zip(person,group,fold):
         require(owners.setdefault(p,g)==g and routed.setdefault(g,f)==f,'Split cluster')
     require(len(owners)>=11,'Too few people')
+    # Preserve the complete source assignment. An intrinsically empty bin
+    # may be skipped only with an independent pre-filter cluster manifest.
+    occupied=sorted(set(routed.values()))
+    if cluster_plan is None:
+        require(len(occupied)==5,'Invalid grouping')
+    else:
+        require(cluster_plan==routed and len(occupied)>=4,'Changed cluster manifest')
     gains={'rank2':np.zeros(n)}
     if plain is not None:
         gains['valence_arousal']=np.zeros(n)
     selected=[]
     supported=[]
-    for f in range(5):
-        k,grid,parts=outer(x,y,group,fold,f,plain)
+    for f in occupied:
+        k,grid,parts=outer(x,y,group,fold,f,plain,inner_count=len(occupied)-1)
         selected.append(k)
         supported.append(grid)
         for key,part in parts.items():
