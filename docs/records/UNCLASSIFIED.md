@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3824 legacy records retained; 12 reviewed annotations; 3812 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3825 legacy records retained; 12 reviewed annotations; 3813 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2809,6 +2809,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W16-PERSON-2](../../results/phase_2_4_stage_15/WEEK16/PERSON-2.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L211) |
 | [S15-W16-PERSON-2-cal](../../results/phase_2_4_stage_15/WEEK16/PERSON-2-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L115) |
 | [S15-W16-PERSON-bind](../../results/phase_2_4_stage_15/WEEK16/PERSON-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L27) |
+| [S15-W16-PERSON-seamless](../../results/phase_2_4_stage_15/WEEK16/PERSON-seamless.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L243) |
 | [S15-W16-REPAIR-1-cal](../../results/phase_2_4_stage_15/WEEK16/REPAIR-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L99) |
 | [S15-W16-REPAIR-bind](../../results/phase_2_4_stage_15/WEEK16/REPAIR-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L43) |
 | [S15-W16-ROOM-1](../../results/phase_2_4_stage_15/WEEK16/ROOM-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L195) |

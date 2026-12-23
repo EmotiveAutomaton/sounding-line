@@ -110786,4 +110786,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure covers concurrent ratings. Art and ToMpathy should keep the direct Meaning question separate from pleasantness and playfulness. The focus comparison lacks paired observations. The focus and interaction samples are disjoint, and the size comparisons cannot establish causation.
 
 PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-0076.md).
+
+### S15-W16-PERSON-seamless
+
+Do five personality scores help predict prompt exposure or first-party wording in held conversations? Describe all three gains. Keep task framing separate from the language of the response.
+
+**Method.** For each held speaker, compare the average distribution of training speakers with one weighted by five-trait similarity. Keep partners and returning speakers together. Gains average each person equally, in nats per assigned prompt code (ipc_a or ipc_b) or per first-party word (1P-IS). Intervals use 2,000 paired draws of connected groups and separately of speakers. Control rows show means and central ranges from 200 panels of independent Gaussian traits with matched covariance or pairwise correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_SEAMLESS.md).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| ipc_a · component interval | 0.000315329 [6.98737e-05, 0.000485587] | 2280 people |
+| ipc_a · speaker interval | 0.000315329 [0.000175845, 0.000472381] | 2280 people |
+| ipc_a · smooth null | -3.89011e-05 [-0.000185662, 0.000124026] | 2280 people |
+| ipc_a · correlated error null | -3.46451e-05 [-0.000234658, 0.000143103] | 2280 people |
+
+Description. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure concerns assigned prompts. Art and ToMpathy cannot use these role codes as personal Status or Belonging ratings. Rotating all five axes preserves the distance used here. Prompt roles are assigned to tasks. No reliable speaker-to-role key is available. The first-party comparison measures wording, with only eleven independent conversation groups. It cannot identify an internal state, the cause of a feeling or a preferred social axis.
+
+PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-seamless.md).
 <!-- End Week 16 evidence -->

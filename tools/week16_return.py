@@ -269,6 +269,55 @@ def register_bayer(rec):
         dict(holm=verified(w.HOLM)['terminal_sha256'],protocol=filehash(w.DESIGN/'PERSON_0076.md')))
 
 
+def seamless_projection(rec):
+    """Accept only the fixed three speaker-level contrasts and their specified checks."""
+    import math
+    from runners.drive.cards.week16_person_seamless import SUPPORT,TARGETS
+    raw=rec['data']
+    require(raw['sample']==2347 and raw['rotations']==200 and len(raw['rows'])==12,'Dyad coverage')
+    out=[]
+    for i,target in enumerate(TARGETS):
+        people,sides,groups,_=SUPPORT[i]
+        block=raw['rows'][4*i:4*i+4]
+        require(block[0]['point']==block[1]['point'],'Unpaired speaker estimates')
+        for r,(key,label) in zip(block,[('component','component interval'),('speaker','speaker interval'),
+                ('smooth','smooth null'),('error','correlated error null')]):
+            control=key in ('smooth','error')
+            require(r['target']==target and r['kind']==key and r['draws']==(200 if control else 2000)
+                    and r['people']==people>=11 and r['sides']==sides and r['groups']==groups>=11
+                    and all(type(r[k]) in (int,float) and math.isfinite(r[k]) for k in ['point','low','high'])
+                    and r['low']<=r['high'],'Unverified dyad summary')
+            out.append(field(target+' · '+label,r['point'],people,r['low'],r['high'],
+                             'control' if control else 'descriptive',obs=sides))
+    return out
+
+
+def register_seamless(rec):
+    rows=seamless_projection(rec)
+    spec=dict(week=16,question='Do five personality scores help predict prompt exposure or first-party wording in held conversations?',
+        short='Do trait profiles help predict prompt exposure or response wording?',
+        prediction='Describe all three gains. Keep task framing separate from the language of the response.',
+        source='[Seamless Interaction](https://github.com/facebookresearch/seamless_interaction), '
+               '[first-party annotations](https://huggingface.co/datasets/facebook/seamless-interaction), CC BY-NC 4.0.',
+        sample='Of 4,284 participant records, 2,347 contain numeric values on all five traits and 2,280 match conversation sides. '
+               'The other records in the original inventory contained the explicit nondisclosure marker. '
+               'The table counts speakers and conversation sides for each comparison.',
+        method='For each held speaker, compare the average distribution of training speakers with one weighted by '
+               'five-trait similarity. Keep partners and returning speakers together. Gains average each person equally, '
+               'in nats per assigned prompt code (ipc_a or ipc_b) or per first-party word (1P-IS). '
+               'Intervals use 2,000 paired draws of connected groups and separately of speakers. '
+               'Control rows show means and central ranges from 200 panels of independent Gaussian traits with '
+               'matched covariance or pairwise correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_SEAMLESS.md).',
+        verdict='description',basis='Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure concerns assigned prompts. '
+               'Art and ToMpathy cannot use these role codes as personal Status or Belonging ratings. '
+               'Rotating all five axes preserves the distance used here.',
+        limit=rec['data']['limit'],status='Aggregate release',
+        withheld='Only population summaries are reported. No words, role assignments, identifiers or individual scores are released.')
+    spec['class']='P'
+    week16_pairs.save_projection('PERSON-seamless',rec,spec,rows,'description',
+        dict(holm=verified(w.HOLM)['terminal_sha256'],protocol=filehash(w.DESIGN/'PERSON_SEAMLESS.md')))
+
+
 def coverage_status(u,status,successful,reports):
     """Keep the checker's own action visible while the lead awaits paired filing."""
     if u in reports:
@@ -333,6 +382,8 @@ def build(file=False):
         paired=week16_pairs.file_pairs(successful,verified,TERMS)
         if 'PERSON-0076' in successful:
             register_bayer(verified('PERSON-0076'))
+        if 'PERSON-seamless' in successful:
+            register_seamless(verified('PERSON-seamless'))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -377,6 +428,10 @@ def build(file=False):
         lines+=['','## Interaction diary','',
                 'The [Bayer diary design](../design/stage-15/week16/PERSON_0076.md) compares three ratings across seven group sizes. '
                 'The focus question went to different participants, so the two sets of answers cannot be paired.']
+    if 'PERSON-seamless' in reports:
+        lines+=['','## Conversation records','',
+                'The [speaker study](../design/stage-15/week16/PERSON_SEAMLESS.md) distinguishes numeric scores '
+                'from explicit nondisclosure, assigned prompt codes from speaker roles and response words from ratings.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '

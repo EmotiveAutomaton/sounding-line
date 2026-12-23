@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 30 of 49 units have verified local terminals (61.2%). 30 reports are on disk. Remote verification is tracked separately.
+The work list is open. 31 of 49 units have verified local terminals (63.3%). 31 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -18,6 +18,10 @@ All six positions remain in Holm. An unsupported contrast has tail share one. Th
 ## Interaction diary
 
 The [Bayer diary design](../design/stage-15/week16/PERSON_0076.md) compares three ratings across seven group sizes. The focus question went to different participants, so the two sets of answers cannot be paired.
+
+## Conversation records
+
+The [speaker study](../design/stage-15/week16/PERSON_SEAMLESS.md) distinguishes numeric scores from explicit nondisclosure, assigned prompt codes from speaker roles and response words from ratings.
 
 ## Source checks
 
@@ -41,6 +45,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 - [W16-PERSON-2](r48/W16-PERSON-2.md) · Compare integrated censored scores on held people, with exposure and trait-level effects shared. Rotate the added directions 200 times. Keep waves and day boundaries intact. [Null and recovery counts](W16-PERSON-2-cal.md). Intervals, where present, use 2,000 paired draws. [Answered-prompt timing and exclusions](../../design/stage-15/week16/PERSON_2_CLOCK.md).
 - [W16-PERSON-2-cal](r48/W16-PERSON-2-cal.md) · Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person.
 - [W16-PERSON-bind](r48/W16-PERSON-bind.md) · Validate sample membership against both source files. Verify the Purpose and Meaning scales independently. Day-level pleasantness cannot stand for Meaning.
+- [W16-PERSON-seamless](r48/W16-PERSON-seamless.md) · For each held speaker, compare the average distribution of training speakers with one weighted by five-trait similarity. Keep partners and returning speakers together. Gains average each person equally, in nats per assigned prompt code (ipc_a or ipc_b) or per first-party word (1P-IS). Intervals use 2,000 paired draws of connected groups and separately of speakers. Control rows show means and central ranges from 200 panels of independent Gaussian traits with matched covariance or pairwise correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_SEAMLESS.md).
 - [W16-REPAIR-1-cal](r48/W16-REPAIR-1-cal.md) · Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.
 - [W16-REPAIR-bind](r48/W16-REPAIR-bind.md) · Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.
 - [W16-ROOM-1](r48/W16-ROOM-1.md) · Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws.
@@ -98,7 +103,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-WASH-2c | WASH | build and qualify | — | Sounding Line |
 | W16-WASH-3 | WASH | build and qualify | — | Sounding Line |
 | W16-PERSON-0076 | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-seamless | PERSON | build and qualify | — | Sounding Line |
+| W16-PERSON-seamless | PERSON | filed locally, publication pending | — | Sounding Line |
 | W16-ROOM-meetings | ROOM | build and qualify | — | Sounding Line |
 | W16-REPAIR-1 | REPAIR | build and qualify | — | Sounding Line |
 | W16-WASH-urai | WASH | pending SPEECH-2 | — | Sounding Line |

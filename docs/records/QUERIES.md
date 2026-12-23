@@ -1,6 +1,6 @@
 # Five checked navigation queries
 
-Coverage: 3824 legacy records retained; 12 reviewed annotations; 3812 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3825 legacy records retained; 12 reviewed annotations; 3813 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Queries return reviewed mappings only. An empty answer is not absence of evidence. Full source outcomes, numerical results and corrections remain accessible.
 

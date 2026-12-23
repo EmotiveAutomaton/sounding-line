@@ -239,3 +239,11 @@ How do meaningful, pleasant and playful ratings differ with the number of other 
 Average five-point ratings within each person, then give people equal weight. Others counts the people besides the respondent. Changes compare each larger category with one other person in the same respondents. Net sign is the fraction rated higher minus the fraction rated lower. Brackets give pointwise 95% intervals from 2,000 paired resamples of people. Control rows give means and central ranges from 200 Gaussian panels with matched covariance or error correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_0076.md). The focus and interaction samples are disjoint, and the size comparisons cannot establish causation.
 
 [Report and table](../../../docs/exchange/r48/W16-PERSON-0076.md) · [Receipt](PERSON-0076.json)
+
+### S15-W16-PERSON-seamless
+
+Do five personality scores help predict prompt exposure or first-party wording in held conversations? Describe all three gains. Keep task framing separate from the language of the response.
+
+For each held speaker, compare the average distribution of training speakers with one weighted by five-trait similarity. Keep partners and returning speakers together. Gains average each person equally, in nats per assigned prompt code (ipc_a or ipc_b) or per first-party word (1P-IS). Intervals use 2,000 paired draws of connected groups and separately of speakers. Control rows show means and central ranges from 200 panels of independent Gaussian traits with matched covariance or pairwise correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_SEAMLESS.md). Prompt roles are assigned to tasks. No reliable speaker-to-role key is available. The first-party comparison measures wording, with only eleven independent conversation groups. It cannot identify an internal state, the cause of a feeling or a preferred social axis.
+
+[Report and table](../../../docs/exchange/r48/W16-PERSON-seamless.md) · [Receipt](PERSON-seamless.json)

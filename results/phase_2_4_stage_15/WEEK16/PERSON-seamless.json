@@ -1,0 +1,132 @@
+{
+  "scope": "description",
+  "completed": "2026-12-23T06:57:02.499825+00:00",
+  "terminal_sha256": "2845664fcb904fb25def828a4ba7c09bd70c5a43a34cafe53e47a10b18dbe223",
+  "review": "e780b43404f11b48fb392b9c5f0ba1ecc2dbafe45f49ee990d4d793a7ceb0448",
+  "cpu_seconds": 31.3125,
+  "holm": "a36a49c484c7876758f5231096fefb4db316e93df8843c1247816935c63ee47e",
+  "protocol": "d143f724ab31cd4148b00a9714bbf10b7393ef4d6d099232f54c962d27e7b608",
+  "aggregate": [
+    {
+      "quantity": "ipc_a · component interval",
+      "estimate": 0.00031532901781922867,
+      "lower": 6.987370682570323e-05,
+      "upper": 0.00048558696046721643,
+      "size": 2280,
+      "unit": "people",
+      "observations": 67461,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ipc_a · speaker interval",
+      "estimate": 0.00031532901781922867,
+      "lower": 0.00017584463243061673,
+      "upper": 0.00047238135475070273,
+      "size": 2280,
+      "unit": "people",
+      "observations": 67461,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ipc_a · smooth null",
+      "estimate": -3.890107357095683e-05,
+      "lower": -0.00018566226635927346,
+      "upper": 0.0001240257743030236,
+      "size": 2280,
+      "unit": "people",
+      "observations": 67461,
+      "reading": "control"
+    },
+    {
+      "quantity": "ipc_a · correlated error null",
+      "estimate": -3.464505047735948e-05,
+      "lower": -0.00023465822591267735,
+      "upper": 0.0001431027360969975,
+      "size": 2280,
+      "unit": "people",
+      "observations": 67461,
+      "reading": "control"
+    },
+    {
+      "quantity": "ipc_b · component interval",
+      "estimate": -0.00519139551844743,
+      "lower": -0.010286506839430347,
+      "upper": 0.014513302652012722,
+      "size": 424,
+      "unit": "people",
+      "observations": 3518,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ipc_b · speaker interval",
+      "estimate": -0.00519139551844743,
+      "lower": -0.009249889651045996,
+      "upper": -0.0015012389373642552,
+      "size": 424,
+      "unit": "people",
+      "observations": 3518,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ipc_b · smooth null",
+      "estimate": -0.0007260907914829476,
+      "lower": -0.008594529742178747,
+      "upper": 0.008164729131654176,
+      "size": 424,
+      "unit": "people",
+      "observations": 3518,
+      "reading": "control"
+    },
+    {
+      "quantity": "ipc_b · correlated error null",
+      "estimate": -0.0013713461979464644,
+      "lower": -0.011647899067060232,
+      "upper": 0.009178422417049976,
+      "size": 424,
+      "unit": "people",
+      "observations": 3518,
+      "reading": "control"
+    },
+    {
+      "quantity": "1P-IS · component interval",
+      "estimate": -0.013307074289262357,
+      "lower": -0.02826557897859764,
+      "upper": 0.00284386284558843,
+      "size": 60,
+      "unit": "people",
+      "observations": 246,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "1P-IS · speaker interval",
+      "estimate": -0.013307074289262357,
+      "lower": -0.025887773255363004,
+      "upper": -0.0008056378182325777,
+      "size": 60,
+      "unit": "people",
+      "observations": 246,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "1P-IS · smooth null",
+      "estimate": -0.016556885460411667,
+      "lower": -0.037795407654488807,
+      "upper": 0.005334552389105898,
+      "size": 60,
+      "unit": "people",
+      "observations": 246,
+      "reading": "control"
+    },
+    {
+      "quantity": "1P-IS · correlated error null",
+      "estimate": -0.013054963765640469,
+      "lower": -0.03566232566334325,
+      "upper": 0.009545755649733001,
+      "size": 60,
+      "unit": "people",
+      "observations": 246,
+      "reading": "control"
+    }
+  ],
+  "table_sha256": "10e8a1e83e5a66c1405acb57a858820a0e66d71c82e5995373b0df4af27f7d25"
+}

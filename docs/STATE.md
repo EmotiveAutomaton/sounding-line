@@ -16,6 +16,8 @@ Wave 3 is open. The [Bayer comparison](exchange/r48/W16-PERSON-0076.md) is compl
 
 The [paired speech reader](design/stage-15/week16/SPEECH_2_RANK.md#hilton-and-moser-paired-speech) matched 404 complete pairs and verified the 808 WAV headers. The registered ZIP needs a read-only correction for one directory offset wrap. Full decoding, CRC checks and scoring remain part of the reviewed SPEECH-2 worker.
 
+The [conversation description](exchange/r48/W16-PERSON-seamless.md) is complete locally. The PERSON binding counted inventory fields, including the literal `Undisclosed`. The numeric screen found 2,347 complete trait profiles among 4,284 records. Keep the original inventory and the [analysis support](design/stage-15/week16/PERSON_SEAMLESS.md) separate. A second calculation reproduced the three held gains and all six intervals. The two prompt codes describe assigned tasks and the first-party comparison describes wording. No personal role assignment or mood rating is inferred.
+
 ## December 22 Pacific · Week 15 exploratory work
 
 The [follow-up return](exchange/WEEK15_FOLLOWUPS_2026-12-22.md) covers seven instrument checks and one further control for simultaneous rating errors. The last job started at 07:12:08 and the final block finished at 07:12:28 Pacific. No study remains to dispatch. These checks leave the 192 issue B dispositions intact. See the [operating record](../results/phase_2_4_stage_15/WEEK15/F22_OPS_LOG.md) for the three local blocks.

@@ -268,6 +268,66 @@ def test_ravdess_audio_and_common_support():
         r.validation([(*row[:-1],None)])
 
 
+def test_seamless_projection_rejects_support_drift():
+    import copy
+    from tools import week16_return as filing
+    from runners.drive.cards import week16_person_seamless as s
+    a=dict(data=dict(sample=2347,rotations=200,rows=[]))
+    for k,(people,sides,groups,_) in zip(s.TARGETS,s.SUPPORT):
+        for label,n in [('component',2000),('speaker',2000),('smooth',200),('error',200)]:
+            a['data']['rows'].append(dict(target=k,kind=label,people=people,sides=sides,groups=groups,
+                  point=.001,low=-.03,high=.02,draws=n))
+    out=filing.seamless_projection(a)
+    assert len(out)==12 and out[-1]['size']==60 and out[-1]['reading']=='control'
+    for key,val in [('people',10),('groups',10),('draws',180),('low',.04),('target','ipc_b'),
+                    ('point',float('nan'))]:
+        bad=copy.deepcopy(a)
+        bad['data']['rows'][-1][key]=val
+        with pytest.raises(ValueError):
+            filing.seamless_projection(bad)
+    a['data']['rows'][1]['point']+=.01
+    with pytest.raises(ValueError):
+        filing.seamless_projection(a)
+
+
+def test_seamless_numeric_and_multiline():
+    import pandas as pd
+    from runners.drive.cards import week16_person_seamless as s
+    data=[['01','0001',*['Undisclosed']*5],['01','0002A',1,2,3,4,5]]
+    df=pd.DataFrame(data,columns=['vendor_id','participant_id',*s.TRAITS])
+    assert list(s.traits(df))==[('01','0002A')]
+    for broken in [pd.concat([df,df]),df.copy().assign(extraversion_raw=1),
+                   df.copy().replace(5,6)]:
+        with pytest.raises(ValueError):
+            s.traits(broken)
+    line=b'{"annotation":"One one TWO", "start_ts":0, "end_ts":1}'
+    counter,n=s.words(line+b'\n'+line)
+    assert n==2 and counter=={'one':4,'two':2}
+    assert s.distributions([counter,{'three':1}])==pytest.approx({'one':1/3,'two':1/6,'three':.5})
+    with pytest.raises(ValueError):
+        s.words(line.replace(b'One one TWO',b'...'))
+
+
+def test_seamless_held_vocabulary_and_weighting():
+    from runners.drive.cards import week16_person_seamless as s
+    profiles=[{'word':.5,'next':.5},{'word':.4,'next':.6},{'held':1},{'held':.5,'word':.5}]
+    y=s.encode(profiles,[0,1],True)
+    assert y.shape==(4,3)
+    np.testing.assert_allclose(y[:,-1],[0,0,1,.5])
+    g=np.random.default_rng(642)
+    x=g.normal(size=(100,5))
+    z=[{'AMCP':.8,'APCN':.2} for i in range(100)]
+    folds=np.arange(100)%5
+    np.testing.assert_allclose(s.gains(x,list(s.splits(z,folds,False))),0,atol=1e-12)
+    z[0]={'APCN':1}
+    parts=list(s.splits(z,folds,False))
+    ref=s.gains(x,parts)
+    np.testing.assert_allclose(ref,s.gains(x*np.arange(1,6)+3,parts),atol=1e-12)
+    v=s.draws(np.array([0.,1.,1.]),np.array([0,1,1]),g)
+    assert len(v)==2000 and set(v)=={0.,1.,2/3}
+    assert s.fixture('W16-PERSON-seamless')['panels']==200
+
+
 def test_hilton_archive_order_and_speaker_match():
     from runners.drive.cards import week16_hilton as h
     assert h.offsets([100,160,190,120,145],100)==[0,60,90,120,145]
