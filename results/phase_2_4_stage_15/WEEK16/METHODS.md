@@ -263,3 +263,11 @@ How many dimensions help predict a paired recording or a second set of measureme
 Select canonical dimensions in inner folds and score held groups. Gains are Gaussian log-score differences in nats per response coordinate. Intervals use 2,000 paired resamples of actors, speakers or connected groups. Rank entries list distinct values in ascending order. The common ranks were available in every fold. The extra controls count overshoots by more than two and recovery within two dimensions across 200 panels. The [original method screen](W16-SPEECH-2-cal.md) and all exclusions still apply. No independent pair of valence and arousal measurements supports the second baseline. Prediction across views does not identify a discrete state, a particular need or a universal rank.
 
 [Report and table](../../../docs/exchange/r48/W16-SPEECH-2.md) · [Receipt](SPEECH-2.json)
+
+### S15-W16-WASH-2b
+
+Do changes in hormone levels accompany changes in the same person’s ratings? The row predicts a mean within-person progesterone correlation inside ±.06 for face and disgust ratings. The sheet’s summary gives a narrower ±.05. Report the interval and its larger absolute endpoint without treating either threshold as evidence of equivalence.
+
+The [analysis plan](../../design/stage-15/week16/WASH_2B.md) averages available ratings by date within each task and separately by its original codes. Standardize both measures within person. Compare the equal-person mean correlation with a random slope fitted by restricted maximum likelihood. Intervals use 2,000 whole-person draws. A sensitivity check excludes two-date contributors. Control intervals show the middle 95% of 200 synthetic panels per diagnostic, matching covariance or adding errors correlated at −.10. The sign follows the original rating codes. Both session shuffles exceeded their false-call allowance. Concurrent ratings and hormone assays cannot establish a causal effect, a behavioral mechanism or equivalence.
+
+[Report and table](../../../docs/exchange/r48/W16-WASH-2b.md) · [Receipt](WASH-2b.json)

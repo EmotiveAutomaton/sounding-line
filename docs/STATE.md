@@ -1,5 +1,11 @@
 # STATE: the agent's operational file
 
+## December 23 Pacific · Week 16
+
+The [repeated visit study](exchange/r48/W16-WASH-2b.md) completed block `1798013343804951400` at 00:09:17 Pacific. All 36 checkpoints replayed. A second calculation matched contributor and date counts, the personal correlation means, the three-date sensitivity and the random slope estimates. Both failed session controls still apply. The report distinguishes the .06 band in the registered row from .05 in the summary. There is no equivalence decision.
+
+The [return](exchange/WEEK16_RETURN.md) now has 34 local reports for 49 units. All 42 attempts account for 22,973.203125 CPU seconds. No worker or lease remains from this block. Five companions still need implementation. Continue the [CANDOR source and release checks](design/stage-15/week16/SPEECH_CANDOR.md) and the independent companion builds before promotions and reserve. Remote confirmation remains outstanding.
+
 ## December 22 Pacific · Week 16
 
 The [new commission](design/stage-15/week16/DESIGN.md) started at 00:35:43 UTC on December 23. [The live return](exchange/WEEK16_RETURN.md) separates local verification from publication and includes all eight conditional entries. Five Gear 2 CPU slots share the workstation with other projects. There is no closing time, stop ladder or CPU ceiling. Keep the six positions in Holm even where support fails. No empirical lead opens during the calibration wave.

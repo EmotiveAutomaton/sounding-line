@@ -110843,4 +110843,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The centered projection passed the added controls. Report only supported directions. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure covers acoustic and rating measurements. Film raters connect the entire panel. Nested regression, energy, temporal and rater models failed controls. Art and ToMpathy should not assign a psychological label to a fitted dimension. No independent pair of valence and arousal measurements supports the second baseline. Prediction across views does not identify a discrete state, a particular need or a universal rank.
 
 SPEECH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-2.md).
+
+### S15-W16-WASH-2b
+
+Do changes in hormone levels accompany changes in the same person’s ratings? The row predicts a mean within-person progesterone correlation inside ±.06 for face and disgust ratings. The sheet’s summary gives a narrower ±.05. Report the interval and its larger absolute endpoint without treating either threshold as evidence of equivalence.
+
+**Method.** The [analysis plan](../../design/stage-15/week16/WASH_2B.md) averages available ratings by date within each task and separately by its original codes. Standardize both measures within person. Compare the equal-person mean correlation with a random slope fitted by restricted maximum likelihood. Intervals use 2,000 whole-person draws. A sensitivity check excludes two-date contributors. Control intervals show the middle 95% of 200 synthetic panels per diagnostic, matching covariance or adding errors correlated at −.10. The sign follows the original rating codes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| face · pooled · progesterone · mean personal r | -0.0420446 [-0.0965581, 0.0126116] | 363 people |
+| face · pooled · progesterone · larger absolute endpoint of r | 0.0965581 | 363 people |
+| face · pooled · progesterone · random slope | -0.0315934 [-0.0786291, 0.0148561] | 363 people |
+| face · pooled · progesterone · mean personal r with at least three dates | -0.0322699 [-0.0820972, 0.0207779] | 349 people |
+
+Description. Both [session shuffles](W16-WASH-2-cal.md) exceeded the allowance. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Art and ToMpathy cannot infer an endocrine mechanism or a person’s motives from these ratings. Both session shuffles exceeded their false-call allowance. Concurrent ratings and hormone assays cannot establish a causal effect, a behavioral mechanism or equivalence.
+
+WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-2b.md).
 <!-- End Week 16 evidence -->

@@ -28809,5 +28809,22 @@
     "class": "P",
     "record": "results/phase_2_4_stage_15/WEEK16/SPEECH-2.json",
     "headline": "Acted speech, Kids · gain over rank two"
+  },
+  "W16-WASH-2b": {
+    "week": 16,
+    "question": "Do changes in hormone levels accompany changes in the same person’s ratings?",
+    "short": "Do hormone levels and ratings vary together across visits?",
+    "prediction": "The row predicts a mean within-person progesterone correlation inside ±.06 for face and disgust ratings. The sheet’s summary gives a narrower ±.05. Report the interval and its larger absolute endpoint without treating either threshold as evidence of equivalence.",
+    "source": "Jones and colleagues, [face preferences](https://osf.io/9b4y7/) under CC BY 4.0 and [disgust ratings](https://osf.io/93n2d/) for local tests only. No licence stated for the latter.",
+    "sample": "The face inventory has 598 people across 3,842 dates and the disgust inventory has 375 across 2,276. They may overlap. Analyze each separately. Use only visits explicitly coded zero for pill use. Each comparison requires at least two paired dates and variation in both measures. Size counts people. Observations count person-dates.",
+    "method": "The [analysis plan](../../design/stage-15/week16/WASH_2B.md) averages available ratings by date within each task and separately by its original codes. Standardize both measures within person. Compare the equal-person mean correlation with a random slope fitted by restricted maximum likelihood. Intervals use 2,000 whole-person draws. A sensitivity check excludes two-date contributors. Control intervals show the middle 95% of 200 synthetic panels per diagnostic, matching covariance or adding errors correlated at −.10. The sign follows the original rating codes.",
+    "verdict": "description",
+    "basis": "Both [session shuffles](W16-WASH-2-cal.md) exceeded the allowance. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Art and ToMpathy cannot infer an endocrine mechanism or a person’s motives from these ratings.",
+    "limit": "Both session shuffles exceeded their false-call allowance. Concurrent ratings and hormone assays cannot establish a causal effect, a behavioral mechanism or equivalence.",
+    "status": "Aggregate release",
+    "withheld": "No person, visit key, individual assay, rating or prediction is released.",
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK16/WASH-2b.json",
+    "headline": "face · pooled · progesterone · mean personal r"
   }
 }

@@ -1079,3 +1079,66 @@ def test_candor_components_precede_repeat_filter():
     for bad in (frame.iloc[:-1],frame.assign(partner_id='a'),pd.concat([frame,frame])):
         with pytest.raises(ValueError):
             c.split(bad)
+
+
+def test_wash2b_centered_profile_resampling():
+    from runners.drive.cards import week16_wash_2b as m
+    k=np.array([4,2,3,5,2,4,7,3]*2)
+    r=np.random.default_rng(8).uniform(-.8,.8,len(k))
+    estimate,slope=m.profile(m.combine(k,r[None]),.35)
+    np.testing.assert_allclose([estimate[0],slope[0]],m.direct(k,r,.35),rtol=1e-10)
+    weights=np.array([[1]*16,[2,0]*8])
+    actual=m.slope(k,r,weights)
+    for result,draw in zip(actual,weights):
+        ref=m.slope(np.repeat(k,draw),np.repeat(r,draw)[None,:])
+        np.testing.assert_allclose(result,ref[0],atol=1e-7)
+    assert m.fixture('WASH-2b')['oracle']
+
+
+def test_wash2b_days_are_exposures():
+    import pandas as pd
+    from runners.drive.cards import week16_wash_2b as m
+    t=pd.DataFrame(dict(oc_id=[1]*6,date=[1,1,2,2,3,3],block=[1]*6,
+                        pill=[0,0,1,1,np.nan,np.nan],assay=[2,2,3,3,1,1],
+                        manip=['a','b']*3,rating=[1,5,1,2,1,2]))
+    out=m.days(t,['assay'])
+    assert len(out)==1 and out.loc[(1,1),'pooled']==3
+    for x in (4.,np.nan):
+        with pytest.raises(ValueError,match='Conflicting visit'):
+            m.days(t.assign(assay=[2,x,3,3,1,1]),['assay'])
+
+
+def test_wash2b_person_floor_and_controls():
+    import pandas as pd
+    from runners.drive.cards import week16_wash_2b as m
+    rng=np.random.default_rng(5)
+    idx=pd.MultiIndex.from_product([range(24),range(4)])
+    x,y=rng.normal(size=(2,len(idx)))
+    v=pd.DataFrame(dict(x=x,y=y+.6*x),index=idx)
+    assert m.contrast(v.iloc[:40],'x','y','fixture')==dict(held=True)
+    result=m.contrast(v,'x','y','fixture')
+    assert result['people']==result['three']['people']==24 and result['dates']==96
+    assert set(result['controls'])=={'gaussian','noise'}
+    assert result['correlation'][0]>0 and result['slope'][0]>0
+    assert 'three' not in m.contrast(v.iloc[:-2],'x','y','fixture')
+
+
+def test_wash2b_projection_rejects_extra_fields_small_complements_and_reversal():
+    from runners.drive.cards import week16_wash_2b as m
+    pair=dict(correlation=[.1,-.1,.2],slope=[.05,-.2,.3])
+    diag=dict(gaussian=pair,noise=pair)
+    subset=dict(people=11,dates=33,correlation=[.15,-.05,.25])
+    rows=[dict(source=src,target=target,assay=h,people=22,dates=55,three=subset,controls=diag,**pair)
+          for src,v in m.LAYOUT.items() for target in ('pooled',*v[-1]) for h in m.ASSAYS]
+    raw=dict(rows=rows,qualified=False,retain=False,sample=2000)
+    table=output.wash2b_projection(raw)
+    assert len(table)==261 and sum(x['reading']=='control' for x in table)==144
+    assert len({x['quantity'] for x in table})==len(table)
+    assert sum('absolute endpoint' in x['quantity'] and x['estimate']==.2 for x in table)==9
+    for edit in (dict(private='never'),dict(people=10),dict(three=dict(subset,people=12,dates=35)),
+                 dict(three=dict(subset,people=10)),dict(correlation=[np.nan,0,.2]),dict(controls={})):
+        with pytest.raises(ValueError):
+            output.wash2b_projection(dict(raw,rows=[dict(rows[0],**edit),*rows[1:]]))
+    for altered in (dict(raw,qualified=True),dict(raw,retain=True),dict(raw,rows=rows[:-1])):
+        with pytest.raises(ValueError):
+            output.wash2b_projection(altered)

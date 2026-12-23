@@ -496,6 +496,96 @@ def register_anxiety(rec):
              protocol=filehash(w.DESIGN/'SPEECH_3_DESCRIPTION.md')))
 
 
+def wash2b_projection(raw):
+    """Construct release labels only from a fixed inventory."""
+    import math
+    from runners.drive.cards import week16_wash_2b as card
+    require(raw['sample']==2000 and raw['qualified'] is False and raw['retain'] is False,
+            'Session failure remains binding')
+    grid=[(src,target,assay) for src,layout in card.LAYOUT.items()
+          for target in ('pooled',*layout[-1]) for assay in card.ASSAYS]
+    require(len(raw['rows'])==len(grid)==36,'Incorrect assay coverage')
+    estimates=[]
+    controls=[]
+    def check(data,minimum):
+        n,v=data['people'],data['dates']
+        require(type(n)==type(v)==int and 11<=n<=max_people and minimum*n<=v<=max_dates,
+                'Check participant or visit support')
+        return n,v
+    def interval(entry):
+        x,l,h=entry
+        require(all(type(v) in (int,float) and math.isfinite(v) and abs(v)<=1+1e-9
+                    for v in (x,l,h)) and l<=h,'Invalid standardized interval')
+        return x,l,h
+    keys={'source','target','assay'}
+    names={'correlation':'mean personal r','slope':'random slope'}
+    rivals={'gaussian':'matched Gaussian','noise':'correlated error'}
+    for row,(src,target,assay) in zip(raw['rows'],grid,strict=True):
+        require((row['source'],row['target'],row['assay'])==(src,target,assay),'Wrong assay order')
+        if row.get('held') is True:
+            require(set(row)==keys|{'held'},'Unexpected value in a withheld cell')
+            continue
+        max_people,max_dates=card.LAYOUT[src][:2]
+        n,v=check(row,2)
+        fields=keys|{'people','dates','controls',*names}
+        require(set(row) in (fields,fields|{'three'}) and set(row['controls'])==set(rivals),
+                'Unexpected assay fields')
+        prefix=' · '.join((src,target,assay))+' · '
+        for metric,label in names.items():
+            x,l,h=interval(row[metric])
+            estimates.append(field(prefix+label,x,n,l,h,obs=v))
+            if assay=='progesterone' and metric=='correlation':
+                estimates.append(field(prefix+'larger absolute endpoint of r',max(abs(l),abs(h)),n,obs=v))
+        if 'three' in row:
+            data=row['three']
+            require(set(data)=={'people','dates','correlation'},'Unexpected sensitivity fields')
+            n3,v3=check(data,3)
+            require((n3==n or n-n3>=11) and v-v3==2*(n-n3),'Check complementary support')
+            x,l,h=interval(data['correlation'])
+            estimates.append(field(prefix+'mean personal r with at least three dates',x,n3,l,h,obs=v3))
+        for control,desc in rivals.items():
+            data=row['controls'][control]
+            require(set(data)==set(names),'Incomplete diagnostic')
+            for metric,label in names.items():
+                x,l,h=interval(data[metric])
+                controls.append(field(prefix+desc+' · '+label,x,n,l,h,kind='control',obs=v))
+    return estimates+controls
+
+
+def register_wash_2b(rec):
+    rows=wash2b_projection(rec['data'])
+    bank=verified('WASH-2-cal')
+    failed={r['arm'] for r in bank['data']['rows'] if r['arm'] in ('face sessions','disgust sessions')
+            and r['panels']==200 and r['limit']==10 and r['calls']>10}
+    require(len(failed)==2 and bank['data']['qualified'] is False,'Check session calibration')
+    spec=dict(week=16,question='Do changes in hormone levels accompany changes in the same person’s ratings?',
+        short='Do hormone levels and ratings vary together across visits?',
+        prediction='The row predicts a mean within-person progesterone correlation inside ±.06 for face and disgust '
+                   'ratings. The sheet’s summary gives a narrower ±.05. Report the interval and its larger absolute '
+                   'endpoint without treating either threshold as evidence of equivalence.',
+        source='Jones and colleagues, [face preferences](https://osf.io/9b4y7/) under CC BY 4.0 and '
+               '[disgust ratings](https://osf.io/93n2d/) for local tests only. No licence stated for the latter.',
+        sample='The face inventory has 598 people across 3,842 dates and the disgust inventory has 375 across 2,276. '
+               'They may overlap. Analyze each separately. Use only visits explicitly coded zero for pill use. '
+               'Each comparison requires at least two paired dates and variation in both measures. '
+               'Size counts people. Observations count person-dates.',
+        method='The [analysis plan](../../design/stage-15/week16/WASH_2B.md) averages available ratings by date '
+               'within each task and separately by its original codes. Standardize both measures within person. '
+               'Compare the equal-person mean correlation with a random slope fitted by restricted maximum likelihood. '
+               'Intervals use 2,000 whole-person draws. A sensitivity check excludes two-date contributors. '
+               'Control intervals show the middle 95% of 200 synthetic panels per diagnostic, matching covariance '
+               'or adding errors correlated at −.10. The sign follows the original rating codes.',
+        verdict='description',basis='Both [session shuffles](W16-WASH-2-cal.md) exceeded the allowance. '
+               'Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Art and ToMpathy cannot infer an endocrine mechanism '
+               'or a person’s motives from these ratings.',
+        limit=rec['data']['limit'],status='Aggregate release',
+        withheld='No person, visit key, individual assay, rating or prediction is released.')
+    spec['class']='P'
+    week16_pairs.save_projection('WASH-2b',rec,spec,rows,'description',
+        dict(holm=verified(w.HOLM)['terminal_sha256'],bank=bank['terminal_sha256'],
+             protocol=filehash(w.DESIGN/'WASH_2B.md')))
+
+
 def coverage_status(u,status,successful,reports):
     """Keep the checker's own action visible while the lead awaits paired filing."""
     if u in reports:
@@ -566,6 +656,8 @@ def build(file=False):
             register_speech_rank(verified('SPEECH-2'))
         if 'SPEECH-3' in successful:
             register_anxiety(verified('SPEECH-3'))
+        if 'WASH-2b' in successful:
+            register_wash_2b(verified('WASH-2b'))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -620,6 +712,10 @@ def build(file=False):
         lines+=['','## Anxiety ratings','',
                 'The [diary design](../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) uses only shared questions to compare settings. '
                 'The task questions have no social counterpart. The failed component screen remains binding.']
+    if 'WASH-2b' in reports:
+        lines+=['','## Hormones and repeated ratings','',
+                'The [visit comparison](../design/stage-15/week16/WASH_2B.md) counts a sample once per person and date. '
+                'Both session controls failed. The bounds describe these two sources and cannot establish equivalence.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '

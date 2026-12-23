@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 33 of 49 units have verified local terminals (67.3%). 33 reports are on disk. Remote verification is tracked separately.
+The work list is open. 34 of 49 units have verified local terminals (69.4%). 34 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -30,6 +30,10 @@ The [cross-view comparison](../design/stage-15/week16/SPEECH_2_RANK.md) keeps ac
 ## Anxiety ratings
 
 The [diary design](../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) uses only shared questions to compare settings. The task questions have no social counterpart. The failed component screen remains binding.
+
+## Hormones and repeated ratings
+
+The [visit comparison](../design/stage-15/week16/WASH_2B.md) counts a sample once per person and date. Both session controls failed. The bounds describe these two sources and cannot establish equivalence.
 
 ## Source checks
 
@@ -70,6 +74,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 - [W16-WASH-1-cal](r48/W16-WASH-1-cal.md) · Keep patient schedules and item scales, assign stable states synthetically and fit time-of-day cubic splines with a prior-beep lag. Test the paired standardized difference over whole patients.
 - [W16-WASH-2-cal](r48/W16-WASH-2-cal.md) · Permute film labels within the normalization strata, permute session-level hormone blocks within women and simulate stationary autocorrelation over five periods. Resample whole participants for the film interaction.
 - [W16-WASH-2a](r48/W16-WASH-2a.md) · Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws.
+- [W16-WASH-2b](r48/W16-WASH-2b.md) · The [analysis plan](../../design/stage-15/week16/WASH_2B.md) averages available ratings by date within each task and separately by its original codes. Standardize both measures within person. Compare the equal-person mean correlation with a random slope fitted by restricted maximum likelihood. Intervals use 2,000 whole-person draws. A sensitivity check excludes two-date contributors. Control intervals show the middle 95% of 200 synthetic panels per diagnostic, matching covariance or adding errors correlated at −.10. The sign follows the original rating codes.
 - [W16-WASH-3-cal](r48/W16-WASH-3-cal.md) · The HCP task inventory has no cortical surface or label file. Use the volumetric branch with Schaefer parcels and the public CANlab reward, fear and social maps. Fit a nonnegative mixture of Gaussian variogram ranges. Compare 1,000 surrogate field correlations with a naive parcel shuffle.
 - [W16-WASH-bind](r48/W16-WASH-bind.md) · Use only stable states from the clinical codebook. Verify the film condition against the SPSS labels and source syntax. Require all six assays for the interaction.
 
@@ -109,7 +114,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-SPEECH-2 | SPEECH | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-3 | SPEECH | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-candor | SPEECH | build and qualify | — | Sounding Line |
-| W16-WASH-2b | WASH | build and qualify | — | Sounding Line |
+| W16-WASH-2b | WASH | filed locally, publication pending | — | Sounding Line |
 | W16-WASH-2c | WASH | build and qualify | — | Sounding Line |
 | W16-WASH-3 | WASH | build and qualify | — | Sounding Line |
 | W16-PERSON-0076 | PERSON | filed locally, publication pending | — | Sounding Line |
