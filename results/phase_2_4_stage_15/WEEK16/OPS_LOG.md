@@ -29,6 +29,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-ROOM-1 | 1.7812 | Complete |
 | W16-ROOM-1-cal | 10.9844 | Complete |
 | W16-ROOM-bind | 1.4844 | Complete |
+| W16-ROOM-meetings | 15.0156 | Complete |
 | W16-SPEECH-1 | 7.7500 | Complete |
 | W16-SPEECH-2 | 19.2656 | Failed |
 | W16-SPEECH-2-cal | 589.3125 | Complete |
@@ -49,7 +50,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-WASH-3-cal | 6.5000 | Complete |
 | W16-WASH-bind | 4.2500 | Complete |
 
-Execution CPU seconds total 23025.0781. Supervision and verification CPU seconds total 346.6562.
+Execution CPU seconds total 23040.0938. Supervision and verification CPU seconds total 379.4688.
 
 The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.
 

@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 36 of 49 units have verified local terminals (73.5%). 36 reports are on disk. Remote verification is tracked separately.
+The work list is open. 37 of 49 units have verified local terminals (75.5%). 37 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -43,6 +43,10 @@ The [clock and support audit](../design/stage-15/week16/WASH_2C.md) keeps missed
 
 The [atlas audit](../design/stage-15/week16/WASH_3.md) used public volumes. The independent reconstruction checked each eligible correlation and its spatial reference band. Failed field controls remain withheld. No private task measurements enter this comparison.
 
+## Meeting participation
+
+The [meeting comparison](../design/stage-15/week16/ROOM_MEETINGS.md) excludes tied starts from turn ordering. Repeated speakers link the ICSI meetings. The survival exercise supplies six four-person rooms. The speaker sequence cannot recover private agreement.
+
 ## Source checks
 
 See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. The conditional count includes only complete verified dependencies. [ConvoKit](https://convokit.cornell.edu/documentation/deli.html) describes a tracker that updates with submissions and mentions.
@@ -71,6 +75,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 - [W16-ROOM-1](r48/W16-ROOM-1.md) · Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-ROOM-1-cal](r48/W16-ROOM-1-cal.md) · Five whole-room folds per panel. Keep the direct dyad fixed and permute third-party stances inside rooms of equal size across the null panel. Compare held binary final decisions by paired log score.
 - [W16-ROOM-bind](r48/W16-ROOM-bind.md) · Count submitted choices and documented baseline records separately. A tracker that incorporates later messages cannot serve as a private prior.
+- [W16-ROOM-meetings](r48/W16-ROOM-meetings.md) · [Meeting design](../../design/stage-15/week16/ROOM_MEETINGS.md). Compare entry after elicitation versus information or suggestion in AMI, question versus statement in ICSI, and proposal versus no decision label in GAP. Tied starts cannot determine who spoke next. Diversity is normalized Simpson diversity. Changes run from halfway to three quarters. Intervals use 2,000 whole-room draws or whole linked sets for AMI. GAP slopes use 2,000 paired room residual draws. Lower AGS means closer agreement with the expert ranking.
 - [W16-SPEECH-1](r48/W16-SPEECH-1.md) · Reconstruct connected components and the planted recovery screen before any empirical acoustic comparison. [Null and recovery counts](W16-SPEECH-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-SPEECH-2](r48/W16-SPEECH-2.md) · Select canonical dimensions in inner folds and score held groups. Gains are Gaussian log-score differences in nats per response coordinate. Intervals use 2,000 paired resamples of actors, speakers or connected groups. Rank entries list distinct values in ascending order. The common ranks were available in every fold. The extra controls count overshoots by more than two and recovery within two dimensions across 200 panels. The [original method screen](W16-SPEECH-2-cal.md) and all exclusions still apply.
 - [W16-SPEECH-2-cal](r48/W16-SPEECH-2-cal.md) · Test ten candidate ranks on whole sequences. For each planted count compare smooth Gaussian, autoregressive and correlated-error clouds with matched latent covariance. Select the smallest rank within one sequence standard error of the best held loss. Score discrete claims separately from rank overshoots.
@@ -129,7 +134,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-WASH-3 | WASH | filed locally, publication pending | — | Sounding Line |
 | W16-PERSON-0076 | PERSON | filed locally, publication pending | — | Sounding Line |
 | W16-PERSON-seamless | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-ROOM-meetings | ROOM | build and qualify | — | Sounding Line |
+| W16-ROOM-meetings | ROOM | filed locally, publication pending | — | Sounding Line |
 | W16-REPAIR-1 | REPAIR | build and qualify | — | Sounding Line |
 | W16-WASH-urai | WASH | pending SPEECH-candor | — | Sounding Line |
 | W16-REPAIR-cheng | REPAIR | pending SPEECH-candor | — | Sounding Line |

@@ -110900,4 +110900,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The [original screen](W16-WASH-3-cal.md) passed. The finer controls held 5 fields. A [second implementation](../../../tools/week16_spatial_check.py) verified all 71 correlations, bands and tails. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure is limited to aggregate maps. Art and ToMpathy cannot assign a transmitter to a feeling from these data. Different cohorts provide these group maps, so overlap cannot establish transmitter release, a subcortical effect or a causal mechanism.
 
 WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-3.md).
+
+### S15-W16-ROOM-meetings
+
+Does someone outside the last speaking pair enter after a question or proposal? Entry should increase after questions or proposals. More balanced early participation may accompany higher Group_Sat and lower AGS in the survival exercise.
+
+**Method.** [Meeting design](../../design/stage-15/week16/ROOM_MEETINGS.md). Compare entry after elicitation versus information or suggestion in AMI, question versus statement in ICSI, and proposal versus no decision label in GAP. Tied starts cannot determine who spoke next. Diversity is normalized Simpson diversity. Changes run from halfway to three quarters. Intervals use 2,000 whole-room draws or whole linked sets for AMI. GAP slopes use 2,000 paired room residual draws. Lower AGS means closer agreement with the expert ranking.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| AMI · paired entry difference | 0.0425502 [0.0194503, 0.0657096] | 138 rooms |
+| ICSI · paired entry difference | 0.0329336 [0.0122237, 0.0531839] | 74 rooms |
+| GAP · paired entry difference | -0.0395601 [-0.171598, 0.0679755] | 6 rooms |
+| AMI · entry after focal mark | 0.399016 [0.37525, 0.421154] | 138 rooms |
+
+Description. An independent reconstruction matched the entry fractions, diversity, GAP slopes and all-permutation tails. The [original screen](W16-ROOM-1-cal.md) covers a different prediction task. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers observable turns. Art and ToMpathy cannot infer private agreement from a silent turn. The next act need not answer the prior speaker, repeated speakers connect all eligible ICSI meetings and only six four-person GAP meetings support the outcome slopes.
+
+ROOM · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-ROOM-meetings.md).
 <!-- End Week 16 evidence -->

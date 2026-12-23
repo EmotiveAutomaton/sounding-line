@@ -287,3 +287,11 @@ Do cortical receptor maps align with predicted functional maps? Positive differe
 [Public volume comparison](../../design/stage-15/week16/WASH_3.md). Each Pearson correlation is followed by the central 95% band under 1,000 unrelated spatially matched fields. This is a null reference, not uncertainty across people. Each field passed through 200 simulated tests. More than twelve false calls withholds that field. The paired contrasts correlate differences of standardized profiles. The table includes two-sided tails without multiplicity adjustment. Different cohorts provide these group maps, so overlap cannot establish transmitter release, a subcortical effect or a causal mechanism.
 
 [Report and table](../../../docs/exchange/r48/W16-WASH-3.md) · [Receipt](WASH-3.json)
+
+### S15-W16-ROOM-meetings
+
+Does someone outside the last speaking pair enter after a question or proposal? Entry should increase after questions or proposals. More balanced early participation may accompany higher Group_Sat and lower AGS in the survival exercise.
+
+[Meeting design](../../design/stage-15/week16/ROOM_MEETINGS.md). Compare entry after elicitation versus information or suggestion in AMI, question versus statement in ICSI, and proposal versus no decision label in GAP. Tied starts cannot determine who spoke next. Diversity is normalized Simpson diversity. Changes run from halfway to three quarters. Intervals use 2,000 whole-room draws or whole linked sets for AMI. GAP slopes use 2,000 paired room residual draws. Lower AGS means closer agreement with the expert ranking. The next act need not answer the prior speaker, repeated speakers connect all eligible ICSI meetings and only six four-person GAP meetings support the outcome slopes.
+
+[Report and table](../../../docs/exchange/r48/W16-ROOM-meetings.md) · [Receipt](ROOM-meetings.json)

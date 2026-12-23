@@ -1,0 +1,438 @@
+{
+  "scope": "description",
+  "completed": "2026-12-23T09:23:05.184695+00:00",
+  "terminal_sha256": "a2a551290141d26326fcc47c20038321432abce9f9cdd06e75ca0e2df3b858b8",
+  "review": "a51f499feee10f9a78072f899a328669bf763732d9399950b5a6955588cff6e5",
+  "cpu_seconds": 15.015625,
+  "protocol": "555b490b95d3555229afc57641f8217e173480a632911a8e7020d85b4001cf5f",
+  "holm": "a36a49c484c7876758f5231096fefb4db316e93df8843c1247816935c63ee47e",
+  "bank": "63eb264362086421585f7443112e03dbc8036e736d40932b12fafd98400b9e6e",
+  "independent": [
+    "AMI",
+    "ICSI",
+    "GAP"
+  ],
+  "aggregate": [
+    {
+      "quantity": "AMI · paired entry difference",
+      "estimate": 0.04255020371966851,
+      "lower": 0.01945026737428248,
+      "upper": 0.06570955463637071,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ICSI · paired entry difference",
+      "estimate": 0.032933566565036446,
+      "lower": 0.012223746683873037,
+      "upper": 0.05318394773930182,
+      "size": 74,
+      "unit": "rooms",
+      "observations": 52,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · paired entry difference",
+      "estimate": -0.039560082539021886,
+      "lower": -0.17159799073373924,
+      "upper": 0.06797546696571766,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · entry after focal mark",
+      "estimate": 0.39901562773111765,
+      "lower": 0.3752501813468972,
+      "upper": 0.42115381695771065,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · entry after comparator",
+      "estimate": 0.35646542401144893,
+      "lower": 0.34294691298075686,
+      "upper": 0.37033859789309403,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · midpoint diversity",
+      "estimate": 0.9474408999446285,
+      "lower": 0.9378002530401658,
+      "upper": 0.9560278849220658,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · three-quarter diversity",
+      "estimate": 0.95800355571868,
+      "lower": 0.951115540657623,
+      "upper": 0.9646596758274046,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · diversity change",
+      "estimate": 0.010562655774051872,
+      "lower": 0.005988829579112599,
+      "upper": 0.01590429816822702,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · entry after focal mark · shared-speaker resampling",
+      "estimate": 0.39901562773111765,
+      "lower": 0.37637124041750564,
+      "upper": 0.42206527158942236,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · entry after comparator · shared-speaker resampling",
+      "estimate": 0.35646542401144893,
+      "lower": 0.3361773160839805,
+      "upper": 0.37708249386443465,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · paired entry difference · shared-speaker resampling",
+      "estimate": 0.04255020371966851,
+      "lower": 0.020656418757145502,
+      "upper": 0.06610909736671171,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · midpoint diversity · shared-speaker resampling",
+      "estimate": 0.9474408999446285,
+      "lower": 0.9374100831056614,
+      "upper": 0.9571480296969922,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · three-quarter diversity · shared-speaker resampling",
+      "estimate": 0.95800355571868,
+      "lower": 0.9501911098081924,
+      "upper": 0.9655557705109123,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · diversity change · shared-speaker resampling",
+      "estimate": 0.010562655774051872,
+      "lower": 0.005601428061573069,
+      "upper": 0.016343066870670393,
+      "size": 138,
+      "unit": "rooms",
+      "observations": 140,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "AMI · distinct people",
+      "estimate": 140,
+      "lower": "",
+      "upper": "",
+      "size": 138,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "AMI · linked components",
+      "estimate": 35,
+      "lower": "",
+      "upper": "",
+      "size": 138,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "AMI · focal windows",
+      "estimate": 4008,
+      "lower": "",
+      "upper": "",
+      "size": 138,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "AMI · comparison windows",
+      "estimate": 18875,
+      "lower": "",
+      "upper": "",
+      "size": 138,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "ICSI · entry after focal mark",
+      "estimate": 0.28506115575596724,
+      "lower": 0.2505599128946208,
+      "upper": 0.32108325545982475,
+      "size": 74,
+      "unit": "rooms",
+      "observations": 52,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ICSI · entry after comparator",
+      "estimate": 0.2521275891909308,
+      "lower": 0.22452236569395312,
+      "upper": 0.27999320305758063,
+      "size": 74,
+      "unit": "rooms",
+      "observations": 52,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ICSI · midpoint diversity",
+      "estimate": 0.8671898775927592,
+      "lower": 0.8478010776480821,
+      "upper": 0.885279603908233,
+      "size": 74,
+      "unit": "rooms",
+      "observations": 52,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ICSI · three-quarter diversity",
+      "estimate": 0.8807868379969055,
+      "lower": 0.8629171217877335,
+      "upper": 0.8976644130549472,
+      "size": 74,
+      "unit": "rooms",
+      "observations": 52,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ICSI · diversity change",
+      "estimate": 0.013596960404145774,
+      "lower": 0.007450878583791173,
+      "upper": 0.019686387535392525,
+      "size": 74,
+      "unit": "rooms",
+      "observations": 52,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ICSI · distinct people",
+      "estimate": 52,
+      "lower": "",
+      "upper": "",
+      "size": 74,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "ICSI · linked components",
+      "estimate": 1,
+      "lower": "",
+      "upper": "",
+      "size": 74,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "ICSI · focal windows",
+      "estimate": 1926,
+      "lower": "",
+      "upper": "",
+      "size": 74,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "ICSI · comparison windows",
+      "estimate": 35756,
+      "lower": "",
+      "upper": "",
+      "size": 74,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "GAP · entry after focal mark",
+      "estimate": 0.38088235294117645,
+      "lower": 0.2700643382352941,
+      "upper": 0.49546568627450976,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · entry after comparator",
+      "estimate": 0.4204424354801984,
+      "lower": 0.2962099607294594,
+      "upper": 0.5300938427336874,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · midpoint diversity",
+      "estimate": 0.9043546420427941,
+      "lower": 0.833189326428028,
+      "upper": 0.960921479529063,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · three-quarter diversity",
+      "estimate": 0.9013914514953761,
+      "lower": 0.823029078709706,
+      "upper": 0.9612818024283994,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · diversity change",
+      "estimate": -0.0029631905474179856,
+      "lower": -0.010882396505219494,
+      "upper": 0.0028283594708380746,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · distinct people",
+      "estimate": 24,
+      "lower": "",
+      "upper": "",
+      "size": 6,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "GAP · linked components",
+      "estimate": 6,
+      "lower": "",
+      "upper": "",
+      "size": 6,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "GAP · focal windows",
+      "estimate": 84,
+      "lower": "",
+      "upper": "",
+      "size": 6,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "GAP · comparison windows",
+      "estimate": 1165,
+      "lower": "",
+      "upper": "",
+      "size": 6,
+      "unit": "rooms",
+      "observations": "",
+      "reading": "support"
+    },
+    {
+      "quantity": "GAP · Group_Sat · mean",
+      "estimate": 4.183333333333334,
+      "lower": 3.883333333333333,
+      "upper": 4.5249999999999995,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · Group_Sat · slope per 0.1 higher midpoint diversity",
+      "estimate": 0.15891617477240466,
+      "lower": -0.21915143489278113,
+      "upper": 0.4909138838183289,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · Group_Sat · exact two-sided tail",
+      "estimate": 0.5708333333333333,
+      "lower": "",
+      "upper": "",
+      "size": 720,
+      "unit": "permutations",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "GAP · AGS · mean",
+      "estimate": 72.66666666666667,
+      "lower": 61.666666666666664,
+      "upper": 82.00833333333328,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · AGS · slope per 0.1 higher midpoint diversity",
+      "estimate": 4.9417166777645,
+      "lower": -6.190258838127967,
+      "upper": 18.669309198207916,
+      "size": 6,
+      "unit": "rooms",
+      "observations": 24,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "GAP · AGS · exact two-sided tail",
+      "estimate": 0.5416666666666666,
+      "lower": "",
+      "upper": "",
+      "size": 720,
+      "unit": "permutations",
+      "observations": "",
+      "reading": "control"
+    }
+  ],
+  "table_sha256": "82b6b183228367be7cf6909cdb2a1412c4fb3f7f60be5cc4928432e95729be7c"
+}

@@ -28860,5 +28860,22 @@
     "class": "P",
     "record": "results/phase_2_4_stage_15/WEEK16/WASH-3.json",
     "headline": "mean D1 and FDOPA minus MU · CANlab reward minus social interaction · r [spatial null]"
+  },
+  "W16-ROOM-meetings": {
+    "week": 16,
+    "question": "Does someone outside the last speaking pair enter after a question or proposal?",
+    "short": "Who speaks next after a question or proposal in a meeting?",
+    "prediction": "Entry should increase after questions or proposals. More balanced early participation may accompany higher Group_Sat and lower AGS in the survival exercise.",
+    "source": "[AMI](https://groups.inf.ed.ac.uk/ami/download/) and [ICSI](https://www.sri.com/wp-content/uploads/2021/12/the_icsi_meeting_recorder_dialog_act_mrda_corpus.pdf) manual annotations under CC BY 4.0. [GAP](https://www.convokit.cornell.edu/documentation/gap.html) under CC BY-NC 4.0.",
+    "sample": "Include at least four active participants and both kinds of event. AMI uses scenario meetings, ICSI the core edition once, and GAP all eligible task groups. Observations count distinct people, who may appear in multiple rooms. Support rows count eligible windows and speaker links.",
+    "method": "[Meeting design](../../design/stage-15/week16/ROOM_MEETINGS.md). Compare entry after elicitation versus information or suggestion in AMI, question versus statement in ICSI, and proposal versus no decision label in GAP. Tied starts cannot determine who spoke next. Diversity is normalized Simpson diversity. Changes run from halfway to three quarters. Intervals use 2,000 whole-room draws or whole linked sets for AMI. GAP slopes use 2,000 paired room residual draws. Lower AGS means closer agreement with the expert ranking.",
+    "verdict": "description",
+    "basis": "An independent reconstruction matched the entry fractions, diversity, GAP slopes and all-permutation tails. The [original screen](W16-ROOM-1-cal.md) covers a different prediction task. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers observable turns. Art and ToMpathy cannot infer private agreement from a silent turn.",
+    "limit": "The next act need not answer the prior speaker, repeated speakers connect all eligible ICSI meetings and only six four-person GAP meetings support the outcome slopes.",
+    "status": "Aggregate release",
+    "withheld": "A single connected component precludes an independent ICSI component interval. GAP has no repeated speakers across eligible rooms. Private starting choices would require a verified pre-discussion record. No quotations or individual outcomes are released.",
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK16/ROOM-meetings.json",
+    "headline": "AMI · paired entry difference"
   }
 }

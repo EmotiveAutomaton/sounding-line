@@ -773,6 +773,89 @@ def register_spatial(rec):
         independent=proof['source'],verified_correlations=n))
 
 
+def meeting_projection(raw):
+    import math
+    from runners.drive.cards import week16_room_meetings as card
+    require(set(raw)=={'rows','sample','retain','limit'} and raw['sample']==218
+            and raw['retain'] is False,'Meeting scope')
+    rows=[]
+    rest=[]
+    expected=[(138,140,35),(74,52,1),(6,24,6)]
+    for source,r,match in zip(card.SOURCES,raw['rows'],expected,strict=True):
+        keys={'rooms','people','components','source','windows','missed','measures'}
+        extra={'AMI':{'components_ci'},'GAP':{'task'},'ICSI':set()}
+        n=r['rooms']
+        require(r['source']==source and set(r)==keys|extra[source]
+                and (n,r['people'],r['components'])==match and r['people']>=11
+                and r['missed']==0 and len(r['windows'])==2 and
+                all(type(v)==int and v>=n for v in r['windows']),'Unverified room support')
+        def append(title,triple,destination,bounded=True):
+            require(len(triple)==3 and all(type(v)==float and math.isfinite(v) and
+                    (not bounded or abs(v)<=1+1e-10) for v in triple)
+                    and triple[1]<=triple[2],'Bad room interval')
+            destination.append(field(source+' · '+title,triple[0],n,*triple[1:],unit='rooms',obs=r['people']))
+        for key in ('measures','components_ci'):
+            if key not in r:
+                continue
+            for label,t in zip(card.METRICS,r[key],strict=True):
+                if key=='components_ci':
+                    append(label+' · shared-speaker resampling',t,rest)
+                else:
+                    append(label,t,rows if label=='paired entry difference' else rest)
+        for label,count in zip(['distinct people','linked components','focal windows','comparison windows'],
+                               [r['people'],r['components'],*r['windows']],strict=True):
+            rest.append(field(source+' · '+label,count,n,kind='support',unit='rooms'))
+        if source=='GAP':
+            task=r['task']
+            require(set(task)=={'means','slopes','exact'},'Missing GAP endpoint')
+            for name,avg,beta,p in zip(card.OUTCOMES,task['means'],task['slopes'],task['exact'],strict=True):
+                append(name+' · mean',avg,rest,False)
+                append(name+' · slope per 0.1 higher midpoint diversity',beta,rest,False)
+                require(type(p)==float and 0<p<=1 and abs(p*720-round(p*720))<1.e-9,'Permutation count')
+                rest.append(field('GAP · '+name+' · exact two-sided tail',p,720,unit='permutations',kind='control'))
+    return rows+rest
+
+
+def register_meetings(rec):
+    from runners.drive.cards import week16_room_meetings as card
+    proof=next((v for p in sorted((w.STATE/'overhead').glob('room-verification-*.json'))
+                if (v:=read(p))['terminal']==rec['terminal_sha256'] and v['verified']==list(card.SOURCES)),None)
+    bank=verified('ROOM-1-cal')
+    pins=read(w.STATE/'reviews'/read(w.completed('ROOM-meetings')/'RESERVATION.json')['review']['review'])['pins']
+    require(proof and bank['data']['qualified'] and filehash(card.PLAN)==pins[str(card.PLAN.resolve())]
+            and filehash(Path(card.__file__))==pins[str(Path(card.__file__).resolve())],'Meeting verification')
+    rows=meeting_projection(rec['data'])
+    spec=dict(week=16,question='Does someone outside the last speaking pair enter after a question or proposal?',
+        short='Who speaks next after a question or proposal in a meeting?',
+        prediction='Entry should increase after questions or proposals. More balanced early participation '
+                   'may accompany higher Group_Sat and lower AGS in the survival exercise.',
+        source='[AMI](https://groups.inf.ed.ac.uk/ami/download/) and '
+               '[ICSI](https://www.sri.com/wp-content/uploads/2021/12/the_icsi_meeting_recorder_dialog_act_mrda_corpus.pdf) '
+               'manual annotations under CC BY 4.0. [GAP](https://www.convokit.cornell.edu/documentation/gap.html) '
+               'under CC BY-NC 4.0.',
+        sample='Include at least four active participants and both kinds of event. AMI uses scenario meetings, '
+               'ICSI the core edition once, and GAP all eligible task groups. Observations count distinct '
+               'people, who may appear in multiple rooms. Support rows count eligible windows and speaker links.',
+        method='[Meeting design](../../design/stage-15/week16/ROOM_MEETINGS.md). Compare entry after '
+               'elicitation versus information or suggestion in AMI, question versus statement in ICSI, and '
+               'proposal versus no decision label in GAP. Tied starts cannot determine who spoke next. '
+               'Diversity is normalized Simpson diversity. Changes run from halfway to three quarters. '
+               'Intervals use 2,000 whole-room draws or whole linked sets for AMI. GAP slopes use 2,000 '
+               'paired room residual draws. Lower AGS means closer agreement with the expert ranking.',
+        verdict='description',basis='An independent reconstruction matched the entry fractions, diversity, '
+               'GAP slopes and all-permutation tails. The [original screen](W16-ROOM-1-cal.md) covers a different '
+               'prediction task. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers observable turns. '
+               'Art and ToMpathy cannot infer private agreement from a silent turn.',
+        limit='The next act need not answer the prior speaker, repeated speakers connect all eligible ICSI meetings '
+              'and only six four-person GAP meetings support the outcome slopes.',
+        status='Aggregate release',withheld='A single connected component precludes an independent ICSI component '
+               'interval. GAP has no repeated speakers across eligible rooms. Private starting choices would '
+               'require a verified pre-discussion record. No quotations or individual outcomes are released.')
+    spec['class']='P'
+    week16_pairs.save_projection('ROOM-meetings',rec,spec,rows,'description',dict(protocol=filehash(card.PLAN),
+        holm=verified(w.HOLM)['terminal_sha256'],bank=bank['terminal_sha256'],independent=proof['verified']))
+
+
 def candor_input_hold():
     """Reflect the last verified source check. New evidence always requires review."""
     path=w.STATE/'inspections'/'candor-input-status.json'
@@ -860,6 +943,8 @@ def build(file=False):
             register_wash_2c(verified('WASH-2c'))
         if 'WASH-3' in successful:
             register_spatial(verified('WASH-3'))
+        if 'ROOM-meetings' in successful:
+            register_meetings(verified('ROOM-meetings'))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -927,6 +1012,11 @@ def build(file=False):
                 'The [atlas audit](../design/stage-15/week16/WASH_3.md) used public volumes. '
                 'The independent reconstruction checked each eligible correlation and its spatial reference band. '
                 'Failed field controls remain withheld. No private task measurements enter this comparison.']
+    if 'ROOM-meetings' in reports:
+        lines+=['','## Meeting participation','',
+                'The [meeting comparison](../design/stage-15/week16/ROOM_MEETINGS.md) excludes tied starts '
+                'from turn ordering. Repeated speakers link the ICSI meetings. The survival exercise supplies '
+                'six four-person rooms. The speaker sequence cannot recover private agreement.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '
