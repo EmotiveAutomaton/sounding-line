@@ -9,12 +9,12 @@ quarantine failed checks, otherwise apply the prespecified false-call and sensit
 """
 import numpy as np
 import sys
-from . import week16_bank as b
+from . import week16_bank as b, week16_speech_resume as resume
 from .week15 import require
 
 
 def assemble(u,d,token,replay=False):
-    return b.run(u,d,token,replay,sys.modules[__name__])
+    return resume.run(u,d,token,replay,sys.modules[__name__])
 
 
 def fixture(u):
@@ -24,9 +24,7 @@ def fixture(u):
     return b.fixture()
 
 
-from pathlib import Path
 from scipy.special import ndtri
-from . import week16_tobit as t
 
 QUESTION='Can floor censoring and correlated reporting error produce a false extra component in anxiety reports?'
 METHOD='Generate smooth repeated diaries with a person intercept, a latent mood or fear driver and a four-fifths reporting floor. Compare the five-component model with each focal component removed in the same person folds. Count a false positive if either removal costs held log score and the paired lower bound clears zero.'
@@ -37,7 +35,7 @@ SENSITIVITY=None
 
 
 def inputs(u):
-    return [Path(t.__file__)]
+    return resume.inputs()
 
 
 def prepare():
@@ -78,7 +76,7 @@ def panel(i,n):
             for j,drop in enumerate((None,3,4)):
                 z=x if drop is None else np.delete(x,drop,axis=1)
                 first=np.r_[ndtri(.2),np.zeros(z.shape[1]-1),np.log(.65)]
-                scores[j,~train],_=t.fit_predict(z,pack,train,first)
+                scores[j,~train],_=resume.predict(z,pack,train,first)
         gains=scores[0]-scores[1:]
         est=[b.paired(v,np.arange(n),b.stream('anxiety','pair',i)) for v in gains]
         out[name]=dict(**b.observed(max(e['point'] for e in est),

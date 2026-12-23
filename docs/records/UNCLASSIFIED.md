@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3808 legacy records retained; 12 reviewed annotations; 3796 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3809 legacy records retained; 12 reviewed annotations; 3797 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2797,6 +2797,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-R4-SPOTLIGHT-writing-history](../../results/phase_2_4_stage_15/WEEK15/R4-SPOTLIGHT-writing-history.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L971) |
 | [S15-W16-BIND](../../results/phase_2_4_stage_15/WEEK16/BIND.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L3) |
 | [S15-W16-PERSON-1-cal](../../results/phase_2_4_stage_15/WEEK16/PERSON-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L67) |
+| [S15-W16-PERSON-2-cal](../../results/phase_2_4_stage_15/WEEK16/PERSON-2-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L115) |
 | [S15-W16-PERSON-bind](../../results/phase_2_4_stage_15/WEEK16/PERSON-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L27) |
 | [S15-W16-REPAIR-1-cal](../../results/phase_2_4_stage_15/WEEK16/REPAIR-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L99) |
 | [S15-W16-REPAIR-bind](../../results/phase_2_4_stage_15/WEEK16/REPAIR-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L43) |

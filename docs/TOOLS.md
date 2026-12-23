@@ -6,6 +6,8 @@ Run `python -m tools.week16_receipts EVENT_ID ...` to match the watcher's block 
 
 Four constructed checks passed. The opening 14 blocks and 16 terminal receipts reconciled to 14 distinct units. All 52 files matched the local revision. The prepublication revision failed the missing-file check as expected. Remote confirmation remains a separate step.
 
+**Week 16 speech calibration recovery.** The [recovery procedure](design/stage-15/week16/SPEECH_3_RECOVERY.md) reproduced the original line-search failure in one synthetic training fold. Central differences on the same objective passed both gradient checks. Eight constructed tests cover identity changes, optimizer failures, the entire 200-panel sequence and a changed retained checkpoint. The retry reproduced the three timing probes and continued past the failed panel. Only a completed bank can qualify the detector.
+
 **Week 13 · Conditional search audit.** The [numerical recovery check](../results/phase_2_4_stage_15/WEEK13/OPS_LOG.md) passed on invented masked choices with unequal weights. An analytic Newton step can finish a failed fit only under the original gradient tolerance. All 415 saved draws survived the review and byte comparison. This validates the repair procedure. The [return](exchange/WEEK13_RETURN.md) tracks the separate sensitivity test.
 
 **S15-W13-LOOK-resolution.** The [completed audit](exchange/r48/W13-LOOK-resolution.md) recovered a gain at the useful margin in 123 of 200 simulated sets. The minimum was 160. All three control groups stayed below the false-call limit. The comparison cannot exclude an advantage of .005 nats per decision. The [follow-up](design/stage-15/week13/LOOK_BRACKET.md) measures sensitivity at four larger gains under the same rule.

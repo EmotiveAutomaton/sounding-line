@@ -28486,5 +28486,22 @@
     "status": "Aggregate release",
     "withheld": "No human outcome contrast, private key or panel-level data is released.",
     "class": "P"
+  },
+  "W16-PERSON-2-cal": {
+    "week": 16,
+    "question": "Do latent level differences and unequal exposure manufacture apparent slope changes at a floor?",
+    "short": "Can floor censoring turn level shifts into apparent slope changes?",
+    "record": "results/phase_2_4_stage_15/WEEK16/PERSON-2-cal.json",
+    "prediction": "A null must stay within its false-call allowance. Test dose recovery where registered.",
+    "source": "[Calibration registration](../../design/stage-15/week16/CALIBRATION.md). Local controls only.",
+    "sample": "Each arm has its own complete panel set. Timing probes are excluded.",
+    "method": "Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person.",
+    "verdict": "calibration",
+    "basis": "The calibration cleared its registered screens. The first dose reaching the recovery mark was slope 25 percent. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy.",
+    "limit": "Recovery in generated diaries qualifies this instrument only. It does not show a human personality effect.",
+    "headline": "level detections",
+    "status": "Aggregate release",
+    "withheld": "No human outcome contrast, private key or panel-level data is released.",
+    "class": "P"
   }
 }

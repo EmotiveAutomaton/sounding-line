@@ -1,0 +1,7 @@
+# SPEECH-3 calibration recovery
+
+The first attempt stopped during synthetic panel 97, using zero-based numbering. Its three timing probes and 97 complete study panels form a consecutive, authenticated prefix. Preserve the failed receipt and its CPU charge. The local review pins the original source snapshot, prior review, accounting files, individual checkpoints and recovery manifest.
+
+One training fit in panel 97 reproduced an abnormal line-search exit twice. Only for a reproducible finite line-search failure, start the same bounded optimizer at the last training iterate and differentiate the same seven-node adaptive likelihood by central differences. Keep the bounds, iteration and line-search limits and convergence tolerances. Require solver success, a finite objective no worse than the previous iterate, and both the numerical and original gradients strictly below 0.001 in maximum absolute value. A failed check stops that attempt. No held score selects a fit.
+
+Repeat all three timing probes and require exact agreement with the original outputs. Reuse the verified study panels 0 through 96 and calculate panels 97 through 199 in their original order. On replay compare each inherited checkpoint with its original. Exclude probes from all counts. The three nulls, seed, person folds, component omissions, paired draws and false-call limits stay fixed. This repair has no bearing on whether the instrument passes.

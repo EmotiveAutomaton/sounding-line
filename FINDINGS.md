@@ -110500,4 +110500,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Calibration. Eligible estimators on the null screens include canonical views. Each planted count measures accuracy within two coordinates of the true dimension. The four dimensions are separate cases. They do not form a dose ladder. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. This synthetic tournament screens each method separately. A retained coordinate need not be a distinct human state.
 
 SPEECH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-2-cal.md).
+
+### S15-W16-PERSON-2-cal
+
+Do latent level differences and unequal exposure manufacture apparent slope changes at a floor? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| level detections | 0 | 200 panels |
+| level mean statistic | -0.000697338 | 200 panels |
+| level maximum allowed | 20 | 200 panels |
+| level and exposure detections | 0 | 200 panels |
+
+Calibration. The calibration cleared its registered screens. The first dose reaching the recovery mark was slope 25 percent. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. Recovery in generated diaries qualifies this instrument only. It does not show a human personality effect.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-2-cal.md).
 <!-- End Week 16 evidence -->

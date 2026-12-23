@@ -111,3 +111,11 @@ Which channel estimators distinguish planted states from continuous correlated v
 Test ten candidate ranks on whole sequences. For each planted count compare smooth Gaussian, autoregressive and correlated-error clouds with matched latent covariance. Select the smallest rank within one sequence standard error of the best held loss. Score discrete claims separately from rank overshoots. This synthetic tournament screens each method separately. A retained coordinate need not be a distinct human state.
 
 [Report and table](../../../docs/exchange/r48/W16-SPEECH-2-cal.md) · [Receipt](SPEECH-2-cal.json)
+
+### S15-W16-PERSON-2-cal
+
+Do latent level differences and unequal exposure manufacture apparent slope changes at a floor? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person. Recovery in generated diaries qualifies this instrument only. It does not show a human personality effect.
+
+[Report and table](../../../docs/exchange/r48/W16-PERSON-2-cal.md) · [Receipt](PERSON-2-cal.json)

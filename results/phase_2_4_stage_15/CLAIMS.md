@@ -3937,4 +3937,5 @@ One line per released estimate, check or inventory.
 | [S15-W16-WASH-3-cal](../../docs/exchange/r48/W16-WASH-3-cal.md) | calibration |
 | [S15-W16-REPAIR-1-cal](../../docs/exchange/r48/W16-REPAIR-1-cal.md) | calibration |
 | [S15-W16-SPEECH-2-cal](../../docs/exchange/r48/W16-SPEECH-2-cal.md) | calibration |
+| [S15-W16-PERSON-2-cal](../../docs/exchange/r48/W16-PERSON-2-cal.md) | calibration |
 <!-- End Week 16 evidence -->

@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 14 of 49 units have verified local terminals (28.6%). 14 reports are on disk. Remote verification is tracked separately.
+The work list is open. 15 of 49 units have verified local terminals (30.6%). 15 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -25,6 +25,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 
 - [W16-BIND](r48/W16-BIND.md) · The catalogue pins each provider manifest or local inventory before any contrast.
 - [W16-PERSON-1-cal](r48/W16-PERSON-1-cal.md) · Transfer across both directions of the bound sample split. Fit a conditional chain for mastery, relationships, negative affect and two Meaning measures. Both models use the same inverse logistic scale, covariates and training-only centering. Test paired log gains.
+- [W16-PERSON-2-cal](r48/W16-PERSON-2-cal.md) · Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person.
 - [W16-PERSON-bind](r48/W16-PERSON-bind.md) · Validate sample membership against both source files. Verify the Purpose and Meaning scales independently. Day-level pleasantness cannot stand for Meaning.
 - [W16-REPAIR-1-cal](r48/W16-REPAIR-1-cal.md) · Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.
 - [W16-REPAIR-bind](r48/W16-REPAIR-bind.md) · Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.
@@ -55,7 +56,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-WASH-2-cal | WASH | filed locally, publication pending | — | Sounding Line |
 | W16-WASH-3-cal | WASH | filed locally, publication pending | — | Sounding Line |
 | W16-PERSON-1-cal | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-2-cal | PERSON | running | — | Sounding Line |
+| W16-PERSON-2-cal | PERSON | filed locally, publication pending | — | Sounding Line |
 | W16-ROOM-1-cal | ROOM | filed locally, publication pending | — | Sounding Line |
 | W16-REPAIR-1-cal | REPAIR | filed locally, publication pending | — | Sounding Line |
 | W16-PERSON-1 | PERSON | Built, pending SPEECH-3-cal | CHECK16-PERSON-1 | Sounding Line |

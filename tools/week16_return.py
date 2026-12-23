@@ -35,6 +35,30 @@ TERMS={
 'REPAIR-bind':'Conversations Gone Awry, ChangeMyView and Persuasion for Good under the archived research terms. No quotations or user identifiers.'}
 
 
+def verify_speech_recovery(d,review,token):
+    """Check inherited cells against the original bytes pinned by this retry."""
+    old=w.RAW/'W16-SPEECH-3-cal'
+    manifest=w.STATE/'recovery'/'SPEECH-3-cal'/'prefix.json'
+    meta=read(d/'RECOVERY.json')
+    require(meta['token']==token and meta['manifest']==filehash(manifest)==review['pins'][str(manifest.resolve())],
+            'Unverified recovery manifest')
+    original=read(manifest)
+    require(meta['original']==original['failed']==filehash(old/'FAILED.json') and
+            original['cost']==filehash(old/'COST.json') and
+            original['token']==read(old/'FAILED.json')['review'],'Changed failed attempt')
+    require(meta['reused']==meta['first_new']==97 and meta['probes_repeated']==3 and
+            set(original['prefix'])=={f'cell-{i:04d}.json' for i in range(-3,97)} and
+            set(read(d/'CHECKS.json')['files'])=={f'cell-{i:04d}.json' for i in range(-3,200)},
+            'Incomplete SPEECH recovery')
+    for name,h in original['prefix'].items():
+        require(filehash(old/name)==h==review['pins'][str((old/name).resolve())],
+                'Original SPEECH checkpoint changed')
+        first,second=read(old/name),read(d/name)
+        require(first['token']==original['token'] and second['token']==token and
+                first['i']==second['i'] and first['result']==second['result'] and
+                first['checksum']==second['checksum'],'Disagreement with original checkpoint')
+
+
 def verified(u):
     d=w.completed(u)
     c=read(d/'COMPLETE.json')
@@ -44,6 +68,8 @@ def verified(u):
     require(filehash(d/'EXECUTE_JOB_USAGE.json')==read(d/'COST.json')['usage_sha256'] and
             read(d/'COST.json')['reservation_sha256']==filehash(d/'RESERVATION.json'),'Cost integrity')
     require(all(n==1 for _,n in read(d/'THREADS.json')['pools']),'Thread policy')
+    if u=='SPEECH-3-cal' and d.name!='W16-SPEECH-3-cal':
+        verify_speech_recovery(d,read(f),c['review'])
     return dict(completed=c['at'],terminal_sha256=filehash(d/'COMPLETE.json'),review=c['review'],
                 cpu_seconds=read(d/'COST.json')['cpu_seconds'],data=read(d/'RESULT.json'))
 
@@ -188,6 +214,8 @@ def register_bank(u,rec):
               verdict='calibration',basis=basis,limit=j['limit'],headline=rows[0]['quantity'],status='Aggregate release',
               withheld='No human outcome contrast, private key or panel-level data is released.')
     spec['class']='P'
+    if u=='SPEECH-3-cal' and (w.RAW/'W16-SPEECH-3-cal'/'FAILED.json').exists():
+        spec['method']+=' [Numerical recovery and checkpoint checks](../../design/stage-15/week16/SPEECH_3_RECOVERY.md).'
     if u=='SPEECH-2-cal':
         j=dict(j,first_recovered=None,eligible_estimators=allowed)
     save(REPO/spec['record'],dict(scope='synthetic',**{k:v for k,v in rec.items() if k!='data'},
@@ -323,6 +351,12 @@ def build(file=False):
     ops+=['',f'Execution CPU seconds total {sum(costs.values()):.4f}. Supervision and verification CPU seconds total {overhead:.4f}.',
           '', 'The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.',
           '', 'The planning target is 360 CPU-hours. Only timed and qualified work counts toward it. Untimed builds remain a coverage deficit.']
+    if (w.RAW/'W16-SPEECH-3-cal'/'FAILED.json').exists():
+        ops+=['', 'The first SPEECH-3 calibration stopped on a line-search failure after 97 complete panels. '
+              'The [recovery protocol](../../../docs/design/stage-15/week16/SPEECH_3_RECOVERY.md) '
+              'keeps every panel and charges the failed attempt separately. '
+              'The same training fit passed both gradient checks during verification. '
+              'The calibration still requires 200 complete panels per arm and an exact replay.']
     lines+=['','## Measured calibration timings','','| Bank | Warm CPU seconds per panel | Projected CPU minutes for 200 |','|---|---:|---:|']
     for u in w.CALS:
         p=next(iter(w.RAW.glob('W16-'+u+'*/PILOT.json')),None)

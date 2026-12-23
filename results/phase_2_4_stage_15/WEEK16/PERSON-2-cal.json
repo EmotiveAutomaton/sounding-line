@@ -1,0 +1,61 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T02:44:27.371485+00:00",
+  "terminal_sha256": "cfdd0a6747b220c0f9de4c96ddcdd2292fef9f68ac00fb9797325d3abe09a242",
+  "review": "879a61a870e6a2a66c9b262853812d6a259e93b5b2b133ebe2df87acfbc1b115",
+  "cpu_seconds": 5448.453125,
+  "aggregate": {
+    "first_recovered": "slope 25 percent",
+    "limit": "Recovery in generated diaries qualifies this instrument only. It does not show a human personality effect.",
+    "method": "Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person.",
+    "qualified": true,
+    "question": "Do latent level differences and unequal exposure manufacture apparent slope changes at a floor?",
+    "rows": [
+      {
+        "arm": "level",
+        "calls": 0,
+        "limit": 20,
+        "mean": -0.0006973382135533504,
+        "panels": 200
+      },
+      {
+        "arm": "level and exposure",
+        "calls": 0,
+        "limit": 20,
+        "mean": -0.0006387087818958157,
+        "panels": 200
+      },
+      {
+        "arm": "correlated errors",
+        "calls": 0,
+        "limit": 20,
+        "mean": -0.0006830464140533845,
+        "panels": 200
+      },
+      {
+        "arm": "slope 10 percent",
+        "calls": 3,
+        "limit": null,
+        "mean": 0.0011082169917838295,
+        "panels": 200
+      },
+      {
+        "arm": "slope 25 percent",
+        "calls": 176,
+        "limit": null,
+        "mean": 0.01010341868079959,
+        "panels": 200
+      },
+      {
+        "arm": "slope 50 percent",
+        "calls": 200,
+        "limit": null,
+        "mean": 0.04135544948159394,
+        "panels": 200
+      }
+    ],
+    "sample": 200
+  },
+  "table_sha256": "a748938075ebc3227dbce4c8d1c9c02a2ef005f59374514d4068491d33345cd3",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}
