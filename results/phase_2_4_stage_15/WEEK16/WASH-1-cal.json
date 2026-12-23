@@ -1,0 +1,61 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T01:02:34.797308+00:00",
+  "terminal_sha256": "cbb42c029bfd5e563163ec146a513a3cc73e545790e69e01c776e862b92c31f2",
+  "review": "c98ab34beb602a41d9b51b0d8e9741ddb26c050bb34ceb00839b6461705bbe14",
+  "cpu_seconds": 5.375,
+  "aggregate": {
+    "first_recovered": "plant .15",
+    "limit": "Balanced states are generated for calibration. The observed stable OFF support is insufficient for the registered comparison.",
+    "method": "Keep patient schedules and item scales, assign stable states synthetically and fit time-of-day cubic splines with a prior-beep lag. Test the paired standardized difference over whole patients.",
+    "qualified": true,
+    "question": "Can the action score distinguish a selective gain from a common mood shift?",
+    "rows": [
+      {
+        "arm": "shared wash",
+        "calls": 10,
+        "limit": 10,
+        "mean": 0.0005847010210628346,
+        "panels": 200
+      },
+      {
+        "arm": "correlated errors",
+        "calls": 9,
+        "limit": 10,
+        "mean": 0.00036208204651801465,
+        "panels": 200
+      },
+      {
+        "arm": "smooth covariance",
+        "calls": 8,
+        "limit": 10,
+        "mean": 0.00016250121576643796,
+        "panels": 200
+      },
+      {
+        "arm": "plant .15",
+        "calls": 180,
+        "limit": null,
+        "mean": 0.14275417723069359,
+        "panels": 200
+      },
+      {
+        "arm": "plant .30",
+        "calls": 200,
+        "limit": null,
+        "mean": 0.27969224848209406,
+        "panels": 200
+      },
+      {
+        "arm": "plant .50",
+        "calls": 200,
+        "limit": null,
+        "mean": 0.4510022441707528,
+        "panels": 200
+      }
+    ],
+    "sample": 200
+  },
+  "table_sha256": "347953f46273b72d9ec728f8f640ae2bb7f932897ec95b5749b21649b609582d",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}

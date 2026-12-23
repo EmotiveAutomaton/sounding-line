@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 22 · Week 16
+
+Follow the [named roster](docs/exchange/WEEK16_RETURN.md). Finish the ten calibration banks, then check each protected comparison independently, including the support decisions. Run the companion descriptions, any fully verified promotions in section 4 order and all four reserves. The clinical state codes distinguish transitions from stable states. The public discussion tracker cannot supply an independent private baseline. Preserve both limitations even if simulation recovery is good.
+
 ## December 22 · F22 exploratory follow-ups
 
 All [seven registered checks](docs/design/stage-15/week15/FOLLOWUPS_2026-12-22.md) and the additional [correlated error control](docs/design/stage-15/week15/FOLLOWUP_NOISE_2026-12-22.md) finished locally. The [follow-up return](docs/exchange/WEEK15_FOLLOWUPS_2026-12-22.md) tracks their evidence separately. Verify the publication of all eight reports, tables, aggregate records and the digest against the remote revision before acknowledging their receipts. The original Week 15 closures stand.

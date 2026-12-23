@@ -1,0 +1,61 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T01:01:49.320660+00:00",
+  "terminal_sha256": "0d150ce29e9fd2d14bba8b500b558373b08fd0d495b3bb4fa1f3c782710f9e7d",
+  "review": "dd3820fcc27e73864bc1e2684e98eb35311802d28995e79a22a2bec700b85a52",
+  "cpu_seconds": 13.953125,
+  "aggregate": {
+    "first_recovered": "plant .20",
+    "limit": "The generator can qualify detection of the planted moderations only. Its conditional regressions do not establish causal direction.",
+    "method": "Transfer across both directions of the bound sample split. Fit a conditional chain for mastery, relationships, negative affect and two Meaning measures. Both models use the same inverse logistic scale, covariates and training-only centering. Test paired log gains.",
+    "qualified": true,
+    "question": "Do bounded additive levels alone produce spurious trait moderation in sample transfer?",
+    "rows": [
+      {
+        "arm": "bounded additive",
+        "calls": 5,
+        "limit": 10,
+        "mean": -0.020723027744137132,
+        "panels": 200
+      },
+      {
+        "arm": "smooth covariance",
+        "calls": 0,
+        "limit": 10,
+        "mean": -0.019886079724307202,
+        "panels": 200
+      },
+      {
+        "arm": "correlated errors",
+        "calls": 5,
+        "limit": 10,
+        "mean": -0.0207551096340528,
+        "panels": 200
+      },
+      {
+        "arm": "plant .10",
+        "calls": 90,
+        "limit": null,
+        "mean": 0.026946716979236465,
+        "panels": 200
+      },
+      {
+        "arm": "plant .20",
+        "calls": 200,
+        "limit": null,
+        "mean": 0.17108173446706082,
+        "panels": 200
+      },
+      {
+        "arm": "plant .35",
+        "calls": 200,
+        "limit": null,
+        "mean": 0.5429365866645632,
+        "panels": 200
+      }
+    ],
+    "sample": 200
+  },
+  "table_sha256": "38eddbb5ccf30db6691e3f842c06f7fb56081d62d9f97d1cdcf7662e186584f4",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}

@@ -110233,3 +110233,271 @@ Description. The independent controls passed. Correlated item errors alone excee
 
 F22 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six protected contrasts together. No curator decision is needed. [Report](docs/exchange/r48/W15-F22-PREEMPT-noise.md).
 <!-- End Week 15 evidence -->
+
+<!-- Week 16 evidence -->
+## Week 16 · Speech, physiology, personality, rooms and repair
+
+### S15-W16-BIND
+
+Which source inventories can be pinned for this commission? The source must preserve the registered fields and independent units before scoring.
+
+**Method.** The catalogue pins each provider manifest or local inventory before any contrast.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Unique source catalogues | 34 | 34 catalogues |
+| SPEECH sources | 13 | 13 catalogues |
+| WASH sources | 12 | 12 catalogues |
+| PERSON sources | 5 | 5 catalogues |
+
+Description. Source qualification only. No lead has been scored. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to structure. These counts give neither Art nor the engine a new prediction. Manifest identity establishes source custody only. Each adapter must verify the actual inputs it consumes.
+
+BIND · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-BIND.md).
+
+### S15-W16-SPEECH-bind
+
+Which annotated speech sides have matching metadata and audio records? The source must preserve the registered fields and independent units before scoring.
+
+**Method.** Join the annotation, transcript, voice activity and audio manifests by file key. Group sessions connected by a repeat speaker before splitting.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 1P-IS.speakers | 132 | 132 people |
+| 3P-IS.speakers | 205 | 205 people |
+| RAVDESS.actors | 24 | 24 people |
+| GoEmotions.rater_id | 82 | 82 people |
+
+Description. Source qualification only. No lead has been scored. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to structure. These counts give neither Art nor the engine a new prediction. Inventory joins establish coverage. Decoding, role alignment and independent component support must be checked before scoring. No author or transcript was decoded.
+
+SPEECH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-bind.md).
+
+### S15-W16-WASH-bind
+
+Can the clinical states and randomized films be identified before comparing outcomes? The source must preserve the registered fields and independent units before scoring.
+
+**Method.** Use only stable states from the clinical codebook. Verify the film condition against the SPSS labels and source syntax. Require all six assays for the interaction.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0014.parkinson_onoff | 20 | 20 people |
+| film.complete1 | 20 | 20 people |
+| film.complete2 | 19 | 19 people |
+| film.complete3 | 19 | 19 people |
+
+Description. The stable state comparison does not meet its patient support rule. Its protected position stays in the family. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to structure. These counts give neither Art nor the engine a new prediction. Only stable OFF and ON codes enter support. Medication records intake since the previous beep, without an exact dose time. The single-person series stays private.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-bind.md).
+
+### S15-W16-PERSON-bind
+
+Can the two original samples be reconstructed and Meaning measured directly? The source must preserve the registered fields and independent units before scoring.
+
+**Method.** Validate sample membership against both source files. Verify the Purpose and Meaning scales independently. Day-level pleasantness cannot stand for Meaning.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| BFAS.sample1 | 205 | 205 people |
+| BFAS.sample2 | 501 | 501 people |
+| HCP.complete | 1197 | 1197 people |
+| 0057.social_complete | 1576 | 1576 people |
+
+Description. Source qualification only. No lead has been scored. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to structure. These counts give neither Art nor the engine a new prediction. The two samples match the combined table on the registered columns. Diary 0057 lacks a direct Meaning measure.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-bind.md).
+
+### S15-W16-ROOM-bind
+
+Are private starting choices available separately from the later discussion? The source must preserve the registered fields and independent units before scoring.
+
+**Method.** Count submitted choices and documented baseline records separately. A tracker that incorporates later messages cannot serve as a private prior.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| deli.conversation_id | 500 | 500 rooms |
+| deli.members_3_to_5 | 382 | 382 rooms |
+| deli.all_submit | 354 | 354 rooms |
+| gap.conversation_id | 28 | 28 rooms |
+
+Description. The private starting choices are not documented separately. A later public solution cannot replace them. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to structure. These counts give neither Art nor the engine a new prediction. The conversation tracker can include later submissions and public mentions. It cannot stand for each member’s pre-discussion selection. Speaker aliases recur across rooms.
+
+ROOM · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-ROOM-bind.md).
+
+### S15-W16-REPAIR-bind
+
+Which conversation pairs, original threads and donation dialogues can be linked? The source must preserve the registered fields and independent units before scoring.
+
+**Method.** Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| awry.usable_pairs | 2094 | 2094 pairs |
+| change.root | 3051 | 3051 threads |
+| persuasion.joined | 1017 | 1017 dialogues |
+
+Description. Source qualification only. No lead has been scored. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to structure. These counts give neither Art nor the engine a new prediction. Conversation pairs, original threads and dialogues are different clusters. An available field does not establish that an edit repaired a decision.
+
+REPAIR · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-REPAIR-bind.md).
+
+### S15-W16-WASH-1-cal
+
+Can the action score distinguish a selective gain from a common mood shift? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** Keep patient schedules and item scales, assign stable states synthetically and fit time-of-day cubic splines with a prior-beep lag. Test the paired standardized difference over whole patients.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| shared wash detections | 10 | 200 panels |
+| shared wash mean statistic | 0.000584701 | 200 panels |
+| shared wash maximum allowed | 10 | 200 panels |
+| correlated errors detections | 9 | 200 panels |
+
+Calibration. The calibration cleared its registered screens. The first dose reaching the recovery mark was plant .15. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. Balanced states are generated for calibration. The observed stable OFF support is insufficient for the registered comparison.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-1-cal.md).
+
+### S15-W16-WASH-2-cal
+
+Can random assignment or unrelated session timing imitate a hormone interaction? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** Permute film labels within the normalization strata, permute session-level hormone blocks within women and simulate stationary autocorrelation over five periods. Resample whole participants for the film interaction.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| permuted film detections | 5 | 200 panels |
+| permuted film mean statistic | -0.0285148 | 200 panels |
+| permuted film maximum allowed | 10 | 200 panels |
+| face sessions detections | 13 | 200 panels |
+
+Calibration. At least one calibration screen failed. Hold the dependent interpretation. None of the planted doses reached the recovery mark. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. Synthetic dose recovery tests the design. It cannot establish a hormonal effect or identify a phase change in a person.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-2-cal.md).
+
+### S15-W16-PERSON-1-cal
+
+Do bounded additive levels alone produce spurious trait moderation in sample transfer? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** Transfer across both directions of the bound sample split. Fit a conditional chain for mastery, relationships, negative affect and two Meaning measures. Both models use the same inverse logistic scale, covariates and training-only centering. Test paired log gains.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| bounded additive detections | 5 | 200 panels |
+| bounded additive mean statistic | -0.020723 | 200 panels |
+| bounded additive maximum allowed | 10 | 200 panels |
+| smooth covariance detections | 0 | 200 panels |
+
+Calibration. The calibration cleared its registered screens. The first dose reaching the recovery mark was plant .20. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. The generator can qualify detection of the planted moderations only. Its conditional regressions do not establish causal direction.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-1-cal.md).
+
+### S15-W16-ROOM-1-cal
+
+Can the room model separate a third-party influence from dyadic persuasion? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** Five whole-room folds per panel. Keep the direct dyad fixed and permute third-party stances inside rooms of equal size across the null panel. Compare held binary final decisions by paired log score.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| dyads only detections | 0 | 200 panels |
+| dyads only mean statistic | -0.000622547 | 200 panels |
+| dyads only maximum allowed | 10 | 200 panels |
+| plant .15 detections | 17 | 200 panels |
+
+Calibration. The calibration cleared its registered screens. The first dose reaching the recovery mark was plant .30. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. Synthetic rooms with known solo states cannot replace the missing private baseline in the released conversations.
+
+ROOM · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-ROOM-1-cal.md).
+
+### S15-W16-SPEECH-cal
+
+Can an apparent vocal contribution arise from speaker timbre alone? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** On the first-party component layout, residualize sixteen centered acoustic terms against the training transcript basis. Add the residuals and their interactions with transcript valence. Tune ridge by whole-component validation and compare held Gaussian log scores.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| transcript and noise detections | 1 | 200 panels |
+| transcript and noise mean statistic | -0.0436125 | 200 panels |
+| transcript and noise maximum allowed | 10 | 200 panels |
+| timbre detections | 1 | 200 panels |
+
+Calibration. At least one calibration screen failed. Hold the dependent interpretation. None of the planted doses reached the recovery mark. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. Invented signals test the channel comparison on a fixed layout. They do not validate a decoder of private speech or the annotation target.
+
+SPEECH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-cal.md).
+
+### S15-W16-WASH-3-cal
+
+Does a spatially matched null prevent smooth maps from looking spuriously aligned? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** The HCP task inventory has no cortical surface or label file. Use the volumetric branch with Schaefer parcels and the public CANlab reward, fear and social maps. Fit a nonnegative mixture of Gaussian variogram ranges. Compare 1,000 surrogate field correlations with a naive parcel shuffle.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| spatial detections | 7 | 200 panels |
+| spatial mean statistic | 0.532493 | 200 panels |
+| spatial maximum allowed | 12 | 200 panels |
+
+Calibration. The calibration cleared its registered screens. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. These simulated fields match the public volume fallback. They neither qualify a grayordinate projection nor measure receptor occupancy.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-3-cal.md).
+
+### S15-W16-REPAIR-1-cal
+
+Does an added repair term spuriously improve a score when length and politeness already explain the outcome? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| paired discussions detections | 0 | 200 panels |
+| paired discussions mean statistic | -0.000781124 | 200 panels |
+| paired discussions maximum allowed | 10 | 200 panels |
+| original posts detections | 0 | 200 panels |
+
+Calibration. The calibration cleared its registered screens. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. Synthetic reply indicators test the comparison. They do not establish that a text classifier recognizes a change to the disputed decision.
+
+REPAIR · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-REPAIR-1-cal.md).
+
+### S15-W16-SPEECH-2-cal
+
+Which channel estimators distinguish planted states from continuous correlated variation? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** Test ten candidate ranks on whole sequences. For each planted count compare smooth Gaussian, autoregressive and correlated-error clouds with matched latent covariance. Select the smallest rank within one sequence standard error of the best held loss. Score discrete claims separately from rank overshoots.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| nested regression K3 Gaussian overshoot detections | 0 | 200 panels |
+| nested regression K3 Gaussian overshoot mean statistic | 2 | 200 panels |
+| nested regression K3 Gaussian overshoot maximum allowed | 0 | 200 panels |
+| nested regression K3 AR overshoot detections | 0 | 200 panels |
+
+Calibration. Eligible estimators on the null screens include canonical views. Each planted count measures accuracy within two coordinates of the true dimension. The four dimensions are separate cases. They do not form a dose ladder. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. This synthetic tournament screens each method separately. A retained coordinate need not be a distinct human state.
+
+SPEECH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-2-cal.md).
+<!-- End Week 16 evidence -->

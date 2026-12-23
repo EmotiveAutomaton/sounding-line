@@ -1,5 +1,13 @@
 # STATE: the agent's operational file
 
+## December 22 Pacific · Week 16
+
+The [new commission](design/stage-15/week16/DESIGN.md) started at 00:35:43 UTC on December 23. [The live return](exchange/WEEK16_RETURN.md) separates local verification from publication and includes all eight conditional entries. Five Gear 2 CPU slots share the workstation with other projects. There is no closing time, stop ladder or CPU ceiling. Keep the six positions in Holm even where support fails. No empirical lead opens during the calibration wave.
+
+Use `python -m tools.week16_handoffs` to verify promoted receipts. Review and run qualified cards with `python -m tools.week16_block --arm-reviewed W16-<unit>` in the project environment. Use `python -m tools.week16_return --file` for the bindings, calibration banks, matched pairs and Holm calculation, then rebuild and verify the evidence navigation. The [attempt ledger](../results/phase_2_4_stage_15/WEEK16/OPS_LOG.md) includes the initial REPAIR failure. Preserve both the retry and its reciprocal-pair correction. The older F22 delivery still needs remote confirmation.
+
+The [Wave 2 protocol](design/stage-15/week16/WAVE2.md) and independent readers are built. Native source review and execution still depend on all ten completed banks. Begin with PERSON-1 and pair each primary immediately with its CHECK16 replay. Hold the speech detector on failed planted recovery. Count support independently for the diary and room comparisons. Check the film's own randomization arm and keep the failed shared bank visible. Diary 0057 uses 2 for solitary activity. Use the original codebook mapping. Verify both diary implementations against the calibration screen before estimating any outcome. Do not treat a fixture as a completed run. Wave 3, promoted studies and reserves remain separate builds.
+
 ## December 22 Pacific · Week 15 exploratory work
 
 The [follow-up return](exchange/WEEK15_FOLLOWUPS_2026-12-22.md) covers seven instrument checks and one further control for simultaneous rating errors. The last job started at 07:12:08 and the final block finished at 07:12:28 Pacific. No study remains to dispatch. These checks leave the 192 issue B dispositions intact. See the [operating record](../results/phase_2_4_stage_15/WEEK15/F22_OPS_LOG.md) for the three local blocks.

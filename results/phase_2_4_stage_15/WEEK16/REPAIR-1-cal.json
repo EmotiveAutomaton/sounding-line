@@ -1,0 +1,40 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T01:17:05.715661+00:00",
+  "terminal_sha256": "7bc8f30060552b37872d3c02d9dfc8d3c8bbb86e6f7fce8a37eb1caa9b3f2332",
+  "review": "638980f8237d1f924ec613e89cffb02e15f1244313e265e17a82412608ac81fb",
+  "cpu_seconds": 26.890625,
+  "aggregate": {
+    "first_recovered": null,
+    "limit": "Synthetic reply indicators test the comparison. They do not establish that a text classifier recognizes a change to the disputed decision.",
+    "method": "Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.",
+    "qualified": true,
+    "question": "Does an added repair term spuriously improve a score when length and politeness already explain the outcome?",
+    "rows": [
+      {
+        "arm": "paired discussions",
+        "calls": 0,
+        "limit": 10,
+        "mean": -0.0007811241339959326,
+        "panels": 200
+      },
+      {
+        "arm": "original posts",
+        "calls": 0,
+        "limit": 10,
+        "mean": -0.0006199276078944732,
+        "panels": 200
+      },
+      {
+        "arm": "donation dialogues",
+        "calls": 0,
+        "limit": 10,
+        "mean": -0.0020574737862032533,
+        "panels": 200
+      }
+    ],
+    "sample": 200
+  },
+  "table_sha256": "ad3622126f9dbe335e16cb99f955c9b725921df9de4469346fcbbf9fa99bed29",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}

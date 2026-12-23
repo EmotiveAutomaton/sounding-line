@@ -3915,3 +3915,26 @@ One line per released estimate, check or inventory.
 | [S15-W15-F22-ARROW-wide16](../../docs/exchange/r48/W15-F22-ARROW-wide16.md) | description |
 | [S15-W15-F22-PREEMPT-noise](../../docs/exchange/r48/W15-F22-PREEMPT-noise.md) | description |
 <!-- End Week 15 evidence -->
+
+<!-- Week 16 evidence -->
+## Week 16 · Speech, physiology, personality, rooms and repair
+
+One line per released estimate, check or inventory.
+
+| Report | Disposition |
+|---|---|
+| [S15-W16-BIND](../../docs/exchange/r48/W16-BIND.md) | description |
+| [S15-W16-SPEECH-bind](../../docs/exchange/r48/W16-SPEECH-bind.md) | description |
+| [S15-W16-WASH-bind](../../docs/exchange/r48/W16-WASH-bind.md) | description |
+| [S15-W16-PERSON-bind](../../docs/exchange/r48/W16-PERSON-bind.md) | description |
+| [S15-W16-ROOM-bind](../../docs/exchange/r48/W16-ROOM-bind.md) | description |
+| [S15-W16-REPAIR-bind](../../docs/exchange/r48/W16-REPAIR-bind.md) | description |
+| [S15-W16-WASH-1-cal](../../docs/exchange/r48/W16-WASH-1-cal.md) | calibration |
+| [S15-W16-WASH-2-cal](../../docs/exchange/r48/W16-WASH-2-cal.md) | calibration |
+| [S15-W16-PERSON-1-cal](../../docs/exchange/r48/W16-PERSON-1-cal.md) | calibration |
+| [S15-W16-ROOM-1-cal](../../docs/exchange/r48/W16-ROOM-1-cal.md) | calibration |
+| [S15-W16-SPEECH-cal](../../docs/exchange/r48/W16-SPEECH-cal.md) | calibration |
+| [S15-W16-WASH-3-cal](../../docs/exchange/r48/W16-WASH-3-cal.md) | calibration |
+| [S15-W16-REPAIR-1-cal](../../docs/exchange/r48/W16-REPAIR-1-cal.md) | calibration |
+| [S15-W16-SPEECH-2-cal](../../docs/exchange/r48/W16-SPEECH-2-cal.md) | calibration |
+<!-- End Week 16 evidence -->

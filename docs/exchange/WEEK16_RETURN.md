@@ -1,0 +1,116 @@
+# Week 16 · Human evidence
+
+The work list is open. 14 of 49 units have verified local terminals (28.6%). 14 reports are on disk. Remote verification is tracked separately.
+
+## Six protected comparisons
+
+All six positions remain in Holm. An unsupported contrast has tail share one. The support checks below do not compare outcomes.
+
+| Lead | Qualification | Independent implementation |
+|---|---|---|
+| W16-PERSON-1 | Requires its synthetic controls and independent replay | W16-CHECK16-PERSON-1 |
+| W16-WASH-1 | Below the registered stable-state support floor. Transition codes stay separate. | W16-CHECK16-WASH-1 |
+| W16-WASH-2a | Shared bank failed. Verify the film arm separately and withhold confirmation. | W16-CHECK16-WASH-2a |
+| W16-ROOM-1 | Private pre-discussion selections not documented. Do not substitute the solution tracker. | W16-CHECK16-ROOM-1 |
+| W16-SPEECH-1 | Recovery screen failed. Recount the connected components and verify the screen independently. | W16-CHECK16-SPEECH-1 |
+| W16-PERSON-2 | Requires its synthetic controls and independent replay | W16-CHECK16-PERSON-2 |
+
+## Source checks
+
+See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. The conditional count includes only complete verified dependencies. [ConvoKit](https://convokit.cornell.edu/documentation/deli.html) describes a tracker that updates with submissions and mentions.
+
+Diary 0057 uses 1 for interaction and 2 for a solitary activity. The zero in the commission does not occur. The [codebook audit](../design/stage-15/week10/TRD1_BINDING.md) and a fresh scan of the routing column agree. The [paired comparison plan](../design/stage-15/week16/WAVE2.md) records the interpretation and the independent checks.
+
+The verified queue after the companion studies includes W16-WASH-urai, W16-REPAIR-cheng, W16-WASH-habit-prune, W16-PERSON-0075, W16-ROOM-habermas, W16-WASH-pharmaco.
+
+- [W16-BIND](r48/W16-BIND.md) · The catalogue pins each provider manifest or local inventory before any contrast.
+- [W16-PERSON-1-cal](r48/W16-PERSON-1-cal.md) · Transfer across both directions of the bound sample split. Fit a conditional chain for mastery, relationships, negative affect and two Meaning measures. Both models use the same inverse logistic scale, covariates and training-only centering. Test paired log gains.
+- [W16-PERSON-bind](r48/W16-PERSON-bind.md) · Validate sample membership against both source files. Verify the Purpose and Meaning scales independently. Day-level pleasantness cannot stand for Meaning.
+- [W16-REPAIR-1-cal](r48/W16-REPAIR-1-cal.md) · Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.
+- [W16-REPAIR-bind](r48/W16-REPAIR-bind.md) · Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.
+- [W16-ROOM-1-cal](r48/W16-ROOM-1-cal.md) · Five whole-room folds per panel. Keep the direct dyad fixed and permute third-party stances inside rooms of equal size across the null panel. Compare held binary final decisions by paired log score.
+- [W16-ROOM-bind](r48/W16-ROOM-bind.md) · Count submitted choices and documented baseline records separately. A tracker that incorporates later messages cannot serve as a private prior.
+- [W16-SPEECH-2-cal](r48/W16-SPEECH-2-cal.md) · Test ten candidate ranks on whole sequences. For each planted count compare smooth Gaussian, autoregressive and correlated-error clouds with matched latent covariance. Select the smallest rank within one sequence standard error of the best held loss. Score discrete claims separately from rank overshoots.
+- [W16-SPEECH-bind](r48/W16-SPEECH-bind.md) · Join the annotation, transcript, voice activity and audio manifests by file key. Group sessions connected by a repeat speaker before splitting.
+- [W16-SPEECH-cal](r48/W16-SPEECH-cal.md) · On the first-party component layout, residualize sixteen centered acoustic terms against the training transcript basis. Add the residuals and their interactions with transcript valence. Tune ridge by whole-component validation and compare held Gaussian log scores.
+- [W16-WASH-1-cal](r48/W16-WASH-1-cal.md) · Keep patient schedules and item scales, assign stable states synthetically and fit time-of-day cubic splines with a prior-beep lag. Test the paired standardized difference over whole patients.
+- [W16-WASH-2-cal](r48/W16-WASH-2-cal.md) · Permute film labels within the normalization strata, permute session-level hormone blocks within women and simulate stationary autocorrelation over five periods. Resample whole participants for the film interaction.
+- [W16-WASH-3-cal](r48/W16-WASH-3-cal.md) · The HCP task inventory has no cortical surface or label file. Use the volumetric branch with Schaefer parcels and the public CANlab reward, fear and social maps. Fit a nonnegative mixture of Gaussian variogram ranges. Compare 1,000 surrogate field correlations with a naive parcel shuffle.
+- [W16-WASH-bind](r48/W16-WASH-bind.md) · Use only stable states from the clinical codebook. Verify the film condition against the SPSS labels and source syntax. Require all six assays for the interaction.
+
+## Row status
+
+| Unit | Family | Status | Check16 | Responsible owner |
+|---|---|---|---|---|
+| W16-BIND | BIND | filed locally, publication pending | — | Sounding Line |
+| W16-SPEECH-bind | SPEECH | filed locally, publication pending | — | Sounding Line |
+| W16-WASH-bind | WASH | filed locally, publication pending | — | Sounding Line |
+| W16-PERSON-bind | PERSON | filed locally, publication pending | — | Sounding Line |
+| W16-ROOM-bind | ROOM | filed locally, publication pending | — | Sounding Line |
+| W16-REPAIR-bind | REPAIR | filed locally, publication pending | — | Sounding Line |
+| W16-SPEECH-cal | SPEECH | filed locally, publication pending | — | Sounding Line |
+| W16-SPEECH-2-cal | SPEECH | filed locally, publication pending | — | Sounding Line |
+| W16-SPEECH-3-cal | SPEECH | running | — | Sounding Line |
+| W16-WASH-1-cal | WASH | filed locally, publication pending | — | Sounding Line |
+| W16-WASH-2-cal | WASH | filed locally, publication pending | — | Sounding Line |
+| W16-WASH-3-cal | WASH | filed locally, publication pending | — | Sounding Line |
+| W16-PERSON-1-cal | PERSON | filed locally, publication pending | — | Sounding Line |
+| W16-PERSON-2-cal | PERSON | running | — | Sounding Line |
+| W16-ROOM-1-cal | ROOM | filed locally, publication pending | — | Sounding Line |
+| W16-REPAIR-1-cal | REPAIR | filed locally, publication pending | — | Sounding Line |
+| W16-PERSON-1 | PERSON | Built, pending SPEECH-3-cal | CHECK16-PERSON-1 | Sounding Line |
+| W16-CHECK16-PERSON-1 | PERSON | Built, pending PERSON-1 | PERSON-1 | Sounding Line |
+| W16-WASH-1 | WASH | Built, pending SPEECH-3-cal | CHECK16-WASH-1 | Sounding Line |
+| W16-CHECK16-WASH-1 | WASH | Built, pending WASH-1 | WASH-1 | Sounding Line |
+| W16-WASH-2a | WASH | Built, pending SPEECH-3-cal | CHECK16-WASH-2a | Sounding Line |
+| W16-CHECK16-WASH-2a | WASH | Built, pending WASH-2a | WASH-2a | Sounding Line |
+| W16-ROOM-1 | ROOM | Built, pending SPEECH-3-cal | CHECK16-ROOM-1 | Sounding Line |
+| W16-CHECK16-ROOM-1 | ROOM | Built, pending ROOM-1 | ROOM-1 | Sounding Line |
+| W16-SPEECH-1 | SPEECH | Built, pending SPEECH-3-cal | CHECK16-SPEECH-1 | Sounding Line |
+| W16-CHECK16-SPEECH-1 | SPEECH | Built, pending SPEECH-1 | SPEECH-1 | Sounding Line |
+| W16-PERSON-2 | PERSON | Built, pending SPEECH-3-cal | CHECK16-PERSON-2 | Sounding Line |
+| W16-CHECK16-PERSON-2 | PERSON | Built, pending PERSON-2 | PERSON-2 | Sounding Line |
+| W16-CHECK16-holm | holm | pending PERSON-1 | — | Sounding Line |
+| W16-SPEECH-2 | SPEECH | pending CHECK16-holm | — | Sounding Line |
+| W16-SPEECH-3 | SPEECH | pending CHECK16-holm | — | Sounding Line |
+| W16-SPEECH-candor | SPEECH | pending CHECK16-holm | — | Sounding Line |
+| W16-WASH-2b | WASH | pending CHECK16-holm | — | Sounding Line |
+| W16-WASH-2c | WASH | pending CHECK16-holm | — | Sounding Line |
+| W16-WASH-3 | WASH | pending CHECK16-holm | — | Sounding Line |
+| W16-PERSON-0076 | PERSON | pending CHECK16-holm | — | Sounding Line |
+| W16-PERSON-seamless | PERSON | pending CHECK16-holm | — | Sounding Line |
+| W16-ROOM-meetings | ROOM | pending CHECK16-holm | — | Sounding Line |
+| W16-REPAIR-1 | REPAIR | pending CHECK16-holm | — | Sounding Line |
+| W16-WASH-urai | WASH | pending SPEECH-2 | — | Sounding Line |
+| W16-REPAIR-cheng | REPAIR | pending SPEECH-2 | — | Sounding Line |
+| W16-WASH-habit-prune | WASH | pending SPEECH-2 | — | Sounding Line |
+| W16-PERSON-0075 | PERSON | pending SPEECH-2 | — | Sounding Line |
+| W16-ROOM-habermas | ROOM | pending SPEECH-2 | — | Sounding Line |
+| W16-COOL-costello | COOL | blocked on complete R46 promotion | — | Data Collection |
+| W16-WASH-pharmaco | WASH | pending SPEECH-2 | — | Sounding Line |
+| W16-PERSON-ghost-bounds | PERSON | blocked on NS1.2 | — | Ghost Scale |
+| W16-R1-PERSON-aspects | R1 | pending SPEECH-2 | — | Sounding Line |
+| W16-R2-WASH-diurnal-atus | R2 | pending SPEECH-2 | — | Sounding Line |
+| W16-R3-SPEECH-chunk-overwriting | R3 | pending SPEECH-2 | — | Sounding Line |
+| W16-R4-DEEP-BANKS | R4 | pending SPEECH-2 | — | Sounding Line |
+
+## Measured calibration timings
+
+| Bank | Warm CPU seconds per panel | Projected CPU minutes for 200 |
+|---|---:|---:|
+| W16-SPEECH-cal | 0.05469 | 0.182 |
+| W16-SPEECH-2-cal | 2.92969 | 9.766 |
+| W16-SPEECH-3-cal | 42.21094 | 140.703 |
+| W16-WASH-1-cal | 0.01562 | 0.052 |
+| W16-WASH-2-cal | 0.00781 | 0.026 |
+| W16-WASH-3-cal | 0.03125 | 0.104 |
+| W16-PERSON-1-cal | 0.05469 | 0.182 |
+| W16-PERSON-2-cal | 29.06250 | 96.875 |
+| W16-ROOM-1-cal | 0.05469 | 0.182 |
+| W16-REPAIR-1-cal | 0.11719 | 0.391 |
+
+## Spatial calibration cross-check
+
+On the same 200 synthetic pairs, the spatially matched test called 7 pairs and the simple parcel shuffle called 90. Only the matched test governs eligibility. This comparison measures how often a test reports a relationship between unrelated maps.
+
+[Operations and attempts](../../results/phase_2_4_stage_15/WEEK16/OPS_LOG.md)

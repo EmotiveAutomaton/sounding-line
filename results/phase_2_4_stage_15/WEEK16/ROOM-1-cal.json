@@ -1,0 +1,47 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T01:01:20.912663+00:00",
+  "terminal_sha256": "63eb264362086421585f7443112e03dbc8036e736d40932b12fafd98400b9e6e",
+  "review": "337b4c9e8c475dccf5db60626d301acd0f852a9740de83b4e0477e0f55ca55c5",
+  "cpu_seconds": 10.984375,
+  "aggregate": {
+    "first_recovered": "plant .30",
+    "limit": "Synthetic rooms with known solo states cannot replace the missing private baseline in the released conversations.",
+    "method": "Five whole-room folds per panel. Keep the direct dyad fixed and permute third-party stances inside rooms of equal size across the null panel. Compare held binary final decisions by paired log score.",
+    "qualified": true,
+    "question": "Can the room model separate a third-party influence from dyadic persuasion?",
+    "rows": [
+      {
+        "arm": "dyads only",
+        "calls": 0,
+        "limit": 10,
+        "mean": -0.0006225469795409143,
+        "panels": 200
+      },
+      {
+        "arm": "plant .15",
+        "calls": 17,
+        "limit": null,
+        "mean": 0.002478874768617657,
+        "panels": 200
+      },
+      {
+        "arm": "plant .30",
+        "calls": 194,
+        "limit": null,
+        "mean": 0.011217324961993467,
+        "panels": 200
+      },
+      {
+        "arm": "plant .50",
+        "calls": 200,
+        "limit": null,
+        "mean": 0.02964049870864661,
+        "panels": 200
+      }
+    ],
+    "sample": 200
+  },
+  "table_sha256": "1f4c0c851e299cf94d34994fc786752e43cf5705f6cbdb37840b84806144439e",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}

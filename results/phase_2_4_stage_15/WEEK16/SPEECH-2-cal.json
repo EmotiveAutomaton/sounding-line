@@ -1,0 +1,670 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T01:29:10.054738+00:00",
+  "terminal_sha256": "87f6a468b18d56496f3398e1873e723998049dbae98ef9ac8cfe1dbba65b9651",
+  "review": "92067b8638076541825dc1c688b3e28d1756105ba012e13ee91a2641fc3cb096",
+  "cpu_seconds": 589.3125,
+  "aggregate": {
+    "first_recovered": null,
+    "limit": "This synthetic tournament screens each method separately. A retained coordinate need not be a distinct human state.",
+    "method": "Test ten candidate ranks on whole sequences. For each planted count compare smooth Gaussian, autoregressive and correlated-error clouds with matched latent covariance. Select the smallest rank within one sequence standard error of the best held loss. Score discrete claims separately from rank overshoots.",
+    "qualified": false,
+    "question": "Which channel estimators distinguish planted states from continuous correlated variation?",
+    "rows": [
+      {
+        "arm": "nested regression K3 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.0,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K3 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.0,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K3 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.0,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K6 Gaussian overshoot",
+        "calls": 10,
+        "limit": 0,
+        "mean": 2.83,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K6 AR overshoot",
+        "calls": 9,
+        "limit": 0,
+        "mean": 2.76,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K6 correlated overshoot",
+        "calls": 24,
+        "limit": 0,
+        "mean": 3.865,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K10 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 5.27,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K10 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 5.37,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K10 correlated overshoot",
+        "calls": 1,
+        "limit": 0,
+        "mean": 5.47,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K18 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 12.12,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K18 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 12.12,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K18 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 12.06,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K3 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.98,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K3 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.985,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K3 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.995,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K6 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 6.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K6 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 6.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K6 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 6.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K10 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 10.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K10 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 10.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K10 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 10.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K18 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 20.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K18 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 20.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K18 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 20.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K3 Gaussian overshoot",
+        "calls": 200,
+        "limit": 0,
+        "mean": 7.84,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K3 AR overshoot",
+        "calls": 200,
+        "limit": 0,
+        "mean": 7.39,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K3 correlated overshoot",
+        "calls": 200,
+        "limit": 0,
+        "mean": 7.8,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K6 Gaussian overshoot",
+        "calls": 200,
+        "limit": 0,
+        "mean": 19.1,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K6 AR overshoot",
+        "calls": 200,
+        "limit": 0,
+        "mean": 17.35,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K6 correlated overshoot",
+        "calls": 200,
+        "limit": 0,
+        "mean": 19.28,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K10 Gaussian overshoot",
+        "calls": 188,
+        "limit": 0,
+        "mean": 18.16,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K10 AR overshoot",
+        "calls": 137,
+        "limit": 0,
+        "mean": 15.63,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K10 correlated overshoot",
+        "calls": 187,
+        "limit": 0,
+        "mean": 17.91,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K18 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K18 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K18 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.0,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K3 Gaussian overshoot",
+        "calls": 68,
+        "limit": 0,
+        "mean": 4.675,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K3 AR overshoot",
+        "calls": 7,
+        "limit": 0,
+        "mean": 3.48,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K3 correlated overshoot",
+        "calls": 44,
+        "limit": 0,
+        "mean": 4.28,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K6 Gaussian overshoot",
+        "calls": 64,
+        "limit": 0,
+        "mean": 8.12,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K6 AR overshoot",
+        "calls": 13,
+        "limit": 0,
+        "mean": 6.96,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K6 correlated overshoot",
+        "calls": 60,
+        "limit": 0,
+        "mean": 8.03,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K10 Gaussian overshoot",
+        "calls": 34,
+        "limit": 0,
+        "mean": 11.26,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K10 AR overshoot",
+        "calls": 2,
+        "limit": 0,
+        "mean": 9.74,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K10 correlated overshoot",
+        "calls": 37,
+        "limit": 0,
+        "mean": 11.21,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K18 Gaussian overshoot",
+        "calls": 36,
+        "limit": 0,
+        "mean": 18.36,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K18 AR overshoot",
+        "calls": 8,
+        "limit": 0,
+        "mean": 17.42,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K18 correlated overshoot",
+        "calls": 26,
+        "limit": 0,
+        "mean": 17.61,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K3 Gaussian overshoot",
+        "calls": 7,
+        "limit": 0,
+        "mean": 2.29,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K3 AR overshoot",
+        "calls": 6,
+        "limit": 0,
+        "mean": 2.34,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K3 correlated overshoot",
+        "calls": 2,
+        "limit": 0,
+        "mean": 2.16,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K6 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.965,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K6 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 3.045,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K6 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 2.96,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K10 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 5.445,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K10 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 5.34,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K10 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 5.235,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K18 Gaussian overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 9.675,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K18 AR overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 10.04,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K18 correlated overshoot",
+        "calls": 0,
+        "limit": 0,
+        "mean": 10.56,
+        "panels": 200
+      },
+      {
+        "arm": "energy K3 Gaussian discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K3 AR discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K3 correlated discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K6 Gaussian discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K6 AR discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K6 correlated discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K10 Gaussian discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K10 AR discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K10 correlated discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K18 Gaussian discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K18 AR discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy K18 correlated discrete",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.0,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K3 planted",
+        "calls": 200,
+        "limit": null,
+        "mean": 2.0,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K6 planted",
+        "calls": 5,
+        "limit": null,
+        "mean": 2.76,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K10 planted",
+        "calls": 2,
+        "limit": null,
+        "mean": 5.29,
+        "panels": 200
+      },
+      {
+        "arm": "nested regression K18 planted",
+        "calls": 4,
+        "limit": null,
+        "mean": 12.08,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K3 planted",
+        "calls": 200,
+        "limit": null,
+        "mean": 2.99,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K6 planted",
+        "calls": 200,
+        "limit": null,
+        "mean": 6.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K10 planted",
+        "calls": 200,
+        "limit": null,
+        "mean": 10.0,
+        "panels": 200
+      },
+      {
+        "arm": "canonical views K18 planted",
+        "calls": 200,
+        "limit": null,
+        "mean": 20.0,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K3 planted",
+        "calls": 43,
+        "limit": null,
+        "mean": 6.685,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K6 planted",
+        "calls": 42,
+        "limit": null,
+        "mean": 11.34,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K10 planted",
+        "calls": 13,
+        "limit": null,
+        "mean": 19.52,
+        "panels": 200
+      },
+      {
+        "arm": "energy minima K18 planted",
+        "calls": 86,
+        "limit": null,
+        "mean": 21.88,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K3 planted",
+        "calls": 144,
+        "limit": null,
+        "mean": 4.49,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K6 planted",
+        "calls": 124,
+        "limit": null,
+        "mean": 8.39,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K10 planted",
+        "calls": 161,
+        "limit": null,
+        "mean": 11.1,
+        "panels": 200
+      },
+      {
+        "arm": "temporal factors K18 planted",
+        "calls": 112,
+        "limit": null,
+        "mean": 18.33,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K3 planted",
+        "calls": 194,
+        "limit": null,
+        "mean": 2.3,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K6 planted",
+        "calls": 35,
+        "limit": null,
+        "mean": 2.725,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K10 planted",
+        "calls": 13,
+        "limit": null,
+        "mean": 4.285,
+        "panels": 200
+      },
+      {
+        "arm": "rater barycenters K18 planted",
+        "calls": 3,
+        "limit": null,
+        "mean": 7.55,
+        "panels": 200
+      }
+    ],
+    "sample": 200,
+    "eligible_estimators": {
+      "nested regression": false,
+      "canonical views": true,
+      "energy minima": false,
+      "temporal factors": false,
+      "rater barycenters": false
+    }
+  },
+  "table_sha256": "db173552ad9841544c8277ecb6c6e189fa6234e07a1d2c3ba8a0be8ba33e2840",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}

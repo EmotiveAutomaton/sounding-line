@@ -1,0 +1,68 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T01:03:01.781303+00:00",
+  "terminal_sha256": "03b937321132c5dffd9de25f2cc1f6ec03fbad5fac04d9121b2812bba52c472c",
+  "review": "e33811f327a1ff135718939f2b0c258f9807238bdc7953d46d85f751a2e4ede4",
+  "cpu_seconds": 3.65625,
+  "aggregate": {
+    "first_recovered": null,
+    "limit": "Synthetic dose recovery tests the design. It cannot establish a hormonal effect or identify a phase change in a person.",
+    "method": "Permute film labels within the normalization strata, permute session-level hormone blocks within women and simulate stationary autocorrelation over five periods. Resample whole participants for the film interaction.",
+    "qualified": false,
+    "question": "Can random assignment or unrelated session timing imitate a hormone interaction?",
+    "rows": [
+      {
+        "arm": "permuted film",
+        "calls": 5,
+        "limit": 10,
+        "mean": -0.028514781343570456,
+        "panels": 200
+      },
+      {
+        "arm": "face sessions",
+        "calls": 13,
+        "limit": 10,
+        "mean": 0.0005509812884482196,
+        "panels": 200
+      },
+      {
+        "arm": "disgust sessions",
+        "calls": 11,
+        "limit": 10,
+        "mean": -0.0005854042726619303,
+        "panels": 200
+      },
+      {
+        "arm": "stationary AR",
+        "calls": 5,
+        "limit": 10,
+        "mean": -0.006825052904209147,
+        "panels": 200
+      },
+      {
+        "arm": "plant .25",
+        "calls": 25,
+        "limit": null,
+        "mean": 0.22148521865642956,
+        "panels": 200
+      },
+      {
+        "arm": "plant .50",
+        "calls": 52,
+        "limit": null,
+        "mean": 0.4714852186564295,
+        "panels": 200
+      },
+      {
+        "arm": "plant .75",
+        "calls": 89,
+        "limit": null,
+        "mean": 0.7214852186564297,
+        "panels": 200
+      }
+    ],
+    "sample": 200
+  },
+  "table_sha256": "89583c095a0ad71b0dbf43cad033c47d0da56f41b712beb6c5857d3f328adf1d",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}

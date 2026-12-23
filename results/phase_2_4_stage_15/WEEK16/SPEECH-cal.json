@@ -1,0 +1,68 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T01:14:19.097098+00:00",
+  "terminal_sha256": "5af5af45fa7a39f055d9ac0df675c4e396a36e2260627432362adde38d3fef1b",
+  "review": "da8aa40636a9b1e916275a7a3b625caf7b64df434eba838da4c089c7634aa515",
+  "cpu_seconds": 17.046875,
+  "aggregate": {
+    "first_recovered": null,
+    "limit": "Invented signals test the channel comparison on a fixed layout. They do not validate a decoder of private speech or the annotation target.",
+    "method": "On the first-party component layout, residualize sixteen centered acoustic terms against the training transcript basis. Add the residuals and their interactions with transcript valence. Tune ridge by whole-component validation and compare held Gaussian log scores.",
+    "qualified": false,
+    "question": "Can an apparent vocal contribution arise from speaker timbre alone?",
+    "rows": [
+      {
+        "arm": "transcript and noise",
+        "calls": 1,
+        "limit": 10,
+        "mean": -0.04361245589669995,
+        "panels": 200
+      },
+      {
+        "arm": "timbre",
+        "calls": 1,
+        "limit": 10,
+        "mean": -0.033480008495468824,
+        "panels": 200
+      },
+      {
+        "arm": "correlated errors",
+        "calls": 1,
+        "limit": 10,
+        "mean": -0.040779454918895335,
+        "panels": 200
+      },
+      {
+        "arm": "smooth covariance",
+        "calls": 2,
+        "limit": 10,
+        "mean": -0.036025543493909316,
+        "panels": 200
+      },
+      {
+        "arm": "plant .10",
+        "calls": 0,
+        "limit": null,
+        "mean": -0.04115111388564502,
+        "panels": 200
+      },
+      {
+        "arm": "plant .25",
+        "calls": 0,
+        "limit": null,
+        "mean": -0.027839284650526944,
+        "panels": 200
+      },
+      {
+        "arm": "plant .45",
+        "calls": 24,
+        "limit": null,
+        "mean": 0.004167202342946813,
+        "panels": 200
+      }
+    ],
+    "sample": 200
+  },
+  "table_sha256": "8bf71a61490ae339b7aa2e7c97cc03ad28d427aa2eed64e65557a20d4fe9327e",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}

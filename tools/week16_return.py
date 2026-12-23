@@ -1,0 +1,358 @@
+"""Week 16 roster, immutable terminal checks and screened R48 projections."""
+import csv,io,json,sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from . import r48_reports as rr
+from .week11_reports import field, save
+from . import week16_index as index
+from . import week16_pairs
+from runners.drive.cards import week16 as w
+from runners.drive.cards.week15 import require
+from runners.stage14.common import filehash,read,now,freeze,atomic,REPO
+
+RETURN=rr.EXCHANGE/'WEEK16_RETURN.md'
+KEY='REPAIR-bind-pairs'
+NAMES={
+'BIND':'Which source inventories can be pinned for this commission?',
+'SPEECH-bind':'Which annotated speech sides have matching metadata and audio records?',
+'WASH-bind':'Can the clinical states and randomized films be identified before comparing outcomes?',
+'PERSON-bind':'Can the two original samples be reconstructed and Meaning measured directly?',
+'ROOM-bind':'Are private starting choices available separately from the later discussion?',
+'REPAIR-bind':'Which conversation pairs, original threads and donation dialogues can be linked?'}
+NOTES={
+'BIND':'The catalogue pins each provider manifest or local inventory before any contrast.',
+'SPEECH-bind':'Join the annotation, transcript, voice activity and audio manifests by file key. Group sessions connected by a repeat speaker before splitting.',
+'WASH-bind':'Use only stable states from the clinical codebook. Verify the film condition against the SPSS labels and source syntax. Require all six assays for the interaction.',
+'PERSON-bind':'Validate sample membership against both source files. Verify the Purpose and Meaning scales independently. Day-level pleasantness cannot stand for Meaning.',
+'ROOM-bind':'Count submitted choices and documented baseline records separately. A tracker that incorporates later messages cannot serve as a private prior.',
+'REPAIR-bind':'Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.'}
+TERMS={
+'BIND':'Inventory of source receipts only. Each source retains its own terms.',
+'SPEECH-bind':'Seamless Interaction under CC BY-NC 4.0 and GoEmotions under Apache 2.0. No audio, comments or names are released.',
+'WASH-bind':'Habets diary under CC0 and the Schultheiss, Wirth and Stanton supplement for local tests only. No redistribution.',
+'PERSON-bind':'Sun, Kaufman and Smillie BFAS and the HCP Young Adult open behavioral release. HCP terms remain in force for derived group results. No row release.',
+'ROOM-bind':'DeliData ConvoKit edition under CC BY 4.0. No conversation text is released.',
+'REPAIR-bind':'Conversations Gone Awry, ChangeMyView and Persuasion for Good under the archived research terms. No quotations or user identifiers.'}
+
+
+def verified(u):
+    d=w.completed(u)
+    c=read(d/'COMPLETE.json')
+    item=read(d/'RESERVATION.json')['review']
+    f=w.STATE/'reviews'/item['review']
+    require(filehash(f)==c['review']==item['hash'] and read(f)['attempt']==d.name,'Study review')
+    require(filehash(d/'EXECUTE_JOB_USAGE.json')==read(d/'COST.json')['usage_sha256'] and
+            read(d/'COST.json')['reservation_sha256']==filehash(d/'RESERVATION.json'),'Cost integrity')
+    require(all(n==1 for _,n in read(d/'THREADS.json')['pools']),'Thread policy')
+    return dict(completed=c['at'],terminal_sha256=filehash(d/'COMPLETE.json'),review=c['review'],
+                cpu_seconds=read(d/'COST.json')['cpu_seconds'],data=read(d/'RESULT.json'))
+
+
+def projection(u,rec):
+    j=rec['data']
+    if u=='BIND':
+        return [field('Unique source catalogues',j['sample'],j['sample'],kind='support',unit='catalogues')]+[
+            field(r['family']+' sources',r['manifests'],r['manifests'],kind='support',unit='catalogues') for r in j['rows']]
+    # Restrict person counts to documented unique ID keys and paired observations.
+    # Do not disclose partial coverage of a small stratum by subtraction.
+    keep={
+     'PERSON-bind':['BFAS.sample1','BFAS.sample2','HCP.complete','0057.social_complete','0057.task_complete','0076.interaction_meaningful'],
+     'WASH-bind':['0014.parkinson_onoff','film.complete1','film.complete2','film.complete3','face.rating','disgust.rating','0017.coffee'],
+     'ROOM-bind':['deli.conversation_id','deli.members_3_to_5','deli.all_submit','gap.conversation_id'],
+     'SPEECH-bind':['1P-IS.speakers','3P-IS.speakers','RAVDESS.actors','GoEmotions.rater_id','film.participant_id'],
+     'REPAIR-bind':['awry.usable_pairs','change.root','persuasion.joined']}
+    out=[]
+    ix={x['field']:x for x in j['rows']}
+    for name in keep[u]:
+        x=ix[name]
+        if x['groups']<11:
+            continue
+        unit=('rooms' if u=='ROOM-bind' else 'pairs' if name=='awry.usable_pairs'
+              else 'threads' if name=='change.root' else 'dialogues' if name=='persuasion.joined' else 'people')
+        out.append(field(name,x['groups'],x['groups'],kind='support',unit=unit,obs=x['observations']))
+    if u=='SPEECH-bind':
+        for key in ['1P-IS','3P-IS']:
+            if ix[key+'.speakers']['groups']>=11:
+                out.append(field(key+' matched sides',ix[key+'.joined']['observations'],ix[key+'.speakers']['groups'],kind='support'))
+    require(out,'No admissible projection')
+    return out
+
+
+def publish_local(u,rec):
+    key='W16-'+u
+    tables=projection(u,rec)
+    cl='S' if u=='PERSON-bind' else 'P'
+    if cl=='S':
+        require(all(int(r['size'])>=11 and r['unit']=='people' for r in tables),'Suppression')
+    data=rec['data']
+    basis='Source qualification only. No lead has been scored.'
+    if u=='WASH-bind':
+        require(data['identified'],'Review the private SPSS dictionary before filing')
+        if next(x['groups'] for x in data['rows'] if x['field']=='0014.five_both')<12:
+            basis='The stable state comparison does not meet its patient support rule. Its protected position stays in the family.'
+    if u=='ROOM-bind' and not data['solo_documented']:
+        basis='The private starting choices are not documented separately. A later public solution cannot replace them.'
+    spec=dict(week=16,question=NAMES[u],short=NAMES[u],record=(w.PUB/(u+'.json')).relative_to(REPO).as_posix(),
+              prediction='The source must preserve the registered fields and independent units before scoring.',
+              source=TERMS[u],sample='See the eligible counts below.',method=NOTES[u],
+              verdict='description',basis=basis+' Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to structure. These counts give neither Art nor the engine a new prediction.',
+              limit=data['limit'],headline=tables[0]['quantity'],status='Aggregate release',
+              withheld='Withhold individual data, small cells, group keys and unpublished private structure. Release only checked counts meeting the distinct-person rule.')
+    spec['class']=cl
+    buf=io.StringIO()
+    wr=csv.DictWriter(buf,fieldnames=rr.FIELDS,lineterminator='\n')
+    wr.writeheader()
+    wr.writerows(tables)
+    target=rr.OUT/(key+'.csv')
+    b=buf.getvalue().encode()
+    if target.exists():
+        require(target.read_bytes()==b,'Do not change a filed table without review')
+    else:
+        target.write_bytes(b)
+    if cl=='S':
+        locks=read(rr.SEALED)
+        require(locks.get(key,filehash(target))==filehash(target),'Sealed table changed')
+        locks[key]=filehash(target)
+        save(rr.SEALED,locks)
+    save(REPO/spec['record'],dict(scope='support',**{k:v for k,v in rec.items() if k!='data'},
+         aggregate=tables,table_sha256=filehash(target)))
+    specs=read(rr.SPECS)
+    specs[key]=spec
+    save(rr.SPECS,specs)
+
+
+def eligible_ranks(cells):
+    """Keep the planted recovery counts separate from the overcall screen."""
+    from runners.drive.cards import week16_speech_2_cal as rank
+    by={r['arm']:r for r in cells}
+    require(len(by)==len(cells) and set(by)==set(rank.NULLS)|set(rank.DOSES),
+            'Missing or repeated rank arm')
+    for label,row in by.items():
+        require(row['panels']==200 and 0<=row['calls']<=200 and
+                row['limit']==rank.NULLS.get(label),'Rank arm threshold changed')
+    out={}
+    for method in rank.rk.METHODS:
+        gates=[name for name in rank.NULLS if name.startswith(method+' K')
+               or method=='energy minima' and name.startswith('energy K')]
+        require(len(gates)==(24 if method=='energy minima' else 12),'Incomplete method gate')
+        out[method]=all(by[g]['calls']<=rank.NULLS[g] for g in gates)
+    return out
+
+
+def register_bank(u,rec):
+    key='W16-'+u
+    j=rec['data']
+    rows=[]
+    for cell in j['rows']:
+        require(cell['panels']==200 and 0<=cell['calls']<=200,'Incomplete bank')
+        rows.append(field(cell['arm']+' detections',cell['calls'],cell['panels'],kind='control',unit='panels'))
+        rows.append(field(cell['arm']+' mean statistic',format(cell['mean'],'.8g'),cell['panels'],kind='control',unit='panels'))
+        if cell['limit'] is not None:
+            rows.append(field(cell['arm']+' maximum allowed',cell['limit'],cell['panels'],kind='control',unit='panels'))
+    if u=='SPEECH-2-cal':
+        allowed=eligible_ranks(j['rows'])
+        for method,ok in allowed.items():
+            rows.append(field(method+' eligible',int(ok),200,kind='control',unit='panels'))
+    target=rr.OUT/(key+'.csv')
+    buf=io.StringIO()
+    writer=csv.DictWriter(buf,fieldnames=rr.FIELDS,lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(rows)
+    if target.exists():
+        require(target.read_bytes()==buf.getvalue().encode(),'Changed bank')
+    else:
+        target.write_bytes(buf.getvalue().encode())
+    design=w.DESIGN/'CALIBRATION.md'
+    smin=j['first_recovered']
+    basis=('The calibration cleared its registered screens.' if j['qualified'] else
+           'At least one calibration screen failed. Hold the dependent interpretation.')
+    if u=='SPEECH-2-cal':
+        names=', '.join(m for m,ok in allowed.items() if ok) or 'none'
+        basis=('Eligible estimators on the null screens include '+names+'. '
+               'Each planted count measures accuracy within two coordinates of the true dimension. '
+               'The four dimensions are separate cases. They do not form a dose ladder.')
+    elif any(c['limit'] is None for c in j['rows']):
+        basis+=' '+('The first dose reaching the recovery mark was '+smin+'.' if smin else
+                    'None of the planted doses reached the recovery mark.')
+    opened=any(allowed.values()) if u=='SPEECH-2-cal' else j['qualified']
+    basis+=' Pursuit '+('OPENED' if opened else 'STALLED')+'. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy.'
+    short={'REPAIR-1-cal':'Does reply repair falsely improve prediction under a label shuffle?',
+           'PERSON-2-cal':'Can floor censoring turn level shifts into apparent slope changes?',
+           'SPEECH-3-cal':'Can reporting error create false anxiety components?',
+           'SPEECH-2-cal':'Which rank estimators overcall smooth clouds?'}.get(u,j['question'])
+    require(len(short.split())<=15,'Shorten the digest question')
+    spec=dict(week=16,question=j['question'],short=short,record=(w.PUB/(u+'.json')).relative_to(REPO).as_posix(),
+              prediction='A null must stay within its false-call allowance. Test dose recovery where registered.',
+              source='[Calibration registration](../../design/stage-15/week16/CALIBRATION.md). Local controls only.',
+              sample='Each arm has its own complete panel set. Timing probes are excluded.',method=j['method'],
+              verdict='calibration',basis=basis,limit=j['limit'],headline=rows[0]['quantity'],status='Aggregate release',
+              withheld='No human outcome contrast, private key or panel-level data is released.')
+    spec['class']='P'
+    if u=='SPEECH-2-cal':
+        j=dict(j,first_recovered=None,eligible_estimators=allowed)
+    save(REPO/spec['record'],dict(scope='synthetic',**{k:v for k,v in rec.items() if k!='data'},
+         aggregate=j,table_sha256=filehash(target),protocol=filehash(design)))
+    specs=read(rr.SPECS)
+    specs[key]=spec
+    save(rr.SPECS,specs)
+
+
+def build(file=False):
+    w.PUB.mkdir(parents=True,exist_ok=True)
+    roster=w.BASE[:-4]+w.CONDITIONAL+w.RESERVE
+    ready=read(w.STATE/'R46.json')['after_wave3']
+    active=[k for k in roster if k in w.BASE or k in ready]
+    done={p.parent.name:read(p)['unit'][4:] for p in w.RAW.glob('*/COMPLETE.json')}
+    successful=set(done.values())
+    if KEY not in successful:
+        successful.discard('REPAIR-bind')
+    jobs={}
+    costs={}
+    for d in sorted(w.RAW.glob('W16-*')):
+        res=read(d/'RESERVATION.json')
+        unit=res['unit'][4:]
+        if (d/'COST.json').exists():
+            costs[d.name]=read(d/'COST.json')['cpu_seconds']
+        if (d/'FAILED.json').is_file():
+            jobs[unit]='recover'
+        elif (d/'COMPLETE.json').is_file():
+            jobs[unit]='verified locally'
+        elif (d/'START.json').exists():
+            from runners.stage9.process_identity import is_same_live_process
+            jobs[unit]='running' if is_same_live_process(read(d/'START.json')['native']) else 'recover'
+        else:
+            jobs[unit]='admitted'
+    if KEY not in successful and 'REPAIR-bind' in jobs:
+        jobs['REPAIR-bind']=jobs.get(KEY,'verify counterpart keys')
+    local=sorted(set(active)&successful)
+    paired={}
+    if file:
+        for unit in w.BINDS:
+            if unit not in successful:
+                continue
+            rec=verified(unit)
+            if unit=='REPAIR-bind':
+                repair=verified(KEY)
+                rec['correction']=repair['terminal_sha256']
+                rec['completed']=repair['completed']
+                rec['data']['rows']=[x for x in rec['data']['rows'] if not x['field'].startswith('awry.')]+repair['data']['rows']
+            publish_local(unit,rec)
+        for unit in w.CALS:
+            if unit in successful:
+                register_bank(unit,verified(unit))
+        paired=week16_pairs.file_pairs(successful,verified,TERMS)
+        rr.build()
+        rr.build(check=True)
+        index.build()
+    reports=[u for u in local if (rr.OUT/('W16-'+u+'.md')).is_file()]
+    if not file:
+        recorded=read(rr.SPECS)
+        for k in w.LEADS:
+            if k in reports and 'CHECK16-'+k in reports:
+                paired[k]=recorded['W16-'+k]['basis'].partition('Pursuit')[0].strip()
+    n=len(active)
+    lines=['# Week 16 · Human evidence','',
+       f'The work list is open. {len(local)} of {n} units have verified local terminals ({len(local)/n:.1%}). '
+       f'{len(reports)} reports are on disk. Remote verification is tracked separately.','',
+       '## Six protected comparisons','',
+       'All six positions remain in Holm. An unsupported contrast has tail share one. The support checks below do not compare outcomes.','',
+       '| Lead | Qualification | Independent implementation |','|---|---|---|']
+    for k in w.LEADS:
+        note='Requires its synthetic controls and independent replay'
+        if k=='WASH-1' and 'WASH-bind' in successful:
+            rows=verified('WASH-bind')['data']['rows']
+            if next(r['groups'] for r in rows if r['field']=='0014.five_both')<12:
+                note='Below the registered stable-state support floor. Transition codes stay separate.'
+        if k=='ROOM-1' and 'ROOM-bind' in successful:
+            note='Private pre-discussion selections not documented. Do not substitute the solution tracker.'
+        if k=='SPEECH-1' and 'SPEECH-cal' in reports and not verified('SPEECH-cal')['data']['qualified']:
+            note='Recovery screen failed. Recount the connected components and verify the screen independently.'
+        if k=='WASH-2a' and 'WASH-2-cal' in reports and not verified('WASH-2-cal')['data']['qualified']:
+            note='Shared bank failed. Verify the film arm separately and withhold confirmation.'
+        lines.append(f'| W16-{k} | {paired.get(k,note)} | W16-CHECK16-{k} |')
+    lines+=['','## Source checks','',
+        'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
+        'The conditional count includes only complete verified dependencies. '
+        '[ConvoKit](https://convokit.cornell.edu/documentation/deli.html) describes a tracker that updates with submissions and mentions.',
+        '', 'Diary 0057 uses 1 for interaction and 2 for a solitary activity. The zero in the commission does not occur. '
+        'The [codebook audit](../design/stage-15/week10/TRD1_BINDING.md) and a fresh scan of the routing column agree. '
+        'The [paired comparison plan](../design/stage-15/week16/WAVE2.md) records the interpretation and the independent checks.',
+        '', ('The verified queue after the companion studies includes '+', '.join('W16-'+k for k in ready)+'.'
+             if ready else 'Conditional entries still await receipt verification.'),'']
+    specs=read(rr.SPECS)
+    for u in reports:
+        k='W16-'+u
+        lines.append(f'- [{k}](r48/{k}.md) · '+specs[k]['method'])
+    lines+=['','## Row status','','| Unit | Family | Status | Check16 | Responsible owner |','|---|---|---|---|---|']
+    prior=REPO/'.agent-state/work-coverage.json'
+    r=read(prior)
+    other=[x for x in r['work'] if not x['card'].startswith('W16-')]
+    stamp=now()
+    review=(datetime.fromisoformat(stamp)+timedelta(hours=8)).isoformat()
+    for u in roster:
+        owner='Sounding Line'
+        status=jobs.get(u)
+        if not status and u not in active:
+            owner='Ghost Scale' if 'ghost' in u else 'Data Collection'
+            status='blocked on NS1.2' if 'ghost' in u else 'blocked on complete R46 promotion'
+        if not status:
+            dependency=next((k for k in w.parents(u) if k not in successful),None)
+            status=('pending '+dependency if dependency else 'build and qualify')
+        if u in w.PAIRS and u not in successful:
+            runner='week16_'+u.lower().replace('-','_')+'.py'
+            if (REPO/'runners/drive/cards'/runner).is_file() and status.startswith('pending '):
+                status='Built, '+status
+        if u in reports:
+            status='filed locally, publication pending'
+        if (w.RAW/('W16-'+u)/'FORECAST.json').exists():
+            status+=' · investigate tenfold projection'
+        pair=('CHECK16-'+u if u in w.LEADS else u[8:] if u in w.PAIRS else '—')
+        family=u.removeprefix('CHECK16-').split('-')[0]
+        lines.append(f'| W16-{u} | {family} | {status} | {pair} | {owner} |')
+        state=('running' if status in ['running','admitted'] else 'recover' if status=='recover' else
+               'build' if status=='build and qualify' else 'file' if u in successful and u not in reports else 'waiting')
+        other.append(dict(card='W16-'+u,state=state,operator=owner,evidence=status+' · WEEK16_RETURN.md',
+                          last_inspection=stamp,review_by=review,host='local'))
+    ops=['# Week 16 execution','', 'CPU accounting includes failed attempts. Supervision and verification are recorded separately. '
+        'There is no closing time, stop ladder or CPU ceiling.','',
+        '| Attempt | CPU seconds | Terminal |','|---|---:|---|']
+    for attempt,cpu in costs.items():
+        terminal='Complete' if attempt in done else 'Failed'
+        ops.append(f'| {attempt} | {cpu:.4f} | {terminal} |')
+    overhead=sum(read(x)['cpu_seconds'] for x in (w.STATE/'overhead').glob('*.json'))
+    ops+=['',f'Execution CPU seconds total {sum(costs.values()):.4f}. Supervision and verification CPU seconds total {overhead:.4f}.',
+          '', 'The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.',
+          '', 'The planning target is 360 CPU-hours. Only timed and qualified work counts toward it. Untimed builds remain a coverage deficit.']
+    lines+=['','## Measured calibration timings','','| Bank | Warm CPU seconds per panel | Projected CPU minutes for 200 |','|---|---:|---:|']
+    for u in w.CALS:
+        p=next(iter(w.RAW.glob('W16-'+u+'*/PILOT.json')),None)
+        if p:
+            t=read(p)
+            lines.append(f"| W16-{u} | {t['cpu_per_panel']:.5f} | {t['cpu_forecast']/60:.3f} |")
+        else:
+            lines.append(f'| W16-{u} | Unmeasured | Pending |')
+    if 'WASH-3-cal' in reports:
+        source=w.completed('WASH-3-cal')
+        spatial=[read(source/f'cell-{i:04d}.json')['result']['spatial'] for i in range(200)]
+        require(all(type(x['naive_call'])==bool and x['naive_call']==(x['naive']<.05)
+                    and x['call']==(x['point']<.05) for x in spatial),'Spatial audit mismatch')
+        matched=sum(x['call'] for x in spatial)
+        naive=sum(x['naive_call'] for x in spatial)
+        require(matched==read(source/'RESULT.json')['rows'][0]['calls'],'Spatial count mismatch')
+        lines+=['','## Spatial calibration cross-check','',
+                f'On the same 200 synthetic pairs, the spatially matched test called {matched} pairs '
+                f'and the simple parcel shuffle called {naive}. Only the matched test governs eligibility. '
+                'This comparison measures how often a test reports a relationship between unrelated maps.']
+    lines+=['','[Operations and attempts](../../results/phase_2_4_stage_15/WEEK16/OPS_LOG.md)']
+    for p,content in [(RETURN,lines),(w.PUB/'OPS_LOG.md',ops)]:
+        p.write_text('\n'.join(content)+'\n',encoding='utf8',newline='\n')
+    out=dict(r,at=stamp,active=True,campaign='W16',until=None,work=other)
+    require(len(json.dumps(out).encode())<65000,'Coverage oversize')
+    atomic(prior,out)
+    atomic(w.STATE/'CURRENT.json',dict(at=stamp,roster_dry=False,active=active,local=local,reports=reports,
+        attempts=costs,overhead=overhead,return_sha256=filehash(RETURN)))
+    print('Verified locally',len(local),'of',n,'reports',len(reports),'attempt CPU',sum(costs.values()))
+
+
+if __name__=='__main__':
+    build('--file' in sys.argv)
