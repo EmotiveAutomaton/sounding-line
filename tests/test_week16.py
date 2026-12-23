@@ -19,6 +19,40 @@ from runners.drive.cards import (week16 as reg, week16_audit as audit, week16_ba
 from tools import week16_block as runner, week16_return as output, week16_handoffs as hand
 
 
+def test_paired_filing_waits_for_replay_without_hiding_checker_work():
+    for lead in reg.LEADS:
+        check='CHECK16-'+lead
+        state=output.coverage_status
+        assert state(lead,'verified locally',{lead},[])==('verified locally, awaiting '+check,'waiting')
+        for status,action in [('build and qualify','build'),('admitted','running'),
+                              ('running','running'),('recover','recover')]:
+            assert state(check,status,{lead},[])==(status,action)
+        for u in (lead,check):
+            assert state(u,'verified locally',{lead,check},[])[1]=='file'
+            assert state(u,'verified locally',{lead,check},[lead,check])[1]=='waiting'
+    assert state('SPEECH-2','verified locally',{'SPEECH-2'},[])[1]=='file'
+
+
+def test_diary_report_attributes_both_readers_and_withholds_scheduled_lag(monkeypatch):
+    from tools import week16_pairs as pairs
+    captured={}
+    def collect(u,rec,spec,projection,scope,extra):
+        captured[u]=spec
+    monkeypatch.setattr(pairs,'save_projection',collect)
+    stats=dict.fromkeys(pairs.EXTRA['PERSON-2'],0.)
+    stats.update(point=.01,lo=.009,hi=.02,rotations_below=200)
+    data=audit.record(30,dict(people=30,scheduled_keys=0),'Synthetic diary.',stats,0)
+    def read_fixture(u):
+        return dict(terminal_sha256='fixture',data={'qualified':True} if u.endswith('-cal') else data)
+    units={'PERSON-2','CHECK16-PERSON-2'}
+    issued=pairs.file_pairs(units,read_fixture,output.TERMS)
+    assert set(captured)==units and 'stays at one' in issued['PERSON-2']
+    for spec in captured.values():
+        assert 'EMOTIONS Study 2' in spec['source'] and 'HCP' not in spec['source']
+        assert spec['class']=='P' and '0.005' in spec['prediction']
+        assert spec['verdict']=='could not say' and 'descriptive only' in spec['basis']
+
+
 def test_dependencies():
     assert (len(reg.BINDS),len(reg.CALS),len(reg.LEADS),len(reg.BASE))==(6,10,6,43)
     assert all(reg.parents(u)==reg.BINDS for u in reg.CALS)

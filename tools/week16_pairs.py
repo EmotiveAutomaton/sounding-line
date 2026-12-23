@@ -148,6 +148,14 @@ def file_pairs(success,verified,terms):
                     '. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.',
                 limit=rec['data']['limit'],status='Aggregate release',
                 withheld='No private record, fitted vector, identifier or small subgroup is released.')
+            if k=='PERSON-2':
+                meta['source']=('Ryvkina et al., [EMOTIONS Study 2](https://osf.io/6kzx3/), '
+                                'openESM diary 0057 under CC BY 4.0. '
+                                '[Registered comparison](../../design/stage-15/week16/WAVE2.md).')
+                meta['prediction']=('For the scheduled lag, moderation must add at least 0.005 nats per '
+                    'held-out person beyond baseline levels and exposure. The lower 95% bound must exceed '
+                    'zero. The gain must beat at least 190 of 200 rotations and their 95th percentile. '
+                    'Calibration and the six-test Holm adjustment must both pass.')
             if clock_held:
                 meta['method']+=' [Answered-prompt timing and exclusions](../../design/stage-15/week16/PERSON_2_CLOCK.md).'
                 meta['sample']='Consecutive recorded answers within day for the lag only. No scheduled pairs are verifiable.'

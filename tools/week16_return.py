@@ -213,6 +213,21 @@ def register_bank(u,rec):
     save(rr.SPECS,specs)
 
 
+def coverage_status(u,status,successful,reports):
+    """Keep the checker's own action visible while the lead awaits paired filing."""
+    if u in reports:
+        return 'filed locally, publication pending','waiting'
+    if u in successful:
+        if u in w.LEADS and 'CHECK16-'+u not in successful:
+            return 'verified locally, awaiting CHECK16-'+u,'waiting'
+        return status,'file'
+    if status in ('running','admitted'):
+        return status,'running'
+    if status=='recover':
+        return status,'recover'
+    return status,'build' if status=='build and qualify' else 'waiting'
+
+
 def build(file=False):
     w.PUB.mkdir(parents=True,exist_ok=True)
     roster=w.BASE[:-4]+w.CONDITIONAL+w.RESERVE
@@ -241,6 +256,9 @@ def build(file=False):
     if KEY not in successful and 'REPAIR-bind' in jobs:
         jobs['REPAIR-bind']=jobs.get(KEY,'verify counterpart keys')
     local=sorted(set(active)&successful)
+    for k in w.LEADS:
+        if k in successful and 'CHECK16-'+k not in successful:
+            verified(k)
     paired={}
     if file:
         for unit in w.BINDS:
@@ -328,15 +346,12 @@ def build(file=False):
             runner='week16_'+u.lower().replace('-','_')+'.py'
             if (REPO/'runners/drive/cards'/runner).is_file() and status.startswith('pending '):
                 status='Built, '+status
-        if u in reports:
-            status='filed locally, publication pending'
+        status,state=coverage_status(u,status,successful,reports)
         if (w.RAW/('W16-'+u)/'FORECAST.json').exists():
             status+=' · investigate tenfold projection'
         pair=('CHECK16-'+u if u in w.LEADS else u[8:] if u in w.PAIRS else '—')
         family=u.removeprefix('CHECK16-').split('-')[0]
         lines.append(f'| W16-{u} | {family} | {status} | {pair} | {owner} |')
-        state=('running' if status in ['running','admitted'] else 'recover' if status=='recover' else
-               'build' if status=='build and qualify' else 'file' if u in successful and u not in reports else 'waiting')
         other.append(dict(card='W16-'+u,state=state,operator=owner,evidence=status+' · WEEK16_RETURN.md',
                           last_inspection=stamp,review_by=review,host='local'))
     ops=['# Week 16 execution','', 'CPU accounting includes failed attempts. Supervision and verification are recorded separately. '
@@ -371,6 +386,14 @@ def build(file=False):
                   'Synthetic checks traced a discrepancy to the moving quadrature points. '
                   'The two corrected derivatives match central differences across twelve constructed cases '
                   'without changing the likelihood, threshold, folds or seeds. Preserve all three charges.']
+        if 'PERSON-2' in successful:
+            diary=w.completed('PERSON-2')
+            marker=read(diary/'ROTATIONS.json')
+            require(marker['finished']==marker['required']==200 and
+                    {f'cell-rotation-{i:03d}.json' for i in range(200)}<=read(diary/'CHECKS.json')['files'].keys(),
+                    'Incomplete diary rotation record')
+            ops+=['','The corrected primary completed all 200 rotations. Its block and terminal receipts '
+                  'refer to one execution charge. A paired report requires agreement with the independent replay.']
         lines+=['','## Diary timing','',
                 'Diary 0057 supplies no scheduled prompt numbers. The registered lag is unsupported. '
                 'A [separate comparison](../design/stage-15/week16/PERSON_2_CLOCK.md) uses consecutive '

@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 26 of 49 units have verified local terminals (53.1%). 26 reports are on disk. Remote verification is tracked separately.
+The work list is open. 27 of 49 units have verified local terminals (55.1%). 26 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -80,9 +80,9 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-CHECK16-ROOM-1 | ROOM | filed locally, publication pending | ROOM-1 | Sounding Line |
 | W16-SPEECH-1 | SPEECH | filed locally, publication pending | CHECK16-SPEECH-1 | Sounding Line |
 | W16-CHECK16-SPEECH-1 | SPEECH | filed locally, publication pending | SPEECH-1 | Sounding Line |
-| W16-PERSON-2 | PERSON | running | CHECK16-PERSON-2 | Sounding Line |
-| W16-CHECK16-PERSON-2 | PERSON | Built, pending PERSON-2 | PERSON-2 | Sounding Line |
-| W16-CHECK16-holm | holm | pending PERSON-2 | — | Sounding Line |
+| W16-PERSON-2 | PERSON | verified locally, awaiting CHECK16-PERSON-2 | CHECK16-PERSON-2 | Sounding Line |
+| W16-CHECK16-PERSON-2 | PERSON | running | PERSON-2 | Sounding Line |
+| W16-CHECK16-holm | holm | pending CHECK16-PERSON-2 | — | Sounding Line |
 | W16-SPEECH-2 | SPEECH | pending CHECK16-holm | — | Sounding Line |
 | W16-SPEECH-3 | SPEECH | pending CHECK16-holm | — | Sounding Line |
 | W16-SPEECH-candor | SPEECH | pending CHECK16-holm | — | Sounding Line |

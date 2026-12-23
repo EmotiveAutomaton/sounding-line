@@ -16,6 +16,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-PERSON-2-cal | 5448.4531 | Complete |
 | W16-PERSON-2-repair1 | 15.8594 | Failed |
 | W16-PERSON-2-repair2 | 21.7500 | Failed |
+| W16-PERSON-2-repair3 | 3099.6719 | Complete |
 | W16-PERSON-bind | 2.4688 | Complete |
 | W16-REPAIR-1-cal | 26.8906 | Complete |
 | W16-REPAIR-bind | 4.4219 | Failed |
@@ -37,7 +38,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-WASH-3-cal | 6.5000 | Complete |
 | W16-WASH-bind | 4.2500 | Complete |
 
-Execution CPU seconds total 15269.5781. Supervision and verification CPU seconds total 191.2656.
+Execution CPU seconds total 18369.2500. Supervision and verification CPU seconds total 201.7656.
 
 The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.
 
@@ -48,3 +49,5 @@ The first SPEECH-3 calibration stopped on a line-search failure after 97 complet
 The original PERSON-2 attempt stopped before fitting. The reader expected a scheduled prompt number that the provider omits throughout. Keep the original charge. The [clock audit](../../../docs/design/stage-15/week16/PERSON_2_CLOCK.md) limits the answered-prompt comparison to description and preserves the protected slot at one.
 
 The first two clock retries stopped during the baseline fits, before any rotation. The second reproduced an excessive derivative after nominal convergence. Synthetic checks traced a discrepancy to the moving quadrature points. The two corrected derivatives match central differences across twelve constructed cases without changing the likelihood, threshold, folds or seeds. Preserve all three charges.
+
+The corrected primary completed all 200 rotations. Its block and terminal receipts refer to one execution charge. A paired report requires agreement with the independent replay.
