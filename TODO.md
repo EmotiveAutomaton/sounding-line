@@ -2,7 +2,7 @@
 
 ## December 22 · Week 16
 
-Follow the [named roster](docs/exchange/WEEK16_RETURN.md). Finish the ten calibration banks, then check each protected comparison independently, including the support decisions. Run the companion descriptions, any fully verified promotions in section 4 order and all four reserves. The clinical state codes distinguish transitions from stable states. The public discussion tracker cannot supply an independent private baseline. Preserve both limitations even if simulation recovery is good.
+Follow the [named roster](docs/exchange/WEEK16_RETURN.md). Finish the descriptive PERSON-2 retry, reconstruct it with CHECK16 and check the six-position Holm decision. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. The ten companion descriptions precede all verified promotions in section 4 order and the four reserves. Keep remote report verification separate from local completion.
 
 ## December 22 · F22 exploratory follow-ups
 

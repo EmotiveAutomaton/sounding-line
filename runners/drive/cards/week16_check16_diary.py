@@ -8,6 +8,7 @@ Verdict bands per arm, exhaustive: withhold unsupported or ambiguous fields,
 quarantine failed checks, otherwise retain audited structure only.
 """
 from collections import defaultdict
+from datetime import datetime
 import csv,hashlib,math
 import numpy as np
 from .week15 import require
@@ -44,21 +45,65 @@ def index(rows):
 
 
 def sort_id(r):
-    return (str(r['id']),float(r['wave']),int(float(r['day'])),int(float(r['beep'])))
+    n=rating(r['beep'])
+    require(math.isfinite(n) and n>0 and n.is_integer(),'Invalid scheduled prompt')
+    return (*key(r),int(n))
+
+
+def key(row):
+    who,wave=str(row['id']),str(row['wave'])
+    day=rating(row['day'])
+    require(who and wave and math.isfinite(day) and day.is_integer() and day>0,'Missing day or membership')
+    return who,wave,int(day)
+
+
+def chronology(records):
+    """Independently reconstruct the adjacent answered pairs with UTC parsing."""
+    history=defaultdict(list)
+    for r in records:
+        k=key(r)
+        def stamp(v):
+            return datetime.strptime(v,'%Y-%m-%dT%H:%M:%SZ')
+        begin=stamp(r['created_esm'])
+        end=r['ended_esm']
+        finish=None if str(end) in ('','NA','nan','NaN','None','N/A','<NA>') else stamp(end)
+        history[k[0]].append((begin,finish,k,r))
+    for who in sorted(history):
+        seq=history[who]
+        require(len({s for s,_,_,_ in seq})==len(seq),'Duplicate creation')
+        start=min(s.date() for s,_,_,_ in seq)
+        valid=all(e is not None and s<=e and (s.date()-start).days+1==k[2]
+                  for s,e,k,_ in seq) and len({e for _,e,_,_ in seq})==len(seq)
+        prev=None
+        for s,e,k,r in sorted(seq,key=lambda item:(item[1] or datetime.max,item[0])):
+            linked=valid and prev is not None and prev[0]==k and prev[1]<s
+            yield (*k,s),r,linked
+            prev=(k,e)
+
+
+def ordered(prompts):
+    records=list(prompts)
+    missing=sum(math.isnan(rating(r['beep'])) for r in records)
+    require(missing in (0,len(records)),'Partial scheduled clock')
+    if missing:
+        yield from chronology(records)
+        return
+    prev=None
+    for idx,r in sorted(((sort_id(r),r) for r in records),key=lambda item:item[0]):
+        yield idx,r,prev is not None and prev[:-1]==idx[:-1] and prev[-1]+1==idx[-1]
+        prev=idx
 
 
 def extract(trait_rows,prompts):
     trait=index(trait_rows)
     seen=set()
     rows=[]
-    for r in prompts:
-        i=sort_id(r)
+    for i,r,linked in ordered(prompts):
         require(i not in seen and rating(r['interaction']) in (1,2),'Duplicate or invalid branch')
         seen.add(i)
         if i[0] in trait:
-            rows.append((i,r))
-    rows.sort(key=lambda item:item[0])
-    ids=sorted({k[0] for k,_ in rows})
+            rows.append((i,r,linked))
+    ids=sorted({k[0] for k,_,_ in rows})
     m={key:i for i,key in enumerate(ids)}
     owners=np.array([int.from_bytes(hashlib.sha256(('W16|0057|'+k).encode()).digest(),'big')%5 for k in ids])
     cov=np.array([trait[key] for key in ids])
@@ -66,7 +111,7 @@ def extract(trait_rows,prompts):
     targets=['occup_success','occup_proud','int_success','int_proud','int_lonely','motivated','int_anxious','overwhelmed']
     blocks=[[] for _ in targets]
     last=None
-    for idx,r in rows:
+    for idx,r,linked in rows:
         p=m[idx[0]]
         route=rating(r['interaction'])
         events[0].append((p,route))
@@ -104,7 +149,7 @@ def extract(trait_rows,prompts):
             add(7,(task-focus)*.5,done)
             if last is not None:
                 t,low,effort=last
-                if idx[:-1]==t[:-1] and idx[-1]==t[-1]+1:
+                if linked and idx[:-1]==t[:-1]:
                     add(5,low*effort,low,effort)
             pleasure=rating(r['occup_pleasure'])
             require(math.isnan(pleasure) or 0<=pleasure<=100,'Pleasure scale')

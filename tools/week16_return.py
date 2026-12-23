@@ -287,6 +287,8 @@ def build(file=False):
        '| Lead | Qualification | Independent implementation |','|---|---|---|']
     for k in w.LEADS:
         note='Requires its synthetic controls and independent replay'
+        if k=='PERSON-2' and (w.RAW/'W16-PERSON-2'/'FAILED.json').exists():
+            note='No scheduled prompt numbers. The consecutive-answer description awaits independent replay.'
         if k=='WASH-1' and 'WASH-bind' in successful:
             rows=verified('WASH-bind')['data']['rows']
             if next(r['groups'] for r in rows if r['field']=='0014.five_both')<12:
@@ -297,7 +299,15 @@ def build(file=False):
             note='Recovery screen failed. Recount the connected components and verify the screen independently.'
         if k=='WASH-2a' and 'WASH-2-cal' in reports and not verified('WASH-2-cal')['data']['qualified']:
             note='Shared bank failed. Verify the film arm separately and withhold confirmation.'
-        lines.append(f'| W16-{k} | {paired.get(k,note)} | W16-CHECK16-{k} |')
+        summary=paired.get(k,note)
+        if k in paired and k not in ('PERSON-1','PERSON-2') and 'Matched independent replay' in summary:
+            reason={'WASH-1':'Too few patients met the stable-state rule.',
+                    'WASH-2a':'The shared calibration failed.',
+                    'ROOM-1':'No private initial selections were documented.',
+                    'SPEECH-1':'The detector failed its recovery test.'}
+            if 'ineligible' in summary:
+                summary=reason[k]+' Both readers agreed. The test stays at one.'
+        lines.append(f'| W16-{k} | {summary} | W16-CHECK16-{k} |')
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '
@@ -355,8 +365,28 @@ def build(file=False):
         ops+=['', 'The first SPEECH-3 calibration stopped on a line-search failure after 97 complete panels. '
               'The [recovery protocol](../../../docs/design/stage-15/week16/SPEECH_3_RECOVERY.md) '
               'keeps every panel and charges the failed attempt separately. '
-              'The same training fit passed both gradient checks during verification. '
-              'The calibration still requires 200 complete panels per arm and an exact replay.']
+                'The same training fit passed both gradient checks during verification. ']
+        if 'SPEECH-3-cal' in successful:
+            ops[-1]+='All 200 panels replayed across three arms.'
+            if not verified('SPEECH-3-cal')['data']['qualified']:
+                ops[-1]+=' The failed control prevents interpreting the affected mixture.'
+        else:
+            ops[-1]+='The calibration still requires 200 complete panels per arm and an exact replay.'
+    if (w.RAW/'W16-PERSON-2'/'FAILED.json').exists():
+        ops+=['','The original PERSON-2 attempt stopped before fitting. The reader expected a scheduled '
+              'prompt number that the provider omits throughout. Keep the original charge. '
+              'The [clock audit](../../../docs/design/stage-15/week16/PERSON_2_CLOCK.md) '
+              'limits the answered-prompt comparison to description and preserves the protected slot at one.']
+        if (w.RAW/'W16-PERSON-2-repair2'/'FAILED.json').exists():
+            ops+=['','The first two clock retries stopped during the baseline fits, before any rotation. '
+                  'The second reproduced an excessive derivative after nominal convergence. '
+                  'Synthetic checks traced a discrepancy to the moving quadrature points. '
+                  'The two corrected derivatives match central differences across twelve constructed cases '
+                  'without changing the likelihood, threshold, folds or seeds. Preserve all three charges.']
+        lines+=['','## Diary timing','',
+                'Diary 0057 supplies no scheduled prompt numbers. The registered lag is unsupported. '
+                'A [separate comparison](../design/stage-15/week16/PERSON_2_CLOCK.md) uses consecutive '
+                'recorded answers for description only. The protected position stays at one.']
     lines+=['','## Measured calibration timings','','| Bank | Warm CPU seconds per panel | Projected CPU minutes for 200 |','|---|---:|---:|']
     for u in w.CALS:
         p=next(iter(w.RAW.glob('W16-'+u+'*/PILOT.json')),None)

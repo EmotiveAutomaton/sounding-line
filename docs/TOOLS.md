@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## December 22, 2026 · Week 16 diary verification
+
+The [timing and derivative checks](design/stage-15/week16/PERSON_2_CLOCK.md) cover two independent readers for diary 0057. The primary differentiates the adaptive integration points through the mode equations. CHECK16 uses a separate forward calculation in scaled coordinates. Run `python -m pytest tests/test_week16.py -k diary` in the project environment to compare them against the frozen seven-node likelihood. These checks cannot supply missing scheduled prompt numbers.
+
 ## December 22, 2026 - Week 16 receipt checks
 
 Run `python -m tools.week16_receipts EVENT_ID ...` to match the watcher's block and terminal receipts to their plans, attempts, costs and [local return](exchange/WEEK16_RETURN.md). Repeated references to one attempt incur one charge. The REPAIR binding requires its reciprocal-pair correction. After publication, add `--remote` to check the report, table, aggregate receipt, digest and shared records against the same revision of GitHub main. The verifier sends no acknowledgments.

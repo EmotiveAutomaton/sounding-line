@@ -70,6 +70,8 @@ def evaluate(starts,scaled,answers,fixed,spread,grid,lw):
         terms=np.empty(n*n)
         local=np.empty((n*n,last-first))
         shift=np.empty(n*n)
+        move_x=np.empty(n*n)
+        move_y=np.empty(n*n)
         for l in range(n):
             x=u+math.sqrt(yy/det)*grid[l]
             center=v-(x-u)*xy/yy
@@ -88,16 +90,71 @@ def evaluate(starts,scaled,answers,fixed,spread,grid,lw):
                         amount+=logp
                         local[k,j-first]=-h
                 terms[k]=amount
-                shift[k]=x*x-1
+                slope=local[k].sum()*spread
+                shift[k]=x*slope
+                move_x[k]=slope-x
+                move_y[k]=-y
+                for j in range(first,last):
+                    move_y[k]+=local[k,j-first]*scaled[j]
         peak=np.max(terms)
         weights=np.exp(terms-peak)
         denom=weights.sum()
         scores[i]=math.log(denom)+peak-.5*math.log(det)
+        # Node offsets from the whitened mode. Store the five partials
+        # needed for the forward derivative in each parameter direction.
+        sx,sy,sxx,syx,syy=0.,0.,0.,0.,0.
         for k in range(n*n):
             prob=weights[k]/denom
             scale_grad[i]+=prob*shift[k]
+            offset=math.sqrt(yy/det)*grid[k//n]
+            sx+=prob*move_x[k]
+            sy+=prob*move_y[k]
+            sxx+=prob*move_x[k]*offset
+            syx+=prob*move_y[k]*offset
+            syy+=prob*move_y[k]*grid[k%n]/math.sqrt(yy)
             for j in range(first,last):
                 grad[j]+=local[k,j-first]*prob
+        # Third derivatives of the censored terms at the mode.
+        curvature=np.ones(last-first)
+        change=np.zeros(last-first)
+        xxx,xxy,xyy,yyy=0.,0.,0.,0.
+        for j in range(first,last):
+            if answers[j]==0.:
+                c=scaled[j]
+                mu=fixed[j]+spread*u+c*v
+                _,h=floor(mu)
+                weight=h*(h-mu)
+                rate=(2*h-mu)*weight-h
+                curvature[j-first]=weight
+                change[j-first]=rate
+                xxx+=rate*spread**3
+                xxy+=rate*c*spread**2
+                xyy+=rate*c*c*spread
+                yyy+=rate*c**3
+        # One perturbation per fixed row, then one for log(spread).
+        for j in range(first,last+1):
+            if j<last:
+                c=scaled[j]
+                force_x=-spread*curvature[j-first]
+                force_y=-c*curvature[j-first]
+                direct=change[j-first]
+                dxx,dxy,dyy=spread**2*direct,spread*c*direct,c*c*direct
+            else:
+                force_x,force_y=u*(2.-xx),-u*xy
+                dxx,dxy,dyy=2.*(xx-1.)+u*xxx,xy+u*xxy,u*xyy
+            dv=(xx*force_y-xy*force_x)/det
+            du=(force_x-xy*dv)/xx
+            dxx+=xxx*du+xxy*dv
+            dxy+=xxy*du+xyy*dv
+            dyy+=xyy*du+yyy*dv
+            jac=(yy*dxx+xx*dyy-2*xy*dxy)/det
+            width=.5*(dyy/yy-jac)
+            tilt=(dxy+xy*(width-dyy/yy))/yy
+            diff=sx*du+sy*dv+sxx*width-syx*tilt-.5*(syy*dyy/yy+jac)
+            if j==last:
+                scale_grad[i]+=diff
+            else:
+                grad[j]+=diff
     return scores,grad,scale_grad
 
 
@@ -119,7 +176,25 @@ def model(x,people,response,term,mask,seed=None):
         seed=np.zeros(x.shape[1]+1)
         seed[0]=1.
         seed[-1]=math.log(.65)
-    fit=minimize(value,seed,method='L-BFGS-B',jac=True,bounds=[(None,None)]*x.shape[1]+[(-4,1)],
-                 options={'ftol':1.e-10,'gtol':2.e-6,'maxiter':150,'maxls':35})
-    require(fit.success and np.max(abs(fit.jac))<.001 and np.isfinite(fit.fun),'Independent convergence')
+    settings=dict(method='L-BFGS-B',bounds=[(None,None)]*x.shape[1]+[(-4,1)],
+                  options={'ftol':1.e-10,'gtol':2.e-6,'maxiter':150,'maxls':35})
+    fit=minimize(value,seed,jac=True,**settings)
+    require(np.isfinite(fit.x).all() and np.isfinite(fit.jac).all() and math.isfinite(fit.fun),
+            'Nonfinite independent fit')
+    if not fit.success or max(abs(fit.jac))>=.001:
+        require(fit.success or 'ABNORMAL' in str(fit.message).upper()
+                or (fit.status==1 and fit.nit>=150),'Unknown independent optimization exit')
+        repeat=minimize(value,seed,jac=True,**settings)
+        require((repeat.status,repeat.message,repeat.fun)==(fit.status,fit.message,fit.fun)
+                and np.array_equal(repeat.x,fit.x) and np.array_equal(repeat.jac,fit.jac),
+                'Unstable independent fit')
+        print('Independent training refinement:',fit.status,fit.message,flush=True)
+        settings['options']=dict(gtol=1.e-7,ftol=1.e-14,maxls=60,maxiter=600)
+        candidate=minimize(lambda z:value(z)[0],fit.x,jac='3-point',**settings)
+        loss,grad=value(candidate.x)
+        require(math.isfinite(loss) and loss<=fit.fun and np.max(abs(grad))<.001,
+                'Unverified independent derivative')
+        fit=candidate
+    require(fit.success and np.max(abs(fit.jac))<.001 and np.isfinite(fit.fun)
+            and np.isfinite(fit.x).all(),'Independent convergence')
     return calc(fit.x)[0][~mask],fit.x

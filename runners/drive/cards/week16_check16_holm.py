@@ -57,11 +57,13 @@ def family(pairs, screens):
         first,second=pairs[k]
         parity=audit.parity(first,second)
         scored=first['support']=='scored'
-        eligible=parity and screens[k] and scored
+        clock_held=k=='PERSON-2' and scored and first['counts'].get('scheduled_keys',0)==0
+        eligible=parity and screens[k] and scored and not clock_held
         counts[k]=first['tail_count'] if eligible else 2000
         rows.append(dict(unit=k,parity=parity,qualified=screens[k],eligible=eligible,
                          reason=('disagreement' if not parity else 'calibration' if first['support']=='calibration held'
                                  else 'insufficient support' if not scored
+                                 else 'scheduled adjacency unavailable' if clock_held
                                  else 'calibration' if not screens[k] else 'eligible')))
     for k,x in adjust(counts).items():
         row=next(r for r in rows if r['unit']==k)

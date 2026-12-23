@@ -110519,4 +110519,195 @@ Selected quantities from the full report. Brackets give the interval where avail
 Calibration. The calibration cleared its registered screens. The first dose reaching the recovery mark was slope 25 percent. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. Recovery in generated diaries qualifies this instrument only. It does not show a human personality effect.
 
 PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-2-cal.md).
+
+### S15-W16-SPEECH-3-cal
+
+Can floor censoring and correlated reporting error produce a false extra component in anxiety reports? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+**Method.** Generate smooth repeated diaries with a person intercept, a latent mood or fear driver and a four-fifths reporting floor. Compare the five-component model with each focal component removed in the same person folds. Count a false positive if either removal costs held log score and the paired lower bound clears zero. [Numerical recovery and checkpoint checks](../../design/stage-15/week16/SPEECH_3_RECOVERY.md).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| smooth general mood detections | 200 | 200 panels |
+| smooth general mood mean statistic | 0.0728604 | 200 panels |
+| smooth general mood maximum allowed | 10 | 200 panels |
+| correlated general mood detections | 200 | 200 panels |
+
+Calibration. At least one calibration screen failed. Hold the dependent interpretation. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure is limited to control panels. This checks a measurement before its use in Art or ToMpathy. The null panels test two spurious component claims. No model of concurrent self-reports establishes a causal mixture.
+
+SPEECH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-3-cal.md).
+
+### S15-W16-SPEECH-1
+
+Does vocal evidence improve on transcript predictions of internal state? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Reconstruct connected components and the planted recovery screen before any empirical acoustic comparison. [Null and recovery counts](W16-SPEECH-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| First-party sides in the inventory | 491 | 132 people |
+
+Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The planted channel recovery screen failed before any human acoustic advantage was estimated.
+
+SPEECH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-1.md).
+
+### S15-W16-CHECK16-SPEECH-1
+
+Does vocal evidence improve on transcript predictions of internal state? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Independent implementation. Reconstruct connected components and the planted recovery screen before any empirical acoustic comparison. [Null and recovery counts](W16-SPEECH-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| First-party sides in the inventory | 491 | 132 people |
+
+Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The independent screen can establish coverage without qualifying the detector.
+
+CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-SPEECH-1.md).
+
+### S15-W16-WASH-1
+
+Are action ratings more responsive than calm across the two stable medication states? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Require five complete stable OFF and ON reports per patient before lag adjustment. [Null and recovery counts](W16-WASH-1-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Patients screened | 20 | 20 people |
+
+Could not say. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Even before lag adjustment, too few patients have five complete beeps in both stable states.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-1.md).
+
+### S15-W16-CHECK16-WASH-1
+
+Are action ratings more responsive than calm across the two stable medication states? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Independent implementation. Require five complete stable OFF and ON reports per patient before lag adjustment. [Null and recovery counts](W16-WASH-1-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Patients screened | 20 | 20 people |
+
+Could not say. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The stable-state support limit applies before requiring a prior beep.
+
+CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-WASH-1.md).
+
+### S15-W16-WASH-2a
+
+Does the progesterone versus testosterone shift differ between the two assigned films? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Interaction in standardized changes | -0.311648 [-1.15391, 0.506313] | 38 people |
+| Unadjusted paired tail share | 0.770115 | 38 people |
+| PROG change difference | 0.112237 | 38 people |
+| TEST change difference | 0.423884 | 38 people |
+
+Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Normalization uses all complete arms. The lead is withheld from confirmation if any shared control fails.
+
+WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-2a.md).
+
+### S15-W16-CHECK16-WASH-2a
+
+Does the progesterone versus testosterone shift differ between the two assigned films? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Independent implementation. Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Interaction in standardized changes | -0.311648 [-1.15391, 0.506313] | 38 people |
+| Unadjusted paired tail share | 0.770115 | 38 people |
+| PROG change difference | 0.112237 | 38 people |
+| TEST change difference | 0.423884 | 38 people |
+
+Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. This participant replay cannot repair an unrelated failed null.
+
+CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-WASH-2a.md).
+
+### S15-W16-PERSON-1
+
+Do moderated relationships improve prediction of Meaning across both survey samples? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Use both survey transfer directions with PUR_POMP and M_POMP. Fit the social angle in training. MeanPurp_Unadj is the home replication endpoint. [Null and recovery counts](W16-PERSON-1-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Paired gain in nats per person | -0.281336 [-0.670044, -0.0107411] | 706 people |
+| Unadjusted paired tail share | 0.982009 | 706 people |
+| HCP pooled replication gain | -0.00598543 [-0.0129018, 0.000957877] | 1197 people |
+| Transfer to first sample | 0.0170099 | 205 people |
+
+Paired estimate. Matched independent replay. The six-test adjustment awaits the other pairs. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Cross-sample prediction cannot identify a person’s changes over time and HCP covers only overlapping terms.
+
+PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-1.md).
+
+### S15-W16-CHECK16-PERSON-1
+
+Do moderated relationships improve prediction of Meaning across both survey samples? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Independent implementation. Use both survey transfer directions with PUR_POMP and M_POMP. Fit the social angle in training. MeanPurp_Unadj is the home replication endpoint. [Null and recovery counts](W16-PERSON-1-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Paired gain in nats per person | -0.281336 [-0.670044, -0.0107411] | 706 people |
+| Unadjusted paired tail share | 0.982009 | 706 people |
+| HCP pooled replication gain | -0.00598543 [-0.0129018, 0.000957877] | 1197 people |
+| Transfer to first sample | 0.0170099 | 205 people |
+
+Paired estimate. Matched independent replay. The six-test adjustment awaits the other pairs. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Only common structural terms are replicated at home.
+
+CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-PERSON-1.md).
+
+### S15-W16-ROOM-1
+
+Does a room consensus improve predictions beyond private priors and pair history? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Conversations screened | 500 | 500 rooms |
+
+Could not say. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. A public solution tracker and final submissions cannot identify private pre-discussion disagreement.
+
+ROOM · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-ROOM-1.md).
+
+### S15-W16-CHECK16-ROOM-1
+
+Does a room consensus improve predictions beyond private priors and pair history? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+**Method.** Independent implementation. Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Conversations screened | 500 | 500 rooms |
+
+Could not say. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Private room priors cannot be reconstructed from later public activity.
+
+CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-ROOM-1.md).
 <!-- End Week 16 evidence -->

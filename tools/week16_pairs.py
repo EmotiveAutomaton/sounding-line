@@ -114,7 +114,9 @@ def file_pairs(success,verified,terms):
             issued[k]='Quarantined for a discrepancy. No estimate released.'
             continue
         screen=verified(bank)
-        approved=screen['data']['qualified']
+        clock_held=(k=='PERSON-2' and a['data']['support']=='scored'
+                    and a['data']['counts'].get('scheduled_keys',0)==0)
+        approved=screen['data']['qualified'] and not clock_held
         status='Matched independent replay. '
         if k in final:
             status+='Holm-adjusted tail share '+format(final[k]['adjusted'],'.6g')+'. '
@@ -125,10 +127,15 @@ def file_pairs(success,verified,terms):
         else:
             verdict='paired estimate'
             status+='The six-test adjustment awaits the other pairs. '
-        issued[k]=status+verdict
+        issued[k]=status.strip() if k not in final else status+verdict.capitalize()+'.'
+        if clock_held:
+            issued[k]='Matched independent replay of consecutive answers. No scheduled lag can be verified. The test stays at one.'
         for u,rec,other in [(k,a,b),(checker,b,a)]:
             source=k.split('-')[0]
             hold='No confirmatory conclusion follows from a failed screen. ' if not approved else ''
+            if clock_held:
+                hold=('The scheduled lag has no usable prompt numbers. The answered-prompt contrast '
+                      'is descriptive only and cannot earn a confirmatory decision. ')
             paired=rows(k,rec['data'])
             meta=dict(week=16,question=QUESTIONS[k],short=QUESTIONS[k],
                 source=terms[source+'-bind']+' [Registered comparison](../../design/stage-15/week16/WAVE2.md).',
@@ -141,6 +148,9 @@ def file_pairs(success,verified,terms):
                     '. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.',
                 limit=rec['data']['limit'],status='Aggregate release',
                 withheld='No private record, fitted vector, identifier or small subgroup is released.')
+            if clock_held:
+                meta['method']+=' [Answered-prompt timing and exclusions](../../design/stage-15/week16/PERSON_2_CLOCK.md).'
+                meta['sample']='Consecutive recorded answers within day for the lag only. No scheduled pairs are verifiable.'
             meta['class']='S' if k=='PERSON-1' else 'P'
             scope='replay' if u==checker else 'support' if not rec['data']['statistics'] else 'contrast'
             save_projection(u,rec,meta,paired,scope,dict(partner=other['terminal_sha256'],

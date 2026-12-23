@@ -24,6 +24,8 @@ def paths():
 
 def inputs(u):
     return [Path(reader.__file__),Path(fit.__file__),reg.DESIGN.parent/'week10/TRD1_BINDING.md',
+            reg.DESIGN/'PERSON_2_CLOCK.md',reg.DESIGN.parent/'week7/ANSWERED_PROMPTS.md',
+            paths()[1].parent.parent/'DOCUMENTED_METADATA.json',
             *audit.registered('PERSON-bind',paths())]
 
 
@@ -154,6 +156,14 @@ def result(d,token):
         count=next(x['groups'] for x in rc['data']['rows'] if x['field']=='0057.social_complete')
         return audit.record(count,{'social_inventory':count},'Screen failed before estimation.',screen_held=True)
     files=paths()
+    meta=read(files[1].parent.parent/'DOCUMENTED_METADATA.json')
+    keys=('id','wave','day','beep','created_esm','ended_esm')
+    timing=[{k:r[k] for k in keys} for r in reader.read_table(files[1])]
+    count=sum(math.isfinite(reader.rating(r['beep'])) for r in timing)
+    require(count==0 and 'no beep information available' in meta['additional_comments'],
+            'Unregistered scheduled timing')
+    pairs=sum(linked for _,_,linked in reader.ordered(timing))
+    require(len(timing)==64810 and pairs==42736,'Independent clock audit')
     x,f,visits,tests=reader.extract(*(reader.read_table(p) for p in files))
     sums,designs=contrast(x,f,visits,tests)
     bench=[]
@@ -171,11 +181,12 @@ def result(d,token):
                rotations_below=sum(g<p for g in bench))
     for name,j in [('expo_gain',0),('A_gain',1),('B_minus_A',2),('unrotated',4),('fixed45',5)]:
         stats[name]=float(np.mean(sums[j]))
-    n=dict(people=len(f),prompts=len(visits[0][1]))
+    n=dict(people=len(f),prompts=len(visits[0][1]),scheduled_keys=count,answered_pairs=pairs)
     for _,name,pids,_,_ in tests:
         n[name+'_prompts']=len(pids)
         n[name+'_people']=len(set(pids))
-    return audit.record(len(f),n,'Diary replication is confined to measured responses.',stats,int((draws<=0).sum()))
+    return audit.record(len(f),n,'The replay covers adjacent answers only because scheduled numbers are unavailable.',
+                        stats,int((draws<=0).sum()))
 
 
 def assemble(u,d,token,replay=False):

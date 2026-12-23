@@ -119,3 +119,91 @@ Do latent level differences and unequal exposure manufacture apparent slope chan
 Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person. Recovery in generated diaries qualifies this instrument only. It does not show a human personality effect.
 
 [Report and table](../../../docs/exchange/r48/W16-PERSON-2-cal.md) · [Receipt](PERSON-2-cal.json)
+
+### S15-W16-SPEECH-3-cal
+
+Can floor censoring and correlated reporting error produce a false extra component in anxiety reports? A null must stay within its false-call allowance. Test dose recovery where registered.
+
+Generate smooth repeated diaries with a person intercept, a latent mood or fear driver and a four-fifths reporting floor. Compare the five-component model with each focal component removed in the same person folds. Count a false positive if either removal costs held log score and the paired lower bound clears zero. [Numerical recovery and checkpoint checks](../../design/stage-15/week16/SPEECH_3_RECOVERY.md). The null panels test two spurious component claims. No model of concurrent self-reports establishes a causal mixture.
+
+[Report and table](../../../docs/exchange/r48/W16-SPEECH-3-cal.md) · [Receipt](SPEECH-3-cal.json)
+
+### S15-W16-SPEECH-1
+
+Does vocal evidence improve on transcript predictions of internal state? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Reconstruct connected components and the planted recovery screen before any empirical acoustic comparison. [Null and recovery counts](W16-SPEECH-cal.md). Intervals, where present, use 2,000 paired draws. The planted channel recovery screen failed before any human acoustic advantage was estimated.
+
+[Report and table](../../../docs/exchange/r48/W16-SPEECH-1.md) · [Receipt](SPEECH-1.json)
+
+### S15-W16-CHECK16-SPEECH-1
+
+Does vocal evidence improve on transcript predictions of internal state? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Independent implementation. Reconstruct connected components and the planted recovery screen before any empirical acoustic comparison. [Null and recovery counts](W16-SPEECH-cal.md). Intervals, where present, use 2,000 paired draws. The independent screen can establish coverage without qualifying the detector.
+
+[Report and table](../../../docs/exchange/r48/W16-CHECK16-SPEECH-1.md) · [Receipt](CHECK16-SPEECH-1.json)
+
+### S15-W16-WASH-1
+
+Are action ratings more responsive than calm across the two stable medication states? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Require five complete stable OFF and ON reports per patient before lag adjustment. [Null and recovery counts](W16-WASH-1-cal.md). Intervals, where present, use 2,000 paired draws. Even before lag adjustment, too few patients have five complete beeps in both stable states.
+
+[Report and table](../../../docs/exchange/r48/W16-WASH-1.md) · [Receipt](WASH-1.json)
+
+### S15-W16-CHECK16-WASH-1
+
+Are action ratings more responsive than calm across the two stable medication states? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Independent implementation. Require five complete stable OFF and ON reports per patient before lag adjustment. [Null and recovery counts](W16-WASH-1-cal.md). Intervals, where present, use 2,000 paired draws. The stable-state support limit applies before requiring a prior beep.
+
+[Report and table](../../../docs/exchange/r48/W16-CHECK16-WASH-1.md) · [Receipt](CHECK16-WASH-1.json)
+
+### S15-W16-WASH-2a
+
+Does the progesterone versus testosterone shift differ between the two assigned films? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws. Normalization uses all complete arms. The lead is withheld from confirmation if any shared control fails.
+
+[Report and table](../../../docs/exchange/r48/W16-WASH-2a.md) · [Receipt](WASH-2a.json)
+
+### S15-W16-CHECK16-WASH-2a
+
+Does the progesterone versus testosterone shift differ between the two assigned films? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Independent implementation. Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws. This participant replay cannot repair an unrelated failed null.
+
+[Report and table](../../../docs/exchange/r48/W16-CHECK16-WASH-2a.md) · [Receipt](CHECK16-WASH-2a.json)
+
+### S15-W16-PERSON-1
+
+Do moderated relationships improve prediction of Meaning across both survey samples? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Use both survey transfer directions with PUR_POMP and M_POMP. Fit the social angle in training. MeanPurp_Unadj is the home replication endpoint. [Null and recovery counts](W16-PERSON-1-cal.md). Intervals, where present, use 2,000 paired draws. Cross-sample prediction cannot identify a person’s changes over time and HCP covers only overlapping terms.
+
+[Report and table](../../../docs/exchange/r48/W16-PERSON-1.md) · [Receipt](PERSON-1.json)
+
+### S15-W16-CHECK16-PERSON-1
+
+Do moderated relationships improve prediction of Meaning across both survey samples? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Independent implementation. Use both survey transfer directions with PUR_POMP and M_POMP. Fit the social angle in training. MeanPurp_Unadj is the home replication endpoint. [Null and recovery counts](W16-PERSON-1-cal.md). Intervals, where present, use 2,000 paired draws. Only common structural terms are replicated at home.
+
+[Report and table](../../../docs/exchange/r48/W16-CHECK16-PERSON-1.md) · [Receipt](CHECK16-PERSON-1.json)
+
+### S15-W16-ROOM-1
+
+Does a room consensus improve predictions beyond private priors and pair history? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws. A public solution tracker and final submissions cannot identify private pre-discussion disagreement.
+
+[Report and table](../../../docs/exchange/r48/W16-ROOM-1.md) · [Receipt](ROOM-1.json)
+
+### S15-W16-CHECK16-ROOM-1
+
+Does a room consensus improve predictions beyond private priors and pair history? The added term must beat the stated comparison with a positive lower bound and clear all controls.
+
+Independent implementation. Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws. Private room priors cannot be reconstructed from later public activity.
+
+[Report and table](../../../docs/exchange/r48/W16-CHECK16-ROOM-1.md) · [Receipt](CHECK16-ROOM-1.json)

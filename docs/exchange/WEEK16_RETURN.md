@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 15 of 49 units have verified local terminals (30.6%). 15 reports are on disk. Remote verification is tracked separately.
+The work list is open. 26 of 49 units have verified local terminals (53.1%). 26 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -8,12 +8,12 @@ All six positions remain in Holm. An unsupported contrast has tail share one. Th
 
 | Lead | Qualification | Independent implementation |
 |---|---|---|
-| W16-PERSON-1 | Requires its synthetic controls and independent replay | W16-CHECK16-PERSON-1 |
-| W16-WASH-1 | Below the registered stable-state support floor. Transition codes stay separate. | W16-CHECK16-WASH-1 |
-| W16-WASH-2a | Shared bank failed. Verify the film arm separately and withhold confirmation. | W16-CHECK16-WASH-2a |
-| W16-ROOM-1 | Private pre-discussion selections not documented. Do not substitute the solution tracker. | W16-CHECK16-ROOM-1 |
-| W16-SPEECH-1 | Recovery screen failed. Recount the connected components and verify the screen independently. | W16-CHECK16-SPEECH-1 |
-| W16-PERSON-2 | Requires its synthetic controls and independent replay | W16-CHECK16-PERSON-2 |
+| W16-PERSON-1 | Matched independent replay. The six-test adjustment awaits the other pairs. | W16-CHECK16-PERSON-1 |
+| W16-WASH-1 | Too few patients met the stable-state rule. Both readers agreed. The test stays at one. | W16-CHECK16-WASH-1 |
+| W16-WASH-2a | The shared calibration failed. Both readers agreed. The test stays at one. | W16-CHECK16-WASH-2a |
+| W16-ROOM-1 | No private initial selections were documented. Both readers agreed. The test stays at one. | W16-CHECK16-ROOM-1 |
+| W16-SPEECH-1 | The detector failed its recovery test. Both readers agreed. The test stays at one. | W16-CHECK16-SPEECH-1 |
+| W16-PERSON-2 | No scheduled prompt numbers. The consecutive-answer description awaits independent replay. | W16-CHECK16-PERSON-2 |
 
 ## Source checks
 
@@ -24,18 +24,29 @@ Diary 0057 uses 1 for interaction and 2 for a solitary activity. The zero in the
 The verified queue after the companion studies includes W16-WASH-urai, W16-REPAIR-cheng, W16-WASH-habit-prune, W16-PERSON-0075, W16-ROOM-habermas, W16-WASH-pharmaco.
 
 - [W16-BIND](r48/W16-BIND.md) · The catalogue pins each provider manifest or local inventory before any contrast.
+- [W16-CHECK16-PERSON-1](r48/W16-CHECK16-PERSON-1.md) · Independent implementation. Use both survey transfer directions with PUR_POMP and M_POMP. Fit the social angle in training. MeanPurp_Unadj is the home replication endpoint. [Null and recovery counts](W16-PERSON-1-cal.md). Intervals, where present, use 2,000 paired draws.
+- [W16-CHECK16-ROOM-1](r48/W16-CHECK16-ROOM-1.md) · Independent implementation. Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws.
+- [W16-CHECK16-SPEECH-1](r48/W16-CHECK16-SPEECH-1.md) · Independent implementation. Reconstruct connected components and the planted recovery screen before any empirical acoustic comparison. [Null and recovery counts](W16-SPEECH-cal.md). Intervals, where present, use 2,000 paired draws.
+- [W16-CHECK16-WASH-1](r48/W16-CHECK16-WASH-1.md) · Independent implementation. Require five complete stable OFF and ON reports per patient before lag adjustment. [Null and recovery counts](W16-WASH-1-cal.md). Intervals, where present, use 2,000 paired draws.
+- [W16-CHECK16-WASH-2a](r48/W16-CHECK16-WASH-2a.md) · Independent implementation. Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws.
+- [W16-PERSON-1](r48/W16-PERSON-1.md) · Use both survey transfer directions with PUR_POMP and M_POMP. Fit the social angle in training. MeanPurp_Unadj is the home replication endpoint. [Null and recovery counts](W16-PERSON-1-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-PERSON-1-cal](r48/W16-PERSON-1-cal.md) · Transfer across both directions of the bound sample split. Fit a conditional chain for mastery, relationships, negative affect and two Meaning measures. Both models use the same inverse logistic scale, covariates and training-only centering. Test paired log gains.
 - [W16-PERSON-2-cal](r48/W16-PERSON-2-cal.md) · Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person.
 - [W16-PERSON-bind](r48/W16-PERSON-bind.md) · Validate sample membership against both source files. Verify the Purpose and Meaning scales independently. Day-level pleasantness cannot stand for Meaning.
 - [W16-REPAIR-1-cal](r48/W16-REPAIR-1-cal.md) · Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.
 - [W16-REPAIR-bind](r48/W16-REPAIR-bind.md) · Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.
+- [W16-ROOM-1](r48/W16-ROOM-1.md) · Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-ROOM-1-cal](r48/W16-ROOM-1-cal.md) · Five whole-room folds per panel. Keep the direct dyad fixed and permute third-party stances inside rooms of equal size across the null panel. Compare held binary final decisions by paired log score.
 - [W16-ROOM-bind](r48/W16-ROOM-bind.md) · Count submitted choices and documented baseline records separately. A tracker that incorporates later messages cannot serve as a private prior.
+- [W16-SPEECH-1](r48/W16-SPEECH-1.md) · Reconstruct connected components and the planted recovery screen before any empirical acoustic comparison. [Null and recovery counts](W16-SPEECH-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-SPEECH-2-cal](r48/W16-SPEECH-2-cal.md) · Test ten candidate ranks on whole sequences. For each planted count compare smooth Gaussian, autoregressive and correlated-error clouds with matched latent covariance. Select the smallest rank within one sequence standard error of the best held loss. Score discrete claims separately from rank overshoots.
+- [W16-SPEECH-3-cal](r48/W16-SPEECH-3-cal.md) · Generate smooth repeated diaries with a person intercept, a latent mood or fear driver and a four-fifths reporting floor. Compare the five-component model with each focal component removed in the same person folds. Count a false positive if either removal costs held log score and the paired lower bound clears zero. [Numerical recovery and checkpoint checks](../../design/stage-15/week16/SPEECH_3_RECOVERY.md).
 - [W16-SPEECH-bind](r48/W16-SPEECH-bind.md) · Join the annotation, transcript, voice activity and audio manifests by file key. Group sessions connected by a repeat speaker before splitting.
 - [W16-SPEECH-cal](r48/W16-SPEECH-cal.md) · On the first-party component layout, residualize sixteen centered acoustic terms against the training transcript basis. Add the residuals and their interactions with transcript valence. Tune ridge by whole-component validation and compare held Gaussian log scores.
+- [W16-WASH-1](r48/W16-WASH-1.md) · Require five complete stable OFF and ON reports per patient before lag adjustment. [Null and recovery counts](W16-WASH-1-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-WASH-1-cal](r48/W16-WASH-1-cal.md) · Keep patient schedules and item scales, assign stable states synthetically and fit time-of-day cubic splines with a prior-beep lag. Test the paired standardized difference over whole patients.
 - [W16-WASH-2-cal](r48/W16-WASH-2-cal.md) · Permute film labels within the normalization strata, permute session-level hormone blocks within women and simulate stationary autocorrelation over five periods. Resample whole participants for the film interaction.
+- [W16-WASH-2a](r48/W16-WASH-2a.md) · Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-WASH-3-cal](r48/W16-WASH-3-cal.md) · The HCP task inventory has no cortical surface or label file. Use the volumetric branch with Schaefer parcels and the public CANlab reward, fear and social maps. Fit a nonnegative mixture of Gaussian variogram ranges. Compare 1,000 surrogate field correlations with a naive parcel shuffle.
 - [W16-WASH-bind](r48/W16-WASH-bind.md) · Use only stable states from the clinical codebook. Verify the film condition against the SPSS labels and source syntax. Require all six assays for the interaction.
 
@@ -51,7 +62,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-REPAIR-bind | REPAIR | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-cal | SPEECH | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-2-cal | SPEECH | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-3-cal | SPEECH | running | — | Sounding Line |
+| W16-SPEECH-3-cal | SPEECH | filed locally, publication pending | — | Sounding Line |
 | W16-WASH-1-cal | WASH | filed locally, publication pending | — | Sounding Line |
 | W16-WASH-2-cal | WASH | filed locally, publication pending | — | Sounding Line |
 | W16-WASH-3-cal | WASH | filed locally, publication pending | — | Sounding Line |
@@ -59,19 +70,19 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-PERSON-2-cal | PERSON | filed locally, publication pending | — | Sounding Line |
 | W16-ROOM-1-cal | ROOM | filed locally, publication pending | — | Sounding Line |
 | W16-REPAIR-1-cal | REPAIR | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-1 | PERSON | Built, pending SPEECH-3-cal | CHECK16-PERSON-1 | Sounding Line |
-| W16-CHECK16-PERSON-1 | PERSON | Built, pending PERSON-1 | PERSON-1 | Sounding Line |
-| W16-WASH-1 | WASH | Built, pending SPEECH-3-cal | CHECK16-WASH-1 | Sounding Line |
-| W16-CHECK16-WASH-1 | WASH | Built, pending WASH-1 | WASH-1 | Sounding Line |
-| W16-WASH-2a | WASH | Built, pending SPEECH-3-cal | CHECK16-WASH-2a | Sounding Line |
-| W16-CHECK16-WASH-2a | WASH | Built, pending WASH-2a | WASH-2a | Sounding Line |
-| W16-ROOM-1 | ROOM | Built, pending SPEECH-3-cal | CHECK16-ROOM-1 | Sounding Line |
-| W16-CHECK16-ROOM-1 | ROOM | Built, pending ROOM-1 | ROOM-1 | Sounding Line |
-| W16-SPEECH-1 | SPEECH | Built, pending SPEECH-3-cal | CHECK16-SPEECH-1 | Sounding Line |
-| W16-CHECK16-SPEECH-1 | SPEECH | Built, pending SPEECH-1 | SPEECH-1 | Sounding Line |
-| W16-PERSON-2 | PERSON | Built, pending SPEECH-3-cal | CHECK16-PERSON-2 | Sounding Line |
+| W16-PERSON-1 | PERSON | filed locally, publication pending | CHECK16-PERSON-1 | Sounding Line |
+| W16-CHECK16-PERSON-1 | PERSON | filed locally, publication pending | PERSON-1 | Sounding Line |
+| W16-WASH-1 | WASH | filed locally, publication pending | CHECK16-WASH-1 | Sounding Line |
+| W16-CHECK16-WASH-1 | WASH | filed locally, publication pending | WASH-1 | Sounding Line |
+| W16-WASH-2a | WASH | filed locally, publication pending | CHECK16-WASH-2a | Sounding Line |
+| W16-CHECK16-WASH-2a | WASH | filed locally, publication pending | WASH-2a | Sounding Line |
+| W16-ROOM-1 | ROOM | filed locally, publication pending | CHECK16-ROOM-1 | Sounding Line |
+| W16-CHECK16-ROOM-1 | ROOM | filed locally, publication pending | ROOM-1 | Sounding Line |
+| W16-SPEECH-1 | SPEECH | filed locally, publication pending | CHECK16-SPEECH-1 | Sounding Line |
+| W16-CHECK16-SPEECH-1 | SPEECH | filed locally, publication pending | SPEECH-1 | Sounding Line |
+| W16-PERSON-2 | PERSON | running | CHECK16-PERSON-2 | Sounding Line |
 | W16-CHECK16-PERSON-2 | PERSON | Built, pending PERSON-2 | PERSON-2 | Sounding Line |
-| W16-CHECK16-holm | holm | pending PERSON-1 | — | Sounding Line |
+| W16-CHECK16-holm | holm | pending PERSON-2 | — | Sounding Line |
 | W16-SPEECH-2 | SPEECH | pending CHECK16-holm | — | Sounding Line |
 | W16-SPEECH-3 | SPEECH | pending CHECK16-holm | — | Sounding Line |
 | W16-SPEECH-candor | SPEECH | pending CHECK16-holm | — | Sounding Line |
@@ -94,6 +105,10 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-R2-WASH-diurnal-atus | R2 | pending SPEECH-2 | — | Sounding Line |
 | W16-R3-SPEECH-chunk-overwriting | R3 | pending SPEECH-2 | — | Sounding Line |
 | W16-R4-DEEP-BANKS | R4 | pending SPEECH-2 | — | Sounding Line |
+
+## Diary timing
+
+Diary 0057 supplies no scheduled prompt numbers. The registered lag is unsupported. A [separate comparison](../design/stage-15/week16/PERSON_2_CLOCK.md) uses consecutive recorded answers for description only. The protected position stays at one.
 
 ## Measured calibration timings
 

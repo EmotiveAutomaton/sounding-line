@@ -1,0 +1,40 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-23T03:55:07.975923+00:00",
+  "terminal_sha256": "a945483ddc1740350c78fdb5dd91e28e1530bdefe117343ab05c2a1c16dd7e7b",
+  "review": "bcba1cb84942ab99b153b3b25e9613f00a81f0db9b247f2502300e882d12df2c",
+  "cpu_seconds": 4501.125,
+  "aggregate": {
+    "first_recovered": null,
+    "limit": "The null panels test two spurious component claims. No model of concurrent self-reports establishes a causal mixture.",
+    "method": "Generate smooth repeated diaries with a person intercept, a latent mood or fear driver and a four-fifths reporting floor. Compare the five-component model with each focal component removed in the same person folds. Count a false positive if either removal costs held log score and the paired lower bound clears zero.",
+    "qualified": false,
+    "question": "Can floor censoring and correlated reporting error produce a false extra component in anxiety reports?",
+    "rows": [
+      {
+        "arm": "smooth general mood",
+        "calls": 200,
+        "limit": 10,
+        "mean": 0.0728604233441989,
+        "panels": 200
+      },
+      {
+        "arm": "correlated general mood",
+        "calls": 200,
+        "limit": 10,
+        "mean": 0.06459649815811687,
+        "panels": 200
+      },
+      {
+        "arm": "correlated fear only",
+        "calls": 0,
+        "limit": 10,
+        "mean": 0.00025538116405536613,
+        "panels": 200
+      }
+    ],
+    "sample": 200
+  },
+  "table_sha256": "a2daaed6e5a6e3b8b24a2744646abc11a02ec5ef7c085749d6b71db7a509a511",
+  "protocol": "070c2129637124cc3289f9b8ccf1844d494d96037a647945ca44a0e6c4c01f04"
+}

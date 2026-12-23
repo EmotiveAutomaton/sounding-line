@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3809 legacy records retained; 12 reviewed annotations; 3797 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3820 legacy records retained; 12 reviewed annotations; 3808 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2796,18 +2796,29 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W15-R4-REPAIR-role-within](../../results/phase_2_4_stage_15/WEEK15/R4-REPAIR-role-within.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L1427) |
 | [S15-W15-R4-SPOTLIGHT-writing-history](../../results/phase_2_4_stage_15/WEEK15/R4-SPOTLIGHT-writing-history.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK15/METHODS.md#L971) |
 | [S15-W16-BIND](../../results/phase_2_4_stage_15/WEEK16/BIND.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L3) |
+| [S15-W16-CHECK16-PERSON-1](../../results/phase_2_4_stage_15/WEEK16/CHECK16-PERSON-1.json) | unknown / unreviewed | unknown | paired estimate / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L187) |
+| [S15-W16-CHECK16-ROOM-1](../../results/phase_2_4_stage_15/WEEK16/CHECK16-ROOM-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L203) |
+| [S15-W16-CHECK16-SPEECH-1](../../results/phase_2_4_stage_15/WEEK16/CHECK16-SPEECH-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L139) |
+| [S15-W16-CHECK16-WASH-1](../../results/phase_2_4_stage_15/WEEK16/CHECK16-WASH-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L155) |
+| [S15-W16-CHECK16-WASH-2a](../../results/phase_2_4_stage_15/WEEK16/CHECK16-WASH-2a.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L171) |
+| [S15-W16-PERSON-1](../../results/phase_2_4_stage_15/WEEK16/PERSON-1.json) | unknown / unreviewed | unknown | paired estimate / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L179) |
 | [S15-W16-PERSON-1-cal](../../results/phase_2_4_stage_15/WEEK16/PERSON-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L67) |
 | [S15-W16-PERSON-2-cal](../../results/phase_2_4_stage_15/WEEK16/PERSON-2-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L115) |
 | [S15-W16-PERSON-bind](../../results/phase_2_4_stage_15/WEEK16/PERSON-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L27) |
 | [S15-W16-REPAIR-1-cal](../../results/phase_2_4_stage_15/WEEK16/REPAIR-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L99) |
 | [S15-W16-REPAIR-bind](../../results/phase_2_4_stage_15/WEEK16/REPAIR-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L43) |
+| [S15-W16-ROOM-1](../../results/phase_2_4_stage_15/WEEK16/ROOM-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L195) |
 | [S15-W16-ROOM-1-cal](../../results/phase_2_4_stage_15/WEEK16/ROOM-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L75) |
 | [S15-W16-ROOM-bind](../../results/phase_2_4_stage_15/WEEK16/ROOM-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L35) |
+| [S15-W16-SPEECH-1](../../results/phase_2_4_stage_15/WEEK16/SPEECH-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L131) |
 | [S15-W16-SPEECH-2-cal](../../results/phase_2_4_stage_15/WEEK16/SPEECH-2-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L107) |
+| [S15-W16-SPEECH-3-cal](../../results/phase_2_4_stage_15/WEEK16/SPEECH-3-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L123) |
 | [S15-W16-SPEECH-bind](../../results/phase_2_4_stage_15/WEEK16/SPEECH-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L11) |
 | [S15-W16-SPEECH-cal](../../results/phase_2_4_stage_15/WEEK16/SPEECH-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L83) |
+| [S15-W16-WASH-1](../../results/phase_2_4_stage_15/WEEK16/WASH-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L147) |
 | [S15-W16-WASH-1-cal](../../results/phase_2_4_stage_15/WEEK16/WASH-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L51) |
 | [S15-W16-WASH-2-cal](../../results/phase_2_4_stage_15/WEEK16/WASH-2-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L59) |
+| [S15-W16-WASH-2a](../../results/phase_2_4_stage_15/WEEK16/WASH-2a.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L163) |
 | [S15-W16-WASH-3-cal](../../results/phase_2_4_stage_15/WEEK16/WASH-3-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L91) |
 | [S15-W16-WASH-bind](../../results/phase_2_4_stage_15/WEEK16/WASH-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L19) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |

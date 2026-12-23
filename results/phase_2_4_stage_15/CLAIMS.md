@@ -3938,4 +3938,15 @@ One line per released estimate, check or inventory.
 | [S15-W16-REPAIR-1-cal](../../docs/exchange/r48/W16-REPAIR-1-cal.md) | calibration |
 | [S15-W16-SPEECH-2-cal](../../docs/exchange/r48/W16-SPEECH-2-cal.md) | calibration |
 | [S15-W16-PERSON-2-cal](../../docs/exchange/r48/W16-PERSON-2-cal.md) | calibration |
+| [S15-W16-SPEECH-3-cal](../../docs/exchange/r48/W16-SPEECH-3-cal.md) | calibration |
+| [S15-W16-SPEECH-1](../../docs/exchange/r48/W16-SPEECH-1.md) | could not say |
+| [S15-W16-CHECK16-SPEECH-1](../../docs/exchange/r48/W16-CHECK16-SPEECH-1.md) | could not say |
+| [S15-W16-WASH-1](../../docs/exchange/r48/W16-WASH-1.md) | could not say |
+| [S15-W16-CHECK16-WASH-1](../../docs/exchange/r48/W16-CHECK16-WASH-1.md) | could not say |
+| [S15-W16-WASH-2a](../../docs/exchange/r48/W16-WASH-2a.md) | could not say |
+| [S15-W16-CHECK16-WASH-2a](../../docs/exchange/r48/W16-CHECK16-WASH-2a.md) | could not say |
+| [S15-W16-PERSON-1](../../docs/exchange/r48/W16-PERSON-1.md) | paired estimate |
+| [S15-W16-CHECK16-PERSON-1](../../docs/exchange/r48/W16-CHECK16-PERSON-1.md) | paired estimate |
+| [S15-W16-ROOM-1](../../docs/exchange/r48/W16-ROOM-1.md) | could not say |
+| [S15-W16-CHECK16-ROOM-1](../../docs/exchange/r48/W16-CHECK16-ROOM-1.md) | could not say |
 <!-- End Week 16 evidence -->

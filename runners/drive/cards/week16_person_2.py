@@ -15,7 +15,7 @@ from scipy.optimize import minimize
 from scipy.special import log_softmax
 
 from . import week16 as w, week16_audit as audit, week16_bank as bank
-from . import week16_diary as data, week16_tobit as tobit
+from . import week16_diary as data, week16_tobit as calibrated, week16_diary_integral as tobit
 from .week15 import require
 from runners.stage14.common import read,freeze,atomic,now
 
@@ -25,15 +25,23 @@ def files():
 
 
 def inputs(u):
-    return [Path(k.__file__) for k in [data,bank,tobit]]+[
-        w.DESIGN/'PERSON_2_CAL.md',w.DESIGN.parent/'week10/TRD1_BINDING.md',
+    return [Path(k.__file__) for k in [data,bank,tobit,calibrated]]+[
+        w.DESIGN/'PERSON_2_CAL.md',w.DESIGN/'PERSON_2_CLOCK.md',
+        w.DESIGN.parent/'week10/TRD1_BINDING.md',w.DESIGN.parent/'week7/ANSWERED_PROMPTS.md',
+        files()[1].parent.parent/'DOCUMENTED_METADATA.json',
         *audit.registered('PERSON-bind',files())]
 
 
 def load():
     a,b=files()
     base=pd.read_csv(a,sep='\t',usecols=['id']+data.BASE,dtype={'id':str})
-    diary=pd.read_csv(b,sep='\t',usecols=data.COLUMNS,dtype={'id':str})
+    diary=pd.read_csv(b,sep='\t',usecols=data.COLUMNS+data.CLOCK,dtype={'id':str})
+    meta=read(b.parent.parent/'DOCUMENTED_METADATA.json')
+    require('no beep information available' in meta['additional_comments'] and
+            diary.beep.isna().all(),'Unregistered timing source')
+    ordered=data.answered_clock(diary)
+    require((int(ordered._valid.sum()),int(ordered._adjacent.sum()))==(62519,42736),
+            'Answered clock audit changed')
     require(diary.interaction.value_counts().to_dict()=={1:39873,2:24937},'Unexpected room allocation')
     return data.extract(base,diary)
 
@@ -104,6 +112,32 @@ def distributions(eq,size):
     return bounds,x[:,0].copy(),(y==0).astype(float),(y>0).astype(float),y.copy(),y*y
 
 
+def stationary(objective,seed):
+    """Keep the original fit or independently check a deterministic refinement."""
+    config=dict(method='L-BFGS-B',bounds=[(None,None)]*(len(seed)-1)+[(-4.,1.)],
+                options=dict(ftol=1e-10,gtol=2e-6,maxiter=150,maxls=35))
+    first=minimize(objective,seed,jac=True,**config)
+    require(np.isfinite(first.fun) and np.isfinite(first.x).all() and np.isfinite(first.jac).all(),
+            'Nonfinite initial diary fit')
+    if first.success and np.max(abs(first.jac))<.001:
+        return first.x
+    reason=('residual gradient' if first.success else 'line search' if 'ABNORMAL' in str(first.message).upper()
+            else 'iteration limit' if first.status==1 and first.nit>=150 else None)
+    require(reason is not None,'Unexpected optimization exit: '+str(first.message))
+    repeat=minimize(objective,seed,jac=True,**config)
+    require(repeat.status==first.status and repeat.message==first.message and repeat.fun==first.fun
+            and np.array_equal(repeat.x,first.x) and np.array_equal(repeat.jac,first.jac),
+            'Nonrepeatable diary optimizer')
+    print('Diary training refinement:',reason,flush=True)
+    config['options']=dict(ftol=1e-14,gtol=1e-7,maxiter=600,maxls=60)
+    refined=minimize(lambda p:objective(p)[0],first.x,jac='3-point',**config)
+    loss,grad=objective(refined.x)
+    require(refined.success and np.isfinite(refined.x).all() and np.isfinite(loss)
+            and loss<=first.fun and np.max(abs(refined.jac))<.001 and np.max(abs(grad))<.001,
+            'Unresolved diary training fit: '+reason+' / '+str(refined.message))
+    return refined.x
+
+
 def local_fit(x,summary,train,start=None):
     # Empty profiles have unit likelihood. Exclude from optimization and restore zeros.
     ids=np.diff(summary[0])>0
@@ -112,7 +146,15 @@ def local_fit(x,summary,train,start=None):
     if start is None:
         start=np.r_[1.,np.zeros(x.shape[1]-1),np.log(.65)]
     out=np.zeros((~train).sum())
-    out[ids[~train]],coef=tobit.fit_predict(np.ascontiguousarray(x),pack,train[ids],start)
+    x=np.ascontiguousarray(x)
+    keep=train[ids]
+    rows=np.repeat(keep,np.diff(pack[0]))
+    def objective(p):
+        values,scores,scale=tobit.integrate(p,x,pack,7)
+        return -values[keep].mean(),-np.r_[x.T@(scores*rows),scale[keep].sum()]/keep.sum()
+    coef=stationary(objective,start)
+    out[ids[~train]]=tobit.integrate(coef,x,pack,7)[0][~keep]
+    require(np.isfinite(out).all(),'Nonfinite diary predictions')
     return out,coef
 
 
@@ -184,12 +226,12 @@ def study(d,token):
                B_minus_A=float(gains[:,2].mean()),unrotated=float(gains[:,4].mean()),
                fixed45=float(gains[:,5].mean()),rotation95=float(np.quantile(null,.95)),
                rotations_below=int(sum(value<est['point'] for value in null)))
-    counts=dict(people=len(z),prompts=len(entry[0][1]))
+    counts=dict(people=len(z),prompts=len(entry[0][1]),scheduled_keys=0,answered_pairs=42736)
     for axis,name,p,_,_ in eqs:
         counts[name+'_prompts']=len(p)
         counts[name+'_people']=len(np.unique(p))
     return audit.record(len(z),counts,
-        'These conditional diary associations do not measure Meaning or separate selection from causation.',stats,tail)
+        'Consecutive answers cannot establish scheduled adjacency, causation or Meaning.',stats,tail)
 
 
 def fixture(u):

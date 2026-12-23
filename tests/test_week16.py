@@ -184,6 +184,51 @@ def test_diary_uses_source_labels_and_adjacent_beeps():
         code.extract(base,frame)
 
 
+def test_answered_clock_agrees_without_scheduled_numbers():
+    from runners.drive.cards import week16_diary as dr, week16_check16_diary as independent
+    f,b=dr.fixture()
+    f.id=f.id.astype(str)
+    b.id=b.id.astype(str)
+    f['wave']='S2W2-only'
+    f['created_esm']=[f'2020-01-0{day}T{9+beep:02d}:00:00Z' for day,beep in zip(f.day,f.beep)]
+    f['ended_esm']=f.created_esm.str.replace(':00:00Z',':02:00Z',regex=False)
+    f.loc[0,'ended_esm']=None
+    f.loc[8,'ended_esm']=f.loc[9,'ended_esm']
+    f.loc[18,'interaction']=1
+    f.loc[26,'done']=np.nan
+    f.loc[34,'wave']='Both'
+    f.beep=np.nan
+    f=f.sample(frac=1,random_state=409)
+    left=dr.extract(b,f)
+    right=independent.extract(b.to_dict('records'),f.to_dict('records'))
+    # 80 possible consecutive task pairs. Remove 8 for bad clocks, 2 for the
+    # intervening social prompt, 1 for missing effort and 2 for a wave change.
+    assert len(left[3][5][2])==67
+    assert len(left[2][0][1])==len(f)
+    for x,y in zip(left[3],right[3],strict=True):
+        assert x[:2]==y[:2]
+        for l,r in zip(x[2:],y[2:],strict=True):
+            np.testing.assert_allclose(l,r,atol=1e-12)
+    f.loc[0,'beep']=1
+    with pytest.raises(ValueError):
+        dr.extract(b,f)
+    with pytest.raises(ValueError):
+        independent.extract(b.to_dict('records'),f.to_dict('records'))
+
+
+def test_descriptive_clock_cannot_enter_holm():
+    held=audit.record(20,dict(people=20),'Unsupported')
+    strong=audit.record(20,dict(people=20,scheduled_keys=0,answered_pairs=35),'Answers only',
+                        dict(point=.08,lo=.07,hi=.09,B_minus_A=.07,rotations_below=200,rotation95=.01),0)
+    pairs={k:(held,held) for k in holm.FAMILY}
+    pairs['PERSON-2']=(strong,deepcopy(strong))
+    rows=holm.family(pairs,dict.fromkeys(pairs,True))['rows']
+    row=next(r for r in rows if r['unit']=='PERSON-2')
+    assert len(rows)==6 and row['parity'] and not row['eligible']
+    assert row['word']=='could not say' and row['p']==row['adjusted']==1
+    assert row['reason']=='scheduled adjacency unavailable'
+
+
 def test_independent_diary_branch_and_integral():
     from runners.drive.cards import week16_diary as dr, week16_check16_diary as check
     from runners.drive.cards import week16_person_2 as main, week16_check16_integral as integral
@@ -216,6 +261,55 @@ def test_independent_diary_branch_and_integral():
     np.testing.assert_allclose(scores,other,atol=1.e-8)
     np.testing.assert_allclose(coef,sec,atol=1.e-8)
     assert main.fixture(None)['rotations']==200
+
+
+def test_diary_moving_nodes_match_fixed_objective_and_differences():
+    from runners.drive.cards import week16_person_2 as primary, week16_check16_integral as alt
+    from runners.drive.cards import week16_tobit as reference
+    owners=np.repeat(np.arange(120),24)
+    gen=np.random.default_rng(0)
+    term=gen.uniform(-1,1,len(owners))
+    x=np.column_stack((np.ones(len(term)),term))
+    nodes,weights=alt.roots_hermite(7)
+    grid=nodes*np.sqrt(2.)
+    lw=np.log(weights/np.sqrt(np.pi))+nodes**2
+    for sd in [.65,1.,1.25,1.6,2.,2.6]:
+        b=np.array([-1.2,.3,np.log(sd)])
+        y=np.clip(x@b[:-1]+sd*gen.normal(size=120)[owners]+gen.normal(size=len(term)),0.,5.)
+        for response in (y,np.zeros_like(y)):
+            data=primary.distributions((0,'test',owners,response,x[:,1:]),120)
+            def fun(beta):
+                return reference.integrate(beta,x,data)[0]
+            check=np.stack([(fun(b+h)-fun(b-h))/2e-5 for h in 1e-5*np.eye(3)],axis=1)
+            a=primary.tobit.integrate(b,x,data)
+            other=alt.evaluate(data[0],.125*term,response,x@b[:-1],sd,grid,lw)
+            for values,each,spread in [a,other]:
+                np.testing.assert_allclose(values,fun(b),atol=1e-8,rtol=1e-10)
+                analytic=np.c_[np.add.reduceat(x*each[:,None],data[0][:-1],axis=0),spread]
+                np.testing.assert_allclose(analytic,check,atol=2.e-6,rtol=1e-6)
+
+
+def test_diary_refinement_never_accepts_an_unverified_exit(monkeypatch):
+    from runners.drive.cards import week16_person_2 as primary
+    from scipy.optimize import OptimizeResult
+    real=primary.minimize
+    def objective(p):
+        return float(p@p),2*p
+    def stopped(fn,x,jac,**config):
+        if jac=='3-point':
+            return real(fn,x,jac=jac,**config)
+        val,g=fn(x)
+        return OptimizeResult(x=x,fun=val,jac=g,success=True,message='ftol',status=0)
+    monkeypatch.setattr(primary,'minimize',stopped)
+    initial=np.array([.1,.2])
+    np.testing.assert_allclose(primary.stationary(objective,initial),0.,atol=1e-6)
+    with pytest.raises(ValueError,match='Unresolved diary'):
+        primary.stationary(lambda p:(float(p@p),np.ones_like(p)),initial)
+    with pytest.raises(ValueError,match='Nonfinite initial'):
+        primary.stationary(lambda p:(np.nan,p),initial)
+    count=iter([1.,2.])
+    with pytest.raises(ValueError,match='Nonrepeatable'):
+        primary.stationary(lambda p:(next(count),2*p),initial)
 
 
 def test_tobit_joint_and_rotations():

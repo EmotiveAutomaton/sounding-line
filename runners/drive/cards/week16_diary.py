@@ -21,6 +21,7 @@ SOCIAL=('status_admired status_respected status_criticised status_ignored comfor
 TASK='done intellectual motivated concentrated overwhelmed occup_success occup_proud'.split()
 INDEX=['id','wave','day','beep']
 COLUMNS=INDEX+['interaction','occup_pleasure']+ROLE+SOCIAL+TASK
+CLOCK=['created_esm','ended_esm']
 
 
 def inventory(frame):
@@ -36,14 +37,37 @@ def inventory(frame):
 def route(f):
     labels=f['interaction']
     require(set(labels.dropna())=={1,2} and not labels.isna().any(),'Unknown route')
-    require(f[INDEX].notna().all().all() and not f.duplicated(INDEX).any(),'Ambiguous timing')
+    require(f[INDEX[:3]].notna().all().all(),'Missing participant, wave or day')
+    if not f.beep.isna().all():
+        require(f.beep.notna().all() and (f.beep>0).all() and
+                (f.beep%1==0).all() and not f.duplicated(INDEX).any(),'Ambiguous timing')
     return labels.eq(1),labels.eq(2)
+
+
+def answered_clock(prompts):
+    """Pair before item/branch filtering. A missing scheduled key is never imputed."""
+    require(set(CLOCK)<=set(prompts) and prompts.beep.isna().all(),'Answered clock only')
+    f=prompts.copy()
+    for k in CLOCK:
+        f[k]=pd.to_datetime(f[k],format='%Y-%m-%dT%H:%M:%SZ',utc=True,errors='raise')
+    start,end=f.created_esm,f.ended_esm
+    require(start.notna().all() and not f.duplicated(['id','created_esm']).any(),'Creation timestamp')
+    day=start.dt.floor('D')
+    wrong=f.day.ne((day-day.groupby(f.id).transform('min')).dt.days+1)
+    bad=wrong|end.isna()|end.lt(start)|f.duplicated(['id','ended_esm'],keep=False)
+    f['_valid']=~bad.groupby(f.id).transform('any')
+    f=f.sort_values(['id','ended_esm','created_esm']).reset_index(drop=True)
+    same=f[INDEX[:3]].eq(f[INDEX[:3]].shift()).all(axis=1)
+    f['_adjacent']=same&f._valid&f.ended_esm.shift().lt(f.created_esm)
+    return f
 
 
 def extract(base,prompts):
     route(prompts)
     x=inventory(base)
-    f=prompts[prompts.id.isin(x.index)].sort_values(INDEX).reset_index(drop=True)
+    answered=prompts.beep.isna().all()
+    ordered=answered_clock(prompts) if answered else prompts.sort_values(INDEX)
+    f=ordered[ordered.id.isin(x.index)].reset_index(drop=True)
     idx=pd.Index(f.id.unique()).sort_values()
     who=idx.get_indexer(f.id)
     require((who>=0).all() and len(idx)>=11,'Diary participants')
@@ -66,7 +90,8 @@ def extract(base,prompts):
     relation=(z('comfort')-negative)/2
     pleasure=f.occup_pleasure.where(task)
     require(pleasure.dropna().between(0,100).all(),'Task pleasure scale')
-    adjacent=f[INDEX[:3]].eq(f[INDEX[:3]].shift()).all(axis=1)&(f.beep.diff()==1)
+    adjacent=(f._adjacent if answered else
+              f[INDEX[:3]].eq(f[INDEX[:3]].shift()).all(axis=1)&(f.beep.diff()==1))
     lag=adjacent&task&task.shift(fill_value=False)
     low=(1-pleasure/100).shift().where(lag)
     effort=((z('motivated')+z('done'))/2).shift().where(lag)
