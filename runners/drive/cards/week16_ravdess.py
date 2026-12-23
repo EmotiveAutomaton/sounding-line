@@ -128,6 +128,17 @@ def acoustics(payload):
     return waveform(rate,samples)
 
 
+def acted_recording(payload):
+    """The pinned acted corpus contains both single and duplicated mono tracks."""
+    rate,x=wavfile.read(BytesIO(payload))
+    require(rate==48000 and x.dtype==np.int16 and x.ndim in (1,2),'Changed acted format')
+    duplicate=x.ndim==2
+    if duplicate:
+        require(x.shape[1]==2 and np.array_equal(x[:,0],x[:,1]),'Different acted channels')
+        x=x[:,0]
+    return waveform(rate,x),duplicate
+
+
 def waveform(rate,samples,*,stereo=False):
     """Check each channel before any authorized mix to mono."""
     valid=samples.ndim==1 or (stereo and samples.ndim==2 and samples.shape[1]==2)
@@ -224,9 +235,12 @@ def describe():
         with ZipFile(wav) as archive:
             clips=key_audit(archive,sheet,binding())
             features={}
+            duplicates=0
             for key,path in clips.items():
                 require(0<archive.getinfo(path).file_size<=10*1024**2,'Waveform size')
-                features[key]=acoustics(archive.read(path))
+                features[key],duplicate=acted_recording(archive.read(path))
+                duplicates+=int(duplicate)
+            require(duplicates==5 and len(features)==1440,'Changed acted recording inventory')
         y=validation(sheet.iter_rows(min_row=3,max_col=16,values_only=True))
         return compare_scripts(replay['rows'],features,y)
     finally:

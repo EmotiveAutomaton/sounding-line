@@ -98,7 +98,7 @@ def save_projection(u,rec,spec,projection,scope,extra):
     save(rr.SPECS,specs)
 
 
-def file_pairs(success,verified,terms):
+def file_pairs(success,verified,terms,*,write=True):
     issued={}
     final={}
     if reg.HOLM in success:
@@ -130,6 +130,8 @@ def file_pairs(success,verified,terms):
         issued[k]=status.strip() if k not in final else status+verdict.capitalize()+'.'
         if clock_held:
             issued[k]='Matched independent replay of consecutive answers. No scheduled lag can be verified. The test stays at one.'
+        if not write:
+            continue
         for u,rec,other in [(k,a,b),(checker,b,a)]:
             source=k.split('-')[0]
             hold='No confirmatory conclusion follows from a failed screen. ' if not approved else ''
@@ -163,7 +165,7 @@ def file_pairs(success,verified,terms):
             scope='replay' if u==checker else 'support' if not rec['data']['statistics'] else 'contrast'
             save_projection(u,rec,meta,paired,scope,dict(partner=other['terminal_sha256'],
                             calibration=screen['terminal_sha256'],parity=True))
-    if final:
+    if final and write:
         require(all(r['parity'] for r in final.values()),'Resolve quarantined leads before issuing Holm')
         rec=verified(reg.HOLM)
         projection=[field(k+' adjusted tail share',final[k]['adjusted'],6,kind='control',unit='tests') for k in holm.FAMILY]

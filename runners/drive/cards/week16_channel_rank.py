@@ -46,8 +46,11 @@ def basis(x,y):
 
 
 def predict(train,target,test):
-    w=np.linalg.solve(train.T@train+np.eye(train.shape[1]),train.T@target)
-    return test@w
+    # The projected predictors have training mean zero. A change of the
+    # response origin must shift predictions by the same amount in every arm.
+    origin=target.mean(axis=0)
+    w=np.linalg.solve(train.T@train+np.eye(train.shape[1]),train.T@(target-origin))
+    return origin+test@w
 
 
 def candidates(x,y,train,test):

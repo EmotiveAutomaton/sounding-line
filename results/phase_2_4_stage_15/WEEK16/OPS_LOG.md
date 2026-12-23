@@ -30,6 +30,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-ROOM-1-cal | 10.9844 | Complete |
 | W16-ROOM-bind | 1.4844 | Complete |
 | W16-SPEECH-1 | 7.7500 | Complete |
+| W16-SPEECH-2 | 19.2656 | Failed |
 | W16-SPEECH-2-cal | 589.3125 | Complete |
 | W16-SPEECH-3-cal | 4529.9844 | Failed |
 | W16-SPEECH-3-cal-repair1 | 4501.1250 | Complete |
@@ -42,11 +43,13 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-WASH-3-cal | 6.5000 | Complete |
 | W16-WASH-bind | 4.2500 | Complete |
 
-Execution CPU seconds total 21492.1094. Supervision and verification CPU seconds total 221.0625.
+Execution CPU seconds total 21511.3750. Supervision and verification CPU seconds total 267.6562.
 
 The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.
 
 The planning target is 360 CPU-hours. Only timed and qualified work counts toward it. Untimed builds remain a coverage deficit.
+
+SPEECH-2 stopped before the first acted fit. The [format audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#acted-recording-layout-correction) confirmed that every stereo recording carries two identical copies. The retry accepts this layout only after checking every sample for equality. Each attempt retains its own charge.
 
 The first SPEECH-3 calibration stopped on a line-search failure after 97 complete panels. The [recovery protocol](../../../docs/design/stage-15/week16/SPEECH_3_RECOVERY.md) keeps every panel and charges the failed attempt separately. The same training fit passed both gradient checks during verification. All 200 panels replayed across three arms. The failed control prevents interpreting the affected mixture.
 

@@ -204,6 +204,132 @@ def test_channel_rank_matches_calibrated_two_view_path():
     assert min(k for k,v in losses.items() if v.mean()<=best.mean()+best.std(ddof=1)/4)==original
 
 
+def test_speech2_projection_screen_and_disclosure():
+    import copy
+    from tools import week16_return as f
+    from runners.drive.cards import week16_speech_2 as s
+    c={f'{name} K{k}':0 for name in ('planted',*rank.WORLDS) for k in rank.K}
+    coverage={'film':dict(films=14,people=44,components=1),'CoAuthor':dict(files=1447),
+              'GoEmotions':dict(items=58011,people=82,records=211225),
+              'enISEAR':dict(items=1001,people=34,records=5005),
+              'deISEAR':dict(items=1001,people=17,records=5005),'natural_columns':list(range(16))}
+    raw=dict(methods={k:k==s.ONLY for k in s.ch.rank.METHODS},retain=False,sample=200,
+             coverage=coverage,rows=[],additional=dict(panels=200,counts=c,passed=True))
+    for i,key in enumerate(s.DIRECTIONS):
+        n,num,g,width=[(24,720,24,8),(404,808,404,6),(96,447,20,16)][i//2]
+        raw['rows'].append(dict(direction=key,people=n,observations=num,groups=g,acoustic_columns=width,
+             selected=[2,4],supported=[2,3,4],rank2=dict(point=.03,lo=-.01,hi=.06),payload='never release'))
+    rows=f.speech_rank_projection(raw)
+    assert len(rows)==63 and 'never release' not in str(rows)
+    for k,val in [('people',10),('selected',[9]),('groups',1),('supported',[3]),('selected',[])]:
+        bad=copy.deepcopy(raw)
+        bad['rows'][0][k]=val
+        with pytest.raises(ValueError):
+            f.speech_rank_projection(bad)
+    c['Gaussian K3']=1
+    with pytest.raises(ValueError,match='screen'):
+        f.speech_rank_projection(raw)
+    raw['additional']['passed']=False
+    with pytest.raises(ValueError,match='empirical'):
+        f.speech_rank_projection(raw)
+    raw['rows']=[dict(held='Failed the added intercept calibration')]
+    assert len(f.speech_rank_projection(raw))==21
+
+
+def test_speech2_acted_duplicate_mono_preserves_every_sample():
+    from runners.drive.cards import week16_ravdess as r
+    from io import BytesIO
+    def payload(x,rate=48000):
+        f=BytesIO()
+        r.wavfile.write(f,rate,x)
+        return f.getvalue()
+    x=(8500*np.sin(2*np.pi*220*np.arange(48000)/48000)).astype(np.int16)
+    mono,one=r.acted_recording(payload(x))
+    copy,two=r.acted_recording(payload(np.c_[x,x]))
+    assert not one and two and mono==copy==r.acoustics(payload(x))
+    different=x.copy()
+    different[-1]+=1
+    for bad in [np.c_[x,different],np.c_[x,x,x],np.c_[x,-x]]:
+        with pytest.raises(ValueError,match='Different acted channels'):
+            r.acted_recording(payload(bad))
+    with pytest.raises(ValueError,match='Changed acted format'):
+        r.acted_recording(payload(x,16000))
+
+
+def test_speech2_intercept_and_film_components(monkeypatch):
+    from runners.drive.cards import week16_speech_2 as s
+    monkeypatch.setattr(s,'controls',lambda:list(range(92)))
+    assert s.fixture('W16-SPEECH-2')['translation']
+    g=np.random.default_rng(730)
+    x=g.normal(size=(230,7))
+    y=4*x[:,:6]+g.normal(size=(230,6))
+    a=np.arange(len(y))
+    first=s.ch.outer(x,y,a,a%5,1,x[:,:2])
+    translated=s.ch.outer(x+12,y-122,a,a%5,1,x[:,:2]+3)
+    assert first[:2]==translated[:2]
+    for k in first[2]:
+        np.testing.assert_allclose(first[2][k],translated[2][k],atol=1e-10)
+    with pytest.raises(ValueError,match='film coverage'):
+        s.film_graph({'film1','film2'},[('r','film1')])
+
+
+def test_speech2_turns_and_words():
+    from runners.drive.cards import week16_speech_views as n
+    own=n.intervals([dict(start=2.,end=3.),dict(start=.5,end=1.),dict(start=.3,end=.6)],4.)
+    other=n.intervals([dict(start=0.,end=.5),dict(start=1.,end=1.6)],4.)
+    total,vals=n.turns(own,other,4.)
+    assert total==pytest.approx(1.7)
+    assert vals==pytest.approx([1-1.7/2.7,.2/1.7,.1,.5,.85,.15,.3])
+    with pytest.raises(ValueError,match='VAD clock'):
+        n.intervals([dict(start=0,end=1200)],3.)
+    with pytest.raises(ValueError,match='speech interval'):
+        n.turns(n.intervals([],4.),other,4.)
+    text=n.lexical([dict(transcript='Maybe good, um, yes.')],2.,lambda t:np.zeros(384))
+    assert text.shape==(389,)
+    assert text[-5:]==pytest.approx([np.log(4),np.log(2),.25,.25,.25])
+    with pytest.raises(ValueError,match='transcript'):
+        n.lexical([],2.,lambda t:np.zeros(384))
+
+
+def test_speech2_known_wave_and_media_corruption(tmp_path):
+    from runners.drive.cards import week16_speech_views as n
+    from io import BytesIO
+    import hashlib
+    t=np.arange(48000)/48000
+    buf=BytesIO()
+    n.wavfile.write(buf,48000,(.3*np.sin(2*np.pi*240*t)).astype(np.float32))
+    raw=buf.getvalue()
+    root=tmp_path/'natural'
+    root.mkdir()
+    (root/'constructed.wav').write_bytes(raw)
+    rec=dict(path='open/natural/constructed.wav',bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest())
+    samples=n.audio(n.payload(root,rec))
+    assert len(samples)==8000
+    p=n.prosody(samples)
+    assert len(p)==9 and p[0]==pytest.approx(12*np.log2(240),abs=.05)
+    assert p[-2]+p[-1]==pytest.approx(1)
+    with pytest.raises(ValueError,match='digest'):
+        n.payload(root,dict(rec,sha256='0'*64))
+    with pytest.raises(ValueError,match='path'):
+        n.payload(root,dict(rec,path='open/natural/../constructed.wav'))
+
+
+def test_speech2_screen_prevents_any_human_fit(tmp_path,monkeypatch):
+    from runners.drive.cards import week16_speech_2 as s
+    monkeypatch.setattr(s.w,'completed',lambda u:tmp_path)
+    monkeypatch.setattr(s,'controls',lambda:[dict(arm=k,panels=200,calls=0,limit=rank.NULLS.get(k))
+                                        for k in [*rank.NULLS,*rank.DOSES]])
+    monkeypatch.setattr(s,'additional',lambda update:dict(panels=200,passed=False))
+    monkeypatch.setattr(s,'coverage',lambda:{'support':'inventory'})
+    for obj,key in ((s.rav,'describe'),(s.care,'describe'),(s.natural,'measure')):
+        monkeypatch.setattr(obj,key,lambda *a:pytest.fail('Opened the failed comparison'))
+    a=s.assemble('W16-SPEECH-2',tmp_path,'fixture')
+    assert not a['retain'] and 'held' in a['rows'][0]
+    assert a==s.assemble('W16-SPEECH-2',tmp_path,'fixture',True)
+    with pytest.raises(ValueError,match='checkpoint'):
+        s.assemble('W16-SPEECH-2',tmp_path,'changed',True)
+
+
 def test_ravdess_key_only_join_and_gate(monkeypatch):
     from runners.drive.cards import week16_ravdess as r
     meta=[(k,*v) for k,v in r.expected()]
@@ -810,3 +936,21 @@ def test_wave_two_jobs_exist_and_cannot_skip_a_bank():
     assert set(holm.FAMILY)==set(reg.LEADS)
     assert all(callable(runner.operator('W16-'+k).assemble) for k in reg.PAIRS+[reg.HOLM])
     assert all(set(runner.UNITS['W16-'+k][1])==set(reg.CALS) for k in reg.LEADS)
+
+
+def test_speech2_roster_refresh_preserves_issued_decisions_without_writes(monkeypatch):
+    from tools import week16_pairs as pairs
+    one='PERSON-1'
+    two='PERSON-2'
+    mock={k:dict(qualified=True) for k in holm.BANKS}
+    for k in (one,two):
+        mock[k]=mock['CHECK16-'+k]=audit.record(
+            30,dict(scheduled_keys=0,people=30),'fixture',dict(point=0.,lo=-1.,hi=1.),1000)
+    mock[reg.HOLM]=dict(rows=[dict(unit=k,parity=True,adjusted=1.,word='against')
+                             for k in holm.FAMILY])
+    monkeypatch.setattr(holm,'run',lambda:mock[reg.HOLM])
+    monkeypatch.setattr(pairs,'save_projection',lambda *args:pytest.fail('Read-only refresh wrote a report'))
+    issued=pairs.file_pairs(set(mock),lambda k:dict(data=mock[k]),{},write=False)
+    assert issued[one].endswith('Against.')
+    assert 'No scheduled lag can be verified.' in issued[two]
+    assert issued[two].endswith('The test stays at one.')

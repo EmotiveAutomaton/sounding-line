@@ -318,6 +318,99 @@ def register_seamless(rec):
         dict(holm=verified(w.HOLM)['terminal_sha256'],protocol=filehash(w.DESIGN/'PERSON_SEAMLESS.md')))
 
 
+def speech_rank_projection(raw):
+    """Project only known directions and supported aggregate rows, never keys or predictions."""
+    import math
+    from runners.drive.cards import week16_speech_2 as s
+    methods=raw['methods']
+    require(methods=={m:m=='canonical views' for m in s.ch.rank.METHODS}
+            and raw['retain'] is False,'Eligibility changed')
+    extra=raw['additional']
+    counts=extra['counts']
+    require(raw['sample']==extra['panels']==200 and set(counts)=={f'{t} K{k}' for t in
+            ['planted',*s.ch.calibration.WORLDS] for k in s.ch.calibration.K} and
+            all(type(v)==int and 0<=v<=200 for v in counts.values()),'Incomplete control table')
+    require(extra['passed'] is all(v==0 for k,v in counts.items() if not k.startswith('planted ')),
+            'Inconsistent rank screen')
+    rows=[]
+    names=('Acted speech, Kids','Acted speech, Dogs','Adult-directed to infant-directed',
+           'Infant-directed to adult-directed','Conversation words to voice','Conversation voice to words')
+    sizes=[(24,720,24)]*2+[(404,808,404)]*2+[(96,447,20)]*2
+    cov=raw['coverage']
+    if extra['passed']:
+        require([r['direction'] for r in raw['rows']]==list(s.DIRECTIONS),'Incomplete comparison matrix')
+        for label,r,layout in zip(names,raw['rows'],sizes):
+            n,size,groups=layout
+            require((r['people'],r['observations'],r['groups'])==layout and min(n,groups)>=11,
+                    'Invalid contributor or cluster support')
+            width=r['acoustic_columns']
+            require((width in (6,8) if groups!=20 else 6<=width<=16 and width==len(cov['natural_columns'])),
+                    'Invalid acoustic coverage')
+            if 'held' in r:
+                require(groups==20 and r['held']=='Constant training target' and 'rank2' not in r,
+                        'Undocumented direction hold')
+                rows.append(field(label+' · constant training target, people only',n,n,kind='support',obs=size))
+                continue
+            supported=r['supported']
+            selected=r['selected']
+            require(2 in supported and selected and all(lst==sorted(set(lst)) and
+                    set(lst)<=set(s.ch.rank.GRID) and max(lst)<=min(width,5 if groups==24 else width)
+                    for lst in [supported,selected]),'Unregistered rank')
+            gain=r['rank2']
+            require(all(type(gain[k]) in (int,float) and math.isfinite(gain[k]) for k in ('point','lo','hi'))
+                    and gain['lo']<=gain['hi'],'Invalid paired gain')
+            rows.append(field(label+' · gain over rank two',gain['point'],n,gain['lo'],gain['hi'],obs=size))
+            rows.append(field(label+' · acoustic columns',width,n,kind='support',obs=size))
+            for quantity,values in [('common ranks',supported),('selected ranks',selected)]:
+                for j,value in enumerate(values,1):
+                    rows.append(field(label+f' · {quantity}, entry {j}',value,n,kind='support',obs=size))
+    else:
+        require(raw['rows']==[dict(held='Failed the added intercept calibration')],'Unexpected empirical output')
+    for key in sorted(counts):
+        rule=' recoveries' if key.startswith('planted ') else ' overshoots'
+        rows.append(field('Centered prediction · '+key+rule,counts[key],200,kind='control',unit='panels'))
+    require(cov['film']==dict(films=14,people=44,components=1) and cov['CoAuthor']==dict(files=1447),
+            'Inventory changed')
+    rows.append(field('Emo-FilM · connected film groups',1,44,kind='support',obs=14))
+    for k,n,items,records in [('GoEmotions',82,58011,211225),('enISEAR',34,1001,5005),('deISEAR',17,1001,5005)]:
+        require(cov[k]==dict(items=items,people=n,records=records),'Changed rater inventory')
+        rows.append(field(k+' · items',items,n,kind='support',obs=records))
+    rows.append(field('CoAuthor · log inventory',1447,1447,kind='support',unit='files'))
+    return rows
+
+
+def register_speech_rank(rec):
+    rows=speech_rank_projection(rec['data'])
+    ok=rec['data']['additional']['passed']
+    use=('The centered projection passed the added controls. Report only supported directions.'
+         if ok else 'The centered projection exceeded the overshoot limit. No human fit was opened.')
+    spec=dict(week=16,question='How many dimensions help predict a paired recording or a second set of measurements?',
+        short='Can a paired view predict more than rank two?',
+        prediction='The registered speech prediction favored higher rank. This description checks shared prediction only.',
+        source='[RAVDESS](https://zenodo.org/records/1188976) and [validation](https://doi.org/10.1371/journal.pone.0196391.s004), '
+               '[Hilton and Moser](https://zenodo.org/records/5525161), and [Seamless Interaction](https://github.com/facebookresearch/seamless_interaction). '
+               'Inventory only for [Emo-FilM](https://openneuro.org/datasets/ds004872/versions/1.0.3), '
+               '[GoEmotions](https://github.com/google-research/google-research/tree/master/goemotions), '
+               '[ISEAR](https://www.ims.uni-stuttgart.de/data/deisear) and [CoAuthor](https://coauthor.stanford.edu/). '
+               'See the [design](../../design/stage-15/week16/SPEECH_2_RANK.md) for terms and exclusions.',
+        sample='Speakers count once per comparison. Observations count recordings, conversation sides, films or rating records. '
+               'In the inventory a CoAuthor file is a session log. No writer count is inferred.',
+        method='Select canonical dimensions in inner folds and score held groups. Gains are Gaussian log-score differences '
+               'in nats per response coordinate. Intervals use 2,000 paired resamples of actors, speakers or connected groups. '
+               'Rank entries list distinct values in ascending order. The common ranks were available in every fold. '
+               'The extra controls count overshoots by more than two and recovery within two dimensions across 200 panels. '
+               'The [original method screen](W16-SPEECH-2-cal.md) and all exclusions still apply.',
+        verdict='description',basis=use+' Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure covers acoustic and rating measurements. '
+               'Film raters connect the entire panel. Nested regression, energy, temporal and rater models failed controls. '
+               'Art and ToMpathy should not assign a psychological label to a fitted dimension.',
+        limit=rec['data']['limit'],status='Aggregate release',
+        withheld='No media, words, embeddings, file keys, per-fold results or individual estimates are released.')
+    spec['class']='P'
+    week16_pairs.save_projection('SPEECH-2',rec,spec,rows,'description',
+       dict(holm=verified(w.HOLM)['terminal_sha256'],bank=verified('SPEECH-2-cal')['terminal_sha256'],
+            protocol=filehash(w.DESIGN/'SPEECH_2_RANK.md')))
+
+
 def coverage_status(u,status,successful,reports):
     """Keep the checker's own action visible while the lead awaits paired filing."""
     if u in reports:
@@ -384,15 +477,15 @@ def build(file=False):
             register_bayer(verified('PERSON-0076'))
         if 'PERSON-seamless' in successful:
             register_seamless(verified('PERSON-seamless'))
+        if 'SPEECH-2' in successful:
+            register_speech_rank(verified('SPEECH-2'))
         rr.build()
         rr.build(check=True)
         index.build()
     reports=[u for u in local if (rr.OUT/('W16-'+u+'.md')).is_file()]
     if not file:
-        recorded=read(rr.SPECS)
-        for k in w.LEADS:
-            if k in reports and 'CHECK16-'+k in reports:
-                paired[k]=recorded['W16-'+k]['basis'].partition('Pursuit')[0].strip()
+        current=week16_pairs.file_pairs(successful,verified,TERMS,write=False)
+        paired={k:v for k,v in current.items() if k in reports and 'CHECK16-'+k in reports}
     n=len(active)
     lines=['# Week 16 · Human evidence','',
        f'The work list is open. {len(local)} of {n} units have verified local terminals ({len(local)/n:.1%}). '
@@ -432,6 +525,10 @@ def build(file=False):
         lines+=['','## Conversation records','',
                 'The [speaker study](../design/stage-15/week16/PERSON_SEAMLESS.md) distinguishes numeric scores '
                 'from explicit nondisclosure, assigned prompt codes from speaker roles and response words from ratings.']
+    if 'SPEECH-2' in reports:
+        lines+=['','## Speech coverage','',
+                'The [cross-view comparison](../design/stage-15/week16/SPEECH_2_RANK.md) keeps actors, speakers and '
+                'connected groups together. Shared film raters link all films. Only calibrated methods may contribute.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '
@@ -482,6 +579,11 @@ def build(file=False):
     ops+=['',f'Execution CPU seconds total {sum(costs.values()):.4f}. Supervision and verification CPU seconds total {overhead:.4f}.',
           '', 'The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.',
           '', 'The planning target is 360 CPU-hours. Only timed and qualified work counts toward it. Untimed builds remain a coverage deficit.']
+    if (w.RAW/'W16-SPEECH-2'/'FAILED.json').exists():
+        ops+=['', 'SPEECH-2 stopped before the first acted fit. The '
+              '[format audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#acted-recording-layout-correction) '
+              'confirmed that every stereo recording carries two identical copies. The retry accepts this '
+              'layout only after checking every sample for equality. Each attempt retains its own charge.']
     if (w.RAW/'W16-SPEECH-3-cal'/'FAILED.json').exists():
         ops+=['', 'The first SPEECH-3 calibration stopped on a line-search failure after 97 complete panels. '
               'The [recovery protocol](../../../docs/design/stage-15/week16/SPEECH_3_RECOVERY.md) '
