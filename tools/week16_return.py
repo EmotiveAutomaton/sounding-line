@@ -213,6 +213,62 @@ def register_bank(u,rec):
     save(rr.SPECS,specs)
 
 
+def bayer_projection(rec):
+    """Only paired population summaries from the registered diary."""
+    from runners.drive.cards.week16_person_0076 import LABELS, TITLES, GAPS
+    import math
+    raw=rec['data']
+    require(raw['overlap']==0 and min(raw['sample'],raw['focus'])>=11,'Unexpected diary support')
+    controls=[ref+' null · '+gap for ref in ('Smooth','Correlated error') for gap in GAPS]
+    expected=[]
+    def add(prefix,change=False):
+        full=TITLES+['Net sign against pleasantness','Net sign against playfulness']
+        expected.extend((prefix+' · '+q,'control' if q in controls else 'descriptive',change)
+                        for q in GAPS+([] if change else full)+controls)
+    add('All sizes')
+    for k,label in LABELS.items():
+        add('Others '+label)
+        if k!=1:
+            add('Change from 1 to '+label,True)
+    require(len(raw['rows'])==len(expected),'Incomplete Bayer comparison')
+    out=[]
+    for row,(name,kind,change) in zip(raw['rows'],expected):
+        n,obs=row['people'],row['obs']
+        require(row['name']==name and row['kind']==kind and type(n)==int and 11<=n<=raw['sample']
+                and ((change and obs is None) or (not change and type(obs)==int and obs>=n))
+                and all(math.isfinite(row[k]) for k in ('low','high','point'))
+                and row['low']<=row['high'],'Invalid Bayer projection')
+        out.append(field(name,row['point'],n,row['low'],row['high'],kind,obs=obs or ''))
+    require(out[0]['size']==raw['sample'] and out[0]['observations']==raw['occasions'],
+            'Different complete diary support')
+    out.append(field('Separate activity focus sample',raw['focus'],raw['focus'],kind='support'))
+    return out
+
+
+def register_bayer(rec):
+    rows=bayer_projection(rec)
+    spec=dict(week=16,question='How do meaningful, pleasant and playful ratings differ with the number of other people present?',
+        short='Do meaningful, pleasant and playful ratings differ across group sizes?',
+        prediction='Describe both directions of each paired difference. No category or direction was selected.',
+        source='Bayer, [openESM 0076, version 1.0.0](https://doi.org/10.5281/zenodo.22911022), CC BY 4.0.',
+        sample=f"{rows[0]['size']} people rated {rows[0]['observations']:,} interactions on all three items. "
+               f"The {rows[-1]['size']} people who answered the activity focus question were a separate group.",
+        method='Average five-point ratings within each person, then give people equal weight. '
+               'Others counts the people besides the respondent. Changes compare each larger category with one other '
+               'person in the same respondents. Net sign is the fraction rated higher minus the fraction rated lower. '
+               'Brackets give pointwise 95% intervals from 2,000 paired resamples of people. Control rows give means '
+               'and central ranges from 200 Gaussian panels with matched covariance or error correlation −0.10. '
+               '[Design and coding](../../design/stage-15/week16/PERSON_0076.md).',
+        verdict='description',basis='Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure covers concurrent ratings. '
+            'Art and ToMpathy should keep the direct Meaning question separate from pleasantness and playfulness. '
+            'The focus comparison lacks paired observations.',
+        limit=rec['data']['limit'],status='Aggregate release',
+        withheld='Only group summaries appear. No diary entry or individual profile is released.')
+    spec['class']='P'
+    week16_pairs.save_projection('PERSON-0076',rec,spec,rows,'description',
+        dict(holm=verified(w.HOLM)['terminal_sha256'],protocol=filehash(w.DESIGN/'PERSON_0076.md')))
+
+
 def coverage_status(u,status,successful,reports):
     """Keep the checker's own action visible while the lead awaits paired filing."""
     if u in reports:
@@ -275,6 +331,8 @@ def build(file=False):
             if unit in successful:
                 register_bank(unit,verified(unit))
         paired=week16_pairs.file_pairs(successful,verified,TERMS)
+        if 'PERSON-0076' in successful:
+            register_bayer(verified('PERSON-0076'))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -291,6 +349,7 @@ def build(file=False):
        '## Six protected comparisons','',
        'All six positions remain in Holm. An unsupported contrast has tail share one. The support checks below do not compare outcomes.','',
        '| Lead | Qualification | Independent implementation |','|---|---|---|']
+    held={r['unit'] for r in verified(w.HOLM)['data']['rows'] if not r['eligible']} if w.HOLM in successful else set()
     for k in w.LEADS:
         note='Requires its synthetic controls and independent replay'
         if k=='PERSON-2' and (w.RAW/'W16-PERSON-2'/'FAILED.json').exists():
@@ -311,9 +370,13 @@ def build(file=False):
                     'WASH-2a':'The shared calibration failed.',
                     'ROOM-1':'No private initial selections were documented.',
                     'SPEECH-1':'The detector failed its recovery test.'}
-            if 'ineligible' in summary:
+            if 'ineligible' in summary or k in held:
                 summary=reason[k]+' Both readers agreed. The test stays at one.'
         lines.append(f'| W16-{k} | {summary} | W16-CHECK16-{k} |')
+    if 'PERSON-0076' in reports:
+        lines+=['','## Interaction diary','',
+                '[Bayer diary](r48/W16-PERSON-0076.md) compares three ratings across seven group sizes. '
+                'The focus question went to different participants, so the two sets of answers cannot be paired.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '

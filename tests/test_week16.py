@@ -53,6 +53,40 @@ def test_diary_report_attributes_both_readers_and_withholds_scheduled_lag(monkey
         assert spec['verdict']=='could not say' and 'descriptive only' in spec['basis']
 
 
+def test_bayer_whole_people_common_support_and_coding():
+    import pandas as pd
+    from runners.drive.cards import week16_person_0076 as b
+    assert b.fixture('PERSON-0076')['controls']==200
+    rows=[[str(i),1,k,None,k,3,3,3] for i in range(12) for k in b.LABELS]
+    rows += [['other'+str(i),4,1,1,None,None,None,None] for i in range(12)]
+    rows += [['0',2,j,None,6,5,1,3] for j in range(1,10)]
+    rows += [['0',3,1,None,1,1,5,None]]
+    x=pd.DataFrame(rows,columns=b.KEYS+[b.FOCUS,b.SIZE]+b.ITEMS)
+    report=b.describe(x)
+    assert report['occasions']==93 and report['overlap']==0
+    released=output.bayer_projection({'data':report})
+    assert len(released)==125 and min(r['size'] for r in released)==12
+    for change in ({'name':'extra field'},{'people':10},{'point':float('inf')}):
+        bad=deepcopy(report)
+        bad['rows'][20].update(change)
+        with pytest.raises((ValueError,RuntimeError),match='projection'):
+            output.bayer_projection({'data':bad})
+    table={r['name']:r for r in report['rows']}
+    assert all(r['people']==12 and r['low']<=r['high'] for r in table.values())
+    assert table['Others 6 to 10 · Meaning minus pleasantness']['point']==pytest.approx(.3)
+    assert table['Change from 1 to 6 to 10 · Meaning minus pleasantness']['point']==pytest.approx(.3)
+    assert table['Others 1 · Meaning minus playfulness']['point']==0
+    assert table['Others 6 to 10 · Net sign against pleasantness']['point']==pytest.approx(.075)
+    assert report==b.describe(x.iloc[::-1])
+    def refuse(obj,reason):
+        with pytest.raises((ValueError,RuntimeError),match=reason):
+            b.describe(obj)
+    refuse(pd.concat([x,x.iloc[[0]]]),'assessment key')
+    refuse(x.replace({b.SIZE:{11:7}}),'response code')
+    refuse(x.replace({'id':{'other1':'1'}}),'Focus support')
+    refuse(x[~x.id.isin(['1','2'])],'Contributor floor|Small sample')
+
+
 def test_dependencies():
     assert (len(reg.BINDS),len(reg.CALS),len(reg.LEADS),len(reg.BASE))==(6,10,6,43)
     assert all(reg.parents(u)==reg.BINDS for u in reg.CALS)

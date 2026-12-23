@@ -1,0 +1,103 @@
+{
+  "scope": "replay",
+  "completed": "2026-12-23T06:03:53.660458+00:00",
+  "terminal_sha256": "572616929eb4f3ad47184d4bd7f79d6903c5ac8d75b373e6922ca62e6921c6eb",
+  "review": "efdb338ac61f02eff3f07b492198a80666deefa119309f1ab37d1c7a1b864f3a",
+  "cpu_seconds": 3088.625,
+  "partner": "8043d1dffc8eca919013086ffbda6160e11a9c91cff5998c6c78b2dcb8180ce3",
+  "calibration": "cfdd0a6747b220c0f9de4c96ddcdd2292fef9f68ac00fb9797325d3abe09a242",
+  "parity": true,
+  "aggregate": [
+    {
+      "quantity": "Paired gain in nats per person",
+      "estimate": -0.021823995034829312,
+      "lower": -0.055114288652451444,
+      "upper": 0.009363270610777557,
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "positive"
+    },
+    {
+      "quantity": "Unadjusted paired tail share",
+      "estimate": 0.9115442278860569,
+      "lower": "",
+      "upper": "",
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "Situation selection gain",
+      "estimate": 0.32981786251079054,
+      "lower": "",
+      "upper": "",
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Baseline level gain",
+      "estimate": 0.14326317586953885,
+      "lower": "",
+      "upper": "",
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Moderation alone minus levels",
+      "estimate": -0.14946398659185645,
+      "lower": "",
+      "upper": "",
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Gain without rotation",
+      "estimate": -0.020816601800564587,
+      "lower": "",
+      "upper": "",
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Gain at 45 degrees",
+      "estimate": -0.01969906892988252,
+      "lower": "",
+      "upper": "",
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Rotation gain at percentile 95",
+      "estimate": 0.0010778639936155658,
+      "lower": "",
+      "upper": "",
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Rotations strictly below the observed gain",
+      "estimate": 93,
+      "lower": "",
+      "upper": "",
+      "size": 1645,
+      "unit": "people",
+      "observations": "",
+      "reading": "descriptive"
+    }
+  ],
+  "table_sha256": "88a37c025e92864907a9ab41c7bc6769906f0b4aadace20ca06a3c7f6ded5a1f"
+}

@@ -10,7 +10,7 @@
 |---|---:|---|---:|---|
 | First-party sides in the inventory | 491 | 132 people | 491 | Support |
 
-**Verdict — could not say.** No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.
+**Verdict — could not say.** No confirmatory conclusion follows from a failed screen. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.
 
 **Limit.** The independent screen can establish coverage without qualifying the detector.
 

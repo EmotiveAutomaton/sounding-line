@@ -14,7 +14,7 @@
 | TEST change difference | 0.423884 | 38 people | — | Descriptive |
 | Power film difference in slope for zpt1 | -0.621134 | 58 people | — | Descriptive |
 
-**Verdict — could not say.** No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.
+**Verdict — could not say.** No confirmatory conclusion follows from a failed screen. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.
 
 **Limit.** Normalization uses all complete arms. The lead is withheld from confirmation if any shared control fails.
 

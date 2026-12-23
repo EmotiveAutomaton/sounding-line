@@ -110551,7 +110551,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 |---|---:|---:|
 | First-party sides in the inventory | 491 | 132 people |
 
-Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The planted channel recovery screen failed before any human acoustic advantage was estimated.
+Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The planted channel recovery screen failed before any human acoustic advantage was estimated.
 
 SPEECH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-1.md).
 
@@ -110567,7 +110567,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 |---|---:|---:|
 | First-party sides in the inventory | 491 | 132 people |
 
-Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The independent screen can establish coverage without qualifying the detector.
+Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The independent screen can establish coverage without qualifying the detector.
 
 CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-SPEECH-1.md).
 
@@ -110583,7 +110583,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 |---|---:|---:|
 | Patients screened | 20 | 20 people |
 
-Could not say. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Even before lag adjustment, too few patients have five complete beeps in both stable states.
+Could not say. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Even before lag adjustment, too few patients have five complete beeps in both stable states.
 
 WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-1.md).
 
@@ -110599,7 +110599,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 |---|---:|---:|
 | Patients screened | 20 | 20 people |
 
-Could not say. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The stable-state support limit applies before requiring a prior beep.
+Could not say. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The stable-state support limit applies before requiring a prior beep.
 
 CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-WASH-1.md).
 
@@ -110618,7 +110618,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 | PROG change difference | 0.112237 | 38 people |
 | TEST change difference | 0.423884 | 38 people |
 
-Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Normalization uses all complete arms. The lead is withheld from confirmation if any shared control fails.
+Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Normalization uses all complete arms. The lead is withheld from confirmation if any shared control fails.
 
 WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-2a.md).
 
@@ -110637,7 +110637,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 | PROG change difference | 0.112237 | 38 people |
 | TEST change difference | 0.423884 | 38 people |
 
-Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. This participant replay cannot repair an unrelated failed null.
+Could not say. No confirmatory conclusion follows from a failed screen. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. This participant replay cannot repair an unrelated failed null.
 
 CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-WASH-2a.md).
 
@@ -110656,7 +110656,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 | HCP pooled replication gain | -0.00598543 [-0.0129018, 0.000957877] | 1197 people |
 | Transfer to first sample | 0.0170099 | 205 people |
 
-Paired estimate. Matched independent replay. The six-test adjustment awaits the other pairs. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Cross-sample prediction cannot identify a person’s changes over time and HCP covers only overlapping terms.
+Against. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Cross-sample prediction cannot identify a person’s changes over time and HCP covers only overlapping terms.
 
 PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-1.md).
 
@@ -110675,7 +110675,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 | HCP pooled replication gain | -0.00598543 [-0.0129018, 0.000957877] | 1197 people |
 | Transfer to first sample | 0.0170099 | 205 people |
 
-Paired estimate. Matched independent replay. The six-test adjustment awaits the other pairs. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Only common structural terms are replicated at home.
+Against. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Only common structural terms are replicated at home.
 
 CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-PERSON-1.md).
 
@@ -110691,7 +110691,7 @@ Selected quantities from the full report. Brackets give the interval where avail
 |---|---:|---:|
 | Conversations screened | 500 | 500 rooms |
 
-Could not say. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. A public solution tracker and final submissions cannot identify private pre-discussion disagreement.
+Could not say. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. A public solution tracker and final submissions cannot identify private pre-discussion disagreement.
 
 ROOM · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-ROOM-1.md).
 
@@ -110707,7 +110707,83 @@ Selected quantities from the full report. Brackets give the interval where avail
 |---|---:|---:|
 | Conversations screened | 500 | 500 rooms |
 
-Could not say. Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Private room priors cannot be reconstructed from later public activity.
+Could not say. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Private room priors cannot be reconstructed from later public activity.
 
 CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-ROOM-1.md).
+
+### S15-W16-PERSON-2
+
+Does trait moderation improve prediction beyond baseline and room choice? For the scheduled lag, moderation must add at least 0.005 nats per held-out person beyond baseline levels and exposure. The lower 95% bound must exceed zero. The gain must beat at least 190 of 200 rotations and their 95th percentile. Calibration and the six-test Holm adjustment must both pass.
+
+**Method.** Compare integrated censored scores on held people, with exposure and trait-level effects shared. Rotate the added directions 200 times. Keep waves and day boundaries intact. [Null and recovery counts](W16-PERSON-2-cal.md). Intervals, where present, use 2,000 paired draws. [Answered-prompt timing and exclusions](../../design/stage-15/week16/PERSON_2_CLOCK.md).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Paired gain in nats per person | -0.021824 [-0.0551143, 0.00936327] | 1645 people |
+| Unadjusted paired tail share | 0.911544 | 1645 people |
+| Situation selection gain | 0.329818 | 1645 people |
+| Baseline level gain | 0.143263 | 1645 people |
+
+Could not say. The scheduled lag has no usable prompt numbers. The answered-prompt contrast is descriptive only and cannot earn a confirmatory decision. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. Consecutive answers cannot establish scheduled adjacency, causation or Meaning.
+
+PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-2.md).
+
+### S15-W16-CHECK16-PERSON-2
+
+Does trait moderation improve prediction beyond baseline and room choice? For the scheduled lag, moderation must add at least 0.005 nats per held-out person beyond baseline levels and exposure. The lower 95% bound must exceed zero. The gain must beat at least 190 of 200 rotations and their 95th percentile. Calibration and the six-test Holm adjustment must both pass.
+
+**Method.** Independent implementation. Compare integrated censored scores on held people, with exposure and trait-level effects shared. Rotate the added directions 200 times. Keep waves and day boundaries intact. [Null and recovery counts](W16-PERSON-2-cal.md). Intervals, where present, use 2,000 paired draws. [Answered-prompt timing and exclusions](../../design/stage-15/week16/PERSON_2_CLOCK.md).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Paired gain in nats per person | -0.021824 [-0.0551143, 0.00936327] | 1645 people |
+| Unadjusted paired tail share | 0.911544 | 1645 people |
+| Situation selection gain | 0.329818 | 1645 people |
+| Baseline level gain | 0.143263 | 1645 people |
+
+Could not say. The scheduled lag has no usable prompt numbers. The answered-prompt contrast is descriptive only and cannot earn a confirmatory decision. Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause. The replay covers adjacent answers only because scheduled numbers are unavailable.
+
+CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-PERSON-2.md).
+
+### S15-W16-CHECK16-holm
+
+Which paired comparisons survive the six-test adjustment? Only eligible tests may pass.
+
+**Method.** Order the inclusive plus-one tail shares, multiply by tests remaining and take the running maximum.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| SPEECH-1 adjusted tail share | 1 | 6 tests |
+| WASH-1 adjusted tail share | 1 | 6 tests |
+| WASH-2a adjusted tail share | 1 | 6 tests |
+| PERSON-1 adjusted tail share | 1 | 6 tests |
+
+Control. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Separate recurrences from causal readings. Adjusted tail shares do not validate an unsupported measure.
+
+CHECK16 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-CHECK16-holm.md).
+
+### S15-W16-PERSON-0076
+
+How do meaningful, pleasant and playful ratings differ with the number of other people present? Describe both directions of each paired difference. No category or direction was selected.
+
+**Method.** Average five-point ratings within each person, then give people equal weight. Others counts the people besides the respondent. Changes compare each larger category with one other person in the same respondents. Net sign is the fraction rated higher minus the fraction rated lower. Brackets give pointwise 95% intervals from 2,000 paired resamples of people. Control rows give means and central ranges from 200 Gaussian panels with matched covariance or error correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_0076.md).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| All sizes · Meaning minus pleasantness | -0.749426 [-0.824136, -0.674566] | 174 people |
+| All sizes · Meaning minus playfulness | 0.0169884 [-0.0717763, 0.105548] | 174 people |
+| All sizes · Meaning | 3.15141 [3.08227, 3.21937] | 174 people |
+| All sizes · Pleasantness | 3.90084 [3.836, 3.96203] | 174 people |
+
+Description. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure covers concurrent ratings. Art and ToMpathy should keep the direct Meaning question separate from pleasantness and playfulness. The focus comparison lacks paired observations. The focus and interaction samples are disjoint, and the size comparisons cannot establish causation.
+
+PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-0076.md).
 <!-- End Week 16 evidence -->

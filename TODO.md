@@ -2,7 +2,7 @@
 
 ## December 22 · Week 16
 
-Follow the [named roster](docs/exchange/WEEK16_RETURN.md). Verify the independent CHECK16 replay against the completed PERSON-2 primary, file the matched pair and check the six-position Holm decision. Quarantine any discrepancy. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. The ten companion descriptions precede all verified promotions in section 4 order and the four reserves. Keep remote report verification separate from local completion.
+Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete locally. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. The [Bayer diary](docs/exchange/r48/W16-PERSON-0076.md) is complete locally. Finish the remaining nine companion descriptions, starting with the SPEECH-2 archive readers. Then take verified promotions in section 4 order and the four reserves. Keep remote report verification separate from local completion.
 
 ## December 22 · F22 exploratory follow-ups
 

@@ -207,3 +207,35 @@ Does a room consensus improve predictions beyond private priors and pair history
 Independent implementation. Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws. Private room priors cannot be reconstructed from later public activity.
 
 [Report and table](../../../docs/exchange/r48/W16-CHECK16-ROOM-1.md) · [Receipt](CHECK16-ROOM-1.json)
+
+### S15-W16-PERSON-2
+
+Does trait moderation improve prediction beyond baseline and room choice? For the scheduled lag, moderation must add at least 0.005 nats per held-out person beyond baseline levels and exposure. The lower 95% bound must exceed zero. The gain must beat at least 190 of 200 rotations and their 95th percentile. Calibration and the six-test Holm adjustment must both pass.
+
+Compare integrated censored scores on held people, with exposure and trait-level effects shared. Rotate the added directions 200 times. Keep waves and day boundaries intact. [Null and recovery counts](W16-PERSON-2-cal.md). Intervals, where present, use 2,000 paired draws. [Answered-prompt timing and exclusions](../../design/stage-15/week16/PERSON_2_CLOCK.md). Consecutive answers cannot establish scheduled adjacency, causation or Meaning.
+
+[Report and table](../../../docs/exchange/r48/W16-PERSON-2.md) · [Receipt](PERSON-2.json)
+
+### S15-W16-CHECK16-PERSON-2
+
+Does trait moderation improve prediction beyond baseline and room choice? For the scheduled lag, moderation must add at least 0.005 nats per held-out person beyond baseline levels and exposure. The lower 95% bound must exceed zero. The gain must beat at least 190 of 200 rotations and their 95th percentile. Calibration and the six-test Holm adjustment must both pass.
+
+Independent implementation. Compare integrated censored scores on held people, with exposure and trait-level effects shared. Rotate the added directions 200 times. Keep waves and day boundaries intact. [Null and recovery counts](W16-PERSON-2-cal.md). Intervals, where present, use 2,000 paired draws. [Answered-prompt timing and exclusions](../../design/stage-15/week16/PERSON_2_CLOCK.md). The replay covers adjacent answers only because scheduled numbers are unavailable.
+
+[Report and table](../../../docs/exchange/r48/W16-CHECK16-PERSON-2.md) · [Receipt](CHECK16-PERSON-2.json)
+
+### S15-W16-CHECK16-holm
+
+Which paired comparisons survive the six-test adjustment? Only eligible tests may pass.
+
+Order the inclusive plus-one tail shares, multiply by tests remaining and take the running maximum. Adjusted tail shares do not validate an unsupported measure.
+
+[Report and table](../../../docs/exchange/r48/W16-CHECK16-holm.md) · [Receipt](CHECK16-holm.json)
+
+### S15-W16-PERSON-0076
+
+How do meaningful, pleasant and playful ratings differ with the number of other people present? Describe both directions of each paired difference. No category or direction was selected.
+
+Average five-point ratings within each person, then give people equal weight. Others counts the people besides the respondent. Changes compare each larger category with one other person in the same respondents. Net sign is the fraction rated higher minus the fraction rated lower. Brackets give pointwise 95% intervals from 2,000 paired resamples of people. Control rows give means and central ranges from 200 Gaussian panels with matched covariance or error correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_0076.md). The focus and interaction samples are disjoint, and the size comparisons cannot establish causation.
+
+[Report and table](../../../docs/exchange/r48/W16-PERSON-0076.md) · [Receipt](PERSON-0076.json)

@@ -24,7 +24,7 @@
 | Gain across five folds | 0.0878579 | 706 people | — | Descriptive |
 | Gain on A_POMP and R_POMP | -0.264314 | 706 people | — | Descriptive |
 
-**Verdict — paired estimate.** Matched independent replay. The six-test adjustment awaits the other pairs. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.
+**Verdict — against.** Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.
 
 **Limit.** Cross-sample prediction cannot identify a person’s changes over time and HCP covers only overlapping terms.
 

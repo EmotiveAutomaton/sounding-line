@@ -3945,8 +3945,12 @@ One line per released estimate, check or inventory.
 | [S15-W16-CHECK16-WASH-1](../../docs/exchange/r48/W16-CHECK16-WASH-1.md) | could not say |
 | [S15-W16-WASH-2a](../../docs/exchange/r48/W16-WASH-2a.md) | could not say |
 | [S15-W16-CHECK16-WASH-2a](../../docs/exchange/r48/W16-CHECK16-WASH-2a.md) | could not say |
-| [S15-W16-PERSON-1](../../docs/exchange/r48/W16-PERSON-1.md) | paired estimate |
-| [S15-W16-CHECK16-PERSON-1](../../docs/exchange/r48/W16-CHECK16-PERSON-1.md) | paired estimate |
+| [S15-W16-PERSON-1](../../docs/exchange/r48/W16-PERSON-1.md) | against |
+| [S15-W16-CHECK16-PERSON-1](../../docs/exchange/r48/W16-CHECK16-PERSON-1.md) | against |
 | [S15-W16-ROOM-1](../../docs/exchange/r48/W16-ROOM-1.md) | could not say |
 | [S15-W16-CHECK16-ROOM-1](../../docs/exchange/r48/W16-CHECK16-ROOM-1.md) | could not say |
+| [S15-W16-PERSON-2](../../docs/exchange/r48/W16-PERSON-2.md) | could not say |
+| [S15-W16-CHECK16-PERSON-2](../../docs/exchange/r48/W16-CHECK16-PERSON-2.md) | could not say |
+| [S15-W16-CHECK16-holm](../../docs/exchange/r48/W16-CHECK16-holm.md) | control |
+| [S15-W16-PERSON-0076](../../docs/exchange/r48/W16-PERSON-0076.md) | description |
 <!-- End Week 16 evidence -->

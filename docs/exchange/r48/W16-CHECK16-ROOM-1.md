@@ -10,7 +10,7 @@
 |---|---:|---|---:|---|
 | Conversations screened | 500 | 500 rooms | — | Support |
 
-**Verdict — could not say.** Matched independent replay. The ineligible test retains a place at one. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.
+**Verdict — could not say.** Matched independent replay. Holm-adjusted tail share 1. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Exposure follows the registration. A lead concerns prediction only. Art and ToMpathy cannot infer a cause.
 
 **Limit.** Private room priors cannot be reconstructed from later public activity.
 
