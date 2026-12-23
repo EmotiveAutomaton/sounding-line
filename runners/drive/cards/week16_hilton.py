@@ -163,14 +163,28 @@ def inspect_headers():
     return len(links),kinds
 
 
-def acoustic_pair_member(payload):
+def acoustic_pair_member(payload,*,edition=None):
     """Decode a complete, CRC-checked recording only in the admitted worker."""
     fmt=metadata(BytesIO(payload),len(payload))
     require(fmt in FORMATS,'Changed recording format')
     rate,y=wavfile.read(BytesIO(payload))
     expect=np.int16 if fmt[0]==1 else np.float32
     require(rate==fmt[2] and y.dtype==expect and y.ndim==2 and y.shape[1]==2,'Decoder mismatch')
-    return fmt,rav.waveform(rate,y,stereo=True)
+    # IEEE float can exceed integer full scale. Preserve relative levels.
+    bound=17/16 if edition==SHA and fmt[0]==3 else 1.
+    return fmt,rav.waveform(rate,y,stereo=True,float_peak=bound)
+
+
+def check_float():
+    tone=np.sin(np.arange(22050)*400*np.pi/44100).astype(np.float32)
+    stereo=np.c_[tone,tone]
+    def level(data):
+        f=BytesIO()
+        wavfile.write(f,44100,data)
+        return acoustic_pair_member(f.getvalue(),edition=SHA)[1][1]
+    require(np.isclose(level(stereo*1.05)-level(stereo*.525),20*np.log10(2),atol=1e-5),
+            'Unexpected floating-point level change')
+    return True
 
 
 def compare_pairs(controls,links,features):
@@ -196,7 +210,7 @@ def compare_pairs(controls,links,features):
     return result
 
 
-def describe():
+def describe(update=None):
     """For the reviewed SPEECH-2 worker only. Nothing per speaker leaves the reader."""
     w.completed(w.HOLM)
     d=w.completed('SPEECH-2-cal')
@@ -205,6 +219,9 @@ def describe():
             'Ineligible calibration')
     f=source()
     audit.registered('SPEECH-bind',[f])
+    binding=read(w.completed('SPEECH-bind')/'RESERVATION.json')['review']
+    edition=read(w.STATE/'reviews'/binding['review'])['pins'][str(f.resolve())]
+    require(edition==SHA,'Unrecognized paired speech digest')
     with ZipFile(f) as z:
         entries=directory(z)
         links=bound(entries)
@@ -215,7 +232,9 @@ def describe():
             validate_member(z,a)
             payload=z.read(a)
             require(len(payload)==a.file_size,'Incomplete recording')
-            fmt,features[name]=acoustic_pair_member(payload)
+            fmt,features[name]=acoustic_pair_member(payload,edition=edition)
             kinds[fmt]+=1
+            if update and (len(features)%50==0 or len(features)==808):
+                update('paired recordings',len(features),808)
         require(kinds==FORMATS,'Changed audio inventory')
         return compare_pairs(controls,links,features)

@@ -139,7 +139,7 @@ def acted_recording(payload):
     return waveform(rate,x),duplicate
 
 
-def waveform(rate,samples,*,stereo=False):
+def waveform(rate,samples,*,stereo=False,float_peak=1.):
     """Check each channel before any authorized mix to mono."""
     valid=samples.ndim==1 or (stereo and samples.ndim==2 and samples.shape[1]==2)
     require(8000<=rate<=96000 and valid and len(samples)>=rate/10,
@@ -151,7 +151,9 @@ def waveform(rate,samples,*,stereo=False):
         x=(x-128)/128
     else:
         require(samples.dtype.kind=='f','Unknown waveform encoding')
-    require(np.isfinite(x).all() and np.max(abs(x))<=1.,'Invalid waveform amplitude')
+    bound=float_peak if samples.dtype.kind=='f' else 1.
+    require(1.<=bound<=17/16 and np.isfinite(x).all() and np.max(np.abs(x))<=bound,
+            'Invalid waveform amplitude')
     if x.ndim==2:
         x=x.mean(axis=1)
     require(np.std(x)>1e-10,'Silent recording')

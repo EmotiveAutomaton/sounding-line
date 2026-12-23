@@ -584,6 +584,11 @@ def build(file=False):
               '[format audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#acted-recording-layout-correction) '
               'confirmed that every stereo recording carries two identical copies. The retry accepts this '
               'layout only after checking every sample for equality. Each attempt retains its own charge.']
+    if (w.RAW/'W16-SPEECH-2-repair1'/'FAILED.json').exists():
+        ops+=['', 'The first SPEECH-2 retry reached the paired archive and stopped on the integer full-scale check. '
+              'The [float audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#paired-recording-format-correction) '
+              'checked all paired headers and every floating-point member. The second retry preserves original levels, '
+              'rechecks both channels in the authenticated edition and repeats all comparisons.']
     if (w.RAW/'W16-SPEECH-3-cal'/'FAILED.json').exists():
         ops+=['', 'The first SPEECH-3 calibration stopped on a line-search failure after 97 complete panels. '
               'The [recovery protocol](../../../docs/design/stage-15/week16/SPEECH_3_RECOVERY.md) '

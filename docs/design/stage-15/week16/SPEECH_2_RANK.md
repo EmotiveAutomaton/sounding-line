@@ -52,6 +52,12 @@ Predict infant-directed measurements from adult-directed measurements and separa
 
 The fixtures use invented pairs and generated tones. They check both encodings, the loss of pitch support, missing and mismatched speakers, corrupt checksums and shifted boundaries. Full recording checks and both directions belong to the reviewed SPEECH-2 worker.
 
+### Paired recording format correction
+
+The second attempt stopped on a floating-point sample above the integer PCM full-scale reference. Before any paired fit, the workstation verified the bound ZIP digest and all 808 paired headers, decoded every IEEE float member to its CRC, and checked both channels for finite values and the mix for silence. All passed. The observed peak fits inside the first sixteenth above full scale. The counts and sample extrema stay in the local inspection record.
+
+For this authenticated edition alone, allow that sixteenth of headroom on 32-bit IEEE float channels. Reject nonfinite values, larger excursions, clipping introduced by the decoder, and silent mixes. Pass the original values through without clipping or per-recording scaling. Keep integer PCM normalization and the default waveform bound unchanged. A generated stereo tone must preserve its expected RMS level difference above unity. Check both channels before mixing, including a bad sample concealed by the other channel. Repeat the controls and all comparisons, preserving both earlier attempts.
+
 ## Additional control before scoring
 
 The original synthetic projection centered the predictor and assumed a zero target origin in the ridge step. Raw acoustic levels, durations and mean judgements require an intercept. Subtract the training target mean and restore it to predictions, including for rank two and the plain rival. A translation of either view must leave the held gains unchanged. Preserve the earlier bank, all of its exclusions and its original counts. Before fitting any human data, require the corrected canonical rule to pass the same zero-overshoot rule in all twelve smooth controls, using the same 200 seeded panels for each world and the same held sequences. Record the four planted recovery counts separately. A failed screen blocks that rule across archives.

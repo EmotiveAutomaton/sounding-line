@@ -517,6 +517,26 @@ def test_hilton_stereo_pcm_matches_float_and_checks_both_channels():
         audio(floats)
 
 
+def test_hilton_float_headroom_requires_bound_edition_and_valid_channels():
+    from io import BytesIO
+    from scipy.io import wavfile
+    from runners.drive.cards import week16_hilton as h
+    assert h.check_float()
+    tone=np.sin(np.arange(22050)*400*np.pi/44100).astype(np.float32)
+    def read(value,edition):
+        data=np.c_[tone,tone]
+        data[10]=[value,-.5]
+        f=BytesIO()
+        wavfile.write(f,44100,data)
+        return h.acoustic_pair_member(f.getvalue(),edition=edition)
+    assert np.isfinite(read(17/16,h.SHA)[1]).all()
+    with pytest.raises(ValueError,match='amplitude'):
+        read(1.05,'other edition')
+    for value in (np.nextafter(np.float32(17/16),np.float32(2)),-1.07,np.nan,np.inf):
+        with pytest.raises(ValueError,match='amplitude'):
+            read(value,h.SHA)
+
+
 def test_hilton_paired_support_and_directions():
     from runners.drive.cards import week16_hilton as h
     controls=[dict(arm=k,panels=200,calls=0,limit=rank.NULLS.get(k)) for k in [*rank.NULLS,*rank.DOSES]]

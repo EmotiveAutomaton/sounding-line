@@ -158,7 +158,8 @@ def fixture(u):
     _,s=natural.turns(natural.intervals([dict(start=.4,end=1.1)],2),
                       natural.intervals([dict(start=0,end=.6)],2),2)
     require(abs(s[2]+.2)<1e-8,'Partner overlap sign')
-    return dict(grid=list(ch.rank.GRID),translation=True,film=True,panels=200)
+    return dict(grid=list(ch.rank.GRID),translation=True,film=True,panels=200,
+                float_level=care.check_float())
 
 
 def assemble(u,d,token,replay=False):
@@ -181,7 +182,7 @@ def assemble(u,d,token,replay=False):
     tables=[]
     if extra['passed']:
         acted=cell('acted',rav.describe)
-        care_pair=cell('care',care.describe)
+        care_pair=cell('care',lambda:care.describe(update))
         conversation=cell('seamless',lambda:natural.measure(rows,update))
         for label in DIRECTIONS:
             if label in acted:
