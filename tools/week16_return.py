@@ -586,6 +586,17 @@ def register_wash_2b(rec):
              protocol=filehash(w.DESIGN/'WASH_2B.md')))
 
 
+def candor_input_hold():
+    """Reflect the last verified source check. New evidence always requires review."""
+    path=w.STATE/'inspections'/'candor-input-status.json'
+    if not path.exists():
+        return None
+    item=read(path)
+    if (item.get('source_check')==filehash(REPO/'runners/drive/cards/week16_candor_support.py')
+            and item['verified_trio'] and item['attention_key_pending'] and item['oversize_all']):
+        return item['at']
+
+
 def coverage_status(u,status,successful,reports):
     """Keep the checker's own action visible while the lead awaits paired filing."""
     if u in reports:
@@ -735,9 +746,16 @@ def build(file=False):
     other=[x for x in r['work'] if not x['card'].startswith('W16-')]
     stamp=now()
     review=(datetime.fromisoformat(stamp)+timedelta(hours=8)).isoformat()
+    hold=candor_input_hold() if 'SPEECH-candor' not in jobs and w.HOLM in successful else None
     for u in roster:
         owner='Sounding Line'
         status=jobs.get(u)
+        inspected,next_check=stamp,review
+        if u=='SPEECH-candor' and hold:
+            status='blocked on [attention key and acoustic input](../design/stage-15/week16/SPEECH_CANDOR.md#input-check)'
+            owner='Data Collection and Sounding Line'
+            inspected=hold
+            next_check=(datetime.fromisoformat(hold)+timedelta(hours=8)).isoformat()
         if not status and u not in active:
             owner='Ghost Scale' if 'ghost' in u else 'Data Collection'
             status='blocked on NS1.2' if 'ghost' in u else 'blocked on complete R46 promotion'
@@ -755,7 +773,7 @@ def build(file=False):
         family=u.removeprefix('CHECK16-').split('-')[0]
         lines.append(f'| W16-{u} | {family} | {status} | {pair} | {owner} |')
         other.append(dict(card='W16-'+u,state=state,operator=owner,evidence=status+' · WEEK16_RETURN.md',
-                          last_inspection=stamp,review_by=review,host='local'))
+                          last_inspection=inspected,review_by=next_check,host='local'))
     ops=['# Week 16 execution','', 'CPU accounting includes failed attempts. Supervision and verification are recorded separately. '
         'There is no closing time, stop ladder or CPU ceiling.','',
         '| Attempt | CPU seconds | Terminal |','|---|---:|---|']

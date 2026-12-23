@@ -1142,3 +1142,53 @@ def test_wash2b_projection_rejects_extra_fields_small_complements_and_reversal()
     for altered in (dict(raw,qualified=True),dict(raw,retain=True),dict(raw,rows=rows[:-1])):
         with pytest.raises(ValueError):
             output.wash2b_projection(altered)
+
+
+def test_candor_source_status_never_reads_acoustics_or_assumes_label_order(tmp_path,monkeypatch):
+    from runners.drive.cards import week16_candor_support as c
+    catalogue=[]
+    def add(rel,content):
+        p=tmp_path/rel
+        p.parent.mkdir(exist_ok=True,parents=True)
+        p.write_bytes(content)
+        return c.filehash(p)
+    pins={}
+    for k in ('clock','survey','speech'):
+        rel=c.KEY+'/processed/'+k
+        h=add(rel,b'demo')
+        pins[k]=(k,4,h)
+        catalogue.append(dict(path=rel,sha256=h,bytes=4))
+    for path in c.FEATURES:
+        rel=c.KEY+'/'+path
+        add(rel,b'a'*256)
+        catalogue.append(dict(path=rel,bytes=256))
+    old=add(c.ATTENTION+'/RETURN.md',b'labels only')
+    monkeypatch.setattr(c,'OLD_RETURN',old)
+    budget=c.gate.ReadBudget
+    monkeypatch.setattr(c.gate,'ReadBudget',lambda root:budget(root,maximum=128))
+    def check():
+        return c.dependencies(tmp_path,dict(local_files=catalogue),{},pins)
+    status=check()
+    assert status['attention_key_pending'] and status['oversize_all'] and not status['acoustic_reads']
+    add(c.ATTENTION+'/NEW.md',b'changed')
+    assert not check()['attention_key_pending']
+    add(c.KEY+'/processed/clock',b'fake')
+    with pytest.raises(ValueError,match='timing or survey'):
+        check()
+
+
+def test_candor_roster_needs_current_proof(tmp_path,monkeypatch):
+    import json
+    monkeypatch.setattr(output.w,'STATE',tmp_path)
+    path=tmp_path/'inspections'/'candor-input-status.json'
+    path.parent.mkdir()
+    assert output.candor_input_hold() is None
+    pin=output.filehash(output.REPO/'runners/drive/cards/week16_candor_support.py')
+    item=dict(source_check=pin,verified_trio=True,attention_key_pending=True,oversize_all=True,
+              at='2026-12-23T08:21:39+00:00')
+    path.write_text(json.dumps(item))
+    assert output.candor_input_hold()==item['at']
+    for changed in (dict(source_check='different'),dict(verified_trio=False),
+                    dict(oversize_all=False),dict(attention_key_pending=False)):
+        path.write_text(json.dumps(dict(item,**changed)))
+        assert output.candor_input_hold() is None

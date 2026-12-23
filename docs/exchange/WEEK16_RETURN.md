@@ -113,7 +113,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-CHECK16-holm | holm | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-2 | SPEECH | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-3 | SPEECH | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-candor | SPEECH | build and qualify | — | Sounding Line |
+| W16-SPEECH-candor | SPEECH | blocked on [attention key and acoustic input](../design/stage-15/week16/SPEECH_CANDOR.md#input-check) | — | Data Collection and Sounding Line |
 | W16-WASH-2b | WASH | filed locally, publication pending | — | Sounding Line |
 | W16-WASH-2c | WASH | build and qualify | — | Sounding Line |
 | W16-WASH-3 | WASH | build and qualify | — | Sounding Line |
